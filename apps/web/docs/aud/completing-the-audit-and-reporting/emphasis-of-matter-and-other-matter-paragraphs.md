@@ -21,6 +21,8 @@ Under AU-C 706, an **emphasis-of-matter paragraph** refers to a matter that is *
 
 The auditor uses an emphasis-of-matter paragraph only for a matter that does not require a modified opinion. If the auditor is reporting key audit matters and the matter is one of them, it is described in the key audit matters section instead.
 
+The report on New York's transit agency, the MTA, has all three features. [Its auditor's opinions for 2025](https://www.mta.info/document/212771) are clean, and after the basis for them comes a section headed "Emphasis of Matters." It points to Note 1 and says that the MTA requires "significant subsidies" from the city and from the states of New York and Connecticut, and "depends on certain tax revenues that are economically sensitive." It ends, "Our opinions are not modified with respect to this matter." This is not a going concern paragraph. It asks readers not to miss something that the statements already tell them.
+
 <MultipleChoice id="MCQ-AUD-00970">
 
 During the audit of Grizzly Industries, a nonissuer, Honeycomb & Hollow LLP learns that Grizzly bought 35% of its raw materials during the year from a supplier owned by Grizzly's chief executive. The relationship and the purchases are material, but management refuses to disclose them in the notes. The auditor has sufficient appropriate evidence about the purchases and concludes that the effect of the omission is material but not pervasive. How should the auditor report?
@@ -78,6 +80,17 @@ The auditor may also add an emphasis-of-matter paragraph for other matters that 
 
 **Example.** In February, after year-end but before the report date, a fire destroys Panda Industries' main manufacturing plant. Management discloses the fire and its expected effects in Note 15. The auditor adds an emphasis-of-matter paragraph: "As discussed in Note 15 to the financial statements, the Company's principal manufacturing facility was destroyed by fire in February 20X5. Our opinion is not modified with respect to this matter."
 
+```drawing
+# The fire came after the year that was audited
+text: A timeline for Panda Industries. The audit covers 20X4. The fire is in February 20X5, after the year-end and before the report date. Note 15 to the 20X4 statements discloses it, and the report points to that note.
+slide: aud/13.5/fire
+timeline 6..18 pad=0
+- year green 6..12 20X4, the year audited
+- year gray 12..18 20X5
+- 13.5 w=300 February ;; The fire
+- 16 w=460 Report date ;; The report points // to Note 15
+```
+
 :::tip[Exam Tip]
 
 An emphasis-of-matter paragraph always does two things: it refers to a disclosure **in the financial statements**, and it states that the opinion is **not modified**. If a question describes a paragraph that points to a properly disclosed matter and says the opinion is not modified, it is an emphasis-of-matter paragraph.
@@ -108,6 +121,15 @@ An emphasis-of-matter paragraph does not require an unmodified opinion. The cond
 The two matters stay in separate parts of the report. The matter that causes the qualification is described in the Basis for Qualified Opinion section, because the statements are misstated, or the evidence is insufficient, with respect to it. The emphasized matter gets its own Emphasis of Matter section, which, as always, refers to the note and states that the opinion is not modified with respect to that matter. The reason for the qualification can never be the subject of an emphasis-of-matter paragraph: the auditor cannot point readers to a disclosure as appropriate while also reporting that the statements are misstated with respect to it.
 
 **Example.** Grizzly Industries has not written its inventory down to net realizable value, a material but not pervasive misstatement, so the auditor qualifies its opinion. Grizzly also discloses in Note 11 that, after year-end, it agreed to sell its largest division. The report includes a Basis for Qualified Opinion section on the inventory and an Emphasis of Matter section on the sale, which states that the opinion is not modified with respect to that matter.
+
+```drawing
+# One report, two matters, two places
+text: Two matters in the auditor's report on Grizzly Industries. The overstated inventory goes in the Basis for Qualified Opinion section. The sale of a division, which Note 11 discloses properly, goes in an Emphasis of Matter section.
+slide: aud/13.5/cure/2
+cards h=280
+- ![warehouse] The inventory is overstated ;; Basis for Qualified Opinion
+- ![handshake] Note 11 explains the sale of a division ;; Emphasis of Matter
+```
 
 <MultipleChoice id="MCQ-AUD-00973">
 
@@ -147,6 +169,21 @@ Information that accompanies the statements is **not** reported in an other-matt
 - **other information** in an annual report, such as a letter to shareholders, under AU-C 720 (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)).
 
 **Example.** Cub Entertainment changed auditors this year. The predecessor issued an unmodified opinion on the 20X3 statements dated March 10, 20X4, and is not reissuing it. The successor's 20X4 report includes an other-matter paragraph: "The financial statements of Cub Entertainment as of and for the year ended December 31, 20X3, were audited by other auditors, whose report dated March 10, 20X4, expressed an unmodified opinion on those statements."
+
+```drawing
+# Each firm answers for the year it audited
+text: A timeline for Cub Entertainment. Another firm audited 20X3 and dated its report March 10, 20X4. The current auditor audits 20X4, and its report on 20X4 has an other-matter paragraph about the 20X3 audit.
+slide: aud/13.5/last
+timeline 0..24 pad=0
+- year gray 0..12 20X3
+- year gray 12..24 20X4
+- 14.3 w=420 March 10 ;; The other firm's report on 20X3
+- span gray 0..12 Another firm
+- span green 12..24 The current auditor
+text The current auditor mentions 20X3 __in an other-matter paragraph__
+```
+
+The Wikimedia Foundation, the nonprofit behind Wikipedia, also changed auditors, and [its report for the year ended June 30, 2026](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) has a paragraph just like this one. Under the heading "Other Matter," it says: "The 2025 consolidated financial statements of the Foundation were audited by other auditors, whose report dated September 30, 2025 expressed an unmodified opinion on those statements." One sentence gives everything the table asks for: other auditors, the date of their report, and the type of opinion. It does not name the earlier firm, and it does not have to.
 
 <MultipleChoice id="MCQ-AUD-01893">
 
@@ -190,6 +227,16 @@ The wording differs from the other two cases for a reason. A reviewed period get
 
 **Example.** Cub Entertainment engages Honeycomb & Hollow LLP for its first audit, of 20X4, and presents its internally prepared 20X3 statements, marked "unaudited," for comparison. The report includes an other-matter paragraph such as: "The 20X3 financial statements of Cub Entertainment were not audited, reviewed, or compiled by us, and we assume no responsibility for them."
 
+```drawing
+# What the paragraph says about a prior year without an audit
+text: Three kinds of prior year in a nonissuer's report. If it was reviewed, a review is substantially less in scope than an audit and provides no basis for an opinion. If it was compiled, the accountant did not provide any assurance. If no CPA performed a service, the auditor assumes no responsibility for it.
+slide: aud/13.5/last/3
+cards h=230
+- ![magnifier] Reviewed ;; Substantially less // in scope than an audit
+- ![bookkeeper] Compiled ;; No assurance
+- ![old-folder] No service ;; The auditor assumes // no responsibility
+```
+
 <MultipleChoice id="MCQ-AUD-00976">
 
 Sloth Security, a nonissuer, engages Honeycomb & Hollow LLP for its first audit, of its Year 2 financial statements. Sloth presents its internally prepared Year 1 statements beside Year 2 for comparison and marks them as unaudited. No CPA audited, reviewed, or compiled the Year 1 statements, which Sloth's controller prepared from its general ledger. What should the other-matter paragraph in the auditor's report say about Year 1?
@@ -218,6 +265,17 @@ When comparative prior-period statements were not audited, reviewed, or compiled
 | **Heading** | Includes "Emphasis of Matter" | Includes "Other Matter" |
 | **Modifies the opinion?** | No | No |
 | **Typical examples** | Change in accounting principle, restatement, special-purpose framework | Predecessor auditor, prior period reviewed, restricted use |
+
+```drawing
+# Which paragraph fits a nonissuer's report?
+text: Three questions, in order, about a matter in a nonissuer's report. Are the statements right, with nothing missing? If not, the opinion is modified, if the problem is material. Is the matter in the statements? If not, it is an other matter, if it helps users understand the audit or the report. Is it fundamental to understanding the statements? If not, no paragraph is needed. If all three are yes, it is an emphasis of matter.
+slide: aud/13.5/which/2
+fork
+- Are the statements right, with nothing missing? | No > Modified opinion, if material
+- Is the matter in the statements? | No > Other matter, if it helps users understand the audit
+- Is it fundamental to users' understanding? | No > No paragraph
+- (end) Emphasis of matter
+```
 
 ### Communicating the Paragraph in Advance {/* #communicating-the-paragraph-in-advance */}
 

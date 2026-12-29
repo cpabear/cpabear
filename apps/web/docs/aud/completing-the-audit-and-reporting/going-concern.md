@@ -13,6 +13,33 @@ Financial statements are normally prepared on the assumption that the entity wil
 
 Under U.S. GAAP (ASC 205-40), **management** must evaluate whether conditions and events, considered in the aggregate, raise **substantial doubt** about the entity's ability to continue as a going concern. Substantial doubt exists when it is **probable** that the entity will be unable to meet its obligations as they become due within the look-ahead period. Management must disclose when substantial doubt exists, and also when substantial doubt was raised but its plans alleviate it.
 
+**Example.** Koala Inc.'s statements are available to be issued on March 15. On that day it has \$900,000 of cash. It pays out \$70,000 a month more than it takes in, and it owes \$400,000 on a loan due November 15. By then \$560,000 of the cash is gone, so \$340,000 is left, \$60,000 less than it owes. Another four months bring the shortfall to \$340,000 by the next March 15. Unless something changes, Koala will probably be unable to pay what it owes within the year, which is substantial doubt.
+
+```drawing
+# Koala's cash runs out when the loan comes due
+text: A line of Koala Inc.'s cash over the year from March 15. It falls by $70,000 a month from $900,000 to $340,000 on November 15, drops to $60,000 below zero when the $400,000 loan comes due that day, and ends $340,000 below zero the next March 15.
+slide: aud/12.3/cash
+chart h=600 x=0..12 y=-400000..1000000:200000 $ xt="0 March 15, 4 July 15, 8 November 15, 12 March 15"
+- hline gray 0
+- area gray 8,0 8,-60000 12,-340000 12,0
+- line dark 0,900000 8,340000 8,-60000 12,-340000
+- (ring) dot dark 0,900000 at=0.55,960000 ;; $900,000
+- note 4.4,700000 ;; $70,000 less a month
+- arrow 9,625000 8,340000 ;; $340,000
+- arrow 5.75,-265000 8,-60000 bend=0.3 ;; The loan comes due
+- (ring) dot dark 12,-340000 at=8.9,-370000 ;; $340,000 short
+[phone]
+chart h=560 x=0..12 y=-400000..1000000:200000 $ xt="0 March, 8 Nov., 12 March"
+- hline gray 0
+- area gray 8,0 8,-60000 12,-340000 12,0
+- line dark 0,900000 8,340000 8,-60000 12,-340000
+- (ring) dot dark 0,900000 at=0.6,960000 ;; $900,000
+- note 8.4,340000 ;; $340,000
+text Cash falls by $70,000 a month. On November 15, a $400,000 loan comes due, and by the next March, Koala is $340,000 short.
+```
+
+WeWork, which rents out shared offices, reached this point in 2023. Its [results for the second quarter](https://www.wework.com/ideas/newsroom-landing-page/wework-reports-second-quarter-2023-results) showed a loss of \$397 million and \$205 million of cash. Its Form 10-Q, filed on August 8, said that "substantial doubt exists about the Company's ability to continue as a going concern." Three months later, on November 6, it [filed for bankruptcy](https://www.pbs.org/newshour/nation/wework-files-for-bankruptcy-in-stunning-turn-for-company-once-valued-at-nearly-50-billion).
+
 The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, AS 2415 bases the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
 
 <MultipleChoice id="MCQ-AUD-00831">
@@ -39,6 +66,17 @@ ASC 205-40 also sets out what the notes must say once conditions raise substanti
 When the plans **alleviate** the doubt, the notes describe the plans that alleviated it, and they do not say that substantial doubt exists, because after the plans it does not. When the plans **do not alleviate** the doubt, the notes must also include a statement that there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued), and they describe the plans intended to mitigate the conditions. The auditor evaluates these disclosures in either case, because inadequate disclosure is a departure from GAAP.
 
 **Example.** Panda Industries, a nonissuer, lost its largest customer and has a \$5,000,000 loan due in eight months. Before the statements are issued, a bank signs a commitment to refinance the loan over five years, and management concludes that the refinancing alleviates substantial doubt. Panda's notes describe the lost customer and the maturing loan, management's evaluation of their significance, and the refinancing. They do not state that substantial doubt exists. Had there been no commitment and no other workable plan, the notes would also have had to state that there is substantial doubt about Panda's ability to continue as a going concern within one year after the date the statements are issued.
+
+```drawing
+# What Panda's notes say, with the bank's commitment and without it
+text: A table under U.S. GAAP. With the refinancing or without it, Panda's notes describe the lost customer and the maturing loan, how significant they are, and management's plans. Only without a commitment, when the doubt remains, do they state that there is substantial doubt.
+slide: aud/12.3/notes/2
+table Panda's notes cover | Doubt alleviated | Doubt remains
+- The lost customer and the loan | Yes | Yes
+- How significant they are | Yes | Yes
+- Management's plans | Yes | Yes
+- A statement of substantial doubt | No | __Yes__
+```
 
 <MultipleChoice id="MCQ-AUD-00832">
 
@@ -72,6 +110,23 @@ The two standard setters look ahead from different starting points.
 AU-C 570 looks to the period the financial reporting framework requires. If the framework sets no period, AU-C 570 uses one year after the date the financial statements are issued or available to be issued.
 
 **Example.** For a December 31, 20X4 year-end with financial statements issued on March 15, 20X5, a nonissuer's evaluation under U.S. GAAP runs through **March 15, 20X6**. An issuer's evaluation under AS 2415 runs through **December 31, 20X5**. (Management of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.)
+
+```drawing
+# One year, but from which day?
+text: A timeline from late 20X4 to early 20X6. A nonissuer's evaluation under AICPA standards and U.S. GAAP runs one year from the issue date, March 15, 20X5, to March 15, 20X6. An issuer's auditor under PCAOB standards looks no further than one year from the balance sheet date, December 31, 20X5. Under the GASB, a government also looks to December 31, 20X5, plus what is already known about shortly after.
+slide: aud/12.3/window
+timeline -1.6..15.8 pad=0 down=88
+- year gray -1.6..0 20X4
+- year gray 0..12 20X5
+- year gray 12..15.8 20X6
+- -0.01 w=230 December 31 ;; Balance sheet
+- 2.5 w=230 March 15 ;; Issued
+- 11.99 w=230 December 31
+- 14.5 w=230 March 15
+- span green 2.5..14.5 Nonissuer: one year from issue (AICPA, U.S. GAAP)
+- span gray row=2 0..12 Issuer's auditor: up to a year from the balance sheet (PCAOB)
+- span gray row=3 0..12 Government: 12 months, and a little beyond (GASB)
+```
 
 <MultipleChoice id="MCQ-AUD-00833">
 
@@ -233,6 +288,18 @@ When the plans depend on forecasts, the auditor evaluates the significant assump
 
 **Example.** Grizzly Industries faces negative cash flows and a line of credit that matures in four months. Management's plan is to "explore strategic alternatives." No buyer, lender, or investor has been identified and no agreements exist, so it is not probable that the plan will be effectively implemented. The plan does not alleviate substantial doubt.
 
+```drawing
+# Grizzly's plan fails the first test
+text: Two questions about management's plan. Is it probable that the plan will be carried out? Grizzly has no buyer, lender, or investor, so the answer is no, and the doubt remains. If the answer were yes, the second question is whether the plan probably fixes the problem within the period. Only two yes answers alleviate the doubt.
+slide: aud/12.3/plans
+fork
+- (no) Will it probably be carried out? ;; No buyer, lender, or investor | No > The doubt remains
+- Will it probably be enough? | No > The doubt remains
+- (end) The doubt is alleviated
+```
+
+A plan can fail this test although management believes in it. At the end of June 2025, Kodak had \$155 million of cash. It planned to pay down its debt with surplus money from its pension plan, and to extend or refinance the rest. Its [second-quarter results](https://www.kodak.com/en/company/press-release/q2-2025-financial-results/), released in August, said that these plans "are not solely within Kodak's control" and so were not probable under U.S. GAAP, and that substantial doubt existed. By November, Kodak [reported](https://www.kodak.com/en/company/press-release/q3-2025-financial-results/) that the problem was fully resolved. Substantial doubt is not a prediction that the company will fail.
+
 <MultipleChoice id="MCQ-AUD-00839">
 
 Cub Entertainment, a nonissuer, has had recurring operating losses and negative cash flows from operations. A \$3,000,000 bank loan matures in five months, and Cub cannot repay it from operations. The auditor concludes that these conditions raise substantial doubt about Cub's ability to continue as a going concern and evaluates management's plans. Which plan would most likely alleviate the substantial doubt?
@@ -255,6 +322,16 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 Many plans rest on a promise from someone else: a parent company that will cover a subsidiary's shortfalls, an owner-manager who will lend the business cash, or another party that will guarantee its debts. Such a promise mitigates the conditions only if the supporter both **intends** to provide the support and is **able** to provide it, so the auditor looks for evidence of each. Evidence of intent is usually a written commitment from the supporting party, such as a signed support letter, whose terms the auditor may confirm with the supporter directly. Evidence of ability comes from the supporter's own financial position: its financial statements, its cash and other liquid resources, and the other demands on them. A letter from a parent that is itself in financial difficulty shows intent but not ability. Management's written representations about the support add to this evidence but cannot replace it. The test is the same as for any other plan: it must be probable that the support will be provided and probable that it will mitigate the conditions within the look-ahead period.
 
 **Example.** Cub Entertainment's owner-manager signs a letter promising to fund Cub's operating shortfalls, which management projects at about \$600,000 over the look-ahead period. Her personal financial statement shows \$2,000,000 of marketable securities that are not pledged for any other debt. The letter shows intent and the securities show ability, so the support can count toward alleviating the doubt. If her assets were illiquid real estate already pledged against other loans, the letter alone would not be enough.
+
+```drawing
+# The owner's promise has to pass two tests
+text: Two questions about the owner's support for Cub Entertainment. Does the owner intend to pay? The signed letter shows it. Is the owner able to pay? The owner has $2,000,000 of securities that are not pledged, against shortfalls of $600,000. A no to either question means that the support does not count.
+slide: aud/12.3/lift/2
+fork
+- Does the owner intend to pay? ;; A signed letter | No > It does not count
+- Is the owner able to pay? ;; $2,000,000 not pledged, $600,000 needed | No > It does not count
+- (end) The support counts
+```
 
 <MultipleChoice id="MCQ-AUD-00840">
 

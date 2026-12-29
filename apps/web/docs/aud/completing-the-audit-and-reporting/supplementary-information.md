@@ -82,6 +82,19 @@ Older study materials put RSI, and the supplementary information covered later i
 
 **Example:** Bear County presents a schedule of changes in its net pension liability as RSI. The auditor's inquiries reveal that the schedule uses a discount rate different from the one disclosed in the pension note, and management does not correct it. The auditor's opinion on the basic financial statements is unaffected, but the RSI section of the report states that the schedule departs materially from the GASB's guidelines and describes the departure.
 
+```drawing
+# Bear County's wrong schedule changes one part of the report
+text: Two parts of the auditor's report on Bear County. The opinion on the basic financial statements does not change, because the pension schedule is not part of them. The section on required supplementary information says that the schedule departs from the GASB's guidelines, and still gives no assurance.
+slide: aud/14.2/rsi/3
+buckets h=200
+- ![statehouse] The opinion on the statements
+  - The schedule is not part of them
+  - __No change__
+- ![dusty-files] The section on the RSI
+  - The schedule departs materially from the GASB's guidelines
+  - Still no opinion, and no assurance
+```
+
 :::caution
 
 An omission of, or departure in, RSI is reported in the RSI section of the report. It is **never** a reason to qualify the opinion on the financial statements.
@@ -211,6 +224,19 @@ The auditor reports either in a **separate section** of the auditor's report on 
 - If the opinion on the financial statements is **adverse or a disclaimer**, the auditor may not give an "in relation to" opinion. Where law or regulation permits, the auditor may withdraw from the engagement to report on the supplementary information; otherwise, the report states that, because of the significance of the matter, it is inappropriate to express, and the auditor does not express, an opinion on the supplementary information.
 - If the auditor concludes that the supplementary information is **materially misstated** and management will not revise it, the auditor modifies the "in relation to" opinion and describes the misstatement or, if a separate report on the supplementary information was planned, withholds that report.
 
+Those rules come down to three questions. For a nonissuer, under AU-C 725:
+
+```drawing
+# What can the auditor say about the supplementary information?
+text: Three questions under AICPA standards. Is the opinion on the statements unmodified or qualified? If not, there is no opinion on the supplementary information. Is that information free of material misstatement? If not, and management will not revise it, the auditor modifies the opinion on it, or withholds a separate report. Is it unaffected by any qualified matter? If not, the opinion on it says so. With three yes answers, it is fairly stated in relation to the statements as a whole.
+slide: aud/14.2/supp/3
+fork
+- Is the opinion on the statements unmodified or qualified? | No > No opinion on the information
+- Is the information free of uncorrected material misstatement? | No > Modify the opinion on it ;; Or withhold a separate report
+- Does it stay clear of any qualified matter? | No > The opinion on it says so
+- (end) Fair, __"in relation to"__ the statements
+```
+
 **Example:** Panda Industries, a private company, includes a consolidating schedule that breaks its results out by subsidiary. The auditor reconciles each column to the subsidiaries' trial balances used in the audit and the totals to the consolidated financial statements, inquires about the eliminations, and obtains written representations. The Supplementary Information section of the report states that the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
 
 :::tip
@@ -323,6 +349,23 @@ Ask two questions in order. Is the information **required** by the standard sett
 
 :::
 
+For a nonissuer, the two questions lead to three different duties:
+
+```drawing
+# Two questions sort the pages around the statements
+text: Two questions in order. Does a standard setter, such as the FASB or the GASB, require the information? If so, it is required supplementary information: limited procedures, and no assurance. Was the auditor engaged to report on it? If so, it is supplementary information: an opinion in relation to the financial statements as a whole. If neither, and it is in the annual report, it is other information: the auditor reads and considers it, and gives no assurance.
+slide: aud/14.2/sort
+flow
+- Does a standard setter, such as // the FASB or the GASB, require it? | Yes > Required supplementary information ;; Limited procedures, no assurance
+- Was the auditor engaged // to report on it? | Yes > Supplementary information ;; __An opinion__, "in relation to"
+- (end) Other information in the annual report ;; Read and consider it, no assurance
+[phone]
+fork
+- Does a standard setter, such as the GASB, require it? | Yes > Required (RSI) ;; Limited work, no assurance
+- Was the auditor engaged to report on it? | Yes > Supplementary ;; __An opinion__, "in relation to"
+- (end) Other: read it, no assurance
+```
+
 <MultipleChoice id="MCQ-AUD-00995">
 
 Polar Inc., a nonissuer, sends its shareholders an annual report that contains its audited financial statements, the auditor's report, a letter from the chief executive officer, and a five-year summary of selected operating data. GAAP does not require the summary, and the engagement letter does not ask Honeycomb & Hollow LLP to report on it. What is the auditor's responsibility for the five-year summary?
@@ -355,6 +398,8 @@ Many state and local governments publish their audited statements inside an **an
 The combining statements are the item candidates most often misplace. The basic fund statements show each major fund in its own column and all the nonmajor funds together in one column; the combining statements break that column out fund by fund. They are presented with the basic statements but are neither part of them nor RSI, so the auditor is usually engaged to report on them in relation to the basic financial statements as a whole. The introductory and statistical sections are other information in the annual report: the auditor reads them for material inconsistencies and gives no opinion or assurance on them.
 
 **Example:** Bear City's ACFR includes all five kinds of content. The auditor's report gives an opinion on the basic financial statements, describes the limited procedures on the MD&A and the pension schedules, states that the combining statements for nonmajor funds are fairly stated in relation to the basic financial statements as a whole, and has an Other Information section that names the introductory and statistical sections.
+
+New York City's report shows how this looks on real pages. Its annual comprehensive financial report for the fiscal year that ended June 30, 2026 includes an [auditor's report](https://comptroller.nyc.gov/wp-content/uploads/2026/11/2-Independent-Auditors-Report-FY26-1.pdf) with a section for each category. On the MD&A and the pension schedules, the auditor writes, "We do not express an opinion or provide any assurance on the information," because the limited procedures do not give it enough evidence. The combining statements are "fairly stated, in all material respects, in relation to the basic financial statements as a whole." For the introductory and statistical sections, the auditor's job is to read them and "consider whether a material inconsistency exists" between them and the statements, with no opinion or assurance.
 
 <MultipleChoice id="MCQ-AUD-00996">
 

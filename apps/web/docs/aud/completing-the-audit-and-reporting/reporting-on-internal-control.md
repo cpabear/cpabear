@@ -23,6 +23,16 @@ In an integrated audit, the auditor:
 
 **Example:** Bear Co. is a large accelerated filer. Its auditor issues two opinions each year: one on whether the financial statements are fairly presented for the year, and one on whether Bear Co. maintained effective ICFR as of December 31.
 
+```drawing
+# One opinion covers a year, and the other covers a day
+text: A timeline of one fiscal year. The opinion on the financial statements covers the whole year. The opinion on internal control over financial reporting is as of one day, December 31.
+slide: aud/13.6/two/2
+timeline 0..13.4 pad=0
+- year gray 0..12 The fiscal year
+- span green 0..12 The financial statements, for the year
+- 12 w=440 December 31 ;; Internal control, // as of this day
+```
+
 <MultipleChoice id="MCQ-AUD-01002">
 
 Honeycomb & Hollow LLP audits the financial statements of each of the following companies. For which company does SOX Section 404(b) require the auditor to express an opinion on internal control over financial reporting?
@@ -71,6 +81,25 @@ The auditor does not test every control. AS 2201 requires a **top-down approach*
 
 The amount of evidence the auditor needs for each control depends on the risk associated with it. Higher-risk controls get more testing, and the auditor can use the work of others, such as internal auditors, for lower-risk areas.
 
+```drawing
+# From the whole company down to the controls to test
+text: A funnel with five levels, each narrower than the one above it. The financial statements as a whole, entity-level controls, significant accounts and assertions, likely sources of misstatement, and, at the bottom, the controls to test.
+slide: aud/13.6/path
+svg h=450
+<path d="M90 4H1590L1567.2 80H112.8Z" fill="var(--track)" /><text x="840" y="55" text-anchor="middle">The financial statements as a whole</text>
+<path d="M195 94H1485L1462.2 170H217.8Z" fill="var(--track)" /><text x="840" y="145" text-anchor="middle">Entity-level controls</text>
+<path d="M300 184H1380L1357.2 260H322.8Z" fill="var(--track)" /><text x="840" y="235" text-anchor="middle">Significant accounts and assertions</text>
+<path d="M405 274H1275L1252.2 350H427.8Z" fill="var(--track)" /><text x="840" y="325" text-anchor="middle">Likely sources of misstatement</text>
+<path d="M560 364H1120L1097.2 440H582.8Z" fill="var(--tint)" /><text x="840" y="415" text-anchor="middle" font-weight="500">Controls to test</text>
+[phone]
+svg w=760 h=470
+<path d="M0 4H760L736 84H24Z" fill="var(--track)" /><text x="380" y="57" text-anchor="middle">The financial statements as a whole</text>
+<path d="M14 98H746L722 178H38Z" fill="var(--track)" /><text x="380" y="151" text-anchor="middle">Entity-level controls</text>
+<path d="M28 192H732L708 272H52Z" fill="var(--track)" /><text x="380" y="245" text-anchor="middle">Significant accounts and assertions</text>
+<path d="M60 286H700L676 366H84Z" fill="var(--track)" /><text x="380" y="339" text-anchor="middle">Likely sources of misstatement</text>
+<path d="M170 380H590L566 460H194Z" fill="var(--tint)" /><text x="380" y="433" text-anchor="middle" font-weight="500">Controls to test</text>
+```
+
 **Entity-level controls** include controls related to the control environment; controls over management override; the company's risk assessment process; centralized processing and controls, including shared service centers; controls that monitor results of operations; controls that monitor other controls, such as internal audit, the audit committee, and self-assessment programs; controls over the **period-end financial reporting process**; and policies on significant business control and risk management practices. Some are precise enough to prevent or detect misstatements on their own; others, like the control environment, matter because they affect how well every other control works.
 
 <MultipleChoice id="MCQ-AUD-01004">
@@ -116,6 +145,21 @@ When the auditor tests controls at an interim date, it determines what **additio
 Management may also change a control before year-end, often to fix a deficiency. If the new control achieves the control objective and has been in effect long enough for the auditor to test its design and operating effectiveness, the auditor need not test the superseded control for the ICFR opinion. The superseded control can still matter in the financial statement audit, which covers the whole year: if the auditor's control risk assessment depends on it, the auditor tests it too.
 
 **Example.** In June, Grizzly Industries' auditor finds that the review of manual journal entries is not being performed, a deficiency that would be a material weakness if it still existed at year-end. Grizzly puts a new review process in place in August, and the auditor tests it in November and December and finds it designed and operating effectively. With no other material weakness, the opinion on ICFR as of December 31 is unqualified. For the months before August, the auditor does not rely on the journal entry review in the financial statement audit and tests journal entries substantively instead.
+
+```drawing
+# Grizzly fixes its controls before December 31
+text: A timeline for Grizzly Industries. In June, the auditor finds that nobody reviews manual journal entries. In August, a new review starts. In November and December, the auditor tests it. On December 31, with no other material weakness, the opinion on internal control is unqualified. For the months before August, the auditor tests journal entries substantively in the audit of the statements.
+slide: aud/13.6/time
+timeline 0..13.6 pad=0
+- year gray 0..12 The fiscal year
+- 5.5 w=300 June ;; No review of // journal entries
+- 7.6 w=300 August ;; A new review
+- 12 w=380 December 31 ;; The opinion on // ICFR is unqualified
+- span gray 0..7.6 Substantive tests of entries
+- span green 10..12 Control tests
+```
+
+Macy's shows how much one day decides. In the fall of 2024, it found a material weakness. In December, it said that its report on ICFR as of February 3, 2024, and its auditor's opinion on it, ["should no longer be relied upon."](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) The statements for that year were not withdrawn. Macy's put new controls in place and tested them, and management concluded that the weakness was fixed as of February 1, 2025, the last day of the next fiscal year. So [the auditor's next opinion on ICFR](https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/m-20250201.htm) was clean.
 
 <MultipleChoice id="MCQ-AUD-01006">
 
@@ -169,6 +213,17 @@ Some situations are **indicators of a material weakness**: fraud of any size by 
 
 **Example:** During Polar Inc.'s integrated audit, the auditor finds that the accounts payable clerk who processes cash disbursements also prepares the bank reconciliation, and no one reviews it. No compensating control exists, and the cash balance is material. Because there is a reasonable possibility that a material misstatement of cash would not be prevented or detected, the deficiency is a **material weakness**.
 
+```drawing
+# Is Polar's deficiency a material weakness?
+text: Three questions, in order, about Polar Inc. Is a misstatement reasonably possible? Yes: one clerk pays the bills and reconciles the bank account. Could it be material? Yes: the cash balance is material. Would it go undetected? Yes: nobody reviews the reconciliation. So it is a material weakness. If any answer were no, it would be a less severe deficiency.
+slide: aud/13.6/weak/3
+fork
+- Is a misstatement reasonably possible? ;; One clerk pays bills and reconciles | No > A less severe deficiency
+- Could it be material? ;; The cash balance is material | No > A less severe deficiency
+- Would it go undetected? ;; Nobody reviews the reconciliation | No > A less severe deficiency
+- (end) Material weakness
+```
+
 <MultipleChoice id="MCQ-AUD-01008">
 
 During an integrated audit of Grizzly Industries, an issuer, the auditor is evaluating the severity of the control deficiencies it has identified. Which of the following findings is an indicator of a material weakness in internal control over financial reporting?
@@ -199,6 +254,15 @@ AS 2201 gives the auditor specific factors for the two questions behind every cl
 AS 2201 also has the auditor consider what would satisfy prudent officials in the conduct of their own affairs. A deficiency that might keep prudent officials from concluding that they have reasonable assurance that transactions are recorded as necessary to prepare financial statements in conformity with GAAP is an indicator of a material weakness.
 
 **Example.** Polar Inc.'s controls over the completeness of accrued liabilities do not operate. The recorded balance is only \$90,000, against materiality of \$500,000, but unrecorded liabilities could be far larger. The CFO's quarterly review of total expenses flags only variances above \$2 million, so it is too coarse to catch a \$500,000 omission and does not compensate. The auditor concludes that a material misstatement is reasonably possible, so the deficiency is a material weakness.
+
+```drawing
+# Which missing liabilities would anybody notice?
+text: A bar for the size of a missing liability at Polar Inc. Under $500,000 is not material. From $500,000 to $2 million is material, and no control catches it. The CFO's review flags only variances above $2 million.
+stack max=2500 The size of a missing liability
+- gray 500 Under $500,000 ;; Not material
+- (hatch) 1500 $500,000 to $2 million ;; __=yellow Material, and no control catches it__
+- green 500 Above $2 million ;; The CFO's // review flags it
+```
 
 <MultipleChoice id="MCQ-AUD-01009">
 
@@ -381,11 +445,23 @@ Management's report on ICFR states management's responsibility for ICFR, identif
 
 The two opinions are related but separate. A material weakness means the controls could fail to prevent or detect a material misstatement, not that one actually occurred. The auditor responds to a material weakness by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the financial statements are fairly presented, the auditor can give an **unqualified opinion on the financial statements** (the PCAOB's term for what the AICPA calls an unmodified opinion) together with an **adverse opinion on ICFR**. That combination is common.
 
+```drawing
+# Two opinions answer two questions
+text: Two questions. For the financial statements: did a material misstatement stay in them? For internal control: could a material misstatement get through? The first can be no when the second is yes.
+slide: aud/13.6/weak/2
+cards h=280
+- ![report] The financial statements ;; Did a material // misstatement stay in?
+- ![open-workshop] Internal control ;; Could a material // misstatement get through?
+text An open door is a weakness, even if nothing is gone
+```
+
 | Opinion on ICFR | Opinion on financial statements | Possible? |
 |---|---|---|
 | Unqualified | Unqualified | Yes, the most common outcome |
 | Adverse | Unqualified | Yes, if expanded substantive procedures support it |
 | Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |
+
+WK Kellogg's 2024 audit ended with the second line of the table. In February 2025, its auditor said that the statements were fairly presented and that ICFR was effective. Then the company found an error and corrected the statements. [The auditor's new report](https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm), in August 2025, says that the corrected statements "present fairly," but that the company "did not maintain" effective ICFR. One material weakness was enough, in the controls over an account related to inventory variances.
 
 :::tip[Exam Tip]
 

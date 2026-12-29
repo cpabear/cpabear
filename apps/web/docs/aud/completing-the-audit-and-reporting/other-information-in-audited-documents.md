@@ -25,6 +25,18 @@ Under AU-C 720, **other information** is financial or nonfinancial information, 
 
 **Example.** Grizzly Industries' annual report contains the audited financial statements, MD&A, a letter from the CEO, five years of selected financial data, and a corporate responsibility summary. Everything except the financial statements, the notes, and the auditor's report is other information.
 
+Suppose the report runs to 60 pages, and the statements, the notes, and the auditor's report take up 18 of them. The auditor's opinion covers the statements and notes. The other 42 pages are other information, and the auditor reads all of them:
+
+```drawing
+# Grizzly's auditor has to read the other 42 pages, too
+text: A bar of the 60 pages in Grizzly Industries' annual report. The CEO's letter and MD&A take 30 pages, the statements, the notes, and the auditor's report take 18, and the selected data and the corporate responsibility summary take 12. The 30 and the 12 pages are other information.
+slide: aud/14.2/pages
+stack max=60 The annual report, 60 pages
+- gray 30 30 pages ;; CEO's letter and MD&A
+- green 18 18 pages ;; Statements, notes, // and auditor's report
+- gray 12 12 pages ;; Five-year data // and a summary
+```
+
 The auditor discusses with management which documents will make up the annual report and when they will be issued, and arranges to obtain the final versions, before the report date if possible. If some of the other information will not be available until after the report date, the auditor obtains a written representation that management will provide it when it is ready.
 
 <MultipleChoice id="MCQ-AUD-01076">
@@ -59,6 +71,19 @@ A government's annual report shows how the categories fit together. A state or l
 | Statistical section (ten-year trends, demographic and economic data) | Other information (AU-C 720) |
 
 Note the contrast with a business. A company's MD&A is other information, but GASB requires a government's MD&A, so it is RSI, and the auditor applies the limited procedures of AU-C 730 to it instead of reading it under AU-C 720.
+
+```drawing
+# The same title, MD&A, and a different duty
+text: Two kinds of MD&A. A company's MD&A is other information under AU-C 720, and the auditor reads and considers it. A government's MD&A is required by the GASB, so it is required supplementary information under AU-C 730, and the auditor applies limited procedures. Neither one gets any assurance.
+slide: aud/14.2/city/3
+buckets h=200
+- ![office] A company's MD&A
+  - Other information
+  - Under AU-C 720, __read and consider__
+- ![statehouse] A government's MD&A
+  - Required by the GASB, so it is RSI
+  - Under AU-C 730, __limited procedures__
+```
 
 **Example.** Bear City's ACFR includes a letter of transmittal, MD&A, the basic financial statements, a budgetary comparison schedule for the general fund presented as RSI, combining statements for nonmajor funds, and a statistical section. The auditor reads and considers the letter of transmittal and the statistical section as other information and identifies them in the Other Information section of its report.
 
@@ -138,6 +163,20 @@ Items with no counterpart in the statements, such as headcount, store count, or 
 
 **Example.** Polar Inc.'s annual report states that revenue was \$52 million, shows a table splitting that revenue among three product lines, reports a gross margin of 38%, and says Polar has the leading share of its regional market. The auditor compares the \$52 million with the income statement, checks that the product lines add to the same total and agree with the revenue disclosures in the notes, and recomputes the 38% from the income statement. The market share claim has no counterpart in the statements, so the auditor considers it in light of what it learned in the audit, without seeking evidence to verify it.
 
+```drawing
+# Polar's report has two kinds of claims
+text: Two columns. Three items in Polar's annual report have a counterpart in the statements, so the auditor compares them with the statements: revenue of $52 million, the revenue of three product lines, and a gross margin of 38%. The leading market share has none, so the auditor considers it against what it learned in the audit, without looking for outside evidence.
+slide: aud/14.2/read/2
+buckets h=200
+- ![two-forms] Compare with the statements
+  - Revenue of $52 million
+  - Three product lines that add to it
+  - A gross margin of 38%
+- ![exhibits] Consider what the audit showed
+  - The leading share of its market
+  - __=yellow No outside evidence__ needed
+```
+
 <MultipleChoice id="MCQ-AUD-01080">
 
 Grizzly Industries, a nonissuer, includes its audited financial statements in an annual report. In reading the other information, which of the following items is the auditor expected to compare with the financial statements?
@@ -163,6 +202,18 @@ When the auditor identifies an apparent material inconsistency, or other informa
 
 - **If the financial statements are wrong**, the problem is a misstatement of the financial statements. If management does not correct it, the auditor evaluates it like any other misstatement and modifies the opinion if it is material.
 - **If the other information is wrong**, the auditor asks management to correct it. If management refuses, the auditor communicates the matter to those charged with governance and requests the correction. If it remains uncorrected, the auditor takes appropriate action: **describing the uncorrected material misstatement in the "Other Information" section of the report**, or, in more serious cases, withholding the report or withdrawing from the engagement. The auditor also considers what management's refusal says about its integrity and its other representations.
+
+Both cases come from the same two questions. For a nonissuer, under AU-C 720:
+
+```drawing
+# First, find out which one is wrong
+text: Two questions for a nonissuer, under AICPA standards. Are the financial statements right? If not, management corrects them, or the auditor modifies the opinion. Does management, or governance, correct the other information? If not, the auditor describes the misstatement in the report, or withholds the report or withdraws. With two yes answers, there is no misstatement to describe.
+slide: aud/14.2/wrong
+fork
+- Are the financial statements right? | No > Correct them, or modify the opinion
+- Does the company correct the other information? ;; Ask management first, then governance | No > __Describe it in the report__ ;; Or withhold it, or withdraw
+- (end) No misstatement to describe
+```
 
 If the auditor obtains the other information **after** the report date and finds a material misstatement in it, the auditor asks management to correct it. If management does not, the auditor considers its legal rights and obligations and takes appropriate steps to bring the matter to the attention of users, for example by communicating with those charged with governance or seeking legal advice.
 
@@ -221,6 +272,17 @@ When the auditor has obtained some or all of the other information by the report
 > *Management is responsible for the other information included in the annual report. The other information comprises the letter to shareholders and the selected financial data but does not include the financial statements and our auditor's report thereon. Our opinion on the financial statements does not cover the other information, and we do not express an opinion or any form of assurance thereon. In connection with our audit of the financial statements, our responsibility is to read the other information and consider whether a material inconsistency exists between the other information and the financial statements, or the other information otherwise appears to be materially misstated. If, based on the work performed, we conclude that an uncorrected material misstatement of the other information exists, we are required to describe it in our report.*
 
 If the auditor has obtained none of the other information by the report date, the section is not included.
+
+```drawing
+# The report date decides what the section covers
+text: A timeline for a nonissuer. Other information that arrives between year-end and the report date is named in the Other Information section. Other information that arrives after the report date is still read, but the section does not cover it.
+slide: aud/14.2/wrong/4
+timeline 0..10
+- 1 Year-end
+- 5.5 w=360 The report date
+- span green 1..5.5 Obtained: in the section
+- span gray 5.5..10 Later: still read
+```
 
 <MultipleChoice id="MCQ-AUD-01083">
 
@@ -286,6 +348,8 @@ PCAOB AS 2710 gives the auditor of an issuer the same duty to read the other inf
 #### Documents Covered by AS 2710 {/* #documents-covered-by-as-2710 */}
 
 AS 2710 applies to other information in annual reports to holders of securities or beneficial interests, in annual reports of charitable or philanthropic organizations distributed to the public, and in annual reports filed with regulators under the Securities Exchange Act of 1934, such as Form 10-K. It also applies to other documents to which the auditor devotes attention at the company's request. It does **not** apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933, such as one for a new stock offering. The auditor's responsibilities for those filings come from AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.
+
+A press release that stands alone is not an annual report, so the auditor has no duty to read it. On February 13, 2024, Lyft announced its results in [a release](https://www.sec.gov/Archives/edgar/data/1759509/000175950924000011/lyft-2023x12x31pressreleas.htm) that expected a profit margin to grow by about 500 basis points, or 5 percentage points. The number it meant was 50, half a point, and it soon filed [a corrected release](https://www.sec.gov/Archives/edgar/data/1759509/000175950924000015/lyft-2023x12x31pressreleas.htm). Its Form 10-K came out a week later. The same forecast printed there would have been other information, which the auditor reads and considers.
 
 Within its scope, AS 2710 asks no more of the auditor than AU-C 720 does. The auditor's responsibility does not extend beyond the financial information identified in its report, and it has no obligation to perform procedures to corroborate the other information. It reads the other information and considers whether that information, or the manner of its presentation, is materially inconsistent with the information, or the manner of its presentation, in the financial statements.
 
