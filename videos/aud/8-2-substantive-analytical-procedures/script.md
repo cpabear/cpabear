@@ -3,200 +3,324 @@ number: 8.2
 title: Substantive analytical procedures: // expect a number first
 subtitle: Work out what it should be, and then look
 bear: calculator
-strip: Fit | Data | Expect | Compare | Explain
-question: MCQ-AUD-00532
+voice: Rob
+spoken: shine
 links: Analytical Procedures: the chapter, practice questions, and simulations
 ---
 
-## From the sidewalk (hook)
+## A number before you look (hook)
 
 ```screen
-# How much rent should this building bring in?
-[left 50]
-image sidewalk 4:3 ;; An auditor on a sidewalk at dusk, looking up at a large apartment building with most of its windows lit, counting them with a pencil
+# Check a total __@ti1 without opening every bill__
+[left 38]
+image bills 1:1 w=470
 [right]
-table tight Panda Properties |
+big @sap __@sap+0.5* A substantive // analytical procedure__
+list numbers
+- @way __@way+0.4 Work out__ what the total should be
+- @lk __@lk+0.3 Then look__ at the books
+--- @dom
+# Domino's stores pay __@ti2 6% of their sales__
+logo dominos
+[left 38]
+image pizza 1:1 w=470
+[right]
+list plain
+- @st6 Every U.S. store pays __@st6+1.5 6%__ // into an advertising fund
+- @fr In fiscal 2025, the U.S. stores // that Domino's does not own // sold __@fr+3.2 about $9.6 billion__
+small @fr Our subtraction, from Domino's Pizza, // Form 10-K for fiscal 2025
+--- @exp
+# So __@ti3 you could expect__ this number
+logo dominos
+columns h=440 $ lines=1
+- @exp gray Our expectation: // 6% of their sales | ((@exp+2.2=black 574.7))
+- @bk green Domino's books: // U.S. franchise advertising | ((@bk+1.0 559.5))
+text @cl __@cl+0.3 Less than 3% apart__
+small In millions of dollars. Domino's Pizza, Form 10-K for fiscal 2025
+--- @whyy
+# Then you ask __@ti4 why it is different__
+logo dominos
+[left 38]
+image price-list 1:1 w=470
+[right]
+text @flg Some stores pay lower rates // "__@flg2=line based on certain incentives__ // __@flg2+0.8=line and waivers__"
+small @flg Domino's Pizza, Form 10-K for fiscal 2025
+list
+- (x@stp) @stp That sounds right, // so __@stp+0.6=yellow we stop__
+- (v@asx) @asx Ask for __@asx+0.4 the list of waivers__, // and __@asx2 add it up__
+```
+
+You can check some accounts [ti1] without opening every bill. [way] You work out what the total should be, [lk] and then you look at the books. [sap] That's called a substantive analytical procedure. [dom] Take Domino's, the pizza company. [st6] Every Domino's store in the United States pays [ti2] 6% of its sales into an advertising fund. [fr] In fiscal 2025, the U.S. stores that Domino's doesn't own sold about $9.6 billion. [exp] So before you open the books, [ti3] you could expect about $575 million. [bk] The books say about $559 million. [cl] That's less than 3% apart. [whyy] But [ti4] why is it different? [flg] Domino's says that some stores pay lower rates, [flg2] because of incentives and waivers. [stp] An auditor doesn't stop there. [asx] You ask for the list, [asx2] and you add it up. [title] In this video, we do that with a year of rent, in five steps. [fit] Does the test fit? [data] Can you trust the data? [number] What do you expect? [limit] How far off is too far? [gap prove missed quiet] And why is it off?
+
+## A test that you can choose (what)
+
+```screen
+# How much rent __@ti1 should there be__?
+[left 42]
+image sidewalk 1:1 w=540
+[right]
+big @pan Panda Properties
+table tight |
 - @apt Apartments | 400
-- @rent Typical rent, a month | $1,500
-- @full Occupied | 95%
-```
-
-You're across the street from an apartment building. [apt] It has 400 apartments. [rent] They rent for about $1,500 a month, [full] and about 95% of them are occupied. How much rent should the owner have on the books this year? You can work that out right here on the sidewalk, and you haven't seen the books yet. That's the best time to do it. [title] In this video, you'll turn a number like that into audit evidence, and you'll find out what to do when the books don't agree with it.
-
-## A test you can choose (what)
-
-```screen
-# One calculation, or 4,560 rent payments
-cards
-- @tod :files: Tests of details ;; Pick payments, and check them one by one
-- @sap :calculator: An analytical procedure ;; Compare the total with your own number
+- @rnt Typical rent, each month | $1,500
+- @occ Occupied | 95%
+--- @tod
+# Many small checks, or __@ti2 one calculation__
+cards h=270
+- @tod ![receipts] Tests of details ;; __@tod2 4,560 payments__ // to pick from
+- @one ![calculator-tape] An analytical procedure ;; __@one+0.8 One number__ // to compare
 --- @when
-# This test is the optional one
-table At this stage of the audit | Analytical procedures are
-- @pl Planning | @pl Required
-- (hl@mid) @mid Substantive testing | @mid Optional
-- @fin Overall review, near the end | @fin Required
+# Do we __@ti3 have to__ use them?
+svg h=290
+<trail y="140" stops="p1 230, p2 790, p3 1350" />
+<g data-at="p1"><icon name="clipboard-list" x="230" y="36" size="52" /><text x="230" y="214" text-anchor="middle">Planning</text><text x="230" y="266" text-anchor="middle" class="sm" hl="p1b">Required</text></g>
+<g data-at="p2"><icon name="search" x="790" y="36" size="52" /><text x="790" y="214" text-anchor="middle">Testing an account</text><text x="790" y="266" text-anchor="middle" class="sm" hl="p2b=yellow*">Optional</text></g>
+<g data-at="p3"><icon name="file-check" x="1350" y="36" size="52" /><text x="1350" y="214" text-anchor="middle">The overall review</text><text x="1350" y="266" text-anchor="middle" class="sm" hl="p3b">Required</text></g>
+text @p4 We choose one here, so it takes __@p4+1.0 five steps__
 ```
 
-The owner is Panda Properties, and you're auditing its rent. You could do that with tests of details. [tod] There are 380 tenants, and each one paid 12 times. That's 4,560 payments you could pick from. [sap] Or you can work out what the total should be, and see if the books are close. That's a substantive analytical procedure. [when] Now, here's something that the exam likes to ask. [pl] You have to use analytical procedures when you plan the audit, [fin] and again near the end, and that's the next video. [mid] But here in the middle, as evidence about an account, they're optional. If you do use one, there are five steps.
+[pan] Panda Properties rents out apartments, and we're its auditors. [ti1] How much rent should it have? [apt] It has 400 apartments. [rnt] They rent for about $1,500 a month, [occ] and about 95% of them are occupied. [tod] We could test the details. 380 tenants each paid 12 times, so that's [tod2] 4,560 payments to pick from. [one] Or we can do [ti2] one calculation. [when] Do we [ti3] have to use analytical procedures? The exam likes to ask that. [p1] When you plan the audit, yes, [p1b] they're required. [p2] When you test an account, [p2b] they're optional. That's us, right now. [p3] And in the overall review, near the end, [p3b] they're required again. [p4] If you choose one as evidence, there are five steps.
 
-## Does it fit? (fit)
-
-```screen
-strip 1
-# Step 1: is this number predictable?
-table What you are testing | A good fit? | Why
-- @f1 Rent, payroll, interest | @f1 Yes | @f1 Many amounts, all alike
-- @f2 A lawsuit settlement | @f2 No | @f2 It happens once
-- @f3 A significant risk | @f3 Not alone | @f3 Test the details, too
-strip done 1 @ok Predictable
-```
-
-Step one. Does this test even fit? [f1] It works when there are a lot of small transactions that all behave the same way, like rent, payroll, or interest. That's why it's usually better for the income statement than for the balance sheet. [f2] It doesn't work for something that happens once, like a lawsuit settlement. There's nothing to predict it from. [f3] And if there's a significant risk, it isn't enough by itself. If substantive tests are all you're doing about that risk, some of them have to be tests of details. And in the audit of a public company, that's true for every significant risk. [ok] Rent from 400 apartments? That's a great fit.
-
-## Where did the numbers come from? (data)
+## Step 1: does the test fit? (fit)
 
 ```screen
-strip 2
-# Step 2: can you trust the ingredients?
-table The number | It came from | You checked it against
-- @d1 400 apartments | Panda | @d1b County property records
-- @d2 $1,500 a month | The rent list | @d2b A few signed leases
-- @d3 95% occupied | The leasing office | @d3b The controls over its reports
-strip done 2 @okd Reliable
-```
-
-Step two. Your number is only as good as what goes into it. [d1] Panda says there are 400 apartments. [d1b] So do the county's records, and that's somebody outside the company. [d2] The $1,500 comes from Panda's rent list, [d2b] and you agreed a few of those to signed leases. [d3] And the 95% comes from the leasing office, [d3b] and you tested the controls over its reports. Now, what if that 95% came from the same person who records the rent? Then you'd be comparing the books with themselves. If they were wrong, your number would be wrong in the same way. [okd] These are fine.
-
-## Your number (expect)
-
-```screen
-strip 3
-# Step 3: work out your own number first
-stack max=7200000 400 apartments × $1,500 × 12 months = $7,200,000
-- @exp green 6840000 $6,840,000 ;; What you expect
-- @emp (hatch) 360000 $360,000 ;; 5% empty
-note @prec More detail makes a sharper number ;; By month or by building, instead of one total for the year
-strip done 3 @okx $6,840,000
-```
-
-Step three. 400 apartments, at $1,500, for 12 months, is $7,200,000. But not all of them are occupied. [emp] Take off the 5% that are empty, [exp] and you expect $6,840,000. [okx] Write that down before you look at the books. If you see their number first, it's very easy to talk yourself into it. [prec] And there's a way to make this better. You could work it out for each month, or each building. A small mistake can hide in a total for the whole year. It's a lot harder to hide it in one month.
-
-## How far is too far? (compare)
-
-```screen
-strip 4
-# Step 4: set the limit, and then look
-svg h=330
-<path d="M0 170H1680" stroke="var(--line)" stroke-width="4" />
-<g data-at="lim" data-fx="fade"><rect x="336" y="120" width="504" height="100" fill="var(--tint)" /><rect x="336" y="120" width="4" height="100" fill="var(--green)" /><rect x="836" y="120" width="4" height="100" fill="var(--green)" /></g>
-<g data-at="start"><path d="M588 104V236" stroke="var(--green)" stroke-width="6" /><text x="588" y="36" text-anchor="middle" font-weight="500">You expect</text><text x="588" y="82" text-anchor="middle">$6,840,000</text></g>
-<text data-at="lim" data-fx="fade" x="588" y="286" text-anchor="middle" class="ax">$60,000 either way</text>
-<g data-at="rec" data-fx="fade" data-hide="1"><circle cx="1260" cy="170" r="14" fill="var(--text)" /><text x="1260" y="286" text-anchor="middle" font-weight="500">The books</text><text x="1260" y="332" text-anchor="middle">$7,000,000</text></g>
-[left 50]
-note @risk The higher the risk, the lower the limit ;; Start from performance materiality
+# It fits amounts that __@ti1 follow a pattern__
+cards h=240
+- @g1 ![keys] Rent ;; Apartments // times rent
+- @g2 ![pay-stubs] Payroll ;; Employees // times pay
+- @g3 ![loan] Interest ;; Debt // times the rate
+text @isb Often a better fit for __@isb+1.0* the income statement__ than the balance sheet
+--- @law
+# One lawsuit has __@ti2=yellow no pattern__
+[left 38]
+image courthouse 1:1 w=480
 [right]
-note @gap! $160,000 apart ;; Too far, so find out why
-strip done 4 @gap $160,000 apart
+big @law A lawsuit settlement
+list
+- (x@law2) @law2 It happens __@law2+0.4=yellow once__
+- (v@law3) @law3 So __@law3+0.3 read the agreement__
+--- @sig
+# For a __@ti3 significant risk__, it is rarely enough
+table Whose rules | When you need tests of details, too
+- @aic AICPA | When __@aicb substantive tests are your only answer__ // to a significant risk
+- @pca PCAOB | For __@pcab every significant risk__
+text @oks We presume a fraud risk in revenue. For one simple kind of rent, // we can say that there is none, __@oks2 and write down why__
+small @aic AICPA: American Institute of CPAs. PCAOB: Public Company Accounting Oversight Board
 ```
 
-Step four. The books won't match you to the dollar. So how far off is too far? You decide that now, before you look. It starts with performance materiality, and with how much this test has to prove. [risk] When the risk is higher, the limit is lower, because you want better evidence. [lim] For Panda, it's $60,000 either way. Now you can look. [rec] The books say $7,000,000. [gap] That's $160,000 away from you, and it's well outside the limit. Does that mean that the books are wrong? No. It means that one of you is wrong, and you don't know which one yet.
+Step one: does the test fit? [g1] It works well for rent, [g2] for payroll, [g3] and for interest. Those are a lot of amounts that all [ti1] follow a pattern. [isb] That's why it often fits the income statement better than the balance sheet. [law] What about a lawsuit settlement? [law2] That happens once, so there's [ti2] no pattern to work from. [law3] You read the agreement. [sig] And what if there's a [ti3] significant risk? Then this test is rarely enough by itself. [aic] Under the AICPA's rules, when [aicb] substantive tests are your only answer to that risk, some of them have to be tests of details. [pca] Under the PCAOB's rules, you need those [pcab] for every significant risk. [oks] Revenue normally counts as one, because we have to presume a fraud risk in it. But our rent is one simple kind of revenue. So we can decide that there's no such risk here, [oks2] and write down why. This test fits.
 
-## Look closer (month)
+## Step 2: can you trust the data? (data)
 
 ```screen
-strip 5
-# Step 5: when did the gap begin?
-chart h=420 x=1..12 y=560000..600000:20000 $ xt="1 January, 7 July, 12 December" right=300
-- @me line gray 1,570000 12,570000 ;; You expect
+# Where did __@ti1 each number__ come from?
+table The number | It came from | We checked it against
+- @d1 400 apartments | Panda Properties | @d1b __@d1b+0.5 County property records__
+- @d2 $1,500 a month | The rent list | @d2b __@d2b+0.7 Signed leases__
+- @d3 95% occupied | The leasing office | @d3b __@d3b+0.6 Controls__ over its reports
+--- @trap
+# Don't compare the books __@ti2=yellow with themselves__
+svg h=400
+<g data-at="trap"><icon name="user" x="130" y="118" size="100" /><text x="130" y="276" text-anchor="middle">One person</text></g>
+<g data-at="sm1"><pointer from="260 130" to="560 80" class="gray" data-at="sm1" bend="-0.15" /><icon name="file-text" x="640" y="34" size="64" /><text x="710" y="80">95% occupied</text></g>
+<g data-at="sm2"><pointer from="260 210" to="560 262" class="gray" data-at="sm2" bend="0.15" /><icon name="book-open" x="640" y="234" size="64" /><text x="710" y="280">Rent on the books</text></g>
+<g data-at="sm3"><pointer from="1050 80" to="1200 140" class="gray" data-at="sm3" bend="0.2" /><pointer from="1080 262" to="1200 206" class="gray" data-at="sm3" bend="-0.2" /><text x="1230" y="160" hl="sm3+0.9=yellow*">The same mistake</text><text x="1230" y="216">in both</text></g>
+--- @oth
+# Two more numbers __@ti3 to be careful with__
+cards h=230
+- @avg :building-2: The industry's average ;; __@avg+1.2=yellow May not fit__ this client
+- @bud :target: Management's budget ;; __@bud+0.8=yellow May be a goal__, // not a forecast
+```
+
+Step two: can you trust the data? Your number is only as good as what goes into it, so ask where [ti1] each part came from. [d1] Panda says that it has 400 apartments. [d1b] So do the county's records, and those come from outside the company. [d2] The $1,500 is from Panda's rent list, [d2b] and we agreed some of it to signed leases. [d3] The 95% is from the leasing office, [d3b] and we tested the controls over its reports. [trap] But what if one person [sm1] writes that report, [sm2] and also records the rent? [sm3] Then a mistake could be in both, and you'd be comparing the books [ti2] with themselves. [oth] Be careful with [ti3] two more. [avg] An industry average may not fit your client. [bud] And a budget may be a goal, not a forecast.
+
+## Step 3: work out your number (number)
+
+```screen
+# We expect __@ti1 $6,840,000__
+eq @e1 400 | @e2 × $1,500 | @e3 × 12 | @e4 = $7,200,000
+stack max=7200000 If every apartment were full
+- @exp green 6840000 __@exp+0.6* $6,840,000__ ;; Occupied
+- @emp (hatch) 360000 $360,000 ;; 5% empty
+--- @wri
+# Write it down __@ti2 before you look__
+[left 38]
+image closed-book 1:1 w=510
+[right]
+list
+- (v@wri2) @wri2 __@wri2+0.4 Our number first__, // and then theirs
+- (x@bel) @bel See theirs first, // and it is easy to __@bel+1.0=yellow believe it__
+--- @prc
+# __@ti3* Precision__: how close is our number likely to be?
+svg h=510
+<path d="M1060 10V470" stroke="var(--green)" stroke-width="4" /><text x="1060" y="506" text-anchor="middle" class="sm">The right amount</text>
+<g data-at="k1"><text x="0" y="60">Trend</text><text x="0" y="98" class="sm">Last year's amount</text><bar x="560" y="40" width="1000" class="gray" /></g>
+<g data-at="k2"><text x="0" y="176">Ratio</text><text x="0" y="214" class="sm">Such as a profit margin</text><bar x="700" y="156" width="720" class="gray" /></g>
+<g data-at="k3"><text x="0" y="292" hl="k3b">Reasonableness test</text><text x="0" y="330" class="sm">Units times a price</text><bar x="880" y="272" width="360" class="green" /></g>
+<g data-at="k4"><text x="0" y="408">Regression</text><text x="0" y="446" class="sm">A statistical model</text><bar x="970" y="388" width="180" class="gray" /></g>
+--- @det
+# More detail makes it __@ti4 sharper__
+stack max=12 One total for the year
+- @d4 gray 12 A mistake can __@d4+0.6=yellow hide in here__
+blocks 12 ;; January | December
+- @d5 gray 6
+- @d5+0.6 green 1
+- @d5 gray 5
+text @d5 In one month, or one building, it is __@d6 much harder to hide__
+```
+
+Step three: work out your own number. [e1] 400 apartments, [e2] at $1,500, [e3] for 12 months, [e4] is $7,200,000. [emp] But 5% of them are empty, so take off $360,000. [exp] We expect [ti1] $6,840,000. [wri] Write that down [ti2] before you look at the books. [wri2] Your number comes first. [bel] If you see theirs first, it's easy to believe it. [prc] How close is your number likely to be? That's called [ti3] precision. [k1] Last year's amount is the roughest guess. That's a trend. [k2] A ratio is a little closer. [k3] Our kind of calculation is better still. It's called [k3b] a reasonableness test. [k4] And regression, which is a statistical model, is usually the closest. [det] More detail makes your number [ti4] sharper, too. [d4] In one total for the year, a mistake can hide. [d5] In one month, or in one building, it's [d6] much harder to hide.
+
+## Step 4: set the limit, and look (limit)
+
+```screen
+# How far apart is __@ti1 too far__?
+svg h=390
+<path d="M0 190H1580" stroke="var(--line)" stroke-width="4" />
+<g data-at="lim"><rect x="316" y="140" width="474" height="100" fill="var(--tint)" /><rect x="316" y="140" width="4" height="100" fill="var(--green)" /><rect x="786" y="140" width="4" height="100" fill="var(--green)" /><text x="553" y="300" text-anchor="middle" hl="lim+1.0">$60,000 either way</text></g>
+<path d="M553 124V256" stroke="var(--green)" stroke-width="6" /><text x="553" y="52" text-anchor="middle">We expect</text><text x="553" y="98" text-anchor="middle">$6,840,000</text>
+<g data-at="rec" data-hide="1"><circle cx="1185" cy="190" r="14" fill="var(--text)" /><text x="1185" y="300" text-anchor="middle">The books</text><text x="1185" y="346" text-anchor="middle">$7,000,000</text></g>
+text @pm Decided first, from __@pm+0.4* performance materiality__
+text @gap1 $160,000 apart: __@gap2=yellow outside the limit__
+--- @pol
+# Higher risk, __@ti2* lower limit__
+table Polar Inc. | Rent expense | Commissions expense
+- @po2 The risk | Low: a few long leases | @po3 Higher: a new bonus plan, // and __@po3+1.2=yellow weak controls__
+- @po4 We accept | ((@po4+0.5 $60,000)) | ((@po4b $20,000))
+- @po5 A difference of $35,000 | @po5b __@po5b+0.3 No more work__ | @po6 __@po6+0.3=yellow Look into it__
+```
+
+Step four: how far apart is [ti1] too far? The books won't match you to the dollar, [pm] so you decide this before you look, and it starts with performance materiality. [lim] For Panda, we accept $60,000 either way. [rec] Now look. The books say $7,000,000. [gap1] That's $160,000 apart, [gap2] and outside the limit. Are the books wrong? We don't know yet. Maybe our number is. [pol] When the risk is higher, the limit is [ti2] lower. Say that Polar has two expenses. [po2] Its rent comes from a few long leases, so the risk is low. [po3] Its sales commissions have a new bonus plan, and weak controls. [po4] So for the rent, the auditor accepts $60,000, [po4b] and for the commissions, only $20,000. [po5] Now say that each one is off by $35,000. [po5b] For the rent, that's fine. [po6] For the commissions, you look into it.
+
+## Step 5: find out why (gap)
+
+```screen
+# When did __@ti1 the gap__ begin?
+chart h=470 x=1..12 y=560000..600000:20000 $ xt="1 January, 7 July, 12 December" right=300
+- @me line gray 1,570000 12,570000 ;; We expected
 - @bk line green 1,570000 6,570000 7,596667 12,596667 ;; The books
-note @ask The rents went up in July, says the manager ;; An explanation is not evidence
+text @jul2 Now there's a better question: __@what what happened in July__?
+--- @man
+# "The rents __@ti2=line went up on July 1__."
+[left 38]
+image manager-says 1:1 w=520 | @aud2 We | @man The manager
+[right]
+list
+- (v@sou) @sou It sounds right
+- (x@evi) @evi But an explanation // is __@evi+0.8=yellow* not evidence__
 ```
 
-Step five. Find out why. And this is where the detail helps. [me] You expected $570,000 a month. [bk] From January to June, that's exactly what you see. Then in July, it jumps. So now you can ask a much better question. Not "why is your rent high?" but "what happened in July?" [ask] The manager has an answer. A lot of leases were renewed on July 1, and the rent went up. That sounds right. A lot of people would write that down and go to lunch. But an explanation isn't evidence. It's just what the manager said.
+Step five: find out why. This is where the detail helps. [me] We expected $570,000 a month. [bk] From January to June, that's what the books say. Then [ti1] they jump, and they stay up. [jul2] So now you can ask a better question. Not "why is your rent high?" but [what] "what happened in July?" [man] The manager has an answer for [aud2] us. "We renewed a lot of leases, and [ti2] the rents went up on July 1." [sou] That sounds right. [evi] But an explanation isn't evidence. It's something that you still have to check.
 
-## Prove it (prove)
+## Prove it, and fix your number (prove)
 
 ```screen
-strip 5
-# Check the explanation, then use it
-[left 44]
-doc Lease renewal ;; Apartment 5C
+# So we __@ti1 look at the leases__
+doc Lease renewal ;; Panda Properties, apartment 5C
 - Starts | July 1
 - Old rent | $1,500
-- (hl@new) New rent | $1,600
-[right]
-table tight
-- @was You expected | $6,840,000
+- (hl@nw) New rent | $1,600
+text @li 200 leases were renewed. __@smp We test a sample__, and we __@pay see the tenants pay__.
+--- @fixb
+# Then __@ti2 fix our own number__
+table |
+- @was We expected | $6,840,000
 - @add 200 × $100 × 6 months | 120,000
-- (total) @now You expect now | $6,960,000
+- (total) @now We expect now | __@now+1.0 $6,960,000__
 - @books The books | 7,000,000
-- (total) @left Still apart | [g:$40,000]
-strip done 5 @okk Explained
+- (total) @left Still apart | ((@left+0.5 $40,000))
+text @in __@in+0.2* Inside our limit__ of $60,000
+--- @file
+# Then put it all __@ti4 in the file__
+doc Workpaper: Panda Properties, rent ;; Year 1
+- @f1 What we expected, and why | __@f1+0.6 400 × $1,500 × 12, less 5%__
+- @f2 How it compared | $160,000 apart
+- @f3 What we did about it | __@f3+0.6 Leases tested__, now $40,000 apart
+table tight Whose rules | Document it
+- @f4 AICPA | __@f4+0.5* Every time__
+- @f5 PCAOB | When it is the main test for // a __@f5+1.0 significant assertion__
+--- @non
+# What if the leases __@ti3=yellow don't agree__?
+svg h=300
+<trail y="140" stops="n1 230, n2 790, n3 1350" />
+<g data-at="n1"><icon name="circle-question-mark" x="230" y="36" size="52" /><text x="230" y="214" text-anchor="middle">The difference</text><text x="230" y="262" text-anchor="middle" hl="n1+0.8=yellow">is still open</text></g>
+<g data-at="n2"><icon name="triangle-alert" x="790" y="36" size="52" /><text x="790" y="214" text-anchor="middle">Treat it as a</text><text x="790" y="262" text-anchor="middle" hl="n2+0.8*">possible misstatement</text></g>
+<g data-at="n3"><icon name="files" x="1350" y="36" size="52" /><text x="1350" y="214" text-anchor="middle">Usually,</text><text x="1350" y="262" text-anchor="middle" hl="n3+0.5*">test the details</text></g>
 ```
 
-So you corroborate it. You get the list of renewals. There are 200 of them. You pull a sample of those leases, [new] and each one goes up by $100 on July 1. You see the tenants paying it, too. So the manager's right, and it was your number that was out of date. [was] Fix it. [add] 200 apartments, at $100 more, for 6 months, is $120,000. [now] Now you expect $6,960,000. [books] The books say $7,000,000, [left] so you're only $40,000 apart. [okk] That's inside the limit, and you can stop there. What if the leases hadn't backed it up? Then the difference is still open. You do other work, usually tests of details, and you treat it as a possible misstatement.
+[li] So we get the list of renewals. There are 200, and [smp] we [ti1] look at a sample of the leases. [nw] Each one goes up by $100 on July 1. [pay] We see the tenants pay it, too. [fixb] So the manager was right, and it was [ti2] our number that was out of date. [was] We expected $6,840,000. [add] 200 apartments, at $100 more, for 6 months, is $120,000. [now] Now we expect $6,960,000. [books] The books say $7,000,000, [left] so we're $40,000 apart. [in] That's inside our limit, and we can stop. [file] All of this goes [ti4] in the file: [f1] what we expected, and why, [f2] how it compared, [f3] and what we did about the difference. [f4] The AICPA wants that every time. [f5] The PCAOB wants it when this is your main test for a significant assertion. [non] What if the leases [ti3] don't agree with the story? [n1] Then the difference is still open. [n2] You treat it as a possible misstatement, together with the others in the audit, [n3] and you usually test the details.
+
+## When your number misses something (missed)
+
+```screen
+# Domino's stores __@ti1 also pay a royalty__
+logo dominos
+columns h=430 $ lines=1
+- @ro1 gray Our expectation: // 5.5% of their sales | ((@ro1+2.4=black 526.8))
+- @ro2 green Domino's books: // U.S. franchise royalties and fees | ((@ro2+0.8 677.1))
+text @ro3 The books are __@ro3+0.8=yellow about $150 million higher__. The line says "__@nam=line and fees__."
+small In millions of dollars. Domino's Pizza, Form 10-K for fiscal 2025
+--- @tec
+# So what did __@ti2 we leave out__?
+logo dominos
+[left 38]
+image phone-order 1:1 w=470
+[right]
+big @tec __@tec+0.8 A technology fee__
+list plain
+- @tec2 The stores also pay __@tec2+0.9 37.5 cents__ // for each digital order
+- @tec3 The books have __@tec3+0.6 both__, // and our number had only one
+small @tec2 Domino's Pizza, Form 10-K for fiscal 2025
+```
+
+Sometimes, the difference is on your side. Go back to Domino's. Its stores [ti1] also pay a royalty, which is generally 5.5% of their sales. [ro1] So you could expect about $527 million. [ro2] But the books say $677 million. [ro3] That's about $150 million more. Is something wrong? Not by itself. Look at the name of that line. It's royalties, [nam] and fees. [tec] So [ti2] what did we leave out? A technology fee. [tec2] In fiscal 2025, the stores also paid 37.5 cents for each digital order. [tec3] The books have both, and our number had only one. So we'd fix our number, and then compare again.
 
 ## When nothing moves (quiet)
 
 ```screen
-# Now check Panda's electricity
-[left 62]
-table tight  | Year 1 | Year 2
-- @q1 Price for each kilowatt hour | 10 cents | 11 cents
-- @q2 Electricity expense | $900,000 | $905,000
-- @q3 Your limit | | $40,000
+# The price went up, and __@ti1=yellow the bill hardly moved__
+[left 34]
+image power-meter 1:1 w=440
 [right]
-countdown Is this one fine?
---- @done
-# It should have moved, and it did not
-stack max=1000000 What you expect in Year 2
+table tight Electricity | Year 1 | Year 2
+- @q1 Price, for each unit | 10 cents | __@q1+1.2 11 cents__
+- @use Power used | Same | Same
+- @q2 On the books | $900,000 | $905,000
+--- @don
+# It __@ti2 should have moved__
+stack max=1000000 We expect
 - @e1 gray 990000 $990,000
-stack max=1000000 On the books
+stack max=1000000 The books
 - @e2 gray 905000 $905,000
-- @e3 (hatch) 85000 $85,000
-note @why No change can be the warning ;; Did a bill get left out?
-```
-
-Here's one more, and it's sneaky. Panda pays for the building's electricity. [q1] The price went up by 10% this year, and the building used about the same amount of power. [q2] The expense went from $900,000 to $905,000. [q3] And you'd look into anything over $40,000. So, is this one fine? [stop] Stop the video here, and work it out. [pause 8] [done] It only moved by $5,000, so it looks fine. But what did you expect? [e1] 10% more than $900,000 is $990,000. [e2] The books are at $905,000, [e3] so they're $85,000 short. [why] Something should have happened here, and it didn't. Maybe a bill got left out. So don't just compare this year with last year. Compare it with what you know. If something should have changed, and it didn't, that's a warning, too.
-
-## Five steps (recap)
-
-```screen
-# Expect first, and look second
-recap
-- @r1 Does it fit? | Many amounts that behave alike
-- @r2 Can you trust the data? | Outside sources, or tested ones
-- @r3 What do you expect? | More detail, sharper number
-- @r4 How far is too far? | Lower when the risk is higher
-- @r5 Why is it off? | Ask, and then prove it
-```
-
-So those are the five steps. [r1] Make sure that the test fits. [r2] Check the data that goes in. [r3] Work out your own number, in as much detail as you can. [r4] Set the limit before you look. [r5] And if the books are outside of it, ask why, and then get evidence for the answer. You document all of it, starting with what you expected, and how you got there.
-
-## One from the book (question)
-
-Here's one from the book. Bear Co. pays its sales staff a commission on every sale, and the auditor is looking at commission expense. Before you look at the choices, work out what it should be. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Expect it first
-[left 42]
-table tight Year 2 commissions |
-- @a 5% of $10,000,000 | $500,000
-- @b On the books | 402,000
-- (total) @c Apart | $98,000
+- @e3 (hatch) 85000 __@e3+0.4=yellow $85,000__
+text @e4 Our limit is $40,000. __@bill=yellow Is a bill missing?__
+--- @les
+# No change can be __@ti3=yellow* a warning__, too
+[left 38]
+image calendar 1:1 w=460
 [right]
-answers
-- @ok Investigate, since flat commissions... ;; They should have gone up
-- @x1 Accept the expense, since... ;; Compares only with last year
-- @x2 Accept the expense once... ;; An explanation is not evidence
-- @x3 Propose an adjustment... ;; First find out why
+list
+- (x@ly) @ly Compare only __@ly+0.4=yellow with last year__: // it moved by $5,000
+- (v@kn) @kn Compare __@kn+0.4* with what you know__: // it is $85,000 short
 ```
 
-[a] Commissions are 5% of sales, and sales were $10,000,000, so you'd expect $500,000. [b] The books say $402,000. [c] That's $98,000 less than you'd expect. [ok] So you investigate. Sales went up by $2,000,000, and commissions just sat there. [x1] If you accepted it because it only changed by $2,000, you compared it with last year, and not with what you know. [x2] If you wanted management's explanation, that's half of it. You still have to check it. [x3] And if you went straight to an adjustment, you went too fast. You don't know yet who's wrong.
+Here's one that's easy to miss. Panda pays for the building's electricity. [q1] The price went from 10 cents to 11, so it's up 10%. [use] The building used the same amount of power. [q2] And the expense went from $900,000 to $905,000, so [ti1] it hardly moved. Is that good news? It isn't. [don] Work out what [ti2] it should be. [e1] 10% more than $900,000 is $990,000. [e2] The books say $905,000, [e3] so they're $85,000 short. [e4] Our limit is $40,000. [bill] Maybe somebody left a bill out. [les] So don't stop at last year's number. [ly] Next to last year, it moved by $5,000, and it looks fine. [kn] Next to what you know, it's $85,000 short. When something should change, and it doesn't, that's [ti3] a warning, too.
 
-## Where to go next (outro)
+## Recap (recap)
 
-So before you open the books, write down what you think they'll say. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll use ratios to find out where a company's trouble is, before you've tested a thing, and once more after you've tested it all. [date] See you there.
+```screen
+# __@ti1 Expect first__, and look second
+recap
+- @r1 :chart-line: Does it fit? | Many amounts that __@r1b* follow a pattern__
+- @r2 :database: The data | From __@r2b* outside__, or tested
+- @r3 :calculator: Your number | __@r3b* Before__ you look, and in detail
+- @r4 :ruler: The limit | __@r4b* Lower__ when the risk is higher
+- @r5 :message-square-warning: The difference | Ask, and then __@r5b* prove the answer__
+- @r6 :folder-check: The file (AICPA) | What we __@r6b* expected, found, and did__
+```
+
+So [ti1] expect first, and look second. [r1] One: use this test for amounts that [r1b] follow a pattern. [r2] Two: use data from [r2b] outside the company, or data that you've tested. [r3] Three: work out your number [r3b] before you look, in as much detail as you can. [r4] Four: set the limit first, and make it [r4b] lower when the risk is higher. [r5] Five: if the books are outside the limit, ask why, and then [r5b] prove the answer. [r6] And put it all in the file. The AICPA wants to see [r6b] what you expected and why, what you found, and what you did about the difference.
+
+## Send-off (outro)
+
+Now you can check a year of rent with one calculation, and you know what to do when it doesn't match. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we use ratios to find out where a company's trouble might be, before we've tested anything, and once more at the end. [date] See you there.

@@ -104,7 +104,7 @@ One case for each kind of mistake. Two are plenty in one video. Luckin first, th
 ## 1.4 Skepticism: the shipment that did not add up
 
 ### The bank had "no record of a CD" (logo: bdo)
-- What happened: General Employment Enterprises, a staffing company, said that it had put $2.3 million, nearly all its cash, into a 90-day certificate of deposit. The bank didn't pay it back in October 2009, and a bank employee told BDO that the bank had "no record of a CD". But BDO held a confirmation signed by the bank's own president. Then $2.3 million came in from three companies that had nothing to do with the bank, and management's stories about it didn't agree. BDO wrote to the audit committee to demand an independent investigation, took the letter back days later, and signed a clean opinion in January 2010. The deposit had never existed.
+- What happened: General Employment Enterprises, a staffing company, said that it had put $2.3 million, nearly all its cash, into a 90-day certificate of deposit. The bank didn't pay it back in October 2009, and a bank employee told the company's CFO, who told BDO, that the bank had "no record of a CD". But BDO held a confirmation signed by the bank's own president. Then $2.3 million came in from three companies that had nothing to do with the bank, and management's stories about it didn't agree. BDO wrote to the audit committee to demand an independent investigation, took the letter back days later, and signed a clean opinion in January 2010. The deposit had never existed.
 - What it shows: Both halves of the chapter's idea. A document looked right and was not: the confirmation was false, and signed by the right person. And skepticism isn't only noticing. BDO noticed, asked, and then settled for answers that didn't add up.
 - Figures: $2.3 million, about half of the company's assets. In 2015, BDO agreed to pay about $600,000 of fees and interest, and a penalty of $1.5 million.
 - Quote, exact: BDO "never received rational explanations as to why the $2.3 million went missing"
@@ -1310,13 +1310,13 @@ No real lapping case fits. The ones that turned up are small theft cases known o
 - Careful: a civil judgment, in England. Say "a court found that it was the victim of a fraud", and do not name the seller. Trafigura is the victim, and the judge cleared its staff. A bank that had lent against one cargo asked for the inspections: say "a bank". The case is about a buyer, not an auditor, so the link to the audit is ours: goods in transit, a document from the other side, and a reason to inspect.
 - Source: https://www.judiciary.uk/wp-content/uploads/2026/01/Trafigura-v-Gupta-and-others.pdf (opened, yes); https://www.trafigura.com/news-and-insights/press-releases/2023/statement-re-legal-action/ (opened, yes)
 
-### The London Metal Exchange: bags that did not weigh enough (no logo)
+### The London Metal Exchange: bags with the wrong weight (no logo)
 - What happened: The London Metal Exchange lets people trade nickel that sits in approved warehouses. In March 2023, it found that nine lots in one warehouse weren't the metal that the papers promised. The weight of the bags gave it away. It had every bag of nickel in its warehouses checked, and found no more.
 - What it shows: Goods at a warehouse. A receipt is good evidence, and it is still worth an inspection when something is off.
 - Figures: nine warrants (receipts) out of 6,337, or 0.14% of the exchange's nickel.
 - Quote, exact: "the weight of the bags"
 - For the slide's source line: London Metal Exchange, Notice 23/044, March 17, 2023
-- Careful: the exchange did not say what was in the bags. News reports say stones, and name a bank as the owner: those were not checked, so leave both out. It is not known to be a fraud. The exchange's website turns automated requests away, so there is no logo.
+- Careful: the notice says only that the weight gave it away, not that the bags were too light. The exchange did not say what was in the bags. News reports say stones, and name a bank as the owner: those were not checked, so leave both out. It is not known to be a fraud. The exchange's website turns automated requests away, so there is no logo.
 - Source: https://www.lme.com/-/media/Files/News/Notices/2023/03/WAREHOUSING-23-044-INVALIDATION-OF-NINE-NICKEL-WARRANTS-AND-ASIAN-HOURS-NICKEL-TRADING-POSTPONEMENT.pdf (opened, yes); Notice 23/048, March 23, 2023 (opened, yes)
 
 The salad oil scandal of 1963 fits the video, but the sources that could be opened disagree about the amounts, so it is not here. Trafigura is the same story, with a court's findings behind it.
@@ -1646,7 +1646,7 @@ One short case at most.
 - Source: https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm (opened, yes)
 
 ### Macy's: one day decides (logo: macys)
-- What happened: In the fall of 2024, Macy's found a material weakness (see 12.7). In December, it said that its report on internal control for the year before, and KPMG's opinion on it, "should no longer be relied upon". It put in new controls and tested them. On February 1, 2025, the last day of the year, they worked. So KPMG's next opinion on internal control was clean.
+- What happened: In the fall of 2024, Macy's found a material weakness (see 6.7). In December, it said that its report on internal control for the year before, and KPMG's opinion on it, "should no longer be relied upon". It put in new controls and tested them. On February 1, 2025, the last day of the year, they worked. So KPMG's next opinion on internal control was clean.
 - What it shows: The opinion is as of one day, the last day of the fiscal year. A weakness that is fixed, tested, and working by then doesn't lead to an adverse opinion.
 - Quote, exact, from the annual report: "Management assessed the effectiveness of these control changes as of February 1, 2025, and has concluded the material weakness in its internal control over financial reporting has been remediated."
 - For the slide's source line: Macy's, Form 10-K for fiscal 2024, Item 9A
