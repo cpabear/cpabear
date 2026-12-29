@@ -1,0 +1,25 @@
+{
+  "docked-ship": {
+    "shape": "square",
+    "shows": "A large white cruise ship with a green stripe along its side and rows of small dark windows is tied with two thick ropes to an empty gray pier, on a tile of calm blue water. The gangway is pulled up and nobody is there. No bears, no words, and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "storm-theater": {
+    "shape": "square",
+    "shows": "A small white movie theater building with a wide blank sign over its glass doors, right after a storm: half of its green roof is torn off and lies on the grass beside it, so that rows of small gray seats inside show, and one dark gray rain cloud hangs above. No bears, no words, and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "theater-deal": {
+    "shape": "square",
+    "bears": ["brown", "panda"],
+    "shows": "A brown bear in a green blazer and a giant panda in a gray suit jacket shake paws in front of a row of four very small, matching white movie theaters with green roofs and blank signs, which reach only up to their knees. No words and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "new-page": {
+    "shape": "square",
+    "shows": "A thick bound booklet with a white cover lies on a wooden desk, and one single green page is being slid into the middle of it, standing half out, so that the green page stands out from the white ones. No bears, no words, and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "another-copy": {
+    "shape": "square",
+    "bears": ["polar", "brown"],
+    "heads": [[0.31, 0.04], [0.82, 0.2]],
+    "shows": "A polar bear in a gray suit jacket and a green tie, on the left, stands behind a bank counter and holds out one empty paw, and a brown bear in a green sweater, on the right, stands in front of the counter and holds out a thin white report toward it. Plain gray lines on the report, no words and no numbers. The whole scene fits inside the picture with empty space around it."
+  }
+}

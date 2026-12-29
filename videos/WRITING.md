@@ -2,7 +2,7 @@
 
 The brief for whoever writes a script, and below it the one for whoever checks it. One writer takes a few videos, and somebody else checks them before they are voiced. [README.md](README.md) has the format and the commands.
 
-**Which videos this is for.** The project's owner chose this format in December 2026, after a pilot of three videos: FAR 2.3, AUD 12.3, and REG 5.1. REG and FAR are written in it, and AUD is being rewritten in it now. The other sections still have the format before it (a made-up case first, a practice question at the end) until their turn comes. A change to the kit is still built, checked, and rendered on the pilots first.
+**Which videos this is for.** The project's owner chose this format in December 2026, after a pilot of three videos: FAR 2.3, AUD 12.3, and REG 5.1. REG, FAR, and AUD are written in it. The other sections still have the format before it (a made-up case first, a practice question at the end) until their turn comes. A change to the kit is still built, checked, and rendered on the pilots first.
 
 # Writing
 
@@ -29,6 +29,7 @@ There is **no practice question, and no "Stop the video".** A viewer who only li
 ## The content
 
 - **The chapter is the authority.** Every rule, number, name, and classification must match it. If something is not in the chapter, leave it out. If the chapter looks wrong, don't fix it: plan the video around the point and say so in your report.
+- **The textbook is the more complete of the two.** What a video shows, its chapter has too. So once a script is done, add to the chapter what the video has and the chapter does not: its real cases, its best drawings, and its worked examples (see The textbook and the videos in `AGENTS.md`). A new point about a rule goes into the chapter first, from the standard itself, and only then into the script.
 - **Teach why, then how, then the trap.** A viewer who has never met the topic should follow it, and one who has should learn what the exam does with it.
 - **Real companies where one helps,** none to four in a video, each to show one thing: what it looks like, where the line is, or what a mistake costs. Not every video needs one. Where a case is weak, needs a story of its own before it says anything, or only decorates, leave it out and give its time to the made-up company's numbers. `cases.md` has those whose sources were opened. Say what it says and no more, in its careful words ("the SEC found", "without admitting it"). Want another? Open the company's own filing or the court's opinion first, and add nothing that you could not open. Where nothing real fits, use none.
 - **One made-up case from start to finish** for the numbers, with one or two bear companies or people (Bear Co., Polar Inc., Grizzly Inc., Kodiak Corp., Koala Inc., Panda Industries, Honeycomb & Hollow LLP for the auditor, and so on). Small, round numbers. Work out every number with a small program, and check that schedules foot.
@@ -122,7 +123,7 @@ The video works the simulation in the list, and that is its problem: it needs no
 - Then run `.venv/bin/python videos/tools/check.py <section>/<folder>`. It builds a draft (which costs nothing), saves contact sheets, and lists what to fix (`FIX`) and what to look at (`look`). It takes about 15 seconds. Give it one video at a time when others share the machine.
 - **Look at every sheet** after each round, and judge it as a viewer: clear at a glance, plain, even, with room. Fix and build again. Two or three rounds is usual. "Small text" is fine only for a schedule or a long table. A `look` line you decided to leave is fine: they are advice.
 - Read the narration once from top to bottom as speech, and check it once more against the chapter.
-- Touch only your own videos' folders. The kit, `build.mjs`, `narrate.py`, the README, the lists, the shared pictures, the logos, and the chapters belong to whoever runs the series: when one of them stands in your way, say so in your report. Don't commit.
+- Touch only your own videos' folders. The kit, `build.mjs`, `narrate.py`, the README, the lists, the shared pictures, and the logos belong to whoever runs the series: when one of them stands in your way, say so in your report. In the chapters of your own videos, add what the video brings (see The content), and change nothing else. Don't commit.
 - Never voice a video or render one. A script is checked by somebody else first, since a changed word is paid for twice.
 - The commonest `FIX`: a cue on the screen that the same scene's narration does not have. Every `@cue` needs its `[cue]`.
 - **`bear:` stays the one that the script has now.** They were spread over the section, so that neighbors differ.
@@ -130,7 +131,7 @@ The video works the simulation in the list, and that is its problem: it needs no
 
 ## What to report
 
-Under 200 words in all: which videos are done, anything in a chapter that looks wrong (file and line), anything you were unsure of, and anything the kit couldn't do. Nothing about what went well.
+Under 250 words in all: which videos are done, what you added to which chapter, anything in a chapter that looks wrong (file and line), anything you were unsure of, and anything the kit couldn't do. Nothing about what went well.
 
 # Checking
 
@@ -146,8 +147,9 @@ For each video, read `videos/<section>/<folder>/script.md` in full, the parts of
 4. **The narration as speech,** from top to bottom, as someone who doesn't know the topic and learned English later. Is anything unclear, assumed before it is taught, said twice, or padded? Is it saying one thing while the screen shows another? Does it read a slide aloud? Would a phrase sound odd out loud?
 5. **The slides.** Run `.venv/bin/python videos/tools/check.py <section>/<folder>`, and look at every sheet. Look for text that crowds, collides, or wraps badly, boards too full or mostly empty, a drawing whose parts don't match what is said, green on more than one idea, a label too close to a line, a stretch where the voice explains what no slide shows, and a slide with no mark while the voice talks on.
 6. **The pictures,** which are there by now. Does each show what the voice is talking about, and is it right? A bad one: bent or missing parts, the wrong bear, words or numbers in it, something the description did not ask for that misleads. List those with what is wrong and a better description, change the description in `pictures.json`, and don't ask for new ones yourself. Set each `heads` point where a name is on a picture: the arrow should point at the top of the head, between the ears.
-7. **Overlap.** Skim the neighbors: does it repeat a neighbor's lesson at length, contradict it, or use something that no earlier video teaches? Does the outro describe the next video truly?
+7. **The chapter.** Everything that the video teaches or shows is in its chapter too, the real cases with their headings and sources included, and what was added there is right, reads like the rest of the chapter, and says more than the video does.
+8. **Overlap.** Skim the neighbors: does it repeat a neighbor's lesson at length, contradict it, or use something that no earlier video teaches? Does the outro describe the next video truly?
 
-Fix what is wrong yourself, with the smallest change that does it, and check again until there are no `FIX` lines and the sheets look right. Leave matters of taste. Don't rewrite a video or change its example. Touch only the folders of the videos you were given, and don't commit.
+Fix what is wrong yourself, with the smallest change that does it, and check again until there are no `FIX` lines and the sheets look right. Leave matters of taste. Don't rewrite a video or change its example. Touch only the folders of the videos you were given and what was added to their chapters, and don't commit.
 
 Report once, in under 250 words: for each video, `no change` or what was wrong and what you changed (the errors of fact first), then the pictures to make again, then anything you weren't sure of, and anything in a chapter that looks wrong (file and line).

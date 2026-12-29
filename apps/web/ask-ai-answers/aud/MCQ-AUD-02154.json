@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02154",
+  "hash": "7d14a5a76a12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The board seat would impair independence, wherever in the firm the accountant works. The SEC lets no partner or professional employee of the auditor sit on an issuer client's board.\n\n**It would not impair it, because the accountant is not a covered person.** That is probably true, and for shares of Grizzly it would decide the case. The rule on board seats does not use the idea of a covered person. It speaks of anyone who is a partner or a professional employee.\n\n**It would not impair it, because the accountant would serve without pay.** Pay could make things worse, but its absence does not help. An unpaid director votes on the same matters as a paid one.\n\n**It would impair it, unless Grizzly called the seat an honorary one.** The conclusion is close, but the exception is borrowed. The AICPA Code has it for not-for-profits that want to use a person's name. A company with shareholders needs its directors to direct.\n\n**It would impair it, wherever in the firm the accountant works.** This is the answer. The smallest office and the lowest rank do not help, because the person would oversee management while their employer audits it.\n\nThe accountant has a choice: decline the seat, or leave the firm. If they leave, the firm would still have to check that no ties remain.",
+      "followups": [
+        "May the accountant join the board after leaving the firm?",
+        "Would the seat be allowed at a nonissuer?",
+        "Does the rule cover the firm's office staff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a rule that is wider than most. Many independence rules start by asking whether a person is **covered**: on the team, in the lead partner's office, or in a position to influence the audit. For a job or a board seat at the client, that question is skipped. The SEC's rule reaches **every partner and professional employee** of the firm.\n\nThe two kinds of rules deal with different dangers.\n\n- **Shares and loans** affect how one person feels about the client. They matter only if that person can affect the audit.\n- **A seat on the board** makes someone from the firm a part of the client's leadership. The board hires the top managers, oversees the reporting, and answers to the shareholders. If one of its members is employed by the auditor, the firm is on both sides of the audit, whoever that member is.\n\nThe AICPA Code sees it in the same way. A director holds a key position at the client, which no partner or professional employee may do. It makes one exception, for honorary directors of not-for-profits who have no vote.\n\nFor Grizzly, everything that makes the accountant seem harmless, such as the office, the rank, and the lack of pay, is about the person. The rule is about the firm. See [A Seat on the Museum's Board](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-seat-on-the-museums-board).",
+      "followups": [
+        "Which other rules cover the whole firm?",
+        "What if the accountant's spouse joined the board?",
+        "Can a retired partner join an audit client's board?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02154.mcq-explain-choices": 1,
+    "MCQ-AUD-02154.mcq-concept": 1
+  }
+}

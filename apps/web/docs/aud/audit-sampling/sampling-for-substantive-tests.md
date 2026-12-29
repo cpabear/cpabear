@@ -54,11 +54,11 @@ $$
 
 Two details matter. First, the population recorded amount **excludes the items the auditor will test in full**, such as every balance over a threshold, because those items are not part of the sample. Second, the **assurance factor** comes from a table in the guide and reflects two judgments: the assessed risk of material misstatement, and the risk that other substantive procedures aimed at the same assertion will fail to detect a material misstatement. The factor is 3.0 when both are at the maximum and falls to 1.0 when both are low. The result is a guide rather than a rule, and the auditor can adjust it with judgment.
 
-**Example.** Bear Co.'s receivables total \$2,400,000. The auditor will confirm all 8 balances over \$100,000, which total \$900,000, and sample the rest. Tolerable misstatement is \$60,000, and the auditor's risk assessments call for an assurance factor of 2.3. The sample size is (\$2,400,000 - \$900,000) ÷ \$60,000 × 2.3 = 25 × 2.3 = 57.5, rounded up to 58 balances, in addition to the 8 balances tested in full.
+**Example.** Bear Co.'s receivables total \$2,400,000. The auditor will confirm all 8 balances over \$60,000, which total \$900,000, and sample the rest. Tolerable misstatement is \$60,000, and the auditor's risk assessments call for an assurance factor of 2.3. The sample size is (\$2,400,000 - \$900,000) ÷ \$60,000 × 2.3 = 25 × 2.3 = 57.5, rounded up to 58 balances, in addition to the 8 balances tested in full.
 
 ```drawing
 # Only part of the balance is sampled
-text: Bear Co.'s receivables of $2,400,000 in two parts. The 8 balances over $100,000 come to $900,000 and are all confirmed. The other $1,500,000 is the amount that goes into the formula, which gives a sample of 58 balances.
+text: Bear Co.'s receivables of $2,400,000 in two parts. The 8 balances over $60,000 come to $900,000 and are all confirmed. The other $1,500,000 is the amount that goes into the formula, which gives a sample of 58 balances.
 stack max=2400000 Bear Co.'s receivables: $2,400,000
 - 900000 $900,000 ;; 8 balances, all tested
 - green 1500000 $1,500,000 ;; 58 balances sampled
@@ -78,6 +78,41 @@ The auditor of Grizzly Industries will test in full the inventory items over \$5
   > This includes the \$1,200,000 of items tested in full (\$3,600,000 ÷ \$120,000 × 2.1 = 63). Those items are not part of the sample, so they are left out of the population amount.
 
 The formula divides the recorded amount of the population to be sampled by tolerable misstatement and multiplies the result by the assurance factor. Items tested in full are not sampled, so the population is \$3,600,000 - \$1,200,000 = \$2,400,000. Then \$2,400,000 ÷ \$120,000 = 20, and 20 × 2.1 = 42 items, in addition to the items over \$50,000 examined in full. Performance materiality does not enter the formula; tolerable misstatement is set at or below it.
+
+</MultipleChoice>
+
+### Which Items to Test in Full {/* #which-items-to-test-in-full */}
+
+Before sizing a sample, the auditor decides what not to sample. Under PCAOB standards, the auditor examines every item for which it is not willing to accept any sampling risk, such as an item whose misstatement could by itself equal or exceed tolerable misstatement. AU-C 530 adds a reason that has nothing to do with size: the auditor might first examine the items it considers high risk and then sample the rest. A balance with a related party could be one, and so could a balance that is long past due.
+
+Items chosen this way are not a sample, however many there are. In a sample, every item in the population has a chance of being picked, so the picks can speak for the items left out. Items chosen because they are large speak only for themselves. Their misstatements count as found, and whatever is left still needs evidence of its own, usually from a sample.
+
+The PCAOB [penalized a small audit firm in Texas](https://assets.pcaobus.org/pcaob-dev/docs/default-source/enforcement/decisions/documents/105-2025-002-ssa.pdf?sfvrsn=5bc62ca7_2) in January 2025 for missing this difference, among other failures. The firm audited China Green Agriculture, a fertilizer company, and had identified revenue at one subsidiary as a fraud risk. For fiscal 2021 its only test of details of that revenue was the 35 largest customer sales, about \$6.5 million of \$59.4 million, or 11%. For fiscal 2022 it was sales to the 121 customers that owed the most at year-end, about \$8.6 million of \$54 million, or 16%. Not every sale had an opportunity to be picked, so "the selection did not constitute audit sampling," the order says, and its results could not be projected. More than 80% of the subsidiary's revenue went untested in each year. The order does not say that the revenue was misstated. The firm and its partner settled, with a \$65,000 penalty, without admitting or denying the findings.
+
+```drawing
+# Most of the sales never had a chance to be picked
+text: The subsidiary of China Green Agriculture had $59.4 million of sales in fiscal 2021. The firm tested the 35 largest, $6.5 million. The other $52.9 million was not tested in detail.
+slide: aud/9.6/hook/3
+columns h=360 $
+- green The 35 largest // sales, tested | 6.5
+- Not tested // in detail | 52.9
+small China Green Agriculture's sales at one subsidiary in fiscal 2021, in millions.
+```
+
+<MultipleChoice id="MCQ-AUD-01948">
+
+The auditor of Polar Inc., a nonissuer, will sample receivables. Tolerable misstatement is \$80,000, and no balance is over \$60,000. Which of the following would the auditor most likely take out of the population and examine in full?
+
+- [o] A \$15,000 balance due from a company that Polar's CEO owns
+  > A balance with a related party carries high risk whatever its size. The auditor may examine such items first and sample the rest.
+- A \$55,000 balance due from a customer that always pays on time
+  > This is the largest single balance of the four, but it is below tolerable misstatement and nothing marks it as high risk, so it can stay in the population to be sampled.
+- A \$20,000 balance that was confirmed without exception last year
+  > A clean reply last year is no reason to test the balance in full this year. The auditor looks for items that are large enough or risky enough to need it.
+- The 300 smallest balances, which come to \$90,000 altogether
+  > This compares a group's total with tolerable misstatement. The test is whether one item could hold that much misstatement by itself. Many small, similar balances are what a sample is for.
+
+The auditor examines in full the items for which it will not accept any sampling risk. Size is one reason: a misstatement in the item could by itself reach tolerable misstatement. None of Polar's balances is large enough to be overstated by \$80,000. High risk is the other reason, and it has nothing to do with size. A balance owed by a company that the CEO controls may not be real or collectible on normal terms, so the auditor examines it and then samples the other receivables.
 
 </MultipleChoice>
 
@@ -183,6 +218,57 @@ Polar Inc.'s auditor plans a PPS sample of inventory recorded at \$4,000,000. To
   > This multiplies the expected misstatement by the reliability factor (\$25,000 × 3.00 = \$75,000) instead of the expansion factor, leaving \$125,000 in the denominator.
 
 With expected misstatement, the sample size is the recorded balance times the reliability factor for zero misstatements, divided by tolerable misstatement less the expected misstatement times the expansion factor. A 5% risk of incorrect acceptance means 95% confidence, so the factors are 3.00 and 1.6: \$200,000 - (\$25,000 × 1.6) = \$160,000, and \$4,000,000 × 3.00 ÷ \$160,000 = 75. The sampling interval is \$4,000,000 ÷ 75, about \$53,333. The 90% factors do not apply.
+
+</MultipleChoice>
+
+#### How Much Each Factor Moves the Size {/* #how-much-each-factor-moves-the-size */}
+
+The formula also shows how strongly each factor pulls. Start again from Cub Entertainment's \$2,000,000 of receivables, tolerable misstatement of \$100,000, 95% confidence, and no misstatement expected, which takes 60 balances. Then change one judgment at a time:
+
+| Change | Computation | Sample size |
+|---|---|--:|
+| None | \$2,000,000 × 3.00 ÷ \$100,000 | 60 |
+| Tolerable misstatement of \$200,000 | \$2,000,000 × 3.00 ÷ \$200,000 | 30 |
+| Tolerable misstatement of \$40,000 | \$2,000,000 × 3.00 ÷ \$40,000 | 150 |
+| \$20,000 of misstatement expected | \$2,000,000 × 3.00 ÷ (\$100,000 - \$32,000) | 89 |
+| \$40,000 of misstatement expected | \$2,000,000 × 3.00 ÷ (\$100,000 - \$64,000) | 167 |
+| 90% confidence | \$2,000,000 × 2.31 ÷ \$100,000 | 47 |
+
+Tolerable misstatement moves the size in inverse proportion: half as much doubles the sample. Expected misstatement moves it faster and faster, because each dollar expected uses up \$1.60 of the \$100,000 that the auditor can tolerate, and the sample grows without limit as the room runs out. When the auditor expects a great deal of misstatement, AU-C 530 says that a larger sample or an examination of all the items may be appropriate.
+
+The recorded amount matters as well, but only against what the auditor can tolerate. If Cub's receivables were \$4,000,000 and tolerable misstatement stayed at \$100,000, the sample would double to 120. If tolerable misstatement rose to \$200,000 along with them, it would be 60 again. The number of customers behind the \$2,000,000 does not enter the formula at all.
+
+<MultipleChoice id="MCQ-AUD-01949">
+
+Panda Industries' receivables rose from \$2,400,000 to \$3,600,000, and its customers doubled in number. The auditor raises tolerable misstatement from \$80,000 to \$120,000 and again expects no misstatement, at the same confidence level. How will the PPS sample compare in size with last year's?
+
+- About half again as large, because the balance rose by half
+  > The larger balance would have this effect if tolerable misstatement had stayed at \$80,000. It rose by half too, which cancels the effect.
+- [o] The same size, because the two amounts rose in proportion
+  > The size depends on the balance divided by tolerable misstatement, which is 30 in both years, times the same reliability factor.
+- About one-third smaller, because tolerable misstatement rose
+  > This would be the effect of the higher tolerable misstatement if the balance had stayed at \$2,400,000. The larger balance offsets it.
+- About twice as large, because the customers doubled in number
+  > The number of customers is not in the formula. PPS samples dollars, so only the recorded amount counts.
+
+With no misstatement expected, the PPS sample size is the recorded balance times the reliability factor, divided by tolerable misstatement. The balance matters only against what the auditor can tolerate: \$2,400,000 ÷ \$80,000 = 30 last year, and \$3,600,000 ÷ \$120,000 = 30 this year. The confidence level, and so the reliability factor, is the same. At 95% confidence, a factor of 3.00 gives 90 items in both years.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01950">
+
+The auditor of Sloth Security plans a PPS sample of inventory recorded at \$2,500,000. Tolerable misstatement is \$100,000, the reliability factor is 3.00, and the expansion factor is 1.6. How many more items must be tested if \$25,000 of misstatement is expected rather than none?
+
+- 25
+  > This subtracts the \$25,000 without the expansion factor: \$2,500,000 × 3.00 ÷ \$75,000 = 100, or 25 more than 75. The expected misstatement is first multiplied by 1.6.
+- 30
+  > The \$40,000 set aside is 40% of tolerable misstatement, and this adds 40% to the 75 items. Taking 40% off the amount the formula divides by raises the size by more than 40%.
+- [o] 50
+  > With none expected, the size is \$2,500,000 × 3.00 ÷ \$100,000 = 75. With \$25,000 expected, it is \$2,500,000 × 3.00 ÷ (\$100,000 - \$40,000) = 125, or 50 more.
+- 125
+  > This is the whole sample when \$25,000 is expected, not the number of items added to the 75 needed when none is expected.
+
+The expected misstatement, times the expansion factor, is taken out of tolerable misstatement before the auditor divides: \$25,000 × 1.6 = \$40,000, which leaves \$60,000. The size goes from \$7,500,000 ÷ \$100,000 = 75 to \$7,500,000 ÷ \$60,000 = 125, an increase of 50 items, or two-thirds. The closer the expected misstatement comes to using up tolerable misstatement, the faster the sample grows.
 
 </MultipleChoice>
 
@@ -579,6 +665,40 @@ Stratification divides a population into groups of similar items, usually by dol
 
 </MultipleChoice>
 
+### When One Group Is Tested in Full {/* #when-one-group-is-tested-in-full */}
+
+A stratum that the auditor tests in full has nothing left to project. Its misstatements are added as found, and only the sampled strata are projected.
+
+A government audit of school buses shows how much that difference is worth. In New Hampshire, schools billed Medicaid for driving students whose special education plans included medical services. In 2012 the inspector general of the Department of Health and Human Services [reported on 227,553 bills that it considered at high risk of overpayment](https://oig.hhs.gov/documents/audit/5695/A-01-11-00008-Complete%20Report.pdf), about \$15.8 million in all. The auditors tested every bill of \$15,000 or more, split the rest into two groups, and drew a random sample from each:
+
+| Group | Bills | Tested | Errors found | Average error per bill tested | Total for the group |
+|---|--:|--:|--:|--:|--:|
+| \$15,000 or more | 15 | 15 | \$266,841 | | \$266,841 |
+| One date of service | 207,009 | 60 | \$1,458 | \$24.30 | \$5,030,319 |
+| Several dates | 20,529 | 40 | \$4,028 | \$100.70 | \$2,067,270 |
+| Total | 227,553 | 115 | \$272,327 | | \$7,364,430 |
+
+The last two columns are our own arithmetic from the report's tables. They use the difference method, and they come within \$500 of the report's estimate of \$7,364,913. The 15 large bills held 98% of the dollars found in error, but they make up only about 4% of the estimate, because they stand for no other bill. The \$5,486 found in the two samples stands for about \$7.1 million.
+
+The report gives the reason for the groups in one line: "the purpose of stratification is to group like items to reduce variability and result in a more accurate estimate." Like the Humana audit, this was a statistical sample in an audit of payments, and most of the errors came from the state's misreading of the rules. The state disputed some of the findings.
+
+<MultipleChoice id="MCQ-AUD-01951">
+
+The auditor of Kodiak Partners tests all 20 invoices over \$50,000 and finds \$12,000 of overstatements. A random sample of 80 of the other 1,980 invoices contains \$800 of overstatements. Using the average misstatement per invoice, what is the total estimated overstatement?
+
+- \$12,800
+  > This is only the misstatement found. The \$800 in the sample must be projected to the 1,980 invoices it was drawn from.
+- [o] \$31,800
+  > The sample averages \$800 ÷ 80 = \$10 per invoice, and \$10 × 1,980 = \$19,800. The \$12,000 from the invoices tested in full is added as found.
+- \$32,000
+  > This projects the \$10 average to all 2,000 invoices and then adds the \$12,000. The 20 large invoices were tested in full, so they are not part of what the sample stands for.
+- \$256,000
+  > This pools the two groups: \$12,800 ÷ 100 invoices tested = \$128, times 2,000. The errors in the large invoices stand for no other invoice, so they cannot be spread over the small ones.
+
+A group tested in full has nothing left to project, so its misstatement is used as found: \$12,000. The sample speaks only for the 1,980 invoices it was drawn from. Its average overstatement is \$800 ÷ 80 = \$10, which projects to \$10 × 1,980 = \$19,800. The estimate is \$12,000 + \$19,800 = \$31,800. The large invoices held 94% of the dollars found, but they make up only 38% of the estimate.
+
+</MultipleChoice>
+
 ---
 
 ## Projecting Misstatements from a Nonstatistical Sample {/* #projecting-misstatements-from-a-nonstatistical-sample */}
@@ -675,6 +795,163 @@ In a test of details of the receivables of Bear Co., a nonissuer, the auditor fi
   > This is how international standards treat a proven anomaly. U.S. standards left that treatment out, so the misstatement is projected with the rest.
 
 Under AU-C 530, the auditor investigates the nature and cause of the misstatements in a sample and projects them to the population, with no exception for one that seems isolated. The cause still guides the work. Every invoice the temporary clerk prepared shares the same possible source of error, so the auditor may identify those invoices and extend its procedures to them, and it considers what the error says about supervision and review in the billing department.
+
+</MultipleChoice>
+
+### One Nonstatistical Sample from Start to Finish {/* #one-nonstatistical-sample-from-start-to-finish */}
+
+Kodiak Corp., a nonissuer, makes canoes, and its customers owe it \$1,600,000 at year-end. Tolerable misstatement is \$60,000. The auditor confirms balances with customers, and chooses and evaluates them without statistics.
+
+1. **Test the large balances in full.** Five store chains owe more than \$60,000 each, \$400,000 in all. An error in any one of them could exceed tolerable misstatement by itself, so the auditor tests all five.
+2. **Size the sample.** The other 660 balances come to \$1,200,000. The auditor puts both the risk of material misstatement and the risk that its other procedures miss one at the maximum, so the assurance factor is 3.0. The sample is \$1,200,000 ÷ \$60,000 × 3.0 = 60 balances.
+3. **Divide it.** Of the \$1,200,000, 60 shops owe \$600,000, from \$5,000 to \$60,000 each, and 600 small customers owe the other \$600,000, less than \$5,000 each. Each group holds half of the dollars, so the auditor decides to take 30 balances from each.
+4. **Pick the balances.** The auditor may use a random method or pick haphazardly. Haphazard is not careless: every balance must have a chance, so the auditor doesn't skip a customer who is hard to reach, or always start at the top of a page.
+5. **Project each group on its own.** The auditor applies each sample's rate of misstatement to the group it came from.
+
+```drawing
+# Half of the dollars, so half of the sample
+text: Kodiak Corp.'s 665 customers in three groups. All 5 store chains, which owe $400,000, are tested. 30 of the 60 shops, which owe $600,000, are tested. 30 of the 600 small customers, which also owe $600,000, are tested.
+slide: aud/9.6/pick/2
+svg h=430
+<text x="0" y="40">All 5 store chains</text><text x="0" y="84" class="ax">$400,000</text>
+<text x="440" y="40">30 of the 60 shops</text><text x="440" y="84" class="ax">$600,000</text>
+<text x="1040" y="40">30 of the 600 small customers</text><text x="1040" y="84" class="ax">$600,000</text>
+<many name="building-2" count="5" across="3" x="0" y="116" size="72" step="96" green="1 2 3 4 5" />
+<many name="store" count="60" across="10" x="440" y="116" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
+<many name="circle" count="600" across="40" x="1040" y="116" size="11" step="16" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" />
+[phone]
+svg h=1010 w=800
+<text x="0" y="40">All 5 store chains</text><text x="0" y="84" class="ax">$400,000</text>
+<many name="building-2" count="5" across="5" x="0" y="108" size="72" step="96" green="1 2 3 4 5" />
+<text x="0" y="250">30 of the 60 shops</text><text x="0" y="294" class="ax">$600,000</text>
+<many name="store" count="60" across="15" x="0" y="318" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
+<text x="0" y="600">30 of the 600 small customers</text><text x="0" y="644" class="ax">$600,000</text>
+<many name="circle" count="600" across="40" x="0" y="668" size="14" step="20" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" />
+```
+
+| Group | Recorded | Tested | Overstatements found | Rate | Projected |
+|---|--:|--:|--:|--:|--:|
+| 5 store chains | \$400,000 | \$400,000 | \$3,000 | | \$3,000 |
+| 60 shops | \$600,000 | \$300,000 | \$3,000 | 1% | \$6,000 |
+| 600 small customers | \$600,000 | \$24,000 | \$480 | 2% | \$12,000 |
+| Total | \$1,600,000 | \$724,000 | \$6,480 | | **\$21,000** |
+
+One rate for everything would be wrong. Dividing the \$6,480 by the \$724,000 tested, and applying that rate to \$1,600,000, gives only \$14,320. It lets the large balances, which were tested in full, hide the higher rate among the small ones. Both AICPA and PCAOB standards require projection to the population the sample came from, and when the auditor has split that population, the PCAOB says to project each group separately and add the results.
+
+```drawing
+# More than half of it comes from the small balances
+text: Kodiak Corp.'s projected misstatement. $3,000 from the 5 store chains, as found, plus $6,000 projected to the 60 shops, plus $12,000 projected to the 600 small customers, is $21,000.
+slide: aud/9.6/rate/3
+bridge h=400 $
+- (start) 5 chains, // as found | 3,000
+- 60 shops | +6,000
+- 600 // small | +12,000
+- (total) In all | 21,000
+```
+
+The auditor could project the average difference per balance instead:
+
+- **Shops:** \$3,000 ÷ 30 = \$100 a balance, and \$100 × 60 = \$6,000
+- **Small customers:** \$480 ÷ 30 = \$16 a balance, and \$16 × 600 = \$9,600
+- **Total, with the \$3,000 as found:** \$18,600
+
+The two methods agree on the shops and differ on the small customers. The 30 small balances tested average \$800, but the group's average is \$1,000. The ratio method allows for that and the difference method does not, so ratio is the better choice when misstatements grow with the size of the balance.
+
+<MultipleChoice id="MCQ-AUD-01952">
+
+The Bear Co. receivables to be sampled are 200 balances that total \$2,000,000 and 800 that total \$1,000,000. Tolerable misstatement is \$100,000, and the assurance factor is 3.0. If the auditor divides its nonstatistical sample by recorded amount, how many of the 200 balances will it test?
+
+- 18
+  > This divides the 90 items by number of balances: 200 of 1,000 is 20%, and 20% of 90 is 18. The 200 balances hold two-thirds of the dollars.
+- 20
+  > This leaves out the assurance factor: \$3,000,000 ÷ \$100,000 = 30, and two-thirds of 30 is 20. The factor brings in the auditor's assessment of the risks.
+- 45
+  > This splits the 90 items evenly between the two groups. That fits only when each group holds half of the recorded amount.
+- [o] 60
+  > The sample is \$3,000,000 ÷ \$100,000 × 3.0 = 90 balances, and the 200 balances hold two-thirds of the recorded amount: two-thirds of 90 is 60.
+
+A nonstatistical sample can be sized by dividing the recorded amount to be sampled by tolerable misstatement and multiplying by the assurance factor: \$3,000,000 ÷ \$100,000 × 3.0 = 90. The group of 200 balances holds \$2,000,000 ÷ \$3,000,000, or two-thirds, of the dollars, so it gets 60 of the 90, and the 800 smaller balances get the other 30. When the results are in, the auditor projects each group's misstatements to that group alone and adds the two projections.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01953">
+
+Honey Entertainment's 500 smallest receivables average \$1,200, but the 50 that the auditor sampled average \$900. The misstatements found grow with the size of the balance. Which projection, ratio or difference, fits better, and is its result higher or lower than the other's, respectively?
+
+- [o] Ratio; higher
+  > The ratio method projects the misstatement per dollar, which fits these misstatements. The sample's balances are smaller than average, so this gives more than the average misstatement per balance does.
+- Ratio; lower
+  > The method is right, but the direction is reversed. The dollars grow from \$45,000 sampled to \$600,000, or 13.3 times, while the number of balances grows only 10 times.
+- Difference; higher
+  > The difference method fits misstatements of about the same amount on every balance. Here it also gives the lower result, because it does not allow for the small balances in the sample.
+- Difference; lower
+  > The difference method does give the lower result here, but that is because it takes no account of size. Misstatements that grow with the balance call for the ratio method.
+
+The ratio method applies the sample's misstatement per dollar to the group's recorded amount. The difference method applies the average misstatement per balance to the number of balances. The sample covers \$900 × 50 = \$45,000 of \$1,200 × 500 = \$600,000, so the ratio method multiplies the misstatement found by 13.3, and the difference method multiplies it by 500 ÷ 50 = 10. Because the misstatements grow with the balance, the ratio method is the better fit. The two agree only when the sampled balances have the same average as the group.
+
+</MultipleChoice>
+
+### Judging the Result Without a Computed Allowance {/* #judging-the-result-without-a-computed-allowance */}
+
+A nonstatistical sample gives no allowance for sampling risk to add to the projection, but the risk is still there, and the auditor has to weigh it. There are two comparisons to make.
+
+**With tolerable misstatement.** The larger the gap, the less likely it is that the true misstatement is over the limit. The PCAOB's own example is an account of \$1 million with tolerable misstatement of \$50,000: a total projection of \$10,000 may leave the auditor reasonably assured, and one close to \$50,000 may not.
+
+**With the misstatement expected.** Under AU-C 530, if the projection is greater than the misstatement the auditor expected when it set the sample size, the auditor may conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. A nonstatistical test of controls uses the same yardstick (see [Evaluating a Nonstatistical Sample](./sampling-for-tests-of-controls.md#evaluating-a-nonstatistical-sample)).
+
+Kodiak's \$21,000 is far below its \$60,000, so the sample supports the balance, as long as it is also no more than the auditor expected. An auditor who had expected almost none might need to test more. The projection still counts at the end of the audit, when the auditor adds up the misstatements from every test (see [Accumulating Misstatements](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#accumulating-misstatements)). If Kodiak corrects nothing, the whole \$21,000 goes on that list, not only the \$6,480 that the auditor found.
+
+Now suppose that one small customer in the sample, who owes \$1,200, never answers, and the auditor finds no payment, shipping record, or other evidence for the balance. AU-C 530 treats an item that cannot be tested as a misstatement:
+
+- **Misstatement in the sample:** \$480 + \$1,200 = \$1,680
+- **Rate:** \$1,680 ÷ \$24,000 = 7%
+- **Projected to the group:** 7% × \$600,000 = \$42,000
+- **Total for Kodiak:** \$3,000 + \$6,000 + \$42,000 = **\$51,000**
+
+```drawing
+# One balance of $1,200 moves the projection to $51,000
+text: A line from $0 to Kodiak Corp.'s tolerable misstatement of $60,000. The projection was $21,000 before the unanswered balance of $1,200, and it is $51,000 with it.
+slide: aud/9.6/judge/5
+timeline 0..60 pad=60
+- 0 $0
+- 21 w=300 $21,000 ;; Before
+- 51 ^ w=300 $51,000 ;; With the $1,200
+- 60 w=330 $60,000 ;; Tolerable misstatement
+```
+
+A single balance of \$1,200 added \$30,000, because each dollar tested in that group stands for 25. The total is still below \$60,000, but so close that the auditor could not conclude on it. It can ask management to look into the small balances and correct what is wrong, or test more of them itself. If misstatements are more frequent or larger than the assessed risk suggested, it also reconsiders that assessment and the other tests that depend on it.
+
+<MultipleChoice id="MCQ-AUD-01954">
+
+The auditor of Grizzly Inc. planned a nonstatistical sample of receivables with \$5,000 of expected and \$90,000 of tolerable misstatement. The misstatements found project to \$38,000. Which of the following is the best reason to seek more evidence before accepting the balance?
+
+- The \$38,000 is an estimate and not a known misstatement
+  > This is true of every projection, so it is no reason to doubt this one. A projection well below tolerable misstatement can support the balance.
+- The \$38,000 is larger than the misstatement actually found
+  > A projection to a population is always larger than the misstatement found in a sample of it. That says nothing about whether the sampling risk is acceptable.
+- The sample was nonstatistical, so its results cannot be projected
+  > The auditor must project the misstatements in a nonstatistical sample too. What such a sample lacks is a measured allowance for sampling risk.
+- [o] The \$38,000 is larger than the \$5,000 expected in planning
+  > The sample was sized for much less misstatement than it found, so the risk that the true amount is above tolerable misstatement may be unacceptable.
+
+A nonstatistical sample gives no computed allowance for sampling risk, so the auditor makes two comparisons: the projection with tolerable misstatement, and the projection with the misstatement expected when the sample was sized. Here \$38,000 is below \$90,000 but more than seven times the \$5,000 expected. Under AU-C 530, a projection above the expected misstatement may lead the auditor to conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. The auditor can test more items or use other procedures.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01955">
+
+A nonstatistical sample of \$50,000 from the \$1,000,000 of receivables of Cub Entertainment, a nonissuer, contains \$500 of overstatements. Another customer in the sample, who owes \$1,000, never replied, and no other evidence supports the balance. Using the ratio approach, what is the projected misstatement?
+
+- \$10,000
+  > This projects only the \$500 (1% of \$1,000,000) and treats the unsupported balance as correct. A sampled item that the auditor cannot test counts as a misstatement.
+- \$11,000
+  > This projects the \$500 and adds the unsupported \$1,000 as found. The balance is part of the sample, so it is projected with the other misstatements.
+- [o] \$30,000
+  > The unsupported balance counts as a misstatement: \$500 + \$1,000 = \$1,500, which is 3% of the \$50,000 sampled, and 3% of \$1,000,000 is \$30,000.
+- \$31,500
+  > This adds the \$1,500 in the sample to the \$30,000 projection, which already includes it.
+
+An unanswered confirmation leads first to alternative procedures, such as examining cash received after year-end and shipping documents. When none of them gives evidence for a sampled balance, the auditor of a nonissuer treats the balance as a misstatement under AU-C 530. The sample's rate is (\$500 + \$1,000) ÷ \$50,000 = 3%, and the projection is 3% × \$1,000,000 = \$30,000. One balance of \$1,000 adds \$20,000 to it, because each dollar sampled stands for 20.
 
 </MultipleChoice>
 

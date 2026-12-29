@@ -1,29 +1,22 @@
 ---
 uid: aud-controls-in-business-processes
-description: "Controls in business processes: automated and manual, the risk and control matrix, and a full case. Free AUD chapter with practice questions."
+description: "Controls in business processes: automated and manual controls over cash receipts, payroll, inventory, and equipment. Free AUD chapter with practice questions."
 ---
 
 # Controls in Business Processes
 
-Once the auditor has traced a significant process and listed what could go wrong at each step, the next question is what stops it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) covers the first half of that work: identifying the significant processes and data flows, documenting them, walking a transaction through, and asking what could go wrong (WCGW) at each step. This page covers the second half: finding the transaction-level controls that address each WCGW, organizing risks and controls in a risk and control matrix, and deciding whether each control is effectively designed and placed in operation.
+Once the auditor has traced a significant process and listed what could go wrong at each step, the next question is what stops it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) covers the first half of that work: identifying the significant processes and data flows, documenting them, walking a transaction through, and asking what could go wrong (WCGW) at each step. This page finds the transaction-level controls that address each of them, process by process: cash receipts, payroll, inventory and production, and property and equipment. [Risk and Control Matrices](./risk-and-control-matrices.md) then organizes risks and controls in one table, and decides whether each control is effectively designed and placed in operation.
 
 The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business processes and the design of internal controls, including the IT environment":
 
 - **Application:** "Perform tests of the design and implementation of relevant automated and manual transaction-level internal controls (e.g., authorizations and approvals, reconciliations, verifications, physical or logical controls, segregation of duties)."
 - **Analysis:** "Identify and document the relevant automated and manual controls within the flow of an entity's transactions for a significant business process and consider the effect of these controls on the completeness, accuracy and reliability of an entity's data."
-- **Evaluation:** "Conclude whether relevant automated and manual transaction-level internal controls are effectively designed and placed in operation."
-
-The last task is at the Evaluation level, the highest on the AUD blueprint. Expect a simulation that hands you a process narrative and walkthrough notes and asks you to decide, control by control, whether each one is effectively designed and placed in operation, and why.
-
-The page picks up Grizzly Inc.'s purchasing process where the other page left it. A buyer issues a purchase order only for an approved requisition, the dock counts the goods it receives, and an invoice reaches the payables subledger only after a three-way match of the purchase order, the receiving record, and the vendor's invoice; an AP clerk investigates any exception. The WCGWs found there, listed in [What Could Go Wrong](./business-processes-and-walkthroughs.md#what-could-go-wrong), are that goods are bought without authorization or received but never recorded; that an invoice is paid for goods not received, at the wrong price, or twice; that a purchase is coded to the wrong account or period; and that goods received but not yet invoiced are not accrued at month-end.
-
-From there, the page describes automated and manual controls and the controls typical of cash receipts, payroll, inventory, and property; builds a risk and control matrix and chooses the controls to test; separates design and implementation from operating effectiveness; and shows how to reach, document, and act on a conclusion. It ends with a full case on Bear Co.'s order-to-cash process that applies both pages: it starts from the client's process narrative and the notes of a walkthrough and finishes with a risk and control matrix and a conclusion on each control. A summary and practice questions follow. The control activities themselves are described in [COSO Framework](./coso-framework.md#control-activities), IT general controls in [Information Technology Controls](./information-technology-controls.md), and tests of operating effectiveness in [Tests of Controls](../audit-evidence-and-procedures/tests-of-controls.md).
 
 ---
 
 ## Automated and Manual Controls in the Flow {/* #automated-and-manual-controls-in-the-flow */}
 
-With the WCGWs listed, the auditor looks for the control that addresses each one. The blueprint names five kinds of transaction-level controls, the same ones described in [COSO Framework](./coso-framework.md#control-activities):
+With the WCGWs listed, the auditor looks for the control that addresses each one. The blueprint names five kinds of transaction-level controls, the same ones described in [COSO Framework](./coso-framework.md#control-activities). The examples are from the purchasing process of Grizzly Inc., whose risks are listed in [What Could Go Wrong](./business-processes-and-walkthroughs.md#what-could-go-wrong):
 
 | Control type | Example in Grizzly's purchasing | Usually |
 |---|---|---|
@@ -162,6 +155,195 @@ Cash is the asset most easily stolen, so the cash receipts process separates cus
 
 </MultipleChoice>
 
+#### What Each Cash Control Stops {/* #what-each-cash-control-stops */}
+
+Three papers follow a payment. The **remittance advice** is the part of the invoice that the customer sends back with the check, so it names the customer and what is being paid. The **remittance list** is the company's own first record of what arrived. The **validated deposit slip** is stamped by the bank, so it shows what the bank received, rather than what somebody says was taken there. The stamp on the check does a job too. Under the Uniform Commercial Code (UCC 3-206), the bank that first takes a check endorsed "for deposit only" has to use the money as the endorsement says or answer for it, so the check is hard for a thief to cash.
+
+Set beside what could go wrong, each control has a job of its own:
+
+| What could go wrong | What it misstates | What stops or finds it |
+|---|---|---|
+| A check is taken as the mail is opened, before anyone has listed it | Receivables are too high, since the customer has paid and still shows as owing (existence) | Two people open the mail together, or a lockbox; statements sent to customers |
+| A check on the list never reaches the bank | The books show cash that the bank does not have (existence) | The endorsement; the list compared with the validated deposit slip; an independent bank reconciliation |
+| Some of the day's receipts pay for small purchases | The receipt and the purchase can both go unrecorded (completeness) | Receipts deposited intact each day, with every payment made another way |
+| A payment is banked and never posted to the customer | Receivables are too high (existence) | The postings compared with the list and the deposit |
+| A payment is posted to the wrong customer | The total is right, and two customers' balances are wrong (accuracy, valuation, and allocation) | The postings compared with the list name by name; statements sent to customers by someone outside receivables |
+| A receipt is recorded in the wrong month | Cash and receivables at the end of the month (cutoff) | Daily deposit and posting; the bank reconciliation |
+| A credit or a write-off is entered with no reason behind it | If the customer still owes, receivables are too low (completeness). If the customer paid and the money was taken, the theft passes for a bad debt | Approval by someone with no access to cash or to customers' accounts |
+
+<MultipleChoice id="MCQ-AUD-01977">
+
+Bear Co.'s cashier buys small supplies with cash from the day's counter sales and deposits what is left. Neither the supplies nor the sales that paid for them are recorded. Which of the following controls would most directly prevent this?
+
+- Restrictively endorsing each customer check as soon as it arrives
+  > An endorsement makes a stolen check hard to cash. It does nothing about currency that the cashier spends before the deposit.
+- Reconciling the bank account each month, by someone who does not handle cash
+  > The books and the bank both show only what was deposited, so they agree. A reconciliation also works after the fact: it detects a difference between two records and prevents nothing.
+- [o] Depositing all of each day's receipts and paying for purchases another way
+  > When everything that comes in goes to the bank, no purchase can be hidden in the receipts. The sales are recorded in full, and each purchase has a payment record of its own.
+- Mailing monthly statements to customers, sent by someone outside receivables
+  > Statements go to customers with open accounts. A customer who paid cash at the counter owes nothing and gets no statement, so nobody would object.
+
+Receipts deposited intact, meaning all of them, let the bank's record serve as a check on what came in. Once some of the cash is spent first, the sale and the purchase can both go unrecorded, a problem of completeness, and the records that remain agree with one another. That is why the control has two halves: the whole of each day's receipts goes to the bank, and every purchase is paid for in some other way, such as by check or company card.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01978">
+
+At Koala Co., the receivables clerk can write off customers' balances without approval. The auditor is concerned that a write-off could clear the balance of a customer whose payment was stolen. Which of the following controls would most directly prevent such a write-off?
+
+- [o] Approval of each write-off by a manager with no access to cash or receivables
+  > The manager could not have taken the payment and cannot post the entry, and has to be given a reason before the balance is removed. A write-off with no support stops there.
+- Weekly reconciliation of the accounts receivable subledger to the general ledger
+  > A write-off is posted to both the subledger and the general ledger, so the two still agree. A reconciliation finds a difference between two records, not an entry that both share.
+- Daily comparison of the remittance list with the validated deposit slip
+  > This finds a check that was listed and never reached the bank. It covers the payments, and it does not stop anyone from removing a customer's balance.
+- Monthly follow-up by the credit manager on every balance that is past due
+  > Once a balance is written off, it is no longer on the list of past-due accounts, so the follow-up never reaches it.
+
+A write-off lowers what a customer owes with no cash coming in, so it can make a stolen payment look like an ordinary bad debt: the customer is never asked again for money it already paid. A write-off or credit memo with no reason behind it also leaves receivables too low when the customer still owes, a problem of completeness. The control is approval, before the entry is made, by someone who has no access to cash or to customers' accounts.
+
+</MultipleChoice>
+
+#### Reading the Three Totals {/* #reading-the-three-totals */}
+
+The daily comparison gives more than a yes or a no. Which total is short says where to look.
+
+**Example:** Polar Soap Co. sells soap to hotels and shops, which mail it their checks. Nell opens the mail and makes the list, Otto is the cashier, and Pearl posts the payments to customers' accounts. Hugo, an accountant who does none of that, compares three totals for each day:
+
+| Day | Remittance list | Validated deposit slip | Postings |
+|---|---:|---:|---:|
+| Monday | \$9,400 | \$9,400 | \$9,400 |
+| Tuesday | \$7,500 | \$6,300 | \$7,500 |
+| Wednesday | \$8,100 | \$8,100 | \$7,350 |
+
+- **Monday:** The totals agree, so every check on the list reached both the bank and the customers' accounts.
+- **Tuesday:** The deposit is **\$1,200 short**. A check from Lakeside Inn was listed and posted, and it never reached the bank. Hugo asks what happened after the list was made, starting with the cashier.
+- **Wednesday:** The postings are **\$750 short**. The money is in the bank, and a customer who paid still shows as owing. Hugo asks receivables.
+
+```drawing
+# The total that's short says where to look
+text: On Tuesday, the list and the postings are $7,500 and the deposit is $6,300, so $1,200 went missing between the list and the bank. On Wednesday, the list and the deposit are $8,100 and the postings are $7,350, so $750 is in the bank and not in the customers' accounts.
+slide: aud/6.10/days/2
+[left 50]
+text **Tuesday**: ask the cashier
+columns h=320 $
+- gray List | 7500
+- green Deposit | 6300
+- gray Postings | 7500
+[right]
+text **Wednesday**: ask receivables
+columns h=320 $
+- gray List | 8100
+- gray Deposit | 8100
+- green Postings | 7350
+```
+
+The comparison works only because the deposit is made every day and **intact**, meaning all of it. A check that waits in a drawer can be lost, and near the end of a month it can be recorded in the wrong one. Suppose that Monday's receipts had included some cash, and that Otto had paid \$150 of it for stamps. The bank would show \$9,250, and Hugo could not tell an honest purchase from a theft by looking at the totals.
+
+Two problems leave all three totals equal. A check taken before the list is made is missing from all three. And a payment from Lakeside Inn that is posted to Lakeside Lodge is in all three, at the right amount, under the wrong name. Comparing the list with the postings name by name, and not only in total, would find the second. What finds both is the customer: the next statement asks Lakeside Inn for \$1,200 that it has already paid, and it calls. That call has to go to someone outside receivables, because a clerk who caused the difference could explain it away.
+
+<MultipleChoice id="MCQ-AUD-01979">
+
+For one day's receipts, an accountant at Ursa Security who handles neither cash nor customer accounts compares three totals:
+
+| Record | Total |
+|---|---:|
+| Remittance list | \$18,600 |
+| Validated deposit slip | \$18,600 |
+| Postings to customer accounts | \$17,150 |
+
+Which of the following most likely explains the difference?
+
+- A check on the list was taken before the deposit was made
+  > The deposit would then be lower than the list. Here the two agree, so every check on the list reached the bank.
+- [o] A payment in the deposit was not posted to a customer's account
+  > The list and the deposit both show \$18,600, so the money arrived and is in the bank. Only the postings are short, by \$1,450, so a customer who paid still shows as owing that amount.
+- A check was taken from the mail before the list was made
+  > That check would be missing from the list, the deposit, and the postings alike, so all three totals would agree.
+- A payment was posted at its full amount to the wrong customer's account
+  > The total of the postings would still be \$18,600. Two customers' balances would be wrong, and the total would be right.
+
+Which total is short says where to look. The remittance list is the first record of what arrived, the validated deposit slip shows what the bank received, and the postings show what customers were credited with. When the deposit alone is short, a listed check never reached the bank, and the questions start with the cashier. When the postings alone are short, the money is in the bank and a customer has not been credited, so the questions go to receivables.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01980">
+
+Every day in May, Kodiak Partners' remittance list, validated deposit slip, and postings to customer accounts had the same total. Comparing the three totals is the only check that anyone made. What could still have gone wrong in May?
+
+- The cashier kept one of the checks on the list instead of depositing it
+  > The check is on the list and not in the deposit, so the deposit slip would have been short that day.
+- The cashier paid a courier with some of the currency on the list
+  > The list includes the currency, and the bank did not receive all of it, so the deposit would have been short.
+- The receivables clerk set one of the listed payments aside without posting it
+  > The payment is on the list and in the deposit but not in the postings, so the postings would have been short.
+- [o] The receivables clerk credited one customer with another customer's payment
+  > The right amount was posted under the wrong name, so all three totals agree. Comparing the postings with the list name by name, or a statement to the customer who paid, would bring it out.
+
+Equal totals show that every payment on the list reached the bank and was posted to somebody. They do not show that the right customer was credited, and they say nothing about a check that was taken before the list was made, which is missing from all three. Both problems leave a customer owing money that it has already paid, so statements to customers, with questions going to someone outside receivables, can find what the totals miss.
+
+</MultipleChoice>
+
+#### Lockboxes and Electronic Payments {/* #lockboxes-and-electronic-payments */}
+
+A lockbox closes the gap before the list, because no employee opens the mail. An electronic payment leaves no check to take at all: the money goes from the customer's bank to the company's. Both take custody out of the company's hands, and leave it the other half of the work. Somebody still has to apply each payment to the right customer, compare the payments applied with the deposits on the bank's record, reconcile the bank account, and send the statements.
+
+Somebody also has to ask whether everything that came in was deposited. In 2001, Mellon Bank ran a lockbox in Pittsburgh for the Internal Revenue Service. Taxpayers mailed their returns and checks there, and the bank opened the mail and deposited the checks. The April mail had to be done by midnight on April 29, and the bank did not have enough people. That afternoon, one of its officers [told the IRS](https://webarchive.library.unt.edu/eot2008/20090118202743mp_/http://judiciary.house.gov/hearings/pdf/deferredprosecution/Mellon060817.pdf) that the work was completed. It was not. Employees hid tens of thousands of returns and checks, and then destroyed them, about 77,000 in all, [according to the Justice Department](https://www.justice.gov/archive/opa/pr/2007/June/07_civ_469.html). The [General Accounting Office](https://www.gao.gov/products/gao-03-299), now the Government Accountability Office, put the payments that were lost or destroyed at more than \$1.2 billion. The bank paid more than \$34 million in two settlements, in 2002 and 2007. Nobody had to cash a check for the payments to go missing, and the bank's word that it had finished was not a control. A comparison of the mail that came in with the checks deposited is one.
+
+<MultipleChoice id="MCQ-AUD-01981">
+
+Panda Industries' customers used to mail checks to its office. Now every customer pays by electronic transfer from its own bank to Panda's bank account. Which of the following controls over customer payments does Panda still need?
+
+- Two employees working together whenever the mail is opened
+  > Two people at the mail keep a check from being taken before it is listed. With electronic transfers, no payment comes in the mail.
+- [o] A comparison of the payments applied with the bank's deposits
+  > The money now goes straight to the bank, but Panda's staff still credit each payment to a customer. Comparing what was applied with what the bank received finds a payment that was missed or applied at the wrong amount.
+- A restrictive endorsement on each payment as soon as it arrives
+  > An endorsement for deposit only protects a paper check from being cashed by a thief. A transfer has nothing to endorse or to steal on the way.
+- A remittance list prepared before the payments go to the cashier
+  > The list is the first record of checks that employees are about to handle. No payment passes through the cashier's hands now, and the bank's own record shows what came in.
+
+Electronic payments, like a lockbox, take custody of customers' payments out of the company's hands. The recordkeeping half of the work stays. Someone still has to apply each payment to the right customer, compare the payments applied with the deposits on the bank's record, reconcile the bank account, and send customers their statements. The controls that drop away are the ones that protected paper checks on their way through the office.
+
+</MultipleChoice>
+
+#### Cash Over the Counter {/* #cash-over-the-counter */}
+
+A check in the mail comes with a name, and an invoice stays open until it is paid. Cash over a counter has neither. If a sale is never recorded, no customer is asked to pay again, and nobody calls. So the record has to be made at the moment of the sale, and it has to be one that the cashier cannot change later:
+
+- **A record that the customer sees.** The register shows the price and prints a receipt, so the customer is a witness to the sale.
+- **Prenumbered tickets.** The numbers say how many were sold, and someone other than the cashier accounts for all of them.
+- **A count of what should have come in.** Someone who does not hold the cash, or a machine, counts the cars, the guests, or the gallons.
+- **Two people at the end of the shift.** The cashier counts the cash, and a supervisor reads the register's total and compares the two.
+
+**Example:** Polar Soap Co. gives tours of its factory for \$10, in cash at the door, and a turnstile counts the visitors.
+
+- **What should be there:** 90 visitors × \$10 = \$900
+- **What the cashier turns in:** \$870
+- **The difference:** \$30, or **3 visitors**
+
+The \$30 does not say what happened. Three children may have come in free, the turnstile may have miscounted, or somebody may have kept the money. But the question gets asked on the same day. It never would be if the only count of the visitors were the cashier's own.
+
+In 2004, the Smithsonian's inspector general [reviewed the parking lot](https://webarchive.library.unt.edu/eot2008/20090115215413mp_/http:/www.si.edu/oig/AuditReports/Audit0406.pdf) at its air and space museum near Washington, where a contractor's cashiers charged \$12 a car. Over three and a half months, 18,636 of 147,411 visitors, or 13%, had been allowed to park without paying, some because the museum let people leave for lunch and come back. But a log that the contractor sent "contained inaccurate vehicle counts," so nobody could compare the cars with the money. The museum's rules and the contractor's procedures together, the review said, "increased the risk that cashiers could charge a visitor \$12 for a daily parking pass and pocket the money without detection." The museum agreed, and wrote new procedures. In a separate case, after another contractor had taken over, some of its employees [stole more than \$1.3 million](https://www.oversight.gov/sites/default/files/oig-sa-reports/Semiannual_Report_033113.pdf) in parking fees over about three years, starting in April 2009.
+
+<MultipleChoice id="MCQ-AUD-01982">
+
+Honey Entertainment's parking attendants collect \$5 a car in cash. After each shift, a supervisor compares the cash with the attendant's own count of the cars. Which of the following changes would most directly expose an attendant who keeps some of the money?
+
+- Having each attendant sign the count before turning in the cash
+  > A signature shows who made the count. An attendant who leaves out a car can sign a false count as easily as a true one.
+- Mailing statements to customers from someone outside the parking office
+  > Drivers who pay cash have no account with Honey, so there is nobody to send a statement to and no open balance to question.
+- Reconciling the bank account to the recorded parking receipts every month
+  > The books and the bank both show only the cash that was turned in. Money that was never recorded is missing from both, so they agree.
+- [o] Comparing the cash with a count made by a machine at the gate
+  > The machine says how much cash there should be, and the attendant cannot change it. Any shortage shows up the same day.
+
+Cash over a counter comes with no name and no open invoice, so if a sale is never recorded, no customer is asked to pay again and nobody complains. The record has to be made at the moment of the sale, by something or someone other than the person who holds the cash: a register that prints a receipt, prenumbered tickets, or an independent count of the cars, the guests, or the gallons. When the only count is the attendant's own, one person controls both the cash and the evidence of how much there should be.
+
+</MultipleChoice>
+
 ### Controls in the Payroll Process {/* #controls-in-the-payroll-process */}
 
 Payroll divides into four functions, and a sound design keeps them apart:
@@ -242,6 +424,65 @@ Payroll divides into personnel, timekeeping, payroll preparation, and payment, w
 
 </MultipleChoice>
 
+#### The Records Behind a Pay Run {/* #the-records-behind-a-pay-run */}
+
+Each function leaves a record, and the next one works from it. What could go wrong follows the records:
+
+| Record | What could go wrong | What stops or finds it |
+|---|---|---|
+| **Personnel action form**, for a hire, a raise, or a termination | Pay to someone who does not work there (occurrence), or at a rate that nobody approved (accuracy) | HR approves it and enters it; someone outside payroll reviews the log of changes |
+| **Time record** | Pay for hours that were not worked (occurrence), or hours left out (completeness) | The supervisor approves the hours; the system holds back what is not approved and reports it |
+| **Payroll register**, with each person's gross pay, withholdings, and net pay | A wrong computation (accuracy) | Someone outside payroll reviews the register before the pay goes out |
+| **Payment file**, or the paychecks | Pay changed after the register was approved, or sent to another account (occurrence; accuracy) | Treasury releases only the total on the approved register; the employee confirms any new bank account |
+| **Payroll entry** | Pay in the wrong department's account (classification) or the wrong period (cutoff), or withholdings that are not recorded as owed (completeness) | A manager approves department codes; accounting accrues unpaid days at the end of the period |
+
+Where paychecks are still paper, one that nobody picks up goes to someone outside payroll, not back to the person who prepared it. An unclaimed check can be a sign of an employee who does not exist.
+
+A count of names is a quick test of the whole run.
+
+**Example:** Cub Entertainment paid 214 people in May. HR then processed 9 hires and 5 terminations, all as of June 1.
+
+- **Names that June's register should have:** 214 + 9 - 5 = 218
+- **Names that it has:** 220, so **two need an explanation**
+- **The first:** one of the 5, a manager whose last day was May 31. HR entered the termination after the June run, so the pay went on for a month that nobody worked.
+- **The second:** a name with no hiring form in HR. Someone outside payroll finds out who added it, and holds the pay until then.
+
+The total alone might not have shown either one. Two people are about 1% of the run, a change that could pass for overtime.
+
+<MultipleChoice id="MCQ-AUD-01983">
+
+At Grizzly Inc., a payroll clerk could raise the amount paid to a friend in the payment file after the payroll register has been approved. Which control would most directly prevent the extra pay from going out?
+
+- Approval by human resources of every pay rate in the employee master file
+  > The rate in the master file has not changed. The clerk changed the amount in the payment file, after pay was worked out from approved rates.
+- [o] Release of the pay by treasury only if the total agrees with the register
+  > The larger payment makes the file's total higher than the approved register's. Treasury holds the file back, so the money does not leave.
+- Monthly reconciliation of the payroll bank account by the controller's office
+  > The reconciliation could show that the bank paid more than the register, but only after the pay has gone. It detects the change and does not prevent it.
+- Approval by department managers of the department charged with each person's pay
+  > This addresses classification, whether pay is charged to the right department. It does not look at the amounts sent to the bank.
+
+Each step in payroll leaves a record, and the next step works from it. Human resources' forms support who is paid and at what rate, time records support the hours, and the payroll register shows each person's gross pay, withholdings, and net pay. After the register is approved, the risk moves to the payment file. Treasury, which has no part in preparing payroll, releases only the total on the approved register. A change that sends pay to a different account leaves the total alone, so the employee should also confirm any new bank account.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01984">
+
+Kodiak Corp. paid 462 employees in August. Human resources then processed 17 hires and 9 terminations, all effective September 1. September's payroll register has 473 names. How many more names are on the register than human resources' records support?
+
+- [o] 3 names
+  > The register should have 462 + 17 - 9 = 470 names. It has 473, so 3 names need an explanation.
+- 6 names
+  > This adds the 17 hires, for 479, and leaves out the 9 terminations. The register differs from 479 by 6.
+- 8 names
+  > This is the net change that human resources processed, 17 - 9 = 8. It is the part of the increase that the records do support.
+- 11 names
+  > This is the whole increase since August, 473 - 462 = 11. Hires and terminations explain 8 of those names.
+
+A count of names tests a whole pay run at once. Start with the number paid last time, add the hires, and take away the terminations that human resources processed: 462 + 17 - 9 = 470. The register has 473, which is 3 too many. They may be people who have left and are still being paid, or people that human resources never hired. Someone outside payroll finds out who they are by comparing the names on the register with human resources' list of active employees.
+
+</MultipleChoice>
+
 ### Controls in the Inventory and Production Process {/* #controls-in-the-inventory-and-production-process */}
 
 For a manufacturer, the inventory process follows goods as they move: received into the storeroom, issued to production, completed as finished goods, and shipped. Each move should leave a record, and each record is only as good as the authority behind the move.
@@ -302,6 +543,205 @@ In the inventory and production process, each movement of goods should be author
 
 </MultipleChoice>
 
+#### What Could Go Wrong in the Plant {/* #what-could-go-wrong-in-the-plant */}
+
+The materials are ordered, received, and paid for in the purchasing process, which [Auditing Payables and Expenses](../auditing-specific-accounts-and-transactions/auditing-payables-and-expenses.md#controls-in-the-expenditure-cycle) teaches. From the storeroom on, each move has its own risk, and the record of that move is what shows it:
+
+| What could go wrong | What it misstates | What stops or finds it |
+|---|---|---|
+| Materials leave the storeroom with no record | Raw materials in the books are not on the shelf (existence) | Issues only against an approved, prenumbered requisition that names a production order |
+| Units are scrapped, and nobody reports it | Work in process holds units that will never be finished (existence) | Scrap tickets; units started compared with units finished and scrapped |
+| Finished units reach the warehouse with no record | Finished goods are too low (completeness) | Prenumbered move tickets, with every number accounted for |
+| A move ticket reports units that were never finished | Finished goods are too high (existence) | The warehouse counts what arrives before it signs |
+| Goods leave the dock with no shipping document | Finished goods are too high (existence), and a sale may never be billed (completeness of revenue) | Nothing leaves without a prenumbered shipping document; each one is matched with an invoice |
+| A standard cost is wrong or out of date | Every unit made since then carries the wrong cost (accuracy, valuation, and allocation) | Approved changes, regular reviews, and a look into variances |
+| Goods are stolen, damaged, or out of style | Fewer goods than the books show (existence), or goods worth less (accuracy, valuation, and allocation) | Locks and limited access; counts; a report of slow-moving items |
+
+<MultipleChoice id="MCQ-AUD-01985">
+
+At Polar Inc.'s plant, workers sometimes throw away ruined units without reporting them, so the cost of those units stays in work in process. Which of the following controls would most directly detect the unreported units?
+
+- Accounting for every number in the sequence of move tickets
+  > A move ticket is written when a finished unit goes to the warehouse. A ruined unit never gets one, so it leaves no gap in the numbers.
+- Issuing materials only against approved, prenumbered requisitions
+  > The materials for these units were properly requested and issued. What nobody recorded is what happened to them afterward.
+- Matching each shipping document with a sales invoice
+  > This finds finished goods that were shipped and not billed. The ruined units were never finished or shipped.
+- [o] Comparing units started with units finished and scrapped
+  > Every unit started should end up finished, reported as scrap, or still in process. Units that are none of these are the ones that nobody reported.
+
+Each move in a plant has its own risk, and the record of that move is what shows it. Requisitions cover materials leaving the storeroom, move tickets cover units reaching the warehouse, and shipping documents cover goods leaving the dock. Scrap is the move with no destination, so it is easy to leave unrecorded. Work in process then holds units that will never be finished, an existence problem. Scrap tickets record the loss, and comparing units started with units finished and scrapped shows when a ticket is missing.
+
+</MultipleChoice>
+
+#### Following One Production Order {/* #following-one-production-order */}
+
+**Example:** Sun Bear Shelving Co. makes wooden bookcases. Each one takes five boards: two sides and three shelves. The papers for one production order tell its whole story:
+
+- **Received:** 600 boards go into the storeroom, on a receiving report.
+- **Issued:** The order is for 100 bookcases. A supervisor signs a requisition for 100 × 5 = 500 boards, and Cal, the storekeeper, gives out 500. The storeroom has 100 left.
+- **Finished:** Move tickets send 94 bookcases to the finished goods warehouse, which counts them and signs.
+- **Scrapped:** Scrap tickets report 20 ruined boards, enough for 4 bookcases.
+- **Not explained:** 94 + 4 = 98 bookcases, so the wood for 2 of them, **10 boards**, has no record.
+- **Shipped:** Shipping documents show 60 bookcases sent to customers, so 34 should be in the warehouse.
+
+```drawing
+# Wood for 100 bookcases, and records for 98
+text: The storeroom issued 500 boards, enough for 100 bookcases. 94 bookcases are finished and on move tickets, 4 bookcases' worth of boards is on scrap tickets, and the wood for 2 bookcases, 10 boards, has no record.
+slide: aud/6.11/make
+svg h=440
+<many name="rows-3" count="94" across="16" x="0" y="0" size="46" step="58" green="94" />
+<many name="rows-3" count="4" across="4" x="1120" y="0" size="46" step="58" green="0" />
+<many name="rows-3" count="2" across="2" x="1120" y="232" size="46" step="58" green="0" />
+<text x="0" y="410">94 finished: 470 boards</text>
+<text x="1120" y="106">4 scrapped: 20 boards</text>
+<text x="1120" y="338">2 with no record: 10 boards</text>
+[phone]
+svg h=880 w=760
+<many name="rows-3" count="94" across="12" x="0" y="0" size="50" step="62" green="94" />
+<many name="rows-3" count="4" across="4" x="0" y="650" size="50" step="62" green="0" />
+<many name="rows-3" count="2" across="2" x="430" y="650" size="50" step="62" green="0" />
+<text x="0" y="570">94 finished: 470 boards</text>
+<text x="0" y="764">4 scrapped:</text><text x="0" y="812">20 boards</text>
+<text x="430" y="764">2 with no record:</text><text x="430" y="812">10 boards</text>
+```
+
+The papers do not say what became of the 10 boards. They could have been scrapped without a ticket, be on the floor in a half-built bookcase, or have been taken home. But because every move was recorded, somebody can ask in the week that it happened, and not at a count months later. Until somebody does, their cost stays in the books. At \$6 a board, the requisition put 500 × \$6 = \$3,000 of boards into work in process. The move tickets take out \$2,820 of it and the scrap tickets \$120, which leaves **\$60** for bookcases that may never exist.
+
+The numbers on the papers do the same job for papers that go missing. If the move tickets in accounting run 341, 342, and 344, somebody looks for 343. It may have been voided. Or it may be for bookcases that are in the warehouse and not in the records. A gap in the shipping documents can mean goods that left and were never billed.
+
+<MultipleChoice id="MCQ-AUD-01986">
+
+Koala Co. issues 1,200 steel tubes costing \$8 each to make 300 chairs, four tubes to a chair. When the order closes, move tickets report 281 finished chairs, and scrap tickets report 56 ruined tubes. What is the cost of the tubes that no record explains?
+
+- \$40
+  > This multiplies the 5 chairs that are not accounted for by the cost of one tube. Each chair takes four tubes.
+- [o] \$160
+  > The finished chairs took 281 × 4 = 1,124 tubes, and 56 were scrapped, which explains 1,180. The other 20 tubes cost 20 × \$8 = \$160.
+- \$448
+  > This is the cost of the scrapped tubes, 56 × \$8. The scrap tickets do explain those.
+- \$608
+  > This is the cost of every tube not in a finished chair, 76 × \$8. It leaves out the 56 tubes on the scrap tickets.
+
+The papers for one production order should account for everything that was issued to it. The requisition charged 1,200 tubes to work in process. The move tickets explain 1,124 of them and the scrap tickets 56, or 1,180 in all, so 20 tubes, enough for 5 chairs, have no record. Their cost, \$160, stays in work in process until somebody finds out whether they were scrapped without a ticket, are still on the floor, or were taken.
+
+</MultipleChoice>
+
+#### Counts, and What They Have to Look At {/* #counts-and-what-they-have-to-look-at */}
+
+Three jobs stay apart here: keeping the goods, keeping the records, and counting. If Cal kept the storeroom's records too, Cal could take ten boards, write down ten fewer, and every count would agree.
+
+**Example:** Sun Bear Shelving Co.'s perpetual records show 34 bookcases in the warehouse, and a count finds 33. The records are not changed at once. Someone else counts again. Then Iris, who keeps the records, looks for a paper that was never entered, such as a shipping document for one bookcase. If there is none, the loss is written off, with the approval of someone who neither keeps the goods nor the records:
+
+```journal
+Dr. Cost of Goods Sold[x] 50
+Cr. Finished Goods Inventory[a] 50
+```
+
+A difference that comes back month after month in the same place is a question about the place, and not only an entry.
+
+A count also has to look at what it is counting. Quebec's federation of maple syrup producers keeps syrup in a warehouse. In July 2012, a routine inventory check there [found barrels containing water instead of maple syrup](https://scc-csc.gc.ca/pdf/cb/2022/39162-eng.pdf), according to a summary by the Supreme Court of Canada. The stolen syrup was worth over \$18 million in Canadian dollars, and the police arrested 16 people. A barrel of water still counts as one barrel, so somebody has to open some of them. In a plant, the same step is to open a few of the boxes, and to check that what is inside is what the label says. [Auditing Inventory and Cost of Sales](../auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales.md#observing-the-physical-count) covers what the auditor does at the count.
+
+<MultipleChoice id="MCQ-AUD-01987">
+
+A count of the goods in Cub Entertainment's souvenir warehouse finds three fewer jackets than the perpetual records show. The storekeeper has no access to the records. What should Cub do next?
+
+- Lower the records to the count, since a count is better evidence than a record
+  > The count may be wrong, or the records may be waiting for a document. Changing them at once also ends the search for the cause.
+- Let the storekeeper correct the records, since the storekeeper handles the goods
+  > This gives one person both the goods and the records. A storekeeper who had taken the jackets could then make the shortage disappear.
+- [o] Have someone else count the jackets again, and look for a document never entered
+  > A second count tests the first, and a search may turn up a shipping document that was not recorded. Only a difference that remains is written off, with approval.
+- Leave the records as they are, and see whether the next count finds the same thing
+  > A question asked now can still be answered. By the next count, nobody may remember, and the records would overstate inventory until then.
+
+A difference between a count and the perpetual records is a question before it is an entry. Someone else counts again, and the person who keeps the records looks for a document that was never entered. If nothing explains the difference, the loss is written off with the approval of someone who keeps neither the goods nor the records. Keeping custody, recordkeeping, and counting apart is what makes the difference show in the first place.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01988">
+
+Twice a year, employees from outside the warehouse count Grizzly Inc.'s sealed drums of solvent, and the counts agree with the records. Someone has been emptying drums and refilling them with water. Which of the following changes would most directly find this?
+
+- [o] Opening some of the drums and testing what is inside
+  > The number of drums is right, and their contents are not. Only a look inside can show that a drum on the records no longer holds solvent.
+- Counting the drums every month rather than twice a year
+  > A drum of water still counts as one drum, however often it is counted.
+- Having a second team repeat each count on the same day
+  > A second count finds counting mistakes. Both teams would count the same sealed drums and get the same number.
+- Using prenumbered tags so that no drum is counted twice
+  > Tags keep items from being counted twice or missed. The count was already complete and correct.
+
+A physical count compares quantities with the records, so it finds goods that are gone. It does not find goods that have been swapped for something worthless in the same container. The count has to look at what it is counting: open some of the boxes, barrels, or drums, and check that what is inside is what the label says. More counts, better tags, and independent counters all improve the number, and the number was never the problem.
+
+</MultipleChoice>
+
+#### Keeping Standard Costs Current {/* #keeping-standard-costs-current */}
+
+A manufacturer that uses standard costs prices everything that it makes from one file. The **bill of materials** says what goes into one unit, and the standard cost file says what each part of it should cost. A change in either is an [indirect data flow](./business-processes-and-walkthroughs.md#direct-and-indirect-data-flows): it is not a transaction, and it reaches every unit made afterward. So the right to change the file belongs to someone who neither buys the materials nor runs production, because a standard set too high hides a bad price from the first and waste from the second. Each change is approved, and the standards are reviewed on a schedule. GAAP accepts standard costs for inventory only when they [reasonably approximate cost](../../bar/business-analysis-historical/variance-analysis.md#disposing-of-variances-at-period-end) under a recognized method such as FIFO.
+
+**Example:** Sun Bear Shelving Co.'s standard cost for a bookcase is \$50: five boards at \$6, or \$30, plus \$14 of labor and \$6 of overhead. The price of a board has gone up to \$8 and stayed there, and nobody has updated the file.
+
+- **On each purchase:** the variance is \$2 a board, unfavorable. On 600 boards, that is \$1,200.
+- **On each bookcase:** five boards now cost \$40, so a bookcase costs \$40 + \$14 + \$6 = \$60. The books say \$50.
+- **At year-end:** 700 bookcases are carried at 700 × \$50 = \$35,000, and they cost 700 × \$60 = \$42,000. Inventory is **\$7,000 too low**, if the whole variance has gone to cost of goods sold.
+
+```drawing
+# A bookcase that costs $60, carried at $50
+text: The standard cost file still says $30 of boards, $14 of labor, and $6 of overhead, or $50. The boards now cost $40, so a bookcase costs $60.
+slide: aud/6.11/stale
+text In the standard cost file: **$50**
+stack max=60
+- gray 30 $30 ;; Boards
+- gray 14 $14 ;; Labor
+- gray 6 $6 ;; Overhead
+text What it costs now: **$60**
+stack max=60
+- green 40 $40 ;; Boards
+- gray 14 $14 ;; Labor
+- gray 6 $6 ;; Overhead
+```
+
+Whoever reviews the variances could have seen it in the first month. One large variance is a question about one purchase. A variance that comes back every month, in the same direction, says that the standard itself is out of date.
+
+<RealExample logos="american-apparel" title="Standard costs that fell out of date" />
+
+American Apparel made its own clothes. In 2011, it [told investors](https://www.sec.gov/Archives/edgar/data/0001336545/000144530511000880/app0331201110q.htm) that its internal control had several material weaknesses. Among the deficiencies behind them was how it identified and evaluated "manufacturing variances resulting from out-of-date standard costs and recent changes in the manufacturing process." Its answer was partly about who owns the file. It moved the job of maintaining standard costs from the production planning department to the accounting department, and it improved its production reports so that it could record and analyze variances separately.
+
+<MultipleChoice id="MCQ-AUD-01989">
+
+Polar Inc. prices everything it makes from one standard cost file, and a second person approves each change to the file. Who should be responsible for keeping the standards up to date?
+
+- The purchasing manager, who knows what each material costs today
+  > A standard price set too high would hide a bad purchase price, since no unfavorable variance would appear. The buyer should not set the measure of the buyer's own work.
+- The production manager, who knows what each unit ought to use
+  > A standard quantity set too high would hide waste on the plant floor. The person who runs production has a reason to want a loose standard.
+- The storekeeper, who sees the materials issued to every order
+  > The storekeeper has custody of the materials. A standard quantity set too high would let extra materials leave the storeroom with no unusual variance.
+- [o] A cost accountant, who values inventory for monthly reports
+  > The cost accountant neither buys the materials nor runs production, so the variances do not measure the accountant's own work, and there is nothing to gain from a loose standard.
+
+One wrong standard reaches every unit made after it, so the right to change the file matters more than any single transaction. The variances from standard measure the people who buy the materials and the people who use them. If either could change the standard, they could make their own variances disappear. The file therefore belongs to someone who does neither, usually in accounting. Buyers and production can supply facts for a change, but someone else enters it, and each change is approved.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01990">
+
+Kodiak Corp.'s standard cost for a pump is \$90, which includes 3 pounds of copper at \$12 a pound. Copper has cost \$16 a pound all year. The price variance was charged to cost of goods sold, and the other standards are current. What is the misstatement of 500 finished pumps on hand at year-end?
+
+- \$2,000 understated
+  > This multiplies the \$4 increase by 500 pumps, as if each pump took one pound of copper. Each takes 3 pounds.
+- \$6,000 overstated
+  > The amount is right and the direction is not. Copper costs more than the standard says, so the pumps cost more than the \$90 at which they are carried.
+- [o] \$6,000 understated
+  > Each pump costs 3 × (\$16 - \$12) = \$12 more than its standard cost, and 500 × \$12 = \$6,000.
+- \$24,000 understated
+  > This is the whole cost of the copper at the new price, 500 × 3 × \$16. The standard already includes \$12 a pound, so only the increase is missing.
+
+A standard cost is acceptable for inventory only when it reasonably approximates actual cost. When the price of a material rises for good and the file is not updated, every unit made afterward carries too low a cost. Each pump costs \$90 + 3 × \$4 = \$102, so 500 of them cost \$51,000 and are carried at \$45,000, which is \$6,000 too low. The variance that belongs to those pumps went to cost of goods sold, so expense is too high by the same amount.
+
+</MultipleChoice>
+
 ### Controls Over Property and Equipment {/* #controls-over-property-and-equipment */}
 
 Property and equipment transactions are few but large, so the process relies less on automated transaction controls and more on authorization and periodic checks:
@@ -333,640 +773,64 @@ Property and equipment controls rely on authorization and periodic checks: a cap
 
 </MultipleChoice>
 
----
+#### From the Request to the Disposal {/* #from-the-request-to-the-disposal */}
 
-## The Risk and Control Matrix {/* #the-risk-and-control-matrix */}
+An asset leaves records at the start, in the middle, and at the end of its life, and most of what goes wrong is a record that was never made:
 
-A **risk and control matrix (RCM)** pulls the work together. Each row links a WCGW and its assertion to the control that addresses it, and describes the control well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. For Grizzly, one row would read: "Invoice paid for goods not received or at the wrong price; occurrence and accuracy; the ERP blocks payment until the PO, receiving report, and invoice agree within 2%; automated, preventive, every invoice; evidence in the system settings and block log." The conclusions on design and implementation, and later any tests of operating effectiveness, are recorded against each row. The Bear Co. case below shows a full matrix.
-
-Two habits make a matrix useful. Every relevant assertion should have at least one control mapped to it, or a note that none exists, which is itself a finding. And each control should be described as it actually operates, not as the policy manual says. Finding the difference is what the walkthrough is for.
-
-<MultipleChoice id="MCQ-AUD-00395">
-
-While completing the risk and control matrix for Kodiak Corp.'s payroll process, the auditor finds that no control addresses the risk that wages earned but unpaid at month-end are not accrued. Accrued payroll is a significant account, and completeness is a relevant assertion. What should the auditor do?
-
-- Omit the row, because the matrix lists only the controls that exist
-  > Every relevant assertion should have a control mapped to it or a note that none exists. Leaving the row out would hide the gap.
-- Map the monthly payroll bank reconciliation to the assertion instead
-  > A bank reconciliation shows whether payments were recorded correctly, not whether unpaid wages were accrued. Mapping a control that does not address the risk misstates the design.
-- [o] Note that no control addresses it and evaluate the gap as a deficiency
-  > A missing necessary control is itself a finding: a deficiency in design. Control risk for the assertion stays at the maximum, and the auditor plans substantive procedures for it.
-- Assess control risk below the maximum, since other payroll controls work well
-  > Controls over other risks do not address the completeness of the accrual. With no control over it, control risk for that assertion is at the maximum.
-
-A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it. Every relevant assertion should have at least one control mapped to it, or a note that none exists, and a missing necessary control is a deficiency in design. The auditor evaluates its severity, keeps control risk for the assertion at the maximum, and designs substantive procedures, such as recalculating the accrual from the first payroll after month-end.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00396">
-
-Kodiak Corp.'s policy manual says the controller approves every manual journal entry before it posts. In the walkthrough, the auditor learns that the ERP routes only entries over \$50,000 to the controller; smaller entries post without anyone's review. How should the auditor describe this control in the risk and control matrix?
-
-- [o] As it actually operates, for entries over \$50,000, and evaluate the gap
-  > Each control should be described as it actually operates, not as the policy manual says. The entries of \$50,000 or less that no one reviews are a gap to evaluate as a possible deficiency.
-- As the policy manual states it, with the walkthrough findings in a separate memo
-  > Describing the control as written would overstate its reach in the matrix, the document that the conclusions and tests are recorded against. Finding the difference between policy and practice is what the walkthrough is for.
-- As covering all entries, since every large entry is approved by the controller
-  > Smaller entries can add up to a material amount, and override often uses entries kept under a review threshold. The matrix must show what the control does not reach.
-- Leave it out of the matrix until Kodiak brings practice in line with its policy
-  > A control that exists, even with a narrower reach than documented, belongs in the matrix with an accurate description. Leaving it out would hide both the control and the gap.
-
-A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it, described well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. Each control should be described as it actually operates. Kodiak's approval covers only entries over \$50,000, so the matrix should say so, and the auditor evaluates whether the unreviewed entries leave a risk unaddressed.
-
-</MultipleChoice>
-
-### Choosing the Controls to Test {/* #choosing-the-controls-to-test */}
-
-A matrix often shows more than one control for a risk, and one control can appear on several rows. When the auditor tests controls, it does not test everything on the matrix. AS 2201 states the rule for an integrated audit: the auditor tests the controls that are **important to its conclusion** about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is not necessary to test every control related to a relevant assertion, or to test **redundant** controls, unless redundancy is itself a control objective. Auditors often call the controls they select **key controls**.
-
-Three habits guide the choice. Prefer a control that addresses the risk directly and precisely over one that touches it only broadly, such as a review of totals against budget. Prefer a control that covers several assertions or locations at once, which makes the testing more efficient. And weigh the evidence each would need: an automated control backed by effective general IT controls may need only one test, while a manual control needs a sample across the period. In a financial statement audit the logic is the same, applied to the controls the auditor plans to rely on.
-
-**Example:** Grizzly's matrix shows two controls over invoices paid for goods not received: the automated three-way match and a monthly review of purchases by department against budget. The match addresses each invoice directly and precisely; the budget review would catch only large, sustained overbilling. The auditor selects the match as the key control, tests it and the general IT controls behind it, and does not test the budget review.
-
-<MultipleChoice id="MCQ-AUD-00397">
-
-In an integrated audit of Polar Inc., an issuer, the auditor's risk and control matrix shows three controls over the occurrence of purchases: an automated three-way match, the AP supervisor's review of large payments, and a comparison of purchases with department budgets. The auditor concludes that the match, with effective general IT controls, sufficiently addresses the risk by itself. Which controls must the auditor test?
-
-- All three, because each is mapped to the assertion in the matrix
-  > AS 2201 does not require testing every control related to an assertion. Controls that are redundant to the one the conclusion rests on need not be tested.
-- [o] The match, because it is the control important to the conclusion
-  > The auditor tests the controls important to its conclusion that the risk is sufficiently addressed. Here the conclusion rests on the match, so the match, along with the general IT controls that support it, is what the auditor tests.
-- The two manual controls, because an automated control needs no testing
-  > An automated control still needs testing, though often less of it when general IT controls are effective. Its being automated is a reason to choose it, not to skip it.
-- The budget comparison, because it covers every department's purchases
-  > Breadth is not precision. A comparison of totals with budget would catch only large patterns, so it is a weak basis for concluding on each invoice.
-
-AS 2201 directs the auditor to test the controls that are important to its conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is neither necessary to test all controls related to an assertion nor to test redundant controls, unless redundancy is itself a control objective. A precise automated control with effective general IT controls behind it is often the most efficient key control to test.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00398">
-
-Honey Entertainment's auditor plans to rely on controls to reduce substantive testing of the accuracy of sales prices. The risk and control matrix maps four controls to that assertion. Which of the following should the auditor select as the key control to test?
-
-- [o] The ERP's pricing of every order from the approved price master
-  > The automated pricing control addresses the accuracy of every price directly and precisely, and with effective general IT controls it may need only one test.
-- The CFO's quarterly review of gross margin by product line
-  > A margin review is broad and indirect. Many pricing errors would be too small, or too scattered, to move the margin enough to be noticed.
-- The controller's monthly review of total sales against budget
-  > A comparison of totals with budget is the least precise of the four. It would not find individual pricing errors.
-- The monthly reconciliation of the receivables subledger to the ledger
-  > A wrong price flows into both the subledger and the ledger, so the reconciliation does not address price accuracy at all.
-
-When several controls are mapped to the same assertion, the auditor selects the ones that matter to its conclusion, preferring controls that address the risk directly and precisely and that are efficient to test. The automated pricing control acts on every order at the exact price; the reviews of margin and budget operate on totals and would miss most errors; and the reconciliation does not address price accuracy at all.
-
-</MultipleChoice>
-
----
-
-## Design and Implementation Versus Operating Effectiveness {/* #design-and-implementation-versus-operating-effectiveness */}
-
-| | Design and implementation | Operating effectiveness |
+| What could go wrong | What it misstates | What stops or finds it |
 |---|---|---|
-| **Question** | Could the control, as designed, prevent or detect a material misstatement, and is it in use? | Did it operate as designed, consistently, by a competent person, throughout the period of reliance? |
-| **When required** | Every audit, for the identified controls | When relying on the control, when substantive procedures alone are not enough, and in an integrated audit |
-| **Procedures** | Inquiry plus observation, inspection, or reperformance, usually in a walkthrough | The same procedures, applied across the period |
-| **Extent** | One transaction, or one occurrence of a periodic control | A sample of occurrences sized to the control's frequency and the reliance planned; one test for an automated control with effective ITGCs |
-| **Timing** | During risk assessment, often at an interim date | Throughout the period of reliance, rolled forward from any interim date |
-| **What it supports** | The risk assessment and the design of further procedures; control risk stays at the maximum | Control risk below the maximum and less substantive work; the opinion on internal control in an integrated audit |
+| An asset is bought that nobody approved | The books may be right, but the money went to something that nobody agreed to buy | A purchase request, approved against the capital budget, before the order |
+| A machine is charged to repairs, or a repair to equipment | Property too low (completeness) or too high (existence), and expense the other way | The capitalization policy, and a review of large repair invoices |
+| An asset is in use, and accounting does not know | Depreciation starts late, so property is too high (accuracy, valuation, and allocation) | A notice of the day it was placed in service; a monthly review of construction in progress |
+| An asset is sold, traded in, or scrapped with no notice | Property and depreciation too high (existence), and no gain or loss recorded | A prenumbered disposal form; an inquiry into any cash from scrap; the physical check |
+| An asset is moved to another plant | The total is right, and depreciation goes to the wrong department (classification) | A transfer form, signed by the department that receives it |
 
-Design and implementation come first. As AU-C 315 puts it, there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
+**Example:** Panda Industries' register lists 40 machines at one plant. Internal audit goes to look, and works in both directions.
 
-```drawing
-# Ask about the design first
-text: Two questions in order. Would the control work if everybody followed it? If not, it is a design deficiency. Is somebody really using it? If not, it is not implemented. A yes to both means that it is effectively designed and implemented, and only then can a test of its operation help.
-slide: aud/6.8/first
-fork
-- Would it work, if everybody followed it? | No > Design deficiency
-- Is somebody really using it? | No > Not implemented
-- (end) Effectively designed and implemented
-```
+- **From the register to the floor:** 37 machines are there. The other 3 were scrapped, and nobody sent a notice. They cost \$60,000, with accumulated depreciation of \$45,000, so the carrying amount was \$15,000. Panda got nothing for them.
+- **From the floor to the register:** 2 machines have no tag. They cost \$9,000 together and were charged to repairs expense, though each was over the capitalization threshold. They belong on the register.
 
-<MultipleChoice id="MCQ-AUD-00399">
-
-In September, the auditor of Panda Industries, a nonissuer, observes the controller review one month's bank reconciliation and concludes that the review is effectively designed and implemented. The auditor performs no other procedures on the review. How may the auditor use this conclusion?
-
-- To assess control risk for cash below the maximum for the year
-  > Assessing control risk below the maximum requires evidence that the control operated effectively throughout the period of reliance, which takes a test of controls across the period.
-- To reduce the substantive procedures on cash at year-end
-  > Reducing substantive work depends on relying on the control, which requires a test of its operating effectiveness, not only of its design and implementation.
-- To support the operating effectiveness of the review through December
-  > A manual control observed once in September says nothing about the other months. Rolling forward requires tests of the later period.
-- [o] To inform the risk assessment, with control risk at the maximum
-  > Design and implementation support the risk assessment and the design of further procedures. Without tests of operating effectiveness, control risk stays at the maximum.
-
-Design and implementation answer whether a control could prevent or detect a material misstatement and whether it is in use. They support the risk assessment and the design of further procedures, but not reliance: control risk stays at the maximum until the auditor tests operating effectiveness across the period of reliance. For a manual control such as a monthly review, that means testing a sample of months.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00400">
-
-Cub Entertainment sells tickets online. Millions of low-value sales each year are initiated, recorded, and processed entirely by its IT systems, with no paper documents. Cub's auditor concludes that substantive procedures alone cannot provide sufficient appropriate evidence about the occurrence and completeness of these sales. What should the auditor do?
-
-- Evaluate the design and implementation of the controls, with control risk at the maximum
-  > Design and implementation support the risk assessment, but not reliance. When substantive procedures alone are not enough, the auditor needs evidence that the controls operated effectively.
-- Increase the sample sizes for tests of details until the evidence is sufficient
-  > The problem is not the size of the sample but the nature of the evidence: with no paper trail, larger samples of system records still depend on the system having processed them correctly.
-- Modify the opinion, because the evidence cannot be obtained through substantive procedures
-  > The auditor can still obtain sufficient appropriate evidence by testing the controls. A scope limitation arises only if no procedures can provide it.
-- [o] Test the operating effectiveness of the controls over the processing of sales
-  > When substantive procedures alone cannot provide sufficient appropriate evidence, the auditor must test the operating effectiveness of the relevant controls, whether or not it would prefer a substantive approach.
-
-Testing operating effectiveness is required when the auditor plans to rely on controls, when substantive procedures alone cannot provide sufficient appropriate evidence, and in an integrated audit. High-volume sales processed electronically with no paper trail are the usual example of the second case: the evidence of occurrence and completeness exists only in the system, so the auditor tests the controls over that processing, including the general IT controls behind them, throughout the period.
-
-</MultipleChoice>
-
----
-
-## Concluding on Design and Implementation {/* #concluding-on-design-and-implementation */}
-
-### Is the Control Effectively Designed? {/* #is-the-control-effectively-designed */}
-
-A control is effectively designed if, operated as prescribed by people with the necessary authority and competence, it can prevent, or detect and correct, a material misstatement in the assertion it addresses, alone or with other controls. Work through seven questions:
-
-1. **Risk.** Does it address a specific WCGW and assertion, or does it only sound relevant?
-2. **Coverage.** Does it reach every customer, location, transaction type, and system, including unusual transactions?
-3. **Precision.** Would it catch a misstatement that matters? A review that investigates only variances over \$500,000 will not reliably find a \$300,000 error.
-4. **Timing.** Does it operate early and often enough for errors to be corrected before they reach the statements?
-5. **Performer.** Is the control assigned to someone independent of the work it checks? A control performed by someone with incompatible duties is not effectively designed. (Whether the person who actually performs it has the necessary authority and competence is a question of operation, as described below.)
-6. **Information.** Is the information it uses complete and accurate? For an automated control, do ITGCs protect its logic and settings?
-7. **Follow-up.** Are exceptions investigated and resolved, with evidence that they were?
-
-A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
-
-<RealExample logos="macys" title="A control that one employee could get around" />
-
-In 2024, Macy's found that one employee, who no longer works there, had made false accounting entries for almost three years and had hidden about \$151 million of delivery expenses. The company [reported a material weakness](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) and said that "the design of the controls did not consider the potential for employee circumvention of these controls." With a design like that, everyone else can do their part perfectly and the false entry still gets through.
-
-<MultipleChoice id="MCQ-AUD-00401">
-
-Kodiak Corp.'s ERP blocks payment of any invoice that does not agree with a purchase order and a receiving report, but it skips services, about 35% of purchases. In the walkthrough, it blocked a mismatched inventory invoice. What should the auditor conclude about the match?
-
-- Effectively designed, because it blocked the mismatched invoice in the walkthrough
-  > Seeing the match work on an inventory invoice shows that it is implemented for those invoices. It does not show that the design reaches every purchase.
-- [o] Not effectively designed, because it misses a significant class of purchases
-  > A control must cover every transaction type the risk affects. Even operating perfectly, the match leaves 35% of purchases paid with no check that the services were received or approved.
-- Effectively designed, but not implemented for purchases of services
-  > The ERP works exactly as configured for services: it skips them. The problem is the configuration, a gap in design, not a failure to use the control.
-- Not effectively designed, because automated controls need a manual review
-  > Automated controls can be effectively designed on their own. The weakness here is what the control leaves out.
-
-A control is effectively designed only if, operated as prescribed, it can prevent or detect a material misstatement in the assertion it addresses. One test of design is coverage: does the control reach every transaction type, location, and system the risk affects? A match that skips services leaves the occurrence and accuracy of a third of purchases unaddressed, so it is a design deficiency even though it works on the invoices it checks. The auditor would look for another control over service purchases, such as approval of each service invoice by the manager who ordered the service.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00402">
-
-Sloth Security's ERP pays any vendor invoice priced within 15% of the purchase order without review. An independent buyer resolves the rest within two days. Sloth buys about \$40 million of goods a year, and materiality is \$300,000. On which design question is the match most clearly deficient?
-
-- Coverage
-  > The match applies to every vendor invoice, so it reaches all purchases. Its weakness is what it lets through, not what it skips.
-- Follow-up
-  > Exceptions go to an independent buyer who investigates and resolves each one promptly, so follow-up is sound.
-- [o] Precision
-  > A 15% tolerance could let overbilling of up to \$6 million a year (15% of \$40 million) through without review, many times materiality. A control must be precise enough to catch a misstatement that matters.
-- Timing
-  > The match runs before each invoice is paid, and exceptions are cleared within two days, early enough for errors to be corrected.
-
-A control is effectively designed if, operated as prescribed, it can prevent, or detect and correct, a material misstatement. One of the design questions is precision: would the control catch a misstatement that matters? Sloth's match covers every invoice, runs before payment, and has sound follow-up, but its 15% tolerance could let price differences of up to 15% of \$40 million, or \$6 million, pass without review, against materiality of \$300,000. A much tighter tolerance would make the match far more precise.
-
-</MultipleChoice>
-
-### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
-
-A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
-
-<RealExample logos="unitedhealth-group" title="A policy that one portal did not follow" />
-
-A case about security rather than financial reporting shows how far apart the two can be. In February 2024, criminals used a stolen login to get into a remote access system at Change Healthcare, which handles medical claims, and nine days later they locked its systems with ransomware. Its parent, UnitedHealth, told the Senate that year that its [policy called for](https://www.finance.senate.gov/imo/media/doc/responses_for_questions_for_the_record_to_andrew_witty.pdf) multi-factor authentication, a second step at sign-in, but that "[the portal did not have](https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf) multi-factor authentication." Reading the policy would not have shown that. Watching someone sign in would have.
-
-<MultipleChoice id="MCQ-AUD-00403">
-
-Polar Inc., a nonissuer, requires its controller to approve every manual journal entry over \$25,000 in the ERP system before it posts. Polar's policy manual describes the control, and the controller says she reviews the support for each entry before approving it. Which of the following additional procedures would best allow Polar's auditor to conclude that the control has been implemented?
-
-- Asking the assistant controller whether the controller approves the entries
-  > This is more inquiry. Asking a second person does not corroborate the first, and inquiry alone never establishes that a control is implemented.
-- Obtaining management's written representation that the controller approved every entry
-  > A written representation is a form of inquiry, not corroborating evidence. Representations complement other evidence; they never substitute for it.
-- [o] Inspecting a recent entry over \$25,000 for the controller's approval before posting
-  > Inspecting evidence of performance on a current transaction corroborates the inquiry and shows that the control exists and is being used, which is what implementation means.
-- Rereading the policy manual to confirm that the \$25,000 threshold is appropriate
-  > The manual shows how the control was designed, not that anyone performs it. Judging the threshold is part of evaluating design, not implementation.
-
-AU-C 315 requires the auditor to determine whether each identified control has been implemented by performing procedures in addition to inquiry. One current transaction is usually enough: inspecting evidence that the control was performed, observing it, or reperforming it, as in a walkthrough. That shows the control is in place; it does not show that it operated effectively all year, which takes a test of controls across the period.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00404">
-
-At Panda Industries, a dock supervisor compares each outgoing load with its bill of lading before the truck is allowed to leave. The comparison leaves no signature or other record. Which of the following procedures would best allow Panda's auditor to determine that the control has been implemented?
-
-- Asking the dock supervisor to describe how she compares each load
-  > This is inquiry alone, which never establishes that a control is implemented.
-- [o] Observing the supervisor compare a current load with its bill of lading
-  > When a control leaves no documentary evidence, the auditor corroborates inquiry by observing the control performed on a current transaction. That shows the control exists and is being used.
-- Inspecting a sample of bills of lading for the supervisor's initials
-  > The comparison leaves no initials or other record, so there is nothing to inspect, and unmarked bills of lading would show nothing either way.
-- Reading the job description that assigns the comparison to the supervisor
-  > A job description shows that the control was designed, not that anyone performs it.
-
-A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. A control that leaves no record cannot be inspected, so observation is the natural procedure. One observation shows implementation, not that the comparison happened for every load all year; that would take a test of operating effectiveness.
-
-</MultipleChoice>
-
-### Documenting the Conclusion {/* #documenting-the-conclusion */}
-
-AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
-
-> C4. The ERP creates each invoice from a confirmed shipment, at shipped quantities and sales-order prices, dated with the ship date (occurrence, accuracy, cutoff). We inspected the invoicing configuration and agreed invoice INV-301562 to shipment SH-90417 and sales order SO-48213. Effectively designed and implemented. Automated; if the ERP general IT controls are tested and effective, this procedure also supports operating effectiveness for the year.
-
-<MultipleChoice id="MCQ-AUD-00405">
-
-A senior's workpaper on one of Polar Inc.'s controls reads in full: "Bank reconciliation not prepared or differences not resolved (existence and completeness of cash). The controller reviews and signs the monthly bank reconciliations. Effectively designed and implemented." Which of the following is the workpaper most clearly missing?
-
-- [o] The procedures performed and the items examined
-  > Without the procedures and the specific reconciliation examined, an experienced auditor could not tell what was done or what supports the conclusion.
-- A conclusion on operating effectiveness throughout the year
-  > Design and implementation are separate from operating effectiveness. A conclusion on operation is needed only if the auditor tests the control to rely on it.
-- Management's written representation that the control operated
-  > A representation is not required for each control and would not support the conclusion. What is missing is the auditor's own evidence.
-- The names of all employees with access to the bank accounts
-  > Access to the accounts may matter when evaluating segregation of duties, but a list of names is not what the conclusion lacks.
-
-AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and AU-C 230 requires enough detail for an experienced auditor to understand the procedures, the evidence, and the conclusions. A good conclusion names the control and the risk and assertion it addresses, states the procedures performed and the documents examined (for example, the September reconciliation and the controller's dated signature), and gives the result and its effect on the audit plan.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00406">
-
-The auditor of Ursa Security, a nonissuer, identified 14 controls: 4 over significant risks, 3 over journal entries, 5 the auditor plans to test for operating effectiveness, and 2 chosen on the auditor's own judgment. For how many must the auditor document its evaluation of design and implementation?
-
-- 5
-  > This limits the documentation to the controls the auditor will rely on. Design and implementation are evaluated, and documented, for every identified control, relied on or not.
-- 7
-  > This counts only the controls over significant risks and journal entries, which AU-C 315 requires the auditor to identify in every audit. Once a control is identified for any reason, its evaluation is documented.
-- 12
-  > This leaves out the controls identified on the auditor's judgment. They are identified controls too, so the same requirement applies.
-- [o] 14
-  > AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control.
-
-AU-C 315 requires the auditor to identify controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate, and then to evaluate the design of each and determine whether it has been implemented. The documentation requirement follows the same list: the evaluation and the determination are documented for each identified control, here all 14, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.
-
-</MultipleChoice>
-
-### When the Answer Is No {/* #when-the-answer-is-no */}
-
-A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively (AU-C 265).
-
-```drawing
-# One gate is badly designed, and the other is not used
-text: Two gates. The first is locked, and there is a hole in the wall beside it: a deficiency in design, which stays however well people use the gate. The second is a good gate that nobody closes: a deficiency in operation.
-slide: aud/6.8/hook/2
-cards h=250
-- ![gate-gap] Deficiency in design ;; A locked gate, with a hole in the wall beside it
-- ![open-gate] Deficiency in operation ;; A good gate, and nobody closes it
-```
-
-Either way, the auditor:
-
-1. **Does not rely on or test the control.** Control risk for the affected assertions is at the maximum (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md#control-risk)).
-2. **Looks for other controls** that address the same risk, and evaluates their design and implementation.
-3. **Changes the nature, timing, and extent of substantive procedures**: more persuasive procedures, at or near year-end, over larger samples or whole populations, aimed at the points where the process breaks.
-4. **Considers fraud**, since a missing segregation of duties or an unreviewed override is an opportunity.
-5. **Evaluates severity**, alone and in combination with other deficiencies affecting the same assertions, and communicates significant deficiencies and material weaknesses in writing to those charged with governance ([Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity)).
-
-In an integrated audit of an issuer, AS 2201 also requires tests of operating effectiveness for controls over all relevant assertions, and a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. A control that management fixes before year-end can support that opinion if it operates long enough to be tested, but the financial statement audit still has to deal with the months when it was missing ([Reporting on Internal Control](../completing-the-audit-and-reporting/reporting-on-internal-control.md#the-top-down-risk-based-approach)).
-
-<MultipleChoice id="MCQ-AUD-00407">
-
-During walkthroughs at Sloth Security, the auditor makes the following findings. Which of the following findings is a deficiency in design rather than a deficiency in operation?
-
-- The warehouse manager skipped the monthly comparison of counts to records in two months
-  > The comparison is properly designed; it was not performed as designed in two months. That is a deficiency in operation.
-- [o] The cash receipts clerk also reconciles the bank account, and no one reviews it
-  > Even performed perfectly, a reconciliation by the person who records the receipts is not independent: the clerk could hide a diversion of cash in it. The control would not meet its objective as designed.
-- The sales manager approves credit memos by initialing them without reading the support
-  > Approval of credit memos is a sound design. Signing without reviewing means the control is not operating as designed, a deficiency in operation.
-- The ERP's duplicate-invoice check was switched off for a week during a system upgrade
-  > The check is properly designed but did not operate for a week. That is a deficiency in operation, and the auditor would look at the invoices processed that week.
-
-A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated exactly as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to do it effectively. Giving a reconciliation to someone with incompatible duties fails the design test, so the clerk's reconciliation is a design deficiency whatever the quality of the work.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00408">
-
-The auditor of Polar Inc., an issuer, finds a material weakness in revenue controls from January through July. Tests show that a replacement control operated effectively from August 1 through December 31, the year-end. What opinion on internal control over financial reporting should the auditor most likely express?
-
-- An adverse opinion, because the weakness existed for seven months of the year
-  > The opinion on internal control speaks as of year-end. A weakness corrected and tested before December 31 does not exist at the date the opinion covers.
-- A qualified opinion, limited to the months in which the weakness existed
-  > AS 2201 does not provide for a qualified opinion because of a material weakness, and this weakness no longer exists at year-end anyway.
-- [o] An unqualified opinion, because the opinion is as of December 31
-  > The opinion on internal control over financial reporting is as of the end of the year. A replacement control that operated long enough to be tested supports it, although the financial statement audit must still deal with January through July.
-- A disclaimer of opinion, because the controls in effect early in the year cannot be tested
-  > The auditor does not need to test controls that were replaced before year-end to give an opinion as of December 31, so there is no scope limitation.
-
-In an integrated audit, a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. Because that opinion is as of December 31, a control that management fixes before year-end can support an unqualified opinion if it operates long enough to be tested. The financial statement audit is a different matter: control risk for revenue stays at the maximum for January through July, and the auditor designs substantive procedures that cover those months.
-
-</MultipleChoice>
-
----
-
-## Case: Bear Co. Order to Cash {/* #case-bear-co-order-to-cash */}
-
-**Bear Co.**, an outdoor gear manufacturer, is a nonissuer audited by **Honeycomb & Hollow LLP** for the year ending December 31, 2026. It sells to about 600 retailers on credit. Revenue for January through October was \$66,000,000, and overall materiality is \$400,000. Revenue (occurrence, completeness, accuracy, cutoff) and receivables (existence, valuation) are significant, and revenue recognition is a presumed fraud risk ([Fraud Risk](../audit-planning-and-risk-assessment/fraud-risk.md#revenue-recognition-a-presumed-fraud-risk)). Bear Co. uses a packaged ERP system for orders, billing, receivables, and the general ledger, and a separate warehouse management system (WMS) for shipping.
-
-### The Client's Process Narrative {/* #the-clients-process-narrative */}
-
-Bear Co.'s process documentation says, in summary:
-
-1. **Order entry.** Customer service clerks enter customer orders in the ERP at prices from the price master file, which only the pricing manager can change.
-2. **Credit.** For customers in the "New" credit class (their first 12 months), the ERP holds any order that would take the balance over the credit limit until the credit manager releases or rejects it. She reviews established customers' limits once a year.
-3. **Customer records and credits.** So customers get answers in one call, clerks update customer records, including billing addresses and the credit limits the credit manager sets. Clerks also issue credit memos for returns and disputes; those over \$2,500 need the sales manager's approval in the ERP.
-4. **Shipping and billing.** The warehouse records each shipment in the WMS. A nightly interface sends shipments to the ERP, which invoices them at shipped quantities and order prices, dated with the ship date (terms are FOB shipping point), and posts the invoices.
-5. **Unbilled shipments.** Each morning the ERP emails the billing supervisor a report of WMS shipments with no matching invoice. The supervisor clears each item and initials the report in a review log.
-6. **Cash receipts.** The ERP matches lockbox payments to invoices. (Cash receipts controls have their own matrix.)
-7. **Month-end close.** A staff accountant reconciles the receivables subledger to the general ledger, and the controller reviews and signs it. Manual journal entries to revenue need the controller's approval in the ERP. The revenue disaggregation note comes from the ERP's sales-by-product-line report.
-
-```mermaid
-flowchart TD
-    A[/Customer<br/>purchase order/] --> B[Clerk enters<br/>sales order]
-    M[(Price and<br/>customer master)] --> B
-    B --> C{"Credit check<br/>(New class only)"}
-    C -- Over limit --> D[Credit manager<br/>releases or rejects]
-    C -- Passed or<br/>not checked --> E[Warehouse ships;<br/>WMS records it]
-    D --> E
-    E -- Nightly<br/>interface --> F[ERP creates invoice<br/>from shipment]
-    F -.-> R[/Shipments not<br/>invoiced report/]
-    F --> G[(AR subledger<br/>and GL)]
-    CM[Clerk posts<br/>credit memo] --> G
-    G --> H[Cash receipts<br/>matched to invoices]
-    H --> K[Month-end close:<br/>reconciliation, entries]
-    K --> L(Financial statements<br/>and disclosures)
-```
-
-<MultipleChoice id="MCQ-AUD-00409">
-
-Control of Ursa Security's goods passes to customers at shipment (FOB shipping point). Its ERP creates each invoice from a confirmed shipment record and dates it with the ship date. Which assertion about revenue does using the ship date most directly address?
-
-- Classification
-  > Classification concerns whether a sale is recorded in the proper account. The invoice date decides the period, not the account.
-- Completeness
-  > Completeness is addressed by controls that make sure every shipment is invoiced, such as a review of a report of shipments with no matching invoice.
-- [o] Cutoff
-  > Under FOB shipping point terms, control passes at shipment, so a sale belongs in the period in which the goods ship. Dating the invoice with the ship date records it in that period.
-- Occurrence
-  > Occurrence is addressed by creating invoices only from confirmed shipments, so that every recorded sale happened. The date determines when it is recorded.
-
-Each feature of an automated invoicing control maps to an assertion. Invoicing only confirmed shipments addresses occurrence, billing shipped quantities at sales order prices addresses accuracy, and dating each invoice with the ship date addresses cutoff. Under FOB shipping point terms the sale belongs in the period the goods leave the warehouse, so a shipment on December 31 must be recorded as a December sale, whenever the invoice reaches the ledger.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00410">
-
-At Grizzly Inc., customer service clerks enter sales orders. So that customers get answers in one call, the clerks also update customers' credit limits in the ERP when the credit manager emails an instruction, and no one compares the changes with her instructions. Which incompatible functions does the clerks' role combine?
-
-- Custody of assets and recordkeeping
-  > The clerks handle neither cash nor goods. Custody combined with recordkeeping is the classic theft risk, but it is not what this role combines.
-- [o] Authorization and recordkeeping
-  > A credit limit is authorization data: it decides which orders may be accepted. Clerks who can set limits and also enter orders can, in effect, authorize their own transactions.
-- Authorization and custody of assets
-  > The clerks do not handle the goods or the cash collected, so custody is not part of their role.
-- None, since both duties are recordkeeping
-  > Updating a credit limit looks like data entry, but the limit is what authorizes sales on credit. With no comparison to the credit manager's instructions, the clerks effectively hold that authority.
-
-Segregation of duties separates authorization, recordkeeping, and custody of assets. Master data such as credit limits, prices, and vendor bank accounts carries authorization: whoever can change it decides which transactions the system accepts. Grizzly's clerks could raise a limit to push through an order the credit manager would refuse, so the role breaks the separation of authorization and recordkeeping. Restricting limit changes to the credit department, or having someone independent compare the change log with approved instructions, would fix the design.
-
-</MultipleChoice>
-
-### Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
-
-On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer since 2019 in the "Established" credit class.
-
-```drawing
-# Sun Bear ordered 200 bags, and was billed for the 190 that shipped
-text: Four papers for one order. The order of October 5 is for 120 tents and 200 sleeping bags, $35,000. The shipment of October 8 has 120 tents and 190 bags. The invoice of October 8 bills those for $34,360, and the payment of November 6 is for $34,360.
-slide: aud/6.7/cash/3
-svg h=310
-<g><rect x="4" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Order</text><text x="32" y="108" class="ax">October 5</text><text x="32" y="176">120 tents</text><rect x="20" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="32" y="226">200 sleeping bags</text><text x="32" y="276" font-weight="500">$35,000</text></g>
-<g><rect x="434" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="462" y="62" font-weight="500">Shipment</text><text x="462" y="108" class="ax">October 8</text><text x="462" y="176">120 tents</text><rect x="450" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="462" y="226">190 sleeping bags</text></g>
-<g><rect x="864" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="892" y="62" font-weight="500">Invoice</text><text x="892" y="108" class="ax">October 8</text><text x="892" y="176">120 tents</text><rect x="880" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="892" y="226">190 sleeping bags</text><text x="892" y="276" font-weight="500">$34,360</text></g>
-<g><rect x="1294" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="1322" y="62" font-weight="500">Payment</text><text x="1322" y="108" class="ax">November 6</text><text x="1322" y="176" font-weight="500">$34,360</text></g>
-<path d="M390 154L428 154M413.5 145.1L428 154L413.5 162.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M820 154L858 154M843.5 145.1L858 154L843.5 162.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<path d="M1250 154L1288 154M1273.5 145.1L1288 154L1273.5 162.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-[phone]
-svg h=636 w=760
-<g><rect x="4" y="4" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Order</text><text x="32" y="108" class="ax">October 5</text><text x="32" y="176">120 tents</text><rect x="20" y="189" width="332" height="50" rx="4" fill="var(--tint)" /><text x="32" y="226">200 sleeping bags</text><text x="32" y="276" font-weight="500">$35,000</text></g>
-<g><rect x="392" y="4" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="420" y="62" font-weight="500">Shipment</text><text x="420" y="108" class="ax">October 8</text><text x="420" y="176">120 tents</text><rect x="408" y="189" width="332" height="50" rx="4" fill="var(--tint)" /><text x="420" y="226">190 sleeping bags</text></g>
-<g><rect x="4" y="330" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="388" font-weight="500">Invoice</text><text x="32" y="434" class="ax">October 8</text><text x="32" y="502">120 tents</text><rect x="20" y="515" width="332" height="50" rx="4" fill="var(--tint)" /><text x="32" y="552">190 sleeping bags</text><text x="32" y="602" font-weight="500">$34,360</text></g>
-<g><rect x="392" y="330" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="420" y="388" font-weight="500">Payment</text><text x="420" y="434" class="ax">November 6</text><text x="420" y="502" font-weight="500">$34,360</text></g>
-```
-
-1. **Order.** Inspected purchase order SB-7731 (October 5) for 120 tents at \$185 (\$22,200) and 200 sleeping bags at \$64 (\$12,800), a total of \$35,000, and agreed it to sales order SO-48213 (October 6) and the prices to the price master. Asked a clerk to change the price on a new order before saving it; the field was locked. Inspected the ERP roles: only the pricing manager can change the price master.
-2. **Credit.** Sun Bear's limit is \$150,000. Its open balance on October 6 was \$128,400, so the order raised its exposure to \$163,400, \$13,400 over the limit, yet the order was not held. Asked the credit manager what stops an established customer from exceeding its limit: nothing in the system, she said; she looks at the aging monthly and resets limits yearly. Inspected the ERP setting: the credit check is active for the "New" class only. Established customers made up \$61,750,000 of the \$66,000,000 of sales (93.6%).
-3. **Customer records and credits.** Inspected the ERP role held by all customer service clerks: it allows maintaining customer master records (credit limits, billing addresses, terms) and creating credit memos that post without approval up to \$2,500. The change log shows a clerk raised Sun Bear's limit from \$120,000 to \$150,000 in March, supported by the credit manager's email. No one reviews the change log. Clerks issued 1,140 credit memos totaling \$1,236,000 from January through October; 1,052 of them, totaling \$842,300, were \$2,500 or less and posted without approval.
-4. **Shipment and invoice.** Inspected WMS shipment SH-90417 and bill of lading BOL-77105 (October 8): 120 tents and 190 sleeping bags, with 10 bags backordered. Agreed them to invoice INV-301562 (October 8) for \$34,360: 120 × \$185 = \$22,200 plus 190 × \$64 = \$12,160, billed at the shipped quantity and the order prices. The other 10 bags shipped October 20 on invoice INV-301977 for \$640. Inspected the posting:
+The entry for the 3 that are gone takes them off the books and records the loss that nobody reported:
 
 ```journal
-Oct 8, 2026
-Dr. Accounts Receivable[a] 34,360
-Cr. Sales Revenue[r] 34,360
+Dr. Accumulated Depreciation[ca] 45,000
+Dr. Loss on Disposal of Equipment[lo] 15,000
+Cr. Equipment[a] 60,000
 ```
 
-5. **Unbilled shipments.** Asked for the October 8 shipments-not-invoiced report with the supervisor's initials. The review log's last entry is August 21, the former billing supervisor's last day. The report still goes each morning to her old email address, which no one reads, and her replacement (who started September 14) did not know it existed. It has gone unreviewed for 59 weekdays (August 24 through November 12). Ran the report as of November 12:
+The register had agreed with the general ledger every month. Both carried the same three machines, and neither had the other two.
 
-| Days since shipment | Shipments | Amount |
-|---|---:|---:|
-| 0-30 | 15 | \$63,550 |
-| 31-60 | 19 | \$88,100 |
-| Over 60 | 12 | \$60,800 |
-| **Total** | **46** | **\$212,450** |
+<MultipleChoice id="MCQ-AUD-01991">
 
-6. **Cash.** Inspected the lockbox file: Sun Bear paid \$34,360 on November 6, and the ERP matched it to INV-301562 automatically.
-7. **Close and reporting.** Inspected the October receivables reconciliation: no difference; prepared November 4, signed by the controller November 7. Inspected the three October manual entries to revenue; each shows the controller's approval before posting. Traced the revenue account to net sales in the financial statement mapping, and the invoice to the sales-by-product-line report behind the disaggregation note; the report's October total agreed to the general ledger.
+Cub Entertainment's new stage equipment is often in use for months before accounting hears of it. Until then, its cost stays in construction in progress. What is the most likely effect on Cub's financial statements?
 
-<MultipleChoice id="MCQ-AUD-00411">
+- Property is understated, because the equipment was never recorded
+  > The cost is recorded, in construction in progress, which is part of property. What is missing is the depreciation.
+- [o] Property is overstated, because depreciation starts late
+  > Construction in progress is not depreciated. Depreciation should start when the equipment is ready for use, so months of it are missing, and the carrying amount is too high.
+- Repairs expense is overstated, because it includes the equipment
+  > That happens when a purchase is charged to expense. Here the cost was capitalized and is waiting in construction in progress.
+- Depreciation expense is overstated, because it starts too soon
+  > This is the reverse. The equipment is in use, and no depreciation has been recorded.
 
-Polar Inc.'s ERP is designed to invoice shipments at the quantity shipped and the sales order price. A sales order lists 150 jackets at \$90 and 80 helmets at \$45; the customer's purchase order shows an outdated \$40 for helmets. The warehouse ships the jackets and 60 helmets and backorders 20. What amount should the invoice show?
-
-- \$13,500
-  > This bills only the jackets, as if a partly shipped line waited for the backorder. The control bills each shipment at the quantity actually shipped, including the 60 helmets.
-- \$15,900
-  > This prices the helmets at \$40 from the customer's purchase order. The control uses the sales order price, \$45.
-- [o] \$16,200
-  > The invoice bills the quantities shipped at the sales order prices: 150 × \$90 = \$13,500 plus 60 × \$45 = \$2,700.
-- \$17,100
-  > This bills all 80 helmets ordered. The 20 on backorder have not shipped, so billing them now would record a sale that has not occurred.
-
-Reperforming an invoice in a walkthrough shows whether an automated billing control works as designed. Polar's control should bill the quantities that left the warehouse at the prices on the sales order: 150 × \$90 = \$13,500 for the jackets and 60 × \$45 = \$2,700 for the helmets, or \$16,200. The 20 backordered helmets are billed on a separate invoice when they ship. Billing shipped quantities addresses occurrence and accuracy, and billing at sales order prices addresses accuracy.
+An asset's cost can be recorded correctly and its carrying amount still be wrong. Construction in progress holds the cost of assets that are not ready for use, so nothing in it is depreciated. When an asset goes into use and nobody tells accounting, depreciation starts late, and property is too high, a matter of accuracy, valuation, and allocation. The controls are a notice to accounting of the day each asset is placed in service and a monthly review of what is still in construction in progress.
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-00412">
+<MultipleChoice id="MCQ-AUD-01992">
 
-Kodiak Corp.'s ERP requires the sales manager's approval only for credit memos over \$1,000. From January through September, 810 of 900 credit memos, or \$450,000 of \$1,000,000, were \$1,000 or less. Every larger one was approved. Materiality is \$300,000. What should the auditor conclude about the approval control?
+At year-end, Bear Co.'s internal auditor finds two errors. A machine that cost \$48,000, with accumulated depreciation of \$39,000, was scrapped for nothing and is still recorded. A new machine that cost \$7,000, delivered on the last day of the year, was charged to repairs expense. What is the net misstatement of property?
 
-- [o] It is not effectively designed, since unapproved credits exceed materiality
-  > Credits that need no approval have already reached \$450,000, one and a half times materiality, in nine months. Even operating exactly as configured, the control leaves a material amount of credits unauthorized.
-- It is effectively designed, because each unapproved credit memo is immaterial
-  > Small items add up. Whether a control is precise enough is judged against what it could let through in total, not one credit memo at a time.
-- It is effectively designed but has not operated as designed during the year
-  > The ERP enforces the threshold exactly as configured, and every credit memo over \$1,000 was approved. The weakness is the design, not a failure to operate.
-- It has not been implemented, because most credit memos were never approved
-  > The approval step exists and is used for every credit memo over \$1,000, so it is implemented. Implementing a deficient design does not cure it.
+- [o] \$2,000 overstated
+  > The scrapped machine's carrying amount, \$48,000 - \$39,000 = \$9,000, should come off, and the new machine's \$7,000 should go on. The net is \$2,000 too high.
+- \$7,000 understated
+  > This is the effect of the new machine alone. The scrapped machine is still recorded, which works the other way.
+- \$9,000 overstated
+  > This is the effect of the scrapped machine alone. The new machine is missing from property, which offsets part of it.
+- \$41,000 overstated
+  > This takes the \$7,000 from the scrapped machine's full cost. Its accumulated depreciation of \$39,000 comes off the books with it, so only \$9,000 is overstated.
 
-A control is effectively designed only if, operated as prescribed, it can prevent or detect a material misstatement. Kodiak's threshold leaves 810 of 900 credit memos (90%) and \$450,000 of \$1,000,000 (45%) approved by no one, and \$450,000 is 1.5 times materiality of \$300,000. That is a design deficiency affecting the occurrence and accuracy of credit memos, and so of net revenue, with an opportunity for fraud through a stream of small credits. Control risk stays at the maximum, and the auditor analyzes credit memos by clerk, customer, and amount, looking for clusters just under \$1,000.
-
-</MultipleChoice>
-
-### Risk and Control Matrix {/* #risk-and-control-matrix */}
-
-| Ref | What could go wrong | Assertions | Control as documented |
-|---|---|---|---|
-| C1 | Orders billed at wrong prices | Accuracy | The ERP prices orders from the price master; clerks cannot change prices |
-| C2 | Sales to customers who cannot pay | Valuation | The ERP holds New-class customers' orders over the limit for the credit manager |
-| C3 | Unauthorized changes to customer records or unauthorized credits | Occurrence and accuracy (credit memos); valuation (receivables) | Clerks maintain customer records on the credit manager's instructions; credits over \$2,500 need sales manager approval |
-| C4 | Billing for goods not shipped, at wrong quantities, or in the wrong period | Occurrence, accuracy, cutoff | The ERP invoices only confirmed shipments, at shipped quantities, dated at shipment |
-| C5 | Shipments never billed | Completeness, cutoff | The billing supervisor reviews the daily shipments-not-invoiced report and clears every item |
-| C6 | Subledger and ledger disagree | Completeness, accuracy | Monthly receivables reconciliation, reviewed by the controller |
-| C7 | Unauthorized or wrong manual entries to revenue | Occurrence, accuracy, cutoff | The controller approves manual revenue entries in the ERP before they post |
-
-| Ref | Automated or manual | Preventive or detective | Frequency | Evidence |
-|---|---|---|---|---|
-| C1 | Automated | Preventive | Each order | Configuration and roles |
-| C2 | Automated, manual release | Preventive | Each order | Setting; release log |
-| C3 | Manual, ERP workflow | Preventive | As needed | Change log; approvals |
-| C4 | Automated | Preventive | Each shipment | Configuration; invoices agree to shipments |
-| C5 | Manual, uses an ERP report | Detective | Daily | Initialed report in the log |
-| C6 | Manual | Detective | Monthly | Signed reconciliation |
-| C7 | Manual, ERP workflow | Preventive | Each entry | Approval record |
-
-Before reading on, decide for each control whether it is effectively designed and whether it is placed in operation.
-
-<MultipleChoice id="MCQ-AUD-00413">
-
-Honey Entertainment's ERP prices each sales order from a price master file, and customer service clerks cannot change the price on an order. Only the pricing manager can update the price master. Which evidence would the auditor most likely examine to evaluate the design and implementation of this control?
-
-- The pricing manager's signature on each month's sales invoice register
-  > The control is automated and leaves no signature. A signed register would be evidence of a different, manual control.
-- [o] The ERP's pricing setup and the roles allowed to change prices
-  > An automated control's evidence is in the system: the configuration that prices orders from the master file and the user roles that limit who can change prices, together with a test entry in the walkthrough.
-- Written statements from the clerks that they do not change prices
-  > Written statements are a form of inquiry. They do not show that the system actually prevents price changes.
-- The controller's monthly review of gross margin by product line
-  > A margin review is a separate, less precise detective control. It is not evidence about how the ERP sets prices.
-
-The evidence an auditor examines depends on the kind of control. A manual control often leaves a signature, initials, or a log; an automated control's evidence is in the system, in its configuration and its user roles, and can be confirmed in a walkthrough by trying a transaction the control should stop, such as a price change on a new order. Because an automated control is only as reliable as the general IT controls that protect its settings, the auditor also considers who can change the price master and the configuration.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00414">
-
-Each month at Panda Industries, a staff accountant reconciles the accounts receivable subledger to the general ledger control account, and the controller reviews and signs the reconciliation. Which of the following errors would this control most likely detect?
-
-- A shipment that the interface never sent to the ERP for invoicing
-  > A shipment that was never invoiced is in neither the subledger nor the ledger, so the two still agree.
-- An invoice billed to a customer at an outdated price
-  > The wrong price flows into both the subledger and the ledger, so the reconciliation shows no difference.
-- [o] A batch of invoices posted to the subledger but not to the ledger
-  > A reconciliation finds differences between two records of the same balance. Invoices that reached the subledger but not the ledger create exactly such a difference.
-- A sale approved for a customer that had exceeded its credit limit
-  > The sale is recorded in both records at the same amount. Whether the customer can pay is a valuation question that credit controls address.
-
-A subledger-to-ledger reconciliation compares two records of the same balance, so it detects errors that make them disagree, such as a batch posted to one and not the other or a manual entry to the control account with no subledger detail. It cannot detect errors that reach both records the same way, such as a wrong price, or transactions that reach neither, such as an unbilled shipment. That is why a sound order-to-cash process pairs it with controls over pricing, credit, and the completeness of billing.
-
-</MultipleChoice>
-
-### Solution {/* #solution */}
-
-| Ref | Effectively designed? | Placed in operation? | Conclusion |
-|---|---|---|---|
-| C1 | Yes | Yes | Effectively designed and implemented |
-| C2 | No | Yes, as designed | Design deficiency |
-| C3 | No | Yes, as designed | Design deficiency |
-| C4 | Yes | Yes | Effectively designed and implemented |
-| C5 | Yes | No, not since August 21 | Deficiency in operation |
-| C6 | Yes | Yes | Effectively designed and implemented |
-| C7 | Yes | Yes | Effectively designed and implemented |
-
-**C1 and C4: automated pricing and invoicing.** Both address their risks directly, cover every order and shipment, and leave no room for a clerk's judgment, so they are effectively designed. The walkthrough saw both work on a current transaction (the locked price field, and an invoice for the 190 bags shipped rather than the 200 ordered), so they are placed in operation. Their reliability for the rest of the year depends on the ERP's general IT controls, especially over who can change the price master and the invoicing setup. If those ITGCs are tested and effective, the walkthrough can also serve as the test of operating effectiveness of these automated controls, and the team can reduce its testing of invoice prices and quantities. Note C4's limit: it can bill only shipments that reach the ERP.
-
-**C2: credit check, a design gap.** The check works as configured, so it is implemented, but implementing a deficient design does not help. It covers only New-class customers, 6.4% of sales; even operating perfectly, it leaves 93.6% of sales unchecked, as the walkthrough order showed by going \$13,400 over its limit without a hold. The monthly look at the aging is no substitute: it comes after the goods ship and does not compare balances with limits. Sales to customers who cannot pay affect the **valuation** of receivables and the allowance (and, since ASC 606 requires collection to be probable for a contract to exist, can raise occurrence questions). For the data, the credit limits in the master file go unused for most customers, so no one knows who is over the limit. Response: control risk at the maximum for valuation; at year-end, compare every customer's balance with its limit using data analytics (after agreeing the limits to the credit manager's approvals, because of C3), examine cash received after year-end from over-limit and past-due customers, and expand the work on the [allowance](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#the-allowance-for-credit-losses).
-
-```drawing
-# The credit check sees 6.4% of sales
-text: Sales for January through October were $66,000,000. Only the $4,250,000 to new customers went through the credit check. The other $61,750,000, to established customers, did not.
-slide: aud/6.7/credit/2
-stack max=66 New customers
-- green 4.25 $4,250,000 ;; Checked
-stack max=66 Established customers
-- (hatch) 61.75 $61,750,000 ;; __=yellow Not checked__
-```
-
-**C3: customer records and credit memos, a design gap.** The clerks' role combines recording transactions (orders and credits) with control over the data that authorizes them (credit limits) and over where each customer's statement goes (billing addresses), and no one reviews the change log. That breaks the separation of authorization and recordkeeping ([Segregation of Duties](./coso-framework.md#segregation-of-duties)). Small credits are approved by no one: 92.3% of credit memos by count and 68.1% by amount, \$842,300 so far, more than twice materiality. A clerk could raise a limit to push through an order the credit manager would refuse, or give a cooperating customer a stream of small credits and change its billing address so its statements never show them. The role works as designed, so it is implemented; the design is the problem. It affects the occurrence and accuracy of credit memos (and so of net revenue) and the valuation of receivables, with a fraud risk on top, and it makes the customer master file (which feeds the credit check, customer statements, and the auditor's own confirmations) unreliable as a record of what was authorized. Response: control risk at the maximum; analyze all credit memos by clerk, customer, and amount, looking for clusters just under \$2,500 and credits after year-end; vouch a sample to return receipts and dispute files; review the change log for address or limit changes followed by credits; and verify [confirmation](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#confirming-receivables) addresses independently of the master file.
-
-```drawing
-# The credits that nobody approved are more than twice materiality
-text: Credit memos from January through October came to $1,236,000. The sales manager approved 88 of them, for $393,700. Nobody approved the other 1,052, for $842,300. Overall materiality is $400,000.
-slide: aud/6.8/bad/2
-stack max=1236000 Credit memos, January through October
-- gray 393700 $393,700 ;; Approved: 88 memos
-- dark 842300 $842,300 ;; Nobody approved: 1,052 memos
-stack max=1236000 Overall materiality
-- green 400000 $400,000
-```
-
-**C5: unbilled shipments review, an implementation failure.** The design is sound: a daily comparison of every WMS shipment with the ERP's invoices, reviewed by someone outside the warehouse, with every item cleared, would catch shipments lost in the interface (provided the report itself is complete and accurate, which the team would test before relying on it). But it has not been placed in operation since August 21, and 46 shipments totaling \$212,450, 53.1% of materiality, are unbilled, 31 of them (\$148,900) for more than 30 days. This deficiency in operation affects the **completeness** and **cutoff** of revenue and receivables, and the monthly reconciliation (C6) cannot catch it, because an unbilled sale is in neither the subledger nor the ledger. The potential misstatement is larger than what was found: Bear Co. ships about \$304,000 on an average weekday (76% of materiality), so an interface failure in late December could understate revenue materially. Response: ask management to bill the 46 shipments and assign the review; at year-end, match the full year's WMS shipments to ERP invoices with data analytics (after testing the completeness of the WMS data), expand [cutoff](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#cutoff) testing, and accumulate any shipments still unbilled as misstatements. Even if the review resumes in November, it cannot be relied on for the year.
-
-```drawing
-# Nobody has read the report since August 21
-text: A timeline of the report on shipments with no invoice. It was last initialed on August 21, the day the old billing supervisor left, and it still goes to an address that nobody reads. The new supervisor, who started on September 14, did not know about it. By the walkthrough on November 12, 46 shipments for $212,450 were not billed.
-slide: aud/6.7/report/3
-timeline -24..104
-- span green -24..20 Reviewed each morning
-- span gray 20..103 Sent to an address that nobody reads
-- 20 w=260 August 21 ;; The last initials
-- 44 w=260 September 14 ;; A new supervisor starts
-- 103 w=360 November 12 ;; 46 shipments for $212,450 not billed
-```
-
-**C6 and C7: reconciliation and journal entry approval.** Both are effectively designed and were seen operating on October items; C7 is one of the journal entry controls AU-C 315 requires the auditor to evaluate in every audit. Because both are manual and the team saw one month, reliance would require testing a sample of months and entries.
-
-**Severity and communication.** The deficiencies are evaluated alone and in combination, since C2 and C3 both affect the valuation of receivables and C3 also undermines C2. The final evaluation waits for the year-end results, but the facts already point well beyond minor deficiencies: C5 has let \$212,450 of revenue go unrecorded and could let a material amount through near year-end, and C3 leaves more than twice materiality in credits unapproved, with an opportunity for fraud. Significant deficiencies and material weaknesses are communicated in writing to those charged with governance ([Communicating Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)). Were Bear Co. an issuer in an integrated audit, the team would also test operating effectiveness over all relevant assertions, and C2, C3, and C5 would count against the opinion on internal control unless fixed and tested before December 31.
-
-<MultipleChoice id="MCQ-AUD-00415">
-
-Cub Entertainment's warehouse system sends each day's shipments to the ERP in a nightly interface, and the ERP invoices them and posts the invoices to the receivables subledger and the general ledger. In March, the interface failed on two nights, and those shipments were never invoiced. Which of the following controls would most likely detect the problem?
-
-- The monthly reconciliation of the receivables subledger to the general ledger
-  > An unbilled shipment is in neither the subledger nor the ledger, so the two still agree. The reconciliation cannot find a sale that was never recorded.
-- The controller's approval of manual journal entries to revenue before posting
-  > This control addresses entries that someone makes, not transactions that never reach the system.
-- The ERP's automatic matching of customer payments to open invoices
-  > Customers rarely pay invoices they never received, and payment matching works only on invoices that exist.
-- [o] A daily review of a report of shipments that have no matching invoice
-  > Comparing every shipment in the warehouse system with the ERP's invoices finds shipments lost in the interface, which addresses the completeness of revenue and receivables.
-
-A completeness risk needs a control that starts from the population that should have been recorded. A report of shipments with no matching invoice compares the warehouse system, where every shipment is recorded, with the ERP's invoices, so a failed interface shows up as unmatched shipments. Controls that work only on recorded data, such as a subledger-to-ledger reconciliation, cannot detect transactions that never reached the ledger.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00416">
-
-At Kodiak Corp., customer service clerks can change customers' billing addresses in the ERP and can issue credit memos of up to \$2,000 without approval, and no one reviews the change log. The auditor plans to confirm accounts receivable at year-end. Which of the following procedures is most important in carrying out the confirmations?
-
-- [o] Verifying addresses independently of the customer master file
-  > Clerks who can change billing addresses could redirect a confirmation to a cooperating party, so the auditor checks addresses against independent sources, such as the customer's website or other public records.
-- Sending the confirmations to the addresses in Kodiak's customer master file
-  > The master file is exactly what the clerks can change without review, so its addresses cannot be trusted for this purpose.
-- Using negative confirmations, which customers return only when they disagree
-  > Negative confirmations give less persuasive evidence and suit only low-risk balances. A clerk-altered address would also mean the customer never sees the request.
-- Having Kodiak's clerks mail the confirmations and collect the customers' replies
-  > The auditor must keep control of confirmation requests and replies. Letting the clerks handle them would give the people who could conceal a misstatement the chance to intercept them.
-
-When clerks can both change customer records and issue credits, a clerk could give a cooperating customer a stream of small credits and change its billing address so that its statements never show them. The same weakness makes the customer master file unreliable as a source of confirmation addresses. The auditor responds by verifying addresses independently of the master file and keeping control of the requests and replies, alongside an analysis of credit memos by clerk, customer, and amount.
+A physical check of property works in both directions. Going from the register to the floor finds the scrapped machine, which is recorded and gone, an existence problem. Going from the floor to the register finds the new machine, which is there and not recorded as property, a completeness problem. The first overstates property by its carrying amount of \$9,000, and the second understates it by \$7,000, so the net is \$2,000 too high. A register that agrees with the general ledger would show neither error, because the two records share both.
 
 </MultipleChoice>
 
@@ -976,35 +840,17 @@ When clerks can both change customer records and issue credits, a clerk could gi
 
 | Topic | Key point |
 |---|---|
-| **Standards** | AU-C 315: evaluate design and determine implementation of identified controls with more than inquiry; AS 2110.37-.38; AS 2201.34-.38 in an integrated audit |
-| **Placed in operation** | The same as implemented: the control exists and is in use |
-| **Controls** | Authorization, verification, reconciliation, physical and logical, segregation of duties; automated controls rely on ITGCs; report-based controls need reliable reports |
-| **Conclusion** | Design first (risk, coverage, precision, timing, performer, information, follow-up), then implementation; a "no" is a deficiency, with control risk at the maximum and more substantive work |
-| **Limit** | Design and implementation are not operating effectiveness, except for automated controls with effective ITGCs (AICPA) or possibly lower-risk controls (PCAOB) |
+| **Kinds of controls** | Authorization, verification, reconciliation, physical and logical controls, and segregation of duties; each is preventive or detective, and automated or manual |
+| **Automated controls** | Rely on general IT controls; a control that uses a report needs a complete and accurate report |
+| **Cash receipts** | Keep the checks and the records in different hands; compare a list made at the first point of receipt with the deposit |
+| **The three totals** | The one of the list, the deposit, and the postings that is short says where to look; statements to customers find what all three miss |
+| **Cash over a counter** | Compare the cash with a count of what should have come in, made by someone who does not hold it |
+| **Payroll** | Payroll works out the pay; hiring, rates, and hours are approved elsewhere |
+| **Inventory and production** | Every move leaves a record; custody and records stay apart |
+| **Standard costs** | One wrong standard reaches every unit; keep the file away from buyers and production, and look into variances |
+| **Property and equipment** | Approve additions and disposals, and compare the register with the assets |
 
 ---
-
-## Practice Questions {/* #practice-questions */}
-
-1. {/* #PRB-AUD-00004 */} **Polar Inc.**'s controller reviews monthly revenue by region against budget and investigates any variance over \$500,000. Materiality is \$300,000. Is this control effectively designed to detect material misstatements of revenue? Why?
-
-2. {/* #PRB-AUD-00005 */} At **Sloth Security**, every change to a vendor's bank account must be approved in the ERP by the AP manager, who cannot make changes herself and approves only after calling the vendor at the phone number on file. The auditor inspected the most recent change, which showed her approval and callback note before the change took effect, and watched a pending change stay inactive until approved. Is the control effectively designed and implemented? What does the conclusion not tell the auditor?
-
-3. {/* #PRB-AUD-00006 */} **Cub Entertainment**'s documented control requires the warehouse manager to compare monthly counts of high-value items with the perpetual records and sign the count sheets. The last three months' sheets are signed. Asked how she does it, the manager says the stock clerk, who also maintains the perpetual records, counts and prepares the sheets, and she signs without checking. Is the control effectively designed and placed in operation?
-
-4. {/* #PRB-AUD-00007 */} In the Bear Co. case, management reconfigures the credit check on December 1 so that it covers every customer. Can the auditor conclude that C2 is effectively designed and implemented, and rely on it for the valuation of receivables at December 31?
-
-:::tip[Answers]
-
-1. **No.** The threshold is above materiality, so a misstatement of \$300,000 to \$500,000 in a region need not trigger any investigation, and a budget is an imprecise expectation anyway. The review is not precise enough to address an assertion-level risk, though it may still be useful entity-level monitoring.
-
-2. **Yes, on both counts.** The control is preventive, covers every change because the system enforces it, uses an approver who cannot make changes, and includes a callback that would expose a fraudulent request. Inspection and observation of current items show it is implemented. The conclusion does not show that the control **operated effectively throughout the year**: it is a manual approval, so reliance requires testing a sample of changes across the period, and it rests on ITGCs that keep anyone from bypassing the workflow.
-
-3. **The documented design is reasonable, but the control is not placed in operation.** The comparison is meant to be an independent check of the records against the goods. In practice the person who keeps the records does the counting and the manager's signature is not a review, so the control is not performed as designed (a deficiency in operation). The signatures suggested it worked; the probing question exposed the gap. Control risk for inventory existence goes to the maximum, and the auditor does more substantive work at the year-end count.
-
-4. **Not on its own.** The auditor can evaluate the new setting's design and implementation, for example by inspecting it and walking an established customer's over-limit order through, and relying on it would also take a test of its operation in December. But a check that started on December 1 does nothing about balances customers had already run up, including amounts past due from earlier in the year. And the design stays weak while clerks can change the limits it checks against (C3): a check against a limit the clerk can raise is not independent. Control risk for valuation stays at the maximum, and the planned substantive work on the balances and the allowance goes ahead.
-
-:::
 
 ## Review Questions {/* #review-questions */}
 
@@ -1024,6 +870,40 @@ In Honey Entertainment's cash receipts process, which combination of duties for 
   > Reviewing the aging and pursuing past-due accounts is a credit function with no custody of cash.
 
 This question combines the cash receipts process with segregation of duties. Separating authorization, recordkeeping, and custody keeps any one person from both taking an asset and hiding it. In cash receipts, the critical split is between handling customers' payments and posting them to customer accounts: an employee who does both can divert a check and conceal it by lapping or by recording a false credit.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01993">
+
+A customer's \$3,000 check reached Sloth Security on December 29, Year 1, for an invoice dated in November. It sat in a drawer until January 4, Year 2, when it was deposited and posted. How does this affect Sloth's December 31, Year 1, balance sheet?
+
+- [o] Cash is understated, and receivables are overstated
+  > The check was in hand at year-end, so it was cash, and the customer no longer owed the \$3,000. The records show neither until January.
+- Cash is understated, and receivables are correct
+  > The payment settles the customer's invoice as well as adding to cash. Until it is posted, the customer still shows as owing \$3,000.
+- Cash is correct, and receivables are overstated
+  > This counts a check as cash only once the bank has it. A customer's check in hand at year-end is part of cash, so cash is too low by the same \$3,000.
+- Neither is misstated, because the check was deposited in January
+  > The date that counts is when Sloth received the check, not when it went to the bank or was posted.
+
+A receipt recorded in the wrong period is a cutoff error. Sloth had the check on December 29, so its December 31 balance sheet should show \$3,000 more cash and \$3,000 less in receivables. Total assets are the same either way, which is why nothing looks wrong in total. The control is to deposit and post receipts every day, so that no check waits in a drawer over the end of a period.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01994">
+
+Each quarter, an analyst at Bear Co. compares the payroll register with a system report of active employees. Because of an error in the report's logic, employees who have left stay on it. Which of the following is the effect on the comparison?
+
+- None, because the analyst performs the comparison by hand
+  > The comparison is manual, but it works from a system report, so it is only as good as that report.
+- It will flag every former employee who is still being paid
+  > This is what the comparison would do with a correct report. With the error, a former employee is on both lists, so nothing looks different.
+- [o] It will miss pay that continues after an employee leaves
+  > A former employee who is still paid is on the register and on the faulty report too. The two agree, and the pay goes on.
+- It will miss pay to a person whom Bear never hired
+  > That name would be on the register and not on the report, so the analyst would still see it. The error keeps old names on the report and adds no new ones.
+
+This question combines payroll controls with controls that depend on IT. Comparing the payroll register with a list of active employees is a detective control over pay to people who do not work for the company. It depends on a report that a system produces, so it works only if the report is complete and accurate. Before relying on the comparison, the auditor needs evidence about the report, for example by testing its logic and comparing a few terminations in human resources' files with it.
 
 </MultipleChoice>
 
@@ -1061,70 +941,36 @@ This question combines the inventory and production process with what-could-go-w
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-00420">
+<MultipleChoice id="MCQ-AUD-01995">
 
-A CPA firm performs an integrated audit of Polar Inc., an issuer. For Panda Industries, a nonissuer, it plans a fully substantive audit, which can provide sufficient evidence for every assertion. What must the firm evaluate or test for the controls over revenue at Polar and at Panda, respectively?
+At Koala Co., goods sometimes leave the loading dock for customers with no shipping document, and no invoice is ever prepared for them. Which of the following describes the effect on finished goods inventory and revenue, respectively?
 
-- Design and implementation only; design and implementation only
-  > This understates the integrated audit. AS 2201 requires the auditor to test the operating effectiveness of the controls important to its conclusion for each relevant assertion.
-- Design and implementation only; design and operating effectiveness of key controls
-  > This reverses the two audits. Testing operating effectiveness is required in the integrated audit, not in a fully substantive nonissuer audit.
-- [o] Design and operating effectiveness of key controls; design and implementation only
-  > In the integrated audit, the auditor tests the design and operating effectiveness of the controls important to its conclusion for each relevant assertion. In Panda's audit, the auditor evaluates the design and implementation of the identified controls and need not test their operation.
-- Design and operating effectiveness of key controls; design and operating effectiveness of key controls
-  > This applies the integrated audit's requirement to Panda. A nonissuer auditor tests operating effectiveness only when relying on controls or when substantive procedures alone are not enough.
+- Overstated; overstated
+  > Inventory is overstated, but no revenue was recorded for goods that nobody billed, so these goods cannot make revenue too high.
+- [o] Overstated; understated
+  > The records still hold goods that are gone, and a sale that took place was never billed.
+- Overstated; not affected
+  > Inventory is overstated, but a sale took place when the goods went to the customer. Without an invoice, it was never recorded, so revenue is too low.
+- Not affected; understated
+  > Revenue is understated, but inventory is wrong too. Nothing took the goods out of the records, so they show more than the warehouse holds.
 
-This question combines the standards on walkthroughs, the choice of key controls, and the line between design and implementation and operating effectiveness. In every audit, the auditor evaluates the design and implementation of the controls it identifies. Testing operating effectiveness is required when the auditor relies on controls, when substantive procedures alone are not enough, and in an integrated audit, where AS 2201 calls for tests of the controls important to the conclusion on each relevant assertion.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00421">
-
-Kodiak Corp.'s nightly interface from its warehouse system to its ERP logs any shipment it rejects. The billing supervisor, who is independent of shipping, corrects every logged item about three weeks after each month's books close, in the following month. On which design question is this control weakest?
-
-- Coverage
-  > The log captures every rejected shipment, and the supervisor reviews all of them, so the control reaches the whole population.
-- Performer
-  > The supervisor is independent of shipping, so she is not checking her own work.
-- [o] Timing
-  > Corrections arrive after each month is closed, so shipments rejected in late December would be missing from the year-end statements, misstating the completeness and cutoff of revenue and receivables.
-- Follow-up
-  > Every rejected record is investigated and corrected, so follow-up is sound. The problem is when that happens.
-
-This question combines hand-offs between systems with the design questions. An interface is a hand-off, where transactions can be lost, so a review of its error log is a sensible control. But a control is effectively designed only if it operates early and often enough for errors to be corrected before they reach the statements. Kodiak's review covers every rejected record and is performed by an independent supervisor, but it runs too late: errors from the last weeks of the year are corrected only in the next year.
+One missing document causes two misstatements. The perpetual records are reduced, and the invoice is prepared, from the shipping document. Without it, finished goods still include items that have left, an existence problem, and the sale goes unrecorded, a completeness problem for revenue. The control is that nothing leaves the dock without a prenumbered shipping document, and that each one is matched with an invoice.
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-00422">
+<MultipleChoice id="MCQ-AUD-01996">
 
-Panda Industries' monthly review of slow-moving inventory is properly designed. Since a staff change, a new clerk with no training in inventory valuation signs the review each month but cannot judge which items are obsolete. How should the auditor classify the finding?
+Each of four employees at Panda Industries has the two duties described below. Which of them could most easily take an asset and hide the loss in the records?
 
-- [o] A deficiency in operation, because the performer lacks the needed competence
-  > A deficiency in operation includes a properly designed control performed by someone who lacks the authority or competence to perform it effectively.
-- A deficiency in design, because the control assigns the review to the wrong person
-  > The design is sound: the review is assigned to a reviewer who is expected to judge obsolescence. The problem is who actually performs it.
-- No deficiency, because the review is signed each month as designed
-  > A signature shows that someone looked at the review, not that the review was effective. A performer who cannot judge obsolescence leaves the control ineffective.
-- No deficiency, because obsolescence is tested substantively at year-end
-  > Substantive procedures respond to the deficiency; they do not remove it. The control itself does not operate effectively.
+- A cashier who prepares the deposit slip and takes the deposit to the bank
+  > Both duties are custody of cash. The remittance list and the postings are made by others, so a missing check would show.
+- A treasurer who signs checks to vendors and releases the approved payroll
+  > Both duties are paying out what others have approved. The treasurer prepares neither the records nor the bank reconciliation.
+- [o] An office manager who keeps the spare laptops and updates the asset register
+  > This combines custody with recordkeeping. A manager who took a laptop could remove it from the register, and a check of the register against the shelf would find nothing missing.
+- A storekeeper who receives materials and issues them against approved requisitions
+  > Both duties are custody of materials. The perpetual records are kept by someone else, so a shortage would show up in a count.
 
-AU-C 265 distinguishes two kinds of deficiency. A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to perform it effectively. Panda's review is well designed but is performed by someone who cannot do it, so it is a deficiency in operation, and control risk for the valuation of inventory stays at the maximum.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00423">
-
-In the Bear Co. case, the billing supervisor's review of the shipments-not-invoiced report (C5) has not been performed since August 21. Which of the following year-end procedures most directly addresses the risk that this control was meant to cover?
-
-- Vouching a sample of recorded sales invoices to shipping documents
-  > Vouching from invoices to shipments tests whether recorded sales occurred. It starts from the recorded population, so it cannot find shipments that were never billed.
-- [o] Matching the year's warehouse shipments to ERP invoices with data analytics
-  > The risk is unbilled shipments, a completeness and cutoff risk. Starting from every shipment in the warehouse system and looking for a matching invoice tests in the right direction and covers the whole population.
-- Confirming a sample of receivables balances with customers
-  > A confirmation asks customers about the balances Bear recorded. An unbilled shipment is not in any recorded balance, so customers are unlikely to report it.
-- Testing the controller's monthly receivables reconciliations for the last quarter of the year
-  > An unbilled sale is in neither the subledger nor the ledger, so the reconciliation cannot detect it, as the case itself points out.
-
-This question combines the Bear Co. case with the direction of testing for completeness. C5 was designed to catch shipments lost between the warehouse system and the ERP, and with the review not performed, control risk for completeness and cutoff is at the maximum. The substantive response must start from the population that should have been recorded, the warehouse system's shipments (after testing the completeness of that data), and look for a matching invoice for each. Procedures that start from recorded sales or balances cannot find what was never recorded.
+This question combines the controls over cash, payroll, inventory, and property. In every process, the duties to keep apart are the same: approving a transaction, recording it, and holding the asset. Two duties of the same kind, such as preparing a deposit and taking it to the bank, add little risk. The danger is one person who holds an asset and also keeps the record of it, because that person can make the record agree with whatever is left.
 
 </MultipleChoice>

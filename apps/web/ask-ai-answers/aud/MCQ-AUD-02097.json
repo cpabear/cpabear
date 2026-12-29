@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02097",
+  "hash": "5ba8101422c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The lead auditor should perform the procedures that are needed at the subsidiary itself. It can no longer divide responsibility, so the evidence has to come from its own work.\n\n**Divide responsibility, and state in the report which standards were used.** Openness about the standards does not help. A nonissuer's group report may refer to an audit under GAAS, but for an issuer, PCAOB standards are a condition of dividing responsibility at all. Telling readers that the condition was not met does not meet it.\n\n**Perform the procedures that are needed at the subsidiary itself.** This is the answer. If the lead auditor does the work, it takes responsibility for the whole company, and its report need not mention Birch & Burrow.\n\n**Divide responsibility, but leave Birch & Burrow's name out of the report.** This makes matters worse. An issuer's report that divides responsibility always names the other firm. Hiding the name would add a second violation to the first.\n\n**Issue an unqualified opinion that does not mention the subsidiary's audit.** The subsidiary is material. An unqualified opinion needs evidence on it, from a referred-to auditor who qualifies or from the lead auditor. Here there would be neither.\n\nDoing the work itself is one of three ways left. The lead auditor could also qualify or disclaim an opinion, or withdraw. Most companies would want the first, since investors expect an unqualified opinion. The sooner the problem is found, the easier it is.",
+      "followups": [
+        "What would qualify Birch & Burrow for the role next year?",
+        "Could the lead auditor supervise Birch & Burrow instead?",
+        "What if the subsidiary's audit was done under GAAS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the lead auditor of an issuer does when a condition for dividing responsibility fails.\n\nAS 1206 lets the lead auditor refer to another firm's audit only if that firm **represents** that it performed the audit and issued its report **under PCAOB standards**, along with the other conditions on knowledge, registration, independence, and license. The conditions are not a checklist to be met on the whole. If one fails, dividing responsibility is out.\n\nThen three ways are left:\n\n1. **Perform the necessary procedures** on the subsidiary, so that there is evidence to support the opinion.\n2. **Qualify or disclaim** an opinion, because evidence on a material part is missing.\n3. **Withdraw** from the engagement.\n\nOnly the first can lead to an unqualified opinion. It also changes who answers for the subsidiary. Under the original plan, the opinion on that part would have rested on Birch & Burrow's report. Now the lead auditor takes full responsibility.\n\nWhat the lead auditor may not do is keep the plan and adjust the wording. Leaving out the firm's name, or adding a sentence about other standards, tells the reader something different, but the evidence stays as it was.\n\nFor Grizzly, this is a question to ask at planning. A firm that has always audited the subsidiary under GAAS may not realize that its report cannot be used this way. See [Dividing Responsibility Under AS 1206](/textbook/aud/audit-evidence-and-procedures/group-audits#dividing-responsibility-under-as-1206).",
+      "followups": [
+        "When should the lead auditor obtain the representation?",
+        "How does the AICPA's rule for nonissuers differ?",
+        "What does a written notice to the referred-to auditor say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02097.mcq-explain-choices": 1,
+    "MCQ-AUD-02097.mcq-concept": 1
+  }
+}

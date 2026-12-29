@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02043",
+  "hash": "70821fa566ff",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02043.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reading the credit files of the largest balances, whatever their age. The customer in question has nothing late, so only evidence about its finances can give it away.\n\n**Comparing the allowance, as a percentage of receivables, with last year's.** A ratio for all receivables hides a single customer. If Grizzly has not noticed the problem, its allowance does not include it, and the percentage looks as steady as last year's. The comparison can show a broad change, but not one failing account.\n\n**Examining support for the balances that are more than 90 days past due.** This is a sensible test for customers that are already behind. But the sample comes from the oldest group, and a customer whose invoices are all current is not in it.\n\n**Recalculating the aging schedule and the allowance based on it.** Recalculating can show that every invoice is in the right group and that the arithmetic is right. The customer would still be listed, accurately, as not late. The schedule answers \"how late?\" and not \"can it pay?\"\n\n**Reading the credit files of the largest balances, whatever their age.** This is the answer. A credit file holds what Grizzly knows about a customer's finances, such as its financial statements and credit reports, which can show trouble well before a payment is missed. Choosing accounts by size means that a large customer is looked at even when it is up to date.\n\nThe auditor would add other sources: questions to the credit manager, the minutes, and public records and news of bankruptcies. If they confirm the concern, Grizzly takes the balance out of the pool and estimates its loss separately.",
+      "followups": [
+        "What should the auditor ask the credit manager?",
+        "How is the loss on one customer estimated?",
+        "Why look at the largest balances first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02043.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An aging schedule looks back, so it cannot warn of a customer that fails before it pays late.\n\nThe schedule sorts invoices by how many days they are past due. That is a fair guide for many small customers taken together. It is a poor guide for a single large one, for two reasons. The customer may have bought heavily just before it failed, so its invoices are new. And one large loss can be bigger than the whole allowance for everyone else.\n\nSo the auditor does not choose accounts by age alone. It takes the largest balances one by one and asks whether each customer can pay:\n\n- the credit file, for what the company knows of the customer's finances;\n- the credit manager, who may know which customers are in trouble;\n- the minutes, which may mention a major customer in difficulty; and\n- public records and the news, for bankruptcy filings.\n\nWhat it finds changes the estimate. A rate for a pool fits only customers with similar risks. One that is failing leaves the pool, and its loss is estimated on its own.\n\nAt Grizzly Industries, the concern is a large customer with nothing late. Tests that start from old invoices, from the schedule's arithmetic, or from the total allowance cannot reach it. A test that starts from size can. See [A Customer That No Longer Fits the Pool](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#a-customer-that-no-longer-fits-the-pool).",
+      "followups": [
+        "What does it mean to share similar risks?",
+        "How is a bankrupt customer's loss computed?",
+        "Does cash received after year-end help here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02043.mcq-explain-choices": 1,
+    "MCQ-AUD-02043.mcq-concept": 1
+  }
+}

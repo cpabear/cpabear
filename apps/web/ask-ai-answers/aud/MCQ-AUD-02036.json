@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02036",
+  "hash": "ad8ab62cddec",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor communicates in writing the three deficiencies that have not yet been reported to management in writing. In an issuer's integrated audit, every identified deficiency has to reach management in writing, but not twice.\n\n**None of them, because none is a significant deficiency or a material weakness.** Severity decides whether the audit committee gets the details. It does not decide whether management does. When the auditor audits internal control itself, management is told in writing even about minor deficiencies that were identified.\n\n**All five, either orally or in writing, as the auditor sees fit.** The choice between speaking and writing exists in a nonissuer's audit of the financial statements, for lesser deficiencies that merit management's attention. It is not available here.\n\n**All five in writing, because internal auditors are not independent.** Independence is not the point. The rule wants management to have each deficiency in writing, and the internal auditors' report has done that for two of them. The same would be true of a report from someone else within Grizzly.\n\n**The three that have not been reported to management in writing.** This is the answer. The auditor writes to management about these three and tells the audit committee that it has done so.\n\nThe auditor does not have to go looking for every minor deficiency. It communicates those that it became aware of.",
+      "followups": [
+        "What does the audit committee receive about these deficiencies?",
+        "What if internal audit had reported the two orally?",
+        "When must this communication be made?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an **integrated audit** of an issuer changes the communication of minor control deficiencies.\n\nIn an integrated audit, the auditor gives an opinion on internal control over financial reporting as well as on the financial statements. Controls are the subject of the work, not just a step in planning. So management is entitled to hear everything the auditor identified. AS 2201 sets up two layers:\n\n- **Material weaknesses and significant deficiencies** go in writing to the audit committee. Material weaknesses go to management in writing as well, before the auditor issues its report on internal control.\n- **All identified deficiencies**, including the minor ones, go in writing **to management**. The audit committee is told when this has been done, but it does not need the list.\n\nTwo limits keep the second layer practical. The auditor **need not repeat** a deficiency that is already in a written communication from the auditor, internal auditors, or others within the organization. And it **need not search** for every deficiency. It communicates those of which it is aware.\n\nAt Grizzly, internal audit has put two of the five in writing. The remaining three are new to management, at least on paper, so the auditor writes about them. If the internal auditors had only mentioned their two in a meeting, the auditor would have to include them. See [The Same Letter for an Issuer](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#the-same-letter-for-an-issuer).",
+      "followups": [
+        "What applies when an issuer's audit covers only the statements?",
+        "Must the auditor evaluate minor deficiencies in combination?",
+        "How does a nonissuer's auditor handle minor deficiencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02036.mcq-explain-choices": 1,
+    "MCQ-AUD-02036.mcq-concept": 1
+  }
+}

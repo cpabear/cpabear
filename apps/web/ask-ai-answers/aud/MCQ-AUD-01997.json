@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01997",
+  "hash": "39023c978f45",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01997.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an endorsement for deposit only on every check as the mail is opened. It is the one control here that acts before a check can be stolen and cashed.\n\n**A monthly bank reconciliation by someone who does not handle cash.** This compares the books with the bank's statement. If a recorded check never reached the bank, the reconciliation shows it, weeks after the event. That makes it detective.\n\n**A daily comparison of the remittance list with the validated deposit slip.** This is quicker, and its speed makes it look preventive. But the comparison can be made only after the deposit. When it shows a missing check, the check is already missing.\n\n**Monthly statements sent to customers by someone outside receivables.** The customer sees an invoice that it has already paid and calls. The theft is weeks old by then. Statements are also the control that can find a check taken before anyone listed it, which the other two cannot.\n\n**An endorsement for deposit only on every check as the mail is opened.** This is the answer. Under the Uniform Commercial Code, the bank that first takes such a check has to use the money as the endorsement says or answer for it. So a thief who takes the check has trouble turning it into cash.\n\nTo sort any control, ask whether the loss has already happened when the control does its work. If it has, the control detects, however soon it runs.",
+      "followups": [
+        "What other controls prevent the theft of checks?",
+        "Is segregation of duties preventive or detective?",
+        "Why does a sound process need both kinds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01997.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between preventing a theft and finding it.\n\nA preventive control acts before the loss, so the loss does not happen, or becomes harder. A detective control acts afterward and shows that something is wrong, in time to correct the records and stop a second theft. Timing decides, not how strict the control is or how often it runs.\n\nFor checks that arrive by mail, the preventive controls sit at the front of the process. Two people open the mail together. Each check is endorsed for deposit only at once, which tells the bank that takes it where the money must go. Or customers pay into a lockbox, and no employee handles a check at all.\n\nThe detective controls each compare two records:\n\n- the list of checks with the bank's deposit slip, which finds a listed check that was not deposited\n- the books with the bank statement, which finds a recorded receipt that the bank does not have\n- the company's record with the customer's own, through a statement, which finds a payment that never reached the account\n\nA process needs both. Prevention is never complete, and a company that relies on it alone does not learn when it fails. Detection alone lets every first loss through. For Grizzly, three of the four controls compare records after the fact, and only the endorsement protects the check itself.\n\nSee [What Each Cash Control Stops](/textbook/aud/internal-control/controls-in-business-processes#what-each-cash-control-stops).",
+      "followups": [
+        "What does a lockbox prevent that an endorsement does not?",
+        "Does the listing of checks prevent or detect theft?",
+        "Which kind of control do auditors prefer to test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01997.mcq-explain-choices": 1,
+    "MCQ-AUD-01997.mcq-concept": 1
+  }
+}

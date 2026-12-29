@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02129",
+  "hash": "dec4c298227c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The service fails both sets of rules. Each one lets an auditor prepare statements only if someone at the client can oversee the work, and the village has nobody who can.\n\n**The AICPA Code only, because GAGAS allows this service.** GAGAS does not ban the service, but it sets conditions. Like the Code, it needs management to name a person with suitable skill, knowledge, or experience. An audit under GAGAS is never easier than the Code on this point.\n\n**GAGAS only, because it is stricter than the AICPA Code.** GAGAS is stricter in one respect: it calls the preparation of statements in their entirety from a trial balance a significant threat that needs documented safeguards. But the case does not get that far. The missing overseer already breaks the Code.\n\n**Both, because no one at the village can oversee the work.** This is the answer. The mayor's signature shows consent, not understanding. If the statements left out a debt, the mayor would not notice, so nobody but the auditor would be answerable for them.\n\n**Neither, if a second partner at the firm reviews the statements.** A second review can reduce the threat that the firm checks its own work. The lack of a capable client is a different problem, and nothing that the firm does inside its own office can solve it.\n\nThe village could hire an accountant, even part-time, who is able to take responsibility for the statements.",
+      "followups": [
+        "How much skill does the person at the client need?",
+        "What safeguards does GAGAS expect for statements?",
+        "Could the village hire someone else to oversee the work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the condition that comes before every other question about a nonattest service: is there someone at the client who can **take responsibility** for it? Both the AICPA Code and GAGAS require management to oversee the service through a person with suitable skill, knowledge, or experience, to evaluate the results, and to accept responsibility for them.\n\nThe person does not have to be able to do the work alone. They do have to understand it well enough to ask questions, notice a result that makes no sense, and decide whether to accept it.\n\nWithout such a person, the auditor makes the decisions by default. It chooses the accounting, judges its own result, and then gives an opinion on it. That is self-review and management participation at once, and no safeguard inside the firm brings back the missing judgment of the client.\n\nThe rules part ways only after this condition is met:\n\n| Step | AICPA Code | GAGAS |\n|---|---|---|\n| Capable person at the client | Required | Required |\n| Preparing the statements in their entirety from the trial balance | Allowed | A significant threat: document it and apply safeguards |\n\nSmall governments run into the first row often, because they may have no trained accountant at all. For Bear Hollow, that settles the case. See [The County's Statements](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-countys-statements).",
+      "followups": [
+        "Does the auditor test the overseer's knowledge?",
+        "What if the firm only typed the statements?",
+        "Must the firm refuse the audit or the service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02129.mcq-explain-choices": 1,
+    "MCQ-AUD-02129.mcq-concept": 1
+  }
+}

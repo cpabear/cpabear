@@ -323,4 +323,4 @@ So [ti1] expect first, and look second. [r1] One: use this test for amounts that
 
 ## Send-off (outro)
 
-Now you can check a year of rent with one calculation, and you know what to do when it doesn't match. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we use ratios to find out where a company's trouble might be, before we've tested anything, and once more at the end. [date] See you there.
+Now you can check a year of rent with one calculation, and you know what to do when it doesn't match. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we'll build more of those expected numbers, and see what makes one good enough to trust. [date] See you there.

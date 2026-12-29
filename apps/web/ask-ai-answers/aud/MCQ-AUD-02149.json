@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02149",
+  "hash": "05ed524d2330",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The investment does not impair independence. The SEC's rule leaves out a holding of 5% or less of a diversified fund, and this partner owns far less than 1%.\n\n**No, because the partner owns 5% or less of a diversified fund.** This is the answer. The two facts that count are the kind of fund and the partner's share of it. Nothing else has to be calculated.\n\n**No, because the partner's part of Kodiak is only $5,400.** The conclusion is right, and so is the multiplication. But the rule does not turn on whether $5,400 is large or small. Even a partner whose part came to much more would be independent with the same small share of a diversified fund.\n\n**Yes, because more than 5% of the fund's assets are in Kodiak.** This applies the right percentage to the wrong thing. The 5% limits how much of the fund the person owns. The fund itself has 6% in Kodiak, which is unremarkable for a very large company in an index.\n\n**Yes, because a covered person may hold no fund that owns the client.** A rule like that would keep auditors out of nearly every index fund, since most of them hold the largest public companies.\n\nWhen a case gives two percentages for a fund, say in words what each is a part of. One is the person's part of the fund, and the other is the fund's part in the client.",
+      "followups": [
+        "When would the fund's 6% in Kodiak matter?",
+        "What if the partner owned 7% of the fund?",
+        "Does the AICPA Code give the same answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the SEC treats an ordinary investment in a mutual fund. The rules forbid a covered person to have a direct investment in an audit client. A fund stands between the person and the client, so the investment is indirect, and the SEC sorts such holdings into groups:\n\n- **5% or less of a diversified fund.** It is left out of the rule. The person is independent without any calculation.\n- **A fund that is not diversified, with 20% or more of its investments in the client.** It is treated as a direct investment. Any amount impairs independence.\n- **Other cases.** The person's indirect interest is judged by whether it is material.\n\nThe first group exists because such an investment gives the person no say and very little stake. The fund owns hundreds of companies, and one client's results hardly move its price. The person also cannot tell the fund to sell the client's shares.\n\nThe covered partner's fund is large, diversified, and followed by many investors. A holding of $90,000 is a tiny part of it, so the case belongs to the first group. That Kodiak is one of the fund's larger holdings, at 6%, does not move it to the second.\n\nSee [A Fund That Holds the Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-fund-that-holds-the-client).",
+      "followups": [
+        "How does a person know if a fund is diversified?",
+        "What if the audit client were the fund itself?",
+        "Do retirement accounts follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02149.mcq-explain-choices": 1,
+    "MCQ-AUD-02149.mcq-concept": 1
+  }
+}

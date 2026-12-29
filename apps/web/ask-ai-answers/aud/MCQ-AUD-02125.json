@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02125",
+  "hash": "f7fa92e379b0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Kodiak's commitment to pay before the Year 3 report is issued would usually be acceptable. The SEC's staff prefers payment before the audit begins, and this is one of two alternatives that it generally accepts.\n\n**Kodiak pays the old fee once the Year 3 report is issued.** The order is the problem. While the auditors decide what to report, Kodiak would still owe them money. They might think that a bad report makes payment less likely.\n\n**Kodiak gives the firm a two-year note with interest for the unpaid fee.** A note looks more formal than an open bill, and it is worse. The firm would now be a lender to its audit client for two years.\n\n**The firm waits until the old fee is more than a year overdue.** One year appears in the AICPA's test, which looks at how old the fee is on the date of the report. It is a limit, not a goal, and the staff of the SEC does not use it.\n\n**Kodiak commits to pay the old fee before the Year 3 report is issued.** This is the answer. By the time the firm signs its report, the debt is gone, and the report cannot affect whether it is paid.\n\nThe other alternative is a plan to pay in installments, with reasonable assurance that the fee for the current audit will be paid before the next audit starts.",
+      "followups": [
+        "What if Kodiak breaks its commitment to pay?",
+        "Does the audit committee need to know about this?",
+        "Does a small unpaid fee cause the same problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the SEC's staff expects when an issuer has not paid its auditor for earlier work. An unpaid fee makes the auditor a **creditor** of the client. A creditor wants the client to stay in business and to be able to pay, which is not the frame of mind for deciding whether its statements are wrong.\n\nThe staff looks at the fee **at the start of the current audit**. Fees for earlier work should generally be paid by then. If they are not, it usually accepts one of two things:\n\n- The client commits to **pay in full before the current report is issued**.\n- The client agrees to pay **in installments**, with reasonable assurance that the current audit's fee will be paid before the next audit starts.\n\nThe aim of both is that the debt shrinks and does not grow from one year to the next.\n\nThe AICPA Code tests the same problem at another moment. It looks at the **date of the report** and asks whether a significant fee is for work done more than one year before. A fee can therefore pass one test and fail the other.\n\nFor Kodiak, the Year 2 audit fee is significant and the Year 3 audit is about to begin, so the staff's test applies today. See [Last Year's Bill](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#last-years-bill).",
+      "followups": [
+        "Would this fee pass the AICPA's test?",
+        "Why does the staff look at the start of the audit?",
+        "Can the firm stop the audit until it is paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02125.mcq-explain-choices": 1,
+    "MCQ-AUD-02125.mcq-concept": 1
+  }
+}

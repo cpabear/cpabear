@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02118",
+  "hash": "b0f6c00f0995",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The manager must move $45,000. Together, the two accounts hold $295,000, and the SEC allows no balance above the $250,000 that is insured.\n\n**$0.** For a nonissuer, this could be right. The AICPA Code accepts an uninsured amount that is immaterial to the person, and $45,000 is only 1.5% of a net worth of $3,000,000. The SEC's rule for an issuer does not ask about net worth.\n\n**$15,000.** This looks at the savings account alone: $265,000 - $250,000. Deposit insurance does not start again with each account. The facts say that one limit covers the two together, so after a move of $15,000, there would still be $30,000 uninsured.\n\n**$45,000.** This is the answer. After the move, exactly $250,000 is left, all of it insured. If Glacier Bank failed the next day, the manager would lose nothing.\n\n**$295,000.** Closing the accounts would certainly work, but the question asks for the least. The SEC does not stop a covered person from using a client bank. It stops them from being an unprotected creditor of it.\n\nInterest can push a balance over the limit again, so a person in this position should leave some room below $250,000.",
+      "followups": [
+        "What if a spouse also has an account there?",
+        "Would certificates of deposit count toward the limit?",
+        "Do the same rules apply to the firm's accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a deposit can be an independence problem, and how the SEC draws the line. Someone who puts money in a bank has lent it to the bank. If the bank is an audit client, the auditor is one of its creditors. **Insurance** removes the risk: up to the limit, the depositor gets the money back whatever happens to the bank. Above the limit, the depositor would lose if the bank failed, and so has a reason to hope that the audit finds no trouble.\n\nThe two sets of rules treat the uninsured part differently:\n\n| Rule | Uninsured part of an individual's deposits |\n|---|---|\n| AICPA Code (nonissuer) | Acceptable if immaterial to the person's net worth |\n| SEC (issuer) | Not acceptable in any amount |\n\nThe AICPA's test follows the person's own situation. The SEC's is the same for everyone, so nobody has to judge what a colleague can afford to lose.\n\nFor the audit manager at Glacier Bank, wealth is therefore no help. What counts is how much of the money is insured, and the limit is applied to all of the manager's deposits that share it, not to one account at a time.\n\nSee [A Savings Account at a Client Bank](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-savings-account-at-a-client-bank).",
+      "followups": [
+        "How long does the AICPA Code allow for a fix?",
+        "Does the SEC also limit credit card balances?",
+        "What if the manager left the audit team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Add up the deposits that share one insurance limit, then compare the total with the limit.\n\n1. **Pick the rule.** Glacier Bank is an issuer, so the SEC's rule applies: a covered person's balance may not exceed the insured amount.\n2. **Add the accounts.** $265,000 in savings + $30,000 in checking = $295,000.\n3. **Find the insured amount.** One limit of $250,000 covers the two accounts together.\n4. **Subtract.** $295,000 - $250,000 = **$45,000** is uninsured and has to be moved.\n5. **Check the result.** $295,000 - $45,000 = $250,000, which is fully insured.\n\nLeave out the net worth of $3,000,000. It belongs to the AICPA's test for a nonissuer, which asks whether the $45,000 is material to the person. It would be only $45,000 ÷ $3,000,000 = 1.5%.\n\nIf you got $15,000, you compared the savings account alone with the limit.",
+      "followups": [
+        "What if each account had its own insurance limit?",
+        "What amount must move if the bank is a nonissuer?",
+        "Can the money go to a brokerage account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02118.mcq-explain-choices": 1,
+    "MCQ-AUD-02118.mcq-concept": 1,
+    "MCQ-AUD-02118.mcq-steps": 1
+  }
+}

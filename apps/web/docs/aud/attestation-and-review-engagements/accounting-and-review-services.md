@@ -293,13 +293,252 @@ During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer,
 - [o] Inquire of management about the reasons for the increase in receivables
   > A review investigates unexpected differences mainly by inquiring of management responsible for financial and accounting matters, then considering whether the answers fit the other evidence.
 - Confirm the receivable balances directly with Grizzly's largest customers
-  > Confirmation is an audit procedure. A review does not involve obtaining evidence from outside parties to verify balances.
+  > A review does not normally call for confirmations. The accountant asks management first, and would go this far only if the answer left the matter open.
 - Test the operating effectiveness of Grizzly's controls over credit approval
   > A review does not involve obtaining an understanding of internal control or testing controls.
 - Assess the risk of fraud in revenue recognition and design responses to it
   > Assessing fraud risks and designing responses is part of an audit. A review rests on inquiry and analytical procedures, with other procedures only when needed.
 
 AR-C 90 builds limited assurance mainly from inquiry and analytical procedures, focused on the areas where misstatements are most likely. When an analytical procedure shows a fluctuation that differs significantly from expectations, the accountant investigates, usually by asking management for an explanation, and performs other procedures if needed. Receivables growing eight times as fast as sales could point to overstated sales or uncollectible accounts, so the accountant asks why. Confirmations, tests of controls, and fraud risk assessment are audit procedures that a review does not require.
+
+</MultipleChoice>
+
+#### Knowing the Industry and the Client {/* #knowing-the-industry-and-the-client */}
+
+Questions and comparisons only work for someone who knows what normal looks like, so a review starts with two kinds of knowledge.
+
+- **The industry.** The accountant needs to understand the industry the client is in, including the accounting principles and practices generally used there. An accountant who has never had a client in the industry may still accept the engagement, as long as the knowledge is obtained: from AICPA guides, industry publications, the financial statements of other companies in the industry, textbooks, courses, or people who know it well.
+- **The entity.** The accountant needs to know the client's business and the accounting principles and practices it uses, well enough to see where a material misstatement is more likely. This comes from asking the client's people, reading its documents, and experience with the client in earlier years. An accounting policy that is unusual for the industry deserves a second look.
+
+This is less than the understanding an auditor obtains, which includes internal control. Its purpose is to aim the procedures: the inquiries and analytical procedures have to cover **all material items in the statements, including the disclosures**, and the areas where the risk of a material misstatement is higher.
+
+**Example:** Birch & Burrow CPAs reviews the Year 2 statements of Koala Tennis, a nonissuer that runs one tennis school and wants a bank loan. Its 400 students pay \$100 a month. Birch & Burrow has never had a tennis school as a client, so it reads up on the industry first, and learns that students often pay long before their lessons. Money received for a lesson that has not been given is a liability, not revenue, so lesson revenue is where a mistake is most likely, and where most of the questions will go.
+
+<MultipleChoice id="MCQ-AUD-01928">
+
+An accountant who has never had a client in the shipping industry is asked to review the financial statements of Polar Inc., a nonissuer that runs cargo ships. Which of the following is correct about accepting the engagement?
+
+- The accountant must decline it, for lack of experience in the industry
+  > Having had no client in an industry does not bar the accountant from a review. What counts is that the accountant obtains the knowledge that the review needs.
+- [o] The accountant may accept it and obtain knowledge of the industry
+  > AR-C 90 lets the accountant accept the review without earlier experience, as long as the accountant obtains an understanding of the industry and the accounting practices generally used in it.
+- The accountant may accept it, since a review needs no industry knowledge
+  > A review rests on questions and comparisons, and neither works for someone who does not know what is normal in the industry. The accountant must understand it.
+- The accountant may accept it if the report discloses the inexperience
+  > No report makes such a statement, and it would not replace the knowledge. This confuses inexperience with a lack of independence, which a compilation report discloses.
+
+A review requires the accountant to understand the client's industry, including the accounting principles and practices generally used there, and the client's own business and accounting policies. The understanding shows where a material misstatement is more likely, so the inquiries and analytical procedures go to the right places. It can be obtained after the accountant accepts the work, from AICPA guides, industry publications, the statements of other companies in the industry, courses, or people who know it well. So the accountant may accept Polar's review and learn about cargo shipping before designing the procedures.
+
+</MultipleChoice>
+
+#### Materiality in a Review {/* #materiality-in-a-review */}
+
+The accountant determines **materiality for the financial statements as a whole**, uses it to design the procedures, and uses it again to evaluate what they turn up. It is not larger than it would be in an audit. What matters to a reader of the statements does not depend on how much work the accountant did, so the judgment about what is material is the same whether the assurance is limited or reasonable.
+
+Materiality is **revised** when the accountant learns something that would have led to a different amount at the start, such as a decision to dispose of a major part of the business, or actual results that turn out very different from the results that were expected.
+
+**Example (continued):** Koala Tennis's books show a profit of \$140,000. Birch & Burrow uses 5% of profit, a common [benchmark](../audit-planning-and-risk-assessment/materiality.md#materiality-for-the-financial-statements-as-a-whole), and sets materiality at \$7,000. If a correction later brings the profit down to \$80,000, 5% of it is only \$4,000. A misstatement of \$5,000 that was immaterial before is then material.
+
+<MultipleChoice id="MCQ-AUD-01929">
+
+An accountant is engaged to review, rather than audit, the Year 2 financial statements of Grizzly Inc., a nonissuer. How should materiality for the statements as a whole compare with the amount that would be used in an audit of the same statements?
+
+- [o] It should be the same, because users' needs do not change
+  > Materiality is about what would matter to someone who uses the statements. That does not depend on how much work the accountant does or how much assurance the report gives.
+- It should be higher, because a review gives only limited assurance
+  > Limited assurance describes how much evidence supports the conclusion, not how large an error users can accept. The accountant does fewer procedures but does not raise materiality.
+- It should be lower, because a review gathers less evidence
+  > The accountant does not make up for less evidence by calling smaller amounts material. The amount follows from the users of the statements, not from the procedures.
+- It does not apply, because a review expresses no opinion
+  > A review report says that the accountant is not aware of any material modifications, so the accountant must determine what is material. AR-C 90 requires it.
+
+The accountant determines materiality for the statements as a whole in a review, uses it to design the procedures, and uses it again to evaluate the results. The judgment is about users: an error that would change a lender's decision about Grizzly would change it whether the statements were reviewed or audited. What differs between the two services is the amount of evidence and so the level of assurance, limited in a review and reasonable in an audit.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01930">
+
+In a review of Kodiak Corp., a nonissuer, the accountant set materiality at 5% of recorded profit, which was \$900,000. A correction made during the review reduces profit to \$640,000. If the accountant keeps the same benchmark, what amount is the revised materiality?
+
+- \$13,000
+  > This takes 5% of the \$260,000 correction. The benchmark is profit for the year, not the change in it.
+- [o] \$32,000
+  > Corrected profit is \$640,000, and 5% of it is \$32,000. Had the accountant known the right profit at the start, this is the amount that would have been set.
+- \$38,500
+  > This takes 5% of \$770,000, the average of the two profit figures. The first figure was wrong, so it has no place in the benchmark.
+- \$45,000
+  > This keeps the first amount, 5% of \$900,000. That profit was overstated, so the materiality based on it is too high to evaluate the misstatements that are left.
+
+Materiality is revised when the accountant learns something that would have led to a different amount at the start. Kodiak's profit was \$640,000, not \$900,000, so the accountant applies the 5% to the corrected figure: \$640,000 × 5% = \$32,000. The first amount was \$900,000 × 5% = \$45,000. An uncorrected misstatement of \$40,000, which was below materiality before, is above it now.
+
+</MultipleChoice>
+
+#### Whom to Ask, and About What {/* #whom-to-ask-and-about-what */}
+
+The inquiries go to the members of management who are responsible for financial and accounting matters, and to others within the company where that makes sense. Those others often know facts that are not in the books. At Koala Tennis:
+
+| Who | What the accountant asks |
+|---|---|
+| The owner | Do you or your family do business with the school? Has anyone stolen from it, or been accused of it? Is anyone suing it, or threatening to? What did the owners decide at their meetings this year? |
+| The bookkeeper | When does a payment become revenue? How did you decide how long the ball machines will last? Were there large or unusual entries in the last few days of December? What has happened since December 31? |
+| The head coach | How many students are there? How many coaches? When were the courts closed? |
+
+Along with the topics above, AR-C 90 asks for how management decided that its significant estimates are reasonable, unusual or complex transactions, significant transactions in the last several days of the period, misstatements left uncorrected in last year's review, letters from regulators, litigation and claims, and what was decided at meetings of the owners and the board.
+
+The accountant is **not required to corroborate** management's answers with other evidence, as an auditor would. But an answer is not simply written down, either. The accountant considers whether it is reasonable, and whether it is consistent with the results of the other procedures and with what the accountant knows about the business.
+
+<MultipleChoice id="MCQ-AUD-01931">
+
+In a review of Panda Industries, a nonissuer, the controller tells the accountant that warranty costs fell because Panda changed its parts supplier. Which of the following is the accountant's responsibility for this answer?
+
+- To corroborate it with evidence from outside Panda, as in an audit
+  > An auditor corroborates management's answers. In a review, the accountant is not required to, unless the answer leaves open whether the statements may be materially misstated.
+- To write it down, with no further thought about whether it fits
+  > An answer that makes no sense is no evidence. The accountant considers whether it is reasonable and whether it fits what else the review has shown.
+- [o] To consider whether it is reasonable and fits the other results
+  > AR-C 90 does not require corroboration, but the accountant considers whether the answer is reasonable and consistent with the other procedures and with knowledge of the business.
+- To disregard it until the representation letter confirms it
+  > The representation letter puts management's main answers in writing at the end. The accountant uses the answers during the review, to decide what else to ask or do.
+
+A review sits between two extremes. The accountant is not required to corroborate management's answers with other evidence, as an auditor would, but does not simply accept them either. The accountant considers whether each answer is reasonable, and whether it is consistent with the results of the other procedures and with what the accountant knows about the business. A new supplier could well explain lower warranty costs at Panda. If the accountant knew that the supplier had not changed, or that returns had risen, the answer would not fit, and more questions or other procedures would follow.
+
+</MultipleChoice>
+
+#### Expectations Come First {/* #expectations-come-first */}
+
+An analytical procedure in a review compares a recorded amount with a number the accountant has worked out. It is not a glance at whether an amount seems about right. The accountant decides whether the procedure suits the item, considers how reliable the data behind the expectation is, develops an expectation precise enough to show a misstatement that could be material, and sets the difference that is acceptable without further investigation. Then the accountant compares. The expectation may be less precise than it would be in an audit.
+
+AR-C 90 names four comparisons to include: the statements with those of the prior period; plausible relationships, including relationships with nonfinancial information, such as payroll with the number of employees; recorded amounts or ratios with the accountant's own expectations; and revenue broken down, for example by month or by product line.
+
+**Example (continued):** Birch & Burrow decides that it will accept a difference of up to \$3,000, works out three expectations, and only then opens Koala Tennis's books:
+
+| Item | How the expectation is worked out | Expected | Books | Difference |
+|---|---|---:|---:|---:|
+| Lesson revenue | 400 students × \$100 × 12 months | \$480,000 | \$540,000 | \$60,000 |
+| Coaches' pay | 6 coaches × \$42,000 | 252,000 | 250,000 | (2,000) |
+| Depreciation | \$300,000 of equipment ÷ 10 years | 30,000 | 30,000 | 0 |
+
+The last two need nothing more. Lesson revenue does.
+
+The expectations go into the review documentation, and firms do forget them. In late 2022, the [Minnesota Society of CPAs](https://mncpa.org/resources/publications/footnote/december-2022-january-2023/latest-peer-reviews-show-continued-improvement) listed what its peer reviewers, the CPAs who check other firms' work, commonly find wrong. One item was "Failure to document analytical procedures, including expectations, in review engagements." Another was missing representation letters.
+
+<MultipleChoice id="MCQ-AUD-01932">
+
+In a review of Bear Co., a nonissuer, the accountant read Bear's Year 2 expenses beside those of Year 1 and noted that they "look about right." Which of the following should the accountant have done before comparing the amounts?
+
+- Tested Bear's controls over the recording of expenses
+  > Tests of controls belong to an audit. A review does not call for an understanding of internal control, let alone for testing it.
+- Examined a sample of the invoices that support the expenses
+  > Examining source documents is a test of details. A review calls for it only when something looks wrong and other answers do not settle it.
+- Obtained a written representation that the expenses are complete
+  > Written representations come at the end of a review and confirm management's answers. They do not turn a glance at two columns into an analytical procedure.
+- [o] Developed expectations and set an acceptable difference
+  > An analytical procedure compares a recorded amount with an expectation. Without one, and without a limit for the difference, nothing says which amounts need investigation.
+
+In a review, the accountant decides whether an analytical procedure suits the item, considers whether the data behind the expectation is reliable, develops an expectation precise enough to show a possible material misstatement, and sets the difference that is acceptable without further investigation. Only then does the accountant compare. Last year's expenses can be the start of an expectation for Bear, adjusted for what changed, such as a rent increase or new employees. "Look about right" gives no expected amount and no limit, so the accountant cannot say what was tested or why nothing was followed up.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01933">
+
+In a review of Grizzly Inc., a nonissuer that runs a gym, the accountant accepts differences of up to \$10,000 from expectations without further investigation. Based on the following Year 2 data, which recorded amount should the accountant investigate?
+
+| Account | Facts for the whole year | Recorded |
+|---|---|---:|
+| Membership fees | 500 members at \$60 a month | \$384,000 |
+| Wages | 12 employees at an average of \$45,000 | 548,000 |
+| Interest expense | 6% on a loan of \$800,000 | 41,000 |
+| Rent expense | \$15,000 a month | 180,000 |
+
+- [o] Membership fees
+  > The expectation is 500 × \$60 × 12 = \$360,000. Recorded fees are \$24,000 higher, which is more than the \$10,000 that the accountant accepts.
+- Wages
+  > The expectation is 12 × \$45,000 = \$540,000, and the difference is \$8,000, within the limit. Wages are the largest amount, but it is the difference that decides.
+- Interest expense
+  > The expectation is \$800,000 × 6% = \$48,000, and the difference is \$7,000, within the limit. It is the largest difference as a percentage, but the limit is an amount.
+- Rent expense
+  > The expectation is \$15,000 × 12 = \$180,000, the same as the recorded amount. A recorded amount that meets the expectation needs nothing more.
+
+The accountant works out what each amount should be from facts such as the number of members or the interest rate, and compares it with the recorded amount. Membership fees are expected to be \$360,000 and are recorded at \$384,000, a difference of \$24,000. Wages differ by \$8,000 (\$548,000 and \$540,000), interest by \$7,000 (\$41,000 and \$48,000), and rent not at all. Only the difference in fees is above \$10,000, so the accountant asks management about it and performs other procedures if the answer is not enough.
+
+</MultipleChoice>
+
+#### When Something Looks Wrong {/* #when-something-looks-wrong */}
+
+When an amount differs from the expectation by more than the acceptable difference, the accountant **asks management** why, and **performs other procedures** if the answer is not enough. The same goes for anything else that suggests the statements may be materially misstated. The accountant then performs additional procedures until it is possible to conclude either that a material misstatement is not likely, or that there is one.
+
+These additional procedures may be more questions or closer comparisons. They may also be a test of details, or even a confirmation from an outside party, which a review does not otherwise call for. Doing one does not turn the review into an audit: the assurance is still limited. If the accountant cannot reach either conclusion, there is not enough evidence for a report, and the accountant **withdraws**.
+
+```drawing
+# When does the accountant stop asking?
+text: Two questions about an amount that looks wrong. After asking management, does the accountant know enough to say whether there is a material misstatement? If so, the review goes on. If not, the accountant does more, such as closer comparisons, a test of details, or even a confirmation. Is that enough? If so, the review goes on. If not, the accountant withdraws.
+slide: aud/15.2/gap/6
+fork
+- Is it clear after asking management? | Yes > Go on with the review
+- And after more work, such as // a test of details? | Yes > Go on with the review
+- (end) __=yellow Withdraw__
+```
+
+**Example (continued):** Koala Tennis's lesson revenue is \$60,000 higher than expected.
+
+```drawing
+# The whole $60,000 is in one month
+text: Koala Tennis's lesson revenue by month in Year 2. October and November show $40,000 each, like every month before them. December shows $100,000, which is $60,000 more.
+slide: aud/15.2/gap
+columns h=360 $
+- October | 40,000
+- November | 40,000
+- green December | 100,000
+text Every month from January to November __is the same__
+```
+
+- **The comparison by month.** Every month from January to November shows \$40,000. December shows \$100,000.
+- **The inquiry.** The owner says that parents bought lessons as holiday gifts. That is reasonable, and the head coach remembers it too. But it raises another question: when will those lessons be given?
+- **The additional procedure.** Birch & Burrow asks for the list of the gift sales and looks at the dates of the lessons. All of them are in Year 3: \$30,000 in January, \$20,000 in February, and \$10,000 in March, which adds up to the whole \$60,000.
+- **The correction.** The money is not Year 2 revenue. Koala Tennis owes the lessons, so it records a liability.
+
+```journal
+Dr. Lesson Revenue[r] 60,000
+Cr. Unearned Lesson Revenue[l] 60,000
+```
+
+Lesson revenue is now **\$480,000**, as expected, and the profit is \$80,000 rather than \$140,000. The owner's answer was true, and the books were still wrong: a true answer can point straight at the mistake.
+
+A review is not designed to find fraud either, but an accountant who comes to suspect it cannot keep quiet. The accountant tells senior management, at a level above the people involved if possible, or those charged with governance, and asks for management's assessment of the effect on the statements. When senior management is involved, or the fraud results in a material misstatement, the accountant goes directly to those charged with governance. The same holds for a suspected violation of laws or regulations that matters to the statements.
+
+What silence can cost shows in a case from before there were review standards. In the 1960s, the owners of an apartment building in New York paid an accounting firm \$600 a year, while the building's manager was taking their money. The firm said that it had been hired only to write up the books. In 1971, [a New York court](https://case-law.vlex.com/vid/1136-tenants-corp-v-884428350) found that the firm had been hired to do an audit, and had done it badly. But the court added that even if the job had been only to write up the books, the firm "had a duty to at least inform plaintiff of this": one of its own worksheets listed more than \$44,000 of missing invoices. With interest, the judgment came to [\$237,278.83](https://static.case.law/ad2d/36/html/0804-02.html). The profession's [first standard](https://www.journalofaccountancy.com/issues/2010/may/20102466.html) for compilations and reviews followed in December 1978.
+
+<MultipleChoice id="MCQ-AUD-01934">
+
+In a review of Kodiak Corp., a nonissuer, December sales are three times those of a normal month. The sales manager says that a new customer placed large orders, but the customer list shows no new customer. What should the accountant do next?
+
+- Accept the answer, since inquiries need no corroboration
+  > The accountant need not corroborate every answer, but must consider whether it is consistent with other information. This one conflicts with the customer list.
+- Withdraw, since a wrong answer ends the review at once
+  > The accountant withdraws only when more work cannot show whether the statements are materially misstated. That work has not been done yet.
+- Qualify the conclusion for the unexplained December sales
+  > A qualified conclusion is for a known material misstatement that management will not correct. The accountant does not know yet whether the sales are misstated.
+- [o] Perform additional procedures on the December sales
+  > When an answer does not settle a matter, the accountant does more, such as asking others, looking at the December invoices, or even confirming a large sale.
+
+When something suggests that the statements may be materially misstated, the accountant asks management. If the answer is not enough, the accountant performs additional procedures until it is possible to conclude either that a material misstatement is not likely or that there is one. The procedures may include a test of details or a confirmation, which a review does not otherwise call for, and the engagement is still a review with limited assurance. For Kodiak, the accountant could look at the December invoices and shipping records. If the sales turn out to be misstated, management is asked to correct them. If the accountant could reach neither conclusion, there would be no report, and the accountant would withdraw.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01935">
+
+During a review of Polar Inc., a nonissuer whose board is independent of management, the accountant comes to suspect that the chief executive officer has recorded false sales. Whom should the accountant inform?
+
+- The chief executive officer, who can explain the sales
+  > The accountant does not take the matter to the person suspected. Someone above that person has to hear it.
+- The controller, who keeps the sales records at Polar
+  > The controller reports to the chief executive officer and cannot act on the matter. A suspicion goes to a level above the people involved.
+- [o] The board of directors, which oversees management
+  > When senior management is involved, the accountant goes directly to those charged with governance, here the board, and asks about the effect on the statements.
+- No one, since a review is not designed to find fraud
+  > A review is not designed to find fraud, but an accountant who comes to suspect it may not stay silent. The duty comes from what the accountant has learned.
+
+When an accountant comes to suspect fraud in a review, the accountant tells senior management, at a level above the people involved if possible, or those charged with governance, and asks for an assessment of the effect on the statements. When senior management itself is involved, or the fraud results in a material misstatement, the accountant goes directly to those charged with governance. At Polar, nobody in management is above the chief executive officer, and the board is independent of management, so the accountant informs the board.
 
 </MultipleChoice>
 
@@ -327,6 +566,78 @@ An accountant reviewing Kodiak Corp.'s December 31, Year 2, financial statements
   > This is the date the report is delivered, not the date of the report. The representation letter matches the report date.
 
 AR-C 90 requires the accountant to request written representations for all statements and periods covered by the review report, dated as of the date of the review report. The accountant's report is dated March 9, Year 3, so the letter is dated March 9, Year 3. That way management's representations, including those about subsequent events, run through the same date as the accountant's conclusion. The balance sheet date, the date the trial balance arrived, and the date the report is delivered all miss that match.
+
+</MultipleChoice>
+
+#### Finishing the Review {/* #finishing-the-review */}
+
+Near the end, the accountant reads the financial statements and considers whether anything that came up in the review suggests that they do not conform to the framework. What is left is mostly the small mistakes.
+
+A client may leave a misstatement uncorrected when it is immaterial. The accountant keeps a list, and in forming the conclusion considers the uncorrected misstatements together, along with those left over from the previous year. The list also goes to management: in the representation letter, management states whether it believes that the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, and a **summary of them is included in the letter or attached to it**.
+
+**Example:** While Birch & Burrow CPAs reviews Koala Tennis's Year 2 statements, the bookkeeper remembers that December's electricity bill of \$1,500 was never recorded. Materiality is \$4,000, and there are no other misstatements. The owner does not want to change the books for \$1,500, so the bill goes on a list that is attached to the representation letter.
+
+If management does not provide the letter, or the accountant doubts management's integrity so much that its representations may not be reliable, the accountant first discusses the matter with management and, as appropriate, with those charged with governance. If that does not settle it, the accountant **withdraws** from the engagement.
+
+<MultipleChoice id="MCQ-AUD-01936">
+
+In a review of Panda Industries, a nonissuer, materiality is \$20,000. Management will not correct three misstatements, which overstate profit by \$9,000, \$8,000, and \$6,000. None of the effects is pervasive. Which of the following conclusions should the accountant express?
+
+- An unmodified conclusion, because each misstatement is immaterial
+  > Each is below \$20,000, but the accountant considers uncorrected misstatements together. They add up to \$23,000 in the same direction.
+- [o] A qualified conclusion, because they are material together
+  > The three overstate profit by \$23,000 in total, which is above materiality of \$20,000. The effects are not pervasive, so the conclusion is qualified, not adverse.
+- An unmodified conclusion, with a paragraph listing the misstatements
+  > A paragraph cannot take the place of a modified conclusion in a review. That is how a compilation report, which has no conclusion, discloses a departure.
+- An adverse conclusion, because management refused to correct them
+  > The refusal leads to a modified conclusion, but how it is modified depends on the effects. An adverse conclusion is for effects that are both material and pervasive.
+
+A client may leave a misstatement uncorrected when it is immaterial, but the accountant evaluates the uncorrected misstatements both one by one and together. Panda's three all overstate profit: \$9,000 + \$8,000 + \$6,000 = \$23,000, which exceeds materiality of \$20,000. The statements are therefore materially misstated, and management will not correct them. In a review, that leads to a qualified conclusion when the effects are not pervasive. Had management corrected only the \$6,000 item, \$17,000 would have been left, and the conclusion could have been unmodified.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01937">
+
+In a review of Bear Co., a nonissuer, management declines to correct small misstatements in accrued wages and prepaid insurance. The accountant agrees that they are immaterial, alone and together. In which of the following should they be summarized?
+
+- [o] The representation letter, or an attachment to it
+  > Management states in the letter whether it believes that the effects of the uncorrected misstatements are immaterial, and a summary of them is included in the letter or attached to it.
+- An emphasis-of-matter paragraph in the review report
+  > Such a paragraph points users to a matter that is properly presented or disclosed in the statements. Immaterial misstatements do not appear in the report.
+- The notes to Bear's financial statements
+  > The notes give the disclosures that GAAP requires. A list of immaterial misstatements is a matter between the accountant and management, not one for users.
+- The engagement letter for the review
+  > The engagement letter sets the terms at the start, before any misstatement is found. The summary belongs to the letter that management signs at the end.
+
+The accountant keeps a list of the misstatements found, and management may leave immaterial ones uncorrected. Because management is responsible for the statements, it takes a position on them in writing: the representation letter says whether management believes that the effects of the uncorrected misstatements are immaterial, individually and in the aggregate. A summary of the items is included in the letter or attached to it, so it is clear what management is speaking about. Bear's two misstatements are immaterial, so the review report has nothing to say about them, and its conclusion can be unmodified.
+
+</MultipleChoice>
+
+#### What a Review Leaves Out {/* #what-a-review-leaves-out */}
+
+A review does not call for an understanding of internal control, an assessment of fraud risk, or tests of the accounting records by inspection, observation, confirmation, or examination of source documents. So it gives no assurance that the accountant would become aware of every significant matter that an audit would bring out. The difference is easiest to see in what each would notice at Koala Tennis:
+
+| What is wrong | Would a review notice it? |
+|---|---|
+| December includes \$60,000 of next year's lessons | Probably. The month stands out, and the owner can say why. |
+| Rent was recorded for 11 months, not 12 | Probably. The accountant knows what a year of rent should be. |
+| A coach gives lessons for cash and never tells the school | Probably not. No number looks odd, because the money was never recorded. |
+| Three ball machines on the books were stolen | Probably not. Nobody counts the machines. |
+
+<MultipleChoice id="MCQ-AUD-01938">
+
+Which of the following matters at Grizzly Inc., a nonissuer, would the inquiries and analytical procedures of a review be most likely to bring to the accountant's attention?
+
+- Cash sales that a clerk kept and never recorded
+  > The sales are in no record, so no recorded amount looks odd and management does not know of them. Neither a comparison nor a question points to them.
+- Tools on the books that an employee took home
+  > The balance sheet still shows the tools at the amount expected. Finding out that they are gone takes a physical inspection, which a review does not call for.
+- [o] Interest on a year-long loan recorded for nine months
+  > The accountant can work out a year of interest from the loan and its rate. The recorded amount is a quarter too low, and management can say why.
+- An invoice whose amount a clerk changed before it was paid
+  > A changed invoice is found by examining the source document or asking the supplier. A review does not normally examine invoices or confirm balances.
+
+A review rests mainly on inquiry and analytical procedures, so it is good at finding what makes a recorded amount look wrong to someone who knows the business. Three months of missing interest do that: the loan balance times the rate gives an expected amount, and the books fall short of it by a quarter. A review does not call for inspecting assets, observing, confirming, or examining source documents. So matters that leave the recorded amounts looking normal, such as unrecorded cash sales, stolen tools, or a changed invoice, may well stay hidden. That is why a review report gives only limited assurance.
 
 </MultipleChoice>
 
@@ -460,7 +771,7 @@ If the accountant becomes aware during a compilation or review that the statemen
 
 - In a **compilation**, the accountant discloses the departure in a separate paragraph of the compilation report.
 - In a **review**, the accountant modifies the conclusion: a **qualified** conclusion, or an **adverse** conclusion if the effects are both material and pervasive, with a paragraph explaining the basis.
-- In either engagement, if modifying the report would not adequately communicate the problem, the accountant **withdraws**.
+- In a compilation, if a separate paragraph would not adequately communicate the problem, the accountant **withdraws**. A review does not need that rule, because an adverse conclusion can say that the statements as a whole are wrong. Withdrawing is still allowed there, unless a law or regulation prohibits it.
 
 A review has no disclaimer. If the accountant cannot complete the review procedures (for example, because management will not answer key inquiries or refuses to sign the representation letter), the review is incomplete and **no review report is issued**.
 
@@ -490,7 +801,264 @@ During a review of the Year 2 financial statements of Panda Industries, a noniss
 - Express an adverse conclusion, with a paragraph describing the departure
   > An adverse conclusion is for a departure that is both material and pervasive. This one is confined to the equipment and expense accounts.
 
-AR-C 90 handles a known departure the way an audit does: describe it and modify the conclusion. A departure that is material but not pervasive leads to a qualified conclusion; one that is material and pervasive leads to an adverse conclusion. A compilation report has no conclusion, so a compilation discloses the departure in a separate paragraph instead. A review has no disclaimer: when the accountant cannot complete the procedures, no report is issued. If modifying the report would not adequately communicate the problem, the accountant withdraws.
+AR-C 90 handles a known departure the way an audit does: describe it and modify the conclusion. A departure that is material but not pervasive leads to a qualified conclusion; one that is material and pervasive leads to an adverse conclusion. A compilation report has no conclusion, so a compilation discloses the departure in a separate paragraph instead. A review has no disclaimer: when the accountant cannot complete the procedures, no report is issued.
+
+</MultipleChoice>
+
+### One Error Under Three Services {/* #one-error-under-three-services */}
+
+The same mistake, at a client that will not correct it, ends up in a different place under each service, because each service gives the reader something different.
+
+**Example:** Moon Bear Candles, a nonissuer, has a machine that melts wax. In October, Year 2, the machine cracked. It cannot be repaired, nobody would pay anything for it, and it was not insured, but it is still on the December 31, Year 2, balance sheet at \$90,000. The owner will not write it off, because the bank will see the statements. Without the machine, and ignoring taxes:
+
+| | In the books | Corrected |
+|---|---:|---:|
+| Equipment, net | \$250,000 | \$160,000 |
+| Total assets | 500,000 | 410,000 |
+| Stockholders' equity | 240,000 | 150,000 |
+| Net income | 150,000 | 60,000 |
+
+The first step is the same everywhere: the accountant explains the correction and asks the owner to make it.
+
+```journal
+Dr. Loss on Equipment[lo] 90,000
+Cr. Equipment (net)[a] 90,000
+```
+
+When the owner says no, the reader has to find out from the accountant:
+
+- **Preparation.** There is no report to say it in, so the departure is disclosed **in the statements themselves**, on their face or in a note. If that is not possible, the accountant withdraws.
+- **Compilation.** The report gains **a separate paragraph**. It says what GAAP requires, what Moon Bear Candles did, and that following GAAP would have decreased equipment, stockholders' equity, and net income by \$90,000. A banker who reads it can take \$90,000 off the \$150,000 of net income. The rest of the report stays as it was. A compilation report has no conclusion to change, so it is never "qualified."
+- **Review.** A review report does have a conclusion, so **the conclusion changes**. A Basis for Qualified Conclusion paragraph, directly before the conclusion, gives the same facts and the same \$90,000. The conclusion then begins, "Based on our review, except for the effects of the matter described in the Basis for Qualified Conclusion paragraph, we are not aware of any material modifications..." If the effects were pervasive as well as material, the conclusion would be adverse.
+
+A note that admits the mistake does not repair the statements. In the AICPA's own sample of a qualified conclusion, the company's notes disclose the departure, and the conclusion is qualified all the same.
+
+<MultipleChoice id="MCQ-AUD-01939">
+
+Grizzly Inc., a nonissuer, will not write off worthless inventory, a departure from GAAP that is material but not pervasive. In a preparation, a compilation, and a review, respectively, where would a reader learn of the departure?
+
+- A disclaimer; a qualified conclusion; an adverse conclusion
+  > This gives each service the answer of a step above it. A disclaimer in a preparation says only that no assurance is provided, and a compilation has no conclusion to qualify.
+- The statements; a qualified conclusion; a qualified conclusion
+  > The first and the last are right. A compilation report expresses no conclusion, so a separate paragraph discloses the departure.
+- The engagement letter; a separate report paragraph; a separate report paragraph
+  > Readers of the statements never see the engagement letter. A review report has a conclusion, so a separate paragraph alone, with the conclusion unchanged, is not enough.
+- [o] The statements; a separate report paragraph; a qualified conclusion
+  > A preparation has no report, so the statements disclose it. A compilation report adds a separate paragraph. A review report changes its conclusion.
+
+In all three services, the accountant first asks management to correct the departure. When management refuses, the place where a reader learns of it follows from what the accountant issues. A preparation has no report, so the departure is disclosed in the statements themselves, on their face or in a note. A compilation has a report but no conclusion, so the report adds a separate paragraph. A review report has a conclusion, so the conclusion is modified, with the reason in a basis paragraph: qualified here, because the effects are material but not pervasive.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01940">
+
+In a review of Panda Industries, a nonissuer, receivables are shown with no allowance for credit losses, a departure from GAAP that is material but not pervasive. A note describes the departure and its effects. What conclusion should the review report express?
+
+- Unmodified, because the note discloses the departure
+  > Telling readers that a rule was not followed does not follow the rule. The receivables in the balance sheet are still overstated.
+- [o] Qualified, even though the note discloses the departure
+  > The statements still depart from GAAP by a material amount, so the conclusion is qualified. A note that admits a misstatement does not correct it.
+- Unmodified, with an emphasis-of-matter paragraph on the note
+  > An emphasis-of-matter paragraph is for a matter that is properly presented and disclosed. It cannot stand in for a qualified conclusion on a material departure.
+- Adverse, because management knows that the statements are wrong
+  > What management knows does not decide between qualified and adverse. An adverse conclusion needs effects that are pervasive as well as material.
+
+GAAP requires an allowance for expected credit losses, so receivables, equity, and profit in Panda's statements are misstated, and the effect is material. Disclosure repairs a departure only when what is missing is the disclosure itself. Here the recorded amounts are wrong, and they stay wrong whatever the note says. Management has not corrected them, and the effects are not pervasive, so the review report expresses a qualified conclusion, with a Basis for Qualified Conclusion paragraph that describes the departure and its effects.
+
+</MultipleChoice>
+
+### When Nobody Knows the Amount {/* #when-the-amount-of-a-departure-is-not-known */}
+
+The report gives the effects of a departure if management has determined them, or if the accountant knows them from the procedures already performed. If not, the accountant is **not required to work them out**. The report then says that management has not made that determination. The rule is the same in a compilation and in a review.
+
+Two small public bodies in Louisiana show both reports for the same departure. Neither had recorded its share of what its workers' pension plans still owe, and neither knew the amount. A water district's 2022 statements were compiled, and the [compilation report](https://app.lla.la.gov/publicreports.nsf/0/aed32ef4594f6a8a862589cd006f5500/$file/00001ed1.pdf) has one more paragraph, which ends: "Management has not determined the amount by which this departure would affect the assets, liabilities and expenditures of the business-type activities." The statements of the village of McNary for the year ended June 30, 2023, were reviewed, so the [review report](https://app.lla.state.la.us/PublicReports.nsf/0/168D633070A9768286258A6E004CD251/$FILE/0000332C.pdf) changes its conclusion: "Based on my review, except for the issue noted in the Basis for Qualified Conclusion paragraph, I am not aware of any material modifications that should be made to the accompanying financial statements ..."
+
+The departure can be a large one. A church in Louisiana had about \$13.5 million of property and equipment, 64% of its assets, and recorded no depreciation. Its [review report](https://app.lla.la.gov/publicreports.nsf/0/140a4f3ef64dfe94862588b0007abe11/$file/00027fcb.pdf) for 2021 says so, says that the effects "have not been determined," and has a qualified conclusion.
+
+<MultipleChoice id="MCQ-AUD-01941">
+
+In a review of Polar Inc., a nonissuer, management will not record a lease liability, a departure from GAAP that is material but not pervasive. Neither management nor the accountant knows the amount. Which of the following should the accountant do about the effects?
+
+- Issue no report, because the review cannot be completed
+  > A review is incomplete when the accountant lacks the evidence for a conclusion. Here the accountant knows that the statements depart from GAAP, which is enough for a qualified conclusion.
+- Estimate them for the Basis for Qualified Conclusion paragraph
+  > Working out the amount is management's task. The accountant gives the effects only when management has determined them or the accountant's procedures have already shown them.
+- [o] State in the report that management has not determined them
+  > When the effects are not known, the accountant is not required to determine them, and the report says that management has not made the determination.
+- Leave them out of the report without saying why
+  > A reader who is told of a departure will look for its size. The report has to say that management has not determined it.
+
+When a review report is modified for a departure from GAAP, the basis paragraph gives the effects on the statements if management has determined them or if the accountant knows them from the procedures performed. The accountant is not required to work them out. If they are not known, the paragraph says that management has not determined them. The same rule applies to the separate paragraph of a compilation report. So Polar's review report has a qualified conclusion, describes the missing lease liability, and says that management has not determined the effects.
+
+</MultipleChoice>
+
+### When Notes Are Left Out: All of Them, or One {/* #when-notes-are-left-out */}
+
+In a compilation, leaving out all the notes is easier to report than leaving out one.
+
+- **Substantially all of the disclosures are left out.** Management may choose this in a compilation. The report adds a separate paragraph with three statements: management has elected to omit substantially all the disclosures; if they were included, they might influence the user's conclusions about the company; and the statements are therefore not designed for those who are not informed about such matters. There is one limit: the accountant does not issue the report if, in the accountant's judgment, statements without the disclosures would be **misleading** to their users.
+- **One or more notes are left out, and the rest are there.** This is a departure like any other. The report names what is missing, and its effects if they are known. The reason is easy to see from the reader's chair. Someone who gets no notes knows that they are missing. Someone who gets nine notes has no way to know that there should be a tenth.
+
+```drawing
+# Notes are missing from a compilation
+text: Two questions about missing notes in a compilation. Did management leave out substantially all of them? If not, the missing note is a departure from GAAP, and gets a paragraph of its own. Would the statements be fair to the reader without them? If not, because they would mislead, there is no report. Otherwise the report adds the paragraph with three statements.
+fork
+- Are substantially all of them left out? | No > A paragraph names // the missing note
+- Can they go out without // misleading the reader? | No > __=yellow No report__
+- (end) One paragraph with three statements
+```
+
+In a review, missing disclosures are inadequate disclosure, so the **conclusion is modified**. The basis paragraph describes what was left out, and the accountant includes the missing information itself when that is practicable.
+
+**Example:** Moon Bear Candles writes off its machine, but leaves out the note that says it has pledged its inventory as collateral for a loan. In a compilation, the report gains a paragraph about the pledge. In a review, the conclusion is qualified if the omission is material but not pervasive, and the basis paragraph tells the reader about the pledge.
+
+<MultipleChoice id="MCQ-AUD-01942">
+
+In a compilation for Bear Co., a nonissuer, management includes every note that GAAP requires except the one about a pending lawsuit, which it refuses to add. Which of the following should the accountant do?
+
+- [o] Describe the missing disclosure in a separate paragraph
+  > One missing note is a departure from GAAP like any other. The compilation report describes it in a separate paragraph, because readers cannot tell that a note is missing.
+- Report that management omitted substantially all disclosures
+  > That paragraph is for statements that come with almost no disclosures. Bear's statements have all but one, so the paragraph would be untrue and would not name the lawsuit.
+- Say nothing, since management may omit notes in a compilation
+  > Management may elect to omit substantially all disclosures, and the report says so. It may not leave out a single note without a word in the report.
+- Express a qualified conclusion because of the missing note
+  > A qualified conclusion is how a review responds to inadequate disclosure. A compilation report expresses no conclusion.
+
+Leaving out one note is treated more strictly than leaving out all of them, because of what readers can see. Someone who receives statements without notes knows that they are missing. Someone who receives a full-looking set has no way to know that one has been left out. So in a compilation, one or more missing disclosures, with the rest included, are a departure from GAAP. The accountant asks management to add the note about the lawsuit. When management refuses, the report describes the missing disclosure in a separate paragraph, with its effects if they are known.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01943">
+
+Management of Grizzly Inc., a nonissuer, omits substantially all disclosures from compiled statements that will go to a buyer of the business, and will not add them. The accountant judges that the statements would mislead the buyer without them. What should the accountant do?
+
+- Issue the report with a paragraph on the omitted disclosures
+  > This is the usual report when management elects to omit substantially all disclosures. It is not available when the accountant judges that the statements would be misleading without them.
+- Issue the report with its use restricted to management
+  > The statements are meant for the buyer, so a restriction would not keep them from the person they would mislead. The accountant does not issue the report at all.
+- Issue the report with an adverse conclusion on the statements
+  > An adverse conclusion exists only in a review. A compilation report expresses no conclusion about the statements.
+- [o] Issue no compilation report on the statements
+  > The accountant may not issue a compilation report on statements that omit substantially all disclosures if, in the accountant's judgment, they would mislead their users.
+
+In a compilation, management may elect to omit substantially all the disclosures that GAAP requires. The report then says that management made that election, that the disclosures might influence users' conclusions if they were included, and that the statements are not designed for people who are not informed about such matters. There is one limit: the accountant does not issue the report if the statements would, in the accountant's judgment, be misleading to their users without the disclosures. The accountant has reached that judgment about Grizzly's statements and the buyer, so no report is issued unless management adds the disclosures.
+
+</MultipleChoice>
+
+### A Going Concern Note That Is Missing {/* #a-going-concern-note-that-is-missing */}
+
+A compilation has no going concern procedures, but the accountant may learn of a problem anyway. Suppose that Moon Bear Candles has to repay a \$200,000 loan on May 31, Year 3, and has no way to do it. GAAP statements assume that the company is a going concern, so statements that say nothing about this doubt may be misleading. What happens next depends on the notes:
+
+- **A compilation with notes.** The accountant may suggest that management add the disclosure. If management refuses, the missing note is a departure, and gets its paragraph.
+- **A compilation without notes.** When substantially all the disclosures are left out, this one is not required either. But the limit above still holds: if the statements would mislead their users, there is no report.
+- **A review.** Management's evaluation, its plans, and the note are all part of the review (see [Going Concern in a Review](#going-concern-in-a-review)), and an inadequate note leads to a qualified or adverse conclusion.
+
+<MultipleChoice id="MCQ-AUD-01944">
+
+Management of Polar Inc., a nonissuer, elects to omit substantially all disclosures from compiled statements. The accountant learns of substantial doubt about Polar's ability to continue as a going concern but judges that the statements would not mislead their users. How should the accountant report?
+
+- With a separate paragraph on the going concern note that is missing
+  > This would be right if the statements had the other notes. When substantially all disclosures are omitted, the going concern disclosure is not required either.
+- [o] With the paragraph on management's election to omit disclosures
+  > The going concern note is one of the disclosures that management elected to omit. The statements would not mislead their users, so the usual paragraph is enough.
+- With a going concern section and an unmodified conclusion
+  > That is a review report on statements whose notes disclose the doubt adequately. A compilation report has no conclusion, and Polar's statements have no notes.
+- With no report, because a going concern problem has come up
+  > The accountant holds back the report only when the statements would mislead their users. Learning of a going concern problem does not by itself lead to that judgment.
+
+A compilation has no going concern procedures, but an accountant who learns of substantial doubt considers what it means for the statements. If the statements included the other notes, the missing one would be a departure from GAAP with a paragraph of its own. When management elects to omit substantially all disclosures, the going concern disclosure is not required either, and the report has the paragraph on that election. The limit is that the statements must not mislead their users. The accountant has judged that Polar's do not. If they did, no report would be issued.
+
+</MultipleChoice>
+
+### Why There Is No Adverse Opinion {/* #why-there-is-no-adverse-opinion */}
+
+If the statements are plainly wrong, can the accountant simply say that they are wrong? It depends on the service.
+
+- **In a compilation, no.** The report may describe each departure, but it may not say that the statements as a whole are not in accordance with GAAP. AR-C 80 explains why: that would amount to an **adverse opinion**, and an opinion can be expressed only in an audit.
+- **In a review, yes, as a conclusion.** An **adverse conclusion** says that, based on the review, "the financial statements are not in accordance with" the framework. It is still not an opinion, because a review gives only limited assurance.
+
+**Example:** At Moon Bear Candles, the broken machine is one problem in one place. Suppose instead that the inventory of candles was never counted, no depreciation was recorded, and a large loan is missing from the books, and the owner will not correct any of it. Those effects are pervasive. In a review, the conclusion is adverse. In a compilation, the accountant may not write that the statements as a whole are wrong, and has to consider whether separate paragraphs would be enough. If they would not, the accountant withdraws.
+
+The adverse conclusion is fairly new. Before SSARS 25, which took effect for periods ending on or after December 15, 2021, an accountant who reviewed statements that were wrong as a whole was not allowed to say so either, and could withdraw. The AICPA's committee [decided](https://assets.ctfassets.net/rb9cdnjh59cm/37wTF1wRjO6Gg0XZmCAfg5/3eb4c95d450c4c45a693b25690e10ab5/ssars-25-at-a-glance.pdf) that this rule was not in the public interest: when an accountant withdraws, the people who use the statements may never learn what was wrong with them.
+
+```drawing
+# When a review can say that the statements are wrong
+text: A timeline. Before SSARS 25, an accountant could not say in a review that the statements were not in accordance with GAAP, and could withdraw. For periods ending on or after December 15, 2021, the accountant gives an adverse conclusion.
+slide: aud/15.4/adv/2
+timeline 0..10 pad=0
+- span gray 0..5 Before
+- span green 5..10 Now
+- 5 w=560 Periods ending December 15, 2021, or later ;; SSARS 25
+list
+- (x) Before: not allowed to say so, but could withdraw
+- (v) Now: __an adverse conclusion__
+```
+
+<MultipleChoice id="MCQ-AUD-01945">
+
+In a review of Kodiak Corp., a nonissuer, sales are recorded when cash arrives, leases are left off the balance sheet, and no bad debts are recognized. The effects are material and pervasive, and management corrects nothing. If the accountant reports, what should the report express?
+
+- An adverse opinion
+  > An opinion, adverse or not, can be expressed only in an audit. A review gives limited assurance and ends in a conclusion.
+- A disclaimer of conclusion
+  > A review has no disclaimer. A disclaimer would also be for missing evidence, and here the accountant knows what is wrong.
+- [o] An adverse conclusion
+  > An adverse conclusion says that, based on the review, the statements are not in accordance with GAAP. It is for effects that are both material and pervasive.
+- A qualified conclusion
+  > A qualified conclusion says that the statements are acceptable except for a matter. It is for effects that are material but not pervasive.
+
+When management will not correct a material misstatement, a review report modifies its conclusion. If the effects are material but not pervasive, the conclusion is qualified. If they are pervasive too, it is adverse and says that the statements are not in accordance with GAAP. Kodiak's departures reach revenue, receivables, assets, and liabilities, so the statements as a whole are wrong. The accountant may also withdraw, unless a law or regulation prohibits it, but does not have to, because the adverse conclusion says what users need to know. In a compilation, a report could not say it: calling the statements as a whole wrong would amount to an adverse opinion.
+
+</MultipleChoice>
+
+### When the Accountant Withdraws {/* #when-the-accountant-withdraws */}
+
+In a **compilation**, the accountant should withdraw, and tell management why, when:
+
+1. management does not provide the records, explanations, or other information needed to finish;
+2. management will not correct a departure or disclose it, and the accountant decides not to disclose it in the report; or
+3. a paragraph in the report would not be enough to show what is wrong with the statements as a whole. The accountant then provides **no further services on those statements**.
+
+In a **review**, the accountant should withdraw when:
+
+1. there is not enough evidence to form a conclusion, and no way to get it;
+2. management does not provide the representation letter, or its representations may not be reliable; or
+3. the accountant's independence turns out to be impaired. (A compilation could go on, because its report can say so.)
+
+In a review, statements that are wrong as a whole do not force a withdrawal, because an adverse conclusion can say so. But once the accountant has determined that the statements are materially misstated, withdrawing is allowed, unless a law or regulation prohibits it. In either service, the accountant may want to talk to a lawyer first.
+
+<MultipleChoice id="MCQ-AUD-01946">
+
+In a compilation for Panda Industries, a nonissuer, management will not correct several departures from GAAP. The accountant concludes that separate paragraphs would not show what is wrong with the statements as a whole. Which of the following should the accountant do?
+
+- Express an adverse conclusion on the statements as a whole
+  > An adverse conclusion is available only in a review. A compilation report may describe departures but may not say that the statements as a whole are wrong.
+- Issue the report with a stronger disclaimer of assurance
+  > The report already says that no assurance is provided. Saying it more strongly would not tell readers what is wrong with the statements.
+- Withdraw, and prepare the same financial statements without a report
+  > Moving down to a preparation would put the same misleading statements in readers' hands. After withdrawing, the accountant provides no further services on them.
+- [o] Withdraw, and provide no further services on the statements
+  > When a separate paragraph would not adequately show the problem, the accountant withdraws from the compilation and provides no further services on those statements.
+
+A compilation report discloses a departure that management will not correct in a separate paragraph. It may not go further and say that the statements as a whole are not in accordance with GAAP, because that would amount to an adverse opinion. So when paragraphs would not be enough, the accountant has no report that tells the truth about the statements. The accountant withdraws from Panda's compilation, tells management why, and provides no further services on those statements. In a review, the same facts would not force a withdrawal, because an adverse conclusion can say that the statements as a whole are wrong.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01947">
+
+Which of the following, if discussions with management do not resolve it, would require the accountant to withdraw from a review of the financial statements of Bear Co., a nonissuer?
+
+- [o] Written representations that may not be reliable
+  > A review rests on what management says. If its representations may not be reliable, there is not enough behind a conclusion, so the accountant withdraws.
+- Uncorrected misstatements that make the statements wrong as a whole
+  > An adverse conclusion can say that the statements as a whole are wrong. Withdrawing is allowed, unless a law or regulation prohibits it, but it is not required.
+- A refusal to add a note that GAAP requires
+  > A missing note is inadequate disclosure. It leads to a modified conclusion, with a basis paragraph that describes what was left out.
+- A refusal to correct a misstatement that is immaterial
+  > Management may leave an immaterial misstatement uncorrected. It goes on the summary that is included in the representation letter or attached to it.
+
+An accountant withdraws from a review when a report is not possible: when there is not enough evidence and no way to get it, when management does not provide the representation letter or its representations may not be reliable, or when the accountant's independence turns out to be impaired. A known misstatement is different, because the accountant can report it. A material one leads to a qualified conclusion, or to an adverse one if the effects are also pervasive. Withdrawing from Bear's review for that reason would be allowed, unless a law or regulation prohibits it, but not required.
 
 </MultipleChoice>
 

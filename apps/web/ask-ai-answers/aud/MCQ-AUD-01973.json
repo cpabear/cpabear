@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01973",
+  "hash": "251fb9d8b8d5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01973.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a sales clerk compares billed prices with customers' contracts, because it is the only control here that covers the price and takes its facts from outside the billing system.\n\n**The sales manager reads the system's daily report of unusual prices.** The control sounds aimed at the right risk. But the report is produced by the billing system, where many users can change prices without a review. A changed price may never appear on it, or may not look unusual. A control cannot make up for a weakness when it depends on the same weakness.\n\n**The treasurer matches customers' payments with the bank statement.** The bank is independent, which makes this control good evidence about one thing: that the recorded cash was received. It says nothing about what should have been charged. If a customer is billed too much and pays the bill, the two records agree perfectly.\n\n**A sales clerk compares billed prices with customers' contracts.** This is the answer. The contracts are documents that customers agreed to, and the users who can change the price file cannot change them. The comparison would show any invoice whose price differs from the agreed one.\n\n**The billing system recomputes each invoice from its price file.** This proves that the arithmetic follows the price file. When the price file itself is wrong, every recomputation agrees with it. The control also runs inside the affected system, so it is in doubt too.\n\nBefore relying on the clerk's comparison, the auditor would evaluate its design, see that it is in place, and test whether it worked.",
+      "followups": [
+        "How would the auditor test the clerk's comparison?",
+        "What if no other control covers billed prices?",
+        "Which risk does matching the bank statement address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01973.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes another control a good substitute when a general IT control does not work.\n\nA failed general IT control does not always force the auditor into more substantive testing. Something else may already cover the risk. It may be a second general IT control, such as an independent review of every change that was made, or a control outside IT, performed by people in the business.\n\nTwo questions sort the useful ones from the rest:\n\n1. **Where does the control get its facts?** If they come from the affected system, the control shares the weakness, however careful the person is. Useful facts come from an outside party, from a signed document, or from a separate system that the weakness does not touch.\n2. **Which risk does the control cover?** An independent source is not enough. A match with the bank covers whether cash arrived. It cannot show whether the customer was charged the right amount.\n\nA control has to pass both. Then the auditor treats it like any control that it relies on: evaluate the design, determine that it has been implemented, and test whether it worked during the period.\n\nAt Polar, the risk is a wrong price. The unusual price report and the recomputation fail the first question, and the match with the bank fails the second. The comparison with contracts passes both, since the agreed prices exist on paper outside the system, and the price is exactly what is compared. See [Looking for Another Control](/textbook/aud/internal-control/information-technology-controls#looking-for-another-control).",
+      "followups": [
+        "What if the contracts were stored in the billing system?",
+        "Could a review of price changes also reduce this risk?",
+        "Does another control remove the deficiency itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01973.mcq-explain-choices": 1,
+    "MCQ-AUD-01973.mcq-concept": 1
+  }
+}

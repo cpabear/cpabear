@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02030",
+  "hash": "7b8256b86d08",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The restriction may name the state regulator to which the auditor is required to report. Outside the entity itself, governmental authorities of that kind are the only parties it can name.\n\n**Polar's bank, which wants to read the letter before it renews a loan.** The bank has a real interest, and Polar may be eager to help it. But an interest is not enough. A lender could read a letter about two deficiencies as assurance that everything else is in order, which the audit does not support.\n\n**A customer that relies on Polar's controls over the orders it places.** A customer that needs comfort about Polar's controls can ask for a separate engagement that reports on them. A letter that came out of an audit of the financial statements was not written for that purpose.\n\n**A company that is examining Polar's records before it buys the business.** A buyer would like a list of weaknesses. This letter lists only what the auditor happened to find, so a buyer might wrongly take it to be complete.\n\n**A state regulator to which the auditor is required to report.** This is the answer. The law puts the regulator in the picture, not the client's convenience. The same applies to a governmental authority that must be given the letter under a law or regulation.\n\nManagement, those charged with governance, and others within Polar are named in every such letter.",
+      "followups": [
+        "What if the bank receives a copy from Polar anyway?",
+        "Who within the organization may use the letter?",
+        "Is the restriction the same for an issuer's letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **restriction on use** in the letter about significant deficiencies and material weaknesses in a nonissuer's audit.\n\nThe auditor's report on the financial statements is written for anyone who may read the statements. The letter about control deficiencies is different. It is a by-product of the audit. It lists what the auditor noticed and not everything that is wrong, and it gives no assurance on internal control. People who know the entity can read it with those limits in mind. Outsiders may not.\n\nSo the letter carries an alert that it is intended solely for the information and use of:\n\n- management;\n- those charged with governance; and\n- others within the organization.\n\nOne kind of outsider may be added: a **governmental authority** to which the auditor is required to report, or to which a law or regulation requires the letter to be furnished. Entities that are audited under government rules often have one.\n\nThe list cannot be stretched by agreement. A lender, a customer, or a buyer cannot become an intended user because it asks, or because the client would like it to.\n\nFor Polar, only the regulator's role comes from a requirement to report. The others want the letter for their own decisions, which is exactly the use that the alert is meant to prevent. See [Marking Up a Draft Letter](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#marking-up-a-draft-letter).",
+      "followups": [
+        "What other parts must the letter include?",
+        "What kind of engagement would help a customer instead?",
+        "Does a letter reporting no material weaknesses carry the restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02030.mcq-explain-choices": 1,
+    "MCQ-AUD-02030.mcq-concept": 1
+  }
+}

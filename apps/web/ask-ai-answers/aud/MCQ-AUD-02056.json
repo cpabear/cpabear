@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02056",
+  "hash": "4bb4abb18b2b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Honeycomb should decline. Management itself blocks access, the limit would lead to a disclaimer, and no law requires the audit, so there is no reason to begin.\n\n**Accept the audit, and disclaim an opinion on the group statements.** This is what an auditor does when the law requires the entity to have an audit. Then someone has to do the engagement, and a disclaimer is the honest result. Here, Honeycomb would be taking a fee for an audit that it already knows cannot support an opinion.\n\n**Accept the audit, and qualify the opinion for the subsidiary.** A qualified opinion says that the statements are fine except for one matter that is material but not pervasive. The question says that this limit would lead to a disclaimer, so its possible effects are too wide for a qualification.\n\n**Accept the audit, and describe the limit in an other-matter paragraph.** An other-matter paragraph tells readers something useful about the audit. It is never a substitute for evidence. An opinion on the group with nothing behind its largest subsidiary would have no basis, whatever the paragraph said.\n\n**Decline the audit, because management itself restricts the access.** This is the answer. A management that hides the largest part of the group before the audit has started is also telling the auditor something about itself.\n\nTwo facts in the question decide it. Who set the limit? Management did. And does a law require the audit? No. Change the first, and the auditor looks for another way to the evidence. Change the second, and it does what it can and disclaims.",
+      "followups": [
+        "What if the limit came up in the middle of the audit?",
+        "What access does management agree to in the engagement terms?",
+        "Could the audit go ahead if the subsidiary were small?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the group engagement partner does when group management restricts access before the audit begins.\n\nBefore accepting a group audit, the partner determines whether the group auditor can reasonably expect to get **sufficient appropriate audit evidence** for an opinion on the whole group. Management also has to agree to certain terms: access to the information it knows of that is relevant, any further information the team asks for, and unrestricted access to people within the group.\n\nIf management refuses, the response follows from two questions.\n\n| | No law requires the audit | The law requires the audit |\n|---|---|---|\n| **New engagement** | Do not accept it | Perform what is possible and disclaim |\n| **Continuing engagement** | Withdraw, where the law allows it | Perform what is possible and disclaim |\n\nThis applies when the limit comes from **group management** and would lead to a **disclaimer**. A smaller limit may leave room for an audit, and a limit from outside, such as a privacy law or an investee that the group does not control, is a different case: there, the partner looks for other evidence first.\n\nThe largest subsidiary is a big part of Grizzly's statements, and nobody at Honeycomb will be allowed to look at it. The expected result is a disclaimer, so the partner declines. An unwilling client is easier to turn down before the engagement than to leave during it. See [Accepting the Group Audit](/textbook/aud/audit-evidence-and-procedures/group-audits#accepting-the-group-audit).",
+      "followups": [
+        "Why does it matter who imposes the restriction?",
+        "What does a disclaimer of opinion tell readers?",
+        "May Honeycomb tell the next auditor why it declined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02056.mcq-explain-choices": 1,
+    "MCQ-AUD-02056.mcq-concept": 1
+  }
+}

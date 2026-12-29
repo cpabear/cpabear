@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02096",
+  "hash": "11413c9dac60",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group opinion may be unmodified, because $300,000 is immaterial to a group whose materiality is $4,000,000. A qualification travels up to the group only if the matter is material there.\n\n**It must be qualified, because the report it refers to is qualified.** This treats the group report as a copy of the other one. Birch & Burrow judged the misstatement against the subsidiary's own, smaller statements. The group auditor judges it against Cub's.\n\n**It must be qualified, because a reference divides responsibility.** A sentence that says another auditor audited part of the group can alarm readers, but it is not a modification. It divides responsibility and tells the reader how large that part is.\n\n**It may be unmodified, because the amount is immaterial to the group.** This is the answer. The misstatement is 7.5% of group materiality, and there are no others to add to it.\n\n**It must be disclaimed, because the group auditor did not do the audit.** When a report makes reference, the opinion on that part of the group rests on the referred-to auditor's report. That is the evidence. A disclaimer is for a case in which evidence is missing.\n\nThe group auditor does have to think about it. It reads the subsidiary's statements and the report, finds the qualification, asks what it means for the group, and adds the $300,000 to any other uncorrected misstatements. With $3,800,000 of others, the answer would have been different.",
+      "followups": [
+        "What if the qualification had been about missing evidence?",
+        "Does the group report mention the qualification?",
+        "What if management corrects the subsidiary's misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a referred-to auditor's report is not clean.\n\nBefore it finishes, the group auditor reads the component's statements and the firm's report. The report may contain a modified opinion, an emphasis-of-matter or other-matter paragraph, or a section on going concern. For each of these, the group auditor decides what it means for the **group** report. Nothing carries over automatically, and nothing may be ignored.\n\nFor a misstatement, the question is one of size and nature **at the level of the group**:\n\n- **Material to the subsidiary, immaterial to the group:** the group opinion can stay unmodified.\n- **Material to the group as well,** alone or together with others: the group opinion is modified unless management corrects it.\n\nA subsidiary's materiality is based on its own numbers, so it is usually far below the group's. That is why both reports can be right at the same time. Birch & Burrow says that the subsidiary's statements contain a material misstatement. Cub's auditor says that the group's do not.\n\nOne thing does appear in the group report in any case. Because the group auditor makes reference, the report says that another auditor audited part of the group and gives the size of that part. That has nothing to do with the qualification. It would be there with a clean report too. See [Making Reference: The Conditions in Full](/textbook/aud/audit-evidence-and-procedures/group-audits#making-reference-conditions-in-full).",
+      "followups": [
+        "What if the subsidiary's report has a going concern section?",
+        "Could a small misstatement matter to the group by its nature?",
+        "Would the answer change if Birch & Burrow were a component auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02096.mcq-explain-choices": 1,
+    "MCQ-AUD-02096.mcq-concept": 1
+  }
+}

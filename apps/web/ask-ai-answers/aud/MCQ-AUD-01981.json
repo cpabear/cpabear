@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01981",
+  "hash": "41908374e718",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01981.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a comparison of the payments applied with the bank's deposits. Electronic transfers take the money out of employees' hands, but employees still decide which customer gets the credit.\n\n**Two employees working together whenever the mail is opened.** This prevents a check from being taken before it is listed. It was a sensible control while checks came by mail. Now no payment is in the envelopes, so there is nothing at that point to steal.\n\n**A comparison of the payments applied with the bank's deposits.** This is the answer. The bank's record shows every transfer that came in. If the payments applied add up to less, a customer has paid and has not been credited. If they add up to more, a customer has been credited with money that never arrived.\n\n**A restrictive endorsement on each payment as soon as it arrives.** The words \"for deposit only\" protect a paper check by telling the bank that takes it what to do with the money. A transfer is not a paper that can be stolen, so there is nothing to endorse.\n\n**A remittance list prepared before the payments go to the cashier.** The list matters when employees are about to handle checks, because it records them before they can disappear. Transfers never go to the cashier, and the bank's own record already lists each one.\n\nThe question separates two halves of the process. The controls over custody fall away when custody leaves the company. The controls over recording do not.",
+      "followups": [
+        "What other work remains after payments become electronic?",
+        "Does a lockbox leave the same work behind?",
+        "Who should make the comparison with the bank's deposits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01981.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which controls follow the cash and which follow the records.\n\nA customer's payment has to be received, deposited, and credited to the right account. The first two steps are custody, and the third is recordkeeping. When checks come to the office, the company needs controls over both: two people at the mail, an endorsement, and a list to protect the checks, and then comparisons, a bank reconciliation, and statements to protect the records.\n\nA lockbox, or payment by electronic transfer, hands custody to a bank. No employee touches the money, so an employee cannot divert a check on its way to the bank. That is a large gain, because cash is the asset most easily stolen.\n\nThe recordkeeping stays, and so do its risks. A payment can be applied to the wrong customer or left in an unapplied account that nobody clears. An employee can credit a friend who paid nothing. So someone still has to do four things:\n\n1. Apply each payment to the right customer.\n2. Compare the payments applied with the deposits on the bank's record.\n3. Reconcile the bank account.\n4. Send customers their statements, and take their questions outside receivables.\n\nAt Panda, three of the choices protect paper checks that no longer exist, and the comparison protects the records. See [Lockboxes and Electronic Payments](/textbook/aud/internal-control/controls-in-business-processes#lockboxes-and-electronic-payments).",
+      "followups": [
+        "What new risks do electronic payments bring?",
+        "What happens to payments with no invoice number?",
+        "Should the person applying payments also reconcile the bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01981.mcq-explain-choices": 1,
+    "MCQ-AUD-01981.mcq-concept": 1
+  }
+}

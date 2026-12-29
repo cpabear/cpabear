@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02107",
+  "hash": "886fdc2ac758",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may suggest a mix of stocks and bonds for Panda's goals. That is advice, and Panda still makes every decision. The other three hand over either the money or the decisions.\n\n**Hold the securities in the firm's own account for Panda.** This is custody. The firm would control $2,000,000 of its client's assets and would later have to confirm that they exist, with itself as the one to ask.\n\n**Suggest a mix of stocks and bonds for Panda's goals.** This is the answer. The firm takes the return that Panda wants and the risk that Panda can bear, and shows how a portfolio could be divided to fit them. Panda can accept the suggestion, change it, or ignore it.\n\n**Choose the securities and report each choice to Panda.** By the time Panda hears of a purchase, it has been made. A report after the fact gives information, not control.\n\n**Trade for Panda within limits that Panda sets once a year.** Limits such as \"no more than 60% in stocks\" still leave the firm to decide what to buy, when, and at what price. The AICPA Code also bars buying and selling for the client outright.\n\nThe firm may do one more thing that is not among the choices: report on how the portfolio performed. Measuring results, like suggesting a mix, leaves the client in charge of its own money.",
+      "followups": [
+        "What if Panda approves each trade in advance?",
+        "May the firm recommend a particular broker?",
+        "Does the size of the portfolio matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where investment advice ends and management begins. Under the AICPA Code, an auditor may advise an attest client about its investments but may not act on them.\n\n| Allowed | Impairs independence |\n|---|---|\n| Recommend how to divide the portfolio, given the client's goals for return and risk | Make the investment decisions |\n| Report on how the portfolio performed | Buy or sell for the client |\n| | Have custody of the client's assets |\n\nEverything in the right column is something that a company's own treasurer would do. Deciding how to use the company's cash and keeping its assets safe are management responsibilities. When the auditor takes them on, two threats appear. One is taking part in management. The other is self-review, because the investments will be on the balance sheet, and the firm would audit the results of its own choices.\n\nConsent does not move an item from the right column to the left. A client that signs a letter letting its auditor trade has agreed to the arrangement, and that agreement is the problem: it transfers the decision.\n\nFor Panda, the general requirements still apply to the allowed work. Someone with suitable skill has to understand the advice well enough to say yes or no to it.\n\nSee [Internal Audit, Finance, and Investment Advice](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#internal-audit-finance-and-investment-advice).",
+      "followups": [
+        "What may the firm do in a client's search for lenders?",
+        "Why is custody such a serious problem for an auditor?",
+        "Would these answers change for a tax-only client?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02107.mcq-explain-choices": 1,
+    "MCQ-AUD-02107.mcq-concept": 1
+  }
+}

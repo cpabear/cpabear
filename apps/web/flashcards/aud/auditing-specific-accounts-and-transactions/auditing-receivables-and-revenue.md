@@ -148,6 +148,87 @@ Testing a receivables aging schedule
 
 **Recalculate it**, and **vouch a sample of invoices** to confirm that each sits in the right age category.
 
+## overdue-shown-as-not-due
+title: Overdue invoice in a newer column
+section: testing-the-aging-schedule
+
+Overdue invoice listed as not due: aging total vs. allowance
+
+???
+
+**Total: unchanged**, so agreeing it to the ledger finds nothing.
+
+**Allowance: too low**, because the newest invoices carry the lowest loss rate.
+
+## two-parts-of-a-loss-rate
+title: Testing a credit loss rate
+section: testing-the-loss-rates
+
+Credit loss rate: two parts to test
+
+???
+
+1. **History:** what each age group failed to pay, recomputed from complete records of write-offs
+2. **Adjustment:** the change for current conditions and reasonable and supportable forecasts
+
+## conflicting-forecasts
+title: Forecasts that conflict
+section: testing-the-loss-rates
+
+Allowance assumes a downturn, sales budget assumes growth: acceptable?
+
+???
+
+**No**, unless management has a good reason. Assumptions should agree with each other and with those that the company uses elsewhere.
+
+The auditor also compares the forecast with information from outside the company.
+
+## bankrupt-customer-in-the-pool
+title: Bankrupt customer in the pool
+section: a-customer-that-no-longer-fits-the-pool
+
+Bankrupt customer owes \$100,000, in a 2% pool. Expected collection: 30%.
+
+Addition to the allowance?
+
+???
+
+**\$68,000** = \$70,000 - \$2,000.
+
+Take the balance out of the pool, and estimate its loss on its own. Leaving it in both places counts part of the loss twice.
+
+## failing-customer-with-nothing-late
+title: Customer in trouble, nothing late
+section: a-customer-that-no-longer-fits-the-pool
+
+Finding a failing customer before its invoices are late
+
+???
+
+Look at the **largest balances one by one, whatever their age**: credit files, the credit manager, the minutes, and public records and news of bankruptcies.
+
+## receivable-cleared-after-year-end
+title: Receivable cleared after year-end
+section: cash-collected-later-and-last-years-estimate
+
+Receivable cleared after year-end: proof that it was collected
+
+???
+
+The **bank statement**. The customer's account is not enough, because a credit memo also clears an invoice, and it is not a collection.
+
+## write-offs-above-last-years-allowance
+title: Write-offs above last year's estimate
+section: cash-collected-later-and-last-years-estimate
+
+Write-offs far above last year's allowance: proof of misstatement?
+
+???
+
+**No.** New facts may have come in after those statements were issued.
+
+But the method may be running low, which raises doubts about this year's rates.
+
 ## allowance-rollforward
 title: Credit loss expense from a rollforward
 section: rolling-the-allowance-forward
@@ -161,6 +242,20 @@ Credit loss expense?
 **\$31,000** = \$40,000 - \$30,000 + \$25,000 - \$4,000.
 
 Check: \$30,000 + \$31,000 - \$25,000 + \$4,000 = \$40,000.
+
+## correcting-the-expense
+title: From the tests to a misstatement
+section: from-the-tests-to-a-misstatement
+
+Allowance: beginning \$40,000, write-offs \$50,000, recoveries \$2,000, recorded expense \$60,000. Supported ending \$75,000.
+
+Expense misstatement?
+
+???
+
+**\$23,000 too low** = \$75,000 - \$52,000.
+
+Recorded ending: \$40,000 - \$50,000 + \$2,000 + \$60,000 = \$52,000.
 
 ## pledged-or-factored-receivables
 title: Receivables pledged, factored, or sold

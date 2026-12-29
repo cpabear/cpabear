@@ -626,6 +626,194 @@
       }
     },
     {
+      "question": "aud-analytical-procedures.expectation-starting-points",
+      "hash": "30a676394099",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.expectation-starting-points.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An expectation is an answer to \"what should this amount be, if nothing is wrong?\" The five starting points are five places to find that answer, and each has its own weak spot.\n\n- **The prior period** is easy to get and assumes that not much changed. It needs an adjustment for each change that you know about, such as a price rise or a closed store. It also carries last year's mistakes forward if nobody found them.\n- **Budgets and forecasts** can be good predictions. They can also be goals that management hopes to reach, or low targets that are easy to beat. Ask how they were prepared and how close they came in the past.\n- **Relationships within the year** use one part of the accounts to predict another: interest from debt, commissions from sales. If the first amount is wrong, the prediction is wrong too, so it should be audited or tested.\n- **Industry data** comes from outside, which helps. It fits only if the entity resembles the industry in size, products, and location.\n- **Nonfinancial data,** such as headcount, square feet, or units shipped, often comes from people who do not keep the accounts. That independence makes it valuable.\n\nAn auditor may combine them: last year's payroll cost for each employee, times this year's headcount.\n\nThe list says where an expectation may start. It does not say that every start is good enough. That depends on how predictable the relationship is, how reliable the data are, and how precise the expectation has to be.",
+          "followups": [
+            "Which starting point gives the most precise expectation?",
+            "How does the auditor test nonfinancial data?",
+            "When is industry data a poor choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.expectation-starting-points.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp. runs 12 parking garages. The auditor wants an expectation of parking revenue and tries two starting points.\n\n1. **Prior period.** Last year's revenue was $6,000,000. Kodiak opened no garages and raised prices by 5% on January 1. The expectation is $6,000,000 × 1.05 = $6,300,000.\n2. **Nonfinancial data.** The gates count cars. They let in 700,000 cars this year, and the average posted fee is $9. The expectation is 700,000 × $9 = $6,300,000.\n\nThe two agree, and the second is the better evidence. It uses this year's activity and comes from a counter at the gate, not from the accounts. The auditor tests the gate counts and compares recorded revenue with it.\n\n**Change one fact.** The gates counted only 600,000 cars, because a nearby office closed. The second expectation falls to 600,000 × $9 = $5,400,000. The first stays at $6,300,000, since it knows nothing about the office. If the books show $6,300,000, the prior period says that all is well, and the car counts say that $900,000 needs an explanation.",
+          "followups": [
+            "How would the auditor test the gate counts?",
+            "Could a budget have shown the office closing?",
+            "What if Kodiak's staff can change the gate counts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.expectation-starting-points.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the starting point is choosing what the test can notice. An expectation built on the wrong one can agree with books that are wrong.\n\nTake Sloth Security, whose monitoring revenue was $4,000,000 last year. The auditor adds 3% for a price increase and expects $4,120,000. The books show $4,110,000, and the auditor moves on.\n\nDuring the year, Sloth lost 400 of its 5,000 customers to a competitor. The billing staff kept sending invoices to them, and the invoices kept adding to revenue. About $330,000 of it will never be collected, because no service was provided. Revenue and receivables are overstated by that amount.\n\nThe prior period could not show this. Its message was \"about the same as last year, plus 3%\", and the false invoices made sure of exactly that.\n\nA count of active alarm connections, taken from the monitoring center, would have shown 4,600. At the new price, that points to revenue well below the books, and the first question would have been about the missing 400.\n\nA bank that lends on the receivables finds out when the old customers do not pay. The auditor had the right procedure and a starting point that could not see the change.",
+          "followups": [
+            "Why is the monitoring center's count more reliable?",
+            "Which assertion is wrong when old customers are billed?",
+            "Would confirming receivables have found this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.expectation-starting-points.card-detail": 1,
+        "aud-analytical-procedures.expectation-starting-points.card-example": 1,
+        "aud-analytical-procedures.expectation-starting-points.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.precision-and-tests-of-details",
+      "hash": "6c5a72caaf34",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.precision-and-tests-of-details.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor needs a certain amount of evidence about each risk. The plan decides how to divide it among procedures, and what one of them does not supply, another has to.\n\n**What precision adds.** A precise expectation is likely to be close to the correct amount. When the books differ from it by a little, the auditor can take that seriously. With a rough expectation, a small difference could be nothing more than the roughness of the estimate, so only a large misstatement would stand out.\n\n**Why a partner lowers the need.** A sample of invoices looks at individual transactions and can find errors that a rough expectation would miss. Together, the two may be enough, even if neither would be alone.\n\n**How to get more precision.** Use monthly amounts in place of annual ones, split by location or product, choose drivers that are tested and predictable, and use units times price or a regression in place of a trend.\n\n**Where the threshold comes in.** Precision is about how good the expectation is. The threshold is how much difference you will accept. A procedure that stands alone calls for a better expectation and usually a smaller threshold. A small threshold cannot rescue a rough expectation: it only sends you after differences that mean nothing.\n\n**The limit.** For a significant risk, a nonissuer's auditor who uses only substantive procedures must include tests of details, and PCAOB standards require them for every significant risk. There, no expectation is precise enough to stand alone.",
+          "followups": [
+            "What is the difference between precision and the threshold?",
+            "When may an analytical procedure be the only test?",
+            "Which types of analytical procedures are most precise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.precision-and-tests-of-details.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment pays $3,600,000 a year to the staff of its 15 theaters. The auditor considers two plans for the same assessed risk, which is not a significant one.\n\n1. **Plan A: analytic and tests of details.** The auditor will agree the pay of 40 employees to their contracts and time sheets. For the analytic, last year's payroll plus a 4% raise is close enough. It would show a large error, and the 40 employees cover part of the rest.\n2. **Plan B: analytic alone.** Now the auditor works out each theater's payroll month by month: scheduled hours, tested against the time system, times the approved rates. That makes 15 × 12 = 180 small expectations.\n\nPlan B is more work on the expectation and no work on individual employees. Plan A is the reverse. Either may give enough evidence.\n\n**Change one fact.** The auditor finds signs that a manager added false employees and treats this as a significant risk. Plan B is no longer allowed as a response with substantive procedures alone, however good the 180 expectations are. The auditor adds tests of details.",
+          "followups": [
+            "What would make Plan A's expectation too rough?",
+            "Which plan costs less when controls are effective?",
+            "Which tests of details would find false employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.precision-and-tests-of-details.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit plans change in the last weeks, usually by dropping something. When a test of details goes, the analytic beside it is left holding a weight that it was not built for.\n\nBear Co.'s auditor planned to test freight expense with a sample of 50 carrier invoices and a simple comparison with last year. In the final week, the team is short of time. The comparison is done, freight is up 6% in a year when sales rose 5%, and the team drops the sample.\n\nBear had received $180,000 of December freight invoices in January and recorded them in the new year. The 6% rise looked reasonable, although it should have been closer to 9%. Nobody could have told the two apart from one total for the year. Expenses and payables are understated by $180,000, and income is overstated.\n\nThe sample might have found it. So might a better expectation, by month, from tons shipped and the carriers' rates: December would have come out far too low.\n\nThe team did not decide to accept more risk. It took out half of the evidence and did not ask what the other half would now have to prove. That question belongs next to every test that is crossed off a plan.",
+          "followups": [
+            "Which procedure looks for unrecorded December invoices?",
+            "Why would a monthly expectation have shown the gap?",
+            "Should the reason for dropping a test be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.precision-and-tests-of-details.card-detail": 1,
+        "aud-analytical-procedures.precision-and-tests-of-details.card-example": 1,
+        "aud-analytical-procedures.precision-and-tests-of-details.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.offsetting-errors",
+      "hash": "2db0e0ebd54f",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.offsetting-errors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A total answers one question: is the net amount about right? The auditor also needs to know whether the pieces are right, because a reader can be misled by either.\n\n**How offsets arise.** Some are chance: one store records rent twice and another forgets a month. Some have a common cause: an expense posted to the wrong store makes one too high and the other too low by the same amount. And some are made on purpose, when someone hides an error in one place with an entry in another.\n\n**Why they still matter.** Two errors that offset this year may not do so next year, when only one reverses. They can offset in a total and still be wrong in different line items or disclosures. They also show that controls failed twice.\n\n**What detail does.** Store by store or month by month, each error meets its own expectation at its full size. Detail helps in another way too: one store with one lease is easier to predict than 40 stores with different rents, so the expectation itself is better.\n\n**What detail does not do.** It does not multiply the difference that the auditor can accept. Many small differences in the same direction still have to be added up. And it does not help if the split follows a line that the errors do not cross. Errors between two months of the same store stay hidden in a comparison by store.\n\nSo choose the split by asking where an error could hide.",
+          "followups": [
+            "How does the auditor decide which way to split an account?",
+            "Are offsetting errors both reported to management?",
+            "Does disaggregation help at the planning stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.offsetting-errors.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries spends about $900,000 a year on repairs at three plants. The auditor expects $300,000 at each, based on maintenance contracts and machine hours.\n\n1. **Compare the totals.** Recorded repairs are $905,000, only $5,000 more than expected.\n2. **Compare the plants.** The North plant shows $380,000, the East plant $225,000, and the West plant $300,000.\n3. **Read the differences.** North is $80,000 too high, and East is $75,000 too low. The total shows only what is left, $5,000.\n4. **Find the causes.** At North, a new machine for $80,000 was charged to repairs and should be an asset. At East, repairs of $75,000 done in December were not recorded.\n\nThese are two separate errors, in different accounts and with different corrections.\n\n**Change one fact.** The auditor splits repairs by month and not by plant. North's machine was bought in December, the same month as East's missing repairs. December is off by only $5,000, and the errors are hidden again. The split has to separate the places where the errors are.",
+          "followups": [
+            "What entry corrects the machine at North?",
+            "What entry records East's December repairs?",
+            "How would the auditor know which split to use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.offsetting-errors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A good match on a total feels like the end of the work. It can hide a loss that somebody is living off.\n\nGrizzly Inc.'s 30 laundromats record $7,200,000 of revenue, and the auditor expected $7,180,000 from the number of machines and the average use. The match is excellent, and the file is closed.\n\nOne new store near a university is far busier than the average and earned $310,000 more than its machines suggested. At four older stores, a manager who empties the coin boxes kept about $290,000. The strong store covered the weak ones almost to the dollar.\n\nThe statements report the $310,000 correctly, and nobody asks why four stores are doing so badly. The next year the theft goes on, and the busy store's success goes on hiding it.\n\nStore by store, the auditor would have seen one large difference with a good explanation and four in the other direction without one. The water meters at the four stores, which show how many loads were washed, would have settled it.\n\nThe auditor already had the number of machines at each store. The only thing missing was to stop before adding them up.",
+          "followups": [
+            "Why are water meters good evidence here?",
+            "Which assertion about revenue fails at the four stores?",
+            "What should the auditor do on suspecting the theft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.offsetting-errors.card-detail": 1,
+        "aud-analytical-procedures.offsetting-errors.card-example": 1,
+        "aud-analytical-procedures.offsetting-errors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.interest-loan-by-loan",
+      "hash": "238ed14c0da6",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.interest-loan-by-loan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Interest is one of the easiest expenses to predict, because a contract fixes everything that drives it: how much is owed, the rate, and the dates. That makes a loan-by-loan expectation precise, and there is little excuse for a rough one.\n\n**Why each loan stands alone.** A rate belongs to a balance. Once two balances are added together, no single rate fits the sum unless you weight the rates by the balances. A new loan during the year adds a second reason: its interest runs only from the day it was borrowed.\n\n**What the shortcut does.** Suppose the auditor multiplies average debt by the average rate. Weighted by months, average debt is $3,500,000. A simple average of the two rates, 7.5%, gives far too much weight to the smaller and newer loan. The shortcut comes to $262,500, which is $37,500 too high.\n\n**Where the facts come from.** Use loan agreements and confirmations from lenders, not the interest account or a schedule prepared by the person who records it. The expectation is worth something because it comes from outside the account.\n\n**What a difference may mean.** If the books show more, interest on another loan may be missing from your list, and so may the loan itself. That makes this procedure useful for finding unrecorded debt. If the books show less, December's interest may not have been accrued.",
+          "followups": [
+            "How can high interest expense point to unrecorded debt?",
+            "What if loan 1 was partly repaid during the year?",
+            "What if a rate changes during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.interest-loan-by-loan.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Loan 1.** The balance and the rate were the same all year: $3,000,000 × 6% = **$180,000**.\n2. **Loan 2, for a full year.** $2,000,000 × 9% = $180,000. This is only a step on the way, since the loan did not run for a year.\n3. **Loan 2, for its months.** October, November, and December are three months: $180,000 × 3/12 = **$45,000**.\n4. **Add them.** $180,000 + $45,000 = **$225,000**.\n5. **Use it.** Compare recorded interest with $225,000, and investigate a difference above the threshold.\n\nThe mistake that is easiest to make is in step 3. Leaving out the 3/12 gives $180,000 + $180,000 = $360,000, as if the second loan had been there since January. Counting the wrong months is another: a loan that starts on October 1 runs for three months, and not for nine or two. Say the months aloud, and count them, before you write the fraction.",
+          "followups": [
+            "What if loan 2 had started on November 1?",
+            "How would a repayment on loan 1 change this?",
+            "What threshold might the auditor set here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.interest-loan-by-loan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because interest follows the debt so closely, it can give away debt that is not in the books.\n\nPolar Inc.'s loan list shows one bank loan of $5,000,000 at 7%. The auditor expects $350,000 of interest. The books show $414,000. The controller says that rates went up, which is true of rates in general, and the auditor writes that down and accepts the difference.\n\nPolar's loan has a fixed rate. The extra $64,000 is interest on $800,000 that it borrowed from a private lender at 8% to cover losses. The bookkeeper paid the interest and posted it, and nobody recorded the loan. The $800,000 that came in was recorded as sales.\n\nRevenue is overstated and liabilities are understated by $800,000. The bank renews its own loan without knowing that another lender is in line to be paid.\n\nThe expectation did its job. It said that $64,000 did not belong to the loan on the list. A look at the loan agreement would have shown that the rate was fixed, and the next question would have been: interest on what?\n\nA rough estimate, based on last year's interest and a general rise in rates, might have come out near $414,000, and there would have been no question to ask.",
+          "followups": [
+            "How else could the auditor find the unrecorded loan?",
+            "What does a bank confirmation show about loans?",
+            "What if recorded interest were lower than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.interest-loan-by-loan.card-detail": 1,
+        "aud-analytical-procedures.interest-loan-by-loan.card-steps": 1,
+        "aud-analytical-procedures.interest-loan-by-loan.card-matters": 1
+      }
+    },
+    {
       "question": "aud-analytical-procedures.rent-expectation-vs-recorded",
       "hash": "5673d07460cc",
       "answers": [
@@ -719,6 +907,100 @@
         "aud-analytical-procedures.threshold-and-risk.card-example": 2,
         "aud-analytical-procedures.threshold-and-risk.card-matters": 2,
         "aud-analytical-procedures.threshold-and-risk.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.threshold-percentage",
+      "hash": "6383bc18e922",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.threshold-percentage.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The standards say what the threshold depends on and leave the amount to the auditor. No single percentage could suit a small, simple audit and a large, risky one alike.\n\n**What it rests on.**\n\n- **Materiality,** usually performance materiality. Differences left unexamined must not add up to a material misstatement.\n- **Assurance wanted.** If the analytic is the only test, the threshold is smaller than when tests of details share the work.\n- **Assessed risk.** The higher it is, the less difference the auditor can accept.\n\n**What some auditors use.** A firm's own guidance, or a manual for government audits, may suggest a share of performance materiality. That is a policy. It helps people in one organization to be consistent, and it does not turn the share into a rule for everyone else.\n\n**A percentage of what?** Watch the base. A share of performance materiality leads to an amount that has something to do with what matters to readers. A share of the account's own balance does not: it grows with the account, so the largest accounts would get the loosest test.\n\n**Why first?** A limit chosen after seeing the difference will fit it. Deciding in advance, and writing it down, is what makes the comparison a test.\n\nA difference above the threshold is not a misstatement yet, and one below it is not proof of accuracy. The threshold only decides which differences get a question.",
+          "followups": [
+            "How is performance materiality set?",
+            "Does the auditor document how the threshold was chosen?",
+            "What happens to a difference just under the threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.threshold-percentage.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa Security's auditor has performance materiality of $300,000 and will use an analytic as the only test of two expenses with a low assessed risk. Judging from materiality and the assurance needed, the auditor sets a threshold of $50,000 for each, before looking at either.\n\n1. **Wages.** Expected $14,000,000, recorded $14,210,000. The difference is $210,000, or 1.5%. It is far above $50,000, so the auditor **investigates**.\n2. **Postage.** Expected $60,000, recorded $78,000. The difference is $18,000, or 30%. It is below $50,000, so no further work is needed for this test.\n\nThe percentages rank the two the wrong way around. The 1.5% is a possible misstatement that comes close to performance materiality, and the 30% could not matter to a reader by itself.\n\n**Change one fact.** The auditor learns that controls over postage failed and that someone may have bought stamps for private use. The assessed risk is now higher, and the auditor sets a smaller threshold for postage before comparing. A $18,000 difference may then need an explanation, although the account did not change.",
+          "followups": [
+            "How does fraud affect which differences matter?",
+            "Why is performance materiality below materiality?",
+            "What if tests of details also covered wages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.threshold-percentage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Rules of thumb are comfortable. \"Anything under 5% is fine\" is easy to remember and easy to defend in a hurry, and it lets the largest errors through.\n\nAt Panda Records, cost of goods sold is $40,000,000. The auditor's expectation is $38,600,000. The gap is 3.6%, and the working paper says \"under 5%, no further work\". Nobody writes down that 3.6% is $1,400,000 or that materiality for the statements is $900,000.\n\nA warehouse had shipped returned records back to stock without recording them. Inventory is understated and cost of goods sold overstated by $1,400,000. Panda reports a loss when it made a profit, breaks a promise in its loan agreement, and pays a higher rate on its debt because of it.\n\nThe same working paper shows a page of questions about office supplies, which were 12% over, or $6,000. The auditor spent an afternoon on them.\n\nAn amount would have changed both decisions. A threshold of $150,000, set before the comparison, sends the auditor straight to cost of goods sold and past the office supplies.\n\nA percentage says how surprising a difference is. A reader who lends money or buys shares cares about how large it is. The threshold has to measure what the reader cares about.",
+          "followups": [
+            "How do I turn materiality into a threshold?",
+            "Which procedure would have found the returned records?",
+            "Can an amount below materiality still matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.threshold-percentage.card-detail": 1,
+        "aud-analytical-procedures.threshold-percentage.card-example": 1,
+        "aud-analytical-procedures.threshold-percentage.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.monthly-differences",
+      "hash": "39fae1575186",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.monthly-differences.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two ideas meet here. Splitting an account makes the test sharper. The limit for the account stays where it was.\n\n**Why the limit does not multiply.** The threshold comes from materiality, which is about the statements as a whole for the year. A reader sees one expense for twelve months. If each month could be off by $50,000 without a question, the year could be off by twelve times that, $600,000, and the auditor would have decided to accept it without noticing.\n\n**Look at the pieces and at the sum.** A single month that is far off deserves a question, even when others offset it. And a string of small differences deserves one when they add up.\n\n**Read the direction.** Errors in an estimate usually scatter: some months over, some under. When all twelve lean the same way, chance is a poor explanation. Something repeats. It may be in the books, such as a bill recorded twice each month, or in the expectation, such as a price rise that was left out.\n\n**What the auditor does next.** Look for one cause that fits every month, ask for its amount, and corroborate it. If the expectation was wrong, correct it and compare again. If the books are wrong, the total is a misstatement.\n\nThis is different from sampling. Nothing here is projected from a few months to the rest. All twelve were compared, and their differences are simply added.",
+          "followups": [
+            "What if six months were over and six under?",
+            "What if one month alone was $70,000 over?",
+            "How would a wrong expectation show up here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.monthly-differences.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the limit and its period.** The threshold is $50,000 for the year.\n2. **Bring the differences to the same period.** Each month is $20,000 over, and there are twelve: 12 × $20,000 = **$240,000**.\n3. **Check the direction.** Every month is over, so nothing offsets. If four months had been under by $20,000, the sum would be (8 × $20,000) - (4 × $20,000) = $80,000.\n4. **Compare like with like.** $240,000 for the year against $50,000 for the year. The difference is almost five times the threshold, so the auditor **investigates**.\n\nThe mistake to avoid is in step 4: setting one month's $20,000 beside the year's $50,000 and stopping there. It compares amounts for different periods. Dividing the threshold by twelve, about $4,167 a month, shows the same thing from the other side. Each month is far beyond its share of what the auditor can accept, even though none of them looks large alone.",
+          "followups": [
+            "Would $4,000 a month be acceptable?",
+            "What might cause the same difference every month?",
+            "Does the auditor ever set a monthly threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.monthly-differences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small, regular amounts are how many frauds stay out of sight. Each is too small to ask about, and they go on for as long as nobody adds them up.\n\nAt Bear Co., an accounts payable clerk pays an invoice of about $15,000 every month to a cleaning company that does not exist. The auditor compares cleaning costs with an expectation for each month. The threshold for the account is $45,000, and each month comes out $15,000 over. Twelve times, the working paper says \"within threshold\".\n\nOver the year, $180,000 has gone to the clerk. The expense is recorded, so the statements show a cost for services that nobody received, and the loss is never recognized for what it is. It will be $360,000 by the end of the next year.\n\nThe auditor had the evidence on one page. Twelve differences in a row, all in the same direction and nearly the same size, make a pattern that chance does not produce.\n\nAdding the column would have given $180,000, four times the limit. The question to the clerk's manager would then have been short: who cleans the building, and where is the contract?\n\nDoing the comparison by month was a good idea. The detail showed the pattern clearly, and the last line, the total, was the part that was missing.",
+          "followups": [
+            "Which control would stop payments to a false vendor?",
+            "What should the auditor do on finding this fraud?",
+            "Why is an equal monthly difference suspicious?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.monthly-differences.card-detail": 1,
+        "aud-analytical-procedures.monthly-differences.card-steps": 1,
+        "aud-analytical-procedures.monthly-differences.card-matters": 1
       }
     },
     {
@@ -863,6 +1145,100 @@
         "aud-analytical-procedures.unexplained-difference.card-example": 2,
         "aud-analytical-procedures.unexplained-difference.card-matters": 2,
         "aud-analytical-procedures.unexplained-difference.card-detail": 2
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.adequate-explanation",
+      "hash": "a43b9e487a9e",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.adequate-explanation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management's first answer to \"why is this higher?\" is usually a cause: a busy season, higher prices, a new product. Causes are easy to believe and hard to use. The auditor has to turn one into a number.\n\n**Direction.** The cause has to push the books the right way. If the expense is above expectation, look for something that raised it and that the expectation left out. If the expectation already counted the higher prices, they cannot explain the difference a second time.\n\n**Amount.** Ask how much. The best answers show how the figure was built, such as hours times a rate or units times a price increase, because each part can then be checked.\n\n**Evidence.** Corroborate the parts with records: time sheets, contracts, carriers' bills. A second person who says the same thing is another inquiry.\n\n**What is left.** Add the supported amount to the expectation and compare again. The rest does not have to be zero. It has to be within the threshold that was set at the start.\n\n**If the explanation fails.** The auditor can build a more precise expectation and repeat the comparison, or test the details of the account. A difference that stays unexplained is a potential misstatement.\n\nPeople confuse a reasonable explanation with an adequate one. Reasonable means that it could be true. Adequate means that enough of the difference has been supported for the auditor to accept the rest.",
+          "followups": [
+            "What counts as good corroborating evidence?",
+            "What if the explanation covers only half the difference?",
+            "Does the auditor document management's explanation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.adequate-explanation.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment's recorded electricity expense is $110,000 above the auditor's expectation. The threshold is $30,000. The auditor asks why.\n\n1. **First answer:** \"We had a very hot summer.\" The direction is right, but there is no amount. The auditor asks for one.\n2. **Second answer:** The meters show 600,000 more kilowatt-hours than last year, at an average of $0.15. That is 600,000 × $0.15 = $90,000.\n3. **Corroborate.** The auditor agrees the usage and the price to the power company's bills. Both are right.\n4. **Compare again.** $110,000 - $90,000 = $20,000, which is within $30,000. The auditor accepts the recorded amount.\n\nThe hot summer was the true cause all along. Only the second answer could show how much of the difference it explained.\n\n**Change one fact.** The bills support only 400,000 extra kilowatt-hours: 400,000 × $0.15 = $60,000. That leaves $110,000 - $60,000 = $50,000, above the threshold. The auditor keeps looking and finds a bill that was recorded twice.",
+          "followups": [
+            "Why are the power company's bills strong evidence?",
+            "What if the expectation had already counted the hot summer?",
+            "What correction does the bill recorded twice need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.adequate-explanation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A true explanation can cover a false entry. That is why \"yes, that makes sense\" is a dangerous place to stop.\n\nKodiak Corp.'s travel expense is $140,000 above expectation, against a threshold of $40,000. The sales director explains that the team went to more trade shows this year. The auditor remembers the shows, finds the answer reasonable, and writes it down.\n\nThe team did go to three more shows. They cost $45,000. The other $95,000 is the director's own travel with family, charged to a company card and approved by an assistant.\n\nNobody lied about the shows. The director gave a cause that anyone could confirm and left out the amount, and the auditor did not ask. Kodiak has paid $95,000 for private trips, its owners do not know, and the director will do it again.\n\nOne more question would have ended the story differently: how much did the three shows cost? The answer, $45,000, leaves $95,000 over the expectation, more than twice the threshold. The auditor would then have looked at the card statements.\n\nAsking for an amount is not a sign of distrust. It is how the auditor finds out whether a true statement is big enough to do the job that it is being used for.",
+          "followups": [
+            "Which records would show the private trips?",
+            "What does fraud by a director mean for the audit?",
+            "How should Kodiak control company card expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.adequate-explanation.card-detail": 1,
+        "aud-analytical-procedures.adequate-explanation.card-example": 1,
+        "aud-analytical-procedures.adequate-explanation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.difference-after-explanation",
+      "hash": "186027263bcf",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.difference-after-explanation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The first comparison asked whether the books match a simple picture of the year. The explanation adds something real that the picture left out, and the second comparison asks again.\n\n**Why the expectation moves, not the books.** The overtime is a true cost that the auditor did not know about. So the expectation was incomplete, and it rises. The recorded amount has not been corrected or accepted at this point.\n\n**Why the word \"corroborated\" matters.** Only supported amounts go into the expectation. If management claimed $60,000 and time sheets supported $35,000, only $35,000 would count, and the rest of the difference would be $45,000, above the threshold.\n\n**Why $20,000 can stay.** The auditor decided at the start that a difference of up to $30,000 needs no further work. What remains falls under the same rule. Chasing it to zero is not required, because an expectation is an estimate and will rarely match exactly.\n\n**What keeps this honest.** The threshold stays at $30,000. Raising it to fit the remainder would undo the test. So would adding explanations nobody has checked until the difference is small enough.\n\n**What to write down.** The auditor documents the expectation and how it was developed, the results of the comparison, and the additional procedures on the difference with their results.\n\nRemember which way the adjustment goes. A cause that lowers the recorded amount, such as a refund that the expectation missed, would reduce the expectation and widen this difference.",
+          "followups": [
+            "What if only half of the overtime is supported?",
+            "What happens to the $20,000 that is left?",
+            "Would a higher risk change the $30,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.difference-after-explanation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **First difference.** $980,000 - $900,000 = $80,000. That is above $30,000, so the auditor asked for an explanation.\n2. **New expectation.** The overtime is real and supported, and the first expectation left it out: $900,000 + $60,000 = **$960,000**.\n3. **New difference.** $980,000 - $960,000 = **$20,000**.\n4. **Compare with the same threshold.** $20,000 is below $30,000, so no further investigation is needed.\n\nA shortcut gives the same answer: $80,000 - $60,000 = $20,000.\n\nOne mistake is to ask whether $60,000 is more than the $30,000 threshold and to stop because it is. The threshold applies to what is **not** explained. Suppose the overtime had been only $40,000. It would still exceed $30,000, but $80,000 - $40,000 = $40,000 would remain, and the auditor would have to go on.\n\nTo find the smallest explanation that is enough, turn it around: $80,000 - $30,000 = $50,000. Any supported amount of $50,000 or more brings the difference within the threshold.",
+          "followups": [
+            "What if recorded expense were below the expectation?",
+            "How does the auditor corroborate overtime?",
+            "Can two explanations be added together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-analytical-procedures.difference-after-explanation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The last subtraction is easy to skip. An explanation arrives, it checks out, and everyone is relieved. What it leaves over goes unread.\n\nAt Polar Inc., recorded maintenance is $760,000 and the auditor expected $600,000. The threshold is $50,000. Management points to a burst pipe that cost $85,000 to repair. The auditor finds the plumber's invoice and the photographs, marks the difference \"explained\", and moves on.\n\nThe new expectation is $600,000 + $85,000 = $685,000. The books are still $75,000 higher. That part is a new delivery truck, charged to maintenance by a clerk who saw the word \"service\" on the invoice.\n\nExpense is overstated and vehicles are understated by $75,000. Income for the year is too low, and depreciation will be missing for as long as Polar owns the truck.\n\nEverything in the file is true: the pipe burst, the cost was $85,000, and an invoice supports it. The file does not say that $75,000 had no explanation, because nobody worked it out.\n\nWriting the second comparison down, in the same form as the first, prevents this. Expected, recorded, difference, threshold: four numbers show whether the work is done or only half done.",
+          "followups": [
+            "What entry corrects the truck?",
+            "Which procedure looks for assets charged to maintenance?",
+            "What if the threshold had been $80,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.difference-after-explanation.card-detail": 1,
+        "aud-analytical-procedures.difference-after-explanation.card-steps": 1,
+        "aud-analytical-procedures.difference-after-explanation.card-matters": 1
       }
     },
     {

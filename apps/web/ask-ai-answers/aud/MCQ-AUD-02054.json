@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02054",
+  "hash": "1b84fca49279",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The best support is that a component may be a function that the group auditor identifies. Neither a legal form nor revenue is needed, and the decision belongs to the auditor.\n\n**A component may be a function that the group auditor identifies.** This is the answer. A component can be an entity, a business unit, a function, or a business activity. A payroll center is a function: it does one job for the whole group. The group auditor draws the lines in the way that helps it to assess risks and plan the work.\n\n**Bear's organization chart shows the center as a separate department.** This fact may well be true, and it may even have given the auditor the idea. But it is not what makes the decision right. If the chart showed payroll as part of the finance department, the auditor could still treat the center as a component. If the chart decided, the client would be planning the audit.\n\n**The center's costs are higher than group performance materiality.** Size is a reason to look somewhere, not a definition. The center's own costs matter less than what passes through it. An error in its payroll runs reaches the wages of every company in the group.\n\n**Every department with its own manager must be treated as a component.** This would turn an option into a duty. The group auditor may combine units that have much in common, even if each has a manager of its own, and most departments never become components.\n\nThe useful test is a question: would planning and doing the work this way make the audit better? For a center that pays everyone in the group from one system, it clearly would.",
+      "followups": [
+        "What work would the auditor do at the payroll center?",
+        "Can a component have no revenue and no assets?",
+        "When would several subsidiaries be one component?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a component is, and who decides.\n\nUnder AU-C 600, a **component** is an entity, a business unit, a function, a business activity, or some combination of them, that the **group auditor determines** for the purpose of planning and performing the audit. The word is a planning tool. It says how the auditor has divided up the work, not how the client is organized.\n\nThat freedom runs in both directions:\n\n- **Several units can be one component.** Three subsidiaries in the same business, with the same managers and the same controls, may be planned and tested together.\n- **One function can be a component.** A center that handles payroll or payables for everyone is an example, though it sells nothing and is not a company.\n\nOne duty does not depend on how the lines are drawn. The group auditor identifies and assesses risks for every entity and business unit in the group statements, including those where it will do no work. So nothing can be left out by leaving it off the list of components.\n\nFor Bear, treating the payroll center as a component makes sense because one system pays the whole group. Testing it once gives evidence on wages everywhere. Testing wages separately in each company would take longer and could miss the place where an error starts. See [What Counts as a Component](/textbook/aud/audit-evidence-and-procedures/group-audits#what-counts-as-a-component).",
+      "followups": [
+        "Does the auditor have to document how it chose the components?",
+        "What if management disagrees with the auditor's list?",
+        "Is an equity method investment a component?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02054.mcq-explain-choices": 1,
+    "MCQ-AUD-02054.mcq-concept": 1
+  }
+}

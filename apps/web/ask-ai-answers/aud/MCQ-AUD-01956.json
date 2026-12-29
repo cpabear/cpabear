@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01956",
+  "hash": "fd7350a03082",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01956.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Testing 10% gives too few items for the small population and too many for the large one. What a sample can show depends mainly on the number of items tested, not on their share of the population.\n\n**Too few items; too many items.** This is the answer. The first control gets 10% of 200, or 20 items. A population that small needs a somewhat smaller sample than 59, but still roughly 50. The second gets 10% of 60,000, or 6,000 items, about 100 times the 59 that would do.\n\n**Too few items; about the right number.** The first part is right. The second rests on the feeling that a population of 60,000 must need a sample of thousands. It does not. In any large population, each item picked has the same chance of being a deviation, whether 60,000 or 600,000 others are behind it.\n\n**About the right number; too many items.** The second part is right. The first assumes that the sample shrinks in step with the population. From 60,000 items to 200, the population falls by more than 99%, but the sample falls only from 59 to about 50.\n\n**Too many items; too few items.** This reverses the two. A percentage gives the least evidence where there are few items and piles up work where there are many.\n\nA fixed percentage would be right only by chance, for a population where 10% happens to match what is needed, here one of a little under 600 items.",
+      "followups": [
+        "Why does a small population need fewer items at all?",
+        "What does set the size of an attribute sample?",
+        "What if the control is performed only 12 times?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01956.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a sample is planned as a number of items and not as a share of the population.\n\nSuppose that 5% of the items lack an approval. Each item that the auditor picks then has about a 5% chance of being one of them, whether the population has 5,000 items or 500,000. So 59 picks are about as likely to catch a deviation in either one, and testing more of the larger one would only buy certainty that the auditor did not ask for.\n\nA very small population is different. Each item tested leaves noticeably fewer untested, so the odds improve with every pick, and a somewhat smaller sample gives the same confidence. For this reason, AU-C 530 lists the number of items as a factor in a test of controls only when the population is very small.\n\nWhat does set the size is the auditor's judgment:\n\n- the tolerable deviation rate (lower means more items)\n- the expected deviation rate (higher means more items)\n- the confidence wanted, or the risk of overreliance accepted\n\nFor Grizzly Industries, those judgments call for 59 items in a large population. The rule of 10% ignores them. It gives 20 items out of 200, where roughly 50 are needed, and 6,000 out of 60,000, where 59 are enough. See [Why the Size of the Population Hardly Matters](/textbook/aud/audit-sampling/sampling-for-tests-of-controls#why-the-size-of-the-population-hardly-matters).",
+      "followups": [
+        "How large must a population be to count as large?",
+        "Does the same hold for a test of details?",
+        "What would 90% confidence do to the 59?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01956.mcq-explain-choices": 1,
+    "MCQ-AUD-01956.mcq-concept": 1
+  }
+}

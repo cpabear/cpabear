@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02002",
+  "hash": "9ac55c20c49b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing expenses by theater and account, as well as in total, because more detail lets the review catch errors that a total can hide.\n\n**Comparing expenses by theater and account, as well as in total.** This is the answer. When 15 theaters are added together, an error in one can cancel an error in another. If one theater's wages are $70,000 too low and another's repairs are $75,000 too high, the total is off by only $5,000, far below $40,000. Compared one by one, both differences are over the threshold and both are investigated.\n\n**Having a second officer sign the report after the director.** Two signatures may look like more control. But a signature shows that someone looked, not what the review could find. The second officer would see the same total, with the same offsetting errors inside it.\n\n**Raising the threshold to $60,000 to focus on large differences.** This saves time, which makes it tempting. It also means that a difference of $50,000, investigated today, would pass. A higher threshold makes a review less precise.\n\n**Making the comparison only in months when time allows.** A review done now and then is generally less precise than a routine one. An error in a skipped month is never compared with anything, and a busy month may be the one in which errors are most likely.\n\nPrecision is about the size of the misstatement that could slip through. A change helps only if it makes that size smaller, and among these four, only the added detail does so.",
+      "followups": [
+        "What other factors make a review more precise?",
+        "Should the threshold for each theater be lower than $40,000?",
+        "How would the auditor test the more detailed review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a management review **precise**. Precision is how small a misstatement the review would catch. The auditor cares because only a review precise enough, given materiality, can reduce the work it does on the balances.\n\nThe threshold is the factor that people notice first, but several others count:\n\n- **Level of detail.** A comparison by location, product, or account is generally more precise than one of company totals, where errors in opposite directions offset.\n- **Consistency.** A review done routinely is generally more precise than one done now and then.\n- **Purpose.** A review meant to prevent or detect misstatements is generally more precise than one that only explains differences.\n- **Link to the assertion.** A review that bears on an assertion only indirectly is less likely to catch a misstatement of it.\n- **Predictability.** A comparison with budget works for steady expenses, and less well for amounts that are hard to predict.\n\nSignatures are not on the list. They are evidence that a review took place, which is a different matter from what it could find.\n\nAt Cub Entertainment, the director compares one total for 15 theaters. Adding a comparison by theater and account keeps the total and removes its blind spot. The other three changes add a signature, raise the threshold, or make the review irregular, and none of those lets the director find a smaller error. See [How Precise Is the Review?](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#how-precise-is-the-review)",
+      "followups": [
+        "How low should a review's threshold be, given materiality?",
+        "What if small errors repeat every month?",
+        "When is a budget too imprecise to review against?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02002.mcq-explain-choices": 1,
+    "MCQ-AUD-02002.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02067",
+  "hash": "d5a533a093b9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Birch & Burrow must have performed its audit and issued its report under PCAOB standards. Grizzly Industries is an issuer, so nothing less will do.\n\n**It was performed and reported on under PCAOB standards.** This is the answer. The lead auditor does not have to check it page by page. Birch & Burrow represents that its audit and its report followed PCAOB standards, and the lead auditor may then divide responsibility if the other conditions are met too.\n\n**It was performed under either GAAS or PCAOB standards.** This is the AICPA's rule for a **nonissuer's** group audit, and it is the easiest one to pick by mistake. There, an audit under GAAS or PCAOB standards can support a reference. For an issuer, an audit under GAAS alone cannot.\n\n**It was planned with a materiality that the lead auditor set.** Setting an amount for another firm's tests is something the lead auditor does when it **supervises** that firm. Birch & Burrow would be a referred-to auditor. It audits the subsidiary's own statements and chooses its own materiality.\n\n**It was supervised and reviewed by the lead auditor.** Supervision and dividing responsibility are the two alternatives, not two steps of one process. If the lead auditor supervised and reviewed the audit, it would take responsibility for it, and the report would not mention Birch & Burrow.\n\nAsk two things when you read a question like this. Is the client an issuer? And does the lead auditor supervise the other firm or refer to it? The first rules out one choice here, and the second rules out two.",
+      "followups": [
+        "What other conditions does Birch & Burrow have to meet?",
+        "Must Birch & Burrow be registered with the PCAOB?",
+        "What if Birch & Burrow cannot make this representation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the lead auditor of an **issuer** may divide responsibility with another firm. The PCAOB's rules are in AS 1206.\n\nThe lead auditor may do so only if:\n\n- the other firm **represents** that it performed its audit and issued its report under **PCAOB standards**\n- the lead auditor has determined that the firm **knows** the relevant requirements of the accounting framework, the PCAOB's standards, and the SEC's rules\n- the firm is **registered** with the PCAOB, if its role is substantial or if the unit it audits is itself an issuer, a broker, or a dealer\n- one of the two auditors has audited the **conversion adjustments**, if the frameworks differ\n\nThe lead auditor also gives written notice of its plan and obtains written representations that the firm is independent and licensed.\n\nThe first condition is where the two sets of standards part. For a nonissuer, AU-C 600 accepts an audit that met GAAS or that followed PCAOB standards. For an issuer, the investors rely on a report under PCAOB standards, and a part of the audit done under other rules would not match what the report says.\n\nSo before planning to refer to Birch & Burrow, Grizzly's lead auditor should ask which standards the firm uses for the subsidiary. If the answer is GAAS, there is still time to agree on an audit under PCAOB standards, or to plan the work another way. See [Dividing Responsibility Under AS 1206](/textbook/aud/audit-evidence-and-procedures/group-audits#dividing-responsibility-under-as-1206).",
+      "followups": [
+        "What are the alternatives if the conditions are not met?",
+        "How does the report show the division of responsibility?",
+        "What counts as a substantial role?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02067.mcq-explain-choices": 1,
+    "MCQ-AUD-02067.mcq-concept": 1
+  }
+}

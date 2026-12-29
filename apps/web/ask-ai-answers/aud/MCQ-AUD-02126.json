@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02126",
+  "hash": "c4d6ae0a906a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The golf club membership impairs independence. The AICPA Code also covers what the firm gives the client, and paying for the CFO's golf is not reasonable in the circumstances.\n\n**Ursa's CFO buys the team lunch in Ursa's cafeteria.** People who work together for weeks eat together. A meal of modest cost during the audit is reasonable entertainment.\n\n**The firm pays for the CFO's golf club membership.** This is the answer. It is costly, lasts all year, and benefits one person who has nothing to do with the firm's business there. The CFO might feel in the firm's debt, and the two would become something other than auditor and client.\n\n**Ursa's controller gives each auditor a pen with its logo.** The test for a gift to the team is strict: its value has to be clearly insignificant to the person who gets it. A company pen meets even that.\n\n**The firm sends Ursa's accounting staff a cake after the audit.** This goes from the firm to the client, like the membership, so it shows that the direction is not what decides the case. A cake shared by an office is an ordinary thank-you.\n\nFor each item, ask what a stranger would think of it. A pen, a lunch, and a cake would hardly be worth mentioning. A paid membership in a golf club would need explaining.",
+      "followups": [
+        "What if the CFO paid half of the membership?",
+        "Could the firm invite the CFO to one round of golf?",
+        "Must the firm keep a record of gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the AICPA Code's rules on gifts and entertainment. They are really three tests, depending on what is given and by whom:\n\n| What | Test |\n|---|---|\n| Gift from the client to the firm or the team | Clearly insignificant to the recipient |\n| Entertainment from the client | Reasonable in the circumstances |\n| Gift or entertainment from the firm to the client | Reasonable in the circumstances |\n\nA present from someone in a key position at the client, such as the CFO, is treated as a present from the client.\n\nThe first test is the strictest because a gift needs no reason and leaves the receiver with something to keep. Entertainment often has a purpose, such as a meal at which people talk about the work. To judge whether something is reasonable, the firm looks at its nature, its cost, how often it happens, and the occasion.\n\nBoth directions matter because a gift ties the two people together, whoever pays. If the client gives, the auditor may feel grateful. If the auditor gives, it may look as if the firm is buying goodwill to keep the engagement.\n\nFor Ursa Security, three of the four items are small signs of courtesy. The membership fails on cost and on how long it goes on, with no occasion to explain it. See [A Watch and a Ball Game](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-watch-and-a-ball-game).",
+      "followups": [
+        "How do the SEC's rules treat gifts?",
+        "Does returning a gift restore independence?",
+        "What makes entertainment unreasonable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02126.mcq-explain-choices": 1,
+    "MCQ-AUD-02126.mcq-concept": 1
+  }
+}

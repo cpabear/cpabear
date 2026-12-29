@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01930",
+  "hash": "fc35d9666d03",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01930.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Revised materiality is $32,000, which is 5% of the corrected profit of $640,000. The accountant now knows the profit that should have been used at the start.\n\n**$13,000.** This takes 5% of the correction: $900,000 - $640,000 = $260,000, and $260,000 × 5% = $13,000. The size of the correction says how wrong the first figure was. It does not measure Kodiak, so it is not the benchmark.\n\n**$32,000.** This is the answer: $640,000 × 5% = $32,000. The benchmark and the percentage stay as they were. Only the profit they are applied to has changed.\n\n**$38,500.** This averages the two profits: ($900,000 + $640,000) / 2 = $770,000, and $770,000 × 5% = $38,500. An average makes sense for two good figures. Here one of them is known to be wrong, so half of the error would stay in the benchmark.\n\n**$45,000.** This is the amount set at the start: $900,000 × 5% = $45,000. Keeping it is tempting, because the procedures were designed with it. But it rests on a profit that was overstated by $260,000. It would let the accountant pass over misstatements of up to $45,000 at a company that earns less than it seemed to.\n\nThe change matters at once. If other misstatements are left uncorrected, the accountant now compares them with $32,000. It may also mean that procedures designed for $45,000 are no longer enough.",
+      "followups": [
+        "What else could lead the accountant to revise materiality?",
+        "What happens to a $40,000 misstatement that is left uncorrected?",
+        "Would the same revision be needed in an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01930.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Materiality is set early in a review, before the accountant has seen everything. So it can turn out to rest on a wrong figure, and the rule says what to do then.\n\nThe accountant determines materiality for the financial statements as a whole, often as a percentage of a benchmark such as profit. It has two jobs: to design the procedures, and to evaluate the misstatements they turn up. If the accountant learns something that **would have led to a different amount at the start**, materiality is revised.\n\nTypical reasons are:\n\n- a correction that changes the benchmark itself, as here;\n- actual results that turn out very different from the expected ones;\n- a decision to dispose of a major part of the business.\n\nA new amount is not a reward or a penalty for finding an error. It puts the accountant where they would have been with the right information. When the benchmark falls, materiality falls, and misstatements that were small before may no longer be. When the benchmark rises, the accountant would reconsider it in the same way.\n\nKodiak's profit was recorded at $900,000 and should have been $640,000. The accountant keeps profit as the benchmark and 5% as the rate, so only the base changes: $640,000 × 5% = $32,000. The misstatements that remain, one by one and together, are judged against that amount and not against the first $45,000. See [Materiality in a Review](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#materiality-in-a-review).",
+      "followups": [
+        "Is materiality higher in a review than in an audit?",
+        "How are several small misstatements evaluated together?",
+        "What if the correction had increased Kodiak's profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01930.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the benchmark.** The accountant uses profit, and keeps using it. The rate is 5%.\n2. **See how the first amount was set.** $900,000 × 5% = $45,000. This is only a check on the method.\n3. **Decide which profit to use now.** The correction brings profit to $640,000. That is the figure the accountant would have used at the start, had it been known.\n4. **Apply the rate to the corrected profit.** $640,000 × 5% = $32,000.\n5. **Use the new amount.** The uncorrected misstatements that are left are compared with $32,000. The accountant also considers whether procedures designed for $45,000 were enough.\n\nMateriality falls by $45,000 - $32,000 = $13,000. That figure is also one of the choices, and picking it is the easiest slip: it is the change in materiality, or 5% of the $260,000 correction, and not the new amount. The question asks for revised materiality itself.",
+      "followups": [
+        "What if the accountant changed the rate to 4%?",
+        "Why is the average of the two profits wrong?",
+        "Which misstatements would now be material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01930.mcq-explain-choices": 1,
+    "MCQ-AUD-01930.mcq-concept": 1,
+    "MCQ-AUD-01930.mcq-steps": 1
+  }
+}

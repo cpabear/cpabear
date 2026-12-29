@@ -626,6 +626,335 @@
       }
     },
     {
+      "question": "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due",
+      "hash": "494b4b2ab920",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An aging schedule carries two kinds of information: how much customers owe, and how late each amount is. Agreeing the total to the ledger tests only the first.\n\nThink of the schedule as a row of columns with one total. When an invoice moves from an old column to a new one, the first falls and the second rises by the same amount. The sum is what it was. So a schedule can agree with the ledger to the dollar and still be wrong about the age of many invoices.\n\nThe allowance depends on the columns, not on the sum. Each age group has its own loss rate, and the rate climbs as invoices get older. Under the current expected credit loss model, even invoices that are not yet due have a rate, but a small one. An overdue invoice in the wrong column gets that small rate instead of a large one.\n\nTo find the error, the auditor goes to the invoices. It takes a sample, reads the original terms and shipping dates, and works out how late each one is. When one is wrong, it asks why: a due date reset when the customer asked for more time, an invoice canceled and issued again, or a payment put against the wrong invoice. Then it looks for every other invoice with the same cause.\n\nA missing invoice is a different error. It does change the total, and agreeing the schedule to the ledger is the test that finds it.",
+          "followups": [
+            "What should happen after one misplaced invoice is found?",
+            "Why might a system give an invoice a new due date?",
+            "Which test finds an invoice missing from the schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s schedule has three columns: $500,000 not due, $100,000 up to 60 days late, and $50,000 more than 60 days late. The total of $650,000 agrees with the ledger. The loss rates are 1%, 10%, and 40%.\n\n1. **Sample.** The auditor finds a $30,000 invoice in the first column that was first due in September.\n2. **Total.** Moving it gives $470,000, $100,000, and $80,000, which still adds to $650,000.\n3. **Allowance.** The invoice had $30,000 × 1% = $300. It needs $30,000 × 40% = $12,000. The allowance is $11,700 too low.\n4. **Cause.** The customer asked for more time, and the system replaced the due date. The auditor has Polar list every invoice with a changed due date.\n\n**Change one fact.** Suppose the $30,000 invoice had been left off the schedule altogether. Now the total is $620,000 and does not agree with the ledger, so the first test catches it. The invoice test would not, because a sample drawn from the schedule can never include an invoice that is not on it.",
+          "followups": [
+            "How would the auditor test Polar's list of changed dates?",
+            "What entry would correct the $11,700?",
+            "What if the customer has paid the invoice by February?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An agreed total is reassuring, and that is what makes this error dangerous. A reviewer sees that the total agrees and moves on, while the allowance rests on the wrong ages.\n\nSuppose Bear Co. gives new due dates to customers who ask for more time, and $200,000 of invoices that are four months late are listed as not due. Bear expects to lose 2% of its newest invoices and 45% of its oldest.\n\n- The allowance holds $4,000 for these invoices and should hold $90,000, so it is $86,000 too low.\n- Credit loss expense is $86,000 too low, and income before taxes is $86,000 too high.\n- Bear's bank lends against receivables that are less than 90 days late, so it lends against invoices that do not qualify.\n\nA customer who cannot pay on time is a warning. The system has turned the warning into a healthy account and put it where nobody will look.\n\nIn the spring, several of these customers stop paying. Bear writes off far more than its allowance, and the bank asks for part of its loan back at the worst time. A few invoices compared with their original due dates would have shown the problem before the statements were issued.",
+          "followups": [
+            "Could a reset due date be a sign of fraud?",
+            "What controls would prevent new due dates?",
+            "How would the bank's loan agreement define an eligible receivable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due.card-example": 1,
+        "aud-auditing-receivables-and-revenue.overdue-shown-as-not-due.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate",
+      "hash": "ab3c1e0f82f8",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two parts answer two questions: what happened before, and what will be different this time.\n\n**History.** For each age group, the rate is the amount never collected, divided by the amount that was in the group. The auditor recomputes it, but first it tests the records underneath. A write-off that was left out makes the rate too low, so the auditor picks write-offs from the ledger and looks for them in the calculation. It also checks that each group has its own rate, since one average for all invoices is too high for new ones and far too low for old ones. And it checks how recent the history is. A rate that nobody has updated for years may describe customers who are gone.\n\n**Adjustment.** The current expected credit loss model does not stop at the past. The company changes its history for current conditions and for forecasts that are reasonable and supportable. The auditor compares the forecast with outside sources, such as industry figures, and with the assumptions in the company's budgets and other estimates.\n\nThere is one exception. A company that elects the practical expedient for current receivables assumes that conditions stay as they are at the balance sheet date, so it has no forecast to test. Its history still has to fit current conditions.\n\nKeep the rates apart from the ages. Good rates applied to a wrong aging schedule still give a wrong allowance, and that is a separate test.",
+          "followups": [
+            "How does the auditor test the write-off records?",
+            "What makes a forecast supportable?",
+            "Who can elect the practical expedient?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. uses 8% for invoices 31 to 60 days late. The auditor tests both parts.\n\n1. **Records.** It picks 25 write-offs from the ledger and finds all 25 in Grizzly's calculation, so nothing suggests that any are missing.\n2. **History.** Over three years, $1,000,000 of invoices reached this group, and $60,000 was never paid: 6%.\n3. **Adjustment.** Grizzly raised the 6% by a third because its customers, small builders, face a slowdown. A trade group's forecast says much the same, and Grizzly's own sales budget expects weaker orders. The 8% is supported.\n\n**Change one fact.** Suppose 5 of the 25 write-offs were not in the calculation, because they had been posted in a different way. The 6% is now too low, and so is the 8% built on it. The auditor has Grizzly find every write-off that was posted that way and compute the rate again. The forecast may be as good as before, but it was applied to the wrong starting point.",
+          "followups": [
+            "Why start from the ledger instead of the calculation?",
+            "What if the trade group expected a strong year?",
+            "How would the auditor test Grizzly's age groups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss rate is a small number multiplied by a large one, so an outdated rate can cost more than any single customer.\n\nSuppose Panda Industries has $900,000 of receivables more than 60 days late and uses a rate of 20%, set when it sold mainly to large hotels. It now sells to small restaurants, and in the last three years it failed to collect 35% of such invoices.\n\n- The allowance is $180,000. At 35% it would be $315,000, so it is $135,000 too low before any forecast.\n- Nothing looks wrong. The rate is the same as last year's, the arithmetic is right, and the schedule agrees with the ledger.\n- A supplier reads the statements, sees receivables that look sound, and gives Panda a larger credit limit.\n\nWhen the restaurants fail to pay, the losses arrive in one year, although they had been building for several. The supplier learns that Panda's cash was weaker than it seemed.\n\nA steady rate can mean that the business is steady. It can also mean that nobody has looked. Recomputing the history tells the two apart, and testing the adjustment asks whether next year will be like the last three.",
+          "followups": [
+            "How often should a company update its loss rates?",
+            "Would last year's write-offs have revealed the problem?",
+            "What else should change when the customers change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate.card-example": 1,
+        "aud-auditing-receivables-and-revenue.two-parts-of-a-loss-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.conflicting-forecasts",
+      "hash": "3b18b245e0c0",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.conflicting-forecasts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company has one future, so its forecasts should describe the same one. The allowance for credit losses, the sales budget, and an impairment test all rest on some view of the economy and of the company's customers. If two of them need opposite views, at least one is probably wrong.\n\nThe auditor makes two comparisons:\n\n- **Inside the company.** Significant assumptions should be consistent with each other and with those used in other estimates, budgets, and plans.\n- **Outside the company.** The forecast should fit industry figures, economic data, or other information that management does not control.\n\nA difference is a question, not yet a misstatement. There may be a good answer. The budget may count on new products for new customers, while the allowance is about old customers who are struggling. The auditor asks for the reason and looks for evidence that supports it.\n\nIf there is none, the auditor works out which assumption the evidence supports and what the estimate would be with it. It also notes the direction. When each forecast happens to be the one that makes income look better, the pattern can point to management bias.\n\nThis test is about forecasts and not about history. Past loss rates can be recomputed from records. A forecast can only be judged by its support, and by its fit with everything else that management says.",
+          "followups": [
+            "What would count as a good reason for a difference?",
+            "Which outside sources can the auditor use?",
+            "When does a conflict suggest management bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.conflicting-forecasts.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp. raises its loss rates by a third because it expects its customers, independent bookstores, to have a hard year. In the same month, its board approves a budget in which sales to bookstores grow 15%. The budget also supports the value of a factory in an impairment test.\n\n1. **Compare.** Both forecasts concern the same customers and the same year, and they point in opposite directions.\n2. **Ask.** Management says that the sales team wrote the budget as a target, without the figures that the credit department used.\n3. **Look outside.** A trade group expects bookstore sales to fall 5%. That supports the allowance, not the budget.\n4. **Act.** The auditor accepts the higher loss rates and asks Kodiak to redo the impairment test with a sales forecast that it can support.\n\n**Change one fact.** Suppose the 15% growth came from a signed contract with a new customer, a chain of museums. Then the two forecasts are about different customers. Bookstores can struggle while total sales grow, and the auditor can accept both after it reads the contract.",
+          "followups": [
+            "What if management insists on the 15% growth?",
+            "How would lower sales affect the impairment test?",
+            "Is a trade group's forecast reliable evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.conflicting-forecasts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Estimates are tested one at a time, sometimes by different people on the audit team. Each forecast can look reasonable in its own file. The conflict shows only when someone sets them side by side.\n\nSuppose Grizzly Inc. assumes that its customers will do well when it estimates its allowance, and records $400,000. To support a request for more time on a loan, it tells its bank to expect a hard year, with customers paying late. The same view in the allowance would have added $250,000.\n\n- If the view given to the bank is right, net receivables and income before taxes are $250,000 too high.\n- The audit file holds both documents, and no one connected them.\n- When customers do pay late, an investor asks why management warned the bank and not the readers of its statements.\n\nThe auditor has to deal with evidence that contradicts management's assumptions, and here it came from management itself. That makes the miss hard to explain later.\n\nThe comparison costs little: a list of the main assumptions behind each estimate, the budget, and what lenders were told. It can reveal an honest gap between two departments, or a habit of choosing whichever future suits each number.",
+          "followups": [
+            "Who on the audit team should make this comparison?",
+            "What should the auditor do with contradictory evidence?",
+            "How does this differ from testing past loss rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.conflicting-forecasts.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.conflicting-forecasts.card-example": 1,
+        "aud-auditing-receivables-and-revenue.conflicting-forecasts.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool",
+      "hash": "9b48d92a40be",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A pool's loss rate is an average for customers who carry similar risks. The 2% says that out of many such balances, about two dollars in a hundred will be lost. It never meant that each customer would pay exactly 98%. Once one customer is known to be bankrupt, the average no longer describes it.\n\nSo the balance is treated on its own:\n\n- **Out of the pool.** The balance leaves, and so does the allowance it had there. This is why the card subtracts.\n- **On its own.** The loss is the part that will not be collected. The card gives the collection, 30%, so the loss is 70%. The evidence comes from court filings, the company's lawyer, and what the customer's assets may bring.\n\nTwo things do not decide the amount. One is age: the invoices may not even be due yet. The other is the word \"bankrupt\" itself. Suppliers may get part of their money back, so the allowance covers only what is not expected.\n\nThe timing does matter. If the customer's troubles existed at year-end, the loss belongs in the year-end allowance, even if it filed a few weeks later. If a healthy customer was ruined by something that happened after year-end, such as a fire, the loss belongs to the new year and is disclosed if material.\n\nThe estimate can change. As the case goes on, the company may learn that it will collect more or less, and it adjusts the allowance then.",
+          "followups": [
+            "Who can tell the auditor what a creditor will recover?",
+            "What if the customer files after the statements are issued?",
+            "When should the balance be written off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the allowance already on the balance.** As part of the pool, it has $100,000 × 2% = $2,000.\n2. **Take the balance out of the pool.** The customer no longer shares the risks of the others, so the $2,000 comes off.\n3. **Turn the collection into a loss.** The company expects to collect 30%, so it expects to lose 100% - 30% = 70%.\n4. **Compute the loss on its own.** $100,000 × 70% = $70,000.\n5. **Find the addition.** $70,000 - $2,000 = **$68,000**. The allowance and credit loss expense both rise by this amount.\n\nAs a check, the rate on the balance goes from 2% to 70%, an increase of 68 points, and 68% of $100,000 is $68,000.\n\nThe easiest mistake is to stop at $70,000. That would leave $72,000 of allowance for a $70,000 loss. Another is to use the 30% as the loss, which gives $30,000 - $2,000 = $28,000 and leaves the allowance $40,000 short.",
+          "followups": [
+            "What if the customer had been in a 15% group?",
+            "What would the journal entry be?",
+            "What if the expected collection falls to 10% later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One large customer can cost more than all the small ones together, and a pool's rate hides it completely.\n\nSuppose Cub Co. sells to 300 stores, and its allowance for all of them is $90,000. Its biggest customer, a chain that owes $600,000, files for bankruptcy two weeks before year-end. The chain had bought heavily in December, so none of its invoices is late, and they sit in the newest group at 1%.\n\n- The allowance for the chain is $6,000. If Cub will collect a quarter of the balance, the loss is $450,000, so the allowance is $444,000 too low.\n- Net receivables and income before taxes are overstated by $444,000, almost five times Cub's whole allowance.\n- A bank that reads the statements renews a loan that rests on those receivables.\n\nWhen the loss appears a year later, the bank asks what Cub and its auditor knew at year-end. The filing was a public record with a date on it.\n\nThe opposite error is smaller but real. If Cub records the $450,000 and also leaves the chain in the pool, it counts part of the loss twice, and expense is $6,000 too high. Taking the balance out first avoids that.",
+          "followups": [
+            "How would the auditor have learned of the filing?",
+            "Should the notes mention a customer this large?",
+            "Why did the aging schedule give no warning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool.card-steps": 1,
+        "aud-auditing-receivables-and-revenue.bankrupt-customer-in-the-pool.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late",
+      "hash": "9358478b9f0b",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The aging schedule measures one thing: how late payment is. A customer can be close to failure with every invoice up to date, perhaps because it bought most of its goods in the last few weeks. So the auditor needs a second way to choose accounts, and the choice is size.\n\nEach source adds something:\n\n- **Credit files** hold what the company knows about a customer's finances, such as its financial statements and credit limit. A limit that was raised several times can be a warning.\n- **The credit manager** may hear things first, such as a request for more time.\n- **The minutes** may record that the board discussed a major customer.\n- **Public records and news** show bankruptcy filings, lawsuits, and plant closings, and they come from outside the company.\n\nThe auditor looks at large balances because one of them can matter alone. Small customers are left to the pool, where an average loss rate does the work.\n\nWhat is found has a consequence. A customer in trouble no longer has the same risks as the others in its age group. The company takes the balance out of the pool and estimates the loss on it separately.\n\nCompare this with a review of old accounts. The auditor also looks at balances that are long past due, but that only follows up trouble that the schedule already shows. This search looks for trouble that it does not show.",
+          "followups": [
+            "How does the auditor decide which balances are large?",
+            "How is the loss on a failing customer estimated?",
+            "What if the customer pays before the report date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has $3,000,000 of receivables, and its schedule shows almost nothing late. The auditor lists every balance over $200,000. There are six.\n\n1. **Credit files.** Five are in order. The file for Birch Shop, which owes $250,000, has no financial statements from the last two years.\n2. **Credit manager.** The manager says that Birch asked in November to double its credit limit.\n3. **Public records.** Court records show that Birch's landlord sued it for unpaid rent in December.\n4. **Result.** None of Birch's invoices is late, but the evidence says that it may fail. Bear takes the $250,000 out of the pool and estimates the loss on its own.\n\n**Change one fact.** Suppose Birch had paid the $250,000 by the end of January, and the auditor saw the payment on the bank statement. The warnings were real, but the year-end balance was collected, so it needs no allowance. Sales to Birch after year-end are a matter for the new year.",
+          "followups": [
+            "What evidence would support an estimate for Birch?",
+            "Should the auditor confirm Birch's balance too?",
+            "What if Birch had paid only half by January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Losses on receivables do not come evenly. A business may lose a little on hundreds of customers for years, and then lose a year's profit on one.\n\nSuppose Polar Inc. sells medical supplies and earns about $2,000,000 a year. A group of clinics owes it $1,800,000, all for goods delivered in the last 30 days. The auditor tests the aging schedule with care, finds no errors, and accepts an allowance of 1% on the newest invoices, or $18,000 for the group.\n\n- In December, the clinics' lender had sued them for missed payments. The filing was public.\n- In March, after Polar's statements are out, the clinics close. Polar collects nothing.\n- The loss takes almost a whole year's profit, and Polar breaks a promise to its own bank.\n\nReaders had seen an accurate schedule and a small allowance. Each looked right on its own, and together they misled.\n\nA few hours on the largest customers could have changed the outcome. The statements would have shown the loss in the year it belonged to, and the bank could have acted on it. The lesson is to choose some accounts by how much they could cost, and not only by how late they are.",
+          "followups": [
+            "Is the clinics' closing in March an adjusting event?",
+            "Would a confirmation have revealed the problem?",
+            "Should Polar disclose how much one customer owes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late.card-example": 1,
+        "aud-auditing-receivables-and-revenue.failing-customer-with-nothing-late.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end",
+      "hash": "968027bc1acc",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cash received after year-end is strong evidence that a receivable was good, because the customer has settled the question by paying. The card is about how the auditor makes sure that it was a payment.\n\nA customer's account shows only that the balance went down. Several entries can do that:\n\n- **A cash receipt,** which is a collection.\n- **A credit memo,** which cancels the claim, for returned goods, a dispute, or a sale that was never real.\n- **A write-off,** which gives up on the claim.\n\nOnly the first shows that the balance was collectible. So the auditor follows the receipt to the bank statement. The bank's record is made outside the company, and it shows the date, the amount, and that the money arrived.\n\nThree details complete the test. The receipt has to be for the invoices that were open at year-end, not for a newer sale. The test covers receipts up to the date of the auditor's report. And balances that are still unpaid need other evidence, such as credit files and the loss rates for their age.\n\nThe other entries deserve a look of their own. A large credit memo in January for a December sale may mean that revenue was recorded too early, or should not have been recorded at all. That is a question about the sale, and not only about the allowance.",
+          "followups": [
+            "How does the auditor match a deposit to an invoice?",
+            "What do January credit memos say about revenue?",
+            "What if most balances are still unpaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, three customers owe Panda Industries $40,000 each. By February 15, all three accounts are at zero.\n\n1. **First customer.** The auditor finds a $40,000 deposit from the customer on the January bank statement. The customer's remittance lists the December invoices. The balance was collectible.\n2. **Second customer.** There is no deposit. A January 20 credit memo canceled the invoice because the goods came back. The auditor now asks whether December revenue was overstated.\n3. **Third customer.** There is a deposit, but for $25,000. A write-off covered the other $15,000, so Panda collected only part of the balance.\n\nOf the $120,000, the bank statement supports $65,000 as collected.\n\n**Change one fact.** Suppose the first customer's $40,000 deposit was for goods that it bought in January, and a clerk applied it to the December invoice. The cash is real, but it is not evidence about the December 31 balance. The remittance, which names the January invoice, shows the difference.",
+          "followups": [
+            "Does the $15,000 write-off affect the year-end allowance?",
+            "What if there is no remittance to check?",
+            "How would Panda correct the misapplied payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A zero balance ends most questions. Nobody chases a customer who owes nothing, and that makes a credit memo a good place to hide a bad receivable.\n\nSuppose Kodiak Corp. recorded a $300,000 sale in December that the customer never ordered. In January, it issues a credit memo for the whole amount and calls it a price adjustment. An audit assistant sees the account at zero and marks the balance as collected.\n\n- Year 1 revenue and receivables are overstated by $300,000, and the test that should have raised the question has answered it the wrong way.\n- The audit file now holds evidence in favor of a sale that never took place.\n- An investor pays more for Kodiak's shares because of its strong December.\n\nThe same account would have told the truth if the assistant had looked for the deposit. There was none, and a missing deposit leads to the credit memo and then to the customer.\n\nThe point goes beyond fraud. Honest credit memos, for returns and disputes, also clear accounts without any cash. A company with many of them is collecting less than its records suggest, and its receivables at year-end may be too high.",
+          "followups": [
+            "Who should approve credit memos?",
+            "Which other tests could find a fictitious sale?",
+            "Would a confirmation have caught this sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end.card-example": 1,
+        "aud-auditing-receivables-and-revenue.receivable-cleared-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance",
+      "hash": "314e14179420",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Comparing last year's allowance with what was later written off is part of a retrospective review. It looks back in order to judge this year's estimate, not to grade last year's.\n\nThe difference between an error and a change in estimate explains the \"no\":\n\n- **An error** is a mistake with facts that were available at the time, such as write-offs left out of the loss history, or a failing customer that management knew about. If it was material, last year's statements may have to be corrected.\n- **A change in estimate** comes from new facts. A customer that was sound at year-end may fail in June because of something that happened in May. Last year's estimate was reasonable for what could be known then.\n\nSo the auditor asks why the write-offs were higher. If the reason was new, last year's statements stand. If the facts were there all along, the auditor has a larger problem.\n\nEither way, the result informs this year's risk. One bad year may be chance. A shortfall every year says that the method runs low, and that the rates need a closer look. A pattern in one direction can also point to management bias.\n\nThe comparison has to be fair. It matches the allowance with write-offs of the receivables that the allowance was for. Losses on sales made during the new year do not belong in it.",
+          "followups": [
+            "What if write-offs were far below the allowance?",
+            "How does the auditor learn why the losses were higher?",
+            "When does an error call for a restatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment's allowance was $70,000 at the end of Year 1. During Year 2, it wrote off $110,000 of the receivables that were open on that date, $40,000 more than it had allowed for.\n\n1. **Break down the difference.** One customer, a theater, accounts for $30,000. The rest is spread over many small accounts.\n2. **Look at the theater.** It had been paying on time. It burned down in May of Year 2 and closed. That loss came from a new fact.\n3. **Look at the small accounts.** Their losses were $10,000 over the estimate, and the same thing happened the year before.\n4. **Conclude.** The fire is no reason to correct Year 1. The small accounts suggest that Cub's rates run a little low, so the auditor tests this year's rates more closely.\n\n**Change one fact.** Suppose the theater had filed for bankruptcy in December of Year 1, and Cub's credit manager knew. Then the information was available, and leaving it out was an error. The auditor would consider whether the Year 1 statements were materially misstated.",
+          "followups": [
+            "What would the auditor test about this year's rates?",
+            "Does the Year 2 expense include the extra $40,000?",
+            "What if the auditor missed the December bankruptcy too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The comparison is cheap, and it can be misread in both directions.\n\nRead too harshly, it turns every missed estimate into an accusation. Suppose Grizzly Inc. allowed for $200,000 and lost $350,000 because a storm in March closed a whole town of its customers. If the auditor insists on correcting last year, Grizzly restates numbers that were right, and its lenders lose confidence for no reason.\n\nRead too softly, it becomes a form to fill in. Suppose instead that Grizzly falls short three years running:\n\n| | Allowance | Later written off |\n|---|---:|---:|\n| Year 1 | $200,000 | $260,000 |\n| Year 2 | $210,000 | $290,000 |\n| Year 3 | $215,000 | $310,000 |\n\nEach year had its explanation. Together they show a method that runs low by more each time: $60,000, $80,000, then $95,000. A buyer who pays for Grizzly on the strength of its receivables will collect less than the balance sheet says.\n\nSo the auditor does two things with the result. It asks why each difference arose, which separates new facts from old ones. And it uses the pattern to decide how hard to test this year's rates. Last year's statements may be right while this year's method is not good enough.",
+          "followups": [
+            "Could three shortfalls in a row show management bias?",
+            "How should Grizzly change its loss rates?",
+            "Which other estimates get this kind of review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance.card-example": 1,
+        "aud-auditing-receivables-and-revenue.write-offs-above-last-years-allowance.card-matters": 1
+      }
+    },
+    {
       "question": "aud-auditing-receivables-and-revenue.allowance-rollforward",
       "hash": "5c788fedb2ec",
       "answers": [
@@ -671,6 +1000,53 @@
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps": 3,
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-matters": 2,
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-auditing-receivables-and-revenue.correcting-the-expense",
+      "hash": "f0cb95983abc",
+      "answers": [
+        {
+          "id": "aud-auditing-receivables-and-revenue.correcting-the-expense.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The card joins two ideas. The rollforward shows where the company's own figures leave the allowance, and the auditor's tests show where it should be. The gap between them is the misstatement.\n\nStart with why the recorded ending balance has to be worked out. The company gives an opening balance, write-offs, recoveries, and an expense, and together they fix the ending balance. Comparing the supported $75,000 with the opening $40,000 would ignore the year's activity. Comparing it with the $60,000 expense would set a balance against an amount added during the year.\n\nNext, why the whole gap goes to expense. Write-offs and recoveries are things that happened, and the tests do not dispute them. The figure that rests on judgment is the estimate at year-end, and expense is what brings the allowance to it. So an allowance that is $23,000 too low means an expense that is $23,000 too low.\n\nThe correction debits credit loss expense and credits the allowance. Income before taxes and net receivables both fall by $23,000. What customers owe does not change.\n\nThe direction should make sense: a higher allowance means more expense and less income.\n\nWhether the amount matters depends on materiality, judged together with the company's other misstatements. If a material misstatement is not corrected, the auditor cannot give an unmodified opinion.",
+          "followups": [
+            "What if the supported allowance were lower than the recorded one?",
+            "Which tests lead to the supported balance?",
+            "Could the write-offs themselves be wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.correcting-the-expense.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Open with last year's balance.** $40,000.\n2. **Take off the write-offs.** $40,000 - $50,000 = -$10,000. A balance below zero is fine for the moment, because the year's expense has not been added yet.\n3. **Add the recoveries.** -$10,000 + $2,000 = -$8,000.\n4. **Add the expense on the books.** -$8,000 + $60,000 = $52,000. This is what the company recorded at year-end.\n5. **Compare it with the supported balance.** $75,000 - $52,000 = **$23,000**. The allowance is too low, so the expense is too low by the same amount.\n\nAs a check, the expense should be $75,000 + $8,000 = $83,000, and $83,000 - $60,000 = $23,000.\n\nAn easy mistake is to answer $35,000, which is $75,000 - $40,000, the change in the allowance since the start of the year. Another is $83,000, the whole expense, when the company has already recorded $60,000 of it.",
+          "followups": [
+            "What if the company had recorded no expense yet?",
+            "What would the correcting entry be?",
+            "What if the $2,000 was recorded as other income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-auditing-receivables-and-revenue.correcting-the-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor can test the ages, the rates, and the largest customers well, and still waste the work at the last step by proposing the wrong correction.\n\nSuppose the tests at Honey Entertainment support an allowance of $400,000. The books show an opening balance of $250,000, write-offs of $180,000, and expense of $200,000, which leaves $270,000. The right correction is $130,000. An assistant compares the $400,000 with the opening balance and proposes $150,000 instead.\n\n- Honey records it. The allowance is now $420,000, which is $20,000 more than the evidence supports.\n- Income before taxes is $20,000 too low, so the audit itself has put a misstatement into the statements.\n- The next year starts from the wrong balance, and its expense absorbs the error.\n\nA mistake the other way is worse, because the statements stay overstated after management believes that the matter is settled. A shortfall that is measured too small may also seem immaterial, and then nobody asks for a correction at all.\n\nThe rollforward guards against both. It makes the auditor compare the recorded and the supported balance at the same date. And it ties the correction to expense, so the balance sheet and the income statement change together.",
+          "followups": [
+            "Who should review the proposed correction?",
+            "How is a proposed correction judged for materiality?",
+            "What does the auditor do if Honey refuses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-auditing-receivables-and-revenue.correcting-the-expense.card-detail": 1,
+        "aud-auditing-receivables-and-revenue.correcting-the-expense.card-steps": 1,
+        "aud-auditing-receivables-and-revenue.correcting-the-expense.card-matters": 1
       }
     },
     {

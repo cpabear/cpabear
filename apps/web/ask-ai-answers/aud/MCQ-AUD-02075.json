@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02075",
+  "hash": "341589e48d19",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor should document its basis for choosing the components and their performance materiality. Those judgments decide where the audit looks and how closely.\n\n**The basis for choosing the components and their performance materiality.** This is the answer. A reader of the file who had no part in the audit should see why a unit became a component, why another did not, and why one amount is lower than another. The amounts alone would not show the reasons.\n\n**A complete copy of the working papers that the component auditor prepared.** The component auditor's working papers ordinarily do not have to be copied. They are in the component auditor's own file. The group auditor records what it reviewed, when, and what it concluded, and keeps the communications between the two.\n\n**The component auditor's own opinion on Grizzly's group financial statements.** There is one opinion on Grizzly's group statements, and the group auditor gives it. The component auditor sends its findings and conclusions about the work it was asked to do.\n\n**The component auditor's agreement to share responsibility for the opinion.** No such sharing exists with a component auditor. It is a member of the engagement team, and the group engagement partner takes full responsibility. A signed agreement would not change that.\n\nA file with every page that the component auditor wrote, and none of these reasons, would be thick and still incomplete. Documentation is about the group auditor's own work and judgments.",
+      "followups": [
+        "What does the file show about a component auditor's competence?",
+        "How are discussions with a component auditor recorded?",
+        "What is documented when the report refers to another firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in the group auditor's own file.\n\nThe general standard for audit documentation applies: an **experienced auditor** with no connection to the audit should be able to understand the work performed, the evidence obtained, and the conclusions reached. A group audit adds matters of its own:\n\n- significant **restrictions on access**, and how they were dealt with\n- the basis for determining the **components**, component performance materiality, and the threshold for communicating misstatements\n- the basis for concluding that each component auditor has the **competence, capabilities, and time** for its work\n- the **direction, supervision, and review** of component auditors: what, when, and how much\n- **communications** with component auditors, and the evaluation of findings that could be material to the group\n\nMost of these are reasons, not data. The evidence from the tests at a component can stay with the component auditor, who prepared it. But nobody except the group auditor can explain why that component was chosen, or why the group auditor was satisfied with the work.\n\nIf Grizzly's audit were inspected two years later, the inspector would ask questions of that kind. Why did this subsidiary get a component auditor and that one nothing? How did you know that the firm was capable? Did you read any of its papers? The file has to answer without help from the people who did the audit. See [Documenting the Group Audit](/textbook/aud/audit-evidence-and-procedures/group-audits#documenting-the-group-audit).",
+      "followups": [
+        "How long must the audit file be kept?",
+        "What if a component auditor's papers are lost?",
+        "Who reviews the group auditor's documentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02075.mcq-explain-choices": 1,
+    "MCQ-AUD-02075.mcq-concept": 1
+  }
+}

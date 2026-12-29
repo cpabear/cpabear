@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02111",
+  "hash": "30fc7a9f7009",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm must evaluate the threat that all of its services to Polar create together. Services that are acceptable one by one can add up to too much.\n\n**Evaluate the threat that all of its services create together.** This is the answer. Bookkeeping, payroll, and internal audit help all feed the statements or the controls behind them. With each addition, more of what the firm audits is its own work. If the combined threat is too large, the firm needs more safeguards, or has to turn the new work down.\n\n**Nothing more, because each service meets the requirements by itself.** The general requirements make each service acceptable alone. They do not show how much of Polar's accounting now passes through the firm.\n\n**Decline the work, because three services is the most it may provide.** The AICPA Code names no number. Two large services could create a greater threat than five small ones.\n\n**Count its network firms' services to Polar along with its own.** This goes further than the Code. The firm's own services are evaluated together, but those of other firms in its network do not have to be added.\n\nSuppose that the firm finds the total acceptable today. It should ask again when Polar requests a fifth service. The evaluation belongs to the moment when a new service is added, because that is when the balance changes.",
+      "followups": [
+        "What safeguards could reduce the combined threat?",
+        "Do tax returns add much to the self-review threat?",
+        "Must the firm document this evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a requirement that sits on top of the rules for single services. Even if every nonattest service meets the general requirements, the AICPA Code has the firm evaluate whether all of them, taken together, create a threat that is not at an acceptable level.\n\nPicture how the threat grows at Polar. When the firm keeps the books, the audit tests entries that the firm recorded. When it also computes payroll, the largest expense is its work too. If it then helps internal audit, it has a hand in the function that is supposed to catch mistakes in both. At no single step did it break a rule, but by the end there may be little left in the statements that the firm did not touch.\n\nThe evaluation has three possible results:\n\n- The combined threat is at an **acceptable level**, and the firm can go ahead.\n- It is not, but **additional safeguards** would bring it down, such as separate teams and a review by someone outside them.\n- **No safeguard** is enough, and taking the new work would impair independence.\n\nThe Code sets no number of services and no percentage of fees. Services by other firms in the network may be left out of this evaluation.\n\nSee [Several Services at Once, and Services Before the Audit](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#several-services-at-once-and-services-before-the-audit).",
+      "followups": [
+        "Which services create the strongest self-review threat?",
+        "Do large fees from these services matter too?",
+        "What if Polar later becomes an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02111.mcq-explain-choices": 1,
+    "MCQ-AUD-02111.mcq-concept": 1
+  }
+}

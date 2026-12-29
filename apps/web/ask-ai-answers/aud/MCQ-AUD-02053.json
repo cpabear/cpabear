@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02053",
+  "hash": "e594ef958862",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02053.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is withholding its consent to the use of its report. Ursa cannot use the report in the filing without that consent, and the audited statements would be misleading without the disclosure.\n\n**Consenting, because the lawsuit was filed after its report date.** In an ordinary audit, the search for events ends on the report date. A registration statement is the exception. It speaks as of its effective date, so the auditor's procedures and its possible liability run to that date. A lawsuit filed in between is just what the added work is meant to find.\n\n**Consenting, with an emphasis-of-matter paragraph on the lawsuit.** A paragraph in the auditor's report cannot fill a hole in the statements. An emphasis-of-matter paragraph draws attention to something that the notes already describe. Here the notes say nothing, because Ursa refused.\n\n**Limiting its consent to the amounts in the financial statements.** The auditor's opinion covers the financial statements as a whole, notes included, and leaving out a required disclosure is a misstatement like a wrong number. Consent to part of the statements would not cure that.\n\n**Withholding its consent to the use of its report.** This is the answer. The Securities Act of 1933 requires the auditor's written consent before its report can be used, so refusing it carries weight. The auditor would probably ask its own lawyer first.\n\nThe refusal comes after a discussion. The auditor tells management what the statements need. If Ursa adds the disclosure, the auditor performs its procedures on it, gives its report a later date for the change, and can then consent.",
+      "followups": [
+        "What is the auditor's liability if it consents anyway?",
+        "Which procedures run to the effective date?",
+        "What if Ursa decides to add the disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02053.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An auditor's consent is its permission to use the report in a securities offering, and it gives the auditor real weight when a company refuses a needed disclosure.\n\nUnder the Securities Act of 1933, a company must file the written consent of any accountant who is named as having audited statements used in its registration statement. An accountant who consents can be liable under Section 11 of the act if those statements are materially misleading on the effective date, unless it made a reasonable investigation.\n\nThat is why the auditor does more work before it consents. It carries its subsequent events procedures to the effective date, or as close to it as is reasonable and practicable. It reads the entire prospectus. And it obtains written representations from the officers responsible for financial and accounting matters.\n\nIf it finds an event or a fact that calls for an adjustment or a disclosure, it asks the company to make the change. If the company refuses, the auditor considers withholding its consent, probably with advice from its lawyer. Without the consent, the company cannot use the report in the filing.\n\nUrsa Security has refused a disclosure that its statements must have, before the filing is effective. An auditor that consented anyway would put its name to statements that it knows are incomplete, and could have to answer for them in court. See [The Auditor's Consent](/textbook/aud/completing-the-audit-and-reporting/subsequent-events#the-auditors-consent).",
+      "followups": [
+        "Does a review report need the same consent?",
+        "Why does the registration statement extend the search?",
+        "What does a predecessor auditor do for a filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02053.mcq-explain-choices": 1,
+    "MCQ-AUD-02053.mcq-concept": 1
+  }
+}

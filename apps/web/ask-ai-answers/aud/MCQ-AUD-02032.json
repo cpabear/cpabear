@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02032",
+  "hash": "c12147cc57b9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The failure to act may itself be a significant deficiency or a material weakness. Panda's management has known about the problem for years and cannot say why it has done nothing, which suggests a weakness in how the company looks after its controls.\n\n**As a disagreement with management, to be described in the auditor's report.** The auditor's report gives an opinion on the financial statements. It does not list control deficiencies or quarrels with management. Those go to the board and management, in writing or in conversation, depending on the matter.\n\n**As a significant deficiency or a material weakness in itself.** This is the answer. Management might have had a good reason, such as the cost of a fix, and then its choice would be a business decision. With no rational explanation, the auditor asks what else management leaves undone.\n\n**As a limitation on the scope of the audit that modifies the opinion.** A scope limitation means that the auditor could not get the evidence it needed. Here it found the deficiency and could plan its tests around it. Weak controls lead to more testing, not to a modified opinion by themselves.\n\n**As the board's acceptance of the risk, which ends the communication.** A board may accept a risk, but that does not end the auditor's duty. A significant deficiency that remains goes in the letter again each year. Here the board only knows about it, and nobody has explained why it remains.",
+      "followups": [
+        "What would count as a rational explanation?",
+        "How would the auditor decide between the two levels?",
+        "How does this affect the auditor's risk assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question is about what a long silence tells the auditor of a nonissuer.\n\nInternal control is more than a set of approvals and reconciliations. It includes the attitude of the people at the top: whether they notice problems, take them seriously, and see that they are fixed. The auditor's standards call these the control environment and monitoring. A company that is told about a significant deficiency and does nothing gives evidence about both.\n\nThere can be good reasons for leaving a deficiency alone. The fix may cost more than it is worth, or a new system may replace the control next year. Management and those charged with governance are entitled to make that choice. The auditor still communicates the significant deficiency in writing each year, but the choice itself is not a further problem.\n\nIt is different when there is **no rational explanation**. Then the failure to act **may itself be a significant deficiency or a material weakness**. The word \"may\" leaves room for judgment. The auditor evaluates it as it would any other deficiency, by how likely it is that a misstatement would get through and how large it could be.\n\nSo this year's letter to Panda's board and management describes the original deficiency again, and may describe the failure to respond as a second one. See [When a Deficiency Comes Back the Next Year](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#when-a-deficiency-comes-back-the-next-year).",
+      "followups": [
+        "What is the control environment?",
+        "Can the letter refer to last year's letter instead of repeating it?",
+        "What if the board accepted the risk in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02032.mcq-explain-choices": 1,
+    "MCQ-AUD-02032.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02155",
+  "hash": "d03594e68b9b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may prepare the return of Bear's CFO only. The PCAOB bars tax services for the CFO of an issuer audit client, and the AICPA Code has no such rule for a nonissuer.\n\n**The CFO of either company.** This would be right if the AICPA Code were the only rule. For Kodiak, PCAOB Rule 3523 comes on top of it. A board that agrees, or an audit committee that preapproves, cannot set the rule aside.\n\n**The CFO of Bear only.** This is the answer. The firm still asks whether the work brings it too close to the person who prepares Bear's statements. If the relationship is an ordinary one at an ordinary fee, the threat is likely to be at an acceptable level.\n\n**The CFO of Kodiak only.** This has the two reversed. A public company's auditor never has more freedom than a private company's, because it has to follow both sets of rules.\n\n**The CFO of neither company.** This may feel like the careful choice. But a firm does not have to refuse work that the rules allow, and nothing in the Code prohibits a return for a client's officer.\n\nThe return, the fee, and the board's consent are the same in both cases. The only difference is that Kodiak is an issuer, so that has to be the reason for the answer.",
+      "followups": [
+        "What if Bear plans to go public next year?",
+        "Could the firm prepare Kodiak's corporate return?",
+        "Would a free tax return change the answer for Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a service that goes to a person at the client and not to the client. The company's statements are not touched: the CFO's own wages, house, and investments are on the return. So the usual danger, that the auditor checks its own work, is missing.\n\nWhat is left is closeness. A tax preparer and a taxpayer share private information and often build a relationship over many years. The two sets of rules weigh that differently:\n\n- **AICPA Code (nonissuer).** No rule prohibits the return. The firm applies the conceptual framework: is there a threat, such as familiarity, and is it at an acceptable level?\n- **PCAOB (issuer).** Rule 3523 prohibits any tax service for a person in a **financial reporting oversight role**, or for that person's immediate family.\n\nThe PCAOB chose a flat rule because investors in a public company cannot see how close the CFO and the auditor have become. It also wanted to end the practice of selling personal tax planning to the executives of audit clients, which had embarrassed the profession in the early 2000s.\n\nFor the two CFOs, then, the same request has two answers. See [The CFO's Own Tax Return](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-cfos-own-tax-return).",
+      "followups": [
+        "Which executives have an oversight role?",
+        "What exceptions does the PCAOB's rule have?",
+        "What safeguards could the firm use for Bear's CFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02155.mcq-explain-choices": 1,
+    "MCQ-AUD-02155.mcq-concept": 1
+  }
+}

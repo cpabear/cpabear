@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02035",
+  "hash": "bbbcb0455530",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The former employee's access is the one to raise at once. Someone who no longer works for Polar can still send its money out, so the matter is both serious and urgent.\n\n**A former employee can still approve payments from Polar's bank account.** This is the answer. The loss could be large and could happen on any day. Removing the access takes minutes, and Polar cannot do it until someone says so. The auditor would call management now, and tell the board as well.\n\n**The accounting manual does not yet describe a form that has been in use since May.** Someone new to the job might be confused, so the manual should be updated. But the form has been in use for months, and another few weeks make no difference.\n\n**Two bank reconciliations were signed a week late, and neither had an error.** The control was slow but it was performed, and it found nothing wrong. This may be worth a word with the person who runs the area, at a convenient time.\n\n**The custodian of a $500 petty cash fund counts it once a month instead of weekly.** At most $500 is at stake. That is far below anything that would matter to the financial statements, so there is no reason to hurry.\n\nIf the access turns out to be a significant deficiency or a material weakness, it still goes in the auditor's letter, even if Polar removes it the same day.",
+      "followups": [
+        "Must the early conversation be documented?",
+        "Why report a deficiency that was fixed the same day?",
+        "What is the deadline for the letter itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the auditor of a nonissuer should speak up before its letter is ready.\n\nThe letter on significant deficiencies and material weaknesses usually comes at the end. It is best issued by the report release date, and it may follow by up to 60 days. For most findings that is soon enough. For some, waiting would let harm continue that the client could have stopped.\n\nThe auditor therefore uses judgment about telling management, and those charged with governance when appropriate, during the audit. Two questions guide it:\n\n1. **How serious is the deficiency?** Consider how much could go wrong and how likely it is.\n2. **How urgent is the corrective action?** Consider what could happen between now and the letter.\n\nThe early communication may be a conversation, which the auditor documents. It has two limits. It **does not replace the letter**: a significant deficiency or a material weakness still goes to management and those charged with governance in writing. And a quick repair **does not remove the need**, because the deficiency existed during the year under audit.\n\nAt Polar, access by a former employee scores high on both questions. The other three are small, already under control, or about paperwork. Telling the board at once about a late signature would only make the urgent message easier to miss. See [An Early Call Does Not Replace the Letter](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#an-early-call-does-not-replace-the-letter).",
+      "followups": [
+        "How does the letter describe a deficiency already fixed?",
+        "Would this finding change the auditor's own procedures?",
+        "Which deficiencies go to the board in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02035.mcq-explain-choices": 1,
+    "MCQ-AUD-02035.mcq-concept": 1
+  }
+}

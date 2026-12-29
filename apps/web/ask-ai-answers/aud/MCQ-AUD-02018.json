@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02018",
+  "hash": "bd0a565dd2e7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor communicates its understanding of the transaction's business purpose, or that it found none. Proper accounting tells the committee how the sale was recorded. Only the purpose tells it why Grizzly did it.\n\n**Its understanding of the business purpose, or the lack of one.** This is the answer. For a significant unusual transaction of an issuer, the committee hears how management accounted for it and what the auditor understands its purpose to be. A lack of purpose is itself worth reporting, because it may be a sign of fraud or of a wish to improve the year's figures.\n\n**Nothing more, because the transaction was accounted for properly.** A transaction can be recorded correctly and still deserve questions. The debit and credit do not explain why a company sells its own headquarters two days before the year ends and goes on using it.\n\n**Nothing more, because the investor is not a related party.** Related party transactions have communications of their own, which come in addition. The rule on significant unusual transactions turns on their timing, size, or nature, not on who the other side is.\n\n**Its approval of the price that the investor paid for the building.** An auditor that approved prices would be making management's decisions and would lose its independence. The board or its committees approve transactions. The auditor evaluates the accounting and the disclosure, and reports what it learned.",
+      "followups": [
+        "What makes a transaction significant and unusual?",
+        "What would a lack of business purpose suggest to the auditor?",
+        "What changes if the investor is a related party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor of an issuer says to the audit committee about a **significant unusual transaction**.\n\nSuch a transaction is outside the normal course of the company's business, or appears unusual because of its timing, size, or nature. A sale of the headquarters two days before year-end is all three. These transactions get special attention because they have been used to hide losses, to create income at the last minute, or to move money to insiders. Many others are perfectly sound, and the auditor's task is to tell which kind this is.\n\nThe communication covers three things: what the transaction was, the policies and practices that management used to account for it, and the auditor's understanding of its **business purpose, or the lack of one**.\n\nThe last part does not depend on the accounting. Suppose that Grizzly needed cash to repay a loan. The purpose is clear, and the committee can move on. Suppose instead that nobody can explain the sale except by its effect on the year's income. The accounting may be the same in both cases, but the committee would react very differently.\n\nThe rule is not a finding of wrongdoing, and it does not change the opinion by itself. It gives the people who oversee management the one fact that the statements do not show, which is why the deal was made. See [Unusual Transactions and Related Parties](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#unusual-transactions-and-related-parties).",
+      "followups": [
+        "How does the auditor test a transaction's business purpose?",
+        "Is this communication required for a nonissuer as well?",
+        "Could this sale be a sign of fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02018.mcq-explain-choices": 1,
+    "MCQ-AUD-02018.mcq-concept": 1
+  }
+}

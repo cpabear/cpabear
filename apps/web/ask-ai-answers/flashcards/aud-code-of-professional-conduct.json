@@ -1970,6 +1970,476 @@
       }
     },
     {
+      "question": "aud-code-of-professional-conduct.payroll-for-an-attest-client",
+      "hash": "e164cc7c5312",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.payroll-for-an-attest-client.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Payroll has many small steps, and most of them are arithmetic. The AICPA Code lets the firm do the arithmetic and keeps the decisions with the client. The decision that matters most is the one to pay.\n\n**Why signing is different.** Until a check is signed, a mistake can still be stopped at no cost. The signature releases the money. That is why the size of the check, a second signature by the client, or an emergency makes no difference. If the only person who can sign is in the hospital, the client's bank or board has to solve the problem.\n\n**What \"approved\" means.** Someone at the client has looked at the hours and the pay rates and accepted them. If the firm fills in missing hours by itself, it has changed a source document.\n\n**What about electronic payroll?** The firm may send an approved payroll file to the bank if the client has arranged with the bank to limit the amount and the payee of each payment, and the client then authorizes the bank to process it. The click that releases the payments is the modern signature, so it has to be the client's.\n\nThe allowed steps still need the general requirements for nonattest services: a capable person at the client oversees the work and takes responsibility for it. For an issuer, none of this helps, because the SEC treats payroll work as a prohibited bookkeeping service.",
+          "followups": [
+            "What if the firm finds an error in the time records?",
+            "May the firm file the client's payroll tax returns?",
+            "Which threat does signing checks create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.payroll-for-an-attest-client.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Supply has 30 employees and is a private audit client. Each month its auditor does part of the payroll.\n\n1. **Cub's manager approves the hours.** This is a decision about what is owed, and it stays with Cub.\n2. **The firm computes pay and taxes from them.** Allowed. It is arithmetic on approved records.\n3. **The firm prints 30 unsigned checks.** Allowed. No money has moved.\n4. **Cub's controller signs them.** The payment is Cub's decision.\n\nThe firm is still independent.\n\n**Change one fact.** In June, the controller is on a flight on payday. The manager phones the firm and says, \"Please sign them just this once. I approve every one.\" The firm signs, and its independence is **impaired**. The manager's approval by phone does not change who authorized the payments to the bank. Cub could have asked its bank to accept another signature from its own staff.",
+          "followups": [
+            "What if the firm only mailed the signed checks?",
+            "Can independence be restored after one signature?",
+            "Would a signature stamp from Cub change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.payroll-for-an-attest-client.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who signs the client's checks can no longer tell anyone that the payments were proper. Follow one of them.\n\nA private client's controller asks its audit firm to cosign payroll while the owner travels. Among the 80 checks is one for $4,200 to an employee who left in March. The firm's staff member signs the stack.\n\n- **At year-end,** the audit team tests payroll. The check has two signatures, and one is from their own firm. The team counts that as good evidence.\n- **The controller,** who cashed the check, repeats the trick each month. After 10 months, $42,000 is gone.\n- **The owner** finds out from the former employee and asks why the auditor signed.\n- **The firm** has to admit that it was not independent, so its audit report cannot stand.\n\nThe bank that relied on the report now has no audited statements, and the owner needs another firm to redo the work.\n\nIf the firm had left the signing to the client, the owner would have had to name someone, and might have looked at the list of names. The audit team would have treated a former employee's check as an error to explain, not as something already approved by a colleague.",
+          "followups": [
+            "Which audit procedure would find a former employee's check?",
+            "What should the firm tell the client in this case?",
+            "How can a small client separate payroll duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.payroll-for-an-attest-client.card-detail": 1,
+        "aud-code-of-professional-conduct.payroll-for-an-attest-client.card-example": 1,
+        "aud-code-of-professional-conduct.payroll-for-an-attest-client.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.hosting-services",
+      "hash": "4e6db2e4d39d",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.hosting-services.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A client has to be able to run its business and prove its numbers without its auditor. Hosting takes that ability away, so the AICPA Code treats it as a management responsibility.\n\n**Only host.** The firm runs the server or the account where a client's system lives, and nobody else does. The system need not be a financial one. A customer database counts too.\n\n**Records that the client does not have.** This is the easiest to miss, because it can happen by accident. A firm that prepares a depreciation schedule each year and never sends it to the client is holding a part of the client's books.\n\n**Backup or disaster recovery.** Here the client has its records today. But on the worst day, everything would depend on the auditor.\n\nA few things look like hosting and are not:\n\n- copies of documents kept as audit evidence\n- a copy of the firm's own work, when the client has it too\n- a portal for exchanging files, if the client's access ends within a reasonable time after the engagement\n\nWhat is the same in all three is that the client is complete without the firm.\n\nGood oversight does not help with hosting, as it does for bookkeeping. A client may hire someone to host its systems, but the someone cannot be the firm that audits it.",
+          "followups": [
+            "How should a firm return records that it holds?",
+            "What if the client uses the same cloud provider?",
+            "Does hosting a client's website count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.hosting-services.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Foods, a private audit client, has its auditor compute depreciation. The firm keeps the detailed schedule and sends Bruin only the year's total to record.\n\n1. **Does the firm keep something that Bruin lacks?** Yes. Bruin has the total but not the cost, life, and accumulated depreciation of each asset.\n2. **Are Bruin's own records complete without the firm?** No. If Bruin sold a truck, it could not work out the gain.\n3. **Conclusion.** This is hosting, and it **impairs** independence, although nobody intended it.\n\nThe remedy for the future is simple: give Bruin the whole schedule each time, as part of its records.\n\n**Change one fact.** The firm sends Bruin the complete schedule every year and keeps a copy in its own files. Bruin's records now stand on their own. The copy is the firm's work product, and independence is **not impaired**, if the general requirements for the depreciation work are met.",
+          "followups": [
+            "What if Bruin loses its copy of the schedule?",
+            "Who should choose the assets' useful lives?",
+            "Does a yearly total alone ever satisfy the Code?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.hosting-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps a client from depending on the firm that is supposed to judge it. The harm shows when the relationship is under strain.\n\nSuppose that an audit firm stores a private client's only set of signed sales contracts, as a favor. In March, the two disagree about $90,000 of revenue.\n\n- **The client** wants to show the contracts to its lawyer, and has to ask the auditor for them.\n- **The firm** is slow to answer, since the contracts support its own side of the argument. Now it looks as if it is hiding them.\n- **The team** tests revenue with documents from its own cabinet. If one is missing, it cannot tell whether the client never had it or the firm lost it.\n- **The lender** learns that the auditor was the keeper of the records, and asks how it could be neutral about them.\n\nIndependence was impaired from the day the contracts were stored, long before the argument. The audit has to be done again by another firm, and the first thing that firm needs is the contracts.\n\nWith copies in the audit file and the originals at the client, the same disagreement would be an ordinary one. Each side would have the same papers, and nobody would have to ask for them.",
+          "followups": [
+            "What must a firm do with a client's records on request?",
+            "How would the new firm test the contracts?",
+            "Can a firm charge for storing records of nonattest clients?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.hosting-services.card-detail": 1,
+        "aud-code-of-professional-conduct.hosting-services.card-example": 1,
+        "aud-code-of-professional-conduct.hosting-services.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.client-accounting-software",
+      "hash": "d6128121c3f8",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.client-accounting-software.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three verbs mark three distances from the numbers. The closer the firm gets to deciding how the system produces them, the greater the threat of self-review.\n\n**Install.** The firm puts the vendor's finished product on the client's computers. Nothing about how it calculates depends on the firm.\n\n**Configure.** The vendor offers settings, such as the chart of accounts, tax rates, or approval limits. The client chooses, and the firm enters the choices. If the firm chose for the client, it would be making management's decisions.\n\n**Customize.** The firm changes the vendor's code or adds some of its own, perhaps for one extra report. Now a part of the system is the firm's product, and the audit will rely on it.\n\nThe dividing line is not size. A complicated configuration that takes three weeks is allowed, and ten lines of new code are not.\n\nTwo more tasks often come with a new system. Connecting it to another one, or moving old data into it, is allowed with a third-party vendor's tool and impairs independence with the firm's own code. Running the system afterward impairs independence, however well the client supervises it.\n\nAll of this concerns systems that produce information significant to the financial statements. For a system with no part in the statements or in the controls over them, such as one that plans delivery routes, the firm may design and build it if the general requirements are met.",
+          "followups": [
+            "Is writing a spreadsheet macro customizing?",
+            "What does the SEC say about these three tasks?",
+            "May the firm test the system after installing it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.client-accounting-software.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp., a private audit client, buys an accounting package and hires its auditor to help.\n\n1. **Install it on Kodiak's servers.** Allowed.\n2. **Enter the approval limits.** Kodiak's CFO decides that purchases over $5,000 need two approvals, and the firm sets the option. Allowed, because Kodiak chose among the vendor's settings.\n3. **Train the purchasing staff for two days.** Allowed, as a separate, one-time project.\n\nThe firm is independent if a capable person at Kodiak oversees the work.\n\n**Change one fact.** The package has no option for a limit by department. The firm's programmer adds a small routine that checks it. The routine is new code in a system that controls spending, so the firm has **customized** it, and independence is **impaired**. Kodiak could ask the vendor to add the routine, or hire another programmer. Either way, the firm could test it in the audit like any other control.",
+          "followups": [
+            "What if Kodiak's own programmer wrote the routine?",
+            "Can the firm review the vendor's change for Kodiak?",
+            "Would removing the routine restore independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.client-accounting-software.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor wrote part of the system, a flaw in it is hard to find and harder to admit. Follow one line of code.\n\nAn audit firm adds a routine to a private client's billing system, to apply discounts to large orders. The routine applies them twice when an order is split into two shipments. Revenue is understated by $160,000 in the first year.\n\n- **The audit team** tests how the system prices orders. It sees that a colleague wrote the routine and documented it well, so it tests one order, which has a single shipment.\n- **Management** pays lower bonuses and sales commissions because of the weaker year.\n- **The client's bank** sees profit below the level in the loan agreement and raises the interest rate.\n- **When a customer points out the double discount,** the firm has to correct its own program and the statements that it audited.\n\nAn outside programmer could have made the same mistake. But then the audit team would have had no reason to trust the routine, and a careful test of split orders would have been a success for the firm and not an embarrassment.\n\nThat is what the Code protects by letting the firm install and configure and stopping it at the code.",
+          "followups": [
+            "How do auditors test an automated calculation?",
+            "Who bears the cost of the firm's programming error?",
+            "What if the routine had overstated revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.client-accounting-software.card-detail": 1,
+        "aud-code-of-professional-conduct.client-accounting-software.card-example": 1,
+        "aud-code-of-professional-conduct.client-accounting-software.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.recruiting-for-a-key-position",
+      "hash": "1517e4625bcd",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.recruiting-for-a-key-position.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A client that needs a CFO wants the opinion of someone who knows the work, and its auditor does. The AICPA Code allows the opinion and stops the firm from steering the choice.\n\n**What a key position is.** The person has primary responsibility for significant accounting functions or for preparing the statements, or can influence what they say. The CFO and the controller are the usual ones.\n\n**Why interviewing is allowed.** The client has found the people. The firm tells it how each one measures up to the job, and the client weighs that with everything else.\n\n**Why the rest is not.**\n\n- *Searching* decides who is considered at all.\n- *Checking references* means vouching for the person.\n- *Ranking* leaves the client with little to decide.\n- *Negotiating* and *hiring* are acts of management.\n\n**Recommending** sits in between. The firm may name candidates for a key position if it gives more than one name and does not put them in order.\n\nFor other jobs, the limits are looser. The firm may search with the client's criteria, and may even recommend one person if only one meets them, after it evaluates the threats. Negotiating and hiring are off limits for every job.\n\nIf the firm helps to pick the CFO, it later has to audit the work of someone whom it praised. An auditor in that position may find it hard to report that the CFO is careless.",
+          "followups": [
+            "What may an issuer's auditor do in a CFO search?",
+            "Can the firm suggest one of its own partners?",
+            "Does help with the job description need oversight?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.recruiting-for-a-key-position.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa Security, a private audit client, needs a controller. It has three candidates and asks its auditor for help.\n\n1. **Is this a key position?** Yes. The controller prepares the statements.\n2. **The firm interviews all three** and writes a page on each person's skills. Allowed.\n3. **Ursa's owner asks, \"Which one would you take?\"** The firm may say that two of them meet every requirement, without putting one ahead of the other.\n4. **The firm offers to call their former employers.** It must not. Checking references impairs independence for a key position.\n\nIf the firm stops after the third step, it stays independent, and Ursa chooses.\n\n**Change one fact.** Ursa is hiring a sales manager and not a controller. That is not a key position. The firm may now search for people who fit Ursa's written criteria. It still may not negotiate the salary or make the offer, because those are Ursa's decisions for any job.",
+          "followups": [
+            "Is a warehouse manager ever in a key position?",
+            "What if only one candidate meets the criteria?",
+            "May Ursa pay the firm for the interviews?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.recruiting-for-a-key-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who chose the controller has a reason to be satisfied with the controller. Follow what that does.\n\nA private client asks its audit firm to find a controller. The firm searches, checks references, and names its favorite, who is hired. In the first year, the controller falls behind and stops reconciling the bank accounts. By December, $75,000 of deposits have been recorded twice.\n\n- **The audit team** sees that the reconciliations are late. The partner who recommended the controller says that new people need time.\n- **The team** does less work on cash than it would have done for a stranger.\n- **The statements** show $75,000 of cash that does not exist.\n- **The owner** pays a dividend from it and then cannot meet the January payroll.\n\nWhen the error comes out, the owner has two complaints: the firm picked the controller, and the firm missed the problem. The first makes the second look like a cover-up, even if it was only wishful thinking.\n\nIf the firm had stopped after the interviews, the controller would have been the owner's choice. The late reconciliations would have gone straight into a letter about weak controls, with nobody's judgment to defend.",
+          "followups": [
+            "How should an auditor report late reconciliations?",
+            "Which threat to independence is at work here?",
+            "Could the firm help the client replace the controller?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.recruiting-for-a-key-position.card-detail": 1,
+        "aud-code-of-professional-conduct.recruiting-for-a-key-position.card-example": 1,
+        "aud-code-of-professional-conduct.recruiting-for-a-key-position.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.lending-staff-conditions",
+      "hash": "05597e53170f",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.lending-staff-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Lending staff puts a person from the audit firm at a desk in the client's office, taking instructions from the client's managers. To anyone who walks in, that person is an employee. So the AICPA Code starts from the view that it impairs independence, and allows it only as a rescue.\n\nThe conditions fall into three groups.\n\n**The emergency is real.**\n\n- The need comes from an unexpected situation.\n- Finding other help would be a significant hardship for the client.\n- It is not expected to happen again.\n\n**The loan is limited.**\n\n- It is short, presumed to be no more than 30 days.\n- The person does nothing that the rules on nonattest services prohibit, such as approving payments or filling in as CFO.\n\n**The audit is protected.**\n\n- The person has no part in an attest engagement for any period that includes the loan.\n- Someone at the client with suitable skill supervises the work.\n\nAll of them have to be met. A loan of five days for work that the client could have planned fails the first group, and a true emergency that lasts three months fails the second.\n\n\"Presumed\" leaves a little room. A few days more might be defended in unusual circumstances, but the firm would have to explain why. For an issuer there is no such exception, since the SEC lets no one from the firm act as the client's employee, even temporarily.",
+          "followups": [
+            "Who pays the loaned person's salary?",
+            "What if the client offers the person a permanent job?",
+            "Does the rule cover interns from the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.lending-staff-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "A fire destroys part of Panda Industries' office in the week before payday. Its two bookkeepers are injured. Panda, a private audit client, asks its auditor for a staff member.\n\n1. **Is the need unexpected, with no easy alternative?** Yes.\n2. **Will it recur?** No.\n3. **How long?** Three weeks.\n4. **What will the person do?** Enter approved invoices. The controller approves and signs everything.\n5. **Who supervises?** The controller, who has the skill.\n6. **What about the audit?** The person will not work on this year's audit.\n\nIndependence is **not impaired**.\n\n**Change one fact.** The controller is injured too, and the loaned person acts as controller for the three weeks. Now they approve payments and answer for the ledger. That is a management responsibility, so independence is **impaired**, even though the emergency is worse and the time is just as short.",
+          "followups": [
+            "What if the loan ran to 35 days?",
+            "Could the person work on next year's audit?",
+            "Whom else could Panda ask to act as controller?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.lending-staff-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A staff loan that never ends turns the auditor into the client's accounting department. It usually happens one reasonable step at a time.\n\nA private client loses its bookkeeper, and its audit firm lends an accountant for two weeks. Hiring is slow, so the loan is extended, and then extended again. After seven months, the accountant still sits there.\n\n- **The accountant** has recorded about $2,000,000 of purchases, and has settled many small questions without asking.\n- **One of the answers was wrong.** Repairs of $110,000 were recorded as equipment.\n- **The audit team** sees a colleague's name on the entries and assumes that the question was considered.\n- **Net income** is overstated by most of the $110,000.\n- **The client's insurer,** which required an audit, learns of the arrangement and rejects the report.\n\nNobody made a decision to break a rule. That is why the Code gives a number of days and a condition that the need is not expected to recur. They force the conversation at day 30: hire someone, use a staffing agency, or choose another auditor.\n\nA client that hears this in the first week can start looking at once, and will have its own bookkeeper before the busy season.",
+          "followups": [
+            "How should repairs be told apart from equipment?",
+            "Can the firm still audit the year after the loan?",
+            "What should the engagement letter say about a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.lending-staff-conditions.card-detail": 1,
+        "aud-code-of-professional-conduct.lending-staff-conditions.card-example": 1,
+        "aud-code-of-professional-conduct.lending-staff-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.assisting-internal-audit",
+      "hash": "48ed59fb6723",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.assisting-internal-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Internal audit is a company's own check on its controls. The external auditor may lend a hand, but the check has to remain the company's.\n\nThree things keep it so:\n\n1. **A competent person in charge.** The client names someone, preferably from senior management, who understands the work. Without that, nobody can really direct the firm.\n2. **Management sets the program.** It decides what is examined, how risky each area is, and how often the work is done.\n3. **Management evaluates the findings.** The firm reports what it saw. The client decides what it means and what to change.\n\nIf any of the three moves to the firm, the firm is in effect managing the function, and independence is impaired. Reporting to the board on management's behalf has the same result, because the firm then speaks as management.\n\n**Ongoing monitoring** deserves a closer look. Suppose the firm reviews every bank reconciliation each month as a part of the client's routine. The review has become one of the client's controls. An auditor may test controls, but may not be one.\n\nA **separate evaluation**, such as a one-time test of controls over inventory, is different. The control exists without the firm, and the firm looks at it from outside.\n\nFor an issuer, the SEC prohibits outsourcing internal audit work on the accounting controls, the financial systems, or the statements to the auditor.",
+          "followups": [
+            "Can the external auditor rely on internal audit's work?",
+            "What if management ignores the firm's findings?",
+            "Who should the internal audit director report to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.assisting-internal-audit.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a private audit client, has a director of internal audit and asks its auditor for two people for a month.\n\n1. **Who chose the areas?** The director. The plan covers cash receipts at five stores.\n2. **What does the firm do?** Its people visit the stores, count cash, and compare the counts with the records.\n3. **What happens with the results?** They give the director a list of 14 differences. The director decides which are serious and what each store must change.\n\nThe firm **assists**, and it stays independent.\n\n**Change one fact.** The director resigns, and Grizzly asks the firm to \"keep internal audit going\" until a new one is found. The firm picks the next stores and tells the managers what to fix. Now it sets the scope and decides on the recommendations. It is **managing** the function, and independence is impaired. Grizzly could name another capable manager to be in charge in the meantime.",
+          "followups": [
+            "What if the firm only suggested the next stores?",
+            "Could the five store visits count as audit evidence?",
+            "Is a month of such help too long?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.assisting-internal-audit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor runs internal audit, the company has one check in place of two. Follow a problem that both should have caught.\n\nA private client hands its internal audit to its audit firm, which writes the plan each year. The firm leaves out the refund desk, because refunds are small. A clerk there issues false refunds of about $6,000 a month.\n\n- **Internal audit** never looks, since the firm decided not to.\n- **The external audit** starts by asking how strong internal audit is. The firm rates its own plan as sound and reduces its tests of refunds.\n- **After 20 months,** $120,000 is missing.\n- **The owner** asks how the same gap could be in both programs. The answer is that the same people drew both.\n\nA second pair of eyes is useful only if it can see what the first pair missed. When management sets the plan, the external auditor can look at it from outside, notice that refunds are absent, and ask why.\n\nThe firm in this story may have done careful work on everything in its plan. The fault lies in who chose what was in it, and the Code puts that choice with management for this reason.",
+          "followups": [
+            "What controls would catch false refunds?",
+            "How does internal audit affect control risk?",
+            "Could the firm fix this by adding a safeguard?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.assisting-internal-audit.card-detail": 1,
+        "aud-code-of-professional-conduct.assisting-internal-audit.card-example": 1,
+        "aud-code-of-professional-conduct.assisting-internal-audit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.client-investment-advice",
+      "hash": "e9d21f6d2b40",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.client-investment-advice.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An auditor may talk about the client's money but may not touch it or decide where it goes. The AICPA Code's list follows from that.\n\n**Allowed**\n\n- *Recommend how to divide a portfolio,* based on the return that the client wants and the risk that it can bear. The recommendation is a proposal, and the client may ignore it.\n- *Report on performance.* Measuring how investments did, or comparing them with a benchmark, decides nothing.\n\n**Impairs independence**\n\n- *Making the investment decisions.* This includes choosing within limits that the client has set, since a choice remains a choice.\n- *Buying or selling for the client.* Carrying out a trade puts the firm in the client's place in the market.\n- *Custody.* Holding the client's securities, even overnight, makes the firm responsible for assets that it has to audit.\n\nCustody is the plainest case of the three. To audit investments, the firm asks whoever holds them to confirm that they exist. A firm with custody would send the letter to itself.\n\nThe allowed services need the general requirements too. The client must have someone who understands the advice well enough to turn it down. A client that says yes to everything has in effect let the firm decide.\n\nThese limits are for attest clients. For someone who receives only tax or advisory services, independence is not required, though the firm must still be objective.",
+          "followups": [
+            "May the firm recommend a mutual fund by name?",
+            "How do auditors confirm that securities exist?",
+            "What does the SEC say about investment advice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.client-investment-advice.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment, a private audit client, sold a theater and has $1,500,000 to invest. It asks its auditor for help.\n\n1. **The firm asks about goals.** Honey needs $500,000 within a year and can leave the rest for five.\n2. **It suggests a mix.** Short-term government securities for the $500,000, and stocks and bonds in equal parts for the $1,000,000. Allowed.\n3. **Honey's CFO decides.** The CFO takes the first part and chooses fewer stocks in the second, then buys through a broker.\n4. **The firm reports each quarter on how the portfolio did.** Allowed.\n\nIndependence is **not impaired**.\n\n**Change one fact.** The CFO gives the firm a login at the broker, \"so you can adjust things when prices move\". The first time the firm sells a bond and buys another, it has traded for its client and made the decision as well. Independence is **impaired**, even if the trade earns a profit and the CFO is pleased.",
+          "followups": [
+            "What if the firm only had access to view the account?",
+            "What if the CFO approved the trade by phone?",
+            "Must the firm's advice be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.client-investment-advice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that makes the investment decisions will be asked to audit how they turned out. Follow one that went badly.\n\nAn audit firm manages a private client's $800,000 portfolio under a signed agreement. In September, it buys $200,000 of bonds of a company that stops paying interest in December.\n\n- **At year-end,** the bonds have to be valued. Prices are hard to find, and an honest estimate is about $60,000.\n- **The people who value them** work for the firm that bought them. They find reasons to hope for a recovery and accept $170,000.\n- **The balance sheet** overstates the investments by $110,000.\n- **The client's owner,** who sees only a small decline, leaves the money where it is and loses the rest in the spring.\n\nThe owner lost twice: once from the purchase, and once because the warning came late. An independent auditor would have had no purchase to defend, and would have pressed for the lower value in January.\n\nThe rule also protects the firm. When a client loses money on its own decision, it may be unhappy with the market. When it loses money on its auditor's decision, it has someone to sue.",
+          "followups": [
+            "How should bonds in default be valued?",
+            "What if the firm's investments had done well?",
+            "Can a separate company owned by the firm manage them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.client-investment-advice.card-detail": 1,
+        "aud-code-of-professional-conduct.client-investment-advice.card-example": 1,
+        "aud-code-of-professional-conduct.client-investment-advice.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.tax-dispute-representation",
+      "hash": "145fe736c82f",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.tax-dispute-representation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The same dispute can pass through several stages, and the AICPA Code changes its answer at one point: when a court takes over.\n\n**At the IRS.** An examination asks whether the return is right. An appeal gives the taxpayer a second look from an officer who was not part of the first. Both are ways for the agency and the taxpayer to agree. An auditor who explains the return is doing ordinary tax work.\n\n**The condition.** The client has to agree before the firm commits it to a specific resolution. Accepting $30,000 of extra tax to close a case is a decision about the client's money, so it belongs to management.\n\n**In court.** A judge hears two opponents. By standing up for the client there, the firm becomes its public advocate, and no safeguard reduces the threat enough. This covers the Tax Court, a district court, the Court of Federal Claims, and state courts of the same kind.\n\nThe firm does not have to disappear when the case goes to court. It may testify as a **fact witness** about work that it did. It may also give advice behind the scenes, if the general requirements are met and it does not become an expert witness.\n\nThese limits exist only because the client is an attest client. A CPA with the right to practice before the Tax Court may represent a client that gets no attest services.",
+          "followups": [
+            "Who may practice before the Tax Court?",
+            "What if the state tax agency brings the case?",
+            "Do the SEC's rules draw the same line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.tax-dispute-representation.card-example.v1",
+          "preset": "card-example",
+          "text": "The IRS questions a $90,000 deduction on the return of Polar Inc., a private audit client. Its auditor prepared the return.\n\n1. **Examination.** The firm meets the examiner and shows the invoices. Allowed.\n2. **Settlement offer.** The examiner would allow $60,000. The firm calls Polar's CFO, who refuses. The firm passes that on. The decision was Polar's, as it must be.\n3. **IRS appeal.** The firm presents the case to an appeals officer. Allowed.\n4. **No agreement.** Polar decides to go to the Tax Court. The firm steps back, and Polar hires a tax lawyer.\n\nIndependence is **not impaired**.\n\n**Change one fact.** At the second step, the partner is sure that $60,000 is a good result, accepts it on the spot, and tells the CFO that evening. The firm has committed Polar to a resolution without its agreement. That is a management decision, and independence is **impaired**, although the dispute never left the IRS.",
+          "followups": [
+            "May the auditor help the lawyer with documents?",
+            "What if Polar had agreed in advance to any settlement?",
+            "How should the disputed tax appear in the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.tax-dispute-representation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor has to decide whether the client's tax expense is enough. It cannot do that while it is arguing in public that the client owes nothing.\n\nSuppose that a private client is in court over $400,000 of tax, and its audit firm represents it.\n\n- **In court,** the firm says that the client's position is certain to win.\n- **At year-end,** the client's statements need a judgment about how likely that is. If the position is weak, a liability has to be recorded.\n- **The audit team** believes that the client will probably have to pay about $250,000. If the statements say so, the government's lawyer can read them aloud in court, and the firm's own argument collapses.\n- **The liability stays out,** and the statements overstate equity by $250,000.\n- **The client's bank** renews a loan on the strength of that equity. Four months later, the client loses.\n\nThe firm failed at one job by doing the other. With a separate lawyer in court, the audit team could have asked for the liability, however inconvenient, because nobody at the firm had promised the judge anything.\n\nAt the IRS, the conflict is milder. The talks are private, the aim is an agreement, and the client decides what to accept.",
+          "followups": [
+            "When is a liability recorded for an uncertain tax position?",
+            "Could the firm drop out of the case and keep the audit?",
+            "What would the auditor ask the client's lawyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.tax-dispute-representation.card-detail": 1,
+        "aud-code-of-professional-conduct.tax-dispute-representation.card-example": 1,
+        "aud-code-of-professional-conduct.tax-dispute-representation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.fact-witness-testimony",
+      "hash": "7ba8488291b8",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.fact-witness-testimony.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both people take an oath and answer questions, and what they are there to give is different. A fact witness gives **knowledge**: what they saw, did, or were told. An expert gives **an opinion** that they were hired to form, and one side pays for it because it helps.\n\nThat difference decides the effect on independence:\n\n- **Fact.** \"We counted 400 units on December 31.\" The firm takes no side. Either party could call it to the stand, and it would say the same. The AICPA Code does not treat testimony about the firm's audit work as a nonattest service at all.\n- **Opinion.** \"In our judgment, the company lost $700,000 because of the fire.\" The firm now supports a claim. The advocacy threat is too large for any safeguard, with one narrow exception for testimony on behalf of a large group.\n\nThe line can be crossed in the middle of an answer. A lawyer may ask an auditor who is there as a fact witness, \"And was that a reasonable reserve, in your view?\" An auditor who starts to give new opinions for the client's case is drifting toward the expert's role.\n\nBeing paid for the time does not make someone an expert, and neither does knowing a lot about accounting. The role depends on what the testimony is for.\n\nA third role, the **litigation consultant**, advises the client and does not testify. It is allowed under the general requirements.",
+          "followups": [
+            "Must an auditor testify if a court orders it?",
+            "What about client confidentiality on the stand?",
+            "Which exception lets a firm be an expert witness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.fact-witness-testimony.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Supply sues its former warehouse operator over missing goods. Cub's auditor, which observed the inventory count, is called to testify.\n\n1. **What is it asked?** How the count was done, and how many units were there.\n2. **What does it say?** \"We watched the count on December 31. The final list showed 2,300 units.\"\n3. **What kind of witness is this?** A fact witness. The firm reports what it saw in its audit.\n\nIndependence is **not impaired**. The operator's lawyer could have asked the same question and received the same answer.\n\n**Change one fact.** Cub's lawyer also hires the firm to work out how much profit Cub lost and to present the figure to the jury. The count is still a fact, but the lost profit is an opinion in support of Cub's claim. The firm is now an **expert witness**, and its independence is impaired. Another firm should calculate the loss.",
+          "followups": [
+            "Could the firm testify for the warehouse operator?",
+            "What if the firm calculated the loss but did not testify?",
+            "What if the operator is an audit client too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.fact-witness-testimony.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor can lose independence with a few sentences in a courtroom, without having planned to. Follow how it happens.\n\nA private client sues a supplier over faulty parts. Its auditor agrees to explain the inventory records. Before the trial, the client's lawyer asks the partner to add \"a word on the damages\", and the partner tells the jury that the client lost at least $500,000.\n\n- **The supplier's lawyer** points out that this is the client's auditor, so either the opinion or the audit must be biased.\n- **The client's claim** loses force, because the jury has a reason to doubt the figure.\n- **In the statements,** the client wants to disclose that it expects to collect $500,000. The audit team can hardly question a number that its own partner gave under oath.\n- **The lender** decides that the audit report is no longer worth much.\n\nIf the partner had answered only what the firm saw, the testimony would have been useful and hard to attack. The records, the count, and the dates came from people with no stake in the case.\n\nSo a firm that is asked to testify should agree on the subject beforehand, tell the client's lawyer where the line is, and suggest another firm for the damages.",
+          "followups": [
+            "How should a possible gain from a lawsuit be reported?",
+            "Can the partner refuse to answer a question for an opinion?",
+            "What if the court appoints the firm as an expert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.fact-witness-testimony.card-detail": 1,
+        "aud-code-of-professional-conduct.fact-witness-testimony.card-example": 1,
+        "aud-code-of-professional-conduct.fact-witness-testimony.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-code-of-professional-conduct.service-before-the-engagement",
+      "hash": "7a5728a1d9d5",
+      "answers": [
+        {
+          "id": "aud-code-of-professional-conduct.service-before-the-engagement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A firm that is asked to become the auditor has a past with the client, and some of it may break the rules for auditors. The AICPA Code does not ignore it, because the results of old work can still be in the numbers.\n\nIndependence is required during the period of the professional engagement **and** the period that the statements cover. The three conditions make sure that the old service lies outside both, and that nothing from it leaks in.\n\n1. **Before the engagement.** Once the firm is the auditor, it may not provide the service at all.\n2. **Related to earlier periods.** What counts is the period that the work was *for*, which may not be the one in which it was done. A firm that corrects December's payroll in January has worked on December's year.\n3. **Another firm audited those periods.** Last year's closing balances are this year's opening balances. An audit by someone else puts an independent check between the firm's old work and the new audit.\n\nThe conditions are needed only for a service that **would have impaired** independence, such as signing checks or managing the client's investments. An allowed service, such as a tax return, needs no excuse.\n\nIf one condition is missing, no safeguard repairs it for that year. The firm can wait. Once the old work belongs to a period that another firm has audited, the way is clear.",
+          "followups": [
+            "Does the look-back cover shares and loans too?",
+            "What if the other firm only reviewed the earlier year?",
+            "Is a new client's audit of two years treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.service-before-the-engagement.card-example.v1",
+          "preset": "card-example",
+          "text": "Until October, Year 3, a CPA firm approved the payments of Ursa Security, a private company, and another firm audited Ursa for Years 1 to 3. In June, Year 5, Ursa asks the first firm to audit its Year 4 statements.\n\n1. **Did the service come before the engagement?** Yes. It ended in Year 3, and the engagement begins in Year 5.\n2. **Was it for periods before Year 4?** Yes. The last payments belong to Year 3.\n3. **Did another firm audit those periods?** Yes, through Year 3.\n\nAll three are met, so the firm may accept.\n\n**Change one fact.** The firm went on approving payments until February, Year 4. Those two months are inside the year under audit, so the second condition fails. The firm is **not independent** for Year 4, although it stopped more than a year before Ursa called. It could audit Year 5, if another firm audits Year 4.",
+          "followups": [
+            "What if no one had audited Year 3?",
+            "Would two months of approvals for tiny amounts matter?",
+            "Who should decide whether the firm can accept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-code-of-professional-conduct.service-before-the-engagement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The third condition looks like a formality, and it is the one that catches old mistakes. Follow what happens without it.\n\nA firm kept a company's bank account and paid its bills through Year 1. In Year 2, the company hires the same firm for its first audit. Nobody has audited Year 1. During that year, the firm recorded a $130,000 deposit from a customer as revenue, although the goods were delivered in Year 2.\n\n- **The audit of Year 2** has to test the opening balances. The team finds entries that its own firm made and accepts them.\n- **Revenue for Year 2** is too low by $130,000, because the sale was already counted.\n- **The owner** sees a drop in sales, closes a store that was doing well, and lets eight people go.\n- **A year later,** a new accountant finds the entry, and the firm has to explain why its audit did not.\n\nHad another firm audited Year 1, it would have asked why the revenue came before the delivery. The opening balances of Year 2 would then have been right, whoever audited next.\n\nSo when a former service provider wants the audit, the first question is what it did. The second is who has looked at it since.",
+          "followups": [
+            "How does an auditor test opening balances?",
+            "When should a customer's deposit become revenue?",
+            "Can the firm audit Year 3 and skip Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-code-of-professional-conduct.service-before-the-engagement.card-detail": 1,
+        "aud-code-of-professional-conduct.service-before-the-engagement.card-example": 1,
+        "aud-code-of-professional-conduct.service-before-the-engagement.card-matters": 1
+      }
+    },
+    {
       "question": "aud-code-of-professional-conduct.unpaid-fees",
       "hash": "6b733c5f5598",
       "answers": [

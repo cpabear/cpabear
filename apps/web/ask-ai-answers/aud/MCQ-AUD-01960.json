@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01960",
+  "hash": "35fee98c31cb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01960.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The receivables sample doubles, and the voucher sample hardly changes. One population grew in dollars, which a PPS size depends on, and the other in number of items, which barely matters in a large population.\n\n**Doubles; doubles.** The first part is right. The second applies the same reasoning to the vouchers, but an attribute sample is not sized by the number of items. A sample that is large enough for 40,000 vouchers is large enough for 80,000.\n\n**Little change; doubles.** This has the two reversed. It would fit a year in which receivables grew only in the number of customers, and in which voucher samples were a fixed percentage of the population.\n\n**Doubles; little change.** This is the answer. With no misstatement expected, the PPS size is the balance times the reliability factor, divided by tolerable misstatement. Twice the balance over the same tolerable amount gives twice the sample. The vouchers' size rests on the tolerable rate, the expected rate, and the confidence level, all as they were.\n\n**Little change; little change.** This carries the rule about items over to dollars. The two are different kinds of growth: the same tolerable misstatement is now half as large a share of the receivables, so a problem of that size is harder to find.\n\nIf the auditor had doubled tolerable misstatement along with the receivables, neither sample would have changed much.",
+      "followups": [
+        "What if only the number of customers had doubled?",
+        "Should tolerable misstatement stay the same when receivables double?",
+        "What if the vouchers grew from 100 to 200?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01960.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two kinds of growth that sound alike and act differently.\n\n**Growth in items.** A sample works by giving each pick a chance of landing on an error. If 5% of the vouchers are not approved, that chance is about 5% whether there are 40,000 or 80,000 of them. The same number of picks gives about the same confidence. Only in a very small population does the count of items make a visible difference.\n\n**Growth in dollars.** Tolerable misstatement is a fixed amount of money. When the balance doubles and that amount does not, the misstatement that the auditor must be able to detect is a smaller share of the whole. It is as if the tolerable deviation rate had been cut in half, and that takes a larger sample.\n\nSo the question to ask is what happened to the tolerable amount as a share of the population:\n\n- the share is unchanged: about the same sample\n- the share is smaller: a larger sample\n\nA deviation rate is already a share, which is why growth leaves the attribute sample alone.\n\nFor Polar Inc., every tolerable amount and confidence level stayed the same, and no errors are expected. The receivables sample doubles, since tolerable misstatement is now half the share it was. The voucher sample stays about where it was. See [Finding the Factor Behind a Fact](/textbook/aud/audit-sampling/sampling-for-tests-of-controls#finding-the-factor-behind-a-fact).",
+      "followups": [
+        "Does the sampling interval change for the receivables?",
+        "What if some misstatement were expected this year?",
+        "How would a smaller acceptable risk change each sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01960.mcq-explain-choices": 1,
+    "MCQ-AUD-01960.mcq-concept": 1
+  }
+}

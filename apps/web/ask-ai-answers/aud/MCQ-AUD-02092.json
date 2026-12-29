@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02092",
+  "hash": "2a3e129b1fbd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The report may mention the appraiser, as long as the wording does not seem to share the auditor's responsibility. Grizzly is an issuer, so the PCAOB's rules apply.\n\n**It may mention the appraiser but may not seem to share responsibility.** This is the answer. A critical audit matter is one that involved especially challenging, subjective, or complex judgment. The description says how the auditor addressed it, and needing an appraiser is part of that story. What the wording may not do is suggest that the appraiser stands behind the opinion.\n\n**It may not mention the appraiser, because the opinion is unqualified.** This is the AICPA's general rule for a nonissuer, applied to the wrong client. The PCAOB once had a similar ban, but AS 1210 no longer contains it. An unqualified opinion does not rule out the mention.\n\n**It must name the appraiser and give the size of the part that was tested.** A name and the size of a part belong to a report that divides responsibility with a **referred-to auditor**, a firm that audited a subsidiary and issued its own report. The appraiser audited nothing. It helped the auditor with evidence on one number.\n\n**It may mention the appraiser only if Grizzly's audit committee agrees.** The audit committee gets a draft of the report and discusses it with the auditor. But it does not approve the wording, and no rule makes a mention depend on its agreement.\n\nTo keep the two kinds of client apart, ask first who the client is. An issuer's report may mention a specialist in a critical audit matter. A nonissuer's clean report stays silent, unless it includes key audit matters.",
+      "followups": [
+        "What wording would seem to reduce the auditor's responsibility?",
+        "What makes a matter a critical audit matter?",
+        "What would change if Grizzly were a nonissuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an issuer's audit report may say about a specialist whom the auditor used.\n\nUnder both sets of standards, the auditor alone is responsible for the opinion. The two differ in how much they worry that a mention will be misread.\n\n- **AICPA, nonissuers.** An unmodified report generally does not mention the auditor's specialist. The exceptions are a key audit matter and, for an external specialist, a modified opinion.\n- **PCAOB, issuers.** AS 1210 no longer forbids a mention. Its usual place is a critical audit matter, and the wording may not seem to reduce the auditor's responsibility.\n\nThe reason for the PCAOB's approach is the critical audit matter itself. The auditor has to describe the main considerations that led it to choose the matter and how it was addressed. If the audit team needed an outside expert to judge the value of a patent, that fact shows how hard the matter was. Leaving it out would make the description less useful.\n\nSo the auditor of Grizzly may write that the audit effort involved a professional with specialized skill or knowledge. It could not write that its conclusion rests on the appraiser's report, since readers might then think that the appraiser shares the responsibility.\n\nDo not mix this up with dividing responsibility. That happens only with another **auditor** who audited part of the company, and there the report must give the firm's name and the size of its part. See [When the Report May Mention a Specialist](/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#when-the-report-may-mention-a-specialist).",
+      "followups": [
+        "Must every critical audit matter mention a specialist?",
+        "Does it matter whether the specialist is employed or engaged?",
+        "Where in the report do critical audit matters appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02092.mcq-explain-choices": 1,
+    "MCQ-AUD-02092.mcq-concept": 1
+  }
+}

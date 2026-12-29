@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02119",
+  "hash": "e20c28307ec4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Selling a course together impairs independence. It makes the firm and Cub partners in a business, and the SEC's rule has no exception for one that is small.\n\n**The firm and Cub sell a small course together.** This is the answer. Both would share the work, the customers, and the proceeds. If the course did badly, the firm might be slow to upset its partner with a difficult audit finding. The word \"small\" would matter under the AICPA Code, but not here.\n\n**The firm buys 40 desks from Cub at its usual prices.** Forty desks may be a large order, but the firm stands where any other buyer stands. A special discount for the auditor would be another matter, because the firm would no longer be an ordinary customer.\n\n**An audit senior on the team buys a chair in Cub's store.** Even a member of the audit team may shop at the client's store. The chair is paid for, and nothing links the senior and Cub afterward.\n\n**The firm and Cub each give money to the same school.** They share an interest, not a business. Neither owes the other anything, and the school's success brings no profit to either one.\n\nThe two purchases have an exchange that ends when the desk or the chair is delivered. The course creates something that both sides own and depend on, which is what the rule is about.",
+      "followups": [
+        "What if Cub gave the firm a special discount?",
+        "Would the course be allowed for a nonissuer?",
+        "May the firm rent office space from Cub?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SEC's rule on business relationships with an audit client. During the audit and professional engagement period, the firm and its covered persons may have **no direct business relationship** with the client, or with people such as its officers who can affect its decisions. An exception is made for a **consumer in the ordinary course of business**.\n\nThe rule protects a simple idea. An auditor should gain nothing when the client does well and lose nothing when it does badly. A shared business breaks that link at once, since the two then succeed or fail together.\n\nThree words do most of the work:\n\n- **Direct.** The firm and the client deal with each other as business partners. An indirect relationship is allowed unless it is material.\n- **Consumer.** The firm uses what it buys. It does not resell it.\n- **Ordinary.** The price and terms are those that others get.\n\nSize is missing from the list, and that is where the SEC and the AICPA part ways. Under the AICPA Code, a joint venture impairs independence only if it is material to the firm or to the client. For Cub, an issuer, even a course that earns a few hundred dollars is one too many.\n\nSee [The Cabin Shared With the CFO](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-cabin-shared-with-the-cfo).",
+      "followups": [
+        "What is an example of an indirect business relationship?",
+        "Does the rule cover a covered person's spouse?",
+        "Can the firm recommend Cub's furniture to others?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02119.mcq-explain-choices": 1,
+    "MCQ-AUD-02119.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01939",
+  "hash": "e32a8d986cde",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01939.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A reader would learn of it in the statements themselves, in a separate paragraph of the compilation report, and in a qualified conclusion of the review report. The place follows from what the accountant issues in each service.\n\n**A disclaimer; a qualified conclusion; an adverse conclusion.** Each of these is too strong for its service. A disclaimer in a preparation says only that no assurance is given, not that inventory is overstated. A compilation report has no conclusion to qualify. An adverse conclusion needs pervasive effects, and these are not.\n\n**The statements; a qualified conclusion; a qualified conclusion.** The middle part is wrong. It is easy to assume that any report on a known departure becomes \"qualified\". Only a conclusion or an opinion can be qualified, and a compilation report has neither.\n\n**The engagement letter; a separate report paragraph; a separate report paragraph.** The engagement letter is between the accountant and Grizzly, so a lender would never see it. In the review, a paragraph alone would leave the report saying that no material modifications are needed, right beside one that is.\n\n**The statements; a separate report paragraph; a qualified conclusion.** This is the answer. A preparation comes with no report, so the departure is disclosed on the face of the statements or in a note. The compilation report gains a paragraph. The review report changes its conclusion and explains why in a basis paragraph.",
+      "followups": [
+        "What would the review report say if the effects were pervasive?",
+        "What does the paragraph in the compilation report say?",
+        "When would the accountant withdraw from the compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01939.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question compares how three services tell readers about the same known departure. The idea behind all of them is that an accountant who knows that the statements are wrong may not let them go out in silence, even when no assurance is given.\n\nThe first step is always the same: the accountant asks management to correct the statements. If management refuses, the news goes wherever that service speaks to the reader.\n\n| Service | What the accountant issues | Where the departure appears |\n|---|---|---|\n| Preparation | Statements, no report | In the statements, on their face or in a note |\n| Compilation | A report without a conclusion | A separate paragraph of the report |\n| Review | A report with a conclusion | A modified conclusion, with a basis paragraph |\n\nIn a review, the effects decide how the conclusion changes. Material but not pervasive effects make it **qualified**. Effects that are also pervasive make it **adverse**.\n\nEach service has a way out as well. In a preparation or a compilation, the accountant withdraws when the departure cannot be disclosed in a way that does the job.\n\nGrizzly keeps worthless inventory on its balance sheet. That overstates inventory, equity, and profit by a material amount, but the effects are not pervasive. So the answer is the statements in a preparation, a separate paragraph in a compilation, and a qualified conclusion in a review. See [One Error Under Three Services](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#one-error-under-three-services).",
+      "followups": [
+        "How would an audit report handle the same departure?",
+        "What if nobody knows how much the inventory is worth?",
+        "Does a note about the inventory change the review conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01939.mcq-explain-choices": 1,
+    "MCQ-AUD-01939.mcq-concept": 1
+  }
+}

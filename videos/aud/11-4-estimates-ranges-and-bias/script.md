@@ -344,4 +344,4 @@ So here it is. [r1] When an estimate is outside our range, we measure to [z1] th
 
 ## Where to go next (outro)
 
-So don't only ask if a number is right. Ask which way it leans. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company is being sued, and its lawyer answers us in very careful words. [date] See you there.
+So don't only ask if a number is right. Ask which way it leans. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take one estimate, the money that customers will never pay, and audit it from start to finish. [date] See you there.

@@ -645,6 +645,312 @@ Under the interpretation on appraisal, valuation, and actuarial services, indepe
 
 </MultipleChoice>
 
+#### Payroll, Bookkeeping, and Client Records {/* #payroll-bookkeeping-and-client-records */}
+
+Much of what an auditor tells a client is not a nonattest service at all. Explaining an accounting standard, recommending a better control, and proposing the adjusting entries that the audit turned up are normal parts of the audit. Preparing the financial statements, converting the books from the cash basis to the accrual basis, and reconciling accounts are nonattest services, even when the audit team does them along the way, so the general requirements apply to them.
+
+For the books, the payroll, and other payments, an interpretation shows where help ends and management's job begins. Everything on the right is a part of management's job.
+
+| The audit firm may | The audit firm may not |
+|---|---|
+| Record transactions whose accounts management has determined or approved | Determine or change an entry or an account code without the client's approval |
+| Prepare financial statements from the client's trial balance | Prepare source documents, or change them without the client's approval |
+| Compute the payroll from time records that the client provided and approved | Authorize or approve a transaction |
+| Print unsigned checks from documents that the client approved | Sign or cosign a check, even only in an emergency |
+| Send the approved payroll to the client's bank, once the client has arranged with the bank to limit each payment's amount and payee, if the client then authorizes the bank to process it | Keep the client's bank account, or otherwise have custody of its money |
+
+**Example:** Sun Bear Foods, a private company that makes jam, asks its auditor to run its payroll. Every two weeks, a manager at Sun Bear approves the time records. The firm computes the pay and prints the checks, and Sun Bear's controller reviews them and signs. The firm stays independent. If the controller went on vacation and the firm signed the checks instead, it would not, whatever the reason.
+
+```drawing
+# Help with the payroll, step by step
+text: Four steps in order. A manager at Sun Bear approves the hours, the audit firm computes the pay, the firm prints the checks, and Sun Bear's controller reviews and signs them. The first and last steps are the client's, and the firm has the two in the middle.
+slide: aud/2.8/pay
+svg h=300
+<icon name="calendar-check" x="175" y="0" size="104" class="green" /><icon name="calculator" x="618" y="0" size="104" /><icon name="printer" x="1062" y="0" size="104" /><icon name="signature" x="1505" y="0" size="104" class="green" />
+<trail y="150" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="230" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="230" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="230" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="230" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
+[phone]
+svg w=820 h=580
+<icon name="calendar-check" x="50" y="10" size="84" class="green" /><text x="140" y="44">Sun Bear approves<tspan x="140" dy="46">the hours</tspan></text><path class="gr" d="M0 126H820" />
+<icon name="calculator" x="50" y="160" size="84" /><text x="140" y="194">The firm computes<tspan x="140" dy="46">the pay</tspan></text><path class="gr" d="M0 276H820" />
+<icon name="printer" x="50" y="310" size="84" /><text x="140" y="344">The firm prints<tspan x="140" dy="46">the checks</tspan></text><path class="gr" d="M0 426H820" />
+<icon name="signature" x="50" y="460" size="84" class="green" /><text x="140" y="494">Sun Bear reviews<tspan x="140" dy="46">and signs</tspan></text>
+```
+
+A related interpretation covers **hosting services**, which means having custody or control of the client's data or systems. Independence is impaired if the firm is the only host of one of the client's systems, financial or not, if it keeps data or records that the client does not have itself, so that the client's own records are incomplete, or if it is the client's backup or disaster recovery provider. A firm that keeps Sun Bear's general ledger on its own server, with no copy at Sun Bear, is not independent. Keeping a copy of its own work, such as a payroll calculation, is not hosting, and neither is a portal for exchanging documents, if the client's access ends within a reasonable time after the engagement does.
+
+<MultipleChoice id="MCQ-AUD-02100">
+
+Bear Co., a nonissuer, asks its auditor to help with its payroll. A capable Bear manager approves the time records and oversees the service, and the other general requirements for nonattest services are met. Which of the following tasks would impair the firm's independence under the AICPA Code?
+
+- Computing each employee's pay from the approved time records
+  > This is arithmetic on records that Bear provided and approved. The firm decides nothing for Bear, so the task is allowed.
+- Printing unsigned checks for Bear's controller to review and sign
+  > Printing pays no one. The decision to pay is made when Bear's controller signs, so it stays with Bear.
+- [o] Cosigning each payroll check after Bear's controller signs it
+  > A signature on a check authorizes a payment, which is a management responsibility. The controller's signature beside it does not change what the firm has done.
+- Keeping a copy of the payroll calculations that it made for Bear
+  > A copy of the firm's own work is not hosting. Bear still has its own payroll records, so they are complete without the firm's copy.
+
+Under the AICPA Code's guidance on bookkeeping, payroll, and other payments, the firm may calculate and prepare, and the client authorizes. Computing pay from approved time records and printing unsigned checks are allowed when the general requirements are met. Signing or cosigning a check, even only in an emergency, is not, because it authorizes the payment. Bear's capable manager does not cure this: oversight helps only with services that leave management's decisions to management.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02101">
+
+A CPA firm audits Polar Inc., a nonissuer, and exchanges records with it during the year. Which of the following arrangements would impair the firm's independence under the AICPA Code's guidance on hosting services?
+
+- [o] Storing the only signed copies of Polar's leases in the firm's files
+  > Polar no longer has these records itself, so its own records are incomplete without the firm. That is custody of the client's records, which impairs independence.
+- Receiving copies of Polar's sales invoices as evidence for the audit
+  > These are copies, and Polar keeps the originals. Polar's records are complete, so the firm is not hosting them.
+- Exchanging files with Polar through a portal that closes after the audit
+  > A portal for exchanging documents is not hosting if the client's access ends within a reasonable time after the engagement does.
+- Keeping a copy of the depreciation schedule that it prepared for Polar
+  > A firm may keep a copy of its own work. Polar has the schedule too, so nothing in its records depends on the firm.
+
+Hosting services means having custody or control of the client's data or systems. Independence is impaired if the firm is the only host of one of the client's systems, if it keeps data or records that the client does not have itself, so that the client's own records are incomplete, or if it is the client's backup or disaster recovery provider. Only the signed leases fit, because Polar would have to come to its auditor for them. Copies, the firm's own work, and a temporary portal leave Polar's records complete.
+
+</MultipleChoice>
+
+#### Information Systems {/* #information-systems */}
+
+For a system that produces information significant to the financial statements, the interpretation separates building software from setting it up. The firm impairs its independence if it **designs or develops** a financial information system for an attest client. If the client buys an off-the-shelf package from a vendor, the answer depends on the step:
+
+- **Installing** the software, by loading it where the client says, is allowed.
+- **Configuring** it is allowed, as long as the client chooses among the vendor's options, such as its chart of accounts, and the firm enters what the client chose.
+- **Customizing** it, by changing or adding to the vendor's code, impairs independence.
+- **Connecting** it to another system, or moving old data into it, is allowed with a third-party vendor's tool, but not if the firm writes the code that does it.
+- **Running** it afterward, such as by operating the client's network, its help desk, or its security, impairs independence. A separate, one-time project, such as training the staff or assessing the network's security, does not.
+
+```drawing
+# How far the auditor can go with a vendor's software
+text: Four steps in order. Installing a vendor's software and configuring it with the client's choices are allowed. Changing the vendor's code and running the system afterward impair independence.
+slide: aud/2.8/system
+svg h=390
+<icon name="download" x="175" y="0" size="104" class="green" /><icon name="sliders-horizontal" x="618" y="0" size="104" class="green" /><icon name="code-xml" x="1062" y="0" size="104" class="gray" /><icon name="monitor-cog" x="1505" y="0" size="104" class="gray" />
+<trail y="150" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="230" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="230" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="230" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="230" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
+<text x="175" y="366" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="366" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="366" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="366" text-anchor="middle" font-weight="500">Impairs</text>
+[phone]
+svg w=820 h=580
+<icon name="download" x="50" y="10" size="84" class="green" /><text x="140" y="44">Install<tspan x="140" dy="46">the software</tspan></text><text x="820" y="44" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 126H820" />
+<icon name="sliders-horizontal" x="50" y="160" size="84" class="green" /><text x="140" y="194">Configure, with<tspan x="140" dy="46">the client's choices</tspan></text><text x="820" y="194" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 276H820" />
+<icon name="code-xml" x="50" y="310" size="84" class="gray" /><text x="140" y="344">Change<tspan x="140" dy="46">the vendor's code</tspan></text><text x="820" y="344" text-anchor="end" font-weight="500">Impairs</text><path class="gr" d="M0 426H820" />
+<icon name="monitor-cog" x="50" y="460" size="84" class="gray" /><text x="140" y="494">Run it<tspan x="140" dy="46">afterward</tspan></text><text x="820" y="494" text-anchor="end" font-weight="500">Impairs</text>
+```
+
+The general requirements apply to each step that is allowed. For a system with no part in the financial statements or in internal control over financial reporting, such as one that schedules the delivery trucks, the firm may go further and even design and build it, if those requirements are met. Running any system for the client still impairs independence, and so does being its only host.
+
+<MultipleChoice id="MCQ-AUD-02102">
+
+Kodiak Corp., a nonissuer, buys a vendor's accounting package that will produce its financial statements. It asks its auditor to help, and the general requirements for nonattest services are met. Which of the following would impair the firm's independence under the AICPA Code?
+
+- Loading the package onto the servers that Kodiak names
+  > This is installation. The software stays as the vendor made it, and Kodiak says where it goes, so it is allowed.
+- Entering the chart of accounts that Kodiak has chosen
+  > This is configuration. Kodiak chooses among the vendor's options, and the firm only enters the choice.
+- Teaching Kodiak's staff to use the package in a short course
+  > A separate, one-time project such as training does not make the firm the one who runs the system.
+- [o] Adding a sales report by changing the vendor's code
+  > Changing or adding to the vendor's code is customizing the system. The firm would then audit the output of software that it partly wrote.
+
+For a system that produces information significant to the financial statements, the AICPA Code separates building software from setting it up. The firm may install a vendor's package, configure it with the client's choices, and train the staff, if the general requirements are met. Designing or developing a system, or customizing one by changing the vendor's code, impairs independence, however small the change, because the auditor would rely on its own software.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02103">
+
+Panda Industries, a nonissuer, is moving its general ledger to a new vendor's system. Its CFO, who has suitable skill, oversees the move, and the other general requirements for nonattest services are met. Which of the following may Panda's auditor do without impairing its independence under the AICPA Code?
+
+- Write a program that copies the old balances into the new ledger
+  > Moving data into a financial system with code that the firm wrote is developing a part of the system, which impairs independence.
+- Write code that links the new ledger to Panda's payroll system
+  > The same limit covers connections between systems. They are allowed with a vendor's tool, not with code that the firm writes.
+- [o] Copy the old balances with a tool made by another vendor
+  > Moving data with a third-party vendor's tool is allowed. The firm uses software that someone else built, and Panda oversees the result.
+- Operate the new ledger until Panda's staff is ready to run it
+  > Running a client's system is a management responsibility, even for a short time.
+
+Connecting a client's financial system to another one, or moving old data into it, is allowed when the firm uses a third-party vendor's tool and the general requirements are met. It impairs independence when the firm writes the code that does it, because the firm has then developed part of a system that it will audit. Operating the system afterward impairs independence as well. The CFO's skill does not help with the services that are not allowed.
+
+</MultipleChoice>
+
+#### Recruiting and Lending Staff {/* #recruiting-and-lending-staff */}
+
+An audit firm knows many accountants, so clients ask it for help with hiring. The rule for a **key position**, such as the CFO, the controller, or a director, is stricter than for other jobs.
+
+| Help with hiring | A key position | Any other position |
+|---|---|---|
+| Advise on the job description | Allowed | Allowed |
+| Search for candidates | Impairs | Allowed, using the client's criteria |
+| Interview the candidates and advise on their competence | Allowed | Allowed |
+| Check references | Impairs | Not named as impairing |
+| Recommend candidates | More than one, and not ranked | More than one; if only one meets the criteria, evaluate the threats |
+| Negotiate, or hire for the client | Impairs | Impairs |
+
+So Sun Bear's auditor may interview the three people whom Sun Bear is considering for CFO and say how each one meets Sun Bear's criteria. It may not go out and find the three, rank them, or tell Sun Bear to hire a particular one.
+
+Instead of a permanent employee, a client may want to borrow someone from the firm. Under such a **staff augmentation arrangement**, the client directs the person's work and the firm sends the bill. It impairs independence unless every safeguard is met. An unexpected situation would create a significant hardship for the client to arrange anything else, the arrangement is not expected to happen again, and it lasts only a short time, presumed to be no more than 30 days. The person does nothing that the rules on nonattest services prohibit, such as filling in as the CFO, and has no part in an attest engagement for any period that includes the loan. Someone at the client with suitable skill, knowledge, and experience supervises the work.
+
+<MultipleChoice id="MCQ-AUD-02104">
+
+Grizzly Inc., a nonissuer, is hiring a controller and asks its auditor for help. Grizzly will make the final choice, and the general requirements for nonattest services are met. Which of the following may the firm do without impairing its independence under the AICPA Code?
+
+- Search for people who meet Grizzly's written criteria
+  > A search is allowed for other jobs. For a key position, such as the controller, it impairs independence even with the client's criteria.
+- [o] Interview Grizzly's candidates and advise on their competence
+  > The firm may interview the people whom Grizzly is considering and say how well each one meets its criteria, even for a key position.
+- Check the references of the finalists whom Grizzly picks
+  > Checking references is one of the steps that impair independence when the job is a key position.
+- Rank the three finalists and name the one whom Grizzly should hire
+  > For a key position, the firm may recommend more than one candidate, but it may not rank them or tell the client which one to hire.
+
+A controller holds a key position, and the AICPA Code's limits on help with hiring are stricter there than for other jobs. The firm may advise on the job description, interview the client's candidates, and advise on their competence. It may recommend candidates only if it names more than one and does not rank them. Searching for candidates, checking references, negotiating, and hiring impair independence. That Grizzly makes the final choice is needed for any help at all, but it does not make those steps acceptable.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02105">
+
+Polar Inc., a nonissuer, borrows a staff accountant from its auditor after a sudden illness leaves it with no bookkeeper. Getting help elsewhere would be a significant hardship, and Polar's capable controller supervises the work. Which of the following additional facts would impair the firm's independence under the AICPA Code?
+
+- The firm charges Polar its usual hourly rate for the work
+  > In a staff augmentation arrangement, the client directs the person's work and the firm sends the bill. Payment is expected.
+- The accountant works in Polar's own office for three weeks
+  > Three weeks is within the short period, presumed to be no more than 30 days, and where the person sits does not matter.
+- The accountant will take no part in any audit of that year
+  > This is one of the safeguards that the arrangement needs, not a problem with it.
+- [o] The loan is planned from the start to last four months
+  > The arrangement may last only a short time, presumed to be no more than 30 days. A four-month loan makes the firm a source of regular staff.
+
+Lending staff to an attest client impairs independence unless every safeguard is met. The need is unexpected and hard to meet in any other way, the loan is not expected to happen again, and it lasts only a short time, presumed to be no more than 30 days. The person does nothing that the rules on nonattest services prohibit and has no part in an attest engagement for any period that includes the loan, and a capable person at the client supervises. A loan planned for four months fails the test on time.
+
+</MultipleChoice>
+
+#### Internal Audit, Finance, and Investment Advice {/* #internal-audit-finance-and-investment-advice */}
+
+Three more interpretations apply the same idea: the firm may help and advise, and the client decides and acts.
+
+- **Internal audit.** The firm may assist with internal audit work if management names a competent person to be in charge, sets the scope, risk, and frequency of the work, and evaluates the findings. It may not in effect manage the function, such as by approving the internal audit plan, deciding which recommendations to carry out, reporting to the board on management's behalf, or performing the ongoing monitoring that is part of internal control.
+- **Corporate finance.** The firm may help develop a strategy, introduce lenders or investors that meet the client's criteria, and advise during negotiations. It may not commit the client to the terms, close the deal for it, or act as a promoter, underwriter, or guarantor of its securities.
+- **Investments.** The firm may recommend how to divide a portfolio, based on the return and the risk that the client wants, and report on how it performed. It may not make the investment decisions, buy or sell for the client, or have custody of its assets.
+
+<MultipleChoice id="MCQ-AUD-02106">
+
+Cub Supply, a nonissuer, has a competent director of internal audit, who asks Cub's auditor to assist with internal audit work. The general requirements for nonattest services are met. Which of the following would impair the firm's independence under the AICPA Code?
+
+- [o] Approving the plan that sets which areas are audited
+  > Management sets the scope, the risk, and the frequency of internal audit work. A firm that approves the plan is in effect managing the function.
+- Testing the controls over cash that the director selects
+  > The director decides what is tested, and the firm carries it out. This is assistance.
+- Suggesting a stronger control over refunds to customers
+  > Advice is not a management responsibility as long as Cub decides whether to follow it.
+- Reporting the test results to the director for evaluation
+  > The firm reports what it found, and Cub's own director judges what it means and what to do.
+
+The firm may assist an attest client with internal audit work if management names a competent person to be in charge, sets the scope, risk, and frequency of the work, and evaluates the findings. The firm may not in effect manage the function, such as by approving the internal audit plan, deciding which recommendations to carry out, reporting to the board on management's behalf, or performing the ongoing monitoring that is part of internal control.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02107">
+
+Panda Industries, a nonissuer, has \$2,000,000 of spare cash to invest and asks its auditor for help. The general requirements for nonattest services are met. Which of the following may the firm do without impairing its independence under the AICPA Code?
+
+- Hold the securities in the firm's own account for Panda
+  > This gives the firm custody of Panda's assets, which is a management responsibility.
+- [o] Suggest a mix of stocks and bonds for Panda's goals
+  > The firm may recommend how to divide a portfolio, based on the return and the risk that the client wants. Panda decides what to buy.
+- Choose the securities and report each choice to Panda
+  > Telling Panda afterward does not change who decided. The firm made the investment decisions.
+- Trade for Panda within limits that Panda sets once a year
+  > Buying and selling for the client impairs independence. Limits set in advance still leave each decision to the firm.
+
+With an attest client's investments, the firm may advise and report, and the client decides and acts. It may recommend how to divide a portfolio, based on the return and the risk that the client wants, and report on how it performed. It may not make the investment decisions, buy or sell for the client, or have custody of its assets. Only the suggestion about stocks and bonds leaves Panda with every decision.
+
+</MultipleChoice>
+
+#### Lawsuits and Tax Disputes {/* #lawsuits-and-tax-disputes */}
+
+When a client has a dispute, the threat changes from self-review to **advocacy**. An **expert witness** gives an opinion that supports one side, so serving as one for an attest client impairs independence, with a narrow exception for a large group of plaintiffs or defendants in which attest clients play a small part. A **fact witness** only says what the member saw or did. Testifying to the facts of the audit work is not a nonattest service, and it does not impair independence. Between the two is **litigation consulting**, which means advising on the case without testifying. It is allowed under the general requirements, but independence is impaired if the firm later agrees to be the expert witness.
+
+Tax disputes have a line of their own, at the courthouse door. The firm may represent an attest client before the IRS in an examination or an appeal, as long as the client agrees before the firm commits it to a specific resolution. Representing the client in **court** impairs independence, whether it is the Tax Court, a district court, or the Court of Federal Claims, or a state court of the same kind.
+
+<MultipleChoice id="MCQ-AUD-02108">
+
+Honey Entertainment, a nonissuer, is suing a builder over a flawed concert hall. In the last audit, its auditor tested the costs of the hall. Which of the following roles in the case could the audit firm take without impairing its independence under the AICPA Code?
+
+- Testifying as Honey's expert on the profits that it lost
+  > An expert witness gives an opinion that supports one side. For an attest client, no safeguard reduces that advocacy threat enough.
+- Advising Honey on the case, then testifying as its expert
+  > Advice alone may be allowed as litigation consulting. Independence is impaired once the firm agrees to be the expert witness.
+- Arguing in court for the damages that Honey has claimed
+  > Representing the client in court puts the firm on its side of the dispute, the clearest form of advocacy.
+- [o] Testifying about what it saw when it tested the costs
+  > A fact witness only says what the firm saw or did. Testifying to the facts of the audit work is not a nonattest service at all.
+
+When a client has a dispute, the threat is advocacy, and the AICPA Code asks what the firm would be doing. Giving an expert opinion for the client, or speaking for it in court, takes its side and impairs independence. Advice without testimony, called litigation consulting, is allowed under the general requirements, but not if the firm later agrees to be the expert witness. A fact witness takes no side, so the firm may testify about its own audit work.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02109">
+
+The IRS examines a tax return that Kodiak Corp., a nonissuer, had its auditor prepare, and proposes more tax. Kodiak's capable CFO must agree before the firm commits Kodiak to any resolution. How far may the firm represent Kodiak without impairing its independence under the AICPA Code?
+
+- At no stage, because representing a client is advocacy
+  > Advocacy is the threat, but the Code allows it to be managed before the IRS, as long as the client agrees before the firm commits it.
+- Through the IRS examination, but not in an IRS appeal
+  > An appeal within the IRS is treated like the examination. The line comes later.
+- [o] Through an IRS appeal, but not in the Tax Court
+  > The firm may represent an attest client in an examination or an appeal at the IRS. Representing it in court impairs independence.
+- Through the Tax Court, if Kodiak agrees to each step
+  > Kodiak's agreement is needed at the IRS, but it does not help in court. No approval makes court representation acceptable.
+
+The AICPA Code draws its line for tax disputes at the courthouse door. The firm may represent an attest client before the IRS in an examination or an appeal, if the client agrees before the firm commits it to a specific resolution. Representing the client in court impairs independence, whether the court is the Tax Court, a district court, the Court of Federal Claims, or a state court of the same kind. Kodiak would need another firm to represent it there.
+
+</MultipleChoice>
+
+#### Several Services at Once, and Services Before the Audit {/* #several-services-at-once-and-services-before-the-audit */}
+
+Services that are each allowed can add up. Before it agrees to another one, the firm evaluates whether all of its nonattest services to the client, **taken together**, create a threat that the general requirements cannot reduce to an acceptable level. If they do, the firm needs more safeguards, and if none would be enough, taking the work would impair its independence. Services by other firms in its network do not have to be counted in this evaluation.
+
+**Example:** Sun Bear's auditor already prepares the monthly entries, the payroll, the tax return, and the first draft of the annual statements. Sun Bear's controller reviews each one properly. When Sun Bear asks the firm to help with the internal audit too, no single service is the problem. The question is whether the firm would end up auditing mostly its own work.
+
+The period matters as well. The rule covers services during both the period that the statements cover and the engagement itself, so a service can cause trouble although it ended before the firm was hired as the auditor. A service that would have impaired independence is excused only if all three of these are true: it was provided before the engagement began, it related to periods **before** the ones that the statements cover, and **another firm** audited the statements for those earlier periods. Suppose that a firm signed checks for Sun Bear in Year 1, while another firm was its auditor. If that firm is hired in Year 3 to audit Year 2, the checks do not stop it. It could not audit Year 1.
+
+<MultipleChoice id="MCQ-AUD-02110">
+
+Ursa Security, a nonissuer, hires a CPA firm in May, Year 3, to audit its Year 2 statements. The firm used to sign Ursa's checks but stopped before it was hired. Under the AICPA Code, which of the following facts would leave the firm independent?
+
+- It signed checks until June, Year 2, almost a year before it was hired
+  > The rule covers the period of the statements as well as the engagement. Checks signed in Year 2 fall inside the year under audit.
+- [o] It signed checks only in Year 1, and another firm audited that year
+  > The service came before the engagement, related only to a period before the statements under audit, and another firm audited that period. All three conditions are met.
+- It signed checks only in Year 1, and no one has audited that year
+  > Two of the three conditions are met. The third is missing: another firm must have audited the statements for the earlier period.
+- It signed checks in Year 2, but only when Ursa's controller was ill
+  > Signing a check impairs independence even in an emergency, and Year 2 is the period under audit.
+
+Signing checks is a management responsibility that impairs independence during both the period that the statements cover and the engagement. Such a service is excused only if it was provided before the engagement began, related to periods before the ones that the statements cover, and another firm audited the statements for those earlier periods. Checks signed only in Year 1, a year that another firm audited, meet all three. Checks signed in Year 2 fail the second condition, however long ago they stopped.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02111">
+
+Polar Inc., a nonissuer, uses its auditor for bookkeeping, payroll, and tax returns, and each service meets the general requirements for nonattest services. Polar now asks for help with internal audit work too. Under the AICPA Code, what must the firm do before it agrees?
+
+- [o] Evaluate the threat that all of its services create together
+  > Services that are each allowed can add up. The firm evaluates them taken together before it agrees to another one.
+- Nothing more, because each service meets the requirements by itself
+  > Meeting the requirements one at a time is not enough. Together, the services could leave the firm auditing mostly its own work.
+- Decline the work, because three services is the most it may provide
+  > The Code sets no limit on the number. The firm looks at the threat that the services create, not at how many there are.
+- Count its network firms' services to Polar along with its own
+  > Services by other firms in the network do not have to be counted in this evaluation.
+
+Before it agrees to another nonattest service, the firm evaluates whether all of its nonattest services to the client, taken together, create a threat that the general requirements cannot reduce to an acceptable level. If they do, the firm needs more safeguards, and if none would be enough, taking the work would impair its independence. The danger is self-review: one service at a time, the firm can come to audit mostly its own work. There is no fixed limit, and services by network firms do not have to be counted.
+
+</MultipleChoice>
+
 ### Fees {/* #fees */}
 
 Fees can create self-interest threats, and several rules address them.
@@ -902,6 +1208,7 @@ A member in public practice may not disclose confidential client information wit
 | Close relative of a partner in the lead partner's office, or of someone who can influence the engagement | Key position impairs independence; a financial interest does only if it is both known to be material to the relative and gives the relative significant influence |
 | Former employee joins client | Amounts owed must be immaterial and fixed; no continued participation in the firm |
 | Nonattest services | Permitted if the client assumes management responsibilities and an individual with suitable skill, knowledge, or experience oversees the service |
+| Payroll, bookkeeping, and systems | The firm may compute the payroll, prepare entries that the client approves, and install and configure a vendor's software; it may not sign checks, change source documents, keep the client's only records, or write or run a financial system |
 | Unpaid fees | Significant fees for services more than one year before the report date must be paid, or dealt with by other safeguards, before the report is issued |
 | Gifts and entertainment | Gifts must be clearly insignificant; entertainment must be reasonable |
 | Loans | Generally prohibited, except grandfathered and permitted loans from financial institution clients |

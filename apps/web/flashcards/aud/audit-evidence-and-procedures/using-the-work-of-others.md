@@ -100,7 +100,7 @@ Nonissuer report: refer to an auditor's specialist?
 
 ???
 
-**Not in an unmodified report**, where readers might take it as a qualification or a division of responsibility.
+**Generally not in an unmodified report**, where readers might take it as a qualification or a division of responsibility. A key audit matter may mention one.
 
 It may in a **modified** report, if it helps explain the modification. The report must then say that the reference does not reduce the auditor's responsibility.
 
@@ -116,6 +116,75 @@ Auditor's specialist's work: three parts to evaluate
 2. **Significant assumptions and methods:** relevant and reasonable.
 3. **Significant source data:** relevant, complete, and accurate.
 
+## employed-specialist-objectivity
+title: Objectivity of an employed specialist
+section: evaluating-a-managements-specialist
+
+Nonissuer's own staff actuary: how objective?
+
+???
+
+Ordinarily **no more than the entity's other employees**, whatever the title. The threat to objectivity is always there.
+
+For an outside specialist, the threat is usually smaller. But management still chose the firm and pays it, so the auditor asks about interests and relationships.
+
+## pricing-service-or-specialist
+title: Pricing service or specialist
+section: evaluating-a-managements-specialist
+
+Bond pricing service: a management's specialist?
+
+???
+
+**No**, if it sells the same prices to anyone who subscribes. It supplies information, and the auditor evaluates it as that.
+
+It becomes one when it applies its expertise to help the entity prepare its statements.
+
+## sharing-the-clients-appraiser
+title: Sharing the client's appraiser
+section: one-field-two-appraisers
+
+Auditor needs an appraiser: may it use the client's?
+
+???
+
+**No.** A specialist who played a significant role in preparing the information being audited has a threat to objectivity that safeguards cannot bring down to an acceptable level.
+
+The auditor engages a different one.
+
+## pcaob-three-kinds-of-specialists
+title: Specialists in an issuer's audit
+section: employed-or-engaged-which-rules-apply
+
+PCAOB: company's, auditor-employed, and auditor-engaged specialist
+
+???
+
+- **The company's:** its work is evidence to be tested.
+- **Auditor-employed:** a member of the engagement team, who is supervised.
+- **Auditor-engaged:** not on the team. The auditor assesses knowledge, skill, ability, and objectivity, agrees on the work, and reviews the report.
+
+## tax-and-it-experts
+title: Tax and IT experts
+section: employed-or-engaged-which-rules-apply
+
+Tax or IT expert: a specialist?
+
+???
+
+- **PCAOB: no.** Income taxes and IT count as parts of accounting and auditing, so these experts are ordinary team members.
+- **AICPA: it depends on the expertise.** Interpreting complex tax law makes someone a specialist. Knowing how to account for deferred taxes does not.
+
+## specialist-in-an-issuers-report
+title: Specialist in an issuer's report
+section: when-the-report-may-mention-a-specialist
+
+Issuer, unqualified opinion: may the report mention an auditor's specialist?
+
+???
+
+**Yes**, usually in describing a **critical audit matter**. The wording may not seem to reduce the auditor's responsibility.
+
 ## it-auditor-status
 title: Status of the firm's IT auditors
 section: it-auditors-on-the-engagement-team
@@ -125,72 +194,6 @@ Audit firm's IT auditor: treated as what?
 ???
 
 As a **member of the engagement team**. The work is directed, supervised, and reviewed like any other member's, and the IT auditor must meet the firm's independence and quality management requirements.
-
-## group-audit-scoping
-title: Scoping a group audit
-section: key-ideas-in-sas-149
-
-Nonissuer group audit: basis for scoping
-
-???
-
-Based on the **assessed risks of material misstatement of the group financial statements**. The current standard no longer uses the concept of a "significant component."
-
-## component-performance-materiality
-title: Component performance materiality
-section: key-ideas-in-sas-149
-
-Group performance materiality \$600,000: same for a component? Why?
-
-???
-
-**No.** It is set **lower than** group performance materiality because of **aggregation risk**: misstatements that are small in each component can add up to a material amount for the group.
-
-## effect-on-group-report
-title: Another auditor and the group report
-section: two-ways-to-work-with-another-auditor
-
-Group report: (a) partner involved, (b) reference made
-
-???
-
-- **(a) Nothing** about the component auditor. The partner takes full responsibility.
-- **(b)** That another auditor audited **part of the group**, and the **size** of that part in dollars or percentages. The opinion on that part rests on the other auditor's report.
-
-## making-reference-conditions
-title: Conditions for making reference
-section: two-ways-to-work-with-another-auditor
-
-Reference to another auditor: three conditions
-
-???
-
-1. The other auditor audited the component under **GAAS or PCAOB standards**.
-2. Its report is **not restricted**.
-3. The component uses the **same financial reporting framework** as the group, or the group auditor evaluates the adjustments.
-
-Making reference is a choice, never an obligation.
-
-## naming-the-other-auditor
-title: Naming a referred-to auditor
-section: two-ways-to-work-with-another-auditor
-
-Naming a referred-to auditor: two conditions
-
-???
-
-1. The referred-to auditor gives **permission**.
-2. Its **report is presented** with the group auditor's report.
-
-## component-auditor-not-independent
-title: Component auditor without independence
-section: when-a-component-auditor-falls-short
-
-Component auditor not independent: supervise or refer?
-
-???
-
-**Neither.** A lack of independence cannot be cured. The group auditor obtains the evidence another way: with its own team or with a different component auditor that is independent.
 
 ## dividing-responsibility
 title: Dividing responsibility for the opinion

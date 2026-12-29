@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01935",
+  "hash": "2d1e868fdea9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01935.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant should inform the board of directors. The person suspected is the chief executive officer, so nobody in management is above the matter, and it goes directly to those charged with governance.\n\n**The chief executive officer, who can explain the sales.** Asking the person who recorded an odd entry is normal in a review. A suspicion of fraud is different. Telling only the chief executive officer would warn the person suspected and leave those who oversee Polar in the dark.\n\n**The controller, who keeps the sales records at Polar.** The controller may know a good deal about the sales. But the controller works for the chief executive officer, may have been told what to record, and has no power to act against a superior.\n\n**The board of directors, which oversees management.** This is the answer. Polar's board is independent of management, so it can look into the matter. The accountant also asks for its assessment of the effect on the statements, because false sales may mean that they are materially misstated.\n\n**No one, since a review is not designed to find fraud.** The reason is true, but the conclusion does not follow. The review report does not promise that fraud would be found. Once the accountant has come to suspect it, though, silence is not an option. The accountant tells the right people and works out what it means for the statements.",
+      "followups": [
+        "What if the suspicion were about a warehouse clerk?",
+        "What if the board will not look into the sales?",
+        "Does the same rule apply to violations of laws?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01935.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whom an accountant tells about suspected fraud in a review.\n\nA review is not designed to find fraud, and the accountant does not assess fraud risk as an auditor would. The accountant does ask management about any known or suspected fraud. And once a suspicion comes up, from whatever source, it has to be passed on. The people who run or oversee the company cannot deal with something they do not know about.\n\nThe level depends on who is involved:\n\n- **Usually:** senior management, at a level above the people involved if possible, or those charged with governance.\n- **Senior management is involved, or the fraud results in a material misstatement:** directly to those charged with governance.\n\nThe idea behind both is that the news must reach someone who can act and who is not part of the problem. The accountant also asks for an assessment of the effect on the statements. If the matter suggests a material misstatement, the accountant performs more procedures, and may have to modify the conclusion or withdraw. The same approach holds for a suspected violation of laws or regulations that matters to the statements.\n\nAt Polar, the suspicion is about the chief executive officer, the top of management. The board is independent of management and oversees it, so the board is the group charged with governance. The accountant informs the board. See [When Something Looks Wrong](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-something-looks-wrong).",
+      "followups": [
+        "What does a review ask management about fraud?",
+        "When would the accountant withdraw over suspected fraud?",
+        "What if a compilation accountant comes to suspect fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01935.mcq-explain-choices": 1,
+    "MCQ-AUD-01935.mcq-concept": 1
+  }
+}

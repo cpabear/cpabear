@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02029",
+  "hash": "09a25e142f83",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02029.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The manager deletes the sentence because it gives an opinion on Cub's controls that the audit does not support. The auditor looked at internal control to plan its tests of the financial statements, which is far less work than an opinion on the controls would take.\n\n**It expresses an opinion that the audit does not support.** This is the answer. \"Operated effectively throughout the year\" is a conclusion about every other control for twelve months. The auditor probably tested few of them, and perhaps none for the whole year.\n\n**It belongs in the auditor's report on the financial statements.** The report on a nonissuer's statements says the opposite: that the auditor expresses no opinion on the effectiveness of internal control. The sentence would do more harm there, because more people read the report.\n\n**It repeats what management says in its own written response.** Management may describe its own controls as it likes, and the auditor disclaims any opinion on that response. The problem with the draft is that the auditor is the one giving the assurance.\n\n**It may be included only after the deficiency has been fixed.** A repair changes one control. It gives the auditor no evidence about the rest, so the sentence would still have nothing behind it.\n\nThe letter should say instead that the audit was not designed to identify every deficiency, and that others may exist.",
+      "followups": [
+        "What must the letter say about the audit's purpose?",
+        "May the letter say that no material weaknesses were found?",
+        "How can a nonissuer get an opinion on its controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02029.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a limit on the letter about control deficiencies in a nonissuer's audit: it may describe the problems found, but it may not vouch for the rest.\n\nAn audit of financial statements gives an opinion on the statements. The auditor considers internal control along the way, in order to assess risk and design its procedures. It may choose not to test many controls at all, because it can get its evidence directly from balances and transactions. What it learns about controls is a by-product.\n\nSo the letter has to explain three things to its readers:\n\n- The audit's purpose was to express an opinion on the financial statements.\n- The auditor considered internal control to design its procedures, **not to express an opinion on its effectiveness**.\n- The work was not designed to identify every deficiency, so other material weaknesses or significant deficiencies **may exist that were not identified**.\n\nA sentence of praise undoes this. A board member who reads that the other controls \"operated effectively\" may stop asking about them, and the auditor could not defend the statement if one of them failed.\n\nIf Cub wants assurance about its controls, it can engage an auditor to examine them, with an audit of internal control that is integrated with the audit of the statements. The letter is not a cheaper version of that. See [Marking Up a Draft Letter](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#marking-up-a-draft-letter).",
+      "followups": [
+        "What else must a deficiency letter contain?",
+        "Why is the use of the letter restricted?",
+        "Can the letter mention steps management has already taken?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02029.mcq-explain-choices": 1,
+    "MCQ-AUD-02029.mcq-concept": 1
+  }
+}

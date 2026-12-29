@@ -280,9 +280,9 @@ list
 --- @rul
 # It depends on __@ti2 whose rules__ we follow
 table Our opinion | Can it mention our specialist?
-- @r1 Clean, for a nonissuer (AICPA) | __@r1b=yellow* No__
+- @r1 Clean, for a nonissuer (AICPA) | __@r1b=yellow* Generally no__
 - @r2 Modified, for a nonissuer (AICPA) | Only if it helps to __@r2b* explain why__, and it // says that __@r2c we are still responsible__
-- @r3 Clean, for an issuer (PCAOB) | Only if it helps to explain // __@r3b* a critical audit matter__
+- @r3 Clean, for an issuer (PCAOB) | Yes, for example to explain // __@r3b* a critical audit matter__
 --- @it
 # IT auditors are __@ti3 on our team__
 [left 38]
@@ -294,7 +294,7 @@ list plain
 - @i2 We __@i2b* supervise and review__ them // like the rest of the team
 ```
 
-Our appraiser was a big help, so do we say that [ti1] in our report? [c1] Say that our opinion is [c1b] clean, [c2] and we add this line: [c2b] "We used the work of an appraiser." [thi] What would a reader think? [t1] Maybe that something's [t1b] wrong. [t2] Or that the appraiser is [t2b] responsible for part of our opinion. [rul] So it depends on [ti2] whose rules we follow. [r1] Sun Bear isn't a public company, so it's the AICPA's, and in a clean report, [r1b] we don't mention our specialist. [r2] If our opinion is modified, we can, if it helps to [r2b] explain why, and we have to say that [r2c] we're still responsible. [r3] For a public company, the PCAOB does allow it in a clean report, if it helps readers understand [r3b] a critical audit matter. That's the part of ExxonMobil's report where its experts came up. [it] And what about the IT auditors from our own firm? They [i0] don't count as specialists. [i1] They [i1b] test the client's systems, [ti3] as part of our team, [i2] so we [i2b] supervise and review them like everybody else.
+Our appraiser was a big help, so do we say that [ti1] in our report? [c1] Say that our opinion is [c1b] clean, [c2] and we add this line: [c2b] "We used the work of an appraiser." [thi] What would a reader think? [t1] Maybe that something's [t1b] wrong. [t2] Or that the appraiser is [t2b] responsible for part of our opinion. [rul] So it depends on [ti2] whose rules we follow. [r1] Sun Bear isn't a public company, so it's the AICPA's, and in a clean report, [r1b] we generally don't mention our specialist. [r2] If our opinion is modified, we can, if it helps to [r2b] explain why, and we have to say that [r2c] we're still responsible. [r3] For a public company, the PCAOB does allow it in a clean report, for example to help readers understand [r3b] a critical audit matter. That's the part of ExxonMobil's report where its experts came up. [it] And what about the IT auditors from our own firm? They [i0] don't count as specialists. [i1] They [i1b] test the client's systems, [ti3] as part of our team, [i2] so we [i2b] supervise and review them like everybody else.
 
 ## Leaning on other people (recap)
 
@@ -306,11 +306,11 @@ recap
 - @r3 :users: Direct assistance | __@z3* A letter first__, and four jobs are off limits
 - @r4 :hard-hat: Whose specialist | __@z4* Management's__, or __@z4b* ours__
 - @r5 :search: Their work | Check the methods, assumptions, and __@z5* data__
-- @r6 :file-check: Clean report | AICPA: __@z6* no specialist__ in it
+- @r6 :file-check: Clean report | AICPA: __@z6* generally, no specialist__
 ```
 
-So, how much can you lean on other people? [r1] Internal auditors have to be [z1] objective, competent, and disciplined, or you can't use their work. [r2] When there's more judgment, or more risk, [z2] you do more of it yourself. [r3] If you borrow the people, get [z3] a letter first, and remember the four jobs that you can't give them. [r4] With a specialist, ask whose it is, [z4] management's or [z4b] yours. [r5] Either way, check the methods, the assumptions, and [z5] the data. [r6] And in a clean report under the AICPA's rules, [z6] your specialist isn't mentioned.
+So, how much can you lean on other people? [r1] Internal auditors have to be [z1] objective, competent, and disciplined, or you can't use their work. [r2] When there's more judgment, or more risk, [z2] you do more of it yourself. [r3] If you borrow the people, get [z3] a letter first, and remember the four jobs that you can't give them. [r4] With a specialist, ask whose it is, [z4] management's or [z4b] yours. [r5] Either way, check the methods, the assumptions, and [z5] the data. [r6] And in a clean report under the AICPA's rules, [z6] you generally don't mention your specialist.
 
 ## Where to go next (outro)
 
-So take the help, as long as you check it, because the opinion is still yours. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the help comes from other audit firms, in other countries, and we'll see who's responsible for their work. [date] See you there.
+So take the help, as long as you check it, because the opinion is still yours. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll stay with the experts. Some work for the company and some for the auditor, and the rules for them are not the same. [date] See you there.

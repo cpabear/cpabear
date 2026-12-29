@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02120",
+  "hash": "7b85461d36fa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Ursa's own 40% stake impairs independence. Ursa then has significant influence over Bruin, and it is also the firm's lender, so it could use the loan to press for an easier audit.\n\n**Ursa holds 15% of Bruin's shares in its own name for its customers.** The name on the record is not the test. The customers gain or lose with the shares and may be the ones who vote them. Ursa is only keeping them.\n\n**Ursa has made a loan to Bruin too.** Many companies and their auditors borrow from the same bank. A lender to Bruin wants to be repaid, but that does not make it an owner. The rule on the firm's loans looks at lenders who own a part of the client.\n\n**Ursa buys most of its employees' meals from Bruin.** Ursa may be an important customer, but it has no ownership at all.\n\n**Ursa owns 40% of Bruin and picks two of its directors.** This is the answer. The stake is Ursa's own, which makes it a beneficial owner. The size of the stake and the two directors give it a real say in how Bruin is run.\n\nNotice that Ursa is not a client in any of the four cases. A loan from the client itself would be a simpler problem. This rule covers a lender who stands behind the client.",
+      "followups": [
+        "What if the firm did not know of Ursa's stake?",
+        "At what stake does significant influence usually begin?",
+        "Can the firm fix this by repaying the loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a loan to the audit firm is a problem because of who the lender is. A loan from the audit client itself impairs independence. The rule reaches one step further, to certain owners of the client, since a powerful owner can want a clean audit report as much as management does.\n\nUnder the SEC's rule, the lender is a problem if all of these are true:\n\n- It is a **beneficial owner** of the client's shares, meaning that the shares are its own investment.\n- The firm **knows** this through reasonable inquiry.\n- The ownership gives it **significant influence** over the client.\n\nEach condition removes lenders who could not use the loan as a weapon. A bank that keeps shares for its customers has nothing to gain from the client's results. An owner with 1% has a stake but no say.\n\nThe AICPA Code uses significant influence of a beneficial owner too, so the answer is the same for a nonissuer.\n\nFor Bruin, the 15% held for customers is meant to look worse than it is. It would have caught Ursa under an older SEC rule, which drew a line at 10% of the shares, whoever they belonged to. The present rule asks about influence instead.\n\nSee [The Lender That Owns the Client's Shares](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-lender-that-owns-the-clients-shares).",
+      "followups": [
+        "Does the rule cover a partner's personal loans?",
+        "How does a firm make a reasonable inquiry?",
+        "What if Ursa only gave the firm a credit card?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02120.mcq-explain-choices": 1,
+    "MCQ-AUD-02120.mcq-concept": 1
+  }
+}

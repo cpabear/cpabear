@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02037",
+  "hash": "a6e7f0bd5ede",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor writes to the full board of directors. The finding is about the audit committee, so a letter to the committee would leave it with the people who are failing to do the job.\n\n**Nothing, because this audit does not include an evaluation of the committee.** The first part has some truth in it. When only the financial statements are audited, the auditor is not explicitly required to evaluate how effective the committee is. But it cannot ignore what it learns. Once it becomes aware that the oversight is ineffective, it must communicate that.\n\n**Communicate it in writing to the audit committee and to management.** This is right for an ordinary material weakness or significant deficiency at an issuer. The difference here is that neither group oversees the committee. The board does.\n\n**Communicate it in writing to the full board of directors.** This is the answer. The board appoints the committee's members and can replace them, train them, or give them more help. The communication has to be in writing.\n\n**Express an adverse opinion on internal control over financial reporting.** An auditor can give that opinion only when it has been engaged to audit internal control. Bear's audit covers the financial statements alone, so there is no opinion on internal control to modify. Ineffective oversight does not by itself change the opinion on the statements either.",
+      "followups": [
+        "What shows that an audit committee is ineffective?",
+        "How would the answer change in an integrated audit?",
+        "When must the auditor write to the board?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor of an issuer does when the weak link is the audit committee itself.\n\nAn audit committee is part of a company's internal control. It oversees the financial reporting, the internal auditors, and the external auditor. If it does not ask questions or does not understand the answers, mistakes and pressure from management can go unchecked. Ineffective oversight is therefore one of the signs of a material weakness.\n\nFindings about control normally go to the committee. That route makes no sense when the committee is the finding, so PCAOB standards send the communication one level higher: **in writing, to the board of directors**.\n\nHow the auditor comes to know differs with the engagement:\n\n- **Integrated audit.** The auditor evaluates the committee's oversight as part of understanding the control environment and monitoring.\n- **Audit of the statements alone.** The auditor is not explicitly required to evaluate the committee. But if it **becomes aware** that the oversight of external financial reporting and internal control is ineffective, it must write to the board.\n\nSo the scope of the audit affects how hard the auditor looks, not what it does with the finding.\n\nBear's auditor has become aware of the problem. An audit that leaves out internal control still requires it to tell the board, and it gives no opinion on internal control. See [The Same Letter for an Issuer](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#the-same-letter-for-an-issuer).",
+      "followups": [
+        "What are the other indicators of a material weakness?",
+        "What can a board do about an ineffective committee?",
+        "Does the auditor's report mention the finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02037.mcq-explain-choices": 1,
+    "MCQ-AUD-02037.mcq-concept": 1
+  }
+}

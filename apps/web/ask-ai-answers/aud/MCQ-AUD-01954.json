@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01954",
+  "hash": "b16efd12073b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01954.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The best reason is that the $38,000 projected is far more than the $5,000 expected in planning. The sample was sized for a population with little misstatement, and it found much more.\n\n**The $38,000 is an estimate and not a known misstatement.** This is true, but it is true of every projection. If it were a reason to do more work, no sample could ever support a balance.\n\n**The $38,000 is larger than the misstatement actually found.** This is also always true. A projection covers the items not tested, so it is larger than what the sample contained. It says nothing about how much sampling risk is left.\n\n**The sample was nonstatistical, so its results cannot be projected.** This is false. Misstatements in a nonstatistical sample must be projected too. What a nonstatistical sample cannot do is measure the sampling risk, which is why the auditor needs the comparison with the expected amount.\n\n**The $38,000 is larger than the $5,000 expected in planning.** This is the answer. The sample size rests on the expected misstatement. When the projection is higher, the sample was too small for what the population seems to hold. The auditor may conclude that the risk of a true misstatement above $90,000 is unacceptable, even though $38,000 is below it.\n\nThe auditor can then test more items or rely on other procedures. It also considers whether its assessment of the risk of material misstatement was too low.",
+      "followups": [
+        "What if the auditor had expected $40,000 in planning?",
+        "Does the same test apply to a sample of controls?",
+        "What happens to the $38,000 at the end of the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01954.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an auditor judges a nonstatistical sample when it has no computed allowance for sampling risk. A statistical sample adds a measured allowance to its projection and compares the total with tolerable misstatement. A nonstatistical sample carries the same kind of risk but gives no number for it, so the auditor makes two comparisons in its place.\n\n**With tolerable misstatement.** The larger the gap between the projection and the limit, the less likely it is that the true misstatement is over it. A projection close to the limit is not enough, and one above it does not support the balance.\n\n**With the misstatement expected in planning.** The auditor chose the sample size by assuming a certain amount of misstatement. If the sample projects more than that, the assumption was wrong and the sample was too small. Under AU-C 530, the auditor may then conclude that the sampling risk is unacceptable, even with a projection below tolerable misstatement.\n\nA nonstatistical test of controls uses the same yardstick: the sample deviation rate is compared with the expected rate.\n\nFor Grizzly Inc., $38,000 passes the first comparison, since it is well below $90,000. It fails the second, since it is more than seven times the $5,000 expected. That is the reason to seek more evidence. See [Judging the Result Without a Computed Allowance](/textbook/aud/audit-sampling/sampling-for-substantive-tests#judging-the-result-without-a-computed-allowance).",
+      "followups": [
+        "How does an auditor decide what misstatement to expect?",
+        "How close to tolerable misstatement is too close?",
+        "What would a PPS sample report in this case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01954.mcq-explain-choices": 1,
+    "MCQ-AUD-01954.mcq-concept": 1
+  }
+}

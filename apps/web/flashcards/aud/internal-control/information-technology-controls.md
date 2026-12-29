@@ -417,3 +417,101 @@ When must controls over electronic processing be tested?
 ???
 
 When the entity processes **large volumes of transactions electronically with little or no paper trail**, so substantive procedures alone may not provide sufficient appropriate evidence.
+
+## failed-itgc-and-misstatement
+title: What a failed IT control proves
+section: when-a-general-it-control-does-not-work
+
+General IT control fails: proof of a misstatement?
+
+???
+
+**No.** It takes away the reason to trust the automated controls and reports that depend on it.
+
+The auditor still has to find out whether the risk occurred, and the numbers may turn out to be right.
+
+## manual-control-on-system-report
+title: Manual control that uses a system report
+section: what-the-weakness-touches
+
+Weak ITGC: can it undermine a manual control?
+
+???
+
+**Yes**, if the control uses a report from the affected application. A manager's review is only as good as the report.
+
+A control in **another application, with its own effective general IT controls**, is not affected.
+
+## change-log-as-evidence
+title: Log of program changes
+section: finding-out-whether-it-did-harm
+
+Relying on a change log: the condition
+
+???
+
+The people whose changes it records **could not get into the log or alter it**.
+
+Then it can show whether the risk occurred: which programs changed, and when. A log that they could edit proves nothing.
+
+## program-changed-midyear
+title: Automated control changed midyear
+section: finding-out-whether-it-did-harm
+
+Automated control's program changed May 1: what to test
+
+???
+
+**Both versions.** The control works the same way only until its program changes, so a test of one version says nothing about the other.
+
+One test of each can be enough, if reliable evidence shows that nothing else changed.
+
+## replacing-a-weak-itgc
+title: Standing in for a weak IT control
+section: looking-for-another-control
+
+Another control over a weak ITGC's risk: two questions
+
+???
+
+1. **Where does it get its facts?** They must come from outside the affected system, such as from a bank or a separate system.
+2. **Which risk does it cover?** It has to be the same one.
+
+The auditor then tests whether it worked before relying on it.
+
+## testing-a-weak-systems-report
+title: Testing a report from a weak system
+section: testing-the-numbers-and-the-reports
+
+Unpaid invoice list from a weak system: four tests
+
+???
+
+1. **Add it up.**
+2. **Agree the total** to the general ledger.
+3. From the list to source documents: is each item **real and right**?
+4. From source documents to the list: is it **complete**?
+
+## itgc-deficiency-severity
+title: Severity of an IT control weakness
+section: judging-how-serious-it-is
+
+Severity of an ITGC deficiency: judged by what?
+
+???
+
+By **what depends on it**. Find the important controls that it weakens, then ask how likely and how large the misstatements are that could result.
+
+The question is what **could** happen, not the size of the error found.
+
+## itgc-fixed-midyear
+title: IT control fixed during the year
+section: judging-how-serious-it-is
+
+Weak ITGC fixed August 1: reliance in the audit of the year's statements
+
+???
+
+Only **from August 1 on**. A fix does not reach back, so January through July still need other evidence.
+
+An issuer's opinion on internal control speaks **as of year-end**, so there the fix counts, if the new control ran long enough to be tested.

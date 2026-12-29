@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01984",
+  "hash": "44873973b7a2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01984.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3 names. Human resources' records support 462 + 17 - 9 = 470 names, and the register has 473.\n\n**3 names.** This is the answer. Start with the 462 people paid in August, add the 17 hires, and take away the 9 terminations. The register should have 470 names, so 3 of the 473 have nothing in human resources' records behind them.\n\n**6 names.** This adds the hires and forgets the terminations. It gives 462 + 17 = 479, which is 6 away from 473. The sign should be a warning: on this reckoning, the register would have too few names, not too many.\n\n**8 names.** This is 17 - 9, the net change that human resources processed. It is the part of the increase that is explained. The question asks for the part that is not.\n\n**11 names.** This is 473 - 462, the whole increase since August. It compares two pay runs with each other and leaves out what human resources did between them. Hires and terminations account for 8 of the 11.\n\nThe 3 names are where the work starts. Each could be a person who left and is still being paid, a hire whose form was never filed, or someone who does not exist. Somebody outside payroll compares the names with human resources' list and holds the pay until there is an answer.",
+      "followups": [
+        "Could the count be right and the names still wrong?",
+        "Who should investigate the 3 names?",
+        "Which assertion is at risk with the extra names?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01984.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a quick check of a whole pay run: does the number of people paid fit what human resources knows?\n\nPeople enter and leave a payroll only through human resources, which approves hires and terminations. So the number paid this month can be predicted from the number paid last month:\n\nnames last time + hires - terminations = names that should be on the register\n\nThe prediction uses human resources' records, and the register comes from payroll. Because the two sources are kept by different people, a difference means something. More names than predicted points to pay for people who do not work there, a problem of occurrence. Fewer names points to somebody who was left out, a problem of completeness.\n\nFor Kodiak, the prediction is 462 + 17 - 9 = 470. The register has 473, so 3 names have no support.\n\nThe check has limits. It counts, and does not name. If one fictitious employee was added and one real employee was dropped, the count is right and both errors remain. So it is a first test, and the comparison of the register with the list of active employees, name by name, is the full one. The total amount paid is a weaker signal: three people in 470 are well under 1% of the pay, a change that could pass for overtime.\n\nSee [The Records Behind a Pay Run](/textbook/aud/internal-control/controls-in-business-processes#the-records-behind-a-pay-run).",
+      "followups": [
+        "What if the register had fewer names than predicted?",
+        "Why should payroll staff not enter hires themselves?",
+        "What document supports a new hire's pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01984.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the starting point.** August's payroll had 462 names.\n2. **Add the hires.** All 17 took effect on September 1, so each should be on September's register: 462 + 17 = 479.\n3. **Take away the terminations.** The 9 people who left as of September 1 should be gone: 479 - 9 = 470. This is the number that human resources' records support.\n4. **Compare it with the register.** 473 - 470 = 3 names with no support.\n5. **Check the result another way.** The register grew by 473 - 462 = 11 names. Hires and terminations explain 17 - 9 = 8 of them, which leaves 3.\n\nThe easy slip is to stop at the increase of 11, or at the net change of 8. Neither is the answer: 11 is what happened, 8 is what was approved, and the question asks for the gap between them. Check the effective dates as well. A termination dated September 15 would leave that person on September's register.",
+      "followups": [
+        "What if one termination took effect in mid-September?",
+        "What if there were 5 rehires as well?",
+        "What would a difference of zero prove?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01984.mcq-explain-choices": 1,
+    "MCQ-AUD-01984.mcq-concept": 1,
+    "MCQ-AUD-01984.mcq-steps": 1
+  }
+}

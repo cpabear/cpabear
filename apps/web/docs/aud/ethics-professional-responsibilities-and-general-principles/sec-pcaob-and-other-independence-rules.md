@@ -249,6 +249,241 @@ Tax compliance is not a prohibited service, and Bear's audit committee preapprov
 
 </MultipleChoice>
 
+### The Same Service for a Private and a Public Client {/* #the-same-service-for-a-private-and-a-public-client */}
+
+An audit firm often gets the same request from two kinds of client, and it answers them with two different questions. Suppose that one firm audits Sun Bear Foods, a private company that makes jam, and Grizzly Inc., an issuer that makes ice cream.
+
+- **For Sun Bear,** the AICPA Code asks **who decides**. If Sun Bear keeps the management responsibilities, names someone capable to oversee the work, and takes responsibility for the result, most services are allowed (see [Nonattest Services](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services)). A few are not, because the general requirements cannot cure the threat.
+- **For Grizzly,** the SEC's rules ask first **whether the service is on the list**. If it is, Grizzly's oversight does not help. If it is not, the audit committee still has to preapprove it.
+
+| The client asks its auditor to | Sun Bear Foods (AICPA) | Grizzly Inc. (SEC and PCAOB) |
+|---|---|---|
+| Compute the payroll and print unsigned checks | Allowed | Prohibited |
+| Set up accounting software from a vendor, with the client's choices | Allowed | Prohibited |
+| Write accounting software | Impairs | Prohibited |
+| Value the pension liability | Allowed | Prohibited |
+| Value a brand acquired in a merger, when the amount is material | Impairs | Prohibited |
+| Interview candidates for CFO and advise on their competence | Allowed | Allowed, if the client asks |
+| Search for a CFO | Impairs | Prohibited |
+| Help with internal audits of the controls over cash | Allowed, if management runs the function | Prohibited, if the work is outsourced to the firm |
+| Testify for the client as an expert witness | Impairs | Prohibited |
+| Prepare the income tax return | Allowed | Allowed |
+| Represent the client in Tax Court | Impairs | Impairs |
+
+Each "Allowed" for Sun Bear assumes that the general requirements are met, and each one for Grizzly that the audit committee preapproved the service. The SEC said that representing an audit client in Tax Court impairs independence when it [adopted these rules](https://www.sec.gov/files/rules/final/33-8183.htm) in 2003. In no row is the public client allowed something that the private one is not: the SEC's list comes on top of the AICPA's limits.
+
+<MultipleChoice id="MCQ-AUD-02139">
+
+A CPA firm audits Bear Co., a nonissuer, and Polar Inc., an issuer. Each asks it to value a material pension liability, has a capable CFO to oversee the work, and will give any approval that is needed. May the firm accept the work for Bear and for Polar, respectively, and remain independent?
+
+- Yes; yes
+  > This applies the AICPA's test to both. For an issuer, actuarial services are on the SEC's list, and neither oversight nor approval helps.
+- [o] Yes; no
+  > For a nonissuer, an actuarial valuation of a pension is allowed when the client oversees it. For an issuer, actuarial services are prohibited.
+- No; yes
+  > This reverses the two. The SEC's list comes on top of the AICPA's limits, so an issuer is never allowed something that a nonissuer is not.
+- No; no
+  > This treats every material valuation as prohibited by the AICPA. A pension valuation ordinarily is not significantly subjective, so a nonissuer's auditor may perform it.
+
+For Bear, the AICPA Code asks who decides. A pension valuation follows established actuarial methods and ordinarily does not involve a significant degree of subjectivity, so it is allowed, even when the liability is material, if Bear oversees the work and takes responsibility for it. For Polar, the SEC's rules ask first whether the service is on the list of prohibited services. Actuarial services are, because the auditor would audit its own estimate, so Polar's oversight and its audit committee's approval make no difference.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02140">
+
+A CPA firm audits Panda Industries, a nonissuer, and Kodiak Corp., an issuer. Each client will oversee any service and give any approval that the rules call for. Which of the following may the firm do for both clients and remain independent?
+
+- Print their payroll checks for them to sign
+  > This is allowed for Panda. For an issuer it is a bookkeeping service, which the SEC prohibits.
+- Search for a new chief financial officer
+  > This impairs independence for both. The AICPA bars a search for a key position, and the SEC bars searches for executives.
+- Set up a vendor's accounting software
+  > This is allowed for Panda with its own choices. For an issuer, setting up a financial information system is prohibited.
+- [o] Interview their candidates for controller
+  > Both sets of rules allow the firm to interview the client's candidates and advise on their competence, if the client asks.
+
+The AICPA Code allows many services to a nonissuer that oversees them, while the SEC prohibits the listed ones for an issuer whatever its oversight. Printing payroll checks and setting up a vendor's accounting software pass the first test and fail the second. A search for a CFO fails both. Interviewing candidates whom the client is considering for a financial position, and advising on their competence, is allowed under both, because the client finds the candidates and chooses among them.
+
+</MultipleChoice>
+
+### When the Audit Would Not Test the Result {/* #when-the-audit-would-not-test-the-result */}
+
+The first five services on the list (bookkeeping, financial information systems, valuations, actuarial services, and internal audit outsourcing) are there because the auditor would audit its own work. So the SEC's rule has a condition for those five alone. Each is prohibited **unless it is reasonable to conclude that the results will not be subject to audit procedures** during an audit of the client's financial statements.
+
+The condition is narrow. The firm starts from the presumption that its results will be audited, and has to show that they will not. The SEC's staff says that a small amount is no answer. Keeping the books of a subsidiary is prohibited even if the subsidiary looks immaterial, because deciding what is material is itself a part of the audit. A valuation that is used only for tax, such as a study that divides the cost of a building for depreciation on the tax return, is an example of what the condition allows.
+
+The rest of the list has no such condition, because the threat is not self-review. These two come up often:
+
+- **Management functions.** No one from the firm may act as a director, officer, or employee of the client, **even temporarily**. So the short loan of a staff member that the AICPA may allow in an emergency is not available to an issuer.
+- **Human resources.** The firm may not search for managers, executives, or directors, test candidates, check the references of an executive or a director, negotiate for the client, or recommend a specific candidate for a job. If the client asks, the firm may interview candidates and advise on their competence for financial accounting, administrative, or control positions.
+
+<MultipleChoice id="MCQ-AUD-02141">
+
+The audit committee of Grizzly Inc., an issuer, would approve any service that the SEC's rules allow its auditor to provide. Which of the following services may the auditor provide because it is reasonable to conclude that the results will not be subject to audit procedures?
+
+- [o] A building cost study used only for tax depreciation
+  > The study feeds the tax return, not the financial statements, so the audit would not test the values in it. This is the kind of valuation that the condition allows.
+- The books of a subsidiary that looks immaterial to Grizzly
+  > A small amount is no answer. Deciding what is material is itself a part of the audit, so the books are presumed to be subject to it.
+- A valuation of a brand that Grizzly acquired in a merger
+  > The value goes into Grizzly's balance sheet, where the auditor would have to test it.
+- An actuarial estimate of the cost of Grizzly's pension plan
+  > The cost and the liability are in the financial statements, so the auditor would test its own estimate.
+
+Bookkeeping, financial information systems, valuations, actuarial services, and internal audit outsourcing are each prohibited for an issuer unless it is reasonable to conclude that the results will not be subject to audit procedures during the audit of the client's statements. The firm starts from the presumption that they will be. A study that divides a building's cost for depreciation on the tax return overcomes it. Results that are recorded in the statements do not, and neither does an amount that merely looks small.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02142">
+
+The controller of Kodiak Corp., an issuer, leaves suddenly. Kodiak asks its auditor to lend an accountant from another office as acting controller for two weeks, and its audit committee approves. Would the loan impair the firm's independence under the SEC's rules?
+
+- No, because the loan lasts no more than 30 days
+  > The 30 days belong to the AICPA's guidance on lending staff. The SEC has no such exception.
+- No, because the accountant is from another office
+  > The rule covers the whole firm. It does not matter where the person works or whether they are on the audit.
+- No, because the audit committee approved the loan
+  > Approval works only for services that the rules permit. It cannot make a prohibited one acceptable.
+- [o] Yes, because even a temporary role is prohibited
+  > No one from the firm may act as a director, officer, or employee of an issuer audit client, even temporarily.
+
+The SEC's rules prohibit management functions: no one from the firm may act as a director, officer, or employee of the audit client, even temporarily. The threat is that the firm acts as management, so it makes no difference whether the audit would test the results. For a nonissuer, the AICPA may allow a short loan of staff in an emergency, but not to fill a position such as controller. Kodiak has to find its acting controller somewhere else.
+
+</MultipleChoice>
+
+### When a Private Client Goes Public {/* #when-a-private-client-goes-public */}
+
+A company that sells its shares to the public for the first time files several years of audited statements. In the earlier years it was private, and its auditor may have provided services that only the AICPA's rules covered, and allowed. Must the auditor have been independent under the SEC's rules in all of those years?
+
+The SEC's and the PCAOB's rules both answer with a **look-back** of one fiscal year. For a company that files for the first time, the audit and professional engagement period does not include periods that ended before the first day of the last fiscal year before the filing. The condition is that the auditor complied fully with the independence rules that did apply, such as the AICPA's, in all of the earlier periods that the filing covers.
+
+**Example:** Sun Bear Foods decides to go public. It first files with the SEC in March of Year 4, with audited statements for Year 2 and Year 3. Its last fiscal year before the filing is Year 3, so the SEC's rules cover the services in Year 3 and after. Suppose that the auditor set up Sun Bear's accounting software, in a way that the AICPA allows.
+
+- **In Year 2,** the service does not break the SEC's rules on prohibited services, because Year 2 ended before the look-back begins.
+- **In Year 3,** it does, and no approval or safeguard cures it. Another firm would have to audit Year 3.
+
+```drawing
+# Which year's services count when Sun Bear Foods files
+text: A timeline of three years. Sun Bear Foods files with the SEC in March, Year 4, with statements for Year 2 and Year 3. For services in Year 2, meeting the AICPA's rules is enough. The SEC's and the PCAOB's rules cover services from the first day of Year 3 on.
+slide: aud/2.8/public
+timeline 0..36 pad=0
+- year gray 0..12 Year 2
+- year gray 12..24 Year 3
+- year gray 24..36 Year 4
+- 27.4 ^ w=420 March, Year 4 ;; Files with the SEC
+- span green 12..36 The SEC's and PCAOB's rules
+- span gray row=2 0..12 The AICPA's rules
+```
+
+Partner rotation has no such relief. The [SEC's staff counts](https://www.sec.gov/about/divisions-offices/office-chief-accountant/office-chief-accountant-application-commissions) the years whose audited statements are in the first filing, although the company was private then. A lead partner who audited both of Sun Bear's years has used two of the five.
+
+<RealExample logos="lordstown" title="A second audit of the same year" />
+
+Lordstown Motors, a young Ohio company that planned to build electric pickup trucks, was private in January 2020, when it hired a firm to audit its 2019 statements and to help prepare them. The firm also calculated the company's stock compensation expense, wrote notes to the statements, and issued its report in May. In July, Lordstown was about to merge with a company that was already listed, and hired the firm to audit the same 2019 statements again, this time under PCAOB standards. The SEC's rules now covered 2019 and all of the firm's work on it. During the second audit, Lordstown found and corrected errors, among them "a \$271,103 understatement of stock compensation expense that was previously both prepared and audited by" the firm. In 2024, the SEC found that the firm had "audited its own work and consequently lacked independence", and the firm agreed to pay [more than \$80,000](https://www.sec.gov/newsroom/press-releases/2024-29), without admitting or denying the [findings](https://www.sec.gov/files/litigation/admin/2024/34-99638.pdf).
+
+<MultipleChoice id="MCQ-AUD-02143">
+
+Panda Industries, a private company with a calendar year, first files with the SEC in May, Year 5, with audited statements for Years 2, 3, and 4. Its auditor met the AICPA's rules in all three years. From which date must the auditor also have met the SEC's independence rules?
+
+- January 1, Year 2
+  > This takes in every year in the filing. For a first filing, the SEC's rules look back over one fiscal year only, if the auditor met the rules that applied before.
+- [o] January 1, Year 4
+  > Year 4 is the last fiscal year before the filing, and the look-back begins on its first day.
+- January 1, Year 5
+  > This starts with the year of the filing and leaves out the look-back over the last completed year.
+- The filing date in May, Year 5
+  > The rules reach back before the filing. An auditor that first met them on that day would be too late.
+
+For a company that files with the SEC for the first time, the audit and professional engagement period leaves out periods that ended before the first day of the last fiscal year before the filing. Panda files in May, Year 5, so its last fiscal year is Year 4, and the SEC's rules cover the auditor from January 1, Year 4. The relief for Years 2 and 3 depends on one condition: the auditor complied fully with the rules that applied then, such as the AICPA's. Panda's auditor did.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02144">
+
+Polar Inc., a private company, goes public. Its first filing with the SEC has audited statements for Years 1, 2, and 3, and the same lead partner led all three audits. Under the rotation rules as the SEC's staff reads them, for how many more years in a row may that partner lead the audit?
+
+- [o] 2 years
+  > The staff counts the years whose audited statements are in the first filing. Three of the partner's five years are used, which leaves two.
+- 3 years
+  > This is the number of years that the partner has already served, not the number that is left.
+- 4 years
+  > This counts only Year 3, the last fiscal year before the filing. That look-back applies to other independence rules, not to rotation.
+- 5 years
+  > This starts the count when Polar goes public. The staff counts the earlier years too, although Polar was private then.
+
+A lead partner on an issuer's audit may serve five years in a row and must then stay off for five. When a private company goes public, the SEC's staff counts the years whose audited statements are in the first filing. The partner led the audits of Years 1, 2, and 3, so 5 - 3 = 2 years are left, Years 4 and 5. The one-year look-back that limits the other independence rules gives no relief here.
+
+</MultipleChoice>
+
+### Network Firms and the Client's Affiliates {/* #network-firms-and-the-clients-affiliates */}
+
+A prohibited service impairs independence even when another office provides it to another company, because the SEC defines both sides of the relationship broadly. The **accounting firm** includes its associated entities, such as the other member firms of an international network. The **audit client** includes its affiliates: the companies that control it or that it controls, a company under common control with it when each is material to the controlling company, and a company over which it has significant influence, or that has significant influence over it, when the investment is material to the investor.
+
+**Example:** The Toronto member of the auditor's network runs the payroll for Grizzly's Canadian subsidiary. The audit team in Chicago has never heard of it. The firm is not independent of Grizzly, because a member of its network performed a prohibited service for an affiliate of its audit client.
+
+```drawing
+# Two offices and two companies, but one firm and one client
+text: At the left is the accounting firm's network, and at the right is the client's group. The firm in Chicago audits Grizzly Inc. The network's firm in Toronto runs the payroll of Grizzly's Canadian subsidiary. For the SEC, the two at the left are one firm and the two at the right are one audit client, so the payroll impairs independence.
+slide: aud/2.8/far
+svg h=640
+<text class="ax" x="200" y="36" text-anchor="middle">The firm's network</text><text class="ax" x="1480" y="36" text-anchor="middle">The client's group</text>
+<picture name="office" x="200" y="260" width="250" height="196" /><picture name="ice-cream" x="1480" y="260" width="250" height="196" />
+<text x="200" y="308" text-anchor="middle">Chicago</text><text x="1480" y="308" text-anchor="middle">Grizzly Inc.</text>
+<arrow x="410" y="126" width="860" class="green" text="Audits the statements" />
+<picture name="office" x="200" y="574" width="250" height="196" /><picture name="ice-cream-machine" x="1480" y="574" width="250" height="196" />
+<text x="200" y="622" text-anchor="middle">Toronto</text><text x="1480" y="622" text-anchor="middle">Its Canadian subsidiary</text>
+<arrow x="410" y="440" width="860" class="gray" text="Runs the payroll" />
+[phone]
+svg w=820 h=660
+<text class="ax" x="110" y="36" text-anchor="middle">The network</text><text class="ax" x="700" y="36" text-anchor="middle">The client</text>
+<picture name="office" x="110" y="250" width="190" height="176" /><picture name="ice-cream" x="700" y="250" width="190" height="176" />
+<text x="110" y="298" text-anchor="middle">Chicago</text><text x="700" y="298" text-anchor="middle">Grizzly Inc.</text>
+<arrow x="225" y="126" width="370" class="green" text="Audits" />
+<picture name="office" x="110" y="550" width="190" height="176" /><picture name="ice-cream-machine" x="700" y="550" width="190" height="176" />
+<text x="110" y="598" text-anchor="middle">Toronto</text><text x="700" y="598" text-anchor="middle">Canadian<tspan x="700" dy="46">subsidiary</tspan></text>
+<arrow x="225" y="426" width="370" class="gray" text="Payroll" />
+```
+
+The AICPA's Code extends to a financial statement audit client's affiliates too, but with an exception. The firm may provide an otherwise prohibited service to certain affiliates, such as the client's parent or a sister company, if it is reasonable to conclude that the results will not be subject to the audit's procedures, and if any other threats are at an acceptable level. The exception does not reach a subsidiary, whose numbers the audit covers.
+
+<RealExample logos="rsm" title="Services that the audit teams did not know about" />
+
+In 2019, the SEC found that RSM US, or other firms in its international network, had provided prohibited services to affiliates of at least 15 of its audit clients in 2014 and 2015, or had a prohibited employment relationship with them. The services included payroll outsourcing, loaned staff, bookkeeping, and the design of financial information systems. In one case, a tax partner at the network's Australian firm had sat on the board of a client's Australian subsidiary, without pay. "In each instance," the [order](https://www.sec.gov/files/litigation/admin/2019/34-86770.pdf) says, "the audit teams were unaware of the prohibited non-audit services or relationship." The firm had said that it was independent in more than 100 audit reports. It agreed to pay [\$950,000](https://www.sec.gov/news/press-release/2019-161), without admitting or denying the findings. A firm cannot be independent by accident, so before it accepts a client, and every year after, it needs a way to find out what every office and network firm does for the client's whole group.
+
+<MultipleChoice id="MCQ-AUD-02145">
+
+The London member of an audit firm's network designs an accounting system for a subsidiary of Grizzly Inc., an issuer that the firm audits. The audit team in the United States did not know about it. Under the SEC's rules, is the audit firm independent of Grizzly?
+
+- Yes, because a separate firm in the network did the work
+  > For the SEC, the accounting firm includes its associated entities, such as the other members of its network.
+- Yes, because the audit team did not know about the work
+  > The rule asks what the network did, not what the team knew. A firm needs a way to find out about such services.
+- [o] No, because the rules cover network firms and affiliates
+  > A network firm counts as the accounting firm, and a subsidiary as the audit client. Designing its accounting system is a prohibited service.
+- No, because a network firm may provide no service to the group
+  > Permitted services, such as preparing tax returns with the audit committee's preapproval, are still allowed. This one was prohibited.
+
+The SEC defines both sides of the audit relationship broadly. The accounting firm includes its associated entities, such as the other member firms of its network. The audit client includes its affiliates, such as the companies that it controls. The design of a financial information system is a prohibited service, so when the London firm provides it to Grizzly's subsidiary, the auditor is not independent of Grizzly, whether or not the audit team knew.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02146">
+
+A CPA firm audits only the consolidated statements of Polar Inc., a nonissuer that owns Bruin Foods. Ursa Holdings owns Polar and Cub Supply. Under the AICPA Code, to which companies may the firm provide an otherwise prohibited service, if the audit will not test its results and all other threats are at an acceptable level?
+
+- Polar or Bruin
+  > These are the two companies whose numbers the audit covers, so the exception reaches neither of them.
+- Bruin only
+  > Bruin is a subsidiary of the audit client. Its numbers are in Polar's consolidated statements, so the exception does not reach it.
+- [o] Ursa or Cub
+  > Ursa is the client's parent, and Cub is a sister company. The audit of Polar does not cover their numbers, so the exception can apply.
+- No company in the group
+  > The Code extends the independence rules to the client's affiliates, but it makes an exception for some of them.
+
+The AICPA Code's independence rules extend to the affiliates of a financial statement audit client. For certain affiliates, such as the client's parent or a sister company, the firm may still provide an otherwise prohibited service, if it is reasonable to conclude that the results will not be subject to the audit's procedures and any other threats are at an acceptable level. The exception does not reach a subsidiary, because the audit covers its numbers. That leaves Ursa, the parent, and Cub, the sister company.
+
+</MultipleChoice>
+
 ---
 
 ## The Audit Committee's Role {/* #the-audit-committees-role */}
@@ -263,7 +498,7 @@ For example, suppose that Grizzly Industries pays its auditor \$1,000,000 in all
 
 Companies report what their committees approved. In its [2026 proxy statement](https://stock.walmart.com/2026-proxy-statement), Walmart says that its audit committee approved all of its auditor's services for fiscal 2026 before the work began. The fees were about \$46.1 million in all, and \$44.7 million of that was audit fees. The auditor did no tax work, although a public company's auditor may, with the committee's approval.
 
-The PCAOB adds communication rules of its own. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). Rule 3525 requires the same written description, discussion, and documentation before the committee preapproves a nonaudit service related to internal control over financial reporting. And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and document the discussion. The annual communication also affirms in writing that the firm is independent (Rule 3526).
+The PCAOB adds communication rules of its own. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). Rule 3525 requires the same discussion and documentation before the committee preapproves a nonaudit service related to internal control over financial reporting, with a written description of the scope alone. And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and document the discussion. The annual communication also affirms in writing that the firm is independent (Rule 3526).
 
 **Example:** At the start of each year, Grizzly Industries' audit committee preapproves a list of permitted tax compliance services and estimated fees. In July, the audit firm proposes a new advisory project. Because it is not covered by the existing preapproval, the firm must obtain the committee's specific approval before starting the work.
 
@@ -775,6 +1010,8 @@ State boards license CPAs and may impose independence rules beyond those of the 
 |---|---|
 | SEC general standard | Not independent if not capable of objective and impartial judgment, in fact or in the eyes of a reasonable investor |
 | SOX prohibited services | Nine categories prohibited for issuer audit clients; safeguards cannot cure them |
+| Private client going public | The SEC's and PCAOB's rules reach back only over the last fiscal year before the first filing, if the firm met the rules that applied in the earlier years, such as the AICPA's |
+| Network firms and affiliates | A prohibited service impairs independence when any firm in the auditor's network provides it to an affiliate of the client |
 | Audit committee | Appoints and oversees the auditor; preapproves all audit and permitted nonaudit services; cannot delegate to management |
 | PCAOB communications | Written independence communication before the engagement and at least annually, with an annual affirmation of independence (Rule 3526); written description and discussion before preapproving tax services (Rule 3524) or internal control-related nonaudit services (Rule 3525) |
 | Partner rotation | Lead and engagement quality review partners 5 years on, 5 off; other audit partners 7 on, 2 off |

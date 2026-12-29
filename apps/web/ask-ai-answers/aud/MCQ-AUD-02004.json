@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02004",
+  "hash": "18b3d7c14c30",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is agreeing the report's total to repairs expense in the general ledger, because the ledger includes every plant, whether or not the assistant selected it.\n\n**Vouching a sample of amounts on the report to repair invoices.** This is a good test of whether the amounts shown are accurate. But the sample is drawn from the report, so a plant that was left out has no chance of being selected. Starting from the report can never show what is not on it.\n\n**Agreeing the report's total to repairs expense in the general ledger.** This is the answer. If the ledger shows $900,000 of repairs and the report adds up to $780,000, then $120,000 is missing, and the auditor can find out which plant it belongs to. The test works because the ledger is a source outside the report.\n\n**Recalculating the differences between the report's amounts and budget.** This checks the arithmetic, line by line. A missing plant has no line, so every calculation could be right while the report is incomplete.\n\n**Inspecting the controller's notes on the differences investigated.** The notes are evidence of how the review operated. They cannot show a problem with the report, because the controller could ask only about the plants that appeared on it.\n\nThis matters here because an assistant chooses which plants to include. A report built by hand can lose a plant by accident or on purpose, and the controller would see nothing unusual. Without the missing plant, the report may even look closer to budget than it should.",
+      "followups": [
+        "How would the auditor test a report that a system produces?",
+        "What if the budget leaves out the same plant?",
+        "What are indirect controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the report behind a management review, and which direction a test for **completeness** has to run.\n\nA reviewer can react only to what the report shows. If a plant is missing, no one questions its repairs, and nothing on the page warns the reader. So the auditor who wants to rely on the review also needs evidence that the report is complete and accurate.\n\nThe two qualities call for tests in opposite directions:\n\n- **Accuracy:** start from amounts on the report and go to their source, such as invoices or the ledger. This shows whether what is there is right.\n- **Completeness:** start from something outside the report that should contain everything, and see whether the report includes it all. Agreeing the total to the general ledger does this in one step.\n\nThe auditor can also check the filters and dates used to run the report. When a system produces it the same way each month, the controls over that system, such as who can change the program, can support its reliability all year. These are called indirect controls.\n\nAt Kodiak Partners, an assistant selects the plants by hand, so the main risk is that one is left out. Three of the procedures begin with items already on the report. Only the comparison with the ledger begins somewhere else, which is why it can show the gap. See [The Report That the Reviewer Reads](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#the-report-that-the-reviewer-reads).",
+      "followups": [
+        "Why can't vouching from a report show what is missing?",
+        "What should the auditor check about the budget side?",
+        "Does every review need its report tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02004.mcq-explain-choices": 1,
+    "MCQ-AUD-02004.mcq-concept": 1
+  }
+}

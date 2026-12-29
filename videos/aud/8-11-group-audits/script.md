@@ -5,7 +5,7 @@ subtitle: One report, several firms, and who is responsible for what
 bear: globe
 voice: Rob
 spoken: shine
-links: Using the Work of Others: the chapter, practice questions, and simulations
+links: Group Audits: the chapter, practice questions, and simulations
 ---
 
 ## One report, and more than one firm (hook)
@@ -303,4 +303,4 @@ So let's put it together. [r1] In a group audit, you decide where to work by [z1
 
 ## Where to go next (outro)
 
-So whenever another firm does part of the work, ask who takes responsibility for it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll start on sampling, and look at four ways that a sample can mislead you. [date] See you there.
+So whenever another firm does part of the work, ask who takes responsibility for it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll plan one group audit from start to finish, and decide how much work each part of the group gets. [date] See you there.

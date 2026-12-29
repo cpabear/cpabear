@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02074",
+  "hash": "2c8b18a60263",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02074.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The misstatements are material, because the three together come to $650,000 and materiality for the group is $600,000. Who found each one, and where, makes no difference.\n\n**Not material, since neither subsidiary's amount exceeds $300,000.** Each subsidiary's amount is below $300,000, so each looks acceptable by itself. But $300,000 was a tool for deciding how closely to test a subsidiary. Used as a pass mark at the end, it would let any number of errors just below it through.\n\n**Not material, since the two subsidiaries' total is below $600,000.** This uses the right measure, $600,000, with an incomplete total. $260,000 + $210,000 = $470,000 covers the subsidiaries. The $180,000 in the consolidation is just as wrong and just as much in the group's income.\n\n**Material, since the total of all three amounts exceeds $600,000.** This is the answer. $260,000 + $210,000 + $180,000 = $650,000, which exceeds $600,000.\n\n**Material, since the two subsidiaries' total exceeds $450,000.** The conclusion is right, and the reason is not. $450,000 is **group performance materiality**, which is for planning. And this reason leaves out the consolidation as well. With slightly smaller errors in the subsidiaries, it would lead to the wrong answer.\n\nThe auditor asks management to correct the misstatements. If management corrected the $180,000 alone, $470,000 would remain, below $600,000, although the auditor would still consider the nature of what is left and not only its size.",
+      "followups": [
+        "What if management refuses to correct any of them?",
+        "Would an understatement at one subsidiary offset the others?",
+        "What kind of opinion follows if they stay uncorrected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02074.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which amount the group auditor uses at the end of the audit, and what it compares with that amount.\n\nA group audit has several limits, each with its own job:\n\n| Amount | Job |\n|---|---|\n| **Group materiality** | Evaluating the group statements at the end |\n| **Group performance materiality** | Planning the group audit, with room for errors that add up or are missed |\n| **Component performance materiality** | Planning the tests at one component |\n| **Threshold for communicating** | Deciding which misstatements a component auditor reports |\n\nAt the end, the group auditor collects **all of the uncorrected misstatements**: those from component auditors, from its own team, and from the consolidation. It evaluates them, one by one and together, against materiality for the group.\n\nThis is the step for which the lower limits were set. Aggregation risk is the risk that errors, each too small to matter, matter together. At Sloth, that is what happened. No single amount is above $600,000, and the largest is not even half of it. The sum is above it.\n\nIt also shows why the group auditor needs to know every misstatement above the threshold. If the auditor of the second subsidiary had written only \"no material misstatements\", $210,000 would have been missing, and the total would have looked acceptable at $440,000. See [Reviewing a Component Auditor's Work](/textbook/aud/audit-evidence-and-procedures/group-audits#reviewing-a-component-auditors-work).",
+      "followups": [
+        "When can a small misstatement be material by its nature?",
+        "Is performance materiality ever used to evaluate results?",
+        "Who decides whether the statements are materially misstated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02074.mcq-explain-choices": 1,
+    "MCQ-AUD-02074.mcq-concept": 1
+  }
+}

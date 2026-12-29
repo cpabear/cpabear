@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01944",
+  "hash": "6bb98f16d1f9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01944.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The report should have the paragraph on management's election to omit disclosures, and nothing about a missing going concern note. That note is one of the disclosures that management elected to leave out.\n\n**With a separate paragraph on the going concern note that is missing.** This is right for a different set of statements. If Polar's statements had all their other notes, a missing going concern note would be a departure of its own. Here the reader sees no notes at all, and the report already says so.\n\n**With the paragraph on management's election to omit disclosures.** This is the answer. The accountant has considered the doubt and has judged that the statements would not mislead their users. Users who already know of Polar's trouble, for example, lose little without the note. The usual paragraph is then enough.\n\n**With a going concern section and an unmodified conclusion.** This is how a review reports substantial doubt that the notes disclose adequately. A compilation report has no conclusion, modified or not, and Polar's statements have no note for such a section to refer to.\n\n**With no report, because a going concern problem has come up.** The accountant issues no report when the statements without disclosures would mislead their users. A going concern problem is a good reason to ask that question. It does not answer it. The accountant did ask, and judged that they would not.",
+      "followups": [
+        "What if the statements would mislead their users?",
+        "What if Polar had included its other notes?",
+        "Does a compilation require going concern procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01944.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules for a compilation: how omitted disclosures are reported, and what the accountant does on learning of a going concern problem.\n\nA compilation includes no procedures on going concern. But the accountant may come across substantial doubt anyway, and may not ignore it, because GAAP statements assume that the company will continue. What follows depends on the notes:\n\n- **The statements include the other notes.** The missing going concern note is a departure from GAAP. The accountant suggests adding it. If management refuses, the report describes it in a separate paragraph.\n- **The statements omit substantially all disclosures.** The going concern note is not required either, since it is one of those disclosures. The report has the paragraph on management's election.\n\nOne test comes on top of the second case. If the accountant judges that the statements without the disclosures would **mislead** their users, no report is issued. Substantial doubt makes this test a serious one, because a reader who knows nothing of the trouble could be badly misled.\n\nPolar's management elected to omit substantially all disclosures, and the accountant judged that the users would not be misled. So the report is the usual one for omitted disclosures. In a review, the answer would be different: there, missing disclosures lead to a modified conclusion. See [A Going Concern Note That Is Missing](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#a-going-concern-note-that-is-missing).",
+      "followups": [
+        "What does the paragraph on omitted disclosures say?",
+        "How would a review report treat the same doubt?",
+        "Which users would be misled without the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01944.mcq-explain-choices": 1,
+    "MCQ-AUD-01944.mcq-concept": 1
+  }
+}

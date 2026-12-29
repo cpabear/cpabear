@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01971",
+  "hash": "67e270f182c6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01971.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the programmers could edit the log. The log is meant to be evidence about them, and evidence that they could change does not prove what they did.\n\n**Whether the programmers could edit the log.** This is the answer. If they could, someone who changed a program could also remove the entry, and the auditor would have no way to notice the gap. If they could not, the log is an independent record. The auditor can use it to see which programs changed and when, and then look at the changes that matter.\n\n**Whether the log shows only a few changes.** A short log is pleasant to read, and it is tempting to take it as a sign of a quiet year. But few entries can also mean that others were deleted. The length of the log tells the auditor something only after the log itself has been shown to be reliable.\n\n**Whether the programmers say that it is complete.** Inquiry is a useful start, but it is rarely enough by itself, and here it goes to the very people whose changes are in question. A programmer with something to hide would say the same as one with nothing to hide.\n\n**Whether it records how long each change took.** This detail may help management plan the work of the IT department. It does not help the auditor, who needs to know which programs changed, when they changed, and whether every change is on the list.\n\nIf the programmers could edit the log, the auditor would need other evidence, such as a control outside the system or more substantive testing of inventory.",
+      "followups": [
+        "What does the auditor do with changes that lack approval?",
+        "What if the log cannot be trusted?",
+        "Who should review a log of program changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01971.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor finds out whether a weakness was actually used, and what makes that evidence reliable.\n\nA weak control over program changes says that a program could have been altered. The next question is whether one was. Often the system keeps a record: a log of changes, or of who signed in and what they did. If it shows that no change touched the programs that matter, the auditor may still be able to rely on the controls inside those programs. If it shows a change, the auditor knows which program to examine and from what date.\n\nAll of this depends on one condition. **The people whose actions the log records must not be able to get into it or alter it.** A log is reliable for the same reason that a bank statement is more reliable than a client's own cash record: its subject does not control it. A log kept by an outside hosting company, or in a place that only someone independent of the programmers can reach, meets the condition.\n\nWithout that protection, a clean log proves nothing. The auditor cannot tell a year with no changes from a year in which somebody removed the entries.\n\nAt Kodiak, the programmers already have more power than they should. So the first thing to learn about the log is whether that power extends to the log too. Its length, its details, and the programmers' own assurances matter only after that. See [Finding Out Whether It Did Harm](/textbook/aud/internal-control/information-technology-controls#finding-out-whether-it-did-harm).",
+      "followups": [
+        "How can the auditor test that a log is protected?",
+        "What if the log shows no change to inventory programs?",
+        "Does the same condition apply to logs of user access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01971.mcq-explain-choices": 1,
+    "MCQ-AUD-01971.mcq-concept": 1
+  }
+}

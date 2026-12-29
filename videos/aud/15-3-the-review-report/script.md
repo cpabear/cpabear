@@ -284,7 +284,7 @@ doc Qualified Conclusion
 note @bas One more section first ;; __@bs2 What is wrong__, and what GAAP requires
 ```
 
-That was an easy one. Now change one fact. Grizzly makes its own tents. [m1] It counts the material [m2] and the labor in their cost, [m3] but it [ti1] leaves out the overhead, like the rent of the workshop. [gaap] GAAP wants [ga2] all three in the cost of inventory. [how] We ask Grizzly to fix it, and it [ti2] won't. So we ask two questions. [f1] Is it [f1a] material? Yes. Most of its inventory [f1b] is tents. [f0] If it weren't, our conclusion could stay as it is. [f2] Is it [f2a] pervasive, which means all through the statements? [f3] No, so it's [f3a] a qualified conclusion. [f4] If it were, we'd give [f4a] an adverse one: the statements are not in accordance with GAAP. [exc] The qualified report has one more section. [bas] It says [bs2] what's wrong, and what GAAP requires. Then comes the conclusion, with [ti3] two more words: [e1] [e1a] "except for the [e1b] effect of the matter described," we're [e1c] not aware of anything else. And if even that wouldn't make it clear to a reader, we withdraw.
+That was an easy one. Now change one fact. Grizzly makes its own tents. [m1] It counts the material [m2] and the labor in their cost, [m3] but it [ti1] leaves out the overhead, like the rent of the workshop. [gaap] GAAP wants [ga2] all three in the cost of inventory. [how] We ask Grizzly to fix it, and it [ti2] won't. So we ask two questions. [f1] Is it [f1a] material? Yes. Most of its inventory [f1b] is tents. [f0] If it weren't, our conclusion could stay as it is. [f2] Is it [f2a] pervasive, which means all through the statements? [f3] No, so it's [f3a] a qualified conclusion. [f4] If it were, we'd give [f4a] an adverse one: the statements are not in accordance with GAAP. [exc] The qualified report has one more section. [bas] It says [bs2] what's wrong, and what GAAP requires. Then comes the conclusion, with [ti3] two more words: [e1] [e1a] "except for the [e1b] effect of the matter described," we're [e1c] not aware of anything else.
 
 ## When the company is in trouble (doubt)
 
@@ -325,4 +325,4 @@ So here's a review, from start to finish. [r1] We have to be [z1] independent. I
 
 ## Where to go next (outro)
 
-So the next time you read "not aware of," you'll know how much work is behind it, and how much isn't. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we leave financial statements behind, because a CPA can report on almost anything that can be measured. [date] See you there.
+So the next time you read "not aware of," you'll know how much work is behind it, and how much isn't. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the CPA finds a mistake, and the client won't fix it. [date] See you there.

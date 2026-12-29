@@ -5,7 +5,7 @@ subtitle: Three controls, and two questions for each one
 bear: scale
 voice: Rob
 spoken: shine
-links: Controls in Business Processes: the chapter, practice questions, and simulations
+links: Risk and Control Matrices: the chapter, practice questions, and simulations
 ---
 
 ## Two questions about every control (hook)

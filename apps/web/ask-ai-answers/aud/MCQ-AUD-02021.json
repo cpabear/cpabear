@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02021",
+  "hash": "cc4624c6016c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor gives the audit committee a copy of the signed letter. For an issuer, the committee should have management's representation letter, and if management has not provided it, the auditor does.\n\n**Nothing, because the letter is between management and the auditor.** The letter is addressed to the auditor, which makes this choice tempting. But the audit committee oversees both of them. What management was willing to confirm in writing, and what it was not, is information that the committee can use.\n\n**Attach the letter to the auditor's report filed with the SEC.** The representation letter is audit evidence. It supports the opinion and stays in the audit file. Investors receive the financial statements and the auditor's report, and not the evidence behind them.\n\n**Ask the audit committee to sign the letter beside management.** The representations are statements about facts that management knows, such as whether all liabilities are recorded. Those who are responsible for the statements sign, usually the chief executive and the chief financial officer. The committee's job is to oversee them, and it could not confirm such facts from its own knowledge.\n\n**Give the audit committee a copy of the signed letter.** This is the answer. Either management or the auditor may provide the copy, but the auditor has to make sure that the committee gets one. Grizzly's management did not show it to the committee, so the duty falls on the auditor.",
+      "followups": [
+        "Which other papers go to an issuer's audit committee?",
+        "Who signs a management representation letter?",
+        "What happens if management refuses to sign the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which papers an issuer's audit committee should have in its own hands.\n\nMost of what the auditor of an issuer tells the committee may be said in a conversation, as long as the auditor documents it. But some things are better read than heard, because the exact words matter. **Management's representation letter** is one. In it, management confirms in writing that, for example, it has given the auditor all the records, disclosed any known fraud, and recorded every liability it knows of.\n\nUnder PCAOB standards, the auditor gives the audit committee a copy of the letter **if management has not already done so**. The duty is about the result. If management gave the committee the letter, the auditor need not send another copy.\n\nWhy does the committee need it? It hears from management all year. The letter lets it compare what management has said in meetings with what management was willing to sign. If the letter mentions a dispute, an unrecorded claim, or a list of uncorrected misstatements that the committee has never heard of, it has a question to ask before the statements go out.\n\nAt Grizzly, management signed the letter and did not pass it on. The signed letter gives the auditor the evidence it needs, but the committee still has no copy. The auditor closes that gap. See [Papers That Go to the Committee](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#papers-that-go-to-the-committee).",
+      "followups": [
+        "What does a representation letter usually confirm?",
+        "Does a nonissuer's auditor have to give the board a copy?",
+        "Can a representation letter replace other audit evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02021.mcq-explain-choices": 1,
+    "MCQ-AUD-02021.mcq-concept": 1
+  }
+}

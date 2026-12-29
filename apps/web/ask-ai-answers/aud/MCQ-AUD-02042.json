@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02042",
+  "hash": "9e9e6543d134",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,400, the loss expected on Ursa's balance less the 2% that Bear had already recorded on it.\n\n**$22,400.** This mixes up what Bear will collect with what it will lose. It takes 30% of $80,000, or $24,000, and subtracts the $1,600 already recorded. But the 30% is the part that comes in. The loss is the other 70%.\n\n**$54,400.** This is the answer. Bear expects to lose $80,000 × 70% = $56,000. Its allowance already includes $80,000 × 2% = $1,600 for this balance, as part of the pool of invoices not yet due. The addition is $56,000 - $1,600 = $54,400.\n\n**$56,000.** The loss is right, but the $1,600 is still in the allowance. With both, the allowance for Ursa would be $57,600, more than the loss that Bear expects. Once the balance is estimated on its own, its share of the pool has to come out.\n\n**$78,400.** This reserves the whole balance: $80,000 - $1,600. Bankruptcy does not have to mean that a supplier gets nothing. The evidence supports collecting $24,000, and the allowance should cover only the rest.\n\nThe filing came before year-end, so it counts in the December 31, Year 1, allowance even though nothing is due until January. Age is one guide to risk, and a bankruptcy filing is much stronger evidence than age.",
+      "followups": [
+        "What evidence would support the 30% collection?",
+        "What if Ursa had filed for bankruptcy in January?",
+        "How would the auditor have found the filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A loss rate for a group works only while the customers in the group carry similar risks.\n\nA company has too many small receivables to study one at a time, so it puts those with similar risks in a pool and applies one rate to all of them. The rate is an average: a few customers will fail, and the rest will pay. When the company learns that a certain customer has failed, the average no longer describes that customer. The company then does two things:\n\n1. It takes the balance out of the pool, along with the allowance that the pool's rate gave it.\n2. It estimates the loss on that balance alone, from evidence about the customer, such as court filings and a letter from a lawyer.\n\nThe first step is easy to forget. Keeping the balance in the pool as well would count part of the loss twice.\n\nThe age of the invoices does not decide the matter. A customer can go bankrupt before any of its invoices is late, and then the aging schedule shows a healthy account.\n\nUrsa Security filed for bankruptcy before year-end, so its balance no longer belongs with Bear's other invoices not yet due. The 2% comes off, and the 70% that Bear does not expect to collect goes on. The difference, 68% of $80,000, is $54,400. See [A Customer That No Longer Fits the Pool](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#a-customer-that-no-longer-fits-the-pool).",
+      "followups": [
+        "How does the auditor find customers like this?",
+        "What happens if Bear later collects more than 30%?",
+        "Why can the aging schedule miss a bankruptcy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take Ursa out of the pool.** It filed for bankruptcy, so it no longer shares the risks of the other customers. The allowance on it there was $80,000 × 2% = $1,600.\n2. **Find the loss rate for Ursa alone.** Bear expects to collect 30%, so it expects to lose 100% - 30% = 70%.\n3. **Compute the loss.** $80,000 × 70% = $56,000.\n4. **Subtract what is already recorded.** $56,000 - $1,600 = $54,400.\n5. **Propose the entry.** Credit loss expense and the allowance both rise by $54,400.\n\nCheck it with the rates: 70% - 2% = 68%, and $80,000 × 68% = $54,400.\n\nThe slip to watch for is in step 2. The question gives the share that Bear will collect, and the allowance needs the share that it will lose. Write down 70% before you multiply. Then ask what is already in the allowance, or you will answer $56,000.",
+      "followups": [
+        "What if Bear expected to collect half of the balance?",
+        "What would the journal entry look like?",
+        "What if the balance had been in an older age group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02042.mcq-explain-choices": 1,
+    "MCQ-AUD-02042.mcq-concept": 1,
+    "MCQ-AUD-02042.mcq-steps": 1
+  }
+}

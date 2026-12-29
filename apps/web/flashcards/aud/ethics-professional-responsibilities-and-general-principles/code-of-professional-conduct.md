@@ -502,6 +502,129 @@ AICPA Code: which may the auditor value, a material pension or intangibles?
 
 **Only the pension liability**, if it meets the general requirements for nonattest services. An actuarial valuation ordinarily is not significantly subjective, but valuing acquired intangibles generally is.
 
+## payroll-for-an-attest-client
+title: Payroll help for an attest client
+section: payroll-bookkeeping-and-client-records
+
+Payroll for an attest client: which steps are off limits?
+
+???
+
+**Those that authorize payment:** signing or cosigning checks, even in an emergency, approving time records or payments, and keeping the bank account.
+
+Computing pay from **approved** time records and printing **unsigned** checks are allowed.
+
+## hosting-services
+title: Hosting a client's records
+section: payroll-bookkeeping-and-client-records
+
+Hosting services: three that impair independence
+
+???
+
+1. Being the **only host** of a client's system.
+2. Keeping data or records that the client **does not have itself**.
+3. Being the client's **backup** or disaster recovery provider.
+
+A copy of the firm's own work is not hosting.
+
+## client-accounting-software
+title: Work on a client's accounting software
+section: information-systems
+
+AICPA Code: install, configure, or customize a client's accounting software?
+
+???
+
+- **Install** a vendor's software: allowed.
+- **Configure** it with the client's choices: allowed.
+- **Customize** it by changing or adding code: **impairs**, as designing a system does.
+
+The allowed work must meet the general requirements for nonattest services.
+
+## recruiting-for-a-key-position
+title: Help with hiring a client's CFO
+section: recruiting-and-lending-staff
+
+AICPA Code: may the auditor interview, search for, or rank CFO candidates?
+
+???
+
+**Only interview** the client's candidates and advise on their competence.
+
+For a key position, searching, checking references, ranking, negotiating, and hiring **impair** independence. The firm may recommend candidates only if it names more than one and does not rank them.
+
+## lending-staff-conditions
+title: Lending staff to an attest client
+section: recruiting-and-lending-staff
+
+Staff loan to an attest client: how long, and why?
+
+???
+
+**A short time, presumed 30 days or less,** for an **unexpected** need that is hard to meet otherwise and not expected to recur.
+
+The person does nothing prohibited, stays off attest work for any period that includes the loan, and is supervised by a capable person at the client.
+
+## assisting-internal-audit
+title: Help with a private client's internal audit
+section: internal-audit-finance-and-investment-advice
+
+AICPA Code: assisting internal audit vs. managing it
+
+???
+
+- **Assisting (allowed):** the client names a competent person in charge, sets the scope, risk, and frequency, and evaluates the findings.
+- **Managing (impairs):** approving the plan, choosing which recommendations to carry out, or monitoring controls for management.
+
+## client-investment-advice
+title: Help with a client's investments
+section: internal-audit-finance-and-investment-advice
+
+An attest client's investments: advising vs. deciding
+
+???
+
+- **Allowed:** recommending a mix that fits the client's goals for return and risk, and reporting on performance.
+- **Impairs:** making the investment decisions, buying or selling for the client, or having **custody** of its assets.
+
+## tax-dispute-representation
+title: Representing a client in a tax dispute
+section: lawsuits-and-tax-disputes
+
+AICPA Code: represent an attest client at the IRS, and in Tax Court?
+
+???
+
+- **IRS examination or appeal: allowed,** if the client agrees before the firm commits it to a resolution.
+- **Tax Court or another court: impairs** independence.
+
+## fact-witness-testimony
+title: Fact witness vs. expert witness
+section: lawsuits-and-tax-disputes
+
+Auditor testifies about its audit work: fact witness or expert witness?
+
+???
+
+**Fact witness.** It says what it saw or did, which is not a nonattest service and does not impair independence.
+
+An **expert witness** gives an opinion that supports the client, which generally does impair it.
+
+## service-before-the-engagement
+title: Prohibited service in an earlier year
+section: several-services-at-once-and-services-before-the-audit
+
+Prohibited service before the audit: three conditions to excuse it
+
+???
+
+1. It came **before** the engagement began.
+2. It related to periods **before** those the statements cover.
+3. **Another firm audited** those earlier periods.
+
+All three must be met.
+
 ## unpaid-fees
 title: Unpaid fees
 section: fees

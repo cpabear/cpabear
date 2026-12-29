@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02039",
+  "hash": "a19848b1ca03",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,800, the difference between the 35% that the invoices need and the 2% that Polar recorded on them.\n\n**$1,200.** This is $60,000 × 2%, the allowance that Polar already holds on these invoices. It is part of the computation, but it is what Polar has, not what it lacks.\n\n**$19,800.** This is the answer. Polar's rates are based on original due dates, and by those dates the invoices are 100 days late. They belong in the group over 90 days late, which needs $60,000 × 35% = $21,000. Polar recorded $1,200, so $21,000 - $1,200 = $19,800 is missing.\n\n**$21,000.** This is the full allowance at 35%. It would be the understatement only if Polar had recorded nothing on these invoices. When they leave the \"not due\" group, the $1,200 recorded there comes off, and that has to be subtracted.\n\n**$60,000.** This confuses the amount in the wrong column with its effect. The $60,000 is still owed and still recorded as a receivable. Moving it changes only the loss that Polar expects on it, and Polar expects to collect most of it even at the higher rate.\n\nThe total of the receivables does not change when the invoices move. Credit loss expense and the allowance both have to rise by $19,800, so net receivables and income before taxes are overstated by the same amount until Polar corrects them.",
+      "followups": [
+        "What entry would correct the allowance?",
+        "Why do Polar's rates count from the original due dates?",
+        "What if the invoices were only 45 days late?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An invoice's age decides its loss rate, so an invoice in the wrong age group makes the allowance wrong even when every total is right.\n\nA company expects to lose little on new invoices and much more on old ones. Under the current expected credit loss model, even an invoice that is not yet due carries a small expected loss, because a company records the losses it expects from the first day. That is why moving an invoice between groups has two effects: the first group's rate comes off, and the second group's rate goes on. The error is the difference between the two.\n\nThe date to count from matters too. Loss rates come from the company's history, so ages have to be counted the way they were counted in that history. Polar's rates are based on original due dates. A new date in the system makes an invoice look new, but the customer is no more likely to pay it than before.\n\nFor Polar, $60,000 moves from a 2% group to a 35% group, a difference of 33 percentage points: $60,000 × 33% = $19,800. The allowance and credit loss expense are understated by that amount, and net receivables are overstated. If invoices had been put in too old a group, each error would run the other way. See [Testing the Aging Schedule](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-the-aging-schedule).",
+      "followups": [
+        "How would the auditor find invoices in the wrong group?",
+        "Does this error change total receivables?",
+        "How are the loss rates themselves tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02039.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the right group.** Polar's rates are based on original due dates, and by those dates the invoices are 100 days late. They belong in the group over 90 days late.\n2. **Compute the allowance they need.** $60,000 × 35% = $21,000.\n3. **Compute the allowance they have.** They were listed as not due: $60,000 × 2% = $1,200.\n4. **Take the difference.** $21,000 - $1,200 = $19,800.\n5. **Name the direction.** The invoices need more than Polar recorded, so the allowance is understated.\n\nAs a check, apply the difference in rates once: $60,000 × (35% - 2%) = $60,000 × 33% = $19,800.\n\nThe slip to avoid is stopping at step 2. The $21,000 is the whole allowance that the invoices need, not the amount missing, because Polar already recorded 2% on them. Before you answer with a new amount, ask what is already on the books.",
+      "followups": [
+        "What if the invoices had no allowance at all?",
+        "How does the $19,800 affect income before taxes?",
+        "What if the invoices belonged in a 10% group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02039.mcq-explain-choices": 1,
+    "MCQ-AUD-02039.mcq-concept": 1,
+    "MCQ-AUD-02039.mcq-steps": 1
+  }
+}

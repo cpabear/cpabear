@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02038",
+  "hash": "895fe8309e14",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing sampled invoices with their original terms and dates. The error put invoices in the wrong age column, and only the invoices themselves show how late they really are.\n\n**Adding the schedule's columns again and agreeing the total to the ledger.** An invoice counts once in the total whichever column it sits in. Moving an overdue invoice to the \"not due\" column takes its amount from one column and adds it to another, so the total still agrees. The test is tempting because an agreed total feels like proof that the schedule is right. It proves only that no amount is missing.\n\n**Agreeing each customer's total balance to the subsidiary ledger.** This is the same test, one customer at a time. It finds a customer left off the schedule or listed at the wrong amount. It does not look inside the balance at the age of each invoice.\n\n**Comparing sampled invoices with their original terms and dates.** This is the answer. The auditor reads an invoice's terms and shipping date, works out the day it was first due, and counts the days to year-end. An invoice listed as not due that was first due months ago is in the wrong column.\n\n**Confirming with customers the total amounts that they owe.** Customers would agree, because the error did not change what they owe. A confirmation is strong evidence that a receivable exists, but one that asks only for the total says nothing about its age.\n\nFinding one such invoice is not the end. The auditor asks what caused the error and looks for every other invoice that the same cause touched.",
+      "followups": [
+        "What can reset an invoice's due date?",
+        "How does a wrong age column change the allowance?",
+        "What if the auditor tests controls over the report instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An aging schedule has to pass two different tests, because it can be wrong in two different ways.\n\nThe schedule sorts unpaid invoices by how late they are, and management applies a higher loss rate to each older group. It comes from the company's own system, so the auditor checks that it is complete and accurate, or tests the controls that make it so, before relying on it.\n\n- **Is every receivable there?** The auditor agrees the total to the general ledger and the customers' balances to the subsidiary ledger.\n- **Is each invoice in the right column?** The auditor takes a sample of invoices back to their original terms and shipping dates and works out how late each one is.\n\nNeither test can stand in for the other. A wrong column leaves every total as it was, and a sample taken from the schedule can never include an invoice that is not on it.\n\nWrong columns can have innocent causes. The system gives an invoice a new due date when a customer asks for more time, an invoice is canceled and issued again, or a payment goes against the wrong invoice. The effect is the same: an old invoice gets the low loss rate of a new one, and the allowance is too small.\n\nThe error at Kodiak Partners is of the second kind. The amounts all agree with the ledger, so only the invoices' own terms and dates can reveal it. See [Testing the Aging Schedule](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-the-aging-schedule).",
+      "followups": [
+        "Which assertion does the age of an invoice affect?",
+        "What should the auditor do after finding one misplaced invoice?",
+        "Why does an invoice that is not due have a loss rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02038.mcq-explain-choices": 1,
+    "MCQ-AUD-02038.mcq-concept": 1
+  }
+}

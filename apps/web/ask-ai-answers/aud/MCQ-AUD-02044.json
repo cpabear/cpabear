@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02044",
+  "hash": "978831e3c221",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the bank statement that shows the customer's payment. The question is whether cash came in, and the bank's record is the one that shows it.\n\n**The credit memo that Kodiak issued to the customer in February.** A credit memo reduces what a customer owes without any cash. Kodiak might issue one for returned goods, a dispute over price, or a bill that was wrong. If that is what cleared the $90,000, the balance was not collected, and it may not have been a good receivable at year-end.\n\n**The entry that brought the customer's account to zero.** This is tempting, because a zero balance looks like a paid bill. But a payment, a credit memo, and a write-off can each produce it, and only the first is a collection. Kodiak's own staff made the entry, so the auditor has to look behind it.\n\n**Management's written representation that the customer paid.** A representation is evidence, but it comes from the people whose estimate is being tested. It cannot replace a procedure that the auditor is able to perform, and here the auditor can look at the bank's record.\n\n**The bank statement that shows the customer's payment.** This is the answer. The statement comes from outside Kodiak and shows the date and the amount of the deposit. The auditor matches it with the customer and the invoices that were open at year-end.\n\nA payment after year-end bears on the year-end allowance because it settles the same balance that stood at December 31. If the customer paid in full within six weeks, the receivable was collectible, although it was 60 days past due.",
+      "followups": [
+        "What would a February credit memo say about the sale?",
+        "What if the customer had paid only half?",
+        "How late can the payment be and still help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Cash collected after year-end is direct evidence that a receivable was good, but only if the auditor sees that it was cash.\n\nThe allowance is an estimate of what customers will not pay. For a balance that has since been paid, there is little left to estimate. That makes receipts up to the date of the auditor's report more persuasive than a judgment about loss rates.\n\nThe weak point is how the auditor learns of the receipt. An invoice can leave a customer's account in several ways:\n\n| Entry | Was the balance collected? |\n|---|---|\n| Cash receipt | Yes |\n| Credit memo | No, the claim was canceled |\n| Write-off | No, the company gave up on it |\n\nAll three bring the account to zero. So the auditor does not stop at the account. It traces the receipt to the bank statement, which comes from outside the company.\n\nThe other two entries are evidence as well, of the opposite kind. A credit memo soon after year-end may mean that the goods came back or that the sale was not valid. A write-off soon after year-end suggests that the allowance was too low.\n\nFor Kodiak Partners, the zero balance on February 10 raises the question, and the bank statement answers it. See [Cash Collected Later, and Last Year's Estimate](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cash-collected-later-and-last-years-estimate).",
+      "followups": [
+        "What should the auditor do about balances still unpaid?",
+        "Could a deposit from another customer be posted here?",
+        "Is a confirmation better evidence than a later payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02044.mcq-explain-choices": 1,
+    "MCQ-AUD-02044.mcq-concept": 1
+  }
+}

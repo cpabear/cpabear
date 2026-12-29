@@ -482,6 +482,429 @@
       }
     },
     {
+      "question": "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement",
+      "hash": "fc57f1c8bfe7",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Not every argument with management is a disagreement that the audit committee has to hear about. PCAOB standards leave out one kind: a difference of opinion that existed only because someone did not yet have all the facts.\n\nTwo conditions must both be met:\n\n1. **The difference rested on incomplete facts or preliminary information.** For example, the auditor questioned an entry before it had seen the contract, or management answered from memory.\n2. **It was resolved when the auditor obtained more facts, before the report was issued.** The facts ended the matter, and neither side had to give way.\n\nThe reason is what a disagreement is supposed to reveal. The committee oversees management, and it wants to know when management took a position that the auditor could not accept. A mix-up that the evidence cleared up says nothing of that sort. An audit has many of them, and a list of them all would hide the ones that count.\n\nThe usual trap is to look at whether the matter was **resolved**. That is not the test. If management knew the facts, held its own view, and then gave in, it was a disagreement, and the auditor communicates it. The same is true when the auditor came around to management's judgment on the same facts.\n\nSo ask what changed. If the facts changed, or became known, leave it out. If only someone's position changed, tell the committee.",
+          "followups": [
+            "What kinds of matters can a disagreement be about?",
+            "How does the auditor document a disagreement with management?",
+            "What if management later finds more facts itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Grizzly Inc., an issuer. Two matters came up in January.\n\n- **Freight costs.** The auditor thought that $90,000 of freight belonged in the prior year. Then the carrier's records arrived and showed January deliveries. The auditor dropped the point.\n- **Warranty liability.** The controller recorded $400,000. The auditor, looking at the same claims, believed that $550,000 was needed. After two weeks, the controller agreed to $550,000.\n\nThe freight question rested on missing information, and more facts settled it before the report was issued. It is **not a disagreement**, and the committee need not hear about it.\n\nThe warranty matter **is a disagreement**. Both sides had the same claims data and judged it differently. That it ended with the auditor's number does not change this, so the auditor tells the audit committee.\n\n**Change one fact.** Suppose that the controller raised the liability because a new report of claims arrived in January, which neither side had seen. Then new facts settled the matter, and it would be left out too.",
+          "followups": [
+            "What would the auditor tell the committee about the warranty matter?",
+            "Must these communications be in writing for an issuer?",
+            "What if the freight question were still open at the report date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor draws this line in the wrong place, the audit committee either hears nothing useful or hears too much to notice what is useful.\n\nSuppose that the auditor of Polar Inc., an issuer, treats every settled matter as a misunderstanding. During the audit, the CFO wanted to record $2,000,000 of revenue before the goods had shipped. The auditor objected, and after three meetings the CFO gave in. The auditor files it under \"resolved\" and tells the committee that there were no disagreements.\n\nThe statements are right, so the harm is easy to miss. But the committee now believes that the CFO and the auditor saw everything alike. It does not ask why the CFO wanted the revenue early, or whether a bonus depended on it. The next quarter, the CFO tries again with a smaller amount that nobody catches. When the committee learns the history, it asks why the auditor called the first attempt a misunderstanding.\n\nThe CFO had all the facts from the start. That alone should have told the auditor that this was a disagreement, whatever the outcome.",
+          "followups": [
+            "What could the committee do after hearing of the disagreement?",
+            "How do disagreements affect the auditor's view of fraud risk?",
+            "Is a nonissuer's auditor bound by the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement.card-detail": 1,
+        "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement.card-example": 1,
+        "aud-communications-with-audit-committees.difference-that-is-not-a-disagreement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.going-concern-and-the-audit-committee",
+      "hash": "c0d273ab7a7a",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.going-concern-and-the-audit-committee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The audit committee of an issuer hears about going concern whenever conditions or events led the auditor to believe that there was substantial doubt, even if the doubt went away. The outcome decides what else is said.\n\nThe first part is always the same: **which conditions and events** raised the doubt. Examples are repeated losses, a loan in default, or the loss of a main customer.\n\nThen there are two paths.\n\n- **Management's plans alleviate the doubt.** The auditor explains why it reached that conclusion and names the elements of the plans that matter most. A plan might depend on one lender's promise. The committee should know that, because it can follow whether the promise is kept.\n- **The doubt remains.** The auditor explains the effects on the financial statements, whether the disclosures are adequate, and what it means for the auditor's report, which will carry an explanatory paragraph.\n\nThe logic is the same on both paths. The committee oversees the reporting, and going concern is about whether the company can last another year. It should not learn from the published report that the question came up, or never learn that it did.\n\nThe common slip is to treat this as an item for bad outcomes only. Doubt that was alleviated is still communicated, because the plans rest on things that have not happened yet.",
+          "followups": [
+            "What period does the going concern evaluation cover?",
+            "Which management plans carry the most weight as evidence?",
+            "Is the communication different for a nonissuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.going-concern-and-the-audit-committee.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., an issuer, lost its largest customer in October and has a $6 million loan due in May. Its auditor believes that there is substantial doubt about whether Koala can pay its debts.\n\nManagement plans to sell a warehouse for $7 million. By February, it has a signed contract and a deposit from the buyer. The auditor concludes that the plan alleviates the doubt.\n\nThe auditor tells the audit committee:\n\n1. **What raised the doubt:** the lost customer and the loan due in May.\n2. **Why it concluded that the doubt is alleviated:** the sale brings in more than the loan, and the signed contract and the deposit make it likely to happen. The sale is the part of the plan that matters most.\n\n**Change one fact.** Suppose that there is no buyer yet, only a real estate listing. The auditor concludes that substantial doubt remains. It still names the conditions, but now it explains the effects on the statements, whether Koala's disclosures are adequate, and the paragraph that its report will include.",
+          "followups": [
+            "What disclosures would Koala need in each case?",
+            "What evidence would the auditor get about the buyer?",
+            "What if the sale falls through after the report is issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.going-concern-and-the-audit-committee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A committee that is not told about a close call cannot prepare for the plan to fail.\n\nSuppose that the auditor of Bear Co., an issuer, had doubts about whether the company could go on. Management planned to raise $10 million by selling new shares, and the auditor was satisfied. Because the doubt was gone, it said nothing to the audit committee.\n\nIn March, the share price falls and the sale is delayed. Management keeps this to itself. The committee does not ask, since it never knew that the company's survival rested on those shares. In June, Bear misses a payment, and its lenders demand their money. The directors might have cut costs in March, looked for another source of cash, or insisted on better disclosure in the next quarterly report. By June, those choices are gone.\n\nThe auditor's conclusion may have been reasonable when it was made. What was missing was one conversation: here is what worried us, here is why we are satisfied, and this is the part of the plan to watch.",
+          "followups": [
+            "When must the auditor tell the committee about its doubt?",
+            "Can an auditor be blamed when a company fails later?",
+            "What should the notes say when doubt is alleviated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.going-concern-and-the-audit-committee.card-detail": 1,
+        "aud-communications-with-audit-committees.going-concern-and-the-audit-committee.card-example": 1,
+        "aud-communications-with-audit-committees.going-concern-and-the-audit-committee.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.critical-policy-vs-estimate",
+      "hash": "c60c1e9c88e7",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.critical-policy-vs-estimate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A critical accounting **policy** is about a rule the company follows. A critical accounting **estimate** is about a number that nobody can be sure of. Each has a two-part definition, and both parts must be present.\n\n**Critical accounting policies and practices:**\n\n1. They are the **most important to the portrayal** of the company's financial condition and results.\n2. They require management's **most difficult, subjective, or complex judgments**, often because the effects of uncertain matters have to be estimated.\n\n**Critical accounting estimates:**\n\n1. The matter is **highly uncertain**, so it takes a lot of judgment or is likely to change.\n2. The effect on the company's condition or operating performance is **material**.\n\nThe two often go together. A company that builds ships may have a critical policy for recognizing revenue over time, and a critical estimate of the cost to finish each ship. The policy says how revenue is measured, and the estimate supplies the number.\n\nWhat each definition leaves out is as useful as what it takes in. A policy may be important but simple, such as recording cash sales when they happen, so it is not critical. An amount may be large but certain, such as a bank loan. And an estimate may be uncertain but tiny.\n\nFor an issuer, the auditor makes sure that the audit committee hears about both. \"Significant\" accounting policies are a wider group: the notes describe them all, and only a few are critical.",
+          "followups": [
+            "What does the auditor say about each critical estimate?",
+            "How do critical policies relate to critical audit matters?",
+            "Who decides which policies are critical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.critical-policy-vs-estimate.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, an issuer, sells medical machines with service contracts. Its pretax income is about $15 million. Its auditor sorts four items for the audit committee:\n\n- **Splitting each sale between the machine and the service.** It shapes almost all of Panda's revenue, and the split takes complex judgment. It is a **critical accounting policy**.\n- **Liability for a product recall, somewhere between $4 million and $18 million.** Highly uncertain and material, so it is a **critical accounting estimate**.\n- **Straight-line depreciation of offices.** A policy that readers see in the notes, but it takes little judgment. It is not critical.\n- **An allowance for employee travel advances, $5,000 to $20,000.** Uncertain, but far too small to matter. It is not critical.\n\n**Change one fact.** By the next year, the recall is finished except for a few invoices, and the remaining cost is known to within $50,000. The estimate is no longer highly uncertain, and the difference is small. It drops off the list of critical estimates, although it was at the top the year before.",
+          "followups": [
+            "What would the auditor explain about the recall estimate?",
+            "Could the depreciation policy ever become critical?",
+            "Does a nonissuer's auditor use these two terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.critical-policy-vs-estimate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An audit committee has a few hours with the auditor. These definitions decide what the time is spent on.\n\nSuppose that the auditor of Grizzly Inc., an issuer, picks items by size alone. It walks the committee through cash of $80 million and bank debt of $60 million, where nothing was in doubt. At the end, it mentions that management also estimated the cost of closing a mine.\n\nThe committee nods. Nobody tells it that the closing cost could be anywhere from $9 million to $40 million, or that management chose the low end by assuming that one regulator would approve a cheaper method. Two years later, the regulator refuses. Grizzly records another $30 million of expense, and investors ask the directors why they never questioned the assumption. The true answer is that they did not know there was one.\n\nThe question to ask of each item is \"could this number be very different, and would it matter?\" It leads the committee to the mine first. The cash can wait.",
+          "followups": [
+            "Which assumptions should the committee be told about?",
+            "What if management disagrees that an estimate is critical?",
+            "How does an auditor test an uncertain estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.critical-policy-vs-estimate.card-detail": 1,
+        "aud-communications-with-audit-committees.critical-policy-vs-estimate.card-example": 1,
+        "aud-communications-with-audit-committees.critical-policy-vs-estimate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.estimates-that-lean-one-way",
+      "hash": "f7fab1f64e40",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.estimates-that-lean-one-way.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Several estimates can each be acceptable and still, taken together, tell a story that the evidence does not. When that happens at an issuer, the auditor tells the audit committee.\n\nAn estimate has a range of reasonable amounts. If management's number is within the range, the auditor does not call it a misstatement and does not require an adjustment. But within that range, one amount is usually **best supported by the evidence**. The auditor compares each recorded amount with that one and looks at the direction of the differences.\n\nIf some are higher and some are lower, the effects offset, and there is little to say. If nearly all of them push income up, or nearly all push it down, that is an indicator of **possible management bias**. AS 1301 has the auditor communicate its evaluation of such differences.\n\nThree points keep this in proportion:\n\n- It is about the **pattern**, not about any single number.\n- \"Possible\" bias is not an accusation. Management may simply be optimistic.\n- The auditor also thinks about its own work: whether the risk assessment still holds, and whether the statements as a whole are fairly presented.\n\nThe mistake to avoid is ending the analysis too early. \"Each estimate is within the range\" answers the question of misstatement. It does not answer the question of bias, which starts there. Bias toward lower income counts too, since a company may be saving profit for a later year.",
+          "followups": [
+            "What are other indicators of management bias?",
+            "How does the auditor find the best-supported amount?",
+            "When does bias turn into a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.estimates-that-lean-one-way.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Kodiak Inc., an issuer, compares three recorded estimates with the amounts that the evidence supports best:\n\n- Inventory write-down: recorded $70,000, best supported $100,000. Income is higher by $30,000.\n- Warranty liability: recorded $240,000, best supported $290,000. Income is higher by $50,000.\n- Cost to restore a leased site: recorded $115,000, best supported $135,000. Income is higher by $20,000 over time.\n\nEach recorded amount is within the auditor's range, so there is nothing to correct. But all three differences, $100,000 in total, make the company look better. The auditor tells the audit committee what the differences are and that together they suggest possible bias.\n\n**Change one fact.** Suppose that the warranty liability had been recorded at $340,000, which is $50,000 above the best-supported amount. Now one difference lowers income and two raise it. The three offset exactly, and no direction stands out. The auditor would have no pattern of this kind to report.",
+          "followups": [
+            "Would the auditor test other estimates after finding this pattern?",
+            "What if one of the estimates fell outside the range?",
+            "How should the audit committee respond to such news?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.estimates-that-lean-one-way.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can improve its results without breaking a single rule on any one line, and only someone who looks at all the estimates together will see it.\n\nSuppose that the auditor of Panda Industries, an issuer, reviews six estimates one at a time. A different team member signs off on each, and each writes \"within the reasonable range\". Nobody lines them up. All six lean toward higher income, by $900,000 in total. That is just enough for Panda to meet its forecast, and the bonuses that go with it are paid.\n\nThe audit committee hears that the estimates were reasonable. The next year, the actual costs come in close to the amounts the evidence had supported, and Panda takes the $900,000 as extra expense. Now the committee wants to know whether anyone had noticed.\n\nThe information was in the auditor's own files, on six different pages. Adding up the differences and their direction would have taken a few minutes. The committee could then have asked management why its judgment always fell on the same side.",
+          "followups": [
+            "How do bonuses affect the risk of management bias?",
+            "What does the auditor do if it suspects intent?",
+            "Can the auditor compare last year's estimates with actual results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.estimates-that-lean-one-way.card-detail": 1,
+        "aud-communications-with-audit-committees.estimates-that-lean-one-way.card-example": 1,
+        "aud-communications-with-audit-committees.estimates-that-lean-one-way.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.significant-unusual-transaction",
+      "hash": "3818639f19b8",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.significant-unusual-transaction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A significant unusual transaction is one outside the normal course of business, or one that seems unusual because of its timing, size, or nature. When an issuer has one, the auditor tells the audit committee three things.\n\n1. **What it was.** The committee may not know of it, or may know only that \"a deal closed in December\".\n2. **How management accounted for it.** This covers the policies and practices that were used, which may be new to the company because the transaction is new.\n3. **Its business purpose, or the lack of one.** This is the auditor's understanding of why the company did it.\n\nThe third point is the one most often forgotten, because it is not about debits and credits. A transaction can be recorded properly and still make no sense as business. Companies have used unusual transactions to reach a target, to hide a loss, or to move money to insiders. A missing purpose is a warning sign of that. So the committee is told either way: \"they needed cash to repay the loan\" or \"nobody could tell us why\".\n\nThe item does not mean that something is wrong. Buying a competitor is unusual for most companies, and perfectly sensible.\n\nIt is separate from the communications about related parties. An unusual transaction with a complete stranger is still covered. When the other side is a related party, both sets of matters apply.",
+          "followups": [
+            "How does the auditor test the business purpose?",
+            "What are the warning signs in an unusual transaction?",
+            "Must the notes describe these transactions too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.significant-unusual-transaction.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., an issuer, makes snowmobiles. On December 29, it paid $3 million for a 10% interest in a chain of beach hotels.\n\nHoneycomb & Hollow LLP finds that the investment was recorded properly. It tells the audit committee:\n\n1. **What it was:** a $3 million purchase, two days before year-end, in a business that has nothing to do with snowmobiles.\n2. **The accounting:** how Polar classified and measured the investment, and why that was acceptable.\n3. **The purpose:** management said it wanted to \"diversify\", but there was no study of the hotels, and the board had not discussed it. The auditor could not identify a clear business purpose.\n\nThe committee now has a reason to ask who suggested the deal.\n\n**Change one fact.** Suppose that Polar had spent a year planning a line of beach vehicles, and the hotels had agreed to rent them to guests. The auditor would still communicate the transaction and its accounting, because the purchase is unusual for Polar. This time it would report a business purpose that makes sense.",
+          "followups": [
+            "What if the hotels belonged to a director's family?",
+            "Would the auditor treat the first case as a fraud risk?",
+            "What records would support a business purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.significant-unusual-transaction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The business purpose is where an unusual transaction shows what it really is, and the auditor may be the only outsider who has asked about it.\n\nSuppose that Grizzly Inc., an issuer, sells a machine to another company for $5 million on the last day of the year and records a gain of $2 million. The auditor checks the contract, the cash, and the entry. All are in order. It tells the audit committee that there was a sale and that the accounting was proper, and it stops there.\n\nWhat it leaves out is that it asked three people why Grizzly sold a machine that it uses every day, and got three different answers. In February, Grizzly buys the machine back for $5.2 million. The gain had lifted the year's profit above the level its lenders required, and it reversed in substance a few weeks later. The committee learns about the arrangement from the lenders.\n\n\"We could not find a business purpose\" is a short sentence. Said in January, it would have been enough for the committee to stop the statements and look.",
+          "followups": [
+            "How should the buyback have affected the accounting?",
+            "What if management refuses to explain a transaction?",
+            "Does a lack of purpose change the auditor's opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.significant-unusual-transaction.card-detail": 1,
+        "aud-communications-with-audit-committees.significant-unusual-transaction.card-example": 1,
+        "aud-communications-with-audit-committees.significant-unusual-transaction.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.related-party-matters",
+      "hash": "ad8cbf5559c9",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.related-party-matters.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor of an issuer gives the audit committee its overall evaluation of how the company handles its related parties, and then any particular matters that came up.\n\nThe **evaluation** covers three steps that the company has to get right: identifying its related parties and the transactions with them, accounting for those transactions, and disclosing them.\n\nThe **particular matters** are the points where things tend to go wrong:\n\n- **Not disclosed to the auditor.** The auditor found a related party or a transaction that management had not mentioned. That raises the question of what else is missing.\n- **Not approved under the company's policy,** or approved as an exception to it. The committee may be the body whose rules were passed over.\n- **An arm's-length claim.** The statements say that the terms were what strangers would agree on. The auditor passes on the evidence that supports the claim or contradicts it.\n- **No apparent business purpose.** As with any strange transaction, the reason matters as much as the entry.\n\nAll of this follows from one fact: related parties may not bargain with each other as strangers do. An officer can be on both sides of a deal. The committee oversees the officers, so it is the right place for the news.\n\nRelated party transactions are not forbidden, and disclosure is not a confession. The auditor's message is about how well the company identified, recorded, and described them.",
+          "followups": [
+            "Who counts as a related party of an issuer?",
+            "What does the auditor ask the committee about related parties?",
+            "When may the notes claim arm's-length terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.related-party-matters.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is an issuer. Its policy says that the audit committee must approve any transaction with a director or an officer.\n\nDuring the audit, Honeycomb & Hollow LLP sees payments of $360,000 to a cleaning company. The address matches that of Bear's operations chief. Management had not listed the company as a related party, and the committee never approved the contract. The service is real, and the price is close to two other quotes.\n\nThe auditor tells the committee:\n\n- that the relationship **had not been disclosed to it**;\n- that the contract **was not approved** under Bear's own policy; and\n- how it evaluates Bear's process for finding and disclosing related parties, which missed this one.\n\nThere is a clear business purpose, since the offices were cleaned, so that point does not come up.\n\n**Change one fact.** Suppose that Bear had listed the company, the committee had approved the contract, and the notes disclosed it. The auditor would still communicate its evaluation of how Bear handles related parties. It would have no particular matter to add about this contract.",
+          "followups": [
+            "What should Bear's notes disclose about the contract?",
+            "Does the undisclosed relationship point to fraud?",
+            "What would the auditor do next in the first case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.related-party-matters.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Related party dealings are where the people who run a company can help themselves, and the audit committee depends on being told.\n\nSuppose that the auditor of Koala Co., an issuer, finds that the company lent $800,000 to a business owned by the CEO's brother. Management forgot to mention it, the CFO says. The loan is then disclosed in a note, and the auditor is satisfied with the note. It does not tell the committee that it had to find the loan by itself, or that nobody approved it.\n\nThe committee reads one line in a long note and assumes that everything went through the usual steps. The next year, the brother's business borrows $2 million more. It fails, and Koala loses the whole amount. The directors now learn that the auditor had seen the first loan and knew how it came to light.\n\nThe note told investors that the loan existed. It did not tell the committee that its own approval rule had been ignored. That second fact was the one that could have prevented the larger loss.",
+          "followups": [
+            "How do auditors find undisclosed related parties?",
+            "What does an undisclosed loan mean for management's other representations?",
+            "Would the auditor tell a nonissuer's board the same things?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.related-party-matters.card-detail": 1,
+        "aud-communications-with-audit-committees.related-party-matters.card-example": 1,
+        "aud-communications-with-audit-committees.related-party-matters.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit",
+      "hash": "cb539638e245",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One firm signs the audit report, but several may do the work. The audit committee of an issuer is told who they are before the work is done.\n\nThere are two layers.\n\n**In every case,** the auditor gives the **names, locations, and planned responsibilities** of other accounting firms that will perform audit procedures. The same goes for other persons who are not employed by the auditor. This is part of the overview of the audit plan.\n\n**When others perform significant parts of the audit,** the auditor also gives the **basis for its determination that it can serve as lead auditor**. The firm in charge has to do enough of the audit itself, and know enough about the company, to plan the work, supervise it, and judge the results. If other firms audit most of the company, that is a fair question, and the auditor should have an answer ready.\n\nThe committee cares because it chose the auditor. If it hired one firm and another firm, in a place it has never heard of, does the hard part, it should know. It may ask how the other firm is supervised and whether the regulator can inspect it.\n\nWhat the rule does not ask for is also worth remembering. The committee does not approve the other firms' procedures, and the auditor does not hand over its programs. If the plan changes and another firm is added, the committee hears about that significant change as well.",
+          "followups": [
+            "What does a lead auditor do to supervise other firms?",
+            "When does the auditor's report mention another firm?",
+            "What else is in the overview of the audit plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., an issuer, has its head office in Denver and subsidiaries in Peru and Poland. Honeycomb & Hollow LLP will audit the head office and most of the group's assets. Local firms will audit the two subsidiaries, which together bring in 35% of revenue.\n\nWhen it presents the plan, the auditor tells the audit committee:\n\n- the **name and location** of the firm in Peru and of the firm in Poland;\n- **what each will do**: a full audit of the subsidiary's records in each case; and\n- because the two firms perform a significant part, **why it can serve as lead auditor**: it audits 65% of revenue and most of the assets itself, and will plan and review the others' work.\n\n**Change one fact.** Suppose that the only outside help is a firm in Peru that will watch one inventory count. The auditor still gives that firm's name, its location, and its task. The count is not a significant part of the audit, so the last explanation is not needed.",
+          "followups": [
+            "What if the Polish firm were replaced halfway through?",
+            "How large a share must the lead auditor audit itself?",
+            "Do these firms have to be registered with the PCAOB?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A committee that thinks one firm did the whole audit will rely on it more than it should, and will ask the wrong questions when something goes wrong.\n\nSuppose that Honeycomb & Hollow LLP audits Kodiak Inc., an issuer, whose largest factory is abroad. A small local firm does all the work there. The auditor does not mention it at the planning meeting. It means to, but the slide is cut for time.\n\nThe factory's manager has been overstating inventory. The local firm is run by the manager's friend, and it reports no problems. Nobody on the audit committee asks about the firm's experience or its independence, because nobody knows that it exists. When the overstatement comes out, the committee finds that the most important count of the year was attended by people it had never been told about.\n\nA name, a place, and a sentence about the work would have been enough for the first question: \"Who are they, and how do you check what they do?\" The regulator also treats the omission as a violation in its own right, whether or not anything went wrong.",
+          "followups": [
+            "How does a lead auditor check another firm's independence?",
+            "When during the audit is the committee told?",
+            "Who is responsible if the other firm's work is poor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit.card-detail": 1,
+        "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit.card-example": 1,
+        "aud-communications-with-audit-committees.other-firms-in-an-issuers-audit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.papers-for-the-audit-committee",
+      "hash": "e4c0919133d6",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.papers-for-the-audit-committee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most communications with an issuer's audit committee may be spoken. These seven are papers that the committee itself should hold, because the exact words matter or a rule requires writing.\n\nThey follow the audit from start to finish.\n\n- **At the start:** the **engagement letter**, with the terms of the audit, every year. The **independence letter**, which describes relationships that may bear on independence, comes before the first engagement and at least once a year after that.\n- **As findings come in:** the **schedule of uncorrected misstatements**, the same one that management received. **Other material written communications** between the auditor and management, such as a management letter. The **letter on significant deficiencies and material weaknesses**.\n- **At the end:** management's **representation letter** and a **draft of the auditor's report**.\n\nA simple idea connects them: the committee should be able to see what passed between the auditor and management in writing. Otherwise it knows only what each of them chooses to repeat.\n\nTwo details are easy to miss. The auditor gives the committee the representation letter **only if management has not already done so**. What counts is that the committee has it. And the letter on deficiencies must be in writing even if the committee has already heard about them in a meeting.\n\nEverything else, such as disagreements or difficulties, may be oral, as long as the auditor documents it.",
+          "followups": [
+            "Which of these papers does a nonissuer's board receive?",
+            "What belongs in a schedule of uncorrected misstatements?",
+            "Must all seven arrive before the report is issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.papers-for-the-audit-committee.card-example.v1",
+          "preset": "card-example",
+          "text": "It is the last week of the audit of Polar Inc., an issuer. A senior at Honeycomb & Hollow LLP checks what the audit committee has received:\n\n- Engagement letter: signed by the committee's chair in April. **Done.**\n- Independence letter: sent in April, and discussed. **Done.**\n- Schedule of uncorrected misstatements: sent to the CFO only. **Missing.**\n- Management letter on slow collections: sent to the CFO only. **Missing**, if it is material.\n- Representation letter: the CFO says that a copy went to the committee, and the minutes confirm it. **Done.** The auditor need not send another.\n- Letter on one significant deficiency: discussed by phone. **Missing**, since it has to be in writing.\n- Draft of the auditor's report: to be sent tomorrow.\n\nThree papers are missing, besides the draft. All of them have to reach the committee before the report is issued.\n\n**Change one fact.** Suppose that the CFO had kept the representation letter back. Then the auditor would have to give the committee a copy itself, and four papers would be missing.",
+          "followups": [
+            "Which of these can the committee receive after the report?",
+            "Who should sign the engagement letter for an issuer?",
+            "How does the auditor document that the papers were sent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.papers-for-the-audit-committee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What management and the auditor write to each other is a record of where they had trouble. If the committee never sees it, management controls the story.\n\nSuppose that the auditor of Bear Co., an issuer, sends the CFO a schedule with five uncorrected misstatements, $700,000 in all. Each one raises income. The CFO tells the audit committee that there were \"a few small items, nothing to worry about\". The auditor is in the room and lets it pass, assuming that the committee has the schedule.\n\nIt does not. The directors approve the statements without knowing that all five errors went the same way, or that the CFO had refused to correct them. A year later, the errors have grown, and the company restates. The directors ask for the papers, and find a schedule that had been addressed to the CFO alone.\n\nNothing in it was secret, and sending a copy would have cost nothing. A quick look at the seven papers before the report goes out shows which ones stopped at management's desk.",
+          "followups": [
+            "Can the committee insist that management correct errors?",
+            "What if management asks the auditor not to send a paper?",
+            "How do uncorrected misstatements grow from year to year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.papers-for-the-audit-committee.card-detail": 1,
+        "aud-communications-with-audit-committees.papers-for-the-audit-committee.card-example": 1,
+        "aud-communications-with-audit-committees.papers-for-the-audit-committee.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.immaterial-now-material-later",
+      "hash": "9d3930346493",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.immaterial-now-material-later.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When an issuer leaves a small error uncorrected, the audit committee hears why it does not matter now and why it may matter later.\n\n**First, why it is immaterial.** The auditor discusses the basis for that judgment with the committee, or determines that management has already done so adequately. Size is only part of it. The discussion includes **qualitative factors**: whether the error hides a change in the trend, turns a loss into a profit, helps the company meet a loan covenant, or involves fraud.\n\n**Second, what it could become.** The auditor tells the committee that the uncorrected misstatements, or the **matters underlying them**, could cause future statements to be materially misstated. This applies even though the auditor has concluded that they are immaterial to the statements under audit.\n\nThose last words matter. An error is often a symptom. If an accrual is missed because nobody is responsible for it, it will be missed again. On the balance sheet, such errors pile up. Correcting several years at once can also distort the year in which it is done.\n\nThe two points give the committee a real choice. It can accept management's decision, or it can ask for the correction now.\n\nDo not confuse this with the opinion. The auditor may issue an unqualified opinion on statements that contain immaterial errors. The communication is about oversight, not about the report.",
+          "followups": [
+            "Which qualitative factors matter most?",
+            "Does the auditor have to ask management to correct every error?",
+            "What does the representation letter say about these errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.immaterial-now-material-later.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., an issuer, records its property tax when it pays the bill, a year late. The first bill is $60,000. Materiality is $250,000. Management declines to correct the error.\n\nAt the end of the first year, the liability is short by $60,000. The auditor tells the audit committee:\n\n1. **Why it is immaterial now:** it is less than a quarter of materiality, it does not change the trend in earnings, and no covenant depends on it.\n2. **What it could become:** the cause is that nobody accrues taxes. If Koala buys the new plant that it is considering, the yearly bill would be about $300,000, and the same habit would produce a material error.\n\n**Change one fact.** Suppose that Koala's income is only $20,000 above the level that a loan covenant requires. The first point no longer holds. With the tax recorded, Koala would break the covenant, so an error of $60,000 may well be material, and the auditor would press for the correction.",
+          "followups": [
+            "How does the late entry affect income in the second year?",
+            "What if Koala corrected the error in the second year?",
+            "How does a covenant change the judgment on materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.immaterial-now-material-later.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small errors are the cheapest ones to fix, and the audit committee can insist on it only if it hears where they are heading.\n\nSuppose that Grizzly Inc., an issuer, does not accrue $120,000 of vacation pay. The auditor agrees that it is immaterial, lists it on the schedule, and tells the audit committee so. It does not mention that no one at Grizzly tracks vacation days, or that the amount will grow as the company hires.\n\nThe committee accepts management's decision, as most would. Three years later, the company has twice as many employees, and the unrecorded liability has reached $900,000, which is material. To fix it, Grizzly has to take several years of expense, or restate. Analysts ask what else is missing.\n\nSomeone reads out the minutes of the first meeting. \"Immaterial\" is there, but not the second half of the message, that the cause was still at work. With it, the committee would probably have asked for a correction of $120,000 and for someone to keep the records.",
+          "followups": [
+            "When does correcting an old error require a restatement?",
+            "Could the missing records be a control deficiency?",
+            "What does the committee hear about corrected misstatements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.immaterial-now-material-later.card-detail": 1,
+        "aud-communications-with-audit-committees.immaterial-now-material-later.card-example": 1,
+        "aud-communications-with-audit-committees.immaterial-now-material-later.card-matters": 1
+      }
+    },
+    {
       "question": "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance",
       "hash": "042e70526d00",
       "answers": [
@@ -671,6 +1094,100 @@
         "aud-communications-with-audit-committees.independence-nonissuers.card-example": 2,
         "aud-communications-with-audit-committees.independence-nonissuers.card-matters": 3,
         "aud-communications-with-audit-committees.independence-nonissuers.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.independence-letter-recipient",
+      "hash": "e9beb6b25f93",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.independence-letter-recipient.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An issuer's auditor addresses its independence letter to the audit committee, because the committee is the auditor's client in this matter and management is not.\n\nAt a public company, the audit committee hires the auditor, sets its pay, and oversees its work. Whether the auditor is independent is therefore the committee's question. PCAOB Rule 3526 gives it the facts, in writing, before the first engagement and at least once a year.\n\nThe other half of the reason is that **management may be involved**. The rule covers relationships between the firm or its affiliates and the company, or **persons in financial reporting oversight roles** there. A chief financial officer, a controller, or a chief accounting officer may be such a person. If the CFO used to be a partner of the firm, or helped it win the work, the CFO is the last person who should decide whether anyone hears about it.\n\nSo the usual habit of raising a matter with management first does not work here. The firm may check facts with management, but telling management does not count as telling the committee.\n\nThe letter only starts the process. The firm also discusses with the committee how each relationship could affect its independence, and documents the discussion. The committee decides what it thinks. It might accept the relationship, ask for a safeguard, or choose another firm.",
+          "followups": [
+            "What kinds of relationships does the letter describe?",
+            "What is a financial reporting oversight role?",
+            "What must the annual letter affirm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.independence-letter-recipient.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP is preparing its yearly independence letter for Panda Industries, an issuer. A partner who is not on the audit owns a ski cabin together with Panda's controller. The controller asks the firm to leave it out: \"It's private, and I've told our CFO.\"\n\nThe firm includes it. The letter goes to the **audit committee**, and it describes the shared ownership, because a reasonable person could think that it bears on independence. The controller oversees Panda's financial reporting, so the controller is one of the people the rule is about. That the CFO knows makes no difference, since the CFO is not the committee.\n\nThe firm then discusses the cabin with the committee and documents what was said.\n\n**Change one fact.** Suppose that the co-owner were a worker in Panda's warehouse with no part in its financial reporting. The relationship would then not be with someone in an oversight role. The firm would still ask whether it could reasonably be thought to bear on independence, but it would be far less likely to belong in the letter.",
+          "followups": [
+            "Could the shared cabin impair the firm's independence?",
+            "What might the audit committee ask the firm to do?",
+            "What if the firm learned of the cabin after the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.independence-letter-recipient.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A disclosure that goes to the wrong person protects no one, even when it is complete.\n\nSuppose that Polar Inc., an issuer, is choosing a new auditor. The CFO's sister is a partner in the firm that wins. The firm mentions this to the CFO's office, which answers that it is \"aware of the situation\". Everyone at the firm considers the matter disclosed. The letter to the audit committee does not mention it.\n\nThe committee approves the firm, believing that there is nothing to discuss. Two years later, a journalist reports the family tie. The committee cannot say that it weighed the facts, because it never had them. It dismisses the firm in the middle of an audit, pays for a new one, and has to explain itself to investors. The regulator asks why the letter was silent.\n\nThe tie might have been manageable if it had been known from the start. What could not be managed was that the only person who was told had a reason to keep quiet.",
+          "followups": [
+            "Would the sister's position impair the firm's independence?",
+            "What happens to past audits when independence is in doubt?",
+            "When must the letter reach the committee before a first audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.independence-letter-recipient.card-detail": 1,
+        "aud-communications-with-audit-committees.independence-letter-recipient.card-example": 1,
+        "aud-communications-with-audit-committees.independence-letter-recipient.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.tax-service-vs-control-service",
+      "hash": "784754363e28",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.tax-service-vs-control-service.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before an issuer's audit committee approves either of these permitted services, the firm must describe it in writing. The description of a tax service has to say more.\n\n**Tax service (Rule 3524).** In writing:\n\n- the **scope** of the service;\n- the **fee structure**;\n- any **side letter** or other agreement about the service between the firm and the client; and\n- any arrangement to **pay or share fees** with someone else for promoting, marketing, or recommending a transaction covered by the service.\n\n**Nonaudit service related to internal control over financial reporting (Rule 3525).** In writing: the **scope** of the service.\n\nAfter that, the two rules are alike. The firm **discusses** with the committee how the service could affect its independence, and it **documents** the discussion.\n\nThe longer list has a history. Some firms sold tax strategies for fees that grew with the tax saved, sometimes through promoters who were paid for each client. Such terms give the firm a stake in the outcome. The committee needs to see them, and a verbal summary may leave out the awkward part.\n\nWith the control service, the danger is a different one. A firm that designs or runs controls would later audit its own work. How far the service goes is the point to examine, so the rule asks for the scope.\n\nNeither rule permits a service that is otherwise prohibited. They apply to services that the auditor may provide.",
+          "followups": [
+            "Which tax services are prohibited for an issuer's auditor?",
+            "Can the committee approve such services through a general policy?",
+            "What must be documented about the discussion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.tax-service-vs-control-service.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Kodiak Inc., an issuer. In May, it offers two services:\n\n- **Reviewing Kodiak's state tax returns** for $45,000.\n- **Advising on the documentation of controls** over purchasing for $30,000, a service that is permitted in this form.\n\nIts letter about the tax work gives the audit committee the scope, the fixed fee of $45,000, and a side agreement under which the firm will answer questions from the state for two years. It says that no one is paid for promoting any transaction.\n\nIts letter about the control work describes what the firm will and will not do. The rule does not require more in writing, although the committee may ask about the fee.\n\nThe firm then discusses both services' effects on its independence with the committee and documents the talk.\n\n**Change one fact.** Suppose that the firm forgot to mention the side agreement on the tax work because it seemed unimportant. The description would be incomplete, and the committee would be approving a service without knowing all of its terms.",
+          "followups": [
+            "What if the tax fee depended on the refund?",
+            "How far may the auditor go in helping with controls?",
+            "Would these rules apply if Kodiak were a nonissuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.tax-service-vs-control-service.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The written description is the committee's only chance to see how the firm is paid before it says yes.\n\nSuppose that the auditor of Bear Co., an issuer, proposes a tax service. It writes one paragraph: \"We will review the company's research credits.\" The audit committee approves. The paragraph says nothing about a side letter in which Bear agrees to pay an extra $200,000 if the credits exceed $1 million.\n\nThe credits come to $1.1 million. The auditor now earns $200,000 from the same number that it will examine in Bear's tax expense. When the committee discovers the side letter, it faces two problems. A fee that depends on the result is not allowed for an issuer's auditor in the first place. And the firm concealed a term that the rule told it to disclose. The year's audit may have to be done again by another firm.\n\nIf the fee structure and the side letter had been on paper, the committee would have refused at once, and nothing would have been lost but a paragraph.",
+          "followups": [
+            "What is a contingent fee under PCAOB rules?",
+            "Who at the company may approve the auditor's services?",
+            "What happens when an auditor's independence was impaired?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.tax-service-vs-control-service.card-detail": 1,
+        "aud-communications-with-audit-committees.tax-service-vs-control-service.card-example": 1,
+        "aud-communications-with-audit-committees.tax-service-vs-control-service.card-matters": 1
       }
     },
     {
@@ -911,6 +1428,147 @@
         "aud-communications-with-audit-committees.issuer-communication-deadline.card-example": 3,
         "aud-communications-with-audit-committees.issuer-communication-deadline.card-matters": 2,
         "aud-communications-with-audit-committees.issuer-communication-deadline.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.relying-on-managements-presentation",
+      "hash": "716504725bcd",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.relying-on-managements-presentation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor need not repeat what management has explained well, but it has to earn the right to stay silent.\n\nManagement often presents its accounting policies and estimates to the audit committee. If the auditor then went through the same points in the same detail, the committee would lose time and learn nothing. So the standards allow the auditor to rely on management's presentation when these conditions are met:\n\n1. **It took part in the discussion.** An auditor that was not there cannot know what was said.\n2. **It affirmatively confirmed to the committee that management communicated the matters adequately.** It has to say so. A nod or silence leaves the committee guessing.\n3. **For an issuer, it identified the policies and practices that it considers critical.** Management may have spent its time on easier topics.\n\nFor a nonissuer, the first two are enough.\n\nThe permission covers **management's facts, not the auditor's opinions**. Management can describe how it estimates a liability. It cannot tell the committee what the auditor thinks of the quality of that estimate or whether the estimates show signs of bias. Those views always come from the auditor.\n\nIf management skipped something or described it poorly, the auditor fills the gap. It also keeps a copy or a summary of what management provided, so that its files show what the committee was told.",
+          "followups": [
+            "Which matters can management never communicate for the auditor?",
+            "What makes a policy critical?",
+            "Does the auditor need the confirmation in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.relying-on-managements-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is an issuer. In January, its CFO spends an hour with the audit committee on revenue, leases, and the allowance for credit losses. The auditor is there and answers two questions.\n\nAt the end, the auditor says: \"Management has described these matters adequately. Of the three, we consider the allowance to be the critical one. We also want to discuss a warranty estimate that was not mentioned.\"\n\n- It **took part**, **confirmed**, and **named what it considers critical**. So it need not go through the three topics again.\n- It covers the **warranty estimate** itself, since management left it out.\n- It adds **its own view** that Koala's estimates lean toward higher income. The CFO could not have said that on the auditor's behalf.\n\nA copy of the CFO's slides goes into the audit file.\n\n**Change one fact.** Suppose that Koala were a nonissuer. Taking part and confirming would be enough for the three topics. The auditor would not have to say which policies it considers critical in order to rely on the CFO.",
+          "followups": [
+            "What if the auditor disagreed with part of the presentation?",
+            "Can the auditor rely on slides from a meeting it missed?",
+            "What would the auditor say about possible bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.relying-on-managements-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Management already told them\" is a comfortable thing to believe, and without the conditions behind it, the committee may have been told very little.\n\nSuppose that the CFO of Grizzly Inc., an issuer, reports to the auditor that the audit committee \"has been fully briefed\" on accounting policies. The auditor was not at the meeting. It is glad to save time and drops the topic from its own presentation.\n\nAt the meeting, the CFO had shown one slide. It called the policies \"unchanged and standard\". It did not mention that Grizzly recognizes revenue on long contracts from its engineers' guesses about progress, or that a small change in the guess moves profit by $3 million. The committee thinks that it heard everything, because nobody added anything. When a large contract goes wrong, the directors say truthfully that neither management nor the auditor had warned them.\n\nBeing in the room would have shown the auditor the gap at once. Having to name the critical policies would have put the long contracts on the table whatever the CFO chose to show.",
+          "followups": [
+            "What should the committee hear about long-term contracts?",
+            "How does the auditor document what management said?",
+            "Which deadline applies to these communications for an issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.relying-on-managements-presentation.card-detail": 1,
+        "aud-communications-with-audit-committees.relying-on-managements-presentation.card-example": 1,
+        "aud-communications-with-audit-committees.relying-on-managements-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.telling-only-the-chair",
+      "hash": "96323216ecaf",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.telling-only-the-chair.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor of an issuer may start with the chair of the audit committee, but it may not stop there.\n\nAudit committees meet only now and then, and some news should not wait. PCAOB standards require communications to be **timely**, given how significant the matter is and how soon the committee may need to act. So the auditor may communicate with **only the chair** if that is what it takes to be timely.\n\nA second requirement then still applies. The auditor must communicate the matter to **the audit committee before it issues its report**. The other members have the same responsibility as the chair, and the committee decides as a group. It cannot use a year-end finding to question management, delay the filing, or ask for a correction if only one member has heard it.\n\nThree points are easy to get wrong:\n\n- **Who tells the others?** The auditor does. The chair may mention it earlier, but that does not take the place of the auditor's communication.\n- **By when?** The report's issuance is the limit, not the next scheduled meeting and not some number of days afterward.\n- **In what form?** It may be oral, unless the matter is one that must be in writing. The auditor documents both conversations.\n\nQuarterly reviews are a little different. There, telling the committee \"or at least its chair\" is enough, before the quarterly report is filed.",
+          "followups": [
+            "What kinds of matters call for a quick word with the chair?",
+            "What if no committee meeting is scheduled before the report?",
+            "How does this work for a nonissuer's board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.telling-only-the-chair.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP is auditing Polar Inc., an issuer, and plans to issue its report on March 5. On February 3, it finds that the head of sales has been backdating contracts.\n\n- **February 3:** it calls the chair of the audit committee the same day. The matter is serious, and the committee does not meet until the end of the month. Speaking to the chair alone is allowed, because it is timely.\n- **February 26:** at the meeting, the auditor itself explains the matter to the whole committee.\n- **March 5:** the report is issued.\n\nBoth requirements are met. The auditor's file has a note of the call and a note of the meeting.\n\n**Change one fact.** Suppose that the meeting on February 26 were canceled and moved to March 20. The auditor could not issue the report on March 5 with only the chair informed. It would reach the other members sooner, by a call or a special meeting, or it would hold the report until it had.",
+          "followups": [
+            "Would the backdated contracts also need to be reported in writing?",
+            "What if the chair asked the auditor to wait?",
+            "Who else might the auditor have to inform about fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.telling-only-the-chair.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If only one director knows, everything depends on what that director does with the news.\n\nSuppose that the auditor of Bear Co., an issuer, tells the chair in January that management is pressing it to accept an aggressive estimate. The chair says, \"Leave it with me.\" The auditor feels relieved, crosses the item off its list, and issues its report in February.\n\nThe chair is an old friend of the CEO and decides to handle the matter privately. The other two members are never told. In April, an employee writes to them about the same estimate. They ask the auditor whether it had known, and it has to answer that it told the chair in January and nobody else.\n\nThe two members might have asked for an independent review before the statements were issued. Now the statements are public. The auditor also has a problem of its own, since its standards required it to tell the committee, and a call to one member was only the first step.\n\nA line in the closing checklist would have caught it: has every matter told to the chair also reached the committee?",
+          "followups": [
+            "What should the auditor do if the chair resists?",
+            "Can the committee act after the report has been issued?",
+            "Is pressure from management a significant difficulty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.telling-only-the-chair.card-detail": 1,
+        "aud-communications-with-audit-committees.telling-only-the-chair.card-example": 1,
+        "aud-communications-with-audit-committees.telling-only-the-chair.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.interim-review-findings",
+      "hash": "4fda8a693c36",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.interim-review-findings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a quarterly review of an issuer turns up a significant deficiency or a material weakness, the company's own filing sets the deadline for telling the audit committee.\n\nAn issuer files a report with the SEC after each of its first three quarters, and its auditor reviews the interim financial information in it. A review consists mainly of inquiries and analytical procedures. It is not designed to find control problems, but it sometimes does.\n\nThe rule says three things about such a finding:\n\n- **What:** a significant deficiency, a material weakness, or another matter of the kind that the auditor would communicate in the annual audit.\n- **Who:** the audit committee, **or at least its chair**.\n- **When:** in a timely manner, and **before the company files its quarterly report**.\n\nWhy the filing? In the annual audit, the communications are due before the auditor's report is issued, because that is when investors get the audited statements. A review usually leads to no public report from the auditor. The filing is the moment when the figures go out, so it plays the same part.\n\nThe option of telling only the chair is there because time is short. The company files within weeks of the end of the quarter, and there may be no meeting before then.\n\nThe date to forget is 60 days. That limit belongs to the letter on control deficiencies in the audit of a nonissuer.",
+          "followups": [
+            "What procedures does a review of interim information include?",
+            "What if management refuses to correct the interim statements?",
+            "Does a material weakness have to be disclosed in the quarter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.interim-review-findings.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, an issuer, ends its first quarter on March 31 and plans to file its quarterly report on May 8.\n\nOn April 28, during the review, its auditor learns that one employee has been able to create vendors and approve payments to them since January. It judges this to be a material weakness. The audit committee meets next on May 20.\n\nThe auditor calls the committee's **chair on April 29** and explains the matter. That meets the rule: it was timely, and it came before the filing on May 8. The chair can now ask whether the first-quarter figures are affected and what Panda should say in its report.\n\n**Change one fact.** Suppose that the auditor finds the weakness on May 7, one day before the filing. The deadline does not move to give it more time. It calls the chair the same day. If it could not reach the chair or any way of telling the committee, it would have to raise with management whether the filing should wait.",
+          "followups": [
+            "Would the auditor also report the weakness in writing?",
+            "How would this finding change the year-end audit?",
+            "What must Panda's officers certify in the quarterly report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.interim-review-findings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors act on quarterly figures, so a problem that the committee hears about in the spring is worth far more than the same problem in the next winter.\n\nSuppose that the auditor of Koala Co., an issuer, notices in its review of the second quarter that bank accounts have not been reconciled since March. It writes itself a reminder for the year-end audit, since that is when it usually reports control problems.\n\nKoala files its second-quarter report, and then its third. In December, the auditor returns to the note. The reconciliations show that $1.8 million is missing, most of it taken after August. Both quarterly reports were wrong, and Koala has to restate them. The chair of the audit committee learns that the auditor had seen the gap in July.\n\nThe review did what it could. It raised a warning at a time when little had been lost. The mistake was to treat a quarter as a rehearsal for the annual audit, and not as a set of figures that people would rely on that same week.",
+          "followups": [
+            "What would the committee have done with the news in July?",
+            "How are errors in quarterly reports corrected?",
+            "Does a review give any assurance about controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.interim-review-findings.card-detail": 1,
+        "aud-communications-with-audit-committees.interim-review-findings.card-example": 1,
+        "aud-communications-with-audit-committees.interim-review-findings.card-matters": 1
       }
     }
   ]

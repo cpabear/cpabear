@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01985",
+  "hash": "d86e34c27ef4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01985.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing units started with units finished and scrapped. Every unit that was started has to be somewhere, and a unit that is not finished, not reported as scrap, and not on the floor is one that nobody reported.\n\n**Accounting for every number in the sequence of move tickets.** This finds a transfer to the warehouse that never reached the records. A ruined unit goes to the trash and not to the warehouse, so nobody ever writes a move ticket for it. No number is missing, and the sequence looks complete.\n\n**Issuing materials only against approved, prenumbered requisitions.** This controls how materials leave the storeroom. The materials in the ruined units left properly, on a requisition, and were charged to production. The problem comes later.\n\n**Matching each shipping document with a sales invoice.** This finds goods that were shipped and never billed. The ruined units never became finished goods, so they never reached the dock.\n\n**Comparing units started with units finished and scrapped.** This is the answer. If 500 units were started, 480 were finished, and scrap tickets report 12, then 8 should still be on the floor. If they are not, someone asks what happened to them.\n\nThree of the choices are sound controls at other points: the storeroom door, the warehouse door, and the dock. Scrap happens between them, which is why it needs a comparison that covers the whole order.",
+      "followups": [
+        "What is a scrap ticket, and who signs it?",
+        "Which assertion fails when scrap goes unreported?",
+        "What journal entry records abnormal scrap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01985.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to choose a control for a loss that leaves no paper behind.\n\nIn a plant, most moves have a receiver. The storeroom hands materials to production, production hands units to the warehouse, and the dock hands goods to a carrier. Each handover has a document, and the receiver has a reason to insist on it. Scrap has no receiver. A ruined unit goes into a bin, and if nobody fills in a scrap ticket, the records do not change.\n\nThe effect is on work in process. The unit's materials and labor were charged there when it was started, and only a move ticket or a scrap ticket takes them out. With neither, work in process goes on holding a unit that will never be finished. The balance is too high, a problem of existence.\n\nA control that looks at one document at a time cannot see this, because the document that matters was never written. What works is a comparison of the whole: units started should equal units finished, plus units scrapped, plus units still in process. If the pieces do not add up, something was not reported.\n\nAt Polar, workers throw units away without a ticket, so the comparison shows a shortfall. Because it works after the loss, it is a detective control. Asking for a signed scrap ticket at the bin is the preventive half. See [What Could Go Wrong in the Plant](/textbook/aud/internal-control/controls-in-business-processes#what-could-go-wrong-in-the-plant).",
+      "followups": [
+        "How would the auditor test the units still in process?",
+        "What does unreported scrap do to cost of goods sold?",
+        "Why might workers avoid reporting scrap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01985.mcq-explain-choices": 1,
+    "MCQ-AUD-01985.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02144",
+  "hash": "bb7c23e996d0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02144.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The partner may lead the audit for 2 more years. A lead partner may serve five years in a row, and three are already used.\n\n**2 years.** This is the answer. The first filing holds audited statements for Years 1, 2, and 3, and the partner led all three audits. The SEC's staff counts them, although Polar was private at the time. That leaves Years 4 and 5.\n\n**3 years.** This is the number of years already served. It is easy to stop there, since it is the only count that the facts give. The question asks what is left.\n\n**4 years.** This counts Year 3 alone. It borrows the one-year look-back that applies to other independence rules when a company goes public, such as those on prohibited services. The staff gives no such relief for rotation.\n\n**5 years.** This treats the partner as new on the day Polar becomes an issuer. The company is new to the SEC, but the partner is not new to the company, and that is what rotation is about.\n\nAfter Year 5, the partner must stay off the audit for five years. The quality review partner on the same engagement has the same limits. A firm that expects a client to go public may want to change the lead partner earlier, so that a fresh one has a full five years ahead.",
+      "followups": [
+        "Do years before the ones in the filing count?",
+        "How long must the partner stay off the audit?",
+        "Do other partners on the audit rotate too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02144.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how partner rotation works when a private company becomes an issuer. The SEC limits the lead partner and the engagement quality reviewer to **five years in a row**, followed by five years off. The aim is a fresh look: after years with the same management, a partner may take too much for granted.\n\nGoing public raises the question of when the clock starts. The staff of the SEC counts the years whose audited statements are **in the first filing**. The partner signed off on numbers that investors will now read, so the familiarity that the rule worries about has already begun.\n\nThis is easy to confuse with the look-back for a first filing, which works in the other direction:\n\n| Rule | Earlier years in the first filing |\n|---|---|\n| Prohibited services and most other rules | Only the last fiscal year before the filing counts, if the auditor met the AICPA's rules before |\n| Partner rotation | Every year in the filing counts |\n\nThe first rule asks whether it is fair to judge old services by new standards. The second asks only how long one person has been in charge, and that is a fact that no change in status can alter.\n\nFor Polar's partner, the filing uses up three of the five years. See [When a Private Client Goes Public](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-a-private-client-goes-public).",
+      "followups": [
+        "Does the AICPA Code require partner rotation?",
+        "What if a different partner led the Year 1 audit?",
+        "Which partners get seven years in place of five?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02144.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Count the years that the partner has used, and take them from the limit.\n\n1. **Find the limit.** A lead partner on an issuer's audit may serve 5 years in a row.\n2. **Count the years in the first filing.** It holds audited statements for Years 1, 2, and 3, which is 3 years. The SEC's staff counts these, even though Polar was a private company then.\n3. **Check that the partner led each of them.** The same partner led all three audits in a row, so all 3 count.\n4. **Subtract.** 5 - 3 = **2 years**.\n5. **Name the years as a check.** Years 1, 2, 3, 4, and 5 make five in a row, so Years 4 and 5 are left. After Year 5, the partner must stay off the audit for five years, Years 6 through 10.\n\nIf you got 4, you counted only the last fiscal year before the filing. That look-back is for other independence rules, not for rotation.",
+      "followups": [
+        "When could this partner return to Polar's audit?",
+        "What if the partner had skipped Year 2?",
+        "Does the quality reviewer follow the same count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02144.mcq-explain-choices": 1,
+    "MCQ-AUD-02144.mcq-concept": 1,
+    "MCQ-AUD-02144.mcq-steps": 1
+  }
+}

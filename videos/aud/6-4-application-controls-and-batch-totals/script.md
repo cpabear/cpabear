@@ -388,4 +388,4 @@ So, here's all of it. [r1] As you type, the program asks if it's on the list, if
 
 ## Where to go next (outro)
 
-So a total that means nothing can find the bill that went to the wrong shop. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company tells us how it sells bikes, and we draw it, one shape at a time, until we find the holes. [date] See you there.
+So a total that means nothing can find the bill that went to the wrong shop. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the computer's checks are good, but the controls under them are not. We'll see what that does to the audit. [date] See you there.

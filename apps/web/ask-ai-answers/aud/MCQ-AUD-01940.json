@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01940",
+  "hash": "09f52fce147f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01940.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The conclusion should be qualified. The note tells readers about the departure, but the receivables are still overstated by a material amount.\n\n**Unmodified, because the note discloses the departure.** This mixes up disclosure with accounting. If a company followed GAAP and only forgot to describe something, adding the note would fix the problem. Panda's problem is a missing allowance, so the amounts in the balance sheet and the income statement are wrong with or without the note.\n\n**Qualified, even though the note discloses the departure.** This is the answer. The accountant is aware of a material modification that should be made, so the report cannot say otherwise. It says that the accountant is not aware of any others: \"except for the effects of the matter described in the Basis for Qualified Conclusion paragraph\".\n\n**Unmodified, with an emphasis-of-matter paragraph on the note.** Such a paragraph points to a matter that the statements handle properly, such as a major event after year-end that a note describes well. Using it here would draw attention to an error and call it no error.\n\n**Adverse, because management knows that the statements are wrong.** An adverse conclusion depends on the effects, not on who knew. Effects that are material and pervasive lead to it. The question says that these are not pervasive.",
+      "followups": [
+        "When does adding a note repair a departure?",
+        "What would a compilation report do with this departure?",
+        "What does the basis paragraph have to say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01940.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether disclosing a departure from GAAP cures it. It does not.\n\nGAAP has rules about amounts and rules about disclosures. When a required **disclosure** is missing, supplying it brings the statements into line. When an **amount** is wrong, only correcting the amount does. A note that says \"we did not record an allowance\" is honest, but a reader who takes total assets from the balance sheet, or profit from the income statement, still gets a wrong number. Ratios and loan covenants are worked out from those numbers, not from the note.\n\nSo the review report follows the usual path for a material departure that management will not correct:\n\n- **Material, not pervasive:** a qualified conclusion.\n- **Material and pervasive:** an adverse conclusion.\n- In both cases, a basis paragraph, placed directly before the conclusion, describes the departure and its effects, if they are known.\n\nThe note does help in one way. If it gives the effects, the accountant can use the same facts in the basis paragraph.\n\nPanda shows its receivables with no allowance for credit losses. GAAP requires one, the effect is material but not pervasive, and the statements have not been corrected. The conclusion is qualified, whatever the note says. In a compilation, the departure would go in a separate paragraph of the report. See [One Error Under Three Services](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#one-error-under-three-services).",
+      "followups": [
+        "What does an emphasis-of-matter paragraph do in a review?",
+        "How is a preparation different, where a note is enough?",
+        "What if management corrects the allowance now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01940.mcq-explain-choices": 1,
+    "MCQ-AUD-01940.mcq-concept": 1
+  }
+}

@@ -274,7 +274,7 @@ timeline -45..80 pad=0
 - span green row=2 -45..65 A letter dated March 6
 ```
 
-The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the auditor may need an additional representation about that event as of the later date.
+The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the original letter still serves the first date, and the second date may need more. For an issuer, the auditor considers whether to obtain an additional representation about that event. For a nonissuer, the auditor requests representations as of the second date about whether any earlier representation has to change and whether any other event belongs in the statements.
 
 <MultipleChoice id="MCQ-AUD-00855">
 
@@ -473,7 +473,7 @@ Among the required representations about fraud, management states that it has di
 
 <MultipleChoice id="MCQ-AUD-00862">
 
-The auditor's report on Panda Industries is dated March 5, Year 2, except for Note 11, dated March 19, on a lawsuit filed on March 15. Panda's CEO and CFO signed a representation letter dated March 5. Which written representations would best support the report as dated?
+The auditor's report on Panda Industries, an issuer, is dated March 5, Year 2, except for Note 11, dated March 19, on a lawsuit filed on March 15. Panda's CEO and CFO signed a representation letter dated March 5. Which written representations would best support the report as dated?
 
 - A new letter dated March 19 that covers every representation
   > A full letter as of March 19 would fit a report redated March 19 as a whole. Dual dating limits the auditor's work after March 5 to the matter in Note 11.
@@ -484,7 +484,7 @@ The auditor's report on Panda Industries is dated March 5, Year 2, except for No
 - A new letter dated March 15, when the lawsuit was filed
   > Representations are dated to match the auditor's report dates, not the date of the event. A March 15 letter matches neither date in the report.
 
-Written representations are dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures. A dual-dated report has two dates: March 5 for the report as a whole and March 19 for Note 11 alone. The March 5 letter supports the first, and an additional representation about the lawsuit and Note 11, as of March 19, supports the second. A new letter covering everything would be needed only if the auditor redated the entire report.
+Written representations are dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures. A dual-dated report has two dates: March 5 for the report as a whole and March 19 for Note 11 alone. The March 5 letter supports the first, and an additional representation about the lawsuit and Note 11, as of March 19, supports the second. A new letter covering everything would be needed only if the auditor redated the entire report. (For a nonissuer, the auditor would ask for a little more as of the second date: whether any earlier representation has to change, and whether any other event has occurred that belongs in the statements.)
 
 </MultipleChoice>
 

@@ -37,17 +37,17 @@ The same kind of event can fall on either side of the line. A customer's bankrup
 | Treatment | **Adjust** the financial statements | **Disclose** if material; do not adjust |
 | Example | Bankruptcy of a customer already in financial trouble at year-end | Fire that destroys a warehouse in February |
 
-**Example:** Bear Co. has a \$2 million receivable at December 31, 20X4 from a customer that had been paying late for months. On January 20, 20X5, before the auditor's report is dated, the customer files for bankruptcy. The bankruptcy confirms that the receivable was impaired at year-end, so Bear Co. adjusts its allowance in the December 31 statements.
+**Example:** Bear Co. has a \$2 million receivable at December 31, Year 1, from a customer that had been paying late for months. On January 20, Year 2, before the auditor's report is dated, the customer files for bankruptcy. The bankruptcy confirms that the receivable was impaired at year-end, so Bear Co. adjusts its allowance in the December 31 statements.
 
-**Example:** On February 5, 20X5, a fire destroys Polar Inc.'s main warehouse. The warehouse was intact at December 31, so the 20X4 statements are not adjusted. Polar Inc. discloses the fire and an estimate of its financial effect.
+**Example:** On February 5, Year 2, a fire destroys Polar Inc.'s main warehouse. The warehouse was intact at December 31, so the Year 1 statements are not adjusted. Polar Inc. discloses the fire and an estimate of its financial effect.
 
 ```drawing
 # Bear's problem was there on December 31, and Polar's was not
-text: A timeline from December 20X4 to February 20X5, under U.S. GAAP. The trouble of Bear Co.'s customer runs across December 31 to its bankruptcy on January 20, so Bear adjusts. Polar Inc.'s fire begins a new condition on February 5, so Polar discloses it.
+text: A timeline from December of Year 1 to February of Year 2, under U.S. GAAP. The trouble of Bear Co.'s customer runs across December 31 to its bankruptcy on January 20, so Bear adjusts. Polar Inc.'s fire begins a new condition on February 5, so Polar discloses it.
 slide: aud/12.1/test/2
 timeline -20..60 pad=0 down=88
-- year gray -20..0 20X4
-- year gray 0..60 20X5
+- year gray -20..0 Year 1
+- year gray 0..60 Year 2
 - -0.1 w=300 December 31 ;; Balance sheet date
 - 20 w=300 January 20 ;; Bankruptcy
 - 36 w=300 February 5 ;; Fire
@@ -113,7 +113,7 @@ Some balances are measured at a price or rate on the balance sheet date. Investm
 
 Inventory works differently, because its year-end measurement is an estimate. Most inventory is carried at the lower of cost and net realizable value, and a sale after year-end at a price below cost can show what the goods were really worth on December 31. If the low price reflects a condition that existed at year-end, such as obsolescence or damage, the sale is a recognized event and the inventory is written down. If the price fell because of something new, such as a competitor's product launched in February, the event is nonrecognized.
 
-**Example:** At December 31, 20X4, Bear Co. holds equity securities with a fair value of \$500,000 and obsolete inventory that cost \$80,000. In January, the securities fall to \$420,000 in a broad market decline, and the inventory sells for \$50,000, net of selling costs. Bear reports the securities at \$500,000, disclosing the decline if it is material, and writes the inventory down to \$50,000.
+**Example:** At December 31, Year 1, Bear Co. holds equity securities with a fair value of \$500,000 and obsolete inventory that cost \$80,000. In January, the securities fall to \$420,000 in a broad market decline, and the inventory sells for \$50,000, net of selling costs. Bear reports the securities at \$500,000, disclosing the decline if it is material, and writes the inventory down to \$50,000.
 
 <MultipleChoice id="MCQ-AUD-00809">
 
@@ -159,7 +159,7 @@ Las Vegas Sands' annual report for 2019 had both parts. On February 4, 2020, the
 
 The auditor checks that the disclosure is there and complete. A note that describes the event but gives neither an estimate nor a statement that no estimate can be made is incomplete. If management will not include a required disclosure, the financial statements are misstated by the omission, and the auditor responds as it would to any uncorrected misstatement: a qualified opinion if the effect is material but not pervasive, or an adverse opinion if it is pervasive. An emphasis-of-matter paragraph is no substitute, because it can only draw attention to a matter that is already disclosed.
 
-**Example:** On February 12, 20X5, a flood closes Grizzly Industries' main plant for an unknown period, and its insurer has not yet said how much it will pay. Grizzly does not adjust its 20X4 statements. Its subsequent events note describes the flood and states that its financial effect cannot yet be estimated, and the auditor's opinion is unmodified.
+**Example:** On February 12, Year 2, a flood closes Grizzly Industries' main plant for an unknown period, and its insurer has not yet said how much it will pay. Grizzly does not adjust its Year 1 statements. Its subsequent events note describes the flood and states that its financial effect cannot yet be estimated, and the auditor's opinion is unmodified.
 
 <MultipleChoice id="MCQ-AUD-00811">
 
@@ -201,7 +201,7 @@ Inquiries of management typically cover whether there have been:
 - unusual accounting adjustments made or contemplated; and
 - events that call into question the accounting policies used or the entity's ability to continue as a going concern.
 
-**Example:** While performing subsequent events procedures for Kodiak Partners, the auditor reads the January and February board minutes. They show that the board approved the acquisition of a competitor on January 15, 20X5. The acquisition is a nonrecognized subsequent event, so the auditor confirms that it is disclosed in the December 31, 20X4 financial statements.
+**Example:** While performing subsequent events procedures for Kodiak Partners, the auditor reads the January and February board minutes. They show that the board approved the acquisition of a competitor on January 15, Year 2. The acquisition is a nonrecognized subsequent event, so the auditor confirms that it is disclosed in the December 31, Year 1, financial statements.
 
 Not every procedure the auditor performs after year-end is a subsequent events procedure. Confirming year-end balances and testing sales and purchases cutoff also use replies and documents dated after the balance sheet date, but they test the year-end balances themselves. Subsequent events procedures look for new information about the period after the balance sheet date.
 
@@ -461,7 +461,7 @@ AU-C 585 applies when the auditor learns after the report release date that a ne
 
 Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*). The same two choices apply to the new report when statements are revised after the original report was released.
 
-**Dual dating.** The report keeps its original date for everything except the revised matter, which receives a later date. For example: "March 5, 20X5, except for Note 15, as to which the date is March 22, 20X5." The auditor's procedures after the original date are limited to the revised matter, and so is the auditor's responsibility.
+**Dual dating.** The report keeps its original date for everything except the revised matter, which receives a later date. For example: "March 5, Year 2, except for Note 15, as to which the date is March 22, Year 2." The auditor's procedures after the original date are limited to the revised matter, and so is the auditor's responsibility.
 
 **A single later date.** The auditor redates the entire report as of the later date. This extends the auditor's responsibility for all subsequent events through the new date, so the auditor must extend the subsequent events procedures to that date.
 
@@ -470,11 +470,11 @@ Suppose a subsequent event comes to the auditor's attention after the report dat
 | **Dual dating** | Original date, plus a later date for the specific matter | Limited to the specific matter |
 | **Single later date** | Later date for the entire report | All subsequent events through the later date |
 
-**Example:** Grizzly Industries' report was originally dated March 5, 20X5. On March 22, before the report is released, the auditor learns that a major lawsuit was filed on March 18 over an accident at one of Grizzly's plants on March 12. The condition arose after year-end, so Grizzly adds a disclosure in Note 15 rather than adjusting the statements. The auditor dual dates the report: "March 5, 20X5, except for Note 15, as to which the date is March 22, 20X5." The auditor's responsibility for other events still ends on March 5.
+**Example:** Grizzly Industries' report was originally dated March 5, Year 2. On March 22, before the report is released, the auditor learns that a major lawsuit was filed on March 18 over an accident at one of Grizzly's plants on March 12. The condition arose after year-end, so Grizzly adds a disclosure in Note 15 rather than adjusting the statements. The auditor dual dates the report: "March 5, Year 2, except for Note 15, as to which the date is March 22, Year 2." The auditor's responsibility for other events still ends on March 5.
 
 ```drawing
 # How far the auditor's work reaches after March 5
-text: A timeline of March 20X5. The report date is March 5, the accident is March 12, the lawsuit is filed on March 18, and the auditor learns of it on March 22. With two dates, the auditor covers everything up to March 5 and only Note 15 up to March 22. With one later date, it covers everything up to March 22.
+text: A timeline of March, Year 2. The report date is March 5, the accident is March 12, the lawsuit is filed on March 18, and the auditor learns of it on March 22. With two dates, the auditor covers everything up to March 5 and only Note 15 up to March 22. With one later date, it covers everything up to March 22.
 slide: aud/12.2/dates/2
 timeline -9..24 pad=0 down=88
 - 0 w=300 March 5 ;; Report date
@@ -515,11 +515,11 @@ When the auditor learns of an event after the report date but before release and
 
 ### Updating Evidence for the Later Date {/* #updating-evidence-for-the-later-date */}
 
-The date on a report tells readers how far the auditor's work reaches, so each way of dating a revised report needs evidence that reaches as far as its date. With **dual dating**, the auditor's work after the original date is limited to the revised matter. It performs the procedures needed on the revision and the note that describes it, and it may obtain a written representation from management about that matter. Nothing else is updated, because the rest of the report still speaks as of the original date.
+The date on a report tells readers how far the auditor's work reaches, so each way of dating a revised report needs evidence that reaches as far as its date. With **dual dating**, the auditor's work after the original date is limited to the revised matter. It performs the procedures needed on the revision and the note that describes it, and it repeats none of its other procedures, because the rest of the report still speaks as of the original date. What it asks management for depends on the client. For an issuer, the auditor considers whether to obtain a further written representation about that matter. For a nonissuer, it requests written representations as of the second date about two things: whether anything management represented earlier has to change, and whether any other event has occurred that the statements should reflect.
 
 With a **single later date**, the whole report speaks as of the new date, so the evidence must reach that date too. The auditor extends its subsequent events procedures (inquiry of management, reading minutes and the latest interim statements) to the new date and requests written representations from management **as of the new report date**, since written representations are dated as of the date of the auditor's report. Because the response from the entity's legal counsel should be dated close to the report date, the auditor usually obtains an update from counsel as well.
 
-**Example:** Polar Inc.'s report was dated March 5, 20X5. On March 18, before the report was released, Polar completed a stock issuance and added Note 12 to disclose it. If the auditor dual dates the report "March 5, 20X5, except for Note 12, as to which the date is March 20, 20X5," its added work covers only the issuance, perhaps with a representation from management about Note 12. If it instead dates the whole report March 20, it extends its subsequent events procedures to March 20 and obtains written representations from management dated March 20.
+**Example:** The report on Polar Inc., an issuer, was dated March 5, Year 2. On March 18, before the report was released, Polar completed a stock issuance and added Note 12 to disclose it. If the auditor dual dates the report "March 5, Year 2, except for Note 12, as to which the date is March 20, Year 2," its added work covers only the issuance, perhaps with a representation from management about Note 12. If it instead dates the whole report March 20, it extends its subsequent events procedures to March 20 and obtains written representations from management dated March 20.
 
 <MultipleChoice id="MCQ-AUD-00823">
 
@@ -530,11 +530,187 @@ The auditor dated its report on Grizzly Industries March 5, Year 2, the date of 
 - [o] A new letter dated March 22 that covers every representation
   > A single later date makes the whole report speak as of March 22, so the auditor requests written representations from management as of that date.
 - A representation dated March 22 about the bonds alone
-  > A representation limited to the revised matter fits dual dating, where the auditor's added work covers only that matter. Redating the whole report needs updated representations on everything.
+  > Limiting the added work to the revised matter belongs to dual dating. Redating the whole report needs updated representations on everything.
 - No new representations, since management signed the letter on March 5
   > The March 5 letter does not reach the new report date. Representations must be dated as of the date of the auditor's report.
 
-When the auditor redates the entire report instead of dual dating it, its responsibility for all subsequent events runs to the new date, March 22. It extends its subsequent events procedures to that date and requests written representations from management as of March 22, the new report date. A representation about Note 16 alone would be enough only if the auditor dual dated the report, because then its procedures after March 5 would be limited to the bond issuance. The bond issuance is a nonrecognized subsequent event, so Grizzly discloses it rather than adjusting its year-end amounts.
+When the auditor redates the entire report instead of dual dating it, its responsibility for all subsequent events runs to the new date, March 22. It extends its subsequent events procedures to that date and requests written representations from management as of March 22, the new report date. Had the auditor dual dated the report instead, its procedures after March 5 would be limited to the bond issuance. The bond issuance is a nonrecognized subsequent event, so Grizzly discloses it rather than adjusting its year-end amounts.
+
+</MultipleChoice>
+
+### Two Events, and What Each Date Covers {/* #two-events-and-what-each-date-covers */}
+
+The choice between two dates and one is easiest to see when two things happen after the original date and the auditor hears about only one of them.
+
+**Example.** Honey Entertainment, an issuer, runs movie theaters. The auditor's report on its Year 1 statements is dated March 4, Year 2, and is due to be released on March 21. On March 9, Honey signs an agreement to buy four theaters from a rival for \$9 million, and tells the auditor. The auditor had stopped looking for new events on March 4, but it cannot ignore one that it knows about. The purchase did not exist at year-end, so no amount in the statements changes. It is large enough, though, that readers would be misled without it, so Honey describes it in a new Note 14, which is finished on March 17. (If Honey had refused to add the note, the auditor would have modified its opinion.)
+
+On March 13, a storm tears the roof off Honey's largest theater. Nobody mentions it to the auditor. Whether the auditor's work should have found the storm depends on the date that goes on the report:
+
+- **With two dates,** "March 4, Year 2, except for Note 14, as to which the date is March 17, Year 2," the auditor's added work is about the purchase. It reads the signed agreement, agrees the price and the terms in the note to it, reads the minutes of the board meeting that approved the purchase, and may ask management for a written representation about it. The search for everything else ended on March 4, so the storm is outside the auditor's responsibility.
+- **With one date,** March 17, the report says that the auditor looked for events of every kind up to that day. So it asks management again what has happened since year-end, reads the latest minutes and interim statements, asks Honey's lawyer for an update, and gets a new representation letter dated March 17. A simple question to management would probably have brought up the storm. An auditor that changed the date without asking would have claimed work that it did not do.
+
+| | Two dates | One later date |
+|---|---|---|
+| **The purchase in Note 14** | Covered to March 17 | Covered to March 17 |
+| **The storm on March 13** | Not covered | Covered |
+| **The added work** | Note 14 alone | The whole search again |
+| **Written representations** | About Note 14, if any | A new letter, dated March 17 |
+
+```drawing
+# With two dates, the storm is outside the search
+text: A timeline of March, Year 2. The report date is March 4, the deal is signed on March 9, the storm hits on March 13, and Note 14 is finished on March 17. With two dates, the auditor covers everything up to March 4 and only Note 14 up to March 17. With one later date, it covers everything up to March 17, the storm included.
+slide: aud/12.9/choices/2
+timeline -8..17 pad=0 down=88
+- 0 w=300 March 4 ;; Report date
+- 5 w=230 March 9 ;; Deal
+- 9 w=230 March 13 ;; Storm
+- 13 w=250 March 17 ;; Note 14
+- span green -8..0 Two dates: all events
+- span green 0..13 Two dates: Note 14 only
+- span gray row=2 -8..13 One later date: all events
+```
+
+The dates decide what the auditor has to look for, not what it may ignore. If the auditor hears about the storm before the report is released, it has to act on it under either date, just as it did on the purchase.
+
+For a nonissuer, two dates come with one more step. AU-C 560 has the auditor request written representations as of the second date, and not only about the note: management says whether anything it represented earlier has to change, and whether any other event has happened that belongs in the statements. For issuers, AS 2805 only has the auditor consider whether to ask for more. If Honey were a nonissuer, an honest answer would have brought up the storm, even with two dates.
+
+<MultipleChoice id="MCQ-AUD-02047">
+
+The auditor of Kodiak Partners, a nonissuer, dual dates its report: March 3, Year 2, except for Note 10, on a new loan, as to which the date is March 16, Year 2. What should the auditor ask management to represent in writing as of March 16?
+
+- Nothing more, because the March 3 letter supports the whole report
+  > The March 3 letter supports the first date. For a nonissuer, the second date calls for written representations of its own.
+- Only that Note 10 describes the new loan completely and fairly
+  > For a nonissuer, the representations as of the second date go beyond the note. Management also has to say whether its earlier representations still hold and whether anything else has happened.
+- Everything again that it represented in its letter of March 3
+  > A complete new letter fits a report whose single date moves to March 16. With two dates, the rest of the report still speaks as of March 3.
+- [o] Whether earlier representations changed or other events occurred
+  > For a nonissuer, the auditor requests representations as of the second date about whether any earlier representation has to change and whether any other event belongs in the statements.
+
+With two dates, the auditor's procedures after March 3 are limited to the loan and Note 10. But for a nonissuer, AU-C 560 adds one step: the auditor requests written representations as of the second date about whether any earlier representation has to change, and whether any other event has occurred that calls for an adjustment or a disclosure. For an issuer, AS 2805 has the auditor only consider whether to obtain more representations. A complete new letter goes with a single later date for the whole report.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02048">
+
+Before releasing its report on Bear Co., dated March 2, Year 2, the auditor plans to dual date it for a new note on a loan. It then hears that a March 11 flood destroyed Bear's main plant. Which of the following should the auditor do about the flood?
+
+- [o] Discuss it with management and decide whether it needs a note
+  > The auditor did not have to search for the flood, but it has heard of it before the release. The flood arose after year-end, so the question is whether Bear must disclose it.
+- Have Bear write down the plant in its December 31, Year 1, statements
+  > The plant was intact at year-end. The flood is a condition that arose afterward, so Bear discloses it if material and does not adjust.
+- Nothing, because dual dating limits its responsibility to the loan
+  > Dual dating limits what the auditor has to look for. It does not let the auditor ignore an event that it knows about before the report is released.
+- Redate the whole report, because only one matter can have a later date
+  > A report can carry a later date for more than one matter. A single later date for the whole report is allowed, but the flood does not require it.
+
+After the report date, the auditor has no duty to search for new events, but it must act on a fact that comes to its attention before the report is released and might have changed the report. So it discusses the flood with management and decides whether the statements need revision. Because the condition arose after December 31, the answer is a disclosure at most, not an adjustment. If Bear adds a note, the auditor can give it a later date of its own, beside the one for the loan. If Bear refuses a disclosure that is needed, the auditor modifies its opinion.
+
+</MultipleChoice>
+
+### A New Date on a Report Already Issued {/* #a-new-date-on-a-report-already-issued */}
+
+Statements that are already out are sometimes issued again with something changed. The report that goes with them gets a new date in one of the same two ways. The change may correct an error, as it did for WK Kellogg above, but it need not: a new event, or a new use for the statements, can call for new notes when nothing was wrong with the old ones.
+
+<RealExample logos="norwegian-cruise-line" title="Three reports on the same 2019 numbers" />
+
+The auditor of Norwegian Cruise Line signed its report on the 2019 statements on February 27, 2020. Within weeks, COVID-19 had stopped the company's ships. [In May](https://www.sec.gov/Archives/edgar/data/1513761/000110465920056537/nclh-20200416xex991.htm), Norwegian issued the 2019 statements again with new notes: it had no voyages, debts were coming due, and there was substantial doubt about its ability to continue as a going concern. The report now carried two dates: February 27, "except with respect to our opinion on the consolidated financial statements insofar as it relates to the matters that raise substantial doubt" and the note about later events, "as to which the date is May 5, 2020." By July, the company had raised \$3.95 billion in debt and equity, before costs, and [issued the 2019 statements a third time](https://www.sec.gov/Archives/edgar/data/1513761/000155837020008069/nclh-20200708xex991.htm). The second date became July 8, 2020, for the matters "which have removed the substantial doubt." Each time, the company said that no other changes had been made to the statements. The date of February 27 still told readers when the search for everything else had ended.
+
+| The report on the 2019 statements | Date for everything else | Date for the doubt |
+|---|---|---|
+| The first | February 27, 2020 | None |
+| In May | February 27, 2020 | May 5, 2020 |
+| In July | February 27, 2020 | July 8, 2020 |
+
+<RealExample logos="airbnb" title="Two later dates, and no bad news" />
+
+A report can carry more than two dates. Airbnb's auditor dated its report on the 2019 statements March 3, 2020, while the company was still private. To sell shares to the public, Airbnb had to add information that a private company does not have to give, such as its loss per share and its segments, and the report got a second date, August 19, for those additions. In October, Airbnb split its stock two for one. A split after year-end changes the share counts of the past years that the statements show, so the report got a third date: "except for the effects of the stock split discussed in Note 2 to the consolidated financial statements, as to which the date is [October 26, 2020](https://www.sec.gov/Archives/edgar/data/1559720/000119312520306257/d81668dex231.htm)." Each later date covers its own matter and nothing more.
+
+```drawing
+# Airbnb's report had three dates
+text: A timeline of 2020. The report on Airbnb's 2019 statements was dated March 3 for the audit, August 19 for the loss per share, segments, and other additions, and October 26 for the stock split.
+slide: aud/12.9/three/2
+timeline 0..12 pad=0
+- year gray 0..12 2020
+- 2 w=330 March 3 ;; The audit
+- 7.6 w=400 August 19 ;; Loss per share // and segments
+- 9.8 ^ w=400 October 26 ;; The stock split
+```
+
+<MultipleChoice id="MCQ-AUD-02049">
+
+Panda Industries, an issuer, issues its Year 1 statements again, and its auditor's report is now dated "February 20, Year 2, except for Note 15, as to which the date is June 5, Year 2." Note 15 describes an April fire. Which of the following do the two dates tell readers?
+
+- That the auditor did no work on Note 15, which is unaudited
+  > The later date says the reverse: the auditor finished its work on Note 15 on June 5. With an unaudited note, the report would keep its original date alone.
+- That the original statements were misstated and had to be corrected
+  > Statements can be issued again because of a new event. The fire arose after the original report date, so leaving it out in February was no error.
+- [o] That the auditor's work after February 20 was limited to Note 15
+  > The later date belongs to Note 15 alone. For everything else, the auditor's search for events ended on February 20.
+- That the auditor searched for events of every kind through June 5
+  > That is what a single date of June 5 would say. With two dates, only the work on Note 15 reaches June 5.
+
+When statements that are already out are issued again with something changed, the report gets a new date in one of the same two ways as before its release. With two dates, the original date still marks the end of the search for everything but the changed matter. A later date does not mean that anything was wrong: the change may correct an error, but it may also add a note about a new event, as here. The April fire arose after year-end, so Note 15 discloses it and no year-end amount changes.
+
+</MultipleChoice>
+
+### Reissuing a Report With Its Original Date {/* #reissuing-a-report-with-its-original-date */}
+
+Sometimes nothing in the statements changes at all. The client asks for another copy of the report for a bank, or puts the audited statements into a longer document. Under AS 3110, the auditor may **reissue** the report with its **original date**. Using that date tells readers that the auditor has not examined or reviewed anything that happened after it, so the auditor has no responsibility to ask about later events before it hands the report over. (Two cases have rules of their own: a report used in a registration statement, covered in the next section, and a report that a [predecessor auditor](./comparative-statements-and-consistency.md#a-predecessor-audited-the-prior-period) reissues.) For a nonissuer, the result is the same. AU-C 560 does not even call another copy a reissuance, and the auditor has no duty to ask about later events before it provides one.
+
+It is different when the auditor has learned of an event since the original date. Then the statements should be adjusted or a disclosure added, and the revised report is dated in one of the two ways above. (An adjustment is rare by then. Under AS 2801, a later event does not change the amounts in statements that have been issued unless they need the correction of an error or another prior period adjustment.) For an event that needs disclosure only, AS 3110 and AU-C 560 allow one more way: the company may describe it in a separate note labeled as unaudited, with a heading such as "Event (Unaudited) Subsequent to the Date of the Independent Auditor's Report." The auditor has done no work on that note, so the report keeps its original date.
+
+| What the auditor knows | What happens to the statements | Date of the reissued report |
+|---|---|---|
+| Of no later event | Nothing changes | Original date |
+| Of an event that calls for an adjustment | Adjusted, with a note | Two dates, or one later date |
+| Of an event that calls for disclosure only | A note that the auditor audits | Two dates, or one later date |
+| Of the same kind of event | A note marked "unaudited" | Original date |
+
+**Example.** The auditor of Polar Inc., an issuer, dated its report March 5, Year 2. In June, Polar asks for a copy to give to a lender. The auditor knows of nothing that has happened since, so it reissues the report, still dated March 5, and does no new work. If it dated the copy in June, it would be saying that it had searched for subsequent events for three more months.
+
+```drawing
+# The copy tells the lender when the search ended
+text: A timeline of Year 2. The search for events ran up to the report date, March 5. Nothing between then and June, when the lender gets its copy, was looked at, so the copy is still dated March 5.
+slide: aud/12.9/copy/2
+timeline -5..17 pad=0
+- 0 w=260 March 5 ;; Report date
+- 13 w=260 June ;; The copy
+- span green -5..0 The search
+- span gray 0..13 Nothing here was looked at
+```
+
+<MultipleChoice id="MCQ-AUD-02050">
+
+In July, Year 2, Grizzly Industries, an issuer, asks its auditor for another copy of its report, dated March 8, to give to a lender. The Year 1 statements have not changed, and the auditor knows of no event since March 8. Which of the following should the auditor do?
+
+- Ask management about events since March 8 before providing the report
+  > When nothing has changed and the auditor knows of no later event, it has no duty to ask about events before it reissues the report with its original date.
+- [o] Provide the report with its March 8 date and no new procedures
+  > The original date tells the lender that the auditor has looked at nothing that happened after March 8, so no new work is needed to support it.
+- Dual date the report, with the later date for the copy to the lender
+  > A second date belongs to a matter that was revised in the statements. Nothing in Grizzly's statements was revised.
+- Date the copy in July, when it gives the report to Grizzly
+  > A July date would say that the auditor searched for subsequent events through July, which it did not do.
+
+Under PCAOB standards, an auditor may reissue its report on unchanged statements with the original date. That date tells readers that the auditor has not examined or reviewed anything after it, so the auditor has no responsibility to ask about later events first. The result would differ if the auditor had learned of an event that calls for an adjustment or a disclosure, or if the report were going into a registration statement under the Securities Act of 1933.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02051">
+
+In June, Year 2, Polar Inc., an issuer, issues its Year 1 statements again with a new note, labeled unaudited, on its May sale of a division. The sale needs disclosure only. The auditor's original report was dated March 5. How should the reissued report be dated?
+
+- [o] March 5, the original date
+  > The auditor did no work on a note labeled unaudited, so its work still ends on March 5, and the report keeps that date.
+- March 5, except for the note, dated in June
+  > A second date fits a note that the auditor audited. It would claim work on this note that the auditor did not do.
+- In May, on the date of the sale
+  > A report date shows how far the auditor's work reached. It never comes from the date of an event.
+- In June, when the statements are issued again
+  > A June date for the whole report would say that the auditor searched for events of every kind up to then.
+
+When the auditor learns of an event after the original date that calls for disclosure only, there are two ways to disclose it. The auditor can audit the note and give the report a later date, for the note alone or for the whole report. Or the company can put the event in a separate note labeled as unaudited, and then the report keeps its original date, because the auditor's work has not gone any further. The second way is open only for an event that needs no adjustment of the statements.
 
 </MultipleChoice>
 
@@ -551,22 +727,22 @@ The requirements are in **AS 4101** for issuers and **AU-C 925** for nonissuers 
 
 A **predecessor auditor** whose report on earlier years appears in the filing has a narrower duty. It reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor auditor stating whether the successor's audit revealed anything that might materially affect the earlier statements.
 
-**Example:** Panda Industries' auditor dates its report on the December 31, 20X4 statements March 5, 20X5. Panda then files a registration statement for a stock offering, which becomes effective on May 20, 20X5. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
+**Example:** Panda Industries' auditor dates its report on the December 31, Year 1, statements March 5, Year 2. Panda then files a registration statement for a stock offering, which becomes effective on May 20, Year 2. The auditor's subsequent events procedures now run to May 20: it reads the entire prospectus, reads the latest minutes and interim statements, and obtains written representations from Panda's CEO and CFO near the effective date. If these procedures reveal an event that requires adjustment or disclosure, the auditor responds as described earlier in this chapter.
 
 ```drawing
 # The stock offering takes Panda's auditor from March 5 to May 20
-text: A timeline of 20X5. The usual search runs from December 31, 20X4, to the report date of March 5. Because the statements are in a registration statement under the 1933 Act, the search goes on to the effective date, May 20.
+text: A timeline of Year 2. The usual search runs from December 31, Year 1, to the report date of March 5. Because the statements are in a registration statement under the 1933 Act, the search goes on to the effective date, May 20.
 timeline 0..160 pad=0 down=88
-- 0 w=400 December 31, 20X4 ;; Balance sheet date
-- 64 w=400 March 5, 20X5 ;; Report date
-- 140 w=400 May 20, 20X5 ;; Effective date
+- 0 w=400 December 31, Year 1 ;; Balance sheet date
+- 64 w=400 March 5, Year 2 ;; Report date
+- 140 w=400 May 20, Year 2 ;; Effective date
 - span green 0..64 The usual search
 - span gray 64..140 Added for the 1933 Act filing
 ```
 
 <MultipleChoice id="MCQ-AUD-00824">
 
-A registration statement of Panda Industries under the Securities Act includes its Year 1 financial statements, audited by a predecessor auditor, its Year 2 statements, audited by Honeycomb & Hollow LLP, and both reports. Before it becomes effective, what should the predecessor auditor do?
+A registration statement of Panda Industries under the Securities Act includes its Year 1 financial statements, audited by a predecessor auditor, its Year 2 statements, audited by Honeycomb & Hollow LLP, and both reports. Before it becomes effective, what should the predecessor auditor do under PCAOB standards?
 
 - Take no further action, because its responsibility ended at its report date
   > A Securities Act registration statement speaks as of its effective date, so a predecessor whose report is included has a duty to perform limited procedures before the filing becomes effective.
@@ -598,6 +774,50 @@ Under the Securities Act of 1933, the auditor can be liable for misleading state
 
 </MultipleChoice>
 
+### The Auditor's Consent {/* #the-auditors-consent */}
+
+A company cannot put its auditor's report into a registration statement on its own. The Securities Act of 1933 requires the **written consent** of any accountant who is named as having audited statements used in it, and the company files that consent with the registration statement, usually as Exhibit 23. The same goes for a report that the filing only refers to, such as the one in the company's latest Form 10-K ("incorporated by reference"). Airbnb's consent, for example, identified the report by all three of its dates.
+
+Signing a consent is not a formality. An accountant who has consented to be named can be liable under Section 11 of the act if the audited statements in the filing are materially misleading on the effective date. So before consenting, the auditor completes the procedures described above. AS 4101 also has it read the part of the prospectus that names its experts, to make sure that nothing there suggests it takes more responsibility than it means to. The statements are management's, not the auditor's.
+
+If the auditor finds an event or a fact that calls for an adjustment or a disclosure and the company refuses to make it, the auditor considers **withholding its consent**, probably with advice from its lawyer. Without it, the company cannot use the report in the filing.
+
+A review report on interim information is treated differently. Under SEC rules, it is not part of the registration statement for this purpose, so it needs no consent under the act, and the accountant does not have the same liability for it. When one is used, the accountant instead provides a letter that acknowledges it is aware of the use (Exhibit 15).
+
+<MultipleChoice id="MCQ-AUD-02052">
+
+Kodiak Corp. files a registration statement under the Securities Act of 1933 that includes its auditor's report on the Year 1 statements and the same firm's review report on first-quarter interim statements. What should the firm provide for the use of the audit report and the review report, respectively?
+
+- A written consent; nothing
+  > The first part is right, but the firm also provides a letter for its review report, which acknowledges that it is aware of the use.
+- [o] A written consent; an awareness letter
+  > The act requires the auditor's written consent to the use of its audit report. A review report on interim information needs no consent, so the firm acknowledges its use in a letter.
+- A written consent; a written consent
+  > Under SEC rules, a review report on interim information is not part of the registration statement for this purpose, so it needs no consent.
+- An awareness letter; a written consent
+  > This reverses the two. The audit report is the one that the act protects with a consent, and the one that brings liability under it.
+
+The Securities Act of 1933 requires the written consent of an accountant who is named as having audited statements used in a registration statement, and the company files it with the registration statement. By consenting, the auditor accepts possible liability if the audited statements are materially misleading on the effective date. A review report on interim information is treated differently: it is not part of the registration statement for this purpose, so it needs no consent. The firm provides a letter that acknowledges it is aware of the use.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02053">
+
+Before Ursa Security's registration statement under the Securities Act of 1933 becomes effective, its auditor learns of a lawsuit, filed after the report date, that Ursa's audited statements must disclose. Ursa refuses to add the disclosure. Which of the following should the auditor consider?
+
+- Consenting, because the lawsuit was filed after its report date
+  > For a registration statement, the auditor's responsibility runs to the effective date, so an event after the report date still counts.
+- Consenting, with an emphasis-of-matter paragraph on the lawsuit
+  > An emphasis-of-matter paragraph can only point to something that the statements already disclose. It cannot take the place of a missing disclosure.
+- Limiting its consent to the amounts in the financial statements
+  > The opinion covers the statements as a whole, notes included. A consent cannot be cut down to leave out a disclosure that is missing.
+- [o] Withholding its consent to the use of its report
+  > The audited statements would be misleading without the disclosure. The company cannot use the report in the filing without the auditor's written consent, so the auditor considers refusing it.
+
+A registration statement speaks as of its effective date, so the auditor's responsibility reaches a lawsuit filed after its report date. When an event calls for an adjustment or a disclosure and the company refuses to make it, the auditor considers withholding its consent, probably with advice from its lawyer. The Securities Act of 1933 requires that written consent before the report can be used, and an auditor that gives it can be liable if the audited statements are materially misleading on the effective date.
+
+</MultipleChoice>
+
 ---
 
 ## Summary {/* #summary */}
@@ -613,7 +833,9 @@ Under the Securities Act of 1933, the auditor can be liable for misleading state
 | **After release, management refuses** | Notify management and governance, then act to prevent reliance on the report |
 | **Dual dating** | Extends responsibility only for the specific matter |
 | **Single later date** | Extends responsibility for all matters through the later date |
+| **Reissued report, nothing changed** | Keeps its original date, with no new work |
 | **1933 Act registration statement** | Extend subsequent events procedures to the effective date; read the prospectus and obtain written representations from officers |
+| **Auditor's consent** | Written, and filed with the registration statement; the auditor considers withholding it if a needed adjustment or disclosure is refused |
 
 ---
 

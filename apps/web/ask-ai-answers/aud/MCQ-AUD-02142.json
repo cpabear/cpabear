@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02142",
+  "hash": "ca3a6294d735",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The loan would impair independence. Under the SEC's rules, no one from the firm may act as an employee or officer of an issuer audit client, even for two weeks.\n\n**No, because the loan lasts no more than 30 days.** The number is real, but it comes from the AICPA's guidance on lending staff in an emergency. The SEC has no version of it. Even under the AICPA Code, the person could not do work that the rules on nonattest services prohibit, and running the accounting department is such work.\n\n**No, because the accountant is from another office.** Some of the SEC's rules, such as those on shares, depend on where a person works. This one covers the firm as a whole. An acting controller from a distant office is still someone from Kodiak's auditor.\n\n**No, because the audit committee approved the loan.** The committee has to approve the services that an auditor may provide. It has no power to waive a prohibition, any more than the client's CFO has.\n\n**Yes, because even a temporary role is prohibited.** This is the answer. For those two weeks, the accountant would approve entries, answer for the ledger, and direct Kodiak's staff. The auditor would then be auditing decisions made by its own employee as management.\n\nKodiak's need is real, but it has other ways to meet it, such as a promotion from within or a firm that is not its auditor.",
+      "followups": [
+        "Would the answer change if Kodiak were a nonissuer?",
+        "Could the firm lend someone for a job outside accounting?",
+        "What if the accountant left the firm to take the job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SEC's prohibition on **management functions**. No one from the audit firm may act, even temporarily, as a director, officer, or employee of an audit client, or perform a decision-making, supervisory, or ongoing monitoring function for it.\n\nThe rule belongs to a group that has no way around it. For services such as bookkeeping and valuations, the SEC makes an exception when the audit will not test the results. For management functions it does not, because the threat is of another kind. An auditor who acts as management cannot be independent of management, whatever the audit happens to test.\n\nThe AICPA Code starts from the same principle but leaves a small opening for a nonissuer. It allows a short staff loan in an unexpected emergency if several safeguards are in place, among them that the person does nothing that the Code prohibits.\n\nThe two answers therefore differ for a bookkeeper lent to a private company for two weeks, and agree for an acting controller, who holds a key position and makes management decisions.\n\nKodiak's facts name three things that sound helpful: a short time, a distant office, and an approval. Each one matters somewhere else in the independence rules, and none of them matters here.\n\nSee [When the Audit Would Not Test the Result](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-the-audit-would-not-test-the-result).",
+      "followups": [
+        "What does the AICPA require for a staff loan?",
+        "Can the firm recommend someone for controller?",
+        "Which other prohibited services have no exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02142.mcq-explain-choices": 1,
+    "MCQ-AUD-02142.mcq-concept": 1
+  }
+}

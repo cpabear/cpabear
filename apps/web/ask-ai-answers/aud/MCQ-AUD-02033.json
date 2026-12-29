@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02033",
+  "hash": "27c6c7363b12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor writes to the board of directors rather than directly to the CFO. The finding is about the CFO's own ability, so the people who oversee the CFO should receive it first.\n\n**In writing to the CFO alone, who is responsible for the statements.** A material weakness must reach those charged with governance. Here it would depend on the CFO to pass on a finding that the CFO is not up to the job, which is unlikely to work.\n\n**In writing to the board, but only after the CFO has agreed to the finding.** The auditor may well discuss facts with the CFO during the audit. But the CFO's agreement is not a condition for writing to the board, and waiting for it would give the subject of the finding a veto.\n\n**In writing to the board of directors, rather than directly to the CFO.** This is the answer. A material weakness normally goes to management as well. The exception is a finding that makes it inappropriate to communicate directly with management, because it calls management's integrity or competence into question.\n\n**In a conversation with the board, since it concerns a person's abilities.** The subject is delicate, and the auditor may choose to call the chair of the board before the letter arrives. The call does not replace the letter, though. A material weakness has to be communicated in writing.",
+      "followups": [
+        "What if the CFO also sits on the board?",
+        "What signs show that management cannot oversee the statements?",
+        "What else would make telling management inappropriate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who receives a finding when management is part of the problem.\n\nIn a nonissuer's audit, significant deficiencies and material weaknesses go in writing to two groups: those charged with governance, and management at an appropriate level. Management gets them because it can fix them. That reasoning fails when the finding is **about management itself**.\n\nSo there is an exception. The auditor does not communicate a finding directly to management when that would be inappropriate in the circumstances. It may be inappropriate when the finding calls management's **integrity or competence** into question, for example:\n\n- evidence of fraud by management;\n- evidence that management intentionally did not comply with laws or regulations; or\n- an inability of management to oversee the preparation of adequate financial statements.\n\nA manager who receives such a finding directly might explain it away, delay it, or hide evidence. Those charged with governance oversee management, and they can investigate, hire help, or replace the person.\n\nThe exception changes who is told, but nothing else. The communication is still in writing, and the time limit is the same: preferably by the report release date, and no later than 60 days after it.\n\nCub's CFO cannot oversee the preparation of its statements, which is the third example. The letter goes to the board, and the board decides how to deal with the CFO. See [When Management Is Part of the Problem](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#when-management-is-part-of-the-problem).",
+      "followups": [
+        "What happens when the owner is also the only manager?",
+        "Does the finding affect the auditor's report?",
+        "Can a nonissuer rely on its auditor to write the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02033.mcq-explain-choices": 1,
+    "MCQ-AUD-02033.mcq-concept": 1
+  }
+}

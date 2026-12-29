@@ -1,0 +1,710 @@
+{
+  "chapter": "aud-independence-cases",
+  "cards": [
+    {
+      "question": "aud-independence-cases.five-questions",
+      "hash": "7a4690d29fd8",
+      "answers": [
+        {
+          "id": "aud-independence-cases.five-questions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each question removes some of the facts, so that the last one or two decide the case. The order matters because a later question makes no sense until the earlier ones are settled.\n\n1. **Whose rules?** The AICPA Code always applies. An issuer adds the SEC and the PCAOB, a plan under ERISA adds the Department of Labor, and an audit under Government Auditing Standards adds the GAO.\n2. **Who?** Most rules on money bind only covered members: the audit team, those who can influence it, partners in the lead partner's office, partners and managers with 10 hours or more of other services, and the firm. A spouse and dependents generally count as the person.\n3. **When?** Under the Code, shares and loans count during the engagement. Services, and key positions held by immediate family, also count during the period of the statements. Nearly all of the SEC's rules cover both periods.\n4. **What?** Shares, a loan, a job, a gift, and a service each have their own rule. If none fits, look at the threat itself.\n5. **How much?** An amount matters for an indirect interest, most joint investments, and an overdue bill. It never matters for shares held directly.\n\nThe usual mistake is to begin with the last question. A small number makes a tie look harmless, and a large one makes it look fatal, before anyone has asked whether the person is covered.",
+          "followups": [
+            "Which people does the SEC call covered persons?",
+            "What do I do when no rule fits?",
+            "Can a tie end before it causes a problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.five-questions.card-example.v1",
+          "preset": "card-example",
+          "text": "A tax partner in Seattle owns $900 of shares of Cub Supply, an issuer. Another partner leads Cub's audit from Miami. The Seattle partner gave Cub 25 hours of tax advice this year.\n\n1. **Whose rules?** The AICPA's, the SEC's, and the PCAOB's, because Cub is an issuer.\n2. **Who?** The partner is in the wrong office and not on the team, but 25 hours of advice is over the 10-hour line. Covered.\n3. **When?** The partner owns the shares now, during the engagement.\n4. **What?** Shares, a direct interest.\n5. **How much?** It does not matter.\n\nIndependence is **impaired**.\n\n**Change one fact.** The partner gave Cub no advice at all. The case now ends at the second question, because the partner is not covered. Independence is **not impaired**, and the last three questions never come up. The shares, the amount, and the client are the same as before.",
+          "followups": [
+            "What if the partner's spouse owned the shares?",
+            "What if the partner had given 9 hours of advice?",
+            "Does the partner have to sell or stop advising?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.five-questions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skipping a question can lead a firm wrong in either direction. Follow two decisions made on the same afternoon.\n\nA firm's compliance manager gets two reports. A partner on an issuer's audit team has a spouse with $200 of the client's shares. A tax manager in another city, who does no work for the client, owns $40,000 of them. The compliance manager looks at the amounts.\n\n- **The $200 is waved through.** It was a direct interest of a covered person, so the firm has not been independent since the audit began.\n- **The $40,000 has to be sold in a week.** The tax manager was not covered, and loses money on a sale that no rule asked for.\n- **In spring,** an inspection finds the spouse's shares. The issuer must tell its investors that its audit was not valid, and another firm has to do it again.\n\nTaking the questions in order would have reversed both decisions. \"Who has the tie?\" sorts the two reports at once, and the amount never comes up.\n\nThe same habit helps with a question on paper. Many wrong choices rest on a true fact that answers a later question, such as \"the shares are immaterial\", when the case was already settled by an earlier one.",
+          "followups": [
+            "How do firms find out what their people own?",
+            "Can a firm forbid shares that the rules allow?",
+            "What happens to an audit report if independence was impaired?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.five-questions.card-detail": 1,
+        "aud-independence-cases.five-questions.card-example": 1,
+        "aud-independence-cases.five-questions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.shareholder-joins-the-team",
+      "hash": "ffe75513fcbd",
+      "answers": [
+        {
+          "id": "aud-independence-cases.shareholder-joins-the-team.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The shares do not change, and the person's role does. Before the assignment, a staff member with no part in the audit is outside the rule, even in the lead partner's office, because the category for that office covers only partners. The assignment turns the same person into a covered member.\n\nFrom that point, three easy ideas fail:\n\n- **\"They are only a few shares.\"** The rule on direct interests has no minimum.\n- **\"I will sell them soon.\"** Independence is needed from the first day on the team. A sale in the second week leaves a gap that cannot be repaired.\n- **\"I will give them away.\"** A gift to a spouse or a dependent child changes nothing, since their direct interests count as the person's own. A gift to a brother moves the shares out of the immediate family, but only if it is a real gift with no understanding that they will come back.\n\nThe person can also turn the assignment down and keep the shares. The rule does not say that an auditor may own no shares, only that a covered member may own none of this client's.\n\nAn issuer's auditor faces the same answer under the SEC's rules. This tie is one of the few for which the two sets of rules agree completely.",
+          "followups": [
+            "What if the shares are in the person's retirement account?",
+            "Is there a grace period for inherited shares?",
+            "What if a grown child owns the shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.shareholder-joins-the-team.card-example.v1",
+          "preset": "card-example",
+          "text": "A staff accountant owns 6 shares of Kodiak Corp., worth $180. On Monday, the firm asks them to join the audit of Kodiak, which begins on Thursday.\n\n1. **Are the shares a problem today?** No. The accountant does no work for Kodiak and is not a partner.\n2. **Will they be on Thursday?** Yes. A member of the audit team is covered, and $180 of shares is a direct interest.\n3. **What should the accountant do?** Sell all 6 by Wednesday, and tell the firm that it is done.\n\nIndependence is **preserved**.\n\n**Change one fact.** The accountant forgets and sells on the following Tuesday. For four working days, a covered member owned the client's shares. Independence is **impaired**, although the accountant earned $3 on the sale and had only counted inventory. The firm now has to consider whether it can go on with the audit at all.",
+          "followups": [
+            "What if the accountant sold 5 of the 6 shares?",
+            "Can anything excuse the late sale?",
+            "What if the accountant only answered one question for the team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.shareholder-joins-the-team.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A forgotten holding can undo an audit that was otherwise done well. Follow 10 shares from a birthday.\n\nAn accountant received 10 shares of a company years ago and never thought of them again. The company becomes a client, and the accountant is put on its team. The firm's yearly form asks about investments, and the accountant writes \"none\".\n\n- **For three months,** the team works carefully. The accountant finds a real error in the client's payables, and the client corrects it.\n- **The report** is signed in March.\n- **In June,** a dividend of $4 arrives, and the accountant remembers.\n- **The firm** has to tell the client that it was not independent. The report cannot be relied on.\n- **The client's bank** had renewed a loan because of it. It asks for a new audit within 60 days, and the client pays twice for one year.\n\nNobody was influenced by $4. The rule is strict because readers cannot look into an auditor's mind, and a line at zero is the only one that needs no argument.\n\nThis is why firms check holdings before they make up a team, and why many ask people to connect their brokerage accounts to a system that compares them with the client list.",
+          "followups": [
+            "Can a different firm rely on the first firm's work?",
+            "How would an inspector find such shares?",
+            "Does the firm discipline the accountant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.shareholder-joins-the-team.card-detail": 1,
+        "aud-independence-cases.shareholder-joins-the-team.card-example": 1,
+        "aud-independence-cases.shareholder-joins-the-team.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.diversified-fund-holding",
+      "hash": "0bad102217ef",
+      "answers": [
+        {
+          "id": "aud-independence-cases.diversified-fund-holding.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A fund stands between the investor and the companies that it owns. The investor has a direct interest in the fund and an indirect one in each company. An indirect interest impairs independence only when it is material, and here the rules decide in advance that it is not.\n\nBoth halves of the condition do some work:\n\n- **Diversified** means that the fund spreads its money, so that no one company makes up too much of it. A bad year at the client hardly shows in the price of the fund.\n- **5% or less of the fund** means that the investor is one of many. They have no say in what it buys.\n\nThe two percentages are easy to mix up. If a fund has 7% of its assets in the client, that is the fund's concentration, and it does not break the 5% limit. The limit is about how much of the fund the person owns, and almost everyone with a retirement account owns a tiny part of 1%.\n\nIf either half is missing, the shortcut is gone, and the case has to be worked out. Under the AICPA Code, the person's part of the client is compared with their net worth.\n\nThe shortcut also covers only the fund's investments. If the audit client is the fund itself, a covered member who owns part of it has a direct interest in the client.",
+          "followups": [
+            "How do I tell whether a fund is diversified?",
+            "What if a person owns 6% of a diversified fund?",
+            "Does an exchange-traded fund count as a mutual fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.diversified-fund-holding.card-example.v1",
+          "preset": "card-example",
+          "text": "The lead partner on the audit of Grizzly Inc., an issuer, has $400,000 in a stock index fund. The fund has assets of $8,000,000,000, is diversified, and has 3% of them in Grizzly.\n\n1. **What part of the fund is the partner's?** $400,000 ÷ $8,000,000,000 = 0.005%, far below 5%.\n2. **Is the fund diversified?** Yes.\n3. **What about the 3%?** It is the fund's part in Grizzly, and it is not tested.\n\nIndependence is **not impaired** under either set of rules. The partner's part of Grizzly is $400,000 × 3% = $12,000, but no one has to calculate it.\n\n**Change one fact.** The partner sells the fund and uses $12,000 of the money to buy Grizzly shares. The stake in Grizzly is the same size as before. Now it is direct, chosen, and in the partner's hands, so independence is **impaired**.",
+          "followups": [
+            "What if the partner asked the fund to buy Grizzly?",
+            "What if the partner owned 6% of the fund?",
+            "Would an industry fund give the same answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.diversified-fund-holding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this exception, hardly any accountant could save for retirement, or hardly any firm could audit a large company. The rule also shows where the real danger begins.\n\nSuppose a firm bans every fund that holds a client. Its 2,000 professionals sell their index funds, and each has to look for investments with no client in them.\n\n- **Many choose single shares** or small funds with a few holdings, because those are easy to check against the client list.\n- **When the firm wins a new client,** some of those turn out to be the client's shares, and 14 people have direct interests to sell in a week.\n- **One of them misses the notice.** The person joins the audit still holding $5,000 of the client's shares.\n- **The new client's** first audit is in trouble before it has begun.\n\nThe ban aimed at a harmless tie and made a harmful one more likely. An index fund is about the safest thing that an auditor can own, because no single client matters to it and its owner cannot trade on what they learn.\n\nSo a firm that explains the exception well protects itself better than one that forbids more than the rules do. What people need to remember is the condition: diversified, and no more than 5% of the fund.",
+          "followups": [
+            "Which investments should an auditor avoid?",
+            "How should a firm check a small industry fund?",
+            "What if a fund changes and stops being diversified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.diversified-fund-holding.card-detail": 1,
+        "aud-independence-cases.diversified-fund-holding.card-example": 1,
+        "aud-independence-cases.diversified-fund-holding.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.concentrated-fund",
+      "hash": "45d637620686",
+      "answers": [
+        {
+          "id": "aud-independence-cases.concentrated-fund.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two sets of rules look at the same fund and ask different questions. The AICPA asks how the person holds the client's shares. The SEC asks how much the holding resembles owning them.\n\n**AICPA.** The person cannot tell the fund what to buy, so the interest in the client is indirect. To judge it, multiply the investment by the fund's percentage in the client, and compare the result with the person's net worth. For $50,000 in a fund that is 30% invested in the client, the figure is $15,000.\n\n**SEC.** If a fund is **not diversified** and has **20% or more** of its investments in the client, buying the fund is a way of buying the client. So the SEC treats the whole investment as direct, and stops there. One dollar would be too much.\n\nBoth conditions have to be met for the SEC's rule. A fund that is not diversified but has 12% in the client falls outside it, and the interest is then judged by materiality.\n\nThe percentages move. A fund with 18% in the client can reach 20% because the client's shares went up, with no purchase by anyone. So a covered person at an issuer's auditor should stay clear of such funds, and not only check them once.\n\nFor both rules, the way out is to sell the fund.",
+          "followups": [
+            "What if the person can choose the fund's investments?",
+            "Does the SEC's rule apply to a spouse's fund?",
+            "How is a fund's percentage in the client found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.concentrated-fund.card-example.v1",
+          "preset": "card-example",
+          "text": "An audit manager on the audit of Bruin Foods has $20,000 in a fund with six holdings. It is not diversified, and 24% of it is in Bruin. The manager's net worth is $900,000.\n\n1. **What is the manager's part of Bruin?** $20,000 × 24% = $4,800.\n2. **If Bruin is a private company,** the interest is indirect. $4,800 ÷ $900,000 is about 0.5% of net worth, which is not material. Independence is **not impaired**.\n3. **If Bruin is an issuer,** the fund is not diversified and is over 20%. The holding counts as direct, and independence is **impaired**.\n\n**Change one fact.** The fund has 14% in Bruin, not 24%. It is still not diversified, but it is under the SEC's line. The manager's part is $20,000 × 14% = $2,800, an indirect interest that is not material. Now the firm is independent for the issuer as well.",
+          "followups": [
+            "What if the manager's net worth were $30,000?",
+            "What if the fund rises to 21% during the audit?",
+            "Would leaving the audit team solve the problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.concentrated-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A concentrated fund can hide a stake in the client behind a harmless name. Follow one called a \"growth fund\".\n\nA partner on an issuer's audit team has $100,000 in it. The firm's form asks, \"Do you own shares of any audit client?\" The partner answers no, which is true as far as it goes. The fund holds four companies, and the issuer makes up 40% of it.\n\n- **The partner's stake** in the client is $40,000, more than most people would ever hold in one company.\n- **In the audit,** the client's revenue looks too high. A correction of $6,000,000 would push the share price down, and the partner knows what that would do to the fund.\n- **The partner accepts** management's explanation. Whether the fund played a part, nobody can say, the partner included.\n- **When the revenue is corrected** a year later, investors who bought on the audited numbers lose money, and lawyers discover the fund.\n- **The firm** cannot defend the audit, because under the SEC's rule it was not independent.\n\nA form that asks about funds, and about what is in them, would have caught it. So would a rule of thumb: if the fund's report fits its holdings on half a page, look for the client in it.",
+          "followups": [
+            "How can a firm word its form better?",
+            "Does the partner's knowledge of the holding matter?",
+            "What if the partner had bought the fund long ago?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.concentrated-fund.card-detail": 1,
+        "aud-independence-cases.concentrated-fund.card-example": 1,
+        "aud-independence-cases.concentrated-fund.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.trustee-of-client-shares",
+      "hash": "8fc62c906856",
+      "answers": [
+        {
+          "id": "aud-independence-cases.trustee-of-client-shares.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A trustee looks after property for other people. None of the shares is the trustee's own, yet a trustee who runs the trust acts like an owner. The three tests find the cases in which the trust and the client are too close.\n\n1. **Investment decisions.** If the trustee can decide to buy or sell, they have a duty to do well with the client's shares. That is so even if they decide together with someone else, and even if the holding is small.\n2. **More than 10% of the client.** A trust with a large block of the client's shares has a voice in how the client is run.\n3. **More than 10% of the trust's assets.** The trust depends on how the client does, so the trustee's work will be judged by it.\n\nThe three are alternatives, and any one is enough. A trustee with no say over investments can still fail the second or third test.\n\n**Being named is not serving.** A covered member who is listed in a friend's will as a future trustee or executor has no problem until the role begins.\n\nThe SEC reaches a similar result by a shorter road. A covered person may not be the voting trustee of a trust, or the executor of an estate, that holds the client's securities, unless they have no authority over its investments. It has no 10% tests for this.",
+          "followups": [
+            "What if the trustee is also a beneficiary?",
+            "Does the rule cover a trustee's spouse?",
+            "How can a trustee give up investment decisions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.trustee-of-client-shares.card-example.v1",
+          "preset": "card-example",
+          "text": "A partner on the audit of Honey Entertainment, a private client, is a trustee for a neighbor's children. The trust has assets of $2,000,000, with $150,000 of them in Honey. That is 4% of Honey. A bank makes all of the investment decisions.\n\n1. **Can the partner make the investment decisions?** No. The bank does.\n2. **Does the trust own more than 10% of Honey?** No, 4%.\n3. **Is more than 10% of the trust in Honey?** $150,000 ÷ $2,000,000 = 7.5%. No.\n\nIndependence is **not impaired**.\n\n**Change one fact.** The bank sells some bonds to pay for the children's school, and the trust's other assets shrink. It now has $1,200,000 in all, with the same $150,000 in Honey. That is 12.5%, so the third test fails and independence is **impaired**, without any purchase of Honey's shares. The partner has to follow the percentage, not just check it once.",
+          "followups": [
+            "What if the bank asked the partner for advice?",
+            "Could the bank sell some Honey shares to fix it?",
+            "What if Honey were an issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.trustee-of-client-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A trustee can end up with two duties that pull in opposite directions. Follow a partner who has both.\n\nA partner manages a trust for two young cousins, and $300,000 of it is in shares of an audit client. In February, the audit team discovers that the client will probably lose its largest customer, and has not said so in its statements.\n\n- **As trustee,** the partner ought to sell at once, to protect the cousins.\n- **As auditor,** the partner may not use what the client told them in confidence.\n- **The partner does not sell,** and pushes less hard for the disclosure, telling themselves that the customer may stay.\n- **The statements** go out without a word about it. The client's lender extends its credit.\n- **In May,** the customer leaves. The cousins' shares lose half of their value, and the lender loses its money.\n\nWhatever the partner chose in February, someone would have had a complaint. Selling would have betrayed the client's confidence, and keeping quiet betrayed the readers of the statements.\n\nThe rule removes the choice by not letting one person have both roles. If a bank had made the trust's decisions, the partner could have insisted on the disclosure without thinking of the cousins at all.",
+          "followups": [
+            "Which rule protects a client's confidential information?",
+            "How should the loss of a customer be disclosed?",
+            "What if the partner had resigned as trustee in February?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.trustee-of-client-shares.card-detail": 1,
+        "aud-independence-cases.trustee-of-client-shares.card-example": 1,
+        "aud-independence-cases.trustee-of-client-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.sec-new-client-exception",
+      "hash": "8332d87d2207",
+      "answers": [
+        {
+          "id": "aud-independence-cases.sec-new-client-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For an issuer, the firm must be independent during the engagement and during the period that the statements cover. Taken literally, that would block almost every change of auditors late in the year, since someone at the new firm will have owned the client's shares in the spring, when there was no reason not to.\n\nThe exception solves this with two conditions.\n\n1. **The firm did not audit the year before.** This shows that the client is really new. A firm that audited last year had to stay independent all along.\n2. **Everyone was independent by the start.** The start is the signing of the letter or the first audit procedure, whichever comes first. Planning counts as a procedure. A team that begins planning on May 2 and signs on May 9 has to be clean before May 2.\n\nThe exception covers **financial** ties, such as shares, deposits, and loans. It does not excuse a prohibited service, such as keeping the client's books during the audited year.\n\nUnder the AICPA Code, no exception is needed for shares. Its rule on financial interests applies only during the period of the professional engagement, so shares sold before that were never in question. An issuer's auditor needs both answers, and usually gets them from the same dates.",
+          "followups": [
+            "When does the professional engagement period end?",
+            "What counts as an audit procedure?",
+            "What if the firm audited the client three years ago?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.sec-new-client-exception.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, an issuer, asks a new firm on August 1 to audit its Year 6 statements. Another firm audited Year 5. A partner at the new firm has owned Panda shares since Year 1.\n\n1. **Did the new firm audit Year 5?** No.\n2. **When does the work start?** The team begins planning on August 20 and signs the letter on August 27. The earlier date counts: August 20.\n3. **When does the partner sell?** On August 14.\n\nBoth conditions are met. The partner's seven months of ownership in Year 6 are excused, and the firm is **independent**.\n\n**Change one fact.** The partner sells on August 24. That is before the letter, but four days after planning began. The second condition fails, and the firm is **not independent** for Year 6. Panda has to find yet another auditor, or the firm has to wait for a later year.",
+          "followups": [
+            "What if the partner sold only half by August 14?",
+            "Would the AICPA Code excuse a sale on August 24?",
+            "Who should confirm the dates in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.sec-new-client-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A new client is exciting, and people start working before they check. Follow a firm that began a week too early.\n\nAn issuer dismisses its auditor in September and needs a new one fast. A firm agrees over the phone, and the team studies the client's systems that same afternoon. The next day, a message asks all partners to report any shares of the client. Three do, and they sell within the week.\n\n- **The letter** is signed after the last sale, so everyone feels safe.\n- **In December,** the issuer's audit committee asks when the work began. The time records show three hours of planning on the first afternoon.\n- **Three partners** owned shares on that day. The exception does not apply.\n- **The issuer** has lost three months. No other firm can finish before the deadline for its annual report.\n- **The late report** breaks a promise to its lenders, and the interest rate on $80,000,000 of debt goes up.\n\nThree hours of eager work cost the issuer more than the whole audit fee. Had the message gone out first, the sales would have taken the same few days, and the planning could have started right after.\n\nThat is why many firms open no time code for a new client until its independence check is complete.",
+          "followups": [
+            "What can an issuer do when its report will be late?",
+            "Does a proposal for the audit count as a procedure?",
+            "Must the audit committee hear about the partners' shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.sec-new-client-exception.card-detail": 1,
+        "aud-independence-cases.sec-new-client-exception.card-example": 1,
+        "aud-independence-cases.sec-new-client-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.sec-earlier-loans",
+      "hash": "ca5022549368",
+      "answers": [
+        {
+          "id": "aud-independence-cases.sec-earlier-loans.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loan from an audit client makes the auditor its debtor. New loans are therefore mostly off limits. Earlier ones raise a question of fairness: the borrower did nothing wrong when they signed.\n\nThe two sets of rules are fair to different degrees.\n\n**SEC.** A mortgage may stay only if it is on the borrower's **primary residence** and was obtained before the person became covered. A person cannot easily give up the home they live in, and changing lenders can be slow and expensive. An old loan on a cabin or a boat has to be repaid or moved. (An earlier student loan may stay, too.)\n\n**AICPA.** A home mortgage and other **secured** loans may stay, if\n\n- they date from before the bank was a client, or before the borrower became covered\n- they were made under the bank's normal terms\n- they are kept current, and their terms do not change.\n\nTwo mistakes are easy to make. One is to think that \"mortgage\" is the magic word for the SEC. A mortgage on a vacation home is a mortgage and still fails. The other is to forget that the exceptions end when the loan changes. A refinancing with the same bank is a new loan.\n\nSome new loans are allowed under both sets of rules, such as a car loan secured by the car.",
+          "followups": [
+            "What else may a covered person borrow from a client?",
+            "Does the rule cover a loan to the person's spouse?",
+            "What if the person moves out of the house?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.sec-earlier-loans.card-example.v1",
+          "preset": "card-example",
+          "text": "Glacier Bank, an issuer, becomes an audit client. A senior manager on the new team has two loans from it, both three years old and always paid on time: $310,000 on the apartment where the manager lives, and $90,000 on a small house that the manager rents out.\n\n1. **The apartment.** It is the primary residence, and the loan came before the audit. It may **stay**.\n2. **The rental house.** The loan is just as old and just as safe, but nobody covered lives there. Under the SEC's rule, it must be **repaid or moved** before the manager is covered.\n\nThe manager moves the second loan to another bank before the team starts. The firm is **independent**.\n\n**Change one fact.** Glacier Bank is not an issuer. Under the AICPA Code, the loan on the rental house is an earlier secured loan on normal terms, so it may stay too, as long as the manager keeps paying and the terms stay the same. No move is needed.",
+          "followups": [
+            "What if the manager moves into the rental house?",
+            "What if the bank sells the loan to another lender?",
+            "What if the manager misses a payment on the apartment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.sec-earlier-loans.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who owes the client money can be asked for a favor, or can hope for one. Follow a loan that looked harmless.\n\nA partner on the audit of a bank that is an issuer still has a $200,000 loan from it on a lake house. The partner tells the firm about the mortgage on their home and forgets the other.\n\n- **In October,** the partner's income drops, and two payments on the lake house are late. The bank says nothing and charges no fee.\n- **In January,** the audit reaches the bank's reserve for bad loans. The team thinks that it is $12,000,000 too low.\n- **The partner** settles for $4,000,000. Perhaps the bank's case was good. Perhaps it was hard to press people who had been so patient.\n- **In the autumn,** the bank fails to recover the loans and has to report the loss. Its shares fall by a third.\n- **A lawyer** for the shareholders finds the lake house in the public records.\n\nThe late payments never appeared in the bank's own tests of its loans, because someone had marked them as an exception.\n\nThe rule would have ended this in the first week. The lake house loan belonged at another bank, where two late payments would have been nobody's business but the partner's.",
+          "followups": [
+            "How do auditors test a bank's loan reserve?",
+            "What should a firm ask people about their loans?",
+            "What does the AICPA Code say about late payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.sec-earlier-loans.card-detail": 1,
+        "aud-independence-cases.sec-earlier-loans.card-example": 1,
+        "aud-independence-cases.sec-earlier-loans.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.uninsured-deposit",
+      "hash": "37b9e1b327f6",
+      "answers": [
+        {
+          "id": "aud-independence-cases.uninsured-deposit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A deposit is a loan to the bank. Up to the limit, the government's insurance stands behind it, and the depositor has nothing to lose if the bank fails. Over the limit, the depositor is one of the bank's creditors. If the bank is an audit client, the auditor then has money riding on the outcome.\n\nThe two sets of rules agree on the insured part and differ on the rest.\n\n**AICPA.** The test is personal. Is the uninsured part material to this person's net worth? $30,000 may be nothing to one partner and a year's savings to a new employee. If an individual's uninsured balance becomes material, for example because a house was sold, the person has 30 days to bring it down.\n\n**SEC.** The test is the same for everybody. A covered person's balance may not exceed what is insured. Net worth is not a part of it, so nobody has to disclose it or argue about it.\n\nTo find the insured part, add up the accounts that share one limit. Two accounts of $150,000 are not each fully insured if one limit of $250,000 covers both.\n\n**The firm's own accounts** have a separate test under both sets of rules. They may be over the limit if the chance that the bank will run into financial difficulties is remote.",
+          "followups": [
+            "Why is the test for firms easier?",
+            "Do a couple's joint accounts share one limit?",
+            "Is money in a bank's investment fund a deposit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.uninsured-deposit.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Bank is an audit client. An audit senior on the team keeps $262,000 there, and the insurance covers $250,000. The senior's net worth is $1,500,000.\n\n1. **How much is uninsured?** $262,000 - $250,000 = $12,000.\n2. **If the bank is a private company:** $12,000 ÷ $1,500,000 = 0.8% of net worth, not material. Independence is **not impaired**.\n3. **If the bank is an issuer:** the balance is over the insured amount, so independence is **impaired**. The senior should have moved at least $12,000 before joining the team.\n\n**Change one fact.** The senior's net worth is $270,000, nearly all of it in this account. For the private bank, $12,000 is now more than 4% of everything that the senior owns, and it may be material. If it is, the senior has 30 days to move enough of it. For the issuer, the answer is the same as before.",
+          "followups": [
+            "How is materiality to net worth judged?",
+            "What if interest pushed the balance over the limit?",
+            "What if the senior moved the money after joining?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.uninsured-deposit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a bank is in trouble, its uninsured depositors want to get out before anyone else hears of it. An auditor should not be one of them.\n\nAn audit partner has $600,000 at a bank that is an issuer and an audit client, with $350,000 of it uninsured. In November, the team learns that several large borrowers have stopped paying.\n\n- **If the audit report** warns that the bank may not survive, depositors will take their money out, and the bank will probably close.\n- **The partner's** $350,000 is safe only if the bank stays open, or if the partner moves it first. Moving it would use confidential information.\n- **The partner** agrees with management that the borrowers will recover, and the report says nothing.\n- **In March,** the bank closes. Small businesses that trusted the report lose their payroll money.\n- **The partner** loses most of the $350,000 as well, and the firm has no defense.\n\nEvery choice in November was a bad one, and all of them came from the balance in one account.\n\nWith $250,000 or less in the bank, the partner would have had nothing to protect. The warning could have been written on its merits, and the businesses would have had four months to find another bank.",
+          "followups": [
+            "When must an auditor warn about a company's survival?",
+            "What does deposit insurance pay when a bank fails?",
+            "Is using such information a crime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.uninsured-deposit.card-detail": 1,
+        "aud-independence-cases.uninsured-deposit.card-example": 1,
+        "aud-independence-cases.uninsured-deposit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.investment-shared-with-an-officer",
+      "hash": "5f1177653234",
+      "answers": [
+        {
+          "id": "aud-independence-cases.investment-shared-with-an-officer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two people who own a house together have to get along. They agree on repairs, tenants, and when to sell, and each can make the other's life easier or harder. When one of them runs the client and the other audits it, both sets of rules see a problem, but not at the same point.\n\n**AICPA.** The rule is on **joint closely held investments**. It applies when\n\n- a covered member and the client, one of its officers or directors, or an owner with significant influence\n- control the investment together, and\n- it is **material to the covered member**.\n\nBelow that level, the investment does not impair independence by itself. The friendship behind it may still be a familiarity threat for the firm to evaluate.\n\n**SEC.** The rule is on **business relationships**. A covered person may have no direct one with the client or with people who can affect its decisions, such as the CEO. Nothing is said about size, so a house worth $80,000 fails like an office tower.\n\nAn exception exists for a consumer in the ordinary course of business. A partner may buy what the client sells. Owning something together is not buying.\n\n\"Closely held\" matters under the Code. If the partner and the CEO both own shares of a large public company, they control nothing together, and this rule does not apply.",
+          "followups": [
+            "What if the house is only for the owners' vacations?",
+            "Does the rule cover a partner outside the lead office?",
+            "What if the partner's spouse is the co-owner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.investment-shared-with-an-officer.card-example.v1",
+          "preset": "card-example",
+          "text": "The lead partner on the audit of Ursa Security and Ursa's CEO each own half of a small coffee shop. Each invested $15,000. The partner's net worth is $3,000,000.\n\n1. **Who shares control?** A covered member and an officer of the client.\n2. **If Ursa is a private company:** $15,000 ÷ $3,000,000 = 0.5%, not material to the partner. Independence is **not impaired** by this rule, though the firm looks at how close the two are.\n3. **If Ursa is an issuer:** it is a direct business relationship with the CEO, and independence is **impaired**.\n\n**Change one fact.** The shop does well, and the two open eight more. The partner's half is now worth $1,100,000, more than a third of the partner's net worth. It has become material, so independence is **impaired** for the private client too, though nobody made a new agreement with Ursa. The partner should have sold, or left the audit, before it grew that far.",
+          "followups": [
+            "What if the partner had no say in running the shop?",
+            "What if the CEO sold their half to a stranger?",
+            "Can the partner lend the CEO money for the shop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.investment-shared-with-an-officer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shared investment gives the client's officer something to hold over the auditor. Follow a rental house that needs a new roof.\n\nA partner and an audit client's CEO own the house, and it is most of the partner's savings. In the winter, the roof fails. The repair costs $60,000, and the partner cannot pay half of it.\n\n- **The CEO** offers to pay all of it and to settle later.\n- **In the audit,** the team questions a $700,000 sale recorded on the last day of the year. The goods left the warehouse a week later.\n- **The CEO** calls the partner and mentions the roof, then the sale.\n- **The partner** tells the team that the timing is close enough.\n- **The company's lender** sees a profit where there was a small loss, and lends another $1,000,000. By summer, the company cannot repay it.\n\nThe CEO did not have to threaten anything. An unpaid $30,000 between friends was enough.\n\nIf the partner had sold their half before taking the audit, the roof would have been the CEO's problem alone, and the call about the sale would have had no weight.\n\nMateriality matters in the AICPA's rule for this reason: the more of the auditor's money is in the house, the harder it is to say no to the person who shares it.",
+          "followups": [
+            "When should revenue from a late shipment be recorded?",
+            "Would a written agreement about the roof help?",
+            "Which threats to independence appear in this story?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.investment-shared-with-an-officer.card-detail": 1,
+        "aud-independence-cases.investment-shared-with-an-officer.card-example": 1,
+        "aud-independence-cases.investment-shared-with-an-officer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.lender-with-client-shares",
+      "hash": "add1cb3b4761",
+      "answers": [
+        {
+          "id": "aud-independence-cases.lender-with-client-shares.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A firm that borrows depends a little on its lender. That is no problem when the lender has nothing to do with the client. If the lender is one of the client's powerful owners, it could use the loan to ask for an easier audit. The rule looks for lenders in that position.\n\n**Beneficial owner** means that the shares are the lender's own investment. It gains or loses with them. Banks and brokers hold many shares in their own name for customers, and the records may show them as the largest shareholder of a company in which they have no stake.\n\n**Significant influence** means a real say in how the client is run. A large percentage points to it, and so does the power to choose directors. A bank with 2% of the shares and no seat on the board has a stake and no say.\n\nBoth have to be present. The SEC adds that the firm looks at what it knows through **reasonable inquiry**, so it does not have to investigate every owner behind every fund.\n\nThe AICPA Code and the SEC agree here. They did not always. Until 2019, the SEC drew a line at 10% of the client's shares, whoever they were held for, and caught many lenders who only kept shares for others.\n\nA loan **from the client itself** falls under the general rule on loans, whatever the client's shareholders look like.",
+          "followups": [
+            "What percentage usually means significant influence?",
+            "Does the rule cover a loan to a partner?",
+            "What if the lender owns the client's parent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.lender-with-client-shares.card-example.v1",
+          "preset": "card-example",
+          "text": "An audit firm has a $500,000 line of credit from Glacier Bank, which is not a client. The bank appears in the share records of the firm's client, Polar Inc., with 18%.\n\n1. **Whose shares are they?** The firm asks. Glacier Bank holds them for 4,000 customers, who receive the dividends.\n2. **Is the bank a beneficial owner?** No.\n3. **Does it have significant influence over Polar?** It has no right to use these votes for itself, and no one on Polar's board.\n\nIndependence is **not impaired**.\n\n**Change one fact.** The bank bought the 18% for itself, and one of its executives sits on Polar's board. It is now a beneficial owner with a voice in Polar's decisions. If that amounts to significant influence, the firm's loan **impairs** independence, for a private client and for an issuer. The firm could move its line of credit to another bank before it accepts the audit.",
+          "followups": [
+            "What if the bank voted the customers' shares?",
+            "What if the firm never uses the line of credit?",
+            "How soon must the firm move the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.lender-with-client-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person who lends the auditor money may care more about the client's profit than the client does. Follow a lender with two interests.\n\nAn investment company owns 35% of a business and has two seats on its board. It also lent $2,000,000 to the business's audit firm, for new offices.\n\n- **In the audit,** the team finds that inventory is worth $900,000 less than the books say.\n- **A write-down** would lower the price at which the investment company hopes to sell its 35%.\n- **One of its directors** has lunch with the firm's managing partner and mentions that the loan is up for renewal in April.\n- **The firm** accepts a smaller write-down of $200,000.\n- **The buyer** of the 35% pays too much, and finds the old inventory in the first month.\n\nThe client's own managers may have known nothing of the lunch. The pressure came from above them.\n\nHad the lender held the shares only for its customers, there would have been no sale to protect and no lunch. This is what \"beneficial\" and \"significant influence\" are looking for: a reason to push, and a place to push from.\n\nThe firm could have asked who owned its client before it signed for the loan.",
+          "followups": [
+            "How should inventory be written down?",
+            "Which threat does the director's remark create?",
+            "What could the buyer claim against the audit firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.lender-with-client-shares.card-detail": 1,
+        "aud-independence-cases.lender-with-client-shares.card-example": 1,
+        "aud-independence-cases.lender-with-client-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.key-position-vs-accounting-role",
+      "hash": "ba06ff704048",
+      "answers": [
+        {
+          "id": "aud-independence-cases.key-position-vs-accounting-role.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A brother or sister is a close relative, not immediate family. The auditor is not treated as if they held the sibling's job. Instead, the rules ask how near the job is to the numbers.\n\n**Key position (AICPA).** The person\n\n- has primary responsibility for significant accounting functions that support material parts of the statements\n- has primary responsibility for preparing the statements, or\n- can influence what they say.\n\nThe CFO, the controller, and the head of internal audit are typical.\n\n**Accounting role (SEC).** It takes more than **minimal influence** over the contents of the accounting records, or over people who prepare them. The SEC separately covers jobs with influence over the statements themselves, which it calls financial reporting oversight roles.\n\nThe SEC's line is lower, so one group falls between the two: people who shape a small part of the records without being in charge of anything material. A supervisor of one small ledger is an example. For a private client, the job does not impair independence, and the firm considers the familiarity threat. For an issuer, it probably does.\n\nJobs away from the records are fine under both, however senior. A sister who runs the client's trucks or designs its products does not shape the books.\n\nA key position with a sibling in it cannot be fixed by a second review. The usual way out is to take the relative off the audit team.",
+          "followups": [
+            "What other relatives count as close?",
+            "What if a sibling owns shares of the client?",
+            "Is the head of a sales department in a key position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.key-position-vs-accounting-role.card-example.v1",
+          "preset": "card-example",
+          "text": "An audit senior works on the audit of Honey Entertainment. The senior's sister has a job there.\n\n1. **She is Honey's payroll clerk** and enters hours that others have approved. This is not a key position. It gives her little influence over the records, so the SEC's rule probably does not stop the audit either.\n2. **She is promoted to supervise the payables of two theaters,** whose amounts are small. This is still not a key position. For an issuer, however, she now decides what is recorded, which is more than minimal influence. If Honey is private, independence is **not impaired**. If it is an issuer, it likely **is**.\n\n**Change one fact.** She becomes Honey's controller. That is a key position and an accounting role, so independence is **impaired** whether or not Honey is an issuer. In both cases, the firm could have moved the senior to another client before the promotion took effect.",
+          "followups": [
+            "What if the senior and the sister never speak?",
+            "How soon must the senior leave the team?",
+            "Would the answer change for a partner outside the team?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.key-position-vs-accounting-role.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Few people can report their own sister's mistake with a steady hand. Follow a small one that grew.\n\nAn audit senior's sister supervises receivables for one region of an issuer. The senior tells the firm, \"She is only a supervisor.\" The firm applies the AICPA's test, finds no key position, and leaves the senior on the audit.\n\n- **The sister** has stopped following up old invoices, because she is short of people. About $240,000 will never be collected.\n- **The senior** tests the region and sees the old invoices. They call the sister, who promises that the customers are about to pay, and write \"discussed with client\".\n- **The reviewer** reads the note and moves on.\n- **The next year,** the amount has reached $900,000, and the issuer has to report the loss.\n- **The SEC's staff** asks who tested the region, and learns that the auditor and the supervisor were siblings.\n\nTwo things went wrong. The firm used the private company's test for an issuer. And nobody asked whether the senior should at least stay away from that region.\n\nMoving one person to another client would have cost the firm a few hours. The new senior would have asked for evidence that the customers were paying, and there was none.",
+          "followups": [
+            "How should auditors test old receivables?",
+            "Which safeguards work for a private client?",
+            "Should the senior have told the reviewer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.key-position-vs-accounting-role.card-detail": 1,
+        "aud-independence-cases.key-position-vs-accounting-role.card-example": 1,
+        "aud-independence-cases.key-position-vs-accounting-role.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.client-employee-joins-the-firm",
+      "hash": "e30bc0dd8f55",
+      "answers": [
+        {
+          "id": "aud-independence-cases.client-employee-joins-the-firm.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Audit firms like to hire people who have worked in a company's accounting department. When that company is an audit client, two separate things have to be cleared up.\n\n**The past work.** The person made entries, approved payments, or ran controls. If they audit a period that contains that work, they check themselves. So they stay off **any period that includes the job**, even by one day. The period is the one that the statements cover, not the date of the hire. Someone who left on February 3, Year 5, is kept off the Year 5 audit and may join the Year 6 audit.\n\n**\"Influence\" is wider than \"work on\".** The person may not advise the team about that period, review its work, or supervise the partner in charge.\n\n**The ties.** Shares, a loan, or a balance in the client's retirement plan can last for years after the job has ended. Before the person becomes a covered member, these generally have to go.\n\nThe firm may hire at any time. The rule limits what the person does, not whether they can come, and the rest of the firm's clients are open to them from the first day.\n\nPeople who move the other way, from the audit team to an issuer client's financial reporting, face a different rule: a one-year cooling-off period.",
+          "followups": [
+            "What if the person was only a summer intern there?",
+            "May the person keep the client's health insurance?",
+            "Does the rule cover the person's old colleagues?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.client-employee-joins-the-firm.card-example.v1",
+          "preset": "card-example",
+          "text": "Until April 30, Year 7, a person worked in the treasury department of Cub Supply. On June 1, Year 7, Cub's audit firm hires them. They have $6,000 of Cub shares.\n\n1. **Which periods include the job?** All years through Year 7.\n2. **May they join the Year 7 audit?** No. Four months of it are their own time at Cub.\n3. **May they join the Year 8 audit?** Yes, if the ties are gone.\n4. **What about the shares?** They must be sold before the person joins the Year 8 team.\n\nThe firm puts them on other clients until then, and it stays **independent**.\n\n**Change one fact.** In January, Year 8, while the Year 7 audit is under way, the team asks them to \"take a quick look\" at Cub's bank loans at the end of Year 7. They helped to negotiate those loans. That is influence on the audit of a closed period, and independence is **impaired**, even if it took an hour.",
+          "followups": [
+            "Can the team ask them where a document is filed?",
+            "What if they had left on December 31, Year 6?",
+            "What if they return to Cub after a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.client-employee-joins-the-firm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who check their own work see what they meant to do. Follow an entry that crossed from one desk to the other.\n\nA company's assistant controller recorded a five-year software contract as an expense of one year, by mistake. The amount was $480,000. In September, they joined the company's audit firm, and in January, short of staff, the firm put them on the audit.\n\n- **They tested** expenses, came to the contract, and recognized it. They remembered having looked at it closely, and marked it as correct.\n- **Profit** for the year was too low by most of the $480,000.\n- **The owner,** disappointed by the result, sold the company in April at a price based on it.\n- **The buyer's accountants** found the mistake in a week. The buyer kept the difference.\n\nNobody lied. The assistant controller was simply the one person at the firm who could not see the entry with fresh eyes.\n\nAny other member of the staff would have asked why a five-year contract was used up in one. The former employee would have been useful too, a year later, when their knowledge of the company's systems could help and none of their own entries was left to find.",
+          "followups": [
+            "How should a prepaid contract be recorded?",
+            "What claim does the owner have against the firm?",
+            "How do firms keep track of such restrictions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.client-employee-joins-the-firm.card-detail": 1,
+        "aud-independence-cases.client-employee-joins-the-firm.card-example": 1,
+        "aud-independence-cases.client-employee-joins-the-firm.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.honorary-director",
+      "hash": "a1a1b1ce80b8",
+      "answers": [
+        {
+          "id": "aud-independence-cases.honorary-director.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A director is one of the people who govern the client, so no partner or professional employee of the firm may be one at an attest client. Pay, the number of meetings, and the person's place in the firm make no difference. The honorary position is a way for a charity to use a respected name without giving its owner any power.\n\nEach condition closes one door.\n\n1. **Clearly honorary.** The charity and the person both understand that this is a title. An \"honorary\" director who chairs a committee is a director.\n2. **No vote and no part in the work.** The person may not vote, and may not take part in the decisions of the board or of management. A single vote, even on a small matter, ends the exception.\n3. **Named as honorary.** Readers of the letterhead see a list of names. If one of them belongs to the auditor, the word \"honorary\" tells them that this person is not in charge.\n\nThe exception is for **not-for-profits**. A company that is run for profit has no use for honorary directors of this kind, and for an issuer the SEC bars any partner or professional employee from the board.\n\nHelping as an ordinary volunteer is a different matter. Someone from the firm may serve soup or give money to a charity that the firm audits, without a title.",
+          "followups": [
+            "Can the honorary director speak at a board meeting?",
+            "What about serving on a fundraising committee?",
+            "Does the rule cover the firm's office staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.honorary-director.card-example.v1",
+          "preset": "card-example",
+          "text": "A firm audits Panda House, a not-for-profit home for older people. It asks a tax partner to become an honorary director.\n\n1. **Is it clearly honorary?** The invitation says so, and gives no duties.\n2. **Will the partner vote or take part in decisions?** No. The partner will come to the summer party.\n3. **How will the name appear?** On the letterhead, under \"Honorary directors\".\n\nAll three conditions are met, and independence is **not impaired**.\n\n**Change one fact.** In the autumn, two directors are ill, and the board needs one more person to make a decision about a new wing. The partner comes in, listens, and votes. The title on the letterhead is the same, but the partner has acted as a director. Independence is **impaired**. The home could have waited until a director recovered, or elected a new one.",
+          "followups": [
+            "What if the partner had only listened?",
+            "What if the letterhead left out \"honorary\"?",
+            "Can the partner be treasurer without a vote?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.honorary-director.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charities depend on trust, and an auditor on the board can cost them that. Follow a kind offer.\n\nA small shelter for animals cannot find a treasurer. A manager at its audit firm loves the place and takes the seat, with a vote and without pay. \"It is only two meetings a year,\" the manager says.\n\n- **At the second meeting,** the board uses $70,000 that a donor gave for a new clinic to pay ordinary bills. The manager votes yes.\n- **The audit team** sees the transfer. The minutes show who approved it, and the team decides that the board must have had the donor's agreement. It did not.\n- **The statements** report the clinic money as still there.\n- **The donor** asks for a report on the clinic, learns the truth, and wants the $70,000 back.\n- **A foundation** that was about to give $200,000 hears that the auditor sat on the board, and withdraws.\n\nThe manager wanted to help, and the shelter lost more than a treasurer's work was worth.\n\nAs an honorary director, the manager could have lent their name to the clinic's campaign. The vote would have been taken by others, and the audit team would have had no colleague to trust when it asked to see the donor's agreement.",
+          "followups": [
+            "How are gifts with a purpose reported?",
+            "Where else could the shelter find a treasurer?",
+            "What should the auditors say about the $70,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.honorary-director.card-detail": 1,
+        "aud-independence-cases.honorary-director.card-example": 1,
+        "aud-independence-cases.honorary-director.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.unpaid-fee-test-dates",
+      "hash": "369d74a42ece",
+      "answers": [
+        {
+          "id": "aud-independence-cases.unpaid-fee-test-dates.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An unpaid bill turns the auditor into a creditor. If the amount is large and the wait is long, the bill starts to look like a loan to the client, and the auditor may hope for results that let the client pay. Both sets of rules look for that point, on different days.\n\n**AICPA: the date of the report.** Count from when the service was **provided**, not from when it was billed. If the unpaid fee is significant and the work was done more than one year before the report, the threat needs safeguards, such as payment in part or a schedule for paying. A younger bill can also be a threat if it is large enough, but the one-year test has not failed.\n\n**SEC's staff: the start of the audit.** Fees for earlier work should generally be paid before the new audit begins. The staff usually accepts a commitment to pay before the report is issued, or installments with reasonable assurance that the current audit's fee will be paid before the next audit starts.\n\nSo the same bill can pass one test and fail the other. A fee that is four months old when the audit begins, and ten months old at the report, is inside the AICPA's year. For an issuer, it should already have been settled.\n\nThe kind of work does not matter. Tax, audit, and consulting fees all count.",
+          "followups": [
+            "What makes a fee significant?",
+            "Does the test cover a fee that is in dispute?",
+            "Can the client pay on the day of the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.unpaid-fee-test-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Foods owes its audit firm $85,000 for a tax study finished on March 31, Year 3. The amount is significant. The audit of Year 3 begins on November 1, Year 3, and the report is planned for March 10, Year 4.\n\n1. **If Bruin is private:** on March 10, Year 4, the work will be just over 11 months old. The one-year line is not crossed, but the firm still judges the threat.\n2. **If Bruin is an issuer:** the staff looks on November 1. The fee is unpaid, so Bruin should pay it, or commit to pay before the report is issued.\n\n**Change one fact.** The audit takes longer than planned, and the report slips to April 20, Year 4. The tax study is now more than a year old. For the private client, a significant fee has crossed the line because of a delay. Without safeguards, independence is **impaired**. Bruin could pay a large part of it before April 20.",
+          "followups": [
+            "What if Bruin signed a payment plan in February?",
+            "Does the bill's date matter if it was sent late?",
+            "What if Bruin paid only the oldest part?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.unpaid-fee-test-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client that cannot pay its auditor is often a client in trouble, and the auditor is the one who should say so. Follow a bill that got in the way.\n\nA private company owes its audit firm $150,000 for last year's audit, which ended 14 months before this year's report. The firm decides to be patient.\n\n- **In the audit,** the team sees that the company has lost money for three years and may not be able to go on.\n- **A report that says so** would probably lead the bank to call its loan. The company would close, and the firm would not see its $150,000.\n- **The firm's partner** suggests \"giving them one more year\", and the report contains no warning.\n- **A supplier** reads it and ships $400,000 of goods on credit.\n- **Five months later,** the company closes. The supplier gets almost nothing. Neither does the firm.\n\nThe partner may have believed in the company. But a creditor who hopes to be paid is a poor judge of whether a debtor will survive.\n\nA rule with a date forces the question early. If the bill had been paid, or covered by a schedule that the company could keep, the firm would have been free to write the warning. If the company could do neither, that was evidence in itself.",
+          "followups": [
+            "What does an auditor report when survival is in doubt?",
+            "Can the firm refuse to start until it is paid?",
+            "What could the supplier claim against the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.unpaid-fee-test-dates.card-detail": 1,
+        "aud-independence-cases.unpaid-fee-test-dates.card-example": 1,
+        "aud-independence-cases.unpaid-fee-test-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-independence-cases.end-of-a-lawsuit",
+      "hash": "0dc17ecf9770",
+      "answers": [
+        {
+          "id": "aud-independence-cases.end-of-a-lawsuit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A suit over the audit makes the two sides opponents. Management becomes careful about what it tells the auditor, and the auditor starts to think about its defense. The impairment lasts as long as that state does, which is why the rule has two parts.\n\n**A final resolution.** The dispute is closed: the parties settle, the client drops the claim for good, or a court's judgment is final. An offer that is still on the table, or a judgment under appeal, is not final.\n\n**No further effect on the relationship.** This is a judgment about people. Are they speaking openly again? Does the settlement leave something open, such as large payments over several years? If the old quarrel still shapes how they deal with each other, the firm waits.\n\nWhat does **not** end it:\n\n- a new lead partner, because the suit is against the firm\n- the passing of time while the suit goes on\n- an insurer that agrees to pay, because the claim is still open\n- a friendly remark from the client's new CEO\n\nThe rule works in the other direction too. It applies whether the client sued the firm over the audit, or the firm sued the client's present management for fraud or deceit.\n\nEven then, the firm may audit only a period for which it can be independent. An audit needs independence from start to finish, so one that the suit interrupted cannot simply be picked up again.",
+          "followups": [
+            "When did the impairment begin?",
+            "What if the suit was about something other than the audit?",
+            "Does the SEC have its own rule on lawsuits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.end-of-a-lawsuit.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp., a private company, sued its audit firm in March, Year 2, and claimed that the Year 1 audit had missed a theft. Kodiak now wants the firm back.\n\n1. **September, Year 2.** The two sides agree on an amount but have signed nothing. No final resolution. Independence is still **impaired**.\n2. **November, Year 2.** They sign a settlement, the firm's insurer pays, and the court closes the case. The dispute is resolved.\n3. **January, Year 3.** Kodiak has a new controller. The firm meets management, finds that it answers questions freely, and records why the dispute no longer matters.\n\nThe firm may now accept a new audit.\n\n**Change one fact.** The settlement lets Kodiak reopen the claim if more of the theft is found within two years. Both sides still have a reason to be careful with each other. The matter is not over, and independence stays **impaired** until that right ends or Kodiak gives it up.",
+          "followups": [
+            "What if the firm had won in court?",
+            "Who audited Kodiak while the suit was open?",
+            "May the firm do tax work during the suit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-independence-cases.end-of-a-lawsuit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm that comes back too early audits people who are still afraid of what they say. Follow an audit that was resumed in the middle of a dispute.\n\nA company sued its auditor over a missed error of $500,000. A year later, the case is still open, but a new partner takes over and both sides agree to \"leave the past to the lawyers\".\n\n- **In the audit,** the team asks about a drop in cash. The CFO hesitates, calls the lawyer, and answers that there is \"nothing to report\".\n- **The CFO** knows of a second error of $300,000, and fears that admitting it would weaken the company's case.\n- **The team** notices the hesitation, and does not write it down, because its notes might be used in court.\n- **The statements** go out with the second error in them.\n- **The company's bank** relies on them, and learns about both errors at the trial.\n\nBoth sides behaved as people do in a lawsuit. That is the reason for the rule: an audit needs answers that nobody has cleared with a lawyer first.\n\nIf the firm had waited for a settlement, the CFO would have had no case to protect. The second error would probably have come out at the first meeting, and the bank would have read about it in the notes.",
+          "followups": [
+            "What if management refuses to answer the auditor?",
+            "Can the company find another auditor during the suit?",
+            "Which threat to independence does a lawsuit create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-independence-cases.end-of-a-lawsuit.card-detail": 1,
+        "aud-independence-cases.end-of-a-lawsuit.card-example": 1,
+        "aud-independence-cases.end-of-a-lawsuit.card-matters": 1
+      }
+    }
+  ]
+}

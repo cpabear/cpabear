@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02140",
+  "hash": "5c201aa58edf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Interviewing the candidates for controller is allowed for both clients. The firm says how competent each person is, and the client, which found them, makes the choice.\n\n**Print their payroll checks for them to sign.** For Panda, an unsigned check is only a prepared document, so the AICPA Code allows it. For Kodiak, the work is part of keeping the client's accounting records, which the SEC lists as a prohibited service.\n\n**Search for a new chief financial officer.** This is allowed for neither. A CFO holds a key position under the AICPA Code, and the SEC bars an issuer's auditor from searching for executives. In both cases, the firm would help decide who prepares the statements that it audits.\n\n**Set up a vendor's accounting software.** For Panda, the firm may install and configure a finished product with Panda's choices. For Kodiak, helping to put in place a system that produces the financial statements is on the prohibited list, whoever wrote the software.\n\n**Interview their candidates for controller.** This is the answer. Under the SEC's rules, the firm may do this if the client asks and the job is in financial accounting, administration, or control. The AICPA Code allows it for any job under the general requirements.\n\nThe clients' approval and oversight apply to all four choices, so they cannot be what separates them. They are needed for the interviews, and they do not rescue the other three at an issuer.",
+      "followups": [
+        "May the firm recommend one of the candidates?",
+        "Could the firm print checks for an issuer's subsidiary?",
+        "What may an auditor do for an issuer's payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the two sets of rules overlap. A service is available for every kind of audit client only if it passes both the AICPA Code and the SEC's rules, so it helps to know the short list of those that do.\n\n| Service | Private client | Issuer |\n|---|---|---|\n| Preparing the income tax return | Allowed | Allowed |\n| Interviewing the client's candidates | Allowed | Allowed |\n| Printing payroll checks | Allowed | Prohibited |\n| Setting up a vendor's accounting software | Allowed | Prohibited |\n| Searching for a CFO | Impairs | Prohibited |\n\nThe services that pass both have something in common. They neither produce numbers that the audit will test nor put the firm in management's place. Interviewing gives the client information about people whom it is already considering. A search, by contrast, lets the firm decide who gets considered.\n\nThe middle rows show the usual difference. The AICPA Code accepts work that feeds the statements if the client directs it. The SEC does not accept it, because the auditor would still be testing its own work.\n\nNo service runs the other way. Since an issuer's auditor also has to meet the AICPA Code, the issuer can never be allowed something that a private client is not.\n\nSee [The Same Service for a Private and a Public Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-same-service-for-a-private-and-a-public-client).",
+      "followups": [
+        "Does the audit committee have to preapprove the interviews?",
+        "Why are tax returns allowed when bookkeeping is not?",
+        "What else may an auditor do in an issuer's hiring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02140.mcq-explain-choices": 1,
+    "MCQ-AUD-02140.mcq-concept": 1
+  }
+}

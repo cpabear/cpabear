@@ -146,6 +146,53 @@
       }
     },
     {
+      "question": "aud-sampling-for-substantive-tests.items-to-test-in-full",
+      "hash": "a1ceae9cc423",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.items-to-test-in-full.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A sample always leaves some items unseen, so it always leaves a chance that the unseen ones are different. That chance is sampling risk. For most items the auditor can live with it. For a few it cannot, and those are taken out of the population and examined one by one.\n\n**Large items.** If an item could be misstated by as much as tolerable misstatement all by itself, missing it could mean missing a material misstatement. PCAOB standards tell the auditor to examine every item like this. The usual first step is to compare the largest balances with tolerable misstatement.\n\n**High-risk items.** AU-C 530 says that the auditor might first examine the items it considers high risk and then sample the rest. Here the amount can be small. What matters is that something makes a misstatement more likely: the customer is owned by a director, or the balance has been unpaid for a year.\n\nTwo things follow:\n\n- The recorded amount of these items comes out before the auditor sizes the sample, because only the rest is being sampled.\n- The items are not a sample. They were chosen for being different, so their misstatements are counted as found and never projected to the others.\n\nA group of small items is not \"large\" because its total is large. The test is applied to one item at a time.",
+          "followups": [
+            "Does taking items out make the sample smaller?",
+            "How does PPS sampling treat very large items?",
+            "Can the auditor test only the large items and stop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.items-to-test-in-full.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has receivables of $1,400,000, and tolerable misstatement is $70,000. The auditor goes through the list before it samples:\n\n| Balance | Amount | Decision |\n|---|--:|---|\n| A distributor | $210,000 | In full: it could be off by more than $70,000 alone |\n| A retail chain | $90,000 | In full: same reason |\n| A company owned by Panda's chair | $8,000 | In full: related party, so high risk |\n| The other 500 customers | $1,092,000 | Sample: none owes more than $12,000 |\n\nThe auditor examines three balances, $308,000 in all, and sizes its sample on the $1,092,000 that is left. If the distributor's balance turns out to be $5,000 too high, the $5,000 is counted as it is. It says nothing about the 500 others.\n\n**Change one fact.** Suppose that tolerable misstatement is $250,000 instead. No balance could reach that by itself, so size no longer picks out the distributor or the chain, and both can go into the population to be sampled. The $8,000 balance is still examined, because its risk has not changed.",
+          "followups": [
+            "How would the auditor test the chair's company's balance?",
+            "How large would the sample of the $1,092,000 be?",
+            "What other balances might be high risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.items-to-test-in-full.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice decides whether the auditor sees the items that can do the most damage, or leaves them to luck.\n\nSuppose Grizzly Inc. has 600 receivables, and one of them, for $400,000, is with a new customer. Tolerable misstatement is $100,000. The auditor puts all 600 in one population and picks 60 at random. The large balance has a 1 in 10 chance of being picked, so 9 times out of 10 the auditor never looks at it.\n\nIt is not picked. The 60 balances tested are clean, and the auditor accepts receivables. After the report is issued, it comes out that the new customer does not exist. The balance sheet was overstated by four times what the auditor could tolerate, and lenders relied on it. No projection would have shown this, because nothing in the sample hinted at it.\n\nTaking that one balance out and confirming it would have cost an hour.\n\nThe opposite error does harm too. An auditor who examines only the largest balances, finds them clean, and stops has no evidence about the hundreds that are left. Both halves are needed: every item that is too large or too risky to leave out, and a sample of the rest.",
+          "followups": [
+            "Would PPS sampling have picked the $400,000 balance?",
+            "How does an auditor check that a customer exists?",
+            "When may the auditor leave the rest untested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.items-to-test-in-full.card-detail": 1,
+        "aud-sampling-for-substantive-tests.items-to-test-in-full.card-example": 1,
+        "aud-sampling-for-substantive-tests.items-to-test-in-full.card-matters": 1
+      }
+    },
+    {
       "question": "aud-sampling-for-substantive-tests.pps-sampling-unit",
       "hash": "53704f0bf981",
       "answers": [
@@ -335,6 +382,100 @@
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-steps": 3,
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-matters": 3,
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-substantive-tests.size-in-proportion",
+      "hash": "2378db17e9c5",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.size-in-proportion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A PPS sample with no misstatement expected has a short formula: recorded balance × reliability factor ÷ tolerable misstatement. One amount is on top and the other is below, so they pull in opposite directions with the same strength.\n\n- **Tolerable misstatement is below the line.** Cutting it in half means that the auditor must be able to catch a problem half as large. The same balance now holds twice as many amounts of that size, so the sample doubles.\n- **The balance is above the line.** Cutting it in half while the tolerable amount stays the same leaves half as many dollars in which that problem can hide, so the sample halves.\n- **Both together cancel.** The tolerable amount is the same share of the balance as before.\n\nSo read the two amounts as one ratio. A tolerable amount of 5% of the balance gives the same sample for a balance of $1 million as for one of $50 million, at the same confidence level.\n\nThe proportion is exact only when no misstatement is expected. An expected amount, times the expansion factor, is first taken out of tolerable misstatement. Halving the tolerable amount then leaves less than half of the room, so the sample more than doubles.\n\nThe number of accounts is not in the formula. If twice as many customers owe the same total, the sample does not change.",
+          "followups": [
+            "What does the reliability factor depend on?",
+            "How does the sampling interval change in each case?",
+            "Is a test of controls sized in the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.size-in-proportion.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has inventory of $1,800,000. Tolerable misstatement is $90,000, no misstatement is expected, and the reliability factor is 3.00 (95% confidence).\n\n| Case | Computation | Sample |\n|---|---|--:|\n| Start | $1,800,000 × 3.00 ÷ $90,000 | 60 |\n| Tolerable misstatement halved | $1,800,000 × 3.00 ÷ $45,000 | 120 |\n| Balance halved | $900,000 × 3.00 ÷ $90,000 | 30 |\n| Both halved | $900,000 × 3.00 ÷ $45,000 | 60 |\n\nThe last row has half the dollars and half the tolerable amount, and it takes as much work as the first. In both, the tolerable amount is 5% of the balance.\n\n**Change one fact.** Suppose that $10,000 of misstatement is expected, with an expansion factor of 1.6. The first case becomes $5,400,000 ÷ ($90,000 - $16,000), or 73 items. With tolerable misstatement halved, it is $5,400,000 ÷ ($45,000 - $16,000), or 187 items. That is about 2.6 times as many, not twice, because the $16,000 takes up a larger part of the smaller amount.",
+          "followups": [
+            "Why are sample sizes rounded up?",
+            "What would these samples be at 90% confidence?",
+            "Why is the expected misstatement multiplied by 1.6?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.size-in-proportion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who knows that the two amounts work as a ratio can see at a glance whether last year's sample size still fits. One who does not may copy it.\n\nSay Bear Co.'s receivables were $2,000,000 last year, with tolerable misstatement of $100,000 and no misstatement expected. At 95% confidence, the sample was 60 items. This year Bear bought a competitor, and receivables are $6,000,000. The auditor sets tolerable misstatement at $120,000 and tests 60 items again, \"the same as last year.\"\n\nThe right size is $6,000,000 × 3.00 ÷ $120,000 = 150. With 60 items, each one stands for $100,000 of receivables, and even a sample with no misstatement at all leaves an upper limit of 3.00 × $100,000 = $300,000. That is two and a half times what the auditor can tolerate.\n\nSo a clean result proves too little. If the auditor accepts the balance anyway, receivables could be overstated by $200,000 with nothing in the file to suggest it, and a reviewer or inspector would find the gap in minutes. Noticing that the balance tripled while the tolerable amount rose by only a fifth would have shown the problem at the planning stage.",
+          "followups": [
+            "What is the upper limit when no misstatement is found?",
+            "How could the auditor fix this after testing 60 items?",
+            "What else can make last year's sample size wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.size-in-proportion.card-detail": 1,
+        "aud-sampling-for-substantive-tests.size-in-proportion.card-example": 1,
+        "aud-sampling-for-substantive-tests.size-in-proportion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-substantive-tests.expected-misstatement-growth",
+      "hash": "8ef601dd2c79",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.expected-misstatement-growth.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Tolerable misstatement is the most error that the auditor can accept in the balance, whether it is found or not. If some error is expected, part of that amount is spoken for before the test begins. In the PPS formula, the expected amount times the expansion factor comes out of tolerable misstatement, and the rest is what the formula divides by.\n\nDividing by a number that keeps shrinking is what makes the growth speed up. With a tolerable amount of $100,000 and an expansion factor of 1.6 (95% confidence):\n\n- Expecting $10,000 leaves $84,000, and the sample is 1.2 times as large as with none expected.\n- Expecting $30,000 leaves $52,000, and it is 1.9 times as large.\n- Expecting $50,000 leaves $20,000, and it is 5 times as large.\n\nAt $62,500 nothing is left, because $62,500 × 1.6 = $100,000. The formula has no answer from there on. That is a message, not a glitch: if the auditor expects errors that near the limit, no sample can show with 95% confidence that the total stays under it.\n\nSo AU-C 530 points to a larger sample, or to examining every item, when a great deal of misstatement is expected. In practice, the auditor may also ask management to find and correct the errors first and then test the corrected balance.",
+          "followups": [
+            "Where does the auditor's expectation come from?",
+            "Is the expansion factor smaller at lower confidence?",
+            "Does a test of controls behave the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.expected-misstatement-growth.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment has receivables of $1,200,000. Tolerable misstatement is $60,000, the reliability factor is 3.00, and the expansion factor is 1.6.\n\n| Expected | Set aside (× 1.6) | Left to divide by | Sample |\n|--:|--:|--:|--:|\n| $0 | $0 | $60,000 | 60 |\n| $7,500 | $12,000 | $48,000 | 75 |\n| $15,000 | $24,000 | $36,000 | 100 |\n| $30,000 | $48,000 | $12,000 | 300 |\n\nThe first $7,500 of expected misstatement adds 15 items. The next $7,500 adds 25. The last $15,000 adds 200, because so little room is left by then. Before it tests 300 balances, the auditor should ask why it expects so much error, and whether Honey can correct its records first.\n\n**Change one fact.** Suppose that $30,000 is still expected, but tolerable misstatement is $120,000. Then $72,000 is left, and the sample is $3,600,000 ÷ $72,000 = 50 items. The same expected amount matters far less when the auditor can tolerate twice as much.",
+          "followups": [
+            "What if Honey corrects the errors before the test?",
+            "Why does the formula multiply by 1.6?",
+            "How would the auditor evaluate the 300 items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.expected-misstatement-growth.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The pull is strong enough that a wishful expectation at planning can sink the whole test.\n\nTake Sloth Bear Co., with receivables of $2,000,000 and tolerable misstatement of $90,000. Last year's errors came to about $50,000, and nothing has been done about their cause. At 95% confidence, that expectation calls for $6,000,000 ÷ ($90,000 - $80,000) = 600 items. The auditor doesn't like the number, writes down $10,000 as the expected misstatement, and tests 82 balances.\n\nThe errors turn up as they did last year. With 82 items, sampling risk alone takes about $73,000 of the $90,000, so there is room for only about $17,000 of projected misstatement. The projection is well over that, and the test fails. The auditor has paid for 82 confirmations and has no support for the balance, a week before the deadline.\n\nWorse is the auditor who explains the result away and accepts receivables. Investors then get a balance sheet that nobody had good reason to believe.\n\nA sample size of 600 was useful information. It said that sampling was the wrong tool here, and that the errors had to be found and corrected first.",
+          "followups": [
+            "What can the auditor do after a failed sample?",
+            "How is the $73,000 worked out?",
+            "Must the auditor document how it set expected misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.expected-misstatement-growth.card-detail": 1,
+        "aud-sampling-for-substantive-tests.expected-misstatement-growth.card-example": 1,
+        "aud-sampling-for-substantive-tests.expected-misstatement-growth.card-matters": 1
       }
     },
     {
@@ -1010,6 +1151,53 @@
       }
     },
     {
+      "question": "aud-sampling-for-substantive-tests.projecting-each-stratum",
+      "hash": "5a800d947d72",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.projecting-each-stratum.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Splitting a population into groups, or strata, puts similar items together. The price of a more precise estimate is some care when the results are put back together: each group has to be worked out on its own.\n\n**A group tested in full.** All 10 large items were examined, so the $5,000 is the group's whole misstatement. There are no untested items for it to stand for.\n\n**A sampled group.** The items tested stand for the rest of their own group. Each of the 40 medium items stands for 5 of the 200, and each of the 50 small items for 40 of the 2,000. That is why $100 found among the small items counts for as much as $800 found among the medium ones: both project to $4,000.\n\nThe method here is the average misstatement per item, also called the difference method. With recorded amounts for each group, the auditor could use the ratio method instead: misstatement per dollar tested, times the group's dollars. The rule about keeping groups apart is the same.\n\nThe projection of a sampled group already contains the misstatement that was found in it, so nothing is added for that. The $13,000 is what the auditor compares with tolerable misstatement and carries to its summary of misstatements, less anything that the client corrects.",
+          "followups": [
+            "How does the auditor decide on the groups?",
+            "When would the ratio method be better here?",
+            "What happens when the client corrects the $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.projecting-each-stratum.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Look for a group tested in full.** The large group has 10 items, and 10 were tested. Its misstatement is $5,000, as found.\n2. **Average the medium group's sample.** $800 ÷ 40 items = $20 per item.\n3. **Project it to the medium group.** $20 × 200 = $4,000.\n4. **Average the small group's sample.** $100 ÷ 50 items = $2 per item.\n5. **Project it to the small group.** $2 × 2,000 = $4,000.\n6. **Add the three groups.** $5,000 + $4,000 + $4,000 = **$13,000**.\n\nThe easy mistake is to pool everything. The total found is $5,900 in 100 items, or $59 an item, and $59 × 2,210 items = $130,390, ten times too much. That treats 2,000 small items as if they carried the errors of the 10 large ones.\n\nThe other slip is in steps 3 and 5: multiply by all the items in the group, not only by the untested ones, and then don't add the $800 and $100 again.",
+          "followups": [
+            "How would the ratio method change these steps?",
+            "What if one large item had not been tested?",
+            "Is $13,000 the most that the misstatement could be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.projecting-each-stratum.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The way the groups are added up can decide whether a balance is accepted.\n\nSuppose Polar Inc.'s auditor tests all 20 of its largest invoices and finds $50,000 of overstatements. A random sample of 80 of the 4,000 small invoices has $160. The correct estimate is $50,000 + ($160 ÷ 80 × 4,000) = $58,000. Tolerable misstatement is $60,000, so the projection is only just under the limit, and the auditor should be worried.\n\nNow suppose that the auditor projects nothing, because $160 seems trivial. It reports $50,160, which looks like a comfortable gap. The balance is accepted. The small invoices, where the same pricing slip repeats thousands of times, stay wrong, and the company goes on overcharging its customers.\n\nOr it goes the other way. The auditor pools the two groups and projects about $2 million of error. It then has to spend days on a problem that isn't there, and it argues with the client over a number that no one can defend.\n\nKeeping the groups apart gives a figure that both sides can check: what was found where everything was seen, and an honest estimate where it was not.",
+          "followups": [
+            "What should the auditor do with $58,000 against $60,000?",
+            "Can a small error rate be a sign of fraud?",
+            "How would sampling risk be measured here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.projecting-each-stratum.card-detail": 1,
+        "aud-sampling-for-substantive-tests.projecting-each-stratum.card-steps": 1,
+        "aud-sampling-for-substantive-tests.projecting-each-stratum.card-matters": 1
+      }
+    },
+    {
       "question": "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full",
       "hash": "061f397a72d7",
       "answers": [
@@ -1151,6 +1339,194 @@
         "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-example": 2,
         "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-matters": 3,
         "aud-sampling-for-substantive-tests.isolated-looking-misstatement.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-substantive-tests.nonstatistical-sample-steps",
+      "hash": "81dccee4deed",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.nonstatistical-sample-steps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A nonstatistical sample uses judgment in place of formulas from probability, but it goes through the same stages as a statistical one. Each step protects the next.\n\n1. **Test some items in full.** Items that could be misstated by tolerable misstatement on their own, and those with high risk, are too important to leave to chance.\n2. **Size the sample.** The AICPA's guide divides the amount that is left by tolerable misstatement and multiplies by an assurance factor, from 1.0 (low risk) to 3.0 (maximum risk). The result should be about what a statistical sample would need.\n3. **Divide it.** Groups of similar size are easier to describe with a few items. The auditor often gives each group a share of the sample that matches its dollars.\n4. **Pick the items.** Random and systematic selection work, and so does haphazard selection, as long as the auditor doesn't favor or avoid any kind of item. Every item needs a chance.\n5. **Project.** Each group's misstatement is projected to that group alone, and the misstatements in the items tested in full are added as found.\n\nWhat is missing at the end is a computed allowance for sampling risk. The auditor weighs that risk with judgment, by comparing the projection with tolerable misstatement and with the misstatement it expected.",
+          "followups": [
+            "What makes a selection haphazard and not careless?",
+            "When is a statistical sample the better choice?",
+            "Which factors raise the assurance factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.nonstatistical-sample-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Outfitters, a nonissuer, has receivables of $900,000. Tolerable misstatement is $40,000.\n\n1. **In full:** two balances over $40,000, $180,000 in all. No errors.\n2. **Size:** $720,000 is left. With an assurance factor of 2.0, the sample is $720,000 ÷ $40,000 × 2.0 = 36.\n3. **Divide:** mid-sized balances hold $540,000 (75%) and small ones $180,000 (25%), so 27 and 9 items.\n4. **Pick:** at random within each group.\n5. **Project:**\n\n| Group | Tested | Found | Projected |\n|---|--:|--:|--:|\n| Mid-sized | $90,000 | $900 | 1% × $540,000 = $5,400 |\n| Small | $2,000 | $40 | 2% × $180,000 = $3,600 |\n\nThe total is $9,000. That is far below $40,000. If the auditor expected about that much, the sample supports the balance.\n\n**Change one fact.** If both risks were at the maximum, the factor would be 3.0 and the sample 54: about 40 mid-sized balances and 14 small ones.",
+          "followups": [
+            "What if the auditor had expected only $1,000?",
+            "What does an assurance factor of 2.0 mean?",
+            "Why is there no upper limit in this example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.nonstatistical-sample-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A nonstatistical sample is allowed, but it is only as good as its weakest step, and a skipped step is easy to hide behind the word \"judgment.\"\n\nSuppose Cub Entertainment's auditor needs evidence about 800 receivables. It picks 25 because that is what the budget covers. It takes them from the first pages of the list, and it passes over two customers whose addresses are missing. It finds $600 of errors and writes \"immaterial\" beside them.\n\nEvery step has gone wrong. The size has no link to risk or to tolerable misstatement. Customers late in the list had no chance of being picked. The two hardest customers, the ones most likely not to exist, were left out on purpose. And the $600 was never projected.\n\nIf the two missing addresses belong to invented customers, the auditor had them in its hands and let them go. Cub's owners go on paying a sales manager bonuses on sales that never happened, and a bank renews a loan against receivables that no one will pay.\n\nWith the five steps on paper, a reviewer could have seen each gap in a minute. That is their use: they turn judgment into something that another person can check.",
+          "followups": [
+            "How should the auditor handle the missing addresses?",
+            "What must be documented about a sample?",
+            "How would the $600 be projected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.nonstatistical-sample-steps.card-detail": 1,
+        "aud-sampling-for-substantive-tests.nonstatistical-sample-steps.card-example": 1,
+        "aud-sampling-for-substantive-tests.nonstatistical-sample-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-substantive-tests.sampled-balances-below-average",
+      "hash": "99c5f90d2569",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.sampled-balances-below-average.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both methods stretch the misstatement found in a sample to cover its group. They differ in what they measure the sample by.\n\n- **Ratio** goes by dollars: misstatement found ÷ dollars tested × the group's dollars.\n- **Difference** goes by items: misstatement found ÷ items tested × the group's number of items.\n\nIf the sampled balances have the same average as the group, the two shares are equal and so are the projections. By chance, though, a sample may pick mostly small balances. It then covers a normal share of the items but a smaller share of the dollars.\n\nWhich method is right depends on the misstatements. If they grow with the balance, as with a wrong discount rate, small balances carry small errors. The average error per item in the sample is too low for the group, and the difference method passes that on. The ratio method does not, because the errors and the dollars are both small, so the rate is still right.\n\nIf every error is about the same, such as a $15 fee left off each invoice, the size of the balance says nothing, and the difference method is the better one.\n\nWhen the sampled balances are larger than average, everything turns around: for errors that grow with size, the difference method comes out too high.",
+          "followups": [
+            "How can the auditor see whether errors grow with size?",
+            "Would sorting the balances into groups reduce the gap?",
+            "What does mean-per-unit do in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.sampled-balances-below-average.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has 400 small receivables that total $400,000, an average of $1,000. The auditor tests 40 of them. They total $32,000, an average of only $800, and hold $640 of overstatements. Each error is about 2% of its balance, from an outdated price list.\n\n- **Ratio:** $640 ÷ $32,000 = 2%, and 2% × $400,000 = **$8,000**\n- **Difference:** $640 ÷ 40 = $16, and $16 × 400 = **$6,400**\n\nIf prices are 2% too high throughout, the true figure is $8,000. The difference method is $1,600 short, because it gives the average balance the error of an $800 one.\n\n**Change one fact.** Suppose that the 40 balances average $1,250 instead, $50,000 in all, with $1,000 of overstatements. The ratio is still 2%, or $8,000. The difference method now gives $25 × 400 = $10,000, which is too high. The ratio projection stayed the same whichever balances the sample happened to pick.",
+          "followups": [
+            "What if every error were exactly $16?",
+            "What should the auditor compare the $8,000 with?",
+            "Which method needs the client's recorded amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.sampled-balances-below-average.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong method can turn a balance that should worry the auditor into one that looks fine.\n\nPicture Grizzly Inc., whose 1,500 small receivables total $1,800,000, an average of $1,200. Tolerable misstatement is $50,000. The auditor tests 50 balances that happen to average $800, $40,000 in all, and finds $1,400 of overstatements. Every one comes from the same cause: a volume discount of 3.5% that was not given.\n\nThe auditor uses the average per balance: $1,400 ÷ 50 = $28, times 1,500, or $42,000. That is under the limit, and the auditor accepts receivables.\n\nBut the errors are a percentage of each balance. The rate is $1,400 ÷ $40,000 = 3.5%, and 3.5% × $1,800,000 = $63,000, which is over the limit. The balance should not have been accepted without correction. As it is, Grizzly reports income that it will have to give back in credits next year, and lenders judge it on this year's figure.\n\nThe clue was in the file: the sample averaged $800 and the population $1,200. It takes a moment to compare the two averages before choosing a method, and to look at what the errors have in common.",
+          "followups": [
+            "What should the auditor ask Grizzly to do?",
+            "Does the reason for an error affect how it is projected?",
+            "What if the sample's average matches the population's?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.sampled-balances-below-average.card-detail": 1,
+        "aud-sampling-for-substantive-tests.sampled-balances-below-average.card-example": 1,
+        "aud-sampling-for-substantive-tests.sampled-balances-below-average.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-substantive-tests.projection-above-expected",
+      "hash": "c39143e73e2c",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.projection-above-expected.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A projection is one estimate from one sample. The true misstatement could be higher, and that possibility is sampling risk. A statistical method puts a number on it and adds it to the projection. A nonstatistical sample has no such number, so the auditor needs another way to tell whether the risk is too high.\n\nThe expected misstatement gives one. When the auditor set the sample size, it assumed a certain amount of error, and the less it assumed, the fewer items it took. If the projection comes in above that, the sample was built for a cleaner population than the one it met. It is too small for the job, so the risk that the true amount is over the tolerable one is higher than the auditor planned.\n\nAU-C 530 says that the auditor **may** conclude that the sampling risk is unacceptable. It is a warning, not an automatic failure. The size of the overrun and the gap to tolerable misstatement both count.\n\nWhat the auditor can do next:\n\n- test more items\n- perform other procedures on the same assertion\n- ask management to look into the misstatements and correct them\n\nIt also asks whether it judged the risk of material misstatement too low. In a nonstatistical test of controls, the same comparison is made with rates.",
+          "followups": [
+            "How does a statistical sample avoid this judgment?",
+            "What if the projection is below the expected amount?",
+            "Should the auditor's risk assessment change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.projection-above-expected.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Bear Co.'s auditor plans a nonstatistical sample of inventory. Tolerable misstatement is $75,000, and the auditor expects $10,000 of misstatement. Consider three results:\n\n| Projection | Against $75,000 | Against $10,000 | Conclusion |\n|--:|---|---|---|\n| $8,000 | Far below | Below | Supports the balance |\n| $32,000 | Below | More than three times | Sampling risk may be unacceptable: get more evidence |\n| $81,000 | Above | Far above | Does not support the balance |\n\nThe middle row is the one that is easy to get wrong. It is less than half of the limit, but the auditor planned its sample for less than a third of that amount.\n\n**Change one fact.** Suppose that the auditor had expected $35,000 at the start and had taken a larger sample for that reason. The same $32,000 is then no surprise. It is below the expected amount and well below $75,000, so the sample can support the balance. The $32,000 still goes on the auditor's list of misstatements, less whatever the client corrects.",
+          "followups": [
+            "Why did expecting more make the sample larger?",
+            "What further evidence could the auditor get?",
+            "What happens if the client corrects what was found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.projection-above-expected.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Looking only at the tolerable amount makes a surprising result feel like a pass.\n\nSuppose Polar Inc.'s auditor expects $4,000 of misstatement in receivables, sets the tolerable amount at $70,000, and tests 30 balances. The projection is $45,000. The auditor notes that $45,000 is less than $70,000 and closes the file.\n\nThe 30 balances were enough only if receivables were nearly clean. They turned out to hold more than eleven times the error expected, and with so few items the estimate could easily be far off. The true overstatement might be $45,000. It might also be $90,000, and nothing in the file rules that out.\n\nIf it is $90,000, Polar's report is wrong by more than the auditor meant to allow. A buyer who sets a price from those receivables pays for money that will never arrive, and it is the auditor who has to explain why a warning in its own working papers led to nothing.\n\nThe surprise is also information about Polar. An auditor who had stopped to ask why its expectation was so far off might have found the cause, such as a new billing system, and seen that other accounts were touched by it.",
+          "followups": [
+            "How many more items would the auditor need?",
+            "What other accounts could a billing problem touch?",
+            "Would a PPS sample have caught this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.projection-above-expected.card-detail": 1,
+        "aud-sampling-for-substantive-tests.projection-above-expected.card-example": 1,
+        "aud-sampling-for-substantive-tests.projection-above-expected.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-substantive-tests.unsupported-balance-in-sample",
+      "hash": "a0d9ffc64cb8",
+      "answers": [
+        {
+          "id": "aud-sampling-for-substantive-tests.unsupported-balance-in-sample.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The sample was picked to stand for the whole population, so every item in it has to end up in one of two places: right or wrong. A balance with no evidence behind it cannot be called right. AU-C 530 therefore treats it as a misstatement in a test of details, and as a deviation in a test of controls.\n\nThe auditor does not jump to that. If a confirmation is not answered, it first looks for other evidence: a payment after year-end, a shipping document, a delivery receipt that the customer signed. Only when it cannot get any does the item count as misstated.\n\nThree shortcuts are not allowed:\n\n- **Leaving the item out.** The $600 stays in the sample, and so does its place in the $40,000 tested.\n- **Swapping it for another.** A replacement is only for an item that the test doesn't apply to, such as a check that was properly voided.\n- **Counting it as found, without projecting.** It is part of the sample, so it stands for other balances like it.\n\nThe effect is large because each dollar tested here stands for $800,000 ÷ $40,000 = 20. Without the $600, the projection would be $8,000. With it, the figure is $20,000. That is a strong reason to look hard for other evidence before giving up.",
+          "followups": [
+            "What evidence can replace a confirmation?",
+            "What if only part of the $600 is supported?",
+            "How does this rule work in a test of controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.unsupported-balance-in-sample.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Classify the unsupported balance.** There is no evidence for the $600, so all of it counts as a misstatement.\n2. **Add up the misstatement in the sample.** $400 + $600 = $1,000.\n3. **Divide by the dollars tested.** $1,000 ÷ $40,000 = 2.5%. The $600 balance is already part of the $40,000, so the bottom number doesn't change.\n4. **Multiply by the population.** 2.5% × $800,000 = **$20,000**.\n\nYou can check it with the share tested. The sample is $40,000 of $800,000, or 1 dollar in 20, so the answer must be 20 times the $1,000 found.\n\nThe easy mistake is to leave the $600 out, because no one has shown that it is wrong. That gives $400 ÷ $40,000 = 1%, or $8,000, less than half of the right figure. Another slip is to project the $400 and then add the $600 on top, which gives $8,600. An item in the sample is projected with the sample.",
+          "followups": [
+            "What would the difference method give here?",
+            "What if the $600 balance had been tested in full?",
+            "Is the $20,000 compared with tolerable misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-substantive-tests.unsupported-balance-in-sample.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The balances that no one can support are the ones most likely to be false, so the way they are handled can decide whether a fraud is found.\n\nSuppose Panda Industries has $2,000,000 of receivables, and tolerable misstatement is $80,000. The auditor samples $50,000 and finds no errors, except that one customer, who owes $3,000, does not answer, and no payment or shipping record turns up. A junior auditor picks another customer in its place, gets a clean reply, and reports a projection of zero.\n\nUnder the rule, the $3,000 is a misstatement. The rate is $3,000 ÷ $50,000 = 6%, and the projection is $120,000, well over the limit. The balance cannot be accepted, and the auditor has to find out what is behind it.\n\nIf a clerk has invented a few dozen customers, that one silent balance was the only sign of it in the sample. Swapping it threw the sign away. The auditor signs, the clerk goes on, and the loss shows up a year later as bad debts that no one can explain.\n\nThe rule feels harsh toward a customer who may only be slow to answer. But it makes the auditor look for evidence in place of assuming the best.",
+          "followups": [
+            "What would the auditor do after projecting $120,000?",
+            "When is replacing a sampled item allowed?",
+            "Should the auditor treat this as a possible fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-substantive-tests.unsupported-balance-in-sample.card-detail": 1,
+        "aud-sampling-for-substantive-tests.unsupported-balance-in-sample.card-steps": 1,
+        "aud-sampling-for-substantive-tests.unsupported-balance-in-sample.card-matters": 1
       }
     }
   ]

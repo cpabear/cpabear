@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01977",
+  "hash": "6bdb106a9c56",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01977.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is depositing all of each day's receipts and paying for purchases another way. The cash never sits where someone can spend it first, so neither the sales nor the supplies can drop out of the records.\n\n**Restrictively endorsing each customer check as soon as it arrives.** An endorsement \"for deposit only\" makes a stolen check hard to cash. It is a real control over cash receipts, which makes it tempting. But the cashier here spends currency from counter sales, and nobody can endorse a $20 bill.\n\n**Reconciling the bank account each month, by someone who does not handle cash.** The books show only what was deposited, and so does the bank. The two agree, and the missing sales are in neither. A reconciliation is also a detective control: it finds a difference after the fact, and the question asks what would prevent the problem.\n\n**Depositing all of each day's receipts and paying for purchases another way.** This is the answer. An intact deposit lets the bank's record confirm the day's sales. Paying by check or company card gives each purchase a record of its own, with a vendor, a date, and an amount that somebody can approve.\n\n**Mailing monthly statements to customers, sent by someone outside receivables.** Statements work for customers who buy on account, because an unpaid invoice stays open until the payment is credited. A customer who paid cash at the counter owes nothing and receives no statement, so nobody would call.\n\nAn honest cashier and a thief leave the same trail here: a deposit that is too small and no record of why. That is the reason to forbid the practice altogether.",
+      "followups": [
+        "How would someone notice that the deposit was too small?",
+        "How should a company pay for small purchases instead?",
+        "Which assertion fails when a cash sale goes unrecorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01977.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why receipts are deposited intact, meaning every dollar of them.\n\nThe bank is outside the company, so its record is hard for an employee to change. If the whole of each day's receipts goes to the bank, the deposit becomes independent evidence of what came in. Anyone can compare it with the register's total or the list of checks, and the two should be equal.\n\nSpending some of the cash first breaks that evidence. The deposit is now smaller than the receipts, and the explanation rests on the cashier's word. If the cashier records only the deposit, two things are left out of the books: the sale that brought the cash in and the purchase that used it. Both are errors of completeness. Net income may be close to right, because revenue and expense are both too low, but the records no longer show what happened, and a theft would look exactly the same.\n\nSo the control has two halves. All receipts are deposited, usually every day. And purchases are paid by check, by card, or from a petty cash fund that is set up and replenished by check, so that each one leaves its own record.\n\nAt Bear Co., supplies are bought out of counter sales, so an intact deposit goes straight to the cause. See [What Each Cash Control Stops](/textbook/aud/internal-control/controls-in-business-processes#what-each-cash-control-stops).",
+      "followups": [
+        "How does a petty cash fund work?",
+        "Why should receipts be deposited every day?",
+        "What misstatement results if the purchase alone is recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01977.mcq-explain-choices": 1,
+    "MCQ-AUD-01977.mcq-concept": 1
+  }
+}

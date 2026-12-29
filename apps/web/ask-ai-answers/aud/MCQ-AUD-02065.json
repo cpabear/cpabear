@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02065",
+  "hash": "8e2e74b453f6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The difference is $450,000: Polar carries the investment at $3,650,000, and its share of Sloth's equity is only $3,200,000. If the amount is material, the group auditor needs evidence on what explains it.\n\n**$0.** An unmodified report on Sloth would support Sloth's own balance sheet. The $3,650,000 is a number in **Polar's** books, and Sloth's auditor has never looked at it. So the audit settles the $8,000,000 and leaves the comparison open.\n\n**$180,000.** This applies 40% twice: $450,000 × 40% = $180,000. The 40% has done its work once it turns Sloth's equity into Polar's share. The difference that is left is all Polar's.\n\n**$450,000.** This is the answer. $8,000,000 × 40% = $3,200,000, and $3,650,000 - $3,200,000 = $450,000.\n\n**$4,350,000.** This is $8,000,000 - $3,650,000, all of Sloth's equity against 40% of it. The two amounts do not measure the same thing. The owners of the other 60% have a claim on most of that equity.\n\nA difference is not a misstatement by itself. Polar may have paid more than its share of book value, because Sloth owns assets worth more than their cost or because of goodwill. It may also have forgotten to record a loss or a dividend. The evidence has to show which it is, and whether the framework allows it.",
+      "followups": [
+        "What evidence would support the $450,000?",
+        "How does the equity method change the carrying amount each year?",
+        "What if the difference were immaterial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a group auditor uses an investee's audited statements as evidence for an equity method investment.\n\nThe group does not control such an investee, so the group auditor may have no right to test its records. Its audited statements are often the best evidence available. If the group auditor intends to use them, it has three things to do:\n\n1. **Obtain and read** the statements and the auditor's report, and decide whether they are satisfactory for the purpose.\n2. Consider the **period-ends**. If they differ and that could be material, determine whether management has dealt with it.\n3. Obtain evidence on any material **difference** between the carrying amount and the group's share of the investee's equity, and on whether the framework allows it.\n\nThe third step is needed because the audited statements stop at the investee's door. They support its equity. They do not explain what the investor paid, which assets were worth more than their book value on that date, or whether the investor has kept up with its share of income and dividends.\n\nHere the dates match, so attention goes to the amounts. Polar's share of Sloth's equity is $3,200,000, and the investment stands at $3,650,000. The $450,000 may be sound, but someone has to look at the purchase agreement and at what Polar has recorded since then. See [An Investee With Its Own Auditor](/textbook/aud/audit-evidence-and-procedures/group-audits#an-investee-with-its-own-auditor).",
+      "followups": [
+        "What if Sloth's auditor had issued a qualified opinion?",
+        "Could the group auditor make reference to Sloth's auditor?",
+        "What other evidence is there if the statements are not enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02065.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the investee's audited equity.** Sloth's balance sheet shows $8,000,000.\n2. **Find the investor's share.** Polar owns 40%: $8,000,000 × 40% = $3,200,000.\n3. **Take the carrying amount.** Polar's books show $3,650,000.\n4. **Compare the two.** $3,650,000 - $3,200,000 = **$450,000** more than the share of equity.\n5. **Decide what it means.** If $450,000 is material, the group auditor obtains evidence on what caused it and on whether the framework allows it. A price above book value would be a good explanation, and a loss that was never recorded would not.\n\nThe slip to avoid is comparing the wrong pair. The investment has to be set against 40% of Sloth's equity. Against all of it, the gap would be $4,350,000, which means nothing. And once the 40% has been applied, do not apply it to the difference again.",
+      "followups": [
+        "What would a negative difference suggest?",
+        "Where would the price paid in excess of book value show up?",
+        "Does the auditor check this every year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02065.mcq-explain-choices": 1,
+    "MCQ-AUD-02065.mcq-concept": 1,
+    "MCQ-AUD-02065.mcq-steps": 1
+  }
+}

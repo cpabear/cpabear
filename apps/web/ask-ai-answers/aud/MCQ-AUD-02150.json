@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02150",
+  "hash": "04f52b34e068",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm can stay independent if the partner has no authority over the estate's investments. The SEC's rule on executors is about control, and this fact takes the control away.\n\n**The estate's Polar shares are worth only $900.** An executor who can decide whether to sell $900 of shares has the same kind of power as one with $900,000. The rule sets no minimum.\n\n**The partner inherits nothing from the aunt's estate.** This removes any personal gain. But an executor has a duty to protect the estate for others, and that duty is a stake in how Polar's shares do.\n\n**The estate will be closed before the audit report is issued.** The end of the estate is not the start of the engagement. While the audit goes on, a member of the team would be managing Polar shares.\n\n**The partner has no authority over the estate's investments.** This is the answer. Perhaps the will gives that power to a bank, or another executor has it alone. The partner can still pay the aunt's bills and divide her belongings.\n\nThe rule covers this partner because of a place on the audit team. A partner in a distant office with no connection to Polar would not be a covered person, and could serve as executor with full powers.",
+      "followups": [
+        "How does the AICPA Code treat an executor?",
+        "What if two executors must agree on every sale?",
+        "Could the partner sell the estate's Polar shares at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a tie without any money of one's own. Under the SEC's rules, a covered person may not serve as the **voting trustee** of a trust, or as the **executor** of an estate, that holds the audit client's securities. There is one way out: the person has **no authority** to make investment decisions for the trust or estate.\n\nAn executor steps into the place of the person who died. If the estate owns shares, the executor may have to decide whether to hold them, sell them, or vote them. In effect, the executor acts as the owner for a time. The rule treats that role much like owning the shares, which is why the amount does not matter.\n\nThe AICPA Code looks at the same role with more tests. It asks whether the covered member can make the investment decisions, and also whether the estate owns more than 10% of the client or has more than 10% of its assets there.\n\nUnder both, the power to decide is the center of the matter. The facts that feel relevant to a family, such as who inherits and how much, are not a part of either rule.\n\nFor the partner on Polar's team, someone else would have to control the aunt's investments. See [The Partner Who Is a Trustee](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-partner-who-is-a-trustee).",
+      "followups": [
+        "What is a voting trustee?",
+        "What if the partner stops working on Polar's audit?",
+        "Does being named in a will already count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02150.mcq-explain-choices": 1,
+    "MCQ-AUD-02150.mcq-concept": 1
+  }
+}

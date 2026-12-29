@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02048",
+  "hash": "f9bebd4bb2b2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to discuss the flood with management and decide whether it needs a note. The auditor did not have to look for the flood, but it has heard of it before releasing the report, and a known fact that might change the report must be dealt with.\n\n**Discuss it with management and decide whether it needs a note.** This is the answer. The auditor asks what happened and how large the loss is. If the flood is material, Bear describes it in a note, with an estimate of its effect or a statement that none can be made. The auditor then does its work on that note and can give it a later date of its own.\n\n**Have Bear write down the plant in its December 31, Year 1, statements.** The plant was standing at December 31. The flood began a new condition in March, so it is a nonrecognized subsequent event. It is disclosed if material, and no year-end amount changes.\n\n**Nothing, because dual dating limits its responsibility to the loan.** This mixes up searching and knowing. A dual date tells readers that the auditor did not search for other events after March 2. It does not let the auditor release a report on statements that it knows may be missing a disclosure.\n\n**Redate the whole report, because only one matter can have a later date.** Nothing limits a report to one later date. Each later date is tied to its own matter, so the loan and the flood can each have one. Redating the whole report is allowed, but it means searching for events of every kind up to the new date.\n\nIf Bear refused to add a note that was needed, the auditor would modify its opinion before releasing the report.",
+      "followups": [
+        "What should a note about the flood include?",
+        "What if the auditor had heard after the release?",
+        "How would the report be worded with both later dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The report date ends the auditor's duty to search, but not its duty to act on what it learns.\n\nBetween the report date and the release date, the auditor performs no procedures to find new events. If a fact comes to its attention anyway, and might have changed the report had it been known, the auditor discusses it with management, decides whether the statements need revision, and asks how management will handle it. At this stage, the fact may be about year-end or about something new.\n\nDual dating does not change this. It is a way to date the report when the statements are revised. The original date still covers everything but the revised matter, so the auditor's added procedures stay limited to that matter. The limit is on the work that the auditor has to do. It is no reason to leave out something that it already knows.\n\nWhat the statements need depends on when the condition arose. A condition that existed at the balance sheet date is adjusted. One that arose afterward is disclosed if it is material.\n\nFor Bear Co., the flood came on March 11, after year-end and after the March 2 report date, and the auditor heard of it before the release. So the auditor must act, and the question is a disclosure, not an adjustment. After the release, the duty would be narrower: only facts that existed at the report date would count. See [Two Events, and What Each Date Covers](/textbook/aud/completing-the-audit-and-reporting/subsequent-events#two-events-and-what-each-date-covers).",
+      "followups": [
+        "Which facts matter after the report is released?",
+        "What if management refuses to disclose the flood?",
+        "How does the auditor choose between two dates and one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02048.mcq-explain-choices": 1,
+    "MCQ-AUD-02048.mcq-concept": 1
+  }
+}

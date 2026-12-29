@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02113",
+  "hash": "5ee04d8c7ed5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The consulting manager's shares impair independence. Fourteen hours of advice to Bruin make the manager a covered member, and a covered member may not own even one share.\n\n**A Boston staff accountant who works only for other clients.** Boston is the lead partner's office, but the category for that office is made up of partners. A staff accountant becomes covered by joining the audit team, not by sitting near it.\n\n**A Dallas consulting manager who advised Bruin for 14 hours this year.** This is the answer. The rule on other services has nothing to do with the office. It covers any partner or manager who gives the client 10 hours or more in the year, since that person knows the client's people and has work to protect there.\n\n**A Dallas audit partner who has never worked for Bruin.** An audit partner sounds closer to an audit than a consulting manager does. But this one is in another office, is not on the team, and has no say over it.\n\n**A Dallas tax manager who advised Bruin on its taxes for 6 hours this year.** The kind of work counts, but there is not enough of it. If the tax manager gave Bruin 4 more hours this year, the shares would have to be sold first.\n\nAll four people own the same two shares, so the holding cannot be what decides the case. Only the person can.",
+      "followups": [
+        "Do the hours include time spent on the audit?",
+        "What if the staff accountant is promoted to partner?",
+        "Would the SEC's rules give the same answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who counts as a **covered member** under the AICPA Code. Most of the rules on shares and loans bind only these people:\n\n- the audit team\n- anyone in a position to influence the audit, such as those who supervise or evaluate the lead partner\n- partners and managers who give the client 10 hours or more of other services in the fiscal year\n- partners in the office where the lead partner mainly practices\n- the firm itself\n\nThe list follows the ways in which a person could affect the audit or be affected by it. The team does the work. The lead partner's colleagues share an office and its profits. A manager with many hours at the client has a relationship to look after and may talk with the team about what they see.\n\nRank and office each count in one place and not in the other. The office category is only for partners. The category for other services takes in managers too, in any office. Staff who are not on the audit are in neither.\n\nOnce the person is covered, the rest is quick. Shares are a direct financial interest, and the Code has no minimum for one. The Dallas manager has to sell, and so would a covered member's spouse.\n\nSee [Ten Shares, Four Owners](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#ten-shares-four-owners).",
+      "followups": [
+        "How long does the manager stay a covered member?",
+        "Which shares held by relatives count?",
+        "Is a partner with 9 hours of tax work covered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02113.mcq-explain-choices": 1,
+    "MCQ-AUD-02113.mcq-concept": 1
+  }
+}

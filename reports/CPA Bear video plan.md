@@ -2,6 +2,8 @@
 
 Updated December 29, 2026. The notes behind this report, with all 246 proposed videos, are in [research_notes](../research_notes/CPA%20Bear%20video%20plan/).
 
+**Done so far:** the first 20 AUD lessons are written (December 29, 2026). The tables below count the series as it was before them.
+
 ## Recommendation
 
 **Add 246 lessons, and write the lessons of BAR, ISC, and TCP again in the longer format that FAR, AUD, and REG have.** That takes the series from about 76 hours to about 129.

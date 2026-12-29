@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01957",
+  "hash": "97ccbd4ccfc2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01957.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The counterpart is the risk of incorrect acceptance. Like the risk of overreliance, it is the risk that a sample makes things look better than they are, so the auditor does too little.\n\n**Expected misstatement in receivables.** This is one of the three judgments that size a sample for a test of details, but it answers a different question: how much error does the auditor think is there? Its partner in a test of controls is the expected deviation rate.\n\n**Tolerable misstatement for receivables.** This is how much error the auditor can accept and still conclude that receivables are fairly stated. Its partner is the tolerable deviation rate. It is an amount, not a risk.\n\n**Risk of incorrect rejection.** This one is tempting, because it is a sampling risk in a test of details. But it is the risk of concluding that a correct balance is materially misstated. Its partner is the risk of underreliance, or assessing control risk too high. Both lead to extra work, not to a wrong opinion.\n\n**Risk of incorrect acceptance.** This is the answer. Overreliance means trusting a control that does not work, and incorrect acceptance means accepting a balance that is materially misstated. In both, the auditor stops too soon. The lower the risk that the auditor accepts, the larger the sample.\n\nTo match a pair quickly, ask what the auditor would do wrong. If it is too little work in both cases, the two risks belong together.",
+      "followups": [
+        "Which of these risks affects the audit's effectiveness?",
+        "How is the risk of overreliance linked to confidence?",
+        "What size would each test need at 5% risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01957.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the vocabulary of one kind of sample carries over to the other. A test of controls measures a rate, and a test of details measures dollars, but the auditor sizes both by answering the same three questions:\n\n| Question | Test of controls | Test of details |\n|---|---|---|\n| How much can I accept? | Tolerable deviation rate | Tolerable misstatement |\n| How much do I expect? | Expected deviation rate | Expected misstatement |\n| What risk of being wrong do I accept? | Risk of overreliance | Risk of incorrect acceptance |\n\nThe answers also work in the same direction. Accepting less error, expecting more, or taking less risk makes either sample larger.\n\nThe risks in the last row are the dangerous ones. If a sample misleads the auditor into relying on a weak control, or into accepting a misstated balance, the audit can end with a wrong opinion. Each has an opposite that costs only time: the risk of underreliance, and the risk of incorrect rejection. Those concern the audit's efficiency.\n\nFor Panda Industries, the auditor's acceptable risk of overreliance answers the third question for the test of credit approvals. For receivables, the risk of incorrect acceptance answers it. Expected and tolerable misstatement answer the other two, and the risk of incorrect rejection is the harmless kind. See [The Same Factors in a Test of Details](/textbook/aud/audit-sampling/sampling-for-tests-of-controls#the-same-factors-in-a-test-of-details).",
+      "followups": [
+        "Why is the risk of incorrect rejection less harmful?",
+        "Which factors matter only in a test of details?",
+        "How does a failed control change these judgments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01957.mcq-explain-choices": 1,
+    "MCQ-AUD-01957.mcq-concept": 1
+  }
+}

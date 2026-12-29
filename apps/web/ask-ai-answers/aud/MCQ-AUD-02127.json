@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02127",
+  "hash": "b6349046fb88",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor may prepare the director's return. PCAOB Rule 3523 bars tax services for people in a financial reporting oversight role, but it leaves out a person who has that role only because of a seat on the board.\n\n**Polar's controller, who would pay the full fee.** The controller helps to prepare the statements, so the role is a financial reporting oversight role. Paying the fee makes the controller the firm's own customer, which strengthens the tie.\n\n**The spouse of Polar's chief financial officer.** The spouse has no job at Polar, but the rule includes immediate family. Otherwise a couple could simply ask for the return in the spouse's name.\n\n**Polar's chief executive, a tax client for many years.** The chief executive certifies the reports and can influence every number in them. A long history with the firm is exactly the sort of closeness that worries the PCAOB.\n\n**A director of Polar who serves only on its board.** This is the answer. The director reviews what management prepares and does not work at Polar. The rule would be hard to live with if it stopped every outside director from using a large accounting firm for personal taxes.\n\nThe audit committee's willingness to approve is no help in the first three cases. Preapproval is a condition for permitted services to Polar. It cannot permit a service that the rule prohibits.",
+      "followups": [
+        "What if the director later becomes the CFO?",
+        "May the firm do this for a nonissuer's CFO?",
+        "Does the rule cover tax advice as well as returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests PCAOB **Rule 3523**, which deals with the personal taxes of an issuer's executives. A firm is not independent of an issuer audit client if it provides any tax service, during the professional engagement period, to a person in a **financial reporting oversight role** or to an immediate family member of that person.\n\nA financial reporting oversight role is one that influences the content of the statements or the people who prepare them. The chief executive, the CFO, and the controller all have one.\n\nThe service itself is harmless enough. The concern is what grows around it. A tax preparer learns about a client's income, debts, and family, gives advice, and hopes to be asked back next year. If the same firm then has to challenge that person's accounting, the friendly relationship gets in the way.\n\nThe exceptions are for people for whom the concern is weaker, or who could not have planned ahead:\n\n- someone who has the role **only because they serve on the board**\n- someone **newly hired or promoted** into the role, for a return that was already under way, if the firm finishes it within 180 days\n\nThe AICPA Code has no such rule, so for a nonissuer the firm only evaluates the threat. See [The CFO's Own Tax Return](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-cfos-own-tax-return).",
+      "followups": [
+        "Are the CFO's grown children covered by the rule?",
+        "What if the firm prepares an executive's return for free?",
+        "Who at a subsidiary counts under this rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02127.mcq-explain-choices": 1,
+    "MCQ-AUD-02127.mcq-concept": 1
+  }
+}

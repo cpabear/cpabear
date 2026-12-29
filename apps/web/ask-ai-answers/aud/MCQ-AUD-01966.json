@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01966",
+  "hash": "922812e23b92",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01966.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the differences need work, since they total $360,000. The threshold belongs to the year, and the twelve months together go far beyond it.\n\n**The differences need work, since they total $360,000.** This is the answer. Each month, the books show about $30,000 more than expected, and 12 × $30,000 = $360,000. That is nine times the $40,000 that the auditor was willing to leave unexplained for rental revenue. The months all point the same way, so nothing offsets.\n\n**No month needs work, since each is under the threshold.** This compares a monthly difference with a yearly limit. If it were right, any account could pass by being cut into enough pieces.\n\n**Only the month with the largest difference needs work.** Looking at the largest item makes sense when one stands out. Here the months are nearly alike. The cause is something that happens every month, and a single month would be examined as if it were unusual.\n\n**The auditor should set a threshold of $40,000 a month.** That would allow 12 × $40,000 = $480,000 for the year, twelve times what the auditor decided was acceptable. Splitting the account was meant to sharpen the test, not to loosen it.\n\nA steady difference suggests a steady cause. The books may include rent for units that stand empty, or the expectation may have left out a rent increase. The auditor asks management, corroborates the reason, updates the expectation if that is where the mistake was, and compares again.",
+      "followups": [
+        "What if half the months were $30,000 too low instead?",
+        "Which evidence would show that units were empty?",
+        "Why compare by month if the limit is yearly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01966.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a threshold works once an account is split into pieces.\n\nAuditors compare by month, location, or product because detail makes an expectation more precise and stops errors from canceling in a total. The threshold has a different job. It is the largest difference that the auditor will leave unexplained in the **account for the period**, based on materiality for the statements as a whole. Cutting the account into twelve parts changes the first. It does nothing to the second, because the reader of the statements sees one amount for the year.\n\nSo the auditor looks twice:\n\n1. **At each piece.** One month or one store may be far off by itself, even when the total looks right.\n2. **At the sum of the pieces.** Many small differences can add up to a large one.\n\nThe direction of the differences is informative. Differences that go up and down at random are what an imperfect estimate produces, and they tend to offset. Differences that all go the same way suggest one cause that repeats, either in the books or in the expectation.\n\nPolar's months are each about $30,000 over, which looks acceptable beside $40,000. Together they are $360,000 over, and no month pulls the other way. The auditor looks for a cause that lasts all year and corroborates it, rather than examining any one month. See [Setting the Threshold as an Amount](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#setting-the-threshold-as-an-amount).",
+      "followups": [
+        "What if one month alone were $90,000 over?",
+        "How is the threshold linked to performance materiality?",
+        "Could the expectation be wrong rather than the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01966.mcq-explain-choices": 1,
+    "MCQ-AUD-01966.mcq-concept": 1
+  }
+}

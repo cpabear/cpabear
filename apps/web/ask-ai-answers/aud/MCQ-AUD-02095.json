@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02095",
+  "hash": "e7cec3b76e43",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A record of large misstatements in earlier audits would most likely lead to a lower amount. Where the group auditor expects more to be wrong, it wants the tests to be closer.\n\n**Earlier audits found large misstatements in its records.** This is the answer. Past errors are evidence about the subsidiary's records and controls. With a lower limit, the tests cover more items and pick up smaller errors, and less is left undetected to add to the rest of the group.\n\n**It accounts for most of the group's assets and revenue.** This points the other way. If one subsidiary is most of the group, little is spread over the others, so its own amount can come close to the group's. It will never equal it, because component performance materiality is always lower than group performance materiality.\n\n**It is located in the same city as Grizzly's headquarters.** A short drive makes visits and supervision easier. It has nothing to do with how many errors the auditor expects.\n\n**Its year-end is the same as that of the group.** A common year-end saves an adjustment in the consolidation. It is what one would expect of a subsidiary, so it gives no reason to treat this one differently.\n\nThink of the amount as the size of the holes in a net. The auditor uses a finer net where it expects more to slip through. How the amounts compare with one another is a matter of judgment, and there is no table to look them up in.",
+      "followups": [
+        "What if the earlier misstatements were all corrected?",
+        "How does a lower amount change the sample sizes?",
+        "Can the amount be changed during the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the judgment behind component performance materiality.\n\nThe fixed part of the rule is short: the group auditor sets the amount **lower than group performance materiality**, to address aggregation risk. Below that ceiling, it uses judgment, and two considerations guide it:\n\n- **How much the group is split up.** The more pieces, the more chances for small errors to add up, and the lower the amounts go. A component that makes up most of the group can have an amount closer to the group's.\n- **What the auditor expects to find.** Unusual risks, weak controls, or misstatements in earlier audits mean that more or larger errors are likely. Such a component gets a lower amount.\n\nThe amount then has practical effects. It influences how many items are tested and how precise an analysis has to be. Setting it lower costs more work, so the group auditor does it where the work is needed.\n\nAmong Grizzly's five subsidiaries, the one with a poor record stands out. If the last two audits had found it recording sales in the wrong year, the group auditor could not plan as if its books were as good as the others'. The remaining four might share similar amounts, or not. The standard does not ask for equality. It also does not ask that the five add up to the amount for the group. See [Setting Component Performance Materiality](/textbook/aud/audit-evidence-and-procedures/group-audits#setting-component-performance-materiality).",
+      "followups": [
+        "Would a newly acquired subsidiary also get a lower amount?",
+        "Who tells the component auditor what its amount is?",
+        "What happens if more errors turn up than expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02095.mcq-explain-choices": 1,
+    "MCQ-AUD-02095.mcq-concept": 1
+  }
+}

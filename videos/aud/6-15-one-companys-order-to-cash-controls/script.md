@@ -1,0 +1,351 @@
+---
+number: 6.15
+title: One company's // order-to-cash controls
+subtitle: Which of the seven can we count on?
+bear: camera
+voice: Rob
+spoken: shine
+links: Risk and Control Matrices: the chapter, practice questions, and simulations
+---
+
+## Two papers about one company (hook)
+
+```screen
+# On the exam, you may get __@ti1 two papers__
+buckets h=200
+- @pa ![notes] The client's own story
+  - @pa+1.2 How it sells, bills, // and __@pa2 gets paid__
+- @pb ![audit] The auditors' notes
+  - @pb+0.8 What they saw when they // __@pb2 followed one sale__
+--- @two
+# You need __@ti2 two answers__ about each control
+cards h=230
+- @q1 ![checklist] __@q1+0.4* Would it work__, if everybody // did what it says?
+- @q2 ![unread] __@q2+0.6* Is it in use__?
+```
+
+On the exam, you may get [ti1] two papers about the same company. [pa] One is the client's own story: how it sells, sends its bills, and [pa2] gets paid. That whole process is called order to cash. [pb] The other is the auditors' notes, from the day they [pb2] followed one sale all the way through. [two] And for each control, you need [ti2] two answers. [q1] Would it work, if everybody did what it says? [q2] And is it really in use? [title] In this video, we'll meet [seven] a company with seven controls. We'll go through [computer] the two that the system does, [credit] the credit check, [credits] what the clerks can do, [report] a report that nobody reads, and [lasttwo] the last two. Then we'll turn [sideways] our answers into a plan, and ask [size] how bad it could get.
+
+## Meet Bear Co. (seven)
+
+```screen
+# Bear Co. sells __@ti1 to about 600 stores__
+[left 38]
+image camp-gear 1:1 w=500
+[right]
+list plain
+- @y1 They all buy __@y1+0.3 on credit__
+- @y2 $66 million of sales, // __@y2+1.4 January through October__
+- @y3 A private company, // and __@y3+0.8 we are its auditors__
+- @y4 Materiality: ((@y4+0.8* $400,000))
+--- @all
+# Seven things to __@ti2 look into__
+table tight | What could go wrong? | What's supposed to stop it?
+- @c1 1 | We bill __@c1+0.2 the wrong price__ | The system sets the price
+- @c2 2 | A store __@c2+0.4 can't pay__ | A credit check
+- @c3 3 | Credits that __@c3+0.7 nobody approved__ | Rules for the clerks
+- @c4 4 | A bill, and __@c4+0.7 nothing shipped__ | The system bills what shipped
+- @c5 5 | It shipped, and __@c5+0.6 no bill__ | A person reads a report
+- @c6 6 | Two sets of books __@c6+0.6 disagree__ | A monthly check
+- @c7 7 | A wrong entry, __@c7+0.6 by hand__ | The controller approves it
+```
+
+Our company is Bear Co. It makes tents and sleeping bags, and it sells them [ti1] to about 600 stores. [y1] They all buy on credit. [y2] From January through October, it sold $66 million. [y3] It's a private company, and we're its auditors. [y4] Materiality is $400,000. Its process has seven controls, for [all] seven things [ti2] that could go wrong. [c1] We bill the wrong price. [c2] We sell to a store that can't pay. [c3] A clerk gives a credit that nobody approved. [c4] We send a bill, and nothing shipped. [c5] Or it shipped, and we never sent a bill. [c6] The customers' accounts don't agree with the ledger. [c7] And somebody makes a wrong entry by hand.
+
+## The two that the system does (computer)
+
+```screen
+# Control one: __@ti1 the price__
+svg h=376
+<g><rect x="4" y="4" width="770" height="352" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="40" y="62" font-weight="500">Bear Co.'s story</text>
+<path class="gr" d="M40 88H738" />
+<text x="40" y="146" data-at="a1">Clerks enter each order at the price</text>
+<text x="40" y="202" data-at="a1">on the price list. Only the pricing</text>
+<text x="40" y="258" data-at="a1" hl="a2">manager can change the list.</text>
+</g></g>
+<g><rect x="834" y="4" width="770" height="352" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="870" y="62" font-weight="500">Our notes</text><text x="1568" y="62" class="ax" text-anchor="end">November 12</text>
+<path class="gr" d="M870 88H1568" />
+<text x="870" y="146" data-at="b1">We asked a clerk to change a price.</text>
+<text x="870" y="202" data-at="b2" hl="b2+0.2*">The field was locked.</text>
+<text x="870" y="258" data-at="b3">Only the pricing manager can</text>
+<text x="870" y="314" data-at="b3">change the list.</text>
+</g></g>
+--- @fou
+# Control four: it bills __@ti2 only what shipped__
+[left 38]
+image delivery-truck 1:1 w=500
+[right]
+table One sale | Sleeping bags
+- @d1 Ordered | 200
+- @d2 Shipped | __@d2 190__
+- @d3 Billed | ((@d3 190))
+text @d4 Both controls: __@d4+0.7* good, and in use__
+--- @one
+# We may need __@ti3 only one test__
+[left 38]
+image servers 1:1 w=500
+[right]
+big @e1 If the general IT controls are good
+list plain
+- @e2 Only the right people // __@e2+0.4 can change the system__
+- @e3 The one sale that we followed // can be __@e3+0.9* the test for the year__
+```
+
+Start with the two that the system does. Control one is [ti1] the price. [a1] Bear Co. says that clerks enter each order at the price on the list, and [a2] only the pricing manager can change it. [b1] So we asked a clerk to change a price. [b2] They couldn't. The field was locked. [b3] And in the system, only the pricing manager has the key to that list. [fou] Control four says that the system bills [ti2] only what shipped. We followed one sale. [d1] The store ordered 200 sleeping bags. [d2] The warehouse had 190, so that's what it shipped. [d3] And the bill was for 190. [d4] So both of these are good, and they're both in use. And here's some good news. A system does the same thing every time. So we may need [one] only [ti3] one test. [e1] If the general {IT|I T} controls are good, and [e2] only the right people can change the system, [e3] then that one sale can be our test for the whole year.
+
+## The credit check (credit)
+
+```screen
+# Control two: __@ti1 the credit check__
+svg h=432
+<g><rect x="4" y="4" width="770" height="408" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="40" y="62" font-weight="500">Bear Co.'s story</text>
+<path class="gr" d="M40 88H738" />
+<text x="40" y="146" data-at="a1"><tspan hl="a3=yellow">For new customers,</tspan> the system holds</text>
+<text x="40" y="202" data-at="a1">any order that goes over the credit</text>
+<text x="40" y="258" data-at="a1">limit, until the credit manager</text>
+<text x="40" y="314" data-at="a1">says yes or no.</text>
+</g></g>
+<g><rect x="834" y="4" width="770" height="408" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="870" y="62" font-weight="500">Our notes</text><text x="1568" y="62" class="ax" text-anchor="end">November 12</text>
+<path class="gr" d="M870 88H1568" />
+<text x="870" y="146" data-at="b1">Sun Bear Sporting has been a</text>
+<text x="870" y="202" data-at="b1">customer for seven years.</text>
+<text x="870" y="258" data-at="b2">This order put it <tspan hl="b2+0.8">$13,400 over</tspan></text>
+<text x="870" y="314" data-at="b2">its limit.</text>
+<text x="870" y="370" data-at="b3" hl="b3+0.4=yellow*">The system did not hold it.</text>
+</g></g>
+--- @mat
+# The two papers agree, and __@ti2=yellow it's still a no__
+list
+- (v@g1) @g1 In use: __@g1+0.4 yes__ ;; The system does what the story says
+- (x@g2) @g2 Would it work: __@g2+0.4=yellow* no__ ;; It skips 94% of the sales
+--- @dec
+# "We'll turn it on for everybody __@ti3 on December 1__"
+[left 38]
+image calendar 1:1 w=500
+[right]
+list
+- (x@h1) @h1 What stores owe by then ;; Those sales __@h1+0.8=yellow already happened__
+- (x@h2) @h2 The limits themselves ;; Clerks can __@h2+0.7=yellow* still change them__
+--- @yea
+# So we __@ti4 do it ourselves__
+[left 38]
+image limit-line 1:1 w=500
+[right]
+list numbers
+- @i1 Check the limits against // __@i1+0.8 the credit manager's approvals__
+- @i2 Compare every balance // __@i2+0.6* with its limit__
+- @i3 See who __@i3+0.3 pays in January__
+- @i4 Do more work on the __@i4+0.4 allowance__
+```
+
+Control two is [ti1] the credit check. [a1] The story says that the system holds any order that goes over the limit, for new customers. [b1] We followed Sun Bear Sporting, a customer for seven years. [b2] Its order went $13,400 over the limit, [b3] and the system didn't hold it. Did you notice [a3] the word "new"? [mat] So the two papers agree, and [ti2] it's still a no. [g1] It's in use, because the system does just what the story says. [g2] But it skips about 94% of the sales, so the design is bad. Now, management says, no problem. [dec] We'll turn it on for everybody [ti3] on December 1. Is that enough? It isn't. [h1] It does nothing about what the stores already owe. [h2] And as we'll see in a minute, clerks can change the limits. [yea] So we [ti4] do it ourselves, at the end of the year. [i1] We check the limits against what the credit manager approved. [i2] Then we compare every balance with its limit. [i3] We see who pays in January, [i4] and we do more work on the allowance.
+
+## What the clerks can do (credits)
+
+```screen
+# Control three: the clerks __@ti1 can do too much__
+cards h=230
+- @j1 ![customer-cards] Change __@j1+0.7=yellow* a credit limit__
+- @j2 ![mailbox] Change __@j2+0.4=yellow* an address__
+- @j3 ![form] Give a credit, // __@j3+0.9=yellow* up to $2,500__
+text @j4 And __@j4+0.2=yellow* nobody__ looks at what they changed
+--- @siz
+# How big are the credits __@ti2 that nobody approved__?
+columns h=430
+- (legend) gray Number of credits, January through October
+- @k1 Up to // $500 | 480
+- @k2 $501 to // $1,000 | 300
+- @k3 $1,001 to // $1,500 | 110
+- @k4 $1,501 to // $2,000 | 42
+- @k5 green $2,001 to // $2,500 | ((@k6 120))
+--- @jus
+# 120 credits are __@ti3=yellow just under the limit__
+[left 38]
+image slip-split 1:1 w=500
+[right]
+list plain
+- @l1 On average, __@l1+0.6 $2,400 each__
+- @l2 In all, __@l2+0.2* $288,000__
+- @l3 It could be __@l3+0.4=yellow stealing__
+- @l4 Or one credit for $4,800, // __@l4+1.6=yellow* split in two__
+--- @pat
+# It is a pattern, __@ti4=yellow and not proof__
+table So we ask | And we look at
+- @m1 Who? | The clerk, and __@m1+0.6 the customer__
+- @m2 When? | Two on __@m2+0.4 the same day__, or just after year-end
+- @m3 What for? | __@m3+0.4 The return__, or the dispute
+- @m4 What else changed? | __@m4+0.8* The address__, or the limit
+--- @adr
+# Don't get the address __@ti5=yellow from Bear Co.__
+[left 38]
+image postbox 1:1 w=500
+[right]
+list plain
+- @n1 We write to stores, to ask // __@n1+1.0 what they owe__
+- @n2 A clerk may have __@n2+0.8=yellow changed the address__
+- @n3 So we look it up __@n3+0.4* somewhere else__
+```
+
+Control three is a set of rules for the clerks who take the orders. And they [ti1] can do too much. [j1] They can change a store's credit limit. [j2] They can change its address. [j3] And they can give a credit of up to $2,500, with no approval. [j4] Nobody looks at what they changed. So it's in use, and the design is bad. By October, they'd given 1,052 credits [siz] that [ti2] nobody approved. Let's sort them by size. [k1] There are 480 small ones, [k2] then 300, [k3] then 110, [k4] then only 42. That's what you'd expect. But look at the last group. [k5] It goes back up, [k6] to 120. [jus] Those are all [ti3] just under the limit. [l1] They're about $2,400 each, [l2] and $288,000 in all. [l3] A clerk could be stealing, with a customer's help. [l4] Or a clerk could be splitting one big credit in two, so that a customer doesn't have to wait. [pat] It's a pattern, [ti4] and not proof. So we ask four questions. [m1] Who gave it, and who got it? [m2] When? [m3] What was it for? [m4] And what else changed for that customer? One more thing. At the end of the year, [n1] we'll write to the stores, and ask what they owe. [adr] So where do we get the address? [ti5] Not from Bear Co. [n2] A clerk may have changed it. [n3] We look it up somewhere else.
+
+## A report that nobody reads (report)
+
+```screen
+# Control five: __@ti1 what never got billed__
+svg h=432
+<g><rect x="4" y="4" width="770" height="408" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="40" y="62" font-weight="500">Bear Co.'s story</text>
+<path class="gr" d="M40 88H738" />
+<text x="40" y="146" data-at="a1">Each morning, the billing supervisor</text>
+<text x="40" y="202" data-at="a1">gets a report of what shipped, and</text>
+<text x="40" y="258" data-at="a1">was not billed. The supervisor clears</text>
+<text x="40" y="314" data-at="a1">every item, and <tspan hl="a2">initials the report.</tspan></text>
+</g></g>
+<g><rect x="834" y="4" width="770" height="408" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="870" y="62" font-weight="500">Our notes</text><text x="1568" y="62" class="ax" text-anchor="end">November 12</text>
+<path class="gr" d="M870 88H1568" />
+<text x="870" y="146" data-at="b1">Last initials: <tspan hl="b1+0.6=yellow*">August 21</tspan></text>
+<text x="870" y="202" data-at="b2">The new supervisor started on</text>
+<text x="870" y="258" data-at="b2">September 14, and did not know</text>
+<text x="870" y="314" data-at="b2">about the report.</text>
+<text x="870" y="370" data-at="b3" hl="b3+0.2">46 shipments not billed: $212,450</text>
+</g></g>
+--- @sma
+# Is $212,450 __@ti2 too small to matter__?
+[left 38]
+image two-nights 1:1 w=500
+[right]
+stack max=608 What we found
+- @o1 green 212.45 $212,450
+stack max=608 Materiality
+- @o2 gray 400 $400,000
+stack max=608 If two nights fail in late December
+- @o3 dark 608 ((@o4=black $608,000))
+--- @mis
+# So we __@ti3 look for them all__
+[left 38]
+image every-box 1:1 w=500
+[right]
+list numbers
+- @p1 Is __@p1+0.3 the warehouse's list__ complete?
+- @p2 Match every shipment // of the year __@p2+0.6* to a bill__
+- @p3 Look harder at the days // __@p3+0.6 around December 31__
+```
+
+Control five is for [ti1] what shipped, and never got billed. [a1] Every morning, the billing supervisor gets a report of those shipments, clears each one, and [a2] initials it. It's a good design. [b1] But the last initials are from August 21. That's when the old supervisor left. [b2] The new one started in September, and had never heard of the report. [b3] And 46 shipments, for $212,450, were never billed. [sma] That's only about half of materiality. So is it [ti2] too small to matter? [o1] That's just what we found. [o2] Ask what could get past it. [o3] Every night, the warehouse sends its shipments to billing. If that fails on just two nights in late December, [o4] it's $608,000. And nobody would be reading the report. [mis] So we [ti3] look for them all. [p1] First, we test that the warehouse's list is complete. [p2] Then we match every shipment of the year to a bill. [p3] And we look harder at the days around December 31.
+
+## The last two (lasttwo)
+
+```screen
+# Control six: do __@ti1 the two sets of books__ agree?
+doc Receivables, October 31 ;; Bear Co.
+- @r1 Customers' accounts and ledger | __@r1+0.8 No difference__
+- @r2 Signed by the controller | __@r2+0.4* November 7__
+- @r3 The 46 shipments with no bill | __@r3+1.0=yellow* In neither one__
+--- @thr
+# Control seven: entries __@ti2 made by hand__
+[left 38]
+image signs-report 1:1 w=500
+[right]
+list plain
+- @s1 Three in October, and // __@s1+0.8* the controller approved them all__
+- @s2 Six and seven: __@s2+0.4* good, and in use__
+- @s3 But people do them, and // we saw __@s3+0.9=yellow* only one month__
+```
+
+Two more, and they're quick. Control six asks if [ti1] the customers' accounts agree with the ledger. [r1] In October they did, [r2] and the controller signed it on November 7. That one's good. But it can't help us with control five. [r3] If a sale was never billed, it isn't in either one, so they still agree. [thr] Control seven is for entries [ti2] made by hand. [s1] There were three in October, and the controller approved all three. [s2] So six and seven are both good, and in use. [s3] But people do them, and we've only seen one month. To rely on them, we'd have to test more of the year.
+
+## From answers to a plan (sideways)
+
+```screen
+# Four out of seven: __@ti1 did it pass__?
+table tight Control | Would it work? | Is it in use? | So
+- @t1 1. The price; 4. The bill | Yes | Yes | __@t1+0.4* Good__
+- @t2 2. The credit check | __@t2+0.3=yellow No__ | Yes | Bad design
+- @t3 3. The clerks | __@t3+0.3=yellow No__ | Yes | Bad design
+- @t4 5. The report | Yes | __@t4+0.4=yellow No__ | Not in use
+- @t5 6. The books; 7. By hand | Yes | Yes | __@t5+0.4* Good__
+--- @asr
+# Now turn it sideways, and go __@ti2 by assertion__
+table About sales | Good ones | Control risk
+- @u1 Did they __@u1+0.2 happen__? | 4, 7 | __@u2* Lower__, if they pass our tests
+- @u3 Are they __@u3+0.3 the right amount__? | 1, 4, 6, 7 | __@u3+0.8* Lower__, if they pass our tests
+- @u4 Are they __@u4+0.2 all there__? | 6, which can't see it | __@u5=yellow* The maximum__
+- @u6 Are they in __@u6+0.3 the right year__? | 4, 7, if it was billed | __@u6+1.0=yellow* The maximum__
+- @u7 Will the stores __@u7+0.2 pay__? | None | __@u7+0.8=yellow* The maximum__
+--- @per
+# A good design only means __@ti3 you may test it__
+[left 38]
+image magnifier 1:1 w=500
+[right]
+list plain
+- @v1 Did it work __@v1+0.4 all year__?
+- @v2 We presume a risk of fraud in revenue, // so we __@v2+2.2* test this year__
+- @v3 And we still __@v3+0.5 look at some sales__
+--- @dir
+# The holes push __@ti4 different ways__
+table If it goes wrong | Too high | Too low
+- @w1 2. The credit check | __@w1+0.9=yellow* Receivables__ |
+- @w2 5. The report | | __@w2+0.6=yellow* Sales__
+- @w3 3. The clerks | __@w3+0.4=yellow* Either one__ | __@w3+0.6=yellow* Either one__
+```
+
+So here are our answers. [t1] One and four are good. [t2] Two and [t3] three have a bad design. [t4] Five isn't in use. [t5] And six and seven are good. That's four out of seven. So [ti1] did it pass? That's the wrong question. We don't plan an audit by control. [asr] We plan it [ti2] by assertion. [u1] Did these sales happen? Four and seven cover that, [u2] so control risk can go down, if they pass our tests. [u3] It's the same for the amounts. [u4] But are all the sales there? Six is for that, and it can't see what was never billed. [u5] So control risk is at the maximum. [u6] It's the same for the right year, [u7] and for whether the stores will pay. [per] And a good design only means that [ti3] you may test it. [v1] You still have to find out if it worked all year. [v2] And because we presume a risk of fraud in revenue, we have to test it this year. We can't use last year's tests. [v3] Then we look at some of the sales, too. [dir] Also, the holes push [ti4] different ways. [w1] With no credit check, receivables may be too high. [w2] With no report, sales are too low. [w3] And the clerks could do either one. So don't hope that they cancel out.
+
+## How bad could it get? (size)
+
+```screen
+# Put two holes __@ti1=yellow together__
+[left 38]
+image raised-bar 1:1 w=500
+[right]
+table Sun Bear Sporting |
+- @x1 It owes | $163,400
+- @x2 Its limit | $150,000
+- @x3 If a clerk raises the limit | __@x3+0.8=yellow $200,000__
+- @x4 Then it looks | __@x4=yellow* Fine__
+--- @wri
+# Write down __@ti2 what you found__
+doc Control five ;; Our conclusion
+- @z1 Would it work? | Yes
+- @z2 Is it in use? | __@z2+0.3=yellow* Not since August 21__
+- @z3 Does anything else cover it? | __@z3+0.8 No__
+- @z4 So we will | __@z4+0.4* Match every shipment to a bill__
+--- @who
+# And tell __@ti3 the people in charge__
+buckets h=190
+- @aa1 ![letter] The serious ones
+  - @aa1+0.8 __@aa1+1.2* In writing__, to those // charged with governance
+- @aa2 ![office] If it were a public company
+  - @aa3 They would count against // __@aa3+1.4=yellow* our opinion on its controls__
+```
+
+How bad could it get? Look at two of the holes [ti1] together. [x1] Sun Bear owes $163,400, [x2] and its limit is $150,000. [x3] Now say that a clerk raises the limit to $200,000. [x4] Then it looks fine. That's why we check the limits first. [wri] Then write down [ti2] what you found. [z1] Say if the control would work, [z2] and if it's in use. [z3] Say if any other control covers that risk. [z4] And say what you'll do about it. [who] Then we tell [ti3] the people in charge. [aa1] The serious ones go in writing, to those charged with governance. [aa2] And what if Bear Co. were a public company? [aa3] Then these three would count against our opinion on its controls, unless they were fixed and tested before the end of the year.
+
+## Recap (recap)
+
+```screen
+# __@ti1 Seven controls__, two answers for each
+recap
+- @rr1 :file-text: The client's story | It can be __@rz1* true, and still bad__
+- @rr2 :cpu: The system does it | __@rz2* One test__, if the general IT controls are good
+- @rr3 :user: A person does it | Is it __@rz3* still in use__?
+- @rr4 :rows-3: Your plan | Go __@rz4* by assertion__, not by control
+- @rr5 :moon: How bad is it? | What __@rz5* could__ get past it
+```
+
+So that's [ti1] seven controls, with two answers for each. [rr1] The client's story can be [rz1] true, and the control can still be bad. [rr2] If the system does it, [rz2] one test may be enough. [rr3] If a person does it, ask if it's [rz3] still in use. [rr4] Then make your plan [rz4] by assertion, and not by control. [rr5] And ask what [rz5] could get past it, not only what did.
+
+## Send-off (outro)
+
+So when a client tells you its story, follow one sale, and see. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll get six pieces of evidence for one balance, and put them in order, from the one you'd trust most to the one you'd trust least. [date] See you there.

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02001",
+  "hash": "a8cb0bb392bd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the director resolved the differences that were over the set amount, because it is the only matter here about what someone did during the year. The other three are about how the review was planned.\n\n**Whether the amount that triggers an investigation is low enough, given materiality.** This is a design question. The trigger decides which differences get attention at all. If it is too high, a material misstatement passes even when the director follows every step, so a perfect performance would not help.\n\n**Whether the budget is a sound expectation of each department's wages.** This is also design. A review works by comparing two amounts, and an error stands out only if the expected one is sensible. The auditor can judge that before looking at a single month's review.\n\n**Whether the director resolved the differences that were over the set amount.** This is the answer. It asks whether the review was carried out as planned: each difference that met the criteria was looked into, explained with evidence, or corrected. The auditor learns this from the notes, support, and entries for particular months.\n\n**Whether comparing wages by department is detailed enough to show an error.** The level of detail is a choice made when the review was set up. It is tempting because it sounds like care in doing the work, but it is the same every month, whoever performs the review.\n\nA quick way to sort such matters is to ask, \"Could I settle this before looking at any month's review?\" If so, it is about design. If it takes evidence of what happened in certain months, it is about operation.",
+      "followups": [
+        "How does the auditor test whether differences were resolved?",
+        "What if the design is sound but one month was skipped?",
+        "Does the director's signature show either one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the **design** and the **operation** of a management review.\n\nDesign asks whether the review could catch a material misstatement if it were done exactly as planned. The auditor looks at five things:\n\n- what is compared with what, and whether the expected amount is sound;\n- how detailed the comparison is;\n- what size of difference triggers an investigation, given materiality;\n- whether the reports and budgets behind it are complete and accurate; and\n- whether the reviewer has the competence and authority to do it, and does it often enough.\n\nOperation asks whether the review was done that way all year. The auditor picks some months, finds the differences that met the criteria, and follows each one to its end.\n\nThe two are separate because either can fail alone. A well-planned review does nothing in a month when the reviewer signs without looking. A review with a trigger far above materiality does nothing even when it is performed every month. The auditor needs evidence of both before relying on the review, and it starts with design, since testing the operation of a review that could never work is wasted effort.\n\nAt Sloth Security, the trigger, the budget, and the detail by department were all fixed when the review was set up. How the payroll director dealt with the differences is the only matter that depends on what happened during the year. See [What a Signature Leaves Open](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#what-a-signature-leaves-open).",
+      "followups": [
+        "What makes a review precise enough?",
+        "How does the auditor test the reports a reviewer uses?",
+        "What if the reviewer was not competent for the job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02001.mcq-explain-choices": 1,
+    "MCQ-AUD-02001.mcq-concept": 1
+  }
+}

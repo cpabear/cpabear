@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02040",
+  "hash": "a60231aab9c2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tracing write-offs recorded in the ledger to the schedule. A test for missing items has to start from somewhere other than the list that may be missing them.\n\n**Tracing write-offs recorded in the ledger to the schedule.** This is the answer. Write-offs are recorded in the ledger whether or not they reached the schedule. The auditor picks some of them and looks for each one on the schedule. One that is not there was left out of the loss rates. This tests completeness.\n\n**Vouching write-offs on the schedule to their approval forms.** This goes in the other direction. Every item in the sample is already on the schedule, so the test can show that it was a real, approved write-off. It cannot show what is missing, because a missing write-off can never be picked.\n\n**Recalculating the loss rates from the totals on the schedule.** Recalculating checks the arithmetic, not the data. If write-offs are missing from the schedule, the rates come out too low, and the recalculation gives the same low rates again.\n\n**Comparing the loss rates with those that Bear used last year.** A comparison with last year can raise a question, such as why a rate fell sharply. But it is weak evidence that nothing is missing. Two of the three years are the same in both calculations, so a write-off that was left out last year is probably still left out, and the rates would look steady.\n\nA missing write-off makes the rate too low, and with it the allowance and credit loss expense. Leaving some out would raise reported income, so completeness is the side of this schedule that deserves the harder look.",
+      "followups": [
+        "What would vouching the write-offs to approvals prove?",
+        "How does a missing write-off change the loss rate?",
+        "Who should approve write-offs in the first place?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The direction of a test decides what it can find, and a test for left-out items starts outside the record being tested.\n\nA historical loss rate says how much of a group of receivables the company failed to collect. The auditor recomputes it from the company's own records of invoices and write-offs, so those records have to be both real and complete.\n\n- **Real:** the auditor starts from the schedule and vouches items to support, such as approval forms. This finds write-offs that should not be there.\n- **Complete:** the auditor starts from the ledger, where write-offs are recorded, and traces them to the schedule. This finds write-offs that should be there and are not.\n\nBoth matter, but they push the rate in opposite directions. A write-off that never happened makes the rate too high. One that was left out makes it too low, which understates the allowance and overstates income.\n\nThe ledger works as a starting point because a write-off has to be recorded there: it takes the account out of both receivables and the allowance. The schedule is only a list made for the calculation, and a list can lose items.\n\nFor Bear Co., the words \"leaves out\" point to completeness, and completeness points to tracing from the ledger. Checking the arithmetic or comparing years uses the same incomplete data and cannot reveal the gap. See [Testing the Loss Rates](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-the-loss-rates).",
+      "followups": [
+        "Why does each age group need its own loss rate?",
+        "What is the second part of testing a loss rate?",
+        "Which other tests in the audit look for completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02040.mcq-explain-choices": 1,
+    "MCQ-AUD-02040.mcq-concept": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "coffee-machines": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a gray work apron stands proudly beside a low wooden pallet with three big new espresso machines in a row on it, silver with green side panels, one of them with a green ribbon tied around it. No words and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "new-due-date": {
+    "shape": "square",
+    "shows": "One old invoice, a sheet of cream paper with curled, worn edges and plain gray lines, stands upright on a tile, and a clean white sticker with a small green calendar on it is stuck over its top corner, so that the old sheet looks a little newer than it is. No bears, no words, and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "dented-car": {
+    "shape": "square",
+    "shows": "A small plain white car with a big dent in its front door and one broken headlight stands on a gray parking space on a tile, with a charcoal clipboard and a car key with a green tag lying on the ground in front of it. No bears, no badge, no words, and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "closed-chain": {
+    "shape": "square",
+    "shows": "Three small matching white cafes stand side by side on one tile, each with a green and white striped awning rolled up and a gray metal shutter pulled down over its door and window, with a few chairs stacked upside down outside the one in the middle. No bears, no signs, no words, and no numbers. The whole scene fits inside the picture with empty space around it."
+  },
+  "own-card": {
+    "shape": "square",
+    "bears": ["panda"],
+    "heads": [[0.67, 0.05]],
+    "shows": "A giant panda with small round glasses and a green knitted vest stands at a wooden desk and lifts one single white card out of an open wooden box full of upright white cards with green tabs, and looks at that card closely. Plain gray lines on the card, no words and no numbers. The whole scene fits inside the picture with empty space around it."
+  }
+}

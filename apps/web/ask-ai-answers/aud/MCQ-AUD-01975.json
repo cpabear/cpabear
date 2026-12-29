@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01975",
+  "hash": "b3ef570651e5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01975.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a material weakness, given the errors that could occur. Severity depends on how likely a misstatement is and how large it could be, not on the error that happened to be found.\n\n**No deficiency, since the errors were corrected.** The correction repaired the financial statements. It did nothing about the programmer, who can still change prices with nobody watching. The control is as weak after the entry as it was before it.\n\n**A control deficiency only, since $20,000 is immaterial.** The $20,000 is a small part of the $300,000 of materiality, so this seems fair. But it measures the weakness by this year's result. A person who can change every price could have caused an error of any size.\n\n**A significant deficiency, since some errors did occur.** A significant deficiency is less severe than a material weakness but still deserves the attention of those charged with governance. An actual error does not place a deficiency at that level. What counts is whether a material misstatement is reasonably possible, and here it is, so the deficiency goes higher.\n\n**A material weakness, given the errors that could occur.** This is the answer. The program sets the prices on $12 million of invoices, which is 40 times materiality. A change of 2.5% in prices would already reach $300,000. One person could make it unseen, and no other control checks what a price should be. So a material misstatement is reasonably possible, and nothing would prevent or detect it.\n\nAn effective independent check of prices could change this conclusion, because it would make a material error less likely to get through.",
+      "followups": [
+        "What control could lower this to a significant deficiency?",
+        "Does this weakness affect the opinion on the financial statements?",
+        "How must the auditor communicate a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01975.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor judges the severity of a weakness in a general IT control.\n\nAn IT control seldom prevents or detects a misstatement by itself. A rule that someone must approve program changes does not look at any invoice. So the auditor judges it through what depends on it, in a chain:\n\n1. **Which controls and amounts rest on it?** Here, the program that sets every price on $12 million of invoices.\n2. **How likely is a misstatement?** One programmer can change the prices unseen, and no other control checks them.\n3. **How large could it be?** Far more than the $300,000 of materiality, given the size of the amounts affected.\n\nA **material weakness** exists when there is a reasonable possibility, meaning more than a remote chance, that a material misstatement would not be prevented, or detected and corrected, on time. If a misstatement were only a remote possibility, or could not be material, the weakness would be less severe. It could still be a significant deficiency if it deserved the attention of those charged with governance.\n\nThe question is always what **could** happen. An error that was found is evidence that the risk is real, but its size does not set a limit. Correcting it does not lower the severity either, because the control has not changed.\n\nAt Grizzly, the $20,000 is small, and the exposure is not. The likelihood and the possible size both point to a material weakness, even though the corrected statements may be fairly stated. See [Judging How Serious It Is](/textbook/aud/internal-control/information-technology-controls#judging-how-serious-it-is).",
+      "followups": [
+        "What makes a misstatement \"reasonably possible\"?",
+        "Can statements be fairly stated despite a material weakness?",
+        "How would a compensating control change the severity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01975.mcq-explain-choices": 1,
+    "MCQ-AUD-01975.mcq-concept": 1
+  }
+}

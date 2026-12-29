@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02122",
+  "hash": "408879f1aef5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The hire impairs independence. What counts is the year before the current audit began, and the senior was still on the team during part of it.\n\n**No, because a full year has passed since the senior last worked on the audit.** The time from June 30, Year 3, to July 10, Year 4, is indeed more than a year. But the SEC does not count back from the hire. It counts back from the start of the audit that is under way when the person is hired.\n\n**Yes, because the senior was on the team in the year before the audit began.** This is the answer. The Year 3 annual report was filed on March 1, Year 4, so the Year 4 audit is treated as beginning on March 2. The year before that runs from March 2, Year 3. The senior worked on the audit for almost four months of it.\n\n**No, because the senior had left the team before Panda offered the job.** Leaving the team at once is the right thing to do when an offer comes, and the AICPA Code requires it. For an issuer, it is only a start.\n\n**Yes, because no one from the audit team may ever become the client's controller.** The result is right, but the reason is too strong. The rule asks for one full year away, and then the person may take the job.\n\nPanda could have hired the senior safely after its Year 4 report was filed.",
+      "followups": [
+        "Which jobs does the cooling-off period cover?",
+        "What if the senior worked only 8 hours on the audit?",
+        "Would a job in Panda's marketing department be allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SEC's **one-year cooling-off period**. When a member of the audit team takes a financial reporting oversight role at an issuer client, such as CEO, CFO, or controller, the firm is not independent unless that person was off the audit for the year **before the current audit's procedures began**.\n\nThe starting point is unusual, so it helps to lay the dates out:\n\n| Date | Event |\n|---|---|\n| March 2, Year 3 | The year that counts begins |\n| June 30, Year 3 | The senior's last day on the audit |\n| March 1, Year 4 | The Year 3 annual report is filed |\n| March 2, Year 4 | The Year 4 audit is treated as beginning |\n| July 10, Year 4 | Panda hires the senior |\n\nThe SEC uses the day after the filing so that nobody has to argue about when the work really started. The effect is that the real wait can be close to two years, depending on when the person stops and when the next report is filed.\n\nThe rule guards against two dangers. A former colleague in the controller's chair knows how the auditors test and where they do not look. And the people still on the team may trust that person too easily.\n\nThe AICPA Code has no fixed period. See [A Job Offer in the Middle of the Audit](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-job-offer-in-the-middle-of-the-audit).",
+      "followups": [
+        "What does the AICPA Code require in this case?",
+        "What is a financial reporting oversight role?",
+        "What can Panda do if it has already hired the senior?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02122.mcq-explain-choices": 1,
+    "MCQ-AUD-02122.mcq-concept": 1
+  }
+}

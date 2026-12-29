@@ -230,6 +230,91 @@ A paragraph **disclaiming an opinion on the response**. Readers may assume the a
 
 The auditor is not required to include or evaluate a response, and a promise to fix the deficiencies does not delay or replace the auditor's letter.
 
+## describing-potential-effects
+title: Potential effects in the letter
+section: writing-up-one-finding
+
+Nonissuer's deficiency letter: must potential effects be an amount?
+
+???
+
+**No.** The letter has to explain the effects, but it may describe the **kinds of errors** the control was meant to stop, or the **risk of misstatement** it was meant to address.
+
+## level-of-management-to-tell
+title: Level of management to tell
+section: writing-up-one-finding
+
+Control deficiency: which level of management to tell
+
+???
+
+The level that can **evaluate it and fix it**.
+
+- **Significant deficiency or material weakness:** likely the CEO or CFO
+- **Other deficiency:** whoever runs the area
+
+## outsiders-the-letter-may-name
+title: Outsiders named in the restriction
+section: marking-up-a-draft-letter
+
+Nonissuer's deficiency letter: outsiders the restriction may name
+
+???
+
+Only **governmental authorities** to which the auditor is **required to report**, or to which a law or regulation requires the letter to be furnished.
+
+A bank, a customer, or a buyer may not be added.
+
+## lesser-deficiency-left-unfixed
+title: Lesser deficiency left unfixed
+section: when-a-deficiency-comes-back-the-next-year
+
+Nonissuer: lesser deficiency told last year, management declined to fix it. Repeat it?
+
+???
+
+**Not required.** The auditor may raise it again when there is **new management** or **new information**.
+
+If it has grown into a significant deficiency, it goes to those charged with governance in writing.
+
+## no-reason-for-inaction
+title: No reason for inaction
+section: when-a-deficiency-comes-back-the-next-year
+
+Known significant deficiency, no rational explanation for not fixing it
+
+???
+
+The **failure to act may itself be** a significant deficiency or a material weakness.
+
+The original deficiency still goes in this year's letter.
+
+## finding-about-management-itself
+title: Findings about management itself
+section: when-management-is-part-of-the-problem
+
+Nonissuer: three findings that may be inappropriate to tell management directly
+
+???
+
+1. **Fraud** by management
+2. Management's **intentional noncompliance** with a law
+3. Management's **inability to oversee** the preparation of adequate financial statements
+
+If severe enough, they go in writing to those charged with governance.
+
+## material-weakness-only-letter
+title: Letter on material weaknesses only
+section: a-letter-about-material-weaknesses-only
+
+Nonissuer: may a letter say that no material weaknesses were identified?
+
+???
+
+**Yes,** with the definition of a material weakness, the audit's limits, and a restriction on use.
+
+If significant deficiencies were found, it may add that they were **communicated separately**.
+
 ## deficiency-letter-deadline
 title: Deadline for the deficiency letter
 section: timing
@@ -253,3 +338,39 @@ Suspected management fraud: tell whom, and when?
 ???
 
 **As soon as practicable, directly to those charged with governance.** It does not wait for the year-end communications.
+
+## telling-the-client-early
+title: Telling the client early
+section: an-early-call-does-not-replace-the-letter
+
+When to speak about a deficiency before the letter is written
+
+???
+
+When it is **serious** or the fix is **urgent**. The auditor documents the conversation.
+
+A significant deficiency or a material weakness **still goes in the letter**, even if it has been fixed by then.
+
+## ineffective-audit-committee
+title: Ineffective audit committee
+section: the-same-letter-for-an-issuer
+
+Issuer's audit committee oversight is ineffective: tell whom?
+
+???
+
+The **full board of directors, in writing**. A letter to the committee itself is not enough.
+
+An audit of the statements alone does not explicitly require the auditor to evaluate the committee, but it must act once it becomes aware.
+
+## deficiencies-already-in-writing
+title: Deficiencies already reported in writing
+section: the-same-letter-for-an-issuer
+
+Issuer, integrated audit: repeat the minor deficiencies internal audit reported?
+
+???
+
+**No, if they were reported in writing,** by the auditor, internal auditors, or others within the organization.
+
+The rest go to management **in writing**, however minor, and the audit committee is told that this was done.

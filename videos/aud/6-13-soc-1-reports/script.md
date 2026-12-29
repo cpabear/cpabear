@@ -340,4 +340,4 @@ Let's put it together. When you get [ti1] a SOC report, [z1] make sure that it's
 
 ## Send-off (outro)
 
-So you can rely on somebody else's controls, as long as you know where their report stops. [links] For questions and a simulation on this, go to cpabear.com. [next] Next time, we'll have six pieces of evidence for one balance, and we'll decide which ones to trust. [date] See you there.
+So you can rely on somebody else's controls, as long as you know where their report stops. [links] For questions and a simulation on this, go to cpabear.com. [next] Next time, we'll start with an empty table, and fill it with what could go wrong and what stops it. [date] See you there.

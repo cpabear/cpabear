@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02005",
+  "hash": "9f500c4be05e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the revisions weaken the review, because an error in revenue may cause no difference. A forecast that is changed to match the books agrees with them whether they are right or wrong.\n\n**They weaken it, because an error in revenue may cause no difference.** This is the answer. Say that a region's true revenue is $6,000,000, in line with the original forecast, and $6,500,000 is recorded by mistake. The difference would be $500,000, and the CFO would investigate. Once the sales staff raise the forecast to $6,500,000, the difference is zero and nobody asks.\n\n**They weaken it, because more differences will exceed the threshold.** The direction is wrong. Moving the forecast toward the recorded amounts makes the differences smaller, so fewer of them reach $200,000. A quiet report may look like good news, and here it means only that the forecast was moved.\n\n**They strengthen it, because the forecast reflects the latest information.** This is tempting, since an old forecast can be a poor guide. Updating a forecast for new contracts or prices can indeed improve it. But here the \"latest information\" is the recorded revenue itself, so the review ends up comparing the books with a copy of the books.\n\n**They do not affect it, because the threshold is the same.** The threshold matters only when there is a difference to measure against it. Precision depends on both sides of the comparison, not on the trigger alone.\n\nBefore relying on the review, the auditor should learn who can change the forecast, when, and on what basis.",
+      "followups": [
+        "Can a forecast be updated without weakening the review?",
+        "How could the auditor test whether the forecast is independent?",
+        "What else makes a review like this one more precise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether the **expectation** in a review is independent of the amounts it is supposed to check.\n\nA management review is a comparison. One side is what was recorded. The other is what the reviewer expected, such as a budget, a forecast, or last year's amount. An error shows up as a gap between the two, so the review works only if an error on one side does not carry over to the other.\n\nThat is why the auditor looks at the expectation as carefully as at the report:\n\n- Where does it come from, and does that source depend on the recorded amounts?\n- Who can change it, and when?\n- What supports a change: new contracts and prices, or only the wish to close a gap?\n\nUpdating is not wrong in itself. A forecast raised in May because Polar signed a new customer is a better expectation than before, since the contract is evidence from outside the ledger. A forecast raised because the ledger went up is no expectation at all.\n\nAt Polar, the sales staff revise the forecast during the quarter to match recorded revenue. By the time the CFO compares them, the two sides agree by construction. An overstatement in any region shows no difference, and the $200,000 threshold never comes into play. The CFO may perform the review faithfully every quarter and still find nothing. See [The Report That the Reviewer Reads](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#the-report-that-the-reviewer-reads).",
+      "followups": [
+        "Why is it a concern that sales staff change the forecast?",
+        "Would comparing with the prior year work better?",
+        "What does the auditor do if it cannot rely on this review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02005.mcq-explain-choices": 1,
+    "MCQ-AUD-02005.mcq-concept": 1
+  }
+}

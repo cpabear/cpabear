@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02055",
+  "hash": "a3c331d90f16",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "It is a group audit, because the consolidated statements combine the information of two entities. Honeycomb needs no second firm for AU-C 600 to apply.\n\n**It is not a group audit, because no other audit firm takes part.** This is the common mistake. Many of the rules on group audits deal with other firms, so it is easy to think that the subject begins with them. It begins with the statements. A single firm that audits everything still has to decide where the risks are and whether the consolidation is right.\n\n**It is not a group audit, because Polar has only one subsidiary.** There is no minimum number of subsidiaries. Polar and its subsidiary are two entities with separate records, and a consolidation process joins them.\n\n**It is a group audit, because the statements combine two entities.** This is the answer. Group financial statements include the financial information of more than one entity or business unit through a consolidation process, and an audit of them is a group audit.\n\n**It is a group audit only if the subsidiary also gets its own report.** A separate report may be useful, for a lender to the subsidiary, for example. But whether the subsidiary gets one says nothing about the consolidated statements.\n\nWhat changes when only one firm is involved is which rules have work to do. There is no component auditor from another firm to evaluate, and no referred-to auditor to mention in the report. Risk assessment for both entities, tests of the consolidation, and the evaluation of all misstatements against group materiality remain.",
+      "followups": [
+        "Which parts of a group audit still apply with one firm?",
+        "Would two branches with separate records count too?",
+        "Does the equity method also make a group audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes an audit a group audit.\n\nThe definition rests on the **financial statements**, not on the auditors. Group financial statements include the financial information of more than one entity or business unit through a **consolidation process**. That phrase is wide. It covers:\n\n- the consolidation of subsidiaries\n- the equity method\n- combined statements of entities under common control or common management\n- the adding up of branches or divisions that keep their own records\n\nWhenever one of these is present, there are risks that a single company does not have. An entity may be left out. Sales between the companies may not be eliminated. Errors that are small in each company may add up. AU-C 600 is written for those risks, and they exist whether one firm or five do the work.\n\nSo Honeycomb has to follow it for Polar. It decides on the components, assesses the risks for both companies, plans the work by those risks, tests the consolidation, and evaluates all of the uncorrected misstatements against materiality for the group.\n\nIf Honeycomb later asks another firm to help at the subsidiary, that firm becomes a component auditor, and the rules on direction, supervision, and review come into play as well. The engagement was a group audit all along. See [What Counts as a Component](/textbook/aud/audit-evidence-and-procedures/group-audits#what-counts-as-a-component).",
+      "followups": [
+        "What are the typical risks of a consolidation?",
+        "Is an audit of a parent-only statement a group audit?",
+        "Can another office of the same firm be a component auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02055.mcq-explain-choices": 1,
+    "MCQ-AUD-02055.mcq-concept": 1
+  }
+}

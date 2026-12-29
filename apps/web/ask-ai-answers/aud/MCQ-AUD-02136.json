@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02136",
+  "hash": "6b5b0dd7825a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bookkeeping impairs independence only for the 401(k) plan. A plan that is subject to ERISA brings in the Department of Labor, whose rules bar the auditor from maintaining the plan's financial records.\n\n**A partnership that owns three apartment buildings.** A private partnership is a nonissuer, and nothing in the facts adds another regulator. A capable person oversees the work, which is what the AICPA Code asks for.\n\n**A family company that has a large loan from a bank.** The bank will read the audited statements, and might prefer an auditor who does not keep the books. That is for the bank to ask. It does not change the independence rules.\n\n**A 401(k) plan that is subject to ERISA.** This is the answer. Oversight by a capable person helps under the Code and does nothing under the DOL's rules.\n\n**A nongovernmental, not-for-profit theater.** Being a not-for-profit does not add rules by itself. If the theater were audited under Government Auditing Standards, perhaps because of a federal grant, the firm would have to evaluate the threat from its bookkeeping and document that. The facts do not say so.\n\nSince the service and the oversight are the same four times, look for the word that changes the regulator: ERISA, issuer, or Government Auditing Standards.",
+      "followups": [
+        "What if one of these clients became an issuer?",
+        "Which 401(k) plans are subject to ERISA?",
+        "What does GAGAS require for bookkeeping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the habit of asking **whose rules apply** before asking what they say. One service can have several answers, and the client's type picks among them.\n\n| Audit client | Rules on top of the AICPA Code | May the auditor keep the books? |\n|---|---|---|\n| Private company or partnership | None | Yes, if the general requirements are met |\n| Not-for-profit, ordinary audit | None | Yes, if the general requirements are met |\n| Audit under Government Auditing Standards | GAO | Only after the threat is evaluated and safeguards are applied where needed |\n| Plan subject to ERISA | DOL | No |\n| Issuer | SEC and PCAOB | No |\n\nThe table gets stricter as the people who rely on the statements get further away. An owner of a private company can walk into the accounting office and ask. An employee with savings in a plan, or an investor in an issuer, cannot. For them, the rules keep the person who writes the books and the person who checks them apart.\n\nThe AICPA Code's answer rests on the client's oversight. The DOL and the SEC do not accept oversight as a cure for this service, so a well-run client gains nothing by it.\n\nSee [The Plan's Books](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-plans-books).",
+      "followups": [
+        "Does the SEC have any exception for bookkeeping?",
+        "What are the general requirements in the AICPA Code?",
+        "What else does the DOL prohibit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02136.mcq-explain-choices": 1,
+    "MCQ-AUD-02136.mcq-concept": 1
+  }
+}

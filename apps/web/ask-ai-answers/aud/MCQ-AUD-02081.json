@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02081",
+  "hash": "2762e3d4818f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Only the auditor of a nonissuer could refer to this audit. Birch & Burrow followed GAAS, and that is enough under the AICPA's rules but not under the PCAOB's.\n\n**No parent, whether an issuer or not.** This is too strict. AU-C 600 was written for audits under GAAS, so a GAAS audit of the subsidiary fits it well.\n\n**Only a parent that is an issuer.** The two have changed places. It would mean that an audit under GAAS serves an issuer's report but not a nonissuer's. The PCAOB is the one that insists on its own standards.\n\n**Only a parent that is a nonissuer.** This is the answer. A nonissuer's group auditor may refer to an audit under GAAS **or** PCAOB standards. An issuer's lead auditor needs a representation that the other audit and its report followed **PCAOB** standards.\n\n**Any parent, whether an issuer or not.** This would be right if Birch & Burrow had worked under PCAOB standards and issued its report under them. Such an audit meets the condition in both cases. The word GAAS in the question is what rules out the issuer.\n\n\"Could\" matters too. Where the conditions are met, the group auditor still chooses. It could also have involved Birch & Burrow as a component auditor from the start, with no mention in the report.",
+      "followups": [
+        "What could an issuer's lead auditor do instead?",
+        "Could Birch & Burrow redo its audit under PCAOB standards?",
+        "What are the other conditions for making reference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one condition for making reference, side by side under both sets of standards: **how the other audit was done**.\n\n| The other firm's audit followed | Nonissuer parent (AU-C 600) | Issuer parent (AS 1206) |\n|---|---|---|\n| GAAS only | May make reference | May not |\n| PCAOB standards | May make reference | May divide responsibility |\n| International standards plus the extra procedures that GAAS requires | May make reference | May not |\n\nThe logic is that the group report tells its readers which standards the audit followed. A part done by someone else should not fall short of them. The AICPA accepts PCAOB standards as well as its own. The PCAOB accepts only its own.\n\nEverything else in the question is settled, so that the standards decide. In a real case, the group auditor would also look at the firm's independence and competence, at any restriction on the use of its report, and at the accounting framework. For an issuer, there would be the firm's knowledge of SEC rules and, in some cases, its registration with the PCAOB.\n\nTiming makes this more than a technical point. A parent that plans to sell shares to the public becomes an issuer. If Sloth has only a GAAS audit, the lead auditor cannot refer to it, and new audit work takes months. See [Dividing Responsibility Under AS 1206](/textbook/aud/audit-evidence-and-procedures/group-audits#dividing-responsibility-under-as-1206).",
+      "followups": [
+        "Why does the AICPA accept PCAOB standards?",
+        "How does each report describe the other firm?",
+        "What if Sloth itself is an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02081.mcq-explain-choices": 1,
+    "MCQ-AUD-02081.mcq-concept": 1
+  }
+}

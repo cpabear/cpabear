@@ -1,0 +1,904 @@
+{
+  "chapter": "aud-group-audits",
+  "cards": [
+    {
+      "question": "aud-group-audits.group-audit-scoping",
+      "hash": "7f62b1249c2e",
+      "answers": [
+        {
+          "id": "aud-group-audits.group-audit-scoping.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group auditor starts with the consolidated statements and asks where they could be materially wrong. The answer decides what work is done, on which components, and by whom. A component is a part of the group, such as a subsidiary, division, or branch.\n\nStarting from risk can lead to different kinds of work:\n\n- a full set of procedures at one component\n- work on a single account or transaction at another\n- one test that covers an account across many components, when they share a system\n- little or no work at a component where nothing could go materially wrong for the group\n\nSize still counts, because a large component often holds large balances and so more of the risk. It is one factor, though, not the starting point. A small component with complex derivatives may need more attention than a large one with simple cash sales.\n\n**What changed.** Under the earlier AU-C 600, the auditor first identified \"significant components\" and built the work around them. SAS 149 dropped that concept. It applies to audits of group financial statements for periods ending on or after December 15, 2026, and it is testable from January 1, 2027. Older study materials will still use the old term, so treat a choice that asks for \"significant components\" as outdated.\n\nThe group engagement partner is responsible for the group audit. Component auditors may help to assess risk and do the work, under the group auditor's direction, supervision, and review.",
+          "followups": [
+            "Are component auditors part of the engagement team?",
+            "Why is materiality lower for a component than for the group?",
+            "What do the group auditor and component auditors tell each other?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.group-audit-scoping.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co., a private company, owns three subsidiaries. The group auditor assesses the risks of material misstatement of the consolidated statements and plans from there.\n\n1. **Retail, 60% of revenue.** Sales are simple, controls are strong, and all stores use one system. The auditor tests revenue centrally through that system.\n2. **Leasing, 36% of revenue.** The main risk is one large, unusual contract signed this year. The auditor plans work on that contract and the receivable from it.\n3. **Trading, 4% of revenue.** It holds derivatives that are hard to value. An error there could be material to the group, so the auditor plans detailed work, with help from a valuation specialist.\n\nThe smallest subsidiary gets some of the closest attention.\n\n**Change one fact.** Trading closed all of its derivatives before year-end and now holds only cash. The valuation risk at the balance sheet date is gone. The auditor cuts back that work and looks instead at the gains and losses on closing the contracts and at the cash. The size of the subsidiary did not decide the scope in either case.",
+          "followups": [
+            "Who would do the work at the trading subsidiary?",
+            "How would performance materiality be set for each subsidiary?",
+            "What if another firm already audits the leasing subsidiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.group-audit-scoping.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Audit hours are limited, and scoping decides where they go. When the plan follows size alone, the hours go to big, simple units, while the unit that could sink the group gets a questionnaire.\n\nSuppose that Grizzly Group has a retail subsidiary with 80% of its assets and a small overseas office with 2%. The auditor ranks them by size, spends 1,500 hours on retail, and asks the overseas manager to fill in a form. One employee in that office both makes currency trades and records them. Losses of $30,000,000 are booked as amounts due from a broker.\n\n- **The consolidated statements** overstate receivables and pretax income by $30,000,000.\n- **The audit file** looks thorough, with binders of retail tests.\n- **The shareholders** learn of the loss when the broker demands payment.\n\nA risk assessment would have asked different questions: where are the hard-to-value items, and where does one person control a whole process? Both point straight to the small office.\n\nRisk-based scoping also prevents waste. A large unit with simple transactions and good controls does not need a full audit just because it is large. The hours saved there can pay for the visit overseas.",
+          "followups": [
+            "What is aggregation risk?",
+            "When can the group auditor refer to another firm's audit?",
+            "Which standards apply to an issuer's group audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.group-audit-scoping.card-plain": 1,
+        "aud-group-audits.group-audit-scoping.card-example": 2,
+        "aud-group-audits.group-audit-scoping.card-matters": 2,
+        "aud-group-audits.group-audit-scoping.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.component-performance-materiality",
+      "hash": "76ae7003d66e",
+      "answers": [
+        {
+          "id": "aud-group-audits.component-performance-materiality.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Component performance materiality must be below $600,000, because each component is only one of several places where errors can be left behind.\n\nPerformance materiality is the working limit that the auditor uses to plan tests. It is set below materiality to leave room for misstatements that are never found and for small ones that are found and not corrected. In a group, those leftovers exist in every component, and consolidation adds them together.\n\n**Aggregation risk** is the chance that the combined leftovers exceed what is material to the group. It grows as the work is spread over more components, since there are more places for errors to remain. A lower limit at each component means more detailed testing there, so less is left behind.\n\nSome points to keep straight:\n\n- **No formula.** The amount is a matter of professional judgment. It does not have to be the group amount divided by the number of components.\n- **Different amounts.** Components need not all have the same one.\n- **Who sets it.** The group auditor does, because only the group auditor sees the whole picture. It then tells the component auditors what amount to use.\n\nAn exam question may offer two tempting wrong choices. One sets the component amount equal to the group amount, on the idea that one group should have one standard. The other sets it higher, on the idea that a component is less important. Both let more errors remain in each part, which is the opposite of what is needed.",
+          "followups": [
+            "What else does the group auditor communicate to component auditors?",
+            "What do component auditors report back?",
+            "How does the group auditor decide where work is needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.component-performance-materiality.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries, a private group, has materiality of $800,000 and performance materiality of $600,000. It has four subsidiaries, each audited by a component auditor.\n\n1. **Try the group amount.** Suppose that each subsidiary is tested with a limit of $600,000, and each holds an undetected overstatement of $350,000. No component auditor sees anything near the limit.\n2. **Add them up.** 4 × $350,000 = $1,400,000. That is well over the $800,000 that is material to the group, although every component file looks fine.\n3. **Set a lower amount.** The group auditor chooses $250,000 for each. Testing becomes more detailed, and an error of $350,000 is now much more likely to be found. The $250,000 is a judgment, not the result of a formula.\n\n**Change one fact.** Panda has twelve subsidiaries instead of four. There are more places for small errors to remain, so aggregation risk is higher. The group auditor would probably choose an amount lower than $250,000.",
+          "followups": [
+            "Could one subsidiary get a lower amount than the others?",
+            "What should a component auditor do with errors it finds?",
+            "What if one subsidiary is audited by a referred-to auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.component-performance-materiality.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Each component auditor sees one piece of the group, and shareholders own the whole. A limit that is safe for the group is too loose for a piece, and no one looking at a single piece can tell.\n\nSuppose that Kodiak Group's auditor saves time by giving all five component auditors the group's own performance materiality of $900,000. Group materiality is $1,200,000. Each component auditor finds errors of about $400,000 that management declines to correct. Each decides that the amount is below the limit and mentions it only in the last line of a memo.\n\n- **Each report is honest.** Nothing above the limit was found.\n- **The total is not small.** 5 × $400,000 = $2,000,000, all of it overstating income.\n- **The group statements** are materially misstated, and the audit opinion says otherwise.\n\nInvestors pay a price based on profit that is $2,000,000 too high. The group auditor cannot blame the component auditors, because it chose the limit that made the errors look unimportant.\n\nA lower amount has a cost, since each component needs more testing. That cost buys two things: fewer errors left behind in each place, and a better chance that those that remain are reported to the one person who can add them up.",
+          "followups": [
+            "What must component auditors report to the group auditor?",
+            "Who takes responsibility for the group opinion?",
+            "How is the scope of work chosen across components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.component-performance-materiality.card-plain": 1,
+        "aud-group-audits.component-performance-materiality.card-example": 2,
+        "aud-group-audits.component-performance-materiality.card-matters": 3,
+        "aud-group-audits.component-performance-materiality.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.component-definition",
+      "hash": "a32e1e5ebaaa",
+      "answers": [
+        {
+          "id": "aud-group-audits.component-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A component is a unit of **audit work**, not a unit of the client's business. AU-C 600 defines it as an entity, a business unit, a function, a business activity, or some combination of them, that the group auditor determines for the purpose of planning and performing the group audit.\n\nTwo parts of the definition do most of the work.\n\n**\"Some combination.\"** The group auditor can join units that have much in common. Three subsidiaries in the same business and place, with the same managers and controls, can be planned and tested as one component. It can also single out one part, such as a shared center that pays every supplier of the group. The center sells nothing and may not even be a legal entity.\n\n**\"The group auditor determines.\"** The client's organization chart is a useful starting point, but the auditor asks a different question: which division of the work helps to assess the risks and get the evidence? Two auditors of the same group might draw the lines differently, and both could be right.\n\nThe freedom has a limit. Whatever the list looks like, the group auditor identifies and assesses risks for **every** entity and business unit in the statements, including those where it will do no work. An investee under the equity method is part of the group as well, although the group does not control it.\n\nThe basis for the choice goes into the audit file. See [What Counts as a Component](/textbook/aud/audit-evidence-and-procedures/group-audits#what-counts-as-a-component).",
+          "followups": [
+            "What did the old standard call a \"significant component\"?",
+            "Can the list of components change from year to year?",
+            "When does it make sense to combine subsidiaries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.component-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a nonissuer, has a parent, four trucking subsidiaries in Texas, an insurance subsidiary, and one office in Denver that handles payroll for all of them.\n\nThe four trucking companies share a manager, a dispatch system, and the same controls. The group auditor makes them **one component**. The insurance subsidiary has risks of its own, so it is another. The Denver office is a third: an error in its payroll runs would reach every company. The parent, with the group's debt, is the fourth. Seven boxes on the organization chart have become four units of audit work.\n\n**Change one fact.** Suppose that one trucking company was bought in September and still uses its old system and its old managers. It no longer has much in common with the other three. The group auditor would probably make it a component by itself for this year. Next year, once it has moved to the common system, it could join the others.",
+          "followups": [
+            "How would the auditor test the three trucking companies together?",
+            "What work would fit the Denver office?",
+            "Does each component need its own materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.component-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lines drawn in the wrong place send the work to the wrong place.\n\nPicture a group auditor who copies the client's organization chart. It shows five operating companies, so there are five components, and five teams go out. Each team tests payables and finds that the invoices were approved and entered at a shared center in another state. Each team writes the same sentence: \"Payables are processed centrally.\" All five assume that somebody is looking at the center.\n\nNobody is. It is not on the chart as a company, so it is not on the list. That year, one clerk at the center added three false suppliers and paid them from all five companies' accounts. In any one company, the amounts were small enough to pass. Together, they were material.\n\nIf the auditor had started from its own question, where can things go wrong for the group, it would have seen that one office touches the cash of every company. The center would have been the first component on the list.\n\nThe definition gives the auditor the freedom to do this, and with it the responsibility. \"The client is organized that way\" is no reason for a list of components. The auditor should be able to say, for each one, why it stands alone or why it was joined with others.",
+          "followups": [
+            "Which tests would have found the false suppliers?",
+            "How does the auditor learn about shared centers?",
+            "What is aggregation risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.component-definition.card-detail": 1,
+        "aud-group-audits.component-definition.card-example": 1,
+        "aud-group-audits.component-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.blocked-access",
+      "hash": "36c5e7e695dc",
+      "answers": [
+        {
+          "id": "aud-group-audits.blocked-access.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A group audit depends on getting to people and records in many places. When something stands in the way, the first question is **who put it there**.\n\n**Group management.** In the terms of the engagement, management agrees to give the auditor access to relevant information and to people within the group. If it breaks or refuses that promise, and the limit would lead to a disclaimer of opinion, the group engagement partner does not accept a new engagement, or withdraws from a continuing one where the law allows it. There is an exception for an entity that the law requires to have an audit. Then the auditor performs what it can and disclaims.\n\n**Something outside management's control.** A privacy law may keep working papers in another country, or an investee may owe the group nothing because the group does not control it. Here, nobody is hiding anything. The auditor considers the effect on the audit and looks for another way to the evidence, such as:\n\n- visiting the country, or reading the papers remotely where the law allows it\n- a memorandum by the component auditor and a discussion of it\n- the group's representative on the investee's board, or the investee's published statements\n\nIf nothing gives enough evidence, there is a **scope limitation**, and the opinion is qualified or disclaimed.\n\nThe two get different treatment because the first says something about management's integrity, and the second does not. See [Accepting the Group Audit](/textbook/aud/audit-evidence-and-procedures/group-audits#accepting-the-group-audit).",
+          "followups": [
+            "What if management's limit affects only a small component?",
+            "Is a scope limitation always a disclaimer?",
+            "How does the auditor document a restriction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.blocked-access.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment, a nonissuer, asks a firm to audit its consolidated statements for the first time. No law requires an audit. Cub's chief executive says that its foreign studio, which has half of the group's assets, \"is not available this year.\" The firm asks why, gets no answer, and declines the engagement. The limit comes from group management, and it would lead to a disclaimer.\n\n**Change one fact.** Suppose that Cub gives full access, but a law in the studio's country does not allow the component auditor to send its working papers abroad. The firm accepts the engagement. The partner flies there, reads the papers on inventory and revenue, and discusses the findings with the component auditor. The evidence is sufficient, and the opinion is not affected. The audit file records the restriction and how it was dealt with.\n\nThe studio, the assets, and the papers are the same in both versions. The difference is whether Cub's own management closed the door.",
+          "followups": [
+            "What if a law did require Cub's audit?",
+            "What if the partner could not travel?",
+            "Should the firm have asked for more information first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.blocked-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner who treats every restriction in the same way will get some of them badly wrong.\n\n**Too patient.** Management says that the records of a subsidiary \"are being moved\" and will come next month. Next month, the person who knows them is on leave. The partner keeps looking for other evidence, as one would with a foreign law. By the time the deadline arrives, the auditor has spent 600 hours and has nothing on a third of the group. The delays came from management, and they were a message about management. The partner should have asked in the first week whether to go on at all, and should have told those charged with governance.\n\n**Too quick.** Another partner learns that a component auditor may not export its papers. \"We cannot review the work, so we must disclaim.\" The client has done nothing wrong and may break the terms of its bank loan without an opinion. One trip would have solved the problem.\n\nThe same two words, \"no access,\" describe both cases. Asking who closed the door, and what other doors exist, leads each partner to the right answer. The third question comes only after those two: is what we have now enough for an opinion?",
+          "followups": [
+            "What are warning signs that management is stalling?",
+            "When should those charged with governance be told?",
+            "Can an auditor withdraw close to the deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.blocked-access.card-detail": 1,
+        "aud-group-audits.blocked-access.card-example": 1,
+        "aud-group-audits.blocked-access.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.small-component-that-gets-work",
+      "hash": "a5658276e678",
+      "answers": [
+        {
+          "id": "aud-group-audits.small-component-that-gets-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under SAS 149, the group auditor starts with the risks of material misstatement of the **group** statements and asks where they come from. A component's share of revenue is one clue among several, so a small one can move to the front of the line.\n\nThe usual reasons are:\n\n1. **It is new or has changed.** A company bought this year brings unfamiliar records, people, and policies.\n2. **Its transactions are unusual.** Deals with related parties, or outside the normal course of business, are more likely to be wrong or to hide something.\n3. **Its numbers do not behave.** The group auditor's analytical procedures show a jump or a drop that nobody can explain.\n4. **Its record is poor.** Earlier audits found misstatements or weak controls.\n\nThe group auditor also looks at how the group's balances are spread. A component with little revenue may hold most of the group's land or be the defendant in its largest lawsuit.\n\nThe reverse is true as well. A large component with routine sales and controls that work may need less than its size suggests, though a large balance can always hold a large misstatement.\n\nThe earlier version of the standard sorted components into \"significant\" and not significant, and many auditors did it by percentage. That term is gone. The plan now has to explain where the risks are, and not only where the revenue is. See [Scoping by Risk](/textbook/aud/audit-evidence-and-procedures/group-audits#scoping-by-risk).",
+          "followups": [
+            "How much work does such a component need?",
+            "What does the auditor do about small components with no risks?",
+            "Is there a percentage that always requires work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.small-component-that-gets-work.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners, a nonissuer, has 12 hotels. Eleven of them have run on the same booking system for years, with few errors. The twelfth, a small lodge with 5% of group revenue, was built this year on land bought from the chief executive's family.\n\nThe group auditor plans analytical procedures and central tests of revenue for the eleven. For the lodge, it plans work on site: the price of the land, the construction costs that were capitalized, and the disclosure of the related party. Three of the reasons apply at once. The lodge is new, its largest transaction was with a related party, and that transaction was unusual for the group.\n\n**Change one fact.** Suppose that the lodge has been open for ten years, belongs to the same system, and has had no unusual transactions. With 5% of revenue and the same risks as the others, it would simply be tested along with the other eleven.\n\nThe lodge's size is the same in both versions. What happened there during the year is not.",
+          "followups": [
+            "What evidence supports the price of the land?",
+            "Which construction costs may be capitalized?",
+            "How would the auditor learn that the seller was a relative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.small-component-that-gets-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Scoping by size feels objective, and it can be planned in ten minutes. That is its danger.\n\nSuppose that a group auditor sorts 20 components by revenue and draws a line at 80% of the total. Seven large ones are above it and get full audits. The rest, including a trading office with 3%, get nothing. The file shows neat coverage: \"80% of revenue tested.\"\n\nThe trading office was opened in March. It buys and sells metal contracts, which no one else in the group does. By December, it had lost more than the whole group's materiality, and its manager had recorded the losses as \"deposits with brokers.\" The group auditor's own year-end analysis showed a new asset of $9,000,000 there, but the office was below the line, so the comment read \"out of scope.\"\n\nEvery one of the four reasons to look was present, and the plan had no place to write them down.\n\nCoverage still has a role. The group auditor asks whether the planned work gives enough evidence on each significant balance of the group. But it asks that together with a second question: where could something go wrong that would matter? A plan that answers only the first can test 80% of the revenue and miss the one misstatement that counts.",
+          "followups": [
+            "What should the auditor have done about the new asset?",
+            "How often should the scope be reviewed during the audit?",
+            "What work would have found the losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.small-component-that-gets-work.card-detail": 1,
+        "aud-group-audits.small-component-that-gets-work.card-example": 1,
+        "aud-group-audits.small-component-that-gets-work.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.three-sizes-of-work",
+      "hash": "3afd702aa447",
+      "answers": [
+        {
+          "id": "aud-group-audits.three-sizes-of-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Once the group auditor knows which components need work, it decides how much. AU-C 600 describes three sizes, from widest to narrowest.\n\n1. **The entire financial information of the component.** It fits when evidence is needed on all or most of it, or when a risk is **pervasive**, such as doubt about whether the component, and with it the group, can continue as a going concern.\n2. **One or more classes of transactions, account balances, or disclosures.** It fits when the risks sit in a few places. A subsidiary that holds most of the group's inventory but little else is an example.\n3. **Specific procedures.** They fit when the question is about one or two assertions, such as whether one asset exists or how one legal claim is valued.\n\nThe size follows from the risk to the **group**, so the choice can surprise people. A large component may need only its revenue tested, and a small one may need everything.\n\nThe three sizes say **what** is covered. Two other decisions are separate:\n\n- **Who** does the work: the group auditor's own team or a component auditor.\n- **Where** it is done: on site, or centrally for several components at once, when their records, controls, and transactions are alike.\n\nThe scope is not fixed for good. If tests of one balance turn up problems, the group auditor may widen the work at that component. See [How Much Work at a Component](/textbook/aud/audit-evidence-and-procedures/group-audits#how-much-work-at-a-component).",
+          "followups": [
+            "Does a full scope mean a separate audit report?",
+            "Who decides the scope when a component auditor is involved?",
+            "When can several components be tested as one population?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.three-sizes-of-work.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a nonissuer, has three subsidiaries, and the group auditor chooses a different size of work for each.\n\n- **The sawmill** is most of the group: sales, inventory, equipment, and debt. The auditor covers its **entire financial information**.\n- **The timberland company** owns 85% of the group's land and has almost no other balances. The auditor covers **one account balance**, the land, with its disclosures.\n- **The furniture shop** is small and simple, but it has one patent dispute that could cost the group a material amount. The auditor plans **specific procedures** on the valuation of that claim.\n\n**Change one fact.** Suppose that the furniture shop is also close to running out of cash, and that Grizzly has guaranteed its loans. Now the risk is no longer in one place. It runs through the shop's receivables, inventory, debt, and the group's own obligations. The auditor would widen the scope to all of the shop's financial information, though the shop is as small as before.",
+          "followups": [
+            "What procedures would cover the land?",
+            "How does a guarantee of the loans affect the group?",
+            "Could a component auditor do the work at the sawmill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.three-sizes-of-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Too narrow and too wide are both real mistakes, and they often come from the same habit: giving every component the same treatment.\n\n**Too narrow.** The group auditor sends a component auditor a one-line instruction: \"Observe the inventory count.\" The count goes well. But the inventory consists of fashion goods from last season. Nobody was asked about their **valuation**, so nobody mentioned that half of them had been marked down by 70% since the fall. The group auditor needed evidence on the balance and had ordered evidence on one assertion.\n\n**Too wide.** At another component, the group auditor orders a full scope, \"to be safe.\" The team spends three weeks on payroll, prepaid insurance, and small receivables. The only thing that mattered to the group there was a building with signs of impairment, and it got one afternoon at the end.\n\nHours are limited, so work in one place is work that is missing in another. The size of the scope is how the group auditor decides where the hours go.\n\nIt helps to finish this sentence before choosing: \"The group statements could be materially misstated because, at this component, ...\" If the end of the sentence is one asset or one assertion, the scope can be small. If it is a list of accounts, or \"everything,\" the scope should be as wide.",
+          "followups": [
+            "How detailed should instructions to a component auditor be?",
+            "Which evidence would show the goods' lower value?",
+            "Can the scope be narrowed after the work begins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.three-sizes-of-work.card-detail": 1,
+        "aud-group-audits.three-sizes-of-work.card-example": 1,
+        "aud-group-audits.three-sizes-of-work.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.component-amounts-in-total",
+      "hash": "8228f1377998",
+      "answers": [
+        {
+          "id": "aud-group-audits.component-amounts-in-total.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Yes, the amounts are allowed. The standard sets one limit: each component's performance materiality has to be **lower than group performance materiality**. $500,000, $400,000, and $250,000 are all below $800,000.\n\nWhat makes people hesitate is the total, $1,150,000. It would be a problem if the amounts were shares of a budget. They are not. Each amount tells the auditor how closely to test one component, so that a misstatement of that size there is likely to be found. It is not permission to leave that much error in the books.\n\nThree more things that the standard does **not** require:\n\n- a **formula** or a percentage of the group's amount\n- **equal** amounts for all components\n- an amount for a component whose auditor the report **refers to**, because that auditor sets its own\n\nWhat it leaves to judgment is how far below the ceiling to go. A component that makes up most of the group can be near it. Numbers that are split over many components, or a component where more errors are expected, call for lower amounts.\n\nThe safeguard for the total comes at the end of the audit. The group auditor adds up all of the uncorrected misstatements that were actually found and evaluates them against materiality for the group. That step uses real errors, not limits. See [Setting Component Performance Materiality](/textbook/aud/audit-evidence-and-procedures/group-audits#setting-component-performance-materiality).",
+          "followups": [
+            "What would make one of these amounts too high?",
+            "Who communicates the amounts, and to whom?",
+            "How is group performance materiality set in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.component-amounts-in-total.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Materiality for the group is $2,000,000, and group performance materiality is $1,500,000. Panda has two factories of similar size and one small design office.\n\nHoneycomb sets $1,000,000 for the first factory, $700,000 for the second, and $400,000 for the office. The second factory gets less than the first because last year's audit found cutoff errors there. The three add up to $2,100,000, more than the group's performance materiality and even more than its materiality. Each one is below $1,500,000, so the rule is met.\n\n**Change one fact.** Suppose that Honeycomb had set the first factory at $1,500,000, the same as the group. That breaks the rule, although the total might still look modest if the others were cut to almost nothing. An amount equal to the group's leaves no room at all for errors in the other places.\n\nSo look at the amounts one at a time. The sum tells you nothing about whether they are allowed.",
+          "followups": [
+            "Why did last year's errors lower the second factory's amount?",
+            "What if a third factory were added during the year?",
+            "How would these amounts affect the tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.component-amounts-in-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Believing that the amounts must add up to the group's leads to a plan that is expensive and no better.\n\nSuppose that a group auditor has $1,000,000 of group performance materiality and ten components. Dividing it like a cake gives $100,000 each. At that level, the teams test hundreds of extra items, and component auditors in several countries report differences that could never matter to the group. The fee runs out in February, and the consolidation, where the largest error lies, gets one day.\n\nThe opposite misunderstanding is worse. An auditor hears that \"there is no limit on the total\" and concludes that there is no limit at all. It uses $1,000,000 for each of the ten. Now a misstatement of $900,000 could sit in each of three components without any test being designed to find it. Together, they would be far above what matters to the group. This is the aggregation risk that the rule was written for.\n\nThe rule sits between the two. Lower than the group's amount, always. How much lower depends on how many components there are and on what the auditor expects to find in each. The file should give the reasons, because the numbers alone will not show them to a reviewer.",
+          "followups": [
+            "How does the number of components affect the amounts?",
+            "What does a reviewer look for in these amounts?",
+            "Is there a common range that firms use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.component-amounts-in-total.card-detail": 1,
+        "aud-group-audits.component-amounts-in-total.card-example": 1,
+        "aud-group-audits.component-amounts-in-total.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.effect-on-group-report",
+      "hash": "9ef64d842f08",
+      "answers": [
+        {
+          "id": "aud-group-audits.effect-on-group-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The report tells the reader about another auditor only when responsibility is divided. Two approaches lead to two reports.\n\n**(a) The partner is involved.** The other firm is a component auditor and a member of the engagement team. The group engagement partner communicates the work required, evaluates the firm's competence and independence, and reviews as much of its work as needed. Having supervised it, the partner answers for it. Naming the firm would suggest a split that does not exist, so the report says nothing.\n\n**(b) Reference is made.** The other firm is a **referred-to auditor**. It audited the component on its own, issued its own report, and is not on the engagement team. The group report says three things:\n\n- that part of the group was audited by another auditor\n- how large that part is, in dollars or percentages\n- that the opinion on that part rests on the other auditor's report\n\nThe size matters because it tells the reader how much depends on someone else. A reference to 2% of assets means something different from a reference to 45%.\n\nA reference is **not** a modification. The opinion can still be unmodified, and this is a trap to watch for on the exam. The reference divides responsibility, which is not the same as a doubt about the numbers.\n\nEven in (b), the group auditor evaluates the other firm's competence and independence. For issuers, PCAOB standards draw the same line: supervising other auditors under AS 1201, or dividing responsibility under AS 1206.",
+          "followups": [
+            "What conditions must be met to make reference?",
+            "When may the referred-to auditor be named?",
+            "Can the partner be required to make reference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.effect-on-group-report.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co., a private group, has total assets of $50,000,000. Another firm audits a subsidiary with assets of $10,000,000. The group auditor has two ways to use that work.\n\n1. **Get involved.** The group engagement partner sends instructions, sets component performance materiality, and reviews the firm's key workpapers. The firm is on the engagement team. The group report says **nothing** about it.\n2. **Make reference.** The firm issues its own audit report on the subsidiary, and the conditions for a reference are met. The group report says that other auditors audited the subsidiary. It gives the size, $10,000,000 of total assets, or $10,000,000 ÷ $50,000,000 = 20%, and says that the opinion on that part rests on their report.\n\nThe group opinion can be unmodified in both cases.\n\n**Change one fact.** In the second case, the other firm is found not to be independent. The group auditor can no longer refer to its report, and getting involved in its work would not help either. The evidence on the subsidiary has to come from the group's own team or from another firm that is independent.",
+          "followups": [
+            "Must the other firm be named in the group report?",
+            "What if the other firm's report is restricted?",
+            "Which approach treats the firm as a team member?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.effect-on-group-report.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A reader relies on the firm that signed the report, so the report must say when another firm's audit supports part of it.\n\n**Silent when it should speak.** Suppose that Polar Group's auditor uses another firm's report on a subsidiary with 30% of revenue. It never directed or reviewed that work, and its own report says nothing. A bank lends to Polar, believing that the signing firm checked every part. The subsidiary's sales then prove to be inflated by $6,000,000. The bank learns that the firm it trusted had only read someone else's report, and nobody had told it.\n\n**Speaking when it should be silent.** Now suppose that the group partner directed and reviewed the other firm's work, and the report mentions the firm anyway. The bank thinks that the partner is responsible for only 70% of the group. It may spend money looking into the other firm, or discount the audit, for no reason.\n\nThe rules match the words to what was done:\n\n- supervised work, no mention, full responsibility\n- another auditor's own audit, a mention with its size, divided responsibility\n\nThe wording tells a lender whom to rely on for each part of the group, and how much of the group each firm answers for.",
+          "followups": [
+            "What does the partner evaluate before involving another firm?",
+            "How does a reference to a specialist differ?",
+            "Which standards govern this for public companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.effect-on-group-report.card-plain": 1,
+        "aud-group-audits.effect-on-group-report.card-example": 2,
+        "aud-group-audits.effect-on-group-report.card-matters": 3,
+        "aud-group-audits.effect-on-group-report.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.making-reference-conditions",
+      "hash": "3a60187eab1f",
+      "answers": [
+        {
+          "id": "aud-group-audits.making-reference-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A reference puts another firm's report in place of the group auditor's own evidence on a component, so that report has to be good enough to stand there. Each condition checks one part of that.\n\n1. **GAAS or PCAOB standards.** The group opinion says that the audit followed certain standards. An audit of a component done under weaker rules would leave a hole in that statement.\n2. **Not restricted.** A report meant only for named users, such as a tax office, was not written for the readers of the group statements. They could not properly rely on it.\n3. **Same framework, or adjustments evaluated.** The group statements combine the component's figures with the rest. If the component reports under IFRS and the group under U.S. GAAP, someone has to convert the figures, and the other auditor's report does not cover that conversion. The group auditor evaluates the adjustments.\n\nThe group auditor also evaluates the other auditor's **competence and independence**. A reference is not a way around a problem with either one.\n\nWhen all of this is satisfied, the group auditor still has a choice. It may refer, or it may get involved in the other firm's work and take full responsibility. No client, component, or other firm can require a reference.\n\nKeep these conditions apart from those for giving the other auditor's **name**, which are its permission and the presentation of its report. A proper reference can be made without naming anyone.",
+          "followups": [
+            "What does the group report say when reference is made?",
+            "Does a reference make the opinion qualified?",
+            "What if the other auditor is not independent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.making-reference-conditions.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co., a private group that reports under U.S. GAAP, has two foreign subsidiaries audited by other firms. Both firms are competent and independent. The group auditor tests each against the conditions.\n\n**Subsidiary A**\n\n1. Audited under GAAS: yes.\n2. Report not restricted: yes.\n3. Same framework: no, A reports under IFRS. But the group auditor evaluates the adjustments that convert A's figures to U.S. GAAP.\n\nThe group auditor **may make reference**.\n\n**Subsidiary B**\n\n1. Audited under GAAS: yes.\n2. Report not restricted: **no**. It is intended solely for the local tax office.\n\nOne failed condition is enough, so **no reference** is possible. The group auditor could get involved in the firm's work as a component auditor, or do the work with its own team.\n\n**Change one fact.** B's auditor issues a report on the same statements with no restriction. B already uses U.S. GAAP, so all three conditions are now met. The group auditor may refer to it, though it is still free to choose involvement instead.",
+          "followups": [
+            "How large a part must be disclosed for Subsidiary A?",
+            "Could Subsidiary A's auditor be named in the report?",
+            "What if A's auditor lacked experience in the industry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.making-reference-conditions.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The reader of a group report sees one sentence about the other auditor and cannot look behind it. The conditions make sure that there is something solid behind the sentence.\n\nSuppose that Grizzly Group's auditor refers to a local firm's audit of a mining subsidiary with 35% of group assets. The local firm followed national rules that do not require it to observe inventory or confirm receivables. The group auditor reads the report, sees a clean opinion, and makes the reference without asking which standards were used.\n\n- **What readers believe:** all of the group was audited to the standard named in the report.\n- **What is true:** more than a third of the assets never were.\n- **What goes wrong:** $12,000,000 of ore listed as inventory was sold months earlier. Inventory is overstated, and nobody was required to go and look.\n\nAn investor who buys shares on those figures bears the loss.\n\nThe freedom to refuse protects readers as well. Suppose that all of the conditions are met on paper, but the group auditor is uneasy about how the subsidiary's results always meet the forecast. It does not have to accept the other firm's report. It can become involved in the work, ask its own questions, and take responsibility for the answers.",
+          "followups": [
+            "How does the group auditor evaluate the other firm's competence?",
+            "What does it mean for the partner to be involved?",
+            "Can an issuer's auditor also make reference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.making-reference-conditions.card-plain": 2,
+        "aud-group-audits.making-reference-conditions.card-example": 2,
+        "aud-group-audits.making-reference-conditions.card-matters": 2,
+        "aud-group-audits.making-reference-conditions.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.naming-the-other-auditor",
+      "hash": "e697971ecc18",
+      "answers": [
+        {
+          "id": "aud-group-audits.naming-the-other-auditor.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A group report that makes reference usually says only \"other auditors\". Using the firm's name is an extra step, and each condition protects someone.\n\n- **Permission protects the other firm.** It agreed to audit one component for one set of readers. Its name in the group report brings it before lenders and investors in the whole group, who may come to it with questions or claims. It should decide whether to accept that.\n- **Presenting its report protects the reader.** A well-known name suggests comfort. The reader should be able to see what that firm said, including any modification or limit in its report.\n\nBoth are needed. Permission without the report leaves the reader with a name and no opinion to read. The report without permission exposes a firm that never agreed.\n\nThese conditions concern **the name only**. If either one is missing, the group auditor can still make reference. The report says that other auditors audited part of the group and gives the size of that part in dollars or percentages. That disclosure of size is required whether or not the firm is named.\n\nNaming the firm also changes nothing about responsibility. It is the reference that divides responsibility, and it does so equally with or without a name.\n\nThe exam may describe a component auditor who is on the engagement team and gives permission to be named. The answer there is different. The group engagement partner takes full responsibility, so the report does not mention that firm at all.",
+          "followups": [
+            "What are the conditions for making the reference itself?",
+            "Does a reference mean the opinion is modified?",
+            "What must be known about the other auditor's independence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.naming-the-other-auditor.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co.'s group auditor makes reference to the audit of a subsidiary with 15% of total assets. Birch & Fern CPAs audited the subsidiary.\n\n1. **Permission?** Birch & Fern agrees in writing to be named.\n2. **Report presented?** Its report on the subsidiary will be included in the document that contains the group auditor's report.\n\nBoth conditions are met, so the group report **may** say that the subsidiary was audited by Birch & Fern CPAs.\n\n**Change one fact.** Cub decides not to include Birch & Fern's report in the document. Permission alone is not enough, so the name comes out. The group report now says that the subsidiary, representing 15% of total assets, was audited by **other auditors**, and that the opinion on that part rests on their report.\n\nLook at what stays the same. The reference is still proper, the 15% is still disclosed, and responsibility is still divided. A reader who wants to know who the other auditors were can ask Cub, but the report does not say.",
+          "followups": [
+            "Could the 15% be given in dollars instead?",
+            "What if Birch & Fern had been a component auditor instead?",
+            "What if Birch & Fern's report were restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.naming-the-other-auditor.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A respected name can lend comfort that nobody intended to give. The two conditions keep the name from doing more work than the report behind it.\n\nSuppose that Sloth Group's subsidiary was audited by a large, well-known firm. That firm's report was qualified, because it could not observe $4,000,000 of inventory. The group auditor writes that the subsidiary \"was audited by\" the firm, using its name. It does not present the firm's report or mention the qualification.\n\n- **An investor** sees the famous name, assumes that all is well, and pays more for the shares.\n- **The inventory** later proves to be mostly missing.\n- **The named firm** had said so as plainly as an auditor can, in a report the investor never saw. Now it has to answer angry investors in a group it never audited.\n\nAsking permission would have warned the firm, which could have refused. Presenting its report would have warned the investor.\n\nWithout a name, the reader is less likely to be misled in this way. \"Other auditors\" carries no reputation, so the reader looks at what the sentence does give: that someone else audited the part, and how large it is.",
+          "followups": [
+            "What must the group auditor evaluate before making reference?",
+            "Why must the size of the other auditor's part be given?",
+            "When does the group report say nothing about another firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.naming-the-other-auditor.card-plain": 1,
+        "aud-group-audits.naming-the-other-auditor.card-example": 2,
+        "aud-group-audits.naming-the-other-auditor.card-matters": 2,
+        "aud-group-audits.naming-the-other-auditor.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.work-when-making-reference",
+      "hash": "89f09c35c46b",
+      "answers": [
+        {
+          "id": "aud-group-audits.work-when-making-reference.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Making reference divides responsibility: the opinion on one part of the group rests on another firm's report. It takes away most of the work on that part, but not all of it.\n\nWhat stays:\n\n1. **Tell.** The group auditor tells the referred-to auditor which ethical requirements apply to the group audit, independence included, and which related parties are known.\n2. **Confirm.** It asks the firm to confirm that it will cooperate and has complied with those requirements, to identify the financial information it reports on, and to report related parties that were not known.\n3. **Read.** It reads the component's statements and the firm's report. A modified opinion, an emphasis paragraph, or a going concern section may matter to the group.\n4. **Check.** It makes sure that the information in that report is what went into the group statements.\n\nWhat goes away is everything that belongs to **supervision**. The group auditor does not direct the work, review the working papers, or set the materiality. If it did, the firm would be a component auditor on the engagement team, and there would be nothing to refer to.\n\nAll of this comes after the first decision, whether reference is possible at all. The firm must be independent and competent, its audit must have followed the right standards, and its report must not be restricted as to use. See [Making Reference: The Conditions in Full](/textbook/aud/audit-evidence-and-procedures/group-audits#making-reference-conditions-in-full).",
+          "followups": [
+            "What are all the conditions for making reference?",
+            "What if the firm's report has a going concern section?",
+            "Does making reference change the group's opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.work-when-making-reference.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a nonissuer, owns a cannery that Birch & Burrow CPAs audits. Bear's group auditor makes reference to that audit. In November, it writes to Birch & Burrow about the ethical requirements and names two related parties. Birch & Burrow confirms that it will cooperate and is independent.\n\nIn February, the group auditor reads the cannery's statements and Birch & Burrow's report. It compares them with the consolidation and finds that inventory differs by $300,000. Bear's staff had used the cannery's draft from January, before the last correction. Management replaces the draft with the audited numbers.\n\n**Change one fact.** Suppose that the group auditor had involved Birch & Burrow as a **component auditor** instead. It would have sent instructions with component performance materiality, stayed in touch during the work, and reviewed the key working papers. The group report would not mention Birch & Burrow at all.\n\nIn both versions, someone has to compare the numbers with the consolidation. That step does not depend on how responsibility is arranged.",
+          "followups": [
+            "What would the group report say about the cannery?",
+            "What if Birch & Burrow had refused to confirm its independence?",
+            "Who should have caught the wrong draft at Bear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.work-when-making-reference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"They audited it, not us\" is half true, and the other half causes trouble.\n\nTake a group auditor who decides to make reference to a firm that audits a chain of stores. It gets a one-line email: \"Our report is done, clean opinion.\" It writes the sentence about other auditors into the group report and moves on. It never reads the stores' statements.\n\nIf it had, it would have seen a note on leases: the chain is closing a third of its stores next year and has guaranteed rents to a company that belongs to the group's president. The report on the chain is unmodified because the note explains it all. But the group's own statements say nothing about the closings or the president's company. The omission is the **group auditor's** problem, because its opinion covers the group's disclosures.\n\nAn hour with the statements would have raised both questions.\n\nDoing too much is a milder mistake. A group auditor that asks to review the other firm's papers and tells it which items to test has slipped into supervision. Then it is no longer clear who is responsible for that part, and the wording of the report no longer fits what happened.\n\nMaking reference means that the group auditor uses the other audit as a finished product. It still has to open the box and look.",
+          "followups": [
+            "How should the group disclose the related party?",
+            "What tells a reader that responsibility is divided?",
+            "Can the group auditor change its approach late in the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.work-when-making-reference.card-detail": 1,
+        "aud-group-audits.work-when-making-reference.card-example": 1,
+        "aud-group-audits.work-when-making-reference.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.investee-audited-statements",
+      "hash": "8d6b547e837d",
+      "answers": [
+        {
+          "id": "aud-group-audits.investee-audited-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a group holds an investment under the equity method, the investee's results flow into the group's statements, but the group does not control the investee. Its auditor often cannot test the investee's records. The investee's own audited statements may then be the best evidence there is, if three questions have good answers.\n\n1. **Are they fit for the purpose?** The group auditor obtains and reads the statements and the auditor's report. A modified opinion, or a different accounting framework, may limit what they show.\n2. **Do the dates fit?** If the investee's year ends on another date and the difference could be material, has group management dealt with it? The auditor also considers what that means for its own report.\n3. **Do the amounts fit?** The carrying amount is compared with the group's share of the investee's equity. A material difference needs evidence on its cause and on whether the framework allows it.\n\nThe third question is the one that people forget. Audited statements support the investee's equity. They say nothing about what the investor paid or whether it has recorded its share of every year's income and dividends.\n\nIf the three steps are not enough, the group auditor can go further: talk with the investee's auditor, read its working papers, ask group management, or read interim statements. Making reference to that auditor is another route, when the conditions are met. See [An Investee With Its Own Auditor](/textbook/aud/audit-evidence-and-procedures/group-audits#an-investee-with-its-own-auditor).",
+          "followups": [
+            "Why might the carrying amount exceed the share of equity?",
+            "What if the investee's statements are not audited?",
+            "Does using them as evidence change the auditor's report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.investee-audited-statements.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a nonissuer, owns 30% of a bottling company and carries the investment at $1,900,000. Both companies' years end on December 31.\n\nPanda's group auditor reads the bottler's audited statements. The report is unmodified, and equity is $6,000,000, so Panda's share is $1,800,000. The carrying amount is $100,000 higher. The purchase agreement shows why: Panda paid extra because the bottler's land was worth more than its book value. The auditor checks the agreement and the land's appraisal, and accepts the difference.\n\n**Change one fact.** Suppose that the bottler's year ends on **June 30**. The statements are now six months old. The auditor asks what Panda's management did about the gap. Management had asked for the bottler's interim statements and learned of a warehouse fire in October. It recorded Panda's 30% of the loss. The auditor reads the interim statements and tests the entry. If management had done nothing, the auditor would have had to consider the effect on its report.",
+          "followups": [
+            "How does Panda account for the extra price over time?",
+            "What evidence would support the fire loss?",
+            "What if the bottler had paid a dividend in November?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.investee-audited-statements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean report on an investee is comforting, and it can cover up a mistake that sits on the investor's side.\n\nSuppose that a company bought 40% of a software firm four years ago for $5,000,000. The firm has lost money every year since. Its audited statements are clean and show equity of $2,000,000. The group auditor puts a copy in the file and writes: \"Investee audited, unmodified opinion, no further work.\"\n\nThe investment is still on the books at $5,000,000. The accountant who followed it left three years ago, and nobody has recorded the company's share of the losses since. The share of equity is only $800,000. Part of the gap may be explained by the price that was paid. Most of it cannot be.\n\nThe software firm's auditor did nothing wrong. It audited the firm's statements, and those are right. The error is in another company's books, which it never saw.\n\nOne comparison would have shown it: the carrying amount, $5,000,000, against 40% of $2,000,000. A gap of $4,200,000 calls for an explanation, and there was none.\n\nSo reading the audited statements is the start of the work on such an investment. The auditor still has to connect them, by date and by amount, to the number that the group reports.",
+          "followups": [
+            "How should the investor have recorded its share of the losses?",
+            "Could the investment also be impaired?",
+            "What if the investor's share of losses exceeds its investment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.investee-audited-statements.card-detail": 1,
+        "aud-group-audits.investee-audited-statements.card-example": 1,
+        "aud-group-audits.investee-audited-statements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.issuer-conditions-to-divide",
+      "hash": "2e7d08f8bf1b",
+      "answers": [
+        {
+          "id": "aud-group-audits.issuer-conditions-to-divide.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For an issuer, AS 1206 governs when the **lead auditor**, the firm that signs, may divide responsibility with a **referred-to auditor**. The conditions look at the other firm from several sides.\n\n- **Its audit.** The firm represents that it performed the audit and issued its report **under PCAOB standards**. This is stricter than the AICPA's rule for nonissuers, which also accepts an audit under GAAS.\n- **Its knowledge.** The lead auditor determines that the firm knows the relevant requirements of the accounting framework, the PCAOB's standards, and the SEC's rules.\n- **Its registration.** The firm must be registered with the PCAOB if its role in the audit is substantial, or if the unit it audits is itself an issuer, a broker, or a dealer.\n- **The framework.** If the unit uses another accounting framework, one of the two auditors must have audited the conversion adjustments, and the report says which.\n\nPaperwork goes with it. The lead auditor tells the firm **in writing** that it plans to divide responsibility, and obtains written representations that the firm is independent and licensed.\n\nIf a condition fails, three ways are left: perform the necessary procedures itself, qualify or disclaim an opinion, or withdraw.\n\nOne more question comes before all of these. The lead auditor must do enough of the audit itself to be the lead auditor, whatever the other firm's qualities. See [Dividing Responsibility Under AS 1206](/textbook/aud/audit-evidence-and-procedures/group-audits#dividing-responsibility-under-as-1206).",
+          "followups": [
+            "How does the report show the division?",
+            "What counts as a substantial role?",
+            "How do these conditions compare with the AICPA's?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.issuer-conditions-to-divide.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Industries, an issuer, owns a pipeline company that Birch & Burrow CPAs audits. The pipeline company makes up 20% of Grizzly's assets. Its lenders ask only for an audit under GAAS, and that is what Birch & Burrow has always done.\n\nGrizzly's lead auditor asks in the spring which standards the firm will use. Since GAAS alone is not enough, the two agree that this year's audit will be performed and reported on under PCAOB standards. Birch & Burrow is registered, knows SEC reporting, and represents in writing that it is independent and licensed. The conditions are met, and the lead auditor's report names the firm.\n\n**Change one fact.** Suppose that the lead auditor asks in **February**, after the year has ended, and the audit was done under GAAS. The lead auditor cannot divide responsibility. It would have to perform the necessary procedures on the pipeline company itself in the weeks that are left, or give up the unqualified opinion that Grizzly's investors expect.",
+          "followups": [
+            "What would the lead auditor's report say about Birch & Burrow?",
+            "Could the lead auditor supervise the firm instead?",
+            "What if the pipeline company were 60% of the assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.issuer-conditions-to-divide.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who knows the AICPA's rules well is the most likely to make this mistake, because the PCAOB's look so similar.\n\nAn audit partner has handled nonissuer groups for years. A client goes public, and in its first audit as an issuer, the partner plans as before: a firm in another state audits one subsidiary under GAAS, its report is unrestricted, and the group report will refer to it. All of that worked last year.\n\nIn the final week, a reviewer asks for the other firm's representation that it followed PCAOB standards. There is none. The firm is not registered either, and it knows nothing about the SEC's rules on independence. It turns out that it keeps the subsidiary's books, a service that those rules forbid an auditor to provide. The reference is impossible, the subsidiary has to be audited again, and the client misses its filing date.\n\nNothing about the other firm had changed. The **client** had, and with it the rule book.\n\nSo the first line of the plan should say whether the client is an issuer. Then the lead auditor can ask the other firm four questions at the start of the year: which standards, what knowledge, is it registered, is it independent? Each one takes a minute in April and weeks in February.",
+          "followups": [
+            "What services may an issuer's auditor not provide?",
+            "When does a company become an issuer?",
+            "How long does registration with the PCAOB take?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.issuer-conditions-to-divide.card-detail": 1,
+        "aud-group-audits.issuer-conditions-to-divide.card-example": 1,
+        "aud-group-audits.issuer-conditions-to-divide.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.misstatements-to-report",
+      "hash": "16a8379beee2",
+      "answers": [
+        {
+          "id": "aud-group-audits.misstatements-to-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A component auditor sees one part of the group. The group auditor needs to know what was wrong there, without drowning in small differences. The solution is a **threshold**.\n\nThe **group auditor** sets it, no higher than what is clearly trivial to the group financial statements, and communicates it at the start together with component performance materiality. The two amounts do different jobs. Performance materiality says how closely to test. The threshold says what to report.\n\nAbove the threshold, the component auditor reports **every** misstatement, whether or not local management corrected it.\n\n- An **uncorrected** one is still in the numbers. The group auditor adds it to the others and evaluates the total against materiality for the group.\n- A **corrected** one is out of the numbers. But it got past the controls at the component, and its cause may exist elsewhere.\n\nBelow the threshold, a misstatement is clearly trivial by definition, and the component auditor need not report it.\n\nMisstatements are only part of what goes to the group auditor. It also hears about related parties that were not known, signs of management bias, fraud or suspected fraud, noncompliance with laws, control deficiencies, and subsequent events. None of those waits for an amount.\n\nNor should it wait for the final report. If a component auditor finds far more than anyone expected, the group auditor may have to change its plan, so it needs to know at once. See [What the Two Auditors Tell Each Other](/textbook/aud/audit-evidence-and-procedures/group-audits#what-the-two-auditors-tell-each-other).",
+          "followups": [
+            "What percentage do firms use for the threshold?",
+            "What does the group auditor do with a corrected misstatement?",
+            "Must the component auditor report suspected fraud below the threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.misstatements-to-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners, a nonissuer, has a subsidiary in Norway. The group auditor gives the component auditor there two amounts: performance materiality of $200,000 and a threshold of $25,000.\n\nThe component auditor finds two things. Sales of $60,000 were recorded a week too early, and the local controller corrected them the same day. A freight bill of $9,000 was missed, and nobody corrected it. The component auditor reports the $60,000 and leaves out the $9,000. The $60,000 is far below performance materiality, but that is not the test.\n\nThe group auditor asks why the sales were early. The billing system uses the date of the order, not of the shipment, and three other subsidiaries use the same system. It extends the cutoff tests there.\n\n**Change one fact.** Suppose that the controller had refused to correct the $60,000. The component auditor would report it all the same, and the group auditor would now add it to the uncorrected misstatements of the group.",
+          "followups": [
+            "How would the auditor test cutoff at the other subsidiaries?",
+            "What if there were ten freight bills like that one?",
+            "Who asks for the correction, the component or the group auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.misstatements-to-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word \"corrected\" makes people stop listening, and that is how a warning gets lost.\n\nSuppose that three component auditors work on one group. Each finds that a subsidiary counted goods in its inventory that had already been shipped to customers. The amounts are $80,000, $95,000, and $110,000. In each place, local management fixes the number at once. Each auditor writes in its final report: \"No uncorrected misstatements.\" All three statements are true.\n\nThe group auditor reads them and concludes that inventory is in good shape. It never learns that three subsidiaries made the same mistake in the same month. The fourth subsidiary, where only analytical procedures were planned, made it too, for $400,000, and nobody corrected that one.\n\nWith the three corrected errors in hand, the pattern would have been plain. The subsidiaries share a warehouse program, and an update in the fall had changed the way it handles shipments. One question to the fourth subsidiary would have been enough.\n\nA corrected misstatement has two parts: the wrong number, which is gone, and the reason for it, which may not be. Only the group auditor can see whether the reason reaches beyond one component, and it can do so only if it is told. That is why the threshold asks how large the error was, and not whether it was fixed.",
+          "followups": [
+            "What control would have prevented this error?",
+            "Is this pattern a significant deficiency?",
+            "Should the group auditor widen the work at the fourth subsidiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.misstatements-to-report.card-detail": 1,
+        "aud-group-audits.misstatements-to-report.card-example": 1,
+        "aud-group-audits.misstatements-to-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.consolidation-tests",
+      "hash": "40a60e640510",
+      "answers": [
+        {
+          "id": "aud-group-audits.consolidation-tests.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every company in a group can have perfect books, and the consolidated statements can still be wrong. Putting the numbers together is a process of its own, and the **group auditor** is responsible for testing it. Five questions cover it.\n\n1. **Is everyone in?** All entities and business units that the framework requires must be included. A company bought during the year is easy to miss.\n2. **Are the adjustments right?** Each has to be appropriate, complete, and accurate. Many are made in a spreadsheet, after the usual controls.\n3. **Is anyone leaning on the numbers?** The auditor looks for signs of management bias and responds to the risk of fraud. A late entry at headquarters is an easy way to move earnings.\n4. **Do policies and year-ends match?** If a component uses another accounting policy or year-end, were its numbers adjusted properly?\n5. **Is the group's business with itself out?** Sales between members, the balances they owe each other, and profit on goods that are still within the group have to be eliminated.\n\nComponent auditors cannot do this for the group auditor. Each of them sees one company, and these errors exist only between companies or above them.\n\nWhatever is found joins the other uncorrected misstatements, from component auditors and from the group auditor's own work, and the total is evaluated against materiality for the group. See [Testing the Consolidation](/textbook/aud/audit-evidence-and-procedures/group-audits#testing-the-consolidation).",
+          "followups": [
+            "How does the auditor test for a missing company?",
+            "What evidence supports a consolidation adjustment?",
+            "Which of the five is most open to fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.consolidation-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a nonissuer, has a parent and two subsidiaries. The group auditor works through its consolidation spreadsheet.\n\n- **Everyone in?** The minutes mention the purchase of a small printing company in October. It is not in the spreadsheet.\n- **Adjustments?** Nine have support. A tenth, \"reclass per CFO, $350,000,\" has none.\n- **Bias?** The tenth entry moves an expense to an asset and brings profit just above the forecast. The auditor asks for the reason and the documents.\n- **Policies and dates?** One subsidiary keeps its books under IFRS and has revalued its land. The entry that takes out the revaluation is recomputed and agrees.\n- **Business within the group?** The sales between the two subsidiaries are out. The auditor also checks the profit on goods still on hand.\n\n**Change one fact.** Suppose that the printing company had been bought on January 10 of the **next** year. Then it does not belong in this year's consolidation. The auditor would ask instead whether the purchase has to be disclosed as a subsequent event.",
+          "followups": [
+            "What should the auditor do if the tenth entry has no support?",
+            "How would the printing company's results be included?",
+            "What does the auditor test in a conversion from IFRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.consolidation-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The consolidation often comes last, when everyone is tired and the deadline is near, and it gets the least attention for the risk that it carries.\n\nImagine a group with six subsidiaries. Six component teams send clean reports. The group auditor feels that the work is done, agrees the totals to the draft statements, and signs. The time spent on the consolidation was an afternoon.\n\nIn the spreadsheet, one subsidiary had a receivable of $2,000,000 from another, which showed a payable of only $1,300,000, because the two disagreed about the rest. The accountant at headquarters needed them to cancel and plugged the $700,000 into \"other assets.\" The group now reported an asset that did not exist.\n\nNo component team could have found it. Each set of books made sense by itself, and the error was made at headquarters, in a cell that no component team had ever seen.\n\nA test of eliminations would have asked one question: do the two sides agree, and if not, why? The plug is a favorite place for errors, for optimism, and now and then for fraud.\n\nSo the group auditor plans the consolidation work at the start, with its own risks and its own hours, and does not leave it for the end.",
+          "followups": [
+            "How should the $700,000 have been treated?",
+            "What other plugs turn up in consolidations?",
+            "Can the consolidation be tested before year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.consolidation-tests.card-detail": 1,
+        "aud-group-audits.consolidation-tests.card-example": 1,
+        "aud-group-audits.consolidation-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.profit-within-the-group",
+      "hash": "20ec3b3365c1",
+      "answers": [
+        {
+          "id": "aud-group-audits.profit-within-the-group.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Consolidated statements treat the parent and its subsidiaries as **one company**. When the subsidiary sold goods to the parent, the group only moved them from one shelf to another. It cannot earn a profit that way.\n\nTwo things have to be undone:\n\n- **The sale itself.** The subsidiary's sales and the matching cost of sales are eliminated, or the group would report revenue that no customer paid. Management did this.\n- **The profit in goods that are still on hand.** The parent's inventory shows $500,000, the price that it paid its own subsidiary. Of that, 30% is the subsidiary's gross profit. The group paid only $350,000 for the goods. Management forgot this part, so inventory and profit are both overstated by $150,000.\n\nOnly goods **still on hand** matter for the second step. Whatever the parent has already sold to customers has produced a real profit for the group.\n\nThe error does not show in either company's books. The subsidiary made a sale at the agreed price, and the parent recorded a purchase at cost. An audit of each, however careful, finds nothing. It takes a test of the consolidation, which is the group auditor's job.\n\nIt adds $150,000 to the uncorrected misstatements until management corrects it. The group auditor evaluates it with all the others against materiality for the group. See [Testing the Consolidation](/textbook/aud/audit-evidence-and-procedures/group-audits#testing-the-consolidation).",
+          "followups": [
+            "Which accounts does the correcting entry change?",
+            "What happens when the parent sells the goods next year?",
+            "Is there a tax effect as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.profit-within-the-group.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Look at what is still in the parent's inventory.** Goods that cost the parent $500,000 have not left the group.\n2. **See how the profit is stated.** A gross profit of 30% means 30% of the **selling price**, and the parent's cost is the subsidiary's selling price.\n3. **Compute the profit in the goods.** $500,000 × 30% = **$150,000**.\n4. **Find the cost to the group.** $500,000 - $150,000 = $350,000. That is what inventory should show.\n5. **State the effect.** Inventory is too high by $150,000, and so is profit.\n\nIf the 30% were a **markup on cost**, step 3 would change. The $500,000 would then be 130% of cost, and the profit would be $500,000 × 30/130, or about $115,385.\n\nIf only $200,000 of the goods were still on hand, the profit to remove would be $200,000 × 30% = $60,000. The part that was sold to customers needs no correction.",
+          "followups": [
+            "How do I tell a gross profit rate from a markup?",
+            "What if the subsidiary had sold at a loss?",
+            "Does the parent's ownership percentage matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.profit-within-the-group.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A group could report any profit it liked if this rule did not exist.\n\nSuppose that a group is $400,000 short of the profit it promised its bank. In the last week of December, one subsidiary sells slow goods to another at double their cost. No truck leaves the yard, and only the paperwork moves. The selling company books a profit of $400,000. The buying company books inventory at the new price. Each company's records are in order.\n\nAt headquarters, the accountant removes the sale, since everyone knows that sales within the group come out. Nobody mentions that the goods now sit in inventory at double their cost. The group's profit is overstated by the whole $400,000, and the bank is satisfied.\n\nAn auditor who asks only whether sales within the group were eliminated gets a truthful yes. The question that finds the problem comes next: which goods bought within the group are **still on hand**, and what did they cost the company that first acquired them?\n\nIt does not take bad intent, either. The profit in inventory is easy to forget, because it needs two pieces of information that lie in different companies: the buyer knows what is on hand, and the seller knows the profit. Somebody has to put the two together, and the group auditor checks whether anybody did.",
+          "followups": [
+            "What would make the auditor suspect such a sale?",
+            "Would the goods have a net realizable value problem too?",
+            "How does the auditor find goods bought within the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.profit-within-the-group.card-detail": 1,
+        "aud-group-audits.profit-within-the-group.card-steps": 1,
+        "aud-group-audits.profit-within-the-group.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.component-auditor-not-independent",
+      "hash": "6634248c1255",
+      "answers": [
+        {
+          "id": "aud-group-audits.component-auditor-not-independent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Neither supervision nor a reference works, because both would still use evidence from a firm that has something to gain from the result. Independence concerns the firm itself, not the quality of its working papers, so nothing the group auditor does to the papers can repair it.\n\n- **Supervising does not help.** More instructions, visits, and review can improve how the work is done. They cannot remove a financial interest or a close relationship.\n- **Making reference does not help.** The group auditor must evaluate the other firm's independence before it refers to its report. A report from a firm that is not independent fails that step.\n\nThe other kind of shortfall, competence, is a matter of degree:\n\n| Problem | What the group auditor does |\n|---|---|\n| Not independent | Cannot use the firm's work at all |\n| Serious concerns about competence | Cannot use the firm's work |\n| Less serious concerns, such as little industry experience | Can use it with more involvement: detailed instructions, frequent communication, visits, and more review |\n\nThe firm must be independent under the requirements that apply to **the group audit**. Meeting the rules of its own country is not enough if those rules are looser.\n\nThe group engagement partner should settle this before the component auditor starts. Component auditors are members of the engagement team under SAS 149, so the independence requirement reaches them as it reaches anyone else on the team.",
+          "followups": [
+            "What else is evaluated before involving a component auditor?",
+            "What does a referred-to auditor's report have to be like?",
+            "Who takes responsibility for a component auditor's work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.component-auditor-not-independent.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s group auditor plans to use a firm in Chile as component auditor for a subsidiary there. In its reply to the group auditor's questions, the firm says that the partner who would lead the work on the subsidiary has a personal loan from that subsidiary.\n\n1. **Classify the problem.** The person leading the component work owes money to the entity being audited. This is a lack of independence, not of skill.\n2. **Try more supervision.** The group partner could send a manager to Chile for a month. The loan would still be there.\n3. **Try a reference.** The report would come from the same firm, so this fails too.\n4. **Find other evidence.** The group auditor engages a different Chilean firm, confirms its independence and competence, and directs its work.\n\n**Change one fact.** There is no loan, and the firm is independent, but it has never audited a mining company. This is a less serious concern about **competence**. The group auditor can use the firm, with more detailed instructions, more frequent calls, and a review of more of its working papers.",
+          "followups": [
+            "What if the competence concerns were serious?",
+            "Could the group auditor's own team do the work instead?",
+            "What materiality would the new firm be given?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-group-audits.component-auditor-not-independent.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Evidence from a component auditor is worth something only because that firm does not care how the numbers turn out. If it does care, the group auditor may be the last to know.\n\nSuppose that Panda Group's component auditor in Peru has a senior manager on the engagement whose spouse is the subsidiary's finance director. The group partner learns of it in November and decides to \"review the file more carefully\". The file is tidy. It says that a $5,000,000 receivable from a local distributor is collectible. It does not say that the distributor has stopped paying, because the manager heard that at home and left it out.\n\n- **The review** finds nothing, since a reviewer can check only what is written down.\n- **The group statements** overstate receivables and income.\n- **The investors** hold an opinion that rests partly on work by someone with a family interest in the answer.\n\nIf the problem comes out before the report is issued, the subsidiary's work must be done again in a hurry, or the group auditor faces a scope limitation. If it comes out later, the damage is already done.\n\nAsking about independence before the work starts costs very little. The partner could have chosen another firm in the spring, with months to spare.",
+          "followups": [
+            "How are weaker skills handled differently from lost independence?",
+            "What does a scope limitation do to the opinion?",
+            "When must the partner evaluate a component auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.component-auditor-not-independent.card-plain": 1,
+        "aud-group-audits.component-auditor-not-independent.card-example": 2,
+        "aud-group-audits.component-auditor-not-independent.card-matters": 2,
+        "aud-group-audits.component-auditor-not-independent.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.inadequate-component-work",
+      "hash": "3ac769949331",
+      "answers": [
+        {
+          "id": "aud-group-audits.inadequate-component-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group auditor evaluates a component auditor's work before relying on it: it reads the communications, discusses significant findings, and reviews working papers as far as needed. Sometimes the conclusion is that the work is **not adequate for the group auditor's purposes**. Perhaps the sample was too small, an exception was not followed up, or the client chose the items.\n\nThen two decisions follow, and the group auditor makes both:\n\n1. **What** additional procedures are needed.\n2. **Who** performs them, the component auditor or the group auditor's own team.\n\nIf the component auditor is capable and just missed a step, it can often finish the job. If the group auditor has lost confidence, it may prefer to send its own people.\n\nTwo shortcuts are closed:\n\n- **Using the work and mentioning its weakness in the report.** The report does not mention component auditors, and a disclosure cannot stand in for evidence.\n- **Calling the firm a referred-to auditor.** That role belongs to a firm that audited the component's financial statements and issued its own report. It cannot be handed out afterward to escape a problem.\n\nBoth are closed for the same reason. The component auditor is on the engagement team, and the group engagement partner takes full responsibility for the opinion. If the evidence cannot be obtained in any way, the result is a scope limitation. See [When the Work Is Not Adequate](/textbook/aud/audit-evidence-and-procedures/group-audits#when-the-work-is-not-adequate).",
+          "followups": [
+            "How does the group auditor discover weak work?",
+            "Who should be told about a component auditor's poor work?",
+            "What if the firm itself is not competent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.inadequate-component-work.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Security, a nonissuer, has a subsidiary in Chile. A component auditor there tested trade receivables of $3,000,000 and reported no misstatements. The group manager reads the working papers and sees that 14 of 30 confirmations never came back. The papers say only \"no reply, considered acceptable.\"\n\nFor almost half of the sample, there is no evidence. The group manager decides that alternative procedures are needed: later cash receipts and shipping documents for the 14 customers. The component auditor is competent and close to the records, so the manager asks it to do the work and reviews the result. Eleven customers have paid. Three have not, and their balances of $210,000 turn out to be in dispute.\n\n**Change one fact.** Suppose that the component auditor had written \"confirmed by phone\" beside the 14 names, and that no calls had been made. This is no longer a missed step. The group auditor could not trust the rest of the work either, and it would obtain the evidence with its own team or another firm.",
+          "followups": [
+            "What should the auditor do about the disputed balances?",
+            "Does phoning a customer count as a confirmation?",
+            "Would those charged with governance hear about this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.inadequate-component-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Weak work is hard to reject when it comes from colleagues, close to a deadline, with a clean conclusion on top.\n\nSuppose that a group manager reviews inventory papers from abroad on the last Thursday before the report is due. The count covered one warehouse out of four. The manager calls the partner. Three ideas come up.\n\n\"Let's note in the report that inventory was tested by another firm.\" That would look like a division of responsibility, which is not available here, and it would suggest to readers that the other firm stands behind the number.\n\n\"Let's accept it. They are a good firm.\" They are. But three warehouses were not counted, and a firm's reputation has never counted a pallet.\n\n\"Let's ask for a letter saying that they are comfortable.\" The letter would add a page to the file and no evidence.\n\nThe fourth idea costs time: count the other warehouses now and work back to year-end. The report is a week late. In one of the three warehouses, a quarter of the goods is missing.\n\nThe first three ideas have something in common. Each one changes the paper and leaves the evidence as it was. A good test for any proposal in this situation is to ask what the auditor would know afterward that it does not know now.",
+          "followups": [
+            "How does an auditor work back from a later count?",
+            "How could better instructions have prevented this?",
+            "Is missing inventory a sign of fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.inadequate-component-work.card-detail": 1,
+        "aud-group-audits.inadequate-component-work.card-example": 1,
+        "aud-group-audits.inadequate-component-work.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-group-audits.share-needed-to-lead",
+      "hash": "1da14c8cb077",
+      "answers": [
+        {
+          "id": "aud-group-audits.share-needed-to-lead.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When several firms audit parts of an issuer, one of them signs the report on the whole company. PCAOB standards call it the **lead auditor** and ask whether its own part is large enough for that.\n\nThe engagement partner decides whether the firm's participation is **sufficient**. AS 2101 gives a mark: it ordinarily is not if **referred-to auditors**, in the aggregate, audit **more than 50%** of the company's assets **or** revenues. In the case on the card, they audit 55% of the assets, so the firm ordinarily cannot lead.\n\nDetails that decide borderline cases:\n\n- **Add them up.** Two firms with 30% each make 60%, although neither is above half.\n- **Assets or revenues.** Passing the mark on one of the two is enough.\n- **Referred-to auditors only.** Work by firms that the lead auditor **supervises** does not count against it, because the lead auditor takes responsibility for that work.\n- **\"Ordinarily.\"** It is a strong presumption and not an absolute rule. Below 50%, the partner still has to think about whether the firm's part, with its risks, is enough.\n\nThe AICPA has no percentage for a nonissuer. There, the group engagement partner asks whether the group auditor can reasonably expect to obtain sufficient appropriate evidence for an opinion on the group. A large share in other hands makes that harder. See [Group Audits Under AICPA and PCAOB Standards](/textbook/aud/audit-evidence-and-procedures/group-audits#group-audits-under-aicpa-and-pcaob-standards).",
+          "followups": [
+            "What can the firm do to become the lead auditor?",
+            "Who determines whether participation is sufficient?",
+            "Does the report show the referred-to auditors' shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.share-needed-to-lead.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Industries, an issuer, has three audit firms. Honeycomb & Hollow LLP audits the parent and two subsidiaries: 60% of the assets and 45% of the revenues. Two referred-to auditors audit the rest, one of them a fast-growing online store.\n\nOn assets, the referred-to auditors have 40%, which is below half. On revenues, they have 55%. One of the two is enough, so Honeycomb's participation is ordinarily not sufficient to be the lead auditor.\n\nHoneycomb changes the plan. It will **supervise** the firm that audits the online store, with 35% of the revenues, instead of referring to it. Now only 20% of the revenues rests on a referred-to auditor, and Honeycomb takes responsibility for everything else.\n\n**Change one fact.** Suppose that Grizzly were a **nonissuer**. No percentage would apply. The group engagement partner would ask whether Honeycomb can expect enough evidence for an opinion on the whole group. With 55% of revenues audited by others, the partner would still have to think hard about it.",
+          "followups": [
+            "What extra work does supervising the firm bring?",
+            "Would the report still mention the other referred-to auditor?",
+            "What if the online store's firm refuses to be supervised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-group-audits.share-needed-to-lead.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule is there to protect readers from a signature with little behind it.\n\nSuppose that a company moves its headquarters and hires a small firm near the new office. The firm audits the parent, which holds an office lease, some cash, and its shares in four operating companies. Four other firms audit those companies. The small firm plans to refer to all of them. Its report will carry its name on statements of a business with $700,000,000 of sales, and it will have looked at almost none of them.\n\nEverything in such a report could be literally true, down to the size of each firm's part. But who has thought about the company **as a whole**? Who would notice that two of the companies have recorded the same sale, or that all four changed their estimates in the same quarter? The four firms cannot see beyond their own parts, and the one that signs has seen little more than the parent's office.\n\nA firm that spots the problem early has choices. It can audit one of the large companies itself, or supervise some of the other firms. A firm that adds up the shares only in February may have to give up the engagement, and the company has to find a new lead auditor days before its filing is due.",
+          "followups": [
+            "How does the partner weigh risk along with size?",
+            "Which firm would usually lead in a case like this?",
+            "When in the audit is this decision made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-group-audits.share-needed-to-lead.card-detail": 1,
+        "aud-group-audits.share-needed-to-lead.card-example": 1,
+        "aud-group-audits.share-needed-to-lead.card-matters": 1
+      }
+    }
+  ]
+}

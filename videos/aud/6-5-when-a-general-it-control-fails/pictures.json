@@ -1,0 +1,33 @@
+{
+  "cracked-base": {
+    "shape": "square",
+    "shows": "A small white hotel of three floors with green awnings over its windows stands on one thick block of light gray stone. A wide dark crack runs down through the middle of the stone block, and the hotel leans a very little to one side. The hotel itself is not damaged. The whole thing fits inside the picture with empty space around it. No bears, no sign, no words, and no numbers."
+  },
+  "shoe-store": {
+    "shape": "square",
+    "shows": "One corner of a small shoe store on a tile: a tall white shelf with neat rows of many plain sneakers in green, white, and gray, and in front of it a low wooden bench with one open plain white shoe box on it and a silver foot measure on the floor beside it. The shoes and the box are blank, with no stripes and no logos. The whole thing fits inside the picture with empty space around it. No bears, no words, and no numbers."
+  },
+  "nat-changes": {
+    "shape": "square",
+    "bears": ["brown"],
+    "heads": [[0.34, 0.04]],
+    "shows": "A brown bear, a programmer, in a green hooded sweater sits alone at a small round wooden table late at night, with a small desk lamp and a white mug beside it, and calmly presses one key of an open gray laptop with one claw. The laptop's screen is plain green. Nobody else is there. Nothing is above or behind the bear's head. The whole scene fits inside the picture with empty space around it. No words and no numbers."
+  },
+  "glass-log": {
+    "shape": "square",
+    "bears": ["brown"],
+    "heads": [[0.43, 0.04]],
+    "shows": "On the right, a thick open notebook with rows of plain gray lines lies inside a closed clear glass box with a heavy steel padlock, on a white stand about as high as a table. On the left, a brown bear in a green hooded sweater bends a little toward the glass and reads the notebook through it, with both paws behind its back. Nothing is above or behind the bear's head. The whole scene fits inside the picture with empty space around it. No words and no numbers."
+  },
+  "late-checkout": {
+    "shape": "square",
+    "bears": ["polar", "panda"],
+    "heads": [[0.28, 0.12], [0.76, 0.04]],
+    "shows": "At a small white hotel front desk with a brass bell on it, a polar bear in a green flowered summer shirt, with a gray suitcase beside it, holds up a very long white bill with plain gray lines that hangs down to the floor, and looks at it with wide eyes. Behind the desk, a giant panda in a green hotel manager's jacket with gold buttons shrugs with both paws raised. Nothing is above or behind their heads. The whole scene fits inside the picture with empty space around it. No sign, no words, and no numbers."
+  },
+  "door-lock": {
+    "shape": "square",
+    "bears": ["polar"],
+    "shows": "A polar bear in a green flowered summer shirt pulls a gray suitcase on wheels out of a white hotel room through an open green door. On the door, under its silver handle, is a gray electronic card lock with one small green light that is lit. The wall around the door is short, and it fits inside the picture with empty space around it. Nothing is above or behind the bear's head. No words and no numbers."
+  }
+}

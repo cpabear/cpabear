@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02116",
+  "hash": "f43aa02bde7a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Another firm must have audited Polar's Year 2 statements. The SEC excuses ties during the audited year only for a new client, and a client is new only if the firm did not audit the year before.\n\n**Another firm audited Polar's Year 2 statements.** This is the answer. The partner had no reason to avoid Polar's shares while another firm was its auditor. The SEC accepts that and asks only that everyone be clean before the work begins.\n\n**The shares were never material to the partner's net worth.** The shares were a direct investment. If the exception did not apply, one share owned during Year 3 would be enough to impair independence.\n\n**The partner takes no part in the Year 3 audit.** The SEC covers the partners in the lead partner's office with or without a role in the audit. If the partner were in another office with no role, the shares would not have mattered in the first place.\n\n**Polar's audit committee approved the sale.** The committee approves the auditor's services. An auditor's private sale of shares is not its business, and its approval would not change the dates.\n\nThe timing in the facts is the other half of the exception. The partner sold before the firm signed the letter or did any work, including planning. A sale one day after the first planning meeting would have come too late.",
+      "followups": [
+        "What if the firm began planning before the letter?",
+        "How does the AICPA Code reach the same answer?",
+        "Why does the SEC include the year under audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the SEC's rules handle ties from before a firm was hired. For an issuer, the firm must be independent during the **audit and professional engagement period**, which includes both the engagement and the period that the statements cover. Without an exception, a firm could hardly accept a new client late in the year, because some partner would have owned its shares in the spring.\n\nSo the SEC makes an exception for a **new client** if two things are true:\n\n1. The firm **did not audit** the client's statements for the year before.\n2. Everyone was independent **before** the firm signed an engagement letter or began any audit procedure, planning included, whichever came first.\n\nThe first condition keeps the exception honest. If the firm had audited Polar's Year 2 statements, its people were already supposed to stay clear of Polar during Year 3, because the audit relationship goes on from year to year.\n\nThe AICPA Code gets to a similar place by another road. Its rule on financial interests covers only the period of the professional engagement, so shares sold before the engagement were never inside the period.\n\nFor Polar, a sale before the letter and before any work settles the second condition. Whether the partner's shares are excused then turns on who audited Year 2.\n\nSee [Shares Sold Before the Engagement](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#shares-sold-before-the-engagement).",
+      "followups": [
+        "Would a loan from Polar be excused the same way?",
+        "What if the firm had only reviewed Polar's statements?",
+        "Do the DOL's rules have this exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02116.mcq-explain-choices": 1,
+    "MCQ-AUD-02116.mcq-concept": 1
+  }
+}

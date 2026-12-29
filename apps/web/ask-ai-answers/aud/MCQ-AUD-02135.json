@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02135",
+  "hash": "8c4b708c0adc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm is not independent for the audit. The fee is significant, no safeguard is in place, and by the date of the report the work will be more than a year old.\n\n**Yes, because the fee is for tax work and not for an audit.** An unpaid tax bill puts the firm in the same place as an unpaid audit bill. In both cases, the client owes the auditor money. The AICPA Code speaks of fees for professional services of any kind.\n\n**Yes, because the fee was less than a year old when the audit began.** The arithmetic is right: from January 20 to November is about ten months. But the start of the audit is when the SEC's staff looks at unpaid fees, and Panda is a nonissuer.\n\n**No, because the fee will be more than a year old at the report date.** This is the answer. January 20, Year 2, is one year after the work was finished, and March 5 is more than six weeks later.\n\n**No, because a client may owe its auditor nothing while an audit goes on.** This would stop almost every audit, since firms bill as they go. The Code is concerned with a debt that is both significant and old.\n\nPanda has until the report date. If it pays before March 5, Year 2, or agrees to a payment schedule that works as a safeguard, the firm can sign.",
+      "followups": [
+        "What if the fee were not significant?",
+        "What if the report were dated January 15, Year 2?",
+        "What safeguards does the Code suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the date on which the AICPA Code measures an unpaid fee. The threat is that the auditor becomes a creditor. If the client owes a large sum for a long time, the bill begins to look like a loan, and the auditor has a stake in whether the client can pay.\n\nTwo facts decide the case:\n\n1. **Is the fee significant** to the firm? A small one can be left aside.\n2. **Is it for services provided more than one year before the date of the report?** If so, the threat is not at an acceptable level without safeguards.\n\nThe second one rewards careful reading, because a case may give several dates. When the work was billed does not matter, and neither does the start of the audit. Only two dates count: when the service was provided and when the report will be signed.\n\nFor Panda, those are January 20, Year 1, and March 5, Year 2. The gap is about 13 and a half months.\n\nThe SEC's staff approaches the same threat from the other end. It asks whether old fees have been paid when the current audit begins. For an issuer, a fee that is only a few months old could already be a problem.\n\nSee [Last Year's Bill](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#last-years-bill).",
+      "followups": [
+        "Does a payment plan count as a safeguard?",
+        "What if Panda pays half before the report?",
+        "Does interest on the unpaid fee matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02135.mcq-explain-choices": 1,
+    "MCQ-AUD-02135.mcq-concept": 1
+  }
+}

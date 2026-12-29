@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02071",
+  "hash": "0554e33add08",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Inventory is overstated by $140,000, the profit in the goods that the parent still holds: $560,000 × 25%.\n\n**$112,000.** This comes from reading the 25% as a markup on **cost**. Then $560,000 would be 125% of cost, and the profit would be $560,000 × 25/125 = $112,000. But the question gives gross profit as 25% of the **selling price**, so it applies straight to the $560,000.\n\n**$140,000.** This is the answer. The goods cost the subsidiary $420,000, and moving them to the parent did not make them worth more to the group. The group statements should show them at $420,000.\n\n**$500,000.** This takes the profit on everything that was sold, $2,000,000 × 25%. The parent has already sold $1,440,000 of those goods to its own customers. On that part, the group has really earned the profit, and the goods are gone from inventory.\n\n**$560,000.** This removes the goods altogether. The group still owns them, and they are still inventory. Only the amount above cost has to go.\n\nTwo choices use the wrong base and one uses the wrong rate. The base is what is **still on hand** at year-end, and the rate has to match how the profit is stated. Management eliminated the sales, which is the step that is hard to forget. The profit in ending inventory is easier to miss.",
+      "followups": [
+        "What entry would correct the group's statements?",
+        "What happens next year when the parent sells the goods?",
+        "Does the answer change if the subsidiary is not wholly owned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the elimination of profit on goods that have not left the group.\n\nConsolidated statements present the group as **one company**. One company cannot earn a profit by moving goods from one of its warehouses to another. So when a subsidiary sells to its parent, the group's statements have to undo it:\n\n- the **sales** and the related cost of sales between the two are eliminated\n- the **balances** that they owe each other are eliminated\n- the **profit** in goods that are still on hand is eliminated from inventory\n\nThe third step depends on what is left at year-end. The profit on goods that the parent has resold to customers has been earned, because someone outside the group has paid for them. The profit on goods in the parent's warehouse has not.\n\nFor Panda, $560,000 of goods are still there, of which 25% is profit. Inventory and profit are both too high by $140,000.\n\nThis is also a lesson about where the auditor has to look. The subsidiary recorded a real sale at the right price. The parent recorded a real purchase at the right cost. An audit of either company's books finds nothing wrong. The error exists only in the consolidation, so the group auditor is responsible for testing that, however clean the reports on the companies are. See [Testing the Consolidation](/textbook/aud/audit-evidence-and-procedures/group-audits#testing-the-consolidation).",
+      "followups": [
+        "How would the auditor find goods bought within the group?",
+        "What if the parent sells to the subsidiary instead?",
+        "Which other consolidation errors are common?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what is still on hand.** The parent holds $560,000 of goods bought from the subsidiary. The rest has been sold outside the group.\n2. **Check how the profit is stated.** It is 25% of the **selling price**, so it applies directly to the $560,000.\n3. **Compute the profit in inventory.** $560,000 × 25% = **$140,000**.\n4. **Check it against cost.** $560,000 - $140,000 = $420,000, which is 75% of the transfer price. That is what the goods cost the group.\n5. **State the misstatement.** Inventory and profit are both overstated by $140,000.\n\nTwo slips lead to the wrong amounts. Using all of the year's sales gives $2,000,000 × 25% = $500,000. Treating the 25% as a markup on cost gives $560,000 × 25/125 = $112,000. If a question says \"25% above cost\" or \"a markup of 25% on cost\", the second computation would be the right one.",
+      "followups": [
+        "How do I tell gross profit from markup in a question?",
+        "What if some of the goods were bought last year?",
+        "Which accounts change in the elimination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02071.mcq-explain-choices": 1,
+    "MCQ-AUD-02071.mcq-concept": 1,
+    "MCQ-AUD-02071.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01953",
+  "hash": "1c781b9c21e8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01953.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The ratio projection fits better, and it is the higher of the two. The misstatements grow with the balance, and the sampled balances are smaller than the group's average.\n\n**Ratio; higher.** This is the answer. The ratio method projects the misstatement per dollar. The sample covers 50 × $900 = $45,000 of the group's 500 × $1,200 = $600,000, so the misstatement found is multiplied by about 13.3. The difference method multiplies it only by 500 ÷ 50 = 10.\n\n**Ratio; lower.** The method is right, but the direction is not. The slip is to think that a sample of small balances must give a small projection. The ratio method corrects for that, because it divides by the small number of dollars tested.\n\n**Difference; higher.** Both parts are wrong. The difference method suits misstatements of about the same amount on every item, such as a fixed freight charge left off each invoice. And it multiplies by 10, not 13.3.\n\n**Difference; lower.** The difference method does give the lower result, but that is a sign of the problem and not a reason to use it. It takes the average misstatement on a $900 balance and applies it to balances that average $1,200, so it understates misstatements that grow with size.\n\nIf the sampled balances had averaged $1,200 like the group, both methods would multiply by 10 and give the same projection.",
+      "followups": [
+        "What if the sampled balances averaged $1,500 instead?",
+        "How can the auditor tell whether misstatements grow with size?",
+        "Which method works when the client's records are unreliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01953.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the choice between two ways to project a sample's misstatements, and why they can disagree.\n\n- **Ratio.** Misstatement found ÷ dollars sampled × dollars in the group. It assumes that a larger balance carries a larger misstatement, such as a price that is 2% too high.\n- **Difference.** Misstatement found ÷ items sampled × items in the group. It assumes about the same misstatement on every item, whatever its size.\n\nThey agree when the sampled items have the same average as the group. They part when the sample happens to hold smaller or larger items than usual, because only the ratio method looks at the dollars.\n\n- Sampled items **smaller** than average: the ratio projection is the higher one.\n- Sampled items **larger** than average: the ratio projection is the lower one.\n\nNeither is right in every case. The auditor looks at the misstatements found and picks the method that matches their pattern. Choosing the one that gives the more comfortable number would defeat the purpose.\n\nFor Honey Entertainment, the misstatements grow with the balance, so ratio fits. The sample averages $900 and the group $1,200, so the sample holds fewer dollars than 50 typical balances would. The ratio method makes up for that and comes out a third higher than the difference method. See [One Nonstatistical Sample from Start to Finish](/textbook/aud/audit-sampling/sampling-for-substantive-tests#one-nonstatistical-sample-from-start-to-finish).",
+      "followups": [
+        "Can you show both projections with $900 of misstatement found?",
+        "Which method does PPS sampling resemble?",
+        "What if the auditor finds no misstatements at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01953.mcq-explain-choices": 1,
+    "MCQ-AUD-01953.mcq-concept": 1
+  }
+}

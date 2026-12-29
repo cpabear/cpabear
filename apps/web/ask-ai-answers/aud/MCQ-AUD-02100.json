@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02100",
+  "hash": "9cf40e8e7679",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Cosigning the checks impairs independence, because a signature on a check authorizes a payment. The other three tasks leave every decision to pay with Bear.\n\n**Computing each employee's pay from the approved time records.** The hours and the pay rates come from Bear, and a Bear manager has approved them. The firm multiplies and adds up. It decides nothing about who works, how long, or for how much.\n\n**Printing unsigned checks for Bear's controller to review and sign.** An unsigned check moves no money. Bear's controller can still find a mistake, hold a check back, or tear one up. The payment is made only when the controller signs.\n\n**Cosigning each payroll check after Bear's controller signs it.** This is the answer. If a check needs two signatures, the second one is as much an approval as the first. The firm has then helped to spend the client's money, which is management's job. It does not matter that the controller agreed first, or that a capable manager oversees the service.\n\n**Keeping a copy of the payroll calculations that it made for Bear.** The calculations are the firm's own work, and any firm keeps those. It would be different if Bear had no payroll records of its own and had to come to the firm for them. That would be custody of the client's records.\n\nTo sort tasks like these, follow the money. Preparing a payment is a service. Approving, signing, or sending it on the firm's own authority is management.",
+      "followups": [
+        "May the firm send the payroll file to Bear's bank?",
+        "What if the controller signs checks without reading them?",
+        "Do the same limits apply to paying vendors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between preparing a payment and authorizing it. Under the AICPA Code, an auditor may help a private client with payroll and bookkeeping, but may not take on a management responsibility. Approving a payment is one of the clearest.\n\nThe line runs through a payroll like this:\n\n| Step | Who may do it |\n|---|---|\n| Approve hours and pay rates | The client |\n| Compute pay and taxes | The firm or the client |\n| Print unsigned checks | The firm or the client |\n| Sign or cosign | The client |\n| Keep the bank account | The client |\n\nThere are two reasons behind it. The first is self-review: the firm will later test payroll expense, and it should not be testing payments that it approved. The second is the threat of taking part in management. Once the firm decides whom to pay, an outsider can no longer tell the auditor from the client.\n\nFor Bear, oversight by a capable manager is necessary, but it covers only the tasks that the firm is allowed to do. No amount of oversight turns a signature into bookkeeping. An emergency does not either, so a firm that signs one check while the controller is ill has the same problem as one that signs every week.\n\nSee [Payroll, Bookkeeping, and Client Records](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#payroll-bookkeeping-and-client-records).",
+      "followups": [
+        "What are the general requirements for nonattest services?",
+        "Would these tasks be allowed if Bear were an issuer?",
+        "How does the firm document who oversees the work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02100.mcq-explain-choices": 1,
+    "MCQ-AUD-02100.mcq-concept": 1
+  }
+}

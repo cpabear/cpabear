@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02049",
+  "hash": "b33daa75a956",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the auditor's work after February 20 was limited to Note 15. With two dates, the later one belongs only to the matter it names.\n\n**That the auditor did no work on Note 15, which is unaudited.** The June 5 date means that the auditor finished its work on Note 15 that day, so the note is audited. A company can add an unaudited note about a later event, but then the note is labeled unaudited, and the report keeps its original date alone.\n\n**That the original statements were misstated and had to be corrected.** This is tempting, because statements are sometimes issued again to correct an error. But they can also be issued again to add something new. The April fire had not happened when the report was first dated, so the original statements were not wrong to leave it out.\n\n**That the auditor's work after February 20 was limited to Note 15.** This is the answer. The words \"except for Note 15\" separate the note from the rest. The auditor's search for events of every kind ended on February 20. After that, it worked only on the fire and the note that describes it.\n\n**That the auditor searched for events of every kind through June 5.** A single date of June 5 would tell readers this, and the auditor would have had to do the work behind it: new questions to management, the latest minutes and interim statements, and a new representation letter. Two dates make a smaller claim.\n\nThe note changes no amount in the Year 1 statements. The fire arose after year-end, so it is disclosed and not recorded.",
+      "followups": [
+        "How would readers know if an error was corrected?",
+        "Can a report carry a third date?",
+        "What work did the auditor do on Note 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The date on an auditor's report tells readers how far its work reached, and a second date makes that statement for one matter alone.\n\nStatements that have already been issued are sometimes issued again with something changed. The reason may be an error. It may also be a new event, a new use that calls for more information, or a stock split that changes the share counts of past years. The auditor performs procedures on the change and dates the report in one of two ways:\n\n- **Two dates.** The original date stays for everything else, and the later date covers the change.\n- **One later date.** The whole report moves, and the auditor must extend its search for events of every kind to the new date.\n\nSo a later date shows where work was done. It does not say why the statements changed. For that, a reader looks at the note that the date names.\n\nA report may carry more than two dates, one for each later change, and each covers its own matter.\n\nFor Panda Industries, the note is about an April fire. That event arose after year-end, so nothing was wrong with the original statements, and no year-end amount changes. The dates tell readers that the auditor worked on the fire up to June 5 and looked for everything else up to February 20. See [A New Date on a Report Already Issued](/textbook/aud/completing-the-audit-and-reporting/subsequent-events#a-new-date-on-a-report-already-issued).",
+      "followups": [
+        "What if the auditor had used June 5 alone?",
+        "How does a stock split change issued statements?",
+        "When does a report keep only its original date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02049.mcq-explain-choices": 1,
+    "MCQ-AUD-02049.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02063",
+  "hash": "0f6eb2fbbd50",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02063.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The foreign firm must have done any extra work that GAAS requires beyond international standards. Without it, its audit does not meet the condition on auditing standards, and the group auditor cannot make reference.\n\n**The firm's report must be presented with the group auditor's report.** Presenting the firm's report is needed for something else: giving the firm's **name**. The group report can say that another auditor audited the subsidiary without naming it, and then the firm's report does not have to be attached.\n\n**The firm must have done any extra work that GAAS requires.** This is the answer. The usual condition is an audit under GAAS or PCAOB standards. International standards are close to GAAS but not the same, so the firm fills the gap with the additional procedures that the relevant requirements of GAAS call for.\n\n**The subsidiary must be less than 10% of the group's total assets.** There is no such ceiling. A large share is a question for the group engagement partner when it decides whether it can expect enough evidence for the whole group. It is not a condition for making reference.\n\n**The group auditor must direct and review the foreign firm's work.** If the group auditor directed and reviewed the work, the firm would be a component auditor on the engagement team, and there would be nothing to refer to. Making reference is the choice for an audit that the group auditor does **not** direct.\n\nThe extra work also shows up in the report. The group auditor's report names the standards that were used and says that the additional procedures were performed.",
+      "followups": [
+        "Who decides which additional procedures are needed?",
+        "What if the firm refuses to do the extra work?",
+        "What if the subsidiary also used another accounting framework?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02063.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the condition on auditing standards when another firm audited a subsidiary abroad.\n\nWhen a group report makes reference, readers are told that the opinion on one part of the group rests on another auditor's report. They should be able to assume that this audit was as good as one done under the standards that govern the rest. So AU-C 600 looks at how the other firm worked:\n\n- **GAAS or PCAOB standards:** the condition is met.\n- **Other standards, such as the international ones:** the condition can be met if the firm also performed the **additional procedures** needed to meet the relevant requirements of GAAS. The group report names the standards and says that the procedures were performed.\n\nThis is one condition among several. The firm must also be independent and competent, its report must not be restricted as to use, the group auditor must understand whether it can get the information for the consolidation, and any difference in the accounting framework has to be dealt with.\n\nNotice the difference between auditing standards and the accounting framework. The first is about how the audit was done. The second is about how the statements were prepared. A foreign subsidiary may raise both questions, and they have separate answers.\n\nFor Cub, everything but the auditing standards is settled. Once the firm has performed and documented the extra procedures, the group auditor may make reference. It does not have to. See [Making Reference: The Conditions in Full](/textbook/aud/audit-evidence-and-procedures/group-audits#making-reference-conditions-in-full).",
+      "followups": [
+        "How does an issuer's rule differ on this point?",
+        "What makes a report restricted as to use?",
+        "What else can the group auditor do instead of making reference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02063.mcq-explain-choices": 1,
+    "MCQ-AUD-02063.mcq-concept": 1
+  }
+}

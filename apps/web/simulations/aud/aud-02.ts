@@ -139,7 +139,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue cycle: matching risks to controls and assertions",
     blueprint: "II-C-3",
     skill: "Analysis",
-    reference: "/textbook/aud/internal-control/controls-in-business-processes",
+    reference: "/textbook/aud/internal-control/risk-and-control-matrices",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -257,7 +257,7 @@ export const simulations: TbsQuestion[] = [
     title: "Purchasing and cash disbursements: identifying design deficiencies",
     blueprint: "II-C-3",
     skill: "Evaluation",
-    reference: "/textbook/aud/internal-control/controls-in-business-processes",
+    reference: "/textbook/aud/internal-control/risk-and-control-matrices",
     directions: SCROLL,
     exhibits: [
       exhibit(

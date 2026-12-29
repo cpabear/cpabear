@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01968",
+  "hash": "802e5fb352af",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01968.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is agreeing the hours and rates to approved records. The explanation is built from two facts, 2,000 hours and $45, and corroborating it means supporting both.\n\n**Multiplying the 2,000 hours by the $45 rate again.** The product is $90,000, as management said. This shows that the multiplication is right. It would be just as right if the hours had been made up to fit the difference.\n\n**Asking the payroll manager whether overtime rose.** A second person who agrees sounds like confirmation. But both answers come from inside Panda, and neither is a record. A yes would also give only a direction, while the auditor needs support for $90,000.\n\n**Agreeing the hours and rates to approved records.** This is the answer. Supervisors approve time sheets as the work is done, before anyone needs an explanation for the auditor. A sample of the hours agreed to them, and of the rates agreed to authorized pay rates, supports each part of the figure.\n\n**Comparing the year's overtime with the prior year's.** If overtime rose, that fits the story. But the comparison takes this year's overtime from the same payroll records that are in question. It shows that the recorded figure went up, not that people worked those hours.\n\nOnce the $90,000 is supported, the auditor adds it to the expectation and compares again. If a sample shows that some hours were never approved or worked, the explanation covers less, and the unsupported hours may be a misstatement themselves.",
+      "followups": [
+        "What if some time sheets lack an approval?",
+        "How large should the sample of hours be?",
+        "What does the auditor do with the rest of the difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01968.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what it means to corroborate an explanation for a difference in an analytical procedure.\n\nManagement knows the business best, so asking is the natural first step. But an explanation comes from the people responsible for the recorded amount, and it is given after they know what has to be explained. By itself it is not evidence. The auditor needs something else that points to the same conclusion.\n\nGood corroboration has two qualities.\n\n**It reaches the facts behind the amount.** An explanation such as 2,000 hours at $45 has parts that can be checked. Each part goes back to a record: hours to time sheets, rates to authorized pay rates, a price rise to a contract. Multiplying the parts again checks only the arithmetic.\n\n**It does not come from the explanation.** Records made at the time, for another purpose, and approved by someone else are more convincing than a schedule prepared to answer the auditor. A second inquiry adds little, and so does a comparison that uses the same doubtful figures.\n\nAfter that, the auditor adds the supported amount to the expectation and compares again with the threshold. What cannot be supported does not count.\n\nPanda's explanation has the right form, because it names an amount and shows how it was built. The time sheets and approved rates turn it from a claim into evidence. If they support fewer hours, the rest of the difference stays open. See [An Explanation Needs an Amount](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#an-explanation-needs-an-amount).",
+      "followups": [
+        "Which records are more reliable than management's own schedule?",
+        "What if the overtime cannot be supported at all?",
+        "Could overtime pay itself be a fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01968.mcq-explain-choices": 1,
+    "MCQ-AUD-01968.mcq-concept": 1
+  }
+}

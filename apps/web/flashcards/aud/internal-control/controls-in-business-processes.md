@@ -158,6 +158,98 @@ Bank reconciliation: who should prepare it?
 
 Someone who neither **handles cash** nor **posts receivables**. Otherwise the same person could take a payment and hide the difference.
 
+## three-cash-records
+title: Three papers that follow a payment
+section: what-each-cash-control-stops
+
+Remittance advice, remittance list, validated deposit slip: what each shows
+
+???
+
+- **Remittance advice:** which customer is paying, and for what. It comes back with the check.
+- **Remittance list:** what arrived. It is the company's own first record.
+- **Validated deposit slip:** what the **bank received**, by its stamp.
+
+## write-off-approval
+title: Approving write-offs and credits
+section: what-each-cash-control-stops
+
+Customer write-offs and credits: who approves them, and why
+
+???
+
+Someone with **no access to cash or to customers' accounts**.
+
+A write-off with no reason behind it can hide a payment that was taken. If the customer still owes, it leaves receivables **too low** (completeness).
+
+## short-total
+title: Reading which total is short
+section: reading-the-three-totals
+
+Compared with the remittance list: deposit short vs. postings short
+
+???
+
+- **Deposit short:** a listed check never reached the bank. Ask what happened after the list, starting with the **cashier**.
+- **Postings short:** the money is in the bank, and a customer who paid still shows as owing. Ask **receivables**.
+
+## equal-totals
+title: When all three totals agree
+section: reading-the-three-totals
+
+List, deposit, and postings agree: two problems still possible
+
+???
+
+1. A check **taken before it was listed**, so it is missing from all three
+2. A payment posted to the **wrong customer**
+
+Comparing the postings name by name finds only the second. The customer's **statement** can bring out both.
+
+## payments-without-custody
+title: Work left once the bank takes the money
+section: lockboxes-and-electronic-payments
+
+Lockbox or electronic payments: work the company still has
+
+???
+
+**Custody** has left the company, and the records have not:
+
+1. Apply each payment to the right customer
+2. Compare the payments applied with the bank's deposits
+3. Reconcile the bank account
+4. Send customers' statements
+
+## counter-cash-controls
+title: Controls over cash sales
+section: cash-over-the-counter
+
+Cash sales at a counter: four controls
+
+???
+
+1. A register that shows the price and prints a **receipt**
+2. **Prenumbered tickets**, accounted for by someone other than the cashier
+3. A **count of the customers** by a machine, or by someone who does not hold the cash
+4. A supervisor who compares the cashier's count with the register's total
+
+## expected-cash
+title: Comparing cash with a count
+section: cash-over-the-counter
+
+180 cars counted at \$5 each, \$855 turned in: how many cars need an explanation?
+
+???
+
+**9 cars**
+
+- Expected: 180 × \$5 = \$900
+- Short: \$900 - \$855 = \$45
+- Cars: \$45 ÷ \$5 = 9
+
+The count has to come from a machine, or from someone who does not hold the cash.
+
 ## payroll-functions
 title: Four payroll functions
 section: controls-in-the-payroll-process
@@ -210,6 +302,29 @@ Unapproved hours or pay rates: two controls
 
 A department manager's review of each pay run's register also catches these errors, after the fact.
 
+## pay-changed-after-approval
+title: Pay changed after approval
+section: the-records-behind-a-pay-run
+
+Payroll register approved, payment file then changed: two controls
+
+???
+
+1. **Treasury** releases only the **total on the approved register**, so a raised amount is held back.
+2. The **employee confirms** any new bank account, since pay sent elsewhere leaves the total alone.
+
+## unclaimed-paychecks
+title: Paychecks nobody picks up
+section: the-records-behind-a-pay-run
+
+Unclaimed paychecks: who gets them, and why
+
+???
+
+**Someone outside payroll**, not the person who prepared them.
+
+An unclaimed check can be a sign of an **employee who does not exist**.
+
 ## materials-requisitions
 title: Release of raw materials
 section: controls-in-the-inventory-and-production-process
@@ -244,6 +359,81 @@ Perpetual inventory: who keeps records, who compares to counts
 - **Compared with counts by** people independent of both custody and recordkeeping.
 
 Differences are investigated and approved before the records are adjusted.
+
+## unreported-scrap
+title: Scrap that nobody reports
+section: what-could-go-wrong-in-the-plant
+
+Unreported scrap: account misstated, and what finds it
+
+???
+
+**Work in process is too high** (existence): it holds units that will never be finished.
+
+Compare **units started** with **units finished and scrapped**.
+
+## goods-out-without-a-document
+title: Goods that leave with no document
+section: what-could-go-wrong-in-the-plant
+
+Goods shipped with no shipping document: two misstatements
+
+???
+
+- **Finished goods too high** (existence): the goods are gone, and the records still hold them.
+- **Revenue too low** (completeness): the sale may never be billed.
+
+## production-order-gap
+title: Materials that no record explains
+section: following-one-production-order
+
+600 parts issued, 4 a unit; 140 units finished, 28 parts scrapped: parts unexplained?
+
+???
+
+**12 parts**, enough for 3 units
+
+- Finished: 140 × 4 = 560
+- Scrapped: 28
+- Left: 600 - 560 - 28 = 12
+
+Their cost stays in **work in process** until someone explains them.
+
+## count-difference
+title: A count below the records
+section: counts-and-what-they-have-to-look-at
+
+Count below the perpetual records: steps before adjusting
+
+???
+
+1. Someone else **counts again**.
+2. Look for a **document never entered**, such as a shipping document.
+3. If there is none, write off the loss, approved by someone who keeps **neither the goods nor the records**.
+
+## standard-cost-file
+title: Access to the standard cost file
+section: keeping-standard-costs-current
+
+Standard cost file: two roles that should not change it
+
+???
+
+- **Buyers:** a standard set too high hides a bad price.
+- **Production:** a standard set too high hides waste.
+
+It belongs to someone who does neither, and each change is **approved**.
+
+## recurring-variance
+title: The same variance every month
+section: keeping-standard-costs-current
+
+One large variance vs. the same variance every month
+
+???
+
+- **One large variance** is a question about one purchase.
+- **The same one every month**, in the same direction, says that the **standard is out of date**. Every unit made since then carries the wrong cost.
 
 ## fixed-asset-direction
 title: Fixed asset register and floor checks
@@ -280,238 +470,30 @@ Property control: unapproved purchase, repair capitalized, disposal unrecorded
 - Repair recorded as an asset: a written **capitalization policy**, and accounting's review of large repair invoices
 - Unrecorded disposal: written authorization, and a **disposal notice** to accounting
 
-## risk-control-matrix
-title: Risk and control matrix
-section: the-risk-and-control-matrix
+## late-in-service
+title: Assets in use before accounting knows
+section: from-the-request-to-the-disposal
 
-Risk and control matrix: what each row links
-
-???
-
-Each row links **what could go wrong and its assertion** to **the control that addresses it**, described as it actually operates, not as the policy manual says.
-
-If a relevant assertion has no control, the matrix should say so. The gap is itself a finding.
-
-## design-vs-operating
-title: Design vs. operating effectiveness
-section: design-and-implementation-versus-operating-effectiveness
-
-Design and implementation vs. operating effectiveness: question each answers
+Asset in use, cost still in construction in progress: effect and control
 
 ???
 
-- **Design and implementation:** *could* the control prevent or detect a material misstatement, and is it in use?
-- **Operating effectiveness:** *did* it work as designed, consistently, by a competent person, **throughout the period**?
+**Depreciation starts late, so property is too high** (accuracy, valuation, and allocation).
 
-## redundant-controls
-title: How many controls to test
-section: choosing-the-controls-to-test
+Accounting gets a notice of the day the asset was **placed in service**, and reviews construction in progress each month.
 
-Integrated audit: test every control over a relevant assertion?
+## unreported-disposal
+title: Recording a disposal nobody reported
+section: from-the-request-to-the-disposal
 
-???
-
-**No.** The auditor tests the controls that are **important to its conclusion** about whether controls sufficiently address the assessed risk of misstatement for each relevant assertion.
-
-Redundant controls need no testing, unless redundancy is itself a control objective.
-
-## key-control-choice
-title: Picking the key control
-section: choosing-the-controls-to-test
-
-Key control over overtime: shift approval or quarterly budget comparison?
+Machine scrapped for nothing, no notice sent: cost \$20,000, accumulated depreciation \$17,000. Entry?
 
 ???
 
-**The approval of each shift.** It addresses the risk directly and precisely.
-
-The budget comparison touches the risk only broadly and would catch only a large, sustained problem.
-
-## control-risk-after-design-work
-title: Control risk after design work alone
-section: design-and-implementation-versus-operating-effectiveness
-
-Control implemented, operation not tested: control risk level
-
-???
-
-**At the maximum.** Work on design and implementation supports the risk assessment and the design of further procedures.
-
-Only evidence that the control operated effectively throughout the period of reliance supports control risk below the maximum.
-
-## extent-of-control-work
-title: How many items to examine
-section: design-and-implementation-versus-operating-effectiveness
-
-Weekly manual control: sample size, implementation vs. operation
-
-???
-
-- **Implementation:** one occurrence.
-- **Operating effectiveness:** a sample across the period, sized to the control's frequency and the reliance planned.
-
-An automated control with effective general IT controls may need only one test of its operation.
-
-## design-flaw-types
-title: Finding the flaw in a design
-section: is-the-control-effectively-designed
-
-Design flaw: threshold over materiality, one office of three, checking own work
-
-???
-
-- Threshold above materiality: **precision**
-- One office of three: **coverage**
-- Checking one's own work: the **performer** is not independent
-
-## design-deficiency
-title: Design deficiency
-section: is-the-control-effectively-designed
-
-Design deficiency: two forms
-
-???
-
-1. A **necessary control is missing**.
-2. An existing control **would not meet its objective even if it operated exactly as designed**.
-
-There is no benefit in testing the operation of a control that is not effectively designed.
-
-## seven-design-questions
-title: Seven questions about a design
-section: is-the-control-effectively-designed
-
-Is a control effectively designed? Seven things to check
-
-???
-
-1. **Risk** it addresses
-2. **Coverage** of all items and locations
-3. **Precision**
-4. **Timing**
-5. **Performer's** independence
-6. **Information** it uses
-7. **Follow-up** on exceptions
-
-## credit-check-coverage
-title: Credit check with a gap
-section: solution
-
-System holds over-limit orders, but only for new customers: flaw, assertion at risk
-
-???
-
-- **Flaw:** coverage. Sales to established customers are never checked, so the design is deficient even though the check works as configured.
-- **Assertion:** **valuation** of receivables, through sales to customers who may not pay.
-
-## evidence-of-implementation
-title: Policy manuals and signatures
-section: has-it-been-placed-in-operation
-
-Policy manual and signature: limits as control evidence
-
-???
-
-A manual shows that the control was **designed**, not that anyone performs it.
-
-A reviewer who signs without reading leaves the same mark as one who reads every line. Probing questions about how the work is done expose the difference.
-
-## documenting-the-conclusion
-title: Documenting a control conclusion
-section: documenting-the-conclusion
-
-Conclusion on a control: four things to document
-
-???
-
-1. The **control**, and the risk and assertion it addresses
-2. The **procedures performed** and documents examined
-3. The **conclusion** on design and on implementation
-4. What it means for the **audit plan**
-
-## design-vs-operation-deficiency
-title: Design vs. operation deficiency
-section: when-the-answer-is-no
-
-Design or operation deficiency? Incompatible duties; incompetent performer
-
-???
-
-- **Incompatible duties: design.** The control was assigned to the wrong position.
-- **Lack of competence or authority: operation.** The control is properly designed, but the person performing it cannot do so effectively.
-
-## response-to-deficient-control
-title: Responding to a deficient control
-section: when-the-answer-is-no
-
-Control not effectively designed: auditor's five responses
-
-???
-
-1. Does **not rely on** or test it, so control risk is at the maximum.
-2. Looks for **other controls** over the same risk.
-3. Changes the **substantive procedures**.
-4. Considers **fraud**.
-5. Evaluates **severity** and communicates serious deficiencies in writing.
-
-## control-fixed-before-year-end
-title: Control fixed late in the year
-section: when-the-answer-is-no
-
-Deficient control fixed in November: opinion on ICFR vs. on the statements
-
-???
-
-- **ICFR (at year-end):** the fixed control can support the opinion if it operates **long enough to be tested**.
-- **Financial statements:** the audit must still deal with the **months when it was missing**.
-
-## investigation-threshold
-title: Threshold for investigating variances
-section: is-the-control-effectively-designed
-
-Review investigates variances over \$500,000; materiality is \$300,000.
-
-Effectively designed?
-
-???
-
-**No.** It is not **precise** enough: a misstatement of \$300,000 to \$500,000 need not trigger any investigation. It may still be useful entity-level monitoring.
-
-## clerks-who-change-limits
-title: Order clerks with too much access
-section: solution
-
-Order clerks can also raise credit limits and issue unapproved credits: what is wrong?
-
-???
-
-It combines **authorization with recordkeeping**. A clerk could:
-
-1. raise a limit to push an order through; or
-2. give a cooperating customer credits it is not owed.
-
-It is a **design deficiency** and an opportunity for fraud.
-
-## revenue-control-match
-title: Matching controls to revenue risks
-section: risk-and-control-matrix
-
-Revenue control: wrong prices, goods billed but not shipped, shipments never billed
-
-???
-
-- Wrong prices: orders priced from a **price file clerks cannot change**
-- Billed but not shipped: system invoices only **confirmed shipments**
-- Shipped but never billed: review of a daily **shipments-not-invoiced report**
-
-## unbilled-shipments
-title: Shipments never billed
-section: solution
-
-Does reconciling receivables to the ledger find unbilled shipments?
-
-???
-
-**No.** An unbilled sale is in neither the subledger nor the ledger, so the two agree. The **completeness** (and cutoff) of revenue and receivables is affected.
-
-The control that addresses it compares shipping records with invoices.
+```journal
+Dr. Accumulated Depreciation[ca] 17,000
+Dr. Loss on Disposal of Equipment[lo] 3,000
+Cr. Equipment[a] 20,000
+```
+
+Until then, property is **\$3,000 too high**, and the loss is missing.

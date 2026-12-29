@@ -388,6 +388,238 @@ The allowance for credit losses is an accounting estimate, and the most direct e
 
 </MultipleChoice>
 
+### Testing the Aging Schedule {/* #testing-the-aging-schedule */}
+
+An allowance is only as good as the aging schedule under it. The schedule is a report from the company's own system, so before relying on it the auditor tests that it is complete and accurate, or tests the controls that make it so (see [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md)).
+
+That takes two tests, because they answer different questions. Agreeing the schedule's total to the general ledger, and its customers' balances to the subsidiary ledger, shows whether every receivable is in it. Going from a sample of invoices to the original terms and shipping dates, and working out how late each one is, shows whether each is in the right column. An invoice in the wrong column leaves the total exactly as it was, so the first test cannot find it.
+
+An old invoice can look new for ordinary reasons: the customer asked for more time and the system gave the invoice a new due date, or the invoice was canceled and issued again, or a payment went against the wrong invoice. When the auditor finds one such item, it asks what caused it and looks for every other invoice that the same cause touched.
+
+**Example.** Grizzly Inc., a nonissuer, sells coffee machines to cafes. At December 31, Year 2, its aging schedule adds up to receivables of \$2,200,000 and agrees with the ledger. Every column has a loss rate, the first one included: under the current expected credit loss model, a company records the losses it expects from the first day and does not wait for an invoice to be late. In its sample, though, the auditor finds three invoices in the "not due" column that were first due in August. The customers had asked for more time, and the system had given the invoices new due dates. Grizzly's loss rates count from the first due date, so these invoices belong with the oldest ones. The auditor has Grizzly list every invoice with a changed due date, tests that the list is complete, and finds \$50,000 in the wrong column.
+
+| Days past due | Grizzly's schedule | After the test |
+|---|---:|---:|
+| Not due | \$1,500,000 | \$1,450,000 |
+| 1 to 30 | 400,000 | 400,000 |
+| 31 to 90 | 200,000 | 200,000 |
+| More than 90 | 100,000 | 150,000 |
+| **Total** | **\$2,200,000** | **\$2,200,000** |
+
+The total does not move, but the allowance does. Grizzly expects to lose 1% of the invoices that are not due and 40% of those more than 90 days late, so moving \$50,000 adds \$20,000 - \$500 = **\$19,500** to the allowance.
+
+<MultipleChoice id="MCQ-AUD-02038">
+
+Kodiak Partners estimates its allowance for credit losses from an aging schedule that agrees in total with the general ledger. Because of a system error, some overdue invoices appear on it as not yet due. Which of the following procedures is most likely to detect the error?
+
+- Adding the schedule's columns again and agreeing the total to the ledger
+  > The total is the same whichever column an invoice sits in, so it agrees with the ledger even when invoices are in the wrong column.
+- Agreeing each customer's total balance to the subsidiary ledger
+  > This shows that every customer's balance is on the schedule at the right amount. It says nothing about how late the invoices in the balance are.
+- [o] Comparing sampled invoices with their original terms and dates
+  > The auditor works out from the terms and the shipping date how late each invoice really is, and compares that with its column. An overdue invoice shown as not due stands out.
+- Confirming with customers the total amounts that they owe
+  > A customer whose old invoice was given a new due date still owes the same amount, so it would agree. Confirmation supports existence, not the age of the balance.
+
+An aging schedule can go wrong in two ways, and each needs its own test. Agreeing the schedule to the ledgers shows whether every receivable is on it. Comparing a sample of invoices with their original terms and dates shows whether each is in the right column. The system error moved overdue invoices into the newest column without changing any balance, so only the second test can find it. It matters because the newest column has the lowest loss rate, which leaves the allowance too low.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02039">
+
+Polar Inc.'s aging schedule lists \$60,000 of invoices as not due. By their original due dates, on which Polar's loss rates are based, they are 100 days late. The rates are 2% for invoices not due and 35% for those over 90 days late. By what amount is the allowance for credit losses understated?
+
+- \$1,200
+  > This is the allowance that Polar already holds on the invoices, \$60,000 × 2%. The understatement is the amount still missing.
+- [o] \$19,800
+  > The invoices need an allowance of \$60,000 × 35% = \$21,000, and Polar recorded \$60,000 × 2% = \$1,200: \$21,000 - \$1,200.
+- \$21,000
+  > This is the whole allowance that the invoices need at 35%. Polar already recorded \$1,200 on them at 2%, so only the difference is missing.
+- \$60,000
+  > This is the amount in the wrong column, not its effect. The receivables themselves are recorded at the right total; only the loss rate applied to them is wrong.
+
+Invoices that are 100 days late belong in the group over 90 days late, where Polar expects to lose 35%. Moving them out of the "not due" group removes \$60,000 × 2% = \$1,200 from the allowance and adds \$60,000 × 35% = \$21,000, so the allowance is understated by \$19,800. Total receivables do not change, which is why agreeing the schedule's total to the ledger would not reveal the error.
+
+</MultipleChoice>
+
+### Testing the Loss Rates {/* #testing-the-loss-rates */}
+
+A loss rate has two parts, and the auditor tests each. The first is **history**: how much of each age group the company failed to collect in the past. The auditor recomputes it from the company's records of invoices and write-offs. Those records have to be complete too, so the auditor also picks write-offs from the ledger and looks for them in the calculation, since one that was left out makes the rate too low. And each group needs a history of its own. An average for all invoices is too high for the new ones and far too low for the old ones.
+
+The second part is the **adjustment** for what is different now. Under the current expected credit loss model, the company adjusts its history for current conditions and for reasonable and supportable forecasts (see [Estimating the Allowance](/textbook/far/assets/cash-and-receivables#estimating-the-allowance)). The auditor compares the forecast with information from outside the company and with the assumptions behind its other estimates and budgets. A company cannot expect its customers to struggle when it estimates the allowance and to thrive when it budgets its sales. AU-C 540 asks whether the assumptions agree with each other and with those that the company uses elsewhere. For issuers, AS 2501 also lists industry and economic conditions, market information, and the company's own plans and experience. (A company that has elected the practical expedient for current receivables assumes that conditions stay as they are at the balance sheet date. It then has no forecast to test, but its history still has to fit current conditions.)
+
+**Example, continued.** A trade group's figures show that a quarter more cafes are likely to close next year than in an average year of the last three. Grizzly raises its historical rates by a quarter, and the auditor finds the forecast reasonable and consistent with Grizzly's sales budget. The rate for the oldest group, however, does not follow from its history: it was set five years ago, and nobody has updated it.
+
+| Days past due | Never collected, last three years | A quarter more | Grizzly's rate |
+|---|---:|---:|---:|
+| Not due | 0.8% | 1% | 1% |
+| 1 to 30 | 3.2% | 4% | 4% |
+| 31 to 90 | 12% | 15% | 15% |
+| More than 90 | 48% | 60% | **40%** |
+
+On the \$150,000 that is really more than 90 days late, a rate of 60% rather than 40% adds **\$30,000** to the allowance.
+
+<RealExample logos="hertz" title="An average rate for the oldest claims" />
+
+Hertz shows both tests. When a renter or another driver damages a car, Hertz tries to collect the cost, and it used to carry a 100% allowance on claims more than 360 days old. In 2012, it began to send its old claims to attorneys and gave them the average write-off rate for all claims instead, 11% to 16%. According to the [SEC's order](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf) of December 2018, the attorneys were collecting only about 2% of those claims, and later about 3%, so about 97% was being lost. Then, in May 2013, Hertz's internal auditors found that a spreadsheet had no allowance at all for claims over 360 days. At 100%, the correction would have cost \$7 million. Hertz used 11%, and it cost less than \$1 million, which the SEC found was not in accordance with GAAP. Hertz settled without admitting or denying the findings. The years are before the current expected credit loss model, and these were damage claims rather than ordinary sales, but the lesson about rates is the same: compare each group's rate with what that group really paid.
+
+```drawing
+# An average did not fit Hertz's oldest claims
+text: Two bars. On its claims over 360 days old, Hertz allowed for a loss of 11%, its average for all claims. It was losing about 97%, since its attorneys collected about 3%.
+slide: aud/11.5/hertz/2
+stack max=100 The loss that it allowed for
+- gray 11 11%
+stack max=100 What it was losing
+- green 97 About 97%
+```
+
+<MultipleChoice id="MCQ-AUD-02040">
+
+Bear Co. bases its expected loss rates on a schedule of the receivables that it wrote off in each of the last three years. Which of the following procedures best tests whether the schedule leaves out any write-offs?
+
+- [o] Tracing write-offs recorded in the ledger to the schedule
+  > The sample comes from outside the schedule, so a write-off that was left off it can be selected and found missing. That tests completeness.
+- Vouching write-offs on the schedule to their approval forms
+  > This starts with write-offs that are already on the schedule, so it shows that they are real. It can never select one that was left out.
+- Recalculating the loss rates from the totals on the schedule
+  > The arithmetic can be right on incomplete totals. Recalculation takes the schedule's data as given.
+- Comparing the loss rates with those that Bear used last year
+  > Rates that match last year's prove little, since both years could leave out the same write-offs, and a difference could have many causes.
+
+A historical loss rate is only as good as the records behind it. If write-offs are missing from the schedule, the rate is too low, and so is the allowance. To test for missing items, the auditor starts from the ledger, where write-offs are recorded, and looks for each one on the schedule. Starting from the schedule tests only the write-offs that are on it.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02041">
+
+Over the last three years, Panda Industries failed to collect 36% of its receivables more than 90 days late. The auditor accepts its forecast that losses will run a quarter above that history. Panda applied 30%, a rate set six years ago, to the \$200,000 now in this group. By what amount is the allowance understated?
+
+- \$12,000
+  > This applies the 36% history without the forecast: \$72,000 - \$60,000. The history has to be adjusted for the higher losses that Panda expects.
+- \$15,000
+  > This raises the old 30% rate by a quarter, to 37.5%: \$75,000 - \$60,000. The adjustment starts from what the group really lost, 36%, not from the outdated rate.
+- [o] \$30,000
+  > The rate should be 36% × 1.25 = 45%, for an allowance of \$90,000. Panda recorded \$200,000 × 30% = \$60,000.
+- \$90,000
+  > This is the whole allowance that the group needs, \$200,000 × 45%. Panda already recorded \$60,000 of it.
+
+A loss rate starts from the group's own history and is then adjusted for current conditions and for reasonable and supportable forecasts. Panda's recent history for this group is 36%, and the forecast raises it by a quarter, to 45%. The allowance should be \$200,000 × 45% = \$90,000, and Panda recorded \$200,000 × 30% = \$60,000, so it is understated by \$30,000. The 30% rate no longer rests on anything: it matches neither the group's history nor the forecast.
+
+</MultipleChoice>
+
+### A Customer That No Longer Fits the Pool {/* #a-customer-that-no-longer-fits-the-pool */}
+
+A rate for a whole group works only while the customers in it carry similar risks. When one of them no longer does, such as a customer that has filed for bankruptcy, the company takes its balance out of the pool and estimates the loss on its own. Leaving the balance in the pool as well would count its loss twice.
+
+An aging schedule is not built to show this, because a customer can fail before any of its invoices is late. So the auditor looks at the largest balances one by one, whatever their age. It reads the credit files, asks the credit manager who is in trouble, reads the minutes, and checks public records and the news for bankruptcies.
+
+**Example, continued.** A chain of cafes owes Grizzly \$150,000 for machines that it bought in December. Nothing is due until January, so the balance is in the "not due" column at 1%, an allowance of \$1,500. But the chain filed for bankruptcy on December 20. From the court filings and a letter from Grizzly's lawyer, the auditor concludes that suppliers will probably get back about 20 cents on the dollar.
+
+- **Out of the pool:** the \$1,500 comes off.
+- **On its own:** 80% of \$150,000 is \$120,000.
+- **Added to the allowance:** \$120,000 - \$1,500 = **\$118,500**.
+
+<RealExample logos="mckesson" title="One customer, and 89% of the year's bad debt" />
+
+McKesson delivers medicines to drugstores, and Rite Aid was one of its big customers until Rite Aid filed for bankruptcy in October 2023. In the [fiscal year](https://www.sec.gov/Archives/edgar/data/927653/000092765324000035/mck-20240331.htm) that ended on March 31, 2024, McKesson took a charge of \$725 million for what Rite Aid owed it. It had begun that year with an allowance of \$114 million for all of its customers together. Of the \$725 million, \$210 million was still unpaid from September 30, and \$515 million was for goods sold in October, just before the filing. That one customer was 89% of the \$819 million that McKesson charged to expense for credit losses that year, and its allowance went from 0.7% of its receivables to 4.5%. As we see it, an aging schedule would have given little warning, because goods delivered a few days earlier are not late yet.
+
+```drawing
+# Most of the $725 million came from new sales
+text: One bar for the $725 million that McKesson charged for Rite Aid. $210 million was still unpaid from September 30, 2023, and $515 million was for goods sold in October, just before the bankruptcy.
+slide: aud/11.5/chain/4
+stack max=725
+- gray 210 $210 million ;; Unpaid from September
+- green 515 $515 million ;; Sold in October
+```
+
+<MultipleChoice id="MCQ-AUD-02042">
+
+On December 18, Year 1, Ursa Security, which owes Bear Co. \$80,000 due in January, filed for bankruptcy. Bear's year-end allowance includes 2% of the balance, its rate for invoices not yet due. The evidence supports collecting 30% of the balance. What amount should the auditor propose adding to the allowance?
+
+- \$22,400
+  > This treats the 30% that Bear will collect as the loss: \$24,000 - \$1,600. The expected loss is the other 70%.
+- [o] \$54,400
+  > Ursa's expected loss is \$80,000 × 70% = \$56,000. The \$1,600 already recorded on its balance as part of the pool comes off: \$56,000 - \$1,600.
+- \$56,000
+  > This adds the loss on Ursa but leaves the 2% on its balance in place, which counts part of the same loss twice.
+- \$78,400
+  > This reserves the whole balance: \$80,000 - \$1,600. The evidence supports collecting 30% of it, or \$24,000.
+
+A loss rate for a group fits only customers with similar risks. Once Ursa filed for bankruptcy, it no longer shared the risks of the other customers whose invoices are not yet due, so Bear takes its balance out of the pool and estimates the loss on its own. The loss is 70% of \$80,000, or \$56,000. The \$80,000 × 2% = \$1,600 that Bear recorded for the balance in the pool is replaced, not kept, so the allowance rises by \$54,400.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02043">
+
+Grizzly Industries estimates its allowance by applying loss rates to its receivables by age. The auditor is concerned that a large customer may be close to failing although none of its invoices is late yet. Which of the following procedures is most likely to identify such a customer?
+
+- Comparing the allowance, as a percentage of receivables, with last year's
+  > The ratio describes the receivables as a whole. One failing customer whose invoices are all current does not change it, because Grizzly has not yet allowed for the loss.
+- Examining support for the balances that are more than 90 days past due
+  > These are the accounts that the aging schedule already points to. The customer in question has nothing past due, so it would not be among them.
+- Recalculating the aging schedule and the allowance based on it
+  > The schedule can be right and still give no warning, because it shows how late invoices are and not whether a customer can pay.
+- [o] Reading the credit files of the largest balances, whatever their age
+  > Credit files show a customer's finances before it misses a payment. Choosing the balances by size rather than by age brings in customers with nothing late.
+
+An aging schedule shows trouble only once invoices are late, and a customer can fail before that. So the auditor also looks at the largest balances one by one, whatever their age: it reads the credit files, asks the credit manager who is in trouble, reads the minutes, and checks public records and the news for bankruptcies. A customer in trouble no longer shares the risks of the others in its age group, so its loss is estimated separately.
+
+</MultipleChoice>
+
+### Cash Collected Later, and Last Year's Estimate {/* #cash-collected-later-and-last-years-estimate */}
+
+Two more tests use what has happened since. The first is cash received after year-end, up to the date of the auditor's report. The auditor traces it to the bank statement rather than only to the customer's account, because an invoice can also leave the schedule through a credit memo, and a credit memo is not a collection.
+
+**Example, continued.** At year-end, \$200,000 of Grizzly's receivables were 31 to 90 days late, with an allowance of 15%, or \$30,000. By February 28, the bank statements show that customers have paid \$150,000 of it. If Grizzly ends up losing \$30,000 of the \$50,000 that is left, that is 60% of it, the rate that the auditor expects for accounts that late. The 15% holds up.
+
+The second test looks back. The auditor compares last year's allowance with the write-offs that followed, a part of the [retrospective review](./auditing-accounting-estimates.md#why-estimates-carry-risk) of estimates. At the end of Year 1, Grizzly's allowance was \$90,000, and in Year 2 it wrote off \$130,000 of the receivables that the allowance was for. The \$40,000 shortfall does not prove that last year's statements were wrong, since new facts may have come in after they were issued. But it says that Grizzly's method has been running low, and it agrees with what the auditor found about the rate for old invoices.
+
+```drawing
+# Last year's allowance fell $40,000 short
+text: Two bars. Grizzly's allowance at the end of Year 1 was $90,000. In Year 2, it wrote off $130,000 of the receivables that the allowance was for.
+slide: aud/11.5/later/3
+stack max=130000 The allowance, end of Year 1
+- gray 90000 $90,000
+stack max=130000 Written off in Year 2
+- green 130000 $130,000
+```
+
+An estimate can miss in the other direction too. A year after its charge for Rite Aid, McKesson counted the cash that had come in and took [\$206 million](https://s24.q4cdn.com/128197368/files/doc_financials/2026/ar/2026-Annual-Report.pdf) of it back. An estimate that changes because of new facts is not, by itself, a mistake in the first one.
+
+<MultipleChoice id="MCQ-AUD-02044">
+
+A \$90,000 receivable of Kodiak Partners was 60 days past due at December 31, Year 1. On February 10, Year 2, the customer's account shows a zero balance. Which of the following would best support the conclusion that the receivable was collectible at year-end?
+
+- The credit memo that Kodiak issued to the customer in February
+  > A credit memo cancels what the customer owes without any payment. It would suggest that the balance was not collected.
+- The entry that brought the customer's account to zero
+  > A payment, a credit memo, or a write-off can each bring an account to zero, so the entry alone does not show that cash came in.
+- Management's written representation that the customer paid
+  > A representation supports other evidence but does not replace it, and the auditor can check a payment with the bank's own record.
+- [o] The bank statement that shows the customer's payment
+  > The bank's record, made outside Kodiak, shows that the cash arrived. A payment of the balance after year-end is direct evidence that it was collectible.
+
+Cash collected after year-end is direct evidence that a receivable was collectible, but the auditor has to see the cash. An invoice can also leave a customer's account through a credit memo or a write-off, and neither is a collection. So the auditor traces the receipt to the bank statement, which comes from outside the company, rather than stopping at the customer's account.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02045">
+
+At December 31, Year 1, Polar Inc. had a 10% allowance on \$300,000 of receivables 31 to 90 days late. By the report date, customers had paid \$220,000. The auditor expects half of the rest to be lost, because of problems that those customers already had at year-end. By what amount, if any, is the allowance for this group understated?
+
+- \$0
+  > This lets the \$220,000 of collections stand for the whole group. The collections show that those balances were good, but \$80,000 is left, and the \$30,000 allowance does not cover half of it.
+- [o] \$10,000
+  > Of the \$80,000 still unpaid, Polar expects to lose half, or \$40,000. The allowance for the group is \$300,000 × 10% = \$30,000.
+- \$32,000
+  > This compares the \$40,000 loss with 10% of what is left, \$8,000. The whole \$30,000 allowance on the group is there to cover the losses in it.
+- \$40,000
+  > This is the loss expected on the unpaid balances. Polar already recorded a \$30,000 allowance on the group.
+
+Cash received up to the report date shows which year-end balances were good, and what is left shows where the losses will be. Of the \$300,000, customers have paid \$220,000, so \$80,000 is still at risk, and half of it, \$40,000, is expected to be lost. Because the customers' problems existed at year-end, this is evidence about the December 31 allowance. Polar recorded \$300,000 × 10% = \$30,000, so the allowance is understated by \$10,000.
+
+</MultipleChoice>
+
 ### Rolling the Allowance Forward {/* #rolling-the-allowance-forward */}
 
 The auditor ties the year's activity in the allowance together with a rollforward:
@@ -434,6 +666,69 @@ Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 
   > This treats the recoveries as reducing the allowance, like write-offs. A recovery reinstates the account and adds back to the allowance.
 
 The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: \$80,000 + expense - \$65,000 + \$9,000 = \$95,000, so expense is \$71,000.
+
+</MultipleChoice>
+
+### From the Tests to a Misstatement {/* #from-the-tests-to-a-misstatement */}
+
+The last step puts the findings together. For Grizzly Inc., the company in the sections above, the auditor rebuilds the allowance at December 31, Year 2, from the corrected ages, the corrected rate, and the estimate for the chain of cafes:
+
+| | Receivables | Rate | Allowance |
+|---|---:|---:|---:|
+| Not due, without the chain | \$1,300,000 | 1% | \$13,000 |
+| 1 to 30 days late | 400,000 | 4% | 16,000 |
+| 31 to 90 days late | 200,000 | 15% | 30,000 |
+| More than 90 days late | 150,000 | 60% | 90,000 |
+| The chain, on its own | 150,000 | 80% | 120,000 |
+| **Total** | **\$2,200,000** | | **\$269,000** |
+
+Grizzly recorded \$101,000, which is what its own schedule and rates come to. The allowance is **\$168,000** too low, and the three findings explain all of it: \$19,500 from the ages, \$30,000 from the rate, and \$118,500 from the chain.
+
+```drawing
+# Three findings add $168,000
+text: A running total of Grizzly's allowance. It recorded $101,000. The ages add $19,500, the old rate adds $30,000, and the chain of cafes adds $118,500, which brings the allowance to $269,000.
+slide: aud/11.5/adds
+bridge h=400 $
+- (start) What it // recorded | 101000
+- The ages | +19500
+- The old // rate | +30000
+- The chain // of cafes | +118500
+- (total) What it // should be | 269000
+[phone]
+svg h=520 w=760
+<text x="0" y="32" font-weight="500">What Grizzly recorded</text><text x="760" y="32" text-anchor="end" font-weight="500">$101,000</text><bar x="0" y="48" width="285" class="dark" height="34" />
+<text x="0" y="136">The ages</text><text x="760" y="136" text-anchor="end">+$19,500</text><bar x="285" y="152" width="55" class="green" height="34" />
+<text x="0" y="240">The old rate</text><text x="760" y="240" text-anchor="end">+$30,000</text><bar x="340" y="256" width="85" class="green" height="34" />
+<text x="0" y="344">The chain of cafes</text><text x="760" y="344" text-anchor="end">+$118,500</text><bar x="425" y="360" width="335" class="green" height="34" />
+<text x="0" y="448" font-weight="500">What it should be</text><text x="760" y="448" text-anchor="end" font-weight="500">$269,000</text><bar x="0" y="464" width="760" class="dark" height="34" />
+```
+
+The auditor asks Grizzly to correct it:
+
+```journal
+Dec 31, Year 2
+Dr. Credit loss expense[x] 168,000
+Cr. Allowance for credit losses[ca] 168,000
+```
+
+The rollforward then shows what the year really cost. Grizzly began with \$90,000, wrote off \$130,000, and recovered \$5,000, so it takes an expense of \$304,000, not the \$136,000 that it recorded, to end at \$269,000.
+
+Whether that matters depends on materiality. If materiality for the statements is \$100,000, the misstatement is material on its own, and unless Grizzly corrects it, the auditor cannot give an unmodified opinion. All three findings also ran in the same direction, toward a smaller expense, so the auditor considers whether they point to [management bias](./auditing-accounting-estimates.md#indicators-of-management-bias) in this estimate and in others.
+
+<MultipleChoice id="MCQ-AUD-02046">
+
+Cub Entertainment's allowance for credit losses was \$60,000 at January 1, Year 2. During the year, Cub wrote off \$45,000, recovered \$3,000 of earlier write-offs, and recorded credit loss expense of \$52,000. The auditor's tests support a year-end allowance of \$110,000. By what amount is Cub's Year 2 income before taxes overstated?
+
+- [o] \$40,000
+  > Cub's own figures end at \$60,000 - \$45,000 + \$3,000 + \$52,000 = \$70,000. Raising the allowance to \$110,000 takes \$40,000 more expense.
+- \$50,000
+  > This compares the \$110,000 with the allowance at the start of the year. The write-offs, the recoveries, and the expense have changed that balance since.
+- \$58,000
+  > This subtracts the year's expense from the year-end allowance: \$110,000 - \$52,000. One is a balance and the other is only the amount added to it during the year.
+- \$92,000
+  > This is the total expense that Year 2 should have. Cub already recorded \$52,000 of it, so income is overstated only by the rest.
+
+Rolling the allowance forward shows what Cub recorded at year-end: \$60,000 - \$45,000 + \$3,000 + \$52,000 = \$70,000. The tests support \$110,000, so the allowance is \$40,000 too low, net receivables are \$40,000 too high, and so is income before taxes, because the correction is a debit to credit loss expense and a credit to the allowance. The total expense for the year would then be \$92,000. Whether an uncorrected \$40,000 affects the opinion depends on materiality.
 
 </MultipleChoice>
 

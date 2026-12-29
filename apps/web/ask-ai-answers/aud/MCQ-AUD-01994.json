@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01994",
+  "hash": "c27baa577ecb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01994.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it will miss pay that continues after an employee leaves. The comparison looks for names that are on one list and not the other, and the faulty report puts former employees on both.\n\n**None, because the analyst performs the comparison by hand.** A person does the comparing, but the person did not make the list. The comparison is an IT-dependent manual control, so an error in the report passes straight into it. A careful analyst working from a wrong list reaches a wrong answer.\n\n**It will flag every former employee who is still being paid.** This describes the comparison as it was meant to work. With a correct report, a former employee would be on the register alone and would stand out.\n\n**It will miss pay that continues after an employee leaves.** This is the answer. The person has left, payroll goes on paying, and the report still calls the person active. The two lists agree, so the analyst has nothing to look into.\n\n**It will miss pay to a person whom Bear never hired.** The error in the report keeps old names on it. It does not add names that were never there. An invented employee would be on the register and not on the report, and the analyst would see the difference.\n\nSo the control still works against one risk and has stopped working against another. Nobody at Bear would notice, because a quarter with no differences looks like good news.",
+      "followups": [
+        "How would the auditor test the report's logic?",
+        "Which control would stop the pay when someone leaves?",
+        "What other controls depend on system reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01994.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a manual control that is only as good as the system report behind it.\n\nComparing the payroll register with a list of active employees is a detective control. The register comes from payroll, and the list comes from human resources, so a name on one and not on the other needs an explanation. The control addresses occurrence: pay to people who do not work for the company, either because they left or because they never existed.\n\nThe person who compares cannot see what the list gets wrong. If the report's logic treats someone who left as active, the name matches, and the pay goes on. The analyst can be competent, careful, and on time, and the control still fails. That is why such a control is called IT-dependent, and why it has two parts to test:\n\n1. The comparison itself: was it done every quarter, and was each difference looked into?\n2. The report: is it complete and accurate? The auditor can examine its logic, or pick several people who left, from human resources' files, and see whether they are still on it. The general IT controls over changes to the report matter as well.\n\nThe kind of error decides what the control still catches. At Bear, the report has extra old names, so it misses former employees and still finds invented ones. A report that left out active employees would do the reverse, and raise false alarms.\n\nSee [Automated and Manual Controls in the Flow](/textbook/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
+      "followups": [
+        "Which general IT controls protect a report's logic?",
+        "Could a manager's review of the register find the pay?",
+        "Is one test of the report enough for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01994.mcq-explain-choices": 1,
+    "MCQ-AUD-01994.mcq-concept": 1
+  }
+}

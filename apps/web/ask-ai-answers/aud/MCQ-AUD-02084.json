@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02084",
+  "hash": "36fc1e785933",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor may obtain the evidence itself, without the firm's work. Serious concerns about Birch & Burrow's competence close every route that relies on it.\n\n**Obtain the evidence itself, without using the firm's work.** This is the answer. The group team can do the work at the subsidiary, or it can involve a different component auditor that is capable. Either way, nothing depends on Birch & Burrow.\n\n**Make reference to the firm's audit, since its report is unrestricted.** An unrestricted report on an audit under GAAS is what making reference needs, so the facts seem to invite it. But the group engagement partner also has to determine that the firm has the appropriate **competence and capabilities**. A report from a firm that is not up to the job is not made better by being unrestricted.\n\n**Use the firm as a component auditor, and review more of its work.** More involvement helps with smaller doubts. If a sound firm has never audited this kind of business, detailed instructions and more review can close the gap. When the doubts are serious, the group auditor would be relying on work that it does not trust.\n\n**Make reference to the firm's audit, and name the firm in the report.** The firm's permission and a presented report allow its **name** to appear. They come after the decision to make reference, and that decision fails here.\n\nNote that two of the wrong choices make reference and one supervises. The concern defeats both ways, since each of them starts from a firm that is competent and independent.",
+      "followups": [
+        "How does the partner evaluate another firm's competence?",
+        "What separates a serious concern from a lesser one?",
+        "Is a lack of independence handled in the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: what making reference requires, and what a doubt about competence does to a firm's place in the audit.\n\nThere are two ways to work with another firm. It can be a **component auditor**, on the engagement team, or a **referred-to auditor**, with a report of its own. Both begin with the same check by the group engagement partner: is the firm independent, and does it have the competence and capabilities?\n\n| What the partner finds | Component auditor | Referred-to auditor |\n|---|---|---|\n| Not independent, with no satisfactory remedy | No | No |\n| **Serious** concerns about competence | No | No |\n| Less serious concerns | Yes, with more involvement | A judgment for the partner |\n\nThe middle row settles this case. More involvement can make up for a lack of experience in an industry. It cannot turn a firm that does not know how to audit into one that does.\n\nThe report from Birch & Burrow looks good on paper: GAAS, no restriction, issued on the subsidiary. Those facts meet conditions about the **audit and its report**. The concern is about the **firm**, and that is a separate condition.\n\nSo Grizzly's group auditor obtains the evidence on the subsidiary another way. That takes time, which is a good reason to look into other firms at planning rather than in the last week. See [When a Component Auditor Falls Short](/textbook/aud/audit-evidence-and-procedures/group-audits#when-a-component-auditor-falls-short).",
+      "followups": [
+        "What if the subsidiary is immaterial to the group?",
+        "Can the group auditor still read the firm's report?",
+        "What if there is no time to do the work again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02084.mcq-explain-choices": 1,
+    "MCQ-AUD-02084.mcq-concept": 1
+  }
+}

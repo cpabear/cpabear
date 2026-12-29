@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01932",
+  "hash": "e14918d99669",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01932.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant should first have developed expectations and set an acceptable difference. Without them, the accountant only looked at two columns of numbers, and \"look about right\" cannot be checked by anyone.\n\n**Tested Bear's controls over the recording of expenses.** Tests of controls are audit work. A review does not call for an understanding of internal control, so this step would not come first, or at all.\n\n**Examined a sample of the invoices that support the expenses.** This is a test of details, which verifies single amounts. A review turns to it only when a comparison or an answer points to a possible material misstatement and nothing simpler settles the matter. It is not a step before every comparison.\n\n**Obtained a written representation that the expenses are complete.** The representation letter is required in a review, but it is dated the same as the report and comes at the end. It confirms what management said. It does not tell the accountant what Bear's expenses ought to be.\n\n**Developed expectations and set an acceptable difference.** This is the answer. For rent, the expectation might be the monthly rent times 12. For wages, it might be last year's figure plus the raise that everyone received. The accountant then decides how far a recorded amount may be from the expectation before it has to be investigated. With both in place, the comparison gives a clear result for each expense: accept it, or ask about it.",
+      "followups": [
+        "How precise does an expectation have to be in a review?",
+        "What does the accountant document about these procedures?",
+        "What happens when a difference is above the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01932.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what turns a comparison into an analytical procedure. The answer is the order of the steps: the accountant decides what an amount should be, and only then looks at what it is.\n\nBefore comparing, the accountant in a review:\n\n1. decides whether the procedure suits the item;\n2. considers how reliable the data behind the expectation is;\n3. develops an expectation precise enough to show a misstatement that could be material;\n4. sets the difference that is acceptable without further investigation.\n\nThe order matters because of how people read numbers. Someone who sees the recorded amount first will find a reason why it makes sense. A number worked out beforehand can disagree with the books.\n\nThe expectation may be less precise than in an audit, since a review gives only limited assurance. It still has to exist. Last year's amount can serve as one, but only after the accountant has thought about what should have changed: prices, the number of employees, a new building.\n\nThe accountant in the question read Bear's Year 2 expenses beside those of Year 1. That could have been the start of a good procedure. But nobody said what Year 2 should have been, or how large a difference would need an answer. An error that repeats last year's amount would pass unseen. A new lease that should have raised the rent, for example, would not show if the recorded rent stayed the same. See [Expectations Come First](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#expectations-come-first).",
+      "followups": [
+        "Which comparisons should a review include?",
+        "Can nonfinancial information support an expectation?",
+        "Why is an unchanged amount sometimes a warning sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01932.mcq-explain-choices": 1,
+    "MCQ-AUD-01932.mcq-concept": 1
+  }
+}

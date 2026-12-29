@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01929",
+  "hash": "48cd707f68c8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01929.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Materiality should be the same in the review and the audit, because it is about what matters to the people who use Grizzly's statements, and they are the same people either way.\n\n**It should be the same, because users' needs do not change.** This is the answer. A misstatement is material if it could influence the decisions of someone who relies on the statements. A lender who would turn down a loan over a $50,000 error would do so whether the statements were reviewed or audited.\n\n**It should be higher, because a review gives only limited assurance.** This is the tempting one, because a review does promise less. But the promise is about how sure the accountant is, not about how large an error is acceptable. In a review, the accountant gathers less evidence about the same question: is there a material misstatement?\n\n**It should be lower, because a review gathers less evidence.** The idea here is that a smaller number would make up for the lighter work. It would not. A lower amount would make harmless errors look material, and the accountant could end up modifying a report over something that no user cares about.\n\n**It does not apply, because a review expresses no opinion.** A review has no opinion, but it has a conclusion, and the conclusion is about material modifications. The accountant cannot reach it without deciding what is material. The accountant also needs the amount to design the procedures and to evaluate what they find.",
+      "followups": [
+        "When does the accountant revise materiality during a review?",
+        "How does the accountant use materiality in a review?",
+        "What does limited assurance mean in a review report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01929.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question separates two ideas that are easy to mix up: materiality and assurance.\n\n**Materiality** is about the size and nature of an error. It asks whether a misstatement could influence the decisions of the people who use the statements. The answer depends on the company and its users.\n\n**Assurance** is about evidence. It asks how confident the accountant can be that there is no material misstatement. An audit gives reasonable assurance, which is high. A review gives limited assurance, because it rests mainly on inquiry and analytical procedures.\n\nSo the service changes the second and not the first. In a review, the accountant:\n\n1. Determines materiality for the financial statements as a whole.\n2. Uses it to design the inquiries and analytical procedures.\n3. Uses it again to evaluate the misstatements that turn up.\n4. Revises it on learning something that would have led to a different amount at the start.\n\nA compilation is different. It gives no assurance and no conclusion, and it does not ask the accountant to set an amount, although the accountant still reads the statements for obvious material misstatement.\n\nGrizzly's lenders and owners are the same whether the accountant is engaged for a review or an audit. The amount that would change their decisions is the same too, so materiality for the statements as a whole does not move. The report they receive does: a conclusion that the accountant is not aware of any material modifications, in place of an opinion. See [Materiality in a Review](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#materiality-in-a-review).",
+      "followups": [
+        "What benchmark is common for materiality?",
+        "Does a compilation require the accountant to set materiality?",
+        "What happens when small misstatements add up to a material amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01929.mcq-explain-choices": 1,
+    "MCQ-AUD-01929.mcq-concept": 1
+  }
+}

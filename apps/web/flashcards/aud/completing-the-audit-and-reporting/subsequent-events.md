@@ -218,7 +218,64 @@ Single later report date: three things to update
 2. Management's **written representations**, as of the new report date
 3. Usually, the response from the entity's **legal counsel**
 
-With dual dating, only the evidence on the revised matter is updated.
+With dual dating, the added procedures cover the revised matter alone.
+
+## representations-for-the-second-date
+title: Representations for a second date
+section: two-events-and-what-each-date-covers
+
+Nonissuer, dual-dated report: representations as of the second date
+
+???
+
+1. Whether any **earlier representation** has to change
+2. Whether any **other event** has occurred that calls for an adjustment or a disclosure
+
+For an **issuer**, the auditor only considers whether to obtain more.
+
+## second-event-heard-of
+title: Second event heard of before release
+section: two-events-and-what-each-date-covers
+
+Dual date planned, another event heard of before release: ignore it?
+
+???
+
+**No.** The dates limit what the auditor has to **look for**, not what it may ignore. It acts on any fact that comes to its attention before release and might change the report.
+
+## later-date-on-issued-statements
+title: Later date on issued statements
+section: a-new-date-on-a-report-already-issued
+
+Dual-dated report on statements issued again: always an error corrected?
+
+???
+
+**No.** The change may correct an error, but it may also be a note on a new event, information that a new use requires, or a stock split.
+
+Each later date covers its own matter alone.
+
+## copy-of-an-unchanged-report
+title: Another copy of an unchanged report
+section: reissuing-a-report-with-its-original-date
+
+Another copy of the report, no later event known: date and added work
+
+???
+
+The **original date**, and **no added work**. That date tells readers that the auditor has looked at nothing after it.
+
+## unaudited-note-on-a-later-event
+title: Later event in an unaudited note
+section: reissuing-a-report-with-its-original-date
+
+Reissued report, later event in a note marked unaudited: date
+
+???
+
+The **original date**, because the auditor did no work on the note.
+
+This is only for an event that needs disclosure alone. If the statements are adjusted, the report needs two dates or one later date.
 
 ## omitted-procedure
 title: Procedure omitted from the audit
@@ -244,3 +301,25 @@ Registration statement: subsequent events end date
 ???
 
 The registration statement's **effective date**, or as close to it as is reasonable and practicable. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation."
+
+## disclosure-refused-before-a-filing
+title: Disclosure refused before a filing
+section: the-auditors-consent
+
+1933 Act filing, needed disclosure refused: auditor's option
+
+???
+
+**Withhold its consent**, probably with advice from its lawyer. The company cannot use the audit report in the registration statement without the auditor's written consent.
+
+## review-report-in-a-filing
+title: Review report in a filing
+section: the-auditors-consent
+
+Interim review report in a 1933 Act filing: consent needed?
+
+???
+
+**No.** For this purpose, it is not part of the registration statement. The accountant instead provides a letter that acknowledges it is aware of the use.
+
+The **audit report** does need written consent.

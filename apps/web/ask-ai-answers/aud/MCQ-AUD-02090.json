@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02090",
+  "hash": "4862fa2a3089",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Honeycomb should perform additional procedures on the appraiser's work or engage someone else. The fees affect the appraiser's objectivity, so the work as it stands is not enough.\n\n**Supervise the appraiser from now on as a member of the engagement team.** Supervision as a team member is how PCAOB standards treat a specialist whom the audit firm **employs**. This appraiser belongs to another firm. Calling the appraiser a team member would not stop the consulting fees, which are the problem.\n\n**Use the work as planned, provided that the appraiser is highly qualified.** Skill and objectivity are two tests, and a specialist has to pass both. A brilliant appraiser who depends on Grizzly's fees may know exactly how far a value can be stretched without anyone noticing.\n\n**Disclose the relationship in the auditor's report and rely on the work.** Telling readers about a weakness in the evidence does not repair it. The auditor needs sufficient appropriate evidence before it gives an opinion, and the opinion is its responsibility alone.\n\n**Perform additional procedures on the work or engage another specialist.** This is the answer. It leaves Honeycomb a choice. It can test the data, the significant assumptions, and the methods more closely itself, and the more the ties affect the appraiser's judgment, the more of that it needs. Or it can start over with an appraiser who has no ties to Grizzly.\n\nEngaging someone else is the cleaner way when the ties are strong and the balance matters. Additional procedures may be enough when the tie is weak and Honeycomb knows how to test the work.",
+      "followups": [
+        "How much extra testing would the additional procedures involve?",
+        "How could Honeycomb have learned about the fees earlier?",
+        "What does the AICPA say about an outside specialist's ties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an issuer's auditor does when a specialist it has engaged turns out to have ties to the client.\n\nThe PCAOB puts each kind of specialist in a standard of its own:\n\n- **The company's specialist** (AS 1105): the auditor tests the work as evidence.\n- **A specialist whom the auditor's firm employs** (AS 1201): a supervised member of the engagement team.\n- **A specialist whom the auditor engages from outside** (AS 1210): the auditor assesses knowledge, skill, ability, and objectivity, agrees on the work, and reviews the report.\n\nThe third kind has to be able to judge impartially. The auditor therefore looks for relationships with the company through employment, money, ownership, or family. If one affects the specialist's objectivity, the auditor performs additional procedures to evaluate the data, assumptions, and methods, or engages another specialist. How much more it does depends on how objective the specialist still is.\n\nThe appraiser's firm earns large fees from Grizzly. If the appraiser gives a value that Grizzly dislikes, those fees are at risk. That is a pull in one direction, and Grizzly does not have to say a word for it to work. Honeycomb cannot remove the pull, but it can stop relying on the appraiser's judgment alone.\n\nNeither a high level of skill nor a disclosure in the report answers the concern. See [Employed or Engaged: Which Rules Apply](/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#employed-or-engaged-which-rules-apply).",
+      "followups": [
+        "What sources show a specialist's ties to the company?",
+        "What if the fees had ended two years ago?",
+        "Is a tax expert treated as a specialist under these rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02090.mcq-explain-choices": 1,
+    "MCQ-AUD-02090.mcq-concept": 1
+  }
+}

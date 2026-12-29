@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01991",
+  "hash": "52c7de2a7949",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that property is overstated, because depreciation starts late. The equipment's cost is in the books, but nothing in construction in progress is depreciated, so months of use leave no expense behind.\n\n**Property is understated, because the equipment was never recorded.** The cost was recorded. It sits in construction in progress, and that is part of property on the balance sheet. The account is wrong, and the cost is there.\n\n**Property is overstated, because depreciation starts late.** This is the answer. Depreciation should begin when the equipment is ready for its intended use. While accounting does not know, the carrying amount stays at full cost. If the equipment costs $120,000 and lasts 10 years, each month of delay leaves out $1,000 of depreciation.\n\n**Repairs expense is overstated, because it includes the equipment.** This happens when someone codes a purchase to repairs. It is a common property error, which makes the choice tempting, but here the cost was capitalized from the start.\n\n**Depreciation expense is overstated, because it starts too soon.** This is the reverse of what happened. Equipment has been in use, and no depreciation has been recorded at all.\n\nThe clue is the account. A cost in construction in progress has been recorded, has not been expensed, and has not begun to be depreciated. Only one choice fits all three.",
+      "followups": [
+        "How would the auditor find assets left in construction in progress?",
+        "What entry corrects the missed depreciation?",
+        "Who should send the notice to accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a control at a moment that is easy to miss: the day an asset goes to work.\n\nWhile an asset is being built or installed, its costs collect in construction in progress. That account is part of property, but nothing in it is depreciated, because the asset is not yet ready for use. Once the asset is ready, its cost should move to equipment, and depreciation should start. The people who know the date work on the floor, or on the stage. Accounting knows it only if somebody says so.\n\nIf nobody does, cost is right and carrying amount is wrong. Depreciation expense is too low, income is too high, and property is too high, a matter of accuracy, valuation, and allocation. The error grows every month. When accounting hears at last, it may record all the missed depreciation at once, which puts expense in the wrong months.\n\nTwo controls address this. The preventive one is a notice to accounting of the day each asset is placed in service. The detective one is a monthly review of construction in progress, in which someone asks about every project that should be finished by now, such as one with no new costs for two months.\n\nCub has neither working in time. See [From the Request to the Disposal](/textbook/aud/internal-control/controls-in-business-processes#from-the-request-to-the-disposal).",
+      "followups": [
+        "When exactly does depreciation begin under U.S. GAAP?",
+        "What happens to interest capitalized during construction?",
+        "Is a stalled project a different problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01991.mcq-explain-choices": 1,
+    "MCQ-AUD-01991.mcq-concept": 1
+  }
+}

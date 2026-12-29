@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01998",
+  "hash": "ec1854759cfa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01998.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48 short. The cashier sold 380 tickets for $3,040, and only $2,992 of the cash turned in came from sales.\n\n**$40 short.** This comes from counting 379 tickets. Subtracting the first number from the last leaves out one of the two: 2,430 - 2,051 = 379. Tickets 2,051 and 2,430 were both sold, so add one. The missing ticket is worth $8, which is the difference between $40 and $48.\n\n**$48 short.** This is the answer. The sales should have brought in 380 × $8 = $3,040. Taking the $100 change fund out of the $3,092 leaves $2,992, which is $48 less, the price of 6 tickets.\n\n**$52 over.** This compares all the cash turned in with the sales: $3,092 - $3,040 = $52. The cashier started with $100 that belongs to Honey, so that much would be there with no sales at all. Forgetting it turns a shortage into what looks like a surplus.\n\n**$148 short.** This uses the change fund twice. It raises the target to $3,140 and also takes $100 off the cash. The fund belongs on one side only.\n\nThe change fund explains why such a comparison should be made by someone who follows the same steps every shift. A mistake with it is larger than the shortage itself, and it could hide one.",
+      "followups": [
+        "What could explain a $48 shortage?",
+        "Who should account for the ticket numbers?",
+        "What if some tickets were spoiled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01998.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how prenumbered tickets tell a company what its cash should be.\n\nA cash sale at a door leaves no invoice and no customer who will complain, so the company needs its own evidence of how many sales there were. Tickets with printed numbers supply it. If each customer gets the next ticket on the roll, the first and last numbers sold give the count, and the count times the price gives the cash that should have come in. The cashier cannot sell a ticket without using up a number.\n\nTwo details matter in the arithmetic. The range includes both ends, so the count is the last number minus the first, plus one. And a cashier usually begins with a change fund, which is the company's money and not from sales. It comes off the cash before the comparison.\n\nFor Honey, 380 tickets at $8 should have brought in $3,040. The cash from sales was $3,092 - $100 = $2,992, so $48 is missing.\n\nThe control depends on who does it. Someone other than the cashier keeps the unsold rolls, records the first number at the start of the shift and the last at the end, and works out the total. A shortage does not say whether the cause is wrong change, a spoiled ticket, or theft. It says that somebody should ask, on the same day.\n\nSee [Cash Over the Counter](/textbook/aud/internal-control/controls-in-business-processes#cash-over-the-counter).",
+      "followups": [
+        "What would let a cashier defeat numbered tickets?",
+        "Does this control address occurrence or completeness?",
+        "Would a cash register do the same job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01998.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the tickets sold.** Both ends of the range were sold, so subtract and add one: 2,430 - 2,051 + 1 = 380.\n2. **Work out the cash that sales should have brought in.** 380 × $8 = $3,040.\n3. **Take out the change fund.** The cashier began with $100, so the cash from sales is $3,092 - $100 = $2,992.\n4. **Compare.** $3,040 - $2,992 = $48. The cash is lower than it should be, so it is $48 short.\n5. **Check that the result makes sense.** $48 ÷ $8 = 6, a whole number of tickets.\n\nThe slip to watch for is the change fund. Leave it in, and the cashier seems to have $52 too much. The other is the range: from 1 through 10 there are ten tickets, not nine, and the same is true of any run of numbers that includes both ends.",
+      "followups": [
+        "What if ticket 2,430 was the next one to be sold?",
+        "How would two voided tickets change the answer?",
+        "What if the change fund had been $50?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01998.mcq-explain-choices": 1,
+    "MCQ-AUD-01998.mcq-concept": 1,
+    "MCQ-AUD-01998.mcq-steps": 1
+  }
+}

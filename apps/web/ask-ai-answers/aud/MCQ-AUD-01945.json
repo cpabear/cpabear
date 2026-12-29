@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01945",
+  "hash": "a95b844d7e00",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01945.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The report should express an adverse conclusion. The effects are material and pervasive, and in a review, that is the conclusion that says the statements as a whole are wrong.\n\n**An adverse opinion.** The word \"adverse\" is right, but \"opinion\" is not. An opinion rests on the reasonable assurance of an audit. A review gives limited assurance, so its report ends in a conclusion and says that no opinion is expressed.\n\n**A disclaimer of conclusion.** A disclaimer means \"we could not find out\". The review standards do not have one: when a review cannot be completed, there is no report. And Kodiak's accountant did find out. Revenue, receivables, and leases are all misstated.\n\n**An adverse conclusion.** This is the answer. It says that, based on the review, Kodiak's statements are not in accordance with GAAP, and a basis paragraph describes the departures. The accountant may withdraw instead, unless a law or regulation prohibits it, but does not have to. An adverse conclusion tells users what is wrong. A withdrawal might leave them without a word.\n\n**A qualified conclusion.** This is for effects that are material but not pervasive. \"Except for\" only works when enough is left once the exception is taken out. With revenue, receivables, assets, and liabilities all affected, little is left at Kodiak that a user could rely on.",
+      "followups": [
+        "What makes effects pervasive and not only material?",
+        "Could a compilation report say the same thing?",
+        "When must the accountant withdraw from a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01945.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a review report says that statements are wrong as a whole.\n\nWhen management will not correct a material misstatement, a review report modifies its conclusion. There are two forms:\n\n- **Qualified:** the effects are material but **not pervasive**. The accountant is not aware of any material modifications, except for the matter described.\n- **Adverse:** the effects are material **and pervasive**. Based on the review, the statements are not in accordance with the framework.\n\nEffects are pervasive when they run through many parts of the statements, or when they affect so large a part that users could be misled about the whole.\n\nTwo terms must be kept apart. An adverse **opinion** belongs to an audit, which gives reasonable assurance. An adverse **conclusion** belongs to a review, which gives limited assurance. A compilation has neither. Its report may describe departures, but may not say that the statements as a whole are wrong. If separate paragraphs are not enough there, the accountant withdraws.\n\nIn a review, the adverse conclusion makes that unnecessary. Withdrawing because of a material misstatement is **allowed**, unless a law or regulation prohibits it, but it is **not required**.\n\nKodiak records sales when cash arrives, leaves out its leases, and recognizes no bad debts. The effects are material and pervasive and stay uncorrected, so the report expresses an adverse conclusion. See [Why There Is No Adverse Opinion](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#why-there-is-no-adverse-opinion).",
+      "followups": [
+        "What does the basis for an adverse conclusion include?",
+        "Why does a review have no disclaimer?",
+        "What if management corrects only the leases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01945.mcq-explain-choices": 1,
+    "MCQ-AUD-01945.mcq-concept": 1
+  }
+}

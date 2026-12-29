@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02028",
+  "hash": "a56bb1694f3f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02028.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The significant deficiency goes to the CEO or CFO, and the tool room's problem goes to the tool room's supervisor. In each case, the auditor looks for the people who can evaluate the deficiency and fix it.\n\n**The CEO or CFO; no one, because it is not a significant deficiency.** The first half fits. The second does not, because the auditor judged that the tool room's deficiency merits management's attention. Such a deficiency is communicated to management, orally or in writing. What it does not need is a letter to those charged with governance.\n\n**The tool room's supervisor; the CEO or CFO.** This turns the two around. The supervisor has no say over how sales are approved and recorded, so the more severe finding would go nowhere. And the chief executive would hear about tool counts that someone on the floor could settle in a day.\n\n**The CEO or CFO; the tool room's supervisor.** This is the answer. Weak controls over revenue may call for new staff, new systems, or new authority, which only the top can provide. The tool room needs a decision from the person who runs it.\n\n**The bookkeeper who records the sales; the tool room's supervisor.** The bookkeeper is close to the problem but cannot change the control, and may even be part of the reason that it is weak.\n\nThe significant deficiency also goes in writing to Kodiak's board, or to whoever else is charged with governance.",
+      "followups": [
+        "When does a lesser deficiency merit management's attention?",
+        "What if the CEO is the cause of the deficiency?",
+        "Must the tool room deficiency be communicated in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02028.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **appropriate level of management** for a control deficiency in a nonissuer's audit.\n\nA deficiency is communicated so that someone can do something about it. So the right person is not simply the one closest to the problem or the one with the highest title. It is the level of management that has the responsibility and authority to do two things: evaluate the deficiency, and take the action needed to fix it.\n\nThat usually leads to two answers.\n\n- **Significant deficiencies and material weaknesses** are likely to go to the chief executive or the chief financial officer. They concern the financial statements as a whole, and fixing them often takes money or authority. They also go in writing to those charged with governance.\n- **Other deficiencies that merit management's attention** may go to the manager who runs the area. A problem in one storeroom rarely needs the chief executive. These may be told orally or in writing, and if orally, the auditor documents the conversation.\n\nThere is an exception. If a finding calls management's integrity or competence into question, it may be inappropriate to take it directly to management.\n\nAt Kodiak, the revenue deficiency touches every sale the company makes, so it goes to the top. The tool room's deficiency is local, and its supervisor can fix it. See [Writing Up One Finding](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#writing-up-one-finding).",
+      "followups": [
+        "What does the letter say about each significant deficiency?",
+        "What makes a deficiency significant rather than minor?",
+        "How does the auditor document an oral communication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02028.mcq-explain-choices": 1,
+    "MCQ-AUD-02028.mcq-concept": 1
+  }
+}

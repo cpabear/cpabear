@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02086",
+  "hash": "196471fc0f49",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02086.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The valuation firm is the management's specialist. It is the only one of the four that applies expertise from a field other than accounting or auditing to produce a number that Panda needs for its statements.\n\n**A service that sells the same bond prices to every subscriber.** The service knows a great deal about bonds, which makes this choice tempting. But it does not work on a question of Panda's. It publishes the same prices to everyone who pays, and it would publish them if Panda did not exist. The auditor treats the prices as information from an outside source and considers how reliable that source is.\n\n**A firm that Panda engages to value its shares in a private company.** This is the answer. Valuation is its field, Panda engaged it for this purpose, and its conclusion goes into Panda's statements. The auditor therefore evaluates the firm's competence, capabilities, and objectivity, learns what it did, and evaluates the work as evidence.\n\n**An accounting firm that advises Panda on how to classify its leases.** Being outside the company and being an expert are not enough. The expertise has to be in a field other than accounting or auditing. How to classify a lease is an accounting question, so the adviser helps Panda with accounting and is not a specialist.\n\n**A bank that sends Panda a statement of the balance on its loan.** The bank reads the balance from its own records. No special judgment goes into it. It is evidence from an outside party, and reliable evidence, but not a specialist's work.\n\nThe pricing service could become a management's specialist. If Panda asked it to work out a value for a bond that does not trade, it would be applying its expertise to Panda's own problem.",
+      "followups": [
+        "How does the auditor test prices from a subscription service?",
+        "Is a lawyer who evaluates a claim a specialist?",
+        "What would make the valuation firm less objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02086.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes an outside party a management's specialist. The label matters, because it decides what the auditor has to do before it relies on the work.\n\nTwo conditions have to be met. The person or firm has expertise in a field **other than accounting or auditing**, such as valuation, actuarial science, engineering, or geology. And the entity uses that expertise to help **prepare its financial statements**. An adviser on accounting fails the first condition. A bank, a customer, or a supplier who confirms a balance fails both, since it only reports its own records.\n\nThe line is thinnest for a pricing service. If it supplies the same prices to any subscriber, it is an outside source of information. If it applies its models and judgment to a question for one client, such as the value of a security that does not trade, it is acting as that client's specialist. The same company can be one thing on Monday and the other on Tuesday.\n\nFor a specialist, the auditor evaluates competence, capabilities, and objectivity, obtains an understanding of the work, and evaluates its source data, assumptions, methods, and findings. For information from an outside source, the question is how relevant and reliable the information is.\n\nPanda's shares in a private company have no market price, so someone has to estimate their value. The firm that does it, at Panda's request, is Panda's specialist. See [Evaluating a Management's Specialist](/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-a-managements-specialist).",
+      "followups": [
+        "What if Panda's own staff had valued the shares?",
+        "Can a pricing service's prices be wrong for illiquid bonds?",
+        "Who is an auditor's specialist, by contrast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02086.mcq-explain-choices": 1,
+    "MCQ-AUD-02086.mcq-concept": 1
+  }
+}

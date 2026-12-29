@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02087",
+  "hash": "15264d1dfa8b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor needs a different geologist, one with no tie to Polar. The one who prepared the estimate cannot also be the auditor's judge of it.\n\n**Polar's geologist, if the auditor directs and reviews the new work.** Supervision is a strong safeguard for many problems, so this looks workable. But the auditor turned to a geologist because it lacks the knowledge to judge the estimate. It could not tell whether the geologist was defending the first answer. And people seldom find fault with their own work.\n\n**Polar's geologist, if all relationships with Polar are disclosed.** Disclosure tells the auditor about a conflict. It does not take the conflict away. Even with no other relationship to Polar, this geologist would be reviewing an estimate that carries the same person's name.\n\n**A geologist on Polar's staff who took no part in the estimate.** Taking no part in the estimate helps, but not enough. This geologist is paid by Polar, whose profit depends on the answer. A specialist whom the client employs is a management's specialist, not the auditor's.\n\n**A different geologist, one who has no relationship with Polar.** This is the answer. The new geologist has nothing to defend and no reason to please Polar. The auditor still has to evaluate the geologist's competence, capabilities, and objectivity, and agree on what the work will cover.\n\nThe rule behind all four is short. A specialist who played a significant role in preparing the information being audited has a threat to objectivity that safeguards cannot bring down to an acceptable level. That holds however able the specialist is, and Polar's geologist may be the best in the field.",
+      "followups": [
+        "What happens to the estimate if the two geologists disagree?",
+        "Whose estimate ends up in Polar's statements?",
+        "What must the auditor agree on with its own geologist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the auditor's specialist and management's specialist have to be different people.\n\nThe two have different jobs. Management's specialist helps to **make** a number: here, the ore reserves over which Polar spreads the cost of its mine. The auditor's specialist helps the auditor to **test** that number. If one person did both, the test would be a second look by the author. It would add little evidence, because the same data, the same assumptions, and the same blind spots would come back.\n\nSo a significant role in preparing the information being audited creates a threat to objectivity that safeguards cannot bring down to an acceptable level. Other threats are a matter of degree. A small past assignment for the client, for instance, might be dealt with by asking about it and doing more work. This one is not.\n\nAfter it finds someone suitable, the auditor evaluates competence, capabilities, and objectivity, and agrees on the nature, scope, and objectives of the work. When the results come, it evaluates whether they are relevant and reasonable before it relies on them.\n\nWhat the new geologist produces is evidence for the auditor. It does not become Polar's estimate. If it shows that Polar's reserves are too high, Polar has to correct its own estimate, and with it the depletion expense. Reserves that are too high spread the cost over too many tons, which makes the expense too low. See [One Field, Two Appraisers](/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#one-field-two-appraisers).",
+      "followups": [
+        "How do ore reserves enter the depletion computation?",
+        "What if no independent geologist can be found?",
+        "May the auditor use the same specialist for two clients?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02087.mcq-explain-choices": 1,
+    "MCQ-AUD-02087.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02012",
+  "hash": "9142e5b7c5cb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A, B, and C only. Kodiak is a nonissuer, so the auditor may use evidence from earlier audits, except for a control over a significant risk (A), one that has gone two audits without a test (B), and one that has changed (C).\n\n**A and C only.** This misses B. Its Year 1 test was used in the Year 2 and Year 3 audits, and an unchanged control must be tested at least once in every third audit. Year 4 is the last audit that can meet the limit.\n\n**B and C only.** This misses A, which looks safe because it was tested only last year and has not changed. But for a control over a significant risk, the auditor may not use a prior audit's evidence. It is tested in every audit in which the auditor relies on it.\n\n**A, B, and C only.** This is the answer. One rule applies to each. D and E can wait: neither has changed, neither addresses a significant risk, and each was tested within the last two audits.\n\n**All five controls.** This would be the approach for an issuer, whose auditor obtains evidence each year about every control it relies on. A nonissuer's auditor may choose to test all five, but the question asks what it must do.\n\nFor D and E, using the older evidence still takes some work. The auditor confirms, by inquiry combined with observation or inspection, that the controls have not changed, and documents its conclusion. D's next test comes no later than Year 5, and E's no later than Year 6.",
+      "followups": [
+        "What if no control had needed a test this year?",
+        "What if D had been replaced during Year 4?",
+        "How would the answer change if Kodiak were an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor of a **nonissuer** decides which controls to test this year and which can rest on earlier evidence.\n\nThink of last year's evidence as something that is still good only under certain conditions. Four rules set them:\n\n1. **Significant risk.** A control over a significant risk is tested in the current period, whatever happened last year.\n2. **Change.** A control that has changed since its last test is tested now, because the old evidence describes a different control.\n3. **Time.** Any other control is tested at least once in every third audit. After a test, it may go through the next two audits without one.\n4. **Every audit.** Some controls are tested in each audit, so that the auditor does not test everything in one year and nothing in the next two.\n\nFor a control that passes the first three, the auditor still confirms that nothing changed, by inquiry combined with observation or inspection.\n\nApplied in that order to Kodiak Partners in Year 4, the first rule picks A, the second picks C, and the third picks B, last tested in Year 1. D (Year 2) and E (Year 3) can wait, and the three tests also meet the fourth rule.\n\nAn issuer's auditor cannot work this way. PCAOB standards have no rotation. See [Planning Three Years of Tests](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#planning-three-years-of-tests).",
+      "followups": [
+        "How would the auditor spread five controls over three years?",
+        "What must the auditor document about D and E?",
+        "Why are significant risks an exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02012.mcq-explain-choices": 1,
+    "MCQ-AUD-02012.mcq-concept": 1
+  }
+}

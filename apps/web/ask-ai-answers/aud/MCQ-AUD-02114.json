@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02114",
+  "hash": "ed521d7a522d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The senior should compare $12,000 with their net worth. That is the part of the investment that stands for Kodiak: $80,000 × 15%.\n\n**$0.** This skips the comparison. The AICPA Code allows that for a person who owns 5% or less of a diversified mutual fund. The senior surely owns a small part of this fund, but the fund is not diversified, so the shortcut is not available.\n\n**$4,000.** This is $80,000 × 5%. The 5% is a real number in the rule, used in the wrong place. It measures how much of a diversified fund a person owns. It does not measure how much of the investment to count.\n\n**$12,000.** This is the answer. For every $100 in the fund, $15 is in Kodiak shares. The senior's $80,000 therefore carries $12,000 of Kodiak.\n\n**$80,000.** This treats the whole fund as an interest in Kodiak. The other 85%, or $68,000, is invested elsewhere and does not depend on how Kodiak does.\n\nWhat comes next depends on the senior. For someone with a net worth of $60,000, the $12,000 would be a fifth of it and very likely material. For someone with $4,000,000, it would not be. The calculation gives the amount, and judgment about materiality gives the answer.",
+      "followups": [
+        "What happens if the $12,000 is material?",
+        "Does a spouse's money count in the net worth?",
+        "How would the SEC treat this fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the AICPA Code treats shares of a client that a person owns through a mutual fund. The person has a **direct** interest in the fund and an **indirect** interest in the companies that the fund owns. An indirect interest impairs independence only if it is material to the covered member.\n\nTo save effort, the Code separates two situations:\n\n- **Diversified fund, 5% or less owned.** The indirect interest is treated as immaterial. No calculation is needed.\n- **Anything else.** The person looks at what the fund holds, works out their part of the client, and compares it with their net worth.\n\nDiversification matters because of what it does to the numbers. A fund with hundreds of companies has a small percentage in each one, so an ordinary investor's part of any client is tiny. A fund with only a few holdings can have a large part of its assets in one company, and then the person's money depends on that company much as it would with shares.\n\nFor the senior, the fund holds 15% in Kodiak. The senior did not pick Kodiak, and cannot sell it without leaving the fund, but still gains or loses with it. The Code measures that stake instead of ignoring it.\n\nSee [A Fund That Holds the Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-fund-that-holds-the-client).",
+      "followups": [
+        "What counts as a diversified fund?",
+        "What if the senior could pick the fund's investments?",
+        "Would selling half of the fund solve the problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Find the kind of fund first, because it decides whether any calculation is needed.\n\n1. **Look for the shortcut.** Someone who owns 5% or less of a **diversified** mutual fund has an interest that the AICPA Code treats as immaterial. This fund is not diversified, so go on.\n2. **Name the interest.** The senior owns part of the fund, and the fund owns Kodiak shares. That is an indirect interest in Kodiak.\n3. **Work out the senior's part of Kodiak.** Multiply the investment by the share of the fund's assets that is in Kodiak: $80,000 × 15% = **$12,000**.\n4. **Check it.** The rest of the fund should be the difference: $80,000 × 85% = $68,000, and $12,000 + $68,000 = $80,000.\n5. **Use it.** Compare $12,000 with the senior's net worth. If it is material, independence is impaired until the senior sells enough of the fund.\n\nIf you got $4,000, you multiplied by 5%, which is the limit for owning part of a diversified fund.",
+      "followups": [
+        "What net worth would make $12,000 material?",
+        "What if 25% of the fund were in Kodiak?",
+        "Does the senior have to leave the audit team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02114.mcq-explain-choices": 1,
+    "MCQ-AUD-02114.mcq-concept": 1,
+    "MCQ-AUD-02114.mcq-steps": 1
+  }
+}

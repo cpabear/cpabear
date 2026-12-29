@@ -1,0 +1,28 @@
+{
+  "boards": {
+    "shape": "square",
+    "shows": "A neat stack of long, light brown wooden boards, all the same length, tied with two green straps on a wooden pallet, on a tile. No words and no numbers."
+  },
+  "bookcase": {
+    "shape": "square",
+    "shows": "One simple light wooden bookcase, new and empty, made of two tall side boards and three shelves, standing upright on a tile. No books, no words, and no numbers."
+  },
+  "storekeeper": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "A grown giant panda in a green work apron stands behind a low wooden counter at the door of a storeroom and holds one long light wooden board upright in one paw and a ring of silver keys in the other. Behind and to the right of the panda is a low gray rack with stacks of wooden boards, lower than the panda's head. Nothing is above or behind the panda's head. No words and no numbers.",
+    "heads": [[0.4, 0.06]]
+  },
+  "syrup-barrels": {
+    "shape": "square",
+    "shows": "Six identical gray steel barrels stand close together in two rows on a gray warehouse floor tile. Five are closed. The one at the front has its lid off, leaning against its side, and is full to the top with clear, pale blue water. Nobody is there. No labels, no words, and no numbers."
+  },
+  "scrap-boards": {
+    "shape": "square",
+    "shows": "An open gray metal scrap bin on a tile, with several cracked, split, and broken pieces of light brown wooden board sticking out of it, and two short broken pieces on the floor beside it. No words and no numbers."
+  },
+  "tshirt-line": {
+    "shape": "square",
+    "shows": "A clothing workshop on a tile with nobody in it: two white sewing machines side by side on one long wooden table, a stack of plain folded T-shirts in green, white, and gray beside them, and one plain green T-shirt on a hanger on a small clothes stand. No logo, no words, and no numbers."
+  }
+}

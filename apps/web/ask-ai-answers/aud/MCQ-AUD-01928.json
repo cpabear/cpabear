@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01928",
+  "hash": "df9f2fe843ce",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01928.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant may accept the review and then obtain the knowledge of the industry that the work needs. Earlier experience with cargo ships is not a condition, but understanding the industry is.\n\n**The accountant must decline it, for lack of experience in the industry.** This treats experience and knowledge as the same thing. Every accountant has a first client in each industry. Declining would be right only if the accountant could not, or would not, learn enough to perform the review.\n\n**The accountant may accept it and obtain knowledge of the industry.** This is the answer. The accountant has to understand the industry, including the accounting principles and practices generally used in it. That knowledge can come from AICPA guides, industry publications, the statements of other shipping companies, courses, or people who know the business. It should be in place when the procedures are designed, because it shows where a misstatement is likely.\n\n**The accountant may accept it, since a review needs no industry knowledge.** The first half is true, and the reason is false. A review depends on questions and comparisons. Someone who does not know how shipping companies earn and record their revenue cannot tell a normal figure from an odd one, or a good answer from a poor one.\n\n**The accountant may accept it if the report discloses the inexperience.** No standard asks for this. It borrows a rule about something else: an accountant who is not independent may compile statements if the report says so. A lack of knowledge is cured by getting the knowledge, not by telling users about it.",
+      "followups": [
+        "What does the accountant need to know about Polar itself?",
+        "How is this different from an auditor's understanding of a client?",
+        "What if the accountant were not independent of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01928.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question is about what an accountant must know to perform a review. A review gets its evidence from inquiry and analytical procedures. Both depend on knowing what normal looks like, so the knowledge comes before the procedures.\n\nAR-C 90 asks for two kinds:\n\n- **The industry.** The accountant understands the industry the client is in, including the accounting principles and practices generally used there.\n- **The entity.** The accountant knows the client's business and the accounting policies it uses, well enough to see where a material misstatement is more likely. A policy that is unusual for the industry deserves a second look.\n\nThis knowledge aims the work. The inquiries and analytical procedures cover all material items in the statements, including the disclosures, and concentrate on the areas of higher risk.\n\nTwo limits keep the rule in proportion. First, the accountant may accept a client in an unfamiliar industry, as long as the understanding is obtained. The rule is about what the accountant knows when doing the work, not about past clients. Second, the understanding is less than an auditor's. It does not include internal control.\n\nHere, the accountant has never had a shipping client. That does not stop the accountant from accepting Polar's review. It means that there is some learning to do first: how such companies recognize revenue from a voyage that spans year-end, for example, and how they account for their ships. See [Knowing the Industry and the Client](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#knowing-the-industry-and-the-client).",
+      "followups": [
+        "Where can an accountant learn about a new industry?",
+        "Does a review include understanding internal control?",
+        "How does this knowledge shape the inquiries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01928.mcq-explain-choices": 1,
+    "MCQ-AUD-01928.mcq-concept": 1
+  }
+}

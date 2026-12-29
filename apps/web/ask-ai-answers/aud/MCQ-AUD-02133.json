@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02133",
+  "hash": "1ad800293209",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The sailboat loan would impair independence only if the bank is an issuer. The AICPA Code lets a covered member keep earlier secured loans of many kinds, while the SEC's exception for a mortgage covers only the home where the person lives.\n\n**A mortgage on the house where the partner lives.** This is the one earlier loan that both sets of rules let the partner keep. It was made before the bank became a client, and it is on normal terms.\n\n**A loan to buy a sailboat, secured by the boat.** This is the answer. Under the Code, the collateral and the date make the loan acceptable, as long as it stays current and does not change. None of the SEC's exceptions reaches it, because a boat is not a primary residence.\n\n**A savings account of $90,000, all of it insured.** The amount is large, but the insurance removes the risk. Uninsured money is where the two sets of rules differ.\n\n**A checking account of $2,000, all of it insured.** The same reasoning holds, whatever the size of the account.\n\nIf the bank is an issuer, the partner has to pay the boat loan off or move it to another bank before joining the audit. Selling the boat would work only if the loan is repaid with it.",
+      "followups": [
+        "Would a car loan be treated like the boat loan?",
+        "What if the partner lives on the sailboat?",
+        "What if the house loan came after the audit began?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an audit client that is a bank affects the ordinary finances of the people who audit it. Two kinds of tie come up again and again, and each has a rule under both sets of rules.\n\n| Tie with a client bank | AICPA Code | SEC |\n|---|---|---|\n| Earlier mortgage on the primary residence | May stay | May stay |\n| Earlier loan secured by a boat or a cabin | May stay | Impairs |\n| Fully insured deposit | Allowed | Allowed |\n| Uninsured deposit | Allowed if immaterial | Impairs |\n\nIn a loan, the auditor owes the bank. In a deposit, the bank owes the auditor. Either way, each side could lose money through the other.\n\nThe rules allow a tie where that risk is small or was not chosen. Insurance makes the risk of a deposit vanish. A loan from before the bank was a client was not a favor to an auditor.\n\nThe SEC accepts the second argument for less. It covers the home, which is probably the debt that is hardest to move. For a boat or a vacation home, it expects the person to find another lender.\n\nThe partner's sailboat falls in the second row. The other three ties are in rows where the two columns agree. See [Two Mortgages](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#two-mortgages).",
+      "followups": [
+        "Which new loans from a client bank are allowed?",
+        "What if the insured limit covers both accounts together?",
+        "When must the partner repay the boat loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02133.mcq-explain-choices": 1,
+    "MCQ-AUD-02133.mcq-concept": 1
+  }
+}

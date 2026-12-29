@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01974",
+  "hash": "a025a8187733",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01974.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tracing unpaid invoices in customers' files to the list. To find something that a list leaves out, the test has to start somewhere other than the list.\n\n**Tracing unpaid invoices in customers' files to the list.** This is the answer. The auditor takes invoices that the files show as unpaid and looks for each one on the list. One that is not there is an omission. The test covers completeness, which is what the question asks about.\n\n**Vouching invoices on the list to customers' files.** This is the same pair of records in the opposite direction, which makes it the easiest choice to confuse with the answer. It shows that a listed invoice exists and is right. Every item tested is already on the list, so a missing one can never be selected.\n\n**Confirming the balances of the customers shown on the list.** Confirmations bring evidence from outside Ursa, and that evidence is strong. But requests go only to customers who appear on the list. If one of them owes more than the list shows, the reply may reveal it, but a customer who was left out is never asked.\n\n**Adding up the list again and comparing the totals.** The arithmetic has already been checked. Agreement with the ledger does not settle the matter either, since the ledger may take its receivables from the same system. An invoice that the system dropped would be missing from both.\n\nBecause controls over the system cannot be relied on, the auditor tests the report itself, and in both directions: one for what is on it and one for what is not.",
+      "followups": [
+        "How does the auditor find unpaid invoices in the files?",
+        "Which assertion does vouching from the list test?",
+        "Would effective general IT controls reduce this testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01974.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to check a system's report when no control over it can be relied on, and why the direction of the test matters.\n\nAuditors use client reports constantly: to choose customers to confirm, to test an allowance, or to agree a balance. Normally, effective general IT controls give some assurance that a report is complete and accurate. Without them, the evidence has to come from testing the report.\n\nThe first steps are simple. Add up the report, and agree the total to the general ledger. That shows that it is arithmetically right and agrees with the books. It does not show that the books are right, because the ledger and the report may both come from the same system.\n\nThen the auditor compares the report with records outside it, in two directions:\n\n- **From the report to the source documents.** This asks whether each item is real and stated correctly. It tests existence and accuracy.\n- **From the source documents to the report.** This asks whether each item that belongs on the report is there. It tests completeness.\n\nOne direction cannot do the work of the other. A sample taken from a list contains only what the list contains.\n\nAt Ursa, the question is about missing invoices, so the test starts from the customers' files. For receivables, an omission understates the balance. It could also hide an old debt that belongs in the allowance for credit losses. See [Testing the Numbers and the Reports](/textbook/aud/internal-control/information-technology-controls#testing-the-numbers-and-the-reports).",
+      "followups": [
+        "What if the customers' files exist only in the system?",
+        "How would missing invoices affect the financial statements?",
+        "When can substantive testing alone not be enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01974.mcq-explain-choices": 1,
+    "MCQ-AUD-01974.mcq-concept": 1
+  }
+}

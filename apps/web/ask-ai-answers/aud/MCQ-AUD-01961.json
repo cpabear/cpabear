@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01961",
+  "hash": "72acc725760f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01961.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the expectation was fitted to the recorded amount. The auditor picked the rate after seeing $612,000, so the close match was made and not found.\n\n**The expectation was fitted to the recorded amount.** This is the answer. An expectation tests the books only if it could have disagreed with them. Here, a rate that gave $550,000 or $680,000 would have been passed over for one that gave $610,000. The $2,000 difference shows how well the auditor chose, not whether repairs expense is right.\n\n**The prior year's amount was used as a starting point.** Last year's amount, adjusted for changes that the auditor knows about, is a recognized basis for an expectation. It is often not very precise, but it is allowed. The adjustment is where this one went wrong, because the books supplied it.\n\n**The difference of $2,000 should have been investigated.** On $612,000, a difference of $2,000 is about a third of 1%, and it would fall within almost any threshold. The number looks fine. The trouble is that it means nothing, and investigating it would not help.\n\n**The growth rate should have been chosen by management.** The auditor develops the expectation independently. Management may supply facts, such as a new maintenance contract, and the auditor checks them. A rate chosen by management would tie the expectation more closely to the people who recorded the expense.\n\nTo repair the test, the auditor should start again from facts outside the account, such as maintenance contracts and the number of machines, and write the result down before going back to the books.",
+      "followups": [
+        "What facts could drive an expectation for repairs?",
+        "Can the auditor still use this account's analytical procedure?",
+        "What must the auditor document about the expectation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01961.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why an expectation has to be independent of the amount that it checks.\n\nA substantive analytical procedure is a comparison of two numbers. One comes from the books. The other should come from what makes the expense happen: contracts, prices, quantities, and dates. If the two agree, the agreement is evidence, because they took different roads to the same place.\n\nThat breaks down when the auditor sees the recorded amount first. Building an expectation takes many small choices, such as which rate to use, which headcount, or which month a raise began. Each has a range of reasonable answers. Someone who knows the target tends to choose the answers that lead to it, even without meaning to. The result agrees with the books because it was made from them, and it would agree just as well if the books were wrong.\n\nSo the order matters:\n\n1. Develop the expectation from data that the auditor has found reliable.\n2. Set the threshold.\n3. Only then compare with the recorded amount.\n\nThe starting point can be the prior period, a budget that is a real prediction, relationships within the year, industry data, or nonfinancial data. None of these is wrong in itself. What matters is that the choices were not guided by the answer.\n\nKodiak's auditor looked at $612,000 and then chose a growth rate that gave $610,000. The procedure provides no evidence about repairs expense, however small the difference. See [Where the Expectation Comes From](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#where-the-expectation-comes-from).",
+      "followups": [
+        "Why must the threshold also come before the comparison?",
+        "Which data sources are independent of the account?",
+        "When is a budget a good basis for an expectation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01961.mcq-explain-choices": 1,
+    "MCQ-AUD-01961.mcq-concept": 1
+  }
+}

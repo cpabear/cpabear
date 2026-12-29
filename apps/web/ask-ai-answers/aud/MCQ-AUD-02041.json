@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02041",
+  "hash": "ccb079106f9d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000: the group should carry a 45% rate, or $90,000, and Panda recorded 30%, or $60,000.\n\n**$12,000.** This uses the 36% history as it stands: $200,000 × 36% = $72,000, less the $60,000 recorded. It corrects the outdated rate but forgets the forecast. Panda expects losses to run a quarter above history, the auditor accepts that, and the current expected credit loss model calls for the adjustment.\n\n**$15,000.** This applies the forecast to the wrong rate: 30% × 1.25 = 37.5%, and $200,000 × 37.5% = $75,000, less $60,000. The adjustment belongs on what the group really failed to pay, which is 36%. The 30% was set six years ago and no longer describes this group.\n\n**$30,000.** This is the answer. A quarter more than 36% is 36% × 1.25 = 45%. The group needs $200,000 × 45% = $90,000, and Panda recorded $200,000 × 30% = $60,000, so $30,000 is missing.\n\n**$90,000.** This is the allowance that the group should have, not the amount missing from it. Panda already recorded $60,000.\n\nRead \"a quarter above that history\" with care. It means a quarter of the 36%, or 9 percentage points, which gives 45%. Adding 25 percentage points instead would give 61%, far more than the accepted forecast supports.",
+      "followups": [
+        "What makes a forecast reasonable and supportable?",
+        "How would the auditor check the 36% history?",
+        "What if Panda had elected the practical expedient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A loss rate has two parts, history and an adjustment, and an error in either one makes the allowance wrong.\n\n**History** says how much of each age group the company failed to collect in the past. Each group needs a history of its own, because an average for all invoices is too high for the new ones and far too low for the old ones. The history also has to be recent. A rate that was set years ago and never updated may describe customers that the company no longer has.\n\n**The adjustment** allows for what is different now. Under the current expected credit loss model, the company changes its history for current conditions and for reasonable and supportable forecasts. The auditor compares the forecast with information from outside the company and with the assumptions behind its other estimates. (A company that elects the practical expedient for current receivables assumes that conditions stay as they are at the balance sheet date, so it has no forecast to test.)\n\nThe order matters. The adjustment works on the history, so the auditor settles the history first.\n\nPanda's 30% rate has neither part right. It ignores the 36% that this group failed to pay in the last three years, and the forecast of a quarter more. With both, the rate is 45%, and the allowance on $200,000 rises from $60,000 to $90,000. See [Testing the Loss Rates](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#testing-the-loss-rates).",
+      "followups": [
+        "Which outside sources could support the forecast?",
+        "What if Panda's sales budget assumes a strong year?",
+        "Why not use one average rate for all receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02041.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the group's own history.** Panda failed to collect 36% of these receivables over three years. The 30% rate is out of date, so set it aside.\n2. **Adjust for the forecast.** Losses are expected to run a quarter higher: 36% × 1.25 = 45%.\n3. **Compute the allowance the group needs.** $200,000 × 45% = $90,000.\n4. **Compute what Panda recorded.** $200,000 × 30% = $60,000.\n5. **Take the difference.** $90,000 - $60,000 = $30,000 understated.\n\nCheck it with the rates alone: 45% - 30% = 15%, and $200,000 × 15% = $30,000.\n\nTwo slips are easy to make. One is to raise the old 30% by a quarter, which gives 37.5% and an answer of $15,000. The other is to leave out the forecast, which gives $12,000. Find both facts, the recent history and the change expected from it, before you look at the recorded rate.",
+      "followups": [
+        "What if the forecast called for lower losses?",
+        "How does the $30,000 affect net receivables?",
+        "What entry would correct the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02041.mcq-explain-choices": 1,
+    "MCQ-AUD-02041.mcq-concept": 1,
+    "MCQ-AUD-02041.mcq-steps": 1
+  }
+}
