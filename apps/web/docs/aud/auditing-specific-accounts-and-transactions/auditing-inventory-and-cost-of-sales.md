@@ -13,6 +13,8 @@ Inventory is often one of the largest assets on the balance sheet, and it is har
 
 When inventory is material, AU-C 501 (and PCAOB AS 2510 for issuers) requires the auditor to obtain evidence about its **existence and condition** by **attending the physical count**, unless that is impracticable, and by performing procedures on the final inventory records to confirm that they reflect the count results.
 
+The requirement goes back to a scandal. In 1938, it came out that about \$20 million of the inventory and receivables of McKesson & Robbins, a seller of drugs and chemicals, did not exist. Its auditor had not gone to look at the goods or written to the customers, which nobody required then. After that case, as a [PCAOB speech on the history of auditing](https://pcaobus.org/news-events/speeches/speech-detail/independent-oversight-of-the-auditing-profession-lessons-from-u-s-history_32) tells it, the profession made auditors do both.
+
 Management takes the count; the auditor observes it. The auditor's job is to evaluate whether management's counting procedures are adequate and are being followed, and to make enough test counts to corroborate the results.
 
 The work falls into three stages:
@@ -23,13 +25,51 @@ The work falls into three stages:
 
 If a test count does not agree with the count team's figure, the auditor has the item recounted and the tag corrected. Frequent disagreements suggest that the count itself is unreliable, and the auditor may ask management to recount the affected area before concluding that the final records reflect the count.
 
+The auditor also keeps control of the test counts, because they are the auditor's own evidence. MiniScribe, which made disk drives, came up millions of dollars short at its count in January 1987. A federal appeals court [found in 1996](https://law.resource.org/pub/us/case/reporter/F3/102/102.F3d.1043.94-1592.95-1022.html) that people at the company "broke into the auditors' work trunks at Miniscribe after business hours and altered the test count." In December 1987, the court said, the company was short again, so it bought 26,000 bricks, wrapped them on pallets that weighed about as much as pallets of disk drives, and booked them as about \$4 million of inventory on its way to customers. Goods that are not on the floor need evidence of their own.
+
 :::tip[Dual-Direction Testing]
 
 Test counts run in two directions. **From the floor to the count records** tests **completeness**: is every item on the shelves recorded? **From the count records to the floor** tests **existence**: does every recorded item actually exist?
 
 :::
 
+Each direction can find what the other one misses. Say that Kodiak Partners has 48 tents on the shelf and 48 on its count sheet, so the tents agree both ways. A pallet of 60 backpacks has no tag and is not on the sheet, and the sheet lists 200 compasses where the shelf is empty.
+
+```drawing
+# Which test finds the mistake?
+text: Goods on Kodiak's floor beside its count sheet. The 48 tents are in both places. The 60 backpacks are on the floor and not on the sheet, and a test from the floor to the sheet finds them, which is completeness. The 200 compasses are on the sheet and not on the floor, and a test from the sheet to the floor finds that, which is existence.
+slide: aud/10.5/two/3
+svg h=440 w=1680
+<rect x="1116" y="4" width="560" height="420" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="0" y="70" font-weight="500">On the floor</text><path class="gr" d="M0 104H480" />
+<text x="1156" y="70" font-weight="500">Count sheet</text><path class="gr" d="M1156 104H1636" />
+<text x="0" y="180">Tents</text><text x="480" y="180" text-anchor="end">48</text><text x="1156" y="180">Tents</text><text x="1636" y="180" text-anchor="end">48</text>
+<text x="0" y="275">Backpacks</text><text x="480" y="275" text-anchor="end">60</text><text x="1156" y="275" style="fill:var(--quiet)">Not on the sheet</text>
+<text x="0" y="370" style="fill:var(--quiet)">An empty shelf</text><text x="1156" y="370">Compasses</text><text x="1636" y="370" text-anchor="end">200</text>
+<text x="800" y="180" text-anchor="middle" class="ax">Both agree</text>
+<arrow x="530" y="228" height="70" width="540" class="green" text="Completeness" />
+<arrow x="530" y="323" height="70" width="540" class="gray" way="back" text="Existence" />
+[phone]
+table | On the // floor | On the // sheet
+- Tents | 48 | 48
+- Backpacks | 60 | __=None__
+- Compasses | __=None__ | 200
+list plain
+- From the floor to the sheet, completeness: finds the backpacks
+- From the sheet to the floor, existence: finds the compasses
+```
+
 Not every count happens on the balance sheet date. If the count takes place before year-end, the auditor tests the transactions between the count date and year-end (a rollforward). If the entity keeps reliable perpetual records and counts sections of inventory throughout the year (cycle counts), the auditor observes some of those counts and evaluates the counting program. If the auditor cannot attend on the planned date because of unforeseen circumstances, the auditor makes or observes some counts on another date and tests the transactions in between. If attending the count is impracticable, for example because the inventory is in a location that would be unsafe for the auditor, or because the auditor was engaged after year-end, the auditor performs alternative procedures, such as observing a current count and reconciling it back to the year-end quantities, or examining documentation of later sales of specific items purchased before the count. General inconvenience, difficulty, or cost does not make attendance impracticable. If no alternative procedure provides sufficient appropriate evidence, the auditor has a scope limitation and modifies the opinion.
+
+```drawing
+# When may the auditor miss the count?
+text: Two questions about attending the count. Is attending impracticable? If not, the auditor attends, because cost and inconvenience are not reasons. Do alternative procedures give enough evidence? If not, there is a scope limitation, and the opinion is modified. If both answers are yes, the auditor relies on the alternative procedures.
+slide: aud/10.5/cant/3
+fork
+- Is attending impracticable? ;; Unsafe, or engaged after year-end | No > Attend the count
+- Do other procedures give enough evidence? | No > Modify the opinion
+- (end) Rely on the other procedures
+```
 
 **Example.** Grizzly Industries manufactures electronic components. At the year-end count, the auditor confirms that shipping and receiving are shut down, observes two-person teams at work, and makes 40 test counts in both directions. The auditor notes a bin of circuit boards for a discontinued product line and later traces all 40 test counts to the final listing. The obsolete boards become a valuation question for later in the audit.
 
@@ -75,6 +115,27 @@ The usual tool is a **rollforward**: inventory at the count, plus purchases rece
 
 **Example.** Kodiak Partners counts its inventory on October 31 at a cost of \$900,000. From November 1 to December 31 it receives purchases of \$400,000 and records sales of \$750,000 at a gross margin of 40%, so its cost of goods sold is \$450,000. The rollforward supports year-end inventory of \$900,000 + \$400,000 - \$450,000 = \$850,000. If Kodiak's perpetual records show \$910,000, the auditor investigates the \$60,000 difference before accepting the year-end balance.
 
+```drawing
+# The rollforward falls $60,000 short of Kodiak's records
+text: A running total of Kodiak's inventory. The count on October 31 is $900,000. Purchases add $400,000 and the cost of goods sold takes off $450,000, which gives $850,000 at December 31. Kodiak's records show $910,000, or $60,000 more.
+slide: aud/10.5/early/2
+bridge h=420 $
+- (start) Count, // October 31 | 900000
+- Purchases | +400000
+- Cost of // goods sold | -450000
+- (total) Expected, // December 31 | 850000
+- Not // explained | +60000
+- (total) Kodiak's // records | 910000
+[phone]
+svg h=624 w=760
+<text x="0" y="32" font-weight="500">Count, October 31</text><text x="760" y="32" text-anchor="end" font-weight="500">$900,000</text><bar x="0" y="48" width="526" class="dark" height="34" />
+<text x="0" y="136">Purchases</text><text x="760" y="136" text-anchor="end">+$400,000</text><bar x="526" y="152" width="234" class="green" height="34" />
+<text x="0" y="240">Cost of goods sold</text><text x="760" y="240" text-anchor="end">-$450,000</text><bar x="497" y="256" width="263" class="gray" height="34" />
+<text x="0" y="344" font-weight="500">Expected, December 31</text><text x="760" y="344" text-anchor="end" font-weight="500">$850,000</text><bar x="0" y="360" width="497" class="dark" height="34" />
+<text x="0" y="448">Not explained</text><text x="760" y="448" text-anchor="end">+$60,000</text><bar x="497" y="464" width="35" class="green" height="34" />
+<text x="0" y="552" font-weight="500">Kodiak's records</text><text x="760" y="552" text-anchor="end" font-weight="500">$910,000</text><bar x="0" y="568" width="532" class="dark" height="34" />
+```
+
 <MultipleChoice id="MCQ-AUD-00701">
 
 Panda Industries counted its inventory on November 30, Year 1, at a cost of \$800,000. The auditor observed the count and found Panda's controls over receiving, shipping, and its perpetual records effective. In December, Panda received purchases costing \$150,000 and recorded sales of \$300,000 at a gross margin of 40%. Panda's inventory is insured for \$1,000,000. What amount of inventory at December 31, Year 1, does the auditor's rollforward support?
@@ -103,9 +164,21 @@ Some inventory sits outside the entity's own facilities: in a public warehouse, 
 
 Confirmation is strongest when the third party is independent and reputable. If the custodian is related to the entity, or the inventory is a large part of total assets, the auditor usually adds procedures beyond the confirmation. If the warehouse receipts have been pledged as collateral, the auditor may also confirm with the lender.
 
+A warehouse receipt is good evidence, and it is still worth an inspection when something looks wrong. In March 2023, the London Metal Exchange, where people trade nickel that sits in approved warehouses, [found](https://www.lme.com/-/media/Files/News/Notices/2023/03/WAREHOUSING-23-044-INVALIDATION-OF-NINE-NICKEL-WARRANTS-AND-ASIAN-HOURS-NICKEL-TRADING-POSTPONEMENT.pdf) that nine lots in one warehouse were not the metal that the papers promised. What gave it away was "the weight of the bags." The exchange had every bag of nickel in its warehouses checked and found no more.
+
 **Example.** Panda Industries stores \$1.8 million of finished goods in an independent public warehouse. The auditor sends a confirmation request directly to the warehouse, which replies with quantities that agree with Panda's records. Because the goods are material, the auditor also reviews the warehouse operator's SOC 1 Type 2 report on its inventory controls.
 
 Ownership runs the other way, too. Goods the entity has shipped **out** on consignment still belong to the entity and belong in its inventory. Goods it holds **for** a consignor do not.
+
+```drawing
+# Who owns the goods matters more than where they are
+text: Three places where goods may sit. Goods stored in a public warehouse and goods shipped out on consignment are the entity's, so they are in its inventory. Goods on its own shelves that it holds for a consignor are not its own, so they are left out.
+slide: aud/10.6/gap/2
+cards h=230
+- ![stores-goods] Stored in a public // warehouse ;; Include in inventory
+- ![maple-toys] Shipped out // on consignment ;; Include in inventory
+- ![puzzles] Held for // a consignor ;; __Leave out__ of inventory
+```
 
 <MultipleChoice id="MCQ-AUD-00702">
 
@@ -179,6 +252,17 @@ The auditor compares the year's production with normal capacity, recalculates th
 
 **Example.** Polar Inc.'s fixed production overhead is \$1,200,000 a year, and its normal capacity is 100,000 units, so the rate is \$12 a unit. A three-month strike cut Year 1 production to 75,000 units. Polar assigns \$900,000 (75,000 × \$12) to the units produced and expenses the other \$300,000 as incurred. Had Polar spread the whole \$1,200,000 over 75,000 units, at \$16 a unit, each unit left in ending inventory would have carried \$4 of idle-plant cost.
 
+```drawing
+# A strike does not make each unit cost more
+text: Two bars of Polar's fixed overhead for the strike year, $1,200,000. At the normal rate, $900,000 goes to the 75,000 units at $12 each, and $300,000 is an expense of the year. Spread over 75,000 units, all $1,200,000 would go to the units at $16 each, which overstates inventory.
+slide: aud/10.6/worth/5
+stack max=1200000 At the normal rate, $12 a unit
+- gray 900000 $900,000 ;; To the 75,000 units
+- green 300000 $300,000 ;; An expense of the year
+stack max=1200000 Spread over fewer units, $16 a unit: too much
+- gray 1200000 $1,200,000 ;; To the 75,000 units
+```
+
 <MultipleChoice id="MCQ-AUD-00705">
 
 Grizzly Industries' fixed production overhead was \$2,000,000 for Year 1, and the normal capacity of its plant is 200,000 units. Because a major customer cut its orders sharply, Grizzly produced only 160,000 units, an abnormally low level. Grizzly spread the entire \$2,000,000 over the units it produced, and 40,000 of those units remain in ending inventory. Direct costs are \$30 a unit. By what amount does the fixed overhead in Grizzly's ending inventory exceed the amount GAAP allows?
@@ -204,6 +288,39 @@ Cutoff testing makes sure inventory transactions near year-end land in the right
 
 - **Purchases.** Goods received before year-end should be in inventory with the related payable recorded; goods received after year-end should be excluded from both. Goods in transit at year-end belong to the buyer if they were shipped **FOB shipping point**, even though they have not arrived.
 - **Sales.** Goods shipped before year-end under FOB shipping point terms are excluded from inventory and recorded in cost of sales. Goods shipped under **FOB destination** terms remain the seller's inventory until they are delivered.
+
+```drawing
+# Both trucks are carrying Kodiak's inventory on December 31
+text: Two trucks on the road at year-end. Goods coming in from a supplier under FOB shipping point became Kodiak's when they left the supplier. Goods going out to a customer under FOB destination stay Kodiak's until they arrive in January. Both are in Kodiak's inventory on December 31.
+slide: aud/10.6/roads/3
+svg h=650 w=1680
+<text x="0" y="36" font-weight="500">Coming in, FOB shipping point</text>
+<icon name="warehouse" x="50" y="96" size="80" class="gray" /><icon name="warehouse" x="1630" y="96" size="80" class="green" /><text x="0" y="240" class="ax">Supplier</text><text x="1680" y="240" text-anchor="end" class="ax">Kodiak Partners</text>
+<road y="136" from="180" to="1500" around="840" /><road y="136" from="180" to="1500" around="840" class="green" />
+<icon name="truck" x="840" y="94" size="84" /><text x="840" y="240" text-anchor="middle" class="ax">December 31</text>
+<path d="M136 80V194" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="160" y="96">Title passes here, in December</text>
+<wave y="316" />
+<text x="0" y="436" font-weight="500">Going out, FOB destination</text>
+<icon name="warehouse" x="50" y="496" size="80" class="green" /><icon name="store" x="1630" y="496" size="80" class="gray" /><text x="0" y="640" class="ax">Kodiak Partners</text><text x="1680" y="640" text-anchor="end" class="ax">Customer</text>
+<road y="536" from="180" to="1500" around="840" /><road y="536" from="180" to="1500" around="840" class="green" />
+<icon name="truck" x="840" y="494" size="84" /><text x="840" y="640" text-anchor="middle" class="ax">December 31</text>
+<path d="M1544 480V594" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="1520" y="496" text-anchor="end">Title passes here, in January</text>
+[phone]
+svg h=690 w=760
+<text x="0" y="32" font-weight="500">Coming in, FOB shipping point</text>
+<icon name="warehouse" x="40" y="146" size="72" class="gray" /><icon name="warehouse" x="720" y="146" size="72" class="green" /><text x="0" y="280" class="ax">Supplier</text><text x="760" y="280" text-anchor="end" class="ax">Kodiak Partners</text>
+<road y="182" from="130" to="640" around="380" /><road y="182" from="130" to="640" around="380" class="green" />
+<icon name="truck" x="380" y="142" size="78" />
+<path d="M103 84V240" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="124" y="106">Title passes in December</text>
+<wave y="350" />
+<text x="0" y="446" font-weight="500">Going out, FOB destination</text>
+<icon name="warehouse" x="40" y="560" size="72" class="green" /><icon name="store" x="720" y="560" size="72" class="gray" /><text x="0" y="684" class="ax">Kodiak Partners</text><text x="760" y="684" text-anchor="end" class="ax">Customer</text>
+<road y="596" from="130" to="640" around="380" /><road y="596" from="130" to="640" around="380" class="green" />
+<icon name="truck" x="380" y="556" size="78" />
+<path d="M660 498V650" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="638" y="520" text-anchor="end">Title passes in January</text>
+```
+
+Shipping papers show who owns goods in transit, and they do not show what is in the box. Trafigura, one of the world's largest traders of metal and oil, paid about \$500 million for 107 cargoes of nickel in containers at sea, with shipping papers for every one. In November 2022, some of the containers were opened in Rotterdam, and they held what looked like carbon steel. What was in the cargoes sold for just under \$10 million. In January 2026, [a court in England](https://www.judiciary.uk/wp-content/uploads/2026/01/Trafigura-v-Gupta-and-others.pdf) called the company a "victim of fraud on a grand scale." When goods in transit are this material, papers alone may not be enough.
 
 **Example.** Kodiak Partners' last receiving report before December 31 is #2945. The auditor confirms that the goods on #2945 were counted and that the related payable was recorded. Report #2946, dated January 2, covers goods that are properly excluded from both year-end inventory and accounts payable.
 
@@ -265,6 +382,16 @@ Cost of sales depends on two inventory balances, not one. In a first-year audit,
 Several procedures can supply it. If another auditor audited the prior year, the auditor can review that predecessor's working papers, including those on the prior year-end count. The auditor can also test the records behind the opening balance, such as the prior-year count sheets and costing, and, when the entity keeps reliable perpetual records, observe a current count and reconcile it back to the opening quantities through the year's purchases and sales.
 
 If none of this provides enough evidence, the problem is confined to the statements that report the year's activity. Opening inventory affects this year's results of operations and cash flows, but not the year-end balance sheet, which rests on the year-end count the auditor did observe. So, when the possible effects are material but not pervasive, the auditor can express an unmodified opinion on financial position and a qualified opinion on results of operations and cash flows. If the possible effects are pervasive, the auditor disclaims an opinion on results of operations and cash flows instead, and the opinion on financial position can still be unmodified.
+
+```drawing
+# Opening inventory touches the year, and not its last day
+text: A timeline of the first year audited. The auditor did not observe the opening inventory on January 1 and did observe the count on December 31. When the possible effect is material but not pervasive, results of operations and cash flows, which cover the year between, get a qualified opinion. The balance sheet, at December 31, gets an unmodified one.
+slide: aud/10.5/cant/5
+timeline 0..12 pad=200
+- 0 w=320 January 1 ;; Opening inventory // __=yellow not observed__
+- 12 w=400 December 31 ;; Count observed. // Balance sheet: unmodified
+- span gray 0..12 Operations and cash flows: qualified, if not pervasive
+```
 
 <MultipleChoice id="MCQ-AUD-00708">
 

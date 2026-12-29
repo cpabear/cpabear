@@ -28,6 +28,25 @@ The higher these factors, the higher the inherent risk, and the more susceptible
 
 Before responding, the auditor learns how management makes each estimate: the method, the significant assumptions, the data, any specialists used, and the controls over the process. The auditor also performs a **retrospective review**, comparing last year's estimates to how they actually turned out. The point is not to second-guess judgments made with the information available at the time. It is to learn how reliable management's process is and to spot a pattern of bias.
 
+Suppose that Polar Inc. makes skis and estimates, at each year-end, how much its customers will not pay. Over three years it set aside \$150,000, \$160,000, and \$170,000, and the customers failed to pay \$190,000, \$205,000, and \$220,000. One miss is normal. Three misses in the same direction are a pattern, and they raise the risk in this year's allowance:
+
+```drawing
+# Polar's allowance was too low every time
+text: Three pairs of columns. Three years ago, Polar Inc. estimated $150,000 and $190,000 went unpaid. Two years ago, it estimated $160,000 and $205,000 went unpaid. Last year, it estimated $170,000 and $220,000 went unpaid.
+slide: aud/11.4/signs/5
+columns h=380 $
+- (legend) gray What Polar estimated
+- (legend) green What went unpaid
+- Three years ago | 150,000 | 190,000
+- Two years ago | 160,000 | 205,000
+- Last year | 170,000 | 220,000
+[phone]
+table Polar Inc. | Estimated | Went unpaid
+- Three years ago | $150,000 | $190,000
+- Two years ago | $160,000 | $205,000
+- Last year | $170,000 | $220,000
+```
+
 <MultipleChoice id="MCQ-AUD-00758">
 
 Polar Inc. reports the following four accounting estimates at December 31, Year 2. The auditor does not plan to test controls over any of them. Which estimate most likely carries the highest inherent risk?
@@ -76,9 +95,21 @@ An estimate near the top of the spectrum of inherent risk may be a significant r
 
 The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB AS 2501 lists the same three for issuers, in its own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
 
+```drawing
+# Three ways to test an estimate, and the PCAOB's name for each
+text: Three pictures. See how it turned out: the PCAOB calls it evaluating evidence from events after the measurement date. Test management's process: the PCAOB calls it testing the company's process. Make your own estimate: the PCAOB calls it developing an independent expectation.
+slide: aud/11.3/events
+cards h=200
+- ![heater-repair] See how it turned out ;; PCAOB: evidence from later events
+- ![heater-parts] Test how it was made ;; PCAOB: testing the company's process
+- ![own-number] Make your own ;; PCAOB: an independent expectation
+```
+
 **1. Obtain evidence from events up to the date of the auditor's report.** Sometimes the answer arrives before the audit ends. If inventory written down at year-end sells in February for more than its carrying amount, or a lawsuit settles before the report date, the subsequent event provides direct evidence about the year-end estimate.
 
 **2. Test how management made the estimate.** The auditor evaluates whether the **method** is appropriate for the framework and applied consistently, whether the **significant assumptions** are reasonable and supported, and whether the **data** are relevant, complete, and accurate. In practice this means recalculating the estimate, reperforming management's model with the same inputs, and tracing the data back to source records.
+
+Ford's auditor worked this way on a very large estimate. At the end of 2025, Ford expected to pay about \$17.2 billion for warranty repairs and recalls, after what its suppliers would pay back. Its auditor called the U.S. part, which is most of it, a critical audit matter, because testing it took "a high degree of auditor judgment, subjectivity, and effort." It tested the controls, compared how often vehicles come back and what each repair costs with Ford's own history, and used specialists on the model ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm)). That does not mean that the number was wrong, only that it was hard to test.
 
 **3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful. The auditor does not have to build a new model. It can use a different method from management's, or use management's model with assumptions or data that the auditor develops independently, such as a discount rate drawn from market data on comparable companies. Either way, the result is the auditor's own amount, which is then compared with management's.
 
@@ -120,9 +151,49 @@ Testing how management made an estimate has three parts: whether the method is a
 
 Bear Co. records a warranty reserve of \$500,000. The auditor tests how management made it by tracing the claim rate (2% of units sold) to three years of claim records and recalculating the reserve. Using the same history and industry data, the auditor develops a range of \$480,000 to \$530,000. The auditor also reviews claims paid in January and February, which run at the expected pace. Management's \$500,000 falls inside the auditor's range and is supported by subsequent events, so the auditor concludes the estimate is reasonable.
 
+```drawing
+# All three ways support Bear's $500,000
+text: A line at Bear Co.'s warranty reserve of $500,000. The claims in January and February came in at the expected pace. The 2% claim rate and the math held up. The auditor's own range runs from $480,000 to $530,000, and $500,000 is inside it.
+slide: aud/11.3/together
+svg h=500
+<path d="M751 374H1408" stroke="var(--tint)" stroke-width="60" /><path d="M751 344V404M1408 344V404" stroke="var(--green)" stroke-width="3" />
+<path d="M1014 70V440" stroke="var(--text)" stroke-width="4" /><text x="1014" y="40" text-anchor="middle" font-weight="500">Bear's reserve: $500,000</text>
+<text x="0" y="148">Later events</text><circle cx="1014" cy="134" r="15" fill="var(--green)" /><text x="1056" y="148">Claims at the expected pace</text>
+<text x="0" y="268">Management's process</text><circle cx="1014" cy="254" r="15" fill="var(--green)" /><text x="1056" y="268">The 2% and the math hold up</text>
+<text x="0" y="388">The auditor's own range</text><text x="751" y="460" text-anchor="middle">$480,000</text><text x="1408" y="460" text-anchor="middle">$530,000</text>
+[phone]
+svg h=690
+<path d="M80 530H530" stroke="var(--tint)" stroke-width="60" /><path d="M80 500V560M530 500V560" stroke="var(--green)" stroke-width="3" />
+<path d="M260 60V600" stroke="var(--text)" stroke-width="4" /><text x="260" y="36" text-anchor="middle" font-weight="500">Bear's reserve: $500,000</text>
+<circle cx="260" cy="150" r="15" fill="var(--green)" /><text x="296" y="142">Later events:</text><text x="296" y="186">claims at the expected pace</text>
+<circle cx="260" cy="310" r="15" fill="var(--green)" /><text x="296" y="302">Management's process:</text><text x="296" y="346">the 2% and the math hold up</text>
+<text x="296" y="470">The auditor's own range</text><text x="80" y="620" text-anchor="middle">$480,000</text><text x="530" y="620" text-anchor="middle">$530,000</text>
+```
+
 ### When Management's Amount Falls Outside the Range {/* #when-managements-amount-falls-outside-the-range */}
 
 If management's estimate lies outside the auditor's range, the misstatement is at least the difference between management's amount and the **nearest end** of the range. Suppose Grizzly Industries records an allowance for credit losses of \$400,000 and the auditor's supported range is \$450,000 to \$520,000. The allowance is understated by at least \$50,000 (\$450,000 minus \$400,000), and that amount goes on the summary of misstatements as a judgmental misstatement.
+
+```drawing
+# Grizzly's misstatement is measured to the nearest end
+text: A line of amounts. Grizzly Industries' allowance is $400,000, and the auditor's range runs from $450,000 to $520,000. The nearest end is $50,000 away, which is the misstatement, at least. The far end is $120,000 away and does not count.
+slide: aud/11.4/range/2
+svg h=460
+<path d="M60 170H1500" stroke="var(--text)" stroke-width="3" />
+<path d="M700 142H1260" stroke="var(--tint)" stroke-width="54" /><path d="M700 115V170M1260 115V170" stroke="var(--green)" stroke-width="3" /><text x="980" y="76" text-anchor="middle" font-weight="500">The auditor's range</text>
+<text x="700" y="226" text-anchor="middle">$450,000</text><text x="1260" y="226" text-anchor="middle">$520,000</text>
+<path d="M300 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="300" cy="170" r="11" fill="var(--text)" /><text x="300" y="76" text-anchor="middle" font-weight="500">Grizzly's allowance</text><text x="300" y="226" text-anchor="middle">$400,000</text>
+<path d="M300 306H700M300 288V324M700 288V324" stroke="var(--green)" stroke-width="6" /><text x="736" y="321">At least $50,000 too low</text>
+<path d="M300 406H1260M300 388V424M1260 388V424" stroke="var(--quiet)" stroke-width="4" /><text x="1296" y="421" class="ax">Not $120,000</text>
+[phone]
+svg h=520
+<path d="M30 170H780" stroke="var(--text)" stroke-width="3" />
+<path d="M360 142H710" stroke="var(--tint)" stroke-width="54" /><path d="M360 115V170M710 115V170" stroke="var(--green)" stroke-width="3" /><text x="535" y="76" text-anchor="middle" font-weight="500">The auditor's range</text>
+<text x="360" y="226" text-anchor="middle">$450,000</text><text x="710" y="226" text-anchor="middle">$520,000</text>
+<path d="M110 115V170" stroke="var(--text)" stroke-width="3" /><circle cx="110" cy="170" r="11" fill="var(--text)" /><text x="110" y="76" text-anchor="middle" font-weight="500">Grizzly</text><text x="110" y="226" text-anchor="middle">$400,000</text>
+<path d="M110 306H360M110 288V324M360 288V324" stroke="var(--green)" stroke-width="6" /><text x="390" y="321">At least $50,000 too low</text>
+<path d="M110 406H710M110 388V424M710 388V424" stroke="var(--quiet)" stroke-width="4" /><text x="410" y="470" text-anchor="middle" class="ax">Not the $120,000 to the far end</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00762">
 
@@ -148,6 +219,20 @@ The first approach is often the most efficient, but it works only for some estim
 Two kinds of estimates get little help from this approach. One is an estimate whose outcome unfolds over many years, such as a pension obligation or a reserve for five-year warranties, because only a sliver of the outcome is known by the report date. The other is a fair value measurement. Fair value reflects market conditions on the measurement date, so a price change in February reflects new conditions, not evidence about December 31.
 
 The auditor also asks whether a later event reflects a year-end condition or a new one. Suppose a customer of Bear Co. that owed \$80,000 at year-end, and was paying on time, files for bankruptcy in February after a fire destroys its only plant in January. The fire is a new condition, so it does not show that Bear's allowance was understated at December 31, although Bear may need to disclose the loss as a nonrecognized subsequent event. A customer that had been sliding toward bankruptcy all year would be a different matter: its failure would confirm a condition that existed at year-end.
+
+```drawing
+# Two customers fail in February, for different reasons
+text: Two pictures. In one, a fire in January is a new condition, so the allowance at December 31 stands and the notes may have to mention the loss. In the other, the customer had been sliding all year, so the allowance at December 31 was too low.
+slide: aud/11.3/limits/2
+buckets h=200
+- ![burned] A fire in January
+  - A new condition
+  - The allowance at December 31 stands
+  - The notes may have to mention it
+- ![coins-down] Sliding all year
+  - A condition at year-end
+  - The allowance at December 31 was too low
+```
 
 <MultipleChoice id="MCQ-AUD-00763">
 
@@ -214,6 +299,8 @@ When the audit evidence supports a point estimate, the difference between the au
 
 The auditor evaluates all the evidence, not just the evidence that supports management. If Polar Inc.'s impairment model assumes 10% annual sales growth, but the board minutes discuss losing the company's largest customer, the minutes contradict a significant assumption. The auditor must resolve that conflict before accepting the estimate, often by asking management to revise the model and then testing the revision.
 
+Sometimes the evidence that disagrees is a price. Miller Energy bought oil and gas properties in Alaska for less than \$5 million, and then reported that they were worth about half a billion dollars. A bargain can happen, but an auditor needs an answer for a gap that wide. In 2017, the SEC said that the company had [reported "grossly overstated values for key oil and gas assets"](https://www.sec.gov/news/press-release/2017-142), and its auditor, KPMG, paid more than \$6.2 million to settle, without admitting or denying the findings.
+
 Complex estimates often involve specialists. When **management** uses a specialist, such as an actuary for pension obligations or an appraiser for real estate, the auditor evaluates the specialist's competence, capabilities, and objectivity, obtains an understanding of the work, and evaluates whether it is appropriate evidence for the assertion. When the **auditor** needs specialized skill to evaluate the estimate, the auditor may engage an auditor's specialist and remains responsible for the conclusion. The [Using the Work of Others](../audit-evidence-and-procedures/using-the-work-of-others.md) chapter covers both situations.
 
 <MultipleChoice id="MCQ-AUD-00766">
@@ -244,7 +331,51 @@ When management uses a specialist, such as an actuary for pension obligations, t
 - Assumptions that are inconsistent with each other, with market data, or with management's own plans
 - Estimates that move in a way that smooths earnings or helps the entity meet a target, such as building reserves in a good year and releasing them in a bad one
 
+The last indicator is easier to see over a few years. Suppose that Kermode Corp. earns \$150,000, \$100,000, and \$80,000 in three years. In the first year, it adds \$40,000 more to a reserve than it needs. It then releases \$10,000 in the second year and \$30,000 in the third:
+
+```drawing
+# An extra reserve turns three different years into a flat line
+text: Three pairs of columns. Kermode Corp. earned $150,000, $100,000, and $80,000. It added $40,000 to a reserve in Year 1 and released $10,000 in Year 2 and $30,000 in Year 3, so it reported $110,000 every year.
+slide: aud/11.4/over/4
+columns h=360 $
+- (legend) gray What it earned
+- (legend) green What it reported
+- Year 1 // Adds $40,000 | 150,000 | 110,000
+- Year 2 // Releases $10,000 | 100,000 | 110,000
+- Year 3 // Releases $30,000 | 80,000 | 110,000
+[phone]
+table Kermode Corp. | Earned | Reported
+- Year 1: adds $40,000 | $150,000 | $110,000
+- Year 2: releases $10,000 | $100,000 | $110,000
+- Year 3: releases $30,000 | $80,000 | $110,000
+```
+
+A pattern can also run through the quarters. The [SEC's complaint](https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf) of January 2014 said that in February 2010, while Diamond Foods was closing a quarter, it cut its estimate of what its walnuts would cost from 82 to 72 cents a pound, when other buyers were paying about 87 cents. It reported earnings of \$0.48 a share, and analysts had expected \$0.47. The next year, it met or beat the analysts' number every quarter. The SEC called it fraud, and the company paid \$5 million to settle, without admitting or denying the allegations.
+
 Indicators of possible bias do not, by themselves, make an estimate misstated. They do affect the auditor's risk assessment and the evaluation of whether the financial statements as a whole are free of material misstatement. If the bias appears intentional, the auditor considers whether it amounts to fraud.
+
+Suppose that Polar Inc.'s auditor has a range for each of four estimates and that overall materiality is \$100,000. Every one of management's amounts is inside its range, so none is a misstatement. But all four sit near the end that raises profit: the low end for the three reserves, since a smaller reserve means a smaller expense, and the high end for the investment, since a higher value means a gain. Together, they are \$125,000 away from the middles of the ranges, which is more than materiality:
+
+```drawing
+# All four of Polar's estimates lean toward a higher profit
+text: Four ranges, each with management's amount inside it and near the end that raises profit. Credit losses are $30,000 from the middle of the range, warranties $30,000, slow-moving inventory $25,000, and an investment $40,000. The total is $125,000.
+slide: aud/11.4/four/3
+svg h=620
+<path d="M800 60V510" stroke="var(--quiet)" stroke-width="3" /><text x="800" y="36" text-anchor="middle">Middle of the range</text><text x="1660" y="36" text-anchor="end">From the middle</text>
+<text x="0" y="123" font-weight="500">Credit losses</text><text class="ax" x="476" y="123" text-anchor="end">$200,000</text><path d="M500 110H1100" stroke="var(--line)" stroke-width="26" /><circle cx="500" cy="110" r="14" fill="var(--green)" /><text class="ax" x="1124" y="123">$260,000</text><text x="1660" y="123" text-anchor="end">$30,000</text>
+<text x="0" y="243" font-weight="500">Warranties</text><text class="ax" x="476" y="243" text-anchor="end">$300,000</text><path d="M500 230H1100" stroke="var(--line)" stroke-width="26" /><circle cx="575" cy="230" r="14" fill="var(--green)" /><text class="ax" x="1124" y="243">$380,000</text><text x="1660" y="243" text-anchor="end">$30,000</text>
+<text x="0" y="363" font-weight="500">Slow inventory</text><text class="ax" x="476" y="363" text-anchor="end">$140,000</text><path d="M500 350H1100" stroke="var(--line)" stroke-width="26" /><circle cx="550" cy="350" r="14" fill="var(--green)" /><text class="ax" x="1124" y="363">$200,000</text><text x="1660" y="363" text-anchor="end">$25,000</text>
+<text x="0" y="483" font-weight="500">An investment</text><text class="ax" x="476" y="483" text-anchor="end">$700,000</text><path d="M500 470H1100" stroke="var(--line)" stroke-width="26" /><circle cx="1040" cy="470" r="14" fill="var(--green)" /><text class="ax" x="1124" y="483">$800,000</text><text x="1660" y="483" text-anchor="end">$40,000</text>
+<circle cx="515" cy="580" r="14" fill="var(--green)" /><text x="545" y="594">Management's amount</text><text x="1660" y="594" text-anchor="end" font-weight="500">$125,000 in all</text>
+[phone]
+svg h=890
+<path d="M410 60V750" stroke="var(--quiet)" stroke-width="3" /><text x="410" y="36" text-anchor="middle">Middle of the range</text>
+<text x="60" y="110" font-weight="500">Credit losses</text><text x="760" y="110" text-anchor="end">$30,000 away</text><path d="M60 148H760" stroke="var(--line)" stroke-width="26" /><circle cx="60" cy="148" r="14" fill="var(--green)" /><text class="ax" x="60" y="206">$200,000</text><text class="ax" x="760" y="206" text-anchor="end">$260,000</text>
+<text x="60" y="290" font-weight="500">Warranties</text><text x="760" y="290" text-anchor="end">$30,000 away</text><path d="M60 328H760" stroke="var(--line)" stroke-width="26" /><circle cx="148" cy="328" r="14" fill="var(--green)" /><text class="ax" x="60" y="386">$300,000</text><text class="ax" x="760" y="386" text-anchor="end">$380,000</text>
+<text x="60" y="470" font-weight="500">Slow inventory</text><text x="760" y="470" text-anchor="end">$25,000 away</text><path d="M60 508H760" stroke="var(--line)" stroke-width="26" /><circle cx="118" cy="508" r="14" fill="var(--green)" /><text class="ax" x="60" y="566">$140,000</text><text class="ax" x="760" y="566" text-anchor="end">$200,000</text>
+<text x="60" y="650" font-weight="500">An investment</text><text x="760" y="650" text-anchor="end">$40,000 away</text><path d="M60 688H760" stroke="var(--line)" stroke-width="26" /><circle cx="690" cy="688" r="14" fill="var(--green)" /><text class="ax" x="60" y="746">$700,000</text><text class="ax" x="760" y="746" text-anchor="end">$800,000</text>
+<circle cx="80" cy="850" r="14" fill="var(--green)" /><text x="110" y="864">Management's amount</text>
+```
 
 :::warning[Exam Trap]
 

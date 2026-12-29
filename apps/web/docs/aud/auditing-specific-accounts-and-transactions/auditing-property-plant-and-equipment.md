@@ -19,6 +19,27 @@ $$
 
 The auditor agrees the beginning balances to the prior year's audited figures, agrees the ending balances to the general ledger, and then tests the two moving parts. Accumulated depreciation gets the same treatment, with depreciation expense as the addition and the accumulated depreciation on disposed assets as the reduction.
 
+Say that Sloth Security's equipment account starts the year at \$2,400,000. The company buys \$450,000 of equipment and sells equipment that had cost \$120,000, so the account should end the year at \$2,730,000:
+
+```drawing
+# Each end of the rollforward has its own check
+text: A rollforward of Sloth Security's equipment, at cost. It starts at $2,400,000, which agrees to last year's audited statements. Equipment bought adds $450,000, and equipment sold takes off its cost of $120,000. It ends at $2,730,000, which agrees to the general ledger.
+slide: aud/10.7/roll/2
+bridge h=400 max=2850000 $
+- (start) Last year's // audited balance | 2400000
+- Bought | +450000
+- Sold, // at cost | -120000
+- (total) green This year's // general ledger | 2730000
+[phone]
+table Sloth's equipment, at cost |
+- Last year's audited balance | $2,400,000
+- Bought | 450,000
+- Sold, at cost | (120,000)
+- (total) This year's general ledger | $2,730,000
+```
+
+When the rollforward does not agree, the difference has to be run down. In 2001, WorldCom, then a giant phone company, began to book rent that it paid to other phone companies as equipment under construction. For the first nine months of that year, its auditor's rollforward showed \$2.7 billion moving out of construction in progress, and the company's own showed \$5.6 billion, "a difference of \$2.9 billion." A [committee of WorldCom's board](https://sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) reported in 2003 that it had found no sign that anyone asked why, and that the auditor had tested "only a handful" of the construction projects.
+
 <MultipleChoice id="MCQ-AUD-00716">
 
 The auditor of Kodiak Partners has agreed the beginning balance of Kodiak's equipment rollforward to the prior year's audited figures and has vouched the year's additions. The rollforward schedule for Year 1 includes the following:
@@ -63,6 +84,33 @@ The auditor also checks that each addition was properly capitalized under the en
 
 Physical inspection works in two directions, just as test counts do for inventory. Selecting items from the asset register and finding them on the premises tests **existence**. Selecting assets on the premises and finding them in the register tests **completeness**.
 
+```drawing
+# Where the test starts decides what it shows
+text: Two directions between the asset register and the premises. Picking items from the register and finding them on the premises tests existence. Picking items on the premises and looking them up in the register tests completeness.
+slide: aud/10.7/gone/3
+svg h=326
+<g><rect x="2" y="2" width="400" height="320" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="153" text-anchor="middle">Asset register</text><text x="202" y="197" text-anchor="middle" class="ax">What the books say</text></g>
+<g><rect x="1278" y="2" width="400" height="320" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1478" y="153" text-anchor="middle">The premises</text><text x="1478" y="197" text-anchor="middle" class="ax">What is there</text></g>
+<text x="840" y="50" text-anchor="middle">Pick from the register, and find it</text>
+<path d="M410 74L1270 74M1255.5 65.1L1270 74L1255.5 82.9" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="840" y="120" text-anchor="middle" font-weight="500">Existence</text>
+<text x="840" y="218" text-anchor="middle">Pick from the floor, and look it up</text>
+<path d="M1270 242L410 242M424.5 250.9L410 242L424.5 233.1" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="840" y="288" text-anchor="middle" font-weight="500">Completeness</text>
+[phone]
+svg h=506 w=760
+<g><rect x="2" y="2" width="756" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="70" text-anchor="middle">Asset register</text></g>
+<g><rect x="2" y="392" width="756" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="460" text-anchor="middle">The premises</text></g>
+<path d="M40 120L40 384M48.9 369.5L40 384L31.1 369.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="70" y="196">Find what is</text>
+<text x="70" y="240">in the register</text>
+<text x="70" y="310" font-weight="500">Existence</text>
+<path d="M430 384L430 120M421.1 134.5L430 120L438.9 134.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="460" y="196">Look up what</text>
+<text x="460" y="240">is on the floor</text>
+<text x="460" y="310" font-weight="500">Completeness</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00717">
 
 Polar Inc. bought a machine with a list price of \$425,000 for a negotiated price of \$400,000. Polar also paid \$12,000 of freight to deliver the machine, \$18,000 to install and test it, and \$9,000 for a three-year maintenance contract that began when the machine went into service. In vouching this addition, what amount should the auditor expect Polar to have capitalized as the machine's cost?
@@ -83,6 +131,16 @@ When vouching a significant addition, the auditor agrees the cost to vendor invo
 ### Evidence of Ownership {/* #evidence-of-ownership */}
 
 Seeing an asset proves that it exists, not that the entity owns it. A machine on the plant floor may be leased, or on loan from a supplier for a trial, so the auditor tests the **rights** assertion separately, with documents that show title. For land and buildings, the best evidence is the **deed**, which the auditor can compare with the copy recorded in the county's public records, supported by the **title insurance policy** and **property tax bills** addressed to the entity. For vehicles, the auditor examines the **certificates of title**. Equipment has no title document, so paid vendor invoices and purchase contracts in the entity's name serve the same purpose.
+
+```drawing
+# Which paper shows who owns it
+text: Three kinds of property and the document to examine for each. For land and buildings, the deed. For vehicles, the certificate of title. For equipment, a paid invoice in the entity's name.
+slide: aud/10.7/own
+cards h=220
+- ![deed] Land and buildings ;; The deed
+- ![old-vans] Vehicles ;; The certificate of title
+- ![control-gear] Equipment ;; A paid invoice in the entity's name
+```
 
 The test also runs the other way. Equipment the entity uses under a lease does not belong in its owned PP&E; under ASC 842, a lessee reports it as a right-of-use asset. Reading lease agreements and reviewing rent and lease expense helps the auditor tell the two apart.
 
@@ -183,6 +241,22 @@ When the evidence shows that an estimate no longer fits how the assets are actua
 
 **Example.** Grizzly Industries depreciates forklifts over five years with no salvage value, but it keeps them about eight years and records a gain on nearly every sale. A forklift that cost \$40,000 has a carrying amount of \$16,000 after three years. If Grizzly revises the total life to eight years, leaving five, and the salvage value to \$4,000, depreciation becomes (\$16,000 - \$4,000) ÷ 5 = \$2,400 a year, starting with the year of the change.
 
+```drawing
+# After year 3, the forklift's depreciation slows down
+text: The forklift's carrying amount over eight years. It falls from $40,000 by $8,000 a year to $16,000 at the end of year 3. On the old plan it would reach $0 at the end of year 5. After the change it falls by $2,400 a year, to its salvage value of $4,000 at the end of year 8.
+chart h=520 x=0..8 y=0..40000:10000 $ xt="0 Bought, 3 Year 3, 5 Year 5, 8 Year 8"
+- line gray 0,40000 5,0 at=2.6,5000 ;; Old plan
+- line green 0,40000 3,16000 8,4000 at=5.2,18000 ;; New plan, $2,400 a year
+- dot green 3,16000 at=1.95,13800 ;; $16,000
+- dot green 8,4000 at=7.6,7500 ;; $4,000
+[phone]
+chart h=560 x=0..8 y=0..40000:10000 $ xt="0 Start, 3 Year 3, 8 Year 8"
+- line gray 0,40000 5,0 at=1.2,5000 ;; Old plan
+- line green 0,40000 3,16000 8,4000 at=4.9,25000 ;; New plan
+- dot green 3,16000 at=0.5,13500 ;; $16,000
+- dot green 8,4000 at=6.9,12800 ;; $4,000
+```
+
 <MultipleChoice id="MCQ-AUD-00721">
 
 Kodiak Partners depreciates its delivery trucks straight-line over four years with no salvage value. Over the past three years, it sold 24 trucks, most after five or six years of use, for about 20% of their original cost, and it recorded a gain on 22 of the sales. None of Kodiak's trucks is idle. What does this pattern most likely indicate?
@@ -222,6 +296,19 @@ After two years at \$15,000 a year, the truck's carrying amount at January 1, Ye
 ## Searching Repairs Expense for Capital Items {/* #searching-repairs-expense-for-capital-items */}
 
 One of the most productive PP&E procedures looks outside PP&E entirely. The auditor scans **repairs and maintenance expense** for large or unusual charges and examines the invoices for any that extend an asset's life, increase its capacity, or improve its efficiency, since those costs should be capitalized. Data analytics makes it easy to list every repair invoice over a threshold for review.
+
+```drawing
+# A new system is an asset, and a repair is an expense
+text: Two groups of costs. A cost that extends an asset's life, adds capacity, or makes it work better is an asset. A cost that only keeps it running is an expense.
+slide: aud/10.7/both/2
+buckets h=200
+- ![cooling-unit] An asset
+  - It extends the building's life
+  - Or it adds capacity
+  - Or it improves efficiency
+- ![truck-repair] An expense
+  - It only keeps the truck running
+```
 
 **Example.** In Bear Co.'s repairs and maintenance account, the auditor finds a \$75,000 charge for replacing the building's HVAC system. Replacing a major component that extends the building's life is a capital expenditure, so the auditor proposes an adjustment:
 
@@ -282,6 +369,25 @@ When an indicator is present, the auditor checks that management ran the right t
 The auditor tests both steps. It compares the cash flow forecasts with budgets the board has approved, with the group's recent results, and with management's plans; a forecast that assumes an idle line will restart at full capacity is not credible if management has decided to close it. It evaluates the support for fair value, often an appraisal by a valuation specialist. And it checks the mechanics, because two errors are common: measuring the loss against the undiscounted cash flows instead of fair value, which usually understates it, and using discounted cash flows in the recoverability step, which can report a loss on assets that are recoverable.
 
 **Example.** Panda Industries' idle production line has a carrying amount of \$900,000. Management forecasts undiscounted cash flows of \$700,000, and an appraiser values the line at \$550,000. The line fails the recoverability test, so the loss is \$900,000 - \$550,000 = \$350,000. Panda recorded \$200,000, the shortfall against the undiscounted cash flows, so the auditor proposes an adjustment of \$150,000.
+
+```drawing
+# The write-down goes to fair value, not to the cash flows
+text: Three amounts for Panda Industries' idle line. Its carrying amount is $900,000. Its undiscounted cash flows are $700,000, so it is not recoverable. Its fair value is $550,000, so the loss is $350,000.
+slide: aud/10.7/imp/2
+columns h=330 $
+- gray Carrying amount | 900000
+- gray Undiscounted // cash flows | 700000
+- green Fair value | 550000
+eq $900,000 | - $550,000 | = [g:$350,000 loss]
+[phone]
+stack max=900000 Carrying amount
+- gray 900000 $900,000
+stack max=900000 Undiscounted cash flows
+- gray 700000 $700,000
+stack max=900000 Fair value
+- green 550000 $550,000
+eq $900,000 | - $550,000 | = [g:$350,000 loss]
+```
 
 <MultipleChoice id="MCQ-AUD-00725">
 

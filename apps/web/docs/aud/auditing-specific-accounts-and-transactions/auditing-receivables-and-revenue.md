@@ -25,6 +25,15 @@ A well-controlled revenue cycle splits the work so that no one person can both c
 
 When payments arrive, the person opening the mail lists them on the remittance list. The checks go to the cashier for deposit intact each day, a copy of the list goes to accounts receivable for posting to customer accounts, and another copy goes to general accounting to compare against the deposit. Because the person who handles the cash never records it, a theft would show up as a difference between the deposit and the postings. Without this split, an employee could steal payments and hide the theft by lapping (see [Auditing Cash and Investments](./auditing-cash-and-investments.md)).
 
+```drawing
+# One payment, and three records to compare
+text: What happens when a customer's check comes in the mail. The check goes to the cashier, who deposits it that day. One copy of the remittance list goes to accounts receivable, which posts it to the customer's account. Another copy goes to general accounting, which compares it with the deposit.
+cards h=220
+- ![cash-chest] The check ;; The cashier // deposits it
+- ![ledger] A copy of the // remittance list ;; Accounts receivable // posts it
+- ![magnifier] Another copy // of that list ;; General accounting // compares it with // the deposit
+```
+
 The same logic applies to write-offs. Writing off an uncollectible account should be approved by someone independent of both cash receipts and accounts receivable, typically in the treasurer's office. Otherwise an accounts receivable clerk at Polar Inc. could write off a customer's balance, then pocket the customer's payment when it arrives, and no one would notice the missing cash.
 
 <MultipleChoice id="MCQ-AUD-00682">
@@ -51,6 +60,19 @@ The scheme works because one person can both reach the cash and remove the custo
 Under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are **risks of material misstatement due to fraud in revenue recognition**. The auditor identifies which types of revenue, transactions, or assertions give rise to that risk. Common schemes include recording fictitious sales, recognizing revenue before control transfers to the customer, bill-and-hold arrangements that do not meet the criteria, and side agreements that give customers rights of return the contract does not show. The presumption can be overcome, for example when an entity has a single, simple type of revenue such as rent from one property, but the auditor must document the reasons.
 
 The response typically combines several procedures: confirming contract terms (including the absence of side agreements) with customers, testing cutoff, examining credit memos and returns recorded after year-end, and analytical procedures such as revenue by month, gross margin, and days sales outstanding. A spike in revenue in the last week of the year, followed by heavy returns in January, is the pattern to look for.
+
+Say that customers return \$40,000 to \$60,000 of Grizzly Inc.'s goods a month for the last three months of the year, and \$410,000 in January. The auditor asks why so much is coming back now: customers may have been pushed to buy too early, or promised in a side agreement that they could send back what they did not sell.
+
+```drawing
+# January's returns raise a question about December's sales
+text: Four columns for the goods returned to Grizzly Inc. each month: $40,000 in October, $50,000 in November, $60,000 in December, and $410,000 in January.
+slide: aud/10.4/whole/2
+columns h=340 $
+- Oct. | 40000
+- Nov. | 50000
+- Dec. | 60000
+- green Jan. | 410000
+```
 
 <MultipleChoice id="MCQ-AUD-00683">
 
@@ -82,6 +104,8 @@ Under ASC 606, the seller recognizes revenue on a bill-and-hold arrangement only
 
 The auditor tests each criterion with evidence from outside the sales records. It reads the customer's written request and the contract, inspects the goods to see that they are finished, set apart, and tagged with the customer's name, confirms the terms directly with the customer, and checks that the goods were later delivered and paid for. An arrangement proposed by the seller's sales staff to meet a target, or goods still mixed into general stock, means the revenue belongs in a later period.
 
+The SEC found that in 1997 Sunbeam, which made grills, blankets, and mixers, told stores that they could buy now, pay later, and leave the goods with it. Sunbeam paid for the storage, the shipping, and the insurance, the stores could send the goods back, and it recorded them all as sales, \$14 million of them in the second quarter. The SEC's [2001 order](https://www.sec.gov/litigation/admin/33-7976) said that the second quarter's transactions "were little more than projected orders disguised as sales." Sunbeam settled without admitting or denying the findings. The rules were older than ASC 606, but the test is much the same: by the SEC's account, the arrangement was the seller's idea, and the seller kept the risk.
+
 **Example.** On December 28, Panda Industries billed Cub Entertainment \$300,000 for display units. Cub's letter asks Panda to hold the units until its new store opens in March. The auditor finds the units finished, crated, tagged for Cub, and stored apart from other stock, and Panda's contract bars it from selling them to anyone else. The arrangement meets all four criteria, so Panda may recognize revenue for the units in December.
 
 <MultipleChoice id="MCQ-AUD-00684">
@@ -109,6 +133,35 @@ The direction of a test determines which assertion it addresses.
 
 - **Vouching** starts with a recorded entry and works back to the source documents. Selecting sales from the sales journal and examining the related customer orders and shipping documents tests **occurrence**: did the recorded sale really happen?
 - **Tracing** starts with source documents and works forward to the records. Selecting bills of lading from the shipping department's file and tracing them to the sales journal tests **completeness**: was every shipment recorded?
+
+Say that Grizzly Inc.'s sales journal for December lists three sales, of \$18,000, \$25,000, and \$40,000, and its shipping log lists three shipments, of \$18,000, \$25,000, and \$12,000. A sample from the journal can find the \$40,000 sale that never shipped, and a sample from the log can find the \$12,000 shipment that was never recorded. Neither test can find what the other one does.
+
+```drawing
+# Each direction finds a different error
+text: Two papers side by side, Grizzly's sales journal and its shipping log for December. The $18,000 and $25,000 sales are in both. Vouching from the journal to the log finds a $40,000 sale with no shipment, an occurrence error. Tracing from the log to the journal finds a $12,000 shipment with no sale, a completeness error.
+slide: aud/10.4/both
+svg h=520 w=1680
+<rect x="4" y="4" width="500" height="500" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="1176" y="4" width="500" height="500" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="44" y="70" font-weight="500">Sales journal</text><path class="gr" d="M44 104H464" />
+<text x="1216" y="70" font-weight="500">Shipping log</text><path class="gr" d="M1216 104H1636" />
+<text x="464" y="180" text-anchor="end">$18,000</text><text x="1636" y="180" text-anchor="end">$18,000</text>
+<text x="464" y="270" text-anchor="end">$25,000</text><text x="1636" y="270" text-anchor="end">$25,000</text>
+<text x="464" y="360" text-anchor="end">$40,000</text><text x="1216" y="360" style="fill:var(--quiet)">Never shipped</text>
+<text x="44" y="450" style="fill:var(--quiet)">Never recorded</text><text x="1636" y="450" text-anchor="end">$12,000</text>
+<arrow x="540" y="313" height="70" width="600" class="green" text="Vouching: occurrence" />
+<arrow x="540" y="403" height="70" width="600" class="gray" way="back" text="Tracing: completeness" />
+<text x="840" y="180" text-anchor="middle" class="ax">In both</text><text x="840" y="270" text-anchor="middle" class="ax">In both</text>
+[phone]
+table | Sales // journal | Shipping // log
+- In both | $18,000 | $18,000
+- In both | 25,000 | 25,000
+- __Vouching__ finds | 40,000 | None
+- __Tracing__ finds | None | 12,000
+list plain
+- Vouching, from the journal to the log, tests occurrence
+- Tracing, from the log to the journal, tests completeness
+```
 
 :::tip[Exam Tip]
 
@@ -140,6 +193,28 @@ The direction of a test decides the assertion. Starting from source documents (h
 Cutoff testing checks that sales near year-end are recorded in the right period. Under ASC 606, revenue from selling goods is recognized when control passes to the customer, which for shipped goods often depends on the shipping terms: FOB shipping point usually transfers control at shipment, and FOB destination at delivery. The auditor examines shipping documents for the last few days before and the first few days after year-end and compares them to the dates and terms of the recorded sales. The auditor also reviews credit memos and returns recorded after year-end, since a large return in January may reveal a December sale that should not have been recorded.
 
 If Cub Entertainment shipped goods FOB shipping point on January 2 but recorded the sale on December 30, revenue and receivables are overstated at year-end.
+
+Goods that leave in December can be recorded too early, too. If Cub ships goods FOB destination on December 30 and records the sale that day, and the truck arrives on January 2, control passes in January, and the sale belongs in the new year.
+
+```drawing
+# Both sales are recorded in December, and both belong in January
+text: Two timelines across year-end. Under FOB shipping point, Cub records a sale on December 30 and ships the goods on January 2, when control passes. Under FOB destination, Cub records the sale and ships the goods on December 30, and control passes on January 2, when the truck arrives. Both sales belong in Year 2.
+slide: aud/10.4/cutoff/3
+cap FOB shipping point
+timeline pad=0 0..8
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 2.2 w=460 December 30 ;; Recorded as a sale
+- 5.8 w=460 January 2 ;; __Control passes__ on shipment
+cap FOB destination
+timeline pad=0 0..8
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 2.2 w=460 December 30 ;; Recorded, and shipped
+- 5.8 w=460 January 2 ;; __Control passes__ on delivery
+```
+
+The dates on the paper can be false as well. In 2004, the SEC [filed a complaint against Computer Associates](https://www.sec.gov/litigation/litreleases/lr-18891), then one of the world's largest software companies. It said that when sales were short at the end of a quarter, the company kept the quarter open. Contracts signed in the days after often carried its last day as their date, and some employees called it the "35-day month." The SEC said that this put more than \$3.3 billion of revenue in the wrong quarter from January 1998 to September 2000, and that staff took the fax machine's time stamps off contracts before the auditor saw them. The date typed on a contract does not show the day it was signed. The fax stamp did.
 
 <MultipleChoice id="MCQ-AUD-00686">
 
@@ -174,6 +249,18 @@ Not every shipment is a sale. When goods are shipped **on consignment**, the con
 Consignment shipments look like sales in the shipping records, so a cutoff test that compares only shipping dates and terms can pass one recorded as a sale. The auditor reads distribution agreements for consignment terms, confirms with major dealers both the goods they hold and the terms on which they hold them, and watches for large year-end shipments to dealers followed by returns in January. An entity that records consignment shipments as sales overstates revenue and receivables and understates inventory.
 
 **Example.** On December 20, Bear Co. shipped goods priced at \$100,000, with a cost of \$60,000, to a dealer on consignment and recorded a \$100,000 sale. By December 31, the dealer had sold \$30,000 of the goods to its customers. Bear's revenue from the shipment for the year is \$30,000, so the auditor proposes reducing revenue and receivables by \$70,000 and moving the \$42,000 cost of the unsold goods (70% of \$60,000) from cost of goods sold back to inventory.
+
+```drawing
+# Only what the dealer sold is Bear's revenue
+text: Two bars. Of the $100,000 price of the goods that Bear shipped, $30,000 is revenue, for the goods that the dealer sold, and $70,000 comes out of revenue and receivables. Of their $60,000 cost, $18,000 is cost of goods sold, and $42,000 goes back to inventory.
+slide: aud/10.4/shelf/2
+stack max=100000 The price of what Bear shipped: $100,000
+- green 30000 $30,000 ;; Revenue
+- (hatch) 70000 $70,000 ;; Take out of revenue and receivables
+stack max=100000 Its cost: $60,000
+- green 18000 $18,000 ;; Cost of // goods sold
+- gray 42000 $42,000 ;; Back to inventory
+```
 
 <MultipleChoice id="MCQ-AUD-00687">
 
@@ -310,6 +397,24 @@ A write-off removes an account judged uncollectible from both receivables and th
 The auditor agrees the beginning balance to last year's audited statements, vouches a sample of write-offs to their approval by someone independent of cash receipts and receivables and to evidence that collection efforts failed, traces recoveries to the cash receipts records, evaluates the ending balance as an accounting estimate, and recalculates the expense. An expense that does not reconcile can reveal write-offs charged directly to expense or recoveries recorded as income.
 
 **Example.** Kodiak Partners' allowance was \$50,000 at the start of Year 1. During the year, Kodiak wrote off \$42,000 of accounts and recovered \$5,000 of accounts written off in earlier years. Management's year-end estimate of expected credit losses, which the auditor accepts, is \$60,000. Credit loss expense for Year 1 should be \$60,000 - \$50,000 + \$42,000 - \$5,000 = \$47,000.
+
+```drawing
+# The expense is what it takes to reach $60,000
+text: A running total of Kodiak's allowance in Year 1. It starts at $50,000, falls by $42,000 of write-offs, rises by $5,000 of recoveries, and rises by $47,000 of credit loss expense, to the $60,000 estimate at year-end.
+bridge h=400 $
+- (start) Start of // Year 1 | 50000
+- Write-offs | -42000
+- Recoveries | +5000
+- Credit loss // expense | +47000
+- (total) Year-end // estimate | 60000
+[phone]
+svg h=520 w=760
+<text x="0" y="32" font-weight="500">Start of Year 1</text><text x="760" y="32" text-anchor="end" font-weight="500">$50,000</text><bar x="0" y="48" width="633" class="dark" height="34" />
+<text x="0" y="136">Write-offs</text><text x="760" y="136" text-anchor="end">-$42,000</text><bar x="101" y="152" width="532" class="gray" height="34" />
+<text x="0" y="240">Recoveries</text><text x="760" y="240" text-anchor="end">+$5,000</text><bar x="101" y="256" width="64" class="green" height="34" />
+<text x="0" y="344">Credit loss expense</text><text x="760" y="344" text-anchor="end">+$47,000</text><bar x="165" y="360" width="595" class="green" height="34" />
+<text x="0" y="448" font-weight="500">Year-end estimate</text><text x="760" y="448" text-anchor="end" font-weight="500">$60,000</text><bar x="0" y="464" width="760" class="dark" height="34" />
+```
 
 <MultipleChoice id="MCQ-AUD-00691">
 

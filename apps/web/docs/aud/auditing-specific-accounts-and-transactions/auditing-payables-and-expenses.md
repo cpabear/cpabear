@@ -23,9 +23,59 @@ The basic control design separates the people who authorize purchases, receive t
 
 The central control is the **three-way match**. Before an invoice is approved for payment, accounts payable compares the **purchase order** (what was authorized, at what price), the **receiving report** (what actually arrived), and the **vendor invoice** (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment.
 
+```drawing
+# Three papers, from three places, meet in accounts payable
+text: Purchasing sends accounts payable the purchase order, receiving sends the receiving report, and the vendor sends its invoice. Accounts payable matches all three and prepares a voucher. The treasurer pays it and cancels the papers.
+slide: aud/6.8/people/2
+svg h=454
+<g><rect x="2" y="2" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="53" text-anchor="middle">Purchasing</text><text x="202" y="97" text-anchor="middle" class="ax">Purchase order</text></g>
+<g><rect x="2" y="167" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="218" text-anchor="middle">Receiving</text><text x="202" y="262" text-anchor="middle" class="ax">Receiving report</text></g>
+<g><rect x="2" y="332" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="383" text-anchor="middle">The vendor</text><text x="202" y="427" text-anchor="middle" class="ax">Vendor invoice</text></g>
+<g><rect x="640" y="167" width="400" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="840" y="218" text-anchor="middle">Accounts payable</text><text x="840" y="262" text-anchor="middle" class="ax">Matches all three</text></g>
+<g><rect x="1278" y="167" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1478" y="218" text-anchor="middle">Treasurer</text><text x="1478" y="262" text-anchor="middle" class="ax">Pays and cancels</text></g>
+<path d="M406 62L520 62L520 200L632 200M617.5 191.1L632 200L617.5 208.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M406 227L632 227M617.5 218.1L632 227L617.5 235.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M406 392L520 392L520 254L632 254M617.5 245.1L632 254L617.5 262.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1044 227L1270 227M1255.5 218.1L1270 227L1255.5 235.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1157" y="205" text-anchor="middle">Voucher</text>
+[phone]
+svg h=524 w=760
+<g><rect x="2" y="2" width="330" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="167" y="53" text-anchor="middle">Purchasing</text><text x="167" y="97" text-anchor="middle" class="ax">Purchase order</text></g>
+<g><rect x="2" y="152" width="330" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="167" y="203" text-anchor="middle">Receiving</text><text x="167" y="247" text-anchor="middle" class="ax">Receiving report</text></g>
+<g><rect x="2" y="302" width="330" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="167" y="353" text-anchor="middle">The vendor</text><text x="167" y="397" text-anchor="middle" class="ax">Vendor invoice</text></g>
+<path d="M336 62L382 62L382 188L420 188M405.5 179.1L420 188L405.5 196.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M336 212L420 212M405.5 203.1L420 212L405.5 220.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M336 362L382 362L382 236L420 236M405.5 227.1L420 236L405.5 244.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="428" y="152" width="330" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="593" y="203" text-anchor="middle">Accounts payable</text><text x="593" y="247" text-anchor="middle" class="ax">Matches all three</text></g>
+<path d="M593 276L593 390M601.9 375.5L593 390L584.1 375.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="615" y="345">Voucher</text>
+<g><rect x="428" y="398" width="330" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="593" y="449" text-anchor="middle">Treasurer</text><text x="593" y="493" text-anchor="middle" class="ax">Pays and cancels</text></g>
+```
+
 **Example.** Bear Co. orders 500 units at \$10 each. The receiving report shows 480 units, but the vendor bills for 500. The accounts payable clerk catches the 20-unit difference, contacts the vendor, and approves payment of \$4,800 for the units actually received.
 
+```drawing
+# Bear pays for the 480 units that came
+text: Three papers side by side. The purchase order is for 500 units at $10 each, the receiving report shows 480 units, and the vendor invoice bills 500. Bear Co. pays for 480 units at $10, which is $4,800.
+slide: aud/6.8/three/2
+svg h=262
+<g><rect x="4" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Purchase order</text><text x="32" y="108" class="ax">What was ordered</text><text x="32" y="176">500 units</text><text x="32" y="226">$10 each</text></g>
+<g><rect x="590" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="618" y="62" font-weight="500">Receiving report</text><text x="618" y="108" class="ax">What came</text><rect x="606" y="139" width="468" height="50" rx="4" fill="var(--tint)" /><text x="618" y="176">480 units</text></g>
+<g><rect x="1176" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="1204" y="62" font-weight="500">Vendor invoice</text><text x="1204" y="108" class="ax">What is billed</text><text x="1204" y="176">500 units</text></g>
+eq 480 units | × $10 | = [g:$4,800 to pay]
+[phone]
+svg h=696 w=760
+<g><rect x="4" y="4" width="752" height="246" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Purchase order</text><text x="32" y="108" class="ax">What was ordered</text><text x="32" y="176">500 units</text><text x="32" y="226">$10 each</text></g>
+<g><rect x="4" y="272" width="752" height="198" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="330" font-weight="500">Receiving report</text><text x="32" y="376" class="ax">What came</text><rect x="20" y="407" width="720" height="50" rx="4" fill="var(--tint)" /><text x="32" y="444">480 units</text></g>
+<g><rect x="4" y="492" width="752" height="198" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="550" font-weight="500">Vendor invoice</text><text x="32" y="596" class="ax">What is billed</text><text x="32" y="664">500 units</text></g>
+eq 480 units | × $10 | = [g:$4,800 to pay]
+```
+
+A bill for the wrong goods fails the same test. In August 2020, prosecutors in New York [charged four people](https://www.theregister.com/2020/08/20/amazon_fraud_bust/) who sold goods to Amazon. In one example, prosecutors said, the sellers had promised disinfectant spray, sent 7,000 toothbrushes instead, and billed \$94.03 for each one, and Amazon paid \$658,210. Comparing the item on the invoice with the item on the purchase order is meant to stop such a bill before anyone pays it.
+
 Two more controls protect the payments themselves. Adding a vendor to the **vendor master file**, or changing a vendor's address or bank account, requires approval, and the people who process invoices and payments cannot make those changes themselves, so no one in the cycle can set up a fictitious vendor and pay it. And when the treasurer signs or releases a payment, the invoice and its supporting documents are **canceled** (stamped or perforated "paid"), so they cannot support a second payment.
+
+The match does not check whose bank account the money goes to. From 2013 to 2015, a man in Lithuania used a company with the same name as a real hardware supplier of Google and Facebook. The two companies received fake bills, with forged contracts and letters, and [paid more than \$100 million](https://www.npr.org/2019/03/25/706715377/) into his accounts. He pleaded guilty in 2019, and both companies said that they had recovered all or most of the money. That is why a new bank account for a vendor is confirmed with the vendor, at a phone number already on file, and approved by someone who does not pay the bills.
 
 <MultipleChoice id="MCQ-AUD-00730">
 
@@ -84,6 +134,20 @@ Dr. Consulting Expense[x] 150,000
 Cr. Accounts Payable[l] 150,000
 ```
 
+```drawing
+# The money left in January, and the work was done in December
+text: A timeline. Sloth Security did its consulting work in December. At December 31, Kodiak Partners had recorded no payable for it. It paid $150,000 in January. The auditor searches the payments from year-end to near the report date.
+slide: aud/11.1/date
+timeline 0..110
+- span green 0..31 Sloth's work
+- span gray 31..104 The auditor searches the payments
+- 31 w=200 December 31 ;; No payable is recorded
+- 54 w=240 January ;; Kodiak pays $150,000
+- 104 w=300 The report date
+```
+
+In August 2010, just after its year ended on July 31, Diamond Foods mailed checks to its walnut growers. About \$20 million in them was not on the books at year-end. The company said that this part was an advance on the next crop. But the [SEC said](https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf) that the paper that came with the checks read "Final Payment 2009 Crop," for walnuts already delivered, that more than \$400,000 went to growers with no contract for the next crop, and that the company's 2010 earnings were \$10.5 million too high. Diamond [settled in January 2014](https://www.sec.gov/news/press-release/2014-4) without admitting or denying it. For each large payment after year-end, the search pulls the paper behind it and asks what it was for.
+
 <MultipleChoice id="MCQ-AUD-00732">
 
 Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, Bear's auditor examines payments made in January, Year 2, together with the related invoices and receiving reports. Except where noted, none of the related invoices appears on the year-end listing. Which payment points to a liability that Bear should have recorded at December 31, Year 1?
@@ -139,9 +203,50 @@ For payables, the main risk is understatement, so confirmations address complete
 
 When the auditor does not confirm payables, the vendors' own monthly statements are the usual outside evidence. A vendor statement lists what the vendor believes it is owed, so reconciling it to the client's balance for that vendor can bring an unrecorded invoice to light. It is weaker evidence than a confirmation, though. The statement is mailed to the client, which could alter it or hold back one that shows an unwelcome balance, while a confirmation goes from the auditor to the vendor and back without passing through the client's hands.
 
+```drawing
+# The statement passes through the client, and the confirmation does not
+text: Two routes. A vendor statement goes from the vendor to the client, which could change it, and from the client to the auditor. A confirmation goes from the auditor to the vendor and straight back.
+slide: aud/11.1/statement/3
+svg h=350
+<text x="0" y="72" font-weight="500">Statement</text>
+<text x="0" y="296" font-weight="500">Confirmation</text>
+<g><rect x="300" y="2" width="300" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="450" y="75" text-anchor="middle">Vendor</text></g>
+<g><rect x="840" y="2" width="300" height="120" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="990" y="75" text-anchor="middle">Client</text></g>
+<g><rect x="1378" y="2" width="300" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1528" y="75" text-anchor="middle">Auditor</text></g>
+<path d="M604 62L832 62M817.5 53.1L832 62L817.5 70.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1144 62L1370 62M1355.5 53.1L1370 62L1355.5 70.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="300" y="226" width="300" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="450" y="299" text-anchor="middle">Vendor</text></g>
+<g><rect x="1378" y="226" width="300" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1528" y="299" text-anchor="middle">Auditor</text></g>
+<path d="M604 286L1370 286M1355.5 277.1L1370 286L1355.5 294.9M618.5 294.9L604 286L618.5 277.1" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="990" y="166" text-anchor="middle" class="ax">It could change the statement</text>
+[phone]
+svg h=540 w=760
+<text x="165" y="36" text-anchor="middle" font-weight="500">Statement</text>
+<text x="595" y="36" text-anchor="middle" font-weight="500">Confirmation</text>
+<g><rect x="2" y="64" width="326" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="132" text-anchor="middle">Vendor</text></g>
+<g><rect x="2" y="244" width="326" height="110" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="290" text-anchor="middle">Client</text><text x="165" y="334" text-anchor="middle" class="ax">could change it</text></g>
+<g><rect x="2" y="424" width="326" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="492" text-anchor="middle">Auditor</text></g>
+<g><rect x="432" y="64" width="326" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="595" y="132" text-anchor="middle">Vendor</text></g>
+<g><rect x="432" y="424" width="326" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="595" y="492" text-anchor="middle">Auditor</text></g>
+<path d="M165 178L165 238M173.9 223.5L165 238L156.1 223.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M165 358L165 418M173.9 403.5L165 418L156.1 403.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M595 178L595 418M603.9 403.5L595 418L586.1 403.5M586.1 192.5L595 178L603.9 192.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+```
+
 Most differences between a vendor statement and the client's records are timing differences: a payment the client mailed in late December that the vendor recorded in January, or an invoice for goods that were still in transit at year-end. The auditor sorts out each difference by asking which side has it right at year-end. A payment in transit needs no entry, because the client has already recorded it. An invoice the client should have recorded, because it already owned the goods or had received the service, is a misstatement.
 
 **Example.** Panda Industries' records show \$48,000 owed to a supplier at December 31. The supplier's statement shows \$70,000. The difference consists of a \$12,000 check that Panda mailed on December 30 and the supplier recorded on January 4, and a \$10,000 invoice for goods shipped FOB shipping point on December 28 that Panda had not recorded. The payment is a timing difference. The invoice is a liability Panda should have recorded, because it owned the goods once they shipped, so the correct balance is \$58,000.
+
+```drawing
+# Panda owes $58,000 of the $70,000
+text: The supplier's statement of $70,000 in three parts. $48,000 is in Panda's records too. $10,000 is an invoice that Panda never recorded, and owes. $12,000 is already paid, by a check that was in the mail at year-end. The first two parts make $58,000.
+slide: aud/11.1/statement/2
+stack max=70000 The supplier's statement: $70,000
+- gray 48000 $48,000 ;; In Panda's records
+- green 10000 $10,000 ;; Owed, but // not recorded
+- (hatch) 12000 $12,000 ;; Paid, check // in the mail
+eq $48,000 | + $10,000 | = [g:$58,000 owed]
+```
 
 <MultipleChoice id="MCQ-AUD-00734">
 
@@ -253,6 +358,16 @@ A **purchase commitment** is a contract to buy goods or services in the future a
 Since the accounting records will not show them, the auditor looks for commitments elsewhere. It reads significant contracts and the board minutes, inquires of purchasing personnel, reviews open purchase orders for unusually large or long-term orders, and may confirm the terms of significant contracts with the vendors. It then compares the contract prices with year-end market prices.
 
 **Example.** On November 1, Bear Co. signed a noncancelable contract to buy 10,000 units of a raw material in March at \$20 a unit. By December 31 the market price had fallen to \$17. Bear recognizes a loss of 10,000 × \$3 = \$30,000 and a liability for the same amount, and it discloses the commitment.
+
+```drawing
+# Only a fall in the price is recorded
+text: Three cards for a contract to buy 10,000 units at $20 each. If the market price falls to $17, Bear Co. records a loss of $30,000 and a liability. If the price rises, it records nothing. Either way, it discloses a significant commitment.
+slide: aud/11.1/promise/3
+cards h=220
+- ![coins-down] The price falls to $17 ;; Record a $30,000 loss and a liability
+- ![coins] The price rises ;; Record nothing
+- ![contract] Either way ;; Disclose a significant commitment
+```
 
 <MultipleChoice id="MCQ-AUD-00738">
 

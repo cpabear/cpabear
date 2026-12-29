@@ -15,6 +15,17 @@ Debt and equity transactions are usually few in number but large in amount, and 
 
 The auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit. Requests go to every lender the client did business with during the year, including those with no recorded balance, because a confirmation from a lender the client "forgot" is one of the few ways to find an **unrecorded borrowing**. The bank confirmation used for cash also reports direct loans.
 
+A lender knows what it is owed, even when the borrower's books do not show it. In 2023, Americanas, one of Brazil's best-known chains of stores, said that its books had been falsified for years. By its own account, banks had paid its suppliers, and it owed the banks the money, with interest, but had not shown that as debt. In its [restated statements](https://api.mziq.com/mzfilemanager/v2/d/347dba24-05d2-479e-a775-2ea8677c50f2/a0a24676-9552-a96e-80b1-b5c6a7a90e46?origin=1), prepared under international accounting standards, debt at the end of 2021 went from 12.0 billion reais to 27.6 billion.
+
+```drawing
+# Americanas' restatement more than doubled its 2021 debt
+text: One bar of the debt that Americanas had at the end of 2021, by its own restated statements, in billions of Brazilian reais. It first reported 12.0 billion, and the corrections added 15.6 billion, for 27.6 billion in all.
+slide: aud/11.2/banks/4
+stack max=27.6 In all, 27.6 billion Brazilian reais
+- gray 12 12.0 billion ;; First reported
+- green 15.6 15.6 billion ;; Added in the restatement
+```
+
 The auditor reads the loan agreements and bond indentures and traces their key terms to the financial statements: the interest rate, the maturity schedule, the collateral, and the **restrictive covenants**. The board minutes should show authorization for new borrowings, refinancings, and early repayments.
 
 <MultipleChoice id="MCQ-AUD-00744">
@@ -58,6 +69,34 @@ Annual interest on the note is \$3,000,000 × 8% = \$240,000, or \$20,000 a mont
 ### Covenants and Classification {/* #covenants-and-classification */}
 
 A covenant violation can change the balance sheet. When a borrower violates a covenant and the lender can demand repayment, long-term debt generally must be reclassified as **current** unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. A violation can also signal liquidity problems that bear on the going concern evaluation (see [Going Concern](../completing-the-audit-and-reporting/going-concern.md)). The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation.
+
+```drawing
+# After a covenant violation, is long-term debt current?
+text: Three questions after a covenant violation. Can the lender demand repayment? If not, the debt stays noncurrent. Has the lender waived that right for more than a year from the balance sheet date? If so, the debt stays noncurrent. Will the violation probably be cured within a grace period? If so, the debt stays noncurrent. Otherwise, the debt is current.
+flow
+- Can the lender demand repayment? | No > Noncurrent
+- Has it waived that right for more than a year from the balance sheet date? | Yes > Noncurrent
+- Will the violation probably be cured // within a grace period? | Yes > Noncurrent
+- (end) Current
+```
+
+The length of a waiver decides more than the waiver itself. Say that a borrower violates a covenant at December 31, Year 1. A waiver through September 30, Year 2, leaves the debt current, because the lender can demand repayment within the year. A waiver through February of Year 3 lasts more than a year, so the debt stays noncurrent.
+
+```drawing
+# Only the longer waiver keeps the debt noncurrent
+text: A timeline from the balance sheet date, December 31, Year 1, with a mark one year later. A waiver to September 30, Year 2, ends before the mark, so the debt is current. A waiver to the end of February, Year 3, ends after it, so the debt is noncurrent.
+slide: aud/11.2/waiver/2
+timeline -2.5..15.4 pad=0
+- year gray -2.5..0 Year 1
+- year gray 0..12 Year 2
+- year gray 12..15.4 Year 3
+- -0.1 w=400 December 31, Year 1 ;; Balance sheet date
+- 11.9 w=400 December 31, Year 2 ;; One year later
+- span gray 0..9 To September 30: current
+- span green row=2 0..14 To the end of February: noncurrent
+```
+
+A covenant can matter before it is broken. At the end of 2022, Tupperware Brands was still inside its loan agreement's limit on how much debt it could have next to its earnings. But the limit was about to get tighter, and the company could see that it was not going to meet it. In its [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1008654/000100865423000079/tup-20221231.htm), about \$710 million of its debt, nearly all of it, was current. A year earlier, about \$9 million had been.
 
 **Example.** Grizzly Industries has \$5,000,000 of 5% bonds issued at a discount, with \$500,000 maturing within the next 12 months. The auditor confirms the balance with the bond trustee, recalculates interest and discount amortization, and verifies that the \$500,000 is classified as current. The indenture requires a current ratio of at least 1.5 to 1; the auditor recalculates the ratio from the audited balance sheet as 1.7 to 1, so the covenant is met. The board minutes also show approval of a new \$1,000,000 line of credit, which the auditor traces to the bank confirmation and the debt note.
 
@@ -108,6 +147,16 @@ A short-term obligation is excluded from current liabilities when the entity int
 Recalculation tests the interest on debt the auditor already knows about. An analytical procedure can also point to debt the auditor does not know about. The auditor builds an expectation of interest expense from the debt outstanding during the year, weighted for the months each borrowing was outstanding, and the interest rates, then compares it with the recorded expense. Recorded interest well above the expectation may mean the entity is paying interest on a borrowing that is missing from its records, or that the debt schedule is wrong. Recorded interest well below it may mean accrued interest was left out. Either way, the auditor investigates a difference it cannot explain.
 
 **Example.** Polar Inc.'s debt schedule shows notes payable of \$3,000,000 outstanding all year and a further \$2,000,000 borrowed on July 1, all at 6%. Expected interest expense is \$3,000,000 × 6% + \$2,000,000 × 6% × 6/12 = \$240,000. Polar recorded \$300,000. The \$60,000 difference is about what \$1,000,000 of additional 6% debt would cost for a year, so the auditor asks management about it, reviews the cash disbursements for interest payments, and reads the bank confirmations and board minutes for a borrowing missing from the schedule.
+
+```drawing
+# Polar recorded interest that its known debt does not explain
+text: A bar of the $300,000 of interest expense that Polar recorded. The $3,000,000 of notes outstanding all year explain $180,000, and the $2,000,000 borrowed on July 1 explains $60,000. The debt schedule does not explain the other $60,000, which is about a year's interest on $1,000,000.
+slide: aud/11.2/interest/2
+stack max=300000 Interest that Polar recorded: $300,000
+- gray 180000 $180,000 ;; On $3,000,000, all year
+- gray 60000 $60,000 ;; On $2,000,000, // from July 1
+- green 60000 $60,000 ;; On $1,000,000 not // on the schedule?
+```
 
 <MultipleChoice id="MCQ-AUD-00748">
 
@@ -192,6 +241,19 @@ Timing matters for the liability. A cash dividend becomes a legal obligation whe
 
 **Example.** On December 10, Polar Inc.'s board declared a cash dividend of \$0.40 per share, payable January 15 to shareholders of record on December 31. On the record date Polar had 600,000 shares issued, of which 50,000 were held in treasury. The auditor expects dividends payable of 550,000 × \$0.40 = \$220,000 at December 31 and agrees the shares outstanding to the transfer agent's records.
 
+```drawing
+# Polar owes the dividend at year-end
+text: A timeline across year-end. Polar's board declares the dividend on December 10, Year 1. December 31 is the record date and the balance sheet date. The dividend is paid on January 15, Year 2. From December 10 to January 15, Polar owes $220,000.
+slide: aud/11.2/equity/3
+timeline 0..50 pad=0
+- year gray 0..30 Year 1
+- year gray 30..50 Year 2
+- 8 w=420 December 10 ;; The board declares it
+- 29.4 w=420 December 31 ;; Record date
+- 44 w=420 January 15 ;; It is paid
+- span green 8..44 A liability of $220,000
+```
+
 <MultipleChoice id="MCQ-AUD-00751">
 
 On November 20, Year 1, Grizzly Industries' board declared a cash dividend of \$0.50 per share, payable January 10, Year 2, to shareholders of record on December 15, Year 1. On the record date, Grizzly had 1,000,000 shares authorized, 480,000 shares issued, and 30,000 shares held in treasury. On December 20, Year 1, Grizzly issued another 20,000 shares. What amount should the auditor expect Grizzly to report as dividends payable at December 31, Year 1?
@@ -255,6 +317,18 @@ A ghost employee appears on the payroll register but not in the human resources 
 Pay periods rarely end on the balance sheet date, so most entities owe wages at year-end for days their employees have worked but have not yet been paid for. Because the liability is easy to overlook and recurs every year, the auditor recalculates it from the first payroll after year-end: the gross pay for that pay period, times the fraction of the period's working days that fell on or before the balance sheet date. The auditor agrees the gross pay to the payroll register, checks the working days against the calendar, and compares the accrual with the prior year's. The related payroll taxes, and any amounts withheld from employees but not yet remitted, are liabilities too, and the auditor tests them the same way.
 
 **Example.** Bear Co. pays its employees every two weeks, on the Friday that ends each pay period. The first payroll of Year 2 covers 10 working days, 6 of which fell in Year 1, and totals \$200,000 of gross pay. The accrued wages at December 31, Year 1, are \$200,000 × 6/10 = \$120,000. If Bear had recorded no accrual, wages expense and accrued liabilities would both be understated by \$120,000.
+
+```drawing
+# Six of the ten working days belong to Year 1
+text: A timeline of the ten working days in the first payroll of Year 2, with $200,000 of gross pay. Six days fall in Year 1, so $120,000 is accrued at December 31. The other four days fall in Year 2, for $80,000. The payday is at the end of the tenth day.
+timeline 0..10 pad=0
+- year gray 0..6 Year 1
+- year gray 6..10 Year 2
+- 5.95 w=420 December 31 ;; Year 1 ends
+- 9.95 w=300 Payday ;; $200,000
+- span green 0..6 6 days: accrue $120,000
+- span gray 6..10 4 days: $80,000
+```
 
 <MultipleChoice id="MCQ-AUD-00753">
 
