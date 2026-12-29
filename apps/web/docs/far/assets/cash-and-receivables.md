@@ -28,6 +28,8 @@ timeline pad=0 2..14
 - span green 11..13 Two: it is
 ```
 
+<Logos of="berkshire-hathaway" />
+
 The test can decide the line for a great deal of money. At the end of 2025, Berkshire Hathaway reported about \$52 billion of cash and cash equivalents in all and, on a line of its own, about \$321 billion of short-term investments in Treasury bills. It counts a bill as a cash equivalent only if the bill matures within three months of the day Berkshire bought it ([annual report for 2025](https://www.berkshirehathaway.com/2025ar/2025ar.pdf)). The rest are the same kind of bill from the same government, with longer to run when Berkshire bought them.
 
 | Item | Typical treatment |
@@ -73,6 +75,8 @@ Cash equivalents are short-term, highly liquid investments with an original matu
 ### Restricted Cash and Overdrafts {/* #restricted-cash-and-overdrafts */}
 
 **Restricted cash** is set aside for a stated purpose, such as debt service, collateral, or plant expansion. If the restriction is material, report it separately from unrestricted cash, as a current or noncurrent asset depending on what the cash is for and when it will be used. Cash set aside to buy or build a long-term asset, such as a plant, is noncurrent even if it will be spent within a year. In the statement of cash flows, however, restricted cash is included with cash and cash equivalents in the beginning and ending balances.
+
+<Logos of="lyft" />
 
 Lyft shows both treatments. At the end of 2025, it had about \$1.1 billion of cash and cash equivalents and another \$705 million of restricted cash, most of it held as collateral for insurance ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1759509/000162828026006960/R3.htm)). On the balance sheet, the restricted cash is on a line of its own, outside current assets. The statement of cash flows explains the change in the two together, about \$1.8 billion at year-end.
 
@@ -437,6 +441,8 @@ Installment and deferred receivables from customers are current assets when thei
 ## The Allowance for Credit Losses (CECL) {/* #the-allowance-for-credit-losses-cecl */}
 
 U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model in ASC 326 for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
+
+<Logos of="jpmorgan-chase" />
 
 The first quarter of 2020 showed how far ahead of the write-offs the expense can run. JPMorgan Chase adopted CECL on January 1, and the change alone, which was not an expense, raised its allowance by about \$4.3 billion. Over the next three months, it wrote off only about \$1.5 billion of loans, net of recoveries. But the pandemic had begun, and its forecast now had the economy shrinking fast, so it recorded a provision (its name for credit loss expense) of about \$8.3 billion. The allowance on its loans and lending commitments together, about \$14.3 billion at the start of the year, ended March at about \$25.4 billion ([Form 10-Q for the first quarter of 2020](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/1q20-10-q.pdf)).
 
@@ -909,6 +915,8 @@ stairs
 - Has the seller // given up control? | No > Secured borrowing
 - (end) Sale
 ```
+
+<Logos of="t-mobile, verizon" />
 
 Two phone companies show the difference on a balance sheet. T-Mobile sells some of its customers' monthly bills and phone installments to outside companies that it does not control. At the end of 2025, about \$1.65 billion of those receivables were off its balance sheet, and its losses on these sales for the year were \$58 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R15.htm)). Verizon moves receivables like these into separate companies that borrow against them. It still controls those companies, so everything stays on its own balance sheet: about \$30 billion of receivables and about \$27 billion of debt ([Form 10-K for 2025](https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf)).
 

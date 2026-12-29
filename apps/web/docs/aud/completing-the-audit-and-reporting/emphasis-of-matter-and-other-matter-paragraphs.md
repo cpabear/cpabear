@@ -183,6 +183,8 @@ timeline 0..24 pad=0
 text The current auditor mentions 20X3 __in an other-matter paragraph__
 ```
 
+<Logos of="wikipedia" />
+
 The Wikimedia Foundation, the nonprofit behind Wikipedia, also changed auditors, and [its report for the year ended June 30, 2026](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) has a paragraph just like this one. Under the heading "Other Matter," it says: "The 2025 consolidated financial statements of the Foundation were audited by other auditors, whose report dated September 30, 2025 expressed an unmodified opinion on those statements." One sentence gives everything the table asks for: other auditors, the date of their report, and the type of opinion. It does not name the earlier firm, and it does not have to.
 
 <MultipleChoice id="MCQ-AUD-01893">

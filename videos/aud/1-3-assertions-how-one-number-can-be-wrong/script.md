@@ -5,7 +5,7 @@ subtitle: One balance, four claims, and a test for each
 bear: pie
 voice: Rob
 spoken: shine
-links: Planning the Audit: the chapter, practice questions, and a simulation
+links: Financial Statement Assertions: the chapter and its practice questions
 ---
 
 ## The claims inside a number (hook)
@@ -333,4 +333,4 @@ So for any number, [ti1] ask these questions. [r1] Is it real? That's [r1b] exis
 
 ## Where to go next (outro)
 
-So the next time that you see a number on a balance sheet, try to hear everything that it's telling you. [links] The full chapter is free on cpabear.com, along with practice questions on all of these. [next] In the next video, there's a big sale, and the papers behind it don't agree. Somebody has an easy explanation, and we'll see why it's so tempting to believe it. [date] See you there.
+So the next time that you see a number on a balance sheet, try to hear everything that it's telling you. [links] The full chapter is free on cpabear.com, along with practice questions on all of these. [next] In the next video, we'll take mistakes where two assertions both look right, and five questions will tell you which one it is. [date] See you there.

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01896",
+  "hash": "658840881392",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01896.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Yes, because relevance is decided before considering controls.\" The auditor has found a reasonable possibility of a material misstatement in the existence of inventory, and that alone makes the assertion relevant.\n\n**No, because the monthly counts reduce the risk to a low level.** This mixes up two steps. The counts are a control, and a control that works may let the auditor assess control risk as low. But the auditor decides which assertions are relevant first, on inherent risk alone. The goods are just as small and easy to steal whether or not anyone counts them.\n\n**No, unless the auditor tests the monthly counts this year.** It is tempting because tests of controls do matter to the audit. They support a lower assessment of control risk and less substantive work. They never decide whether an assertion is relevant, so the answer doesn't wait for them.\n\n**Yes, because relevance is decided before considering controls.** This is the answer. Existence has an identified risk of material misstatement, so it is relevant, and inventory is a significant account balance. The auditor must then perform substantive procedures for existence, though good controls can reduce how much.\n\n**Yes, because every assertion is relevant for a material account.** The conclusion is right and the reason is wrong. Size alone doesn't make every assertion relevant. A company may hold $900,000 in a U.S. dollar checking account, and the valuation of that cash still carries almost no risk. Relevance is judged one assertion at a time.",
+      "followups": [
+        "What makes an account balance significant?",
+        "How do good controls change the substantive work?",
+        "Which assertions are rarely relevant for cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01896.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes an assertion relevant, and when in the audit that is decided.\n\nEvery number carries several claims, and most accounts have a serious risk in only some of them. An auditor who tested every claim about every account with the same effort would waste most of it. So the auditor first asks where a material misstatement could reasonably arise, and concentrates there.\n\nAn assertion is **relevant** when it has an identified risk of material misstatement. That takes two things: a reasonable possibility that a misstatement will occur, and, if it does, a reasonable possibility that it will be material. An account, a class of transactions, or a disclosure with even one relevant assertion is **significant**.\n\nThe timing matters. The auditor makes this decision **before considering any related controls**, so it rests on inherent risk. The reason is practical: if a control could take an assertion off the list, the auditor might never test it, and nobody would notice when the control failed. PCAOB standards leave controls out of the decision too.\n\nControls come in at the next step. If they are tested and work, control risk is lower, and the auditor may do less substantive work on the assertion. Less is not none, because each relevant assertion of a significant account still needs some.\n\nHere the goods are easy to steal, and the amount could be material. Existence is relevant, whatever the monthly counts have shown.\n\nSee [Relevant Assertions](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#relevant-assertions).",
+      "followups": [
+        "Is completeness relevant for this inventory too?",
+        "What is the difference between inherent and control risk?",
+        "Do PCAOB standards define a relevant assertion differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01896.mcq-explain-choices": 1,
+    "MCQ-AUD-01896.mcq-concept": 1
+  }
+}

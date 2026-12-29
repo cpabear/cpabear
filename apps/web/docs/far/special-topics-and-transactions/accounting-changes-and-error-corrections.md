@@ -71,6 +71,8 @@ chart h=560 x=0..10 y=0..120000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8" right=
 small Depreciation for a year, under each plan
 ```
 
+<Logos of="amazon" />
+
 Amazon has changed one estimate in both directions. From January 1, 2024, it said that its servers would last six years instead of five, which raised its net income for 2024 by about \$2.5 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R10.htm)). From January 1, 2025, it went back to five years for some of its servers and networking equipment, because technology was moving faster, above all in artificial intelligence. That lowered its net income for 2025 by about \$1.0 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/R10.htm)). Neither time did it change an earlier year.
 
 A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
@@ -230,6 +232,8 @@ timeline 0..4 pad=0
 - span gray 3..4 Polar changes its method on January 1
 ```
 
+<Logos of="whirlpool" />
+
 Whirlpool made this kind of change on January 1, 2021, when it moved its U.S. inventories from LIFO to FIFO and adjusted the earlier years that it presented. Net earnings for 2020, first reported as \$1,081 million, became \$1,075 million, and those for 2019 went from \$1,184 million to \$1,168 million ([Form 8-K of April 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000070/whr-20210422_d2.htm)). It also had to say why FIFO was preferable. One of its reasons was that FIFO "provides better comparability with our peers" ([Form 10-Q for the first quarter of 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000067/whr-20210331.htm)).
 
 :::warning[Exception: Change to LIFO]
@@ -291,6 +295,8 @@ fork
 ```
 
 Suppose Panda Industries changes from FIFO to weighted-average on January 1, Year 3, but its purchase records for earlier years are too incomplete to compute weighted-average costs for any past date. Panda applies weighted-average prospectively: the FIFO cost of the inventory on hand at January 1, Year 3, becomes its starting weighted-average cost, and no prior period or opening balance is adjusted.
+
+<Logos of="macys" />
 
 Macy's had old records that could not answer the question. On February 4, 2024, it moved its inventory from one LIFO method, which works from retail prices, to another, which works from cost. It did not restate earlier years, because its systems had not kept the information by period ([Form 10-Q for the third quarter of 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R10.htm)).
 
@@ -359,6 +365,8 @@ cards h=250
 ```
 
 A material error in prior-period statements is corrected by **restatement**. The prior-period statements presented are restated, and the cumulative effect on earlier periods is a **prior period adjustment** to the beginning balance of retained earnings (net of tax) for the earliest period presented. The correction never runs through current-year income.
+
+<Logos of="hertz" />
 
 Hertz had to do this for several years at once. In July 2015, it restated 2012, 2013, and earlier periods, after finding material errors in 17 areas of its accounting. With revisions it had made in early 2014, the corrections took \$235 million off the pretax income it had reported, according to an [SEC order](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf) that Hertz settled in 2018 without admitting or denying the findings. The corrections went to the years in which the errors were made.
 

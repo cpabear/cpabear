@@ -459,10 +459,27 @@
   }
 }
 
-/* The dock's button, without its light or the space before it. */
-.start.quickButton {
+/* Quick start, under the title: the dock's button, without the space before
+   it. */
+.button.quickButton {
   flex: none;
+  min-width: 7rem;
   margin-left: 0;
+  transition:
+    background 200ms,
+    color 200ms;
+}
+
+/* Once something is ticked, the dock's button is the one to press, so this one
+   is a quiet gray, in the same place and at the same size. */
+.quiet {
+  background: var(--pick-wash);
+}
+
+@media (hover: hover) {
+  .quiet:hover {
+    background: color-mix(in srgb, var(--ifm-font-color-base) 10%, transparent);
+  }
 }
 
 @media (max-width: 996px) {
@@ -561,6 +578,7 @@
 @media (prefers-reduced-motion: reduce) {
   .bear,
   .dock,
+  .button.quickButton,
   .go svg {
     transition: none;
     animation: none;

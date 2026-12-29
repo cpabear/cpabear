@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01920",
+  "hash": "d152a8310ce9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01920.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$6,000; accuracy, valuation, and allocation.\" Each kite cost $15 and would bring in only $12 after the cost to sell it, so 2,000 kites are stated $3 too high.\n\n**$2,000; existence.** Both halves are wrong. The auditor counted all 2,000 kites, so they exist. And the $2,000 compares the $15 cost with the $14 price, leaving out the $2 that it costs to ship each kite to a customer.\n\n**$2,000; accuracy, valuation, and allocation.** The assertion is right. The amount stops one step early. Net realizable value is the selling price **less the costs to sell**. A kite that sells for $14 and costs $2 to ship leaves Panda $12.\n\n**$6,000; existence.** The amount is right, and the assertion isn't. An overstated inventory can make you think of existence, because missing goods overstate it too. But these goods are there. What is wrong is the amount beside them.\n\n**$6,000; accuracy, valuation, and allocation.** This is the answer: 2,000 × ($15 - $12) = $6,000. Panda uses FIFO, so inventory is reported at the lower of cost and net realizable value, and this one should be written down to $24,000.\n\nThe January sales are evidence about December. The goods and the market were nearly the same a few weeks earlier, so prices soon after year-end show what the kites were worth at year-end.",
+      "followups": [
+        "What entry records the write-down?",
+        "Would LIFO change the measurement rule?",
+        "What if only half the kites had been sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01920.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests valuation: inventory can be real, counted, and owned, and still be stated too high.\n\nCost is where inventory starts, not always where it stays. An asset shouldn't be carried at more than it will bring in, so under FIFO or average cost, inventory is reported at the **lower of cost and net realizable value**. Net realizable value is the expected selling price less the costs of completion, disposal, and transportation.\n\nThe auditor's evidence has to match the claim:\n\n- **Counting** shows that the kites exist.\n- **Purchase documents** show that Panda owns them, and what they cost.\n- **Prices after year-end** show what they are worth.\n\nThe first two were done and were fine. They could have been done twice and still said nothing about value. The third is what found the problem.\n\nHere, net realizable value is $14 - $2 = $12, below the $15 cost. Each kite is $3 too high, and 2,000 of them make $6,000. The write-down is an expense of Year 2, when the value was lost, even though the auditor learned the prices in January. Sales soon after year-end are good evidence of conditions that already existed on December 31.\n\nOne limit: a price that fell because of something new in January, such as a recall announced that month, would say less about December.\n\nSee [Accuracy, Valuation, and Allocation](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#accuracy-valuation-and-allocation).",
+      "followups": [
+        "What costs count as costs to sell?",
+        "How does the auditor spot slow-moving inventory?",
+        "Can a write-down be reversed later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01920.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the assertion.** The kites were counted (existence) and belong to Panda (rights and obligations). The facts left are a cost and a price, so the question is about the amount: accuracy, valuation, and allocation.\n2. **Find net realizable value per kite.** Selling price less the cost to sell: $14 - $2 = $12.\n3. **Compare it with cost.** Under FIFO, inventory is reported at the lower of the two. Cost is $15, so the kites should be carried at $12.\n4. **Find the overstatement per kite.** $15 - $12 = $3.\n5. **Multiply by the number on hand.** 2,000 × $3 = **$6,000**.\n\nAs a check, inventory is recorded at 2,000 × $15 = $30,000 and should be 2,000 × $12 = $24,000. The difference is $6,000.\n\nThe slip to avoid is comparing cost with the selling price alone. That gives $15 - $14 = $1 a kite, or $2,000, because it forgets that Panda pays $2 to ship each one.",
+      "followups": [
+        "What if the kites had sold for $18 each?",
+        "Where does the write-down appear in the statements?",
+        "How would this work under LIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01920.mcq-explain-choices": 1,
+    "MCQ-AUD-01920.mcq-concept": 1,
+    "MCQ-AUD-01920.mcq-steps": 1
+  }
+}

@@ -6,17 +6,20 @@ import styles from "./styles.module.css";
 
 /**
  * A small "i" beside a name, with a short note in a popover, for the Ask AI
- * panel and the practice pages' options. The note opens on hover, and on a
- * click or a tap, so it is there without a mouse too.
+ * panel, the practice pages' options, and the companies' logos in the
+ * chapters. The note opens on hover, and on a click or a tap, so it is there
+ * without a mouse too.
  */
 export default function InfoTip({
   label,
   className,
+  popupClassName,
   children,
 }: {
   /** What the note is about, for screen readers. */
   label: string;
   className?: string;
+  popupClassName?: string;
   children: ReactNode;
 }): React.JSX.Element {
   return (
@@ -37,7 +40,7 @@ export default function InfoTip({
           sideOffset={6}
           collisionPadding={12}
         >
-          <Popover.Popup className={styles.popup}>{children}</Popover.Popup>
+          <Popover.Popup className={clsx(styles.popup, popupClassName)}>{children}</Popover.Popup>
         </Popover.Positioner>
       </Popover.Portal>
     </Popover.Root>

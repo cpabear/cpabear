@@ -23,9 +23,9 @@ import {
 const REVIEW_DIRECTIONS =
   "To revise the document, select a passage of underlined text and choose the best revision from the list. If the passage is best left as it is, choose [Original text]. If the passage should be removed altogether, choose [Delete Text].";
 
-const security = "/isc/security/security-testing";
-const confidentiality = "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy";
-const incidents = "/isc/confidentiality-privacy-and-incident-response/incident-response";
+const security = "/textbook/isc/security/security-testing";
+const confidentiality = "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy";
+const incidents = "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response";
 
 /* ---- TBS-ISC-00031: phishing simulation results ------------------------- */
 

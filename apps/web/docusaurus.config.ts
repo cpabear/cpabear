@@ -12,6 +12,7 @@ import bearGallery from "./plugins/bear-gallery";
 import illustrationStyles from "./plugins/illustration-styles";
 import drawings from "./plugins/drawings";
 import remarkDrawings from "./plugins/remark-drawings";
+import remarkLogos from "./plugins/remark-logos";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
@@ -105,7 +106,7 @@ const config: Config = {
       "classic",
       {
         docs: {
-          routeBasePath: "/", // Serve the docs at the site's root,
+          routeBasePath: "textbook", // /textbook/far/..., under the page with the six books (src/pages/textbook.tsx)
           sidebarPath: "./sidebars.ts",
           // Show the whole table of contents: every part stays open, and its
           // label is a heading rather than a toggle (styled in custom.css).
@@ -123,10 +124,12 @@ const config: Config = {
           // remarkPracticeAnswers moves each open-ended question's answer
           // under it, as a <PracticeQuestion>. rehypeSectionCodes sets the
           // sections' codes (FAR, AUD, ...) in their own typeface.
-          // remarkDrawings draws the `drawing` fences.
+          // remarkDrawings draws the `drawing` fences, and remarkLogos finds
+          // the logos of the companies in the real examples.
           remarkPlugins: [
             remarkMath,
             remarkDrawings,
+            remarkLogos,
             remarkMultipleChoice,
             remarkQuestionIds,
             remarkPracticeAnswers,
@@ -348,7 +351,7 @@ const config: Config = {
           label: "Textbook",
           to: "/textbook",
           position: "left",
-          activeBaseRegex: "^/(textbook|far|aud|reg|bar|isc|tcp)(/|$)",
+          activeBaseRegex: "^/textbook(/|$)",
         },
         {
           label: "Practice",

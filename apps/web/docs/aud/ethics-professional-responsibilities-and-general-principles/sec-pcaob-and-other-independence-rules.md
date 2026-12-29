@@ -54,6 +54,8 @@ svg w=820 h=390
 <text x="410" y="218" text-anchor="middle" font-weight="500">AICPA Code, for every client</text>
 ```
 
+<Logos of="home-depot" />
+
 One client can bring more than one extra layer. Home Depot's workers save for retirement in a plan that held \$15.7 billion at the end of 2025. They can hold Home Depot shares in it, so the plan files a report with the SEC, and [its auditor's report](https://www.sec.gov/Archives/edgar/data/354950/000162828026045225/hd-20251231.htm) says that the auditor must be independent under the SEC and PCAOB rules. The plan is subject to ERISA as well, which brings in the DOL's rules. Most plans hold no employer shares, and the SEC's rules stay out of their audits.
 
 <MultipleChoice id="MCQ-AUD-00053">
@@ -256,6 +258,8 @@ SOX puts the audit committee, not management, in charge of the auditor relations
 The audit committee must **preapprove** every audit service and every permitted nonaudit service. It may do so engagement by engagement or through detailed preapproval policies, and it may delegate the authority to one or more of its own members (who report back to the full committee). It may never delegate preapproval to management. A narrow **de minimis exception** covers nonaudit services that were not recognized as nonaudit services when the engagement began, if their total is no more than 5% of the fees the client paid the auditor for the year and they are promptly brought to the committee and approved before the audit is completed.
 
 For example, suppose that Grizzly Industries pays its auditor \$1,000,000 in all for the year. The 5% limit is \$50,000. Say that one \$40,000 project was not recognized as a nonaudit service when the engagement began, and there were no others. It fits under the limit, if it is brought to the committee promptly and approved before the audit is completed.
+
+<Logos of="walmart" />
 
 Companies report what their committees approved. In its [2026 proxy statement](https://stock.walmart.com/2026-proxy-statement), Walmart says that its audit committee approved all of its auditor's services for fiscal 2026 before the work began. The fees were about \$46.1 million in all, and \$44.7 million of that was audit fees. The auditor did no tax work, although a public company's auditor may, with the committee's approval.
 
@@ -558,7 +562,7 @@ Auditors who perform audits or attestation engagements under **Government Auditi
 
 GAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern **nonaudit services**. Before providing one to an audited entity, the auditor must determine that management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and the auditor documents that conclusion. Some services, such as assuming management responsibilities, impair independence regardless of safeguards. Others create significant threats that must be documented and addressed with safeguards; for example, GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat.
 
-The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
+The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/textbook/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
 
 <MultipleChoice id="MCQ-AUD-00067">
 

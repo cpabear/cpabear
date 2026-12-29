@@ -18,7 +18,7 @@ Both sets of standards require them. For nonissuers, AU-C 200 requires the audit
 ```drawing
 # A skeptical auditor stands in the middle
 text: A line with three points. At one end, the auditor assumes that management is honest and stops asking. At the other end, the auditor assumes that management is dishonest and believes nothing. Professional skepticism is in the middle: the evidence decides.
-slide: aud/1.4/mid
+slide: aud/1.6/mid
 svg h=270
 <path d="M276 100H1404" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" />
 <text x="840" y="42" text-anchor="middle" font-weight="500" fill="var(--green-text)">Professional skepticism</text>
@@ -36,6 +36,8 @@ svg h=530
 In practice, skepticism means probing explanations instead of accepting them at face value, actively looking for evidence that contradicts management's assertions (not only evidence that supports them), questioning whether documents are authentic and information is reliable, and holding off on a conclusion until the evidence is sufficient. It applies from planning, when the team asks how the financial statements could be misstated, through the final review, when the auditor asks whether the evidence really supports the opinion.
 
 **Example:** Bear Co.'s fourth-quarter sales are 35% higher than in any prior quarter. Management says a new product launch drove the increase. A skeptical auditor does not stop at the explanation. The auditor examines shipping records and customer contracts for late-December sales and reviews January returns and credit memos, looking for signs of channel stuffing or revenue recorded before the goods shipped.
+
+<Logos of="bdo" />
 
 Noticing a problem is only half of skepticism. The other half is not settling for a weak answer. In 2009, General Employment Enterprises, a staffing company, said that \$2.3 million, about half of its assets, was in a bank certificate of deposit. A bank employee said that the bank had "no record of a CD", yet the company's auditor, BDO USA, held a confirmation signed by the bank's own president. Management's explanations did not agree, and BDO signed a clean opinion anyway. The deposit had never existed. In [a 2015 SEC order](https://www.sec.gov/files/litigation/admin/2015/34-75862.pdf), BDO admitted the facts and the violation and agreed to pay a \$1.5 million penalty and about \$600,000 of fees and interest.
 
@@ -155,7 +157,7 @@ That test rules out hindsight. An estimate can turn out wrong because of events 
 ```drawing
 # Only what was known by the report date counts
 text: A timeline of Year 2. The auditor's report on Bear Co.'s Year 1 statements is dated February 15. The facts known up to that date are the test of the auditor's judgment. The design flaw that comes to light in July does not count.
-slide: aud/1.4/judge/3
+slide: aud/1.6/judge/3
 timeline 0..12 pad=0
 - year gray 0..12 Year 2
 - 1.5 w=420 February 15 ;; The report on // Year 1 is dated
@@ -234,7 +236,7 @@ On the exam, as on an audit, a bias shows up as something that sounds reasonable
 ```drawing
 # What each bias sounds like
 text: Five things an auditor might say, one for each bias. Confirmation bias: most of the evidence agrees with me. Anchoring bias: it is close to last year's number. Availability bias: I just read about a fraud like this. Overconfidence bias: I know them, so nothing changed. Automation bias: the software matched it.
-slide: aud/1.4/bias/3
+slide: aud/1.6/bias/3
 svg h=370
 <g><picture name="one-odd-paper" x="170" y="200" width="230" height="200" /><text x="170" y="260" text-anchor="middle" font-weight="500">Confirmation</text><text class="ax" x="170" y="312" text-anchor="middle">"Most of it</text><text class="ax" x="170" y="358" text-anchor="middle">agrees with me"</text></g>
 <g><picture name="calculator-tape" x="505" y="200" width="230" height="200" /><text x="505" y="260" text-anchor="middle" font-weight="500">Anchoring</text><text class="ax" x="505" y="312" text-anchor="middle">"It's close to</text><text class="ax" x="505" y="358" text-anchor="middle">last year's"</text></g>
@@ -288,7 +290,7 @@ Starting from last year's allowance and adjusting too little for new conditions 
 
 ### Threats {/* #threats */}
 
-The threats described in the [Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
+The threats described in the [Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
 
 <MultipleChoice id="MCQ-AUD-00044">
 
@@ -364,7 +366,7 @@ Under time or cognitive pressure, auditors fall back on mental shortcuts: accept
 ```drawing
 # Two papers against one, but who wrote them?
 text: Two bars of the weight of one shipment. Polar's own invoice and shipping record say 4,800 pounds, which is 120 heaters, on December 30. The trucking company's bill says 1,600 pounds, which is 40 heaters, on January 4. The other 3,200 pounds, or 80 heaters, were not on the truck.
-slide: aud/1.4/papers/3
+slide: aud/1.6/papers/3
 stack max=4800 Polar's own invoice and shipping record: December 30
 - gray 4800 4,800 pounds ;; 120 heaters
 stack max=4800 The trucking company's bill: January 4

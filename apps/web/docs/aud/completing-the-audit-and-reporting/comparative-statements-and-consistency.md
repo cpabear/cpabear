@@ -22,6 +22,8 @@ A change in accounting principle is a change from one generally accepted princip
 
 Under ASC 250, most changes in principle are applied **retrospectively**: the prior periods presented are adjusted as if the new principle had always been used, unless the new standard says otherwise. (ASC 250 reserves the word **restatement** for the correction of an error.)
 
+<Logos of="trex" />
+
 Trex, which makes decking out of recycled wood and plastic, made a voluntary change like that. In the fourth quarter of 2025, it switched its inventory from LIFO to FIFO and [applied the new method to the earlier years](https://www.sec.gov/Archives/edgar/data/1069878/000119312526066985/trex-ex99_1.htm) that it presents, so its net income for 2024 went from \$226.4 million to \$238.4 million. [Its auditor wrote a letter](https://www.sec.gov/Archives/edgar/data/1069878/000119312526068732/trex-ex18_1.htm) that calls FIFO preferable in the company's circumstances. It also says: "There are no authoritative criteria for determining a 'preferable' inventory method based on the particular circumstances." The auditor's report has a paragraph about the change.
 
 ```drawing
@@ -214,6 +216,8 @@ A continuing auditor reports on both years and updates the opinion on the prior 
 When the prior year was audited by a different firm, the predecessor's report may or may not be presented again.
 
 **If the predecessor's report is reissued**, both reports appear. Management, not the successor, asks the predecessor to reissue. Before doing so, the predecessor reads the current financial statements, compares the prior-period statements it reported on with those now presented, and obtains **representation letters** from management and from the successor auditor (the successor's letter states whether its audit revealed anything that might materially affect the prior-period statements).
+
+<Logos of="t-mobile" />
 
 T-Mobile's annual report for 2023 is an example. The company had changed auditors in 2022, and [the filing](https://www.sec.gov/Archives/edgar/data/1283699/000128369924000008/tmus-20231231.htm) presents three years of income, so it has two auditors' reports. Its new auditor's covers 2022 and 2023. The one from the auditor before it covers 2021 only and keeps its original date. Each firm answers only for the years that it audited. T-Mobile is an issuer, so it had to file its predecessor's report.
 

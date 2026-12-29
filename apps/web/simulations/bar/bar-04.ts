@@ -133,7 +133,7 @@ export const simulations: TbsQuestion[] = [
     title: "Lessor accounting: sales-type, direct financing and operating leases",
     blueprint: "II-I",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/leases",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/leases",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -317,7 +317,7 @@ export const simulations: TbsQuestion[] = [
     title: "Foreign currency translation: current rate method and the translation adjustment",
     blueprint: "II-G",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -505,7 +505,7 @@ export const simulations: TbsQuestion[] = [
     title: "Sale and leaseback: seller-lessee classification and entries",
     blueprint: "II-I",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/leases",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/leases",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -695,7 +695,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue: reviewing contract data for variable consideration and principal or agent",
     blueprint: "II-C",
     skill: "Analysis",
-    reference: "/bar/technical-accounting-assets-and-revenue/revenue-recognition",
+    reference: "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -885,7 +885,7 @@ export const simulations: TbsQuestion[] = [
     title: "Defined benefit plan: statements of net assets available for benefits and changes in them",
     blueprint: "II-K",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1070,7 +1070,7 @@ export const simulations: TbsQuestion[] = [
     title: "Lessee accounting: reviewing a lease memo against the agreement",
     blueprint: "II-I",
     skill: "Analysis",
-    reference: "/bar/technical-accounting-combinations-and-reporting/leases",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/leases",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1288,7 +1288,7 @@ export const simulations: TbsQuestion[] = [
     title: "Defined contribution plan: statement amounts and note disclosures",
     blueprint: "II-K",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1460,7 +1460,7 @@ export const simulations: TbsQuestion[] = [
     title: "Business combinations: contingent consideration and measurement period adjustments",
     blueprint: "II-F",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/business-combinations",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1637,7 +1637,7 @@ export const simulations: TbsQuestion[] = [
     title: "Variable interest entities: VIE status and the primary beneficiary",
     blueprint: "II-G",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1759,7 +1759,7 @@ export const simulations: TbsQuestion[] = [
     title: "Derivatives: interest rate swap in a cash flow hedge of variable-rate debt",
     blueprint: "II-H",
     skill: "Application",
-    reference: "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
+    reference: "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
     directions: SCROLL,
     exhibits: [
       exhibit(

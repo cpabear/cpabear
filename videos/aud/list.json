@@ -8,8 +8,8 @@
     "visual": "Bar in four parts, one for each content area, over a strip of the five testlets",
     "chapter": "Auditing and Attestation (AUD)",
     "sources": [
-      "/aud#the-exam-at-a-glance",
-      "/aud#how-to-study-this-section"
+      "/textbook/aud#the-exam-at-a-glance",
+      "/textbook/aud#how-to-study-this-section"
     ]
   },
   {
@@ -22,9 +22,9 @@
     "question": "MCQ-AUD-00176",
     "chapter": "Nature and Scope of Engagements",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is",
-      "/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas",
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities"
     ]
   },
   {
@@ -37,8 +37,8 @@
     "question": "MCQ-AUD-00092",
     "chapter": "Nature and Scope of Engagements",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels"
     ]
   },
   {
@@ -49,16 +49,50 @@
     "minutes": 9,
     "visual": "One receivables balance opened into its assertions, each with the misstatement it would catch",
     "question": "MCQ-AUD-00190",
-    "chapter": "Planning the Audit",
+    "chapter": "Financial Statement Assertions",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions",
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-about-disclosures"
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-assertions-one-at-a-time",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-two-groups-of-assertions",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#assertions-about-disclosures",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-in-the-audit-plan"
     ]
   },
   {
     "number": "1.4",
+    "title": "Assertions: which one is it?",
+    "folder": "1-4-assertions-which-one-is-it",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Five questions along one line, each with the assertion that fails when the answer is no",
+    "question": "MCQ-AUD-01903",
+    "chapter": "Financial Statement Assertions",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#telling-similar-assertions-apart",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#which-way-the-error-runs",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-pcaobs-five-assertions",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#a-year-of-transactions-grizzlys-sales"
+    ]
+  },
+  {
+    "number": "1.5",
+    "title": "Assertions: what does this test prove?",
+    "folder": "1-5-assertions-what-does-this-test-prove",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One machine and four tests, each beside the one claim that it checks",
+    "question": "MCQ-AUD-01905",
+    "chapter": "Financial Statement Assertions",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#from-an-assertion-to-a-procedure",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#relevant-assertions",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#assertions-about-disclosures",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#completeness"
+    ]
+  },
+  {
+    "number": "1.6",
     "title": "Skepticism: the shipment that did not add up",
-    "folder": "1-4-professional-skepticism-and-bias",
+    "folder": "1-6-professional-skepticism-and-bias",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Three documents side by side with the contradictions marked, then the bias behind each easy answer",
@@ -66,9 +100,9 @@
     "simulation": "TBS-AUD-00053",
     "chapter": "Professional Skepticism and Professional Judgment",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism",
-      "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases",
-      "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts"
     ]
   },
   {
@@ -82,8 +116,8 @@
     "simulation": "TBS-AUD-00001",
     "chapter": "Code of Professional Conduct",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats"
     ]
   },
   {
@@ -97,9 +131,9 @@
     "simulation": "TBS-AUD-00061",
     "chapter": "Code of Professional Conduct",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships"
     ]
   },
   {
@@ -112,10 +146,10 @@
     "question": "MCQ-AUD-00018",
     "chapter": "Code of Professional Conduct",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#gifts-and-entertainment",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#gifts-and-entertainment",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation"
     ]
   },
   {
@@ -129,9 +163,9 @@
     "simulation": "TBS-AUD-00071",
     "chapter": "Code of Professional Conduct",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#client-records-requests",
-      "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#referral-fees"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#client-records-requests",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#referral-fees"
     ]
   },
   {
@@ -145,10 +179,10 @@
     "simulation": "TBS-AUD-00002",
     "chapter": "SEC, PCAOB, and Other Independence Rules",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules",
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide",
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role",
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-audit-committees-role",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services"
     ]
   },
   {
@@ -161,8 +195,8 @@
     "question": "MCQ-AUD-00062",
     "chapter": "SEC, PCAOB, and Other Independence Rules",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation",
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off"
     ]
   },
   {
@@ -176,9 +210,9 @@
     "simulation": "TBS-AUD-00052",
     "chapter": "SEC, PCAOB, and Other Independence Rules",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules",
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao",
-      "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits"
     ]
   },
   {
@@ -191,9 +225,9 @@
     "question": "MCQ-AUD-00103",
     "chapter": "Engagement Acceptance and Terms",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#deciding-whether-to-accept-the-client",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#deciding-whether-to-accept-the-client",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor"
     ]
   },
   {
@@ -207,9 +241,9 @@
     "simulation": "TBS-AUD-00004",
     "chapter": "Engagement Acceptance and Terms",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement",
-      "/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement",
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter"
     ]
   },
   {
@@ -222,7 +256,7 @@
     "simulation": "TBS-AUD-00003",
     "chapter": "Engagement Acceptance and Terms",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter"
     ]
   },
   {
@@ -236,10 +270,10 @@
     "simulation": "TBS-AUD-00006",
     "chapter": "Engagement Documentation",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#significant-matters-and-judgments",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-the-file-need-not-contain"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#significant-matters-and-judgments",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-the-file-need-not-contain"
     ]
   },
   {
@@ -252,10 +286,10 @@
     "question": "MCQ-AUD-01350",
     "chapter": "Engagement Documentation",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period",
-      "/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date",
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics"
     ]
   },
   {
@@ -269,11 +303,11 @@
     "simulation": "TBS-AUD-00005",
     "chapter": "Communications with Audit Committees",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#what-the-auditor-communicates",
-      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#planned-scope-and-timing",
-      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit",
-      "/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing",
-      "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing"
+      "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#what-the-auditor-communicates",
+      "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#planned-scope-and-timing",
+      "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit",
+      "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing"
     ]
   },
   {
@@ -287,12 +321,12 @@
     "simulation": "TBS-AUD-00051",
     "chapter": "Quality Management",
     "sources": [
-      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-firms-system-of-quality-management",
-      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#eight-components",
-      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#engagement-quality-reviews",
-      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#which-engagements-need-one",
-      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#who-can-serve",
-      "/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-pcaobs-qc-1000"
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-firms-system-of-quality-management",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#eight-components",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#engagement-quality-reviews",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#which-engagements-need-one",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#who-can-serve",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-pcaobs-qc-1000"
     ]
   },
   {
@@ -306,9 +340,9 @@
     "simulation": "TBS-AUD-00007",
     "chapter": "Planning the Audit",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy",
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-plan",
-      "/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year"
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-plan",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year"
     ]
   },
   {
@@ -322,9 +356,9 @@
     "simulation": "TBS-AUD-00054",
     "chapter": "Understanding the Entity and Its Environment",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests",
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity",
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#external-factors"
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests",
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#income-and-cross-price-elasticity",
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#external-factors"
     ]
   },
   {
@@ -337,9 +371,9 @@
     "question": "MCQ-AUD-00203",
     "chapter": "Understanding the Entity and Its Environment",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-factors",
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement",
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#measures-used-to-assess-financial-performance"
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-factors",
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement",
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#measures-used-to-assess-financial-performance"
     ]
   },
   {
@@ -353,7 +387,7 @@
     "simulation": "TBS-AUD-00073",
     "chapter": "Understanding the Entity and Its Environment",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act"
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act"
     ]
   },
   {
@@ -367,9 +401,9 @@
     "simulation": "TBS-AUD-00015",
     "chapter": "Materiality",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/materiality#what-materiality-means",
-      "/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole",
-      "/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks"
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#what-materiality-means",
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole",
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks"
     ]
   },
   {
@@ -383,9 +417,9 @@
     "simulation": "TBS-AUD-00016",
     "chapter": "Materiality",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/materiality#performance-materiality",
-      "/aud/audit-planning-and-risk-assessment/materiality#tolerable-misstatement",
-      "/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit"
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#performance-materiality",
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#tolerable-misstatement",
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit"
     ]
   },
   {
@@ -398,9 +432,9 @@
     "question": "MCQ-AUD-00239",
     "chapter": "Risk Assessment Procedures",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model",
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#control-risk",
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response"
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#control-risk",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response"
     ]
   },
   {
@@ -413,9 +447,9 @@
     "question": "MCQ-AUD-00247",
     "chapter": "Risk Assessment Procedures",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors",
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks",
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement"
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement"
     ]
   },
   {
@@ -429,9 +463,9 @@
     "simulation": "TBS-AUD-00018",
     "chapter": "Risk Assessment Procedures",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response",
-      "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level",
-      "/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent"
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level",
+      "/textbook/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent"
     ]
   },
   {
@@ -445,10 +479,10 @@
     "simulation": "TBS-AUD-00017",
     "chapter": "Fraud Risk",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/fraud-risk#two-types-of-fraud",
-      "/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle",
-      "/aud/audit-planning-and-risk-assessment/fraud-risk#the-auditors-required-steps",
-      "/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks"
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#two-types-of-fraud",
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle",
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#the-auditors-required-steps",
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks"
     ]
   },
   {
@@ -462,10 +496,10 @@
     "simulation": "TBS-AUD-00074",
     "chapter": "Limitations of Controls and Management Override",
     "sources": [
-      "/aud/internal-control/limitations-of-controls-and-management-override#how-management-override-happens",
-      "/aud/internal-control/limitations-of-controls-and-management-override#required-audit-procedures",
-      "/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments",
-      "/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias"
+      "/textbook/aud/internal-control/limitations-of-controls-and-management-override#how-management-override-happens",
+      "/textbook/aud/internal-control/limitations-of-controls-and-management-override#required-audit-procedures",
+      "/textbook/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments",
+      "/textbook/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias"
     ]
   },
   {
@@ -479,10 +513,10 @@
     "simulation": "TBS-AUD-00055",
     "chapter": "Compliance with Laws and Regulations",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations",
-      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected",
-      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#outside-the-entity",
-      "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits"
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations",
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected",
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#outside-the-entity",
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits"
     ]
   },
   {
@@ -496,10 +530,10 @@
     "simulation": "TBS-AUD-00008",
     "chapter": "COSO Framework",
     "sources": [
-      "/aud/internal-control/coso-framework#how-the-framework-is-built",
-      "/aud/internal-control/coso-framework#control-environment",
-      "/aud/internal-control/coso-framework#monitoring-activities",
-      "/aud/internal-control/coso-framework#control-activities"
+      "/textbook/aud/internal-control/coso-framework#how-the-framework-is-built",
+      "/textbook/aud/internal-control/coso-framework#control-environment",
+      "/textbook/aud/internal-control/coso-framework#monitoring-activities",
+      "/textbook/aud/internal-control/coso-framework#control-activities"
     ]
   },
   {
@@ -512,8 +546,8 @@
     "question": "MCQ-AUD-01408",
     "chapter": "COSO Framework",
     "sources": [
-      "/aud/internal-control/coso-framework#segregation-of-duties",
-      "/aud/internal-control/coso-framework#preventive-and-detective-controls"
+      "/textbook/aud/internal-control/coso-framework#segregation-of-duties",
+      "/textbook/aud/internal-control/coso-framework#preventive-and-detective-controls"
     ]
   },
   {
@@ -527,10 +561,10 @@
     "simulation": "TBS-AUD-00009",
     "chapter": "Information Technology Controls",
     "sources": [
-      "/aud/internal-control/information-technology-controls#general-it-controls",
-      "/aud/internal-control/information-technology-controls#managing-access",
-      "/aud/internal-control/information-technology-controls#managing-program-and-other-changes",
-      "/aud/internal-control/information-technology-controls#managing-it-operations"
+      "/textbook/aud/internal-control/information-technology-controls#general-it-controls",
+      "/textbook/aud/internal-control/information-technology-controls#managing-access",
+      "/textbook/aud/internal-control/information-technology-controls#managing-program-and-other-changes",
+      "/textbook/aud/internal-control/information-technology-controls#managing-it-operations"
     ]
   },
   {
@@ -543,9 +577,9 @@
     "question": "MCQ-AUD-00472",
     "chapter": "Information Technology Controls",
     "sources": [
-      "/aud/internal-control/information-technology-controls#application-controls",
-      "/aud/internal-control/information-technology-controls#automated-and-manual-controls",
-      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#hash-totals"
+      "/textbook/aud/internal-control/information-technology-controls#application-controls",
+      "/textbook/aud/internal-control/information-technology-controls#automated-and-manual-controls",
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#hash-totals"
     ]
   },
   {
@@ -559,10 +593,10 @@
     "simulation": "TBS-AUD-00011",
     "chapter": "Business Processes and Walkthroughs",
     "sources": [
-      "/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process",
-      "/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes",
-      "/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong",
-      "/aud/internal-control/controls-in-business-processes#the-clients-process-narrative"
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong",
+      "/textbook/aud/internal-control/controls-in-business-processes#the-clients-process-narrative"
     ]
   },
   {
@@ -575,10 +609,10 @@
     "question": "MCQ-AUD-00376",
     "chapter": "Controls in Business Processes",
     "sources": [
-      "/aud/internal-control/controls-in-business-processes#case-bear-co-order-to-cash",
-      "/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213",
-      "/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
-      "/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions"
+      "/textbook/aud/internal-control/controls-in-business-processes#case-bear-co-order-to-cash",
+      "/textbook/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions"
     ]
   },
   {
@@ -591,10 +625,10 @@
     "question": "MCQ-AUD-00404",
     "chapter": "Controls in Business Processes",
     "sources": [
-      "/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness",
-      "/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed",
-      "/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation",
-      "/aud/internal-control/controls-in-business-processes#risk-and-control-matrix"
+      "/textbook/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness",
+      "/textbook/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed",
+      "/textbook/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation",
+      "/textbook/aud/internal-control/controls-in-business-processes#risk-and-control-matrix"
     ]
   },
   {
@@ -608,8 +642,8 @@
     "simulation": "TBS-AUD-00012",
     "chapter": "Auditing Payables and Expenses",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle",
-      "/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle",
+      "/textbook/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test"
     ]
   },
   {
@@ -622,8 +656,8 @@
     "simulation": "TBS-AUD-00075",
     "chapter": "Business Processes and Walkthroughs",
     "sources": [
-      "/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
-      "/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong"
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong"
     ]
   },
   {
@@ -637,10 +671,10 @@
     "simulation": "TBS-AUD-00014",
     "chapter": "SOC Reports",
     "sources": [
-      "/aud/internal-control/soc-reports#type-1-and-type-2-reports",
-      "/aud/internal-control/soc-reports#using-a-soc-1-report",
-      "/aud/internal-control/soc-reports#gap-periods-and-bridge-letters",
-      "/aud/internal-control/soc-reports#complementary-user-entity-controls"
+      "/textbook/aud/internal-control/soc-reports#type-1-and-type-2-reports",
+      "/textbook/aud/internal-control/soc-reports#using-a-soc-1-report",
+      "/textbook/aud/internal-control/soc-reports#gap-periods-and-bridge-letters",
+      "/textbook/aud/internal-control/soc-reports#complementary-user-entity-controls"
     ]
   },
   {
@@ -654,9 +688,9 @@
     "simulation": "TBS-AUD-00023",
     "chapter": "Audit Evidence",
     "sources": [
-      "/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-and-appropriateness",
-      "/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability",
-      "/aud/audit-evidence-and-procedures/audit-evidence#evidence-about-one-assertion-cannot-replace-another"
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-and-appropriateness",
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability",
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#evidence-about-one-assertion-cannot-replace-another"
     ]
   },
   {
@@ -669,8 +703,8 @@
     "question": "MCQ-AUD-01487",
     "chapter": "Audit Evidence",
     "sources": [
-      "/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing",
-      "/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details"
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#direction-of-testing-vouching-and-tracing",
+      "/textbook/aud/audit-evidence-and-procedures/substantive-procedures#tests-of-details"
     ]
   },
   {
@@ -683,8 +717,8 @@
     "question": "MCQ-AUD-00456",
     "chapter": "Audit Evidence",
     "sources": [
-      "/aud/audit-evidence-and-procedures/audit-evidence#inquiry-and-interviews",
-      "/aud/audit-evidence-and-procedures/audit-evidence#evaluating-evidence-with-skepticism"
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#inquiry-and-interviews",
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#evaluating-evidence-with-skepticism"
     ]
   },
   {
@@ -698,10 +732,10 @@
     "simulation": "TBS-AUD-00056",
     "chapter": "Reliability of Data and Information",
     "sources": [
-      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data",
-      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#procedures-to-validate-reliability",
-      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria",
-      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule"
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data",
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#procedures-to-validate-reliability",
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria",
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule"
     ]
   },
   {
@@ -715,10 +749,10 @@
     "simulation": "TBS-AUD-00066",
     "chapter": "Audit Data Analytics",
     "sources": [
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data",
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data",
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases",
-      "/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciling-to-control-totals"
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data",
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data",
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases",
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciling-to-control-totals"
     ]
   },
   {
@@ -731,10 +765,10 @@
     "question": "MCQ-AUD-00552",
     "chapter": "Audit Data Analytics",
     "sources": [
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics",
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations",
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions",
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#putting-it-together-auditing-revenue-at-grizzly-inc"
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics",
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations",
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions",
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#putting-it-together-auditing-revenue-at-grizzly-inc"
     ]
   },
   {
@@ -747,7 +781,7 @@
     "simulation": "TBS-AUD-00022",
     "chapter": "Audit Data Analytics",
     "sources": [
-      "/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics"
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics"
     ]
   },
   {
@@ -761,10 +795,10 @@
     "simulation": "TBS-AUD-00026",
     "chapter": "Tests of Controls",
     "sources": [
-      "/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required",
-      "/aud/audit-evidence-and-procedures/tests-of-controls#procedures-used-to-test-controls",
-      "/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date",
-      "/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits"
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required",
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#procedures-used-to-test-controls",
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date",
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits"
     ]
   },
   {
@@ -778,9 +812,9 @@
     "simulation": "TBS-AUD-00027",
     "chapter": "Analytical Procedures",
     "sources": [
-      "/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability",
-      "/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences",
-      "/aud/audit-evidence-and-procedures/analytical-procedures#worked-example"
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability",
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences",
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#worked-example"
     ]
   },
   {
@@ -794,9 +828,9 @@
     "simulation": "TBS-AUD-00010",
     "chapter": "Analytical Procedures",
     "sources": [
-      "/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements",
-      "/aud/audit-evidence-and-procedures/analytical-procedures#analytical-procedures-in-risk-assessment",
-      "/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit"
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements",
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#analytical-procedures-in-risk-assessment",
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit"
     ]
   },
   {
@@ -810,9 +844,9 @@
     "simulation": "TBS-AUD-00067",
     "chapter": "External Confirmations",
     "sources": [
-      "/aud/audit-evidence-and-procedures/external-confirmations#forms-of-confirmation-requests",
-      "/aud/audit-evidence-and-procedures/external-confirmations#maintaining-control-over-the-process",
-      "/aud/audit-evidence-and-procedures/external-confirmations#when-confirmations-are-required"
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#forms-of-confirmation-requests",
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#maintaining-control-over-the-process",
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#when-confirmations-are-required"
     ]
   },
   {
@@ -826,10 +860,10 @@
     "simulation": "TBS-AUD-00028",
     "chapter": "External Confirmations",
     "sources": [
-      "/aud/audit-evidence-and-procedures/external-confirmations#exceptions",
-      "/aud/audit-evidence-and-procedures/external-confirmations#nonresponses",
-      "/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable",
-      "/aud/audit-evidence-and-procedures/external-confirmations#requests-returned-undelivered"
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#exceptions",
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#nonresponses",
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable",
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#requests-returned-undelivered"
     ]
   },
   {
@@ -843,10 +877,10 @@
     "simulation": "TBS-AUD-00019",
     "chapter": "Using the Work of Others",
     "sources": [
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function",
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#how-much-to-use",
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance",
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists"
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-the-function",
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#how-much-to-use",
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance",
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists"
     ]
   },
   {
@@ -860,10 +894,10 @@
     "simulation": "TBS-AUD-00065",
     "chapter": "Using the Work of Others",
     "sources": [
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#group-audits",
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149",
-      "/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor",
-      "/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149"
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#group-audits",
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149",
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor",
+      "/textbook/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149"
     ]
   },
   {
@@ -877,9 +911,9 @@
     "simulation": "TBS-AUD-00077",
     "chapter": "Audit Sampling Concepts",
     "sources": [
-      "/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks",
-      "/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk",
-      "/aud/audit-sampling/audit-sampling-concepts#matching-the-method-to-the-procedure"
+      "/textbook/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks",
+      "/textbook/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk",
+      "/textbook/aud/audit-sampling/audit-sampling-concepts#matching-the-method-to-the-procedure"
     ]
   },
   {
@@ -892,9 +926,9 @@
     "question": "MCQ-AUD-00626",
     "chapter": "Sampling for Tests of Controls",
     "sources": [
-      "/aud/audit-sampling/sampling-for-tests-of-controls#determining-the-sample-size",
-      "/aud/audit-sampling/sampling-for-tests-of-controls#tolerable-deviation-rate",
-      "/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size"
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#determining-the-sample-size",
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#tolerable-deviation-rate",
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size"
     ]
   },
   {
@@ -908,10 +942,10 @@
     "simulation": "TBS-AUD-00024",
     "chapter": "Sampling for Tests of Controls",
     "sources": [
-      "/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results",
-      "/aud/audit-sampling/sampling-for-tests-of-controls#worked-example-honey-entertainment",
-      "/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails",
-      "/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample"
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results",
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#worked-example-honey-entertainment",
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails",
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample"
     ]
   },
   {
@@ -925,10 +959,10 @@
     "simulation": "TBS-AUD-00025",
     "chapter": "Sampling for Substantive Tests",
     "sources": [
-      "/aud/audit-sampling/sampling-for-substantive-tests#probability-proportional-to-size-pps-sampling",
-      "/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval",
-      "/aud/audit-sampling/sampling-for-substantive-tests#selecting-the-sample",
-      "/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample"
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#probability-proportional-to-size-pps-sampling",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#selecting-the-sample",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample"
     ]
   },
   {
@@ -942,10 +976,10 @@
     "simulation": "TBS-AUD-00038",
     "chapter": "Sampling for Substantive Tests",
     "sources": [
-      "/aud/audit-sampling/sampling-for-substantive-tests#mean-per-unit-estimation",
-      "/aud/audit-sampling/sampling-for-substantive-tests#ratio-estimation",
-      "/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation",
-      "/aud/audit-sampling/sampling-for-substantive-tests#stratification"
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#mean-per-unit-estimation",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#ratio-estimation",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#stratification"
     ]
   },
   {
@@ -958,9 +992,9 @@
     "question": "MCQ-AUD-00664",
     "chapter": "Auditing Cash and Investments",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#cash-fraud-schemes",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#lapping",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#cash-fraud-schemes",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#lapping",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting"
     ]
   },
   {
@@ -973,8 +1007,8 @@
     "simulation": "TBS-AUD-00078",
     "chapter": "Auditing Cash and Investments",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting"
     ]
   },
   {
@@ -988,10 +1022,10 @@
     "simulation": "TBS-AUD-00057",
     "chapter": "Auditing Cash and Investments",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#investments-in-securities",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#example-grizzly-industries-portfolio"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#investments-in-securities",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#pricing-services-and-broker-quotes",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#example-grizzly-industries-portfolio"
     ]
   },
   {
@@ -1005,10 +1039,10 @@
     "simulation": "TBS-AUD-00076",
     "chapter": "Fraud Risk",
     "sources": [
-      "/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk",
-      "/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements"
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk",
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements"
     ]
   },
   {
@@ -1022,8 +1056,8 @@
     "simulation": "TBS-AUD-00058",
     "chapter": "Auditing Inventory and Cost of Sales",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward"
     ]
   },
   {
@@ -1036,9 +1070,9 @@
     "question": "MCQ-AUD-00702",
     "chapter": "Auditing Inventory and Cost of Sales",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#valuation"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#valuation"
     ]
   },
   {
@@ -1052,10 +1086,10 @@
     "simulation": "TBS-AUD-00029",
     "chapter": "Auditing Property, Plant, and Equipment",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#starting-with-the-rollforward",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#vouching-additions",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#starting-with-the-rollforward",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#vouching-additions",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items"
     ]
   },
   {
@@ -1069,9 +1103,9 @@
     "simulation": "TBS-AUD-00021",
     "chapter": "Auditing Payables and Expenses",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#vendor-statements",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#vendor-statements",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable"
     ]
   },
   {
@@ -1085,10 +1119,10 @@
     "simulation": "TBS-AUD-00030",
     "chapter": "Auditing Debt and Equity",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#debt",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#confirmation-and-documents",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#analytical-procedures-on-interest-expense"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#debt",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#confirmation-and-documents",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#analytical-procedures-on-interest-expense"
     ]
   },
   {
@@ -1102,9 +1136,9 @@
     "simulation": "TBS-AUD-00064",
     "chapter": "Auditing Accounting Estimates",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#example-bear-cos-warranty-reserve"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#example-bear-cos-warranty-reserve"
     ]
   },
   {
@@ -1118,9 +1152,9 @@
     "simulation": "TBS-AUD-00037",
     "chapter": "Auditing Accounting Estimates",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias"
     ]
   },
   {
@@ -1134,10 +1168,10 @@
     "simulation": "TBS-AUD-00035",
     "chapter": "Litigation, Claims, and Assessments",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation",
-      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry",
-      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response",
-      "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation"
     ]
   },
   {
@@ -1151,9 +1185,9 @@
     "simulation": "TBS-AUD-00063",
     "chapter": "Auditing Related Parties",
     "sources": [
-      "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions",
-      "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions"
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions"
     ]
   },
   {
@@ -1167,9 +1201,9 @@
     "simulation": "TBS-AUD-00031",
     "chapter": "Subsequent Events",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events",
-      "/aud/completing-the-audit-and-reporting/subsequent-events#procedures-to-identify-subsequent-events",
-      "/aud/completing-the-audit-and-reporting/subsequent-events#prices-and-rates-that-change-after-year-end"
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#procedures-to-identify-subsequent-events",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#prices-and-rates-that-change-after-year-end"
     ]
   },
   {
@@ -1183,11 +1217,11 @@
     "simulation": "TBS-AUD-00079",
     "chapter": "Subsequent Events",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search",
-      "/aud/completing-the-audit-and-reporting/subsequent-events#before-the-report-is-released",
-      "/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released",
-      "/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date",
-      "/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating"
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#before-the-report-is-released",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating"
     ]
   },
   {
@@ -1201,10 +1235,10 @@
     "simulation": "TBS-AUD-00032",
     "chapter": "Going Concern",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/going-concern#conditions-and-events-that-may-raise-substantial-doubt",
-      "/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period",
-      "/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans",
-      "/aud/completing-the-audit-and-reporting/going-concern#reporting"
+      "/textbook/aud/completing-the-audit-and-reporting/going-concern#conditions-and-events-that-may-raise-substantial-doubt",
+      "/textbook/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period",
+      "/textbook/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans",
+      "/textbook/aud/completing-the-audit-and-reporting/going-concern#reporting"
     ]
   },
   {
@@ -1218,10 +1252,10 @@
     "simulation": "TBS-AUD-00033",
     "chapter": "Written Representations",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request",
-      "/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered",
-      "/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations",
-      "/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter"
+      "/textbook/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request",
+      "/textbook/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered",
+      "/textbook/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations",
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter"
     ]
   },
   {
@@ -1235,10 +1269,10 @@
     "simulation": "TBS-AUD-00069",
     "chapter": "Misstatements and Internal Control Deficiencies",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements",
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements",
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#example-summary-of-uncorrected-misstatements",
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors"
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#example-summary-of-uncorrected-misstatements",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors"
     ]
   },
   {
@@ -1251,8 +1285,8 @@
     "simulation": "TBS-AUD-00034",
     "chapter": "Misstatements and Internal Control Deficiencies",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements",
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors"
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors"
     ]
   },
   {
@@ -1266,10 +1300,10 @@
     "simulation": "TBS-AUD-00013",
     "chapter": "Misstatements and Internal Control Deficiencies",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity",
-      "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-deficiencies-in-combination",
-      "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies",
-      "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#indicators-of-a-material-weakness"
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-deficiencies-in-combination",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#indicators-of-a-material-weakness"
     ]
   },
   {
@@ -1282,10 +1316,10 @@
     "question": "MCQ-AUD-00925",
     "chapter": "Audit Reports: Unmodified and Modified Opinions",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-nonissuer-report",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report",
-      "/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion"
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-nonissuer-report",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report",
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion"
     ]
   },
   {
@@ -1299,9 +1333,9 @@
     "simulation": "TBS-AUD-00042",
     "chapter": "Audit Reports: Unmodified and Modified Opinions",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#cam-wording-and-documentation"
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#cam-wording-and-documentation"
     ]
   },
   {
@@ -1315,10 +1349,10 @@
     "simulation": "TBS-AUD-00039",
     "chapter": "Audit Reports: Unmodified and Modified Opinions",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-auditor-cannot-obtain-enough-evidence",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-auditor-cannot-obtain-enough-evidence",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
     ]
   },
   {
@@ -1331,8 +1365,8 @@
     "simulation": "TBS-AUD-00043",
     "chapter": "Audit Reports: Unmodified and Modified Opinions",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section",
-      "/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
     ]
   },
   {
@@ -1346,9 +1380,9 @@
     "simulation": "TBS-AUD-00040",
     "chapter": "Emphasis of Matter and Other Matter Paragraphs",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers",
-      "/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#other-matter-paragraphs-nonissuers",
-      "/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#telling-them-apart"
+      "/textbook/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers",
+      "/textbook/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#other-matter-paragraphs-nonissuers",
+      "/textbook/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#telling-them-apart"
     ]
   },
   {
@@ -1362,11 +1396,11 @@
     "simulation": "TBS-AUD-00080",
     "chapter": "Reporting on Internal Control",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach",
-      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control",
-      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#managements-report-on-icfr",
-      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate",
-      "/aud/completing-the-audit-and-reporting/reporting-on-internal-control#combined-or-separate-reports"
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach",
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control",
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#managements-report-on-icfr",
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate",
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#combined-or-separate-reports"
     ]
   },
   {
@@ -1380,11 +1414,11 @@
     "simulation": "TBS-AUD-00047",
     "chapter": "Comparative Statements and Consistency",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#what-affects-consistency",
-      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle",
-      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter",
-      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods",
-      "/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period"
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#what-affects-consistency",
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle",
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter",
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods",
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period"
     ]
   },
   {
@@ -1398,11 +1432,11 @@
     "simulation": "TBS-AUD-00046",
     "chapter": "Other Information in Audited Documents",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#the-auditors-responsibilities",
-      "/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report",
-      "/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem",
-      "/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories",
-      "/aud/completing-the-audit-and-reporting/supplementary-information#sorting-a-governments-annual-comprehensive-financial-report"
+      "/textbook/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#the-auditors-responsibilities",
+      "/textbook/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report",
+      "/textbook/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem",
+      "/textbook/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories",
+      "/textbook/aud/completing-the-audit-and-reporting/supplementary-information#sorting-a-governments-annual-comprehensive-financial-report"
     ]
   },
   {
@@ -1415,10 +1449,10 @@
     "question": "MCQ-AUD-01094",
     "chapter": "Review of Interim Financial Information",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#what-a-review-is",
-      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures",
-      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report",
-      "/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#modifications-to-the-report"
+      "/textbook/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#what-a-review-is",
+      "/textbook/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures",
+      "/textbook/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report",
+      "/textbook/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#modifications-to-the-report"
     ]
   },
   {
@@ -1432,9 +1466,9 @@
     "simulation": "TBS-AUD-00048",
     "chapter": "Special-Purpose Frameworks",
     "sources": [
-      "/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks",
-      "/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes",
-      "/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use"
+      "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks",
+      "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes",
+      "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use"
     ]
   },
   {
@@ -1448,12 +1482,12 @@
     "simulation": "TBS-AUD-00045",
     "chapter": "Accounting and Review Services",
     "sources": [
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#compilation-engagements-ar-c-80",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#independence-in-a-compilation"
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#compilation-engagements-ar-c-80",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#independence-in-a-compilation"
     ]
   },
   {
@@ -1467,11 +1501,11 @@
     "simulation": "TBS-AUD-00044",
     "chapter": "Accounting and Review Services",
     "sources": [
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#review-engagements-ar-c-90",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#review-procedures",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report",
-      "/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-statements-are-materially-misstated",
-      "/aud/attestation-and-review-engagements/sample-accountant-reports#review-report"
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#review-engagements-ar-c-90",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#review-procedures",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-statements-are-materially-misstated",
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#review-report"
     ]
   },
   {
@@ -1485,11 +1519,11 @@
     "simulation": "TBS-AUD-00049",
     "chapter": "Attestation Engagements",
     "sources": [
-      "/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions",
-      "/aud/attestation-and-review-engagements/attestation-engagements#examination-engagements",
-      "/aud/attestation-and-review-engagements/attestation-engagements#review-engagements",
-      "/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements",
-      "/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report"
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions",
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#examination-engagements",
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#review-engagements",
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements",
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report"
     ]
   },
   {
@@ -1503,9 +1537,9 @@
     "simulation": "TBS-AUD-00060",
     "chapter": "Attestation Engagements",
     "sources": [
-      "/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements",
-      "/aud/attestation-and-review-engagements/attestation-engagements#findings-and-materiality-limits",
-      "/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report"
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements",
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#findings-and-materiality-limits",
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report"
     ]
   },
   {
@@ -1518,9 +1552,9 @@
     "question": "MCQ-AUD-01238",
     "chapter": "Reporting on Compliance",
     "sources": [
-      "/aud/attestation-and-review-engagements/reporting-on-compliance#three-settings-for-compliance-reporting",
-      "/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806",
-      "/aud/attestation-and-review-engagements/reporting-on-compliance#examination-of-compliance"
+      "/textbook/aud/attestation-and-review-engagements/reporting-on-compliance#three-settings-for-compliance-reporting",
+      "/textbook/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806",
+      "/textbook/aud/attestation-and-review-engagements/reporting-on-compliance#examination-of-compliance"
     ]
   },
   {
@@ -1533,10 +1567,10 @@
     "question": "MCQ-AUD-01197",
     "chapter": "Governmental Auditing",
     "sources": [
-      "/aud/attestation-and-review-engagements/governmental-auditing#what-gagas-is-and-when-it-applies",
-      "/aud/attestation-and-review-engagements/governmental-auditing#types-of-gagas-engagements",
-      "/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit",
-      "/aud/attestation-and-review-engagements/governmental-auditing#views-of-responsible-officials"
+      "/textbook/aud/attestation-and-review-engagements/governmental-auditing#what-gagas-is-and-when-it-applies",
+      "/textbook/aud/attestation-and-review-engagements/governmental-auditing#types-of-gagas-engagements",
+      "/textbook/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit",
+      "/textbook/aud/attestation-and-review-engagements/governmental-auditing#views-of-responsible-officials"
     ]
   },
   {
@@ -1550,10 +1584,10 @@
     "simulation": "TBS-AUD-00036",
     "chapter": "Uniform Guidance for Single Audits",
     "sources": [
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#when-is-a-single-audit-required",
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-1-classify-programs-as-type-a-or-type-b",
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-4-determine-the-major-programs-and-check-coverage",
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#worked-example"
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#when-is-a-single-audit-required",
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-1-classify-programs-as-type-a-or-type-b",
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-4-determine-the-major-programs-and-check-coverage",
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#worked-example"
     ]
   },
   {
@@ -1567,9 +1601,9 @@
     "simulation": "TBS-AUD-00059",
     "chapter": "Uniform Guidance for Single Audits",
     "sources": [
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#compliance-requirements-and-the-compliance-supplement",
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports",
-      "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs"
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#compliance-requirements-and-the-compliance-supplement",
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports",
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs"
     ]
   }
 ]

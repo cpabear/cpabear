@@ -13,7 +13,9 @@ import styles from "./styles.module.css";
 // (/flashcards) and the practice pages (/practice/<section>). The reader ticks
 // a whole exam section, a part of the book, or any chapters, and a dock at the
 // foot of the window starts them. Quick start, under the title, starts the
-// section at once, with nothing to tick.
+// section at once, with nothing to tick. One of the two is the page's main
+// button at a time, filled and with a light around its edge: Quick start until
+// something is ticked, and the dock's from then on.
 
 export { styles as pickerStyles };
 
@@ -24,6 +26,7 @@ export function PageHead({
   title,
   lead,
   quickStart,
+  picking,
 }: {
   /** The set of bears the page shows, a folder in static/img. */
   bears: "practice" | "flashcards";
@@ -32,6 +35,9 @@ export function PageHead({
   lead?: ReactNode;
   /** What Quick start opens, and what that is, in a few words. */
   quickStart: { to: string; detail: string };
+  /** Something is ticked, so the dock's button is the one to press, and Quick
+   *  start steps back to a quiet gray. */
+  picking: boolean;
 }): React.JSX.Element {
   const detailId = useId();
   const bear = useBaseUrl(`/img/${bears}/bear-${section}.webp`);
@@ -43,11 +49,16 @@ export function PageHead({
         <div className={styles.quick}>
           <Link
             to={quickStart.to}
-            className={clsx(styles.button, styles.start, styles.quickButton)}
+            className={clsx(
+              styles.button,
+              picking ? styles.quiet : styles.start,
+              styles.quickButton,
+            )}
             aria-describedby={detailId}
           >
             <Zap size={16} aria-hidden />
             Quick start
+            {picking ? null : <Light />}
           </Link>
           <span id={detailId} className={styles.quickDetail}>
             {withCodes(quickStart.detail)}
@@ -272,14 +283,21 @@ export function StartButton({
   ) : (
     <Link to={to} className={className}>
       {label}
-      <BorderBeam
-        className={styles.beam}
-        size={64}
-        duration={5}
-        borderWidth={2}
-        colorFrom="transparent"
-        colorTo="var(--cpab-highlight)"
-      />
+      <Light />
     </Link>
+  );
+}
+
+/** The light that moves around the edge of the page's main button. */
+function Light() {
+  return (
+    <BorderBeam
+      className={styles.beam}
+      size={64}
+      duration={5}
+      borderWidth={2}
+      colorFrom="transparent"
+      colorTo="var(--cpab-highlight)"
+    />
   );
 }

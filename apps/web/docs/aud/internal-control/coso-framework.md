@@ -44,7 +44,7 @@ COSO groups an entity's objectives into three categories: operations (effective 
 
 ### Why Assurance Is Only Reasonable {/* #why-assurance-is-only-reasonable */}
 
-No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/aud/internal-control/limitations-of-controls-and-management-override).
+No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/textbook/aud/internal-control/limitations-of-controls-and-management-override).
 
 ### Who Is Responsible for Internal Control {/* #who-is-responsible-for-internal-control */}
 
@@ -177,6 +177,8 @@ The **control environment** is the set of standards, processes, and structures t
 | 5 | The organization holds individuals **accountable** for their internal control responsibilities |
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
+
+<Logos of="new-york-community-bank" />
 
 New York Community Bancorp, a large regional bank, shows what a weak foundation does to the rest. In its [Form 10-K for 2023](https://s203.q4cdn.com/110803960/files/doc_financials/2023/q4/12-31-2023-10-K.pdf), it reported material weaknesses in four of the five components. The bank said that its board "did not exercise sufficient oversight responsibilities," and that this led to weak risk assessment and monitoring. The review of its loans, a control activity, was the last link in the chain. The bank said that its financial statements were still fairly presented. Its auditor gave them a clean opinion, with an adverse opinion on the controls. The bank is now called Flagstar.
 
@@ -383,7 +385,7 @@ Control activities can be **preventive** (stopping an error before it is recorde
 | **Supervisory controls** | A supervisor reviews a sample of reconciliations prepared by staff |
 | **Segregation of duties** | The person who records cash receipts does not also handle deposits |
 
-**Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
+**Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/textbook/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
 <MultipleChoice id="MCQ-AUD-00302">
 
@@ -616,7 +618,7 @@ Understanding a control is different from testing whether it worked all year:
 
 **Example:** Bear Co.'s auditor walks through the revenue cycle, inspects the credit policy, and observes the order entry process. The walkthrough shows that credit memos are issued without anyone's approval. Rather than rely on controls that do not exist, the auditor treats credit memos as a higher-risk area and performs extensive substantive testing of credit memos issued near year-end.
 
-For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+For issuers subject to SOX Section 404(b) (accelerated and large accelerated filers), the auditor goes further and tests the operating effectiveness of controls over all relevant assertions in order to give an opinion on internal control over financial reporting. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 
 <MultipleChoice id="MCQ-AUD-00309">
 

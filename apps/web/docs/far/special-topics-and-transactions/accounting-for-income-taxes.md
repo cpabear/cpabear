@@ -256,6 +256,8 @@ chart h=520 x=0..5 y=0..100000:50000 $ xt="1 Year 1, 3 Year 3, 5 Year 5"
 text At the end of Year 2, the gap is __$20,000__
 ```
 
+<Logos of="union-pacific" />
+
 New equipment keeps opening new gaps, so at a company that owns a great deal of it, the liability can stay large for years. Union Pacific, the railroad, reported about \$14.1 billion of deferred tax liabilities at the end of 2025, and about \$13.3 billion of that was from its property ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/R76.htm)). That is not a bill the company has received. It is tax on income that its books have already counted and its later returns will.
 
 <MultipleChoice id="MCQ-FAR-00575">
@@ -465,6 +467,8 @@ Dr. Income tax expense[x]      20,000
 
 The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reassessed every period. If the evidence later improves, the allowance is reduced, and the reduction lowers income tax expense.
 
+<Logos of="uber" />
+
 Uber shows how much that reduction can matter. After years of losses, it kept a valuation allowance against nearly all of its U.S. deferred tax assets. In 2024, after steady profits in the United States, it released \$6.4 billion of the allowance. Uber's income before income taxes that year was about \$4.1 billion, and its income tax was a benefit of about \$5.8 billion. It reported net income of about \$9.9 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/R19.htm)). The release itself brought in no cash.
 
 <MultipleChoice id="MCQ-FAR-00579">
@@ -524,6 +528,8 @@ $$
 Dr. Deferred tax liability[l]  28,000
     Cr. Income tax expense[x]          28,000
 ```
+
+<Logos of="berkshire-hathaway, citigroup" />
 
 The federal rate really did fall from 35% to 21%, in a law enacted on December 22, 2017. The new rate started in 2018, but companies with calendar years recorded its effect in 2017, and the direction depended on what they had. Berkshire Hathaway had large deferred tax liabilities, and the lower rate gave it a tax benefit of about \$29.6 billion ([Form 10-K for 2017](https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/R24.htm)). Citigroup had large deferred tax assets, and remeasuring them under the new law cost it \$12.4 billion. That was the largest part of a \$22.6 billion charge. On top of the year's other taxes, the charge turned income of \$22.8 billion before taxes into a net loss of \$6.8 billion ([annual report for 2017](https://www.citigroup.com/rcs/citigpa/storage/public/ar17_en.pdf)).
 
@@ -704,6 +710,8 @@ Dr. Income tax expense[x]       6,000
 ```
 
 If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Both steps use the information available at the balance sheet date. A settlement with the tax authority or other new information that arrives after year-end, even before the statements are issued, is recorded in the period it occurs, not in the year-end statements (see [Subsequent Events](./subsequent-events.md)). Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
+
+<Logos of="microsoft" />
 
 Positions like this can stay open for years. In September 2023, the IRS told Microsoft that it wants another \$28.9 billion, plus penalties and interest, for the tax years 2004 to 2013. Microsoft disagrees and is contesting it, and as of June 30, 2026, nothing was decided. On that date, Microsoft had about \$25.8 billion of unrecognized tax benefits for all of its uncertain positions together ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R21.htm)). The filing does not say how much of that belongs to this dispute.
 

@@ -310,6 +310,8 @@ For employment taxes, the IRS asks whether the business has the **right to contr
 
 No single factor decides the question, and a contract that calls the worker an "independent contractor" does not control if the facts show otherwise. A business or worker can ask the IRS for a determination on **Form SS-8**.
 
+<Logos of="fedex" />
+
 FedEx Ground's drivers in California had signed agreements that called them independent contractors, and on paper nobody at FedEx could set their hours or their route. But FedEx told them which packages to deliver and when, required a uniform and neat, trimmed hair, and planned loads that filled 9.5 to 11 hours a day. In [*Alexander v. FedEx Ground*](https://static.case.law/f3d/765/html/0981-01.html) (2014), a federal appeals court held that the drivers, about 2,300 of them, were employees. The court applied California's test, not the IRS's, but both turn on who has the right to control how the work is done.
 
 > **Example:** Kodiak Partners hires a bookkeeper who sets her own hours, uses her own computer and software, works for several other clients, and bills a flat fee each month. Kodiak tells her what reports it needs but not how to prepare them. The evidence points to an **independent contractor**. If Kodiak instead set her hours, gave her a desk and company software, and paid her an hourly wage with benefits, she would likely be an **employee**.
@@ -621,6 +623,8 @@ cards h=220
 - ![hospital] Public hospital
 ```
 
+<Logos of="goldman-sachs" />
+
 Business won from a government's investment fund counts too, and so does a bribe paid through somebody else. The government of Malaysia owned a fund called 1MDB. The SEC said that, beginning in 2012, former senior employees of Goldman Sachs used a go-between to bribe high-ranking officials in Malaysia and Abu Dhabi, and that the bank won business from the fund, including about \$6.5 billion of bond offerings. In [October 2020](https://www.sec.gov/news/press-release/2020-265), Goldman agreed to pay more than \$2.9 billion to settle with several governments and agencies.
 
 The definition has limits. An employee of a **privately owned** foreign company is not a foreign official, so a kickback to a private customer's purchasing agent falls outside the anti-bribery provisions. It may still violate other laws, and an issuer that records it falsely violates the accounting provisions described below.
@@ -645,6 +649,8 @@ The FCPA defines a foreign official as any officer or employee of a foreign gove
 ### Accounting Provisions {/* #accounting-provisions */}
 
 Companies with securities registered with the SEC (**issuers**) must keep **books and records** that accurately and fairly reflect their transactions in reasonable detail, and must maintain a system of **internal accounting controls** that provides reasonable assurance that transactions are authorized and properly recorded. These provisions apply to every issuer, whether or not it does business abroad. They do not apply to a privately held company, which is subject only to the anti-bribery provisions.
+
+<Logos of="siemens" />
 
 Siemens, a German company, was an issuer because its shares were listed in New York. In 2008, it [pleaded guilty](https://www.justice.gov/archive/opa/pr/2008/December/08-crm-1105.html) to violating the internal controls and the books and records provisions, not the anti-bribery provisions. It paid a \$448.5 million fine and gave up \$350 million of profits to the SEC. Its subsidiary in Argentina had made about \$31 million in corrupt payments to officials through "purported consultants" and other go-betweens, and its books called them consulting fees and legal fees.
 

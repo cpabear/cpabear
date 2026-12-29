@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01901",
+  "hash": "e64560daff69",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01901.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is classification. The payment is recorded, for the right total and on the right day, but $34,000 of it is in the wrong account.\n\n**Classification.** This is the answer. A loan payment does two things: it pays interest, an expense, and it pays down the loan, a liability. Bear charged both to interest expense. The expense is $34,000 too high, and the loan payable is $34,000 too high as well, because nobody reduced it.\n\n**Occurrence.** Occurrence would fail if no payment had been made, or if it had been somebody else's. The bank's statement agrees with it, so it happened, and Bear made it. The interest expense account does contain something that isn't interest, which makes this choice tempting, but the transaction behind it is real.\n\n**Rights and obligations.** Bear borrowed the money, so the loan is its own obligation. This assertion would fail if, for example, the loan belonged to Bear's owner personally. The loan's balance is wrong here, but not because of whose debt it is.\n\n**Completeness.** All $40,000 was recorded, so nothing was left out of the books. The loan account is missing a $34,000 reduction, which can look like an omission. But the payment is there in full, in another account, and that is what separates classification from completeness.\n\nA useful check is to ask what would fix the error. If moving an amount from one account to another does it, the problem is classification.",
+      "followups": [
+        "What entry would correct this error?",
+        "How does this error affect net income?",
+        "Which analytical procedure might reveal it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01901.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests classification: whether transactions are recorded in the proper accounts.\n\nIt is the assertion that is left when everything else checks out. The event happened, it pertains to the company, the total is right, and the date is right. The only thing wrong is the account. That makes it easy to miss, because the usual support, an invoice or a bank statement, agrees with the entry.\n\nClassification errors come in two kinds, and the difference matters:\n\n- **Within the same statement.** A gain recorded in sales leaves net income alone, but it changes sales, gross profit, and every ratio built on them.\n- **Between the income statement and the balance sheet.** A repair recorded as equipment, or loan principal recorded as interest, changes net income too.\n\nBear's error is the second kind. The $40,000 payment was $34,000 of principal and $6,000 of interest. Charging it all to interest makes the expense $34,000 too high, so income before taxes is $34,000 too low, and the loan payable is $34,000 too high.\n\nThe auditor looks for these errors by reading what is in an account rather than only checking that it is supported. Accounts such as repairs, legal fees, interest, and other income deserve a look, since mistakes tend to collect there. Comparing interest expense with the loan balance works as well: the expense would look far too high for the debt.\n\nSee [Classification](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#classification).",
+      "followups": [
+        "How is classification different from presentation?",
+        "What if a repair is recorded as equipment?",
+        "Where does classification fit in the PCAOB's list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01901.mcq-explain-choices": 1,
+    "MCQ-AUD-01901.mcq-concept": 1
+  }
+}

@@ -119,7 +119,7 @@ const STUDY_PAGES = new Set([
   "/flashcards/study",
 ]);
 const SECTION_PAGE = /^\/(?:practice|flashcards)\/(?:far|aud|reg|bar|isc|tcp)$/;
-const CHAPTER_OR_SET = /^(?:\/practice)?\/(?:far|aud|reg|bar|isc|tcp)(?:\/[a-z0-9-]+)*$/;
+const CHAPTER_OR_SET = /^\/(?:textbook|practice)\/(?:far|aud|reg|bar|isc|tcp)(?:\/[a-z0-9-]+)*$/;
 
 /** A path without a slash at its end. */
 export function pagePath(pathname: string): string {

@@ -23,7 +23,7 @@ const section = (
   id,
   code: id.toUpperCase(),
   name,
-  textbook: `/${id}`,
+  textbook: `/textbook/${id}`,
   practice: `/practice/${id}`,
   flashcards: `/flashcards/${id}`,
 });
@@ -36,6 +36,13 @@ export const EXAM_SECTIONS: ExamSection[] = [
   section("isc", "Information Systems and Controls"),
   section("tcp", "Tax Compliance and Planning"),
 ];
+
+/** The address of a chapter's practice set, from the chapter's own:
+ *  /practice/far/assets/inventory for /textbook/far/assets/inventory. */
+export const setUrl = (chapter: string): string => chapter.replace(/^\/textbook(?=\/)/, "/practice");
+
+/** The address of the chapter that a practice set practices. */
+export const chapterUrl = (set: string): string => set.replace(/^\/practice(?=\/)/, "/textbook");
 
 export const examSection = (id: string): ExamSection =>
   EXAM_SECTIONS.find((s) => s.id === id) ?? EXAM_SECTIONS[0];

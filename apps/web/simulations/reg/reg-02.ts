@@ -135,7 +135,7 @@ export const simulations: TbsQuestion[] = [
     title: "Agency: actual, apparent and implied authority, and ratification",
     blueprint: "II-A-1",
     skill: "Application",
-    reference: "/reg/business-law/agency",
+    reference: "/textbook/reg/business-law/agency",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -280,7 +280,7 @@ export const simulations: TbsQuestion[] = [
     title: "Agency: duties of principal and agent, undisclosed principals and torts",
     blueprint: "II-A-2",
     skill: "Application",
-    reference: "/reg/business-law/agency",
+    reference: "/textbook/reg/business-law/agency",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -450,7 +450,7 @@ export const simulations: TbsQuestion[] = [
     title: "Contract formation: offer, acceptance, consideration and capacity",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/reg/business-law/contracts",
+    reference: "/textbook/reg/business-law/contracts",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -659,7 +659,7 @@ export const simulations: TbsQuestion[] = [
     title: "Sales of goods: Statute of Frauds and UCC Article 2 formation rules",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/reg/business-law/sales-article-of-the-ucc",
+    reference: "/textbook/reg/business-law/sales-article-of-the-ucc",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -844,7 +844,7 @@ export const simulations: TbsQuestion[] = [
     title: "Contract performance and discharge: reviewing a memo on disputed contracts",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/reg/business-law/contracts",
+    reference: "/textbook/reg/business-law/contracts",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1041,7 +1041,7 @@ export const simulations: TbsQuestion[] = [
     title: "Breach of contract: computing damages, mitigation and specific performance",
     blueprint: "II-B-3",
     skill: "Application",
-    reference: "/reg/business-law/contracts",
+    reference: "/textbook/reg/business-law/contracts",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1189,7 +1189,7 @@ export const simulations: TbsQuestion[] = [
     title: "Suretyship: co-sureties, contribution and the surety's defenses",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/reg/business-law/debtor-creditor-relationships",
+    reference: "/textbook/reg/business-law/debtor-creditor-relationships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1319,7 +1319,7 @@ export const simulations: TbsQuestion[] = [
     title: "Secured transactions: classifying collateral, priority and disposition after default",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/reg/business-law/debtor-creditor-relationships",
+    reference: "/textbook/reg/business-law/debtor-creditor-relationships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1472,7 +1472,7 @@ export const simulations: TbsQuestion[] = [
     title: "Bankruptcy: avoidable transfers and distribution in a Chapter 7 liquidation",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/reg/business-law/debtor-creditor-relationships",
+    reference: "/textbook/reg/business-law/debtor-creditor-relationships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1662,7 +1662,7 @@ export const simulations: TbsQuestion[] = [
     title: "Business structures: choice of entity, owners' liability and authority, and winding up",
     blueprint: "II-E-2",
     skill: "Application",
-    reference: "/reg/business-law/business-structures",
+    reference: "/textbook/reg/business-law/business-structures",
     directions: SCROLL,
     exhibits: [
       exhibit(

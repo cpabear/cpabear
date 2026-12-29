@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01927",
+  "hash": "870938f8e65c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01927.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $485,000. Three findings take something off accounts payable, and one adds to it.\n\n**$415,000.** This takes off all four amounts: $500,000 - $25,000 - $35,000 - $15,000 - $10,000. But the goods received on December 28 were **never recorded**, so their $35,000 isn't in the balance and has to be added. Reading a list of errors, it is easy to assume that each one made the number too high.\n\n**$450,000.** This takes off the $25,000, the $15,000, and the $10,000 and skips the unrecorded goods. An omission has nothing in the ledger to correct, so it is easily forgotten. Polar owed for the goods from December 28.\n\n**$485,000.** This is the answer: $500,000 - $25,000 + $35,000 - $15,000 - $10,000.\n\n**$495,000.** This gets the first three right and leaves the owner's $10,000 vacation in the balance. The bill is real and unpaid, which makes it look like a payable. But the owner took the trip, so the debt is the owner's and fails rights and obligations.\n\nThe terms matter for the goods. Under FOB destination, Polar owns goods, and owes for them, when they arrive. December 28 is before year-end and January 3 is after it. If the terms had been FOB shipping point, the January goods might have been shipped in December, and Polar might have owed for them at year-end.",
+      "followups": [
+        "What if the January goods were shipped FOB shipping point?",
+        "How do these errors affect net income?",
+        "Which procedures would find each of these errors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01927.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how each assertion about a liability fails, and which way each failure moves the balance.\n\nReceivables get most of the attention, but the same claims are made about accounts payable:\n\n- **Existence.** Each recorded payable is a real debt at year-end. A bill recorded twice is one debt and one mistake, so $25,000 comes off. Goods that arrived on January 3 weren't owed for on December 31 under FOB destination, so $15,000 comes off.\n- **Completeness.** Every debt at year-end is recorded. The goods received on December 28 were left out, so $35,000 goes on.\n- **Rights and obligations.** Each debt is the company's own. The owner's vacation isn't, so $10,000 comes off.\n\nAccuracy would be the fourth, if a bill had been recorded at the wrong amount. Payables are owed in full, so there is usually less to judge about valuation than there is for receivables.\n\nThree of the four errors here overstate the balance. That isn't typical. A company that wants to look strong leaves payables out, which is why completeness is normally the auditor's main concern and why so much of the work on payables looks for what isn't recorded.\n\nThe corrected balance is $500,000 - $25,000 + $35,000 - $15,000 - $10,000 = $485,000. The net error is only $15,000, while the errors add up to $85,000. Looking at the net figure alone would hide how many things went wrong.\n\nSee [One Company, Several Mistakes](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#one-company-several-mistakes).",
+      "followups": [
+        "Why does offsetting matter when evaluating misstatements?",
+        "How does the auditor find duplicate bills?",
+        "What does a vendor statement show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01927.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with recorded accounts payable:** $500,000.\n2. **The bill recorded twice.** Polar owes it once, so take off the second copy: $500,000 - $25,000 = $475,000.\n3. **Goods received on December 28 and never recorded.** Under FOB destination, Polar owes for goods when they arrive, which was before year-end. Add them: $475,000 + $35,000 = $510,000.\n4. **Goods received on January 3 and recorded in December.** They arrived after year-end, so nothing was owed on December 31. Take them off: $510,000 - $15,000 = $495,000.\n5. **The owner's vacation.** The debt is the owner's and not Polar's. Take it off: $495,000 - $10,000 = $485,000.\n\nPolar should report **$485,000**.\n\nThe slip to avoid is stopping at step 4 because the vacation bill is real and unpaid. For a payable, ask two things: is it owed, and is it owed by this company?",
+      "followups": [
+        "How should payments of the owner's bills be recorded?",
+        "What would the terms FOB shipping point change?",
+        "What does the auditor do with these misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01927.mcq-explain-choices": 1,
+    "MCQ-AUD-01927.mcq-concept": 1,
+    "MCQ-AUD-01927.mcq-steps": 1
+  }
+}

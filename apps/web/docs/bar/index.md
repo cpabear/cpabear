@@ -124,4 +124,4 @@ Many candidates treat BAR as "more FAR." It is not. Memorizing rules is not enou
 
 ## Let's Get Started {/* #lets-get-started */}
 
-Pick a topic from the sidebar, or begin with the first chapter, **[Financial Statement Analysis](/bar/business-analysis-historical/financial-statement-analysis)**.
+Pick a topic from the sidebar, or begin with the first chapter, **[Financial Statement Analysis](/textbook/bar/business-analysis-historical/financial-statement-analysis)**.

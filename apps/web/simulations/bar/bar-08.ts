@@ -38,7 +38,7 @@ const workingCapitalTerms: TbsQuestion = {
   title: "Working capital: longer credit terms, order size and safety stock, and supplier discounts",
   blueprint: "I-B-4",
   skill: "Analysis",
-  reference: "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables",
+  reference: "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -259,7 +259,7 @@ const seedMill: TbsQuestion = {
   title: "Cost behavior and joint costs: a seed mill's monthly budget and its two main products",
   blueprint: "I-A-3",
   skill: "Application",
-  reference: "/bar/business-analysis-historical/managerial-and-cost-accounting",
+  reference: "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -458,7 +458,7 @@ const projection: TbsQuestion = {
   title: "Projected financial statements: borrowing needed in a base case and a downside case",
   blueprint: "I-B-1",
   skill: "Application",
-  reference: "/bar/business-analysis-prospective/budgeting-forecasting-and-projection",
+  reference: "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -658,7 +658,7 @@ const twoTargets: TbsQuestion = {
   title: "Comparing two acquisition targets: return on equity, economic value added, and market multiples",
   blueprint: "I-A-1",
   skill: "Analysis",
-  reference: "/bar/business-analysis-historical/financial-statement-analysis",
+  reference: "/textbook/bar/business-analysis-historical/financial-statement-analysis",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -908,7 +908,7 @@ const revenueContracts: TbsQuestion = {
   title: "Revenue contracts: a discount option, a usage-based royalty, and a contract modification",
   blueprint: "II-C",
   skill: "Analysis",
-  reference: "/bar/technical-accounting-assets-and-revenue/revenue-recognition",
+  reference: "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1131,7 +1131,7 @@ const businessOrAssets: TbsQuestion = {
   title: "Business or asset acquisition: the screen test and the accounting for two deals",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/bar/technical-accounting-combinations-and-reporting/business-combinations",
+  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1349,7 +1349,7 @@ const foreignSubsidiary: TbsQuestion = {
   title: "Foreign subsidiary: translation adjustment, noncontrolling interest, and the effect of a sale",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation",
+  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1588,7 +1588,7 @@ const craneLessor: TbsQuestion = {
   title: "Lessor: a manufacturer's sales-type lease with a partly guaranteed residual value",
   blueprint: "II-I",
   skill: "Application",
-  reference: "/bar/technical-accounting-combinations-and-reporting/leases",
+  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/leases",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1792,7 +1792,7 @@ const operatingStatement: TbsQuestion = {
   title: "Governmental funds: statement of revenues, expenditures, and changes in fund balances, and major funds",
   blueprint: "III-A-2",
   skill: "Application",
-  reference: "/bar/governmental-financial-statements/governmental-funds-financial-statements",
+  reference: "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -2015,7 +2015,7 @@ const cityAssets: TbsQuestion = {
   title: "Capital assets of a city: a purchase, a donation, a sale, and an impairment",
   blueprint: "III-C-3",
   skill: "Application",
-  reference: "/bar/governmental-transactions-and-items/capital-assets-and-infrastructure",
+  reference: "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure",
   directions: SCROLL,
   exhibits: [
     exhibit(

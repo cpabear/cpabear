@@ -24,6 +24,8 @@ For REG, the partnership rules come down to three skills: computing ordinary bus
 
 When a partner contributes cash or property in exchange for a partnership interest, neither the partner nor the partnership generally recognizes gain or loss (§721).
 
+<Logos of="verizon" />
+
 The property can be a whole business. Verizon Wireless, the phone company, was legally a general partnership named Cellco Partnership. In April 2000, Vodafone put its U.S. wireless business into it, and Bell Atlantic, now Verizon, put in wireless interests of its own. GTE's wireless business went in that July, and after that Verizon owned 55% and Vodafone 45%, according to the partnership's [2002 Form 10-K](https://www.sec.gov/Archives/edgar/data/0001175215/000095010303000788/mar2003_10k.txt). In general, partners who contribute a business this way recognize no gain, and its old basis carries over.
 
 The rule covers contributions of **property**, not services. A partner who receives a capital interest in exchange for services, rather than for cash or property, recognizes **ordinary income** equal to the fair market value of the interest when it is fully vested, as if the partnership had paid the partner in cash. (A profits interest, a share only of future profits, is generally not taxed when received.)
@@ -147,6 +149,8 @@ Because the contribution is tax free under §721, Grizzly's inside basis in the 
 ### How Form 1065 works {/* #how-form-1065-works */}
 
 The partnership files **Form 1065** to report its income, deductions, gains, losses, and credits. Schedule K summarizes the partnership-level totals, and each partner receives a **Schedule K-1** showing his or her share. Each partner then reports those items on his or her own return.
+
+<Logos of="enterprise-products" />
 
 Even a very large partnership may pay almost no income tax itself. Enterprise Products, a pipeline company whose units trade on the New York Stock Exchange, is a partnership. In 2025, it earned \$5.9 billion before income taxes and recorded only \$23 million of income tax ([2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/R5.htm)). Its [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm) gives the reason: "A partnership is not a taxable entity and incurs no federal income tax liability." Each owner reports a share of the income instead, whether or not any cash comes with it.
 
@@ -366,6 +370,8 @@ stack max=160000 Sarah's ordinary income: $100,000
 Guaranteed payments are compensation: deductible by the partnership and income to the partner. A **distribution** is a withdrawal of the partner's share of profits or capital: it is not deductible, is not separately taxed (the partner was already taxed on the income), and reduces outside basis. Expect a question that tests the difference.
 
 :::
+
+<Logos of="goldman-sachs" />
 
 Goldman Sachs shows the distribution side of that difference. It was a partnership until May 7, 1999, when it became a corporation and sold shares to the public. Until then, on its books, what it paid the limited partners who shared in its profits was "accounted for as distributions of partners' capital rather than as compensation expense" ([1999 Form S-1](https://www.sec.gov/Archives/edgar/data/0000886982/000095012399009951/0000950123-99-009951.txt)). Those were distributions, not guaranteed payments, so they did not reduce the firm's income. Once it was a corporation, the same people's pay became an expense.
 

@@ -24,7 +24,7 @@ A loss that fails a hurdle stops there and is tracked separately. Only the amoun
 | 3 | **Passive activity** (§469) | Did the owner materially participate? | Suspended until there is passive income or a disposition |
 | 4 | **Excess business loss** (§461(l)) | Do total business losses exceed the annual threshold? | Carried forward as a net operating loss |
 
-The basis rules for each entity type are covered in the [S Corporations](/tcp/entity-tax-compliance/s-corporations) and [Partnerships](/tcp/entity-tax-compliance/partnerships) chapters. This chapter starts with the second hurdle.
+The basis rules for each entity type are covered in the [S Corporations](/textbook/tcp/entity-tax-compliance/s-corporations) and [Partnerships](/textbook/tcp/entity-tax-compliance/partnerships) chapters. This chapter starts with the second hurdle.
 
 ---
 

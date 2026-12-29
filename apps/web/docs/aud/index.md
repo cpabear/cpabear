@@ -134,4 +134,4 @@ Start with ethics. Independence and the threats-and-safeguards approach show up 
 
 As you read, focus on the reason behind each requirement. AUD questions often present several plausible procedures and ask for the *best* one or the one to perform *next*. Candidates who know why a procedure exists (what risk it addresses and what evidence it produces) can reason their way to the answer even when the scenario is unfamiliar. Work through the examples with companies like **Polar Inc.**, **Kodiak Partners**, and **Bear Co.** actively, and use the journal entry blocks on the account pages to connect what the auditor tests to what you learned in FAR.
 
-Ready to begin? Start with the **[Code of Professional Conduct](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct)**, or jump to any topic in the sidebar.
+Ready to begin? Start with the **[Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct)**, or jump to any topic in the sidebar.

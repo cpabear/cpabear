@@ -198,6 +198,8 @@ Management may record fictitious or unsupported journal entries, often near the 
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
 
+<Logos of="adm" />
+
 Adjustments that start from a target also happen inside a company. Archer-Daniels-Midland (ADM) had told investors that its Nutrition business would grow fast, and some managers' bonuses depended on it. In January 2026, the [SEC found](https://www.sec.gov/files/litigation/admin/2026/33-11403.pdf) that when Nutrition was about to miss, executives had ADM's other businesses give it rebates and lower prices, some on sales already on the books, "to arrive at a pre-determined financial objective." ADM reported that Nutrition's operating profit grew 20% in 2021. Without the adjustment, it would have been 17%. The changes moved profit between ADM's own businesses and did not change its total. ADM settled without admitting or denying the findings.
 
 <MultipleChoice id="MCQ-AUD-00321">
@@ -387,6 +389,8 @@ list ticks
 Journal entry testing works best when management cannot predict it. Varying the selection criteria from year to year, or adding tests management would not expect, is part of incorporating **unpredictability** into the audit.
 
 :::
+
+<Logos of="healthsouth" />
 
 HealthSouth, which ran surgery and rehabilitation centers, shows what a predictable test invites. In a [complaint filed in March 2003](https://www.sec.gov/litigation/complaints/comphealths.htm), the SEC alleged that the company had overstated its earnings by at least \$1.4 billion since 1999, with made-up journal entries. Many of them, it said, put fake property and equipment on the books of one center after another, in a different amount at each. The people who made the entries allegedly knew that the auditors asked only about additions above a certain dollar amount, and were "careful not to exceed the threshold." An auditor who also tests some small entries, and changes the selection from year to year, leaves no such safe place. The company has long been under other management and is now called Encompass Health.
 

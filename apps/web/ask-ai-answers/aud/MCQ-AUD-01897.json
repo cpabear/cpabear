@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01897",
+  "hash": "28da733f0fb9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01897.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is existence. It asks whether something is there on a given date, and only a balance has a given date.\n\n**Completeness.** Completeness belongs to both groups. A December sale can be left out of revenue, and a bill can be left out of accounts payable. Because it is the main worry for liabilities, it is easy to think of it as a balance sheet assertion, but transactions can be missing as well.\n\n**Existence.** This is the answer. Inventory, receivables, and loans either exist at year-end or they don't. A sale isn't a thing that sits somewhere on December 31. It is something that happened during the year, so the matching question for transactions is whether it **occurred**.\n\n**Classification.** Classification is in both groups too. A repair can be recorded as equipment, and a loan to an officer can be recorded among trade receivables. AU-C 315 lists it for transactions and for balances alike.\n\n**Cutoff.** This is the closest trap, because cutoff also belongs to one group only. But it goes with transactions: a sale has to be recorded in the period in which it took place. It is the reverse of what the question asks for.\n\nOne more assertion applies to balances alone, rights and obligations. It isn't among the choices, but a similar question could offer it. For transactions, occurrence covers that ground, because a recorded sale has to pertain to the entity as well as to have happened.",
+      "followups": [
+        "Why do transactions have no rights and obligations assertion?",
+        "Which assertions apply to transactions but not balances?",
+        "How do the assertions about amounts differ between groups?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01897.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how AU-C 315 divides the assertions between transactions and balances.\n\nThe idea is the calendar. An income statement adds up what happened over a year. A balance sheet shows what is there on one day. The claims that can be false are different, so the standard keeps two lists.\n\n- **Transactions only:** occurrence and cutoff. Did the sale happen, and did it happen in this year?\n- **Balances only:** existence, and rights and obligations. Is the item there on December 31, and is it the entity's?\n- **Both:** completeness, accuracy, classification, and presentation. Anything can be left out, recorded at the wrong amount, put in the wrong account, or badly described.\n\nThe assertion about amounts changes its name slightly. For transactions it is accuracy. For balances it is accuracy, valuation, and allocation, because a balance must also be carried at the value that the accounting rules call for, and costs must be divided properly between periods.\n\nOccurrence does two jobs. A recorded transaction must have happened, and it must pertain to the entity. That second part is why transactions need no separate assertion about rights.\n\nTo work this question, ask of each choice whether it fits both a sale and a receivable. Completeness and classification do. Cutoff fits only the sale. Existence fits only the receivable, so it is the answer.\n\nSee [The Two Groups of Assertions](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-two-groups-of-assertions).",
+      "followups": [
+        "How does the PCAOB group these assertions?",
+        "Can one error break an assertion in both groups?",
+        "What does allocation add to accuracy and valuation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01897.mcq-explain-choices": 1,
+    "MCQ-AUD-01897.mcq-concept": 1
+  }
+}

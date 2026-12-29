@@ -78,7 +78,7 @@ export type HistoryKind = "chapter" | "practice";
 
 export type HistoryEntry = {
   id: number;
-  /** The page's path, such as /far/assets/inventory. A practice session's
+  /** The page's path, such as /textbook/far/assets/inventory. A practice session's
    *  has its query. */
   path: string;
   /** The chapter's uid; a practice set takes its chapter's, and a session

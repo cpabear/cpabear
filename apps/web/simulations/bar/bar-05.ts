@@ -124,7 +124,7 @@ export const simulations: TbsQuestion[] = [
     title: "Stock compensation: cash-settled SARs remeasured each period",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/bar/technical-accounting-assets-and-revenue/stock-compensation",
+    reference: "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -270,7 +270,7 @@ export const simulations: TbsQuestion[] = [
     title: "Indefinite-lived intangible assets: qualitative assessment and impairment",
     blueprint: "II-A",
     skill: "Application",
-    reference: "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets",
+    reference: "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -430,7 +430,7 @@ export const simulations: TbsQuestion[] = [
     title: "Governmental funds: budgetary accounts and encumbrances",
     blueprint: "III-C-8",
     skill: "Application",
-    reference: "/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances",
+    reference: "/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -632,7 +632,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reconciling the change in fund balances to the change in net position",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements",
+    reference: "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -803,7 +803,7 @@ export const simulations: TbsQuestion[] = [
     title: "Proprietary funds: statement of revenues, expenses, and changes in fund net position",
     blueprint: "III-A-3",
     skill: "Application",
-    reference: "/bar/governmental-financial-statements/proprietary-funds-financial-statements",
+    reference: "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -949,7 +949,7 @@ export const simulations: TbsQuestion[] = [
     title: "Fiduciary funds: additions and deductions of a pension trust fund and a custodial fund",
     blueprint: "III-A-4",
     skill: "Application",
-    reference: "/bar/governmental-financial-statements/fiduciary-funds-financial-statements",
+    reference: "/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1116,7 +1116,7 @@ export const simulations: TbsQuestion[] = [
     title: "Infrastructure: depreciation versus the modified approach",
     blueprint: "III-C-3",
     skill: "Application",
-    reference: "/bar/governmental-transactions-and-items/capital-assets-and-infrastructure",
+    reference: "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1281,7 +1281,7 @@ export const simulations: TbsQuestion[] = [
     title: "Net position: net investment in capital assets, restricted, and unrestricted",
     blueprint: "III-C-1",
     skill: "Application",
-    reference: "/bar/governmental-transactions-and-items/net-position-and-components",
+    reference: "/textbook/bar/governmental-transactions-and-items/net-position-and-components",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1433,7 +1433,7 @@ export const simulations: TbsQuestion[] = [
     title: "Leases and subscription-based IT arrangements: fund and government-wide amounts",
     blueprint: "III-C-7",
     skill: "Application",
-    reference: "/bar/governmental-transactions-and-items/expenditures-and-expenses",
+    reference: "/textbook/bar/governmental-transactions-and-items/expenditures-and-expenses",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1569,7 +1569,7 @@ export const simulations: TbsQuestion[] = [
     title: "Government-wide statements: preparing the statement of activities",
     blueprint: "III-A-1",
     skill: "Application",
-    reference: "/bar/governmental-financial-statements/government-wide-financial-statements",
+    reference: "/textbook/bar/governmental-financial-statements/government-wide-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(

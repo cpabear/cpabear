@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01916",
+  "hash": "8c0957099da5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01916.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness. The sale took place in Year 2, when the goods were shipped, and Year 2's revenue doesn't include it.\n\n**Existence or occurrence.** This would be right if the error ran the other way, with a January sale recorded in December. Then Year 2 would hold a sale that had not occurred in it. Here Year 2 holds one too few. Since both are cutoff errors, the direction is the only thing that separates the two choices.\n\n**Valuation or allocation.** This one concerns amounts. The price and quantity aren't questioned. Year 2 revenue is too low because a whole sale is absent, not because a recorded one was measured wrongly.\n\n**Presentation and disclosure.** This covers how items are classified, described, and disclosed. The sale is in the right account and described properly, in the wrong year.\n\n**Completeness.** This is the answer. The goods left on December 29, and under FOB shipping point terms control passed to the customer that day. A complete record of Year 2's sales would have this one in it. Revenue and receivables are understated at December 31, Year 2. Unless Panda also corrected its count, inventory may be wrong too, because the goods were no longer Panda's.\n\nIf the choices had come from the AICPA's list, cutoff would have been among them, and it would have been the answer. The stem's \"five assertions in PCAOB standards\" tells you that it isn't available.",
+      "followups": [
+        "Why might a company record a December sale late?",
+        "What if the goods had been shipped FOB destination?",
+        "How does this error affect cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01916.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a cutoff error is described when the list of assertions has no cutoff.\n\nThe PCAOB's five are existence or occurrence, completeness, valuation or allocation, rights and obligations, and presentation and disclosure. A timing error still has to go somewhere, and the way to place it is to stand in the year under audit and look at what is wrong with **that year**.\n\n- If the year has a transaction that it shouldn't have, **existence or occurrence** fails.\n- If the year is missing a transaction that it should have, **completeness** fails.\n\nPanda shipped on December 29, Year 2, FOB shipping point, so the sale belongs to Year 2. It was recorded in January, Year 3. Year 2 is missing it: completeness.\n\nIt may feel odd to call a sale \"missing\" when it is sitting in the next month's ledger. But each year's statements stand alone. A reader of the Year 2 income statement sees revenue without this sale and has no way to know that it turned up later.\n\nThe direction also hints at a motive. Holding a December sale until January lowers this year's income and gives next year a head start. A company that has already met its target for the year, or that wants to put off taxes, might like that. Most auditors worry more about sales pulled forward, but a cutoff test should look at both sides of year-end.\n\nSee [The PCAOB's Five Assertions](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-pcaobs-five-assertions).",
+      "followups": [
+        "How does a cutoff test look at both sides?",
+        "What would the AICPA's list call this error?",
+        "How are cutoff errors for purchases classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01916.mcq-explain-choices": 1,
+    "MCQ-AUD-01916.mcq-concept": 1
+  }
+}

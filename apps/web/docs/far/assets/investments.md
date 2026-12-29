@@ -121,6 +121,8 @@ stack max=8000 Polar intends to sell the bonds
 
 When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
 
+<Logos of="svb" />
+
 Silicon Valley Bank shows how much can wait in OCI. At the end of 2022, its parent, SVB Financial Group, had AFS securities that had cost about \$28.6 billion and had a fair value of about \$26.1 billion. The balance sheet showed the fair value, but because the bank had not sold the securities, the drop went to OCI. The company's [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R6.htm) reported a profit and, beside it, a comprehensive loss:
 
 ```drawing
@@ -250,6 +252,8 @@ Dr. Credit loss expense[x]               1,200
 ```
 
 The bond is then reported at \$95,413, its amortized cost of \$96,613 less the allowance.
+
+<Logos of="svb" />
 
 The allowance covers expected credit losses only, not a drop in the bond's market price. At the end of 2022, the [balance sheet](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R3.htm) of Silicon Valley Bank's parent had \$91.3 billion of HTM securities at amortized cost, and gave their fair value, \$76.2 billion, in parentheses on the same line. The allowance on them was only \$6 million, because the gap of about \$15 billion was not about borrowers who could not pay. It was in neither net income nor equity, and the company's whole equity was \$16.3 billion.
 
@@ -439,6 +443,8 @@ stack max=7000 From $30,000 to $37,000
 - green 3000 $3,000 ;; In net income // at the sale
 ```
 
+<Logos of="berkshire-hathaway" />
+
 With a large portfolio of stocks, these changes can outweigh everything else a company earns. Berkshire Hathaway reported about \$78.5 billion of investment and derivative gains for 2021 and net earnings of about \$89.8 billion. For 2022, the same line was a loss of about \$67.9 billion, and the company [reported](https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R4.htm) a net loss of about \$22.8 billion. The changes count whether or not the stocks are sold.
 
 <MultipleChoice id="MCQ-FAR-00271">
@@ -539,6 +545,8 @@ timeline 0..100 pad=60
 - 100 100%
 ```
 
+<Logos of="coca-cola" />
+
 The Coca-Cola Company owns part of many of the companies that bottle its drinks. At the end of 2025, it owned 28% of Coca-Cola FEMSA, 22% of Coca-Cola HBC, and 18% of Coca-Cola Europacific Partners, and [it used the equity method](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) for all three, although the last stake is below 20%.
 
 ### Core Mechanics {/* #core-mechanics */}
@@ -582,6 +590,8 @@ tacct Investment in Sloth Security
 - right 30% of dividends | 15,000
 - left (total) Year-end | 645,000
 ```
+
+<Logos of="coca-cola" />
 
 So the investor's income and the cash it receives can be far apart. In 2025, Coca-Cola's share of the profits of its equity method companies added about \$2.0 billion to its income, but the [dividends it received from them](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) were only about \$1.0 billion.
 

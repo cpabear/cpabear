@@ -78,6 +78,8 @@ stack max=25 Each share sells for $25
 
 Direct costs of issuing stock, such as underwriting and legal fees, reduce the proceeds, so they are debited to APIC rather than expensed.
 
+<Logos of="airbnb" />
+
 Airbnb went public in December 2020 by selling [55 million shares at \$68 each](https://www.sec.gov/Archives/edgar/data/1559720/000155972021000010/airbnb-10k.htm), and after the underwriters' fees and other costs it had about \$3.65 billion. Its par value is \$0.0001 a share, so its [statement of stockholders' equity](https://www.sec.gov/Archives/edgar/data/1559720/000155972022000006/R7.htm) shows only \$6 thousand of that money in common stock. All the rest is APIC.
 
 Some states allow **no-par stock**. If no-par stock has a **stated value**, the stated value is treated like par value. If there is no stated value, the entire proceeds are credited to Common Stock. When Grizzly Inc. issues 1,000 shares of no-par stock with no stated value at \$40 per share, it credits Common Stock for the full \$40,000.
@@ -547,6 +549,8 @@ Preferred stock is a liability under ASC 480 only when the issuer is uncondition
 
 **Treasury stock** is a corporation's own stock that has been **issued and later reacquired** but not retired. Companies buy back shares to return cash to shareholders, to offset shares issued to employees, or to support the stock price. Treasury stock is not an asset, because a company cannot own itself. It is reported as a **deduction from total stockholders' equity**. Treasury shares are issued but not outstanding: they have no voting or dividend rights and are excluded from the share count in [earnings per share (EPS)](../specialized-reporting/public-company-reporting.md#earnings-per-share-eps). No gain or loss is ever recognized on treasury stock transactions, because they are transactions with owners.
 
+<Logos of="mcdonalds" />
+
 Large buybacks can take a profitable company's equity below zero. At December 31, 2025, McDonald's had about \$70.3 billion of retained earnings, and it had spent about \$79.3 billion on the shares in its treasury, so its [balance sheet](https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/R7.htm) shows total equity of about -\$1.8 billion. The rest of its equity, retained earnings included, adds up to about \$77.5 billion, so it is the treasury stock that takes the total below zero.
 
 GAAP allows two methods. The **cost method** is far more common.
@@ -893,6 +897,8 @@ Dr. Retained Earnings[e]        300,000
 
 When the shares are distributed, Cub debits Common Stock Dividend Distributable and credits Common Stock for \$10,000. Between declaration and distribution, Common Stock Dividend Distributable is reported in **equity**, not as a liability, because the company will never pay out assets to settle it.
 
+<Logos of="tootsie-roll" />
+
 Tootsie Roll, the candy maker, pays a small stock dividend every year: 3 new shares for every 100. In 2025, that was about 2.1 million shares, and it moved [\$66.4 million out of retained earnings](https://www.sec.gov/Archives/edgar/data/98677/000110465926021621/R3.htm) and into [common stock and paid-in capital](https://www.sec.gov/Archives/edgar/data/98677/000110465926021621/R12.htm). That is more than twice the \$26.0 million of cash dividends for the year. The cash dividends lowered total equity, and the stock dividend did not.
 
 A **large stock dividend** (more than 20% to 25%) is likely to reduce the market price per share, much like a split, so it is recorded at **par value** only. If Cub instead declares a 50% stock dividend of 50,000 shares, it debits Retained Earnings and credits Common Stock Dividend Distributable for \$50,000 (50,000 × \$1).
@@ -964,9 +970,15 @@ A **stock split** increases the number of shares outstanding and reduces the par
 | Par value per share | \$10 | \$5 |
 | Total par value | \$1,000,000 | \$1,000,000 |
 
+<Logos of="sherwin-williams" />
+
 In March 2021, the paint maker Sherwin-Williams split its stock 3 for 1 and [cut the par value](https://www.sec.gov/Archives/edgar/data/89800/000119312521067572/d133201d8k.htm) of each share from \$1.00 to 33 1/3 cents. Three times the shares at a third of the par is the same total, so common stock on its [balance sheet](https://www.sec.gov/Archives/edgar/data/89800/000008980021000016/R5.htm) was about \$90 million both before and after the split.
 
-If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to Common Stock, from Retained Earnings, as for a large stock dividend, or from Additional Paid-in Capital. Walmart did the second when it [split its stock 3 for 1](https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/R9.htm) in February 2024 and kept the par value at \$0.10 a share. Total stockholders' equity does not change either way.
+If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to Common Stock, from Retained Earnings, as for a large stock dividend, or from Additional Paid-in Capital. Total stockholders' equity does not change either way.
+
+<Logos of="walmart" />
+
+Walmart used the paid-in capital when it [split its stock 3 for 1](https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/R9.htm) in February 2024 and kept the par value at \$0.10 a share.
 
 | Type                                 | Assets Leave? | Retained Earnings Impact           | Shares Change? | Par Value Change? |
 | ------------------------------------ | ------------- | ---------------------------------- | -------------- | ----------------- |

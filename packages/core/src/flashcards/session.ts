@@ -53,7 +53,7 @@ export function cardsOf(
 // the commas as %2C. Every part is lowercase words, hyphens, and numbers, so
 // nothing needs escaping.
 
-export function studyUrl(deck: string, seed: number | null, card?: StudyCard | null): string {
+export function studyUrl(deck: string, seed: number | null, card?: { key: string } | null): string {
   return [
     `${STUDY_PATH}?deck=${deck}`,
     seed ? `shuffle=${seed}` : null,

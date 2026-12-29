@@ -170,6 +170,8 @@ An omission or misstatement is material if, in light of the surrounding circumst
 
 Information **faithfully represents** an economic phenomenon when it is **complete** (it includes everything a user needs to understand the phenomenon), **neutral** (it is free from bias in selection or presentation), and **free from error** (the description has no errors or omissions). Free from error does not mean perfectly precise. An estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.
 
+<Logos of="under-armour" />
+
 An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https://www.sec.gov/news/press-release/2021-78) that, from the third quarter of 2015 through the end of 2016, Under Armour had asked customers to take orders early that they had wanted in the next quarter. It had moved about \$408 million of orders forward this way over six quarters. It kept telling investors why its sales were growing, and it did not tell them about this. The SEC found that leaving it out was misleading, and Under Armour paid \$9 million without admitting or denying the findings. The SEC's order made [no finding](https://www.sec.gov/files/litigation/admin/2021/33-10940.pdf) that the revenue was recorded wrongly. The problem was what a reader was not told.
 
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
@@ -286,6 +288,8 @@ buckets h=190
   - Polar: FIFO. Grizzly: weighted average
   - They are __harder to compare__
 ```
+
+<Logos of="hershey, mondelez" />
 
 Two chocolate makers give a reader the same work. For about 72% of its inventories at the end of 2025, Hershey assumed that the newest costs are sold first ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/R10.htm)). Mondelez, the maker of Oreo and Toblerone, uses the average cost ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/R10.htm)). GAAP allows both. When the price of cocoa jumps, though, the two methods give a different cost for the same bar, so a reader checks the notes before comparing the two companies.
 

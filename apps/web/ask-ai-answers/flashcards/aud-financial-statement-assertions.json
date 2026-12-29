@@ -1,0 +1,1093 @@
+{
+  "chapter": "aud-financial-statement-assertions",
+  "cards": [
+    {
+      "question": "aud-financial-statement-assertions.relevant-assertion",
+      "hash": "6413bad3b793",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.relevant-assertion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The definition has two tests, and an assertion has to pass both.\n\n- **Likelihood.** Is it reasonably possible that a misstatement will occur? Something that could happen only by a strange chain of events doesn't count.\n- **Size.** If it did occur, is it reasonably possible that it would be material? A likely error in a trivial account doesn't count either.\n\n\"Reasonably possible\" is a lower bar than \"likely.\" It means more than remote, so the auditor doesn't have to expect a misstatement to call an assertion relevant.\n\nThe point of the label is to direct work. Most accounts have six or so assertions, and usually only some carry a real risk. For cash in a U.S. bank, existence is usually relevant and valuation usually isn't. For inventory, several are. The auditor must perform substantive procedures for each relevant assertion of a significant account, so the label decides where that work is required.\n\nIt is decided on **inherent risk**, before thinking about controls. An assertion doesn't stop being relevant because the company guards against the problem.\n\nTwo terms are easy to mix up with it. A **significant account** is one with at least one relevant assertion, so significance follows from relevance and not from size alone. A **significant risk** is something stronger: a risk near the upper end of the inherent risk scale, which needs special attention. Every significant risk involves a relevant assertion, but most relevant assertions aren't significant risks.",
+          "followups": [
+            "What is the difference between a significant account and risk?",
+            "Which assertions are usually relevant for payables?",
+            "Does SAS 145 change how relevance is decided?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.relevant-assertion.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. rents its offices and pays $4,000 a month. It also owes $2,500,000 to a bank, and overall materiality is $150,000.\n\n1. **Rent expense, accuracy.** Could the wrong amount be recorded? It is possible. But a slip in one month's $4,000 couldn't come close to $150,000. The size test fails, so accuracy isn't relevant.\n2. **Bank debt, completeness.** Could Bear have borrowed more than its books show? It borrowed three times this year, and the treasurer handles all of it alone, so it is reasonably possible. Another loan could easily pass $150,000. Both tests are met, so completeness is **relevant**, and the debt is a **significant** account.\n\nThe auditor now has to perform substantive procedures on the completeness of debt, such as confirming balances with every bank that Bear uses.\n\nNow change one fact: the board approves each loan, and that control has worked for years. Completeness is still relevant. The control may lower control risk later and reduce the work, but it plays no part in this decision.",
+          "followups": [
+            "What if several small errors could add up?",
+            "How would the auditor test completeness of debt?",
+            "Is materiality the same as the size test here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.relevant-assertion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An audit has limited hours, and this idea decides where they go. If the auditor misses a relevant assertion, the plan can be full of good work and still leave the real risk untouched.\n\nSuppose the auditor of Kodiak Corp. plans its work on the warranty liability. The recorded $400,000 looks well supported, so the team tests what is there. It recomputes the estimate, checks the claim rates, and agrees every figure to a report. That is work on accuracy and valuation.\n\nNobody asked about completeness. In June, Kodiak began selling a new heater with a five-year warranty, and no one told the accountant. The liability for those heaters, about $700,000, isn't recorded. No test of the recorded $400,000 could have shown it.\n\nThe liability is understated, net income is overstated, and the auditor gives a clean opinion. A year later the claims arrive. Kodiak misses a loan payment, and the bank asks how the balance sheet could have shown so little.\n\nNaming the relevant assertion first would have changed the first question. Instead of \"is this estimate right?\" the team would have asked \"which products carry a warranty, and are they all here?\" It would then have compared the sales list with the warranty list.",
+          "followups": [
+            "How does the auditor identify relevant assertions?",
+            "What happens if a relevant assertion is found late?",
+            "Why is completeness hard to test for estimates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.relevant-assertion.card-detail": 1,
+        "aud-financial-statement-assertions.relevant-assertion.card-example": 1,
+        "aud-financial-statement-assertions.relevant-assertion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.controls-and-relevance",
+      "hash": "7855232d85b9",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.controls-and-relevance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate questions are being asked at two different times, and the card is about keeping them apart.\n\n1. **Could this claim be materially wrong?** That is inherent risk. The auditor looks at the item itself: how easy it is to steal, how hard it is to measure, how much of it there is. If the answer is yes, the assertion is **relevant**.\n2. **Would the company's controls catch it?** That is control risk. It comes second, and only if the auditor plans to test controls and rely on them.\n\nControls can lower the second assessment. They can't go back and change the first.\n\nThe order protects the auditor. Suppose a strong control could take existence off the list. The auditor would then do no work on whether the inventory is there, and all of the assurance would rest on a control that nobody had tested. If it broke down in August, nobody would know.\n\nIn practice, good controls still save work. When tests show that they operate well, the auditor may use smaller samples, less persuasive procedures, or an interim date. But each relevant assertion of a significant account needs **some** substantive procedures.\n\nAICPA and PCAOB standards agree on this point. In an integrated audit it matters twice, because the relevant assertions also decide which controls the auditor has to test for the opinion on internal control.",
+          "followups": [
+            "What is the difference between inherent and control risk?",
+            "When does the auditor have to test controls?",
+            "Can control risk ever be assessed as zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.controls-and-relevance.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment keeps $600,000 of sound equipment that is small, costly, and easy to carry away. It locks the storeroom, scans every item in and out, and counts everything each Friday.\n\n1. **Inherent risk first.** Leave the lock and the scanner out of the picture. Portable equipment worth $600,000 could go missing in material amounts, so existence is **relevant**, and the account is significant.\n2. **Then controls.** The auditor tests the scanning and the Friday counts and finds that they work. Control risk for existence is assessed as low.\n3. **Then the work.** The auditor inspects 15 items instead of 40. The number is smaller, but it isn't zero.\n\nNow change one fact: the equipment is a single stage, bolted to the floor of the hall, worth the same $600,000. It is hard to see how it could disappear without anyone noticing. Inherent risk for existence is very low, and existence may not be relevant at all. The item changed the answer, and the controls never did.",
+          "followups": [
+            "What if the auditor doesn't test the controls?",
+            "Which other assertions might matter for this equipment?",
+            "How does low control risk change sample sizes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.controls-and-relevance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up these two steps lets an untested promise replace evidence.\n\nSuppose the auditor of Polar Inc. is planning its work on inventory. The warehouse manager describes an excellent system: badges at every door, cameras, and a count each month. The auditor is impressed and writes that existence isn't a relevant assertion, because theft is so well controlled. No one tests the controls, since there seems to be no reason to, and no one observes the count.\n\nIn May, the manager began letting a friend load goods into a van after hours. He also signed the monthly count sheets himself. By December, $800,000 of inventory is gone and still on the books.\n\nAssets and net income are overstated by $800,000. The auditor's file holds no evidence about existence at all, only a description of controls that one person could switch off. A lender that relied on the inventory as collateral finds half-empty shelves.\n\nIf relevance had been decided on inherent risk, existence would have been on the list the moment someone wrote \"small, valuable, easy to move.\" The auditor would then have had to do some substantive work, whatever it was told about the cameras. Observing one count, with test counts of its own, would have shown the gap.",
+          "followups": [
+            "What evidence is needed to rely on a control?",
+            "Why must inventory counts usually be observed?",
+            "What is management override of controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.controls-and-relevance.card-detail": 1,
+        "aud-financial-statement-assertions.controls-and-relevance.card-example": 1,
+        "aud-financial-statement-assertions.controls-and-relevance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.transactions-vs-balances-assertions",
+      "hash": "bb4f1fc6cf74",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A **transaction** is something that happened during the year. A **balance** is something that is there on the last day. Some questions make sense only for one of them.\n\n**Transactions only**\n\n- **Occurrence:** did it happen, and does it pertain to the entity?\n- **Cutoff:** was it recorded in the right period? This needs an event with a date.\n\n**Balances only**\n\n- **Existence:** is the asset, liability, or equity interest there at the balance sheet date?\n- **Rights and obligations:** does the entity hold the rights to the asset, and is the debt its own? A sale is over once it has happened, but an asset has to belong to someone on December 31.\n\n**Both**\n\n- **Completeness, classification, and presentation** ask whether anything is missing, in the wrong account, or poorly described.\n- **Accuracy** asks whether the amount is right. For balances it is wider: **accuracy, valuation, and allocation**. A receivable may have been recorded at the right amount and still be worth less because the customer cannot pay.\n\nOne pair matches across the two lists. Occurrence and existence are the same idea, that something is real, applied to an event and to a thing.\n\nThe most tested trap is **cutoff**. It feels like a balance sheet matter because it concerns year-end, but it is an assertion about transactions. Another trap puts \"valuation\" with transactions.",
+          "followups": [
+            "How does the PCAOB group the same assertions?",
+            "Which procedures test cutoff?",
+            "Do these assertions cover disclosures too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co., a private company, reports sales of $6,000,000 for the year and receivables of $700,000 at December 31.\n\n**About the sales,** the auditor asks:\n\n- Did each one take place? (**occurrence**)\n- Were the shipments around December 31 recorded in the right year? (**cutoff**)\n\n**About the receivables,** it asks:\n\n- Did customers owe the $700,000 on December 31? (**existence**)\n- Does Koala still own those claims, or did it sell some to a finance company? (**rights and obligations**)\n\nOne item can fail on both sides. An invented December sale of $40,000 fails occurrence as a sale and existence as a receivable.\n\nNow change one fact: the invented sale was recorded in May, and the receivable was quietly written off against the allowance in July. By December 31, nothing is left of it on the balance sheet. The receivables balance passes the existence test, and **sales** are still overstated by $40,000. Only a test aimed at occurrence can find it.",
+          "followups": [
+            "Which procedure would test the occurrence of the May sale?",
+            "How would the auditor test Koala's rights to its receivables?",
+            "What would completeness mean for these sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Procedures are aimed at assertions. If the auditor mixes up the two lists, it can test one side of an account thoroughly and believe that the other side is covered.\n\nSuppose Polar Inc.'s auditor confirms 90% of the year-end receivables, and every customer agrees. The senior marks both receivables and revenue as tested. A confirmation shows that a customer owed money on December 31. It says nothing about the $20,000,000 of sales that were recorded and collected earlier in the year. Among them are $1,500,000 of sales to a company owned by Polar's president, which sent the money in and received it back as \"consulting fees.\" Neither transaction was real business. Revenue is overstated, expenses are too, and a buyer who values Polar on its sales pays too much.\n\nA list of assertions for transactions would have shown that occurrence had no procedure beside it.\n\nThe reverse also happens. A team may test sales all year and forget to ask who owns the year-end receivables. If they were sold to a finance company, a bank may lend against assets that already belong to someone else.",
+          "followups": [
+            "What procedures test whether recorded sales occurred?",
+            "Why does valuation belong with balances?",
+            "Which assertion do unrecorded liabilities affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-plain": 1,
+        "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-example": 2,
+        "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-matters": 2,
+        "aud-financial-statement-assertions.transactions-vs-balances-assertions.card-detail": 2
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.pcaob-assertions",
+      "hash": "d9ff16454faf",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.pcaob-assertions.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The PCAOB sorts management's assertions into five groups. They cover the same ideas as the AICPA's list, with broader labels.\n\n1. **Existence or occurrence.** Assets and liabilities exist at the date, and recorded transactions occurred. One label serves balances and transactions.\n2. **Completeness.** Everything that should be in the statements is included.\n3. **Valuation or allocation.** Amounts are appropriate. *Allocation* covers spreading a cost over periods, as depreciation does.\n4. **Rights and obligations.** The company holds the rights to its assets, and its liabilities are its own.\n5. **Presentation and disclosure.** Items are properly classified, described, and disclosed.\n\nCompare that with AU-C 315, which nonissuers' auditors use. It separates transactions from balances and gives **cutoff**, **classification**, and **accuracy** names of their own. An issuer's auditor asks the same questions but files them under the five. Classification, for instance, falls under presentation and disclosure.\n\nThe standard is AS 1105, on audit evidence. An auditor may use categories other than these five, as long as they are enough to identify the kinds of misstatement that could occur.\n\nA trap to watch for is a choice that belongs to the other list, such as cutoff or classification offered as one of the PCAOB's five. Another is a word that sounds right but is not an assertion at all, such as reliability, relevance, or materiality.",
+          "followups": [
+            "How does the AICPA's list differ for balances and transactions?",
+            "How do assertions lead to audit procedures?",
+            "Which assertion does confirming receivables mainly test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.pcaob-assertions.card-example.v3",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a public company, reports $8,000,000 of equipment. The auditor goes through the five:\n\n| Assertion | Question | Procedure |\n|---|---|---|\n| Existence | Are the machines there? | Inspect a selection from the ledger |\n| Completeness | Is the press bought in November recorded? | Trace delivery papers to the ledger |\n| Valuation or allocation | Is depreciation adequate? | Recalculate it and consider useful lives |\n| Rights | Does Grizzly own them, or only rent? | Read titles and lease contracts |\n| Presentation and disclosure | Are pledged machines disclosed? | Compare loan agreements with the notes |\n\nThe auditor finds a machine carried at $400,000 that was scrapped in June. It is on the books and not in the plant, so **existence** fails.\n\nNow change one fact: the machine is still there but has not run since June, and it could be sold for $50,000. Existence is satisfied. The question becomes whether $400,000 is still an appropriate amount, and that is **valuation**.",
+          "followups": [
+            "Which assertion fails if Grizzly only rents a machine?",
+            "How would this list look for a nonissuer?",
+            "Which of these procedures starts outside the ledger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.pcaob-assertions.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The list shows the auditor what is still open. It is easy to do a great deal of work on one question and feel finished with the account.\n\nSuppose Panda Industries, an issuer, reports $12,000,000 of inventory. The auditor attends every count, and all the goods are there. The team is confident, because it spent more hours on inventory than on anything else. No one worked through the other four assertions. About $3,000,000 of the goods belong to a supplier, who left them with Panda on consignment. Another $1,000,000 is last year's model and can be sold only at a loss. So rights and valuation both fail, while existence passes. Inventory is overstated by several million dollars, and shareholders and lenders rely on assets that Panda does not own or could not sell for the amount shown.\n\nAn asset that exists but is overvalued hurts investors as much as one that was invented.\n\nGoing through five short headings takes a minute. An empty space beside any of them raises a question, and the auditor can then plan a procedure or write down why none is needed.",
+          "followups": [
+            "Can one procedure address several assertions?",
+            "Which procedures would test Panda's rights to the goods?",
+            "Where would the disclosure of a lawsuit fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.pcaob-assertions.card-plain": 1,
+        "aud-financial-statement-assertions.pcaob-assertions.card-example": 3,
+        "aud-financial-statement-assertions.pcaob-assertions.card-matters": 2,
+        "aud-financial-statement-assertions.pcaob-assertions.card-detail": 2
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.pcaob-cutoff-errors",
+      "hash": "750782fda0a3",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.pcaob-cutoff-errors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The AICPA's list has an assertion called cutoff. The PCAOB's doesn't, so a timing error has to be described by what it does to the year under audit.\n\nStand in that year and look at what is wrong with it:\n\n- **Too much in the year.** Next year's sale was recorded early. This year now holds a sale that had not happened yet, so **occurrence** fails, and revenue is overstated.\n- **Too little in the year.** This year's sale was recorded late. It is missing, so **completeness** fails, and revenue is understated.\n\nThe year under audit is the reference point because that is what the opinion covers. The same slip has the opposite effect on the next year, and it will be judged again from there.\n\nBalances follow the same pattern. A receivable from a sale made in January didn't exist on December 31. A payable for goods received in December and recorded in January is missing at year-end.\n\nThe label changes, and the work doesn't. An auditor of an issuer still picks the last shipments before year-end and the first ones after it and compares the dates with the records. PCAOB standards also allow an auditor to use other categories, cutoff included, as long as they cover the same ground.\n\nBe careful with the word \"completeness\" on an AICPA question. There, a sale recorded a week late is **cutoff**, and completeness means that it was never recorded.",
+          "followups": [
+            "What are the PCAOB's five assertions?",
+            "How does a cutoff test work in practice?",
+            "Where does the PCAOB put classification errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.pcaob-cutoff-errors.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Industries is an issuer with a December 31, Year 2, year-end. Its auditor finds two errors in purchases, which are FOB destination.\n\n1. **$70,000 of parts arrived on January 5, Year 3,** and were recorded in December, Year 2. Year 2 holds a purchase that hadn't taken place. That is **existence or occurrence**: purchases and payables are overstated by $70,000.\n2. **$40,000 of parts arrived on December 29, Year 2,** and were recorded in January. Year 2 is missing a purchase that it should have. That is **completeness**: purchases and payables are understated by $40,000.\n\nThe net effect is $30,000, but these are two misstatements with two causes, and the auditor records both.\n\nNow change one fact: Grizzly is a nonissuer, and the auditor uses the AICPA's list. Both errors become **cutoff** for the purchases. The dates, the amounts, and the corrections stay the same. Only the name on the workpaper is different.",
+          "followups": [
+            "What if the terms were FOB shipping point?",
+            "Why not record only the net $30,000?",
+            "How do these errors affect inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.pcaob-cutoff-errors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a line called cutoff, it is possible to go through the PCAOB's five assertions one at a time and never think about dates.\n\nSuppose a new team member plans the revenue work for Bear Corp., an issuer. She lists the five assertions and writes a test for each. For occurrence, she vouches a sample from the whole year to shipping documents. Every sale has one, and she marks occurrence as satisfied. She doesn't compare the dates.\n\nSix of the sales were recorded on December 30 and shipped on January 3 and 4. The shipping documents were real, so they looked like good support. Together, the sales came to $2,000,000.\n\nYear 2 revenue is overstated by $2,000,000, which is just enough for Bear to meet the forecast that it gave investors. The shares rise. When the truth comes out, the statements are restated, and investors who bought in February have lost money.\n\nKnowing where cutoff belongs changes what \"occurred\" means. A sale has to have occurred **in the period**, so a shipping document from January is evidence against a December sale and not for it. The right test reads the date on each document and gives extra attention to the last days of the year.",
+          "followups": [
+            "Why is revenue near year-end a fraud risk?",
+            "What else would a cutoff test examine?",
+            "When are financial statements restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.pcaob-cutoff-errors.card-detail": 1,
+        "aud-financial-statement-assertions.pcaob-cutoff-errors.card-example": 1,
+        "aud-financial-statement-assertions.pcaob-cutoff-errors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.occurrence-vs-existence",
+      "hash": "55aab25c3084",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.occurrence-vs-existence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both assertions ask whether something in the records is real. The difference is what kind of thing it is.\n\n- **Occurrence** is about an **event** during the period: a sale, a purchase, a payment. It has two parts. The event happened, and it pertains to the entity. A real sale made by the owner's other company fails the second part.\n- **Existence** is about an **item** at a date: inventory, a receivable, a loan. It asks whether the item is there on the balance sheet date.\n\nBoth start with what is recorded and look for proof behind it. That is why they catch **overstatement**, meaning amounts in the books that should not be there. The usual direction is **vouching**: pick an entry, then look for the shipping document, the invoice, or the item itself.\n\nThey cannot catch what was never recorded. For that, the question is **completeness**, and the direction turns around. The auditor starts from a source document and **traces** it into the records.\n\nNeither one says that the amount is right. A machine can exist and still be worth far less than its carrying amount.\n\nOn the exam, first decide whether the item is a class of transactions or a balance. \"Sales\" goes with occurrence, and \"accounts receivable\" goes with existence. Then check the direction. A test that starts from shipping documents does not address either one, whatever account it involves.",
+          "followups": [
+            "Which procedures test the existence of inventory?",
+            "Which procedures test completeness of payables?",
+            "Which PCAOB assertion covers both of these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.occurrence-vs-existence.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. records a $90,000 sale to a customer on December 12 and still shows it as a receivable on December 31.\n\n1. **Test occurrence.** Start from the entry in the sales journal. Find the customer's order and the shipping document. Both are there, and the goods left on December 12. The sale **occurred**.\n2. **Test existence.** Ask the customer whether it owed $90,000 on December 31. It replies that it paid on December 28. The auditor finds the payment in Kodiak's bank account, recorded in the wrong customer's account. The receivable **did not exist** at year-end.\n\nThe same invoice gives two answers, because one question is about an event and the other is about a date.\n\nNow change one fact: there is no shipping document, and the customer says that it never ordered anything. The sale did not occur, and the receivable does not exist. Both assertions fail, and revenue and receivables are each overstated by $90,000.",
+          "followups": [
+            "How would the auditor test completeness of these sales?",
+            "What if the goods had been shipped on January 2?",
+            "Does the customer's reply say anything about collectibility?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.occurrence-vs-existence.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Companies under pressure usually want to look bigger and richer than they are. Invented sales and assets that are not there are among the most common ways to do it, and these two assertions are aimed at them.\n\nWhat often goes wrong is the direction of the test. Suppose the auditor of Bear Co. wants to be sure about sales. A staff member picks 60 shipping documents and checks that each one was recorded. All 60 were. The paper concludes that sales are fairly stated. But Bear's manager has recorded $1,100,000 of sales to customers who do not exist. Nothing was shipped, so there were no shipping documents to pick. The test could not have found them. It asked whether anything was missing, and the problem was that something had been added.\n\nRevenue and receivables are overstated by $1,100,000, and the bank raises Bear's credit limit on the strength of its growth. When the receivables are never collected, the bank carries the loss.\n\nThe work was careful, and it answered the wrong question. Starting from the sales journal and asking for the shipping document would have failed on the first false entry.",
+          "followups": [
+            "Which accounts carry more risk of understatement?",
+            "Can one procedure test both assertions at once?",
+            "How does a cutoff error differ from a fictitious sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.occurrence-vs-existence.card-plain": 1,
+        "aud-financial-statement-assertions.occurrence-vs-existence.card-example": 2,
+        "aud-financial-statement-assertions.occurrence-vs-existence.card-matters": 2,
+        "aud-financial-statement-assertions.occurrence-vs-existence.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.testing-completeness",
+      "hash": "8b1b3a501346",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.testing-completeness.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Completeness asks whether anything was left out. The records can't answer, because the item in question isn't in them. A sample from the ledger could be perfect and still tell the auditor nothing about what is absent.\n\nSo the starting point has to be something created **independently of the accounting entry**:\n\n- **Shipping documents,** for sales. Goods that left should have a sale.\n- **Receiving reports,** for purchases and payables. Goods that arrived should have a purchase.\n- **Contracts and leases,** for expenses and debts that arise from a promise.\n- **Payments and bills after year-end,** for liabilities. A January payment may be for something that was owed in December.\n\nThen the auditor follows each one forward into the books, which is called **tracing**.\n\nThe source itself has to be complete. If a shipment can leave without a document, tracing documents won't find it. That is why prenumbered forms help: a gap in the numbers is a clue.\n\nSometimes there is no document to start from, and the auditor builds an expectation instead: 12 months of rent, or interest at 6% on the debt.\n\nThe opposite direction is **vouching**, from the books back to the support, which tests occurrence or existence. The two use the same documents, so on a question the words \"selects from\" matter most. They tell you where the test begins.",
+          "followups": [
+            "What is the search for unrecorded liabilities?",
+            "Why do prenumbered documents matter?",
+            "Can analytical procedures test completeness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.testing-completeness.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Alarms installs alarm systems and bills each customer afterward. The auditor wants to know whether every job done in Year 1 was billed and recorded.\n\n1. **Choose the starting point.** The technicians fill in a job sheet at each customer's site. The sheets are numbered and don't depend on the billing office.\n2. **Select from it.** The auditor picks 40 job sheets from the year.\n3. **Trace forward.** For each one, the auditor looks for an invoice and an entry in the sales journal. For 38, both are there. Two jobs, for $3,000 and $4,500, were never billed.\n\nRevenue and receivables are understated by at least $7,500, and the auditor considers how many of the other jobs may have been missed.\n\nNow change one fact: the auditor picks 40 **invoices** and looks for the job sheets. All 40 match. The two unbilled jobs have no invoices, so they could never have been picked. The test was fine for occurrence and useless for completeness.",
+          "followups": [
+            "What if a job sheet number is missing?",
+            "How would the auditor project the $7,500?",
+            "What control would prevent unbilled jobs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.testing-completeness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A test that starts in the wrong place doesn't look wrong. It gives clean results, and the clean results are the danger.\n\nSuppose the auditor of Cub Entertainment is testing accounts payable at December 31. The team selects the 50 largest recorded balances and agrees each one to the vendor's bill. Everything matches, and the file says that payables are complete.\n\nIn a drawer are three bills that arrived in the last week of December, for $620,000 of building work. The controller had held them back because Cub was close to a limit in its loan agreement. None is recorded, so none could be in the sample. The team tested 50 bills and never came near the problem.\n\nLiabilities are too low, net income or assets are wrong, and Cub appears to have met its loan terms. The bank renews the loan. When the builder sues in March, the bank learns that it lent to a company that had already broken its agreement.\n\nThe right test would have started in January. By looking at payments made after year-end, and at bills still unpaid, the auditor would have found the builder's work and asked when it was done. That is why the search for unrecorded liabilities is a standard part of auditing payables.",
+          "followups": [
+            "How long after year-end should the search cover?",
+            "What do vendor statements add?",
+            "Which accounts carry the most completeness risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.testing-completeness.card-detail": 1,
+        "aud-financial-statement-assertions.testing-completeness.card-example": 1,
+        "aud-financial-statement-assertions.testing-completeness.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.goods-held-for-a-supplier",
+      "hash": "597ce8c06c0b",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.goods-held-for-a-supplier.card-detail.v1",
+          "preset": "card-detail",
+          "text": "On consignment, one company (the consignor) leaves goods with another (the consignee) to sell. The consignee pays only for what it sells and can send the rest back. Until a sale, the **consignor** owns the goods.\n\nIf the consignee counts them as its own, two claims are being made about those goods, and only one is false:\n\n- **Existence** holds. The goods are on the shelf, and anyone can count them.\n- **Rights and obligations** fails. The consignee doesn't hold the rights to them.\n\nThat is why the inventory count won't catch it. Consigned goods look the same as the others. The evidence is in the consignment agreement, in inquiries before the count, and in a missing purchase record: the consignee never bought these goods, so there is no bill for them.\n\nThe balance is **overstated**. Depending on the inventory system, cost of goods sold may also be too low, which makes net income too high.\n\nLook at it from the other side as well. The consignor's goods aren't in its own building, so its count can miss them. If it leaves them out, its inventory fails **completeness** and is understated.\n\nThe assertion is most often confused with existence. Use this test: if the auditor went to look, would the item be there? If yes, the problem isn't existence.",
+          "followups": [
+            "When does the consignor record revenue?",
+            "How should the auditor treat goods at a public warehouse?",
+            "What if title passes when goods are shipped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.goods-held-for-a-supplier.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s year-end count comes to $310,000. The auditor learns that a corner of the warehouse holds 50 kayaks from Polar Inc., at $400 each, which Bear sells for Polar and pays for only after a sale.\n\n1. **Do they exist?** Yes. The auditor counts 50.\n2. **Are they Bear's?** The agreement says that Polar keeps title until a kayak is sold and that Bear can return any that aren't. They are Polar's.\n3. **Correct the balance.** 50 × $400 = $20,000 comes out. Inventory should be $310,000 - $20,000 = $290,000.\n\nThe assertion that failed is **rights and obligations**.\n\nNow change one fact: Bear **bought** the kayaks on December 20 and hasn't paid for them. Bear owns them, so they stay in inventory. The question moves to the other side of the balance sheet, where the $20,000 has to be recorded as a payable. If it isn't, accounts payable fails completeness.",
+          "followups": [
+            "How does Polar account for the kayaks?",
+            "What does Bear record when it sells one?",
+            "How would the auditor learn about consigned goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.goods-held-for-a-supplier.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inventory often secures loans, and lenders assume that what is on the balance sheet belongs to the borrower. Goods that belong to someone else can't repay anybody.\n\nSuppose Panda Industries reports $1,500,000 of inventory. The auditor observes the count, makes test counts, and finds no differences. The team is satisfied: every toy on the list was seen.\n\nNobody asks who owns them. About $500,000 of the toys came from a supplier on consignment. The auditor's file shows careful work, and all of it is about existence.\n\nA bank lends Panda $1,000,000, secured by the inventory. When Panda fails the next autumn, the supplier arrives with its agreement and a truck and takes back its toys. The bank finds $1,000,000 less in the warehouse than it expected to rely on, once the goods that sold are also gone, and recovers only part of its loan.\n\nOne question before the count would have helped: \"Are any goods here that you hold for others?\" The agreement, a letter to the supplier, or the lack of a purchase invoice would have shown the rest.\n\nThe lesson goes beyond inventory. Seeing an asset feels like strong proof, and it is, of one claim only. Who owns it is a separate claim that needs its own evidence.",
+          "followups": [
+            "What disclosures cover goods held for others?",
+            "Which documents show who owns inventory?",
+            "Can a confirmation help with consigned goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.goods-held-for-a-supplier.card-detail": 1,
+        "aud-financial-statement-assertions.goods-held-for-a-supplier.card-example": 1,
+        "aud-financial-statement-assertions.goods-held-for-a-supplier.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.pledged-assets",
+      "hash": "107e2a68b929",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.pledged-assets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A pledge is a promise about what happens if things go wrong. The borrower says: if I don't pay, you may collect from these receivables. As long as the borrower pays, nothing changes hands.\n\nSo ask who has the benefits and the risks today:\n\n- The **borrower** still collects from the customers.\n- The **borrower** still loses if a customer doesn't pay.\n- The **lender** has only a backup claim.\n\nThe borrower holds the rights, so the receivables stay on its balance sheet, and the loan is shown separately as a liability. The two aren't netted.\n\nThe effect is on the **notes**. Pledged assets aren't free for other creditors to rely on, so U.S. GAAP requires the pledge to be disclosed. If it isn't, the receivables balance is still right, and the **completeness of the disclosures** fails.\n\nWhat it is confused with is a **sale** of receivables, or factoring without recourse. There, the buyer owns the receivables, collects them, and bears the losses, so they come off the seller's books. Leaving them on would break rights and obligations.\n\nThe words in a question tell you which one it is. \"Pledged,\" \"collateral,\" \"secured by,\" and \"lien\" mean that the asset stays. \"Sold\" and \"without recourse\" mean that it goes. \"With recourse\" needs a closer look, because the seller keeps some of the risk and the deal may be a borrowing.",
+          "followups": [
+            "What is factoring with recourse?",
+            "Which procedures reveal a pledge?",
+            "How are pledged receivables described in the notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.pledged-assets.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Security owes a bank $200,000 and pledges $350,000 of receivables as security.\n\n1. **Balance sheet, assets.** Sloth still owns and collects the receivables, so all $350,000 stays, less the allowance.\n2. **Balance sheet, liabilities.** The $200,000 loan is shown in full. It isn't subtracted from the receivables.\n3. **Notes.** Sloth discloses that receivables of $350,000 secure the loan.\n\nIf the auditor finds all three, both the balance and the disclosures are right.\n\nNow change one fact: Sloth **sells** the $350,000 of receivables to a finance company, without recourse, for $335,000 in cash. The finance company owns them, collects them, and takes the losses. Sloth removes the $350,000, records the cash, and recognizes a $15,000 loss, leaving aside any allowance on the receivables. If they were still on its list at year-end, receivables would be overstated by $350,000, and rights and obligations would fail.",
+          "followups": [
+            "What entry records the sale of receivables?",
+            "How would the auditor find out about the pledge?",
+            "What if the bank collects directly from customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.pledged-assets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader of a balance sheet assumes that the assets are there for everyone the company owes. A pledge means that one creditor stands ahead of the rest, and only the notes can say so.\n\nSuppose Grizzly Inc. has $900,000 of receivables and has pledged all of them to its bank. The balance sheet is correct. The auditor reads the loan agreement for the interest rate and the due date and doesn't notice the clause about security. The notes say nothing about it.\n\nA supplier, Kodiak Corp., looks at Grizzly's statements before agreeing to ship $400,000 of parts on credit. It sees $900,000 of receivables, more than enough, and ships.\n\nSix months later, Grizzly can't pay its debts. The bank collects the receivables, as it is entitled to. Nothing is left for Kodiak, which would have asked for cash on delivery if it had known.\n\nEvery number on the balance sheet was right. The harm came from one missing sentence. That is why the auditor reads agreements for what they **secure** as well as what they charge, asks the bank about collateral, and checks the notes against what it learns.\n\nThe opposite mistake does harm too. Taking pledged assets off the balance sheet would hide both the assets and the size of the company's operations.",
+          "followups": [
+            "What does a bank confirmation ask about collateral?",
+            "Who checks that disclosures are complete?",
+            "Does a pledge affect the audit report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.pledged-assets.card-detail": 1,
+        "aud-financial-statement-assertions.pledged-assets.card-example": 1,
+        "aud-financial-statement-assertions.pledged-assets.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.accuracy-valuation-allocation",
+      "hash": "4dfe399141f2",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.accuracy-valuation-allocation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "All three ask whether the **amount** is right, and each looks at a different way for it to be wrong.\n\n- **Accuracy** is about facts: 40 units at $25 is $1,000, and the entry should say so. A test compares the record with an invoice, a price list, or a recalculation. There is little to argue about.\n- **Valuation** is about worth. The accounting rules may call for something other than cost: receivables net of expected credit losses, inventory at the lower of cost and net realizable value, trading securities at fair value. It often rests on an estimate, so judgment and bias come in.\n- **Allocation** is about sharing. One cost covers several periods or several accounts, and it has to be split. Depreciation, prepaid insurance, and factory overhead are the usual examples. The total can be right and the split wrong.\n\nFor transactions, the AICPA's assertion is only **accuracy**, because an event has an amount and is over. Balances get all three, because they are carried forward and measured again at each year-end. The PCAOB says **valuation or allocation** for both.\n\nThis assertion is most often confused with existence. A receivable from a customer who is going bankrupt exists. What fails is valuation, because it won't all be collected.\n\nIt is also the one that can miss in either direction, too high or too low, so the auditor can't assume which way an error runs.",
+          "followups": [
+            "How does the auditor test an accounting estimate?",
+            "What is net realizable value?",
+            "Why do transactions have only accuracy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.accuracy-valuation-allocation.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. bought a freezer on January 1 for $90,000. It expects to use it for 10 years, with no salvage value.\n\n1. **Accuracy.** The invoice says $90,000, and so does the entry. Accurate.\n2. **Allocation.** A tenth of the cost belongs to this year: $90,000 ÷ 10 = $9,000 of depreciation, leaving $81,000. If Polar recorded $4,500, the allocation is wrong, though the cost is right.\n3. **Valuation.** At year-end the freezer is damaged and can't be fully repaired. Suppose that it fails the test for impairment and its fair value is $50,000. It has to be written down from $81,000 to $50,000, a loss of $31,000.\n\nOne asset, three separate questions, and each can fail alone.\n\nNow change one fact: the invoice says $90,000, and Polar typed $9,000. Accuracy fails first, and the depreciation computed from it is wrong as well, even if the 10-year life is perfect.",
+          "followups": [
+            "When does an asset have to be tested for impairment?",
+            "How would the auditor check the 10-year life?",
+            "Which of the three involves the most judgment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.accuracy-valuation-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing which of the three is at risk tells the auditor what kind of evidence is needed. A test of one can look like a test of all.\n\nSuppose Kodiak Corp. has $5,000,000 of receivables. The auditor compares 100 invoices with the ledger, and every amount agrees. The file says \"amounts tested, no exceptions.\" That is good evidence of **accuracy**.\n\nBut Kodiak's largest customer owes $1,200,000 and stopped paying in September. The customer is closing its stores. The invoices are correct to the cent, and most of the money will never come. Nobody looked at the aging or at what was collected in January.\n\nReceivables and net income are overstated by about $1,000,000. An investor buys part of the company at a price based on those profits. In the spring, Kodiak writes off the balance, and the investor learns that a good part of last year's income was never real.\n\nThe auditor did test amounts, but only against the past. Valuation asks about the future: how much will come in? The evidence for that is somewhere else, in the age of the balances, later collections, and news about the customer.\n\nThe same gap opens with inventory. Purchase invoices prove what goods cost. They say nothing about what anyone will pay for them now.",
+          "followups": [
+            "What evidence supports the allowance for credit losses?",
+            "Why are estimates open to management bias?",
+            "Can later events change a year-end balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.accuracy-valuation-allocation.card-detail": 1,
+        "aud-financial-statement-assertions.accuracy-valuation-allocation.card-example": 1,
+        "aud-financial-statement-assertions.accuracy-valuation-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.cutoff-error-two-years",
+      "hash": "69745c06be9a",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.cutoff-error-two-years.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A cutoff error moves a transaction from one year to another. Nothing is invented or lost, so what one year gains, the other loses.\n\nWork it out from the dates:\n\n1. **When did the sale take place?** In Year 2, when control passed to the customer.\n2. **When was it recorded?** In December, Year 1. Too early.\n3. **Who has it now?** Year 1 has a sale that isn't its own, so Year 1 is overstated. Year 2 is missing it, so Year 2 is understated.\n\nThe two years together are right. That is why cutoff errors can seem harmless, and why they aren't: each year's statements are read alone, and the trend between them is wrong twice over.\n\nThe balance sheet is affected only at the date between the two years. At December 31, Year 1, receivables are too high, because the customer owed nothing yet. If the cost of the goods was also taken out of inventory, inventory is too low. By the end of Year 2, the balances are right again, as long as the same thing isn't done once more.\n\nTurn the dates around, and everything reverses. A Year 1 sale recorded in January, Year 2, makes Year 1 too low and Year 2 too high.\n\nDon't confuse this with **occurrence**. On the AICPA's list, a real sale in the wrong period is cutoff, and a sale that never happened is occurrence.",
+          "followups": [
+            "What does the PCAOB's list call this error?",
+            "How does shipping term FOB affect the date?",
+            "Why do companies repeat cutoff errors every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.cutoff-error-two-years.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. ships $60,000 of tents on January 4, Year 2, FOB shipping point, and records the sale on December 30, Year 1. The tents cost $35,000. Bear removed them from inventory in December too.\n\n1. **Year 1 revenue** is $60,000 too high, and cost of goods sold is $35,000 too high. Gross profit is $25,000 too high.\n2. **At December 31, Year 1,** receivables are $60,000 too high, and inventory is $35,000 too low.\n3. **Year 2** is the mirror image: revenue is $60,000 too low, and gross profit is $25,000 too low.\n4. **At December 31, Year 2,** the balances are right again.\n\nNow change one fact: the tents were still in the warehouse at the Year 1 count, and Bear counted them. Inventory is right, but the sale is still recorded early. Under a periodic system, cost of goods sold isn't overstated, so the whole $60,000 goes to gross profit. The same error, with a bigger effect.",
+          "followups": [
+            "What if the sale terms were FOB destination?",
+            "How does the auditor test cutoff at year-end?",
+            "What entry corrects the Year 1 books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.cutoff-error-two-years.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Moving a sale by a few days takes no forged customer and no false document, so it is a tempting way to reach a target.\n\nSuppose Panda Industries told its bank that revenue would reach $10,000,000 in Year 1. On December 31, it stands at $9,700,000. The sales manager keeps the books open for four more days and records $350,000 of January shipments as December sales. The target is met.\n\nThe auditor sees a shipping document behind each sale and doesn't compare the dates. The bank raises Panda's credit limit.\n\nYear 2 now begins $350,000 behind. To meet its next target, Panda has to borrow from January again, and by more. After three years, the gap is $1,500,000, and a slow winter makes it impossible to cover. Revenue seems to collapse in a single quarter, though the business had been slipping for years. The bank had been raising its lending the whole time.\n\nA cutoff test is one of the simplest in the audit. Take the last sales recorded in December, read the date on each shipping document, and do the same with the first ones in January. It would have found the problem in the first year, when it was small.",
+          "followups": [
+            "Why is revenue a presumed fraud risk?",
+            "What signs suggest that sales were pulled forward?",
+            "How does the auditor choose the days to test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.cutoff-error-two-years.card-detail": 1,
+        "aud-financial-statement-assertions.cutoff-error-two-years.card-example": 1,
+        "aud-financial-statement-assertions.cutoff-error-two-years.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.gain-recorded-in-sales",
+      "hash": "e7ef0554b37f",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.gain-recorded-in-sales.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Sales revenue and a gain on selling equipment both add to income, so moving one into the other changes no total at the bottom of the income statement. What changes is everything **above** the bottom line.\n\n- **Sales** are overstated by the gain.\n- **Gross profit** is overstated by the same amount, because a gain on a truck has no cost of goods sold to go with it.\n- **Operating trends** are distorted. A one-time event looks like growth in the business.\n\nThe assertion is **classification**: the transaction was recorded in the wrong account. Occurrence, accuracy, and cutoff all hold.\n\nThe reason the accounts are kept apart is that readers use them for different purposes. Sales tell them what the company's ordinary business brings in, and they expect it to continue. A gain on an old truck won't happen again next year. A reader who can't tell the two apart will forecast too much.\n\nNot every classification error is this mild. If the item moves between the income statement and the balance sheet, net income changes. A repair recorded as equipment is the usual example.\n\nSo don't decide that an error is immaterial because net income is right. The auditor considers which lines are affected and who relies on them. A lender whose agreement uses gross margin cares about that line, even if the total is correct.",
+          "followups": [
+            "Where should a gain on equipment be reported?",
+            "Which classification errors do change net income?",
+            "How is materiality judged for a classification error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.gain-recorded-in-sales.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has sales of $800,000 and cost of goods sold of $560,000. It also sold an old forklift at a gain of $40,000 and recorded the gain in sales.\n\n1. **As recorded:** sales of $840,000 less $560,000 gives gross profit of $280,000, or 33.3% of sales.\n2. **As it should be:** sales of $800,000 less $560,000 gives gross profit of $240,000, or 30%. The $40,000 gain is on a line of its own.\n3. **Net income:** the same either way, since the $40,000 is included once.\n\nGrizzly's real margin is 30%, and its statements say 33.3%.\n\nNow change one fact: the $40,000 was a customer's deposit for goods to be delivered next year, and Grizzly recorded it in sales. That is a liability, not income. Now net income **is** overstated, by $40,000, and the error moves from the income statement to the balance sheet.",
+          "followups": [
+            "How is the gain on the forklift computed?",
+            "Which procedure would find the gain in sales?",
+            "Why would a company want a higher gross margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.gain-recorded-in-sales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Net income is right\" is a comfortable reason to stop looking. This error shows why it isn't enough.\n\nSuppose Honey Entertainment is losing customers. Ticket sales fell by $300,000 this year. But Honey sold a parking lot at a gain of $280,000, and the bookkeeper recorded the gain in sales. Reported sales are down by only $20,000.\n\nThe auditor notices the entry and sees that net income doesn't change. It is left alone as a matter of labels.\n\nA buyer is considering Honey. It looks at sales, sees a steady business, and pays a price based on several years of similar results. The next year has no parking lot to sell. Sales fall by $280,000 at once, and the buyer finds that the decline had started before it bought the company.\n\nNothing in the income total was false. The false part was **what the income came from**, and that was what the buyer needed to know.\n\nThe auditor could have found and corrected it with little effort. Large or unusual entries in the sales account deserve a look, and a gain on land stands out among ticket sales. The correction moves one amount to another line. Its size next to net income is zero, and its size next to the drop in sales is nearly everything.",
+          "followups": [
+            "What are qualitative factors in materiality?",
+            "How do analysts treat one-time gains?",
+            "Should the auditor ask management to correct it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.gain-recorded-in-sales.card-detail": 1,
+        "aud-financial-statement-assertions.gain-recorded-in-sales.card-example": 1,
+        "aud-financial-statement-assertions.gain-recorded-in-sales.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.classification-vs-presentation",
+      "hash": "2562c76d4e9b",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.classification-vs-presentation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Think of two people. A bookkeeper decides **which account** an item goes into. Later, someone else turns those accounts into statements and decides **which lines** to show and what to call them. Classification is about the first decision, and presentation about the second.\n\n- **Classification** can be checked in the ledger. Open repairs expense and read what is in it. If a new machine is there, classification failed.\n- **Presentation** can't be seen in the ledger. Every account may be right. The question is whether similar items are together, unlike or large items are apart, and each line and note says plainly what it is.\n\nAn error in the first usually flows into the second, since a statement built from a wrong account will be wrong as well. The reverse isn't true: good records can still be presented badly.\n\nPresentation also covers the notes. A disclosure has to be relevant and understandable, so a paragraph that is correct and unreadable can fail.\n\nTwo points help on questions. First, see whether the stem talks about how something was **recorded** or how it is **shown**. Second, check whose list is used. The AICPA names the two separately. The PCAOB puts both under **presentation and disclosure**, which says that items are properly classified, described, and disclosed. On that list there is no separate choice for classification.",
+          "followups": [
+            "What does aggregation mean in SAS 145?",
+            "Is current versus noncurrent a classification question?",
+            "How does the auditor test presentation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.classification-vs-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa Security has two facts for its auditor to consider.\n\n1. **A $15,000 legal bill was recorded in advertising expense.** The ledger is wrong: the item is in an account where it doesn't belong. **Classification** fails, and the fix is an entry that moves it.\n2. **A $2,000,000 lawsuit loss is in its own ledger account,** but the income statement folds it into \"General and administrative expenses, $5,000,000,\" with no explanation. The ledger is right. The statement hides something large and unusual. **Presentation** fails, and the fix is a separate line or a clear note. No entry is needed.\n\nNow change one fact in the second case: the loss was $9,000 in place of $2,000,000. Combining it with other small costs is sensible, and nobody is misled. Presentation holds. Whether an item needs its own line depends on its size and its nature, so the same treatment can be right for one amount and wrong for another.",
+          "followups": [
+            "Which facts make an item need separate disclosure?",
+            "Does a presentation error change net income?",
+            "How would the PCAOB's list label these two errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.classification-vs-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor's work ends at the ledger, statements can go out that are correct in every account and still mislead.\n\nSuppose Polar Inc. lends $3,000,000 to a company owned by its chief executive. The loan is recorded properly, in an account called \"Loan to related company.\" The auditor vouches it to the agreement and is satisfied that the entry is right. That covers classification.\n\nWhen the statements are prepared, the loan is combined with prepaid rent and deposits as \"Other current assets, $3,400,000.\" The auditor checks that the line adds up and moves on.\n\nA pension fund that is thinking of buying shares reads the balance sheet. It sees strong current assets and no hint that most of one line depends on the chief executive's other business. It invests. That business fails within a year, and Polar writes off the loan.\n\nThe fund's question is a fair one: how could anyone have known? Nobody could, from the page. The auditor knew, because the account's name was in its own file.\n\nReading the finished statements as an outsider would have caught it. For each large line, ask what is in it and whether a stranger could tell. That is a different test from checking the entries, and it needs to be done separately.",
+          "followups": [
+            "What disclosures do related party loans need?",
+            "Who decides how items are grouped?",
+            "What does the auditor do if management refuses to change it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.classification-vs-presentation.card-detail": 1,
+        "aud-financial-statement-assertions.classification-vs-presentation.card-example": 1,
+        "aud-financial-statement-assertions.classification-vs-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.disclosure-assertions",
+      "hash": "cb2d0375bf3f",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.disclosure-assertions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A note can mislead a reader in different ways, and each has a name. The assertions are the same ones that apply to amounts, read with disclosures in mind.\n\n- **Accuracy:** the information is there but wrong. A maturity table shows $210,000 where the contracts say $240,000.\n- **Completeness:** something that the framework requires is **not there**. A purchase commitment was signed and never mentioned.\n- **Presentation:** the information is there and true, but a reader cannot use it. It is unclear, buried in detail, or combined with things that should be separate.\n\nA fourth belongs with them: **occurrence** (with rights and obligations). It asks whether the events disclosed actually happened and pertain to the entity. A note that describes a contract that was never signed fails it.\n\nTo tell them apart, ask in order: is it missing? If not, is it wrong? If not, can a reader understand it?\n\nA misstatement in a note is a misstatement of the financial statements. It can be material even if no amount on the balance sheet changes, and the auditor asks management to correct it like any other.\n\nThe third type is the one that candidates overlook. A true sentence can still fail. If a covenant note is so technical that no one can tell whether the company complies, the fault is not accuracy. Choices that say \"no assertion is violated, because the facts are correct\" depend on that oversight.",
+          "followups": [
+            "How does the auditor find a disclosure that is missing?",
+            "What makes a disclosure relevant and understandable?",
+            "How do the PCAOB's assertions treat disclosures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.disclosure-assertions.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co.'s auditor reads the draft note on leases.\n\n1. The note says that $210,000 is due next year. The lease contracts add up to $240,000. The figure is wrong by $30,000: **accuracy**.\n2. A warehouse lease signed in October is not mentioned at all: **completeness**.\n3. The paragraph on renewal options runs to a page of legal wording and never says how many years Koala is committed to: **presentation**.\n\nKoala corrects the figure, adds the warehouse, and rewrites the paragraph in three plain sentences.\n\nNow change one fact: the October lease is in the note, but the lease was never signed. Koala was still negotiating at year-end. Nothing is missing now. The note describes an event that has not happened, so the problem is **occurrence**. The auditor finds it by asking for the signed contract, which means starting from the note and looking for support.",
+          "followups": [
+            "How might the auditor have found the October lease?",
+            "Does an error in a note affect the audit opinion?",
+            "Which of these errors would vouching find?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.disclosure-assertions.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Some of the most important facts about a company never appear as a number on the balance sheet: a lawsuit, a guarantee, a covenant that is close to being broken. The notes are the only place where a lender can learn of them.\n\nSuppose Kodiak Co. has a loan of $4,000,000 with a covenant that it narrowly failed in December. The note reproduces two pages of the loan agreement word for word. Every sentence is true. The failed test and the bank's June deadline are in there too, buried in the same legal wording, where a reader would not find them. The auditor checks the wording against the agreement, finds no error, and moves on. A supplier reads the note, cannot make sense of it, and ships $300,000 of goods on credit. In June, the bank calls the loan.\n\nThe auditor tested accuracy and never asked about presentation. Management may even have preferred a note that no one could follow.\n\nAn unclear note is the easiest kind to let pass, because there is no wrong figure to point to. Having a separate name for the problem gives the auditor grounds to ask for plain sentences, and to treat a refusal as a misstatement.",
+          "followups": [
+            "Would Kodiak's loan still be classified as long-term?",
+            "What would occurrence mean for a disclosure?",
+            "Which facts are most often left out of notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.disclosure-assertions.card-plain": 1,
+        "aud-financial-statement-assertions.disclosure-assertions.card-example": 2,
+        "aud-financial-statement-assertions.disclosure-assertions.card-matters": 3,
+        "aud-financial-statement-assertions.disclosure-assertions.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.omitted-disclosures",
+      "hash": "bc4bb89e66b6",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.omitted-disclosures.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Vouching starts with something recorded and looks for support behind it. If a fact was left out of the notes, there is nothing to start with. The auditor can vouch every line on the page and never learn that a line is missing.\n\nSo the direction has to change. The auditor starts **outside** the notes, with places where important events leave a trace, and asks whether each one shows up in the statements.\n\n- **Minutes of board meetings.** Directors approve large purchases, borrowings, guarantees, and settlements. The minutes often come before any accounting entry.\n- **Significant contracts.** Their terms may include commitments, restrictions, or guarantees that have to be disclosed.\n- **Lawyers' responses.** They tell the auditor about claims that management may have played down or not mentioned.\n\nThe assertion at risk is **completeness**. It is harder to test than accuracy, because no list exists of what was left out.\n\nA checklist of the disclosures that the framework requires is a helpful companion. It tells the auditor what kinds of things to look for, while the documents show whether they happened.\n\nWrong answers may offer good procedures that point the wrong way, such as agreeing the amounts in the notes to the ledger, or recalculating a table. Both begin with what is already disclosed. Asking management is useful, but management's word alone is weak evidence about something it chose not to mention.",
+          "followups": [
+            "What do the other disclosure assertions cover?",
+            "How does tracing differ from vouching?",
+            "What if the minutes of one meeting are missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.omitted-disclosures.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co.'s draft notes have a full page on debt. The auditor vouches each figure to the loan agreements, and all of them agree.\n\n1. The auditor then reads the board minutes. On September 14, the directors approved a **guarantee** of a supplier's $5,000,000 bank loan.\n2. It looks for the guarantee in the notes. There is nothing.\n3. It obtains the signed agreement, which confirms the amount and the date.\n4. It asks management to disclose the guarantee and to consider whether a liability has to be recorded.\n\nNo cash had moved and no entry had been made, so nothing in the ledger would have pointed to it.\n\nNow change one fact: the directors discussed the guarantee on September 14 and voted it down. The auditor confirms with the supplier's bank that none was given. There is no event to disclose, and the notes are complete on this point. The minutes gave the auditor a question, and the other evidence answered it.",
+          "followups": [
+            "What if management refuses to add the disclosure?",
+            "What would a lawyer's response reveal that minutes might not?",
+            "Which other contracts should the auditor read?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.omitted-disclosures.card-matters.v2",
+          "preset": "card-matters",
+          "text": "What a company leaves out of its notes is often what it least wants known. The reader has no way to notice, because a missing paragraph looks like nothing at all.\n\nSuppose Grizzly Inc. promised in August to buy $10,000,000 of steel over five years at a fixed price. The market price then fell by 30%. The notes do not mention the promise. The auditor agrees each amount in the notes to the ledger and finds no differences. It reads no minutes, because \"nothing seemed wrong.\" A lender studies the notes, sees no large commitments, and advances $4,000,000. Over the next years, Grizzly pays far more for steel than its competitors do, its margins disappear, and the lender is repaid late or not at all.\n\nThe minutes of the August meeting were in Grizzly's own files. Reading them would have taken an hour.\n\nThe omission does more harm than a wrong figure would. A lender who sees a wrong number might question it. A lender who sees nothing has no question to ask, and depends entirely on the auditor to have looked in the places where such things are written down.",
+          "followups": [
+            "When during the audit should the minutes be read?",
+            "Can a representation letter replace this work?",
+            "Which assertion does an omitted commitment violate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.omitted-disclosures.card-plain": 1,
+        "aud-financial-statement-assertions.omitted-disclosures.card-example": 2,
+        "aud-financial-statement-assertions.omitted-disclosures.card-matters": 2,
+        "aud-financial-statement-assertions.omitted-disclosures.card-detail": 2
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.direction-of-the-error",
+      "hash": "abd3248218af",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.direction-of-the-error.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each assertion is a claim, and the way it can be false decides which way the number moves.\n\n- **Existence** says that what is recorded is real. If it is false, something unreal has been added. Take it out, and the balance falls. So the balance was **too high**.\n- **Rights and obligations** says that what is recorded is the entity's. If it is false, somebody else's asset or debt has been added. Again, **too high**.\n- **Completeness** says that nothing was left out. If it is false, something has to be put in. The balance was **too low**.\n- **Accuracy, valuation, and allocation** says that the amount is right. A figure can be wrong upward or downward, so it can go **either way**.\n\nTransactions follow the same logic. Occurrence works like existence. Cutoff goes one way in this year and the other way in the next.\n\nThis is useful in two ways. Going forward, if you know the error, you know the effect. Going backward, if you know which way management would want the number to go, you know which assertions to worry about. A company that wants its liabilities to look small will leave some out, so completeness is the concern.\n\nThe words are about the **balance itself**, not about net income. An overstated liability is a failure of existence, and it makes the company look worse, not better.",
+          "followups": [
+            "Which way does a cutoff error run?",
+            "How does an understated liability affect net income?",
+            "Which direction of testing finds overstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.direction-of-the-error.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners reports equipment of $700,000. The auditor finds four things.\n\n1. **A $40,000 machine was sold in May** and is still listed. It isn't there: existence. The balance is too **high**.\n2. **A $25,000 trailer is rented,** and Kodiak listed it as its own: rights and obligations. Too **high**.\n3. **A $30,000 lift was bought in June** and charged to repairs. It is missing from equipment: completeness. Too **low**.\n4. **Depreciation of $10,000 was recorded twice:** accuracy, valuation, and allocation. This one makes the balance too **low**.\n\nCorrected: $700,000 - $40,000 - $25,000 + $30,000 + $10,000 = $675,000.\n\nNow change one fact: in the fourth finding, the depreciation was **left out** rather than recorded twice. The assertion is the same, but the balance is now too high by $10,000, and it comes off instead of going on. The corrected figure is $655,000. That is what \"either way\" means.",
+          "followups": [
+            "How does each of these affect net income?",
+            "Which tests would find each error?",
+            "Why is the net error smaller than the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.direction-of-the-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing the direction tells the auditor which test can find the error. A test aimed the wrong way can't, no matter how large the sample is.\n\nSuppose the auditor of Bear Co. is worried about accounts payable. Bear is short of cash, and its managers would like its debts to look small. That points to understatement. But the plan is copied from the receivables work, where the worry is the opposite. The team picks 80 recorded payables and confirms each one with the vendor. All are real.\n\nEvery one of those tests was about existence, which finds payables that are **too high**. Bear had left $450,000 of bills unrecorded. None could turn up in a sample of recorded balances.\n\nA supplier reads the statements, sees modest debts, and ships $200,000 of goods on credit. Two months later, Bear can't pay, and the supplier learns how many others were waiting ahead of it.\n\nThe team worked hard and had 80 replies to show for it. One question at the start would have saved the work: \"If this number is wrong, which way would it be wrong?\" Too low means completeness, and completeness means starting outside the ledger, with bills and payments after year-end.",
+          "followups": [
+            "What pressures push liabilities down?",
+            "When would a company overstate its liabilities?",
+            "How do confirmations help test payables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.direction-of-the-error.card-detail": 1,
+        "aud-financial-statement-assertions.direction-of-the-error.card-example": 1,
+        "aud-financial-statement-assertions.direction-of-the-error.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.where-to-worry-most",
+      "hash": "5fed1181df55",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.where-to-worry-most.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Start with what management wants, and the assertion follows.\n\nTo make profits look **high**, there are two ways to help: more revenue, or less expense.\n\n- More revenue means recording sales that aren't real or aren't this year's. That breaks **occurrence**, and the related receivable breaks **existence**.\n- Less expense means leaving costs out. That breaks **completeness**, and the related payable is missing as well.\n\nAssets go with revenue because the same false entry creates both. Liabilities go with expenses for the same reason.\n\nIf the goal is a **small tax bill**, the wish is for low profits, so each concern trades places. Revenue might be left out (completeness), and expenses might be made up or be the owner's own (occurrence).\n\nThis is a starting point, not a rule. It assumes that you know the motive, and a company can have more than one. An owner may want low profits for the tax return and high ones for the bank. A public company that has had a very good year may hide some profit for later. So the auditor thinks about who will read the statements and what they will use them for.\n\nIt also doesn't excuse the auditor from the other assertions. Honest mistakes run in every direction. The motive shows where a **deliberate** misstatement would most likely be, and where to put the most persuasive work.",
+          "followups": [
+            "What is the fraud triangle?",
+            "Why is revenue recognition presumed to be a fraud risk?",
+            "What is a cookie jar reserve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.where-to-worry-most.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment's managers get a bonus if net income reaches $1,000,000. In November, it looks as if the year will end at about $950,000.\n\n1. **The motive** is higher profits.\n2. **Revenue:** the managers might record ticket sales for January shows in December, or sales that never happened. The auditor puts the most work into **occurrence and cutoff**, by vouching large December sales.\n3. **Expenses:** they might leave a December bill for repairs in a drawer. The auditor puts the most work into **completeness**, by looking at bills and payments in January.\n\nNow change one fact: the bonus is capped, and income has already reached $1,300,000. The managers gain nothing more this year, but they would like a head start on the next. Now the worry turns around. They might hold December sales until January (completeness) or record next year's costs early (occurrence). The company and the people are the same. Only the incentive has changed.",
+          "followups": [
+            "How does the auditor learn about bonus plans?",
+            "What if two managers have opposite incentives?",
+            "Which procedures address revenue occurrence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.where-to-worry-most.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accounts don't misstate themselves. Someone wants a result, and the auditor who doesn't ask what it is may guard the wrong door.\n\nSuppose Sloth Security belongs to one family. The auditor uses the standard plan: test sales for occurrence, because companies overstate revenue. It vouches 60 sales, finds that all are real, and is satisfied.\n\nBut the family has no investors to impress. It wants to pay less tax. Customers who pay in cash for small jobs get no invoice, and the money never reaches the books. About $250,000 of revenue is missing. The family's kitchen renovation is recorded as \"office repairs.\"\n\nThe statements understate income, and the tax return built on them does too. When the tax authority audits Sloth, it finds the cash deposits in a personal account. The family owes tax, interest, and penalties, and the bank that holds Sloth's loan wonders what else in the statements is untrue.\n\nThe auditor tested revenue well, for the wrong claim. A look at who owns the company, and what the owners care about, would have pointed to the completeness of revenue and the occurrence of expenses. Job sheets traced to invoices, and invoices read for what was repaired, would have found both.",
+          "followups": [
+            "What must the auditor do about suspected tax fraud?",
+            "How is completeness of cash sales tested?",
+            "Do owner-run companies need a different audit plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.where-to-worry-most.card-detail": 1,
+        "aud-financial-statement-assertions.where-to-worry-most.card-example": 1,
+        "aud-financial-statement-assertions.where-to-worry-most.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.fake-vs-bankrupt-customer",
+      "hash": "62ac99f01f72",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.fake-vs-bankrupt-customer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both receivables will probably never be collected, so they feel alike. The difference is **whether anyone owes the money**.\n\n- **Fake customer.** No sale took place. There is no debt, so there is nothing to collect. **Existence** fails for the receivable, and **occurrence** fails for the sale.\n- **Bankrupt customer.** The goods were delivered, and the customer owes for them. The debt is real. What has changed is how much will be paid. **Valuation** fails if the allowance for credit losses doesn't cover the likely loss.\n\nThe corrections go to different places:\n\n- For the fake one, remove the receivable **and the revenue**. The sale should never have been recorded.\n- For the bankrupt one, revenue stays. Record credit loss expense, and raise the allowance.\n\nSo does the evidence. A confirmation can expose the fake customer, because no one real will answer. It does little for the bankrupt one, who may agree that every dollar is owed. For that, the auditor looks at the aging, at cash received after year-end, and at news about the customer.\n\nOne case sits between them. If a company sells to a customer that it already knows can't pay, collection may never have been probable. Then there may be no contract under the revenue rules, and the sale itself comes into question. A customer that fails **after** a sound sale doesn't raise that problem.",
+          "followups": [
+            "What does a returned confirmation letter suggest?",
+            "When is a receivable written off?",
+            "How do the revenue rules treat doubtful customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.fake-vs-bankrupt-customer.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment has two receivables of $50,000 each.\n\n1. **Moonlight Motel.** The confirmation comes back unopened, and the auditor finds no such business. There is no signed contract and no record of an event. The receivable doesn't **exist**. Honey removes $50,000 from receivables and $50,000 from revenue.\n2. **Kodiak Partners.** It confirms that it owes $50,000 for a party in October. In December it filed for bankruptcy, and its lawyers expect creditors to get 20%. The receivable exists, but its **valuation** is wrong. Honey needs an allowance of $40,000, charged to credit loss expense. Revenue doesn't change.\n\nIncome before taxes falls by $50,000 for the first and $40,000 for the second.\n\nNow change one fact: Kodiak held its party in October, and Honey had already **sold** the receivable to a finance company in November. The debt still exists, and it isn't Honey's to value. **Rights and obligations** fails, and the whole $50,000 comes off.",
+          "followups": [
+            "What if Kodiak had filed in January?",
+            "Does the allowance need to be exact?",
+            "How should the auditor follow up on Moonlight Motel?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.fake-vs-bankrupt-customer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating the two as the same problem can turn a fraud into a bad debt.\n\nSuppose the auditor of Panda Industries finds that a $600,000 receivable from \"Star Toys\" hasn't been paid in seven months. The controller explains that the customer is in trouble and offers to add $600,000 to the allowance. The auditor agrees. Receivables, net, are now right, and the matter is closed.\n\nBut Star Toys doesn't exist. The sale was made up in May to meet a target. By accepting the allowance, the auditor left $600,000 of false **revenue** in the income statement and called the loss a credit loss.\n\nNet income is about right, so nobody notices. Next year the controller does it again, with $900,000 and another customer. Investors see sales growing and customers who can't pay, and blame the credit department. The real problem, someone inventing sales, goes on.\n\nThe question to ask was not \"will it be collected?\" but \"does anyone owe it?\" An address, a shipping document, or one telephone call would have answered it.\n\nIt matters for the audit as well as the numbers. An uncollectible debt is a judgment to discuss. A fictitious one is evidence of fraud. It calls into question everything else that the same person has said, and it has to be reported to those charged with governance.",
+          "followups": [
+            "What must the auditor do after finding fraud?",
+            "Why are old balances a warning sign?",
+            "How reliable is management's explanation as evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.fake-vs-bankrupt-customer.card-detail": 1,
+        "aud-financial-statement-assertions.fake-vs-bankrupt-customer.card-example": 1,
+        "aud-financial-statement-assertions.fake-vs-bankrupt-customer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.never-recorded-vs-recorded-late",
+      "hash": "3f77faf89910",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.never-recorded-vs-recorded-late.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In both cases, this year is missing a sale that it earned, so this year's revenue is too low. What differs is whether the sale is **anywhere** in the books.\n\n- **Never recorded.** It is nowhere. **Completeness** fails, and nothing will fix it by itself. Two years added together are still too low.\n- **Recorded in January.** It is there, in the wrong period. **Cutoff** fails. Next year is too high by the same amount, and the two years together are right.\n\nThey usually have different causes. A sale that was never recorded suggests that a document was lost, that billing and shipping don't talk to each other, or that someone took the cash. One recorded late suggests that the billing office works a few days behind, or that someone wanted to move income into next year.\n\nThe tests overlap and aren't the same. For completeness, the auditor traces shipping documents **from the whole year** into the sales journal and asks whether there is an entry. For cutoff, the auditor takes the documents **on both sides of year-end** and compares dates.\n\nThis split holds on the AICPA's list. The PCAOB's five have no cutoff, so there a sale recorded late is a failure of completeness for the year too.\n\nOn a question, look for words such as \"never,\" \"omitted,\" or \"not recorded,\" against words such as \"recorded in January.\"",
+          "followups": [
+            "What would the reverse error be called?",
+            "Which control prevents unbilled shipments?",
+            "How does each error affect next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.never-recorded-vs-recorded-late.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. made two shipments in the last days of Year 1, both FOB shipping point.\n\n1. **December 28, $22,000.** The auditor traces the shipping document to a sale recorded on January 3, Year 2. Year 1 is $22,000 too low, and Year 2 is $22,000 too high. This is **cutoff**.\n2. **December 29, $17,000.** There is no invoice and no entry in either year. Year 1 is $17,000 too low, and Year 2 is right. This is **completeness**, and Polar hasn't even asked the customer for the money.\n\nYear 1 revenue goes up by $39,000 in total.\n\nNow change one fact: the first shipment went out **FOB destination** and reached the customer on January 3, Year 2. The sale took place in Year 2, and it was recorded in Year 2. There is no error at all. The entry is the same as before. Only the date when control passed has moved.",
+          "followups": [
+            "How do these errors affect inventory at year-end?",
+            "What should Polar do about the unbilled shipment?",
+            "How many days around year-end should be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.never-recorded-vs-recorded-late.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two need different repairs, and mixing them up leaves the real one undone.\n\nSuppose the auditor of Grizzly Inc. finds that $90,000 of December shipments aren't in December's sales. The controller says that billing runs a few days behind and that they will appear in January. The auditor notes a cutoff error, proposes an adjustment, and moves on without looking at January.\n\nThey never appear. The shipping clerk had been sending goods to a friend's store and removing the paperwork before it reached billing. The auditor's sample happened to catch some sheets that the clerk had missed.\n\nHad the auditor looked for the January entries, their absence would have changed the question from \"why late?\" to \"why never?\" A late entry points to a slow office. A missing one points to a hole in the system, or to theft.\n\nThe adjustment corrected one year's revenue. The losses went on through the next, another $400,000 of goods, until a count came up short. Grizzly's insurer refused part of the claim because the first signs had been ignored.\n\nSo when an item is missing from this year, follow it into the next one. If it is there, the error is over. If it isn't, the auditor has found the start of something.",
+          "followups": [
+            "How do prenumbered shipping documents help here?",
+            "What does a count shortage suggest?",
+            "When does an error become a control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.never-recorded-vs-recorded-late.card-detail": 1,
+        "aud-financial-statement-assertions.never-recorded-vs-recorded-late.card-example": 1,
+        "aud-financial-statement-assertions.never-recorded-vs-recorded-late.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.match-error-to-assertion",
+      "hash": "5de7066bd297",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.match-error-to-assertion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To name the assertion, ask what exactly is untrue about the recorded item. Is it the date, the owner, or the event itself?\n\n- **Wrong year: cutoff.** The sale is real, the customer is real, and the amount is right. Only the period is wrong. The total over two years is correct, but each year alone is not.\n- **Sold receivables: rights and obligations.** The receivables exist, and the customers will pay. They will pay someone else, because the entity no longer owns the claims.\n- **Fictitious sale: occurrence.** The event never happened. The false sale also creates a receivable that nobody owes, so **existence** fails for the balance.\n\nWhy does a sale recorded too early not fail occurrence? It did not happen in this year, so one could argue that it does. The list for nonissuers has a separate name for errors of timing, and the more exact name is the answer.\n\nThe names matter because each points to a different procedure:\n\n| Assertion | Procedure |\n|---|---|\n| Cutoff | Compare shipping dates with recording dates near year-end |\n| Rights | Read financing and sale agreements |\n| Occurrence | Vouch recorded sales to orders and shipping documents |\n\nThe trap is to answer \"existence\" for all three, because each overstates something. With sold receivables in particular, a confirmation comes back clean, so existence is not the problem.",
+          "followups": [
+            "Which PCAOB assertions would cover these three errors?",
+            "What assertion fails if the sale is recorded at the wrong amount?",
+            "What does the \"pertains to the entity\" part of occurrence add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.match-error-to-assertion.card-example.v2",
+          "preset": "card-example",
+          "text": "The auditor of Panda Industries, a private company, has three findings.\n\n1. A $20,000 shipment left the dock on January 3 but was recorded on December 30. The sale is real, only early: **cutoff**. Year 1 sales are overstated by $20,000, and Year 2 sales are understated.\n2. A delivery truck on the books was signed over to a lender in October to settle a debt. The truck exists and still stands in the yard, but it is not Panda's: **rights and obligations**.\n3. A $15,000 repair was recorded, and no contractor ever did the work. The expense never happened: **occurrence**.\n\nThe third shows that occurrence is not only about sales. Someone may invent an expense to cover money that was taken.\n\nNow change one fact in the first: the goods were shipped on January 3, but the customer had never ordered them, and they came back a week later. The date is no longer the main problem. There was no real sale, so the assertion is **occurrence**.",
+          "followups": [
+            "Would confirming balances have found any of these?",
+            "How would the auditor discover that the truck was signed over?",
+            "What assertion fails if the repair was recorded twice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.match-error-to-assertion.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The assertion decides which procedure the auditor chooses. With the wrong name, a team can do good work that has no chance of finding the error.\n\nSuppose Koala Co. sold $800,000 of its receivables to a finance company in November and kept them on its books. The senior suspects that something is wrong with receivables and files the worry under \"existence.\" The team sends confirmations. Every customer agrees that it owes the money, because it does. The senior is satisfied. Assets are still overstated by $800,000, and the cash from the finance company has been recorded as sales. A bank lends against the same receivables. When Koala fails, the finance company has the first claim, and the bank collects nothing.\n\nIf the worry had been named \"rights,\" someone would have read the financing agreements and asked about unusual cash receipts in November.\n\nThe same slip happens with the other two. More vouching of sales to shipping documents does not help with timing, unless someone also compares the dates. And cutoff tests in the last week of December do not find a false customer from June.",
+          "followups": [
+            "Which documents show who owns the receivables?",
+            "What procedures would catch a fictitious customer?",
+            "Can one error break two assertions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.match-error-to-assertion.card-plain": 1,
+        "aud-financial-statement-assertions.match-error-to-assertion.card-example": 2,
+        "aud-financial-statement-assertions.match-error-to-assertion.card-matters": 2,
+        "aud-financial-statement-assertions.match-error-to-assertion.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.match-balance-errors",
+      "hash": "4e8bb9557b2c",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.match-balance-errors.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each error fails in its own way: the amount is wrong, something is absent, or something is in the wrong place.\n\n- **Low allowance: accuracy, valuation, and allocation.** The receivables exist and belong to the entity. But the balance sheet should show the amount expected to be collected, and the allowance is what brings it there. If it is too low, net receivables and income are overstated.\n- **Unrecorded invoice: completeness.** The entity owes the money, and the books do not say so. Liabilities are understated. An expense or an asset is missing as well, depending on what was bought.\n- **Repair recorded as equipment: classification.** The payment was made, the amount is right, and the date is right. It was recorded in the wrong account.\n\nClassification errors are not always harmless to income. A repair in the equipment account leaves this year's expense too low and income too high, and it spreads the cost over later years as depreciation. A misclassification between two expense accounts would leave income alone.\n\nThe direction of testing differs too. Valuation needs evidence about the future, such as later collections. Completeness needs a search **outside** the records, such as payments made after year-end. Classification comes from reading what the invoice was for.\n\nAn easy mistake is to answer \"existence\" for the repair, on the ground that no new equipment exists. The more exact description is that a real cost was put in the wrong account.",
+          "followups": [
+            "What procedures test whether the allowance is adequate?",
+            "How does the auditor find invoices that were never recorded?",
+            "Which PCAOB assertions would these three errors violate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.match-balance-errors.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. is a private company. Its auditor finds three things:\n\n1. **Winter coats.** 1,000 coats cost $80 each and can now be sold for only $50. The books show $80,000. The coats are there and are Cub's, but the amount is too high by 1,000 × $30 = $30,000: **accuracy, valuation, and allocation**.\n2. **December's electric bill.** It was $6,000, arrived on January 12, and was not recorded for December: **completeness**. Expenses and liabilities are $6,000 too low.\n3. **Advertising of $25,000** was recorded in cost of goods sold. Total expenses are right, but gross profit is $25,000 too low: **classification**.\n\nThe first two overstate pretax income by $30,000 + $6,000 = $36,000. The third has no effect on it.\n\nNow change one fact: the electric bill was recorded in December, but at $600. Nothing is missing from the books, so completeness is not the problem. The amount is wrong by $5,400, which makes it a matter of **accuracy**.",
+          "followups": [
+            "What procedure would find the electric bill?",
+            "How would the auditor test what the coats are worth?",
+            "Is the $25,000 misclassification material by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-financial-statement-assertions.match-balance-errors.card-matters.v2",
+          "preset": "card-matters",
+          "text": "All three errors tend to make a company look better than it is, and none of them needs a false document. An auditor who checks only that recorded items are genuine will find nothing wrong.\n\nSuppose the team at Polar Boats vouches 100 recorded transactions to invoices, and all of them are real. Meanwhile, the allowance is $200,000 too low, $150,000 of supplier invoices sit in a drawer, and $100,000 of repairs are in the equipment account. Pretax income is overstated by up to $450,000, before any depreciation on the repairs. Liabilities are $150,000 too low. A lender sees healthy profit and modest debt, and extends another loan. Within a few months, the customers fail to pay, the suppliers demand their money, and the lender finds that the business was never as strong as the statements said.\n\nEach error needed its own question. Will these customers pay? What do we owe that is not recorded? What was this money spent on? A test designed for one of them cannot answer the others.\n\nNaming the assertion first makes sure that each question is asked by someone, with a procedure that is able to answer it.",
+          "followups": [
+            "Why is searching for omissions harder than vouching?",
+            "Which of these errors depends most on judgment?",
+            "How would an unrecorded invoice affect inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.match-balance-errors.card-plain": 1,
+        "aud-financial-statement-assertions.match-balance-errors.card-example": 2,
+        "aud-financial-statement-assertions.match-balance-errors.card-matters": 2,
+        "aud-financial-statement-assertions.match-balance-errors.card-detail": 2
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.what-a-confirmation-leaves-out",
+      "hash": "6df946a49696",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.what-a-confirmation-leaves-out.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A confirmation is a letter that asks a customer, directly, how much it owes. The reply comes from outside the company, which makes it strong evidence, but only about what it says: **this customer owes this amount to this company on this date**.\n\nThat supports **existence** well, and it helps with **rights**, since the customer names whom it owes. Two things are left.\n\n- **Valuation.** People agree that they owe money they can't pay. A customer about to close its doors will sign the letter truthfully. The auditor needs the aging, cash received after year-end, and knowledge of the customer.\n- **Completeness.** The letters go to customers on the company's list. A sale that was never recorded gets no letter. And if a balance is too **low**, the customer has little reason to point it out.\n\nThe replies can't be stretched to cover the rest, however many there are. A hundred confirmed balances show a hundred real debts, and nothing about whether they'll be paid.\n\nFor payables, the pattern shifts. The main worry there is completeness, so when the auditor confirms payables, it writes to vendors with **small or zero balances** as well as large ones and asks them to state what they are owed.\n\nA confirmation is evidence about specific assertions, not a verdict on the account.",
+          "followups": [
+            "What is a negative confirmation?",
+            "What if a customer doesn't reply?",
+            "Why confirm vendors with zero balances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.what-a-confirmation-leaves-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Alarms has receivables of $500,000. The auditor confirms balances with 30 customers, and all 30 agree.\n\n1. **Existence.** The debts are real. Good evidence.\n2. **Valuation.** One of the 30, a hotel that owes $45,000, is five months late. It agreed that it owes the money. The aging and the January bank statements show that nothing has come in, and the auditor concludes that Kodiak needs an allowance of about $30,000. The confirmation was true, and it didn't show this.\n3. **Completeness.** Tracing December job sheets into the ledger turns up a $12,000 job that was never billed. That customer wasn't on the list, so it got no letter.\n\nNow change one fact: the hotel writes back that it paid the $45,000 on December 27. This time the confirmation raises a question about **existence** at year-end, or about where the payment was recorded. That is the kind of problem a confirmation is good at finding.",
+          "followups": [
+            "How does the auditor follow up on exceptions?",
+            "What are alternative procedures for no reply?",
+            "Can a confirmation be sent electronically?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.what-a-confirmation-leaves-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Confirmations feel complete. They come from outside, they are signed, and they agree. That can make an auditor stop too soon.\n\nSuppose Bear Co. has $2,000,000 of receivables. The auditor confirms 90% of the balance, and every customer agrees. The team writes that receivables are fairly stated and spends its remaining time elsewhere.\n\nOne customer, a chain of stores, owed $800,000 and confirmed it promptly. It had been trying to sell itself for months and had stopped paying everyone. The aging showed the balance at 150 days, and no payment arrived in January or February. The answer was in Bear's own records, and nobody opened them, because the letters had come back so well.\n\nThe chain closes in April. Bear writes off $700,000, its bank calls its loan, and shareholders ask how an audit finished in March missed it. The auditor's evidence was genuine. It answered whether the money was owed and was read as if it answered whether the money would come.\n\nPlanning by assertion prevents this. Write existence, rights, completeness, and valuation down the page, and put beside each the evidence that supports it. A confirmation fills one or two of those lines. The blanks show what is left to do.",
+          "followups": [
+            "What procedures test the allowance for credit losses?",
+            "Is a later bankruptcy a subsequent event?",
+            "Which evidence is stronger than a confirmation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.what-a-confirmation-leaves-out.card-detail": 1,
+        "aud-financial-statement-assertions.what-a-confirmation-leaves-out.card-example": 1,
+        "aud-financial-statement-assertions.what-a-confirmation-leaves-out.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-financial-statement-assertions.interest-compared-with-debt",
+      "hash": "6ac0a6283667",
+      "answers": [
+        {
+          "id": "aud-financial-statement-assertions.interest-compared-with-debt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Interest is the price of debt, so the two have to fit together. If a company pays more interest than its recorded debt would cost, some of the debt may be missing from its books.\n\nThis works because the two numbers come from **different places**. The list of notes is whatever someone chose to record. Interest expense comes from payments, which pass through the bank. A loan can be left off a list. Its lender still has to be paid.\n\nIt is an analytical procedure, with an expectation (average balance × rate), a comparison, and a follow-up. The average balance matters. If notes were borrowed or repaid during the year, the year-end balance would give the wrong expectation.\n\nRead the direction with care:\n\n- Interest **too high** for the debt: debt may be missing, so **completeness** of notes payable is in doubt.\n- Interest **too low** for the debt: some interest may not have been accrued, or some of the recorded debt may already be repaid.\n\nThe figure for missing debt is an estimate. The hidden loan may carry a different rate, and the extra expense may be something else: a late fee, principal charged to interest, or interest on the owner's personal loan. So the auditor finds out who was paid, reads the agreement, and confirms the balance with the lender.",
+          "followups": [
+            "What other procedures find unrecorded debt?",
+            "What if the rate on the notes varies?",
+            "How precise does the expectation need to be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.interest-compared-with-debt.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the interest that the recorded notes should cost.** Average balance times rate: $500,000 × 8% = $40,000.\n2. **Compare it with what was recorded.** $64,000 - $40,000 = $24,000 more than expected. That is 60% above the expectation, too much for rounding or a few days' timing.\n3. **Find the debt that would explain the recorded interest.** Divide by the rate: $64,000 ÷ 8% = $800,000.\n4. **Compare it with the recorded notes.** $800,000 - $500,000 = **$300,000** that may be missing.\n\nAs a check, the extra interest alone gives the same answer: $24,000 ÷ 8% = $300,000.\n\nThen say what it means. The company seems to owe about $300,000 that isn't on its books, so completeness of notes payable is in doubt. The figure assumes that the missing debt also carries 8%.\n\nThe mistake to avoid is reporting $24,000 as the missing debt. That is the extra **interest** for the year. Dividing by the rate turns it into the balance behind it.",
+          "followups": [
+            "What if the missing note was borrowed on July 1?",
+            "What if interest expense were only $30,000?",
+            "Which records would show the unrecorded lender?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-financial-statement-assertions.interest-compared-with-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Hidden debt is one of the most damaging things that statements can leave out, and the list of loans will never mention it.\n\nSuppose Sloth Security's books show $1,000,000 of notes at 7%. Interest expense is $133,000. The auditor confirms the recorded notes with their two lenders, and both agree. The team recomputes interest on them, gets $70,000, and puts the difference down to \"bank fees and other.\"\n\nThe other $63,000 went to a third lender. Sloth had borrowed $900,000 from it and told nobody, because the loan broke its agreement with the first two.\n\nLiabilities are understated by $900,000, nearly half of what Sloth owes. A leasing company looks at the statements, sees a business with modest debt, and hands over $300,000 of vans. When the third lender demands payment in the spring, Sloth fails. The leasing company finds that three lenders are in line ahead of it.\n\nThe clue was one division away: $133,000 ÷ 7% = $1,900,000. The auditor had even computed the right expectation, and then explained the difference instead of investigating it.\n\nThat is the discipline that analytical procedures need. When the number doesn't fit, the explanation has to be supported by evidence, such as a bank statement that shows who was paid.",
+          "followups": [
+            "What counts as enough support for an explanation?",
+            "How do loan covenants create fraud risk?",
+            "Would reading the minutes reveal new borrowing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-financial-statement-assertions.interest-compared-with-debt.card-detail": 1,
+        "aud-financial-statement-assertions.interest-compared-with-debt.card-steps": 1,
+        "aud-financial-statement-assertions.interest-compared-with-debt.card-matters": 1
+      }
+    }
+  ]
+}

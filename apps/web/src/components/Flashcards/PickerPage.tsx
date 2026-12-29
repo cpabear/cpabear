@@ -78,6 +78,7 @@ export default function PickerPage({
             to: studyUrl(section.id, seed),
             detail: `All ${plural(total, "card")}, shuffled`,
           }}
+          picking={chapters.length > 0}
         />
         <SectionTabs
           current={section.id}

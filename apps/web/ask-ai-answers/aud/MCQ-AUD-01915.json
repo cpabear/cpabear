@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01915",
+  "hash": "66885726da89",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01915.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is occurrence. A recorded transaction has to have happened **and** pertain to the entity, and this sale was Cub's, not Polar's.\n\n**Rights and obligations.** This is the most tempting wrong choice, since the facts are about whose sale it was. But rights and obligations is an assertion about **balances**. The related receivable on Polar's balance sheet, if there is one, would fail it. The question asks about revenue, which is a class of transactions.\n\n**Cutoff.** The service was performed in November and recorded in November. Cutoff would be the issue only if the sale were in the wrong period.\n\n**Occurrence.** This is the answer. The first half of the assertion is satisfied, because the service was performed for a real customer. The second half isn't, because Polar didn't perform it. Polar's revenue is overstated by $90,000.\n\n**Accuracy.** The stem says that the amount is right. The correct amount in the wrong company's books is still wrong for that company, but not because of a mistake in measuring it.\n\nHaving the same owner makes no difference. Polar and Cub are separate entities, and each one's statements have to show its own transactions. That is why related companies are a place where this error can arise: they may share staff, software, or a bookkeeper, and an entry can land in the wrong set of books without anyone inventing a sale.",
+      "followups": [
+        "Which assertion does this error break for Cub?",
+        "What if Polar and Cub issued consolidated statements?",
+        "How would the auditor detect this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01915.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second half of the occurrence assertion, the part about whose transaction it was.\n\nOccurrence is usually taught with an invented sale, so it is easy to shorten it to \"did it happen?\" The full assertion is that recorded transactions and events **have occurred and pertain to the entity**. Both conditions have to hold.\n\nThe second one matters because transactions have no assertion called rights and obligations. That one is for balances: does the entity own this asset, and does it owe this debt? For transactions, the question of ownership is built into occurrence. So:\n\n- Whose **receivable** is it? Rights and obligations.\n- Whose **sale** was it? Occurrence.\n\nIn this question, the service was real, the customer was real, and the amount and date were right. But Cub did the work. In Polar's books, the sale fails occurrence, and revenue is $90,000 too high. In Cub's books, the same sale is missing, so Cub's revenue fails completeness and is $90,000 too low.\n\nThe usual procedure for occurrence can find it, if it is done with care. The auditor starts from Polar's recorded sales and looks at the documents behind each one. The contract and the service report would show Cub's name. An auditor who checks only that some support exists, and doesn't read who performed the service, would miss it.\n\nSee [Occurrence and Existence](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#occurrence-and-existence).",
+      "followups": [
+        "Do personal expenses of an owner fail occurrence too?",
+        "Why is there no rights assertion for transactions?",
+        "What are the risks in related party transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01915.mcq-explain-choices": 1,
+    "MCQ-AUD-01915.mcq-concept": 1
+  }
+}

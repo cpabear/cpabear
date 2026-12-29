@@ -174,6 +174,8 @@ cards h=200
 - ![calendar] Time and cost ;; The audit has to end
 ```
 
+<Logos of="walmart, ey" />
+
 Even the largest audits work against a calendar and a budget. Walmart's fiscal 2026 ended on January 31, 2026, and its auditor, EY, signed the report on March 13, 41 days later ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm)). Walmart paid EY about \$44.7 million in audit fees for that year, which also covered the audit of internal control and the reviews of each quarter ([2026 proxy statement](https://stock.walmart.com/2026-proxy-statement)).
 
 The practical consequence of these limits is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
@@ -313,9 +315,9 @@ GAAS distinguish between what the auditor found and what the auditor could not f
 The blueprint asks you to distinguish the kinds of audits performed for issuers and nonissuers. They share the same foundation but have different objectives.
 
 - **Financial statement audit.** An opinion on whether the financial statements are fairly presented. This is the engagement most of the AUD section describes.
-- **Integrated audit of internal control over financial reporting.** An opinion on the effectiveness of internal control, combined with the financial statement audit. Accelerated and large accelerated filers, other than emerging growth companies, must obtain one under SOX Section 404(b) and PCAOB AS 2201. A nonissuer can be engaged to have one under AU-C 940. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
-- **Compliance audit.** An opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, performed under AU-C 935 when a law, regulation, or award requires it. See [Reporting on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance).
-- **Audits under Government Auditing Standards and single audits.** GAGAS adds requirements to GAAS for audits of governments and recipients of government awards. It covers three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits of how well a government program works. A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 must have a **single audit** under the Uniform Guidance, which covers both the financial statements and compliance for major federal programs. See [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) and [Uniform Guidance for Single Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits).
+- **Integrated audit of internal control over financial reporting.** An opinion on the effectiveness of internal control, combined with the financial statement audit. Accelerated and large accelerated filers, other than emerging growth companies, must obtain one under SOX Section 404(b) and PCAOB AS 2201. A nonissuer can be engaged to have one under AU-C 940. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+- **Compliance audit.** An opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, performed under AU-C 935 when a law, regulation, or award requires it. See [Reporting on Compliance](/textbook/aud/attestation-and-review-engagements/reporting-on-compliance).
+- **Audits under Government Auditing Standards and single audits.** GAGAS adds requirements to GAAS for audits of governments and recipients of government awards. It covers three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits of how well a government program works. A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 must have a **single audit** under the Uniform Guidance, which covers both the financial statements and compliance for major federal programs. See [Governmental Auditing](/textbook/aud/attestation-and-review-engagements/governmental-auditing) and [Uniform Guidance for Single Audits](/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits).
 - **Audits of employee benefit plans subject to ERISA.** These follow AU-C 703. In an ERISA section 103(a)(3)(C) audit, plan management may elect to have the auditor exclude from audit procedures investment information certified by a qualified bank or insurance company, but the auditor still performs specified procedures on that information.
 
 <MultipleChoice id="MCQ-AUD-00089">
@@ -415,6 +417,8 @@ svg h=710
 
 A **review** of financial statements consists mainly of **inquiry** and **analytical procedures**. The accountant obtains written representations from management but is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records. The result is limited assurance, expressed as a conclusion that the accountant is not aware of any material modifications needed.
 
+<Logos of="microsoft, deloitte" />
+
 One company can receive both kinds of report within months. On July 29, 2026, Deloitte signed its [audit report on Microsoft's fiscal 2026](https://www.microsoft.com/investor/reports/ar26/index.html), which gives an opinion. On October 28, it signed a [review report on the next quarter](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), which gives none and says that a review "is substantially less in scope than an audit". Both followed PCAOB standards, since Microsoft is an issuer, but the review's main sentence is the one that the SSARSs use too:
 
 ```drawing
@@ -453,7 +457,7 @@ stack max=1500000 A charity's revenue and support in one year
 
 **Example:** Grizzly Industries' lender wants to know whether Grizzly's debt-to-equity ratio meets its loan covenant. Grizzly engages its CPA to perform agreed-upon procedures: recalculate the ratio from the financial statements, agree its components to the general ledger, and agree the debt balances to the lender's statements. The report lists each procedure and what the CPA found. It does not say whether the covenant was met; the lender draws that conclusion.
 
-The [Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements) and [Accounting and Review Services](/aud/attestation-and-review-engagements/accounting-and-review-services) chapters cover these engagements in detail.
+The [Attestation Engagements](/textbook/aud/attestation-and-review-engagements/attestation-engagements) and [Accounting and Review Services](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services) chapters cover these engagements in detail.
 
 :::tip[Exam Tip]
 

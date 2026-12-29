@@ -7,7 +7,7 @@ description: "Communicating the audit's scope, timing, and control deficiencies 
 
 An audit is not performed in isolation. The auditor needs information from the client, and the client's board and audit committee need information from the auditor to do their oversight job. The standards make this a **two-way** relationship and specify what must be communicated, to whom, in what form, and by when. The blueprint focuses on two groups of matters: the **planned scope and timing** of the engagement, and **internal control deficiencies**, including significant deficiencies and material weaknesses. This chapter covers both, then summarizes timing and the differences between AICPA and PCAOB requirements.
 
-The governing standards are **AU-C 260** (communication with those charged with governance) and **AU-C 265** (communicating internal control related matters) for nonissuers, and **AS 1301** (communications with audit committees) and **AS 1305** (communications about control deficiencies) for issuers. Other required communications at the end of the audit, such as significant findings and uncorrected misstatements, are covered in [Communications With Audit Committees](/aud/completing-the-audit-and-reporting/communications-with-audit-committees).
+The governing standards are **AU-C 260** (communication with those charged with governance) and **AU-C 265** (communicating internal control related matters) for nonissuers, and **AS 1301** (communications with audit committees) and **AS 1305** (communications about control deficiencies) for issuers. Other required communications at the end of the audit, such as significant findings and uncorrected misstatements, are covered in [Communications With Audit Committees](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees).
 
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and accountability, including the financial reporting process. In a public company that is usually the audit committee. In a small private company it may be the full board, or the owner-manager.
 
@@ -444,7 +444,7 @@ AU-C 265 requires significant deficiencies and material weaknesses identified in
 | **Critical audit matters** | Not applicable unless the auditor is engaged to report key audit matters | The auditor provides the draft report and discusses critical audit matters with the audit committee |
 | **Integrated audit** | Engagement is optional (AU-C 940) | Required for accelerated and large accelerated filers; material weaknesses appear in the public report on internal control |
 
-In an integrated audit of an issuer, a material weakness is not only communicated privately to the audit committee; it leads to an adverse opinion on internal control in the auditor's public report. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+In an integrated audit of an issuer, a material weakness is not only communicated privately to the audit committee; it leads to an adverse opinion on internal control in the auditor's public report. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 
 <MultipleChoice id="MCQ-AUD-00147">
 

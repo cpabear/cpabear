@@ -158,7 +158,7 @@ export const simulations: TbsQuestion[] = [
     title: "Cloud systems: the customer's preventive, detective and corrective controls by service model",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -343,7 +343,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reconciling a process to its documentation: revising a cash receipts narrative",
     blueprint: "I-A-2",
     skill: "Analysis",
-    reference: "/isc/data-management/reconciling-and-improving-processes",
+    reference: "/textbook/isc/data-management/reconciling-and-improving-processes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -548,7 +548,7 @@ export const simulations: TbsQuestion[] = [
     title: "Improving a process: RPA or outsourcing for settlement processing",
     blueprint: "I-A-2",
     skill: "Application",
-    reference: "/isc/data-management/reconciling-and-improving-processes",
+    reference: "/textbook/isc/data-management/reconciling-and-improving-processes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -709,7 +709,7 @@ export const simulations: TbsQuestion[] = [
     title: "Business continuity and disaster recovery: recovery objectives and availability",
     blueprint: "I-A-3",
     skill: "Application",
-    reference: "/isc/information-systems/availability",
+    reference: "/textbook/isc/information-systems/availability",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -885,7 +885,7 @@ export const simulations: TbsQuestion[] = [
     title: "Backup types and schedules: restoring databases to a point",
     blueprint: "I-A-3",
     skill: "Application",
-    reference: "/isc/information-systems/availability",
+    reference: "/textbook/isc/information-systems/availability",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1064,7 +1064,7 @@ export const simulations: TbsQuestion[] = [
     title: "SOC 2 availability controls: design deficiencies and operating deviations",
     blueprint: "I-A-3",
     skill: "Analysis",
-    reference: "/isc/soc-engagements/evaluating-soc-2-controls",
+    reference: "/textbook/isc/soc-engagements/evaluating-soc-2-controls",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1220,7 +1220,7 @@ export const simulations: TbsQuestion[] = [
     title: "Change management: environments and kinds of testing",
     blueprint: "I-A-4",
     skill: "Application",
-    reference: "/isc/information-systems/change-management",
+    reference: "/textbook/isc/information-systems/change-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1400,7 +1400,7 @@ export const simulations: TbsQuestion[] = [
     title: "Testing change control policies: exceptions in a change sample and a CI/CD pipeline",
     blueprint: "I-A-4",
     skill: "Application",
-    reference: "/isc/information-systems/change-management",
+    reference: "/textbook/isc/information-systems/change-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1627,7 +1627,7 @@ export const simulations: TbsQuestion[] = [
     title: "Patch management and configuration parameters: testing against the standard and the baseline",
     blueprint: "I-A-4",
     skill: "Application",
-    reference: "/isc/information-systems/change-management",
+    reference: "/textbook/isc/information-systems/change-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1852,7 +1852,7 @@ export const simulations: TbsQuestion[] = [
     title: "Walkthrough of a change management process: reviewing the walkthrough memo",
     blueprint: "I-A-4",
     skill: "Analysis",
-    reference: "/isc/information-systems/change-management",
+    reference: "/textbook/isc/information-systems/change-management",
     directions: SCROLL,
     exhibits: [
       exhibit(

@@ -92,6 +92,8 @@ svg h=750
 <text x="820" y="282" text-anchor="end" class="ax">Apparent</text><text x="820" y="326" text-anchor="end" class="ax">authority</text>
 ```
 
+<Logos of="csx" />
+
 What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card.
 
 <MultipleChoice id="MCQ-REG-00099">
@@ -314,6 +316,8 @@ cards h=200
 - ![contract] The agent's name alone ;; Undisclosed, so // __the agent is liable too__
 ```
 
+<Logos of="disney" />
+
 A buyer may have good reasons to stay hidden. In 1964 and 1965, Disney bought [more than 27,440 acres near Orlando](https://d23.com/we-say-its-disney/) in the names of new companies. Its lawyer, who called himself Bob Price, told people only that he represented a large corporate client. The land cost about \$180 an acre on average. Soon after Disney announced its plans, it says, [a nearby acre sold for \$131,000](https://thewaltdisneycompany.com/origins-disney-parks-expansion-florida-project-press-conference/). In this chapter's terms, a principal is partially disclosed to a seller who hears of a client but not its name, and undisclosed to a seller who hears of none.
 
 <MultipleChoice id="MCQ-REG-00105">
@@ -362,6 +366,8 @@ svg h=640
 <g><path d="M500 324V110Q500 90 520 90H580" fill="none" stroke="var(--quiet)" stroke-width="8" stroke-linecap="round" /><picture name="house" x="700" y="185" width="220" height="180" /></g>
 <text x="470" y="126" text-anchor="end" font-weight="500">Frolic</text><text x="470" y="174" text-anchor="end">Only the driver is liable</text>
 ```
+
+<Logos of="walgreens" />
 
 How far the job reaches is often for a jury to decide. In 1973, a Walgreens district manager worked about 17 hours, went back to his motel room, and filled out his expense account, probably while smoking. A fire started in or beside the wastebasket and did \$330,360 of damage to the motel. In 1979, the [Minnesota Supreme Court](https://static.case.law/nw2d/277/html/0011-01.html) held Walgreens liable for his share of it, 60%. Even at that hour, in a motel room, it was reasonable for the jury to find that filling out an expense account was part of his job.
 

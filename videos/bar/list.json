@@ -8,11 +8,11 @@
     "visual": "One bar in three parts, one for each area, with what FAR already covered shaded",
     "chapter": "Business Analysis and Reporting",
     "sources": [
-      "/bar#content-areas-and-weights",
-      "/bar#area-i-business-analysis-40-50",
-      "/bar#area-ii-technical-accounting-and-reporting-35-45",
-      "/bar#area-iii-state-and-local-governments-10-20",
-      "/bar#how-to-approach-bar"
+      "/textbook/bar#content-areas-and-weights",
+      "/textbook/bar#area-i-business-analysis-40-50",
+      "/textbook/bar#area-ii-technical-accounting-and-reporting-35-45",
+      "/textbook/bar#area-iii-state-and-local-governments-10-20",
+      "/textbook/bar#how-to-approach-bar"
     ]
   },
   {
@@ -26,10 +26,10 @@
     "simulation": "TBS-BAR-00056",
     "chapter": "Financial Statement Analysis",
     "sources": [
-      "/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis",
-      "/bar/business-analysis-historical/financial-statement-analysis#vertical-analysis-common-size-statements",
-      "/bar/business-analysis-historical/financial-statement-analysis#comparing-actual-results-to-budget",
-      "/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements"
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#vertical-analysis-common-size-statements",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#comparing-actual-results-to-budget",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements"
     ]
   },
   {
@@ -43,9 +43,9 @@
     "simulation": "TBS-BAR-00001",
     "chapter": "Financial Statement Analysis",
     "sources": [
-      "/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting"
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting"
     ]
   },
   {
@@ -59,10 +59,10 @@
     "simulation": "TBS-BAR-00074",
     "chapter": "Financial Statement Analysis",
     "sources": [
-      "/bar/business-analysis-historical/financial-statement-analysis#three-component-dupont-model",
-      "/bar/business-analysis-historical/financial-statement-analysis#five-component-dupont-model",
-      "/bar/business-analysis-prospective/risk-management#worked-example-bear-co-borrows-to-buy-back-stock",
-      "/bar/business-analysis-prospective/risk-management#earnings-per-share-after-a-debt-financed-buyback"
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#three-component-dupont-model",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#five-component-dupont-model",
+      "/textbook/bar/business-analysis-prospective/risk-management#worked-example-bear-co-borrows-to-buy-back-stock",
+      "/textbook/bar/business-analysis-prospective/risk-management#earnings-per-share-after-a-debt-financed-buyback"
     ]
   },
   {
@@ -76,9 +76,9 @@
     "simulation": "TBS-BAR-00051",
     "chapter": "Financial Statement Analysis",
     "sources": [
-      "/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income",
-      "/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva",
-      "/bar/business-analysis-prospective/investment-alternatives#eva-versus-return-on-investment"
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#eva-versus-return-on-investment"
     ]
   },
   {
@@ -91,10 +91,10 @@
     "simulation": "TBS-BAR-00061",
     "chapter": "Financial Statement Analysis",
     "sources": [
-      "/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios",
-      "/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios",
-      "/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios",
-      "/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements"
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements"
     ]
   },
   {
@@ -108,10 +108,10 @@
     "simulation": "TBS-BAR-00009",
     "chapter": "Non-Financial and Non-GAAP Measures of Performance",
     "sources": [
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjusted-ebitda",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage"
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjusted-ebitda",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage"
     ]
   },
   {
@@ -125,8 +125,8 @@
     "simulation": "TBS-BAR-00062",
     "chapter": "Non-Financial and Non-GAAP Measures of Performance",
     "sources": [
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjustments-that-can-make-a-measure-misleading"
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjustments-that-can-make-a-measure-misleading"
     ]
   },
   {
@@ -140,10 +140,10 @@
     "simulation": "TBS-BAR-00010",
     "chapter": "Non-Financial and Non-GAAP Measures of Performance",
     "sources": [
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#the-balanced-scorecard",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#balanced-scorecard-example-cub-entertainment",
-      "/bar/business-analysis-historical/non-financial-and-non-gaap-measures#linking-the-perspectives"
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#the-balanced-scorecard",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#balanced-scorecard-example-cub-entertainment",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#linking-the-perspectives"
     ]
   },
   {
@@ -157,10 +157,10 @@
     "simulation": "TBS-BAR-00072",
     "chapter": "Managerial and Cost Accounting",
     "sources": [
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs",
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method",
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-bear-co-utilities",
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs"
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs",
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method",
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-bear-co-utilities",
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs"
     ]
   },
   {
@@ -174,9 +174,9 @@
     "simulation": "TBS-BAR-00012",
     "chapter": "Managerial and Cost Accounting",
     "sources": [
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis",
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-polar-inc",
-      "/bar/business-analysis-historical/managerial-and-cost-accounting#the-contribution-format-income-statement"
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis",
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-polar-inc",
+      "/textbook/bar/business-analysis-historical/managerial-and-cost-accounting#the-contribution-format-income-statement"
     ]
   },
   {
@@ -190,9 +190,9 @@
     "simulation": "TBS-BAR-00008",
     "chapter": "Job Order and Process Costing",
     "sources": [
-      "/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate",
-      "/bar/business-analysis-historical/costing-methods#the-job-cost-sheet",
-      "/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead"
+      "/textbook/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate",
+      "/textbook/bar/business-analysis-historical/costing-methods#the-job-cost-sheet",
+      "/textbook/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead"
     ]
   },
   {
@@ -206,10 +206,10 @@
     "simulation": "TBS-BAR-00007",
     "chapter": "Job Order and Process Costing",
     "sources": [
-      "/bar/business-analysis-historical/costing-methods#process-costing",
-      "/bar/business-analysis-historical/costing-methods#the-production-cost-report",
-      "/bar/business-analysis-historical/costing-methods#worked-example-polar-inc-mixing-department",
-      "/bar/business-analysis-historical/costing-methods#weighted-average"
+      "/textbook/bar/business-analysis-historical/costing-methods#process-costing",
+      "/textbook/bar/business-analysis-historical/costing-methods#the-production-cost-report",
+      "/textbook/bar/business-analysis-historical/costing-methods#worked-example-polar-inc-mixing-department",
+      "/textbook/bar/business-analysis-historical/costing-methods#weighted-average"
     ]
   },
   {
@@ -222,8 +222,8 @@
     "question": "MCQ-BAR-00096",
     "chapter": "Job Order and Process Costing",
     "sources": [
-      "/bar/business-analysis-historical/costing-methods#fifo",
-      "/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ"
+      "/textbook/bar/business-analysis-historical/costing-methods#fifo",
+      "/textbook/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ"
     ]
   },
   {
@@ -237,9 +237,9 @@
     "simulation": "TBS-BAR-00006",
     "chapter": "Activity-Based, Absorption, and Variable Costing",
     "sources": [
-      "/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc",
-      "/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-grizzly-industries",
-      "/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it"
+      "/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc",
+      "/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-grizzly-industries",
+      "/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it"
     ]
   },
   {
@@ -253,9 +253,9 @@
     "simulation": "TBS-BAR-00005",
     "chapter": "Activity-Based, Absorption, and Variable Costing",
     "sources": [
-      "/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing",
-      "/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years",
-      "/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers"
+      "/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing",
+      "/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years",
+      "/textbook/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers"
     ]
   },
   {
@@ -268,9 +268,9 @@
     "question": "MCQ-BAR-00128",
     "chapter": "Variance Analysis",
     "sources": [
-      "/bar/business-analysis-historical/variance-analysis#the-variance-framework",
-      "/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc",
-      "/bar/business-analysis-historical/variance-analysis#the-variance-map"
+      "/textbook/bar/business-analysis-historical/variance-analysis#the-variance-framework",
+      "/textbook/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc",
+      "/textbook/bar/business-analysis-historical/variance-analysis#the-variance-map"
     ]
   },
   {
@@ -284,9 +284,9 @@
     "simulation": "TBS-BAR-00002",
     "chapter": "Variance Analysis",
     "sources": [
-      "/bar/business-analysis-historical/variance-analysis#the-standard-cost-card-panda-industries",
-      "/bar/business-analysis-historical/variance-analysis#direct-materials-variances",
-      "/bar/business-analysis-historical/variance-analysis#direct-labor-variances"
+      "/textbook/bar/business-analysis-historical/variance-analysis#the-standard-cost-card-panda-industries",
+      "/textbook/bar/business-analysis-historical/variance-analysis#direct-materials-variances",
+      "/textbook/bar/business-analysis-historical/variance-analysis#direct-labor-variances"
     ]
   },
   {
@@ -300,10 +300,10 @@
     "simulation": "TBS-BAR-00003",
     "chapter": "Variance Analysis",
     "sources": [
-      "/bar/business-analysis-historical/variance-analysis#variable-overhead-variances",
-      "/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances",
-      "/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis",
-      "/bar/business-analysis-historical/variance-analysis#reconciling-the-month"
+      "/textbook/bar/business-analysis-historical/variance-analysis#variable-overhead-variances",
+      "/textbook/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances",
+      "/textbook/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis",
+      "/textbook/bar/business-analysis-historical/variance-analysis#reconciling-the-month"
     ]
   },
   {
@@ -316,10 +316,10 @@
     "question": "MCQ-BAR-00177",
     "chapter": "Mix, Yield, and Sales Variances",
     "sources": [
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances",
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances",
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news",
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew"
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew"
     ]
   },
   {
@@ -333,9 +333,9 @@
     "simulation": "TBS-BAR-00004",
     "chapter": "Mix, Yield, and Sales Variances",
     "sources": [
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity",
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales",
-      "/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances"
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales",
+      "/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances"
     ]
   },
   {
@@ -349,8 +349,8 @@
     "simulation": "TBS-BAR-00052",
     "chapter": "Budgeting, Forecasting, and Projection",
     "sources": [
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budgeting-overview",
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget"
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budgeting-overview",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget"
     ]
   },
   {
@@ -364,8 +364,8 @@
     "simulation": "TBS-BAR-00011",
     "chapter": "Budgeting, Forecasting, and Projection",
     "sources": [
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#worked-example-bear-co-cash-budget",
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#financing-section-of-the-cash-budget"
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#worked-example-bear-co-cash-budget",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#financing-section-of-the-cash-budget"
     ]
   },
   {
@@ -379,13 +379,13 @@
     "simulation": "TBS-BAR-00020",
     "chapter": "Financial Statement Analysis",
     "sources": [
-      "/bar/business-analysis-historical/financial-statement-analysis#data-attributes-and-sources",
-      "/bar/business-analysis-historical/financial-statement-analysis#checking-data-before-the-analysis",
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#data-transformation-for-budgeting",
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques",
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output",
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#using-the-model-to-predict",
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting"
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#data-attributes-and-sources",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#checking-data-before-the-analysis",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#data-transformation-for-budgeting",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#using-the-model-to-predict",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#limits-extrapolation-causation-and-overfitting"
     ]
   },
   {
@@ -399,9 +399,9 @@
     "simulation": "TBS-BAR-00073",
     "chapter": "Budgeting, Forecasting, and Projection",
     "sources": [
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements",
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projecting-working-capital-with-turnover-ratios",
-      "/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections"
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projecting-working-capital-with-turnover-ratios",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections"
     ]
   },
   {
@@ -414,10 +414,10 @@
     "question": "MCQ-BAR-00233",
     "chapter": "Planning Techniques",
     "sources": [
-      "/bar/business-analysis-prospective/planning-techniques#several-products-and-the-sales-mix",
-      "/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts",
-      "/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage",
-      "/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point"
+      "/textbook/bar/business-analysis-prospective/planning-techniques#several-products-and-the-sales-mix",
+      "/textbook/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts",
+      "/textbook/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage",
+      "/textbook/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point"
     ]
   },
   {
@@ -430,10 +430,10 @@
     "question": "MCQ-BAR-00242",
     "chapter": "Sensitivity, Scenarios, and Predictive Analytics",
     "sources": [
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table",
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#where-the-decision-flips",
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases",
-      "/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#probability-weighted-expected-value"
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#where-the-decision-flips",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#probability-weighted-expected-value"
     ]
   },
   {
@@ -447,9 +447,9 @@
     "simulation": "TBS-BAR-00013",
     "chapter": "Capital Structure",
     "sources": [
-      "/bar/business-analysis-prospective/capital-structure#cost-of-debt-after-tax",
-      "/bar/business-analysis-prospective/capital-structure#cost-of-common-equity",
-      "/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc"
+      "/textbook/bar/business-analysis-prospective/capital-structure#cost-of-debt-after-tax",
+      "/textbook/bar/business-analysis-prospective/capital-structure#cost-of-common-equity",
+      "/textbook/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc"
     ]
   },
   {
@@ -463,9 +463,9 @@
     "simulation": "TBS-BAR-00063",
     "chapter": "Capital Structure",
     "sources": [
-      "/bar/business-analysis-prospective/capital-structure#financing-strategies",
-      "/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis",
-      "/bar/business-analysis-prospective/capital-structure#effects-on-the-financial-statements"
+      "/textbook/bar/business-analysis-prospective/capital-structure#financing-strategies",
+      "/textbook/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis",
+      "/textbook/bar/business-analysis-prospective/capital-structure#effects-on-the-financial-statements"
     ]
   },
   {
@@ -479,9 +479,9 @@
     "simulation": "TBS-BAR-00022",
     "chapter": "Capital Structure",
     "sources": [
-      "/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage",
-      "/bar/business-analysis-prospective/capital-structure#debt-service-coverage",
-      "/bar/business-analysis-prospective/capital-structure#loan-covenants"
+      "/textbook/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage",
+      "/textbook/bar/business-analysis-prospective/capital-structure#debt-service-coverage",
+      "/textbook/bar/business-analysis-prospective/capital-structure#loan-covenants"
     ]
   },
   {
@@ -495,9 +495,9 @@
     "simulation": "TBS-BAR-00014",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
-      "/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv",
-      "/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows",
-      "/bar/business-analysis-prospective/investment-alternatives#tax-depreciation-and-the-timing-of-tax-savings"
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#tax-depreciation-and-the-timing-of-tax-savings"
     ]
   },
   {
@@ -510,10 +510,10 @@
     "question": "MCQ-BAR-00324",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
-      "/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr",
-      "/bar/business-analysis-prospective/investment-alternatives#payback-period",
-      "/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi",
-      "/bar/business-analysis-prospective/investment-alternatives#comparison-of-capital-budgeting-methods"
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#payback-period",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#comparison-of-capital-budgeting-methods"
     ]
   },
   {
@@ -527,9 +527,9 @@
     "simulation": "TBS-BAR-00015",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
-      "/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace",
-      "/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions",
-      "/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost"
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost"
     ]
   },
   {
@@ -542,10 +542,10 @@
     "simulation": "TBS-BAR-00064",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
-      "/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv",
-      "/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr",
-      "/bar/business-analysis-prospective/investment-alternatives#payback-period",
-      "/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace"
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#payback-period",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace"
     ]
   },
   {
@@ -559,8 +559,8 @@
     "simulation": "TBS-BAR-00016",
     "chapter": "Investment Alternatives and Financial Valuation Decision Models",
     "sources": [
-      "/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model",
-      "/bar/business-analysis-prospective/investment-alternatives#intrinsic-value-and-time-value"
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model",
+      "/textbook/bar/business-analysis-prospective/investment-alternatives#intrinsic-value-and-time-value"
     ]
   },
   {
@@ -574,14 +574,14 @@
     "simulation": "TBS-BAR-00053",
     "chapter": "Risk Management",
     "sources": [
-      "/bar/business-analysis-prospective/risk-management#swot-analysis",
-      "/bar/business-analysis-prospective/risk-management#worked-example-sloth-security",
-      "/bar/business-analysis-prospective/risk-management#the-coso-erm-framework-2017",
-      "/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles",
-      "/bar/business-analysis-prospective/risk-management#prioritizing-risks",
-      "/bar/business-analysis-prospective/risk-management#risk-responses",
-      "/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response",
-      "/bar/business-analysis-prospective/risk-management#esg-risk-management"
+      "/textbook/bar/business-analysis-prospective/risk-management#swot-analysis",
+      "/textbook/bar/business-analysis-prospective/risk-management#worked-example-sloth-security",
+      "/textbook/bar/business-analysis-prospective/risk-management#the-coso-erm-framework-2017",
+      "/textbook/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles",
+      "/textbook/bar/business-analysis-prospective/risk-management#prioritizing-risks",
+      "/textbook/bar/business-analysis-prospective/risk-management#risk-responses",
+      "/textbook/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response",
+      "/textbook/bar/business-analysis-prospective/risk-management#esg-risk-management"
     ]
   },
   {
@@ -594,10 +594,10 @@
     "question": "MCQ-BAR-00445",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
-      "/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values",
-      "/bar/business-analysis-prospective/economic-and-market-influences#effects-on-investments-debt-and-future-expenses",
-      "/bar/business-analysis-prospective/economic-and-market-influences#inflation-and-the-net-monetary-position",
-      "/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk"
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#effects-on-investments-debt-and-future-expenses",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#inflation-and-the-net-monetary-position",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk"
     ]
   },
   {
@@ -611,11 +611,11 @@
     "simulation": "TBS-BAR-00017",
     "chapter": "Risk Management",
     "sources": [
-      "/bar/business-analysis-prospective/risk-management#interest-rate-risk",
-      "/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars",
-      "/bar/business-analysis-prospective/risk-management#currency-risk",
-      "/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure",
-      "/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts"
+      "/textbook/bar/business-analysis-prospective/risk-management#interest-rate-risk",
+      "/textbook/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars",
+      "/textbook/bar/business-analysis-prospective/risk-management#currency-risk",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts"
     ]
   },
   {
@@ -629,10 +629,10 @@
     "simulation": "TBS-BAR-00018",
     "chapter": "Working Capital Management",
     "sources": [
-      "/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle",
-      "/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth",
-      "/bar/business-analysis-prospective/working-capital-management#sales-growth-and-the-cash-conversion-cycle",
-      "/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries"
+      "/textbook/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#sales-growth-and-the-cash-conversion-cycle",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries"
     ]
   },
   {
@@ -645,8 +645,8 @@
     "question": "MCQ-BAR-00384",
     "chapter": "Managing Receivables, Inventory, and Payables",
     "sources": [
-      "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy",
-      "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#setting-credit-standards-the-five-cs-of-credit"
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy",
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#setting-credit-standards-the-five-cs-of-credit"
     ]
   },
   {
@@ -660,10 +660,10 @@
     "simulation": "TBS-BAR-00071",
     "chapter": "Managing Receivables, Inventory, and Payables",
     "sources": [
-      "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#economic-order-quantity",
-      "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock",
-      "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount",
-      "/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources"
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#economic-order-quantity",
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock",
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount",
+      "/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources"
     ]
   },
   {
@@ -677,9 +677,9 @@
     "simulation": "TBS-BAR-00019",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
-      "/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand",
-      "/bar/business-analysis-prospective/economic-and-market-influences#shifts-in-supply-and-demand",
-      "/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand"
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#shifts-in-supply-and-demand",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand"
     ]
   },
   {
@@ -693,9 +693,9 @@
     "simulation": "TBS-BAR-00021",
     "chapter": "Economic and Market Influences on Business",
     "sources": [
-      "/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces",
-      "/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target",
-      "/bar/business-analysis-prospective/economic-and-market-influences#divestitures"
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#divestitures"
     ]
   },
   {
@@ -709,11 +709,11 @@
     "simulation": "TBS-BAR-00065",
     "chapter": "Indefinite-Lived Intangible Assets and Goodwill",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-indicators",
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles",
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill",
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-1-partial-impairment",
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill"
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-indicators",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-1-partial-impairment",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill"
     ]
   },
   {
@@ -727,9 +727,9 @@
     "simulation": "TBS-BAR-00023",
     "chapter": "Indefinite-Lived Intangible Assets and Goodwill",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit",
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values",
-      "/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill"
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values",
+      "/textbook/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill"
     ]
   },
   {
@@ -743,10 +743,10 @@
     "simulation": "TBS-BAR-00024",
     "chapter": "Internally Developed Software",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-builds-an-erp-system",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization"
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-builds-an-erp-system",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization"
     ]
   },
   {
@@ -760,11 +760,11 @@
     "simulation": "TBS-BAR-00066",
     "chapter": "Internally Developed Software",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized-1",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-develops-tax-software-for-sale",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization-1",
-      "/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test"
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized-1",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-develops-tax-software-for-sale",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization-1",
+      "/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test"
     ]
   },
   {
@@ -778,10 +778,10 @@
     "simulation": "TBS-BAR-00027",
     "chapter": "Research and Development Costs",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule",
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles",
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd",
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense"
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense"
     ]
   },
   {
@@ -795,9 +795,9 @@
     "simulation": "TBS-BAR-00075",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#counting-performance-obligations",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#allocating-a-bundle-discount"
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#counting-performance-obligations",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#allocating-a-bundle-discount"
     ]
   },
   {
@@ -811,10 +811,10 @@
     "simulation": "TBS-BAR-00034",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#updating-the-estimate-each-period",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#customer-acceptance-clauses",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-constraint",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#changes-in-the-transaction-price"
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#updating-the-estimate-each-period",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#customer-acceptance-clauses",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-constraint",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#changes-in-the-transaction-price"
     ]
   },
   {
@@ -827,9 +827,9 @@
     "question": "MCQ-BAR-00530",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-reading-bear-cos-revenue-dashboard",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#reading-credit-memos-after-year-end"
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-reading-bear-cos-revenue-dashboard",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#reading-credit-memos-after-year-end"
     ]
   },
   {
@@ -842,10 +842,10 @@
     "simulation": "TBS-BAR-00025",
     "chapter": "Revenue Recognition",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#over-time-or-at-a-point-in-time",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#customer-acceptance-clauses",
-      "/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property"
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#over-time-or-at-a-point-in-time",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#customer-acceptance-clauses",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property"
     ]
   },
   {
@@ -859,10 +859,10 @@
     "simulation": "TBS-BAR-00026",
     "chapter": "Stock Compensation (Share-Based Payments)",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#the-framework",
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-stock-options",
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#forfeitures",
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#example-forfeiture-true-up"
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#the-framework",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-stock-options",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#forfeitures",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#example-forfeiture-true-up"
     ]
   },
   {
@@ -875,9 +875,9 @@
     "question": "MCQ-BAR-01512",
     "chapter": "Stock Compensation (Share-Based Payments)",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#vesting-conditions",
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting",
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs"
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#vesting-conditions",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs"
     ]
   },
   {
@@ -891,8 +891,8 @@
     "simulation": "TBS-BAR-00041",
     "chapter": "Stock Compensation (Share-Based Payments)",
     "sources": [
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards",
-      "/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars"
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars"
     ]
   },
   {
@@ -906,10 +906,10 @@
     "simulation": "TBS-BAR-00076",
     "chapter": "Business Combinations",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition",
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd",
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-polar-inc-acquires-a-biotech-company",
-      "/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-polar-inc-acquires-a-biotech-company",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets"
     ]
   },
   {
@@ -923,12 +923,12 @@
     "simulation": "TBS-BAR-00028",
     "chapter": "Business Combinations",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-cub-entertainment",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#goodwill",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-sloth-security"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-cub-entertainment",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#goodwill",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-sloth-security"
     ]
   },
   {
@@ -942,10 +942,10 @@
     "simulation": "TBS-BAR-00069",
     "chapter": "Business Combinations",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-80-of-grizzly-inc",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-gains-control-of-sun-bear-sporting"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-80-of-grizzly-inc",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-gains-control-of-sun-bear-sporting"
     ]
   },
   {
@@ -959,10 +959,10 @@
     "simulation": "TBS-BAR-00038",
     "chapter": "Business Combinations",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-panda-industries-with-an-earn-out",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments",
-      "/bar/technical-accounting-combinations-and-reporting/business-combinations#example-grizzly-inc-patent-appraisal"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-panda-industries-with-an-earn-out",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-grizzly-inc-patent-appraisal"
     ]
   },
   {
@@ -976,11 +976,11 @@
     "simulation": "TBS-BAR-00039",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#two-ways-to-have-control",
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies",
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#measuring-equity-at-risk",
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary",
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#example-bear-co-and-kodiak-receivables"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#two-ways-to-have-control",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#measuring-equity-at-risk",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#example-bear-co-and-kodiak-receivables"
     ]
   },
   {
@@ -993,8 +993,8 @@
     "question": "MCQ-BAR-01564",
     "chapter": "Consolidated Financial Statements",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction",
-      "/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-lost-deconsolidation"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-lost-deconsolidation"
     ]
   },
   {
@@ -1007,10 +1007,10 @@
     "question": "MCQ-BAR-00656",
     "chapter": "Foreign Currency Translation",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#changing-the-functional-currency",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#changing-the-functional-currency",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency"
     ]
   },
   {
@@ -1024,9 +1024,9 @@
     "simulation": "TBS-BAR-00032",
     "chapter": "Foreign Currency Translation",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#example-bear-co-translates-grizzly-ltd",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#example-bear-co-translates-grizzly-ltd",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment"
     ]
   },
   {
@@ -1040,9 +1040,9 @@
     "simulation": "TBS-BAR-00054",
     "chapter": "Foreign Currency Remeasurement and Consolidation",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-bear-co-remeasures-panda-industries",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#computing-the-remeasurement-gain-or-loss-directly"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-bear-co-remeasures-panda-industries",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#computing-the-remeasurement-gain-or-loss-directly"
     ]
   },
   {
@@ -1056,9 +1056,9 @@
     "simulation": "TBS-BAR-00077",
     "chapter": "Foreign Currency Translation",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned",
-      "/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment"
     ]
   },
   {
@@ -1072,9 +1072,9 @@
     "simulation": "TBS-BAR-00055",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#common-derivatives",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#freestanding-and-embedded-derivatives"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#common-derivatives",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#freestanding-and-embedded-derivatives"
     ]
   },
   {
@@ -1087,10 +1087,10 @@
     "question": "MCQ-BAR-00710",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#derivatives-without-hedge-accounting",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#three-kinds-of-hedges",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#derivatives-without-hedge-accounting",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#three-kinds-of-hedges",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go"
     ]
   },
   {
@@ -1104,9 +1104,9 @@
     "simulation": "TBS-BAR-00030",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#fair-value-hedges",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-bear-co-hedges-fixed-rate-debt",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#fair-value-hedges",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-bear-co-hedges-fixed-rate-debt",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting"
     ]
   },
   {
@@ -1118,10 +1118,10 @@
     "visual": "Interest that rises and a swap receipt that rises with it, adding up to one flat line over an AOCI account",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#comparing-the-two-interest-rate-swap-hedges",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#comparing-the-two-interest-rate-swap-hedges",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase"
     ]
   },
   {
@@ -1134,10 +1134,10 @@
     "simulation": "TBS-BAR-00040",
     "chapter": "Derivatives and Hedge Accounting",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt",
-      "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#where-gains-and-losses-go"
     ]
   },
   {
@@ -1151,10 +1151,10 @@
     "simulation": "TBS-BAR-00031",
     "chapter": "Leases",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/leases#step-1-the-five-sales-type-criteria",
-      "/bar/technical-accounting-combinations-and-reporting/leases#step-2-the-direct-financing-test",
-      "/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating",
-      "/bar/technical-accounting-combinations-and-reporting/leases#comparing-the-three-lessor-classifications"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#step-1-the-five-sales-type-criteria",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#step-2-the-direct-financing-test",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#comparing-the-three-lessor-classifications"
     ]
   },
   {
@@ -1168,10 +1168,10 @@
     "simulation": "TBS-BAR-00078",
     "chapter": "Leases",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases",
-      "/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease",
-      "/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases",
-      "/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-direct-financing-lease"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-direct-financing-lease"
     ]
   },
   {
@@ -1185,11 +1185,11 @@
     "simulation": "TBS-BAR-00033",
     "chapter": "Leases",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions",
-      "/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale",
-      "/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sells-and-leases-back-its-building",
-      "/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms",
-      "/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sells-and-leases-back-its-building",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale"
     ]
   },
   {
@@ -1203,10 +1203,10 @@
     "simulation": "TBS-BAR-00036",
     "chapter": "Leases",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee",
-      "/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-leases-a-milling-machine",
-      "/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain",
-      "/bar/technical-accounting-combinations-and-reporting/leases#residual-value-guarantees-lessee-versus-lessor"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-leases-a-milling-machine",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#residual-value-guarantees-lessee-versus-lessor"
     ]
   },
   {
@@ -1219,12 +1219,12 @@
     "question": "MCQ-BAR-00775",
     "chapter": "Public Company Reporting Topics",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-x-the-financial-statements",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#interim-financial-statements-article-10",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-k-everything-around-the-financial-statements",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#facts-contexts-and-period-types"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-x-the-financial-statements",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#interim-financial-statements-article-10",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-k-everything-around-the-financial-statements",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#facts-contexts-and-period-types"
     ]
   },
   {
@@ -1237,10 +1237,10 @@
     "question": "MCQ-BAR-00785",
     "chapter": "Public Company Reporting Topics",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#example-bear-cos-five-segments",
-      "/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#example-bear-cos-five-segments",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07"
     ]
   },
   {
@@ -1254,10 +1254,10 @@
     "simulation": "TBS-BAR-00035",
     "chapter": "Financial Statements of Employee Benefit Plans",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#two-kinds-of-pension-plan",
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements",
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#measuring-plan-assets",
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-accumulated-plan-benefits"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#two-kinds-of-pension-plan",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#measuring-plan-assets",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-accumulated-plan-benefits"
     ]
   },
   {
@@ -1271,10 +1271,10 @@
     "simulation": "TBS-BAR-00037",
     "chapter": "Financial Statements of Employee Benefit Plans",
     "sources": [
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits",
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example",
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable",
-      "/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default"
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default"
     ]
   },
   {
@@ -1288,10 +1288,10 @@
     "simulation": "TBS-BAR-00050",
     "chapter": "Government-Wide Financial Statements",
     "sources": [
-      "/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported",
-      "/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format",
-      "/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues",
-      "/bar/governmental-financial-statements/government-wide-financial-statements#example-bear-city-statement-of-activities"
+      "/textbook/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported",
+      "/textbook/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format",
+      "/textbook/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues",
+      "/textbook/bar/governmental-financial-statements/government-wide-financial-statements#example-bear-city-statement-of-activities"
     ]
   },
   {
@@ -1305,11 +1305,11 @@
     "simulation": "TBS-BAR-00079",
     "chapter": "Governmental Funds Financial Statements",
     "sources": [
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#the-five-governmental-fund-types",
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition",
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances",
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#example-bear-city-statement-of-revenues-expenditures-and-changes-in-fund-balances",
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting"
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#the-five-governmental-fund-types",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#example-bear-city-statement-of-revenues-expenditures-and-changes-in-fund-balances",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting"
     ]
   },
   {
@@ -1323,12 +1323,12 @@
     "simulation": "TBS-BAR-00045",
     "chapter": "Proprietary Funds Financial Statements",
     "sources": [
-      "/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103",
-      "/bar/governmental-financial-statements/proprietary-funds-financial-statements#the-required-format",
-      "/bar/governmental-financial-statements/proprietary-funds-financial-statements#example",
-      "/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows",
-      "/bar/governmental-financial-statements/proprietary-funds-financial-statements#example-1",
-      "/bar/governmental-financial-statements/proprietary-funds-financial-statements#reconciliation-of-operating-income-to-operating-cash-flows"
+      "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103",
+      "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements#the-required-format",
+      "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements#example",
+      "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows",
+      "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements#example-1",
+      "/textbook/bar/governmental-financial-statements/proprietary-funds-financial-statements#reconciliation-of-operating-income-to-operating-cash-flows"
     ]
   },
   {
@@ -1342,10 +1342,10 @@
     "simulation": "TBS-BAR-00046",
     "chapter": "Fiduciary Funds Financial Statements",
     "sources": [
-      "/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity",
-      "/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds",
-      "/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements",
-      "/bar/governmental-financial-statements/fiduciary-funds-financial-statements#pass-through-grants"
+      "/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity",
+      "/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds",
+      "/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements",
+      "/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements#pass-through-grants"
     ]
   },
   {
@@ -1358,13 +1358,13 @@
     "question": "MCQ-BAR-00939",
     "chapter": "Management's Discussion and Analysis",
     "sources": [
-      "/bar/governmental-financial-statements/managements-discussion-and-analysis#where-mda-fits-in-the-acfr",
-      "/bar/governmental-financial-statements/managements-discussion-and-analysis#the-five-required-sections",
-      "/bar/governmental-financial-statements/notes-to-financial-statements#where-the-notes-fit",
-      "/bar/governmental-financial-statements/notes-to-financial-statements#summary-of-significant-accounting-policies",
-      "/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities",
-      "/bar/governmental-financial-statements/required-supplementary-information#where-rsi-fits",
-      "/bar/governmental-financial-statements/required-supplementary-information#pension-schedules-gasb-67-and-68"
+      "/textbook/bar/governmental-financial-statements/managements-discussion-and-analysis#where-mda-fits-in-the-acfr",
+      "/textbook/bar/governmental-financial-statements/managements-discussion-and-analysis#the-five-required-sections",
+      "/textbook/bar/governmental-financial-statements/notes-to-financial-statements#where-the-notes-fit",
+      "/textbook/bar/governmental-financial-statements/notes-to-financial-statements#summary-of-significant-accounting-policies",
+      "/textbook/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities",
+      "/textbook/bar/governmental-financial-statements/required-supplementary-information#where-rsi-fits",
+      "/textbook/bar/governmental-financial-statements/required-supplementary-information#pension-schedules-gasb-67-and-68"
     ]
   },
   {
@@ -1377,12 +1377,12 @@
     "question": "MCQ-BAR-01028",
     "chapter": "Financial Reporting Entity",
     "sources": [
-      "/bar/governmental-financial-statements/financial-reporting-entity#the-primary-government",
-      "/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria",
-      "/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden",
-      "/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units",
-      "/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units",
-      "/bar/governmental-financial-statements/financial-reporting-entity#example-bear-city"
+      "/textbook/bar/governmental-financial-statements/financial-reporting-entity#the-primary-government",
+      "/textbook/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria",
+      "/textbook/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden",
+      "/textbook/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units",
+      "/textbook/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units",
+      "/textbook/bar/governmental-financial-statements/financial-reporting-entity#example-bear-city"
     ]
   },
   {
@@ -1396,11 +1396,11 @@
     "simulation": "TBS-BAR-00070",
     "chapter": "Deriving Government-Wide Financial Statements and Reconciliation",
     "sources": [
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed",
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments",
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation",
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation",
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position"
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position"
     ]
   },
   {
@@ -1413,10 +1413,10 @@
     "simulation": "TBS-BAR-00044",
     "chapter": "Deriving Government-Wide Financial Statements and Reconciliation",
     "sources": [
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments",
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation",
-      "/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#donated-capital-assets",
-      "/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position"
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#donated-capital-assets",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position"
     ]
   },
   {
@@ -1430,14 +1430,14 @@
     "simulation": "TBS-BAR-00043",
     "chapter": "Budgetary Accounting and Encumbrances",
     "sources": [
-      "/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budgetary-accounts-and-the-budget-entry",
-      "/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget",
-      "/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances",
-      "/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-goods-received-at-a-different-cost",
-      "/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts",
-      "/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103",
-      "/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts",
-      "/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis"
+      "/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budgetary-accounts-and-the-budget-entry",
+      "/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget",
+      "/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances",
+      "/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-goods-received-at-a-different-cost",
+      "/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts",
+      "/textbook/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103",
+      "/textbook/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts",
+      "/textbook/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis"
     ]
   },
   {
@@ -1451,12 +1451,12 @@
     "simulation": "TBS-BAR-00059",
     "chapter": "Nonexchange Revenue Transactions",
     "sources": [
-      "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes",
-      "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis",
-      "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-modified-accrual-basis",
-      "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax",
-      "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example",
-      "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example-a-cost-reimbursement-grant"
+      "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-four-classes",
+      "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis",
+      "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-modified-accrual-basis",
+      "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax",
+      "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example",
+      "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example-a-cost-reimbursement-grant"
     ]
   },
   {
@@ -1470,14 +1470,14 @@
     "simulation": "TBS-BAR-00057",
     "chapter": "General and Proprietary Long-Term Liabilities",
     "sources": [
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#general-vs-proprietary-long-term-liabilities",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#government-wide-entries",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#governmental-fund-entries",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#calculating-total-indebtedness",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition-1",
-      "/bar/governmental-transactions-and-items/expenditures-and-expenses#the-two-measures-side-by-side",
-      "/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual",
-      "/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses"
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#general-vs-proprietary-long-term-liabilities",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#government-wide-entries",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#governmental-fund-entries",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#calculating-total-indebtedness",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition-1",
+      "/textbook/bar/governmental-transactions-and-items/expenditures-and-expenses#the-two-measures-side-by-side",
+      "/textbook/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual",
+      "/textbook/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses"
     ]
   },
   {
@@ -1490,12 +1490,12 @@
     "question": "MCQ-BAR-01013",
     "chapter": "General and Proprietary Long-Term Liabilities",
     "sources": [
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#changes-in-the-net-pension-liability",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75",
-      "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example-opeb-plan-not-administered-through-a-trust",
-      "/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75"
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#changes-in-the-net-pension-liability",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75",
+      "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example-opeb-plan-not-administered-through-a-trust",
+      "/textbook/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75"
     ]
   },
   {
@@ -1509,10 +1509,10 @@
     "simulation": "TBS-BAR-00047",
     "chapter": "Capital Assets and Infrastructure Assets",
     "sources": [
-      "/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach",
-      "/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#calculating-net-capital-assets",
-      "/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#impairment",
-      "/bar/governmental-financial-statements/required-supplementary-information#modified-approach-schedules-for-infrastructure"
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach",
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#calculating-net-capital-assets",
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#impairment",
+      "/textbook/bar/governmental-financial-statements/required-supplementary-information#modified-approach-schedules-for-infrastructure"
     ]
   },
   {
@@ -1526,9 +1526,9 @@
     "simulation": "TBS-BAR-00058",
     "chapter": "Interfund Activity and Transfers",
     "sources": [
-      "/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity",
-      "/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements",
-      "/bar/governmental-transactions-and-items/interfund-activity-and-transfers#comprehensive-example-bear-city"
+      "/textbook/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity",
+      "/textbook/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements",
+      "/textbook/bar/governmental-transactions-and-items/interfund-activity-and-transfers#comprehensive-example-bear-city"
     ]
   },
   {
@@ -1542,10 +1542,10 @@
     "simulation": "TBS-BAR-00060",
     "chapter": "Fund Balances and Components",
     "sources": [
-      "/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications",
-      "/bar/governmental-transactions-and-items/fund-balances-and-components#the-classifications-in-detail",
-      "/bar/governmental-transactions-and-items/fund-balances-and-components#spending-order",
-      "/bar/governmental-transactions-and-items/fund-balances-and-components#comprehensive-example"
+      "/textbook/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications",
+      "/textbook/bar/governmental-transactions-and-items/fund-balances-and-components#the-classifications-in-detail",
+      "/textbook/bar/governmental-transactions-and-items/fund-balances-and-components#spending-order",
+      "/textbook/bar/governmental-transactions-and-items/fund-balances-and-components#comprehensive-example"
     ]
   },
   {
@@ -1559,11 +1559,11 @@
     "simulation": "TBS-BAR-00048",
     "chapter": "Net Position and Components",
     "sources": [
-      "/bar/governmental-transactions-and-items/net-position-and-components#the-rule",
-      "/bar/governmental-transactions-and-items/net-position-and-components#example-calculating-nica",
-      "/bar/governmental-transactions-and-items/net-position-and-components#borrowing-and-building",
-      "/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant",
-      "/bar/governmental-transactions-and-items/net-position-and-components#complete-worked-example"
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#the-rule",
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#example-calculating-nica",
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#borrowing-and-building",
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant",
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#complete-worked-example"
     ]
   }
 ]

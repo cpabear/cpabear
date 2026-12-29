@@ -2,11 +2,10 @@ import { EXAM_SECTIONS, examSection, type ExamSection } from "@cpabear/core/sect
 
 /** Where a page of the book is, from its address: its exam section, and
  *  whether it is a practice set (/practice/far/assets/inventory) or a chapter
- *  (/far/assets/inventory). */
+ *  (/textbook/far/assets/inventory). */
 export function placeOf(permalink: string): { exam: ExamSection; practice: boolean } {
-  const [first, second] = permalink.split("/").filter(Boolean);
-  const practice = first === "practice";
-  return { exam: examSection(practice ? second : first), practice };
+  const [part, section] = permalink.split("/").filter(Boolean);
+  return { exam: examSection(section), practice: part === "practice" };
 }
 
 /** The structured data of the home page: the site's name, as search results

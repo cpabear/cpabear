@@ -88,6 +88,8 @@ Operating activities are the entity's principal revenue-producing activities, an
 
 **Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments. Two details trip people up. Dividends are reported when **paid**, so dividends declared are adjusted for the change in dividends payable. And a finance lease payment is split: the principal portion is financing, while the interest portion is operating, like other interest paid.
 
+<Logos of="dynegy" />
+
 The section matters because readers take operating cash flow as money that the business earned. In 2001, the energy company Dynegy reported \$300 million from a deal that it called Project Alpha as operating cash flow, which raised that year's figure by 37%. The SEC found that the \$300 million was really a loan, and money that a company borrows is financing. The change in total cash was the same either way, but a loan has to be paid back. In September 2002, Dynegy settled the SEC's case and paid \$3 million, without admitting or denying the findings ([SEC Litigation Release No. 17744](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-17744)).
 
 <MultipleChoice id="MCQ-FAR-00110">
@@ -357,6 +359,8 @@ stack max=42000 $42,000 from the sale, all in investing
 - green 12000 $12,000 ;; The gain, also // in net income
 ```
 
+<Logos of="netflix" />
+
 The adjustments can turn a profit into a cash outflow. In 2019, Netflix had net income of about \$1.9 billion, yet its operating activities used about \$2.9 billion of cash ([Form 10-K for 2019](https://www.sec.gov/Archives/edgar/data/1065280/000106528020000040/R5.htm)). The cost of its shows reaches the income statement a piece at a time, as amortization, which was \$9.2 billion that year. But it paid \$14.6 billion for shows in the same year, and Netflix reports those payments in operating activities:
 
 ```drawing
@@ -435,6 +439,8 @@ stack max=70000 Accounts payable, up $70,000
 - (hatch) 40000 $40,000 ;; The machine: leave it out
 ```
 
+<Logos of="tesla" />
+
 Tesla shows what that looks like in practice. At the foot of its [2025 statement of cash flows](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf), it discloses about \$1.9 billion of property and equipment that was still in its liabilities, because it had not paid for it yet. The \$8.5 billion of purchases in its investing section leaves that amount out.
 
 <MultipleChoice id="MCQ-FAR-00117">
@@ -512,6 +518,8 @@ tacct Accounts payable
 ```
 
 Net cash from operations is the same under both methods. An entity that uses the direct method must also present a **reconciliation** of net income to cash from operations, which is essentially the indirect method, in a separate schedule.
+
+<Logos of="cvs-health" />
 
 CVS Health is one of the few companies that use the direct method. The operating section of its [statement of cash flows for 2025](https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/R7.htm) starts with about \$389 billion of cash receipts from customers, not with net income. Then it lists what the company paid for inventory and prescriptions, for insurance benefits, to other suppliers and employees, for interest, and for income taxes, and ends with about \$10.6 billion from operations. Right below, it reconciles net income to the same \$10.6 billion.
 

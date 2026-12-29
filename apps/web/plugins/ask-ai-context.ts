@@ -75,6 +75,8 @@ const QUESTION_MARKER = /\s*\{\/\*\s*#[A-Za-z]+-[^\s*]*\s*\*\/\}\s*/;
 const MCQ_OPEN = /^\s*<MultipleChoice\b([^>]*)>\s*$/;
 const MCQ_CLOSE = /^\s*<\/MultipleChoice>\s*$/;
 const ID_ATTRIBUTE = /\bid=["']([^"']*)["']/;
+/** Companies' logos over an example that names them (remark-logos.ts). */
+const LOGOS = /^<Logos\b[^>]*\/>\s*$/;
 const PARTIAL_TAG = /^\s*<([A-Z]\w*)\b[^>]*\/>\s*$/;
 
 function tidy(text: string): string {
@@ -93,7 +95,7 @@ function partialBody(content: string): string {
 
 /**
  * A stretch of a chapter's lines as the model reads it: heading ID comments,
- * imports, and exports removed, each partial written in, and each
+ * imports, exports, and logos removed, each partial written in, and each
  * multiple-choice question replaced by a marker such as
  * `[Practice question MCQ-FAR-00123]`.
  */
@@ -139,7 +141,7 @@ export function cleanLines(
       if (MCQ_CLOSE.test(line)) inQuestion = false;
       continue;
     }
-    if (/^(import|export)\s/.test(line)) continue;
+    if (/^(import|export)\s/.test(line) || LOGOS.test(line)) continue;
     const partial = PARTIAL_TAG.exec(line);
     if (partial && partials.has(partial[1])) {
       out.push(partialBody(partials.get(partial[1])!));

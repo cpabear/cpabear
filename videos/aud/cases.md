@@ -66,7 +66,7 @@ What the videos may say about real companies, governments, and charities. Each e
 
 ## 1.3 Assertions: how one number can be wrong
 
-One case for each kind of mistake. Two are plenty in one video. Luckin first, then Monsanto or Colonial.
+One case for each kind of mistake. Two are plenty in one video. Luckin first, then Monsanto.
 
 ### Luckin Coffee sells coffee to nobody: occurrence (logo: luckin-coffee)
 - What happened: The SEC said in December 2020 that Luckin Coffee, a coffee chain from China with shares on Nasdaq, had made up more than $300 million of retail sales, from at least April 2019 through January 2020. It used related parties to create false sales. To hide them, it raised its expenses by more than $190 million, made a fake operations database, and altered accounting and bank records. The scheme came out during the yearly outside audit. Luckin agreed to pay $180 million.
@@ -84,15 +84,6 @@ One case for each kind of mistake. Two are plenty in one video. Luckin first, th
 - Careful: "The SEC found". Settled without admitting or denying. Rebates come off revenue, so say "revenue was too high", not "sales were made up". Monsanto has belonged to Bayer since 2018, so say "Monsanto, which is now part of Bayer" (the last from our own knowledge, not this source).
 - Source: https://www.sec.gov/files/litigation/admin/2016/33-10037.pdf (opened, yes); https://www.sec.gov/newsroom/press-releases/2016-25 (opened, yes)
 
-### Colonial Bank keeps loans that it doesn't own: rights (no logo)
-- What happened: Colonial Bank was one of the 25 largest banks in the United States, and it failed in 2009. The Justice Department said that its books held about $900 million of home loans from one lender when the loans had already been sold to Freddie Mac and other investors. A jury convicted the lender's chairman in 2011, and others pleaded guilty.
-- What it shows: Rights and obligations. The loans were real, and somebody else owned them.
-- Figures: about $900 million of loans already sold; about $500 million more in pools of loans that were fake or worthless by August 2009 (existence and valuation).
-- Quote, exact: the loans were on the books "when in fact the loans had already been sold to Freddie Mac and other investors"
-- For the slide's source line: U.S. Department of Justice, June 30, 2011
-- Careful: Proven at a trial, so "the bank's books held" is fair. Name nobody. It was a fraud by a customer and some of the bank's own people, so don't say "the bank's management". The release was read from a copy that a federal inspector general keeps.
-- Source: https://www.fhfaoig.gov/Content/Files/862%20CRM.pdf (opened, yes)
-
 ### Computer Associates keeps the quarter open: cutoff (logo: computer-associates) - spare
 - What happened: The SEC said in 2004 that this software company "routinely kept its books open to record revenue from contracts executed after the quarter ended". It counted more than $3.3 billion of revenue too early, from at least 363 contracts. It agreed to pay $225 million to shareholders.
 - What it shows: Cutoff. The sale is real, and it is in the wrong period.
@@ -101,7 +92,22 @@ One case for each kind of mistake. Two are plenty in one video. Luckin first, th
 - Careful: "The SEC alleged". `cases-f.md` has this company in full, with its "35-day month", so leave it to that unit and use it here in one line at most.
 - Source: https://www.sec.gov/news/press/2004-134.htm (opened, yes)
 
-## 1.4 Skepticism: the shipment that did not add up
+## 1.4 Assertions: which one is it?
+
+### Colonial Bank keeps loans that it doesn't own: rights, existence, and valuation (no logo)
+- What happened: Colonial Bank was one of the 25 largest banks in the United States, and it failed in 2009. The Justice Department said that its books held about $900 million of home loans from one lender when the loans had already been sold to Freddie Mac and other investors. A jury convicted the lender's chairman in 2011, and others pleaded guilty.
+- What it shows: Rights and obligations first: the loans were real, and somebody else owned them. The same books had loans that were fake, and loans worth next to nothing, so one bank shows three assertions.
+- Figures: about $900 million of loans already sold (rights); "approximately $500 million in fake pools of loans" still on the books by August 2009 (existence); and "mortgage loans that had little to no value", with no amount given (valuation).
+- Quote, exact: the loans were on the books "when in fact the loans had already been sold to Freddie Mac and other investors"
+- For the slide's source line: U.S. Department of Justice, June 30, 2011
+- Careful: Proven at a trial, so "the bank's books held" is fair. Name nobody. It was a fraud by a customer and some of the bank's own people, so don't say "the bank's management". The release was read from a copy that a federal inspector general keeps.
+- Source: https://www.fhfaoig.gov/Content/Files/862%20CRM.pdf (opened, yes)
+
+## 1.5 Assertions: what does this test prove?
+
+No real case. Those that show what a test did or missed belong to the videos on confirmations, revenue, and inventory.
+
+## 1.6 Skepticism: the shipment that did not add up
 
 ### The bank had "no record of a CD" (logo: bdo)
 - What happened: General Employment Enterprises, a staffing company, said that it had put $2.3 million, nearly all its cash, into a 90-day certificate of deposit. The bank didn't pay it back in October 2009, and a bank employee told the company's CFO, who told BDO, that the bank had "no record of a CD". But BDO held a confirmation signed by the bank's own president. Then $2.3 million came in from three companies that had nothing to do with the bank, and management's stories about it didn't agree. BDO wrote to the audit committee to demand an independent investigation, took the letter back days later, and signed a clean opinion in January 2010. The deposit had never existed.

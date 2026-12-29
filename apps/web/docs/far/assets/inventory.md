@@ -166,6 +166,8 @@ svg h=880 w=820
 <text x="0" y="858" text-anchor="start" font-weight="500">The seller's: leave out $20,000 of poles</text>
 ```
 
+<Logos of="tjx" />
+
 For a large retailer, goods on their way are a big part of inventory. TJX, which owns T.J. Maxx, Marshalls, and HomeGoods, records inventory when title transfers, which is typically when the goods are shipped. At January 31, 2026, \$1.8 billion of its \$7.3 billion of inventory was still in transit, and comparable amounts were already in its accounts payable ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/R11.htm)).
 
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
@@ -370,6 +372,8 @@ A moving average is recomputed after each purchase, and each sale is costed at t
 ### LIFO Layers and Dollar-Value LIFO {/* #lifo-layers-and-dollar-value-lifo */}
 
 Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
+
+<Logos of="caterpillar" />
 
 Caterpillar's 2009 results show how much a liquidation can add. Its sales fell 37% that year, and it cut its inventory sharply, which reached layers from earlier years with lower costs. That raised its profit before tax by \$300 million, and its profit per share by \$0.39, to \$1.43 ([2009 results](https://www.sec.gov/Archives/edgar/data/18230/000001823010000040/ex_99-1.htm)). Caterpillar calls it a LIFO decrement, another name for the same thing.
 
@@ -627,6 +631,8 @@ Dr. Estimated liability on purchase commitment[l]   16,000
     Cr. Cash[a]   90,000
 ```
 
+<Logos of="nvidia" />
+
 One charge can hold both an inventory write-down and a loss on commitments. In April 2025, the U.S. government told NVIDIA that it needed a license to export its H20 chips, which were designed mainly for China, to that market. In the quarter that ended that month, NVIDIA took a charge of \$4.5 billion: \$1.9 billion for the chips it held, and \$2.6 billion for those it had ordered from its suppliers ([Form 10-Q for the first quarter of fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/R15.htm)).
 
 <MultipleChoice id="MCQ-FAR-00219">
@@ -772,6 +778,8 @@ Polar Co. has the following data:
 | **Ending inventory at retail** | | **\$30,000** |
 
 Under the conventional method, the ratio is 60% (\$150,000 ÷ \$250,000), and ending inventory at cost is \$18,000 (\$30,000 × 60%). Under the average cost version, the markdowns are also included, so the ratio is 62.5% (\$150,000 ÷ \$240,000) and ending inventory is \$18,750.
+
+<Logos of="target" />
 
 Target uses the retail method, together with LIFO, for the vast majority of its inventory, which was \$12.3 billion at January 31, 2026. It describes the method as "an averaging method that has been widely used in the retail industry due to its practicality" ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/R19.htm)).
 

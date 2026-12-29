@@ -293,7 +293,7 @@ export default function StatsBento() {
       name: "All Six Sections",
       description:
         "Every topic the 2027 blueprints test, in chapters you can read straight through, with questions to practice as you go.",
-      href: "/far",
+      href: "/textbook/far",
       cta: "Start reading",
       className: styles.bentoWide,
       iconClassName: styles.bentoBear,

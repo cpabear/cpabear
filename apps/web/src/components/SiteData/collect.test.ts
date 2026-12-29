@@ -46,7 +46,7 @@ beforeEach(async () => {
   });
   vi.resetModules();
   collect = await import("./collect");
-  collect.enterPage("/far/assets/inventory/");
+  collect.enterPage("/textbook/far/assets/inventory/");
 });
 
 describe("collecting data about how people use the site", () => {
@@ -95,7 +95,7 @@ describe("collecting data about how people use the site", () => {
     leaveAndReturn();
     expect(events()).toEqual([
       { kind: "answer", subject: "MCQ-FAR-00001", data: { choice: 2 } },
-      { kind: "page", subject: "/far/assets/inventory", data: { seconds: 3 } },
+      { kind: "page", subject: "/textbook/far/assets/inventory", data: { seconds: 3 } },
       {
         kind: "settings",
         subject: null,
@@ -108,7 +108,7 @@ describe("collecting data about how people use the site", () => {
           windowWidth: 1400,
         },
       },
-      { kind: "page", subject: "/far/assets/inventory", data: { seconds: 3, again: true } },
+      { kind: "page", subject: "/textbook/far/assets/inventory", data: { seconds: 3, again: true } },
     ]);
   });
 

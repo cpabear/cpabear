@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01909",
+  "hash": "d5b34a675612",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01909.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Completeness; net income is overstated.\" The advertisements ran in November, Year 2, so their cost belongs in Year 2, and leaving it out makes expenses too low and net income too high.\n\n**Occurrence; net income is understated.** Both halves are wrong. Occurrence fails when a recorded expense didn't happen. This one happened and wasn't recorded. And a missing expense raises net income rather than lowering it.\n\n**Occurrence; net income is overstated.** The effect is right, and the assertion isn't. It can seem that occurrence is the issue because the bill came in January. But the date of the bill doesn't decide the year. The advertisements ran in Year 2, and that is when Honey used the service.\n\n**Completeness; net income is understated.** The assertion is right, and the effect is backward. Work it through: a missing expense means that too little was subtracted from revenue, so net income is too high.\n\n**Completeness; net income is overstated.** This is the answer. The $22,000 expense and the $22,000 liability are both missing from Year 2. Expenses and liabilities are understated, and net income before taxes is overstated by the same $22,000.\n\nThe fix is an accrual at December 31, Year 2, for the cost of advertisements that had already run. The auditor would find the omission by looking at bills that arrive and payments that go out after year-end, and asking what period each one is for.",
+      "followups": [
+        "What accrual entry should Honey have made?",
+        "How does this affect Year 3 net income?",
+        "What if the bill was recorded in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01909.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests completeness for an expense, and how an omission moves net income.\n\nUnder accrual accounting, an expense belongs to the period in which the company received the benefit, not the period in which the bill came. Honey's advertisements ran in November, Year 2. By December 31, Honey owed for them, whether or not it knew the amount exactly. Leaving the cost out breaks the claim that **everything that should have been recorded has been**.\n\nOne omission, two accounts. An unrecorded bill leaves out an **expense** and a **liability** at once:\n\n- Advertising expense is $22,000 too low.\n- Accrued liabilities, or accounts payable, are $22,000 too low.\n- Net income before taxes, and so equity, are too high.\n\nThe direction is where slips happen. Think of the formula: revenue less expenses. Subtract too little, and the result is too big.\n\nIt is also why completeness is the main concern for expenses and payables. Leaving a bill in a drawer makes a company look better, and nothing in the ledger looks odd. Occurrence is the usual worry for revenue, for the same reason in reverse.\n\nThe auditor can't find a missing bill in the ledger, so the search starts outside it: bills that arrive after year-end, payments made in the first weeks of the new year, and contracts for services that were running at year-end.\n\nSee [Completeness](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#completeness).",
+      "followups": [
+        "What is the search for unrecorded liabilities?",
+        "How far past year-end should the auditor look?",
+        "When would an omitted expense be immaterial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01909.mcq-explain-choices": 1,
+    "MCQ-AUD-01909.mcq-concept": 1
+  }
+}

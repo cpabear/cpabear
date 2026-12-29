@@ -580,6 +580,8 @@ svg h=520
 
 **Vouching example:** The auditor selects 25 sales from Polar Inc.'s sales journal and examines the related shipping documents and customer orders. This tests whether recorded sales actually **occurred**.
 
+<Logos of="evergrande" />
+
 Vouching can go past the documents to the thing itself. Evergrande was one of China's largest property developers. In 2019 and 2020, according to the [Boston Globe](https://www.bostonglobe.com/2024/09/13/business/china-hands-pwc-6-month-ban-fine-over-audit-collapsed-developer-evergrande/), it reported almost \$80 billion too much revenue. Its auditor had records of visits to the building sites. In 2024, [China's securities regulator](https://www.csrc.gov.cn/csrc/c100028/c7506541/content.shtml) said that about 88% of those records did not match what had really been done, and that the auditor had let the company swap some sites and leave out others. Some projects that the auditor had passed as ready for buyers were still, in the Globe's translation of the regulator's words, "a piece of vacant land." A test like this works only when the auditor chooses the items and does the looking.
 
 **Tracing example:** The auditor selects 25 shipping documents from Grizzly Inc.'s shipping log and traces each one forward to the sales journal and general ledger. This tests whether all shipments were recorded, the **completeness** assertion.

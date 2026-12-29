@@ -189,7 +189,7 @@ export const simulations: TbsQuestion[] = [
     title: "Accounts payable: assertions, procedures and proposed adjustments",
     blueprint: "III-D-1",
     skill: "Application",
-    reference: "/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses",
+    reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -399,7 +399,7 @@ export const simulations: TbsQuestion[] = [
     title: "Data analytics: journal entry testing output",
     blueprint: "III-A-3",
     skill: "Analysis",
-    reference: "/aud/audit-evidence-and-procedures/audit-data-analytics",
+    reference: "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -625,7 +625,7 @@ export const simulations: TbsQuestion[] = [
     title: "Audit evidence: ranking reliability and evaluating sufficiency",
     blueprint: "III-B",
     skill: "Evaluation",
-    reference: "/aud/audit-evidence-and-procedures/audit-evidence",
+    reference: "/textbook/aud/audit-evidence-and-procedures/audit-evidence",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -822,7 +822,7 @@ export const simulations: TbsQuestion[] = [
     title: "Attribute sampling: sample size, deviations and upper deviation rate",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/aud/audit-sampling/sampling-for-tests-of-controls",
+    reference: "/textbook/aud/audit-sampling/sampling-for-tests-of-controls",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -991,7 +991,7 @@ export const simulations: TbsQuestion[] = [
     title: "Monetary unit sampling: sample size, projection and upper misstatement limit",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/aud/audit-sampling/sampling-for-substantive-tests",
+    reference: "/textbook/aud/audit-sampling/sampling-for-substantive-tests",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1146,7 +1146,7 @@ export const simulations: TbsQuestion[] = [
     title: "Tests of controls: choosing tests and reviewing a results memo",
     blueprint: "III-D-1",
     skill: "Analysis",
-    reference: "/aud/audit-evidence-and-procedures/tests-of-controls",
+    reference: "/textbook/aud/audit-evidence-and-procedures/tests-of-controls",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1361,7 +1361,7 @@ export const simulations: TbsQuestion[] = [
     title: "Substantive analytical procedures: expectations, thresholds and follow-up",
     blueprint: "III-D-2",
     skill: "Analysis",
-    reference: "/aud/audit-evidence-and-procedures/analytical-procedures",
+    reference: "/textbook/aud/audit-evidence-and-procedures/analytical-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1525,7 +1525,7 @@ export const simulations: TbsQuestion[] = [
     title: "Accounts receivable confirmations: exceptions, nonresponses and unreliable replies",
     blueprint: "III-D-3",
     skill: "Analysis",
-    reference: "/aud/audit-evidence-and-procedures/external-confirmations",
+    reference: "/textbook/aud/audit-evidence-and-procedures/external-confirmations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1702,7 +1702,7 @@ export const simulations: TbsQuestion[] = [
     title: "Property, plant and equipment: procedures, depreciation and proposed adjustments",
     blueprint: "III-D-1",
     skill: "Analysis",
-    reference: "/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment",
+    reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1864,7 +1864,7 @@ export const simulations: TbsQuestion[] = [
     title: "Debt and equity: reviewing a memo on confirmations, classification and dividends",
     blueprint: "III-D-1",
     skill: "Analysis",
-    reference: "/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity",
+    reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity",
     directions: SCROLL,
     exhibits: [
       exhibit(

@@ -116,6 +116,8 @@ A **stock split** or a **nontaxable stock dividend** gives a shareholder more sh
 
 Either way, the holding period of the new shares includes the time the shareholder held the old ones. A stock dividend is taxable, with a basis equal to the fair market value included in income, only in special cases, such as when shareholders could have chosen cash instead.
 
+<Logos of="nvidia" />
+
 NVIDIA's 10-for-1 split in June 2024 shows how little a split changes. Its shareholders received nine more shares for each one they owned, and the [form that NVIDIA filed with the IRS](https://s201.q4cdn.com/141608511/files/doc_downloads/form_8937/Form-8937-06-07-24-stock-split.pdf) says that "each shareholder's total basis and proportionate interest in the Company remained the same." Each share now has 10% of the old basis, so a share bought for \$500, for example, became ten shares with a basis of \$50 each.
 
 > **Example:** Jamie bought 100 shares of Polar Co. common stock for \$6,000, or \$60 a share. Polar declares a 20% stock dividend in common stock, and she receives 20 new shares. Her basis is still \$6,000, now spread over 120 shares, or \$50 a share. If she sells the 20 new shares a month later, her basis in them is \$1,000, and her gain or loss is long-term if she has held the original shares for more than a year.
@@ -327,6 +329,8 @@ stack max=55000 Received as a gift, and sold for $55,000
 - gray 10000 $10,000 ;; Owner's basis
 - green 45000 $45,000 ;; Gain
 ```
+
+<Logos of="apple" />
 
 After a few decades, the untaxed gain can be very large. Apple first sold its stock to the public on December 12, 1980, for \$22.00 a share, and after [five splits](https://investor.apple.com/faq/default.aspx), one of those shares had become 224 by 2026. Say that somebody bought 100 shares that day for \$2,200 and never sold. In September 2026, [Apple paid about \$330 a share](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm) for its own stock, and at that price, the 22,400 shares were worth about \$7.4 million. A sale then would have made nearly all of that a taxable gain. Had the owner died then instead, an heir would have started with a basis of about \$7.4 million, and the gain up to that day would never be taxed as income.
 
@@ -615,6 +619,8 @@ table | What Polar Co. paid
 - List and covenant | (150,000)
 - (total) Goodwill | $250,000
 ```
+
+<Logos of="intuit, mailchimp" />
 
 Goodwill can be most of the price. When Intuit bought Mailchimp in 2021 for \$12.0 billion, \$8.1 billion of that was goodwill, and Intuit's [2022 annual report](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-22-000028/0000896878-22-000028.pdf) says that substantially all of it is deductible for income tax. The same report says that the \$3.9 billion of goodwill from its 2020 purchase of Credit Karma is not deductible. Whether a buyer can amortize goodwill for tax depends on how the deal is set up: in a purchase of a business's assets, like Polar's, the goodwill gets a basis of its own.
 

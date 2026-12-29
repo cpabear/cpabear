@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01905",
+  "hash": "73117353a3bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01905.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Some notes payable may not have been recorded.\" Kodiak paid far more interest than its recorded notes would cost, so it probably owes more than its books show.\n\n**Some recorded notes payable may not exist.** If part of the recorded $1,000,000 were not real, Kodiak would have paid interest on less than $1,000,000, and the expense would be under $60,000. The expense is over that, so the evidence points the other way.\n\n**Some notes payable may not have been recorded.** This is the answer. The recorded notes should cost about $1,000,000 × 6% = $60,000. Kodiak paid $96,000, which is what $1,600,000 of notes would cost at 6%. About $600,000 of debt may be missing, a failure of completeness.\n\n**Interest expense may have been recorded in the wrong period.** Cutoff errors around year-end usually involve a few days or weeks of interest. The extra $36,000 is more than seven months of interest on the recorded notes, too much for a slip at the edges of the year.\n\n**Notes payable may be recorded at too high an amount.** This has the direction backward. If the notes were overstated, the interest would look too **small** next to them. Setting up the ratio helps: $96,000 ÷ $1,000,000 = 9.6%, well above the 6% that Kodiak pays. A rate that looks too high means that the debt under it is too low.\n\nThe comparison isn't proof. The auditor follows it up by finding out which lender received each payment.",
+      "followups": [
+        "How would the auditor confirm the missing debt?",
+        "What if interest expense were only $40,000?",
+        "Why is interest expense independent of the notes list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01905.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one account can show that something is missing from another.\n\nA list of notes payable can't reveal a note that isn't on it. But debt leaves tracks elsewhere. Lenders want interest, and the payments run through the bank account whether or not anyone recorded the loan. Comparing **interest expense** with **recorded debt** is a standard way to test the completeness of debt for that reason.\n\nThe method is a substantive analytical procedure:\n\n1. **Build an expectation** from the recorded debt: average balance × rate.\n2. **Compare** it with the recorded expense.\n3. **Investigate** a difference that is too large to ignore.\n\nFor Kodiak, the expectation is $1,000,000 × 6% = $60,000, and the expense is $96,000. The $36,000 difference, divided by 6%, suggests about $600,000 of debt that isn't on the list.\n\nThe direction carries the meaning. Interest that is too **high** for the debt suggests missing debt. Interest that is too **low** suggests that some interest wasn't accrued, or that some recorded debt isn't real or was repaid.\n\nThe result is a lead, not a conclusion. The extra interest could be a late fee, a payment on the owner's loan, or principal charged to interest by mistake. So the auditor reads the agreements behind the payments, searches the minutes for new borrowing, and confirms with every lender that was paid.\n\nSee [From an Assertion to a Procedure](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#from-an-assertion-to-a-procedure).",
+      "followups": [
+        "What makes an analytical expectation reliable?",
+        "Which other procedures find unrecorded debt?",
+        "What if principal had been charged to interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01905.mcq-explain-choices": 1,
+    "MCQ-AUD-01905.mcq-concept": 1
+  }
+}

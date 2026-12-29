@@ -49,7 +49,7 @@ export const simulations: TbsQuestion[] = [
     title: "Year-end planning: timing income and deductions between 2026 and 2027",
     blueprint: "I-A",
     skill: "Analysis",
-    reference: "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning",
+    reference: "/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -205,7 +205,7 @@ export const simulations: TbsQuestion[] = [
     title: "Traditional and Roth IRAs: deductible and Roth contribution limits",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/personal-financial-planning",
+    reference: "/textbook/tcp/personal-financial-planning",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -365,7 +365,7 @@ export const simulations: TbsQuestion[] = [
     title: "Equity compensation: incentive and nonqualified stock options, exercise and sale",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/individual-compliance-and-tax-planning",
+    reference: "/textbook/tcp/individual-compliance-and-tax-planning",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -566,7 +566,7 @@ export const simulations: TbsQuestion[] = [
     title: "Sale of a principal residence: section 121 exclusion, partial exclusion and limits",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/property-transactions/nontaxable-disposition-of-assets",
+    reference: "/textbook/tcp/property-transactions/nontaxable-disposition-of-assets",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -707,7 +707,7 @@ export const simulations: TbsQuestion[] = [
     title: "Estimated tax: safe harbors and curing underpaid installments",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax",
+    reference: "/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -891,7 +891,7 @@ export const simulations: TbsQuestion[] = [
     title: "Passive activity losses: the $25,000 rental allowance, phase-out and suspended losses",
     blueprint: "I-B",
     skill: "Analysis",
-    reference: "/tcp/passive-activity-and-at-risk-loss-limitations",
+    reference: "/textbook/tcp/passive-activity-and-at-risk-loss-limitations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1059,7 +1059,7 @@ export const simulations: TbsQuestion[] = [
     title: "At-risk limitation: amount at risk, carryforwards and the passive loss that follows",
     blueprint: "I-B",
     skill: "Analysis",
-    reference: "/tcp/passive-activity-and-at-risk-loss-limitations",
+    reference: "/textbook/tcp/passive-activity-and-at-risk-loss-limitations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1211,7 +1211,7 @@ export const simulations: TbsQuestion[] = [
     title: "Kiddie tax and section 529 plan distributions",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/individual-compliance-and-tax-planning",
+    reference: "/textbook/tcp/individual-compliance-and-tax-planning",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1398,7 +1398,7 @@ export const simulations: TbsQuestion[] = [
     title: "Self-employment tax, the deduction for half, and the Additional Medicare Tax",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement",
+    reference: "/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1555,7 +1555,7 @@ export const simulations: TbsQuestion[] = [
     title: "Individual return: gross income, adjustments, deductions and taxable income",
     blueprint: "I-A",
     skill: "Application",
-    reference: "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax",
+    reference: "/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax",
     directions: SCROLL,
     exhibits: [
       exhibit(

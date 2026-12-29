@@ -28,7 +28,7 @@ const whitcombe: TbsQuestion = {
   title: "Gift tax: gift splitting, taxable gifts and Form 709 filing",
   blueprint: "I-C",
   skill: "Application",
-  reference: "/tcp/gift-taxation",
+  reference: "/textbook/tcp/gift-taxation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -221,7 +221,7 @@ const pruett: TbsQuestion = {
   title: "Gift planning: basis of gifted property and choosing the asset to give",
   blueprint: "I-C",
   skill: "Application",
-  reference: "/tcp/gift-taxation",
+  reference: "/textbook/tcp/gift-taxation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -395,7 +395,7 @@ const lindqvist: TbsQuestion = {
   title: "Gifts to trusts and 529 plans: present and future interests",
   blueprint: "I-C",
   skill: "Application",
-  reference: "/tcp/gift-taxation",
+  reference: "/textbook/tcp/gift-taxation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -594,7 +594,7 @@ const ashworth: TbsQuestion = {
   title: "Personal financial planning: emergency fund, insurance and retirement savings",
   blueprint: "I-D",
   skill: "Application",
-  reference: "/tcp/personal-financial-planning",
+  reference: "/textbook/tcp/personal-financial-planning",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -791,7 +791,7 @@ const fennimore: TbsQuestion = {
   title: "C corporation: NOL and capital loss carryovers in a draft return",
   blueprint: "II-A-1",
   skill: "Application",
-  reference: "/tcp/entity-tax-compliance/c-corporations",
+  reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -954,7 +954,7 @@ const harrow: TbsQuestion = {
   title: "Section 351 transfers to an existing corporation and contributions to capital",
   blueprint: "II-A-2",
   skill: "Application",
-  reference: "/tcp/entity-tax-compliance/c-corporations",
+  reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1093,7 +1093,7 @@ const linden: TbsQuestion = {
   title: "Corporate distributions: E&P, dividends, return of capital and capital gain",
   blueprint: "II-A-2",
   skill: "Application",
-  reference: "/tcp/entity-tax-compliance/c-corporations",
+  reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1226,7 +1226,7 @@ const corbin: TbsQuestion = {
   title: "Below-market loans between a corporation and its shareholders",
   blueprint: "II-A-2",
   skill: "Analysis",
-  reference: "/tcp/entity-tax-compliance/c-corporations",
+  reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1446,7 +1446,7 @@ const thornbury: TbsQuestion = {
   title: "Stock redemptions: exchange or dividend, with attribution and the waiver",
   blueprint: "II-A-2",
   skill: "Analysis",
-  reference: "/tcp/entity-tax-planning/tax-planning-for-c-corporations",
+  reference: "/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1593,7 +1593,7 @@ const ridgeway: TbsQuestion = {
   title: "Complete liquidation: corporate gain and loss and shareholder gain",
   blueprint: "II-A-2",
   skill: "Application",
-  reference: "/tcp/entity-tax-compliance/c-corporations",
+  reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
   directions: SCROLL,
   exhibits: [
     exhibit(

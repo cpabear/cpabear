@@ -1,5 +1,5 @@
 ---
-number: 1.4
+number: 1.6
 title: Skepticism: the shipment // that did not add up
 subtitle: Why the easy answer feels so good
 bear: camera

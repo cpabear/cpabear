@@ -15,6 +15,8 @@ Debt and equity transactions are usually few in number but large in amount, and 
 
 The auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit. Requests go to every lender the client did business with during the year, including those with no recorded balance, because a confirmation from a lender the client "forgot" is one of the few ways to find an **unrecorded borrowing**. The bank confirmation used for cash also reports direct loans.
 
+<Logos of="americanas" />
+
 A lender knows what it is owed, even when the borrower's books do not show it. In 2023, Americanas, one of Brazil's best-known chains of stores, said that its books had been falsified for years. By its own account, banks had paid its suppliers, and it owed the banks the money, with interest, but had not shown that as debt. In its [restated statements](https://api.mziq.com/mzfilemanager/v2/d/347dba24-05d2-479e-a775-2ea8677c50f2/a0a24676-9552-a96e-80b1-b5c6a7a90e46?origin=1), prepared under international accounting standards, debt at the end of 2021 went from 12.0 billion reais to 27.6 billion.
 
 ```drawing
@@ -95,6 +97,8 @@ timeline -2.5..15.4 pad=0
 - span gray 0..9 To September 30: current
 - span green row=2 0..14 To the end of February: noncurrent
 ```
+
+<Logos of="tupperware" />
 
 A covenant can matter before it is broken. At the end of 2022, Tupperware Brands was still inside its loan agreement's limit on how much debt it could have next to its earnings. But the limit was about to get tighter, and the company could see that it was not going to meet it. In its [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1008654/000100865423000079/tup-20221231.htm), about \$710 million of its debt, nearly all of it, was current. A year earlier, about \$9 million had been.
 

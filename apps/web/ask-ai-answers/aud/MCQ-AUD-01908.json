@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01908",
+  "hash": "487040d5d1d8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01908.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Valuation or allocation; rights and obligations.\" The bankrupt customer's debt is worth less than its face amount, and the receivables that Polar sold are no longer Polar's.\n\n**Valuation or allocation; rights and obligations.** This is the answer. A customer in bankruptcy still owes $75,000, but Polar will probably collect only part of it, so the allowance has to cover the rest. The $60,000 was sold without recourse in November. The buyer now has the right to collect it, so it shouldn't be on Polar's list.\n\n**Existence or occurrence; rights and obligations.** The second half is right. The first confuses a debt that may not be paid with a debt that isn't there. Existence would fail if the customer had been made up or had already paid.\n\n**Existence or occurrence; completeness.** Neither half fits. Completeness fails when something that belongs is missing, which makes a balance too low. The sold receivables are on the list and don't belong, which makes it too high.\n\n**Valuation or allocation; existence or occurrence.** The first half is right. The second is tempting, because the sold receivables shouldn't be on Polar's books. But if the auditor wrote to those customers, they would say that they do owe the money. The debts exist. They are owed to somebody else, and that is a question of rights.\n\nFor each finding, ask one question: is the item not there, not ours, or not worth that much?",
+      "followups": [
+        "What if the receivables were sold with recourse?",
+        "How would the auditor find the sold receivables?",
+        "How does the bankruptcy affect the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01908.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to tell three assertions apart when each makes receivables too high.\n\nAll of them can produce the same symptom, a balance larger than it should be. The cause is different, and so are the evidence and the correction:\n\n| Assertion | What is wrong | Evidence that shows it |\n|---|---|---|\n| Existence or occurrence | Nobody owes the money | Confirmations, shipping documents |\n| Rights and obligations | Somebody else is owed it | Sale and factoring agreements |\n| Valuation or allocation | It won't all be collected | Aging, later collections, news about the customer |\n\nTake the findings in turn. The bankrupt customer bought goods and owes for them, so the debt is real, and nothing says that Polar sold it. What has changed is how much Polar can expect to collect. Receivables are stated net of expected credit losses, so this is **valuation or allocation**.\n\nThe receivables sold in November are also real debts, at the right amounts. But Polar sold them **without recourse**, so the buyer took over both the right to collect and the risk that customers don't pay. Polar should have taken them off its books, and **rights and obligations** fails.\n\nWords such as \"without recourse\" matter. If the agreement had left Polar with the risks and control, the transfer might be a borrowing secured by receivables, and they would stay on the balance sheet.\n\nThe names used here are the PCAOB's, because Polar is an issuer.\n\nSee [Telling Similar Assertions Apart](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#telling-similar-assertions-apart).",
+      "followups": [
+        "What does selling receivables without recourse mean?",
+        "Which procedure would find a made-up customer?",
+        "Would a confirmation reveal either of these problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01908.mcq-explain-choices": 1,
+    "MCQ-AUD-01908.mcq-concept": 1
+  }
+}

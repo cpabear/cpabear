@@ -608,6 +608,8 @@ Dr. Accounting expense[x] 10,000
 
 By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin Community Foundation's warehouse provide valuable help, but the work requires no specialized skills and does not enhance a nonfinancial asset. **No entry** is recorded. The same is true of general volunteers at a soup kitchen or gift shop.
 
+<Logos of="wikipedia" />
+
 Wikipedia shows both sides of the rule. Volunteers all over the world do most of the work on it, and [the statements](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) of the nonprofit behind it, the Wikimedia Foundation, put no value on their time, because it does not meet the criteria. The same statements, for the year ended June 30, 2026, do record about \$461,000 of donated legal services, skilled work that the foundation would otherwise have to pay for.
 
 <MultipleChoice id="MCQ-FAR-00724">
@@ -636,6 +638,8 @@ Works of art, historical treasures, and similar items **need not be capitalized*
 3. The NFP's policy requires proceeds from sales of collection items to be used to acquire **other collection items** or for the **direct care** of existing collections.
 
 If the NFP elects not to capitalize, it records neither an asset nor revenue. The policy must be applied consistently and disclosed.
+
+<Logos of="moma" />
 
 The Museum of Modern Art in New York has made that choice. It owns Van Gogh's *The Starry Night*, but on [its statement of financial position](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) for June 30, 2026, the line for its collections has only a dash, and none of its \$2.8 billion of assets is art. When the museum buys a work, its net assets go down, and no asset takes the place of the cash: it spent about \$20 million on art in fiscal 2026. Another museum may choose to capitalize its collection.
 
@@ -887,6 +891,8 @@ cards h=170
 - ![office] Bruin Community Foundation ;; Cash, and a liability
 - ![hospital] Bear Valley Hospital ;; A receivable, and revenue
 ```
+
+<Logos of="feeding-america" />
 
 Variance power can bring in a great deal of revenue. Feeding America, a network of food banks, recorded about \$4.7 billion of donated food in the year ended June 30, 2026. Its national donors send most of that food straight to local food banks, but its contracts let Feeding America redirect it. So the food is Feeding America's contribution revenue, and then its expense. Money that it passes on without that power is not its revenue ([audited statements](https://www.feedingamerica.org/sites/default/files/2026-10/Feeding_America_26_FS_Final.pdf), Note 2).
 

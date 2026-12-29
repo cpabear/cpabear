@@ -63,6 +63,8 @@ fork
 - (end) The CPA may be liable for it
 ```
 
+<Logos of="pwc" />
+
 The same four elements decide a claim against an auditor. Colonial Bank failed in August 2009, after a fraud by its largest customer and some of the bank's own employees that its auditor, PwC, had missed for years. The FDIC, which had taken over the bank, sued PwC in the bank's place. In December 2017, a federal judge found PwC negligent, and in July 2018 the judge [ordered it to pay \$625 million](https://www.housingwire.com/wp-content/uploads/media/files/Editorial/Documents/FDIC-TBW-Colonial-decision.pdf). PwC [settled for \$335 million](https://www.fdic.gov/news/press-releases/2019/pr19019.html) in March 2019, before any appeal was decided.
 
 <MultipleChoice id="MCQ-REG-00081">
@@ -307,6 +309,8 @@ buckets h=210
   - Return preparation
   - Not protected
 ```
+
+<Logos of="valero" />
 
 Those limits have decided real disputes. The oil refiner Valero claimed \$105 million of losses in 2002, from a plan that it had worked out with its accountants, Arthur Andersen. The IRS ordered Andersen to hand over its papers, and Valero said that they were privileged. In 2009, a federal appeals court [let the IRS have the papers still in dispute](https://static.case.law/f3d/569/html/0626-01.html). The privilege, it explained, does not reach return preparation, accounting work, or written advice that promotes a tax shelter.
 

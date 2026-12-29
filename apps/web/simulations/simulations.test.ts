@@ -46,7 +46,7 @@ describe.each(files)("simulations in %s", (path, load) => {
       expect(s.title?.trim(), `${where}: title`).toBeTruthy();
       expect(s.blueprint, `${where}: blueprint`).toMatch(BLUEPRINT);
       expect(SKILLS, `${where}: skill`).toContain(s.skill);
-      expect(s.reference, `${where}: reference`).toMatch(new RegExp(`^/${folder}(/[a-z0-9-]+)+$`));
+      expect(s.reference, `${where}: reference`).toMatch(new RegExp(`^/textbook/${folder}(/[a-z0-9-]+)+$`));
 
       expect(s.exhibits.length, `${where}: exhibits`).toBeGreaterThan(0);
       const exhibits = s.exhibits.map((e) => e.id);

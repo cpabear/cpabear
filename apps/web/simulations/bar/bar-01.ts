@@ -29,7 +29,7 @@ import {
  * methods, non-GAAP measures and the balanced scorecard. Written for this
  * project.
  */
-const hist = "/bar/business-analysis-historical";
+const hist = "/textbook/bar/business-analysis-historical";
 
 const MONEY3: ("left" | "right")[] = ["left", "right", "right"];
 

@@ -305,6 +305,8 @@ $$
 
 Dividing by the rounded 4.06 gives 89.9 days, a rounding difference only.
 
+<Logos of="costco, kay-jewelers" />
+
 What counts as a good number depends on what a company sells. Costco sells the goods on its shelves in about 26 days, while Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days. We worked out both from the companies' Forms 10-K for fiscal 2026 ([Costco](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R3.htm), [Signet](https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/R3.htm)). Food cannot wait, and diamonds can:
 
 ```drawing
@@ -361,6 +363,8 @@ timeline 0..120 pad=150
 - span gray row=2 90..120 Unpaid, 30 days
 - span green row=1 47.5..120 Cash is gone, 72.5 days
 ```
+
+<Logos of="amazon" />
 
 The cycle can even be negative. Amazon's came out at about minus 56 days for 2025: about 37.1 days in inventory plus 31.4 days to collect, less 124.8 days to pay. We worked these out from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm), and the 124.8 is too high, since the payables include more than goods. The sign is the point. In Amazon's words, "We seek to turn inventory quickly and collect from consumers before our payments to vendors and sellers become due."
 
@@ -869,6 +873,8 @@ stack max=600 After the purchase: return on equity is __45%__
 - green 200 $200,000 ;; Equity
 ```
 
+<Logos of="apple" />
+
 Apple shows how far a thin slice of equity can carry the ratio. In fiscal 2026, its ROE was about 142%. Its margin was 27.6% and its asset turnover about 1.25, but it had about \$4.11 of assets for each dollar of equity. (These are our calculations, with average balances, from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R3.htm).)
 
 <MultipleChoice id="MCQ-FAR-00861">
@@ -1349,6 +1355,8 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 ### Reading Variances with Care {/* #reading-variances-with-care */}
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
+
+<Logos of="netflix" />
 
 Netflix gives a good example of where to look. For the third quarter of 2025, it [forecast](https://ir.netflix.net/files/doc_financials/2025/q2/FINAL-Q2-25-Shareholder-Letter.pdf) operating income of \$3.63 billion, and the [actual amount](https://ir.netflix.net/files/doc_financials/2025/q3/FINAL-Q3-25-Shareholder-Letter.pdf) was \$3.25 billion, an unfavorable variance of about \$0.38 billion. One item explains it: an expense of about \$0.62 billion in a dispute over taxes in Brazil (not income taxes), which was not in the forecast. We worked out that everything else, taken together, was about \$0.24 billion better than planned.
 

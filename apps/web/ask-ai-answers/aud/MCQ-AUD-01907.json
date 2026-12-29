@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01907",
+  "hash": "f9964cc3affa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01907.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,935,000. Three of the four findings change Year 2 revenue: the duplicate comes off, the unrecorded December shipment goes on, and the January shipment comes off.\n\n**$2,905,000.** This takes off the $50,000 duplicate and the $45,000 January shipment and stops there. The $30,000 of goods shipped on December 29 is missing. Omissions are easy to overlook, because nothing in the books points to them, but the sale took place in Year 2 and belongs in its revenue.\n\n**$2,915,000.** This makes the three right corrections and then takes off the $20,000 that a bankrupt customer owes. The sale to that customer was real, for the right amount, and in the right year. What changed is how much Panda will collect, so the correction goes through credit loss expense and the allowance, not through revenue.\n\n**$2,935,000.** This is the answer: $3,000,000 - $50,000 + $30,000 - $45,000. Under FOB shipping point terms, the date of shipment decides the year for both of the shipments near year-end.\n\n**$2,980,000.** This corrects the duplicate and adds the December shipment but leaves the January shipment in Year 2. Those goods left on January 2, Year 3, so the sale had not taken place at year-end, even though Panda had already recorded it.\n\nEach finding matches one assertion: occurrence for the duplicate, completeness for the omission, and cutoff for the early sale. The fourth is about the valuation of a receivable.",
+      "followups": [
+        "What entry records the bankrupt customer's loss?",
+        "What if the terms were FOB destination?",
+        "How would the auditor find a sale recorded twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01907.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether you can sort several findings by assertion and then turn each into a correction.\n\nThe assertion tells you the direction. Once you have named it, the sign of the adjustment follows:\n\n- **Occurrence:** something recorded isn't real, so take it off. The second copy of a sale didn't happen, minus $50,000.\n- **Completeness:** something real isn't recorded, so add it. The December 29 shipment is a Year 2 sale, plus $30,000.\n- **Cutoff:** something is in the wrong year. Whether it goes on or off depends on the dates. The January 2 shipment was recorded too early, so it comes off, minus $45,000.\n- **Valuation:** a balance isn't worth its recorded amount. The correction goes to the balance and to its own expense, not to revenue.\n\nThe last one is the point of the question. A customer that goes bankrupt after buying doesn't undo the sale. Panda delivered the goods and had earned the revenue in November. The bankruptcy lowers what the **receivable** is worth, so Panda records a credit loss of up to $20,000. Net income falls either way, but revenue is not where the loss belongs.\n\nThe result is $3,000,000 - $50,000 + $30,000 - $45,000 = $2,935,000. Net revenue error: $65,000. The findings partly offset one another, which is why the auditor evaluates each misstatement on its own as well as the total.\n\nSee [One Company, Several Mistakes](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#one-company-several-mistakes).",
+      "followups": [
+        "Why do auditors look at offsetting errors separately?",
+        "When is a sale to a shaky customer not revenue?",
+        "How do these errors affect accounts receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01907.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with recorded revenue:** $3,000,000.\n2. **The sale recorded twice.** One copy is real and the other isn't, so occurrence fails for the second. Take off one copy: $3,000,000 - $50,000 = $2,950,000.\n3. **Goods shipped on December 29, Year 2, and never recorded.** Under FOB shipping point, the sale takes place at shipment, in Year 2. It was left out, so add it: $2,950,000 + $30,000 = $2,980,000.\n4. **Goods shipped on January 2, Year 3, and recorded in December.** The shipment date puts the sale in Year 3. Take it off: $2,980,000 - $45,000 = $2,935,000.\n5. **The bankrupt customer.** The November sale happened, at the right amount and in the right year. Only the receivable has lost value, so revenue doesn't change.\n\nYear 2 revenue is **$2,935,000**.\n\nThe slip to avoid is taking off the $20,000, which gives $2,915,000. For each finding, ask first whether the sale itself is wrong or only the balance that it left behind.",
+      "followups": [
+        "What would accounts receivable be after these corrections?",
+        "How do these errors affect cost of goods sold?",
+        "What if the duplicate had been a credit memo?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01907.mcq-explain-choices": 1,
+    "MCQ-AUD-01907.mcq-concept": 1,
+    "MCQ-AUD-01907.mcq-steps": 1
+  }
+}

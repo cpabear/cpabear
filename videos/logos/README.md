@@ -1,8 +1,18 @@
 # Companies' logos
 
-The logos of the real companies that the videos talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)).
+The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, over the paragraph that tells the example (see Companies' logos in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
 
-**They belong to their owners.** Neither of this repository's licenses covers them ([LICENSE](../../LICENSE), [LICENSE-CONTENT](../../LICENSE-CONTENT)), and CPA Bear is not affiliated with, sponsored by, or endorsed by any of these companies. Before you reuse a file from here, look at its owner's own rules.
+## Disclaimer
+
+- **What they are for.** The logos are here for educational purposes only, to identify the company or organization that an example is about.
+- **Whose they are.** Names, logos, and trademarks belong to their owners. Neither of this repository's licenses covers them ([LICENSE](../../LICENSE), [LICENSE-CONTENT](../../LICENSE-CONTENT)). Before you reuse a file from here, look at its owner's own rules.
+- **What they do not mean.** CPA Bear is not affiliated with, sponsored by, or endorsed by any of these companies or organizations.
+
+The website says the same on its [license page](https://cpabear.com/license#other-companies-names-and-logos), and in the note beside each logo in the textbook. The words are in `apps/web/src/pages/license.md` and `apps/web/src/components/Logos`, so change them together.
+
+## The files
+
+The note beside a logo in the textbook names its owner: the build reads it from the Owner column here, up to the first parenthesis or comma.
 
 | File | Owner | From |
 |---|---|---|
@@ -212,8 +222,8 @@ The logos of the real companies that the videos talk about. A slide shows one, s
 | `wrigley.svg` | Wrigley (Mars) | worldvectorlogo.com |
 | `wwe.svg` | WWE | logotyp.us |
 
-To add one:
+## Adding one
 
 1. Take it from the company's own site or press page where you can, and keep its shape and colors. If a site turns automated requests away, do not work around it: find the file elsewhere.
 2. Trim it to its artwork, with no margin, and name it after the company in lowercase words joined by hyphens. An SVG needs a `viewBox` and no scripts, styles, or links. For a picture, use a WebP with a clear background, about 200px tall.
-3. Add its row to the table.
+3. Add its row to the table, with the owner's name first in the Owner column. The build fails on a logo in a chapter that has no row.

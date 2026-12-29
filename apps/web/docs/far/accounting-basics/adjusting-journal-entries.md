@@ -128,6 +128,8 @@ stack max=36000 The subscription sold on October 1: $36,000
 - gray 27000 $27,000 ;; Still owed: a liability
 ```
 
+<Logos of="netflix" />
+
 Netflix has the same liability every month, because it bills its members before each month starts. At the end of 2025, it had billed about \$1.8 billion that it had not earned yet, mostly monthly fees. That is about two weeks of its revenue for the year (we worked it out). It reports the amount as deferred revenue, a current liability, and expected most of it to become revenue within the next month ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/R6.htm)).
 
 ### Deferred Expense {/* #deferred-expense */}
@@ -203,6 +205,8 @@ Dr. Depreciation expense[x] 2,250
 | Incurred but not yet paid | Liability increases (payable) | Expense increases |
 | Collected before earned | Liability decreases (unearned revenue) | Revenue increases |
 | Paid before incurred | Asset decreases (prepaid) | Expense increases |
+
+<Logos of="american-airlines" />
 
 An airline has most of these at once. At the end of 2025, the balance sheet of American Airlines Group had about \$7.2 billion of "air traffic liability," for tickets sold for flights that had not left yet, and about \$2.1 billion of accrued salaries and wages, which its people had earned and it had not paid yet. Costs that it had paid ahead were in another line, prepaid expenses and other, of about \$0.8 billion. And accumulated depreciation and amortization was about \$25.2 billion, the part of its planes and equipment that had already gone to expense ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/R5.htm)).
 
@@ -329,6 +333,8 @@ The missed accrual is a counterbalancing error. In Year 1, interest expense is u
 ## Correcting Entries Are Different {/* #correcting-entries-are-different */}
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.
+
+<Logos of="macys" />
 
 Entries that look like ordinary adjustments can need correcting, too. In November 2024, Macy's found that one employee had hidden about \$151 million of delivery expense over about three years with what it called "erroneous accounting accrual entries." The expense was missing from the years it belonged to, so income was too high and liabilities were too low. Macy's went back and corrected each year, and its net income for fiscal 2023 went from \$105 million to \$45 million ([Form 8-K of December 11, 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/m-20241211xexx991.htm)).
 

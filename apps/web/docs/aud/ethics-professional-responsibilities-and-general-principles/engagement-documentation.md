@@ -346,6 +346,8 @@ doc It goes in: a memo ;; Ursa Security
 - What | New tests, effect on the report
 ```
 
+<Logos of="kpmg" />
+
 A file that is quietly improved is an altered file. In 2019, KPMG paid a \$50 million penalty and admitted the facts in the SEC's order ([SEC press release](https://www.sec.gov/newsroom/press-releases/2019-95)). People at the firm had obtained confidential lists of the audits that the PCAOB would inspect next, and they reviewed and revised the workpapers of those audits after the reports had been issued, so that inspectors would find fewer deficiencies. The penalty also covered audit staff who had cheated on the firm's internal training exams.
 
 <MultipleChoice id="MCQ-AUD-00126">

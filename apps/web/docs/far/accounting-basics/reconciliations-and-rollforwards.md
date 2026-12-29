@@ -270,6 +270,8 @@ buckets h=190
   - Look for two // switched digits
 ```
 
+<Logos of="goodyear" />
+
 A difference that nobody looks for can stay for years. From 1999, Goodyear moved to a new accounting system, parts of which did not work with its old ones, so sales and accounts receivable in its general ledger came out too high, while its bills to customers and the cash it collected were right. In 2003, it set out to reconcile its accounts, found the problem, and took \$25 million off the receivables of its North American tire business. The excess dated from April 1999 to November 2000 ([Form 10-K for 2003, Note 2](https://corporate.goodyear.com/content/dam/goodyear-corp/documents/annualreports/2003annual.pdf)).
 
 Never book a plug. Charging the residual to miscellaneous expense makes this month agree and buries the cause, and a small net difference can hide larger errors that offset each other. Many companies allow a truly small residual to be written off after investigation, with a supervisor's approval and under a set threshold. Judge it on more than size, though. An unexplained difference in cash may be a theft. One that recurs or grows means a process is failing every period. Either one signals a control deficiency to report, not just an amount to clear.

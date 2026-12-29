@@ -31,6 +31,8 @@ table Management writes | The auditor still
 - We will hold this // bond to maturity | Looks at what it did // with earlier bonds
 ```
 
+<Logos of="dell" />
+
 A signed letter can turn out to be wrong. In February 2003, Dell's letter to its auditor said that there were no material accounts "that have not been properly recorded in the accounting records underlying the consolidated financial statements." The [SEC's complaint](https://www.sec.gov/files/litigation/complaints/2010/comp21634-davis.pdf) of August 2010 called the letter's representations false, and said that Dell kept "cookie jar" reserves, extra liabilities that it could release to lift its profit in a bad quarter. In 2007, Dell had restated fiscal 2003 through 2006. It [settled](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21599) in 2010 and did not admit or deny the SEC's allegations.
 
 <MultipleChoice id="MCQ-AUD-00849">

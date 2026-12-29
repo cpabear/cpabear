@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01925",
+  "hash": "d61126d62861",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01925.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Existence; rights and obligations.\" The first 100 tents aren't there, and the other 60 are there but belong to a customer.\n\n**Existence; rights and obligations.** This is the answer. The auditor looked for the first group and found nothing, so the recorded tents don't exist. The second group is on the shelf. But the customer has paid, and title has passed, so Bear is only looking after them.\n\n**Existence; accuracy, valuation, and allocation.** The first half is right. For the second, it might seem that the tents are \"worth nothing\" to Bear, so the amount is wrong. But valuation asks what Bear's asset should be stated at, and these tents aren't Bear's asset at any amount.\n\n**Completeness; rights and obligations.** The second half is right. Completeness fails when something is missing **from the list**. The 100 tents are missing **from the warehouse**, and they are still on the list. The word \"missing\" fits both, so ask where the gap is.\n\n**Rights and obligations; existence.** Each assertion has been matched with the wrong finding. Tents that can't be found raise no question about who owns them, and tents on the shelf plainly exist.\n\nBoth findings overstate inventory. The second also raises a question about the sale: goods that are billed but still in the seller's warehouse have to meet strict conditions before revenue is recognized, so the auditor would read the arrangement with care.",
+      "followups": [
+        "What conditions apply to bill-and-hold sales?",
+        "What might explain the 100 missing tents?",
+        "How would goods on consignment be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01925.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor tells a failure of existence from a failure of rights when both make inventory too high.\n\nThe direction of the error doesn't help, because each one adds goods to the balance that shouldn't be in it. The difference is in **what evidence shows the problem**:\n\n- **Existence** is tested with the eyes. Go to the shelf. If the goods aren't there, the claim is false.\n- **Rights** are tested with documents. Read the sales terms, the purchase terms, and any agreement to store or sell goods for others. If they show another owner, the claim is false.\n\nThat is why an inventory audit has two parts. The count is good evidence for the first and says nothing about the second. Goods that belong to others don't look different. In Bear's warehouse, 60 tents sat on the same shelves as its own and were counted along with them.\n\nGoods can belong to someone else for several reasons: they were sold and not yet picked up, they are held on consignment, or a customer sent them in for repair. Companies should mark such goods and keep them apart, so that they are left out of the count. The auditor asks about them before the count begins.\n\nIt works in the other direction as well. Goods that Bear owns can be in other places, such as a public warehouse or a shop that sells them on consignment. Leaving those out would be a failure of completeness.\n\nSee [Telling Similar Assertions Apart](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#telling-similar-assertions-apart).",
+      "followups": [
+        "How does the auditor prepare for an inventory count?",
+        "Who owns goods in transit at year-end?",
+        "Does a finding here affect accounts receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01925.mcq-explain-choices": 1,
+    "MCQ-AUD-01925.mcq-concept": 1
+  }
+}

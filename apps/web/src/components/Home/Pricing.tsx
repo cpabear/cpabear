@@ -76,7 +76,7 @@ function usePlans(): Plan[] {
         },
       ],
       cta: "Start reading",
-      href: "/far",
+      href: "/textbook/far",
     },
     {
       name: "Free Member",

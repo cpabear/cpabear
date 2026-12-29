@@ -55,6 +55,8 @@ timeline -20..60 pad=0 down=88
 - span gray 36..60 Polar's loss: __disclose__
 ```
 
+<Logos of="starbucks" />
+
 A recognized event can take away a year's profit. Starbucks' fiscal 2013 ended on September 29, 2013, and on October 30 it [announced](https://www.sec.gov/Archives/edgar/data/829224/000082922413000039/sbux-9292013xexhibit991.htm) net earnings of about \$1.7 billion. On November 12, an arbitrator ordered it to pay Kraft, in a dispute over packaged coffee that had begun in 2010. The annual report was not out yet, and the dispute was already there at year-end, so Starbucks put the whole charge, about \$2.8 billion before tax, in fiscal 2013. Its [Form 10-K](https://www.sec.gov/Archives/edgar/data/829224/000082922413000044/sbux-9292013x10k.htm) of November 18 shows net earnings of \$8.3 million. Nothing had to be restated, because the first numbers were only in a press release.
 
 The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
@@ -150,6 +152,8 @@ Deferred taxes are measured at the tax rates enacted by the balance sheet date, 
 ### Disclosing Nonrecognized Events {/* #disclosing-nonrecognized-events */}
 
 For a nonrecognized event, disclosure is the only treatment, so the note has to tell readers enough. When an event is material enough that leaving it out would make the financial statements misleading, ASC 855 requires the entity to disclose the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made. Occasionally an event is so significant that the entity also presents pro forma financial data, giving effect to the event as if it had occurred on the balance sheet date.
+
+<Logos of="las-vegas-sands" />
 
 Las Vegas Sands' annual report for 2019 had both parts. On February 4, 2020, the government of Macao, where the company runs casinos, announced that casinos there would close from the next day because of the coronavirus. The company filed its Form 10-K on February 7. Its 2019 numbers did not change. A [note](https://www.sec.gov/Archives/edgar/data/1300514/000130051420000011/R10.htm) described the closing and said that the effect "will be material, but cannot be reasonably estimated at this time."
 
@@ -345,6 +349,8 @@ If management **does not take the necessary steps** (it neither revises the stat
 
 **Example:** After Honey Entertainment's audited statements have been issued, the auditor learns that a large receivable was fictitious: a former employee fabricated it, and it never existed. Because the fact existed at the report date and would have changed the report, the auditor discusses it with management, which agrees to restate. The auditor audits the restatement, issues a new report on the revised statements, and confirms that management notifies the bank and other users who received the original statements.
 
+<Logos of="norfolk-southern" />
+
 A new event has a different result. On February 3, 2023, at 2:24 p.m., the SEC [received](https://www.sec.gov/Archives/edgar/data/702165/000070216523000010/0000702165-23-000010-index.html) Norfolk Southern's annual report for 2022, with its auditor's report in it. At about 8:54 that evening, one of the railroad's trains [derailed](https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2405%20CORRECTED.pdf) in East Palestine, Ohio. The derailment did not exist at the report date, so, as we read the rule, the auditor had no duty to do anything about the 2022 report. The company's [first charge](https://www.sec.gov/Archives/edgar/data/702165/000155278123000242/e23230_ex99-1.htm) for it, \$387 million, went into the first quarter of 2023, and the 2022 numbers did not change.
 
 ```drawing
@@ -479,6 +485,8 @@ timeline -9..24 pad=0 down=88
 - span green 0..17 Two dates: Note 15 only
 - span gray row=2 -9..17 One later date: all events
 ```
+
+<Logos of="wk-kellogg" />
 
 WK Kellogg, the cereal company, shows dual dating after the release. Its auditor's report on the 2024 statements was dated February 25, 2025. That summer, the company found that it had counted some manufacturing expenses twice, so cost of goods sold was \$11 million too high. On July 31, it told investors that the statements ["should no longer be relied upon"](https://www.sec.gov/Archives/edgar/data/1959348/000119312525170500/d14409d8k.htm). On August 7, it filed [restated statements](https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm), with net income of \$81 million rather than \$72 million. The new report kept the date of February 25, 2025, except for the restatement and a related matter, "as to which the date is August 7, 2025."
 
