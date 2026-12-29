@@ -3,161 +3,328 @@ number: 2.3
 title: Independence 2: // extra services, fees, // gifts, and lawsuits
 subtitle: Six messages from one client
 bear: birthday-cake
-question: MCQ-AUD-00018
+voice: Rob
+spoken: shine
+links: Code of Professional Conduct: the chapter and its practice questions
 ---
 
-## Six messages (hook)
+## When the client asks for a favor (hook)
 
 ```screen
-# Which of these can Maya say yes to?
-[left 58]
-doc From Ben, CFO of Panda ;; To Maya, audit partner
-- @m1 "Could you keep our books?"
-- @m2 "Could you sign our checks this summer?"
-- @m3 "What is our new brand worth?"
-- @m4 "Last year's bill will have to wait."
-- @m5 "The bicycle is for Eli."
-- (hl@m6+0.3) @m6 "We're going to sue you."
+# The client starts __@ti1 asking for favors__
+[left 38]
+image consultant 1:1 w=460
 [right]
-image bicycle 4:3 ;; A shiny new bicycle with a big bow, parked beside a young auditor's desk, and the audit partner standing over it with her arms folded
+list plain
+- @do1 What may the firm __@do1+0.4 do__ for it?
+- @ch1 What may it __@ch1+0.4 charge__?
+- @ac1 What may it __@ac1+0.4 accept__?
+--- @pwc
+# PwC set up __@sof2 a client's software__
+logo pwc
+[left 38]
+image servers 1:1 w=480
+[right]
+list plain
+- @tec __@tec+0.4 A technology company__ // that PwC audited
+- @sof The SEC found that PwC also managed, // designed, and set up its software system
+- @let And that the company let PwC // "__@let1=line make those decisions for us__"
+--- @lett
+# The letter says one thing, and __@wk the work__ says another
+logo pwc
+buckets h=190
+- @lett :file-text: The engagement letter
+  - @le1 Assessments and recommendations
+- @wrk :user-cog: What the SEC found
+  - @wr1 __@wr1+0.2=yellow A manager's job__
+text @pay PwC agreed to pay __@pay1 about $7.9 million__
+small @pay SEC (Securities and Exchange Commission), // order against PricewaterhouseCoopers, September 23, 2019
 ```
 
-Maya runs the audit of Panda Industries, a private company. She likes the client. But its CFO is Ben, and Ben keeps asking for things. [m1] Could you keep our books this year? [m2] Could you sign our checks this summer? [m3] What do you think our new brand is worth? [m4] Oh, and last year's bill will have to wait. [m5] The bicycle is for Eli, on your team. [m6] And then, in March, there's one that isn't a favor. We're going to sue you. [title] In this video, we'll answer all six, and you'll see where the line is on each of them.
+Your audit client likes you, and it starts [ti1] asking for favors. [do1] What may your firm do for it? [ch1] What may it charge? [ac1] And what may it accept? [pwc] Here's a real case, from 2014. [tec] {PwC|P W C} audited a technology company. [sof] And the SEC found that it also managed, designed, and set up [sof2] a software system for that client. [let] The company let {PwC|P W C}, quote, [let1] "make those decisions for us." [lett] The letter for the job called it [le1] assessments and recommendations. [wrk] But the SEC found that {PwC|P W C} had done [wr1] a manager's job. [pay] The firm agreed to pay about [pay1] $7.9 million, without admitting or denying it. What counts is [wk] the work that you do, not what the letter calls it. [title] In this video, one client sends six messages to its auditor: [books] keep our books, [value] value our brand, [share] take a share of our tax savings, [bill price] wait for your money, [gift] take a gift, [sue] and one that isn't a favor at all. We'll answer all six.
 
 ## Keep our books (books)
 
 ```screen
-# The firm can do the work, if Panda decides
-svg h=440
-<trail y="208" stops="p1 210, p2 630, p3 1050, p4 1470" />
-<g data-at="p1"><icon name="pencil" x="210" y="100" size="60" /><text x="210" y="286" text-anchor="middle" font-weight="500">Suggest an entry</text><text x="210" y="334" text-anchor="middle" class="ax">The firm</text></g>
-<g data-at="p2"><icon name="stamp" x="630" y="100" size="60" /><text x="630" y="286" text-anchor="middle" font-weight="500">Approve it</text><text x="630" y="334" text-anchor="middle" style="fill:var(--green-text)">Panda</text></g>
-<g data-at="p3"><icon name="notebook-text" x="1050" y="100" size="60" /><text x="1050" y="286" text-anchor="middle" font-weight="500">Post it</text><text x="1050" y="334" text-anchor="middle" class="ax">The firm</text></g>
-<g data-at="p4"><icon name="signature" x="1470" y="100" size="60" /><text x="1470" y="286" text-anchor="middle" font-weight="500">Answer for it</text><text x="1470" y="334" text-anchor="middle" style="fill:var(--green-text)">Panda</text></g>
---- @set
-# What makes the books all right
-list ticks
-- @l1 Panda makes the management decisions
-- @l2 Somebody at Panda has the skill to oversee the work
-- @l3 Panda takes responsibility for the results
-- @l4 All of it is in writing
-- (x@chk+0.4) @chk The firm signs Panda's checks
+# Our client __@pan+0.5 makes furniture__
+[left 38]
+image bamboo-chairs 1:1 w=480
+[right]
+big @pan Panda Industries
+list plain
+- @pri It is private, so we use __@pri+1.0 the AICPA's Code__ // (American Institute of CPAs)
+- @ben Ben, its __@ben+0.4 CFO__ (chief financial officer), // writes to Maya, the audit partner
+--- @bk
+# "Could you __@ti2 keep our books__?"
+svg h=360
+<trail y="170" stops="p1 180, p2 590, p3 1000, p4 1410" />
+<g data-at="p1"><icon name="pencil" x="180" y="72" size="56" /><text x="180" y="248" text-anchor="middle">Suggest an entry</text><text class="ax" x="180" y="300" text-anchor="middle">The firm</text></g>
+<g data-at="p2"><icon name="stamp" x="590" y="72" size="56" class="green" /><text x="590" y="248" text-anchor="middle">Approve it</text><text class="ax" x="590" y="300" text-anchor="middle" hl="p2+0.3">The client</text></g>
+<g data-at="p3"><icon name="notebook-text" x="1000" y="72" size="56" /><text x="1000" y="248" text-anchor="middle">Post it</text><text class="ax" x="1000" y="300" text-anchor="middle">The firm</text></g>
+<g data-at="p4"><icon name="signature" x="1410" y="72" size="56" class="green" /><text x="1410" y="248" text-anchor="middle">Answer for it</text><text class="ax" x="1410" y="300" text-anchor="middle" hl="p4+0.3">The client</text></g>
+list plain
+- @non Not an audit or a review: the Code calls it __@non+0.6 a nonattest service__
+- @wd It all depends on __@wd+0.6 who decides__
+--- @con
+# For that, __@ti3 three things__ have to be true
+list numbers
+- @l1 The client agrees to take // __@l1+0.8* all management responsibilities__
+- @l2 Somebody there __@l2+0.4* oversees the work__, and judges // the results, with the skill, knowledge, or experience for it
+- @l3 The client __@l3+0.4* accepts responsibility__ for the results
+text @l4 And the firm puts that __@l4b in writing first__
+--- @chk
+# "Could you __@ti4=yellow sign our checks__ this summer?"
+[left 38]
+image checkbook 1:1 w=500 | @chk Ben | @chk+0.8 Maya
+[right]
+list plain
+- @s1 Whoever signs the checks decides // __@s1+1.0 where the money goes__
+- @s2 That is __@s2+0.3* a management responsibility__
+- @s3 The answer __@s3=yellow is no__
+--- @sid
+# Which side of the line __@ti5 is it on__?
+buckets h=190
+- @can :hand-helping: The firm may
+  - @c1 Suggest an entry
+  - @c2 Post what the client approved
+  - @c3 __@c3+0.3 Recommend__ a better control
+- @cant :ban: The firm may not
+  - @c4 Approve a payment
+  - @c5 Sign a check
+  - @c6 __@c6+0.3=yellow Hold__ the client's money
 ```
 
-Keeping the books is a nonattest service, which means that it isn't an audit or a review. A firm can do a lot of those for a private client. What matters is who decides. [p1] The firm can suggest a journal entry. [p2] But somebody at Panda has to approve it. [p3] Then the firm can post it. [p4] And Panda answers for its own books. So the firm does the work, and Panda makes the decisions. [set] Before any of that starts, a few things have to be true. [l1] Panda agrees to make the management decisions. [l2] It picks somebody to oversee the work, a person with the skill, knowledge, or experience to do it. [l3] And Panda takes responsibility for how it turns out. [l4] The firm should put all of that in writing first. So the books are a yes. And the checks? [chk] That's a no. If you sign the checks, you decide where Panda's money goes. That's management's job, even if it's only for the summer.
+[pan] Panda Industries makes bamboo furniture. [pri] It's a private company, so we use the AICPA's rules. [ben] Its {CFO|C F O} is Ben, and he writes to Maya, the partner on the audit. [bk] Message number one. Could you [ti2] keep our books? That isn't an audit or a review, [non] so the Code calls it a nonattest service. For a private client, a firm can do that. [wd] It all depends on who decides. [p1] The firm suggests an entry. [p2] Somebody at Panda approves it. [p3] Then the firm posts it, [p4] and Panda answers for its own books. [con] So before the work starts, [ti3] three things have to be true. [l1] Panda agrees to take all the management responsibilities, so it makes the decisions. [l2] It picks somebody to oversee the work and judge the results, a person with the skill, knowledge, or experience to do that. [l3] And Panda accepts responsibility for the results. [l4] The firm puts all of it [l4b] in writing first. So the books are a yes. [chk] Then Ben adds one more thing. Could you [ti4] sign our checks this summer? [s1] When you sign a check, you decide where Panda's money goes. [s2] That's a management responsibility, [s3] so it's a no, even for one summer. [sid] You can sort the rest [ti5] the same way. [can] [c1] The firm may suggest an entry, [c2] or post one that Panda approved, [c3] or recommend a better control. [cant] [c4] It may not approve a payment, [c5] or sign a check, [c6] or hold the client's money.
 
 ## What is our brand worth? (value)
 
 ```screen
-# Who checks the number?
-svg h=400
-<trail y="188" stops="fall 420, win 1260" />
-<g data-at="fall"><icon name="scale" x="420" y="80" size="60" /><text x="420" y="266" text-anchor="middle" font-weight="500">In the fall</text><text x="420" y="314" text-anchor="middle" class="ax">The firm picks the number</text></g>
-<g data-at="win"><icon name="search-check" x="1260" y="80" size="60" /><text x="1260" y="266" text-anchor="middle" font-weight="500">In the winter</text><text x="1260" y="314" text-anchor="middle" class="ax">The firm audits the number</text></g>
+# "What is our new __@ti1 brand__ worth?"
+[left 38]
+image lamp-shop 1:1 w=480
+[right]
+list plain
+- @lam Panda Industries __@lam+0.6 bought a lamp company__
+- @num Now it needs a value // for __@num+0.5 the brand__
+- @slf The firm would come up with the number, // and then __@slf2=yellow audit its own number__
 --- @two
-# Two tests, and it takes both to fail
-table Panda wants a value for | Material? | Lots of judgment? | Independence
-- @v1 A brand that it bought | @v1a Yes | @v1b Yes | @v1c Impaired
-- @v2 A small trademark | @v2a No | @v2b Yes | @v2c Not impaired
-- @v3 Its pension liability | @v3a Yes | @v3b No | @v3c Not impaired
+# The Code has __@ti2 two tests__
+list numbers
+- @h1 Is the result __@h1+0.4* material__ // to the statements? ;; Big enough to matter
+- @h2 Does it take a significant // degree of __@h2+1.0* subjectivity__? ;; A lot of it is somebody's judgment
+text @bth If __@bth+0.3=yellow both answers are yes__, independence is impaired
+--- @tb
+# What can the firm put __@ti3 a value__ on?
+table Panda Industries wants // a value for | Is it // material? | Is it very // subjective? | Independence
+- @v1 A brand that it bought | @v1a Yes | @v1b Yes | @v1c __@v1c=yellow* Impaired__
+- @v2 A small trademark | @v2a No | @v2b Yes | @v2c __@v2c* Not impaired__
+text @bc A value for something in __@bc+0.6 a business combination__, // or an appraisal, is usually very subjective
+--- @v3
+# And what about __@ti4 the pension liability__?
+table Panda Industries wants // a value for | Is it // material? | Is it very // subjective? | Independence
+- A brand that it bought | Yes | Yes | Impaired
+- A small trademark | No | Yes | Not impaired
+- @v3p Its pension liability | @v3a Yes | @v3b No | @v3c __@v3c* Not impaired__
+text @act Actuaries use __@act+0.4 established methods__, so their answers are close
 ```
 
-Now, the brand. Panda bought another company, and it needs a value for that company's brand. Here's the trouble. [fall] If the firm comes up with the number in the fall, [win] it has to audit its own number in the winter. That's self-review, and nobody likes to find their own mistakes. [two] So the Code has a rule with two tests. Is the result material to the statements? And does it take a lot of judgment to get there? If it's yes to both, independence is impaired, and a safeguard won't help. [v1] So take the brand. [v1a] It's material, [v1b] and two experts could come up with very different numbers. [v1c] That's a no. [v2] What about a small trademark? [v2b] It takes just as much judgment, [v2a] but it isn't material, [v2c] so it's allowed. [v3] And then there's the pension, which surprises people. [v3a] The liability is huge. [v3b] But actuaries use established methods, and they come out close to each other. [v3c] So the firm can do that one, as long as Panda still makes the decisions.
+Message number two. What's our new [ti1] brand worth? [lam] Panda bought a small lamp company, [num] and it needs a value for the company's brand. Here's the trouble. [slf] If the firm comes up with that number, [slf2] it has to audit its own number later. [two] So the Code has [ti2] two tests. [h1] Is the result material to the statements? [h2] And does it take what the Code calls a significant degree of subjectivity? That means that a lot of it is somebody's judgment. [bth] If it's yes to both, independence is impaired. [tb] So what can the firm put [ti3] a value on for Panda? [v1] Take the brand. [v1a] It's material, [v1b] and two experts could come up with very different numbers. [v1c] So that's a no. [bc] It's usually like that when one company buys another, and with appraisals, too. [v2] What about a small trademark? [v2b] It takes just as much judgment, [v2a] but it isn't material, [v2c] so it's allowed. [v3] And [ti4] the pension surprises people. [v3p] Panda owes its workers a pension, and somebody has to work out how much. [v3a] That's material. [v3b] But it isn't very subjective, because [act] actuaries use established methods, and they come out close to each other. [v3c] So the firm can do that one, as long as Panda still makes the decisions.
 
-## The bill will have to wait (bill)
+## A share of the savings (share)
 
 ```screen
-# Unpaid when the Year 2 report goes out
-[left 66]
-table tight The work | Was done in | Fee
-- @w1 Year 1 audit | Feb., Year 2 | $40,000
-- @w2 Year 1 tax return | Sept., Year 2 | $9,000
-- @w3 Year 2, early work | Dec., Year 2 | $15,000
-text @date The report is dated ==March 15, Year 3==
+# "Find us tax savings, and __@ti1 keep 20%__"
+[left 38]
+image stake 1:1 w=460
 [right]
-countdown What is over a year old?
---- @done
-# Count back one year from the report
-timeline 0..15.4 pad=90
-- @k1 1.5 ^ February ;; $40,000
-- @k2 8.5 ^ September ;; $9,000
-- @k3 11.5 ^ December ;; $15,000
-- @back 2.5 March 15 ;; One year before
-- @rep 14.5 March 15 ;; The report
-- @old span green 0..2.5 Too old
-- @new span gray 2.5..14.5 Less than a year old
-note @fix What brings the threat down ;; Payment, a payment schedule, or a review by somebody new to Panda
-```
-
-Message number four. If a client doesn't pay for a long time, it starts to look like you've lent it money. So the Code looks at two things on the day that the new report goes out. Are the unpaid fees significant to the firm? And were they for work done more than a year before? If it's both, the threat isn't at an acceptable level. Panda has three unpaid bills, and they're all significant. [w1] There's last year's audit, [w2] a tax return, [w3] and some early work on this year's audit. [date] The new report is dated March 15, Year 3. Which of them are too old? [stop] Stop the video here, and work it out. [pause 8] [done] [rep] Start at the report, [back] and go back one year, to March 15, Year 2. [old] Anything before that is too old. [k1] That's the audit work from February, so it's $40,000. [new] [k2] The tax return [k3] and the early work are less than a year old. You'd use judgment on those. And notice that you go by when the work was done, not when the bill was sent. [fix] So Ben can pay enough before the report goes out. Or they can agree on a payment schedule, or have the work reviewed by somebody who hasn't served Panda.
-
-## The bicycle (gift)
-
-```screen
-# A gift is not the same as a night out
-buckets
-- @g :gift: A gift ;; The bicycle for Eli
-  - @g1 Fine only if it's ==@g2 clearly insignificant==
-  - @g3 To Eli, not to Panda
-- @e :ticket: Entertainment ;; Dinner after the inventory count
-  - @e1 Fine if it's ==@e1+0.6 reasonable==
-  - @e2 Look at the cost, how often, and why
-```
-
-Then there's the bicycle. [g] Eli's on the audit team, and this is a gift. [g1] A gift is all right only if its value is clearly insignificant, [g2] and that means trivial. A pen, or an umbrella with Panda's name on it. [g3] And you measure it by what it means to the person who gets it. A new bicycle isn't trivial to Eli, so it goes back. [e] But say that Ben takes the team to dinner after the inventory count. That's entertainment, and the test is gentler. [e1] Is it reasonable? [e2] You look at what it is, what it costs, how often it happens, what the occasion is, and whether somebody from the client is there, too. One dinner after a long day is fine.
-
-## We're going to sue you (sue)
-
-```screen
-# Who is suing, and over what?
+big @cf __@cf* A contingent fee__
+list plain
+- @cf1 The firm earns more // when __@cf1+1.2=yellow the client gets more__
+--- @cin
+# EY looked for __@ti2 Cintas's tax credits__
+logo ey | @cin2 cintas
+[left 38]
+image uniform-rack 1:1 w=480
+[right]
+list plain
+- @au EY was its auditor, too
+- @tim The letters said that EY // would charge for __@tim+0.8 its time__
+- @bil The SEC found that it billed // __@bil+0.9=yellow a share of what it found__
+--- @pct
+# It billed __@ti3 a share of each credit__
+logo ey | cintas
+stack max=100 Federal tax credits
+- @f1 green 10 ((@f1+0.4 10%))
+- @f1 gray 90 Cintas
+stack max=100 State and local tax credits
+- @s1 green 15 ((@s1+0.4 15%))
+- @s1 gray 85 Cintas
+--- @not
+# So the auditor __@not3=yellow was not independent__
+logo ey | cintas
+text @not EY "__@not2=line was not independent of Cintas__ during that time period"
+small @not SEC, orders of December 10, 2021
+list plain
+- @fpl The orders were against __@fpl+0.4 four people__, not against the firm
+- @bth The SEC bans contingent fees with an audit client, // and __@bth+0.8 so does the AICPA__
+--- @who
+# When does the AICPA __@ti4 allow it__?
 flow
-- @s1 Are they on opposite sides? | No > @s1b Not impaired by itself
-- @s2 Is it about the audit? | No > @s2b Ordinarily fine if it's small
-- @s3 Is it filed, or probable? | No > @s3b Not yet
-- @s4 (end) Independence is impaired
-```
-
-And now the last one. Ben says that he's going to sue. Does that end it? [s1] First, are you on opposite sides? Sometimes the shareholders sue the company and its auditor together. [s1b] Then you're on the same side, and that doesn't impair independence by itself. [s2] Second, what's it about? If it's a small fight over the bill for some tax work, [s2b] that's ordinarily fine. If it's about the audit, keep going. [s3] Third, has it been filed? If it hasn't, does the firm think that it probably will be? [s3b] If not, there's no lawsuit to worry about yet. But Ben says that the audit was careless, and he's hired a law firm. The firm believes him. [s4] So independence is impaired, before anybody has filed anything. And it works the other way, too. If the firm sues Panda's management for fraud, it isn't independent anymore.
-
-## Maya's answers (recap)
-
-```screen
-# Six messages, and six answers
-table Ben said | Maya's answer
-- @r1 Keep our books | @r1b Yes, if Panda makes the decisions
-- @r2 Sign our checks | @r2b No
-- @r3 Value our new brand | @r3b No: material, with a lot of judgment
-- @r4 The bill will have to wait | @r4b Deal with it before the report
-- @r5 A bicycle for Eli | @r5b No, but dinner is fine
-- @r6 We're going to sue you | @r6b Then we can't be your auditor
-```
-
-So here's what Maya writes back. [r1] The books? [r1b] Yes, if Panda makes the decisions. [r2] The checks? [r2b] No. [r3] The brand? [r3b] No, because it's material, and it takes a lot of judgment. [r4] The old bill? [r4b] Deal with it before the report. [r5] The bicycle? [r5b] No, thank you, but dinner was nice. [r6] And if you're really going to sue over the audit, [r6b] then we can't be your auditor.
-
-## One from the book (question)
-
-Here's one from the book. The firm keeps the books for its audit client, Kodiak. Kodiak's controller knows accounting, and oversees the work, so all of that is fine. Then the firm does one more thing. For each choice, ask who's making the decision. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who makes the decision?
-[left 44]
-table The firm | Who decides
-- @b Suggests entries | The controller
-- @c Recommends controls | Kodiak
-- @d Posts entries | The controller
-- (hl@ok) @a Approves payments | @a2 The firm
+- @k1 Do you audit or review the client? | @k1b Yes > Never allowed
+- @k2 Is it for a tax return, or a refund claim? | @k2b Yes > Never allowed
+- @k3 (end) Allowed, like a share of a lower phone bill
+small @k1b The AICPA's Code also bans it with an examination of prospective financial information, // or a compilation for third parties that does not disclose a lack of independence
+--- @tx
+# And what about preparing __@ti5 its tax return__?
+[left 38]
+image tax-return 1:1 w=440
 [right]
-answers
-- @ok Approving vendor invoices for payment... ;; That is management's job
-- @x1 Proposing standard adjusting entries... ;; The controller approves them
-- @x2 Recommending improvements... ;; Kodiak can say no
-- @x3 Posting journal entries... ;; They are already approved
+list plain
+- @tx1 It works like the books: // __@tx1+0.8 the same three things__
+- @tx2 The AICPA has a new rule on tax services, // from __@tx2+1.6 January 15, 2027__
+- @tx3 It asks about __@tx3+0.4 self-review and advocacy__
 ```
 
-[b] When the firm suggests an adjusting entry, the controller still approves it. [x1] So that one's fine. [c] When it recommends better controls, that's advice, and Kodiak can take it or leave it. [x2] That's fine, too. [d] And posting an entry that the controller has already approved [x3] is just bookkeeping. [a] But look at the invoices. The controller's on vacation, and the firm approves the payments. [a2] Now the firm is making the decision, [ok] and that impairs its independence. It's only for a little while, and it's meant as a favor, but that doesn't change anything.
+Message number three. Find us some tax savings, and [ti1] keep 20% of them. [cf] That's a contingent fee, [cf1] and the trouble is that the firm earns more when its client gets more. [cin] It has happened. [cin2] Cintas rents out work uniforms, and {EY|E Y} looked for [ti2] tax credits for it. [au] {EY|E Y} was also its auditor. [tim] The letters said that {EY|E Y} would charge for its time. [bil] But the SEC found that for nine years, it billed a share of what it found: [pct] [f1] about 10% of the federal credits, [s1] and about 15% of the state and local ones. [ti3] [not] So, in the SEC's words, {EY|E Y} [not2] "was not [not3] independent of Cintas during that time period." [fpl] The SEC settled with four people, not with the firm, and they didn't admit or deny it. [bth] That was under the SEC's rules, and the AICPA bans it, too. [who] So when is a fee like this [ti4] allowed? [k1] Do you audit or review the client? [k1b] Then it's never allowed. [k2] Is it for a tax return, or a claim for a refund? [k2b] Then it's never allowed, either, with any client. [k3] But for other work, like a share of what you save them on the phone bill, it's fine. [tx] And [ti5] preparing Panda's tax return, for a normal fee? [tx1] That works like the books. [tx2] The AICPA has a new rule for it, though, from January 15, 2027. [tx3] It asks if the work makes you check yourself, or speak up for your client.
 
-## Where to go next (outro)
+## Last year's bill (bill)
 
-So when a client asks for something, don't ask how big the favor is. Ask whose job it is. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, a client fires its accountant, and wants all of its papers back. It also hasn't paid. [date] See you there.
+```screen
+# "Last year's bill __@ti1 will have to wait__"
+[left 38]
+image waiting-bill 1:1 w=480
+[right]
+list plain
+- @ln It starts to look like __@ln+0.6=yellow a loan to the client__
+- @day On the day of __@day+0.8 the new report__:
+- @q1 Are the unpaid fees __@q1+0.5* significant__ to the firm?
+- @q2 Is the work __@q2+0.4* more than a year older__ // than the new report?
+text @bo Both? The threat is __@bo+0.8=yellow not at an acceptable level__
+--- @done
+# Which bills are __@ti2 too old__?
+timeline 0..15.4 pad=0
+- @k1 1.87 ^ w=330 January, Year 2 ;; $40,000: Year 1 audit
+- @k2 7.07 ^ w=320 July, Year 2 ;; $9,000: tax return
+- @k3 11.4 ^ w=340 December, Year 2 ;; $15,000: early work
+- @back 3.6 w=300 __@back+0.8 March 15, Year 2__ ;; One year before
+- @rep 14 w=300 __@rep+0.8 March 15, Year 3__ ;; The new report
+- @old span green 0..3.6 Too old
+- @new span gray 3.6..14 Less than a year old
+text @ans ((@ans+0.6 $40,000)) is too old, going by __@wn when the work was done__
+--- @fix
+# Three ways to __@ti3 bring the threat down__
+cards h=220
+- @f1 ![cash] __@f1+0.3 Get paid__ ;; Enough that the rest // is insignificant
+- @f2 ![calendar] __@f2+0.3 Agree on a schedule__ ;; For the payments
+- @f3 ![review-talk] __@f3+0.3 A second look__ ;; By somebody new // to the client
+```
+
+Message number four. Last year's bill [ti1] will have to wait. [ln] If a client doesn't pay you for a long time, it starts to look like you've lent it money. [day] So on the day that the new report goes out, the Code asks two things. [q1] Are the unpaid fees significant to the firm? [q2] And is the work more than a year older than the report? [bo] If it's both, the threat isn't at an acceptable level. [done] Panda has three unpaid bills. Which ones are [ti2] too old? [rep] The new report is dated March 15, Year 3. [back] Go back one year. [old] Anything from before that is too old. [k1] That's last year's audit, from January. [new] [k2] The tax return [k3] and the early work on this audit are less than a year old, so you use judgment there. [ans] So it's $40,000. And look at [wn] when the work was done, not at when you sent the bill. [fix] So before the report goes out, the firm has to bring that threat down, or it isn't independent. There are [ti3] three ways to do it. [f1] Panda can pay, enough that the rest doesn't matter. [f2] They can agree on a payment schedule. [f3] Or somebody who hasn't served Panda can review the work.
+
+## The price of the audit (price)
+
+```screen
+# "Make the audit cheap, and __@ti1 we'll buy tax work__"
+[left 38]
+image scale 1:1 w=460
+[right]
+list plain
+- @mer The audit fee has to be set // __@mer+0.6* on its own merits__
+- @oth Other services __@oth+0.6=yellow can't influence it__
+small @mer The AICPA's Code, since January 1, 2025
+--- @dep
+# What if one client pays __@ti2 a big part of your fees__?
+cards h=260
+- @t1 ![coins] You can't afford to lose it ;; __@t1b* Self-interest__
+- @t2 ![fires-auditor] So it can push you around ;; __@t2b* Undue influence__
+text @t3 When the fees are __@t3+0.4 significant__, the firm weighs both threats
+--- @y1
+# And if it goes on for __@ti3 five years__?
+columns h=330 %
+- @y1 gray Year 1 | 30%
+- @y1+0.3 gray Year 2 | 32%
+- @y1+0.6 gray Year 3 | 33%
+- @y1+0.9 gray Year 4 | 35%
+- @yr5 green Year 5 | 38%
+text @y1 Panda Industries' share of all the fees that Maya's firm earns
+small @y1 Our own example, with made-up numbers
+text @yr5 After five years, __@fv* safeguards are required__
+```
+
+[ti1] And what if Ben says, make the audit cheap, and we'll buy tax work from you, too? [mer] No. The audit fee has to be set on its own merits, [oth] and other services can't influence it. [dep] It's also a threat if one client pays [ti2] a big part of what your firm earns. [t1] You can't afford to lose it, [t1b] and that's self-interest. [t2] And the client knows it, so it can push you, [t2b] and that's undue influence. [t3] When the fees are significant, the firm has to weigh both. [y1] Say that Panda pays 30% of all your fees, and then a little more each year. If it goes on for [ti3] [yr5] five years, [fv] safeguards are required.
+
+## An armchair for Eli (gift)
+
+```screen
+# "This one is __@ti1 for Eli__"
+[left 38]
+image gift-chair 1:1 w=500 | @ti1 Eli
+[right]
+list plain
+- @tm Eli is __@tm+0.3 on the audit team__
+- @inf The same goes for the firm, and anyone // who can __@inf+1.6 influence the audit__
+- @ins Its value has to be __@ins+0.6* clearly insignificant__ // to the person who gets it
+- @bck So the armchair __@bck+0.4=yellow goes back__
+--- @um
+# A gift is not the same as __@ti2 a dinner__
+buckets h=200
+- @um ![gift] __@um+0.4 A gift__
+  - @um2 An umbrella with the company's name: fine
+  - @um3 An armchair: independence is impaired
+- @ent ![customer-lunch] __@ene Entertainment__
+  - @din A dinner after the count: __@rs reasonable__?
+  - @din2 What it costs, __@ho how often__, why, and __@wh who is there__
+```
+
+Message number five is an armchair, and it's [ti1] for Eli. [tm] He's on the audit team, [inf] and the rule is the same for the firm itself, and for anyone who can influence the audit. A gift from the client is only all right if its value is [ins] clearly insignificant to the person who gets it. This one isn't, [bck] so it goes back. If he kept it, independence would be impaired. [um] So, what kind of gift is fine? [um2] An umbrella with Panda's name on it. [um3] But not an armchair. [ent] Now say that Ben takes the team to [ti2] dinner after the inventory count. That's [ene] entertainment, and there, the test is easier, for every covered member. [din] Is it [rs] reasonable? [din2] You look at what it costs, [ho] how often it happens, what it's for, [wh] and if somebody from the client is there, too. One dinner after a long day is fine.
+
+## We are going to sue you (sue)
+
+```screen
+# "We are __@ti1=yellow going to sue you__"
+[left 38]
+image lawyer 1:1 w=460
+[right]
+list plain
+- @au1 Ben says that __@au1+0.6 the audit was careless__
+- @hir He has __@hir+0.3 hired a lawyer__
+- @prb The firm thinks that he __@prb+0.6* probably will sue__
+text @imp __@imp+0.2=yellow* Impaired__, before // anybody has filed anything
+--- @same
+# What if they are __@ti2 on the same side__?
+[left 57]
+image same-side 3:2 w=800 | @shr A shareholder | @bm Ben | @bm+0.6 Maya
+[right]
+list plain
+- @shr2 Shareholders sue // __@bm2 both of them__ together
+- @byi Not impaired __@byi+0.4* by itself__
+--- @tab
+# Who sues whom, and __@ti3 over what__?
+table A lawsuit | Independence
+- @t1 Management sues over __@t1+0.9 the audit__ | @t1b __@t1b=yellow* Impaired__
+- @t2 The firm sues management over __@t2+0.8 fraud or deceit__ | @t2b __@t2b=yellow* Impaired__
+- @t3 A fight over __@t3+0.4 something else__, // __@t3c immaterial__ to both sides | @t3b __@t3b* Ordinarily fine__
+- @t4 Shareholders sue __@t4+0.4 both of them__ | @t4b __@t4b* Fine, by itself__
+small @mg Management: the people who run the client now
+```
+
+And then there's message number six. [ti1] We're going to sue you. [au1] Ben says that last year's audit was careless, [hir] and he's hired a lawyer. [prb] The firm thinks that he probably will sue. [imp] So independence is impaired, and nobody has filed anything yet. [same] But what if they're [ti2] on the same side? [shr] A few shareholders lose money, [shr2] and they sue [bm] [bm2] Panda and its auditor together. [byi] That doesn't impair independence by itself. [tab] So ask who sues whom, and [ti3] over what. [t1] Management sues the firm over the audit: [t1b] impaired. [t2] The firm sues management for fraud or deceit: [t2b] also impaired. [mg] Management here means the people who run the client today. [t3] A fight over something else, like the bill for a tax return, that's [t3c] immaterial to both sides, [t3b] is ordinarily fine. [t4] And when shareholders sue both of them, [t4b] that's fine by itself, too.
+
+## Recap (recap)
+
+```screen
+# Six messages, and __@ti1 six answers__
+recap
+- @r1 :notebook-pen: Extra work | Fine, if __@r1b* the client decides__
+- @r2 :gem: A valuation | Not if it is __@r2b* material and very subjective__
+- @r3 :percent: A contingent fee | __@r3b* Never__ with an audit client, or for a tax return
+- @r4 :calendar-clock: Unpaid fees | Significant, and for work __@r4b* over a year old__
+- @r5 :gift: A gift | Only if it is __@r5b* clearly insignificant__
+- @r6 :gavel: A lawsuit | __@r6b* Management against the firm__, over the audit
+```
+
+So here are [ti1] Maya's answers. [r1] Extra work is fine, [r1b] if the client makes the decisions. [r2] No valuation [r2b] that's material and very subjective. [r3] No contingent fee [r3b] with an audit client, and none for a tax return, for anybody. [r4] Unpaid fees are a problem when they're significant, [r4b] and the work is more than a year older than the report. [r5] A gift has to be [r5b] clearly insignificant, and a dinner just has to be reasonable. [r6] And if it's management against the firm, [r6b] over the audit, then you can't be the auditor.
+
+## Send-off (outro)
+
+Now you can answer all six of them. [links] There are practice questions on this at cpabear.com. [next] Next time, a client leaves without paying its bill, and she wants her records back. [date] See you there.
