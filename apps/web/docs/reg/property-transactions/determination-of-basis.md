@@ -92,7 +92,7 @@ When a taxpayer holds units of the same asset bought at different prices, basis 
 
 <MultipleChoice id="MCQ-REG-00266">
 
-Priya holds a cryptocurrency in two accounts at different exchanges. In Account A, she holds 1 unit she bought in 2023 for \$12,000. In Account B, she bought 1 unit in February 2026 for \$20,000 plus a \$100 fee, and 1 unit in June 2026 for \$26,000 with no fee. In November 2026, she sells 1 unit from Account B for \$28,000, paying no fee, and does not specifically identify which unit she sold. What is Priya's gain on the sale?
+In Account A, Priya holds 1 unit of a cryptocurrency she bought in 2023 for \$12,000. In Account B, at another exchange, she bought 1 unit in February 2026 for \$20,000 plus a \$100 fee and 1 unit in June 2026 for \$26,000. In November 2026, she sells 1 unit from Account B for \$28,000 without specifically identifying which one. What is Priya's gain on the sale?
 
 - \$2,000
   > This treats the June unit, the most recent purchase, as sold: \$28,000 - \$26,000. Without specific identification, the unit held longest in the account is treated as sold first.
@@ -124,7 +124,7 @@ NVIDIA's 10-for-1 split in June 2024 shows how little a split changes. Its share
 
 <MultipleChoice id="MCQ-REG-00267">
 
-In 2022, Morgan bought 300 shares of Grizzly Inc. common stock for \$36,000. In March 2026, Grizzly distributes a nontaxable stock dividend of 1 share of its preferred stock for every 2 common shares, so Morgan receives 150 preferred shares. On the distribution date, the common stock is worth \$150 a share and the preferred stock \$100 a share. In May 2026, Morgan sells the 150 preferred shares for \$16,500, when the common stock is worth \$160 a share. What is Morgan's gain on the sale?
+In 2022, Morgan bought 300 shares of Grizzly Inc. common stock for \$36,000. In March 2026, Grizzly distributes a nontaxable stock dividend of 1 preferred share for every 2 common shares, when the common stock is worth \$150 a share and the preferred stock \$100. In May 2026, when the common stock is worth \$160 a share, Morgan sells the 150 preferred shares for \$16,500. What is Morgan's gain on the sale?
 
 - \$1,500
   > This uses the preferred stock's \$15,000 value on the distribution date as its basis, as for a taxable dividend. A nontaxable stock dividend takes part of the old basis instead.
@@ -205,7 +205,7 @@ stack max=16000 The gift tax: $16,000
 
 <MultipleChoice id="MCQ-REG-00269">
 
-In 2026, Taylor received land as a gift from her father. His adjusted basis in the land was \$60,000, and its fair market value at the date of the gift was \$160,000. After the \$19,000 annual exclusion, the taxable gift was \$141,000, and her father, who had used his entire basic exclusion amount on earlier gifts, paid \$56,400 of gift tax. In 2027, Taylor sells the land to an unrelated buyer for \$150,000. What is Taylor's recognized gain or loss on the sale?
+In 2026, Taylor's father gave her land with an adjusted basis of \$60,000 and a fair market value of \$160,000. After the \$19,000 annual exclusion, the taxable gift was \$141,000, and her father paid \$56,400 of gift tax on it. In 2027, Taylor sells the land to an unrelated buyer for \$150,000. What is Taylor's recognized gain or loss on the sale?
 
 - (\$10,000)
   > This uses the \$160,000 value at the gift date as basis (\$150,000 - \$160,000), as for inherited property. A gift worth more than the donor's basis keeps the donor's basis, adjusted for gift tax.
@@ -396,7 +396,7 @@ Do not mix up the gift and inheritance rules. A **gift** carries over the donor'
 
 <MultipleChoice id="MCQ-REG-00274">
 
-When Lee died in 2026, his traditional IRA held \$300,000, all from deductible contributions and earnings, so his basis in the IRA was zero. His daughter, the beneficiary, also inherited his home, worth \$450,000 at his death. Lee's estate was large enough to owe estate tax, and the estate tax attributable to the IRA was \$120,000. In 2027, the daughter withdrew the entire IRA balance, which by then was \$310,000. What amount of the withdrawal must the daughter include in gross income for 2027?
+When Lee died in 2026, his daughter inherited his home, worth \$450,000, and his traditional IRA, which held \$300,000, all from deductible contributions and earnings. The estate tax attributable to the IRA was \$120,000. In 2027, the daughter withdrew the entire IRA balance, by then \$310,000. What amount of the withdrawal must she include in gross income for 2027?
 
 - \$0
   > This treats the withdrawal as an excluded inheritance. An IRA balance is income in respect of a decedent: income Lee earned but never paid tax on, which his daughter reports as she receives it.
@@ -506,7 +506,7 @@ But the usual cure does not work. The IRS has ruled that a loss disallowed becau
 
 <MultipleChoice id="MCQ-REG-00278">
 
-On November 3, 2026, Sarah sells 100 shares of Bear Co. stock in her taxable brokerage account for \$6,000. She had bought them in 2023 for \$10,000. On November 20, 2026, her traditional IRA buys 100 shares of Bear Co. stock for \$6,200. Sarah's other capital gains for 2026 total \$15,000. How is Sarah's \$4,000 loss on the November 3 sale treated?
+On November 3, 2026, Sarah sells 100 shares of Bear Co. stock from her taxable brokerage account at a \$4,000 loss. On November 20, 2026, her traditional IRA buys 100 shares of Bear Co. stock for \$6,200. Sarah's other capital gains for 2026 total \$15,000. How is the \$4,000 loss treated?
 
 - [o] It is disallowed and lost permanently
   > The IRA's purchase of identical stock within 30 days makes the sale a wash sale, and a loss disallowed because of an IRA purchase is not added to any basis.
@@ -745,7 +745,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00283">
 
-In February 2026, Derek, a web designer, received 2 units of a cryptocurrency in his exchange account as payment for a project, when each unit was worth \$9,000, and he included \$18,000 in income. In March 2026, he bought 1 more unit in the same account for \$8,000 plus a \$100 fee. In October 2026, he sells 1 unit from the account for \$12,500 and does not specifically identify which unit he sold. What is Derek's gain on the sale?
+In February 2026, Derek, a web designer, was paid for a project with 2 units of a cryptocurrency worth \$9,000 each, and he included \$18,000 in income. In March 2026, he bought 1 more unit in the same account for \$8,000 plus a \$100 fee. In October 2026, he sells 1 unit for \$12,500 without specifically identifying which one. What is Derek's gain on the sale?
 
 - [o] \$3,500
   > The units received in February were acquired first, and each has a basis equal to the \$9,000 Derek included in income: \$12,500 - \$9,000 = \$3,500.

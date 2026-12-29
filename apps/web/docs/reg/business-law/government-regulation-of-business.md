@@ -356,7 +356,7 @@ cards h=230
 
 <MultipleChoice id="MCQ-REG-00180">
 
-In 2026, Kodiak Realty pays Ben, a licensed real estate agent, \$90,000 of commissions based entirely on the homes he sells. Their written contract states that Ben will not be treated as an employee for federal tax purposes. Kodiak trains Ben in its sales methods, sets his office hours, and requires him to attend weekly sales meetings. How should Kodiak treat Ben's commissions for employment taxes?
+In 2026, Kodiak Realty pays Ben, a licensed real estate agent, \$90,000 of commissions based entirely on his sales. Their written contract states that he will not be treated as an employee for federal tax purposes, but Kodiak trains him, sets his hours, and requires weekly meetings. How should Kodiak treat the commissions for employment taxes?
 
 - Withhold income tax and FICA, because Kodiak controls how Ben works
   > Under the common law test, Kodiak's control might make Ben an employee, but a licensed real estate agent paid by sales under such a contract is a statutory nonemployee, whatever the control test says.
@@ -373,7 +373,7 @@ Licensed real estate agents and direct sellers are statutory nonemployees when s
 
 <MultipleChoice id="MCQ-REG-00181">
 
-Polar Co., a wholesale bakery, pays Cara \$50,000 in 2026 to drive full time as a commission driver, delivering Polar's bread to grocery stores on routes Polar assigns. Cara does all of the driving herself, uses her own van, and has no other investment in the work. Under the common law control test alone, she would be an independent contractor. Which taxes must Polar withhold from Cara's pay?
+In 2026, Cara earns \$50,000 as a full-time commission driver delivering bread for Polar Co., a wholesale bakery. She does all the driving, and her van is her only investment in the work. The common law control test would make her an independent contractor. Which taxes must Polar withhold from her pay?
 
 - [o] FICA but no income tax, because she is a statutory employee
   > A commission driver who distributes bakery products is a statutory employee, so Polar withholds and matches FICA, but it withholds no income tax.
@@ -418,7 +418,7 @@ Individuals no longer face a federal penalty for going without coverage. The ind
 
 <MultipleChoice id="MCQ-REG-00182">
 
-Bear Co. is an applicable large employer with 100 full-time employees throughout 2026. It offers all of them health coverage that provides minimum value, but the coverage is unaffordable for 15 lower-paid full-time employees. Five of those 15 decline Bear's coverage, buy coverage on an exchange, and receive a premium tax credit for all 12 months. For 2026, the annual payment amount for offering no coverage is \$3,340 per full-time employee, and the annual payment amount for unaffordable coverage is \$5,010 per employee. What is Bear's employer shared responsibility payment for 2026?
+Throughout 2026, Bear Co., an applicable large employer, offers its 100 full-time employees health coverage that provides minimum value but is unaffordable for 15 of them. Five of the 15 receive a premium tax credit for exchange coverage for all 12 months. The 2026 annual payment amounts are \$3,340 per full-time employee for offering no coverage and \$5,010 per employee for unaffordable coverage. What is Bear's employer shared responsibility payment for 2026?
 
 - [o] \$25,050
   > Bear offered coverage, so only the unaffordable-coverage payment applies, for each employee who received a credit: 5 × \$5,010. That is less than the no-offer amount, which caps it.
@@ -483,7 +483,7 @@ Several changes now apply:
 
 <MultipleChoice id="MCQ-REG-00184">
 
-Four individuals bought health insurance for all of 2026. None of them was eligible for Medicare or Medicaid, and none was offered coverage by an employer unless stated below. Which of them is most likely eligible for the premium tax credit?
+Four individuals bought health insurance for all of 2026. None of them was eligible for Medicare or Medicaid, and none was offered coverage by an employer unless stated otherwise. Which of the following is most likely eligible for the premium tax credit?
 
 - Ben, who bought exchange coverage after declining an affordable, minimum-value plan from his employer
   > A person who is offered employer coverage that is affordable and provides minimum value is not eligible, even if he turns it down and buys exchange coverage.
@@ -631,7 +631,7 @@ The definition has limits. An employee of a **privately owned** foreign company 
 
 <MultipleChoice id="MCQ-REG-00188">
 
-Panda Industries, a U.S. company, is trying to sell its water pumps abroad and is considering payments to four people to help win orders. Which of them is a foreign official under the Foreign Corrupt Practices Act?
+Panda Industries, a U.S. company, is trying to sell its water pumps abroad and is considering payments to four people to help win orders. Which of the following is a foreign official under the Foreign Corrupt Practices Act?
 
 - The purchasing manager of a privately owned foreign construction firm
   > A privately owned company is not part of a foreign government, so its employees are not foreign officials, however large the order.
@@ -739,7 +739,7 @@ FUTA tax is paid only by the employer, at 6.0% of the first \$7,000 of each empl
 
 <MultipleChoice id="MCQ-REG-00193">
 
-In 2026, Kodiak Corp. pays Dee \$50,000 to design its new product packaging. Dee works from her own studio with her own equipment, sets her own hours, and has many other clients, so she is an independent contractor. Her net self-employment earnings for the year are \$50,000, and she has no wages. Self-employment tax is 15.3% of 92.35% of net self-employment earnings. What employment taxes does Kodiak owe on the payments, and what is Dee's self-employment tax, respectively? Round to the nearest dollar.
+In 2026, Kodiak Corp. pays \$50,000 for packaging design to Dee, an independent contractor who sets her own hours in her own studio. Her net self-employment earnings are \$50,000, and she has no wages. Self-employment tax is 15.3% of 92.35% of net self-employment earnings. What employment taxes does Kodiak owe on the payments, and what is Dee's self-employment tax, respectively, rounded to the nearest dollar?
 
 - [o] \$0; \$7,065
   > Kodiak owes no employment taxes on a contractor's pay, and Dee's tax is \$50,000 × 92.35% × 15.3%.
@@ -756,7 +756,7 @@ Dee controls how, when, and where she works, so she is an independent contractor
 
 <MultipleChoice id="MCQ-REG-00194">
 
-Panda Industries is an applicable large employer with 80 full-time employees throughout 2026. It offers minimum essential coverage to 70 of them and their dependents, but not to the other 10. Four of those 10 buy coverage on an exchange and receive a premium tax credit for all 12 months. For 2026, the annual payment amount for not offering coverage is \$3,340 per full-time employee, and the annual payment amount for unaffordable coverage is \$5,010 per employee. What is Panda's employer shared responsibility payment for 2026?
+Throughout 2026, Panda Industries, an applicable large employer, offers minimum essential coverage to 70 of its 80 full-time employees and their dependents. Four of the other 10 buy coverage on an exchange and receive a premium tax credit for all 12 months. The 2026 annual payment amounts are \$3,340 per full-time employee for not offering coverage and \$5,010 per employee for unaffordable coverage. What is Panda's employer shared responsibility payment for 2026?
 
 - \$0
   > This treats an offer to most employees as enough. An employer must offer coverage to at least 95% of its full-time employees to avoid the no-offer payment, and Panda offered it to 87.5%.
@@ -790,7 +790,7 @@ Whether Grizzly is an applicable large employer for 2026 depends on its employee
 
 <MultipleChoice id="MCQ-REG-00196">
 
-Bear Co., an applicable large employer, offers all of its full-time employees health coverage that is affordable and provides minimum value. Ben, a full-time employee whose household income is 250% of the federal poverty line, declines Bear's coverage and buys coverage on an exchange for all of 2026. Is Ben eligible for the premium tax credit, and does his purchase expose Bear to an employer shared responsibility payment, respectively?
+Bear Co., an applicable large employer, offers all its full-time employees affordable, minimum-value health coverage. One of them, Ben, with household income of 250% of the federal poverty line, instead buys 2026 exchange coverage. Is Ben eligible for the premium tax credit, and does his purchase expose Bear to an employer shared responsibility payment, respectively?
 
 - Yes; yes
   > This looks only at Ben's income. An employee offered affordable, minimum-value employer coverage is not eligible for the credit, even if he declines it.

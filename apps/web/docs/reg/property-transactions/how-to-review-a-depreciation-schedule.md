@@ -28,7 +28,7 @@ Line numbers in this chapter and in [Review Exercise: Depreciation Schedule](./r
 
 <MultipleChoice id="MCQ-REG-00340">
 
-Cub Bakery Inc. ordered a new commercial oven on October 20, 2026, and paid for it on November 5. The oven was delivered on December 10, and installation and testing were finished on December 28, when it was ready to bake. Cub first used it on January 8, 2027, to launch a new product line. The draft depreciation schedule shows the oven as placed in service in January 2027. When was the oven placed in service?
+Cub Bakery Inc. ordered a new oven on October 20, 2026, and paid for it on November 5. The oven was delivered on December 10, and installation and testing were finished on December 28, when it was ready to bake. Cub first used it on January 8, 2027. When was the oven placed in service?
 
 - October 2026, when Cub ordered it
   > Ordering an asset does not make it ready for use. The order or contract date can decide when property is acquired, which sets the bonus depreciation rate, but not when it is placed in service.
@@ -37,7 +37,7 @@ Cub Bakery Inc. ordered a new commercial oven on October 20, 2026, and paid for 
 - [o] December 2026, when it was ready
   > The oven was installed, tested, and ready for its assigned function on December 28, so it was placed in service in December 2026, even though Cub did not use it until January.
 - January 2027, when Cub first used it
-  > Actual use is not required: an asset that is ready and available for its function is in service even while it sits idle. The draft's date moves the oven's first year of depreciation from 2026 to 2027.
+  > Actual use is not required: an asset that is ready and available for its function is in service even while it sits idle.
 
 Property is placed in service when it is in a state of readiness and availability for its specifically assigned function, whether or not it is being used. Equipment that must be installed is placed in service when installation and testing are complete. The oven was ready on December 28, 2026, so it belongs on the 2026 schedule, and as a fourth-quarter addition it also counts in the 40% test for the mid-quarter convention. Tie the date to the installation record, not to the order, the payment, or the first production run.
 
@@ -88,7 +88,7 @@ buckets h=220
 
 <MultipleChoice id="MCQ-REG-00342">
 
-Tax software flags a 2026 addition on Polar Co.'s depreciation schedule: \$90,000 classed as land, with no recovery period. The contractor's invoice shows that the amount was paid in 2026 for paving a customer parking lot, installing curbs, and fencing the lot, on land Polar has owned since 2015. Polar did not elect out of bonus depreciation for any class of property. How should the reviewer resolve the message?
+Tax software flags a 2026 addition on Polar Co.'s depreciation schedule: \$90,000 classed as land. The contractor's invoice shows that Polar paid the amount for paving, curbs, and fencing for a customer parking lot on land it already owned. Polar did not elect out of bonus depreciation. How should the reviewer resolve the message?
 
 - Keep it as land with no depreciation
   > Land is never depreciable, but paving, curbs, and fences are land improvements, which wear out and are depreciable. Leaving them coded as land loses the deduction.
@@ -105,7 +105,7 @@ A message on an addition classed as land asks the reviewer to confirm that it re
 
 <MultipleChoice id="MCQ-REG-00343">
 
-Tax software flags a new sedan that Polar Co., a calendar-year corporation, bought for \$45,000 and placed in service in March 2026: no business-use percentage was entered, so 100% was assumed. The car is driven by Polar's president, who owns all of its stock, and the mileage log shows 9,000 of the year's 20,000 miles for business and the rest for commuting and personal trips. Polar did not elect out of bonus depreciation, and the car is its only addition for 2026. For a passenger automobile placed in service in 2026, the first-year depreciation cap is \$20,300 with bonus depreciation and \$12,300 without it. The ADS recovery period for automobiles is 5 years. What is Polar's 2026 depreciation deduction for the sedan?
+Tax software assumed 100% business use for a new \$45,000 sedan that Polar Co. placed in service in March 2026, its only addition for the year. The mileage log shows that Polar's president, who owns all of its stock, drove 9,000 of 20,000 miles for business and the rest for commuting and personal trips. Polar did not elect out of bonus depreciation. A passenger automobile's 2026 first-year cap is \$20,300 with bonus depreciation and \$12,300 without it, and its ADS recovery period is 5 years. What is Polar's 2026 depreciation deduction for the sedan?
 
 - [o] \$2,025
   > Business use of 45% is not more than 50%, so the car must use ADS straight-line with no bonus depreciation: \$45,000 × 45% = \$20,250, depreciated over 5 years with half a year in the first year, or 10%.
@@ -158,7 +158,7 @@ Not depreciating an asset is an impermissible method of accounting, and a taxpay
 
 <MultipleChoice id="MCQ-REG-00345">
 
-In March 2024, Kodiak Corp. bought a machine for \$100,000 and placed it in service. It is 7-year property, Kodiak elected out of bonus depreciation for 7-year property that year, and the half-year convention applies. Kodiak claimed \$14,290 of depreciation for 2024 but left the machine off its 2025 schedule, so it claimed nothing for 2025, when \$24,490 was allowable. In July 2026, Kodiak sells the machine for \$85,000, and it will claim \$8,745 of depreciation for 2026, half of the full year's amount under the half-year convention. What is Kodiak's gain on the sale?
+In March 2024, Kodiak Corp. placed in service a \$100,000 machine (7-year property) under the half-year convention, electing out of bonus depreciation. It claimed \$14,290 of depreciation for 2024 but nothing for 2025, when \$24,490 was allowable. In July 2026, Kodiak sells the machine for \$85,000, and it will claim \$8,745 of depreciation for 2026, half of the full year's amount. What is Kodiak's gain on the sale?
 
 - \$8,035
   > This reduces basis only by the depreciation Kodiak claimed. Basis is reduced by depreciation allowed or allowable, so the \$24,490 that Kodiak could have claimed for 2025 reduces it anyway.
@@ -185,7 +185,7 @@ The election out of bonus depreciation is rigid by comparison. It is made on a t
 
 <MultipleChoice id="MCQ-REG-00346">
 
-In June 2025, Bear Co., a calendar-year C corporation, placed in service a \$90,000 packaging machine (7-year property). On its timely filed 2025 return, Bear elected out of bonus depreciation for 7-year property and claimed \$12,861 of MACRS on the machine. In March 2027, while reviewing the 2026 schedule, Bear's controller finds that Bear's 2025 taxable income was large enough to absorb the machine's full cost, and Bear would like to deduct that cost in the year the machine was placed in service. The 2025 return is still open for amendment. What should Bear do?
+On its timely filed 2025 return, Bear Co. elected out of bonus depreciation for 7-year property and claimed \$12,861 of MACRS on a \$90,000 machine placed in service that year. In March 2027, with the 2025 return still open, Bear wants to deduct the machine's full cost for 2025, when its taxable income was large enough to absorb it. What should Bear do?
 
 - Elect Section 179 on its 2026 return for the machine's remaining basis
   > Section 179 is available only for the year the property is placed in service. The machine went into service in 2025, so an election on the 2026 return cannot reach it.
@@ -215,7 +215,7 @@ A **home office** adds a classification trap. The business part of a home is non
 
 <MultipleChoice id="MCQ-REG-00347">
 
-Sam, a self-employed graphic designer, began using a spare room as a regular and exclusive home office on August 1, 2026. The room is 10% of the home. Sam bought the home in 2018 for \$464,000, of which \$100,000 was for the land, and has made no improvements. On August 1, 2026, the home was worth \$422,000, including land worth \$110,000. Sam figures the home office deduction under the regular method, and his business income is far more than his home office expenses. Computing depreciation directly rather than from the IRS tables, what is Sam's 2026 depreciation deduction for the home office?
+Sam, a self-employed designer, began using 10% of a home as a regular and exclusive home office on August 1, 2026. Sam bought the home in 2018 for \$464,000, including \$100,000 for the land. On August 1, 2026, it was worth \$422,000, including land worth \$110,000. Sam uses the regular method, and business income far exceeds the office's expenses. Computing depreciation directly rather than from the IRS tables, what is Sam's 2026 depreciation deduction for the home office?
 
 - [o] \$300
   > The basis is 10% of the lesser of the building's adjusted basis (\$364,000) and its value (\$312,000), or \$31,200, depreciated over 39 years for 4.5 months: \$31,200 ÷ 39 × 4.5/12.
@@ -244,7 +244,7 @@ When business use of listed property falls to 50% or less after the first year, 
 
 <MultipleChoice id="MCQ-REG-00348">
 
-Jordan, a self-employed home inspector, bought a new pickup truck with a gross vehicle weight rating of 7,000 pounds for \$50,000 in May 2025. Business use was 80% in 2025, and Jordan claimed 100% bonus depreciation on the business portion, \$40,000. In 2026, Jordan's mileage log shows 40% business use. The truck is 5-year property; the ADS rates for 5-year property under the half-year convention are 10% for the first year and 20% for the second, and the regular MACRS rates are 20% and 32%. What amount of excess depreciation must Jordan include in income for 2026?
+In May 2025, Jordan, who is self-employed, bought a new pickup truck with a gross vehicle weight rating of 7,000 pounds for \$50,000. Business use was 80% in 2025, and Jordan claimed 100% bonus depreciation on the business portion, \$40,000. The 2026 mileage log shows 40% business use. For 5-year property under the half-year convention, the rates for the first two years are 10% and 20% under ADS and 20% and 32% under regular MACRS. What amount of excess depreciation must Jordan include in income for 2026?
 
 - \$32,000
   > This compares the bonus depreciation with regular MACRS for 2025 (\$40,000 × 20% = \$8,000). Excess depreciation is measured against ADS straight-line.
@@ -261,7 +261,7 @@ Listed property must stay above 50% business use in every year of its recovery p
 
 <MultipleChoice id="MCQ-REG-00349">
 
-In March 2025, Bear Co., a calendar-year corporation, bought a new sport utility vehicle with a gross vehicle weight rating of 6,500 pounds for \$60,000. It is driven by Bear's president, who owns 60% of Bear's stock. Business use was 75% in 2025; Bear elected out of bonus depreciation for 5-year property, made no Section 179 election, and claimed \$9,000 of MACRS. The draft 2026 schedule carries the 75% forward, but the 2026 log shows 45% business use. For 5-year property under the half-year convention, the rates for the first two years are 20% and 32% under MACRS and 10% and 20% under ADS. What is Bear's 2026 depreciation deduction for the vehicle?
+In March 2025, Bear Co. bought a \$60,000 sport utility vehicle with a gross vehicle weight rating of 6,500 pounds for its president, who owns 60% of its stock. Business use was 75% in 2025, and Bear claimed \$9,000 of MACRS, with no bonus depreciation or Section 179 expense. The draft 2026 schedule still uses 75%, but the mileage log shows 45%. For 5-year property under the half-year convention, the rates for the first two years are 20% and 32% under MACRS and 10% and 20% under ADS. What is Bear's 2026 depreciation deduction for the vehicle?
 
 - \$2,700
   > This applies the first-year ADS rate (\$60,000 × 45% × 10%). The vehicle is depreciated as if ADS had applied from the start, so 2026, its second year, takes the second-year rate.
@@ -317,7 +317,7 @@ Qualified improvement property is an improvement to the interior of a nonresiden
 
 <MultipleChoice id="MCQ-REG-00351">
 
-In 2026, Grizzly Inc. builds a customer parking lot next to the office building it has owned and used since 2012. It pays \$50,000 for the land under the lot, \$100,000 for paving, curbs, and fencing, and \$200,000 for a new HVAC unit on the roof of the office building. Grizzly signed every contract in 2026, did not elect out of bonus depreciation, and elects Section 179 for any of these costs that qualify for it but not for bonus depreciation. Neither Section 179 limit binds. What total amount may Grizzly deduct for 2026 through bonus depreciation and Section 179?
+In 2026, under contracts signed that year, Grizzly Inc. builds a customer parking lot next to the office building it has used since 2012. It pays \$50,000 for the land, \$100,000 for paving, curbs, and fencing, and \$200,000 for a new HVAC unit on the building's roof. Grizzly did not elect out of bonus depreciation and elects Section 179 for any cost that qualifies for it but not for bonus depreciation. Neither Section 179 limit binds. What total amount may Grizzly deduct for 2026 through bonus depreciation and Section 179?
 
 - \$100,000
   > This takes bonus depreciation on the land improvements but leaves the HVAC unit to 39-year depreciation with the building. A rooftop unit gets no bonus depreciation, but it qualifies for Section 179.
@@ -370,7 +370,7 @@ Used property qualifies, as long as it was purchased. Brothers and sisters are n
 
 <MultipleChoice id="MCQ-REG-00353">
 
-Dana, a sole proprietor who runs a cabinet shop, acquired four pieces of used equipment in 2026 and placed each of them in service in her shop. Which of them qualifies for a Section 179 deduction?
+Dana, a sole proprietor who runs a cabinet shop, acquired four pieces of used equipment in 2026 and placed each of them in service in her shop. Which of the following qualifies for a Section 179 deduction?
 
 - A drill press she bought from her father
   > Her father is an ancestor, and property acquired from an ancestor is not purchased for Section 179 purposes, whatever price she paid.
@@ -528,7 +528,7 @@ svg w=820 h=805
 
 <MultipleChoice id="MCQ-REG-00359">
 
-In November 2024, Panda Industries placed in service \$80,000 of new 5-year equipment. The mid-quarter convention applied to its 2024 additions, and Panda elected out of bonus depreciation for 5-year property that year. Panda sells the equipment on May 10, 2026, and places no other property in service in 2026. Under the MACRS table for 5-year property placed in service in the fourth quarter, the rate for the third recovery year is 22.80%. What amount, if any, may Panda deduct as 2026 depreciation on the equipment?
+In November 2024, Panda Industries placed in service \$80,000 of new 5-year equipment under the mid-quarter convention, electing out of bonus depreciation. It sells the equipment on May 10, 2026, and places no other property in service that year. The third-year MACRS rate for 5-year property placed in service in the fourth quarter is 22.80%. What amount, if any, may Panda deduct as 2026 depreciation on the equipment?
 
 - \$0
   > Depreciation is allowed for the year of disposition. The convention decides how much of that year counts, not whether any of it does.
@@ -643,7 +643,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00364">
 
-Grizzly Inc., a calendar-year corporation, signs a contract on July 15, 2026, to buy an office building for its own use. The purchase closes on October 3, and Grizzly moves in the same week. The \$2,000,000 price is allocated \$400,000 to the land and \$1,600,000 to the building. The draft schedule shows the full \$2,000,000 as nonresidential real property placed in service in July. Under the IRS table for 39-year property, the first-year rate is 1.177% for property placed in service in July and 0.535% for October, and the rate for a full year is 2.564%. What is Grizzly's correct 2026 depreciation deduction for the building?
+On July 15, 2026, Grizzly Inc. signs a contract to buy an office building. The \$2,000,000 price is \$400,000 for the land and \$1,600,000 for the building. The purchase closes on October 3, and Grizzly moves in that week. The draft schedule shows \$2,000,000 placed in service in July. Under the IRS table for 39-year property, the first-year rate is 1.177% for July and 0.535% for October, and the full-year rate is 2.564%. What is Grizzly's correct 2026 depreciation deduction for the building?
 
 - [o] \$8,560
   > The building was placed in service in October, when the purchase closed and Grizzly moved in, and only the \$1,600,000 building is depreciable: \$1,600,000 × 0.535%.
@@ -685,7 +685,7 @@ The 40% test measures basis after any personal-use portion. The car counts at \$
 
 <MultipleChoice id="MCQ-REG-00366">
 
-Polar Co., a calendar-year corporation, bought a warehouse in 2024 and depreciated it as 15-year property on its 2024 and 2025 returns. The correct recovery period is 39 years, and the depreciation Polar claimed for the two years exceeded the allowable amount by \$80,000. With its 2026 return, Polar files Form 3115 to change to the correct method under the automatic consent procedures. How much of the resulting adjustment for the change in method must Polar include in its 2026 income?
+On its 2024 and 2025 returns, Polar Co. depreciated a warehouse as 15-year property instead of over the correct 39 years, claiming \$80,000 more than the allowable amount. With its 2026 return, Polar files Form 3115 to change to the correct method under the automatic consent procedures. How much of the resulting adjustment must Polar include in its 2026 income?
 
 - \$0
   > The excess depreciation is not simply left in place when the method changes. The §481(a) adjustment brings the cumulative difference into income.

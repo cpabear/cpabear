@@ -1,11 +1,11 @@
 {
   "question": "MCQ-REG-00604",
-  "hash": "25fa7734faac",
+  "hash": "ca2048757058",
   "answers": [
     {
       "id": "MCQ-REG-00604.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $24,300. Fay was 67 when payments began, so under the Simplified Method her tax-free amount is $63,000 ÷ 210 = $300 a month. She received nine payments in 2026, so 9 × $300 = $2,700 is excluded, and $27,000 - $2,700 = $24,300 is taxable.\n\n**$0.** This recovers all of Fay's after-tax contributions before taxing any payment, so her $27,000 of 2026 payments would all be tax free against her $63,000. The Simplified Method spreads the contributions in equal monthly amounts over the expected number of payments instead.\n\n**$23,400.** This excludes a full year of the monthly amount: 12 × $300 = $3,600, and $27,000 - $3,600 = $23,400. Fay's first payment came on April 1, so she received only nine payments in 2026, and she excludes $300 from each of the nine.\n\n**$24,300.** This is the answer. Age 67 falls in the 66-to-70 row of the single-life table, 210 payments, and only the nine payments of 2026 count.\n\n**$27,000.** This is the draft's figure, which copies box 1 because the payer left box 2a blank and checked \"taxable amount not determined.\" That taxes Fay's own after-tax money a second time.\n\nThe $20,000 of Social Security benefits is there to distract: it plays no part in how much of the pension is taxable.",
+      "text": "The answer is $24,300. Fay was 67 when payments began, so under the Simplified Method her tax-free amount is $63,000 ÷ 210 = $300 a month. She received nine payments in 2026, so 9 × $300 = $2,700 is excluded, and $27,000 - $2,700 = $24,300 is taxable.\n\n**$0.** This recovers all of Fay's after-tax contributions before taxing any payment, so her $27,000 of 2026 payments would all be tax free against her $63,000. The Simplified Method spreads the contributions in equal monthly amounts over the expected number of payments instead.\n\n**$23,400.** This excludes a full year of the monthly amount: 12 × $300 = $3,600, and $27,000 - $3,600 = $23,400. Fay's first payment came on April 1, so she received only nine payments in 2026, and she excludes $300 from each of the nine.\n\n**$24,300.** This is the answer. Age 67 falls in the 66-to-70 row of the single-life table, 210 payments, and only the nine payments of 2026 count.\n\n**$27,000.** This is the draft's figure, which copies box 1 because the payer left box 2a blank and checked \"taxable amount not determined.\" That taxes Fay's own after-tax money a second time.",
       "followups": [
         "What happens once Fay recovers all $63,000?",
         "Which table applies to a joint and survivor annuity?",
@@ -33,7 +33,7 @@
       "followups": [
         "What if Fay's first payment had come in January?",
         "How much of Fay's investment remains after 2026?",
-        "Why don't Fay's Social Security benefits matter here?"
+        "Would other income change the taxable amount of the pension?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -319,7 +319,7 @@ timeline pad=0 2027..2031
 
 <MultipleChoice id="MCQ-REG-00431">
 
-Gil and Hana are married. Each obtained an extension and filed a separate 2026 return on October 15, 2027. Neither spouse has received a notice of deficiency, sued for a refund, or settled the year with the IRS. In 2029 they learn that a joint return would have saved them \$3,000. What is the last day on which they may file a joint 2026 return in place of their separate returns?
+Gil and Hana, who are married, obtained extensions and filed separate 2026 returns on October 15, 2027. Neither has received a notice of deficiency, sued for a refund, or settled the year with the IRS. What is the last day on which they may file a joint 2026 return in place of the separate returns?
 
 - October 15, 2027
   > This applies the rule for leaving a joint return, which cannot be changed after the due date. Spouses moving from separate returns to a joint return have 3 years.
@@ -366,7 +366,7 @@ The return also asks for each dependent's Social Security number, and there is a
 
 <MultipleChoice id="MCQ-REG-00432">
 
-Apart from the rules that apply to every dependent, each person below meets the tests to be a qualifying child or qualifying relative of the taxpayer named. Which person may be claimed as a dependent for 2026?
+Apart from the rules that apply to every dependent, four people each meet the tests to be a qualifying child or qualifying relative of the taxpayer named. Which of the following may be claimed as a dependent for 2026?
 
 - Ivan's niece, a citizen and resident of Brazil
   > A dependent must be a U.S. citizen, national, or resident, or a resident of Canada or Mexico. A citizen and resident of Brazil does not qualify.
@@ -424,7 +424,7 @@ A qualifying child must pass the close relative, age, residency, and support tes
 
 <MultipleChoice id="MCQ-REG-00434">
 
-Rosa, her 6-year-old son, Leo, and her father, Hank, live together all of 2026 in Hank's home. Rosa is unmarried and has AGI of \$30,000. Hank has AGI of \$60,000. Leo meets the qualifying child tests for both Rosa and Hank. Which statement about claiming Leo as a dependent is true?
+Rosa, her 6-year-old son, Leo, and her father, Hank, live together all of 2026 in Hank's home. Rosa is unmarried and has AGI of \$30,000. Hank has AGI of \$60,000. Leo meets the qualifying child tests for both Rosa and Hank. Which of the following statements about claiming Leo as a dependent is true?
 
 - Only Rosa may claim Leo, because she is his parent
   > A parent wins only when both people claim the child. If Rosa does not claim Leo, Hank may, because his AGI is higher than hers.
@@ -449,7 +449,7 @@ Head of household follows the same idea. A taxpayer whose qualifying person is b
 
 <MultipleChoice id="MCQ-REG-00435">
 
-Each taxpayer below is unmarried, paid all the costs of keeping up his or her home for 2026, and has no other qualifying person. The person named lived in the taxpayer's home only during the period described, and no one else can claim that person. Which taxpayer may file as head of household for 2026?
+Four unmarried taxpayers each paid all the costs of keeping up a home for 2026. Each has only one possible qualifying person, who lived in the home only during the period described and whom no one else can claim. Which of the following taxpayers may file as head of household for 2026?
 
 - [o] Ari, whose daughter was born on November 2 and came home with him
   > A child born during the year is treated as living with the taxpayer for more than half the year if she lived with him for more than half of the time she was alive. Ari's daughter lived with him from birth.
@@ -516,7 +516,7 @@ Two kinds of income count before expenses. Rental income counts at its **gross r
 
 <MultipleChoice id="MCQ-REG-00437">
 
-Leah provides more than half of the support of her father, Milo, who lives in his own home. In 2026, Milo receives \$16,000 of Social Security benefits, none of which is taxable, \$2,500 of interest on a savings account, and \$3,000 of interest on bonds issued by his state. He also rents a garage apartment to a tenant for \$4,800 for the year and pays \$4,200 of property taxes, repairs, and depreciation on it. The gross income limit for a qualifying relative is \$5,300 for 2026. What is Milo's gross income for purposes of the qualifying relative test?
+Leah provides more than half of the support of her father, Milo. In 2026, he receives \$16,000 of nontaxable Social Security benefits, \$2,500 of savings account interest, \$3,000 of interest on bonds issued by his state, and \$4,800 of rent from a garage apartment, on which he has \$4,200 of property taxes, repairs, and depreciation. The 2026 gross income limit for a qualifying relative is \$5,300. What is Milo's gross income for purposes of that test?
 
 - \$3,100
   > This counts the rental income net of expenses. For this test, rental income counts at its gross receipts, before taxes, repairs, and depreciation.
@@ -551,7 +551,7 @@ stack max=15000 Her support
 
 <MultipleChoice id="MCQ-REG-00438">
 
-Dev's father, Sal, lives in Dev's home all of 2026. Sal's room has a fair rental value of \$7,200 a year, and Dev's share of the mortgage interest, property taxes, and utilities for the room is \$5,000. Dev also pays \$3,600 for Sal's food, \$2,400 of premiums for Sal's health insurance, and \$1,000 of premiums on a policy insuring Sal's life. Sal receives \$15,000 of Social Security benefits; he spends \$4,800 of them on clothing, medical care, and recreation and deposits the rest in a savings account. What is Sal's total support for 2026?
+Dev's father, Sal, lives all of 2026 in Dev's home, in a room with a fair rental value of \$7,200 that costs Dev \$5,000 in mortgage interest, property taxes, and utilities. Dev also pays \$3,600 for Sal's food, \$2,400 for his health insurance, and \$1,000 for a policy insuring his life. Sal spends \$4,800 of his \$15,000 of Social Security benefits on clothing, medical care, and recreation and saves the rest. What is Sal's total support for 2026?
 
 - \$15,800
   > This measures the lodging at Dev's \$5,000 of costs. Lodging provided to a dependent is measured at its fair rental value, \$7,200.
@@ -568,7 +568,7 @@ Total support is what is actually spent on the person for necessities, with lodg
 
 <MultipleChoice id="MCQ-REG-00439">
 
-Tom, age 20, is Ada's son and a full-time student. He lives with Ada when school is not in session, and his time at school is a temporary absence. In 2026, Tom receives a \$16,000 scholarship that pays his tuition. He earns \$6,000 from a part-time job and spends \$4,000 of it on his own rent, food, and clothing. Ada pays \$3,000 of his support, and his grandmother pays \$2,000. Is Tom Ada's qualifying child for 2026?
+Ada's son, Tom, age 20, is a full-time student who lives with her except when he is away at school. In 2026, a \$16,000 scholarship pays his tuition, Tom spends \$4,000 of his \$6,000 of wages on rent, food, and clothing, and Ada and his grandmother pay \$3,000 and \$2,000 of his support, respectively. Is Tom Ada's qualifying child for 2026?
 
 - He is not, because his scholarship is support he provides
   > Counting the scholarship as Tom's own, he would provide \$16,000 + \$4,000 = \$20,000 of \$25,000, more than half. But the scholarship of a child who is a full-time student is left out of the support computation altogether, so it is not support Tom provides.
@@ -629,7 +629,7 @@ The net investment income tax is 3.8% of the lesser of net investment income or 
 
 <MultipleChoice id="MCQ-REG-00441">
 
-Robin is married to Casey. Casey moved out of the family home on May 10, 2026, and has not returned; they have no divorce or separation decree. Their son, age 10, lived with Robin all year, and Robin paid all the costs of the home. Robin signed Form 8332 releasing the 2026 dependency claim for their son to Casey, who claims the child tax credit. Robin files a separate return. What is Robin's filing status for 2026?
+Robin's spouse, Casey, moved out on May 10, 2026, and has not returned, but they have no divorce or separation decree. Robin paid all the costs of the home, where their 10-year-old son lived all year, and signed Form 8332 releasing the claim for him to Casey. What is Robin's filing status on a separate 2026 return?
 
 - Married filing separately, because Robin released the dependency claim
   > The considered-unmarried test is met by a child Robin could claim but for the release, so signing Form 8332 does not cost Robin head of household status.
@@ -664,7 +664,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00442">
 
-Jo and Ray have a 10-year-old daughter. Ray moved out of the family home on September 1, 2026, and a court entered a decree of separate maintenance on November 15, 2026. Their daughter lived with Jo all year, Jo paid all the costs of the home, and Jo claims the daughter as a dependent. What is Jo's filing status for 2026?
+Ray moved out of the home he shared with his wife, Jo, on September 1, 2026, and a court entered a decree of separate maintenance on November 15, 2026. Jo's dependent daughter lived with her all year, and Jo paid all the costs of the home. What is Jo's filing status for 2026?
 
 - Married filing separately, because Ray lived in the home after June 30
   > The six-month rule matters only for a married taxpayer trying to be considered unmarried. Jo is legally separated under a decree on December 31, so she is unmarried for the whole year.
@@ -681,7 +681,7 @@ Marital status is determined on the last day of the year, and a taxpayer legally
 
 <MultipleChoice id="MCQ-REG-00443">
 
-Kim and Lee filed a joint return for 2026. Kim reported all of her own wages correctly, but Lee left out \$30,000 of consulting income that Kim knew he had earned. They divorced in 2027, and the divorce decree makes Lee responsible for any tax due on their joint returns. In 2028, the IRS assesses a \$7,200 deficiency for 2026. Which statement is correct?
+Kim and Lee's 2026 joint return left out \$30,000 of consulting income that Kim knew Lee had earned. Their 2027 divorce decree makes Lee responsible for any tax due on their joint returns. In 2028, the IRS assesses a \$7,200 deficiency for 2026. Which of the following statements is correct?
 
 - [o] The IRS may collect the full \$7,200 from Kim
   > Spouses who file jointly are jointly and severally liable for the tax on the return, so the IRS may collect all of it from either one.
@@ -715,7 +715,7 @@ A qualifying surviving spouse uses the joint return's brackets and standard dedu
 
 <MultipleChoice id="MCQ-REG-00445">
 
-Tia, age 22, is unmarried. Her brother, Sam, age 23, is a full-time student who lives with Tia all year; their parents have died. Sam's only income is \$4,000 of wages, and Tia provides more than half of his support. For 2026, the gross income limit for a qualifying relative is \$5,300. Which statement about Sam is correct?
+Tia, age 22, is unmarried. Her brother, Sam, age 23, is a full-time student who lives with Tia all year; their parents have died. Sam's only income is \$4,000 of wages, and Tia provides more than half of his support. For 2026, the gross income limit for a qualifying relative is \$5,300. Which of the following statements about Sam is correct?
 
 - He is Tia's qualifying child, because he is a full-time student under 24
   > A qualifying child must also be younger than the taxpayer, unless permanently and totally disabled. Sam is older than Tia.
@@ -732,7 +732,7 @@ Sam is a full-time student under 24, but a qualifying child must also be younger
 
 <MultipleChoice id="MCQ-REG-00446">
 
-Max and Nia are not married to each other. They and their son, age 7, live together in Nia's home for all of 2026, and each pays part of the household costs. Max's AGI is \$48,000, and Nia's is \$39,000. The son is a qualifying child of both parents, and each claims him on a separate return. Who is entitled to claim the son?
+Max and Nia, who are not married, live with their 7-year-old son in Nia's home for all of 2026. Max's AGI is \$48,000, and Nia's is \$39,000. The son is a qualifying child of both, and each claims him on a separate return. Who is entitled to claim him?
 
 - [o] Max, because his AGI is higher
   > The son lived with both parents for the same time, so the tiebreaker goes to the parent with the higher AGI.
@@ -749,7 +749,7 @@ When both parents claim a qualifying child, the child is treated as the qualifyi
 
 <MultipleChoice id="MCQ-REG-00447">
 
-Lou and Pam are divorced. Their son, age 8, lived with Pam for 250 nights in 2026 and with Lou for the rest of the year. Pam signs Form 8332 releasing her claim to the son for 2026, and Lou attaches it to his return. Both parents work, and Pam pays all the costs of her home and of the son's after-school care. Which of the following may Lou claim for 2026 because of the son?
+Lou and Pam are divorced. In 2026, their 8-year-old son lives with Pam for 250 nights and with Lou for the rest. Both parents work, and Pam pays for the son's after-school care. She signs Form 8332 releasing her claim to him. Which of the following may Lou claim for 2026 because of the son?
 
 - Head of household filing status
   > The custodial parent keeps head of household status after a release. Lou's home was not the son's main home for more than half the year.

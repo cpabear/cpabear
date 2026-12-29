@@ -110,7 +110,7 @@ Two conditions come first. The loan must be a **bona fide debt**, with a real ob
 
 <MultipleChoice id="MCQ-REG-00291">
 
-In 2024, Riley lent \$15,000 to a former coworker to help her open a bakery. The loan was documented by a signed note with interest, and Riley expected to be repaid. Riley is not in the business of lending money. In 2026, the bakery closes, the coworker files for bankruptcy, and the note becomes wholly worthless. How should Riley treat the \$15,000 loss for 2026?
+In 2024, Riley lent a former coworker \$15,000 under a signed note with interest and expected to be repaid. Riley is not in the business of lending money. In 2026, the coworker files for bankruptcy, and the note becomes wholly worthless. How should Riley treat the \$15,000 loss for 2026?
 
 - As a long-term capital loss
   > This bases the character on the two years the loan was outstanding. A nonbusiness bad debt is a short-term capital loss however long the loan was held.
@@ -144,7 +144,7 @@ The holding period begins the **day after** the property is acquired and include
 
 <MultipleChoice id="MCQ-REG-00292">
 
-In each case below, Jamie sells shares of stock that she holds as an investment. Which sale produces a long-term capital gain or loss?
+Which of the following sales of stock that Jamie holds as an investment produces a long-term capital gain or loss?
 
 - Shares she bought on March 1, 2026, and sold at a gain on March 1, 2027
   > Her holding period began on March 2, 2026, so on March 1, 2027, she had held the shares exactly one year. Long-term requires more than one year.
@@ -185,7 +185,7 @@ Under current law, the **wash sale rule** applies only to stock and securities. 
 
 <MultipleChoice id="MCQ-REG-00293">
 
-In March 2025, Derek bought 4 units of a cryptocurrency as an investment for \$16,000, including fees, a basis of \$4,000 per unit. In April 2026, he moved 2 units from his exchange account to his own hardware wallet when each was worth \$6,000. In June 2026, he exchanged 1 unit for another digital asset worth \$7,000, and he used 1 unit to pay a contractor for remodeling his kitchen when the unit was worth \$6,500. He also received a staking reward worth \$500. What amount of capital gain does Derek recognize for 2026?
+In March 2025, Derek bought 4 units of a cryptocurrency as an investment for \$4,000 each, including fees. In April 2026, he moved 2 units, worth \$6,000 each, to his own hardware wallet. In June 2026, he exchanged 1 unit for another digital asset worth \$7,000 and paid a contractor with 1 unit worth \$6,500. He also received a \$500 staking reward. What amount of capital gain does Derek recognize for 2026?
 
 - [o] \$5,500
   > The exchange produces \$7,000 - \$4,000 = \$3,000 of gain, and paying the contractor produces \$6,500 - \$4,000 = \$2,500.
@@ -425,7 +425,7 @@ Under §165(g), a security that becomes wholly worthless is treated as sold for 
 
 <MultipleChoice id="MCQ-REG-00299">
 
-In 2022, Leo paid \$150,000 for newly issued common stock of Sun Bear Co., a manufacturer that received \$400,000 in total for its stock and qualifies as a small business corporation under Section 1244. In 2026, Leo sells all of the stock to an unrelated buyer for \$20,000. Leo and his wife, Maya, file a joint return for 2026 and have no other capital gains or losses. What total amount of loss on the stock may they deduct against their other income for 2026?
+In 2022, Leo paid \$150,000 for newly issued stock of Sun Bear Co., a manufacturer that received \$400,000 in total for its stock and qualifies as a small business corporation under Section 1244. In 2026, he sells all of it to an unrelated buyer for \$20,000. Leo and his wife, Maya, file a joint return with no other capital gains or losses. What total loss on the stock may they deduct against other income for 2026?
 
 - \$3,000
   > This treats the whole \$130,000 loss as a capital loss subject to the \$3,000 limit. Section 1244 makes up to \$100,000 of it an ordinary loss on a joint return.
@@ -533,7 +533,7 @@ timeline 0..8 pad=110
 
 <MultipleChoice id="MCQ-REG-00302">
 
-Logan, who is single, bought a home in 2020 and has lived in it as his principal residence ever since. From 2021 through 2025, he used a bedroom, 10% of the home's floor space, exclusively and regularly as the office for his consulting business and claimed \$20,000 of depreciation on it. In 2026, he sells the home. His realized gain, computed with a basis reduced by the depreciation, is \$150,000. He has never excluded gain on the sale of another home. What amount of gain must Logan recognize on the sale?
+In 2026, Logan, who is single, sells the home he has owned and used as his principal residence since 2020. From 2021 through 2025, he used a bedroom, 10% of the floor space, exclusively and regularly as his consulting office and claimed \$20,000 of depreciation. His realized gain, computed with a basis reduced by the depreciation, is \$150,000. He has never excluded gain on another home. What amount of gain must Logan recognize?
 
 - \$0
   > This excludes the whole gain because it is under \$250,000. Gain equal to depreciation claimed after May 6, 1997, cannot be excluded.
@@ -791,7 +791,7 @@ Bitcoin is a digital asset, not a security, so the wash sale rule does not disal
 
 <MultipleChoice id="MCQ-REG-00310">
 
-Rosa, who is single and in the highest tax bracket, sells four assets during the current year, each at a gain. Which gain is taxed at a maximum rate of 28%?
+Rosa, who is single and in the highest tax bracket, sells four assets during the current year, each at a gain. Which of the following gains is taxed at a maximum rate of 28%?
 
 - Gain on rare coins held for 10 months
   > Coins are collectibles, but these were held one year or less, so the gain is short-term and taxed at ordinary rates, up to 37% for Rosa.
@@ -808,7 +808,7 @@ Long-term capital gains fall into rate groups by kind. Collectibles, such as sta
 
 <MultipleChoice id="MCQ-REG-00311">
 
-In September 2025, Omar paid \$50,000 for stock issued directly to him by a qualified small business corporation. In November 2028, he sells all of the stock for \$250,000; his gain is well under the per-issuer cap. During 2028, he also sells shares of a public company that he had held for 2 years, at a \$30,000 loss. He has no other capital gains or losses. After netting, what amount of Omar's capital gain is taxed at a maximum rate of 28%?
+In September 2025, Omar paid \$50,000 for stock issued to him by a qualified small business corporation. In November 2028, he sells it for \$250,000, at a gain well under the per-issuer cap. In 2028, he also sells public company shares held for 2 years at a \$30,000 loss, his only other capital transaction. After netting, what amount of Omar's capital gain is taxed at a maximum rate of 28%?
 
 - \$20,000
   > This uses the 75% exclusion, which requires holding the stock at least 4 years. Omar held it for about 3 years and 2 months, which earns the 50% exclusion.
@@ -825,7 +825,7 @@ Omar's gain on the stock is \$250,000 - \$50,000 = \$200,000. He acquired the st
 
 <MultipleChoice id="MCQ-REG-00312">
 
-Chris bought a house for \$340,000 in 2019 and has lived in it as his principal residence ever since. In 2021, he added a \$60,000 kitchen. In early 2023, he married Kim, who moved in and has lived there since, but the house stayed in Chris's name alone. In late 2026, they sell the house for \$1,000,000 and pay \$40,000 of selling costs. Chris and Kim file a joint return, and neither has ever excluded gain on the sale of another home. What amount of gain must they recognize on the sale?
+Chris bought a house for \$340,000 in 2019, added a \$60,000 kitchen in 2021, and has used the house as his principal residence ever since. His spouse, Kim, has lived there since early 2023 but does not own it. In late 2026, they sell the house for \$1,000,000, pay \$40,000 of selling costs, and file a joint return. Neither has ever excluded gain on another home. What amount of gain must they recognize?
 
 - [o] \$60,000
   > Their \$560,000 gain is reduced by the full \$500,000 joint exclusion, because Chris meets the ownership test and both spouses meet the use test.

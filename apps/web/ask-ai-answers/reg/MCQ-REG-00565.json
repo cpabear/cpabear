@@ -1,11 +1,11 @@
 {
   "question": "MCQ-REG-00565",
-  "hash": "adb1317deb54",
+  "hash": "73ea4316b0fb",
   "answers": [
     {
       "id": "MCQ-REG-00565.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,250. Qualified expenses are the $8,000 of tuition and fees less the $5,000 tax-free scholarship, or $3,000, and the American opportunity credit on $3,000 is 100% of the first $2,000 plus 25% of the next $1,000.\n\n**$900.** This is only the refundable part of the credit, 40% × $2,250. Gail and Ned claim the whole $2,250; $900 of it can be refunded, and the other $1,350 is nonrefundable.\n\n**$1,400.** This counts only what the parents paid themselves. Because Eli is their dependent, the $1,600 he paid from his summer earnings is treated as paid by them, so the full $3,000 left after the scholarship counts.\n\n**$2,250.** This is the answer. $8,000 - $5,000 = $3,000 of qualified expenses. The credit is $2,000 + 25% × $1,000 = $2,250. Joint MAGI of $140,000 is below the $160,000 start of the phase-out, so there is no reduction.\n\n**$2,500.** This ignores the scholarship and uses the full $8,000, which earns the maximum credit. Tax-free educational assistance reduces qualified expenses to $3,000, less than the $4,000 needed for the full $2,500.\n\nThe $9,000 of room and board is there to distract: it is never a qualified expense.",
+      "text": "The answer is $2,250. Qualified expenses are the $8,000 of tuition and fees less the $5,000 tax-free scholarship, or $3,000, and the American opportunity credit on $3,000 is 100% of the first $2,000 plus 25% of the next $1,000.\n\n**$900.** This is only the refundable part of the credit, 40% × $2,250. Gail and Ned claim the whole $2,250; $900 of it can be refunded, and the other $1,350 is nonrefundable.\n\n**$1,400.** This counts only what the parents paid themselves. Because Eli is their dependent, the $1,600 he paid is treated as paid by them, so the full $3,000 left after the scholarship counts.\n\n**$2,250.** This is the answer. $8,000 - $5,000 = $3,000 of qualified expenses. The credit is $2,000 + 25% × $1,000 = $2,250. Joint MAGI of $140,000 is below the $160,000 start of the phase-out, so there is no reduction.\n\n**$2,500.** This ignores the scholarship and uses the full $8,000, which earns the maximum credit. Tax-free educational assistance reduces qualified expenses to $3,000, less than the $4,000 needed for the full $2,500.\n\nThe $9,000 of room and board is there to distract: it is never a qualified expense.",
       "followups": [
         "What if the $5,000 had been a gift from Eli's grandparents?",
         "Could Eli claim the credit on his own return?",

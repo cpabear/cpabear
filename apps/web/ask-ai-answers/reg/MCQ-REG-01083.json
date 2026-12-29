@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01083",
-  "hash": "2563417a4f1d",
+  "hash": "d93b882130b5",
   "answers": [
     {
       "id": "MCQ-REG-01083.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-REG-01083.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Confirm everything else.** The reviewer has checked every other deduction, so only Section 179 can change.\n2. **Add Section 179 back.** Taxable income before Section 179 = -$20,000 + $150,000 = $130,000. This is the business income limit on Form 4562, line 11.\n3. **Find the amount available.** $150,000 elected plus no carryover = $150,000.\n4. **Apply the limit.** The deduction is the smaller of $150,000 and $130,000, or $130,000.\n5. **Carry the rest forward.** $150,000 - $130,000 = $20,000 goes on line 13 and carries to 2027.\n6. **Check the result.** Taxable income rises by the $20,000 cut: -$20,000 + $20,000 = $0.\n\nThe deduction is $130,000. Exam habit: whenever Section 179 sits beside a loss, add it back and test the limit.",
+      "text": "1. **Confirm everything else.** Every other deduction is correct, so only Section 179 can change.\n2. **Add Section 179 back.** Taxable income before Section 179 = -$20,000 + $150,000 = $130,000. This is the business income limit on Form 4562, line 11.\n3. **Find the amount available.** $150,000 elected plus no carryover = $150,000.\n4. **Apply the limit.** The deduction is the smaller of $150,000 and $130,000, or $130,000.\n5. **Carry the rest forward.** $150,000 - $130,000 = $20,000 goes on line 13 and carries to 2027.\n6. **Check the result.** Taxable income rises by the $20,000 cut: -$20,000 + $20,000 = $0.\n\nThe deduction is $130,000. Exam habit: whenever Section 179 sits beside a loss, add it back and test the limit.",
       "followups": [
         "What if Panda had a $30,000 carryover from 2025?",
         "Does the $20,000 carryover reduce the equipment's basis?",

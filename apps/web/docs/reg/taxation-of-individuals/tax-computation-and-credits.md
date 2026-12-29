@@ -109,7 +109,7 @@ svg h=560
 
 <MultipleChoice id="MCQ-REG-00552">
 
-In 2027, Hal, who files single, has taxable income of \$59,050. It includes \$15,000 of long-term capital gain from selling stock he held for three years; the rest is ordinary income. Hal has no other capital gains or losses and no qualified dividends. For 2027, the 0% rate on net capital gain applies up to taxable income of \$51,050 for a single filer, and the 15% rate applies above that up to \$563,200. What is the tax on Hal's long-term capital gain?
+Hal, who files single, has 2027 taxable income of \$59,050, including \$15,000 of long-term capital gain, his only capital gain or loss. The rest is ordinary income. For 2027, the 0% rate on net capital gain applies up to taxable income of \$51,050 for a single filer, and the 15% rate applies above that up to \$563,200. What is the tax on Hal's long-term capital gain?
 
 - \$0
   > This stacks the gain at the bottom of taxable income. Ordinary income fills the lower brackets first, and the gain sits on top, so only part of it falls in the 0% range.
@@ -164,7 +164,7 @@ stack max=151882 TMT, on a larger scale: $151,882
 
 <MultipleChoice id="MCQ-REG-00553">
 
-In 2026, Iris, who files single, has regular taxable income of \$420,000. Her itemized deductions include \$25,000 of state and local taxes and \$20,000 of interest on the mortgage she used to buy her home. During the year she received \$15,000 of interest on private activity bonds and \$5,000 of interest on her city's general obligation bonds. She also exercised incentive stock options with a bargain element of \$60,000 and still holds the shares at year-end. For 2026, the AMT exemption for a single filer is \$90,100, and its phase-out begins at alternative minimum taxable income (AMTI) of \$500,000. What is Iris's AMT exemption for 2026?
+Iris, who files single, has 2026 regular taxable income of \$420,000 after deducting \$25,000 of state and local taxes and \$20,000 of interest on the mortgage used to buy her home. She has interest of \$15,000 on private activity bonds and \$5,000 on general obligation bonds and exercised incentive stock options with a \$60,000 bargain element, keeping the shares. The AMT exemption for a single filer is \$90,100, and its phase-out begins at alternative minimum taxable income (AMTI) of \$500,000. What is Iris's AMT exemption for 2026?
 
 - \$70,100
   > This also adds back the mortgage interest. Interest on debt used to buy the home remains deductible for the AMT, so it is not an adjustment.
@@ -208,7 +208,7 @@ Only AMT caused by deferral items, which reverse in later years, creates a minim
 
 <MultipleChoice id="MCQ-REG-00555">
 
-In 2026, Owen, who files single, paid \$30,000 of AMT. Had his only adjustments and preferences been the add-back of his state and local taxes and his private activity bond interest, he would have owed \$6,000 of AMT; the rest came from the bargain element on incentive stock options that he exercised and still holds. In 2027, Owen's regular tax is \$90,000, his tentative minimum tax is \$80,000, and he has no other credits. What amount of minimum tax credit carries forward to 2028?
+Owen paid \$30,000 of AMT for 2026. With only his state and local tax add-back and private activity bond interest, he would have owed \$6,000; the rest came from the bargain element on incentive stock options that he exercised and still holds. For 2027, his regular tax is \$90,000, his tentative minimum tax is \$80,000, and he has no other credits. What amount of minimum tax credit carries forward to 2028?
 
 - \$0
   > This uses the whole \$24,000 credit in 2027. The credit can reduce the tax only to the TMT, so Owen can use just \$10,000 of it.
@@ -346,7 +346,7 @@ The children ages 4 and 10 are qualifying children for the child tax credit (\$2
 
 <MultipleChoice id="MCQ-REG-00558">
 
-In 2026, Mia files as head of household. Her two children, ages 5 and 8, are her qualifying children for the child tax credit and have SSNs valid for employment. Her only income is \$12,500 of wages, and her tax before credits is \$0. For 2026, the child tax credit is \$2,200 per qualifying child, and the refundable portion is up to \$1,700 per child, limited to 15% of earned income above \$2,500. What amount of the child tax credit is refundable to Mia for 2026?
+Mia's two children, ages 5 and 8, are her qualifying children for the 2026 child tax credit and have valid SSNs. Her only income is \$12,500 of wages, and her tax before credits is \$0. The credit is \$2,200 per child, and the refundable portion is up to \$1,700 per child, limited to 15% of earned income above \$2,500. What amount of the credit is refundable to Mia for 2026?
 
 - [o] \$1,500
   > The refundable portion is limited to 15% × (\$12,500 - \$2,500) = \$1,500, which is less than the \$3,400 per-child maximum for two children.
@@ -526,7 +526,7 @@ Rhea fails the AOTC twice over: she has already completed four years of postseco
 
 <MultipleChoice id="MCQ-REG-00564">
 
-In 2026, Leo and Kim file jointly with modified AGI of \$164,000. Their two children, ages 18 and 20, are their dependents and attend college full time in degree programs, and both are eligible students for the American opportunity credit (AOTC). Each child's tuition is \$4,000, and each also pays \$9,000 for room and board. For 2026, both education credits phase out between MAGI of \$160,000 and \$180,000 on a joint return. What is the largest total education credit the couple may claim for 2026?
+Leo and Kim file jointly for 2026 with modified AGI (MAGI) of \$164,000. Their two dependent children are eligible students for the American opportunity credit (AOTC), and each pays college tuition of \$4,000 and room and board of \$9,000. For 2026, both education credits phase out between MAGI of \$160,000 and \$180,000 on a joint return. What is the largest total education credit the couple may claim for 2026?
 
 - \$1,000
   > This is the reduction from the phase-out (20% of \$5,000), not the credit that remains.
@@ -556,7 +556,7 @@ Who claims the credit follows its own rule. If a student is claimed as someone e
 
 <MultipleChoice id="MCQ-REG-00565">
 
-In 2026, Eli, age 20, is a full-time sophomore in a degree program and the dependent of his parents, Gail and Ned, who file jointly with MAGI of \$140,000. Eli's tuition and required fees for the year are \$8,000. A scholarship that must be used for tuition and fees pays \$5,000 of them and is excluded from Eli's income. Eli pays \$1,600 from his summer earnings, and his parents pay the remaining \$1,400. His room and board cost \$9,000. What American opportunity credit may Gail and Ned claim for Eli for 2026?
+Eli is a full-time college sophomore in 2026 and the dependent of his parents, Gail and Ned, who file jointly with MAGI of \$140,000. A tax-free scholarship that must be used for tuition and fees pays \$5,000 of his \$8,000 of tuition and required fees, Eli pays \$1,600, and his parents pay \$1,400. His room and board cost \$9,000. What American opportunity credit may Gail and Ned claim for Eli for 2026?
 
 - \$900
   > This is only the refundable part of the credit, 40% of \$2,250. Gail and Ned claim the whole \$2,250, and \$900 of it can be refunded.
@@ -713,7 +713,7 @@ Short-term capital gain is taxed as ordinary income: \$10,000 × 35% = \$3,500. 
 
 <MultipleChoice id="MCQ-REG-00570">
 
-In 2026, Dale and Gina file jointly. Their regular taxable income is \$300,000, including \$100,000 of qualified dividends, and their regular tax is \$48,424. Their itemized deductions are home mortgage interest and charitable contributions, which are also allowed for the AMT. They exercised incentive stock options with a \$100,000 bargain element and still hold the shares, so their alternative minimum taxable income (AMTI) is \$400,000. For 2026, the AMT exemption for a joint return is \$140,200, and its phase-out begins at AMTI of \$1,000,000. In the tentative minimum tax (TMT), qualified dividends are taxed at 15%, and the rest of AMTI above the exemption is taxed at 26% up to \$244,500 and 28% above that. What is Dale and Gina's AMT for 2026?
+Dale and Gina file jointly for 2026. Their regular taxable income is \$300,000, including \$100,000 of qualified dividends, their regular tax is \$48,424, and their alternative minimum taxable income (AMTI), after a \$100,000 incentive stock option bargain element, is \$400,000. The AMT exemption for a joint return is \$140,200, and its phase-out begins at AMTI of \$1,000,000. In the tentative minimum tax (TMT), qualified dividends are taxed at 15%, and the rest of AMTI above the exemption at 26% up to \$244,500 and 28% above that. What is their AMT for 2026?
 
 - [o] \$8,124
   > The TMT is 26% × \$159,800 + 15% × \$100,000 = \$56,548, and the AMT is its excess over the \$48,424 regular tax.
@@ -747,7 +747,7 @@ A credit can produce a refund only if it is refundable. Of these four, only the 
 
 <MultipleChoice id="MCQ-REG-00572">
 
-Each of the following taxpayers has a child who lived with the taxpayer all year and is the taxpayer's dependent, and each taxpayer's MAGI is well below the phase-out threshold. Every SSN mentioned is valid for employment and was issued before the return's due date. Which taxpayer may claim the \$2,200 child tax credit for the child for 2026?
+Four taxpayers each have a dependent child who lived with the taxpayer all year, and each taxpayer's MAGI is well below the phase-out threshold. Every SSN mentioned is valid for employment and was issued before the return's due date. Which of the following taxpayers may claim the \$2,200 child tax credit for the child for 2026?
 
 - [o] Ana, filing jointly with a husband who has no SSN; Ana and their son, age 9, have SSNs
   > On a joint return, only one spouse needs an SSN. Ana has one, and their son is under 17 with an SSN valid for employment.

@@ -75,7 +75,7 @@ A fiduciary, such as an executor or a trustee, is treated as the taxpayer rather
 
 <MultipleChoice id="MCQ-REG-00002">
 
-The IRS has examined Marcus's current-year Form 1040 and proposed adjustments, and Marcus plans to take the case to the IRS Independent Office of Appeals. Marcus owns all of the stock of Bear Co., a corporation. None of the people below is a CPA, an attorney, or an enrolled agent, and none is suspended or disbarred from practice before the IRS. Under Circular 230, which of them may represent Marcus before Appeals?
+Marcus owns all of Bear Co., a corporation, and is taking an IRS examination of his Form 1040 to the IRS Independent Office of Appeals. Under Circular 230, which of the following, none of whom is a CPA, an attorney, or an enrolled agent, may represent Marcus before Appeals?
 
 - [o] His daughter, who works as a bookkeeper for an unrelated company
   > A member of the taxpayer's immediate family, such as a child, may represent the taxpayer under Circular 230's limited practice rules, and those rights are not confined to the examination.
@@ -170,7 +170,7 @@ doc Kodiak Inc.'s return
 
 <MultipleChoice id="MCQ-REG-00005">
 
-For several years, a CPA has prepared joint returns for Alex and Morgan. They are now divorcing, and the IRS is examining one of their joint returns. Alex asks the CPA to request innocent spouse relief, which would shift the liability to Morgan, and Morgan also wants the CPA's representation in the examination. The CPA reasonably believes she can represent both competently and diligently, and no law prohibits it. Under Circular 230, on what condition may the CPA represent both?
+The IRS is examining a joint return of Alex and Morgan. Both want the CPA who prepared it to represent them, and Alex wants innocent spouse relief, which would shift the liability to Morgan. The CPA reasonably believes she can represent both competently and diligently, and no law prohibits it. Under Circular 230, on what condition may she represent both?
 
 - [o] Each gives informed consent, confirmed in writing within 30 days after the consent
   > Seeking relief for Alex is directly adverse to Morgan, a conflict of interest. Circular 230 lets the CPA proceed if each affected client gives informed consent, confirmed in writing no later than 30 days after it is given.
@@ -195,7 +195,7 @@ AICPA members also follow the AICPA's **Statements on Standards for Tax Services
 
 <MultipleChoice id="MCQ-REG-00006">
 
-Polar Co. asks its CPA for written advice on whether it may deduct a \$200,000 payment on its current-year return. The CPA concludes that the deduction has a reasonable basis but not substantial authority, and that disclosing it on Form 8275 would avoid the accuracy-related penalty. The CPA also notes that Polar's returns have not been examined in eight years. Under Circular 230, what must the CPA tell Polar in the advice?
+A CPA advises Polar Co. in writing that a deduction has a reasonable basis but not substantial authority. Disclosing it on Form 8275 would avoid the accuracy-related penalty, and Polar's returns have not been examined in eight years. Under Circular 230, what must the CPA tell Polar in the advice?
 
 - [o] The penalties reasonably likely to apply and how disclosure could avoid them
   > Circular 230 requires a practitioner to tell the client about any penalties reasonably likely to apply to a return position and about any chance to avoid them by disclosure.
@@ -241,7 +241,7 @@ buckets h=200
 
 <MultipleChoice id="MCQ-REG-00007">
 
-Bear Co. ends its engagement with its CPA and refuses to pay the \$9,000 fee for this year's return, which the CPA has prepared but not yet delivered. Bear asks the CPA to return the bank statements, Forms 1099, and prior-year returns Bear provided at the start of the engagement. State law does not let a practitioner keep a client's records during a fee dispute. Under Circular 230, what must the CPA do?
+Bear Co. refuses to pay the \$9,000 fee for a return that its CPA has prepared but not delivered, and it asks for the bank statements, Forms 1099, and prior-year returns it provided. State law does not let a practitioner keep client records during a fee dispute. Under Circular 230, which of the following must the CPA do?
 
 - Keep everything until Bear pays, because the fee dispute suspends the duty to return records
   > A fee dispute does not relieve a practitioner of the duty to return a client's records. Withholding them to force payment is what Circular 230 forbids.
@@ -323,7 +323,7 @@ The duty is one of supervision, so a manager can be disciplined for violations t
 
 <MultipleChoice id="MCQ-REG-00010">
 
-Ava is the managing partner of Grizzly Tax Advisors and has principal authority for overseeing its tax practice. The firm has written procedures for complying with Circular 230. Ava learns that one of the firm's preparers has, for two filing seasons, charged each client a fee equal to 20% of the refund shown on the original return he prepares. She decides to deal with it after the filing season and takes no action for months. Under Circular 230, which of the following is correct?
+Ava, who has principal authority over Grizzly Tax Advisors' tax practice, learns that for two filing seasons a preparer has charged each client 20% of the refund shown on the original return. The firm has written procedures for complying with Circular 230, but Ava takes no action for months. Under Circular 230, which of the following is correct?
 
 - Ava cannot be disciplined, because the firm has written compliance procedures
   > Having procedures is only part of the duty. A manager who knows of a pattern of noncompliance must also take prompt action to correct it.
@@ -445,7 +445,7 @@ Several people often work on one return, so the regulations divide preparers int
 
 <MultipleChoice id="MCQ-REG-00014">
 
-Kodiak Inc. pays an outside consultant to compute the depreciation and the passive activity loss limits for the individual return of Kodiak's owner. Those computations are a substantial portion of the return. The consultant sends them to the owner's CPA, who reviews them, has primary responsibility for the overall accuracy of the return, and signs it. How is the consultant classified under the tax return preparer rules?
+A consultant paid by Kodiak Inc. computes the depreciation and passive activity loss limits for the individual return of Kodiak's owner, which are a substantial portion of the return. The owner's CPA reviews the computations, has primary responsibility for the return's overall accuracy, and signs it. How is the consultant classified under the tax return preparer rules?
 
 - Not a tax return preparer, because the consultant did not sign the return
   > A preparer need not sign. Anyone who prepares all or a substantial portion of a return for compensation is a preparer, and only one of them signs.
@@ -522,7 +522,7 @@ chart h=600 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=
 
 <MultipleChoice id="MCQ-REG-00016">
 
-Alex, a paid preparer, fabricated deductions on a client's current-year return, understating the client's tax by \$24,000, and charged a \$12,000 fee for the return. The IRS first assessed a \$6,000 preparer penalty for an unreasonable position, which Alex paid. It then determined that the understatement resulted from Alex's willful attempt to understate the tax and assessed the preparer penalty for willful or reckless conduct for the same return. After any reduction the Code provides, what amount does Alex owe for the willful or reckless conduct penalty?
+Alex, a paid preparer, fabricated deductions that understated a client's tax by \$24,000 on a return for which Alex charged a \$12,000 fee. Alex paid a \$6,000 preparer penalty for an unreasonable position on the return. The IRS then assessed the preparer penalty for willful or reckless conduct for the same return. After any reduction the Code provides, what amount does Alex owe for the willful or reckless conduct penalty?
 
 - \$0
   > Paying the §6694(a) penalty does not bar the §6694(b) penalty. It only reduces it, so Alex still owes the difference.
@@ -559,7 +559,7 @@ A preparer must never endorse or cash a client's refund check, even to deposit i
 
 <MultipleChoice id="MCQ-REG-00017">
 
-Jamie, a paid preparer, filed 300 returns during the 2027 filing season. She did not sign 4 of the client returns she prepared for a fee, and she endorsed 2 clients' refund checks and deposited them into her firm's bank account. She also prepared her brother's return without charge and did not sign it. For returns filed in 2027, the preparer penalty is \$65 for each failure to sign, up to \$33,000 a year, and \$665 for each refund check endorsed. What is Jamie's total preparer penalty?
+Jamie, a paid preparer who filed 300 returns in 2027, did not sign 4 client returns she prepared for a fee or the return she prepared for her brother without charge. She also endorsed and deposited 2 clients' refund checks. For 2027, the preparer penalty is \$65 for each failure to sign, up to \$33,000 a year, and \$665 for each refund check endorsed. What is Jamie's total preparer penalty?
 
 - \$390
   > This charges the \$65 rate on all six failures: 6 × \$65. Endorsing a client's refund check carries the higher \$665 penalty per check.
@@ -716,7 +716,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00023">
 
-During an examination of Bear Co.'s current-year return, a revenue agent makes a proper and lawful request to Bear's CPA for the sales journals Bear gave the CPA to prepare the return. Bear would prefer that the CPA wait until the IRS issues a summons. The CPA has no reason to think the journals are privileged. Under Circular 230, what must the CPA do?
+In an examination of Bear Co.'s return, an IRS agent properly and lawfully asks Bear's CPA for the sales journals Bear gave her. Bear wants the CPA to wait for a summons, and she has no reason to think the journals are privileged. Under Circular 230, what must the CPA do?
 
 - Wait for a summons, because Bear has asked her not to provide the journals
   > The duty to furnish information does not depend on the client's wishes. A practitioner must promptly provide records the IRS lawfully requests unless she believes in good faith that they are privileged.
@@ -733,7 +733,7 @@ Circular 230 requires a practitioner, on a proper and lawful request by the IRS,
 
 <MultipleChoice id="MCQ-REG-00024">
 
-Grizzly Inc. participates in a transaction that is a tax shelter. Its CPA, the signing preparer of Grizzly's current-year return, concludes that the position Grizzly takes on the transaction has substantial authority but is not more likely than not to be sustained, and she discloses it on Form 8275. Her fee for the return is \$1,600. The IRS disallows the position, producing an understatement of tax, and the CPA cannot show reasonable cause and good faith. What is the CPA's return preparer penalty?
+A CPA signs Grizzly Inc.'s current-year return as its preparer for a \$1,600 fee. The return takes a position on a tax shelter that the CPA concludes has substantial authority but is not more likely than not to be sustained, and she discloses it on Form 8275. The IRS disallows it, producing an understatement of tax, and she cannot show reasonable cause and good faith. What is the CPA's return preparer penalty?
 
 - \$0
   > Substantial authority, or disclosure with a reasonable basis, protects an ordinary position. A tax shelter position needs a reasonable belief that it is more likely than not to be sustained, and disclosure does not help.

@@ -284,7 +284,7 @@ Gross rental income includes more than the monthly checks. **Advance rent** is i
 
 <MultipleChoice id="MCQ-REG-00395">
 
-Nadia owns a house that she rents for \$2,000 a month. Her first tenant moved out on June 30, 2026, and Nadia kept \$1,000 of his security deposit to cover damage that cost her \$900 to repair. The new tenant moved in on July 1, paying a \$3,000 security deposit that Nadia must return at the end of the lease. In August, the new tenant paid Nadia's \$600 property tax bill and deducted it from that month's rent. Nadia received the rest of the rent for every month of 2026, and on December 28, 2026, she also received \$2,000 of rent for January 2027. What amount of gross rental income should Nadia report for 2026?
+Nadia rents out a house for \$2,000 a month. When a tenant left on June 30, 2026, she kept \$1,000 of his security deposit for damage that cost \$900 to repair. A new tenant moved in on July 1, paid a refundable \$3,000 deposit, and in August paid Nadia's \$600 property tax bill and deducted it from the rent. Nadia received the rest of the 2026 rent and, on December 28, \$2,000 for January 2027. What amount of gross rental income should Nadia report for 2026?
 
 - \$25,000
   > This leaves out the January 2027 rent received in December. Advance rent is income in the year it is received.
@@ -671,7 +671,7 @@ For **529 plans**, OBBBA broadened what counts as a qualified expense. Since Jul
 
 <MultipleChoice id="MCQ-REG-00405">
 
-In 2026, Mia, a full-time degree candidate at Polar University, receives a scholarship that pays her tuition of \$18,000, \$1,000 for books required for her courses, and \$9,000 for room and board. She is not required to perform any services for it. Mia is also the beneficiary of her late father's life insurance policy, which had a \$100,000 death benefit. She chose to receive it in five annual installments of \$22,000, and she received the first one in 2026. What amount should Mia include in gross income for 2026?
+In 2026, Mia, a full-time degree candidate, receives a scholarship, with no services required, of \$18,000 for tuition, \$1,000 for required books, and \$9,000 for room and board. She also receives the first of five annual installments of \$22,000 from her late father's life insurance policy, which had a \$100,000 death benefit. What amount should Mia include in gross income for 2026?
 
 - \$9,000
   > This excludes the whole \$22,000 installment. Only the \$20,000 share of the death benefit is excluded; the extra \$2,000 is interest.
@@ -732,7 +732,7 @@ Section 102(c) denies the gift exclusion for transfers from an employer to an em
 
 <MultipleChoice id="MCQ-REG-00408">
 
-Kodiak Corp. has no qualified plan for employee achievement awards. In 2026, it presents the following awards at a ceremony for its employees. None of the four employees has received an award from Kodiak in an earlier year. Which employee may exclude the entire award from gross income?
+Kodiak Corp. has no qualified plan for employee achievement awards. In 2026, it presents awards at a ceremony to four employees, none of whom has received an award from Kodiak in an earlier year. Which of the following employees may exclude the entire award from gross income?
 
 - Ava, a plant manager, who receives a \$300 clock for her safety record
   > Safety achievement awards do not qualify for the exclusion when they go to a manager, administrator, clerical employee, or professional employee, so Ava's clock is compensation.
@@ -910,7 +910,7 @@ timeline pad=0 0..12
 
 <MultipleChoice id="MCQ-REG-00414">
 
-Ruth, a cash-method taxpayer who was single, died on September 30, 2026. Before her death, she received \$90,000 of salary and \$2,000 of dividends. On October 15, her employer paid her estate her final paycheck, \$6,000 for work she did in September. On December 31, her bank credited the estate with \$500 of interest on a certificate of deposit, all of which had accrued before her death. Her son received \$100,000 from a policy on her life. What amount of income should be reported on Ruth's final Form 1040?
+Before she died on September 30, 2026, Ruth, a single cash-method taxpayer, received \$90,000 of salary and \$2,000 of dividends. On October 15, her estate received a \$6,000 paycheck for her September work, and on December 31, \$500 of interest that had accrued before her death. Her son received \$100,000 from a policy on her life. What amount of income should be reported on Ruth's final Form 1040?
 
 - [o] \$92,000
   > Ruth's final return includes only the salary and dividends she actually received before she died.
@@ -1057,7 +1057,7 @@ Provisional income is AGI before the benefits (\$26,000), plus tax-exempt intere
 
 <MultipleChoice id="MCQ-REG-00420">
 
-Uma was injured in a car accident in 2025. Her 2025 medical expenses were \$11,000, all from the accident, and her AGI was \$80,000, so she deducted \$5,000 of medical expenses after the 7.5% floor. Her 2025 itemized deductions exceeded her standard deduction by more than \$20,000. In 2026, Uma settles her lawsuit and receives \$80,000 of compensatory damages for her injuries, which include reimbursement of the \$11,000 of medical expenses, and \$15,000 of punitive damages. What amount should Uma include in gross income for 2026 from the settlement?
+Uma was injured in a car accident in 2025 and had \$11,000 of medical expenses from it. With AGI of \$80,000, she deducted \$5,000 of them after the 7.5% floor, and her itemized deductions exceeded her standard deduction by more than \$20,000. In 2026, she receives a settlement of \$80,000 of compensatory damages, including reimbursement of the \$11,000, and \$15,000 of punitive damages. What amount should Uma include in gross income for 2026 from the settlement?
 
 - \$5,000
   > This leaves out the punitive damages. Punitive damages are taxable even when the lawsuit is about a physical injury.
@@ -1091,7 +1091,7 @@ Canceled debt is gross income unless a specific exclusion applies. Bankruptcy an
 
 <MultipleChoice id="MCQ-REG-00422">
 
-In 2025, Ines's aunt gave her units of a digital asset that the aunt had bought in 2021 for \$4,000. The units were worth \$9,000 on the date of the gift, and no gift tax was paid. In August 2026, Ines exchanges all of the units for a different token worth \$10,000. In 2026 she also receives new tokens in a hard-fork airdrop, worth \$700 when she gains control of them. What amounts of ordinary income and capital gain should Ines report for 2026, respectively?
+In 2025, Ines's aunt gave her units of a digital asset, bought in 2021 for \$4,000 and worth \$9,000 at the gift date, and paid no gift tax. In August 2026, Ines exchanges the units for a different token worth \$10,000. In 2026, she also gains control of \$700 of new tokens from a hard-fork airdrop. What amounts of ordinary income and capital gain should Ines report for 2026, respectively?
 
 - \$0; \$6,000
   > This defers the airdrop until the tokens are sold. Tokens received in a hard-fork airdrop are ordinary income at their fair market value when the taxpayer gains control of them.
@@ -1108,7 +1108,7 @@ Because the units were worth more than the aunt's basis when she gave them, Ines
 
 <MultipleChoice id="MCQ-REG-00423">
 
-Lars's mother, a cash-method taxpayer, died in March 2026. From her estate, Lars inherited stock that she had bought for \$10,000 and that was worth \$40,000 at her death. He sold the stock in May 2026 for \$43,000. Lars also withdrew \$20,000 from a traditional IRA he inherited from her, to which she had made only deductible contributions, and he received \$100,000 as the beneficiary of a policy on her life. What amounts should Lars include in gross income for 2026 as ordinary income and as long-term capital gain, respectively?
+Lars's mother died in March 2026. From her estate, Lars inherited stock, bought for \$10,000 and worth \$40,000 at her death, that he sold in May for \$43,000. He also withdrew \$20,000 from her traditional IRA, to which she had made only deductible contributions, and received \$100,000 from a policy on her life. What amounts should Lars include in gross income for 2026 as ordinary income and as long-term capital gain, respectively?
 
 - \$0; \$3,000
   > This treats the IRA withdrawal as part of an excluded inheritance. An IRA balance is income in respect of a decedent, taxed to whoever receives it with the character it would have had to the decedent.

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00164",
-  "hash": "f30d31a27243",
+  "hash": "b014ccf1ebfc",
   "answers": [
     {
       "id": "MCQ-REG-00164.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00164.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the surety's defense of material modification.\n\nIn plain English, a surety agrees to back one specific obligation. If the creditor and the debtor change that obligation in an important way without asking the surety, the surety is no longer backing the deal it agreed to, so the law lets it out. How far out depends on whether the surety was paid:\n\n| Surety | Effect of a material modification made without its consent |\n|---|---|\n| Unpaid | Fully released |\n| Paid | Released if the change materially increases its risk |\n\nThe rule turns on the surety's consent, not on whether the change helps or hurts the debtor, and not on notice. A creditor need not tell a surety about a default, but it does need the surety's consent to change the obligation.\n\nBen, a friend of Kodiak's owner, signed without pay, so he is an unpaid surety. In June, Polar Bank and Kodiak pushed the due date back a year and raised the rate from 6% to 9%, and Ben never agreed. Those are material changes to the obligation he guaranteed, so he is fully released, and Polar Bank must look to Kodiak alone. See [The Surety's Defenses](/textbook/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
+      "text": "This question tests the surety's defense of material modification.\n\nIn plain English, a surety agrees to back one specific obligation. If the creditor and the debtor change that obligation in an important way without asking the surety, the surety is no longer backing the deal it agreed to, so the law lets it out. How far out depends on whether the surety was paid:\n\n| Surety | Effect of a material modification made without its consent |\n|---|---|\n| Unpaid | Fully released |\n| Paid | Released if the change materially increases its risk |\n\nThe rule turns on the surety's consent, not on whether the change helps or hurts the debtor, and not on notice. A creditor need not tell a surety about a default, but it does need the surety's consent to change the obligation.\n\nBen signed without pay, so he is an unpaid surety. Polar Bank and Kodiak pushed the due date back a year and raised the rate from 6% to 9%, and Ben never agreed. Those are material changes to the obligation he guaranteed, so he is fully released, and Polar Bank must look to Kodiak alone. See [The Surety's Defenses](/textbook/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
       "followups": [
         "Can a surety use the debtor's minority as a defense?",
         "What if the creditor released collateral instead?",

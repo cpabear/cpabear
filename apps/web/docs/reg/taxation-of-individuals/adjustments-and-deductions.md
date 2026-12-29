@@ -59,7 +59,7 @@ A later law, P.L. 119-111 (September 2026), extends the above-the-line deduction
 
 <MultipleChoice id="MCQ-REG-00449">
 
-Gwen teaches high school chemistry. Her husband, Tom, coaches the same school's football team but teaches no classes. Each works more than 900 hours during the 2026 school year. Gwen spends \$800 of her own money on classroom supplies, and Tom spends \$300 on coaching equipment; neither is reimbursed. They file jointly and itemize their deductions. For 2026, the educator expense cap is \$350 per eligible educator. What amounts may they deduct as an adjustment to income and as an itemized deduction, respectively?
+Gwen teaches high school chemistry. Her husband, Tom, coaches the school's football team but teaches no classes. Each works more than 900 hours during the 2026 school year. Without reimbursement, Gwen spends \$800 on classroom supplies, and Tom spends \$300 on coaching equipment. They file jointly and itemize. For 2026, the educator expense cap is \$350 per eligible educator. What amounts may they deduct as an adjustment to income and as an itemized deduction, respectively?
 
 - \$0; \$1,100
   > This puts all of the expenses on Schedule A because the couple itemizes. The first \$350 of Gwen's expenses is an adjustment whether or not they itemize; only the excess is itemized.
@@ -168,7 +168,7 @@ timeline 0..24 pad=0
 
 <MultipleChoice id="MCQ-REG-00453">
 
-In 2026, Nadia, age 57, has self-only coverage under her employer's high-deductible health plan from January 1 through September 30. On October 1 she switches to her employer's traditional health plan, which is not an HDHP, and keeps it for the rest of the year. Her employer contributes \$1,050 to her HSA during the year, and Nadia contributes \$4,500. For 2026, the HSA limit for self-only coverage is \$4,400, and the catch-up contribution is \$1,000. What amount may Nadia deduct for her HSA contributions?
+Nadia, age 57, has self-only coverage under her employer's high-deductible health plan from January 1 through September 30, 2026. On October 1, she switches to a traditional plan, which is not an HDHP, for the rest of the year. Her employer contributes \$1,050 to her HSA, and she contributes \$4,500. For 2026, the HSA limit for self-only coverage is \$4,400, and the catch-up contribution is \$1,000. What amount may Nadia deduct for her HSA contributions?
 
 - [o] \$3,000
   > Nadia was eligible for 9 months, so her limit is 9/12 × (\$4,400 + \$1,000) = \$4,050. Her employer's \$1,050 uses part of it, leaving \$3,000.
@@ -185,7 +185,7 @@ Nadia was eligible on the first day of each month from January through September
 
 <MultipleChoice id="MCQ-REG-00454">
 
-Kendra, age 40, begins self-only coverage under a high-deductible health plan on October 1, 2026, and has no other health coverage. Relying on the last-month rule, she contributes \$4,400, the full 2026 self-only limit, to her HSA for 2026 and deducts it. On July 1, 2027, she leaves the HDHP for a traditional health plan; she has not become disabled. What amount must Kendra include in gross income for 2027 because of her 2026 contribution, and what is her additional tax, respectively?
+Kendra, age 40, begins self-only coverage under a high-deductible health plan (HDHP) on October 1, 2026, and has no other health coverage. Relying on the last-month rule, she contributes \$4,400, the 2026 self-only limit, to her HSA and deducts it. On July 1, 2027, she leaves the HDHP for a traditional plan; she is not disabled. What amount must Kendra include in gross income for 2027 because of the contribution, and what is her additional tax, respectively?
 
 - \$0; \$0
   > This treats the contribution as safe once it is made. A contribution allowed only by the last-month rule is recaptured if the taxpayer stops being eligible during the testing period.
@@ -208,7 +208,7 @@ OBBBA permanently repealed the moving expense deduction, along with the exclusio
 
 <MultipleChoice id="MCQ-REG-00455">
 
-In 2026, Erin, an active-duty member of the Army, moves from Texas to Virginia under military orders for a permanent change of station. The Army does not reimburse any of her costs. She pays \$4,000 to movers for her household goods, \$900 for lodging on the drive to Virginia, and \$300 for meals on the drive. Before the move, she paid \$1,200 for a trip to Virginia to look for a house. What amount may Erin deduct as moving expenses?
+In 2026, Erin, an active-duty member of the Army, moves from Texas to Virginia under orders for a permanent change of station. Without reimbursement, she pays \$4,000 to movers for her household goods, \$900 for lodging and \$300 for meals on the drive, and \$1,200 for an earlier trip to look for a house. What amount may Erin deduct as moving expenses?
 
 - \$0
   > This applies the repeal of the moving expense deduction to Erin. Active-duty members of the Armed Forces who move under orders for a permanent change of station keep the deduction.
@@ -265,7 +265,7 @@ Under a divorce or separation instrument executed before 2019, alimony is deduct
 
 <MultipleChoice id="MCQ-REG-00457">
 
-Each of the following payments is made in cash under a written divorce decree. The decree does not designate the payment as child support or as anything other than alimony, and the obligation ends at the recipient's death. Which payment is deductible as alimony by the payor in 2026?
+Four payments are made in cash under written divorce decrees. The decrees do not designate the payments as child support or as anything other than alimony, and each obligation ends at the recipient's death. Which of the following payments is deductible as alimony by the payor in 2026?
 
 - A payment under a decree executed in 2020
   > Alimony under an instrument executed after 2018 is neither deductible by the payor nor taxable to the payee.
@@ -337,7 +337,7 @@ timeline 0..24 pad=0
 
 <MultipleChoice id="MCQ-REG-00459">
 
-Dev, age 45, files single and has \$40,000 of wages in 2026. He is not an active participant in an employer retirement plan. He contributes \$5,000 to his traditional IRA in May 2026 and another \$5,000 on April 1, 2027, which he designates as a 2026 contribution. He files his 2026 return on April 10, 2027, and never withdraws any of the contributions. For 2026, the IRA contribution limit is \$7,500. What is Dev's IRA deduction for 2026, and what excise tax does he owe on the excess contribution for 2026, respectively?
+Dev, age 45, files single, has \$40,000 of wages in 2026, and is not an active participant in an employer retirement plan. He contributes \$5,000 to his traditional IRA in May 2026 and another \$5,000 on April 1, 2027, designated for 2026. He files his 2026 return on April 10, 2027, and never withdraws any of it. The 2026 IRA contribution limit is \$7,500. What are Dev's IRA deduction and his excise tax on the excess contribution for 2026, respectively?
 
 - \$5,000; \$0
   > This counts only the contribution made during 2026. A contribution made by the return's due date, without extensions, and designated for 2026 counts for 2026.
@@ -515,7 +515,7 @@ The elevator's cost is a medical expense only to the extent it exceeds the incre
 
 <MultipleChoice id="MCQ-REG-00466">
 
-Maya's son, Eli, age 10, needs outpatient treatment at a hospital in another city, and Maya must go with him. In 2026 she pays round-trip airfare of \$300 for each of them, \$150 a night for one hotel room they share for 4 nights near the hospital, and \$240 for their meals on the trip. The trip has no element of personal pleasure, and none of the costs is reimbursed. What amount of these costs counts as medical expenses, before the 7.5%-of-AGI floor?
+Maya's son, Eli, age 10, needs outpatient treatment at a hospital in another city, and Maya must go with him. In 2026, she pays round-trip airfare of \$300 for each of them, \$150 a night for 4 nights in a hotel room they share near the hospital, and \$240 for meals. The trip has no element of personal pleasure, and nothing is reimbursed. What amount counts as medical expenses, before the 7.5%-of-AGI floor?
 
 - \$600
   > This counts only the airfare. Lodging away from home for care at a hospital is also a medical expense, up to \$50 a night for each person.
@@ -647,7 +647,7 @@ Real property tax on a home sold during the year is split by time. The seller is
 
 <MultipleChoice id="MCQ-REG-00470">
 
-Gina, who files single, has MAGI of \$120,000 and itemizes her deductions. During 2026, her employer withholds \$5,000 of state income tax from her wages. On January 15, 2026, she pays an \$800 fourth-quarter estimated payment of her 2025 state income tax, and on April 15, 2026, she pays a \$600 balance due with her 2025 state return. On January 15, 2027, she pays a \$900 fourth-quarter estimated payment of her 2026 state income tax. She has no other state or local taxes. What amount may Gina deduct for state income tax for 2026?
+Gina, who files single, has MAGI of \$120,000 and itemizes. During 2026, her employer withholds \$5,000 of state income tax from her wages. She pays an \$800 fourth-quarter estimate for 2025 on January 15, 2026, a \$600 balance due with her 2025 state return on April 15, 2026, and a \$900 fourth-quarter estimate for 2026 on January 15, 2027. She has no other state or local taxes. What amount may Gina deduct for state income tax for 2026?
 
 - \$5,600
   > This leaves out the January 2026 estimated payment because it was for 2025. A cash-method taxpayer deducts a tax in the year it is paid.
@@ -664,7 +664,7 @@ Gina uses the cash method, so she deducts state income tax in the year she pays 
 
 <MultipleChoice id="MCQ-REG-00471">
 
-On April 1, 2026, Sarah sells her home to Derek. The real property tax on the home for calendar year 2026 is \$7,300, or \$20 a day, and the 90 days from January 1 through March 31 fall before the sale. The tax is not prorated at closing. In December 2026 Derek pays the full \$7,300, and Sarah does not repay him. Both of them itemize, and neither is limited by the SALT cap. What amounts of real property tax may Sarah and Derek deduct for 2026, respectively?
+On April 1, 2026, Sarah sells her home to Derek. The real property tax on it for 2026 is \$7,300, or \$20 a day, and the 90 days from January 1 through March 31 fall before the sale. Derek pays the full \$7,300 in December 2026, with no proration at closing and no repayment from Sarah. Both itemize, and neither is limited by the SALT cap. What amounts of real property tax may Sarah and Derek deduct for 2026, respectively?
 
 - \$0; \$5,500
   > This denies Sarah a deduction because she did not pay the bill. When the buyer pays the seller's share, the seller is treated as paying it and deducts it.
@@ -755,7 +755,7 @@ Time is not property, so the **value of services** donated to a charity is never
 
 <MultipleChoice id="MCQ-REG-00474">
 
-In 2026, Lucia has AGI of \$100,000 and itemizes her deductions. She gives \$4,000 of cash to her church. She also pays \$600 for two tickets to a public charity's gala, at which the dinner and entertainment are worth \$200 in all, and she volunteers 40 hours at a food bank run by a public charity. Lucia is a lawyer who normally bills \$100 an hour. She has the required written acknowledgments. What is Lucia's charitable contribution deduction for 2026?
+Lucia, a lawyer who normally bills \$100 an hour, has 2026 AGI of \$100,000 and itemizes. She gives \$4,000 of cash to her church, pays \$600 for two tickets to a public charity's gala, where the dinner and entertainment are worth \$200 in all, and volunteers 40 hours at a public charity's food bank. She has the required written acknowledgments. What is Lucia's charitable contribution deduction for 2026?
 
 - [o] \$3,900
   > Lucia's contributions are \$4,000 of cash and \$600 - \$200 = \$400 for the gala tickets, or \$4,400. The 0.5%-of-AGI floor (\$500) leaves \$3,900.
@@ -772,7 +772,7 @@ A payment for which the donor receives a benefit is a contribution only to the e
 
 <MultipleChoice id="MCQ-REG-00475">
 
-During 2026, Felipe drives his own car 2,000 miles delivering meals for a public charity. He also pays \$40 for parking while making deliveries, \$150 for supplies he buys for the charity's meal program, and \$80 for the uniform the charity requires its volunteers to wear, which is not suitable for everyday wear. He volunteers 100 hours in all, and his regular wage is \$30 an hour. The charity reimburses none of his costs, and he uses the standard mileage rate for charitable driving. What amount of charitable contributions does Felipe have from his volunteer work, before any AGI floor or limit?
+During 2026, Felipe volunteers 100 hours for a public charity. He drives his own car 2,000 miles delivering meals and pays \$40 for parking, \$150 for supplies for the meal program, and \$80 for a required uniform that is not suitable for everyday wear. He is not reimbursed and uses the standard mileage rate for charitable driving. His regular wage is \$30 an hour. What amount of charitable contributions does Felipe have from his volunteer work, before any AGI floor or limit?
 
 - \$270
   > This leaves out the use of Felipe's car. Driving for a charity is deductible at 14 cents a mile, here \$280.
@@ -937,7 +937,7 @@ A separate law, P.L. 119-108 (September 2026), gives more generous treatment to 
 
 <MultipleChoice id="MCQ-REG-00479">
 
-In 2027, a hurricane in a federally declared disaster area damages Victor's personal car, which he bought for \$30,000. The car's value falls from \$25,000 to \$10,000, and his insurance pays \$4,000. Later in 2027, jewelry worth \$5,000 is stolen from his home in a burglary unrelated to any disaster; it was not insured. Victor's AGI for 2027 is \$60,000, and he has no personal casualty gains. What amount may Victor deduct as a personal casualty and theft loss for 2027?
+In 2027, a hurricane in a federally declared disaster area damages Victor's personal car, which cost \$30,000. Its value falls from \$25,000 to \$10,000, and his insurance pays \$4,000. Later that year, uninsured jewelry worth \$5,000 is stolen from his home in an unrelated burglary. Victor's AGI for 2027 is \$60,000, and he has no personal casualty gains. What amount may Victor deduct as a personal casualty and theft loss for 2027?
 
 - [o] \$4,900
   > The car loss is the \$15,000 decline in value, less \$4,000 of insurance and the \$100 floor, or \$10,900. Subtracting 10% of AGI (\$6,000) leaves \$4,900, and the theft is not deductible.
@@ -1167,7 +1167,7 @@ This part is not QBI and is figured separately. The SSTB rules and the W-2 wage 
 
 <MultipleChoice id="MCQ-REG-00485">
 
-In 2026, Quinn, who files single, has \$31,100 of wages, \$50,000 of qualified business income allocated to him as a limited partner in Grizzly Partners, a landscaping business, \$10,000 of qualified REIT dividends, and \$5,000 of interest from a bank account. He takes the \$16,100 standard deduction, so his taxable income before the QBI deduction is \$80,000, well below the threshold at which the SSTB and W-2 wage limits apply. He has no capital gains. What is Quinn's QBI deduction for 2026?
+In 2026, Quinn, who files single, has \$31,100 of wages, \$50,000 of qualified business income as a limited partner in Grizzly Partners, a landscaping business, \$10,000 of qualified REIT dividends, and \$5,000 of bank interest. After the \$16,100 standard deduction, his taxable income before the QBI deduction is \$80,000, below the threshold for the SSTB and W-2 wage limits. He has no capital gains. What is Quinn's QBI deduction for 2026?
 
 - \$10,000
   > This is 20% of QBI alone. Qualified REIT dividends add a separate 20% part to the deduction.
@@ -1232,7 +1232,7 @@ stack max=9000 200 hours at $45 an hour: $9,000
 
 <MultipleChoice id="MCQ-REG-00487">
 
-In 2026, Leo, who files single, works as an hourly warehouse employee covered by the Fair Labor Standards Act (FLSA). His regular rate is \$24 an hour, and he is paid \$36 an hour for 300 overtime hours that the FLSA requires to be paid at time and a half. He also receives a \$2,000 year-end bonus. His MAGI is \$80,000, and his overtime is properly reported on his Form W-2. What is Leo's deduction for qualified overtime compensation for 2026?
+In 2026, Leo, an hourly employee who files single, is paid \$36 an hour for 300 overtime hours that the Fair Labor Standards Act (FLSA) requires to be paid at time and a half. His regular rate is \$24 an hour. He also receives a \$2,000 year-end bonus. His MAGI is \$80,000, and his overtime is properly reported on his Form W-2. What is Leo's deduction for qualified overtime compensation for 2026?
 
 - [o] \$3,600
   > Only the FLSA premium counts: 300 hours × \$12 (half of the \$24 regular rate) = \$3,600, and Leo's MAGI is below the \$150,000 phase-out threshold.
@@ -1293,7 +1293,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00490">
 
-Ava, who files single, teaches high school English and works more than 900 hours during the 2026 school year. Her 2026 income is \$80,000 of wages and \$3,000 of interest on a certificate of deposit, and she forfeits \$150 of interest when she cashes the CD early. She spends \$500 of her own money on classroom supplies and pays \$3,000 of interest on qualified education loans; her MAGI is below the student loan interest phase-out range. She also pays \$9,000 of unreimbursed medical expenses and itemizes. For 2026, the educator expense cap is \$350. What amount may Ava deduct for medical expenses?
+Ava, a high school teacher who files single, works more than 900 hours during the 2026 school year. She has \$80,000 of wages and \$3,000 of interest on a certificate of deposit (CD), and she forfeits \$150 by cashing the CD early. She pays \$500 for classroom supplies, \$3,000 of interest on qualified education loans, and \$9,000 of unreimbursed medical expenses. Her MAGI is below the student loan interest phase-out range, and she itemizes. For 2026, the educator expense cap is \$350. What amount may Ava deduct for medical expenses?
 
 - \$1,000
   > This subtracts 10% of AGI, the floor for personal casualty losses. The floor for medical expenses is 7.5% of AGI.
@@ -1344,7 +1344,7 @@ The annual limit applies per person, not per account, and traditional contributi
 
 <MultipleChoice id="MCQ-REG-00493">
 
-Ray, age 67, is married and files a separate return for 2026, and his wife itemizes deductions on her separate return. Ray's AGI and MAGI are \$60,000, and his itemized deductions total \$5,000. He has no qualified business income, tips, overtime, or car loan interest. For 2026, the basic standard deduction for a married individual filing separately is \$16,100, and the additional standard deduction for a married taxpayer age 65 or older is \$1,650. What is the total of Ray's deductions from AGI for 2026?
+Ray, age 67, and his wife file separate returns for 2026, and she itemizes. His AGI and MAGI are \$60,000, and his itemized deductions total \$5,000. He has no qualified business income, tips, overtime, or car loan interest. For a married individual filing separately, the 2026 basic standard deduction is \$16,100, and the additional amount for age 65 or older is \$1,650. What is the total of Ray's deductions from AGI for 2026?
 
 - [o] \$5,000
   > Because his wife itemizes, Ray cannot take the standard deduction, and the senior deduction requires a joint return. He deducts only his \$5,000 of itemized deductions.
@@ -1361,7 +1361,7 @@ A married taxpayer filing separately whose spouse itemizes cannot use the standa
 
 <MultipleChoice id="MCQ-REG-00494">
 
-Tess, who files single, has AGI of \$40,000 in 2026 and itemizes her deductions. In February 2026 she pays a \$5,000 hospital bill for surgery she had in November 2025. In 2026 she also pays a dentist \$2,000 with a tax-free distribution from her HSA, and her employer withholds \$1,200 of premiums for its health plan from her pay before taxes under a cafeteria plan. None of these costs is reimbursed. What amount may Tess deduct for medical expenses for 2026?
+Tess, who files single, has 2026 AGI of \$40,000 and itemizes. In February 2026, she pays a \$5,000 hospital bill for surgery she had in November 2025. She also pays a dentist \$2,000 with a tax-free distribution from her HSA, and her employer withholds \$1,200 of health plan premiums from her pay before taxes under a cafeteria plan. None of these costs is reimbursed. What amount may Tess deduct for medical expenses for 2026?
 
 - [o] \$2,000
   > Only the \$5,000 hospital bill counts, even though the surgery was in 2025. It exceeds the \$3,000 floor (7.5% of \$40,000) by \$2,000.
@@ -1429,7 +1429,7 @@ Interest on acquisition debt for the main home is deductible, so the \$15,000 co
 
 <MultipleChoice id="MCQ-REG-00498">
 
-In 2027, a hurricane in a federally declared disaster area damages Sofia's personal boat and her home. The boat, which cost \$12,000, falls in value by \$9,000, and her insurance pays \$2,000 for it. Flood damage reduces the home's value by \$20,000; its basis is \$250,000, and the damage is not insured. Sofia's AGI for 2027 is \$50,000, she has no personal casualty gains, and she does not elect to deduct the loss in the prior year. What amount may Sofia deduct as a casualty loss for 2027?
+In 2027, a hurricane in a federally declared disaster area lowers the value of Sofia's personal boat by \$9,000 and of her home by \$20,000. The boat cost \$12,000, and her insurance pays \$2,000 for it. The home's basis is \$250,000, and its damage is not insured. Sofia's 2027 AGI is \$50,000, she has no personal casualty gains, and she does not elect to deduct the loss in the prior year. What amount may Sofia deduct as a casualty loss for 2027?
 
 - \$16,800
   > This applies the \$100 and 10% floors to the boat and the home separately. The \$100 floor applies once to the hurricane, a single event, and the 10% floor once to the year's total losses.
@@ -1446,7 +1446,7 @@ Each item's loss is the lesser of its decline in value or its basis, less reimbu
 
 <MultipleChoice id="MCQ-REG-00499">
 
-Sam, who files single, owns all the stock of Bear Builders Inc., an S corporation that builds homes. In 2026 the corporation pays Sam \$40,000 of reasonable compensation as W-2 wages, allocates \$60,000 of ordinary business income to him, and distributes \$25,000 of cash to him. Sam has no other income and takes the \$16,100 standard deduction. His taxable income is well below the threshold at which the SSTB and W-2 wage limits apply. What is Sam's QBI deduction for 2026?
+In 2026, Bear Builders Inc., an S corporation that builds homes, pays its sole shareholder, Sam, \$40,000 of reasonable compensation as W-2 wages, allocates \$60,000 of ordinary business income to him, and distributes \$25,000 of cash to him. Sam files single, has no other income, and takes the \$16,100 standard deduction. His taxable income is below the threshold for the SSTB and W-2 wage limits. What is Sam's QBI deduction for 2026?
 
 - \$0
   > This treats an S corporation shareholder as ineligible. The deduction is available to owners of sole proprietorships, partnerships, and S corporations.
@@ -1463,7 +1463,7 @@ Sam's AGI is \$40,000 + \$60,000 = \$100,000, and his taxable income before the 
 
 <MultipleChoice id="MCQ-REG-00500">
 
-Tom, who files single, works as a server at Panda Bistro in 2026. He earns \$40,000 of wages plus \$12,000 of qualified tips, all reported on his Form W-2, and his MAGI is below every phase-out threshold that could apply to him. He also pays \$2,500 of interest on a loan secured by a first lien on a new, U.S.-assembled car he bought in 2026 for personal use. He has no other income and no adjustments to income. What is Tom's AGI for 2026?
+In 2026, Tom, a server who files single, earns \$40,000 of wages plus \$12,000 of qualified tips, all reported on his Form W-2. He also pays \$2,500 of interest on a loan secured by a first lien on a new, U.S.-assembled car he bought in 2026 for personal use. His MAGI is below every phase-out threshold, and he has no other income and no adjustments to income. What is Tom's AGI for 2026?
 
 - \$37,500
   > This subtracts both deductions in computing AGI. They are deductions from AGI, claimed on Schedule 1-A, so they reduce taxable income but not AGI.

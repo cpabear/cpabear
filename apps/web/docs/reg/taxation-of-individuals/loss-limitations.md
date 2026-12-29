@@ -99,7 +99,7 @@ flowchart TD
 
 <MultipleChoice id="MCQ-REG-00523">
 
-Kai is a limited partner in Polar Partners and does not participate in its business, so the partnership is a passive activity for Kai. Before the 2026 loss, Kai's basis in the partnership interest is \$40,000, and Kai's amount at risk is \$25,000. For 2026, Polar allocates Kai an ordinary loss of \$60,000. Kai has \$10,000 of passive income from another activity and \$120,000 of wages, and the excess business loss limit does not apply. What amount of the loss is suspended under the passive activity rules for 2026?
+Kai is a limited partner in Polar Partners and does not participate in its business. Before Kai's \$60,000 share of Polar's 2026 ordinary loss, Kai has a basis of \$40,000 in the partnership interest and an amount at risk of \$25,000. Kai also has \$10,000 of passive income from another activity and \$120,000 of wages. What amount of the loss is suspended under the passive activity rules for 2026?
 
 - [o] \$15,000
   > Of the \$60,000 loss, \$40,000 clears basis and \$25,000 clears at risk. The passive rules allow \$10,000 of that \$25,000 against passive income and suspend the other \$15,000.
@@ -131,7 +131,7 @@ Two owners of an S corporation had each put in \$10,000. The corporation borrowe
 
 <MultipleChoice id="MCQ-REG-00524">
 
-Eli owns a 25% interest in Panda Partners, a general partnership, and works full time in its business. Before the 2026 loss, Eli's basis from his contributions and earlier years' results is \$10,000, not counting partnership liabilities. Panda's only liabilities are a \$60,000 bank loan for which the partners are personally liable and a \$20,000 nonrecourse loan secured by equipment, and Eli's share of each is 25%. Eli's share of Panda's 2026 ordinary loss is \$50,000. What amount of Eli's loss is suspended under the basis limitation?
+Eli has a 25% interest in Panda Partners, a general partnership, and works full time in its business. Panda's only liabilities are a \$60,000 bank loan for which the partners are personally liable and a \$20,000 nonrecourse loan secured by equipment, and Eli's share of each is 25%. Not counting liabilities, Eli's basis before the 2026 loss is \$10,000. Eli's share of Panda's 2026 ordinary loss is \$50,000. What amount of Eli's loss is suspended under the basis limitation?
 
 - \$0
   > This adds all \$80,000 of partnership liabilities to Eli's basis. A partner's basis includes only his share of the liabilities, here 25%.
@@ -173,7 +173,7 @@ stack max=50000 Her loss: $35,000
 
 <MultipleChoice id="MCQ-REG-00525">
 
-At the start of 2026, Rory contributes \$30,000 of cash to Polar Partners for a 25% interest. Rory's share of the partnership's liabilities is \$20,000 of recourse debt, for which Rory is personally liable, and \$40,000 of nonrecourse debt that is not qualified nonrecourse financing. For 2026, Polar allocates Rory an ordinary loss of \$100,000. Rory materially participates in the business, and the excess business loss limit does not apply. What amount of the loss may Rory deduct for 2026?
+At the start of 2026, Rory contributes \$30,000 of cash to Polar Partners for a 25% interest. Rory's share of its liabilities is \$20,000 of recourse debt, for which Rory is personally liable, and \$40,000 of nonrecourse debt that is not qualified nonrecourse financing. Polar allocates Rory a \$100,000 ordinary loss for 2026. Rory materially participates, and the excess business loss limit does not apply. What amount of the loss may Rory deduct for 2026?
 
 - \$30,000
   > This counts only the cash contributed. Rory is also at risk for the \$20,000 of recourse debt for which Rory is personally liable.
@@ -336,7 +336,7 @@ Portfolio income keeps its character even when it is earned inside a passive act
 
 <MultipleChoice id="MCQ-REG-00530">
 
-In 2026, Fern, a limited partner in both Polar Partners and Grizzly Partners, does not participate in either business. Polar allocates her a \$40,000 ordinary loss, which clears the basis and at-risk limits. Grizzly allocates her \$9,000 of ordinary business income and \$6,000 of interest income from bonds it holds as an investment. Fern also has \$10,000 of qualified dividends from her own brokerage account and \$90,000 of wages. What amount of the Polar loss is suspended under the passive activity rules for 2026?
+Fern is a limited partner in Polar Partners and Grizzly Partners and participates in neither business. For 2026, Polar allocates her a \$40,000 ordinary loss, which clears the basis and at-risk limits, and Grizzly allocates her \$9,000 of ordinary business income and \$6,000 of interest from bonds held as an investment. Fern also has \$10,000 of qualified dividends in a brokerage account and \$90,000 of wages. What amount of the Polar loss is suspended under the passive activity rules for 2026?
 
 - \$0
   > This lets the loss offset all of Fern's income, including her wages. Passive losses can offset only passive income.
@@ -473,7 +473,7 @@ Income from an activity not engaged in for profit is included in gross income on
 
 <MultipleChoice id="MCQ-REG-00534">
 
-Each of the following taxpayers has a net loss from an activity for 2026. Which taxpayer's activity is presumed to be engaged in for profit?
+Four taxpayers each have a net loss from an activity for 2026. Which of the following has an activity that is presumed to be engaged in for profit?
 
 - [o] Ana, who breeds and races horses and had a profit in 2 of the last 7 years
   > For an activity of breeding, training, showing, or racing horses, a profit in 2 of the last 7 years is enough for the presumption.
@@ -576,7 +576,7 @@ Abe's loss is \$15,000 - \$9,000 = \$6,000, or \$20 a share. He bought 100 subst
 
 <MultipleChoice id="MCQ-REG-00538">
 
-Each of the following taxpayers sells Polar Co. stock at a loss on November 10, 2026. Which taxpayer's loss is disallowed under the wash sale rule?
+Four taxpayers each sell Polar Co. stock at a loss on November 10, 2026. Which of the following has a loss that is disallowed under the wash sale rule?
 
 - Ana, who buys Polar Co. stock on December 20
   > December 20 is 40 days after the sale, outside the 30-day window, so Ana's loss is allowed.
@@ -655,7 +655,7 @@ The deductions are limited to rental income when the owner used the home as a re
 
 <MultipleChoice id="MCQ-REG-00541">
 
-In 2026, Hope rents her lake cabin at a fair rental for 90 days and receives \$13,500 of rent. She and her family use the cabin for 30 days. The expenses allocated to the rental days are \$4,000 of mortgage interest and property taxes, \$6,500 of utilities, insurance, and maintenance, and \$5,000 of depreciation. Hope's modified AGI is \$80,000, she actively participates in renting the cabin, and she has no passive income. What amount of rental expenses may Hope deduct for 2026, and what amount carries forward to 2027, respectively?
+In 2026, Hope rents her lake cabin at a fair rental for 90 days, receiving \$13,500, and she and her family use it for 30 days. The expenses allocated to the rental days are \$4,000 of mortgage interest and property taxes, \$6,500 of utilities, insurance, and maintenance, and \$5,000 of depreciation. Hope, whose modified AGI is \$80,000, actively participates in the rental and has no passive income. What amounts of rental expenses may Hope deduct for 2026 and carry forward to 2027, respectively?
 
 - \$10,500; \$5,000
   > This disallows all of the depreciation. Depreciation comes last, but it is allowed to the extent rental income remains after the interest, taxes, and operating expenses, here \$3,000.
@@ -778,7 +778,7 @@ The \$12,000 carryforward keeps its long-term character and joins the 2026 netti
 
 <MultipleChoice id="MCQ-REG-00545">
 
-Rex owns all of the stock of Kodiak Corp., an S corporation, and materially participates in its business. At the start of 2026, his stock basis is \$0, and he has a \$30,000 loss from 2025 that was suspended under the basis limit. During 2026, Rex lends Kodiak \$20,000 directly and personally guarantees a \$50,000 bank loan to Kodiak. Kodiak allocates Rex a \$10,000 ordinary loss for 2026. The at-risk and excess business loss limits do not reduce the loss further. What amount of loss may Rex deduct for 2026?
+Rex, the sole shareholder of Kodiak Corp., an S corporation, materially participates in its business. At the start of 2026, his stock basis is \$0, and he has a \$30,000 loss from 2025 that was suspended under the basis limit. In 2026, he lends Kodiak \$20,000, personally guarantees its \$50,000 bank loan, and is allocated a \$10,000 ordinary loss. The at-risk and excess business loss limits do not reduce his loss further. What amount of loss may Rex deduct for 2026?
 
 - \$0
   > This ignores Rex's loan to the corporation. A shareholder's direct loan to an S corporation gives him debt basis, which absorbs losses after stock basis is used up.
@@ -812,7 +812,7 @@ Before the sale, Theo's losses could offset only passive income: the \$25,000 al
 
 <MultipleChoice id="MCQ-REG-00547">
 
-Gus and Lia file a joint return for 2026. Gus has a \$600,000 loss from a sole proprietorship in which he materially participates, and Lia has \$20,000 of ordinary income from an S corporation in which she materially participates. They also have a \$50,000 loss from a limited partnership interest, a passive activity, and no passive income. Their wages and investment income total \$700,000. All of the losses clear the basis and at-risk limits. For 2026, the excess business loss threshold is \$512,000 for a joint return. What is the couple's excess business loss for 2026?
+Gus and Lia file a joint return for 2026. Gus has a \$600,000 loss from a sole proprietorship, Lia has \$20,000 of ordinary income from an S corporation, and each materially participates in the business. They also have a \$50,000 loss from a limited partnership interest, a passive activity, no passive income, and \$700,000 of wages and investment income. All losses clear the basis and at-risk limits. The excess business loss threshold for a joint return is \$512,000. What is the couple's excess business loss for 2026?
 
 - [o] \$68,000
   > The passive loss is suspended before the excess business loss limit applies, so the net business loss is \$600,000 - \$20,000 = \$580,000, which exceeds \$512,000 by \$68,000.
@@ -846,7 +846,7 @@ Whether an activity is engaged in for profit depends on all the facts, weighed t
 
 <MultipleChoice id="MCQ-REG-00549">
 
-In 2026, Ava, who files single, has \$90,000 of wages and the following transactions, all in assets she held for more than one year. On November 20, she sells Polar Co. stock at a \$4,000 loss, and on December 5 she buys the same number of Polar Co. shares. She also sells Grizzly Inc. bonds at a \$2,000 loss and Panda Industries stock at a \$500 gain. She has no capital loss carryforwards. What amount of net capital loss may Ava deduct for 2026?
+In 2026, Ava, who files single, has \$90,000 of wages and sells three investments, each held for more than one year: Polar Co. stock on November 20 at a \$4,000 loss, Grizzly Inc. bonds at a \$2,000 loss, and Panda Industries stock at a \$500 gain. On December 5, she buys the same number of Polar Co. shares. She has no capital loss carryforwards. What amount of net capital loss may Ava deduct for 2026?
 
 - [o] \$1,500
   > The Polar loss is disallowed under the wash sale rule, so the net capital loss is the \$2,000 bond loss less the \$500 gain, within the \$3,000 limit.

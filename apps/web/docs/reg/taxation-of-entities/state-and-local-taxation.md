@@ -65,7 +65,7 @@ P.L. 86-272 bars a state from imposing a net income tax on a company whose only 
 
 <MultipleChoice id="MCQ-REG-00865">
 
-Polar Co. manufactures kitchen equipment in Illinois. Its only activity in State W is sending salespeople to solicit orders, which are approved in Illinois and shipped from Illinois. Polar has no property or employees based in State W, but its sales to State W customers exceed State W's economic nexus threshold. State W imposes both a corporate net income tax and a tax measured by gross receipts. Which of these taxes may State W impose on Polar Co.?
+Polar Co. makes kitchen equipment in Illinois. Its only activity in State W is sending salespeople to solicit orders, which are approved in and shipped from Illinois. Its sales to State W customers exceed the state's economic nexus threshold. State W imposes both a corporate net income tax and a gross receipts tax. Which of these taxes may State W impose on Polar Co.?
 
 - Both the net income tax and the gross receipts tax
   > This lets economic nexus override P.L. 86-272. Polar's sales create nexus, but the statute still bars a net income tax when the only in-state activity is soliciting orders for tangible goods.
@@ -339,7 +339,7 @@ Delivery works for goods but not for services, so states assign receipts from se
 
 <MultipleChoice id="MCQ-REG-00873">
 
-Kodiak Inc. provides consulting services from offices in State A and State B, and it has nexus in both states. On every engagement, 70% of its costs of performance are incurred in State A. Its consulting receipts for the current year are \$1,000,000: \$400,000 from customers in State A and \$600,000 from customers in State B, each of whom receives the benefit of the services in its own state. What amount of these receipts is included in the numerator of State A's sales factor if State A uses cost of performance and if it uses market-based sourcing, respectively?
+Kodiak Inc., a consulting firm, has offices and nexus in State A and State B. On every engagement, 70% of its costs of performance are incurred in State A. Its receipts are \$1,000,000: \$400,000 from customers in State A and \$600,000 from customers in State B, each of whom receives the benefit of the services in its own state. What amount is included in the numerator of State A's sales factor if State A uses cost of performance and if it uses market-based sourcing, respectively?
 
 - \$400,000; \$400,000
   > This assigns receipts by customer location under both rules. Cost of performance looks to where the work is done, not where the customer is.
@@ -453,7 +453,7 @@ The ratios are 20% for property, 10% for payroll, and 40% for sales. With sales 
 
 <MultipleChoice id="MCQ-REG-00876">
 
-Bear Co. does business in State A and State B. Its federal taxable income for the current year is \$1,000,000. That amount is after a \$60,000 deduction for state income taxes, includes \$40,000 of interest on U.S. Treasury bonds, and excludes \$20,000 of interest on bonds issued by State B, which is exempt from federal tax. State A makes the common modifications to federal taxable income. All of Bear's income is business income, and its State A apportionment percentage is 40%. What is Bear's State A taxable income?
+Bear Co. does business in State A and State B. Its federal taxable income of \$1,000,000 is after a \$60,000 deduction for state income taxes, includes \$40,000 of interest on U.S. Treasury bonds, and excludes \$20,000 of interest on bonds issued by State B. State A makes the common modifications to federal taxable income. All of Bear's income is business income, and its State A apportionment percentage is 40%. What is Bear's State A taxable income?
 
 - \$392,000
   > This skips the add-back for state income taxes. States that start from federal taxable income add back the state income taxes deducted federally.
@@ -504,7 +504,7 @@ svg h=520
 
 <MultipleChoice id="MCQ-REG-00877">
 
-Polar Inc. owns two subsidiaries that form a unitary business. Polar Manufacturing operates only in State M, which requires combined reporting for unitary businesses. Polar Sales operates only in State N, which has no corporate income tax, and resells everything Polar Manufacturing makes. Because of the prices Polar Sales pays for the products, Polar Manufacturing reports \$200,000 of income on its own and Polar Sales reports \$1,800,000. Their combined income, after eliminating intercompany sales, is \$2,000,000. Using the factors of both companies, the group's State M apportionment percentage is 30%. What amount of income is apportioned to State M?
+Polar Inc.'s two subsidiaries form a unitary business. Polar Manufacturing operates only in State M, which requires combined reporting for unitary businesses. Polar Sales, which resells everything Polar Manufacturing makes, operates only in State N, which has no corporate income tax. At the prices Polar Sales pays, it reports \$1,800,000 of income on its own, and Polar Manufacturing \$200,000. Their combined income, after eliminating intercompany sales, is \$2,000,000, and the State M apportionment percentage from both companies' factors is 30%. What amount of income is apportioned to State M?
 
 - \$60,000
   > This applies the group's percentage to Polar Manufacturing's separate income. Under combined reporting, the percentage is applied to the group's combined income.
@@ -531,7 +531,7 @@ IRS Notice 2020-75 allows the entity-level deduction. The One Big Beautiful Bill
 
 <MultipleChoice id="MCQ-REG-00878">
 
-Sarah owns 60% and Marcus owns 40% of Bear Co., an S corporation. For 2026, Bear's ordinary business income before state income tax is \$500,000. Bear elects its state's pass-through entity tax and pays \$30,000 of state income tax at the entity level. The state gives each shareholder a credit for his or her share of the tax, so Sarah owes no personal state income tax on her Bear income. Sarah also pays \$15,000 of real property tax on her home, and her MAGI is well below the level at which the SALT cap begins to phase down. What are Sarah's share of Bear's ordinary business income and her itemized deduction for state and local taxes, respectively?
+Sarah owns 60% and Marcus 40% of Bear Co., an S corporation with 2026 ordinary business income of \$500,000 before state income tax. Bear elects its state's pass-through entity tax and pays \$30,000. The state gives each shareholder a credit, so Sarah owes no personal state income tax on her Bear income. She pays \$15,000 of real property tax on her home, and her MAGI is well below the level at which the SALT cap phases down. What are Sarah's share of Bear's ordinary business income and her itemized deduction for state and local taxes, respectively?
 
 - \$270,000; \$15,000
   > This subtracts all \$30,000 of the entity-level tax from Sarah's share. Bear deducts the tax, so each shareholder bears only her pro rata share of it: 60%, or \$18,000.
@@ -631,7 +631,7 @@ The payroll factor compares compensation paid to employees working in the state 
 
 <MultipleChoice id="MCQ-REG-00882">
 
-Grizzly Inc. is commercially domiciled in State B and also does business in State A. Its federal taxable income for the current year is \$1,500,000. That amount is after a \$60,000 deduction for state income taxes, and it includes \$30,000 of interest on U.S. Treasury bonds and \$90,000 of nonbusiness dividends. State A makes the common modifications to federal taxable income and follows UDITPA's allocation rules, and all of Grizzly's other income is business income. Grizzly's State A apportionment percentage is 40%. What is Grizzly's State A taxable income?
+Grizzly Inc., commercially domiciled in State B, also does business in State A. Its federal taxable income of \$1,500,000 is after a \$60,000 deduction for state income taxes and includes \$30,000 of interest on U.S. Treasury bonds and \$90,000 of nonbusiness dividends. State A makes the common modifications to federal taxable income and follows UDITPA's allocation rules. All of Grizzly's other income is business income, and its State A apportionment percentage is 40%. What is Grizzly's State A taxable income?
 
 - [o] \$576,000
   > Modified income is \$1,500,000 + \$60,000 - \$30,000 = \$1,530,000. Removing the \$90,000 of dividends leaves \$1,440,000 of business income, and 40% of it is \$576,000.

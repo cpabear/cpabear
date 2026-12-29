@@ -365,7 +365,7 @@ Nell is under 18 and has unearned income above \$2,700, so the kiddie tax applie
 
 <MultipleChoice id="MCQ-REG-00584">
 
-For 2026, each of the following children has \$6,000 of interest and dividends, has at least one living parent, and does not file a joint return. Ages are at the end of the year. Which child is subject to the kiddie tax?
+For 2026, four children each have \$6,000 of interest and dividends and at least one living parent, and none files a joint return. Ages are at the end of the year. Which of the following is subject to the kiddie tax?
 
 - Ava, age 18, whose earned income is more than half of her own support
   > An 18-year-old is subject only if her earned income is not more than half of her own support. Ava's is more than half.
@@ -594,7 +594,7 @@ For the estimated tax rules, a self-employed person's tax includes SE tax (and t
 
 <MultipleChoice id="MCQ-REG-00592">
 
-Gus works for Kodiak Corp. and also runs a side business. In October 2026, he realizes that his withholding will cover only part of his 2026 tax and that he made none of the estimated tax payments due in April, June, and September. Which of the following steps, taken before the end of 2026, can avoid the underpayment penalty for the earlier installments as well as the last?
+In October 2026, Gus, a Kodiak Corp. employee with a side business, realizes that his withholding will cover only part of his 2026 tax and that he missed the April, June, and September estimated tax payments. Which of the following steps can avoid the underpayment penalty for the earlier installments as well as the last?
 
 - Making a large estimated tax payment in December
   > An estimated payment counts when it is made. A December payment fills the April shortfall only from December on, so the penalty still runs for the months each earlier installment was short.

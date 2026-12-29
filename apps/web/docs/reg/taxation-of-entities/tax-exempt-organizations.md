@@ -75,7 +75,7 @@ Compared with a private foundation, a public charity is **not** subject to the e
 
 <MultipleChoice id="MCQ-REG-00847">
 
-Each of the following organizations is exempt under Section 501(c)(3). Which one is most likely a private foundation rather than a public charity?
+Which of the following organizations, all exempt under Section 501(c)(3), is most likely a private foundation rather than a public charity?
 
 - A church supported by weekly gifts from its many members
   > Churches qualify as public charities by the nature of their activity, whatever their sources of support.
@@ -211,7 +211,7 @@ The label matters most to donors. Gifts to a private operating foundation are de
 
 <MultipleChoice id="MCQ-REG-00851">
 
-Each of the following Section 501(c)(3) organizations is funded and controlled by one family. Which one is most likely a private operating foundation?
+Which of the following Section 501(c)(3) organizations, each funded and controlled by one family, is most likely a private operating foundation?
 
 - [o] A foundation that owns and runs a public art museum with its own staff
   > Spending its income directly on a program it runs itself, the museum, is what makes a private foundation an operating foundation.
@@ -252,7 +252,7 @@ Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-2
 
 <MultipleChoice id="MCQ-REG-00853">
 
-Each of the following is a private college. Unless stated otherwise, more than half of its tuition-paying students are in the United States. Which college is subject to the excise tax on the net investment income of private colleges and universities for 2026?
+At each of four private colleges, more than half of the tuition-paying students are in the United States unless stated otherwise. Which of the following colleges is subject to the excise tax on the net investment income of private colleges and universities for 2026?
 
 - 2,000 tuition-paying students and \$1,000,000 of endowment per student
   > This applies the threshold before 2026, when 500 tuition-paying students was enough. A college now needs at least 3,000.
@@ -442,7 +442,7 @@ The most tested distinction is **donor deductibility**. Only contributions to §
 
 <MultipleChoice id="MCQ-REG-00858">
 
-Sarah itemizes her deductions. During the current year, she makes each of the following payments to an organization that is exempt from federal income tax. Which payment is deductible as a charitable contribution?
+Sarah itemizes her deductions. Which of the following payments, each made to an organization that is exempt from federal income tax, is deductible as a charitable contribution?
 
 - A gift to a Section 501(c)(4) social welfare group
   > A §501(c)(4) organization may lobby without limit, and contributions to it are generally not deductible as charitable contributions.
@@ -543,7 +543,7 @@ Starting in 2026, every employee is a covered employee for §4960, so the 21% ta
 
 <MultipleChoice id="MCQ-REG-00863">
 
-Each of the following organizations earns \$5,000 of interest on its bank account during the current year. None of them carries on an unrelated business, and none except the political action committee spends money on political campaigns. Which organization owes federal income tax on the interest?
+Four organizations each earn \$5,000 of interest on a bank account during the current year. None of them carries on an unrelated business, and none except the political action committee spends money on political campaigns. Which of the following owes federal income tax on the interest?
 
 - A Section 501(c)(3) public charity
   > Interest is investment income, not income from an unrelated trade or business, so a charity owes no tax on it.

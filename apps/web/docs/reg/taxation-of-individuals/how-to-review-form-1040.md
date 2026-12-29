@@ -30,7 +30,7 @@ The IRS's own corrections fall in the same places. In its 2025 fiscal year, it s
 
 <MultipleChoice id="MCQ-REG-00593">
 
-While reviewing a 2026 joint return, a reviewer finds that a Form 1099-INT reporting \$12,000 of taxable bank interest was never entered. Before the correction, the couple's AGI is about \$150,000. Neither spouse has self-employment income. They itemize deductions, including medical expenses, real property taxes well below the SALT cap, and home mortgage interest. After entering the interest, which deduction should the reviewer recompute?
+A 2026 joint return with AGI of about \$150,000 omits \$12,000 of taxable bank interest reported on a Form 1099-INT. The couple, who have no self-employment income, itemize medical expenses, home mortgage interest, and real property taxes well below the SALT cap. Which of the following deductions should a reviewer recompute after entering the interest?
 
 - Home mortgage interest
   > Qualified residence interest depends on the acquisition debt and the interest paid, not on AGI, so more interest income does not change it.
@@ -234,7 +234,7 @@ Two more information returns feed the income lines. **Form 1099-R** reports dist
 
 <MultipleChoice id="MCQ-REG-00600">
 
-In June 2026, Ana, age 52, leaves her job at Polar Inc. and takes a distribution of her \$50,000 balance in its 401(k) plan. The plan withholds 20% for federal income tax and pays her \$40,000, and her Form 1099-R shows code 1 in box 7. In July, she deposits the \$40,000 in a traditional IRA. She has no basis in the plan. What amount of the distribution must Ana include in gross income, and what is her 10% additional tax on early distributions, respectively?
+In June 2026, Ana, age 52, leaves her job at Polar Inc. and takes a distribution of her \$50,000 401(k) balance, in which she has no basis. The plan withholds 20% for federal income tax and pays her \$40,000, which she deposits in a traditional IRA in July. Her Form 1099-R shows code 1 in box 7. What amount of the distribution must Ana include in gross income, and what is her 10% additional tax on early distributions, respectively?
 
 - \$0; \$0
   > This treats the whole distribution as rolled over. Only the \$40,000 Ana deposited within 60 days escapes tax; the \$10,000 withheld was not rolled over.
@@ -276,7 +276,7 @@ A transfer qualifies only if it meets every condition. It must come from an IRA,
 
 <MultipleChoice id="MCQ-REG-00602">
 
-Vera, age 74, itemizes deductions. Her 2026 required minimum distribution from her traditional IRA, which holds no basis, is \$18,000. She has the custodian send \$7,000 of it directly to Polar University, a public charity, and pay her the other \$11,000. Her Form 1099-R reports an \$18,000 distribution, all of it taxable in box 2a. The draft return reports \$18,000 of taxable IRA distributions and deducts the \$7,000 as a charitable contribution on Schedule A. What should the return report as the taxable IRA distribution and as the charitable deduction for the \$7,000, respectively?
+Vera, age 74, itemizes deductions. To meet her \$18,000 required minimum distribution for 2026 from a traditional IRA with no basis, she has the custodian send \$7,000 directly to Polar University, a public charity, and pay her \$11,000. The draft return reports the \$18,000 in box 2a of Form 1099-R as taxable and deducts the \$7,000 on Schedule A. What should the return report as the taxable IRA distribution and as the charitable deduction for the \$7,000, respectively?
 
 - [o] \$11,000; \$0
   > The \$7,000 sent directly to the charity is a qualified charitable distribution. It is excluded from income, so it cannot also be deducted.
@@ -328,7 +328,7 @@ Form 1099-R shows the employee's total after-tax contributions in box 9b. The pa
 
 <MultipleChoice id="MCQ-REG-00604">
 
-Fay retired from Kodiak Corp. at age 67 and received her first \$3,000 monthly pension payment, payable for her life, on April 1, 2026, for nine payments during the year. She had contributed \$63,000 to the plan after tax. Her Form 1099-R reports \$27,000 in box 1, leaves box 2a blank with "taxable amount not determined" checked in box 2b, and shows \$63,000 in box 9b. She also receives \$20,000 of Social Security benefits. The draft return reports \$27,000 as the taxable pension. Using the Simplified Method, what is the taxable amount of Fay's 2026 pension?
+Fay retired from Kodiak Corp. at age 67 and, on April 1, 2026, received the first of nine 2026 payments of a \$3,000 monthly pension for her life. Her Form 1099-R reports \$27,000 in box 1 and \$63,000 of after-tax contributions in box 9b and leaves box 2a blank, with "taxable amount not determined" checked. The draft return reports \$27,000 as taxable. The Simplified Method table gives 210 expected payments for ages 66 to 70. What is the taxable amount of Fay's 2026 pension?
 
 - \$0
   > This recovers all of Fay's after-tax contributions before any payment is taxed. Under the Simplified Method, the contributions come back in equal monthly amounts over the expected number of payments.
@@ -355,7 +355,7 @@ A draft that leaves either form off the return because no check arrived understa
 
 <MultipleChoice id="MCQ-REG-00605">
 
-Kara, age 45, works for Polar Inc. In 2024 she borrowed \$20,000 from her 401(k) account under a loan that met the legal limits. In 2026, while still employed, she stopped making payments, and when the cure period ended, the plan treated the \$12,000 unpaid balance as a deemed distribution. Her Form 1099-R reports \$12,000 in boxes 1 and 2a, with codes L and 1 in box 7. The draft return leaves the form off because Kara received no cash. What amount must Kara include in gross income, and what is her 10% additional tax, respectively?
+Kara, now age 45, borrowed \$20,000 within the legal limits from her 401(k) account at Polar Inc. in 2024. In 2026, while still employed there, she stopped making payments, and when the cure period ended, the plan treated the \$12,000 unpaid balance as a deemed distribution. Her Form 1099-R reports \$12,000 in boxes 1 and 2a, with codes L and 1 in box 7, but the draft return omits it. What amount must Kara include in gross income, and what is her 10% additional tax, respectively?
 
 - \$0; \$0
   > This is the draft's treatment. A deemed distribution is taxable even though no cash changes hands.
@@ -372,7 +372,7 @@ When Kara missed her payments and did not catch up by the end of the cure period
 
 <MultipleChoice id="MCQ-REG-00606">
 
-Dan, age 50, leaves his job at Kodiak Corp. in March 2026 with \$15,000 unpaid on a loan from his 401(k) account. The plan offsets the loan against his \$60,000 balance and pays the other \$45,000 directly to his IRA, and his Forms 1099-R report the \$45,000 with code G and the \$15,000 with code M. Dan wants to avoid tax on the \$15,000 by depositing that amount of his own savings in his IRA. By when must he make the deposit?
+When Dan, age 50, leaves his job at Kodiak Corp. in March 2026, the 401(k) plan offsets his unpaid \$15,000 loan against his \$60,000 balance and pays the other \$45,000 directly to his IRA. By when must Dan deposit \$15,000 of his own savings in his IRA to avoid tax on the offset?
 
 - Within 60 days after the plan offsets the unpaid loan
   > Sixty days is the deadline for most rollovers. A qualified plan loan offset may be rolled over until the due date of the return, including extensions.
@@ -397,7 +397,7 @@ A draft built from the retiree's bank deposits goes wrong in three places. It un
 
 <MultipleChoice id="MCQ-REG-00607">
 
-Edna, 68, files single. Her bank statements show \$21,000 of Social Security deposits in 2026, and the draft return uses that amount as her benefits. Her Form SSA-1099 shows \$4,200 of Medicare premiums deducted from her benefits and \$1,800 of voluntary federal income tax withholding in box 6. She repaid no benefits during the year, and she also has \$30,000 of taxable pension income. What amount of net benefits should the return use in figuring the taxable part of Edna's Social Security?
+Edna, age 68 and single, had \$21,000 of Social Security benefits deposited in her bank in 2026, the amount the draft return uses as her benefits. Her Form SSA-1099 shows \$4,200 of Medicare premiums deducted and, in box 6, \$1,800 of federal income tax withheld. She repaid no benefits and has \$30,000 of taxable pension income. What amount of net benefits should the return use in figuring the taxable part of Edna's Social Security?
 
 - \$21,000
   > This is the draft's figure, the amount deposited in her bank. The premiums and the tax withheld were paid out of her benefits, so they are part of the benefits.
@@ -561,7 +561,7 @@ Box 1 already treats both kinds of deferral correctly: the \$6,000 of traditiona
 
 <MultipleChoice id="MCQ-REG-00613">
 
-Eli, age 38, worked for Grizzly Inc. from January through May 2026 and for Polar Co. from June through December. His Forms W-2 show box 1 wages of \$50,000 and \$70,000 and traditional 401(k) deferrals (code D) of \$10,000 and \$17,000. The 2026 limit on elective deferrals is \$24,500, and Eli does not have either plan return any of the excess by April 15, 2027. The draft return reports \$120,000 of wages on line 1a. What amount of wages should Eli report for 2026?
+In 2026, Eli, age 38, worked for Grizzly Inc. and then for Polar Co. His Forms W-2 show box 1 wages of \$50,000 and \$70,000 and traditional 401(k) deferrals of \$10,000 and \$17,000, respectively. The 2026 limit on elective deferrals is \$24,500, and neither plan returns any excess by April 15, 2027. The draft return reports \$120,000 of wages. What amount of wages should Eli report for 2026?
 
 - \$120,000
   > This is the draft's figure, the total of box 1. Each employer applied the limit only to its own plan, so neither box 1 reflects the excess of Eli's combined deferrals over the limit.
@@ -630,7 +630,7 @@ Form 1099-B reports the proceeds of each sale and, for a covered security (gener
 
 <MultipleChoice id="MCQ-REG-00616">
 
-Lena inherited 500 shares of Polar Co. stock from her uncle, who died on March 3, 2026, when the shares were worth \$40,000. Her uncle had bought them in 2009 for \$12,000. Lena sold all of the shares on August 20, 2026, for \$43,000. The broker's Form 1099-B reports the \$43,000 of proceeds, marks the shares as a noncovered security, and leaves the basis blank. The draft return reports a \$43,000 short-term capital gain. What gain should Lena report, and what is its holding period, respectively?
+Lena inherited Polar Co. stock from her uncle, who had bought it in 2009 for \$12,000 and died on March 3, 2026, when it was worth \$40,000. She sold the stock on August 20, 2026, for \$43,000. The broker's Form 1099-B leaves the basis of the noncovered shares blank, and the draft return reports a \$43,000 short-term capital gain. What gain should Lena report, and what is its holding period, respectively?
 
 - [o] \$3,000; long-term
   > Inherited shares take a basis equal to their \$40,000 value at death, and inherited property is long-term whatever the actual holding period.
@@ -647,7 +647,7 @@ Lena's basis is the \$40,000 fair market value at her uncle's death, so her gain
 
 <MultipleChoice id="MCQ-REG-00617">
 
-In June 2026, Bea's mother gave her 400 shares of Grizzly Inc. stock that the mother had bought in 2009 for \$10,000. The shares were worth \$14,000 on the date of the gift, and no gift tax was paid. Bea sold them in August 2026 for \$16,000. The broker's Form 1099-B reports the \$16,000 of proceeds, marks the shares as a noncovered security, and leaves the basis blank, and the draft return reports a \$16,000 short-term gain. What gain should Bea report, and what is its holding period, respectively?
+In June 2026, Bea's mother gave her Grizzly Inc. stock worth \$14,000 that the mother had bought in 2009 for \$10,000. No gift tax was paid. Bea sold the stock in August 2026 for \$16,000. The broker's Form 1099-B leaves the basis of the noncovered shares blank, and the draft return reports a \$16,000 short-term gain. What gain should Bea report, and what is its holding period, respectively?
 
 - \$2,000; long-term
   > This uses the \$14,000 value at the date of the gift as basis, which is the rule for inherited property. A gift recipient generally takes the donor's basis.
@@ -682,7 +682,7 @@ stack max=27000 Sale price: $27,000
 
 <MultipleChoice id="MCQ-REG-00618">
 
-In 2023, Polar Co. granted Mia an option to buy 1,000 shares of its stock at \$10 a share. Mia exercised the option in January 2026, when the stock was worth \$25 a share, and sold all 1,000 shares in September 2026 for \$28,000. Her 2026 Form W-2 includes \$15,000 in box 1 and in box 12 with code V. The broker's Form 1099-B reports \$28,000 of proceeds and a basis of \$10,000 for the covered shares, and the draft return reports an \$18,000 gain. What gain should Mia report, and what is its holding period, respectively?
+In January 2026, Mia exercised an option granted by Polar Co. in 2023, buying 1,000 shares at \$10 a share when they were worth \$25 a share. Her Form W-2 includes \$15,000 in box 1, shown with code V in box 12. In September 2026, she sold the shares for \$28,000. The broker's Form 1099-B reports a \$10,000 basis, and the draft return reports an \$18,000 gain. What gain should Mia report, and what is its holding period, respectively?
 
 - \$3,000; long-term
   > This measures the holding period from the 2023 grant. The holding period of shares bought with an option starts when the option is exercised.
@@ -707,7 +707,7 @@ Mutual fund shares bought before 2012 are generally noncovered securities, so th
 
 <MultipleChoice id="MCQ-REG-00619">
 
-In 2010, Hank invested \$30,000 in the Kodiak Value Fund. Until 2020 he reinvested every distribution, \$14,000 in all: \$9,000 of dividends and \$5,000 of capital gain distributions, each taxed in the year paid. Since then he has taken the fund's distributions in cash, \$6,000 in total, and they too were taxed when paid. In November 2026, Hank sells all of his shares for \$62,000. The Form 1099-B reports the proceeds and marks the shares as noncovered, with no basis, and the draft return reports a \$32,000 long-term gain. What long-term capital gain should Hank report?
+In 2010, Hank invested \$30,000 in the Kodiak Value Fund. Until 2020, he reinvested all \$14,000 of its distributions, \$9,000 of dividends and \$5,000 of capital gain distributions. Since then, he has taken \$6,000 of distributions in cash. All were taxed when paid. In November 2026, Hank sells all his shares for \$62,000. Form 1099-B shows no basis, and the draft return reports a \$32,000 long-term gain. What long-term capital gain should Hank report?
 
 - \$12,000
   > This adds the \$6,000 of cash distributions to basis too. A distribution taken in cash buys no shares, so it adds nothing to basis.
@@ -768,7 +768,7 @@ The fees are business income, so they move to Schedule C, where the \$4,000 of e
 
 <MultipleChoice id="MCQ-REG-00622">
 
-Tia teaches high school full time. In 2026, a local business paid her \$1,500 to judge a single art contest and issued her a Form 1099-NEC. She has never done this kind of work before and does not plan to again. The draft return reports the \$1,500 on Schedule C, with self-employment tax on Schedule SE. Where should the fee be reported?
+In 2026, a local business paid Tia, a full-time high school teacher, \$1,500 to judge an art contest, her first and only job of this kind, and issued her a Form 1099-NEC. The draft return reports the \$1,500 on Schedule C, with self-employment tax on Schedule SE. Where should the fee be reported?
 
 - On Schedule C, with self-employment tax
   > This is the draft's treatment. Schedule C is for a trade or business carried on regularly for profit, and a single paid task is not one.
@@ -793,7 +793,7 @@ Two situations move the income to Schedule C, where it bears self-employment tax
 
 <MultipleChoice id="MCQ-REG-00623">
 
-Nell writes novels full time. Her 2026 Forms 1099-MISC report \$40,000 of royalties in box 2 from Kodiak Press for her books and \$5,000 of royalties in box 2 from an oil company for a well on land she inherited from her father. She has no expenses for either and no other self-employment income, and she earned \$3,000 of interest during the year. The draft return reports all \$45,000 of royalties on Schedule E, with no self-employment tax. What amount of self-employment tax should Nell's return show?
+Nell writes novels full time. Box 2 of her 2026 Forms 1099-MISC reports royalties of \$40,000 from Kodiak Press for her books and \$5,000 from an oil company for a well on land she inherited. She has no expenses for either, no other self-employment income, and \$3,000 of interest. The draft return reports all \$45,000 of royalties on Schedule E, with no self-employment tax. The self-employment tax rate is 15.3%. What amount of self-employment tax should Nell's return show?
 
 - \$0
   > This is the draft's treatment, which treats every royalty as investment income. Royalties a writer earns on her own books come from her trade or business.
@@ -890,7 +890,7 @@ Form W-2G reports gambling winnings above set thresholds, but all gambling winni
 
 <MultipleChoice id="MCQ-REG-00628">
 
-Abe and Lin file jointly for 2026. A Form W-2G reports \$12,000 of slot machine winnings, and their records show \$10,000 of gambling losses for the year. Their other itemized deductions total \$18,000, and the 2026 standard deduction for a joint return is \$32,200. The draft return reports \$2,000 of net gambling income on Schedule 1 and takes the standard deduction. What amount of gambling winnings should be included in gross income, and what deduction for gambling losses should the return claim, respectively?
+Abe and Lin, who file jointly, have \$12,000 of slot machine winnings, reported on Form W-2G, and \$10,000 of gambling losses in 2026. Their other itemized deductions total \$18,000, and the standard deduction for a joint return is \$32,200. The draft return reports \$2,000 of net gambling income on Schedule 1 and takes the standard deduction. What amount of gambling winnings should be included in gross income, and what deduction for gambling losses should the return claim, respectively?
 
 - \$2,000; \$0
   > This is the draft's treatment, which nets the losses against the winnings. Winnings are included in full, and losses can be deducted only on Schedule A.
@@ -951,7 +951,7 @@ When an information return is wrong, the taxpayer asks the payer for a corrected
 
 <MultipleChoice id="MCQ-REG-00631">
 
-Gil, age 74, files single and takes the standard deduction. In 2026 he receives \$20,000 of taxable pension income and \$20,000 of Social Security benefits. His required minimum distribution from his traditional IRA, which holds no basis, is \$10,000, and he has the custodian send \$4,000 of it directly to his church, a public charity, and pay him the rest. He has no tax-exempt interest and no adjustments to income. The draft return reports the full \$10,000 as a taxable IRA distribution. After the reviewer corrects the IRA distribution, what is the taxable amount of Gil's Social Security benefits?
+In 2026, Gil, age 74 and single, receives \$20,000 of taxable pension income, \$20,000 of Social Security benefits, and a \$10,000 required minimum distribution from a traditional IRA with no basis, of which the custodian sends \$4,000 directly to his church, a public charity. He has no tax-exempt interest or adjustments to income. The draft return taxes the full \$10,000. After the reviewer corrects the IRA distribution, what is the taxable amount of Gil's Social Security benefits?
 
 - \$5,500
   > This applies the 50% formula for provisional income between the base amounts. Gil's provisional income of \$36,000 is above \$34,000, so the 85% formula applies.
@@ -985,7 +985,7 @@ The \$4,200 of Medicare premiums withheld from Wes's benefits is part of his ben
 
 <MultipleChoice id="MCQ-REG-00633">
 
-Tom's 2026 Form W-2 from Grizzly Inc. reports \$100,000 in box 1, which includes \$15,000 also shown in box 12 with code V. The \$15,000 is the bargain element of a nonqualified stock option Tom exercised in February 2026, when he paid \$12,000 for shares worth \$27,000. In October 2026 he sold the shares for \$30,000, and the broker's Form 1099-B reports their basis as \$12,000. The draft return reports wages of \$115,000, adding the code V amount to box 1, and an \$18,000 short-term capital gain. What amounts should Tom report as wages and as short-term capital gain, respectively?
+In February 2026, Tom paid Grizzly Inc. \$12,000 to exercise a nonqualified stock option for shares worth \$27,000. The \$100,000 in box 1 of his Form W-2 includes the \$15,000 bargain element, which is also in box 12 with code V. In October 2026, he sold the shares for \$30,000, and the broker's Form 1099-B reports a \$12,000 basis. The draft return reports wages of \$115,000 and an \$18,000 short-term capital gain. What amounts should Tom report as wages and as short-term capital gain, respectively?
 
 - [o] \$100,000; \$3,000
   > Box 1 already includes the \$15,000 bargain element, and Tom's basis is the shares' \$27,000 value at exercise, so his gain is \$3,000.
@@ -1002,7 +1002,7 @@ Code V identifies the part of box 1 that came from exercising nonqualified stock
 
 <MultipleChoice id="MCQ-REG-00634">
 
-Mo bought shares of Panda Industries in 2009 for \$10,000. His 2026 Form 1099-DIV reports \$1,500 of ordinary dividends in box 1a and a \$2,000 nondividend distribution in box 3, paid in March. In October 2026 he sold all of the shares for \$15,000, and the broker's Form 1099-B marks them as noncovered and leaves the basis blank. The draft return reports \$3,500 of ordinary dividends and a \$15,000 long-term capital gain. What should Mo report as ordinary dividends and as long-term capital gain, respectively?
+Mo bought shares of Panda Industries in 2009 for \$10,000. In March 2026, he received \$1,500 of ordinary dividends (Form 1099-DIV, box 1a) and a \$2,000 nondividend distribution (box 3). In October 2026, he sold the shares for \$15,000, and Form 1099-B leaves their basis blank. The draft return reports \$3,500 of ordinary dividends and a \$15,000 long-term capital gain. What should Mo report as ordinary dividends and as long-term capital gain, respectively?
 
 - [o] \$1,500; \$7,000
   > Only box 1a is a dividend. The \$2,000 return of capital reduced Mo's basis to \$8,000, so his gain is \$15,000 - \$8,000.
@@ -1036,7 +1036,7 @@ Schedule E is for rents and royalties from property the taxpayer holds as an inv
 
 <MultipleChoice id="MCQ-REG-00636">
 
-Rex, age 50, files single, itemizes deductions, and has 2026 AGI of \$60,000. During the year he paid \$12,000 of qualified medical expenses: \$5,000 with distributions from his HSA, reported on Form 1099-SA, and \$7,000 from his checking account. The draft return excludes the \$5,000 on Form 8889 and deducts \$7,500 of medical expenses on Schedule A (\$12,000 less the 7.5% floor). What amount of the HSA distributions should be included in Rex's gross income, and what medical expense deduction should Schedule A show, respectively?
+Rex, age 50 and single, itemizes deductions and has 2026 AGI of \$60,000. He paid \$12,000 of qualified medical expenses, \$5,000 with HSA distributions reported on Form 1099-SA and \$7,000 from his checking account. The draft return excludes the \$5,000 on Form 8889 and deducts \$7,500 of medical expenses (\$12,000 less the 7.5% floor). What amount of the HSA distributions should be included in Rex's gross income, and what medical expense deduction should Schedule A show, respectively?
 
 - [o] \$0; \$2,500
   > The distributions paid qualified medical expenses, so they are excluded, and only the \$7,000 paid from other funds counts on Schedule A: \$7,000 - \$4,500.
@@ -1053,7 +1053,7 @@ An HSA distribution that pays qualified medical expenses is excluded from gross 
 
 <MultipleChoice id="MCQ-REG-00637">
 
-Pam's 2026 source documents include a Form 1099-G reporting \$9,000 of unemployment compensation in box 1 and \$900 of federal income tax withheld in box 4; a Form W-2G reporting \$6,000 of slot machine winnings, against which her records show \$4,000 of gambling losses; and a Form 1099-MISC reporting \$5,000 of punitive damages from a lawsuit over a dog bite, in which she also received \$10,000 of compensatory damages for her injuries. What total amount from these items should be included in Pam's gross income?
+Pam's 2026 Form 1099-G reports \$9,000 of unemployment compensation in box 1 and \$900 of federal income tax withheld in box 4, and her Form W-2G reports \$6,000 of slot machine winnings, against which she had \$4,000 of gambling losses. In a lawsuit over a dog bite, she received \$10,000 of compensatory damages for her injuries and \$5,000 of punitive damages. What total amount from these items should be included in Pam's gross income?
 
 - \$15,000
   > This excludes the punitive damages along with the compensatory damages. Only damages received on account of a physical injury are excluded; punitive damages are taxable even in a physical injury case.

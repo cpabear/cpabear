@@ -98,7 +98,7 @@ Under RUPA, a partner's act that is apparently for carrying on the partnership's
 
 <MultipleChoice id="MCQ-REG-00200">
 
-Grizzly Partners' partnership agreement says that no partner may sign a contract for more than \$20,000 without the consent of the other partners. Without that consent, Ben signs a \$30,000 contract in Grizzly's name to buy kitchen equipment for its restaurant from Polar Co. A month earlier, while negotiating a smaller order, Ben had shown Polar's sales manager the clause limiting his authority. Which of the following is correct?
+Grizzly Partners' agreement requires all partners' consent to any contract over \$20,000. Ben, a partner, had shown that clause to Polar Co.'s sales manager. Without consent, he signs a \$30,000 contract for Grizzly to buy kitchen equipment for its restaurant from Polar. Which of the following is correct?
 
 - Grizzly is bound, because buying kitchen equipment is in the ordinary course of its business.
   > An ordinary-course act binds the partnership unless the third party knew or had notice that the partner lacked authority. Polar had seen the limit.
@@ -121,7 +121,7 @@ All partners are **jointly and severally liable** for partnership obligations, w
 
 <MultipleChoice id="MCQ-REG-00201">
 
-Ava, Ben, and Cal are partners in Grizzly Partners, a general partnership. Grizzly borrowed \$150,000 from a bank. Later, Dana was admitted as a new partner and contributed \$40,000 to the partnership. Grizzly then defaults on the loan, and its assets, including Dana's contribution, are not enough to repay it. Which of the following describes Dana's liability for the bank loan?
+Grizzly Partners, a general partnership of Ava, Ben, and Cal, borrowed \$150,000 from a bank. Dana was later admitted as a partner and contributed \$40,000. Grizzly then defaults, and its assets, including Dana's contribution, cannot repay the loan. Which of the following describes Dana's liability for the bank loan?
 
 - [o] Limited to partnership property, including her \$40,000 contribution
   > A new partner is not personally liable for partnership debts incurred before she joined, but her contribution became partnership property, which the bank can reach.
@@ -223,7 +223,7 @@ timeline 0..44 pad=20
 
 <MultipleChoice id="MCQ-REG-00203">
 
-Ava, Ben, and Cal are partners in Grizzly Partners. In March, Grizzly buys \$45,000 of equipment from Polar Co. on credit, payable in December. In June, Ben withdraws. Ava and Cal continue the business, buy out Ben's interest, and agree with him that the partnership will pay all of its existing debts. Polar is told of Ben's withdrawal but never agrees to release him. In December, Grizzly cannot pay Polar. Which of the following is correct?
+In March, Grizzly Partners, a partnership of Ava, Ben, and Cal, buys \$45,000 of equipment from Polar Co. on credit. In June, the others buy Ben out and agree that Grizzly will pay its debts. Polar is told but never releases Ben, and Grizzly cannot pay. Which of the following is correct?
 
 - [o] Polar may collect from Ben, because it never agreed to release him.
   > Ben's liability for a debt incurred while he was a partner survives his withdrawal. Only Polar's agreement, with the continuing partners, could release him.
@@ -346,7 +346,7 @@ A **limited liability partnership (LLP)** is a general partnership that has regi
 
 <MultipleChoice id="MCQ-REG-00207">
 
-Ann, Bo, and Cy are partners in Kodiak Partners LLP, a CPA firm registered as a limited liability partnership. Dee, a staff accountant whom Bo directly supervises, negligently performs an audit, and Bo carelessly reviews and approves her work. The client wins a \$900,000 judgment against the firm. The firm's assets and insurance cover only \$600,000. Who is personally liable for the remaining \$300,000?
+Ann, Bo, and Cy are the partners in Kodiak Partners LLP, a CPA firm. Dee, a staff accountant whom Bo directly supervises, negligently performs an audit, and Bo carelessly approves her work. The client's judgment exceeds the firm's assets and insurance by \$300,000. Who is personally liable for the \$300,000?
 
 - Bo only
   > Bo is liable because he carelessly supervised the work, but Dee is liable too. Everyone remains personally liable for his or her own negligence.
@@ -593,7 +593,7 @@ After dissolution, the corporation **winds up**: it collects its assets, pays or
 
 <MultipleChoice id="MCQ-REG-00214">
 
-Ada and Ben each own 50% of the shares of Polar Co. and are its only two directors. For the past year they have disagreed on every major decision, the board has been unable to act, and the business is losing customers. Polar is current on its annual reports and state fees. Ada wants to end the corporation, but Ben refuses. How can Ada bring about Polar's dissolution?
+Ada and Ben, each a 50% shareholder, are Polar Co.'s only directors. For a year they have disagreed on every major decision, and the business is losing customers. Polar is current on its annual reports and state fees. How can Ada bring about its dissolution if Ben objects?
 
 - Ada may file articles of dissolution, because she owns half of the shares.
   > Voluntary dissolution starts with a board recommendation and then needs shareholder approval. A deadlocked board cannot recommend it, and half the shares cannot approve it alone.
@@ -643,7 +643,7 @@ When a question asks whether a director is liable for a decision that lost money
 
 <MultipleChoice id="MCQ-REG-00215">
 
-The directors of Panda Industries, none of whom had a personal interest in the deal, approved the purchase of a competitor after three meetings, a review of reports from outside financial and legal advisers, and a discussion of the risks. Within a year, the acquired business failed, and Panda lost most of its investment. A shareholder sues the directors. Which of the following is correct?
+Panda Industries' directors, none of whom had a personal interest in the deal, approved buying a competitor after three meetings, a review of outside advisers' reports, and a discussion of the risks. Panda lost most of its investment, and a shareholder sues the directors. Which of the following is correct?
 
 - The directors are liable for breaching the duty of care, because the purchase lost money.
   > A bad outcome does not show a breach of the duty of care. The directors made an informed decision after meetings, expert reports, and a discussion of the risks.
@@ -741,7 +741,7 @@ table $120,000 unpaid | Who owes it
 
 <MultipleChoice id="MCQ-REG-00217">
 
-Ann, Bo, and Cy plan to open a restaurant and expect to bring in more investors later, including Polar Co., a corporation. They want a business form in which none of the owners is personally liable for the business's debts, the business's income is taxed only once, at the owner level, and Polar can become an owner. They expect to have about 20 owners. Which form best meets all three goals?
+Ann, Bo, and Cy plan a restaurant with about 20 owners. They want no owner personally liable for its debts, its income taxed only once, at the owner level, and Polar Co., a corporation, among its owners. Which of the following forms best meets all three goals?
 
 - C corporation
   > A C corporation pays tax on its income, and its shareholders pay tax again on dividends. That fails the goal of a single level of tax.
@@ -815,7 +815,7 @@ The equipment sells for \$45,000 less than its \$100,000 book value, and the par
 
 <MultipleChoice id="MCQ-REG-00220">
 
-Salmon Entertainment LLC is a manager-managed LLC. Its operating agreement names Gia and Hal as managers and says nothing about competition or fiduciary duties. Ivy, a member who is not a manager, opens a concert promotion business that competes with Salmon. Hal, without telling anyone, steers a profitable Salmon booking contract to a company he owns. Did Hal and Ivy, respectively, breach a fiduciary duty to Salmon?
+Salmon Entertainment LLC is manager-managed, and its operating agreement is silent on competition and fiduciary duties. Hal, a manager, secretly steers a profitable Salmon booking to a company he owns. Ivy, a member who is not a manager, opens a competing concert business. Did Hal and Ivy, respectively, breach a fiduciary duty to Salmon?
 
 - Yes; yes
   > This treats every member of an LLC as a fiduciary. In a manager-managed LLC, fiduciary duties are owed by the managers, not by members just because they are members.
@@ -832,7 +832,7 @@ In a manager-managed LLC, fiduciary duties are owed by the managers; in a member
 
 <MultipleChoice id="MCQ-REG-00221">
 
-Kodiak Partners LLP, a CPA firm, is registered as a limited liability partnership in a state that follows RUPA. Ann, one of its partners, negotiates and signs a ten-year office lease for the firm. When business falls off, the firm defaults and owes the landlord \$240,000, more than the firm's assets can cover. No partner did anything wrongful. Who is personally liable to the landlord for the shortfall?
+Ann, a partner in Kodiak Partners LLP, a CPA firm, signs a ten-year office lease for the firm. It later defaults and owes the landlord \$240,000, more than its assets can cover. No partner did anything wrongful. Under RUPA, who is personally liable to the landlord for the shortfall?
 
 - [o] None of the partners, because the LLP shield covers contract debts
   > Under RUPA, an LLP partner is not personally liable for any partnership obligation, in contract or in tort, just because he or she is a partner. No partner committed a wrong here.
@@ -849,7 +849,7 @@ In an LLP, the firm's assets are exposed to every claim against it, but a partne
 
 <MultipleChoice id="MCQ-REG-00222">
 
-Polar Co. is incorporated in a state that follows the Revised Model Business Corporation Act. Without reviewing any financial information, three of its five directors vote to declare a \$300,000 dividend on its common stock; one votes against it, and one is absent. Polar pays the dividend. Just before the dividend, Polar's balance sheet showed:
+Polar Co. is incorporated in a state that follows the Revised Model Business Corporation Act. With one director opposed and one absent, its other three directors vote, without reviewing any financial information, to declare a \$300,000 dividend on its common stock, which Polar pays. Just before the dividend, Polar's balance sheet showed:
 
 | Item | Amount |
 |---|---:|
@@ -858,7 +858,7 @@ Polar Co. is incorporated in a state that follows the Revised Model Business Cor
 | Common stock and additional paid-in capital | 40,000 |
 | Retained earnings | 200,000 |
 
-Polar has no preferred stock and can still pay its debts as they come due after the dividend. For what total amount are the directors who voted for the dividend liable to Polar?
+Polar has no preferred stock and can still pay its debts as they come due. For what total amount are the directors who voted for the dividend liable to Polar?
 
 - \$0
   > The business judgment rule protects only informed decisions. Directors who approve an unlawful distribution without reviewing any financial information are personally liable for the excess.
@@ -892,7 +892,7 @@ In winding up, a corporation pays or provides for its creditors and then distrib
 
 <MultipleChoice id="MCQ-REG-00224">
 
-Panda Industries' board approves the sale of its largest division for \$40 million after a 20-minute meeting; Panda keeps several other profitable divisions. The directors do not read the sale agreement, get a valuation, or ask any questions, and none of them has any interest in the buyer. The division was worth about \$60 million. A shareholder makes a written demand that the board sue the directors, the board refuses, and the shareholder files a derivative suit. Which of the following is correct?
+After a 20-minute meeting, Panda Industries' directors, none with an interest in the buyer, sell a division worth about \$60 million for \$40 million without reading the agreement, getting a valuation, or asking questions. The board refuses a shareholder's written demand to sue the directors, and the shareholder files a derivative suit. Which of the following is correct?
 
 - The directors are protected, because none of them had an interest in the buyer.
   > Freedom from conflicts is only one condition of the business judgment rule. The rule also requires an informed decision, and these directors made no effort to inform themselves.

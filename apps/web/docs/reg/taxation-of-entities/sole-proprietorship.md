@@ -133,7 +133,7 @@ The **regular method** deducts the business percentage (the office's square feet
 
 <MultipleChoice id="MCQ-REG-00674">
 
-Sarah operates Polar Co., a consulting business, as a sole proprietorship from an office in her home that she uses regularly and exclusively for the business and that is her principal place of business. The office is 400 square feet of her 2,000-square-foot home. For 2026 she pays mortgage interest of \$12,000, real estate taxes of \$6,000, and utilities and insurance of \$4,000 on the home, and Polar Co.'s gross income is far above its expenses. If Sarah uses the simplified method, what home office deduction may she take on Schedule C?
+Sarah operates Polar Co. as a sole proprietorship. She uses 400 square feet of her 2,000-square-foot home regularly and exclusively as her principal place of business. For 2026, she pays mortgage interest of \$12,000, real estate taxes of \$6,000, and utilities and insurance of \$4,000 on the home, and Polar Co.'s gross income is far above its expenses. If Sarah uses the simplified method, what home office deduction may she take on Schedule C?
 
 - [o] \$1,500
   > The simplified method allows \$5 per square foot for up to 300 square feet. Sarah's office is larger, so she deducts the \$1,500 maximum.
@@ -447,7 +447,7 @@ Below the taxable income threshold at which the specified service trade or busin
 
 <MultipleChoice id="MCQ-REG-00683">
 
-Lee operates Cub Landscaping, a lawn care business, as a sole proprietorship. For 2026, its Schedule C net profit is \$80,000. Lee deducts \$5,652 for half of his self-employment tax, \$6,348 of self-employed health insurance, and an \$8,000 contribution to his SEP plan. He also earns \$3,000 of interest on a personal savings account. Lee and his spouse, who has wages, file jointly, and their taxable income before the QBI deduction is \$75,000, with no net capital gain, which is below the threshold at which the SSTB and W-2 wage limits begin. What is Lee's QBI deduction for 2026?
+Lee's sole proprietorship, Cub Landscaping, has a 2026 Schedule C net profit of \$80,000. Lee deducts \$5,652 for half of his self-employment tax, \$6,348 of self-employed health insurance, and an \$8,000 SEP contribution. He also earns \$3,000 of interest on personal savings. Lee and his spouse, who has wages, file jointly. Their taxable income before the QBI deduction is \$75,000, below the threshold for the SSTB and W-2 wage limits, with no net capital gain. What is Lee's QBI deduction for 2026?
 
 - \$10,870
   > This subtracts the full \$11,304 of self-employment tax. Only the deductible half reduces QBI.
@@ -575,7 +575,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00687">
 
-Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wages. Her 2026 records show \$60,000 of fees reported to her on Forms 1099-NEC, \$25,000 of fees from clients that issued no Form 1099, a used car worth \$5,000 that a client gave her in exchange for design work, \$10,000 of proceeds from a business loan, and \$20,000 of deductible business expenses. The Social Security wage base for 2026 is \$184,500. What is Jamie's 2026 self-employment tax?
+Jamie operates Bear Co., a design studio, as a sole proprietorship and has no wages. Her 2026 records show \$60,000 of fees reported on Forms 1099-NEC, \$25,000 of fees not reported on any Form 1099, a used car worth \$5,000 received for design work, \$10,000 of business loan proceeds, and \$20,000 of deductible business expenses. The Social Security wage base for 2026 is \$184,500. What is Jamie's 2026 self-employment tax?
 
 - \$4,946
   > This is half of the self-employment tax, the part Jamie deducts as an adjustment to income. She owes the whole tax.
@@ -621,9 +621,9 @@ The simplified method gives 250 × \$5 = \$1,250 for the home office. Client mea
 
 Sarah operates Polar Co. as a sole proprietorship and uses the accrual method. During 2026, the following occur:
 
-1. A client that owes Polar Co. \$10,000 for services, which Sarah included in income in 2025, settles its debts in bankruptcy for 70 cents on the dollar. Sarah charges off the \$3,000 that will not be paid.
-2. A \$5,000 loan Sarah made to a key supplier to keep it in business becomes wholly worthless.
-3. A \$2,000 personal loan Sarah made to a friend becomes wholly worthless.
+1. A client that owes \$10,000, which Sarah included in 2025 income, settles in bankruptcy for 70 cents on the dollar, and she charges off the other \$3,000.
+2. A \$5,000 loan to a key supplier, made to keep it in business, becomes wholly worthless.
+3. A \$2,000 personal loan to a friend becomes wholly worthless.
 
 What amounts may Sarah deduct for 2026 as business bad debts on Schedule C and as a short-term capital loss on Schedule D, respectively?
 
@@ -659,7 +659,7 @@ Ana's QBI is her net profit reduced by the deductible half of her SE tax: \$100,
 
 <MultipleChoice id="MCQ-REG-00691">
 
-Nora breeds and sells show dogs as a sole proprietorship and materially participates in the activity. Over the five years 2022 through 2026, the activity had net profits in 2022, 2024, and 2025 and net losses in 2023 and 2026, and no other facts show that she lacks a profit motive. In 2026 the activity has \$9,000 of income and \$12,000 of expenses. Nora's other income is \$150,000, and the at-risk and excess business loss limits do not restrict her. What amount of the 2026 expenses may Nora deduct?
+Nora breeds and sells show dogs as a sole proprietorship and materially participates. The activity had net profits in 2022, 2024, and 2025 and net losses in 2023 and 2026, and no other facts show that she lacks a profit motive. In 2026, it has \$9,000 of income and \$12,000 of expenses. Nora's other income is \$150,000, and the at-risk and excess business loss limits do not restrict her. What amount of the 2026 expenses may Nora deduct?
 
 - \$0
   > This treats the activity as a hobby, whose expenses are not deductible. A profit in 3 of the last 5 years creates a presumption that the activity is engaged in for profit.

@@ -42,7 +42,7 @@ cards h=220
 
 <MultipleChoice id="MCQ-REG-00692">
 
-Jamie, Pat, Sarah, and Jordan form Kodiak Partners, a general partnership. Jamie contributes land with an adjusted basis of \$30,000 and a fair market value of \$80,000. Pat contributes equipment with an adjusted basis of \$60,000 and a fair market value of \$100,000, subject to a \$20,000 loan that the partnership assumes. Sarah contributes \$80,000 of cash. Each of the three receives a 30% interest in capital and profits. Jordan contributes no cash or property; for agreeing to manage the business, he receives a fully vested 10% interest in capital and profits, worth \$24,000. Which partner recognizes income or gain on the formation of the partnership?
+Four people form Kodiak Partners. For a 30% interest each, Jamie contributes land worth \$80,000 with a basis of \$30,000, Pat contributes equipment worth \$100,000 with a basis of \$60,000, subject to a \$20,000 loan that Kodiak assumes, and Sarah contributes \$80,000 of cash. For agreeing to manage the business, Jordan receives a fully vested 10% interest in capital and profits, worth \$24,000. Which of the partners recognizes income or gain on the formation?
 
 - Jamie, who contributes land that has appreciated by \$50,000
   > A contribution of property for a partnership interest is tax free under §721, however much the property has appreciated. Jamie's basis in her interest starts with the land's \$30,000 basis.
@@ -322,7 +322,7 @@ stack max=36000 $56,000 - $20,000 = $36,000 of gain
 
 <MultipleChoice id="MCQ-REG-00698">
 
-Black Bear Partners, a calendar-year general partnership, has \$90,000 of ordinary business income for 2026 before considering the sale of a machine it had used in its business for four years. The machine cost \$40,000, Black Bear had deducted \$25,000 of depreciation on it, and Black Bear sold it in 2026 for \$44,000. Black Bear also earned \$3,000 of interest on a business savings account. What amount should Black Bear report as ordinary business income on its 2026 Form 1065?
+Black Bear Partners has \$90,000 of ordinary business income for 2026 before considering the sale of a machine it had used in its business for four years. The machine cost \$40,000, had \$25,000 of depreciation deducted on it, and sold for \$44,000. Black Bear also earned \$3,000 of interest on a savings account. What amount should Black Bear report as ordinary business income on its 2026 Form 1065?
 
 - \$90,000
   > This separately states the whole \$29,000 gain as §1231 gain. The part of the gain equal to the \$25,000 of depreciation is ordinary recapture, which belongs in ordinary business income.
@@ -402,7 +402,7 @@ The partner usually gets the income tax back through the **self-employed health 
 
 <MultipleChoice id="MCQ-REG-00700">
 
-Sarah is a general partner in Grizzly Partners and has no other health coverage available. For 2026, Grizzly pays her a \$40,000 guaranteed payment for managing the business and also pays \$9,000 of premiums for her health insurance, in return for her services and without regard to its income. After deducting both, Grizzly's ordinary business income is \$180,000, and Sarah's share is 50%. Her earned income from Grizzly is far more than \$9,000. What amount should Sarah include in gross income from Grizzly, and what amount may she deduct for the health insurance in computing AGI, respectively?
+For her services in 2026, and without regard to its income, Grizzly Partners pays Sarah, a general partner with no other health coverage available, a \$40,000 guaranteed payment and \$9,000 of health insurance premiums. After deducting both, Grizzly has ordinary business income of \$180,000, and Sarah's share is 50%. What amount should Sarah include in gross income from Grizzly, and what amount may she deduct for the health insurance in computing AGI, respectively?
 
 - \$130,000; \$0
   > This treats the premiums as a tax-free employee benefit. A partner is not an employee, so premiums paid for her services are a guaranteed payment included in her gross income.
@@ -419,7 +419,7 @@ Grizzly deducts the premiums as a guaranteed payment, so Sarah's gross income fr
 
 <MultipleChoice id="MCQ-REG-00701">
 
-Jordan is a general partner in Kodiak Partners. In 2026, Kodiak pays \$8,000 of premiums for Jordan's health insurance in return for his services, without regard to its income. Jordan's spouse works for Bear Co., which offers a subsidized family health plan that Jordan could have joined for all of 2026 but declined. Which of the following describes how Jordan treats the \$8,000 on his 2026 return?
+In 2026, Kodiak Partners pays \$8,000 of health insurance premiums for Jordan, a general partner, in return for his services. Jordan's spouse works for Bear Co., which offers a subsidized family plan that Jordan could have joined for all of 2026 but declined. Which of the following describes how Jordan treats the \$8,000 on his 2026 return?
 
 - He excludes it from gross income as an employer-paid health benefit.
   > A partner is not an employee, so the exclusion for employer-paid health coverage does not apply. Premiums paid for a partner's services are a guaranteed payment, included in gross income.
@@ -477,7 +477,7 @@ For partners with taxable income above the threshold, the deduction can be limit
 
 <MultipleChoice id="MCQ-REG-00703">
 
-Sarah, who is single, is a general partner in Grizzly Partners, which is not a specified service trade or business. Her 2026 Schedule K-1 shows a \$90,000 share of ordinary business income, a \$40,000 guaranteed payment for services, and a \$10,000 share of long-term capital gain. Her taxable income before the QBI deduction is \$150,000, which includes the \$10,000 gain and is below the threshold at which the W-2 wage and property limits apply. Disregard the reduction of QBI for the deduction for one-half of self-employment tax. What is Sarah's QBI deduction?
+Sarah, who is single, is a general partner in Grizzly Partners, which is not a specified service trade or business. Her 2026 Schedule K-1 shows \$90,000 of ordinary business income, a \$40,000 guaranteed payment for services, and \$10,000 of long-term capital gain. Her taxable income before the QBI deduction, including the gain, is \$150,000, below the threshold for the W-2 wage and property limits. Disregard self-employment tax. What is Sarah's QBI deduction?
 
 - [o] \$18,000
   > Only the \$90,000 share of ordinary business income is QBI: 20% × \$90,000 = \$18,000, which is less than the overall limit of 20% × (\$150,000 - \$10,000) = \$28,000.
@@ -558,7 +558,7 @@ A guaranteed payment paid in cash leaves the receiving partner's outside basis w
 
 <MultipleChoice id="MCQ-REG-00705">
 
-At January 1, 2026, Lee's outside basis in Sun Bear Partners, in which he is the general partner, is \$45,000. For 2026, Sun Bear pays Lee a \$30,000 guaranteed payment in cash for managing the business. His Schedule K-1 shows a \$60,000 share of ordinary business income (after deducting all guaranteed payments), a \$12,000 share of long-term capital gain, and \$50,000 of cash distributions. His share of partnership liabilities did not change. What is Lee's outside basis at December 31, 2026?
+At January 1, 2026, Lee, the general partner of Sun Bear Partners, has an outside basis of \$45,000. For 2026, he receives a \$30,000 guaranteed payment for managing the business and \$50,000 of cash distributions. His Schedule K-1 shows \$60,000 of ordinary business income, after guaranteed payments, and \$12,000 of long-term capital gain. His share of partnership liabilities did not change. What is Lee's outside basis at December 31, 2026?
 
 - \$37,000
   > This subtracts the guaranteed payment as if it were a distribution. It is compensation for Lee's services, taxed to him as ordinary income, and it does not reduce his basis.
@@ -632,7 +632,7 @@ In the Grizzly Partners example, Jamie's self-employment income is her \$100,000
 
 <MultipleChoice id="MCQ-REG-00707">
 
-Sun Bear Partners is a limited partnership. Lee, its general partner, has a 60% share of every item and receives a \$30,000 guaranteed payment for managing the business. Dana, a limited partner, has a 40% share of every item and receives a \$10,000 guaranteed payment for keeping the books. For 2026, Sun Bear has \$100,000 of ordinary business income after deducting the guaranteed payments and a \$20,000 long-term capital gain. What are Lee's and Dana's 2026 self-employment income from Sun Bear, respectively?
+Lee, the general partner of Sun Bear Partners, a limited partnership, has a 60% share of every item and a \$30,000 guaranteed payment for managing it. Dana, a limited partner, has a 40% share and a \$10,000 guaranteed payment for bookkeeping. For 2026, Sun Bear has \$100,000 of ordinary business income after these payments and a \$20,000 long-term capital gain. What are Lee's and Dana's 2026 self-employment income from Sun Bear, respectively?
 
 - \$30,000; \$10,000
   > This counts only the guaranteed payments. A general partner's distributive share of ordinary business income is also self-employment income.
@@ -860,7 +860,7 @@ The \$4,000 of organizational costs is under the \$5,000 limit, so all of it is 
 
 <MultipleChoice id="MCQ-REG-00715">
 
-Honey Partners, a calendar-year general partnership that is not a specified service trade or business, reports the following for 2026:
+Honey Partners, a general partnership that is not a specified service trade or business, reports the following for 2026:
 
 | Item | Amount |
 |---|---:|
@@ -872,7 +872,7 @@ Honey Partners, a calendar-year general partnership that is not a specified serv
 | Charitable contributions | 10,000 |
 | Cash distributions to partners | 50,000 |
 
-Riley, a general partner who files as single, has a 30% share of every item other than the guaranteed payment. Riley's taxable income before the QBI deduction is \$120,000, includes no net capital gain, and is below the threshold at which the W-2 wage and property limits apply. Disregard the reduction of QBI for the deduction for one-half of self-employment tax. What is Riley's QBI deduction from Honey Partners?
+Riley, a general partner who files single, has a 30% share of every item other than the guaranteed payment. Riley's taxable income before the QBI deduction is \$120,000, includes no net capital gain, and is below the threshold for the W-2 wage and property limits. Disregard self-employment tax. What is Riley's QBI deduction from Honey Partners?
 
 - \$3,000
   > This deducts the \$50,000 of distributions in computing ordinary business income. Distributions are withdrawals of income already taxed and are never deductible.
