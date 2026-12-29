@@ -2,7 +2,7 @@
 
 As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 98 AUD scripts are in it now,** each checked by a second reader, and 307 of them wait for Rob: the owner asked for no voice yet. In 1 AUD videos, some pictures are still being made, and a gray box stands in for each: 11.5. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 98 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 307 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
@@ -94,9 +94,9 @@ These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. Tha
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 8,900 |
 | 1. Foundations | 4 of 4 | 1.1, 1.2, 1.3, 1.4 | 34,700 |
-| 2. Ethics and independence | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 58,200 |
+| 2. Ethics and independence | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 58,300 |
 | 3. Accepting, documenting, and communicating | 7 of 7 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 | 58,600 |
-| 4. Planning and materiality | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 54,400 |
+| 4. Planning and materiality | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 54,500 |
 | 5. Risk, fraud, and the law | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 51,600 |
 | 6. Internal control | 10 of 10 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10 | 84,900 |
 | 7. Evidence and data | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 58,300 |
