@@ -1,0 +1,6 @@
+{
+  "two-signers": {"shape": "square", "bears": ["panda", "brown"], "heads": [[0.29, 0.08], [0.72, 0.08]], "shows": "A giant panda in a green suit jacket and a brown bear in a gray suit jacket sit side by side at one wide wooden desk, with space between them, and each signs its name at the foot of the same white letter with plain gray lines. Nothing stands behind their heads."},
+  "one-refuses": {"shape": "square", "bears": ["panda", "brown"], "heads": [[0.27, 0.08], [0.73, 0.08]], "shows": "At one wide wooden desk, a giant panda in a green suit jacket signs a white letter with plain gray lines. Beside it, a brown bear in a gray suit jacket sits with its arms crossed and looks away, and its pen lies on the desk, still capped. Nothing stands behind their heads."},
+  "letter-scale": {"shape": "square", "shows": "A brass balance scale on a wooden base, tipped far down to the right. In the high left pan lies one thin white letter with a looping gray signature. In the low right pan stands a thick heavy stack of green binders and white papers. The whole scale fits inside the picture with empty space around it."},
+  "tip-box": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green work apron looks over its shoulder and slips a small folded white note into the slot of a plain gray metal box that is fixed to a low wooden post, on a tile."}
+}

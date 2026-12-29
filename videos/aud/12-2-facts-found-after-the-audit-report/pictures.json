@@ -1,0 +1,6 @@
+{
+  "cereal": {"shape": "square", "shows": "A white bowl full of plain golden cereal rings and milk with a silver spoon in it, beside one tall green and white cereal box with no words and no picture on it, on a tile."},
+  "tells-bank": {"shape": "square", "bears": ["brown", "polar"], "heads": [[0.25, 0.08], [0.76, 0.06]], "shows": "At a wooden bank counter, a brown bear in a green sweater hands a new white report with plain gray lines and a round green seal to a polar bear in a gray suit jacket behind the counter, who gives back an old gray one in return."},
+  "one-missed": {"shape": "square", "shows": "A white checklist with six rows on a charcoal clipboard, standing upright on a tile. Five rows have a green check mark in their box, and the fourth row's box is empty, with a big green magnifying glass standing in front of it so that the empty box looks large."},
+  "two-reports": {"shape": "square", "shows": "Two white report pages with plain gray lines and one looping gray signature each stand upright side by side on a tile. The one behind, on the left, is a little yellowed and has a gray seal. The one in front, on the right, is clean and has a round green seal and one thin green stripe down its side."}
+}

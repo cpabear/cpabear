@@ -3,190 +3,351 @@ number: 10.6
 title: Inventory you cannot see: // warehouses, consignments, // and goods in transit
 subtitle: Who owns it matters more than where it is
 bear: biplane
-question: MCQ-AUD-00702
-links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and a simulation
+voice: Rob
+spoken: shine
+links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
 ---
 
-## The count came up short (hook)
+## The goods that aren't here (hook)
 
 ```screen
-# Where is the rest of Cub's inventory?
-stack max=1005000 What you counted
-- @cnt 620000 $620,000 ;; In Cub's warehouse
-stack max=1005000 What the balance sheet says
-- @bs 620000 $620,000
-- @gap (hatch) 385000 $385,000 ;; Where is it?
-```
-
-Cub Entertainment sells board games. You just counted every box in its warehouse, and it came to [cnt] $620,000. [bs] The balance sheet says $1,005,000. [gap] So $385,000 isn't here. Is that fraud? Not yet. Maybe it's somewhere else. And here's another problem. Some of what you just counted doesn't even belong to Cub. [title] In this video, we'll go and find the rest of it. For every box, we'll ask who owns it, and then how you know that it's really there.
-
-## A map of the goods (map)
-
-```screen
-# The boxes are in more than one place
-svg h=560
-<road y="362" from="150" to="1530" around="440 840 1240" data-at="own" />
-<g data-at="pub"><icon name="building" x="300" y="30" size="72" /><text x="364" y="58" font-weight="500">Public warehouse</text><text class="ax" x="364" y="104">$250,000</text></g>
-<g data-at="con"><icon name="store" x="1090" y="30" size="72" /><text x="1154" y="58" font-weight="500">Maple Toys</text><text class="ax" x="1154" y="104">$80,000, on consignment</text></g>
-<g data-at="own"><icon name="factory" x="90" y="330" size="64" /><text x="90" y="458" text-anchor="middle" font-weight="500">Supplier</text></g>
-<g data-at="inb"><icon name="truck" x="440" y="330" size="64" /><text x="440" y="458" text-anchor="middle" font-weight="500">Coming in</text><text class="ax" x="440" y="504" text-anchor="middle">$45,000</text></g>
-<g data-at="own"><icon name="warehouse" x="840" y="312" size="100" /><text x="840" y="458" text-anchor="middle" font-weight="500">Cub's warehouse</text><text class="ax" x="840" y="504" text-anchor="middle">$620,000</text></g>
-<g data-at="outb"><icon name="truck" x="1240" y="330" size="64" /><text x="1240" y="458" text-anchor="middle" font-weight="500">Going out</text><text class="ax" x="1240" y="504" text-anchor="middle">$55,000</text></g>
-<g data-at="own"><icon name="store" x="1590" y="330" size="64" /><text x="1590" y="458" text-anchor="middle" font-weight="500">Customer</text></g>
-```
-
-So let's draw a map. [own] Here's Cub's warehouse, between the companies that it buys from and the customers that it sells to. [pub] Cub rents space in a public warehouse, and it says that there's $250,000 of games in there. [con] It's sent $80,000 of games to a shop called Maple Toys, on consignment. [inb] There's $45,000 on a truck, coming in from a supplier. [outb] And there's $55,000 on its way out to customers. All of that was true on the night of December 31. So which of these belong on Cub's balance sheet?
-
-## Who owns a moving truck? (transit)
-
-```screen
-# The terms decide who owns it on the road
-svg h=470
-<g data-at="trip"><icon name="factory" x="500" y="10" size="60" /><text class="ax" x="548" y="52">Seller</text><icon name="store" x="1560" y="10" size="60" /><text class="ax" x="1514" y="52" text-anchor="end">Buyer</text></g>
-<g data-at="fs"><text x="0" y="172" font-weight="500">FOB shipping point</text></g><g data-at="fs" data-fx="fade"><bar x="560" y="120" width="940" class="green" /></g><text data-at="fsb" data-fx="fade" x="560" y="246">The buyer's, all the way</text>
-<g data-at="fd"><text x="0" y="332" font-weight="500">FOB destination</text></g><g data-at="fd" data-fx="fade"><bar x="560" y="280" width="940" class="gray" /></g><text data-at="fdb" data-fx="fade" x="560" y="406">The seller's, until it arrives</text>
-<g data-at="ye" data-fx="fade"><path d="M1130 70V430" stroke="var(--text)" stroke-width="5" /><text x="1130" y="52" text-anchor="middle" font-weight="500">December 31</text></g>
---- @cub
-# Three trucks were on the road that night
-table  | Terms | Whose is it? | Cub counts
-- @k1 Coming in | FOB shipping point | @k1a Cub's | @k1b $45,000
-- @k2 Going out | FOB shipping point | @k2a The customer's | @k2b $0
-- @k3 Going out | FOB destination | @k3a Cub's | @k3b $30,000
-```
-
-Let's start with the trucks. [trip] A truck leaves the seller, and a few days later, it gets to the buyer. [ye] On December 31, it's somewhere in between. So who owns what's on it? It depends on the terms. [fs] If it's FOB shipping point, [fsb] it belongs to the buyer as soon as it leaves. [fd] If it's FOB destination, [fdb] it still belongs to the seller until it gets there. [cub] Now look at Cub. [k1] The truck coming in is FOB shipping point, and Cub's the buyer. [k1a] [k1b] So it's Cub's, even though it hasn't arrived. [k2] One of the trucks going out has the same terms, but this time, Cub's the seller. [k2a] [k2b] So it stopped being Cub's when it left. [k3] The other one is FOB destination, [k3a] [k3b] so those games are still Cub's. How do you know? You look at the shipping documents, and you check the dates and the terms.
-
-## Somebody else's shelf (consignment)
-
-```screen
-# A shop can hold goods that it does not own
-[left 50]
-doc Consignment agreement ;; Cub Entertainment and Maple Toys
-- @g1 Games sent to the shop | $80,000
-- @g2 (hl@g2+0.5) Owned by | Cub, until sold
-- @g3 Unsold games | Go back to Cub
+# Some inventory is __@ti1* somewhere else__
+cards h=240
+- @h1 ![warehouse] In a public warehouse
+- @h2 ![maple-toys] In somebody else's shop
+- @h3 ![truck] On the road
+list numbers
+- @q1 Does the company __@q1+0.4* own it__?
+- @q2 Is it __@q2+0.4* really there__?
+--- @traf
+# Trafigura bought nickel that was __@ti2 out at sea__
+logo trafigura
+[left 38]
+image ship 1:1 w=480
 [right]
-note @o1 Cub's games at Maple Toys ;; @o2 Count them in: $80,000
-note @i1 Otter's puzzles in Cub's warehouse ;; @i2 Leave them out: $20,000
+big @traf0 One of the largest metal traders in the world
+list plain
+- @tr1 It bought __@tr1b 107 cargoes__, in containers
+- @tr2 It paid about __@tr2+0.4 $500 million__
+- @tr3 The shipping papers __@tr3+0.7 all said nickel__
+--- @open
+# In November 2022, somebody __@ti3 opened a few__
+logo trafigura
+[left 38]
+image open-container 1:1 w=480
+[right]
+big @op1 What looked like __@op1+1.0=yellow carbon steel__
+columns h=300 w=640
+- @op2 gray Paid, about | $500 million
+- @op3 green Sold for, just under | $10 million
+--- @court
+# What does __@ti4 a shipping paper__ tell you?
+logo trafigura
+[left 38]
+image contract 1:1 w=460
+[right]
+text @court A court in England called Trafigura a // "...__@cq=line victim of fraud on a grand scale__"
+small @court High Court of England and Wales, January 30, 2026
+list
+- (v@les) @les Who __@les+0.6* owns__ the goods
+- (x@les2) @les2 What is really __@les2+1.1=yellow* in the box__
 ```
 
-Next, Maple Toys. [g1] It has $80,000 of Cub's games on its shelves. [g2] But look at the agreement. The shop doesn't buy them. It just tries to sell them for Cub, [g3] and if they don't sell, they go back. So they still belong to Cub. [o1] You won't see them in Cub's warehouse, [o2] but you count them in. Now turn that around. [i1] In the corner of Cub's own warehouse, there are some puzzles. They belong to a company called Otter, and Cub's trying to sell them for Otter. You counted them this morning, because they were there. [i2] But they aren't Cub's, so $20,000 has to come out. Where it sits doesn't matter. Who owns it does.
+Some of a company's inventory isn't there at the count. It's [ti1] somewhere else: [h1] in a public warehouse, [h2] in somebody else's shop, [h3] or on the road. So there are two questions. [q1] Does the company own it? [q2] And is it really there? [traf] Here's what can happen. [traf0] Trafigura is one of the largest metal traders in the world. [tr1] It bought [tr1b] 107 cargoes of nickel, in containers that were already [ti2] out at sea, [tr2] and it paid about $500 million. [tr3] The shipping papers all said nickel. [open] In November 2022, in the port of Rotterdam, somebody [ti3] opened a few. [op1] Inside was what looked like carbon steel. [op2] Trafigura had paid about $500 million, [op3] and what was really there sold for just under $10 million. [court] In 2026, a court in England found that it was the, quote, [cq] "victim of fraud on a grand scale." So what does [ti4] a shipping paper tell you? [les] It can tell you who owns the goods. [les2] It can't prove what's in the box. [title] In this video, [gap] a company says that it has $385,000 more than what was counted. We'll look for it [consign] in a shop, [house] in a warehouse, [roads] and on three trucks. We'll test [cut] the last truck of the year, [total] add it all up, [worth] and ask what it's worth.
 
-## How do you know it is there? (warehouse)
+## Where is the other $385,000? (gap)
 
 ```screen
-# Ask the warehouse, and then decide if that is enough
-[left 42]
-image depot 4:3 ;; An auditor at the gate of a huge public warehouse, handing a letter to a worker
+# Cub Entertainment sells __@ti1 board games__
+[left 34]
+image board-games 1:1 w=440
 [right]
-doc Confirmation ;; Sent straight to the auditor
-- @c1 Held for | Cub Entertainment
-- @c2 Quantity | Agrees
-- @c3 Condition | Good
+stack max=1005000 Its inventory, December 31
+- @c1 gray 620000 __@c1b $620,000__ ;; What was counted
+- @c3 (hatch) 385000 __@c3b=yellow $385,000__ ;; Where is it?
+text @c2 The balance sheet says __@c2b $1,005,000__
+--- @own
+# __@ti2 Who owns it__ matters more than where it is
+buckets h=200
+- @w1 ![board-games] In the total
+  - @w1+0.4 Cub Entertainment __@w1+0.6* owns it__
+  - @w1b Even if it's __@w1b+0.4 far away__
+- @w2 ![puzzles] Not in the total
+  - @w2+0.4 Somebody else __@w2+0.6=yellow* owns it__
+  - @w2b Even if it's __@w2b+0.4 right here__
+```
+
+Our client, Cub Entertainment, sells [ti1] board games. [c1] On December 31, we watched it count its own warehouse, and we agree with [c1b] $620,000. [c2] But the balance sheet says [c2b] $1,005,000. [c3] So where's the other [c3b] $385,000? [own] It may be fine. [ti2] Who owns it matters more than where it is. [w1] If Cub owns the goods, they belong in the total, [w1b] even if they're far away. [w2] And if somebody else owns them, they stay out, [w2b] even if they're right here in front of us.
+
+## Goods on consignment (consign)
+
+```screen
+# Cub Entertainment's games, in __@ti1 Maple Toys' shop__
+svg h=500 w=1680
+<building x="0" y="20" width="620" height="280" data-at="consign" /><building x="1060" y="20" width="620" height="280" data-at="consign" />
+<g data-at="consign"><icon name="dices" x="115" y="188" size="84" /><icon name="dices" x="245" y="188" size="84" /><icon name="dices" x="375" y="188" size="84" /><icon name="dices" x="505" y="188" size="84" /></g>
+<road y="230" from="680" to="1000" data-at="sh" />
+<g data-at="sh" data-fx="left"><icon name="dices" x="1305" y="188" size="84" class="green" /><icon name="dices" x="1435" y="188" size="84" class="green" /></g>
+<g data-at="sh"><text x="840" y="186" text-anchor="middle" hl="sh+0.4">$80,000</text></g>
+<g data-at="consign"><text x="310" y="378" text-anchor="middle" font-weight="500">Cub Entertainment</text><text x="1370" y="378" text-anchor="middle" font-weight="500">Maple Toys</text></g>
+<g data-at="ks2"><text x="310" y="440" text-anchor="middle" hl="ks2+0.2*">Still owns the games</text></g><g data-at="ks"><text x="1370" y="440" text-anchor="middle" hl="ks+0.3">Only sells them</text></g>
+text @kad On December 31, none had sold: __@kad2* add $80,000__
+--- @how
+# How do __@ti2 we check that__?
+[left 38]
+image letter 1:1 w=460
+[right]
+list numbers
+- @hw1 __@hw1+0.2 Read__ the consignment agreement
+- @hw2 __@hw2+0.3* Ask Maple Toys__ what it holds
+- @hw3 If it's a lot, __@hw3+0.6 go and look__
+text @hw2b The reply comes __@hw2b+0.3 straight to us__
+--- @ott
+# It works __@ti3 the other way__, too
+[left 38]
+image puzzles 1:1 w=480
+[right]
+big @ot1 $20,000 of puzzles
+list plain
+- @ot1 In __@ot1+0.4 Cub Entertainment's warehouse__
+- @ot2 But they belong to __@ot2+0.7 Otter Co.__
+- @ot3 So __@ot3+0.3=yellow* they come out__
+text @ot4 They should be __@ot4+0.5 set apart__. Here, __@ot5=yellow they were not__
+```
+
+First, [consign] goods on consignment. [sh] Cub sent $80,000 of games to a shop, [ti1] Maple Toys. [ks] The shop isn't buying them. It only sells them for Cub, [ks2] and Cub still owns them until a customer buys one. [kad] By December 31, none had sold. So Cub is right to [kad2] add $80,000. [how] And how do [ti2] we check that? [hw1] We read the consignment agreement. [hw2] We ask Maple Toys to confirm what it holds, [hw2b] and the reply comes straight to us. [hw3] If it's a lot, we go and look. [ott] It works [ti3] the other way, too. [ot1] In Cub's own warehouse, there are $20,000 of puzzles. [ot2] But they belong to a company called Otter, and Cub is only selling them for it. [ot3] So they come out. [ot4] In a good count, they're set apart, and nobody counts them. Here, [ot5] they were on the shelf with everything else, so somebody did.
+
+## In a public warehouse (house)
+
+```screen
+# Two ways to __@ti1 get evidence__
+[left 38]
+image stores-goods 1:1 w=500
+[right]
+big @pw $250,000 of games
+list numbers
+- @wa __@wa+0.7* Confirm__: ask the warehouse
+- @wb Or __@wb+0.3* do other work__ of our own
+text @either We can use __@either+0.2 one, or both__
+small @either AICPA standards, for a nonissuer (AU-C 501)
 --- @more
-# When is the letter not enough?
-flow
-- @q1 Is the warehouse independent of the client? | No > @n1 Do more than confirm
-- @q2 Is it a small part of total assets? | No > @n2 Do more than confirm
-- @fin (end) A confirmation may be enough
-note @what More than a letter ;; @what2 Go and watch a count, or read a report on the warehouse's controls
+# What __@ti5 other work__ can you do?
+cards h=240
+- @wb2 ![watched-count] Look at the goods ;; __@wb2+0.4 Inspect__ them, or __@wb3 watch a count__
+- @wc ![checklist] Look at its controls ;; Read __@wc+1.5 a SOC 1 report__
+- @wd ![contract] Look at the papers ;; __@wd+0.4 Warehouse receipts__
+small @wc SOC stands for system and organization controls
+--- @conf
+# What does __@ti2 the reply__ say?
+[left 58]
+doc Warehouse confirmation ;; Cub Entertainment's games
+- @k1 Sent to | __@k1+0.3* The auditor__
+- @k2 We hold | __@k2+0.2 12,500 games__
+- @k3 Condition | __@k3+0.3 Good__
+- @k4 Pledged as collateral | __@k4+0.3=yellow To a bank__
+[right]
+note @k5 So we may ask __@k5+0.6 the bank__, too ;; And the notes should __@k6* disclose it__
+--- @enough
+# When is __@ti3 a letter enough__?
+stairs
+- @e1 Is the warehouse // independent? | @e4 No > Do more
+- @e2 Is it a small part // of total assets? | @e5 No > Do more
+- @e3 (end) A letter // may be enough
+--- @lme
+# Then the __@ti4=yellow weight was wrong__
+[left 38]
+image bag-scale 1:1 w=480
+[right]
+big @lme0 London Metal Exchange, March 2023
+list plain
+- @lm1 Nine lots in one warehouse were // __@lm1+1.4=yellow not the metal__ in the papers
+- @lm2 One thing gave it away: // "__@lm2b=line the weight of the bags__"
+small @lme0 London Metal Exchange, Notice 23/044, // March 17, 2023
+--- @lm3
+# That is nine receipts __@lm3b out of 6,337__
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list
+- (v@lm4) @lm4 A warehouse receipt is __@lm4+0.7* good evidence__
+- (x@lm5) @lm5 It doesn't prove __@lm5+0.5=yellow what is in the bag__
+text @lm6 If something looks wrong, __@lm6+0.8* go and check__
 ```
 
-Now for the public warehouse. We know that it's Cub's. But is it really there? You can write to the warehouse, and ask. [c1] It tells you what it's holding for Cub, [c2] how much there is, [c3] and what shape it's in. And the answer comes straight to you, and not through Cub. When the warehouse is independent, that's good evidence. [more] But a letter's only as good as the person who signs it. [q1] So who owns that warehouse? [n1] If it's somebody close to the client, you need more than a letter. [q2] And how much is in there? [n2] If it's a large part of everything the company has, you need more, too. [fin] If you get past both, the letter may be enough. [what] So what does more look like? [what2] You could go there, and watch them count. Or you could read another auditor's report on the warehouse's controls, called a SOC 1 report. And if Cub borrowed against those goods, you may want to write to the lender, too.
+Cub also keeps [pw] $250,000 of games in a public warehouse, which stores goods for many companies. There are two ways to [ti1] get evidence about them. [wa] We can ask the warehouse to confirm how many there are, and what condition they're in. [wb] Or we can do other work of our own. [either] We use one, or both. [more] So what is that [ti5] other work? [wb2] You can go and inspect the games, [wb3] or watch the warehouse count them. [wc] You can read another auditor's report on its controls, such as a SOC 1 report. [wd] And you can look at the warehouse receipts. [conf] Here's [ti2] the reply. [k1] It came straight to us. [k2] They hold 12,500 games, [k3] in good condition. [k4] And look: they're pledged to a bank, as collateral for a loan. [k5] So we may ask the bank about it, too, [k6] and the notes should disclose it. [enough] But [ti3] when is a letter enough? [e1] Is the warehouse independent, with a good name? [e2] Is this a small part of Cub's total assets? [e3] Then a letter may be enough. [e4] But say that Cub's own CEO controlled the warehouse, [e5] or that a third of its assets were in there. Then we'd do more, such as go and look. [lme] Even good papers can be wrong. [lme0] Take the London Metal Exchange, where people trade nickel that sits in warehouses. [lm1] In March 2023, it found nine lots that weren't the metal that the papers promised. [lm2] One thing that gave it away was, quote, [lm2b] "the weight of the bags." [ti4] It was wrong. [lm3] The exchange had every bag of nickel in its warehouses checked, and found no more. So that's nine receipts [lm3b] out of 6,337. [lm4] A warehouse receipt is good evidence. [lm5] But it doesn't prove what's in the bag. [lm6] So if something looks wrong, go and check.
 
-## Does it add up? (bridge)
+## Three trucks on December 31 (roads)
 
 ```screen
-# From what you counted to what Cub owns
-bridge h=430 $
-- @b1 (start) You counted | 620000
-- @b2 Otter's puzzles | -20000
-- @b3 Public warehouse | +250000
-- @b4 Maple Toys | +80000
-- @b5 On trucks | +75000
-- @b6 (total) Cub owns | 1005000
-note @b7 It agrees with the balance sheet ;; There was nothing missing
+# FOB says __@ti1 where title passes__
+[left 38]
+image delivery-truck 1:1 w=470
+[right]
+big @fob FOB means __@fob+0.8 free on board__
+list plain
+- @nxt The next words __@nxt+0.5* name a place__
+- @bef Before it, the goods are __@bef+0.8 the seller's__
+- @aft After it, they are __@aft+0.6 the buyer's__
+--- @r1
+# A truck __@ti3 coming in__
+svg h=420 w=1680
+<g data-at="r1"><text x="0" y="40" font-weight="500" style="font-size:1.1em" hl="h1">FOB shipping point</text></g>
+<g data-at="r1"><icon name="warehouse" x="70" y="124" size="100" /><icon name="warehouse" x="1610" y="124" size="100" class="green" /><text x="0" y="290" class="ax">The supplier</text><text x="1680" y="290" text-anchor="end" class="ax">Cub Entertainment</text></g>
+<road y="174" from="200" to="1480" around="840" data-at="r1" /><road y="174" from="200" to="1480" around="840" class="green" data-at="m1+0.6" />
+<g data-at="r1+0.4" data-fx="left"><icon name="truck" x="840" y="126" size="96" /></g><g data-at="r1+0.4"><text x="840" y="290" text-anchor="middle" class="ax">$45,000 of games</text></g>
+<path d="M156 106V242" pathLength="1000" data-at="m1!" data-fx="draw" data-d="0.6" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" /><text data-at="m1!" x="180" y="122" style="fill:var(--green)">Title passes here</text>
+<g data-at="y1" data-hide=""><text x="1680" y="40" text-anchor="end" style="font-size:1.1em" hl="y1+0.3*">Add $45,000</text></g>
+text @w45 On December 31, it is on the road, and __@w45+0.9 already Cub Entertainment's__
+--- @out
+# Two trucks __@ti4 going out__
+svg h=640 w=1680
+<g data-at="r2"><text x="0" y="36" font-weight="500" style="font-size:1.1em" hl="h2">FOB shipping point</text><icon name="warehouse" x="50" y="92" size="84" class="green" /><icon name="store" x="1630" y="92" size="84" /><text x="0" y="238" class="ax">Cub Entertainment</text><text x="1680" y="238" text-anchor="end" class="ax">A customer</text></g>
+<road y="134" from="180" to="1500" around="840" data-at="r2" />
+<g data-at="r2+0.4" data-fx="left"><icon name="truck" x="840" y="92" size="84" /></g><g data-at="r2+0.4"><text x="840" y="238" text-anchor="middle" class="ax">$25,000</text></g>
+<path d="M136 78V192" pathLength="1000" data-at="m2!" data-fx="draw" data-d="0.6" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" /><text data-at="m2!" x="158" y="92" style="fill:var(--green)">Title passes here</text>
+<g data-at="y2" data-hide=""><text x="1680" y="36" text-anchor="end" style="font-size:1.1em" hl="y2+0.3=yellow*">Leave out $25,000</text></g>
+<wave y="310" data-at="r2" />
+<g data-at="r3"><text x="0" y="426" font-weight="500" style="font-size:1.1em" hl="h3">FOB destination</text><icon name="warehouse" x="50" y="482" size="84" class="green" /><icon name="store" x="1630" y="482" size="84" /><text x="0" y="628" class="ax">Cub Entertainment</text><text x="1680" y="628" text-anchor="end" class="ax">A customer</text></g>
+<road y="524" from="180" to="1500" around="840" data-at="r3" /><road y="524" from="180" to="1500" around="840" class="green" data-at="y3" />
+<g data-at="r3+0.4" data-fx="left"><icon name="truck" x="840" y="482" size="84" /></g><g data-at="r3+0.4"><text x="840" y="628" text-anchor="middle" class="ax">$30,000</text></g>
+<path d="M1544 468V582" pathLength="1000" data-at="m3!" data-fx="draw" data-d="0.6" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" /><text data-at="m3!" x="1522" y="482" text-anchor="end" style="fill:var(--green)">Title passes here, in January</text>
+<g data-at="y3" data-hide=""><text x="1680" y="426" text-anchor="end" style="font-size:1.1em" hl="y3+0.3*">Add $30,000</text></g>
+--- @four
+# Is it __@ti2 in the inventory__?
+table On the road, December 31 | FOB shipping point | FOB destination
+- @z1 Coming in | __@z1+0.4* Yes__ | @z1b __@z1b+0.3=yellow* No__
+- @z2 Going out | __@z2+0.5=yellow* No__ | @z2b __@z2b+0.3* Yes__
 ```
 
-So let's put it together. [b1] You counted $620,000. [b2] Take out Otter's puzzles, because they aren't Cub's. [b3] Add what's in the public warehouse, [b4] and what's at Maple Toys. [b5] Then add two of the trucks. That's $45,000 coming in, and $30,000 going out. [b6] And you get $1,005,000. [b7] That's what the balance sheet says. So nothing was missing. It just wasn't all in one place.
+Now the trucks. The shipping papers say FOB, and that tells us [ti1] where title passes. [fob] It's short for free on board, [nxt] and the next words name a place. [bef] Before that place, the goods are the seller's. [aft] After it, they're the buyer's. [r1] So here's a truck that's [ti3] coming in, with $45,000 of games for Cub, [h1] FOB shipping point. [m1] Title passed when it left the supplier. [y1] So add $45,000. [w45] On December 31, nobody at Cub has seen those games, but they're Cub's. [out] There are also two trucks [ti4] going out. [r2] One has $25,000 of games, [h2] FOB shipping point. [m2] Title passed when it left Cub, [y2] so those are the customer's now. Leave them out. [r3] The other has $30,000 of games, [h3] FOB destination. [m3] Title passes when it gets there, in January. [y3] So on December 31, they're still Cub's. Add them. [four] So ask yourself: is it [ti2] in the inventory? [z1] Coming in, yes at shipping point, [z1b] and no at destination. [z2] Going out, it's the other way around: no, [z2b] and yes.
 
-## One more question (value)
+## The last truck of the year (cut)
 
 ```screen
-# It is there, and it is Cub's, but what is it worth?
+# Where does __@ti1 December end__?
+[left 38]
+image calendar 1:1 w=460
+[right]
+doc Our notes ;; From the count, December 31
+- @lr Last receiving report | __@lr+0.6* 5120__
+- @ls Last shipping document | __@ls+0.6* 8846__
+--- @tab
+# Which year does __@ti4 each delivery__ belong in?
+table tight Receiving report | Came | Cub Entertainment recorded it
+- @n0 5119 | December 30 | __@n0+0.6 December__
+- @n1 5120, __@n1b the last one__ | December 31 | __@n1+0.6 December__
+- @n2 5121 | __@n2+0.5 January 2__ | @n3 __@n3+0.6 January__
+- @n6 5122 | __@n6+0.5 January 3__ | @n7 __@n7+0.3=yellow* December?__
+--- @terms
+# After the last one, __@ti5* read the terms__
+table Receiving report | It came | So it belongs in
+- @n4 5121, $15,000 | __@n4+1.0 FOB destination__ | @n5 __@n5* January__
+- @n8 5122, $45,000 | __@n8b FOB shipping point__ | @n9 __@n9* December__
+text @n9 Both are __@n9+1.0 recorded in the right year__
+--- @part
+# A cutoff mistake __@ti2* has a partner__
 [left 50]
-table One slow game | Each
-- @v1 What Cub paid | $14
-- @v2 What it sold for in January | $12
-- @v3 Cost to sell it | - $2
-- (total) @v4 Net realizable value | $10
+tacct Inventory
+- @pa1 left 5121 | 15,000
 [right]
-eq @v5 $4 too high | × 5,000 games | @v6 **= $20,000**
-note @v7 Ask who would know ;; The sales team, and the aging report
+tacct Accounts payable
+- @pa2 right 5121 | 15,000
+[full]
+text @pa3 With truck 5121 in December, both are __@pa3+0.4=yellow $15,000 too high__
+--- @sale
+# And if it is __@ti3 a sale__?
+[left 38]
+image delivery-truck 1:1 w=460
+[right]
+big @sale0 $30,000 of games, FOB destination
+table If it is a December sale |
+- @sa1 Inventory | __@sa1+0.5=yellow $30,000 too low__
+- @sa2 Revenue | __@sa2+0.3=yellow Too high__
+- @sa3 Receivables | __@sa3+0.3=yellow Too high__
 ```
 
-Before you go, there's one more thing to ask. What's it worth? [v1] Cub paid $14 each for one of these games. [v2] In January, it sold some of them for $12, [v3] and it cost $2 to sell each one. [v4] So it only gets to keep $10. Inventory can't stay on the books for more than that. [v5] That's $4 too much on every game, and Cub has 5,000 of them. [v6] So there's a write-down of $20,000. A count won't tell you that, and neither will a confirmation. [v7] So ask the people in sales what isn't selling, and look at how long each game has been sitting there.
+At the count, we wrote down two numbers, so that we'd know [ti1] where December ends. [lr] The last receiving report was number 5120, [ls] and the last shipping document was 8846. [tab] Now we can check [ti4] each delivery around year-end. [n0] Number 5119 came on December 30, [n1] and 5120, [n1b] the last one, on December 31. Cub recorded both in December. Good. [n2] But 5121 came on January 2, [n3] and Cub recorded it in January. [n6] And 5122 came on January 3, [n7] but Cub put that one in December. Is that a mistake? [terms] After the last number, you have to [ti5] read the terms. [n4] 5121 came FOB destination, so those $15,000 of games weren't Cub's until they got here. [n5] January is right. [n8] 5122 is the truck with $45,000 of games, [n8b] FOB shipping point. They were Cub's as soon as it left the supplier, [n9] so December is right. [part] What if Cub had put 5121 in December? A cutoff mistake [ti2] has a partner. [pa1] The games would be in inventory, [pa2] and their bill would be in payables. [pa3] So both would be $15,000 too high. [sale] What if [ti3] it's a sale? [sale0] Remember the truck that's going out, FOB destination. Say that Cub had already recorded a sale. [sa1] Then inventory would be $30,000 too low, [sa2] and revenue [sa3] and receivables would be too high.
 
-## In or out? (try)
+## So does it add up? (total)
 
 ```screen
-# What does Kodiak own on December 31?
-[left 68]
-table tight Kodiak's goods | Amount
-- @t1 At a painter's shop, to be finished | $50,000
-- @t2 Bought FOB destination, still on a truck | 15,000
-- @t3 At a store, on consignment | 22,000
-- @t4 Sold FOB shipping point, already gone | 8,000
-[right]
-countdown Four places
---- @done
-# Two are in, and two are out
-table Kodiak's goods | Amount | In or out?
-- @a1 At a painter's shop | $50,000 | @d1 In
-- @a2 Bought, still on a truck | 15,000 | @d2 Out
-- @a3 At a store, on consignment | 22,000 | @d3 In
-- @a4 Sold, already gone | 8,000 | @d4 Out
-- (total) @a5 Kodiak owns | [g:$72,000] |
+# We __@ti1 found it all__
+bridge h=440 max=1050000 $
+- @b0 (start) The // count | 620000
+- @b1 Otter Co.'s // puzzles | -20000
+- @b2 Public // warehouse | +250000
+- @b3 Maple // Toys | +80000
+- @b4 Truck // coming in | +45000
+- @b5 Truck // going out | +30000
+- @b6 (total) green Balance // sheet | 1005000
+text @b7 The truck with $25,000 __@b7+0.5=yellow is not in it__: it's the customer's
 ```
 
-Your turn. Here are four things that Kodiak doesn't have in its own building. [t1] [t2] [t3] [t4] For each one, is it in Kodiak's inventory on December 31? And what's the total? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The painter's just working on them. [d1] They're still Kodiak's, so they're in. [a2] Kodiak bought these FOB destination, and they haven't arrived. [d2] They're still the seller's, so they're out. [a3] Goods out on consignment still belong to Kodiak, [d3] so they're in. [a4] And the last ones became the customer's when they left. [d4] So they're out. [a5] Altogether, that's $72,000.
+So does it add up? [b0] Start with the count, $620,000. [b1] Take out Otter's puzzles, $20,000. [b2] Add $250,000 in the public warehouse, [b3] $80,000 at Maple Toys, [b4] $45,000 on the truck coming in, [b5] and $30,000 on the truck that gets there in January. [b6] That's $1,005,000. It agrees with the balance sheet, so [ti1] we found it all. [b7] And the truck with $25,000 isn't in there, because it's the customer's.
 
-## Four questions for every box (recap)
+## Owned, but what is it worth? (worth)
 
 ```screen
-# Ask these four, in this order
+# One game __@ti1=yellow is not selling__
+[left 34]
+image unsold-games 1:1 w=440
+[right]
+big @g1 5,000 copies
+columns h=300 $
+- @g2 gray Cost | 14
+- @g3 gray Price in January | 12
+- @g5 green Less $2 to sell it | 10
+text @g5b Net realizable value: __@g5b+0.4* $10__
+--- @down
+# So __@ti2 write it down__
+eq @g6 ($14 - $10) | @g7 × 5,000 | @g8 = ((@g8+0.4 **$20,000**))
+stack @g9 max=1005000 Of the __@g9+0.6 $1,005,000__
+- @g10 green 985000 __@g10b* $985,000__ ;; Inventory, after the write-down
+- @g9b (hatch) 20000 $20,000 ;; Expense
+--- @sign
+# How would you know __@ti3 to look__?
+[left 38]
+image worried 1:1 w=460
+[right]
+list ticks
+- @s1 __@s1+0.4* Sales after year-end__, below cost
+- @s2 Goods with __@s2+0.4 no sales__ in a year
+- @s3 What we saw __@s3+0.3 at the count__
+- @s4 And we __@s4+0.2 ask__ the people who sell it
+--- @lifo
+# Which rule does __@ti4 the company use__?
+table Its cost method | It reports the lower of
+- @l1 FIFO, or average cost | Cost, or __@l1+1.2* net realizable value__
+- @l2 LIFO, or the retail method | Cost, or __@l2+1.2* market__
+--- @idle
+# What if __@ti5 a factory stands idle__?
+[left 32]
+image factory 1:1 w=420
+[right]
+big @po Polar Inc. has $1,200,000 of fixed overhead
+table tight Polar Inc. | Units, at $12 | Their overhead
+- @po1 A normal year | __@po1+1.2 100,000__ | $1,200,000
+- @po2 A strike year | __@po2b 75,000__ | @po2c __@po2c+0.4* $900,000__
+text @po3 The other __@po3+0.3=yellow* $300,000 is an expense__
+```
+
+There's one question left. What's it worth? [g1] Cub has 5,000 copies of a game that [ti1] isn't selling. [g2] Each one cost $14. [g3] In January, they sold for $12, [g5] and it costs $2 to sell one, [g5b] so net realizable value is $10. [down] That's below cost, so Cub has to [ti2] write it down. [g6] That's $4 a copy, [g7] for 5,000 copies, [g8] or $20,000. [g9] So take the $1,005,000, [g9b] take off $20,000, [g10] and the balance sheet should say [g10b] $985,000. [sign] How would you know [ti3] to look? [s1] Look at the first sales after year-end. Were any of them below cost? [s2] Look for goods that haven't sold in a year. [s3] Go back to what you saw at the count, such as boxes covered in dust. [s4] And ask the people who sell it. [lifo] Then check which rule [ti4] the company uses. [l1] With FIFO or average cost, it's the lower of cost and net realizable value. [l2] With LIFO or the retail method, it's the lower of cost or market. [idle] And if a client makes its own goods, ask what happens when [ti5] the factory stands idle. [po] Polar Inc. has $1,200,000 of fixed overhead. [po1] In a normal year, it makes 100,000 units, so each one gets $12. [po2] This year, a strike stopped the work, and it made only [po2b] 75,000. Each unit still gets $12, [po2c] so that's $900,000. [po3] The other $300,000 is an expense this year. It can't sit in inventory.
+
+## Recap (recap)
+
+```screen
+# Who owns it, and __@ti1 is it there__?
 recap
-- @r1 Whose is it? | The terms, and the agreements
-- @r2 Is it there? | Confirm it, or go and look
-- @r3 Is the letter enough? | Not if the holder is related
-- @r4 What is it worth? | Cost, or net realizable value if lower
+- @r1 :store: Our goods in a shop | __@r1b* Add them__, until they sell
+- @r2 :puzzle: Somebody else's goods, here | __@r2b* Take them out__
+- @r3 :warehouse: A public warehouse | Confirm, and often __@r3b* do more__
+- @r4 :truck: On the road | __@r4b* FOB__ says who owns it
+- @r5 :calendar-range: A cutoff mistake | Look for __@r5b* its partner__
+- @r6 :tag: What it's worth | __@r6b* Sales after year-end__
 ```
 
-[r1] So first, ask whose it is. For a truck, look at the terms. For a shop, look at the agreement. [r2] Then ask if it's there. Write to whoever's holding it, or go and look. [r3] If that's somebody close to the company, or it's a lot of inventory, do more than write. [r4] And then ask what it's worth, because owning it doesn't mean that anyone will buy it.
+So for goods that you can't see, ask who owns them, and [ti1] is it there? [r1] Our goods in somebody's shop are ours until they sell, so [r1b] add them. [r2] Somebody else's goods on our shelf [r2b] come out. [r3] For a public warehouse, get a confirmation, and often [r3b] do more. [r4] On the road, [r4b] FOB says who owns it. [r5] When you find a cutoff mistake, look for [r5b] its partner. [r6] And to see what the goods are worth, look at [r6b] the sales after year-end.
 
-## One from the book (question)
+## Send-off (outro)
 
-Here's one from the book. Panda's goods are in somebody else's warehouse, and the confirmation came back clean. Look at who owns that warehouse, and at how much is in it. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Look at who signed the letter
-[left 42]
-table The warehouse |
-- @a Controlled by | <The CEO
-- @b Holds | <35% of assets
-- @c The letter alone | <[g:Not enough]
-[right]
-answers
-- @ok Perform added procedures... ;; Go and see it for yourself
-- @x1 Accept the confirmation... ;; The holder is not independent
-- @x2 Obtain a written representation... ;; It is the same person again
-- @x3 Modify the opinion... ;; Nobody has stopped you yet
-```
-
-[a] The warehouse belongs to a company that the CEO controls. [b] And it holds 35% of everything that Panda has. Either one of those would be a reason to do more, and here you've got both. [c] So the letter isn't enough by itself. [ok] You'd go there, and watch a count. [x1] If you accepted the confirmation, you'd really be taking the CEO's word for it. [x2] A written representation is the same thing. It's another letter from the same person. You do get those, but they never replace a test that you could've done yourself. [x3] And it's too early to change the opinion. Nothing's stopping you from getting the evidence. You'd only get there if they wouldn't let you in, and there was no other way to find out.
-
-## Where to go next (outro)
-
-So the count wasn't short. You were just standing in one of five places. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll look at things that stay put, property and equipment, and follow what was bought and what was sold. [date] See you there.
+So $385,000 was missing, and none of it was lost. It just wasn't here. [links] For more practice on this, go to cpabear.com. [next] Next time, we'll audit property and equipment, where most of the balance was already there last year. [date] See you there.

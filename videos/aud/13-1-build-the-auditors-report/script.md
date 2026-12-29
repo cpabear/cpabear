@@ -3,308 +3,462 @@ number: 13.1
 title: Build the // auditor's report
 subtitle: One section at a time, with the reason for each
 bear: checklist
-question: MCQ-AUD-00925
+voice: Rob
+spoken: shine
+links: Audit Reports: the chapter, sample reports, and practice questions
 ---
 
-## A banker reads the report (hook)
+## What an auditor's report is (hook)
 
 ```screen
-# What does a clean report promise?
-[left 50]
-image desk 4:3 ;; A banker at a desk, reading a short report, while a business owner waits on the other side
+# A page or two, __@ti1 at the front__ of the statements
+[left 38]
+image signs-report 1:1 w=480
 [right]
-list
-- (x@none) @one Every number is right
-- (x@none+0.25) @two Nobody committed fraud
-- (x@none+0.5) @three The company can pay you back
+big The auditor's report
+list plain
+- @says It says whether a company's // __@fr* financial statements are fair__
+- @use A bank or an investor // __@frs reads it first__
+--- @wiki
+# Wikipedia __@ti2 has one, too__
+logo wikipedia
+[left 57]
+doc Independent Auditor's Report
+- @np Wikimedia Foundation
+- @bdo ...present fairly, in all
+- @bdo+0.2 __@qq=line material respects__...
+- @when October 5, 2026
+[right]
+note @np __@np+0.7 The nonprofit__ behind Wikipedia ;; Its auditor is BDO
+note @two __@two+0.2 Two pages__ ;; For the year ended June 30, 2026
+small @bdo Wikimedia Foundation, financial statements for the year ended June 30, 2026
+--- @heads
+# The same parts, __@ti3 in the same order__
+logo wikipedia
+[left 38]
+image report 1:1 w=420
+[right]
+big Its headings
+list numbers
+- @h1 __@h1+0.1 Opinion__
+- @h2 __@h2+0.1 Basis for Opinion__
+- @h3 __@h3+0.1 Other Matter__
+- @h4 __@h4+0.3 Responsibilities of Management__...
+- @h5 __@h5+0.3 Auditor's Responsibilities__...
 ```
 
-Bear Co. wants a loan. The banker opens its financial statements, and goes straight to the auditor's report. It's a clean one. So what does that promise her? [one] That every number is right? [two] That nobody committed fraud? [three] That Bear can pay the loan back? [none] No, no, and no. The report never says any of those things. [title] In this video, we'll build that report on a blank letterhead, one section at a time. By the end, you'll know what every part says, and what comes after it.
+An auditor's report is a page or two [ti1] at the front of a company's financial statements. [says] In it, an auditor says whether those [fr] statements are fair. [use] So when a bank or an investor opens them, this is what they [frs] read first. [wiki] Even Wikipedia [ti2] has one. [np] The Wikimedia Foundation is the nonprofit that runs it, and its report for 2026 is [two] just two pages long. [bdo] The auditor, {BDO|B D O}, says that the statements, quote, "present fairly, in all [qq] material respects." [when] It's dated October 5. [heads] And these are its headings. [h1] Opinion. [h2] Basis for opinion. [h3] Other matter. [h4] Management's responsibilities. [h5] And the auditor's responsibilities. Reports like this one have the same parts, [ti3] in the same order. [title] In this video, we'll build one, a part at a time. First, [opinion basis] what we concluded, and why anybody should believe us. Then [gap] the sections that only show up sometimes, [mgmt auditor both] who's responsible for what, and [date] the date at the bottom.
 
-## The letterhead (letterhead)
+## Meet Bear Co. (client)
 
 ```screen
-# Start with the letterhead and the title
+# Whose report __@ti1 are we building__?
+[left 38]
+image gear-shop 1:1 w=480
+[right]
+big Bear Co.
+list plain
+- @tents It sells __@tsh tents and sleeping bags__
+- @loan It wants __@lon a loan from a bank__
+- @we We are its auditors, // __@hh Honeycomb & Hollow LLP__
+--- @rules
+# Two kinds of companies, __@ti2 two sets of rules__
+buckets h=190
+- @non ![tagged-tents] __@non+0.7 A nonissuer__, like Bear Co.
+  - @non Not a public company
+  - @ai The report follows // __@aicpa* the AICPA's rules__
+- @pub ![shareholders] An issuer
+  - @pub __@pub+0.1 A public company__
+  - @pc The report follows // __@pcaob* the PCAOB's rules__
+--- @paper
+# The whole report, __@ti3 before we fill it in__
 [left 44]
 svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text data-at="name" data-fx="fade" x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" data-at="name" hl="name">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" data-at="p1" hl="p1">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="256" font-weight="500" data-at="p2" hl="p2">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="358" data-at="p2+30">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" data-at="p3" hl="p3">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" data-at="p3" hl="p3">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="562" font-weight="500" data-at="p4" hl="p4">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" data-at="p4" hl="p4">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="702" data-at="sign" hl="sign">Signature, city and state, and date</text>
 </g>
 [right]
-list
-- @firm The auditor ;; Honeycomb & Hollow LLP
-- @non The client ;; Bear Co., a nonissuer
-- @std The rules ;; AICPA standards
-- @name The title ;; @word It has to say "independent"
-- @to Addressed to ;; The board of directors and the shareholders
+big @name The title says __@ind* "independent"__
+text @addr It is addressed to __@who the board // and the shareholders__
+text @p1 Then __@fou four parts__ that are always there
+text @sign And at the bottom, __@sgn who signed, and when__
 ```
 
-Here's the letterhead. [firm] Honeycomb and Hollow is Bear's auditor. [non] Bear is a nonissuer, which means that its stock isn't registered with the SEC. So this audit [std] follows the AICPA's standards. A public company's report follows other rules, and that's the next video. [name] The title comes first, [word] and it has to have the word "independent" in it. Why? An opinion about the numbers is only worth something if it comes from somebody who has nothing riding on them. [to] And it's addressed to Bear's board and its shareholders, not to the managers who prepared the numbers.
+We'll build one [ti1] for Bear Co. [tents] It sells [tsh] tents and sleeping bags, [loan] and it wants [lon] a loan from a bank. [we] We're its auditors, [hh] Honeycomb and Hollow. [rules] First, [ti2] whose rules do we follow? Bear isn't a public company. [non] The exam calls that a nonissuer, [ai] and its report follows [aicpa] the AICPA's rules. [pub] A public company is an issuer, [pc] and its report follows [pcaob] the PCAOB's rules. We'll get to that one next time. [paper] So here's the whole report, [ti3] before we fill it in. [name] The title has to have the word [ind] "independent" in it. If we worked for Bear, our opinion wouldn't help the bank. [addr] It's addressed to [who] the board and the shareholders, not to the managers who prepared the numbers. Then there are [fou] four parts that you'll always see. [p1] Our opinion, [p2] the basis for it, [p3] management's responsibilities, [p4] and ours. [sign] And at the bottom, [sgn] who signed it, and when.
 
 ## What did you conclude? (opinion)
 
 ```screen
-# Opinion: what did you conclude?
+# "__@ti1 What did you conclude__?"
 [left 44]
 svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<rect data-at="op+0.3" data-fx="sweep" x="35.5" y="172.8" width="132.7" height="13.1" fill="var(--marker)" />
-<text data-at="op" data-fx="fade" x="40" y="184" font-weight="500">Opinion</text>
-<rect data-at="op" data-fx="fade" x="40" y="212" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="op" data-fx="fade" x="40" y="230" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" class="ax">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" hl="op*">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" />
+<text x="40" y="256" font-weight="500" class="ax">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="358" class="ax">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" class="ax">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" class="ax">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="562" font-weight="500" class="ax">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" class="ax">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="702" class="ax">Signature, city and state, and date</text>
 </g>
 [right]
-list
-- @fair "present fairly" ;; Not "correct"
-- @mat "in all material respects" ;; Small mistakes may remain
-- @gaap "in accordance with..." ;; Fair by which rules? GAAP, spelled out
-note @clean Unmodified ;; The PCAOB calls it unqualified. Everybody calls it clean.
+image banker-reads 1:1 w=360
+list tight
+- @co __@co+0.1 The company__: Bear Co.
+- @st __@st+0.1 Every statement__ that we audited
+- @dt __@dt+0.1 The dates__ that they cover
+--- @each
+# Each statement has __@tj its own date__
+table | What the opinion covers
+- @bs __@bs+0.1 The balance sheet__ | As of __@bs2* December 31, Year 2__
+- @is __@is+0.2 Income, equity, and cash flows__ | For __@is2* the year__ that ended that day
+- @nt __@nt+0.1 The notes__ | They are __@nt2 part of the statements__
+--- @sen
+# One sentence, and __@ti2 every piece matters__
+table The words | What they tell the bank
+- @fair __@fair+0.1=line "...present fairly,__ | @nc It does __@nc+0.2=yellow* not say "correct"__
+- @mat __@mat+0.1=line in all material respects__... | @sm __@sm+0.6* Small mistakes__ may still be there
+- @acc __@acc+0.1=line in accordance with__..." | @full __@us* U.S. GAAP__, written out in full
+--- @names
+# A clean opinion __@ti3 has three names__
+cards h=210
+- @unm ![tagged-tents] __@unm+0.1* Unmodified__ ;; The AICPA's word
+- @unq ![shareholders] __@unq+0.8* Unqualified__ ;; The PCAOB's word
+- @cln ![report] __@cln+0.6* Clean__ ;; Everybody's word
 ```
 
-Now the banker starts asking questions, and the first one is, what did you conclude? [op] So the opinion goes first. It names the company, every statement that we audited, and the dates. Then there's one long sentence, and you should be able to take it apart. [fair] The statements "present fairly." It doesn't say that they're correct. [mat] "In all material respects." So there may still be small mistakes in there, and the opinion can still be clean. [gaap] And "in accordance with," followed by the full name of U.S. GAAP. Fair isn't just a feeling. It's measured against a set of rules, and the report has to name them. [clean] An opinion like this one is called unmodified. The PCAOB says unqualified, and it means the same thing.
+Picture the banker with Bear's report. Their first question is, [ti1] what did you conclude? [op] So the opinion goes first. It names [co] the company. It names [st] every statement that we audited, and [dt] the dates that they cover. [each] Now, each statement [tj] has its own. [bs] The balance sheet is for [bs2] one day, December 31. [is] The others, like the income statement, are for [is2] the whole year. [nt] And the notes count, too. They're [nt2] part of the statements. [sen] Then comes one long sentence, and [ti2] every piece of it matters. [fair] "Present fairly." [nc] That isn't the same as "correct." [mat] "In all material respects." [sm] So there may be some small mistakes in there, and that's fine. [acc] And "in accordance with." Fair by whose rules? [full] The report has to name them. For Bear, that's [us] U.S. GAAP, written out in full. [names] An opinion like this one [ti3] has three names. The AICPA calls it [unm] unmodified. The PCAOB calls it [unq] unqualified. And everybody else just calls it [cln] clean. They all mean the same thing.
 
 ## Why should I believe you? (basis)
 
 ```screen
-# Basis for Opinion: why should I believe you?
+# "Why should I __@ti1 believe you__?"
 [left 44]
 svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500">Opinion</text>
-<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="bas+0.3" data-fx="sweep" x="35.5" y="282.8" width="265.9" height="13.1" fill="var(--marker)" />
-<text data-at="bas" data-fx="fade" x="40" y="294" font-weight="500">Basis for Opinion</text>
-<rect data-at="bas" data-fx="fade" x="40" y="322" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="bas" data-fx="fade" x="40" y="340" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" class="ax">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" class="ax">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="256" font-weight="500" hl="bas*">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" />
+<text x="40" y="358" class="ax">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" class="ax">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" class="ax">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="562" font-weight="500" class="ax">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" class="ax">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="702" class="ax">Signature, city and state, and date</text>
 </g>
 [right]
-list plain
-- @std :book-open: The rules we followed ;; GAAS, the auditing standards
-- @ind :scale: Who we are to Bear ;; Required to be independent
-- @ev :folder-check: What we have ;; @suf Evidence that is sufficient and appropriate
+big @aft It __@aft+0.2* always comes right after__ // the opinion
+text @thr And it gives // __@thr+0.7 three reasons__
+--- @r1
+# Three reasons to believe an opinion
+cards h=230
+- @r1 ![law-books] __@r1+0.5 The rules__ ;; __@gaas Generally accepted // auditing standards__ // (GAAS)
+- @r2 ![scale] __@in2 Independence__ ;; And our __@eth other // ethical duties__
+- @r3 ![filing-cabinet] __@r3+0.6 Our evidence__ ;; __@suf* Sufficient // and appropriate__
 ```
 
-Next question. Why should I believe you? [bas] That's the basis for opinion, and it always comes right after the opinion. It gives her three reasons. [std] We followed the auditing standards. [ind] We have to be independent of Bear, and meet our other ethical responsibilities. [ev] And we believe that we have the evidence. [suf] It's sufficient and appropriate. In other words, there's enough of it, and it's good enough, to support what we just told you. If one of those three weren't true, the opinion above it wouldn't be worth much.
+The next question is, [ti1] why should I believe you? [bas] That's the basis for opinion. It [aft] always comes right after the opinion, [thr] and it gives three reasons. [r1] We followed the auditing rules. For Bear, those are [gaas] generally accepted auditing standards, or GAAS. [r2] We have to be [in2] independent of Bear, and meet [eth] our other ethical duties. [r3] And we believe that our evidence is [suf] sufficient and appropriate. In other words, there's enough of it, and it's good enough.
 
-## The gap (gap)
+## Sections that come and go (gap)
 
 ```screen
-# Some sections appear only when they apply
+# Some sections __@ti1 only show up sometimes__
 [left 44]
 svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500">Opinion</text>
-<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="500">Basis for Opinion</text>
-<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<g data-at="gap" data-fx="fade"><text x="40" y="404" font-weight="500" class="ax">Only when it applies</text><path d="M43 436H646M43 454H560" fill="none" stroke="var(--ahead)" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 15" /></g>
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" class="ax">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" class="ax">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="256" font-weight="500" class="ax">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="358" hl="gp*">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" class="ax">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" class="ax">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="562" font-weight="500" class="ax">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" class="ax">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="702" class="ax">Signature, city and state, and date</text>
 </g>
 [right]
-table Section | When it appears
-- @gc Going concern | Substantial doubt about staying in business
-- @kam Key audit matters | The client engaged us to report them
-- @eom Emphasis of matter | A note that readers should not miss
-text @none Bear needs none of these.
+image signpost 1:1 w=330
+text @gp They go __@gp+0.9 right after the basis__
+text @wo Wikipedia's __@om "Other Matter"__ // is one of these
+--- @gc
+# What can go there, __@ti2 and when__
+cards h=210
+- @gc ![hourglass] __@gc+0.3 Going concern__ ;; __@las* Substantial doubt__ // that it can // stay in business
+- @kam ![search] __@kam+0.1 Key audit matters__ ;; What mattered most // in the audit. __@opt* Optional // for a nonissuer__
+- @eom ![notes] __@eom+0.3 Emphasis of matter__ ;; Something __@nte* in the // notes__ that readers // should not miss
+--- @later
+# A few come __@tk near the end__
+[left 38]
+image three-folders 1:1 w=440
+[right]
+big @sup After the auditor's own section
+list plain
+- @sup A report on __@sup+0.3 supplementary information__
+- @oth A report on __@oth+0.3 other information__, // such as the rest of an annual report
+text @none Bear Co. __@nn=yellow* needs none of these__
 ```
 
-What comes next depends on the client. [gap] Right here, after the basis, there's room for sections that you only see when they apply. [gc] If there's substantial doubt that the company can stay in business, there's a going concern section. [kam] If the client engaged us to report key audit matters, they go here. And that's a choice, for a nonissuer. [eom] And there may be an emphasis-of-matter paragraph, which points readers to something in the notes that they really shouldn't miss. A few others, like supplementary information, come later, near the end. [none] Does Bear need any of these? No. So we'll leave the gap empty, and go on.
+What comes next depends on the client. [gp] Right after the basis, there's a place for sections that [ti1] only show up sometimes. [wo] That's where Wikipedia's report had [om] "Other Matter." [gc] Here's what else can go there. If there's [las] substantial doubt that the company can stay in business, that's a going concern section. [kam] Key audit matters are the things that mattered most in the audit. For a nonissuer, they're [opt] optional. You'll only see them if the client hired us to report them, or if a law says so. [eom] And an emphasis of matter points readers to something [nte] in the notes that they shouldn't miss. [ti2] So each one needs a reason to be there. [later] A few others come [tk] near the end, after our own section. [sup] One reports on supplementary information, like an extra schedule. [oth] And one reports on other information, like the rest of an annual report. [none] Bear [nn] doesn't need any of these, so we go on.
 
 ## Whose numbers are these? (mgmt)
 
 ```screen
-# Whose numbers are these? Management's
+# "__@ti1 Whose numbers__ are these?"
 [left 44]
 svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500">Opinion</text>
-<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="500">Basis for Opinion</text>
-<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="392.8" width="485.7" height="13.1" fill="var(--marker)" />
-<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="430.8" width="427.9" height="13.1" fill="var(--marker)" />
-<text data-at="mg" data-fx="fade" x="40" y="404" font-weight="500">Responsibilities of Management</text>
-<text data-at="mg" data-fx="fade" x="40" y="442" font-weight="500">for the Financial Statements</text>
-<rect data-at="mg" data-fx="fade" x="40" y="470" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="mg" data-fx="fade" x="40" y="488" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" class="ax">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" class="ax">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="256" font-weight="500" class="ax">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="358" class="ax">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" hl="mg*">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" hl="mg*">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" />
+<text x="40" y="562" font-weight="500" class="ax">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" class="ax">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="702" class="ax">Signature, city and state, and date</text>
 </g>
 [right]
-list
-- @prep Prepares the statements ;; And presents them fairly
-- @ic Runs internal control ;; Designs, implements, and maintains it
-- @year Looks a year ahead ;; Can the company stay in business?
+big @no Not ours. They are __@mgs* management's__
+list numbers
+- @j1 It __@j1+0.2 prepares the statements__, // and presents them fairly
+- @j2 It __@j2+0.2 sets up internal control__, // and keeps it working
+- @j3 It asks if the company // can __@yr last another year__
+--- @yr2
+# Management __@ti2 looks a year ahead__
+[left 38]
+image telescope 5:4 w=520
+[right]
+big @frm One year from the day the statements // are __@avl* available to be issued__
+text @dbt Is there __@dbt+0.6 substantial doubt__ that // Bear Co. can stay in business?
 ```
 
-The banker's third question is an easy one to get wrong. Whose numbers are these? A lot of people think that the auditor prepared them. [mg] So the report has a section just for management's responsibilities. [prep] Management prepares the statements, and it's responsible for presenting them fairly. [ic] It designs, implements, and maintains the internal control behind them. [year] And it has to evaluate whether there's substantial doubt that Bear can stay in business, for one year after the date that the statements are available to be issued. None of that is our job. We come in after it's done.
+The next question is easy to get wrong. [ti1] Whose numbers are these? A lot of people think that the auditor prepared them. [no] No. They're [mgs] management's. [mg] So management gets its own section, with three jobs. [j1] It prepares the statements, and presents them fairly. [j2] It sets up internal control, and keeps it working. [j3] And it has to ask whether the company can [yr] last another year. [yr2] So management [ti2] looks a year ahead, [frm] starting from the day that the statements are [avl] available to be issued, [dbt] and decides if there's substantial doubt.
 
 ## What did you do? (auditor)
 
 ```screen
-# What did you do, and what can you not promise?
+# "And __@ti1 what did you do__?"
 [left 44]
 svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500">Opinion</text>
-<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="500">Basis for Opinion</text>
-<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="404" font-weight="500">Responsibilities of Management</text>
-<text x="40" y="442" font-weight="500">for the Financial Statements</text>
-<rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
-<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="540.8" width="494.2" height="13.1" fill="var(--marker)" />
-<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="578.8" width="502.6" height="13.1" fill="var(--marker)" />
-<text data-at="aud" data-fx="fade" x="40" y="552" font-weight="500">Auditor's Responsibilities for the</text>
-<text data-at="aud" data-fx="fade" x="40" y="590" font-weight="500">Audit of the Financial Statements</text>
-<rect data-at="aud" data-fx="fade" x="40" y="618" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="aud" data-fx="fade" x="40" y="636" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" class="ax">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" class="ax">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="256" font-weight="500" class="ax">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="358" class="ax">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" class="ax">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" class="ax">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="562" font-weight="500" hl="au*">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" hl="au*">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.4" />
+<text x="40" y="702" class="ax">Signature, city and state, and date</text>
 </g>
 [right]
+big @goal Our goal: __@ra* reasonable assurance__
 list
-- @obj The goal ;; Reasonable assurance about **material** misstatement
-- @how The work ;; Judgment, skepticism, and tests
-- @gov The follow-up ;; We communicate with those charged with governance
+- @jud We use __@jud+0.2 judgment and skepticism__
+- @rsk We __@rsk+0.2 look for risks, and test__
+- @gov We report to __@tel those charged // with governance__
 --- @scale
-# Reasonable assurance is high, but it is not a guarantee
-svg h=300
+# __@ti2 How sure__ is "reasonable"?
+svg h=330
 <path class="gr" d="M0 0" />
-<g data-at="scale+0.4" data-fx="fade"><rect x="0" y="130" width="1680" height="4" rx="2" fill="var(--ahead)" /><rect x="0" y="116" width="4" height="32" rx="2" fill="var(--ahead)" /><rect x="1676" y="116" width="4" height="32" rx="2" fill="var(--ahead)" />
-<text x="0" y="200" font-weight="500">None</text></g>
-<circle data-at="high" data-fx="fade" data-hide="1" cx="1380" cy="132" r="10" fill="var(--green)" /><g data-at="high"><text x="1380" y="80" text-anchor="middle" font-weight="500">An audit</text><text x="1380" y="200" text-anchor="middle" font-weight="500">Reasonable</text></g>
-<circle data-at="rev" data-fx="fade" data-hide="1" cx="760" cy="132" r="10" fill="var(--quiet)" /><g data-at="rev"><text x="760" y="80" text-anchor="middle" font-weight="500">A review</text><text x="760" y="200" text-anchor="middle" font-weight="500">Limited</text></g>
-<text data-at="abs" x="1680" y="200" text-anchor="end" font-weight="500">Absolute</text>
-note @fraud Fraud is harder to find than a mistake ;; Somebody is hiding it.
+<rect x="0" y="150" width="1560" height="4" rx="2" fill="var(--ahead)" /><rect x="0" y="136" width="4" height="32" rx="2" fill="var(--ahead)" /><rect x="1556" y="136" width="4" height="32" rx="2" fill="var(--ahead)" />
+<text x="0" y="224" class="ax">None</text>
+<g data-at="rev"><circle cx="640" cy="152" r="11" fill="currentColor" /><text x="640" y="96" text-anchor="middle" font-weight="500" hl="rev+0.2">A review</text><text x="640" y="224" text-anchor="middle">Limited</text></g>
+<g data-at="aud"><circle cx="1240" cy="152" r="11" fill="var(--green)" /><text x="1240" y="96" text-anchor="middle" font-weight="500" hl="aud+0.2">An audit</text><text x="1240" y="224" text-anchor="middle" hl="hi*">High</text></g>
+<text data-at="abs" x="1560" y="224" text-anchor="end" hl="abs+0.5=yellow">Absolute</text>
+text @hi "...a __@hi2=line high level of assurance__ but is not absolute assurance // and therefore is __@ng=line not a guarantee__..."
+--- @not
+# What a clean report __@ti3 does not tell the bank__
+[left 38]
+image hidden-bills 1:1 w=480
+[right]
+big @not It does not say that
+list
+- (x@n1) @n1 __@n1+0.4=yellow Every number__ is right
+- (x@n2) @n2 There is __@n2+0.5=yellow no fraud__. People hide it, // so it is __@hard* harder to find__ than a mistake
+- (x@n3) @n3 Bear Co. __@n3+0.8=yellow can pay back__ the loan
 ```
 
-And now it's our turn. What did you do? [aud] This is the auditor's responsibilities, and it's the longest section in the report. [obj] Our goal is reasonable assurance that the statements as a whole have no material misstatement, whether it comes from fraud or from error. [how] It describes the work: we use judgment, we stay skeptical, we assess the risks, and we test. [gov] And it says that we have to communicate with those charged with governance, about things like our plan and our findings. But the banker should read this section for what it doesn't promise. [scale] So how sure is "reasonable"? [rev] A review gives you limited assurance. [high] An audit gives you a lot more than that. The report calls it a high level of assurance. [abs] But it isn't absolute, and the report says that, too. It's "not a guarantee." [fraud] And we're more likely to miss a fraud than a mistake. When it's a mistake, nobody is trying to keep it from you.
+[ti1] And what did you do? [au] That's our own section, and it's the longest one. [goal] Our goal is [ra] reasonable assurance that the statements have no material misstatement. The section describes the work. [jud] We use our judgment, and stay skeptical. [rsk] We look for risks, and we test. [gov] And we report what we find to the people who oversee Bear. The exam says [tel] "those charged with governance." [scale] So [ti2] how sure is "reasonable"? [rev] A review only gives limited assurance. [aud] An audit gives a lot more. [hi] The report calls it [hi2] "a high level of assurance." [abs] But it isn't absolute. The report says that it's [ng] "not a guarantee." [not] So here's what a clean report [ti3] doesn't tell the bank. [n1] It doesn't say that every number is right. [n2] It doesn't say that there's no fraud. When people hide something, it's [hard] harder to find than a mistake. [n3] And it doesn't say that Bear can pay back the loan.
 
-## Two topics, two sections (twice)
+## Two topics, both sections (both)
 
 ```screen
-# Two topics show up in both sections
-table  | Management | The auditor
-- @ctl Internal control | @ctla Designs and maintains it | @ctlb Studies it to plan the tests, with **no opinion** on it
-- @con Going concern | @cona Evaluates it for the statements | @conb Reaches a conclusion of our own
+# Two topics are __@ti1 in both sections__
+buckets h=190
+- ![gear-shop] Management
+  - @icm __@icm+0.4* Runs__ internal control
+  - @gcm __@gcm+0.2* Evaluates__ going concern first
+- ![signs-report] The auditor
+  - @ica __@ica+0.2* Studies__ internal control, // and gives __@nop=yellow* no opinion__ on it
+  - @gca Reaches __@gca+0.6* its own conclusion__ // on going concern
+--- @try
+# Read one line, and __@ti2 name the section__
+table From the report | Where it belongs
+- @l1 "...required to be __@l1+0.6=line independent__..." | @a1 __@a1+0.1 Basis for Opinion__
+- @l3 "...__@l3+0.1=line maintenance__ of internal control..." | @a3 __@a3+0.1 Management's section__
+- @l4 "...__@l4+0.2=line no such opinion__ is expressed." | @a4 __@a4+0.1* The auditor's section__
 ```
 
-There's a trap in those last two sections. The same two topics show up in both. [ctl] Take internal control. [ctla] In management's section, it's something that management designs and maintains. [ctlb] In ours, it's something that we study, so that we can plan the right tests. And right after that, we say that we're not giving an opinion on it. So if a question mentions internal control, look at who's doing what. [con] It's the same with going concern. [cona] Management evaluates it when it prepares the statements. [conb] And we reach our own conclusion about whether there's substantial doubt.
+[ti1] Two topics show up in both of those sections, so look at who's doing what. [icm] Management runs internal control. [ica] We study it, so we know what to test, and we say that we [nop] don't give an opinion on it. [gcm] And management evaluates going concern first. [gca] Then we reach our own conclusion. [try] So say that you're given one line from Bear's report, and you have to [ti2] name the section. [l1] "Required to be independent." That's a reason to believe us, so it's in [a1] the basis for opinion. [l3] "Maintenance of internal control." That's a job, and it's [a3] management's. [l4] And, "no such opinion is expressed." This one fools people. The opinion that we don't give is the one on internal control. So it's in [a4] our section, and not in the opinion.
 
-## When did you stop looking? (date)
+## The date at the bottom (date)
 
 ```screen
-# The date says when you stopped looking
-timeline 0..10 pad=190
-- 0 December 31 ;; Year-end
-- @doc 3.6 March 2 ;; Audit files reviewed
-- @resp 6.6 March 5 ;; Management takes responsibility
-- @del 10 March 15 ;; Delivered to the board
-- @why span green 0..6.6 We search for later events
+# "When did you __@ti1 stop looking__?"
 [left 44]
-note @sig Signed by the firm ;; @city With its city and state
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:30px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="44" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 60H646" />
+<text x="343" y="100" text-anchor="middle" font-weight="500" class="ax">Independent Auditor's Report</text>
+<text x="40" y="154" font-weight="500" class="ax">Opinion</text>
+<rect x="40" y="180" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="196" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="256" font-weight="500" class="ax">Basis for Opinion</text>
+<rect x="40" y="282" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="298" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="358" class="ax">Other sections, if they apply</text>
+<text x="40" y="424" font-weight="500" class="ax">Responsibilities of Management</text>
+<text x="40" y="460" font-weight="500" class="ax">for the Financial Statements</text>
+<rect x="40" y="486" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="502" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="562" font-weight="500" class="ax">Auditor's Responsibilities for the</text>
+<text x="40" y="598" font-weight="500" class="ax">Audit of the Financial Statements</text>
+<rect x="40" y="624" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="640" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="702" hl="en*">Signature, city and state, and date</text>
+</g>
 [right]
-note @ask Dated ;; @ans! March 5
+image signs-report 1:1 w=360
+list tight
+- @sig __@fir* The firm__ signs, not one partner
+- @cit Then __@cit+0.3 the city and state__
+- @dat And __@dat+0.2 the date__
+--- @tl
+# Which day __@ti2 goes on Bear Co.'s report__?
+timeline -1.6..11.6 pad=0
+- year gray -1.6..0 Year 2
+- year gray 0..11.6 Year 3
+- 0 w=300 December 31 ;; Year-end
+- @m2 3.2 w=300 __@m2+0.1 March 2__ ;; Our files are reviewed
+- @m5 6.4 w=380 __@m5+0.1 March 5__ ;; Statements done, // and management takes // responsibility for them
+- @m12 10 w=330 __@m12+0.2 March 12__ ;; The board gets the report
+big @ans The report is dated __@d5* March 5__
+text @all No earlier than the day we have __@alh* all of our evidence__
+--- @reach
+# What the date __@tm tells the reader__
+timeline -1.6..11.6 pad=0
+- year gray -1.6..0 Year 2
+- year gray 0..11.6 Year 3
+- 0 w=300 December 31 ;; Year-end
+- @stp 5 w=330 March 5 ;; Report date
+- @m9 7.6 w=330 __@m9+0.2 March 9__ ;; A flood
+- 10 w=330 March 12 ;; The board gets the report
+- @stp span green 0..5 We look for later events
+- @sto span gray 5..10 We have __@sto+0.5=yellow stopped__
+text @cov So this report __@cov=yellow* does not cover the flood__
+--- @two
+# Sometimes there are __@ti3 two dates__
+[left 38]
+image calendar 1:1 w=440
+[right]
+big @dd "March 5, except for Note 15, as to // which the date is __@dd2=line March 10__"
+text @dn We checked __@dn3 that one note__ later, // and __@nel* nothing else__
 ```
 
-There are only a few lines left. [sig] The firm signs it, [city] and adds its city and state. Then comes the date, and that one matters more than you'd think. Here's how Bear's audit ended. [doc] By March 2, the audit files have been reviewed. [resp] On March 5, the statements are final, and management tells us in writing that it takes responsibility for them. [del] And on March 15, the report goes to the board. [ask] So which date goes on the report? [pause 1.5] [ans] March 5. It can't be earlier than the day we have all of our evidence, and what management tells us is part of that evidence. The day we hand it over doesn't matter. [why] And that date tells the banker something. We searched for events after year-end up to March 5, and then we stopped. If something happens on March 9, this report doesn't cover it.
+[en] Only the bottom is left. [sig] The [fir] firm signs it, not one partner. [cit] Then come the city and state, [dat] and the date. And that date answers the last question: [ti1] when did you stop looking? [tl] So [ti2] which day goes on Bear's report? [m2] On March 2, all of our files had been reviewed. [m5] On March 5, the statements were done, and management told us in writing that they're its responsibility. [m12] And on March 12, the board got the report. [ans] The date is [d5] March 5. [all] It can't be any earlier than the day when we have [alh] all of our evidence. The day we hand it over isn't the one to use. [reach] So here's what the date [tm] tells the reader. [stp] Up to March 5, we were looking for things that happened after year-end. [sto] After that, we stopped. So if there's a flood on [m9] March 9, this report [cov] doesn't cover it. [two] Unless you see [ti3] two dates. [dd] Say that Bear adds a note about the flood before the report goes out. We can keep March 5, and put [dd2] March 10 on that one note. [dn] It tells the reader that we checked [dn3] that note later, and [nel] nothing else.
 
-## Four lines from the report (sort)
+## A date that came too soon (soon)
 
 ```screen
-# Which section does each line come from?
-[left 62]
-table tight  | From the report
-- @l1 1 | <"...required to be independent..."
-- @l2 2 | <"...is not a guarantee..."
-- @l3 3 | <"...maintenance of internal control..."
-- @l4 4 | <"...no such opinion is expressed."
+# In 2015, a college needed a report __@ti1 that same day__
+[left 38]
+image rushed-report 1:1 w=500
 [right]
-countdown
---- @back
-# Ask what each line is doing for the reader
-table From the report | Section
-- @a1 "...required to be independent..." | Basis for Opinion
-- @a2 "...is not a guarantee..." | Auditor's Responsibilities
-- @a3 "...maintenance of internal control..." | Responsibilities of Management
-- @a4 "...no such opinion is expressed." | Auditor's Responsibilities
+big __@ny A college__ in New York
+list plain
+- @opn The auditors __@opn+0.4=yellow still had questions__
+- @out The report went out __@aft2 that afternoon__
+- @cle And it was __@cle+0.3 clean__
+--- @sec
+# What the SEC found __@ti2 in the files__
+[left 38]
+image old-folder 1:1 w=440
+[right]
+list plain
+- @thr About __@thr+0.2 a third of the audit files__ showed // no sign of being prepared or reviewed
+- @net Net assets were __@mil=yellow $33.8 million too high__
+- @wd A year later, the firm __@wd2* took back its opinion__
+small @sec SEC, administrative order of February 23, 2021 (Release No. 34-91185)
 ```
 
-Let's see if you can find your way around it. Here are four lines from Bear's report. [l1] Required to be independent. [l2] Not a guarantee. [l3] Maintenance of internal control. [l4] And, no such opinion is expressed. Which section does each one come from? [stop] Stop the video here, and work it out. [pause 8] [back] Ready? [a1] Being independent is a reason to believe us, so it's in the basis for opinion. [a2] "Not a guarantee" is about the limits of our work, so it's in the auditor's responsibilities. [a3] Maintaining internal control is a job, and it's management's. [a4] And the last one is the trap. The opinion that we don't express is the one on internal control, so that's back in our own section.
+Here's what can happen when the date comes too soon. On November 30, 2015, [ny] a college in New York needed audited statements for its bank [ti1] that same day. [opn] Its auditors still had open questions. [out] The report went out [aft2] that afternoon, [cle] and it was clean. [sec] Later, [ti2] the SEC looked into it. [thr] It found that about a third of the audit files showed no sign that anybody had prepared or reviewed them. [net] The college's net assets were [mil] $33.8 million too high, because somebody there had hidden its bills and taxes. [wd] And a year after the report, the audit firm [wd2] took back its opinion.
 
 ## The whole report (recap)
 
 ```screen
-# Every section answers a question
-svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500">Opinion</text>
-<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="500">Basis for Opinion</text>
-<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="404" font-weight="500">Responsibilities of Management</text>
-<text x="40" y="442" font-weight="500">for the Financial Statements</text>
-<rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="552" font-weight="500">Auditor's Responsibilities for the</text>
-<text x="40" y="590" font-weight="500">Audit of the Financial Statements</text>
-<rect x="40" y="618" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="636" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="700" class="ax">Signature, city and state, and date</text>
-</g>
-<g data-at="r1"><path class="gr" d="M706 104H796" /><text x="820" y="116">Who is it from, and is it independent?</text></g>
-<g data-at="r2"><path class="gr" d="M706 172H796" /><text x="820" y="184">What did you conclude?</text></g>
-<g data-at="r3"><path class="gr" d="M706 282H796" /><text x="820" y="294">Why should I believe you?</text></g>
-<g data-at="r4"><path class="gr" d="M706 347H796" /><text x="820" y="359">Does anything else apply?</text></g>
-<g data-at="r5"><path class="gr" d="M706 412H796" /><text x="820" y="424">Whose numbers are these?</text></g>
-<g data-at="r6"><path class="gr" d="M706 560H796" /><text x="820" y="572">What did you do, and what are its limits?</text></g>
-<g data-at="r7"><path class="gr" d="M706 688H796" /><text x="820" y="700">When did you stop looking?</text></g>
+# Every part answers a question
+recap
+- @r1 :file-check: Opinion | __@z1* What did you conclude__?
+- @r2 :folder-check: Basis | __@z2* Why should I believe you__?
+- @r3 :list-plus: Other sections | __@z3* Only when they apply__
+- @r4 :building-2: Management | __@z4* Whose numbers__ are these?
+- @r5 :search: The auditor | __@z5* What did you do__, and what can't you promise?
+- @r6 :calendar-check: The date | __@z6* When__ did you have all of your evidence?
 ```
 
-Here's the whole report, from the top. [r1] The title, with the word "independent," and who it's for. [r2] The opinion. [r3] The basis for it. [r4] Then the sections that only appear when they apply. [r5] Management's responsibilities, [r6] then ours. [r7] And at the bottom, the firm's signature, the city and state, and the date. If you forget the order, think of the banker. She wants the answer first, then a reason to believe it, and then who did what.
-
-## Your turn (question)
-
-Now you try one from the book. It's the report we just built, for the same client, and it asks what comes right after the opinion. Watch the facts about key audit matters and going concern, since they tell you what isn't in the report. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The basis comes right after the opinion
-[left 44]
-list numbers
-- @o1 Opinion
-- @o2 [g:Basis for Opinion]
-- @o3 ~~@o3b Sections that may apply~~
-- @o4 Management's responsibilities
-- @o5 Auditor's responsibilities
-[right]
-answers
-- @x1 Responsibilities of Management... ;; After the basis
-- @x2 Auditor's Responsibilities... ;; After management's
-- @x3 Key Audit Matters ;; Bear did not ask for them
-- @ok Basis for Opinion
-```
-
-Put the sections in order. [o1] The opinion is first. [o2] [ok] And the basis for opinion comes right after it, in every one of these reports. It's the answer to, "Why should I believe you?" [o3] Next would be the sections that might apply. [o3b] But the question says that Bear didn't engage the firm to report key audit matters, [x3] so there isn't a section for them. [o4] Then management's responsibilities, [x1] which follow the basis, not the opinion. [o5] And the auditor's responsibilities [x2] come after that.
+So here's the whole report, from the top. [r1] The opinion says [z1] what you concluded. [r2] The basis comes right after it, and says [z2] why anybody should believe you. [r3] Then the other sections, [z3] only when they apply. [r4] Management's section says [z4] whose numbers these are. [r5] The auditor's says [z5] what you did, and what you can't promise. [r6] And the date says [z6] when you had all of your evidence.
 
 ## Where to go next (outro)
 
-So when you see a report, ask what each section is telling the reader, and the order will make sense. [links] The full chapter is free on cpabear.com, along with sample reports and practice questions on all of this. [next] In the next video, we'll build the same report for a public company, and that one has to tell readers what the hardest parts of the audit were. [date] See you there.
+If you ever lose the order, think of the banker, and what they'd ask you next. [links] The full chapter is free on cpabear.com, along with sample reports and practice questions. [next] In the next video, we'll build the same report for a public company, and that one has to say what the hardest part of the audit was. [date] See you there.
