@@ -29,7 +29,7 @@
     {
       "id": "MCQ-REG-01021.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Pick the measure.** Kodiak did not resell and sued for damages for nonacceptance: contract price minus market price at the time and place of tender, plus incidental damages, minus expenses saved.\n2. **Find the right market price.** Tender was at Bear's warehouse in Denver on June 1, so use $34, not the $36 in Kodiak's home city.\n3. **Compute the price difference.** ($40 - $34) × 2,000 = $12,000.\n4. **Add incidental damages.** Hauling the chairs back cost $500: $12,000 + $500 = $12,500.\n5. **Subtract expenses saved.** Kodiak saved $1,000 of assembly: $12,500 - $1,000 = $11,500.\n\nThe answer is $11,500. On the exam, find the place of tender before choosing a market price, and always finish by adding incidental damages and subtracting expenses saved.",
+      "text": "1. **Pick the measure.** Kodiak did not resell, so use damages for nonacceptance: contract price minus market price at the time and place of tender, plus incidental damages, minus expenses saved.\n2. **Find the right market price.** Tender was at Bear's warehouse in Denver on June 1, so use $34, not the $36 in Kodiak's home city.\n3. **Compute the price difference.** ($40 - $34) × 2,000 = $12,000.\n4. **Add incidental damages.** Hauling the chairs back cost $500: $12,000 + $500 = $12,500.\n5. **Subtract expenses saved.** Kodiak saved $1,000 of assembly: $12,500 - $1,000 = $11,500.\n\nThe answer is $11,500. On the exam, find the place of tender before choosing a market price, and always finish by adding incidental damages and subtracting expenses saved.",
       "followups": [
         "What if tender had been at Kodiak's plant?",
         "How would a resale change the computation?",
