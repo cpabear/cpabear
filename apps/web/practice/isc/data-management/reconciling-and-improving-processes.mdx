@@ -242,7 +242,7 @@ Grizzly Inc.'s ERP system will not release a vendor invoice over \$25,000 until 
 - A detective control that finds releases without approval
   > The stop acts before release, so it is meant to prevent. Nothing in the design looks back to find unapproved releases, since no one reviews the overrides.
 
-A blocking control, or hard stop, will not let a transaction go on until the condition is met; a warning, or soft stop, lets the user acknowledge a message and carry on. A warning is only as strong as the review of its overrides, which is why each one needs a log of who passed it and an independent review of that log. Grizzly's stop becomes a warning the moment a clerk's role can override it, and because no one reviews the overrides, it is a warning without a review: an invoice over \$25,000 could be paid with no approval at all. The fix, as in the Polar Inc. case, is to remove the override from the clerks' roles and review a report of large invoices released without the controller's approval.
+A blocking control, or hard stop, will not let a transaction go on until the condition is met; a warning, or soft stop, lets the user acknowledge a message and carry on. A warning is only as strong as the review of its overrides, which is why each one needs a log of who passed it and an independent review of that log. Grizzly's stop becomes a warning the moment a clerk's role can override it, and because no one reviews the overrides, it is a warning without a review: an invoice over \$25,000 could be paid with no approval at all. The fix is to remove the override from the clerks' roles and review a report of large invoices released without the controller's approval.
 
 </MultipleChoice>
 
@@ -269,18 +269,18 @@ These questions test [The Documented Process](/textbook/isc/data-management/reco
 
 <MultipleChoice id="MCQ-ISC-00982">
 
-Under the documented process in Polar Inc.'s narrative, an AP clerk keys a \$9,750 vendor invoice for goods ordered on a PO priced at \$9,500, which Receiving recorded as received in full. The quantities agree. What should happen to the invoice next under the narrative?
+Under Polar Inc.'s documented process, an AP clerk matches every vendor invoice to the purchase order (PO) and the receipt and returns differences over 2% to the buyer. Invoices over \$10,000 also need the AP manager's approval. A \$9,750 invoice arrives for goods ordered at \$9,500 and received in full. What should happen to it next?
 
 - It is released for payment, since it is under \$10,000
   > Being under \$10,000 means the invoice needs no manager approval, but it must pass the match first, and a \$250 price difference fails it.
 - It routes to the AP manager for approval in the ERP
-  > Only invoices over \$10,000 route to the AP manager, and an approval would not resolve a price difference with the PO in any case.
+  > Only invoices over \$10,000 need the AP manager's approval, and an approval would not resolve a price difference with the PO in any case.
 - It posts, and the monthly reconciliation will catch it
-  > The reconciliation compares the AP subledger with the general ledger. An overpriced invoice is recorded in both, so the two would still agree.
+  > A reconciliation compares the AP subledger with the general ledger. An overpriced invoice is recorded in both, so the two would still agree.
 - [o] It goes back to the buyer, as the gap exceeds 2%
-  > The \$250 difference is about 2.6% of the PO price, above the narrative's 2% tolerance, so step 4 sends the invoice back to the buyer to resolve.
+  > The \$250 difference is about 2.6% of the PO price, above the 2% tolerance, so the clerk returns the invoice to the buyer to resolve.
 
-Step 4 of the narrative requires a three-way match of every invoice against the PO and the receipt, with differences over 2% going back to the buyer. The quantities agree, but the price does not: \$9,750 - \$9,500 = \$250, or about 2.6% of the PO price (\$250 ÷ \$9,500). The invoice goes back to the buyer, who resolves the difference before it can be paid. Step 5's approval applies only to invoices over \$10,000, so it would not apply here even after the difference is resolved. The walkthrough later finds that clerks actually match only invoices over \$5,000, but under the documented process every invoice is matched.
+The documented process requires a three-way match of every invoice against the PO and the receipt, with differences over 2% going back to the buyer. The quantities agree, but the price does not: \$9,750 - \$9,500 = \$250, or about 2.6% of the PO price (\$250 ÷ \$9,500). The invoice goes back to the buyer, who resolves the difference before it can be paid. The AP manager approves only invoices over \$10,000, so that step would not apply here even after the difference is resolved.
 
 </MultipleChoice>
 
@@ -290,18 +290,18 @@ These questions test [The Walkthrough Notes](/textbook/isc/data-management/recon
 
 <MultipleChoice id="MCQ-ISC-00983">
 
-Compare step 4 of Polar Inc.'s narrative with walkthrough note 2. The AP manager agreed informally, when volume grew, that clerks would match only invoices over \$5,000, and no one assessed the risk of the change. How should the team classify the practice?
+Polar Inc.'s narrative requires a three-way match of every vendor invoice. A walkthrough finds that the clerks match only invoices over \$5,000, about 20% of them all. The AP manager agreed to this informally when volume grew, and no one assessed the risk. How should the team classify the practice?
 
 - A documentation update, because the manager agreed to the change
   > A documentation update fits a change made for an acceptable reason with the risk still covered. An informal agreement with no risk assessment leaves small invoices with no match at all.
 - A control gap, because small invoices are never compared with a receipt
   > A control gap means no control addresses the risk by design. The documented match covers every invoice and would address the risk if the clerks performed it.
 - [o] A deviation, because a sound control is skipped for most invoices
-  > The documented match of every invoice is well designed. The clerks skip it for 80% of invoices by count, which is a failure in operation.
+  > The documented match of every invoice is well designed. The clerks skip it for about 80% of invoices, which is a failure in operation.
 - An inefficiency, because matching small invoices takes clerk time
   > An inefficiency is a step with no control purpose. The match is the control that keeps Polar from paying for goods it never received.
 
-Two questions sort a difference: does it affect a control, and would the control as documented address the risk if people performed it? The three-way match is a control, and matching every invoice, as step 4 requires, would address the risk of paying for goods not received. The clerks skip it for 1,200 of October's 1,500 invoices, 80% by count, and \$1.8 million of \$7.8 million, about 23.1%, by value. A well-designed control that is not performed is a deviation. The manager's informal agreement explains the cause but does not make the change acceptable: no one approved it formally or assessed its risk, and a fictitious invoice kept at \$5,000 or less would never be compared with a receipt.
+Two questions sort a difference: does it affect a control, and would the control as documented address the risk if people performed it? The three-way match is a control, and matching every invoice, as the narrative requires, would address the risk of paying for goods not received. The clerks skip it for about 80% of invoices. A well-designed control that is not performed is a deviation. The manager's informal agreement explains the cause but does not make the change acceptable: no one approved it formally or assessed its risk, and a fictitious invoice kept at \$5,000 or less would never be compared with a receipt.
 
 </MultipleChoice>
 
@@ -311,7 +311,7 @@ These questions test [Solution: The Reconciliation](/textbook/isc/data-managemen
 
 <MultipleChoice id="MCQ-ISC-00984">
 
-Walkthrough note 3 shows that in October, AP clerks made 2 changes to vendors' bank accounts in Polar Inc.'s ERP system. Besides removing vendor master rights from the clerks' roles, what should Polar do about those two changes now?
+AP clerks at Polar Inc. record and release vendor invoices. A walkthrough finds that they can also change vendor records in the ERP system, and that in October they changed two vendors' bank accounts. Besides removing that access, what should Polar do about the two changes now?
 
 - Call each vendor at the phone number shown in its vendor record
   > A clerk who changed a bank account could have changed the phone number too, so the call could reach the person who redirected the payments.
@@ -322,7 +322,7 @@ Walkthrough note 3 shows that in October, AP clerks made 2 changes to vendors' b
 - Wait and review them in next month's report of vendor master changes
   > The monthly review is a control for future changes. These changes may already be redirecting payments, so they need follow-up now.
 
-A clerk who can change a vendor's bank account and also record and release its invoices could redirect a real vendor's payments to herself, and the October change log shows the access was used for two bank account changes. Fixing the roles prevents new changes but does nothing about payments that may already be going to the wrong account. Each change should be confirmed with the vendor at a number obtained independently, not taken from the vendor record, which the same access could have altered. Any change the vendor did not request would call for restoring the account and investigating the payments made to it. Going forward, the vendor master team's callback and a monthly review of the change report by someone outside AP and Purchasing keep it from happening again.
+A clerk who can change a vendor's bank account and also record and release its invoices could redirect a real vendor's payments to herself, and the clerks have used the access for two bank account changes. Fixing the roles prevents new changes but does nothing about payments that may already be going to the wrong account. Each change should be confirmed with the vendor at a number obtained independently, not taken from the vendor record, which the same access could have altered. Any change the vendor did not request would call for restoring the account and investigating the payments made to it. Going forward, changes should come only from staff outside AP, who call the vendor back to verify each one, and someone independent should review a monthly report of them.
 
 </MultipleChoice>
 
@@ -332,17 +332,17 @@ These questions test [The Improved Process](/textbook/isc/data-management/reconc
 
 <MultipleChoice id="MCQ-ISC-00985">
 
-Compare Polar Inc.'s improved flowchart with the documented flowchart. Which symbol from the documented flowchart no longer appears, and why?
+Polar Inc.'s old flowchart of accounts payable shows a clerk keying each vendor invoice into the ERP system and then matching it. In the improved process, the ERP system reads each e-invoice or PDF, matches it, and sends the clerk only the exceptions. Which symbol from the old flowchart no longer appears, and why?
 
 - [o] The manual input symbol, because invoice data is captured once
-  > The documented flowchart shows the clerk keying each invoice, a manual input. In the improved process the ERP captures the data from the e-invoice or PDF, so no one keys it.
+  > The old flowchart shows the clerk keying each invoice, a manual input. In the improved process the ERP system captures the data from the e-invoice or PDF, so no one keys it.
 - The document symbol, because invoices no longer arrive as documents
-  > The improved flowchart still shows a document, the e-invoice or PDF, at the start of the ERP lane. What changed is that no one keys it.
+  > The improved flowchart still starts with a document, the e-invoice or PDF. What changed is that no one keys it.
 - The decision symbol, because the system makes every decision
-  > The improved flowchart has two decisions, whether the invoice matches and whether it is over \$10,000. Automation moves decisions into the system; it does not remove them from the chart.
+  > The improved flowchart still shows a decision, whether the invoice matches. Automation moves decisions into the system; it does not remove them from the chart.
 - The database symbol, because the ERP now holds the vendor master
-  > The vendor master and the PO and receipt data still appear as databases in Purchasing's box, as in the documented flowchart.
+  > The vendor master is stored data in both processes, so it is drawn as a database on both flowcharts.
 
-On a flowchart, keying data is a manual input, drawn as a shape with a sloped top, and every manual input is a point where data can be keyed wrong. Polar's documented flowchart shows the AP clerk keying each invoice into the ERP. In the improved process, the ERP's invoice-capture module reads the e-invoice or PDF, so the manual input is gone and invoice data is captured once. The match moves from the clerk's lane into the ERP lane and covers every invoice, leaving the clerk only the exceptions. Documents, decisions, and databases all remain, because invoices still arrive, the system still decides whether an invoice matches and needs approval, and the vendor master and purchase data still sit in Purchasing.
+On a flowchart, keying data is a manual input, drawn as a shape with a sloped top, and every manual input is a point where data can be keyed wrong. The old flowchart shows a clerk keying each invoice into the ERP system. In the improved process, the system reads the e-invoice or PDF, so the manual input is gone and invoice data is captured once. The match moves from the clerk to the system, leaving the clerk only the exceptions. Documents, decisions, and databases all remain, because invoices still arrive, the system still decides whether each one matches, and it still reads stored vendor and purchase order data.
 
 </MultipleChoice>

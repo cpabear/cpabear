@@ -9,7 +9,7 @@
       "followups": [
         "Why can't the auditor keep the planned 20%?",
         "How should the inventory procedures change after the revision?",
-        "How did the chapter's Bear Co. example revise detection risk?"
+        "What if the tests had shown the controls to be partly effective?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

@@ -21,7 +21,7 @@
       "followups": [
         "What is the consolidation entry for this elimination?",
         "Why does the year-end rate not affect the profit?",
-        "How does the chapter's upstream example differ?"
+        "What would change if Grizzly had sold the goods to Bear instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

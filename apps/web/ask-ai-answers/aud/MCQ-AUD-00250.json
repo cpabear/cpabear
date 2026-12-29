@@ -21,7 +21,7 @@
       "followups": [
         "How does a failed control test change detection risk?",
         "Is the payroll review now a deficient control?",
-        "What did the auditor revise in the chapter's Bear Co. example?"
+        "Which parts of the audit plan would the auditor revise?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

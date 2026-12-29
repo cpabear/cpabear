@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01078",
-  "hash": "774043429089",
+  "hash": "09bd93516740",
   "answers": [
     {
       "id": "MCQ-REG-01078.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01078.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how a reviewer checks the depreciation on assets carried forward from earlier years. Those rows usually raise no software message, because nothing about them looks wrong, so the reviewer recomputes each one from the source data.\n\nThe idea is that MACRS tables do the declining balance arithmetic for you. Each year's rate is a percentage of the same starting figure, so you never reduce the base for depreciation already taken.\n\nThe rule: a MACRS table rate applies to the asset's unadjusted basis, which is its cost less any Section 179 deduction and any bonus depreciation, but not less earlier years' MACRS. Under the half-year convention, the year the asset was placed in service is its first recovery year, so an asset placed in service in 2024 is in its third recovery year in 2026.\n\nApplied here: Polar's furniture cost $100,000, and the $60,000 of bonus depreciation leaves an unadjusted basis of $40,000. 2024 was year 1 and 2025 year 2, so 2026 is year 3, at 17.49%: $40,000 × 17.49% = $6,996. The book carrying amount does not enter the tax computation.\n\nThe exercise runs the same check on Kodiak's carried-forward assets: its 2024 furniture, with $20,000 of MACRS basis, gets $20,000 × 17.49% = $3,498, and its 2024 computers get $16,000 × 19.20% = $3,072. See [Source Data](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#source-data) and the check of the rows with no message in the [Solution](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "text": "The question tests how a reviewer checks the depreciation on assets carried forward from earlier years. Those rows usually raise no software message, because nothing about them looks wrong, so the reviewer recomputes each one from the source data.\n\nThe idea is that MACRS tables do the declining balance arithmetic for you. Each year's rate is a percentage of the same starting figure, so you never reduce the base for depreciation already taken.\n\nThe rule: a MACRS table rate applies to the asset's unadjusted basis, which is its cost less any Section 179 deduction and any bonus depreciation, but not less earlier years' MACRS. Under the half-year convention, the year the asset was placed in service is its first recovery year, so an asset placed in service in 2024 is in its third recovery year in 2026.\n\nApplied here: Polar's furniture cost $100,000, and the $60,000 of bonus depreciation leaves an unadjusted basis of $40,000. 2024 was year 1 and 2025 year 2, so 2026 is year 3, at 17.49%: $40,000 × 17.49% = $6,996. The book carrying amount does not enter the tax computation.\n\nSee [Source Data](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#source-data) and [Solution](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
       "followups": [
         "Why do table rates ignore earlier years' depreciation?",
         "How do I find an asset's recovery year?",

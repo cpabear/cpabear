@@ -21,7 +21,7 @@
       "followups": [
         "How is the setup spending variance computed here?",
         "Why do smaller batches raise setup costs?",
-        "How does this compare with Panda's March setup example?"
+        "How much of Grizzly's setup efficiency variance came from longer setups?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

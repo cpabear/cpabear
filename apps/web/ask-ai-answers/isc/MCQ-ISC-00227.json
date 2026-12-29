@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00227",
-  "hash": "11100a5f78fc",
+  "hash": "c51aa947f781",
   "answers": [
     {
       "id": "MCQ-ISC-00227.mcq-explain-choices.v3",
@@ -9,7 +9,7 @@
       "followups": [
         "How does IN make the customer test safer here?",
         "Where does NOT fall in the order of evaluation?",
-        "What did the chapter's open-or-disputed example return?"
+        "What would the query return with AND in place of OR?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

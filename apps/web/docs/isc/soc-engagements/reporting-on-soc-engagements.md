@@ -676,7 +676,7 @@ Grizzly Inc. wants to rely on Polar Inc.'s SOC 2® Type 2 report, which contains
 - Check its own CUECs only, since the opinion covers the host
   > Under the carve-out method, the host's controls are excluded from Polar's examination. An opinion that covered the host would come from the inclusive method.
 
-Two parts of the chapter apply. The opinion in Polar's report is conditioned on user entities applying the CUECs assumed in the system's design, so each customer must check that it performs them, such as removing departed employees' access. And because the cloud host is carved out, its controls were excluded from Polar's examination: the opinion is conditioned on the CSOCs, and users obtain separate assurance about the host, usually from the host's own SOC report. Grizzly needs both before relying on the report.
+Two rules apply. The opinion in Polar's report is conditioned on user entities applying the CUECs assumed in the system's design, so each customer must check that it performs them, such as removing departed employees' access. And because the cloud host is carved out, its controls were excluded from Polar's examination: the opinion is conditioned on the CSOCs, and users obtain separate assurance about the host, usually from the host's own SOC report. Grizzly needs both before relying on the report.
 
 </MultipleChoice>
 

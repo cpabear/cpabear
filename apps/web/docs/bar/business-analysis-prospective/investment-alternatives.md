@@ -879,7 +879,7 @@ At Kodiak Partners' 10% required return, two mutually exclusive \$300,000 projec
 - [o] Late's NPV falls more, since its distant cash flows are discounted most
   > A higher rate shrinks cash flows in Years 4 and 5 far more than those in Years 1 and 2, so the project whose cash arrives late is the more sensitive.
 
-A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate cuts the value of distant cash flows the most. Late's NPV falls further than Early's, and its small lead at 10% is likely to disappear: Early may well have the higher NPV at 14%. That is why a project whose cash arrives late, like Grizzly's Project Beta, deserves a careful look at the discount rate before it is chosen.
+A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate cuts the value of distant cash flows the most. Late's NPV falls further than Early's, and its small lead at 10% is likely to disappear: Early may well have the higher NPV at 14%. That is why a project whose cash arrives late deserves a careful look at the discount rate before it is chosen.
 
 </MultipleChoice>
 
@@ -1028,6 +1028,6 @@ Bear Co. holds a European put option on Polar Inc.'s common stock. Holding all o
 - Lower expected dividends on the stock
   > Dividends lower the stock price when they are paid, which helps the holder of a put. Lower expected dividends therefore lower the put's value.
 
-The Black-Scholes table describes a call. A put pays off when the stock falls below the exercise price, so most inputs move it the other way: a higher exercise price, a lower stock price, a lower risk-free rate, and higher expected dividends all raise a put's value. Volatility is the exception: it raises the value of both.
+The usual rules for how each input moves an option's value are stated for a call. A put pays off when the stock falls below the exercise price, so most inputs move it the other way: a higher exercise price, a lower stock price, a lower risk-free rate, and higher expected dividends all raise a put's value. Volatility is the exception: it raises the value of both.
 
 </MultipleChoice>

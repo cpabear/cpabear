@@ -113,7 +113,7 @@ Bear Co. issues new shares to acquire all of the equity of Polar Inc., a variabl
 - Neither, because the exchange creates a joint venture under joint control
   > Nothing in the facts gives two or more parties joint control. One group of former owners controls the combined entity, so this is a business combination with an acquirer.
 
-The acquirer is the entity that obtains control. In a deal effected mainly by exchanging equity interests, the issuer is usually, but not always, the acquirer; the factors include which group of former owners holds the larger share of the voting rights, which controls the board and senior management, and which entity is significantly larger. The amendment described above applies these factors when the legal acquiree is a VIE that is a business, instead of automatically naming the primary beneficiary. All three factors point to Polar, so Polar is the accounting acquirer and Bear the legal acquirer: a reverse acquisition, in which Bear's assets and liabilities are the ones measured at fair value.
+The acquirer is the entity that obtains control. In a deal effected mainly by exchanging equity interests, the issuer is usually, but not always, the acquirer; the factors include which group of former owners holds the larger share of the voting rights, which controls the board and senior management, and which entity is significantly larger. These factors now also apply when the legal acquiree is a VIE that is a business, instead of automatically naming the primary beneficiary. All three factors point to Polar, so Polar is the accounting acquirer and Bear the legal acquirer: a reverse acquisition, in which Bear's assets and liabilities are the ones measured at fair value.
 
 </MultipleChoice>
 

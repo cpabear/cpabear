@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-00103.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Allocate Maintenance by the direct method.** Production hours: 4,000 + 2,000 = 6,000. Assembly's share: 2,000 ÷ 6,000 × $120,000 = $40,000.\n2. **Allocate Personnel by the direct method.** Production employees: 20 + 30 = 50. Assembly's share: 30 ÷ 50 × $50,000 = $30,000.\n3. **Total Assembly's overhead.** $300,000 + $40,000 + $30,000 = $370,000.\n4. **Compute Assembly's rate.** $370,000 ÷ 20,000 direct labor hours = $18.50.\n5. **Apply it to Job 75.** 120 Assembly labor hours × $18.50 = $2,220.\n\nThe answer is $2,220.\n\nA review question like this chains two computations. On the exam, finish the allocation before you divide, and apply each department's rate only to the base the job used in that department.",
+      "text": "1. **Allocate Maintenance by the direct method.** Production hours: 4,000 + 2,000 = 6,000. Assembly's share: 2,000 ÷ 6,000 × $120,000 = $40,000.\n2. **Allocate Personnel by the direct method.** Production employees: 20 + 30 = 50. Assembly's share: 30 ÷ 50 × $50,000 = $30,000.\n3. **Total Assembly's overhead.** $300,000 + $40,000 + $30,000 = $370,000.\n4. **Compute Assembly's rate.** $370,000 ÷ 20,000 direct labor hours = $18.50.\n5. **Apply it to Job 75.** 120 Assembly labor hours × $18.50 = $2,220.\n\nThe answer is $2,220.\n\nThis question chains two computations. On the exam, finish the allocation before you divide, and apply each department's rate only to the base the job used in that department.",
       "followups": [
         "What if Assembly estimated 25,000 labor hours?",
         "Which service costs does Machining receive?",

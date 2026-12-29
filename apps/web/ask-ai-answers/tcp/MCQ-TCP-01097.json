@@ -9,7 +9,7 @@
       "followups": [
         "When must Kodiak return to the regular installment?",
         "What other annualization periods can a corporation elect?",
-        "How were the first three installments each $31,500?"
+        "How is each of the first three installments computed?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

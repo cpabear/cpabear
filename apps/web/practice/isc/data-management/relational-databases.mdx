@@ -50,7 +50,7 @@ Bear's credit manager is reviewing the customers with open balances. How many of
 - 6
   > This counts open invoices rather than customers. Grizzly Inc. has two of them, and invoice 5007 belongs to no customer at all.
 
-Follow each open invoice's CustomerID to the Customers table. Invoices 5002 and 5005 lead to Grizzly Inc. (102), 5003 to Polar Inc. (101), 5006 to Kodiak Partners (104), and 5008 to Panda Industries (103): four customers. Invoice 5007 leads to customer 199, who is not in Customers. It is the sample database's planted orphan, a \$4,000 open receivable from a customer Bear does not know, with no credit limit to check, which the credit manager should follow up rather than count. Sun Bear Sporting has no invoices, which breaks no rule.
+Follow each open invoice's CustomerID to the Customers table. Invoices 5002 and 5005 lead to Grizzly Inc. (102), 5003 to Polar Inc. (101), 5006 to Kodiak Partners (104), and 5008 to Panda Industries (103): four customers. Invoice 5007 leads to customer 199, who is not in Customers. It is an orphan, a \$4,000 open receivable from a customer Bear does not know, with no credit limit to check, which the credit manager should follow up rather than count. Sun Bear Sporting has no invoices, which breaks no rule.
 
 </MultipleChoice>
 

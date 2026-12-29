@@ -46,7 +46,7 @@ Panda Industries keeps its sales in one table with a row for each product on eac
 - 26; 26
   > This treats one row per line as the finished design. That is only first normal form, which still repeats every customer fact on every line.
 
-A fact stored on several rows must be changed on all of them, and missing one is an update anomaly: the table then gives two addresses for Polar. In Panda's single table, the address repeats on every line, so recording the move means changing 26 rows. Normalizing to third normal form gives the shape of Bear Co.'s sales database: order lines keyed by order and product, Products, Orders with the customer's ID as a foreign key, and Customers. The address depends on the customer alone, so it sits in one row of Customers, and one change updates it for every order, past and future. The number of orders matters only to a design that stops at second normal form.
+A fact stored on several rows must be changed on all of them, and missing one is an update anomaly: the table then gives two addresses for Polar. In Panda's single table, the address repeats on every line, so recording the move means changing 26 rows. Normalizing to third normal form gives four tables: order lines keyed by order and product, Products, Orders with the customer's ID as a foreign key, and Customers. The address depends on the customer alone, so it sits in one row of Customers, and one change updates it for every order, past and future. The number of orders matters only to a design that stops at second normal form.
 
 </MultipleChoice>
 
@@ -67,7 +67,7 @@ Grizzly Inc.'s requisition spreadsheet has one row per requisition, with Requisi
 - [o] 12; RequisitionID and ItemCode
   > One row per item on each requisition gives 2 + 3 + 1 + 4 + 2 = 12 rows, and because no item appears twice on one requisition, the pair of fields identifies each row.
 
-A table is in first normal form when every field holds a single, atomic value, there are no repeating groups, and a key identifies each row. The fix for a cell that holds a list is one row per item, so the table has 2 + 3 + 1 + 4 + 2 = 12 rows. Neither field alone can be the key: a requisition has several items, and an item can be on several requisitions. Together, RequisitionID and ItemCode identify each row, just as (InvoiceID, ProductID) identifies each line of Bear Co.'s first normal form table. RequestedBy and Department now repeat on every row of their requisition, because they depend on RequisitionID alone, a partial dependency that second normal form removes.
+A table is in first normal form when every field holds a single, atomic value, there are no repeating groups, and a key identifies each row. The fix for a cell that holds a list is one row per item, so the table has 2 + 3 + 1 + 4 + 2 = 12 rows. Neither field alone can be the key: a requisition has several items, and an item can be on several requisitions. Together, RequisitionID and ItemCode identify each row. RequestedBy and Department now repeat on every row of their requisition, because they depend on RequisitionID alone, a partial dependency that second normal form removes.
 
 </MultipleChoice>
 

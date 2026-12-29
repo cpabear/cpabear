@@ -1166,7 +1166,7 @@ Testing 40 terminations in Polar Inc.'s SOC 2® Type 2 examination of security a
 - Disregard it, since no misuse of the account has been found
   > A deviation is an instance in which a control did not operate as designed, whether or not harm followed. The exposure it created is what the service auditor weighs.
 
-Two parts of the chapter apply. The testing rules require the service auditor to investigate the nature and cause of every deviation, decide whether the control operated effectively, and report the deviation in the results whatever it concludes. The materiality rules say that in SOC 2® qualitative factors, such as the nature of the criterion, the sensitivity of the data, and the effect on users, carry great weight beside the tolerable rate. One deviation is within the tolerable rate, but an administrator account with access to all customers' confidential data left active for 5 weeks may still be material to whether the access and confidentiality criteria were met.
+Two rules apply. The service auditor investigates the nature and cause of every deviation, decides whether the control operated effectively, and reports the deviation in the results whatever it concludes. And in judging materiality in SOC 2®, qualitative factors, such as the nature of the criterion, the sensitivity of the data, and the effect on users, carry great weight beside the tolerable rate. One deviation is within the tolerable rate, but an administrator account with access to all customers' confidential data left active for 5 weeks may still be material to whether the access and confidentiality criteria were met.
 
 </MultipleChoice>
 
@@ -1234,7 +1234,7 @@ Polar Inc.'s SOC 2® description states that Polar tells customers how to report
 - Neither, since incident reporting involves parties outside Polar
   > Polar's mechanisms for telling customers how to report are Polar's own controls, even though customers use them, so they are tested.
 
-Two parts of the chapter meet here. The communication criteria expect Polar to tell its external users how to report failures, incidents, concerns, and complaints, and the service auditor performs procedures on those mechanisms: inspecting the agreement and the support site, asking how reports are received, and tracing reports to resolution. The customers' own reporting is a complementary user entity control: assumed in the system's design, listed in the description, and not tested, because it operates at the user entities. The opinion is conditioned on customers performing it.
+Two rules meet here. The communication criteria expect Polar to tell its external users how to report failures, incidents, concerns, and complaints, and the service auditor performs procedures on those mechanisms: inspecting the agreement and the support site, asking how reports are received, and tracing reports to resolution. The customers' own reporting is a complementary user entity control: assumed in the system's design, listed in the description, and not tested, because it operates at the user entities. The opinion is conditioned on customers performing it.
 
 </MultipleChoice>
 

@@ -9,7 +9,7 @@
       "followups": [
         "What does Dana report from the $30,000 she received?",
         "What if the trustee could choose to keep the income?",
-        "Would the trust be simple again in 2027?"
+        "Would the trust be simple in 2027?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00937",
-  "hash": "158a2b8f947a",
+  "hash": "e396275d24f3",
   "answers": [
     {
       "id": "MCQ-ISC-00937.mcq-explain-choices.v3",
@@ -17,9 +17,9 @@
     {
       "id": "MCQ-ISC-00937.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between `WHERE` and `HAVING` when a query uses both. The idea: `WHERE` decides which rows go into the groups, and `HAVING` decides which groups come out.\n\nThe rule follows from the processing order. `WHERE` (step 2) runs on individual rows before `GROUP BY` (step 3), so it can test only values in a row. `HAVING` (step 4) runs after the groups are formed, so it tests their totals. The chapter's rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.** Because `WHERE` runs first, it changes the totals that `HAVING` sees.\n\nApplied to Bear's invoices, `WHERE Amount < 20000` removes invoices 5002 ($45,000) and 5005 ($30,000). Those are both Grizzly Inc.'s, so customer 102 disappears before any grouping. The six invoices left group into 101 ($30,000), 103 ($15,500), 104 ($7,000), and 199 ($4,000). `HAVING SUM(Amount) > 10000` then keeps 101 and 103.\n\nNotice what this does to the data set: the customer with the largest balance, Grizzly, is absent, not because its total is small but because every one of its invoices failed the row filter. When a query combines the two filters, ask what each one removes before trusting the result. See [GROUP BY and HAVING](/textbook/isc/data-management/sql-queries#group-by-and-having).",
+      "text": "The question tests the difference between `WHERE` and `HAVING` when a query uses both. The idea: `WHERE` decides which rows go into the groups, and `HAVING` decides which groups come out.\n\nThe rule follows from the processing order. `WHERE` (step 2) runs on individual rows before `GROUP BY` (step 3), so it can test only values in a row. `HAVING` (step 4) runs after the groups are formed, so it tests their totals. A rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.** Because `WHERE` runs first, it changes the totals that `HAVING` sees.\n\nApplied to Bear's invoices, `WHERE Amount < 20000` removes invoices 5002 ($45,000) and 5005 ($30,000). Those are customer 102's only invoices, so it disappears before any grouping. The six invoices left group into 101 ($30,000), 103 ($15,500), 104 ($7,000), and 199 ($4,000). `HAVING SUM(Amount) > 10000` then keeps 101 and 103.\n\nNotice what this does to the data set: the customer with the largest balance, 102, is absent, not because its total is small but because every one of its invoices failed the row filter. When a query combines the two filters, ask what each one removes before trusting the result. See [GROUP BY and HAVING](/textbook/isc/data-management/sql-queries#group-by-and-having).",
       "followups": [
-        "What if WHERE Status = 'Open' replaced the amount test?",
+        "What if the WHERE test were Amount < 10000?",
         "Why must CustomerID appear in the GROUP BY?",
         "How many groups does the query form before HAVING?"
       ],

@@ -33,7 +33,7 @@
       "followups": [
         "What if the duration given were already modified?",
         "What would a 1-point fall in rates do?",
-        "How does the chapter's $2,000,000 portfolio example compare?"
+        "What would the change be for a $2,000,000 portfolio?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

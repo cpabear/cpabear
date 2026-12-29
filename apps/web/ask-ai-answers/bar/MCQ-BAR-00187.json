@@ -21,7 +21,7 @@
       "followups": [
         "Why don't the collection percentages add to 100%?",
         "What if all sales were collected the following month?",
-        "How does this differ from the Bear Co. example?"
+        "What would change if Kodiak eventually collected all of its sales?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

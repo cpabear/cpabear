@@ -737,7 +737,7 @@ Polar Inc.'s SOC 2® examination of Polar Ledger covers security. Each day, the 
 - As a subservice organization presented by the carve-out method
   > A subservice organization is a vendor. Polar's own HR system is not a vendor; the question is only where the boundaries lie.
 
-One question decides each item: is it needed to provide the service or to meet the commitments? An HR system that keeps records for the service organization's own employees is not part of the service, so most of it lies outside. The daily file of departures and job changes is different: it starts the procedure that removes or adjusts access to the production environment, which Polar's commitment to restrict access to authorized users depends on. The boundary therefore splits the system, as it does for item 9 in the Bear Co. example.
+One question decides each item: is it needed to provide the service or to meet the commitments? An HR system that keeps records for the service organization's own employees is not part of the service, so most of it lies outside. The daily file of departures and job changes is different: it starts the procedure that removes or adjusts access to the production environment, which Polar's commitment to restrict access to authorized users depends on. The boundary therefore splits the system.
 
 </MultipleChoice>
 
@@ -1089,7 +1089,7 @@ After each payroll run for a client, Panda Industries' application creates a dir
 - Inside through the bank's processing, since employees must be paid
   > The bank's processing is part of the bank's own system. Panda's service ends when the file reaches the bank.
 
-The boundaries include what is needed to provide the service and meet the commitments. Creating the direct deposit file and transmitting it are part of Panda's payroll service, and the file holds sensitive data, so both lie inside the boundaries. Once the bank receives the file, its processing is the bank's own, outside Panda's system. The edges of a payroll system are where data arrives ready to process and where it leaves for the bank, as in the worked example for Bear Co.
+The boundaries include what is needed to provide the service and meet the commitments. Creating the direct deposit file and transmitting it are part of Panda's payroll service, and the file holds sensitive data, so both lie inside the boundaries. Once the bank receives the file, its processing is the bank's own, outside Panda's system. The edges of a payroll system are where data arrives ready to process and where it leaves for the bank.
 
 </MultipleChoice>
 

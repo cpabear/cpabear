@@ -371,7 +371,7 @@ In 2026, Sasha earns a \$120,000 salary. Through payroll, Sasha defers \$20,000 
 - \$120,000
   > This excludes nothing. Salary reductions for an HSA or a health FSA through a cafeteria plan are not subject to FICA.
 
-A pretax 401(k) deferral reduces wages for income tax but not for Social Security and Medicare tax. HSA and health FSA contributions made by salary reduction through a cafeteria plan escape both. Sasha's Medicare wages are \$120,000 - \$4,000 - \$2,000 = \$114,000, and wages for income tax are \$114,000 - \$20,000 = \$94,000. This is how the Bruins' case reaches Drew's \$154,000 of Medicare wages from a \$160,000 salary.
+A pretax 401(k) deferral reduces wages for income tax but not for Social Security and Medicare tax. HSA and health FSA contributions made by salary reduction through a cafeteria plan escape both. Sasha's Medicare wages are \$120,000 - \$4,000 - \$2,000 = \$114,000, and wages for income tax are \$114,000 - \$20,000 = \$94,000.
 
 </MultipleChoice>
 
@@ -443,7 +443,7 @@ In 2026, Remy, a sole proprietor whose bakery is not a specified service busines
 - \$23,011
   > This counts Quinn's wages as qualified business income. Wages earned as an employee are never QBI.
 
-Below the threshold, the QBI deduction is 20% of qualified business income, limited by 20% of taxable income, which does not bind here. A sole proprietor's QBI is the business profit less deductions attributable to the business, including the deductible half of self-employment tax: \$70,000 - \$4,946 (half of \$9,891, rounded) = \$65,054. The deduction is 20% × \$65,054 = \$13,011 (rounded to the dollar), the same method the Bruins' projection uses for Den Cabinetry.
+Below the threshold, the QBI deduction is 20% of qualified business income, limited by 20% of taxable income, which does not bind here. A sole proprietor's QBI is the business profit less deductions attributable to the business, including the deductible half of self-employment tax: \$70,000 - \$4,946 (half of \$9,891, rounded) = \$65,054. The deduction is 20% × \$65,054 = \$13,011 (rounded to the dollar).
 
 </MultipleChoice>
 

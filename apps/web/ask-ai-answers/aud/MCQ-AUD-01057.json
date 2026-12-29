@@ -21,7 +21,7 @@
       "followups": [
         "How is the controller's review a compensating control?",
         "What is the deadline for the written communication?",
-        "How does Polar's purchase order example compare?"
+        "What if Panda had no compensating review at all?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -21,7 +21,7 @@
       "followups": [
         "What if the fair value exceeded the carrying amount?",
         "Why aren't the architect fees removed from the carrying amount?",
-        "How did Bear City's recreation center example work?"
+        "What if Grizzly expected to resume construction next year?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

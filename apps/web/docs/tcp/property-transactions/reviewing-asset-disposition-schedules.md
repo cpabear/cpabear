@@ -373,7 +373,7 @@ In 2026, Pat, who is single, sold an office building on leased land, held for ni
 - [o] \$100,000
   > The building's gain reflects \$100,000 of depreciation, and the current year's long-term capital loss reduces the gain taxed at the lower rates, not this layer.
 
-The building's \$150,000 gain is a net §1231 gain, so it is long-term capital gain, and the part that reflects depreciation, the lesser of the gain or the \$100,000 of depreciation, is unrecaptured §1250 gain. Pat's \$30,000 long-term capital loss reduces the net capital gain to \$120,000. A long-term capital loss from the current year is netted against the gain taxed at 0%, 15%, or 20%, as in Logan's exercise, so \$100,000 remains taxed at up to 25% and \$20,000 at the lower rates.
+The building's \$150,000 gain is a net §1231 gain, so it is long-term capital gain, and the part that reflects depreciation, the lesser of the gain or the \$100,000 of depreciation, is unrecaptured §1250 gain. Pat's \$30,000 long-term capital loss reduces the net capital gain to \$120,000. A long-term capital loss from the current year is netted against the gain taxed at 0%, 15%, or 20%, so \$100,000 remains taxed at up to 25% and \$20,000 at the lower rates.
 
 </MultipleChoice>
 

@@ -9,7 +9,7 @@
       "followups": [
         "Why does changing master data count as authorization?",
         "How does this weakness affect receivables?",
-        "What else did Bear Co.'s clerks control?"
+        "What other master data should order entry clerks not change?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

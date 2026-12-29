@@ -296,7 +296,7 @@ What amount should Grizzly report as other comprehensive income for Year 2?
 - [o] \$7,000
   > The unrealized gain on the available-for-sale debt securities (\$4,000) and the translation gain (\$3,000) are OCI items.
 - \$9,000
-  > This adds the gain on the tow truck. A realized gain on selling equipment is reported in net income, like the gains earlier in this chapter.
+  > This adds the gain on the tow truck. A realized gain on selling equipment is reported in net income.
 
 Only a short list of items goes to OCI: here, the \$4,000 unrealized gain on available-for-sale debt securities and the \$3,000 translation gain, for \$7,000. The \$1,500 loss on the listed equity securities and the \$2,000 gain on the truck are reported in net income.
 

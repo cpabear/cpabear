@@ -21,7 +21,7 @@
       "followups": [
         "What does reperforming the extraction involve?",
         "Which attribute would a wrong amount threaten instead?",
-        "How did Bear Co.'s query miss adjusting entries?"
+        "How should Kodiak's date filter be changed to catch these entries?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

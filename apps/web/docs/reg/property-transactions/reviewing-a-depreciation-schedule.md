@@ -118,7 +118,7 @@ Under a written binding contract signed on November 15, 2024, Panda Industries b
 - \$400,000
   > This uses the 100% bonus rate. Property bought under a binding contract signed before January 20, 2025, is acquired on the contract date, so it gets 20% when placed in service in 2026.
 
-Because Panda signed the binding contract before January 20, 2025, the machine was acquired then, and the old phase-down schedule gives it a 20% bonus rate when placed in service in 2026. The provisions apply in order. Section 179 expenses \$100,000, leaving \$300,000. Bonus depreciation is 20% × \$300,000 = \$60,000, leaving \$240,000. MACRS for the first year is \$240,000 × 14.29% = \$34,296. The total is \$100,000 + \$60,000 + \$34,296 = \$194,296, the same order the draft used for Kodiak's roasting line.
+Because Panda signed the binding contract before January 20, 2025, the machine was acquired then, and the old phase-down schedule gives it a 20% bonus rate when placed in service in 2026. The provisions apply in order. Section 179 expenses \$100,000, leaving \$300,000. Bonus depreciation is 20% × \$300,000 = \$60,000, leaving \$240,000. MACRS for the first year is \$240,000 × 14.29% = \$34,296. The total is \$100,000 + \$60,000 + \$34,296 = \$194,296.
 
 </MultipleChoice>
 
@@ -440,7 +440,7 @@ In March 2026, Polar Co. buys a new \$50,000 sedan for its sales manager, who ne
 - [o] \$20,300
   > Personal use by an unrelated employee, reported as wages with withholding, is qualified business use for Polar. At 100%, bonus depreciation on \$50,000 is held to the full \$20,300 cap.
 
-For an employer, an employee's personal use of a company car counts as qualified business use if its value is included in the employee's income, with withholding, and the employee is not a 5% owner or a related person. Polar's qualified business use is therefore 100%, the car qualifies for bonus depreciation, and the deduction is limited only by the first-year cap of \$20,300. Had the driver owned more than 5% of Polar, as Kodiak's president did in the exercise, only the 40% of business miles would count, and the car would be limited to ADS straight-line.
+For an employer, an employee's personal use of a company car counts as qualified business use if its value is included in the employee's income, with withholding, and the employee is not a 5% owner or a related person. Polar's qualified business use is therefore 100%, the car qualifies for bonus depreciation, and the deduction is limited only by the first-year cap of \$20,300. Had the driver owned more than 5% of Polar, only the 40% of business miles would count, and the car would be limited to ADS straight-line.
 
 </MultipleChoice>
 
@@ -474,6 +474,6 @@ In May 2026, Grizzly Inc. places in service a new \$250,000 machine, 7-year prop
 - \$121,435
   > This deducts the full \$100,000 elected. Section 179 cannot exceed the taxable income from the business, \$60,000; the other \$40,000 carries forward.
 
-The business income limit holds the Section 179 deduction to \$60,000, and the remaining \$40,000 goes on Form 4562, line 13, as a carryover to 2027. Basis for MACRS is reduced by the full \$100,000 elected, not just the amount deducted, so MACRS is (\$250,000 - \$100,000) × 14.29% = \$21,435. The total is \$60,000 + \$21,435 = \$81,435. The Kodiak exercise works the same way: the full \$300,000 elected reduced the roasting line's basis, though only \$264,182 was deducted.
+The business income limit holds the Section 179 deduction to \$60,000, and the remaining \$40,000 goes on Form 4562, line 13, as a carryover to 2027. Basis for MACRS is reduced by the full \$100,000 elected, not just the amount deducted, so MACRS is (\$250,000 - \$100,000) × 14.29% = \$21,435. The total is \$60,000 + \$21,435 = \$81,435.
 
 </MultipleChoice>

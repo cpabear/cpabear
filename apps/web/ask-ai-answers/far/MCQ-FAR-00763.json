@@ -21,7 +21,7 @@
       "followups": [
         "Why is depreciation an expense of the unrestricted class?",
         "What if the required period were shorter than the useful life?",
-        "How would Grizzly's X-ray release change under this rule?"
+        "How would the release change if Kodiak had set no period of use?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

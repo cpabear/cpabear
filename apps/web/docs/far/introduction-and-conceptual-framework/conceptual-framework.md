@@ -115,7 +115,7 @@ Polar Co.'s December 31, Year 2, balance sheet reports total stockholders' equit
 - Polar's equity includes only the amounts its owners have invested
   > Equity is the residual interest, assets minus liabilities. It includes retained earnings and accumulated other comprehensive income as well as owners' investments, so this does not explain the gap.
 
-Chapter 1 says that general purpose financial reports are not designed to show the value of a reporting entity; they provide information that helps users estimate it. Because many assets are measured at cost and some sources of value, such as reputation, are not recognized at all, equity on the balance sheet usually differs from the market value of the shares. The auditor's unmodified opinion fits that conclusion: the difference is no sign of an error.
+The framework says that general purpose financial reports are not designed to show the value of a reporting entity; they provide information that helps users estimate it. Because many assets are measured at cost and some sources of value, such as reputation, are not recognized at all, equity on the balance sheet usually differs from the market value of the shares. The auditor's unmodified opinion fits that conclusion: the difference is no sign of an error.
 
 </MultipleChoice>
 
@@ -353,15 +353,15 @@ These definitions replaced the SFAC No. 6 versions, which described assets and l
 Under the FASB's current conceptual framework, which of the following is the definition of an asset?
 
 - Probable future economic benefits obtained or controlled as a result of past events
-  > This is the older SFAC No. 6 wording, which Chapter 4 replaced. The current definition drops the word "probable."
+  > This is the older SFAC No. 6 wording, which SFAC No. 8 replaced. The current definition drops the word "probable."
 - [o] A present right of an entity to an economic benefit
-  > This is the Chapter 4 definition. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
+  > This is the definition in SFAC No. 8. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
 - The residual interest in an entity's assets after deducting its liabilities
   > This defines equity (net assets), the element that remains after liabilities are subtracted from assets.
 - A resource to which the entity holds legal title
   > Legal title is neither required nor enough. A lessee has an asset in its right to use leased property without owning it, and title to something with no economic benefit is not an asset.
 
-Chapter 4 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions for the recognition and measurement chapters.
+SFAC No. 8 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions of recognition and measurement.
 
 </MultipleChoice>
 
@@ -494,15 +494,15 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 Under the FASB's current conceptual framework, which of the following is one of the criteria an item must meet to be recognized in the financial statements?
 
 - It is relevant to the decisions of investors and creditors
-  > Relevance was a separate criterion in the older SFAC No. 5 list of four. Chapter 5 drops it as a separate test, because an item that meets the three current criteria is already relevant.
+  > Relevance was a separate criterion in the older SFAC No. 5 list of four. The current framework drops it as a separate test, because an item that meets the three current criteria is already relevant.
 - It is probable that economic benefits will flow to or from the entity
-  > Probability is not one of the Chapter 5 criteria. The word "probable" came from the old SFAC No. 6 definitions of assets and liabilities, which Chapter 4 replaced.
+  > Probability is not one of the current criteria. The word "probable" came from the old SFAC No. 6 definitions of assets and liabilities, which SFAC No. 8 replaced.
 - It is verifiable by independent observers
   > Verifiability is an enhancing qualitative characteristic, not a recognition criterion. Enhancing characteristics make useful information more useful; an item need not have them to be recognized.
 - [o] It is measurable and has a relevant measurement attribute
   > This is the measurability criterion. The other two are that the item meets the definition of an element and that it can be depicted and measured with faithful representation.
 
-Chapter 5 lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded SFAC No. 5.
+SFAC No. 8 lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded SFAC No. 5.
 
 </MultipleChoice>
 

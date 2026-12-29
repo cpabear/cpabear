@@ -21,7 +21,7 @@
       "followups": [
         "What is the second step in journal entry analytics?",
         "Why does an incomplete file matter for management override?",
-        "How did Bear Co.'s cash roll-forward reveal a gap?"
+        "How would the same roll-forward work for Polar's cash account?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

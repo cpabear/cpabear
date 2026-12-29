@@ -21,7 +21,7 @@
       "followups": [
         "What should Kodiak change to fix the timing?",
         "What substantive work covers late-December shipments?",
-        "Which design question did Sloth's 15% match fail?"
+        "Which design question would a loose price tolerance fail?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

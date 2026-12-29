@@ -31,7 +31,7 @@
       "preset": "mcq-steps",
       "text": "1. **Start with gross sales.** Sales revenue is $640,000.\n2. **Find the contra-revenue accounts.** Sales returns and allowances ($22,000) and sales discounts ($8,000) reduce the price customers pay, so both reduce sales.\n3. **Subtract them.** $640,000 - $22,000 - $8,000 = $610,000.\n4. **Set aside the rest.** Freight-out is a selling expense, cost of goods sold is an expense, and the gain on equipment is reported apart from sales.\n5. **Answer.** Net sales are $610,000.\n\nOn the exam, ask of each item whether it lowers what the customer pays. If it does, it is contra-revenue; if it is a cost the seller bears to make the sale, it is an expense.",
       "followups": [
-        "How does Bear's $482,000 net sales example work?",
+        "How are sales returns different from a selling expense?",
         "What if customers returned another $5,000 of goods?",
         "Is a sales commission ever a contra-revenue account?"
       ],

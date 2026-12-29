@@ -172,7 +172,7 @@ Grizzly Inc. sets baseline security requirements for key suppliers in written ag
 - [o] Tier 4, Adaptive
   > At Tier 4 an organization uses real-time or near real-time information to act on supplier risks and shares cybersecurity information constantly, inside the organization and with authorized third parties.
 
-CSF 2.0 describes each Tier's risk management practices in more detail than the summary table, including how the organization shares cybersecurity information and how it handles the risks its suppliers bring. Grizzly's written agreements would be enough for Tier 3, but its near real-time view of its suppliers and its constant sharing with an authorized outside group are the marks of Tier 4, Adaptive. The gaps in Recover do not change the answer: they describe which outcomes Grizzly achieves, which is the job of its Profile, not its Tier.
+CSF 2.0 describes each Tier's risk management practices, including how the organization shares cybersecurity information and how it handles the risks its suppliers bring. Grizzly's written agreements would be enough for Tier 3, but its near real-time view of its suppliers and its constant sharing with an authorized outside group are the marks of Tier 4, Adaptive. The gaps in Recover do not change the answer: they describe which outcomes Grizzly achieves, which is the job of its Profile, not its Tier.
 
 </MultipleChoice>
 

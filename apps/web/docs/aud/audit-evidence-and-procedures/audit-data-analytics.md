@@ -103,7 +103,7 @@ Bear Co.'s shipments table holds every shipment through February, Year 3. The au
 - Classification
   > Classification asks whether transactions were recorded in the proper accounts. Matching invoices to shipments says nothing about the accounts used.
 
-A query that joins two tables and lists the records in one table with no match in the other works like a test of direction. Starting from recorded invoices and looking for the shipments that support them is the database version of vouching, so it tests occurrence. Starting from shipments and looking for invoices is tracing, which tests completeness, as in the Grizzly Inc. example above. Because the shipments table runs two months past year-end, an unmatched Year 2 invoice is not merely a late shipment; it has no shipment at all.
+A query that joins two tables and lists the records in one table with no match in the other works like a test of direction. Starting from recorded invoices and looking for the shipments that support them is the database version of vouching, so it tests occurrence. Starting from shipments and looking for invoices is tracing, which tests completeness. Because the shipments table runs two months past year-end, an unmatched Year 2 invoice is not merely a late shipment; it has no shipment at all.
 
 </MultipleChoice>
 
@@ -331,7 +331,7 @@ Polar Inc.'s expense reimbursements of \$5,000 or more need a vice president's a
 - [o] About 16% of the amounts begin with the digit 4
   > This is far above the predicted 10%, and amounts from \$4,000 to \$4,999 sit just under the \$5,000 approval limit, which suggests claims kept under the limit to avoid review.
 
-Benford's Law predicts the frequency of leading digits in many naturally occurring sets of amounts: about 30% begin with 1, and the share falls steadily to about 5% for 9. Results that match the prediction raise no flag. A leading digit of 4 on 16% of the amounts, against a predicted 10%, departs sharply, and with a \$5,000 approval limit it points to reimbursements kept just under the limit, as in the Grizzly Inc. example with the digit 8. The auditor drills into those amounts and plans more work on reimbursements.
+Benford's Law predicts the frequency of leading digits in many naturally occurring sets of amounts: about 30% begin with 1, and the share falls steadily to about 5% for 9. Results that match the prediction raise no flag. A leading digit of 4 on 16% of the amounts, against a predicted 10%, departs sharply, and with a \$5,000 approval limit it points to reimbursements kept just under the limit. The auditor drills into those amounts and plans more work on reimbursements.
 
 </MultipleChoice>
 
@@ -771,7 +771,7 @@ Panda Industries gives customers 90 days to return goods. To evaluate Panda's re
 - Prescriptive
   > Prescriptive analytics recommend what to do, such as where to concentrate testing. The auditor is estimating an outcome, not choosing a course of action.
 
-Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. A model that uses historical sales and returns to estimate the returns still to come from recent sales is predictive, like the table's example of modeling expected bad debts from historical collections. The auditor compares the model's estimate with Panda's recorded refund liability.
+Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. A model that uses historical sales and returns to estimate the returns still to come from recent sales is predictive, like one that models expected bad debts from historical collections. The auditor compares the model's estimate with Panda's recorded refund liability.
 
 </MultipleChoice>
 

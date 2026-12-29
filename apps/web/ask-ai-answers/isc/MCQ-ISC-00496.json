@@ -21,7 +21,7 @@
       "followups": [
         "Which zero trust idea does segmentation serve?",
         "Why does segmentation limit lateral movement?",
-        "How did Kingfisher's segmentation stop factory malware?"
+        "How can segmentation keep factory malware away from finance systems?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

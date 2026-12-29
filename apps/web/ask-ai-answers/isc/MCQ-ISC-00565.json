@@ -20,7 +20,7 @@
       "text": "This question tests how a DLP tool decides what to do with sensitive data.\n\n**Data loss prevention (DLP)** detects and stops sensitive data from leaving the organization without authorization. It works in three steps:\n\n1. **Inspect content.** Look for patterns such as card numbers, Social Security numbers, or document labels.\n2. **Consider context.** Weigh who is sending, to whom, and where.\n3. **Enforce policy.** Block, quarantine, encrypt, or alert.\n\nContent alone would make DLP blunt: every message carrying Social Security numbers would be treated the same, so legitimate payroll transfers would be blocked along with leaks. Context is what lets the tool tell a business process from a leak.\n\nIn Bear's case, step 1 gives the same result for both emails: 300 Social Security numbers. Step 3 differs, one email allowed and one blocked, but it only carries out a decision. The decision itself comes from step 2. The payroll provider is an approved, expected destination for payroll data; a personal webmail account is not. Because the content, the laptop, and the day were the same, the recipient is the only thing that could account for the difference, and weighing the recipient is considering context. See [Data Loss Prevention (DLP)](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp).",
       "followups": [
         "What does endpoint DLP add to network DLP?",
-        "How did Illini Security's DLP rule catch its leak?",
+        "What kinds of rules can a DLP tool use?",
         "Why is DLP only as good as its rules?"
       ],
       "model": "claude-code",

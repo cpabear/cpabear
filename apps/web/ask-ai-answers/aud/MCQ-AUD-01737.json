@@ -21,7 +21,7 @@
       "followups": [
         "Who signs the representation letter?",
         "Can a representation replace evidence from the bank?",
-        "Which part of the sample letter is optional?"
+        "What if management refuses to give the representation?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

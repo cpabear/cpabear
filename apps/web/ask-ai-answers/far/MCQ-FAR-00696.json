@@ -8,7 +8,7 @@
       "text": "The answer is $180,000. The cost approach starts from what it would cost today to replace the machine's service capacity and deducts physical deterioration and both kinds of obsolescence: $300,000 - $90,000 - $20,000 - $10,000 = $180,000.\n\n**$130,000.** This starts from the $250,000 Grizzly paid six years ago: $250,000 - $90,000 - $20,000 - $10,000 = $130,000. The cost approach uses current replacement cost, $300,000, not historical cost.\n\n**$140,000.** This is the carrying amount, historical cost less Grizzly's own depreciation. Fair value is a current, market-based measure, and Grizzly's depreciation is not the market's measure of the machine's deterioration.\n\n**$180,000.** This is the answer: $300,000 of current replacement cost, less $90,000 of physical deterioration and $20,000 + $10,000 = $30,000 of functional and economic obsolescence.\n\n**$210,000.** This deducts only physical deterioration: $300,000 - $90,000 = $210,000. Under the cost approach, replacement cost is also reduced for functional and economic obsolescence.\n\nThe $250,000 original cost and the $140,000 carrying amount are there to distract: neither enters a cost approach measurement.",
       "followups": [
         "How does the income approach differ from the cost approach?",
-        "How does the chapter's 40% remaining life example work?",
+        "What if the machine had only 40% of its life left?",
         "Why isn't the carrying amount a fair value?"
       ],
       "model": "claude-code",

@@ -649,7 +649,7 @@ A bookkeeper for Bruin Community Foundation, a nongovernmental, not-for-profit e
 - [o] Crediting a conditional grant advance to revenue
   > The advance is a refundable advance, a liability, until Bruin overcomes the barrier. Moving it from revenue to a liability lowers total net assets.
 
-Total net assets equal total assets minus total liabilities, so only a correction that changes an asset or a liability can change them. Moving the conditional advance from contribution revenue to a refundable advance adds a liability and reduces net assets without donor restrictions. The other three corrections only reclassify resources between the two classes of net assets, so their effect on the total is zero, as in the total column of Grizzly's table above.
+Total net assets equal total assets minus total liabilities, so only a correction that changes an asset or a liability can change them. Moving the conditional advance from contribution revenue to a refundable advance adds a liability and reduces net assets without donor restrictions. The other three corrections only reclassify resources between the two classes of net assets, so their effect on the total is zero.
 
 </MultipleChoice>
 

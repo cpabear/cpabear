@@ -791,7 +791,7 @@ Grizzly Inc. holds a \$3,000,000 note receivable at SOFR and designates, as a hi
 - [o] Cash flow hedge; OCI
   > The swap fixes the interest Grizzly will receive on a variable-rate asset, a hedge of future cash flows. Its fair value changes go to OCI until the hedged interest is earned.
 
-Whether a swap hedges fair value or cash flows depends on the hedged item, not on which leg is fixed. A variable-rate asset has variable cash flows, and a receive-fixed swap turns them into fixed interest income, so this is a cash flow hedge. The swap's changes in fair value go to OCI and are reclassified into interest income as the hedged interest affects earnings. The receive-fixed swaps in this chapter's fair value hedges protect fixed-rate debt, whose fair value is what changes.
+Whether a swap hedges fair value or cash flows depends on the hedged item, not on which leg is fixed. A variable-rate asset has variable cash flows, and a receive-fixed swap turns them into fixed interest income, so this is a cash flow hedge. The swap's changes in fair value go to OCI and are reclassified into interest income as the hedged interest affects earnings. A receive-fixed swap is a fair value hedge when it protects fixed-rate debt, whose fair value is what changes.
 
 </MultipleChoice>
 

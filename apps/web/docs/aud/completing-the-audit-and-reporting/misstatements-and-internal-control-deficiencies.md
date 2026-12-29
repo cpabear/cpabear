@@ -692,7 +692,7 @@ At the end of the audit of Grizzly Industries, a nonissuer, management declines 
 - [o] A written statement that their effects are immaterial, with a summary attached
   > The auditor requests a written representation that management believes the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, with a summary of them included in or attached to the representation.
 
-The auditor requests a written representation from management, and from those charged with governance when appropriate, about whether they believe the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, to the financial statements as a whole. A summary of the items is included in or attached to the representation, as with the summary of uncorrected misstatements shown earlier in this chapter. The representation does not replace the auditor's own evaluation of the misstatements.
+The auditor requests a written representation from management, and from those charged with governance when appropriate, about whether they believe the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, to the financial statements as a whole. A summary of the items is included in or attached to the representation. The representation does not replace the auditor's own evaluation of the misstatements.
 
 </MultipleChoice>
 

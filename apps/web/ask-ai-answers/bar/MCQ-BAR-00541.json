@@ -9,7 +9,7 @@
       "followups": [
         "What if the bonus depended on both promises?",
         "How much is allocated to the maintenance?",
-        "What if Bear had no record with similar equipment?"
+        "What if the constraint did limit the bonus?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

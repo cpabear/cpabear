@@ -481,7 +481,7 @@ small Green: the ledger is wrong. Gray: the register is wrong.
 In November, Year 2, Grizzly Inc. scrapped a conveyor that cost \$40,000 and had accumulated depreciation of \$34,000, receiving nothing for it. It removed the conveyor from its fixed asset register but not its general ledger. Ignoring income taxes, what is the effect of the error on year-end net property, plant, and equipment and Year 2 net income, respectively?
 
 - No effect; no effect
-  > This would be right for a fully depreciated asset, like the forklift in this exercise, whose cost and accumulated depreciation offset. The conveyor still had a \$6,000 book value when it was scrapped.
+  > This would be right for a fully depreciated asset, whose cost and accumulated depreciation offset. The conveyor still had a \$6,000 book value when it was scrapped.
 - Overstated; no effect
   > This sees the leftover book value but not the missing loss. Writing off the conveyor's \$6,000 book value is a loss in Year 2.
 - Overstated; understated

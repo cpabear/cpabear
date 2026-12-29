@@ -683,7 +683,7 @@ Depreciation on the capital assets of governmental activities is \$1,800,000, an
 - \$15,940,000
   > This keeps the \$1,500,000 of principal as an expense. Government-wide, a principal payment reduces the bond liability.
 
-Converting fund expenditures to full accrual expenses follows the same checklist as the example: capitalize the \$3,000,000 of capital outlay, remove the \$1,500,000 principal payment, add \$1,800,000 of depreciation, and accrue the \$40,000 increase in interest payable. \$12,000,000 + \$600,000 + \$40,000 + \$1,800,000 = \$14,440,000. The bond proceeds become a liability and never affect expenses.
+Converting fund expenditures to full accrual expenses follows a checklist: capitalize the \$3,000,000 of capital outlay, remove the \$1,500,000 principal payment, add \$1,800,000 of depreciation, and accrue the \$40,000 increase in interest payable. \$12,000,000 + \$600,000 + \$40,000 + \$1,800,000 = \$14,440,000. The bond proceeds become a liability and never affect expenses.
 
 </MultipleChoice>
 

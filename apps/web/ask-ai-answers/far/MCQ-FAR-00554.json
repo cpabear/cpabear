@@ -33,7 +33,7 @@
       "followups": [
         "What is the lease liability at the end of Year 2?",
         "Is the $5,349 reported as interest expense?",
-        "How does Grizzly's rising-payment example in the chapter differ?"
+        "What if the payments rose each year instead of falling?"
       ],
       "model": "claude-code",
       "written": "2026-12-10"

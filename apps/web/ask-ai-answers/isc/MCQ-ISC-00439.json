@@ -9,7 +9,7 @@
       "followups": [
         "Why are authenticator apps safer than text-message codes?",
         "How can a carrier PIN stop a SIM swap?",
-        "What other mobile device attacks does the chapter list?"
+        "What other attacks target mobile devices?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

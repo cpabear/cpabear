@@ -519,7 +519,7 @@ Kodiak Corp. builds a warehouse on Polar Inc.'s land for \$4,000,000 and recogni
 - \$520,000
   > This compares billings with costs incurred. Under ASC 606, the contract position compares billings with revenue recognized.
 
-Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,600,000 of revenue. It has billed \$1,800,000, which is \$200,000 more than it has earned, so it reports a \$200,000 contract liability. Of the billings, \$300,000 is uncollected and is reported as accounts receivable. When revenue runs ahead of billings, as in Polar's warehouse above, the difference is a contract asset instead.
+Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,600,000 of revenue. It has billed \$1,800,000, which is \$200,000 more than it has earned, so it reports a \$200,000 contract liability. Of the billings, \$300,000 is uncollected and is reported as accounts receivable. When revenue runs ahead of billings, the difference is a contract asset instead.
 
 </MultipleChoice>
 

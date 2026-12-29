@@ -172,7 +172,7 @@ Grizzly Inc. pays suppliers on a permissioned blockchain, and its ERP system imp
 - [o] Any of the 30 employees could authorize transfers in Grizzly's name
   > The private key authorizes Grizzly's transactions, so anyone who can read the file can send payments from Grizzly as if the treasurer had approved them.
 
-A blockchain protects its records once they are added: the hash links make a change to an old block obvious, and the consensus mechanism decides which new blocks are valid. It cannot tell whether the person using a private key is the one entitled to use it. Whoever holds Grizzly's private key can authorize Grizzly's transactions, so control over the key is one of the questions the chapter says still apply when an ERP system exchanges data with a blockchain. Grizzly's nightly interface needs its own controls too, but leaving the key where 30 people can read it is the direct risk here.
+A blockchain protects its records once they are added: the hash links make a change to an old block obvious, and the consensus mechanism decides which new blocks are valid. It cannot tell whether the person using a private key is the one entitled to use it. Whoever holds Grizzly's private key can authorize Grizzly's transactions, so control over the key still matters when an ERP system exchanges data with a blockchain. Grizzly's nightly interface needs its own controls too, but leaving the key where 30 people can read it is the direct risk here.
 
 </MultipleChoice>
 
@@ -193,7 +193,7 @@ Polar Inc.'s e-commerce platform and ERP system each keep customer addresses in 
 - Letting staff in each system correct the customer records they find wrong
   > Updating both copies independently is what made them drift apart. More corrections in both places would continue the problem.
 
-A best-of-breed design gives each application its own database, so the same master data can be held in several places. Two kinds of control follow: interface controls for the transactions that cross between systems, and a decision about which system holds the authoritative copy of each master record. Polar has let both copies of its customer records be changed, so they have drifted apart. Naming one system as the source, with its changes sent to the other automatically, keeps them in agreement, as Kodiak does with employee records in the chapter's example. Order counts and edit checks protect the orders, not the customer records.
+A best-of-breed design gives each application its own database, so the same master data can be held in several places. Two kinds of control follow: interface controls for the transactions that cross between systems, and a decision about which system holds the authoritative copy of each master record. Polar has let both copies of its customer records be changed, so they have drifted apart. Naming one system as the source, with its changes sent to the other automatically, keeps them in agreement. Order counts and edit checks protect the orders, not the customer records.
 
 </MultipleChoice>
 

@@ -235,7 +235,7 @@ Grizzly Inc.'s reporting program, which runs with administrator rights, checks t
 - Replay attack
   > A replay attack resends captured authentication data or messages. The user resent nothing; he changed the file between two steps.
 
-A race condition exploits the gap between when a system checks a condition and when it acts on it, a time-of-check to time-of-use flaw. The flaw can give away money, as in the chapter's gift card case, or access, as here: the program checked the user's rights to one file and then wrote to whatever stood in that file's place a moment later. The impact is privilege escalation. As with the gift cards, the weakness is in the program's logic, not its input, and the fix is to make the check and the action one indivisible step so that nothing can change between them.
+A race condition exploits the gap between when a system checks a condition and when it acts on it, a time-of-check to time-of-use flaw. The flaw can give away money, as when several orders spend the same gift card balance at once, or access, as here: the program checked the user's rights to one file and then wrote to whatever stood in that file's place a moment later. The impact is privilege escalation. The weakness is in the program's logic, not its input, and the fix is to make the check and the action one indivisible step so that nothing can change between them.
 
 </MultipleChoice>
 

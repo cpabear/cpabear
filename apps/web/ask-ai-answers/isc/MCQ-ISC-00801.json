@@ -9,7 +9,7 @@
       "followups": [
         "Could Panda add the HIPAA Security Rule the same way?",
         "Do the Trust Services Criteria shrink when criteria are added?",
-        "How did Polar use SOC 2+ for a health care customer?"
+        "What would make the Cloud Controls Matrix suitable criteria?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

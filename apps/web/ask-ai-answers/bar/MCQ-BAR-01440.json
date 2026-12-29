@@ -19,7 +19,7 @@
       "preset": "mcq-concept",
       "text": "The question tests how to choose the level of safety stock, the extra inventory held against uncertain demand during the lead time.\n\nMore safety stock means fewer stockouts but more inventory to hold all year. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. The stockout cost of each level is the expected units short per order × the number of orders a year × the cost per unit short. When a stockout means a lost sale rather than a small rush charge, running short costs much more, and more safety stock pays.\n\nSun Bear's normal lead-time demand is 400. With no safety stock, it runs 50 short 20% of the time and 100 short 10% of the time, 20 bicycles per order, or 300 a year over 15 orders: $9,000 of lost contribution margin. The first 50 bicycles of safety stock cost $1,000 to hold and cut expected shortages to 75 a year ($2,250), saving $6,750. The next 50 cost another $1,000 and save the remaining $2,250. Both blocks pay, so the best safety stock is 100 bicycles, for a total cost of $2,000 and a reorder point of 500.\n\nSee [Reorder Point and Safety Stock](/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
       "followups": [
-        "Why did Panda's example stop at 200 units?",
+        "Why would Sun Bear never need more than 100 units of safety stock?",
         "How is the reorder point computed from safety stock?",
         "What makes a lost sale costlier than rush shipping?"
       ],

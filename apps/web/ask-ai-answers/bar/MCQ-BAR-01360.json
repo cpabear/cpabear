@@ -17,10 +17,10 @@
     {
       "id": "MCQ-BAR-01360.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the tornado ranking, a form of sensitivity analysis that sorts assumptions by how much each can move the result.\n\nThe idea: a table that moves every assumption 10% treats them as equally uncertain, and they are not. A labor saving measured by engineers is known closely; next year's volume is not. So each assumption is moved across its own plausible range, from its unfavorable end to its favorable end, and the swing in NPV between the ends shows how much that assumption could matter. Sorted with the widest swing on top, the bars look like a tornado.\n\nThe rule: the swing is the NPV at the favorable end less the NPV at the unfavorable end, with every other assumption held at base. An assumption whose range crosses zero is one that could reverse the decision.\n\nFor Kodiak, only the labor saving depends on volume. Each unit is worth $24 × 75% × 3.790787, about $68.23 of NPV. The range of 8,000 to 11,000 units spans 3,000 units, so the swing is $204,702: from ($76,871) at 8,000 units to $127,831 at 11,000. The range crosses zero.\n\nThe chapter's Bear Co. tornado reaches the same conclusion about volume. See [Ranking the Assumptions: A Tornado Table](/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table).",
+      "text": "The question tests the tornado ranking, a form of sensitivity analysis that sorts assumptions by how much each can move the result.\n\nThe idea: a table that moves every assumption 10% treats them as equally uncertain, and they are not. A labor saving measured by engineers is known closely; next year's volume is not. So each assumption is moved across its own plausible range, from its unfavorable end to its favorable end, and the swing in NPV between the ends shows how much that assumption could matter. Sorted with the widest swing on top, the bars look like a tornado.\n\nThe rule: the swing is the NPV at the favorable end less the NPV at the unfavorable end, with every other assumption held at base. An assumption whose range crosses zero is one that could reverse the decision.\n\nFor Kodiak, only the labor saving depends on volume. Each unit is worth $24 × 75% × 3.790787, about $68.23 of NPV. The range of 8,000 to 11,000 units spans 3,000 units, so the swing is $204,702: from ($76,871) at 8,000 units to $127,831 at 11,000. The range crosses zero.\n\nSee [Ranking the Assumptions: A Tornado Table](/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table).",
       "followups": [
         "How is a tornado table drawn as a chart?",
-        "Should Kodiak verify the labor saving second?",
+        "How could Kodiak narrow the range for annual volume?",
         "Why does a range crossing zero matter so much?"
       ],
       "model": "claude-code",
@@ -33,7 +33,7 @@
       "followups": [
         "What is the NPV at 9,000 units?",
         "How would a $20 labor saving change the swing?",
-        "Where does volume rank against the other assumptions?"
+        "How is the swing used in a tornado ranking?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

@@ -9,7 +9,7 @@
       "followups": [
         "How much would halving the touch time shorten the cycle?",
         "Where does waiting show on a BPMN diagram?",
-        "What efficiency does the chapter's 12-minute example give?"
+        "What would the efficiency be if the cycle were cut to 2 days?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

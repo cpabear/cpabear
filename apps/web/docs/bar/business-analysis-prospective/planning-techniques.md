@@ -51,7 +51,7 @@ Sun Bear Co. sells one product for \$90, with a variable cost of \$55 a unit and
 - \$960,000; \$47
   > This charges the machine's whole \$500,000 cost to one year: \$400,000 + \$60,000 + \$500,000. Its cost is spread over its five-year life as straight-line depreciation of \$100,000 a year.
 
-Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost, as Bear Co.'s automated line does: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47).
+Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47).
 
 </MultipleChoice>
 

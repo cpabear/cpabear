@@ -21,7 +21,7 @@
       "followups": [
         "What counts as a deviation in an emergency change sample?",
         "Why is standing developer access a design weakness?",
-        "What did the auditor find at Panda Industries?"
+        "How would the auditor know the list of emergency changes is complete?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -20,7 +20,7 @@
       "text": "This question tests what a compilation report says about a departure whose size no one knows. A compilation gives no assurance and requires no verification, so the accountant is not expected to measure the client's errors. But readers still need to know the error exists, and they need to know when its size is unknown.\n\nThe rule under AR-C 80: when management will not correct a known material departure and a paragraph can adequately disclose it, the report adds a separate paragraph describing the departure. What the paragraph says about the effects depends on who knows them:\n\n| Effects of the departure | The paragraph says |\n|---|---|\n| Determined by management | The amount |\n| Known to the accountant from the compilation work | The amount |\n| Determined by no one | That the effects have not been determined |\n\nThe accountant is not required to determine the effects, so the third row is a complete answer, not a shortcut.\n\nPanda reports no allowance for credit losses, although GAAP requires one. Management declines to estimate the allowance, and the compilation work does not reveal it. So the paragraph describes the departure and states that its effects have not been determined. It adds no estimate of the accountant's own, no description of procedures, and no conclusion, because a compilation report contains none of those.",
       "followups": [
         "Does the rest of the compilation report change at all?",
-        "What wording does the chapter's land example use?",
+        "What might the departure paragraph say, word for word?",
         "Would a review handle an undetermined effect differently?"
       ],
       "model": "claude-code",

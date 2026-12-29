@@ -21,7 +21,7 @@
       "followups": [
         "What can an attacker do from a man-in-the-middle position?",
         "Why doesn't disk encryption help against evil twins?",
-        "How did the VPN protect the Grizzly accountant at the airport?"
+        "How does an always-on VPN protect a laptop on a fake network?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

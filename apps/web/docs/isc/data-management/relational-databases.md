@@ -296,7 +296,7 @@ Bear Co.'s Invoices table has InvoiceID as its primary key and CustomerID as a f
 - [o] Refuse a second invoice for the same customer
   > A `UNIQUE` field may hold each customer's ID only once, so every customer could have only one invoice. The one-to-many relationship would become one-to-one.
 
-A foreign key need not be unique, and in Invoices it must not be: one customer has many invoices, so CustomerID repeats by design. Declaring it `UNIQUE` would limit each customer to a single invoice, and the database would refuse to add the constraint to the sample data at all, because Polar Inc., Grizzly Inc., and Panda Industries already have two invoices each. Duplicate billing means one shipment billed twice, so a uniqueness rule against it belongs on the shipment: a `UNIQUE` shipment number in Invoices would let each shipment be billed only once.
+A foreign key need not be unique, and in Invoices it must not be: one customer has many invoices, so CustomerID repeats by design. Declaring it `UNIQUE` would limit each customer to a single invoice, and the database would refuse to add the constraint at all if any customer already had two invoices. Duplicate billing means one shipment billed twice, so a uniqueness rule against it belongs on the shipment: a `UNIQUE` shipment number in Invoices would let each shipment be billed only once.
 
 </MultipleChoice>
 
@@ -332,9 +332,9 @@ Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductI
 - [o] The database refuses it, because the pair 5006 and 202 already exists.
   > A composite key must be unique as a whole. The existing line already holds (5006, 202), so a second line with the same pair would break entity integrity.
 - The database refuses it, because product 202 is already on other invoices.
-  > Product 202 also appears on invoices 5002 and 5003, and that is allowed: the key permits each product once per invoice, not once in the table.
+  > A product may be on many invoices: the key permits each product once per invoice, not once in the table.
 
-A composite key identifies a record only by all of its fields together. (InvoiceID, ProductID) allows a product on many invoices and many products on one invoice, but each product only once on each invoice. That is a business rule built into the key, and here it blocks a legitimate sale of one product at two prices. If Bear needs to record such sales, the key must change: number the lines and key the table on (InvoiceID, LineNumber), as Polar Inc.'s POLines table does in the purchasing database example in [Normalization and Database Review](./normalization-and-database-review.md#example-examining-polar-incs-purchasing-database).
+A composite key identifies a record only by all of its fields together. (InvoiceID, ProductID) allows a product on many invoices and many products on one invoice, but each product only once on each invoice. That is a business rule built into the key, and here it blocks a legitimate sale of one product at two prices. If Bear needs to record such sales, the key must change: number the lines and key the table on (InvoiceID, LineNumber). See [Normalization and Database Review](./normalization-and-database-review.md#example-examining-polar-incs-purchasing-database).
 
 </MultipleChoice>
 
@@ -581,7 +581,7 @@ INSERT INTO Invoices VALUES (5007, 199, '2026-12-20', 4000, 'Open');
 Polar Inc.'s Orders table has a CustomerID field that is a foreign key to Customers. The field is optional, because walk-in cash sales are recorded with no customer account. Which finding in the data is a referential integrity violation?
 
 - A customer account with no orders in the past two years
-  > Referential integrity runs from child to parent: every order must point to a real customer. A customer with no orders breaks nothing, as Sun Bear Sporting shows in the sample database.
+  > Referential integrity runs from child to parent: every order must point to a real customer. A customer with no orders breaks nothing.
 - An order for a walk-in cash sale with a NULL CustomerID
   > A foreign key may be NULL where the design allows a missing link, and this design does, for cash sales. An enforced foreign key accepts the NULL.
 - [o] An order whose CustomerID matches no customer record
@@ -709,7 +709,7 @@ Kodiak Corp. deactivated vendor 410 on March 31, Year 2, and vendor 420 on June 
 | 4 | 420 | August 5 | 5,000 |
 | 5 | 430 | September 1 | 7,000 |
 
-The auditor runs this section's query, which keeps the payments whose PaymentDate is later than their vendor's InactiveDate. What total do the payments it returns add up to?
+The auditor runs a query that keeps the payments whose PaymentDate is later than their vendor's InactiveDate. What total do the payments it returns add up to?
 
 - [o] \$13,000
   > Payments 2 and 4 are dated after their vendors were deactivated: \$8,000 + \$5,000.
@@ -1156,11 +1156,11 @@ An auditor testing revenue cutoff selects sales recorded shortly before and afte
 - [o] ShipDate
   > Under FOB shipping point terms, control passes at shipment, so the date the goods left the warehouse decides the period.
 - InvoiceDate
-  > Kodiak prints invoices the business day after shipment, so goods shipped on the last day of the year carry an invoice date in the next year. At Bear Co. the invoice date is the shipping date; at Kodiak it is not.
+  > Kodiak prints invoices the business day after shipment, so goods shipped on the last day of the year carry an invoice date in the next year.
 - PostDate
   > The posting date shows the period in which the sale was recorded, which is what the test checks. It cannot also be the standard it is checked against.
 
-A cutoff test compares the period in which each sale was recorded with the period in which it should have been recorded. Revenue is recognized when control passes, which under FOB shipping point is at shipment, so ShipDate is the standard and PostDate is what is being tested. Only the dictionary tells the auditor which field holds which date, and field names alone can mislead: Bear Co.'s InvoiceDate is the shipping date, while Kodiak's comes a day later, so a test built on Kodiak's InvoiceDate would push every last-day shipment into the wrong year.
+A cutoff test compares the period in which each sale was recorded with the period in which it should have been recorded. Revenue is recognized when control passes, which under FOB shipping point is at shipment, so ShipDate is the standard and PostDate is what is being tested. Only the dictionary tells the auditor which field holds which date, and field names alone can mislead: Kodiak's InvoiceDate comes a day after shipment, so a test built on it would push every last-day shipment into the wrong year.
 
 </MultipleChoice>
 
@@ -1376,13 +1376,22 @@ Panda Industries keeps each employee's direct deposit bank details in an Employe
 - `EmployeeID INTEGER NOT NULL REFERENCES Employees (EmployeeID) ON DELETE CASCADE`
   > The referential action decides what happens when an employee is deleted. It does not stop an employee from having several rows.
 
-A one-to-one relationship is built by making the foreign key also the primary key, as Bear Co.'s CustomerTax table does with CustomerID. The primary key keeps each employee to one row, and the `REFERENCES` clause keeps every row tied to a real employee. Tables like this usually exist, as here, to give sensitive data its own access rights: payroll staff can be granted EmployeeBank while other users read only Employees.
+A one-to-one relationship is built by making the foreign key also the primary key. The primary key keeps each employee to one row, and the `REFERENCES` clause keeps every row tied to a real employee. Tables like this usually exist, as here, to give sensitive data its own access rights: payroll staff can be granted EmployeeBank while other users read only Employees.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00191">
 
-Bear Co. wants a list of each customer's name beside the name of every product the customer has bought. Customers and Products hold the names. Using the sample database, which other tables must the query join?
+Bear Co.'s sales database has four tables:
+
+| Table | Fields |
+|---|---|
+| Customers | CustomerID, CustomerName, State, CreditLimit |
+| Invoices | InvoiceID, CustomerID, InvoiceDate, Amount, Status |
+| InvoiceLines | InvoiceID, ProductID, Quantity, UnitPrice |
+| Products | ProductID, ProductName, ListPrice |
+
+Bear wants a list of each customer's name beside the name of every product the customer has bought. Besides Customers and Products, which hold the names, which tables must the query join?
 
 - Invoices only, because it holds each sale's CustomerID
   > Invoices links a sale to its customer, but it holds no ProductID. Without InvoiceLines, the query cannot reach the products.
@@ -1399,7 +1408,32 @@ Customers and products have a many-to-many relationship: a customer buys many pr
 
 <MultipleChoice id="MCQ-ISC-00192">
 
-Bear Co. defines this view for its receivables report:
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName |
+|---:|---|
+| 101 | Polar Inc. |
+| 102 | Grizzly Inc. |
+| 103 | Panda Industries |
+| 104 | Kodiak Partners |
+| 105 | Sun Bear Sporting |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+Bear defines this view for its receivables report:
 
 ```sql
 CREATE VIEW OpenByCustomer AS
@@ -1409,7 +1443,7 @@ JOIN Customers AS c ON i.CustomerID = c.CustomerID
 WHERE i.Status = 'Open';
 ```
 
-Using the sample database's Customers and Invoices tables, what total of Amount does the view return?
+What total of Amount does the view return?
 
 - \$4,000
   > This is the open invoice the view leaves out, invoice 5007, not the total it returns.
@@ -1454,7 +1488,7 @@ Grizzly Inc. is deciding how to apply domain integrity to four coded fields. For
 - [o] Payments.Method, which has been Check, ACH, or Wire for years
   > Three values that rarely change suit a `CHECK`, which applies the list in the table definition with nothing more to maintain.
 
-Both designs apply domain integrity. A `CHECK` listing the values suits a short list that rarely changes, such as Bear Co.'s three invoice statuses or Grizzly's three payment methods. When the list is long or changes often, a lookup table referred to by a foreign key fits better: the data's owner adds new values as rows, each value's description is stored once, and the schema stays unchanged. Whoever can add rows to a lookup table then decides what the database accepts, so that right must be limited.
+Both designs apply domain integrity. A `CHECK` listing the values suits a short list that rarely changes, such as Grizzly's three payment methods. When the list is long or changes often, a lookup table referred to by a foreign key fits better: the data's owner adds new values as rows, each value's description is stored once, and the schema stays unchanged. Whoever can add rows to a lookup table then decides what the database accepts, so that right must be limited.
 
 </MultipleChoice>
 
@@ -1477,7 +1511,41 @@ A lookup table is a parent table, and the foreign key's delete rule protects it 
 
 <MultipleChoice id="MCQ-ISC-00196">
 
-Bear Co.'s sample database is defined by the schema shown earlier in this chapter, with every rule written in, and foreign key enforcement is on. Which of the following new rows would the database accept?
+Bear Co.'s database has these tables, among others, and foreign key enforcement is on:
+
+```sql
+CREATE TABLE Invoices (
+  InvoiceID INTEGER PRIMARY KEY,
+  CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID),
+  InvoiceDate DATE NOT NULL,
+  Amount DECIMAL(12, 2) NOT NULL CHECK (Amount > 0),
+  Status VARCHAR(10) NOT NULL CHECK (Status IN ('Open', 'Paid', 'Disputed'))
+);
+
+CREATE TABLE Products (
+  ProductID INTEGER PRIMARY KEY,
+  ProductName VARCHAR(40) NOT NULL UNIQUE,
+  ListPrice DECIMAL(12, 2) NOT NULL CHECK (ListPrice > 0)
+);
+
+CREATE TABLE InvoiceLines (
+  InvoiceID INTEGER NOT NULL REFERENCES Invoices (InvoiceID),
+  ProductID INTEGER NOT NULL REFERENCES Products (ProductID),
+  Quantity INTEGER NOT NULL CHECK (Quantity > 0),
+  UnitPrice DECIMAL(12, 2) NOT NULL CHECK (UnitPrice > 0),
+  PRIMARY KEY (InvoiceID, ProductID)
+);
+```
+
+Products holds these rows:
+
+| ProductID | ProductName | ListPrice |
+|---:|---|---:|
+| 201 | Trail Tent | 400 |
+| 202 | Sleeping Bag | 150 |
+| 203 | Camp Stove | 80 |
+
+Invoice 5002 has lines for products 201 and 202, and invoice 5006 for products 202 and 203. Grizzly Inc. is customer 102. Which of the following new rows would the database accept?
 
 - A second product named Sleeping Bag, at a list price of \$120
   > ProductName is declared `UNIQUE`, so a second Sleeping Bag is refused.

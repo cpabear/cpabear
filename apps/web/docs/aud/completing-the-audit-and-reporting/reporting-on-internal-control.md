@@ -616,6 +616,6 @@ Kodiak Partners, an issuer, has a material weakness in controls over accrued lia
 - Qualified; qualified
   > There is no qualified opinion on ICFR. A material weakness makes ICFR ineffective, so the ICFR opinion is adverse.
 
-The two opinions answer different questions. The financial statement opinion depends on whether the statements are fairly presented: an uncorrected misstatement that is material but not pervasive leads to a qualified opinion. The ICFR opinion depends on whether controls were effective as of year-end: a material weakness makes it adverse, and there is no qualified ICFR opinion. An adverse ICFR opinion with a qualified opinion on the statements is one of the combinations the chapter's table shows.
+The two opinions answer different questions. The financial statement opinion depends on whether the statements are fairly presented: an uncorrected misstatement that is material but not pervasive leads to a qualified opinion. The ICFR opinion depends on whether controls were effective as of year-end: a material weakness makes it adverse, and there is no qualified ICFR opinion. So an adverse ICFR opinion can go with a qualified opinion on the statements.
 
 </MultipleChoice>

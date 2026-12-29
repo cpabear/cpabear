@@ -8,7 +8,7 @@
       "text": "The answer is 5.16%. Polar pays $240,000 of discounts plus a $15,000 backup line fee, $255,000 a year, and can use the $4,940,000 each issue raises: $255,000 ÷ $4,940,000 = 5.16%.\n\n**4.80%.** This divides the discounts by the face amount: $240,000 ÷ $5,000,000 = 4.80%. Polar receives only $4,940,000 from each issue, and the backup line fee is also a cost.\n\n**4.86%.** This divides the discounts by the $4,940,000 Polar receives, $240,000 ÷ $4,940,000 = 4.86%, but leaves out the $15,000 fee for the backup line, which Polar pays only because it issues paper.\n\n**5.10%.** This counts both costs but divides by the face amount: $255,000 ÷ $5,000,000 = 5.10%. Polar can use only the $4,940,000 it receives.\n\n**5.16%.** This is the answer. Each 90-day issue sells at a $60,000 discount ($5,000,000 - $4,940,000), and four issues a year make $240,000. Adding the $15,000 fee gives $255,000, on $4,940,000 of usable money.\n\nThe 6.5% rate on the line is there for comparison. Polar does not draw on the line, so it costs only the fee, and the paper's 5.16% is well below what a draw would cost.",
       "followups": [
         "Why is the backup line fee a cost of the paper?",
-        "Could Sun Bear Sporting issue paper the way Polar does?",
+        "Could a company with no credit rating issue commercial paper?",
         "How is this like a discounted bank loan?"
       ],
       "model": "claude-code",

@@ -727,7 +727,7 @@ Alex and Dana, both U.S. citizens, will work full time in their new renovation b
 - An LLC taxed as a partnership
   > Members who work full time in the business pay self-employment tax on their whole distributive share. Limited liability does not change that.
 
-The owners are active, the business is profitable, and the profit will be paid out, which is the table's case for an S corporation: Alex and Dana pay payroll tax only on reasonable salaries, and the rest of the profit passes through once, free of payroll tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. A C corporation would tax the distributed profit twice. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little, and active partners and LLC members pay self-employment tax on their entire share of the profit.
+The owners are active, the business is profitable, and the profit will be paid out, which are the usual reasons to choose an S corporation: Alex and Dana pay payroll tax only on reasonable salaries, and the rest of the profit passes through once, free of payroll tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. A C corporation would tax the distributed profit twice. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little, and active partners and LLC members pay self-employment tax on their entire share of the profit.
 
 </MultipleChoice>
 

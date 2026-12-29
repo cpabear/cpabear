@@ -602,7 +602,7 @@ Bear Co.'s flowchart of sales order processing ends at the bottom of the page wi
 - A document is sent to the billing department
   > A document is drawn with a wavy bottom. A connector carries the flow itself onward, whatever moves along it.
 
-Connectors keep a flowchart readable without long lines across it. An on-page connector, a small circle with a letter, joins two points on the same page; an off-page connector, shaped like home plate, continues the flow on another page, where a symbol with the same letter picks it up. Bear's sales order flowchart therefore hands off to its billing flowchart at connector B. Mermaid has no off-page symbol, which is why this chapter draws connector A, which continues on the cash disbursements flowchart, as a circle.
+Connectors keep a flowchart readable without long lines across it. An on-page connector, a small circle with a letter, joins two points on the same page; an off-page connector, shaped like home plate, continues the flow on another page, where a symbol with the same letter picks it up. Bear's sales order flowchart therefore hands off to its billing flowchart at connector B.
 
 </MultipleChoice>
 
@@ -619,7 +619,7 @@ Polar Inc.'s flowchart of invoice processing shows a cylinder labeled "Vendor ma
 - As a data flow, drawn as an arrow labeled with vendor data
   > The arrow from the store to the process is a data flow, but the vendor master itself is where the data is kept.
 
-The two notations draw the same thing differently. A flowchart shows a database as a cylinder; a DFD shows data at rest as a data store, drawn as two parallel lines, and connects it to a process with a labeled data flow. In this chapter's level 0 diagram, "D1 Vendor master" sends vendor data to "1 Record invoice." Because every data flow starts or ends at a process, the store connects to the recording process, never directly to the vendor or to another store.
+The two notations draw the same thing differently. A flowchart shows a database as a cylinder; a DFD shows data at rest as a data store, drawn as two parallel lines, and connects it to a process with a labeled data flow. On Polar's level 0 diagram, a store such as "D1 Vendor master" would send vendor data to a process such as "1 Record invoice." Because every data flow starts or ends at a process, the store connects to the recording process, never directly to the vendor or to another store.
 
 </MultipleChoice>
 
@@ -653,7 +653,7 @@ Grizzly Inc. is drawing its order-to-cash process in BPMN. Grizzly's ERP system 
 - [o] As a lane in Grizzly's pool holding its activities
   > A lane is a role or system within a participant. Putting the credit check in the ERP system's lane shows that the system performs it.
 
-In BPMN, a pool is a participant and a lane is a role or system within it. Grizzly, its customers, and its bank are separate participants, each with its own pool, and communication among them is drawn as message flows. The ERP system belongs to Grizzly, so it is a lane in Grizzly's pool beside the lanes for people, and the activities it performs, such as the automated credit check, sit in that lane, as they do in the ERP system's lane in this chapter's diagram of Polar Inc.
+In BPMN, a pool is a participant and a lane is a role or system within it. Grizzly, its customers, and its bank are separate participants, each with its own pool, and communication among them is drawn as message flows. The ERP system belongs to Grizzly, so it is a lane in Grizzly's pool beside the lanes for people, and the activities it performs, such as the automated credit check, sit in that lane.
 
 </MultipleChoice>
 

@@ -21,7 +21,7 @@
       "followups": [
         "What is the difference between TRIM and LTRIM?",
         "Would LOWER work as well as UPPER here?",
-        "Why does the chapter call exact text matching a risk?"
+        "Why is exact text matching a risk in a duplicate payment test?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

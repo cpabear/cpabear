@@ -17,11 +17,11 @@
     {
       "id": "MCQ-BAR-01352.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests how to plan for a net income goal. The idea: managers state goals after tax, but CVP formulas run on pretax income, because contribution margin and fixed costs are both pretax amounts. So the goal is translated into pretax terms before it goes into the formula.\n\nThe rule: required pretax income = target net income ÷ (1 - tax rate). Then required sales = (fixed costs + required pretax income) ÷ contribution margin ratio. For units, divide by CM per unit instead.\n\nApplied to Polar: the budget gives sales of $2,000,000 and variable costs of $1,200,000, so the CM ratio is 40%. The net income goal of $210,000 requires $210,000 ÷ 0.70 = $300,000 before tax. Polar needs ($560,000 + $300,000) ÷ 40% = $2,150,000 of sales, $150,000 more than the budget, which would earn only $168,000 after tax. Adding the $210,000 to fixed costs without grossing it up would understate the requirement at $1,925,000.\n\nSee [Target Profit After Tax](/textbook/bar/business-analysis-prospective/planning-techniques#target-profit-after-tax), where Bear Co.'s $180,000 net income goal requires $240,000 before tax.",
+      "text": "The question tests how to plan for a net income goal. The idea: managers state goals after tax, but CVP formulas run on pretax income, because contribution margin and fixed costs are both pretax amounts. So the goal is translated into pretax terms before it goes into the formula.\n\nThe rule: required pretax income = target net income ÷ (1 - tax rate). Then required sales = (fixed costs + required pretax income) ÷ contribution margin ratio. For units, divide by CM per unit instead.\n\nApplied to Polar: the budget gives sales of $2,000,000 and variable costs of $1,200,000, so the CM ratio is 40%. The net income goal of $210,000 requires $210,000 ÷ 0.70 = $300,000 before tax. Polar needs ($560,000 + $300,000) ÷ 40% = $2,150,000 of sales, $150,000 more than the budget, which would earn only $168,000 after tax. Adding the $210,000 to fixed costs without grossing it up would understate the requirement at $1,925,000.\n\nSee [Target Profit After Tax](/textbook/bar/business-analysis-prospective/planning-techniques#target-profit-after-tax).",
       "followups": [
         "Why are fixed costs not grossed up for tax?",
         "What if Polar's tax rate rose to 40%?",
-        "How does Bear Co. reach its $180,000 goal with automation?"
+        "How would higher fixed costs from automation change Polar's required sales?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

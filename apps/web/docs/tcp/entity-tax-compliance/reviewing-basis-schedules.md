@@ -550,7 +550,7 @@ Dana owns all of Sun Bear Outfitters Inc., an S corporation, and has elected to 
 - \$38,000
   > This applies all of the basis to the ordinary loss. When basis falls short, it is spread pro rata over the loss and deduction items, including the charitable contributions.
 
-Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of stock basis. The election (under Reg. §1.1367-1(g)) puts losses and deductions ahead of nondeductible expenses, so the \$80,000 of losses and deductions meets the \$8,000 of stock basis and the full \$30,000 of debt basis, \$38,000 in all, and \$38,000 / \$80,000 = 47.5% of each item is allowed: \$34,200 of the ordinary loss and \$3,800 of the charitable contributions. The \$3,000 of nondeductible expenses finds no basis left and carries over to 2027. Compared with Exercise 1's result, the election moves \$3,000 of basis from the nondeductible expenses to the loss items.
+Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of stock basis. The election (under Reg. §1.1367-1(g)) puts losses and deductions ahead of nondeductible expenses, so the \$80,000 of losses and deductions meets the \$8,000 of stock basis and the full \$30,000 of debt basis, \$38,000 in all, and \$38,000 / \$80,000 = 47.5% of each item is allowed: \$34,200 of the ordinary loss and \$3,800 of the charitable contributions. The \$3,000 of nondeductible expenses finds no basis left and carries over to 2027. The election moves \$3,000 of basis from the nondeductible expenses to the loss items.
 
 </MultipleChoice>
 

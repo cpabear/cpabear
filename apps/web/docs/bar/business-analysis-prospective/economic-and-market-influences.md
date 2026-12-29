@@ -601,7 +601,7 @@ Bear Co. makes notebooks and has bought all of its paper from a single mill. Aft
 - [o] Backward vertical integration
   > Bear has bought a supplier of one of its own production inputs. That secures its supply, at the cost of tying up capital in the mill.
 - Related diversification
-  > Related diversification moves into adjacent products that the company sells, such as Sloth Security adding cybersecurity consulting. Bear bought the mill to supply itself, not to sell a new product.
+  > Related diversification moves into adjacent products that the company sells, such as a notebook maker adding pens. Bear bought the mill to supply itself, not to sell a new product.
 - Spreading purchases among suppliers
   > Spreading purchases across several suppliers and regions would also reduce Bear's dependence on one mill, but without owning one. Bear chose to buy the supplier instead.
 - Unrelated diversification

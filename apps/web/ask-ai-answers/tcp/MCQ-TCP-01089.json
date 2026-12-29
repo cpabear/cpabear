@@ -9,7 +9,7 @@
       "followups": [
         "What if both states used a single sales factor?",
         "How would moving property instead of payroll compare?",
-        "Why doesn't Grizzly's total payroll in dollars matter here?"
+        "Why does payroll count for only one-third of the share?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

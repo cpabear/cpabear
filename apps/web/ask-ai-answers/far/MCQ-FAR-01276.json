@@ -21,7 +21,7 @@
       "followups": [
         "How much revenue goes to a two-year extended warranty?",
         "Can one warranty have both assurance and service parts?",
-        "Where are the warranty journal entries shown in the book?"
+        "What journal entries does each type of warranty need?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

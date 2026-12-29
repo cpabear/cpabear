@@ -33,7 +33,7 @@
       "followups": [
         "What would batches 5 through 8 cost in labor?",
         "What if the first batch had taken 600 hours?",
-        "How does the Cub Co. example compare with this one?"
+        "How would a 90% learning curve change the answer?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

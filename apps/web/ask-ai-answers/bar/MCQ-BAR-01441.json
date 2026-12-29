@@ -21,7 +21,7 @@
       "followups": [
         "Why does a lower cost per order support JIT?",
         "What risks make the stockout estimate so important?",
-        "How did Panda's JIT proposal compare?"
+        "How large could the price increase be before the change stops paying?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

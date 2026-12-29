@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01518",
-  "hash": "945e1ea294e1",
+  "hash": "d83654fbaab9",
   "answers": [
     {
       "id": "MCQ-AUD-01518.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-01518.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the four types of analytical procedures and how precise each one typically is.\n\nIn plain English, every analytical procedure compares what the auditor expects with what was recorded. The types differ in how the expectation is built, and that decides how close it is likely to be to the correct amount.\n\nThe rule, from the chapter's table:\n\n- **Trend analysis** compares the current balance with prior periods: lowest precision.\n- **Ratio analysis** compares ratios with prior periods, budgets, or the industry: low to moderate.\n- **Reasonableness test** builds an independent estimate from operating data, such as units times price: moderate to high.\n- **Regression analysis** uses a statistical model of the relationship between the account and one or more drivers: highest.\n\nPrecision matters because a more precise expectation can detect smaller misstatements, so it provides more assurance.\n\nApplied to Polar: the auditor fits a statistical model to 36 months of data, predicting utilities expense from two drivers, machine hours and cold days. That is regression analysis, the most precise type.\n\nSee [Types of Analytical Procedures](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#types-of-analytical-procedures) for the table.",
+      "text": "The question tests the four types of analytical procedures and how precise each one typically is.\n\nIn plain English, every analytical procedure compares what the auditor expects with what was recorded. The types differ in how the expectation is built, and that decides how close it is likely to be to the correct amount.\n\nThe rule:\n\n- **Trend analysis** compares the current balance with prior periods: lowest precision.\n- **Ratio analysis** compares ratios with prior periods, budgets, or the industry: low to moderate.\n- **Reasonableness test** builds an independent estimate from operating data, such as units times price: moderate to high.\n- **Regression analysis** uses a statistical model of the relationship between the account and one or more drivers: highest.\n\nPrecision matters because a more precise expectation can detect smaller misstatements, so it provides more assurance.\n\nApplied to Polar: the auditor fits a statistical model to 36 months of data, predicting utilities expense from two drivers, machine hours and cold days. That is regression analysis, the most precise type.\n\nSee [Types of Analytical Procedures](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#types-of-analytical-procedures).",
       "followups": [
         "What makes ratio analysis less precise than a reasonableness test?",
         "Why do analytical procedures suit income statement accounts?",

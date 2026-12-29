@@ -538,6 +538,6 @@ A state commission moves to revoke the liquor license that Cub Entertainment, a 
 - A disclaimer of opinion, because the outcome of the matter is uncertain
   > A disclaimer responds to an inability to obtain sufficient appropriate evidence whose possible effects are pervasive. An adequately disclosed uncertainty does not prevent the auditor from forming an opinion.
 
-Noncompliance can threaten an entity's survival, as when a regulator moves to revoke a license the business depends on. The auditor evaluates whether there is substantial doubt about going concern, as the Going Concern chapter describes. When there is, and the notes disclose the matter adequately, the statements are fairly presented, so the opinion is unmodified and the report adds a separate going concern section. A material misstatement would call for a qualified or adverse opinion, and a scope limitation for a qualified opinion or disclaimer; neither is present here.
+Noncompliance can threaten an entity's survival, as when a regulator moves to revoke a license the business depends on. The auditor evaluates whether there is substantial doubt about going concern. When there is, and the notes disclose the matter adequately, the statements are fairly presented, so the opinion is unmodified and the report adds a separate going concern section. A material misstatement would call for a qualified or adverse opinion, and a scope limitation for a qualified opinion or disclaimer; neither is present here.
 
 </MultipleChoice>

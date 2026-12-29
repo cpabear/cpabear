@@ -32,7 +32,7 @@
       "text": "1. **Classify the partnership and the partner.** Capital is not a material income-producing factor, and Morgan is a general partner, so the special §736(a) rule for receivables and goodwill can apply.\n2. **Sort the receivables.** The $60,000 for unrealized receivables is §736(a): ordinary income.\n3. **Sort the goodwill.** The agreement does not provide for a goodwill payment, so the $90,000 is §736(a): ordinary income.\n4. **Sort the cash.** The $100,000 for her share of the cash is §736(b), a distribution.\n5. **Test the §736(b) payment against basis.** $100,000 - $100,000 outside basis = $0 gain or loss.\n6. **Total the ordinary income.** $60,000 + $90,000 = $150,000.\n\nAnswer: $150,000.\n\nIn a §736 question, ask two things first: is capital a material income-producing factor, and is the retiring partner a general partner? Only a \"no\" and a \"yes\" send receivables and unstated goodwill to §736(a).",
       "followups": [
         "What if Morgan's share of cash had been $120,000?",
-        "What if Morgan had sold her interest to Polar Inc.?",
+        "What if Morgan had sold her interest to an outside buyer?",
         "Does Sun Bear deduct the §736(a) payments?"
       ],
       "model": "claude-code",
