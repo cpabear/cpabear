@@ -3,175 +3,314 @@ number: 15.5
 title: Reporting on compliance: // three settings
 subtitle: One question, and three reports that answer it
 bear: questions
-question: MCQ-AUD-01238
+voice: Rob
+spoken: shine
+links: Reporting on Compliance: the chapter and practice questions
 ---
 
-## Three calls in one morning (hook)
+## Did they follow the rules? (hook)
 
 ```screen
-# Three calls, and the same question
-[left 46]
-image phones 4:3 ;; A receptionist at a small accounting firm with a phone at each ear while a third one rings on the desk
+# Did they __@ti1 follow the rules__?
+[left 38]
+image phonecall 1:1 w=480
 [right]
-table Who is calling | About
-- @c1 A bank | Bear's loan
-- @c2 A state agency | Sloth's contract
-- @c3 A federal agency | Grizzly's grants
-```
-
-Honeycomb and Hollow gets three calls in one morning. [c1] The first is from a bank that lends to Bear Co. [c2] The second is from a state agency that has a contract with Sloth Security. [c3] And the third is from a federal agency that gives grants to Grizzly Foundation. They all ask the same thing. Did they follow our rules? And they'll get three different answers, from three different kinds of report. Why? [title] In this video, we'll return all three calls. By the end, you'll be able to pick the right report by asking who wants to know.
-
-## Side effect or whole job (point)
-
-```screen
-# Is compliance a side effect, or the whole job?
-svg h=590
-<text x="0" y="40" font-weight="500">Bear Co.'s bank</text>
-<g data-at="inc" data-fx="sweep"><bar x="0" y="72" width="1290" class="gray" /></g><g data-at="inc+0.7" data-fx="sweep"><bar x="1308" y="72" width="372" class="green" /></g>
-<text data-at="inc" x="0" y="196" class="ax">The audit of its statements</text><text data-at="inc+0.7" x="1308" y="196">Covenants</text>
-<text x="0" y="356" font-weight="500">Sloth's contract, and Grizzly's grants</text>
-<g data-at="pri" data-fx="sweep"><bar x="0" y="388" width="1680" class="green" /></g>
-<text data-at="pri" x="0" y="512">Did they follow the rules?</text>
-```
-
-Before we call anyone back, ask one thing. Is compliance just a side effect of some other job, or is it the whole job? [inc] Bear's bank is easy. We already audit Bear's financial statements, and some of the covenants come right out of those numbers. So we can say something about them without doing anything extra. Compliance there is incidental. [pri] The other two callers want us to go and look at the rules themselves. That's the principal objective, so we have to plan tests that are aimed right at it. The more work we do, the more we can say.
-
-## The bank (bank)
-
-```screen
-# Bear's covenant comes straight from the audit
-stack max=7 Bear Co.'s net worth, audited
-- @nw green 6.2 $6.2 million
-- (mark) @min 5 The loan requires $5 million
-[left 50]
-note @cn1 Unmodified or qualified opinion ;; Not after an adverse opinion or a disclaimer
+big Reporting on __@cmp* compliance__
+list plain
+- @pr Loans, contracts, and grants // all come with __@pr2 rules__
+- @wh So somebody wants to know // if they __@wh2 were followed__
+--- @air
+# An airport that __@ti2 made a promise__
+[left 42]
+image airport 5:4 w=600
 [right]
-note @cn2 Only accounting covenants ;; Not whether Bear carries insurance
+big Hollywood Burbank Airport
+list plain
+- @bon It borrowed by __@bon2 selling bonds__
+- @prm It promised to __@prm2* charge enough__ // to cover that debt
+--- @rep
+# Its auditor's answer is __@ti3=yellow very careful__
+text @q1 "...__@q1b=line nothing came to our attention__..."
+text @q2 "However, our audit was __@q3=line not directed primarily__ // toward obtaining knowledge of such noncompliance."
+small @q1 Burbank-Glendale-Pasadena Airport Authority, debt covenant report, fiscal year 2025
+note @why There are __@why2* three ways__ to answer ;; This one __@sml comes with an audit__ of the statements
 ```
 
-Let's call the bank. Bear's loan says that its net worth can't fall below [min] $5 million. [nw] The statements that we just audited show $6.2 million. So the bank would like us to say that Bear is keeping its promise. We can, if two things are true. [cn1] First, our opinion on the statements was unmodified, or qualified. If it was adverse, or we disclaimed one, we don't have anything to lean on. [cn2] And second, the covenant is about accounting, and we audited that number. If the loan also says that Bear has to carry insurance, we can't comment on that. Nothing in the audit was looking for it.
+Did they [ti1] follow the rules? That question is what this video is about. [pr] Loans, contracts, and grants all come with [pr2] rules, [wh] so somebody always wants to know if they [wh2] were followed. When an accountant answers, it's called reporting on [cmp] compliance. [air] Take Hollywood Burbank Airport, near Los Angeles. [bon] It borrowed money by [bon2] selling bonds, [ti2] and it made the buyers a promise: [prm] it would [prm2] charge enough to cover that debt. [rep] Every year, its auditor writes a short report on that promise, and it's [ti3] very careful. For 2025, it says that [q1] [q1b] "nothing came to our attention" to suggest that the airport broke it. [q2] Then it says, quote, "our audit was [q3] not directed primarily toward obtaining knowledge of such noncompliance." Why so careful? [why] Because there are [why2] three ways to answer this question, and this one just [sml] comes along with an audit of the statements. [title] In this video, we'll get [callers] three calls, and answer each one: [bank broken] a bank, [agency bends] a state agency, and [grants levels] the federal government. Then you'll know [pick] how to tell which report a caller gets.
 
-## What the bank reads (nothing)
+## Three calls in one morning (callers)
 
 ```screen
-# The bank gets negative assurance
-[left 54]
+# Three calls, and __@ti1 one question__
+cards h=230
+- @c1 ![bank] __@c1b A bank__ ;; Does Bear Co. keep // __@c1c its loan's terms__?
+- @c2 ![statehouse] __@c2b A state agency__ ;; Did Sloth Security // __@c2c follow its contract__?
+- @c3 ![government] __@c3b A federal agency__ ;; Did Grizzly Foundation // __@c3c follow its grants' rules__?
+--- @side
+# A side effect, or __@ti2 the whole job__?
 svg h=560
-<g style="font-family:'Source Serif 4',serif;font-size:34px">
-<rect x="0" y="0" width="842" height="550" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="48" y="70" class="ax" style="font-size:34px">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M48 104H794" />
-<rect data-at="n1+0.3" data-fx="sweep" x="77.8" y="162.1" width="478" height="13.9" fill="var(--marker)" /><rect data-at="n2" data-fx="sweep" x="306.8" y="258.1" width="375.2" height="13.9" fill="var(--marker)" /><rect data-at="n2" data-fx="sweep" x="43.5" y="306.1" width="313.5" height="13.9" fill="var(--marker)" />
-<text data-at="n1" data-fx="fade" x="48" y="174" style="font-size:34px">... nothing came to our attention that caused</text>
-<text data-at="n1" data-fx="fade" x="48" y="222" style="font-size:34px">us to believe that Bear Co. failed to comply</text>
-<text data-at="n1" data-fx="fade" x="48" y="270" style="font-size:34px">with the terms... insofar as they relate to</text>
-<text data-at="n1" data-fx="fade" x="48" y="318" style="font-size:34px">accounting matters.</text>
-<rect data-at="n3+0.3" data-fx="sweep" x="419.9" y="388.1" width="358.6" height="13.9" fill="var(--marker)" />
-<text data-at="n3" data-fx="fade" x="48" y="400" style="font-size:34px">However, our audit was not directed primarily</text>
-<text data-at="n3" data-fx="fade" x="48" y="448" style="font-size:34px">toward obtaining knowledge of such</text>
-<text data-at="n3" data-fx="fade" x="48" y="496" style="font-size:34px">noncompliance...</text>
-</g>
+<g data-at="inc"><text x="0" y="36" font-weight="500">The bank's call</text></g>
+<g data-at="inc" data-fx="sweep"><bar x="0" y="72" width="1180" class="gray" /></g><g data-at="inw" data-fx="sweep"><bar x="1200" y="72" width="380" class="green" /></g>
+<g data-at="inc+0.4"><text class="ax" x="0" y="190">Our audit of Bear Co.'s statements</text></g><g data-at="inw"><text x="1200" y="190" hl="inw+0.4">Incidental</text></g>
+<g data-at="pri"><text x="0" y="340" font-weight="500">The other two calls</text></g>
+<g data-at="pri" data-fx="sweep"><bar x="0" y="376" width="1580" class="green" /></g>
+<g data-at="prw"><text x="0" y="494" hl="prw+0.4">The principal objective</text></g><g data-at="tst"><text class="ax" x="0" y="544">We plan tests that go straight at the rules</text></g>
+```
+
+We're Honeycomb and Hollow, a small accounting firm, and we get three calls in one morning. [c1] The first is from [c1b] a bank. It lent money to Bear Company, which makes honey. Is Bear keeping [c1c] its loan's terms? [c2] The second is from [c2b] a state agency. Sloth Security looks after some of its data. Did Sloth follow [c2c] the contract? [c3] And the third is from [c3b] a federal agency. It gives grants to Grizzly Foundation, a nonprofit. Did Grizzly follow [c3c] the rules? It's [ti1] one question, and each caller gets a different kind of report. [side] So before you pick a report, ask this. Is compliance a side effect of some other job, or is it [ti2] the whole job? [inc] For the bank, we already audit Bear's financial statements, and a few of the loan's terms come up along the way. That's [inw] incidental. [pri] The other two want us to go and look at the rules themselves. There, compliance is [prw] the principal objective, [tst] so we plan tests that go straight at it. The more we test, the more we can say.
+
+## Call one: the bank (bank)
+
+```screen
+# Bear Co.'s loan has __@ti1 a covenant__
+[left 36]
+image honey 1:1 w=460
+[right]
+big A covenant is __@cov a promise in a loan__
+stack max=7 Bear Co.'s net worth
+- (mark) @min 5 At least $5 million
+- @nw green 6.2 __@nw2 $6.2 million__ ;; In the statements we audited
+--- @can
+# We can answer if __@ti2 two things are true__
+fork
+- @k1 Is our opinion on the statements // __@k1b* unmodified or qualified__? | @k1n No > No assurance for the bank ;; Adverse, or a disclaimer
+- @k2 Is the covenant // __@k2b* about accounting__? | @k2n No > We cannot comment ;; Such as a duty to __@ins=yellow carry insurance__
+- (end) @k3 Negative assurance
+small @can The AICPA's auditing standards
+--- @let
+# The bank gets __@ti3 negative assurance__
+[left 62]
+doc Honeycomb & Hollow LLP ;; For Bear Co. and its bank
+- @n1 ...__@n1b=line nothing came to our attention__
+- @n1+0.2 that caused us to believe that
+- @n1+0.4 Bear Co. failed to comply with the
+- @n1+0.6 terms... __@n2b=line insofar as they relate__
+- @n1+0.8 __@n2c=line to accounting matters__.
 [right]
 list
-- @n1 Negative assurance ;; It isn't an opinion
-- @n2 Accounting terms only
-- @n3 We weren't looking for it
-- @res Restricted use ;; Bear, and its bank
+- (x@neg) @neg __@neg2=yellow* Not an opinion__
+- (v@acc) @acc Only __@acc2 the accounting__
+- (v@res) @res __@res2* Restricted use__
+small @sep A separate report, // or an other-matter paragraph
 ```
 
-Here's what the bank gets. [n1] Nothing came to our attention that made us think that Bear broke the terms. You've heard that voice before. It's negative assurance, and it isn't an opinion. [n2] It only goes as far as the accounting terms. [n3] And it admits that the audit wasn't mainly about compliance. [res] The report is only for Bear and its bank, so its use is restricted. It can be a separate report, or a paragraph in our audit report.
+Call one. Bear's loan has [ti1] a covenant, which is [cov] a promise in a loan. [min] This one says that its net worth can't fall below $5 million. [nw] The statements that we just audited show [nw2] $6.2 million. So we already have the evidence. [can] The AICPA's auditing standards let us answer the bank if [ti2] two things are true. [k1] First, our opinion on the statements was [k1b] unmodified or qualified. [k1n] If it was adverse, or we gave no opinion at all, there's nothing to lean on. [k2] And second, the covenant is [k2b] about accounting, a number that we audited. [k2n] If the loan also says that Bear has to [ins] carry insurance, we can't comment on that. Nothing in the audit looked at it. [k3] Here, it's yes and yes. [let] So the bank gets [ti3] negative assurance. [n1] [n1b] Nothing came to our attention that caused us to believe that Bear broke the terms, [n2b] insofar as [n2c] they relate to accounting matters. [neg] That's [neg2] not an opinion, [acc] and it stops at [acc2] the accounting terms. [res] Its use is [res2] restricted to Bear and its bank. [sep] It can be a separate report, or a paragraph in our audit report.
 
-## If Bear breaks it (broken)
+## When the promise is broken (broken)
 
 ```screen
-# Now something did come to our attention
-stack max=7 Bear Co.'s net worth, audited
-- @low gray 4.6 $4.6 million
-- (mark) @min 5 The loan requires $5 million
-[left 50]
-note @say In the bank's report ;; We describe the violation
+# What if Bear Co. has only __@ti1=yellow $4.6 million__?
+stack max=7 Bear Co.'s net worth
+- (mark) @bmin 5 The loan says at least $5 million
+- @low gray 4.6 __@low2=yellow $4.6 million__ ;; Short by $400,000
+note @say Now something __@smt did come to our attention__ ;; Our report __@dsc* describes the violation__
+--- @cur
+# The loan can turn __@ti2=yellow current__
+[left 54]
+doc Bear Co.'s balance sheet ;; December 31, Year 1
+- **Current liabilities**
+- @mv (hl@mv+0.4) Bank loan | $2,000,000
+- **Long-term liabilities**
+- @was Bank loan, due in Year 6 | @mv! $0
 [right]
-note @cur In Bear's statements ;; The whole loan is current, unless the bank waives it
+big @cl The bank can ask for __@all all of it__, today
+text @unl Unless it __@wv* waives__ that right for // __@yr* more than a year__ from the // balance sheet date
+--- @wvr
+# Which of the bank's letters is __@ti3 enough__?
+timeline -2.4..17 pad=0
+- @bs year gray -2.4..0 Year 1
+- @bs year gray 0..12 Year 2
+- @bs year gray 12..17 Year 3
+- @bs 0 w=300 December 31 ;; Balance sheet
+- @six 6 June 30
+- @lng 15 March 31
+- @six span gray 0..6 Six months: __@six+0.8=yellow too short__
+- @lng span green row=2 0..15 A waiver for 15 months: __@lng+0.8* long enough__
+text @nop "We do not plan to call the loan" is __@nop2=yellow not a waiver__
+--- @wnt
+# And if Bear Co. __@ti4=yellow won't move the loan__?
+[left 38]
+image covered-eyes 1:1 w=480
+[right]
+list numbers
+- @mod Its statements are wrong, // so we __@mod+0.8* modify our opinion__
+- @adv If it turns adverse, the bank gets // __@adb=yellow no assurance__ on any covenant
+- @onl We can only __@onb describe the violation__
 ```
 
-What if Bear's net worth had been [low] $4.6 million? It needs [min] five. Now we can't say that nothing came to our attention, because something did. [say] So the report describes it. And we've got a second problem, back in the audit. The bank can now ask for all of its money. [cur] So Bear has to show the whole loan as a current liability, unless the bank waives its right to call it for more than a year from the balance sheet date. A friendly letter that says "we don't plan to call it" isn't a waiver.
+Now say that Bear's net worth is only [low] [low2] [ti1] $4.6 million. [bmin] It needs five. [say] We can't say that nothing came to our attention, because [smt] something did. So our report [dsc] describes the violation. [cur] And now there's a problem in the audit, too. [was] Bear's $2 million loan isn't due until Year 6. [cl] But it broke the covenant, so the bank can call the loan, which means ask for [all] all of it now. [mv] That makes the whole loan [ti2] a current liability, [unl] unless the bank [wv] waives, or gives up, that right for [yr] more than a year from the balance sheet date. [wvr] So which letter from the bank is [ti3] enough? [bs] Start at December 31. [six] A waiver for six months is too short. [lng] A waiver for 15 months will do, and the loan stays long-term. [nop] And a friendly letter that says "we don't plan to call it" is [nop2] not a waiver at all. [wnt] What if Bear [ti4] won't move the loan? [mod] Then its statements are wrong, and we modify our opinion. [adv] If that opinion turns adverse, [adb] the bank gets no assurance about any covenant, [onl] and all we can do is [onb] describe the violation.
 
-## The state agency (sloth)
+## Call two: the state agency (agency)
 
 ```screen
-# Sloth's contract gets an examination
-svg h=500
-<trail y="236" stops="s1 210, s2 630, s3 1050, s4 1470" />
-<g data-at="s1"><icon name="user" x="210" y="136" size="56" /><text x="210" y="312" text-anchor="middle">Sloth accepts<tspan x="210" dy="46">responsibility</tspan></text></g>
-<g data-at="s2"><icon name="signature" x="630" y="136" size="56" /><text x="630" y="312" text-anchor="middle">It asserts that<tspan x="630" dy="46">it complied</tspan></text></g>
-<g data-at="s3"><icon name="search-check" x="1050" y="136" size="56" /><text x="1050" y="312" text-anchor="middle">We test<tspan x="1050" dy="46">compliance</tspan></text></g>
-<g data-at="s4"><icon name="stamp" x="1470" y="136" size="56" /><text x="1470" y="312" text-anchor="middle">We give<tspan x="1470" dy="46">an opinion</tspan></text></g>
+# Sloth Security's __@ti1 whole contract__ is rules
+[left 38]
+image vault-guard 1:1 w=480 up=60 | @sl Sloth Security
+[right]
+big @dat It looks after the state's data
+list plain
+- @r1 Every file has to be __@r1b encrypted__
+- @r2 Every visitor has to __@r2b sign in__
+text @wnt The agency wants __@wnt2* an opinion__ on all of it
+--- @kind
+# Two kinds of engagement, and __@ti2=yellow one that isn't allowed__
+cards h=220
+- @e1 ![stamp] __@e1b An examination__ ;; It ends in __@e1c* an opinion__
+- @e2 ![checklist] __@e2b Agreed-upon procedures__ ;; A list of findings, and no opinion
+- @e3 ![vague] A review ;; __@e3b=yellow* Never__ for compliance
+small @att The AICPA's attestation standards
+--- @four
+# An examination in __@ti3 four steps__
+svg h=420
+<trail y="200" stops="s1 190, s2 590, s3 990, s4 1390" />
+<g data-at="s1"><icon name="user-check" x="190" y="112" size="56" /><text x="190" y="280" text-anchor="middle">Sloth accepts<tspan x="190" dy="48">responsibility</tspan></text></g>
+<g data-at="s2"><icon name="signature" x="590" y="112" size="56" /><text x="590" y="280" text-anchor="middle" hl="as1">It says in writing</text><text x="590" y="328" text-anchor="middle" hl="as1+0.3">that it complied</text></g>
+<g data-at="s3"><icon name="search-check" x="990" y="112" size="56" /><text x="990" y="280" text-anchor="middle">We test<tspan x="990" dy="48">compliance</tspan></text></g>
+<g data-at="s4"><icon name="stamp" x="1390" y="112" size="56" /><text x="1390" y="280" text-anchor="middle">We give<tspan x="1390" dy="48">an opinion</tspan></text></g>
+--- @asn
+# The promise __@ti4 has to be in writing__
+[left 54]
+doc Sloth Security ;; Management's assertion
+- @asn+0.2 Sloth Security __@cm=line complied__,
+- @asn+0.4 __@cm2=line in all material respects__, with
+- @asn+0.6 the data security requirements of
+- @asn+0.8 its contract during the __@pt=line year__
+- @asn+1 __@pt+0.5=line ended December 31, Year 1__.
+[right]
+big @pt For a period, or __@pt2* as of a date__
+text @no If management will not sign, // __@wd=yellow* we ordinarily withdraw__
 ```
 
-Second call. The agency's contract has rules on how Sloth has to protect its data, and it wants an answer that it can rely on. That's the whole job, so it's an attestation engagement. [s1] Sloth's management has to accept responsibility for following the rules. [s2] We ask for a written assertion that it did. If management won't give us one, we'd ordinarily withdraw. [s3] Then we test compliance itself, [s4] and give an opinion. In our opinion, Sloth complied, in all material respects. If the agency only wanted certain things checked, we could do agreed-upon procedures instead, and list what we found. But there's one thing that we can't do. You know this from two videos ago. Nobody can review compliance.
+Call two. [sl] Sloth Security [dat] looks after the state's data, and the contract is full of rules. [r1] Every file has to be [r1b] encrypted. [r2] Every visitor has to [r2b] sign in. [ti1] This time, compliance is the whole job, [wnt] and the agency wants [wnt2] an opinion. [kind] So it's an attestation engagement, and you know the choices. [e1] [e1b] An examination ends in [e1c] an opinion. [e2] With [e2b] agreed-upon procedures, we'd check only what the agency asked for, and list what we find. [e3] And [ti2] a review? [e3b] Never. The standards don't allow a review of compliance. [att] Exam questions love to offer you one. [four] Here's the examination, in [ti3] four steps. [s1] Sloth's management accepts responsibility for following the rules, and for its controls over that. [s2] We ask it [as1] to say in writing that it complied. [s3] Then we test, [s4] and we give our opinion. [asn] Step two is called a written assertion, [ti4] and we have to ask for it. Management says that Sloth [cm] complied, [cm2] in all material respects. [pt] It can cover a whole period, like this one, [pt2] or a single date. [no] And if management won't sign, [wd] we'd ordinarily withdraw.
 
-## When they didn't comply (modified)
+## When the answer isn't yes (bends)
 
 ```screen
-# The opinion bends the way an audit opinion does
-table What we find at Sloth | Our opinion
-- @m1 A few small slips | Unmodified
-- @m2 One material failure | Qualified: "except for..."
-- @m3 Failures all through the contract | Adverse: "did not comply"
-- @m4 The records are gone | Qualified, or a disclaimer
+# And if Sloth Security __@ti1=yellow broke some rules__?
+[left 36]
+image guard-records 1:1 w=460
+[right]
+table What we find | Our opinion
+- @m1 __@m1a A few small slips__ | @m1b Unmodified
+- @m2 __@m2a One material failure__ | __@m2b* Qualified__: "except for"
+- @m3 __@m3a Material, and pervasive__ | __@m3b=yellow* Adverse__: "did not comply"
+- @m4 __@m4a The records are gone__ | Qualified, or a disclaimer
+--- @frd
+# One day at __@ti2 Ford's finance company__
+logo ford
+timeline 14..29
+- @f1 17 w=460 July 17, 2006 ;; Some investors __@f2=yellow get too little__
+- @f3 24 w=460 July 24, 2006 ;; It pays the other __@f4 $281,110.30__
+note @pw PwC examines the whole year ;; Did the company follow __@pw2 its servicing rules__?
+--- @fq
+# It was fixed in a week, and __@ti3 still in the opinion__
+logo pwc
+text @fq "__@fq1=line except for the material noncompliance__ referenced in the // preceding paragraph, Ford Motor Credit Company __@fq2=line complied__..."
+small @fq PwC, report on Ford Motor Credit Company, March 22, 2007, under the PCAOB's standards
+text @fqn Material, and not pervasive: __@fqn+0.4* a qualified opinion__
 ```
 
-And if Sloth didn't follow all of the rules? You already know how this goes. [m1] Small slips that don't matter leave the opinion alone. [m2] Something material, but not pervasive, gets an "except for." [m3] If it's all through the contract, it's adverse: Sloth did not comply. [m4] And if we can't get the evidence, we qualify the opinion, or we disclaim one. In a case with a material failure, we report on Sloth's compliance directly, and not on its assertion.
+But what if Sloth [ti1] broke some of the rules? The opinion changes the way that an audit opinion does. [m1] [m1a] Two visitors who forgot to sign in? It's [m1b] still unmodified. [m2] [m2a] One material failure makes it [m2b] qualified: Sloth complied, "except for" that. [m3] If it's material, and [m3a] pervasive, all through the contract, it's [m3b] adverse: Sloth did not comply. [m4] And if [m4a] the records are gone, we can't get the evidence, so we qualify the opinion, or disclaim one. [frd] Here's a real one. [ti2] Ford's finance company collects car payments, and passes money on to investors. [f1] On one day in July 2006, some investors were [f2] paid too little interest. [f3] A week later, it paid them the other [f4] $281,110.30. [pw] PwC had to examine whether the company followed [pw2] its servicing rules. [fq] The mistake was fixed in a week, and it was [ti3] still in the opinion. Quote, [fq1] "except for the material noncompliance" in the paragraph above, [fq2] the company complied. [fqn] That's a qualified opinion, under the PCAOB's standards.
 
-## The federal agency (grizzly)
+## Call three: federal money (grants)
 
 ```screen
-# Grizzly gets one opinion for each major program
+# Grizzly Foundation __@ti1 spends grants__
+[left 38]
+image job-class 1:1 w=480
+[right]
+big @g3 __@g3m $3 million__ of federal money in a year
+list plain
+- @one At __@one2* $1 million__ or more, the government // requires __@sa* a single audit__
+text @two We test __@two2 two major programs__
+--- @res
+# One grant had __@mch a rule about money__
+[left 38]
+image lab 1:1 w=480
+[right]
+big @res Research
+list plain
+- @mch Grizzly Foundation has to __@mch2* pay part // of the cost itself__
+- @shr It __@shr2=yellow fell short__
+big @q18 __@q18b=yellow $180,000__ is left in question
+--- @per
+# __@ti2 Each program__ has its own materiality
+svg h=520
+<g data-at="p1"><text x="0" y="36" font-weight="500">All of the federal money: $3,000,000</text></g>
+<g data-at="p1" data-fx="sweep"><bar x="0" y="72" width="1486" class="gray" /></g><g data-at="q180" data-fx="fade"><bar x="1486" y="72" width="94" class="dark" /></g>
+<g data-at="six"><text x="1580" y="190" text-anchor="end" hl="six+0.3">$180,000 is 6%</text></g>
+<g data-at="p2"><text x="0" y="316" font-weight="500">The research grant: $1,200,000</text></g>
+<g data-at="p2" data-fx="sweep"><bar x="0" y="352" width="1343" class="gray" /></g><g data-at="p2+0.6" data-fx="fade"><bar x="1343" y="352" width="237" class="green" /></g>
+<g data-at="fif"><text x="1580" y="470" text-anchor="end" hl="fif+0.3">$180,000 is 15%</text></g>
+--- @tr
+# So each one gets __@ti3 its own opinion__
 tree
-- @g1 Grizzly Foundation ;; Spent $3 million of federal grants
-  - @g2 Workforce training ;; No material problems
-    - @g2o Unmodified
-  - @g3 Research ;; $180,000 of questioned costs
-    - @g3o Qualified
+- @tr Grizzly Foundation ;; $3,000,000
+  - @t1 Job training ;; $1,800,000, and no material problems
+    - @t1o __@t1b* Unmodified__
+  - @t2 Research ;; $1,200,000, with $180,000 in question
+    - @t2o __@t2b=yellow* Qualified__
 ```
 
-Third call. [g1] Grizzly Foundation is a nonprofit, and it spent $3 million of federal grants. At that level, the government itself requires an audit of compliance. It's called a single audit, and the last two videos of this series are about it. For now, here's what makes it different. We don't give one opinion on Grizzly. We give one for each major program, and each program has its own materiality. [g2] The workforce grant had no material problems, [g2o] so it's unmodified. [g3] For the research grant, Grizzly had to pay part of the cost itself. It fell short, and that left $180,000 in question, which is material to that program. [g3o] So that one's qualified. And it doesn't touch the other one.
+Call three. Grizzly Foundation is a nonprofit, and it [ti1] pays for its work with grants. [g3] In one year, it spent [g3m] $3 million of federal money. [one] And at [one2] $1 million or more, the government requires an audit of compliance. It's called [sa] a single audit, and the last two videos of this series are about it. [two] For now, all that matters is that we test [two2] two major programs, one for job training, and one for research. [res] The research grant had [mch] a rule. Grizzly had to [mch2] pay part of the cost itself. [shr] It [shr2] fell short, [q18] and that leaves [q18b] $180,000 in question. [per] Is that a lot? [p1] Next to all of the federal money, [q180] [six] it's 6 percent. [p2] But next to that one grant, [fif] it's 15 percent. In this kind of audit, [ti2] each major program has its own materiality, and here, 15 percent is material. [tr] So there's no single opinion on Grizzly. [ti3] Each program gets its own. [t1] Job training had no material problems, [t1o] so it's [t1b] unmodified. [t2] Research [t2o] is [t2b] qualified. And one doesn't touch the other.
 
-## Who is asking? (recap)
-
-```screen
-# Start with who is asking, and why
-flow
-- @f1 Is it a covenant that the audit covers? | @f1y Yes > Negative assurance ;; From the statements' auditor | No
-- @f2 Does a government audit rule require it? | @f2y Yes > An opinion on each major program | No
-- (end) @f3 An attestation engagement ;; @f3b An opinion, or a list of findings, but never a review
-```
-
-So here's how to pick. [f1] Is it an accounting covenant, and are we the ones who audit the statements? [f1y] Then it's negative assurance, along with the audit. [f2] If not, does a government audit requirement call for it, like a single audit does? [f2y] Then it's an opinion on each major program. [f3] Everything else is an attestation engagement. [f3b] That's an examination, with an opinion, or agreed-upon procedures, with findings. And never a review.
-
-## Your turn (question)
-
-Now here's a fourth call. Kodiak Corp. has to prove something to a state insurance department. Three facts in this question do all the work: what the department wants, who audits the statements, and whether there's any government money. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## Two reports that sound alike (levels)
 
 ```screen
-# Each fact crosses out a report
-[left 47]
-table The question says | So it isn't
-- @x1 Another firm audits it | <Part of our audit
-- @x2 No government awards | <A program audit
-- @x3 It wants an opinion | <A review
+# One audit, and __@ti1 two reports__ about compliance
+[left 40]
+image two-answers 5:4 w=600
 [right]
-answers
-- @ok An attestation examination of Kodiak's compliance
-- @x1 A compliance report given with a financial statement audit ;; Claims handling isn't accounting, either
-- @x2 A compliance audit of government programs ;; Kodiak doesn't run any
-- @x3 An attestation review of Kodiak's compliance ;; Compliance can't be reviewed
+list plain
+- @yb __@gag The Yellow Book's report__ ;; The government's own auditing standards, or GAGAS
+- @sar The single audit's report
+--- @y1
+# Only one of them __@ti2 gives an opinion__
+table | Yellow Book report | Single audit report
+- @y1 Looks for noncompliance that matters to | @y1 __@y1b* The financial statements__ | @y3 __@y3b* Each major program__
+- @y2 Gives an opinion on compliance? | @y2 ((@y2b=black No)) | @y4 ((@y4b Yes))
+text @ifq An opinion on compliance? __@ifb Check which report__ the question means
 ```
 
-Let each fact cross something out. [x1] Another firm audits Kodiak, so this can't come along with our audit. And how it handles insurance claims isn't an accounting covenant anyway. [x2] There aren't any government awards, so it isn't a program audit. [x3] The department wants an opinion. A review only gives limited assurance, and nobody can review compliance in the first place. [ok] So it's an examination. Compliance is the whole job, and the answer is an opinion.
+There's a trap here, because an audit like Grizzly's comes with [ti1] two reports about compliance. [yb] One comes from [gag] the Yellow Book, the government's own auditing standards. [sar] The other is the single audit's report. [y1] The Yellow Book's report looks for noncompliance that matters to [y1b] the financial statements, [y2] and it gives [y2b] no opinion on compliance. [y3] The single audit's report looks at [y3b] each major program, [y4] and it [y4b] does [ti2] give an opinion. [ifq] So when a question asks about an opinion on compliance, [ifb] check which report it means.
 
-## What's next (outro)
+## Which report does the caller get? (pick)
 
-So when somebody asks if a company followed the rules, find out who's asking. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll open the Yellow Book, and see what the government adds when the money is public. [date] See you there.
+```screen
+# Start with __@ti1 who is asking, and why__
+flow
+- @w1 Is it an accounting covenant, and do we audit the statements? | @w1y Yes > Negative assurance | No
+- @w2 Does a government audit rule call for it? | @w2y Yes > An opinion on each major program | No
+- (end) @w3 An attestation engagement ;; An examination, or agreed-upon procedures
+--- @fth
+# Try it on __@ti2 a fourth call__
+[left 36]
+image insurance 1:1 w=460
+[right]
+big @kod Kodiak Corp. __@kod2 pays insurance claims__
+table tight What we know | So it is
+- @x1 __@x1b Another firm__ audits its statements | Not negative assurance
+- @x2 It gets __@x2b no federal money__ | Not a single audit
+- @x3 The state wants __@x3b an opinion__ | __@x4* An examination__
+```
+
+So how do you pick? [ti1] Start with who's asking, and why. [w1] Is it an accounting covenant, from a company whose statements we audit? [w1y] Then it's negative assurance. [w2] If not, does a government audit rule call for it, as with a single audit? [w2y] Then it's an opinion on each major program. [w3] Anything else is an attestation engagement. [fth] Try it on [ti2] a fourth call. [kod] Kodiak Corp. [kod2] is an insurance company, and a state agency wants an opinion on whether it follows the rules when it pays claims. [x1] [x1b] Another firm audits Kodiak, so this can't come along with our audit. And paying claims on time isn't about accounting, anyway. [x2] There's [x2b] no federal money, so it isn't a single audit. [x3] And the state wants [x3b] an opinion, so agreed-upon procedures won't do. [x4] That leaves an examination.
+
+## The whole thing on one screen (recap)
+
+```screen
+# Three callers, and three reports
+recap
+- @r1 :phone: Who is asking? | __@z1* It decides the report__
+- @r2 :landmark: The bank | __@z2* Negative assurance__, on accounting terms only
+- @r3 :triangle-alert: A broken covenant | __@z3* Describe it__, and __@z3b check the loan__
+- @r4 :shield-check: The agency | __@z4* An examination__, and __@z4b=yellow* never a review__
+- @r5 :file-x: Material noncompliance | "Except for," __@z5* or adverse__
+- @r6 :hand-coins: The government | __@z6* One opinion__ for each major program
+```
+
+Here's the whole morning. [r1] Who's asking [z1] decides the report. [r2] The bank gets [z2] negative assurance, on the accounting terms, and only if our opinion on the statements was unmodified or qualified. [r3] If a covenant is broken, [z3] describe it, and [z3b] check if the loan is now current. [r4] The agency gets [z4] an examination, or agreed-upon procedures, and [z4b] never a review. [r5] Material noncompliance makes the opinion "except for," [z5] or adverse. [r6] And the government gets [z6] one opinion for each major program.
+
+## Where to go next (outro)
+
+So when somebody asks if the rules were followed, find out who's asking first. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, the money belongs to the public, and the auditor has to open one more rule book, the one with the yellow cover. [date] See you there.

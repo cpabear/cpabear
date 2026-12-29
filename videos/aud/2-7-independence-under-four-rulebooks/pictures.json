@@ -1,0 +1,5 @@
+{
+  "jam": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green apron stands beside a small gray stove and stirs a big silver pot of dark red berry jam with a long wooden spoon. On a low wooden table in front of it stand four glass jars full of red jam with green cloth lids, and a small basket of berries. Nothing is above or behind its head."},
+  "plan-savings": {"shape": "square", "bears": ["polar", "panda"], "shows": "One very big round green piggy bank stands on a tile. A polar bear and a giant panda, two ice cream makers in white caps and white aprons, stand on its two sides, and each reaches up to drop one plain silver coin into the slot on its back."},
+  "electric-bus": {"shape": "square", "bears": ["polar"], "shows": "A white city bus with a wide green band and dark windows is parked on a tile, with a thick green charging cable that runs from its side to a gray charging post. A polar bear in a charcoal suit jacket and a green tie, an auditor, stands beside the post, holds a charcoal clipboard, and looks closely at the plug. No numbers and no words on the bus."}
+}

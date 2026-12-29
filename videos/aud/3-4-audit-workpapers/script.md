@@ -3,284 +3,307 @@ number: 3.4
 title: Workpapers: could a // stranger follow your work?
 subtitle: One thin page, rebuilt line by line
 bear: knitting
+voice: Rob
+spoken: shine
 links: Engagement Documentation: the chapter, practice questions, and a simulation
-question: MCQ-AUD-01316
 ---
 
-## Two years later (hook)
+## What workpapers are for (hook)
 
 ```screen
-# What did this auditor do?
-[left 50]
-image reviewer 4:3 ;; A reviewer alone in a file room at night, holding one nearly blank page up to a lamp and frowning
+# Workpapers are __@ti1 the record of an audit__
+[left 38]
+image filing-cabinet 1:1 w=470
+[right]
+list plain
+- @w1 What you __@w1b tested__
+- @w2 What you __@w2b found__
+- @w3 What you __@w3b decided__, and why
+text @w4 They have to __@w4b* support the report__
+--- @bl
+# One team signed __@ti2=yellow blank papers__
+[left 38]
+image blank-sign 1:1 w=500
+[right]
+list plain
+- @b1 The client: AmTrust, // __@b1b an insurance company__
+- @b2 In December 2013, the audit was // about __@b2b=yellow 870 hours behind__
+- @b3 The team was told "to load // __@b3b=line blank or placeholder documents__" // and sign them
+small @b1 SEC order, Release No. 34-84419, October 12, 2018
+--- @tl
+# The signatures came __@ti3=yellow before the work__
+timeline 0..44 pad=0
+- @tl year gray 0..44 2014
+- @c1 6 w=400 __@c1b February 27__ ;; Papers signed, with // no tests done
+- @c2 10 ^ w=440 __@c2b March 3__ ;; The report goes out, clean
+- @c3 span green 10.6..41 The missing work
+text @c4 The work was saved over the blank pages, // and __@c4b=yellow the old dates stayed__
+small @tl SEC order, Release No. 34-84419, October 12, 2018
+```
+
+[ti1] Workpapers are the record of an audit. They show [w1] what you [w1b] tested, [w2] what you [w2b] found, [w3] and what you [w3b] decided. [w4] The auditor's report rests on them, so they have to [w4b] support it. [bl] So what if they aren't true? [b1] In December 2013, a team at a big firm was auditing AmTrust, [b1b] an insurance company. [b2] It was about [b2b] 870 hours behind. The SEC found that it was told [b3] to load, quote, [b3b] "blank or placeholder documents," and to sign them. So people [ti2] signed blank papers. [tl] [c1] [c1b] On February 27 of 2014, two papers were signed for tests that nobody had done. [c2] On [c2b] March 3, the clean report went out. [c3] Then the team did the missing work over the next month. So the signatures came [ti3] before the work. [c4] The work was saved over the blank pages, and [c4b] the old dates stayed. [title] In this video, we'll take one thin page from an audit file, and make it good. We'll ask [thin] who reads it. Then we'll fix it line by line: [which] what we tested, [found] what we found, [sign] and who signed. Then we'll look at [calls] the hard decisions, [small] a very small audit, [keep] what you can leave out, [public] and what changes for a public company.
+
+## Who are you writing for? (thin)
+
+```screen
+# "__@ti1=line Looked at the big ones__"
+[left 38]
+image file-reader 1:1 w=500 | @who From outside the firm
 [right]
 doc Equipment purchases ;; Grizzly Inc., Year 1
-- @look Looked at the big ones.
-- @good All good.
-- @tc T.C.
-```
-
-It's two years after the audit of Grizzly Inc. Somebody from outside the firm opens the file, and pulls out this page. [look] "Looked at the big ones." [good] "All good." [tc] And two initials. T.C. doesn't work there anymore. So which ones were the big ones? What did T.C. look at? And what does "good" mean? Nobody can say. It may have been careful work, but you can't tell from this. [title] In this video, we'll rebuild that page one line at a time, until a stranger could follow it. And when we do, something turns up that T.C. missed.
-
-## Who are you writing for? (reader)
-
-```screen
-# Write for an auditor who has never seen this job
-cards
-- @work :clipboard-list: What you did ;; Nature, timing, and extent
-- @found :search: What you found ;; Results and evidence
-- @why :scale: What you decided ;; And why, on the hard calls
-note @talk Telling somebody is not enough ;; Talk can only clarify what the file already shows
-```
-
-Who's this page for? It's not for you, and it's not for your manager. The standards have a certain reader in mind: an experienced auditor who had nothing to do with this audit. They know auditing, and they know the business that Grizzly is in. But they weren't there. And they have to be able to understand three things. [work] What you did, when you did it, and how much of it. [found] What you found, and the evidence for it. [why] And on the hard calls, what you decided, and why. Could you just explain it when they ask? [talk] No. You can explain what's in the file. You can't make up for what isn't. So let's give T.C. another try.
-
-## Which ones? (what)
-
-```screen
-# Say exactly what you looked at
-[left 56]
-svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="874" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="num" data-fx="sweep" x="281.5" y="288.8" width="75.4" height="13.1" fill="var(--marker)" />
-<rect data-at="num" data-fx="sweep" x="281.5" y="332.8" width="75.4" height="13.1" fill="var(--marker)" />
-<rect data-at="num" data-fx="sweep" x="281.5" y="376.8" width="75.4" height="13.1" fill="var(--marker)" />
-<rect data-at="num" data-fx="sweep" x="281.5" y="420.8" width="75.4" height="13.1" fill="var(--marker)" />
-<path class="gr" d="M36 74H838" />
-<path data-at="items" data-fx="fade" class="gr" d="M36 256H838" />
-<text x="36" y="52" font-weight="500">Grizzly Inc.</text>
-<text x="838" y="52" text-anchor="end" class="ax">Equipment purchases, Year 1</text>
-<text data-at="test" x="36" y="120">Compared every purchase over $50,000 with its</text>
-<text data-at="test" x="36" y="162">invoice and its delivery receipt.</text>
-<text data-at="items" x="36" y="238" font-weight="500">Item</text>
-<text data-at="items" x="286" y="238" font-weight="500">Invoice</text>
-<text data-at="items" x="446" y="238" font-weight="500">Delivered</text>
-<text data-at="items" x="838" y="238" text-anchor="end" font-weight="500">Amount</text>
-<text data-at="i1" x="36" y="300">Canoe mold</text>
-<text data-at="i1" x="286" y="300">4471</text>
-<text data-at="i1" x="446" y="300">March 9</text>
-<text data-at="i1" x="838" y="300" text-anchor="end">$180,000</text>
-<text data-at="i1" x="36" y="344">Paint booth</text>
-<text data-at="i1" x="286" y="344">4502</text>
-<text data-at="i1" x="446" y="344">May 20</text>
-<text data-at="i1" x="838" y="344" text-anchor="end">140,000</text>
-<text data-at="i1" x="36" y="388">Drying oven</text>
-<text data-at="i1" x="286" y="388">4688</text>
-<text data-at="i1" x="446" y="388">August 3</text>
-<text data-at="i1" x="838" y="388" text-anchor="end">75,000</text>
-<text data-at="i1" x="36" y="432">Forklift</text>
-<text data-at="i1" x="286" y="432">4713</text>
-<text data-at="i1" x="446" y="432">January 8, Year 2</text>
-<text data-at="i1" x="838" y="432" text-anchor="end">55,000</text>
-</g>
-[right]
-note @test What did you do? ;; Compared two papers, for every large purchase
-note @num Which ones? ;; An invoice number that anyone can look up
-```
-
-Start with "looked at the big ones." [test] What does "looked at" mean? It turns out that T.C. compared each purchase with its invoice, and with the paper that the warehouse signed when it arrived. And "the big ones" means every purchase over $50,000. That's one sentence, and now you know the test. [items] Then list the items. [i1] There were four of them: a mold for canoes, a paint booth, a drying oven, and a forklift. And look at the second column. [num] Those are the invoice numbers. The standards call these identifying characteristics. They mean that somebody else can go and find the same four invoices, and check. If it were a test of journal entries, you'd list the entry numbers.
-
-## All good? (found)
-
-```screen
-# "All good" was hiding something
-[left 56]
-svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="874" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="fork" data-fx="sweep" x="31.5" y="420.8" width="120.7" height="13.1" fill="var(--marker)" />
-<rect data-at="fork" data-fx="sweep" x="441.5" y="420.8" width="256.1" height="13.1" fill="var(--marker)" />
-<path class="gr" d="M36 74H838" />
-<path class="gr" d="M36 256H838" />
-<text x="36" y="52" font-weight="500">Grizzly Inc.</text>
-<text x="838" y="52" text-anchor="end" class="ax">Equipment purchases, Year 1</text>
-<text x="36" y="120">Compared every purchase over $50,000 with its</text>
-<text x="36" y="162">invoice and its delivery receipt.</text>
-<text x="36" y="238" font-weight="500">Item</text>
-<text x="286" y="238" font-weight="500">Invoice</text>
-<text x="446" y="238" font-weight="500">Delivered</text>
-<text x="838" y="238" text-anchor="end" font-weight="500">Amount</text>
-<text x="36" y="300">Canoe mold</text>
-<text x="286" y="300">4471</text>
-<text x="446" y="300">March 9</text>
-<text x="838" y="300" text-anchor="end">$180,000</text>
-<text x="36" y="344">Paint booth</text>
-<text x="286" y="344">4502</text>
-<text x="446" y="344">May 20</text>
-<text x="838" y="344" text-anchor="end">140,000</text>
-<text x="36" y="388">Drying oven</text>
-<text x="286" y="388">4688</text>
-<text x="446" y="388">August 3</text>
-<text x="838" y="388" text-anchor="end">75,000</text>
-<text x="36" y="432">Forklift</text>
-<text x="286" y="432">4713</text>
-<text x="446" y="432">January 8, Year 2</text>
-<text x="838" y="432" text-anchor="end">55,000</text>
-<text data-at="found" x="36" y="520">Forklift: arrived after year-end.</text>
-<text data-at="found" x="838" y="520" text-anchor="end">Take out $55,000</text>
-</g>
-[right]
-note @fork The forklift ;; It became Grizzly's on delivery, in January
-note @found What happened to it? ;; The file shows the problem, and how it ended
-```
-
-So was it all good? Read down the dates. March. May. August. [fork] And then the forklift, on January 8 of Year 2. Grizzly recorded it in Year 1, before it had it. When T.C. wrote "all good," nobody caught that. When you have to write down the date, you do. That's a good reason to do this properly, even if nobody ever opens the file. [found] So the page says what you found, and what happened next. Here, $55,000 has to come out of Year 1. If you find something, and the file doesn't say how it ended, the next person has to wonder if you just let it go.
-
-## Who, and when (sign)
-
-```screen
-# A conclusion, two names, and two dates
-[left 56]
-svg h=744
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="874" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<path class="gr" d="M36 74H838" />
-<path class="gr" d="M36 256H838" />
-<path data-at="by" data-fx="fade" class="gr" d="M36 624H838" />
-<text x="36" y="52" font-weight="500">Grizzly Inc.</text>
-<text x="838" y="52" text-anchor="end" class="ax">Equipment purchases, Year 1</text>
-<text x="36" y="120">Compared every purchase over $50,000 with its</text>
-<text x="36" y="162">invoice and its delivery receipt.</text>
-<text x="36" y="238" font-weight="500">Item</text>
-<text x="286" y="238" font-weight="500">Invoice</text>
-<text x="446" y="238" font-weight="500">Delivered</text>
-<text x="838" y="238" text-anchor="end" font-weight="500">Amount</text>
-<text x="36" y="300">Canoe mold</text>
-<text x="286" y="300">4471</text>
-<text x="446" y="300">March 9</text>
-<text x="838" y="300" text-anchor="end">$180,000</text>
-<text x="36" y="344">Paint booth</text>
-<text x="286" y="344">4502</text>
-<text x="446" y="344">May 20</text>
-<text x="838" y="344" text-anchor="end">140,000</text>
-<text x="36" y="388">Drying oven</text>
-<text x="286" y="388">4688</text>
-<text x="446" y="388">August 3</text>
-<text x="838" y="388" text-anchor="end">75,000</text>
-<text x="36" y="432">Forklift</text>
-<text x="286" y="432">4713</text>
-<text x="446" y="432">January 8, Year 2</text>
-<text x="838" y="432" text-anchor="end">55,000</text>
-<text x="36" y="520">Forklift: arrived after year-end.</text>
-<text x="838" y="520" text-anchor="end">Take out $55,000</text>
-<text data-at="concl" x="36" y="596">Once corrected, these purchases are fairly stated.</text>
-<text data-at="by" x="36" y="664">Prepared by T. Cub</text>
-<text data-at="by" x="838" y="664" text-anchor="end">February 10, Year 2</text>
-<text data-at="rev" x="36" y="706">Reviewed in full by M. Ursa</text>
-<text data-at="rev" x="838" y="706" text-anchor="end">February 17, Year 2</text>
-</g>
-[right]
-note @concl Your conclusion ;; Not just what you did, but what it means
-note @by Who did the work ;; And the date it was done
-note @rev Who reviewed it ;; When, and how much of it
-```
-
-There are only a few lines left. [concl] What's the conclusion? Once the forklift is taken out, these purchases are fairly stated. A page full of testing with no conclusion isn't finished. [by] Then, who did the work, and when did they finish? [rev] And who reviewed it, when, and how much of it did they look at? Now put this next to "looked at the big ones." It's still one page. But a stranger can see what was done, find the same invoices, and get to the same answer.
-
-## The hard calls (judgment)
-
-```screen
-# The most important pages are about the hard calls
-doc Memo: how long will the canoe mold last?
-- @m1 Grizzly's estimate | 10 years
-- @m2 (hl@keep) The maker's manual, at 1,000 canoes a year | 6 years
-- @m3 Grizzly makes 500 canoes a year, so the mold lasts | About 12 years
-- @m4 Talked with the controller | February 12
-- (total) @m5 We accept 10 years
-```
-
-That was an easy page. The most important ones are about judgment. Take the canoe mold. [m1] Grizzly says that it'll last 10 years. [m2] But the maker's manual says 6. Your evidence doesn't agree with your client. So what do you do with that manual? You may feel like leaving it out, since it only makes trouble. [keep] Don't. If something in the file goes against your conclusion on a significant matter, you have to show how you dealt with it. [m3] And here, it's easy to explain. The manual is for a company that makes 1,000 canoes a year. That's 6,000 canoes. Grizzly makes 500 a year, so it would take 12 years to get there. [m4] You also write down who you talked to about it, when, and what they said. [m5] And then your conclusion. 10 years is reasonable.
-
-## Keep it, or throw it out? (toss)
-
-```screen
-# Keep it, or throw it out?
-[left 62]
+- @t1 Looked at __@t1b=yellow the big ones__.
+- @t2 All __@t2b=yellow good__.
+- @t3 T.C.
+[full]
+text @t0 Two years later, __@t0b=yellow nobody can say what it means__
+--- @st
+# Write for __@ti2 an experienced stranger__
 list numbers
-- @t1 The page of the manual that says 6 years
-- @t2 The first draft of the mold memo
-- @t3 A second copy of the forklift's receipt
-- @t4 Notes of the talk with the controller
+- @s1 They __@s1b know auditing__, and the client's business
+- @s2 They __@s2b=yellow never worked__ on this audit
+- @s3 They must understand it __@s3b* from the file alone__
+--- @wo
+# Who else __@ti5 opens the file__?
+cards h=220
+- @w1 ![checklist] The reviewers ;; __@w1b Before the report__
+- @w2 ![client-visit] Next year's team ;; __@w2b To plan its audit__
+- @w3 ![magnifier] Inspectors ;; __@w3b Years later__
+--- @s4
+# "Can't I just __@ti3=yellow explain it__?"
+[left 38]
+image review-talk 1:1 w=500
 [right]
-countdown
---- @done
-# Throw out old versions, not old evidence
-buckets
-- @keep Keep
-  - @a1 The manual ;; Evidence, even if it disagrees
-  - @a4 Notes of the talk ;; What, when, and with whom
-- @out Throw out
-  - @a2 The first draft ;; The final memo replaced it
-  - @a3 The second copy ;; You already have one
+list
+- (v@s5) @s5 Talk can __@s5b explain__ // what is in the file
+- (x@s6) @s6 It can't __@s6b=yellow replace__ // what is missing
+--- @un
+# They have to understand __@ti4 three things__
+cards h=220
+- @c1 :clipboard-list: What you did ;; __@c1b Nature, timing, extent__
+- @c2 :search: What you found ;; __@c2b Results, evidence__
+- @c3 :scale: What you decided ;; __@c3b Findings, judgments__
 ```
 
-So does everything stay in the file? No. While you're putting it together, you get to clean it up. Here are four things on your desk. [t1] The page from the manual that says 6 years. [t2] The first draft of your memo. [t3] A second copy of the forklift's receipt. [t4] And your notes from the talk with Grizzly's controller. Which ones can you throw out? [stop] Stop the video here, and work it out. [pause 8] [done] [keep] You keep evidence, so [a1] the manual stays, even though it disagreed with you. [a4] The notes of the talk stay, too. [out] What can go is anything that's been replaced, or that says the same thing twice. [a2] The first draft goes, [a3] and so does the extra copy. The same is true of a copy with typos that you've corrected, and of notes where you were still making up your mind.
+Our client is Grizzly Inc., a private company that makes canoes. Two years after its audit, somebody [who] from outside the firm opens the file, and finds this page. [t1] [ti1] "Looked at the big ones." [t2] "All good." [t3] And two initials. Which ones were [t1b] the big ones? What does [t2b] good mean? [t0] It may have been careful work, but [t0b] nobody can say. [st] So who should you write for? For [ti2] an experienced stranger. [s1] The standards describe an auditor who [s1b] knows auditing, and knows the client's kind of business, [s2] but who [s2b] never worked on this audit. [s3] That person has to understand your work [s3b] from the file alone. [wo] And who else [ti5] opens the file? [w1] The people who review your work, [w1b] before the report goes out. [w2] The team that comes back next year, [w2b] and needs a place to start. [w3] And inspectors, sometimes [w3b] years later, when you've forgotten the job. [s4] Can't you just [ti3] explain it when they ask? [s5] Yes, you can [s5b] explain what's in the file. [s6] But talk can't [s6b] replace what's missing. [un] So the file has to show [ti4] three things. [c1] What you did. The standards say its [c1b] nature, timing, and extent: what kind of test, when, and how much. [c2] What you found, with [c2b] the results and the evidence. [c3] And what you decided, on [c3b] the findings and judgments that matter.
 
-## What you never needed (extra)
+## Which ones did you test? (which)
 
 ```screen
-# Enough, but not everything
-table You don't need | Because
-- @e1 A checklist that says you planned the audit | The audit plan is in the file
-- @e2 A page for every small thought | Only what matters
-- @e3 Grizzly's whole ledger | Grizzly keeps its own books
+# First, say __@ti1 what you did__
+[left 38]
+image receipts 1:1 w=470
+[right]
+big @d0 "Looked at" becomes a test
+list plain
+- @d1 Which ones? // Every purchase __@d1b over $50,000__
+- @d2 Against what? // __@d2b The invoice__, and __@d2c the delivery receipt__
+--- @li
+# Then __@ti2 list the items__
+table Item | Invoice | Delivered | Amount
+- @i1 Canoe mold | @n1 __@n1b 4471__ | @i1 March 9 | $180,000
+- @i2 Paint booth | @n1 __@n1c 4502__ | @i2 May 20 | $140,000
+- @i3 Drying oven | @n1 __@n1d 4688__ | @i3 August 3 | $75,000
+- @i4 Forklift | @n1 __@n1e 4713__ | @i4 January 8, Year 2 | $55,000
+text @n2 __@n2b* Identifying characteristics__: anyone can find the same four papers
+--- @oth
+# What do you write for __@ti3 other tests__?
+table You test | So you write down
+- @o1 Journal entries | __@o1b Entry number, date, and amount__
+- @o2 Confirmations | __@o2b Each customer, and each balance__
+text @o3 Not enough: "__@o3b=yellow Tested a sample, no exceptions__"
 ```
 
-And don't go too far the other way. [e1] You don't need a checklist that says that you planned the audit, when the plan is right there in the file. [e2] You don't have to write down every little thing that crossed your mind. [e3] And copies of a contract are fine, if they support your work. But if Grizzly asks you to hold on to its ledger so that it can throw out its own, say no. The client keeps its own books. For a small client, the file is usually thinner. But the reader is the same stranger.
+Let's fix that page. First, [ti1] say what you did. [d0] "Looked at" isn't a test. [d1] So which ones did we look at? Every purchase [d1b] over $50,000. [d2] And what did we compare them with? [d2b] The invoice, and [d2c] the receipt that the warehouse signed when each one arrived. [li] Then [ti2] list the items. [i1] A mold for making canoes, [i2] a paint booth, [i3] a drying oven, [i4] and a forklift. [n1] And look at the second column. Those are the invoice numbers: [n1b] 4471, [n1c] 4502, [n1d] 4688, [n1e] and 4713. [n2] The standards call them [n2b] identifying characteristics. They let anybody go and find the same four papers. [oth] For [ti3] other tests, it's the same idea. [o1] For journal entries, you give [o1b] the entry number, the date, and the amount. [o2] For confirmations, the letters to customers, you list [o2b] each customer and balance. [o3] So a note that says [o3b] "tested a sample, no exceptions" isn't enough. A sample of what?
 
-## If it is not in the file (public)
+## What did you find? (found)
 
 ```screen
-# For a public company, the file has to prove it
-table | Private company | Public company
-- @p1 Rule | AU-C 230 | AS 1215
-- @p2 The reader | An experienced auditor | An experienced auditor
-- @p3 Talk alone | Not enough | Not enough
-- @p4 Work that is not in the file | Not supported | @p4b You have to prove that you did it
-- @p5 Significant findings, in one document | No such rule | @p5b Yes, with links to the work
+# Now read __@ti1 the delivery dates__
+timeline 0..24 pad=0
+- @y1 year gray 0..12 Year 1
+- @y1 year gray 12..24 Year 2
+- @y1 2.26 w=300 March 9 ;; Canoe mold
+- @y2 4.61 ^ w=300 May 20 ;; Paint booth
+- @y3 7.06 w=300 August 3 ;; Drying oven
+- @y4 12.23 ^ w=400 __@y4b=yellow* January 8__ ;; Forklift
+[full]
+text @y5 Grizzly Inc. put it in the books __@y5b=yellow in Year 1__
+--- @fk
+# "All good" __@ti2=yellow was wrong__
+[left 38]
+image late-forklift 1:1 w=500
+[right]
+list plain
+- @f1 What we found: // the forklift __@f1b came after year-end__
+- @f2 What happened next: // Grizzly Inc. __@f2b takes out $55,000__
+text @f3 A problem needs __@f3b* an ending__ in the file
 ```
 
-All of that was for Grizzly, which is private. [p1] For a public company, you follow the PCAOB's standard. [p2] The reader is the same, [p3] and just talking isn't enough there, either. But it asks for more, and two of those things matter here. [p4] If the file doesn't show that you did a test, [p4b] you have to prove it with other evidence, and it has to be persuasive. "I remember doing it" doesn't count. [p5] And all of the significant findings have to be listed together, [p5b] in one engagement completion document that points to the work behind each one.
+Next, what did we find? Read [ti1] [y1] the delivery dates. The mold came in March, [y2] the paint booth in May, [y3] and the oven in August. [y4] But the forklift came on [y4b] January 8 of Year 2. [y5] And Grizzly had put it in the books [y5b] in Year 1. [fk] So "all good" [ti2] was wrong, and nobody saw it, because nobody had to write down the date. That's one good reason to do this properly. [f1] Now the page says what we found: the forklift [f1b] came after year-end, and Grizzly didn't own it before that. [f2] And it says what happened next. Grizzly [f2b] takes $55,000 out of Year 1. [f3] A problem needs [f3b] an ending in the file. If there isn't one, the next reader will ask if you ignored it.
 
-## Before you sign (recap)
+## Who did it, and when? (sign)
 
 ```screen
-# Could a stranger follow it?
+# Two names, and __@ti1 two dates__
+doc Equipment purchases ;; Grizzly Inc., Year 1
+- @p1 Prepared by | T. Cub, __@p1b February 10, Year 2__
+- @p2 Reviewed by | M. Ursa, __@p2b February 17, Year 2__
+- @p3 How much was reviewed | __@p3b All of it__
+- @p4 Conclusion | __@p4b* Fairly stated, once corrected__
+--- @tr
+# The date has to be __@ti2 the real one__
+[left 38]
+image calendar 1:1 w=460
+[right]
+list plain
+- @r1 On the AmTrust audit, two reviewers // signed __@r1b=yellow more than 2,000 papers__
+- @r2 From __@r2b Friday to Monday__
+- @r3 "...work papers they did // __@r3b=line not actually review__"
+small @r1 SEC order, Release No. 34-84419, October 12, 2018
+--- @out
+# How did anybody __@ti3 find out__?
+[left 38]
+image two-forms 1:1 w=470
+[right]
+list plain
+- @v1 One copy of the file: // the day __@v1b the report went out__
+- @v2 The final file, __@v2b a month later__
+- @v3 The SEC's staff __@v3b* compared the two__
+```
+
+Now sign it. A page needs two names, and [ti1] two dates. [p1] Who did the work, and [p1b] when they finished. [p2] Who reviewed it, and [p2b] when. [p3] And how much of it they reviewed. Here, it's [p3b] all of it. [p4] Then the page needs a conclusion. Once they're corrected, these purchases are [p4b] fairly stated. [tr] And the date has to be [ti2] the real one. Go back to the AmTrust audit. [r1] The SEC found that two reviewers signed [r1b] more than 2,000 papers [r2] between [r2b] a Friday and the next Monday, including papers that they did [r3] [r3b] not actually review. A signature says that you did the work, on that day. [out] And how did anybody [ti3] find out? [v1] The SEC's staff asked for a copy of the file as it was when [v1b] the report went out. [v2] There was also the final file, with the work that was done [v2b] over the next month. [v3] And they [v3b] compared the two.
+
+## The hard decisions (calls)
+
+```screen
+# How long will __@ti1 the canoe mold last__?
+[left 40]
+image canoe-machine 1:1 w=500
+[right]
+columns h=420
+- (legend) gray Years of use
+- @m1 Grizzly Inc. | 10
+- @m2 Maker's manual | 6
+- @m3 Our estimate | 12
+--- @me
+# So we write __@ti2 a short memo__
+doc Memo: useful life of the canoe mold ;; Grizzly Inc., Year 1
+- @e1 Evidence that disagrees | The manual: __@e1b=yellow 6 years__, at 1,000 canoes a year
+- @e2 What we did about it | Grizzly Inc. makes __@e2b 500 a year__, so about 12 years
+- @e3 Who we talked to | The controller, __@e3b February 12__
+- @e4 Conclusion | __@e4b* 10 years is reasonable__
+--- @wh
+# Which matters need __@ti3 this much__?
+list numbers
+- @h1 __@h1b Significant risks__
+- @h2 Signs that the statements __@h2b=yellow may be wrong__
+- @h3 A test that was __@h3b very hard to do__
+- @h4 Anything that could __@h4b change the report__
+text @h5 Write __@h5b* why__, what else you considered, and who you asked
+--- @de
+# And if you __@ti4=yellow skip a requirement__?
+text @k0 The standards say "should": __@k0b a presumptively mandatory requirement__
+svg h=280
+<trail y="130" stops="k1 230, k2 790, k3 1350" />
+<g data-at="k1"><icon name="skip-forward" x="230" y="46" size="50" /><text class="sm" x="230" y="194" text-anchor="middle" hl="k1b">It didn't fit<tspan x="230" dy="42">this audit</tspan></text></g>
+<g data-at="k2"><icon name="message-circle-question-mark" x="790" y="46" size="50" /><text class="sm" x="790" y="194" text-anchor="middle" hl="k2b">Write down<tspan x="790" dy="42">why</tspan></text></g>
+<g data-at="k3"><icon name="target" x="1350" y="46" size="50" /><text class="sm" x="1350" y="194" text-anchor="middle" hl="k3b">And how your other test<tspan x="1350" dy="42">reached the same goal</tspan></text></g>
+```
+
+Some pages need more than a list. [m1] Grizzly says that [ti1] the canoe mold will last 10 years. [m2] But the maker's manual says 6. [m3] And our own number is 12. So do we throw the manual away? No. [me] When the evidence disagrees, we write [ti2] a short memo. [e1] The manual says [e1b] 6 years, for a company that makes 1,000 canoes a year. [e2] Grizzly makes [e2b] 500, so the mold should last about 12. Grizzly's 10 is close to that. [e3] We talked with the controller, and we write [e3b] the date. [e4] So our conclusion is that [e4b] 10 years is reasonable. [wh] Which matters need [ti3] this much? [h1] [h1b] Significant risks. [h2] Signs that the statements [h2b] may be wrong. [h3] A test that was [h3b] very hard to do. [h4] And anything that could [h4b] change the report. [h5] For each one, write [h5b] why you decided what you did, what else you considered, and who you asked. [de] And what if you [ti4] skip a requirement? [k0] When the standards say that you "should" do something, that's [k0b] a presumptively mandatory requirement. You can skip one, but only in rare cases. [k1] Say that a required step [k1b] didn't fit this audit. [k2] Then the file has to say [k2b] why, [k3] and how your other test [k3b] reached the same goal.
+
+## When you work alone (small)
+
+```screen
+# Some auditors __@ti1 work alone__
+[left 38]
+image solo-auditor 1:1 w=500 | @one The only auditor
+[right]
+big @a0 Kodiak Partners has one auditor
+list
+- (x@a1) @a1 No __@a1b team meeting__ to write up
+- (x@a2) @a2 No __@a2b review by others__
+- (v@a3) @a3 __@a3b One planning memo__ for many topics
+--- @pe
+# The stranger __@ti2 still has to follow__
+[left 38]
+image team 1:1 w=500
+[right]
+list plain
+- @z1 Another firm may come // for __@z1b a peer review__
+- @z2 She can't be // __@z2b=yellow the only one who knows__
+- @z3 Less paper, but // __@z3b* the same test__
+```
+
+What if there's no team? [a0] Kodiak Partners is audited by one person, and [one] [ti1] she works alone. [a1] So her file has no [a1b] team meeting to write up, [a2] and no [a2b] review by somebody else. [a3] She can also put many topics in [a3b] one planning memo, which points to the other pages. That's all fine for a small audit. [pe] But the stranger [ti2] still has to follow it. [z1] One day, another firm may come for [z1b] a peer review. [z2] If the reasons are only in her head, she's [z2b] the only one who knows. [z3] So there's less paper, and [z3b] the same test.
+
+## What stays, and what goes (keep)
+
+```screen
+# Do you keep __@ti1=yellow everything__?
+buckets h=190
+- @g1 ![filing-cabinet] It stays
+  - @g1a The maker's manual
+  - @g1b Notes of the talk
+- @g2 ![toss-drafts] It can go
+  - @g2a Old drafts, __@g2x early notes__
+  - @g2b Duplicates
+- @g3 ![checklist] No need for it
+  - @g3a A list that __@g3b repeats the file__
+--- @pl
+# Do we need a page that says __@ti2 "we planned"__?
+[left 38]
+image plan 1:1 w=460
+[right]
+list
+- (v@q1) @q1 The audit plan __@q1b shows that we planned__
+- (v@q2) @q2 The signed letter __@q2b shows the terms__
+- (x@q3) @q3 One more checklist __@q3b=yellow adds nothing__
+--- @two
+# Which file does it __@ti3 go in__?
+cards h=230
+- @u1 ![three-folders] Current file ;; __@u1b This year__: tests, balances, corrections
+- @u2 ![dusty-files] Permanent file ;; __@u2b Every year__: contracts, bylaws, long-term debt
+```
+
+So do you keep [ti1] everything? No. [g1] For the canoe mold, [g1a] the maker's manual stays, [g1b] and so do the notes of the talk. That's evidence. [g2] But until the file is closed, [g2a] old drafts can go, with [g2x] early notes, copies that only had typos, [g2b] and duplicates. [g3] And you don't need [g3a] a list that repeats [g3b] what the file already shows. [pl] Do you need a page that says [ti2] "we planned the audit"? No. [q1] The audit plan [q1b] shows that. [q2] And the signed engagement letter [q2b] shows the terms. [q3] So one more checklist [q3b] adds nothing. [two] And which file does it [ti3] go in? [u1] The current file is for [u1b] this year, such as our page on Grizzly's equipment. [u2] The permanent file is for what matters [u2b] every year, such as long-term contracts.
+
+## If the client is a public company (public)
+
+```screen
+# Two things that __@ti1 the PCAOB adds__
+list numbers
+- @x1 Work that is not in the file: // __@x1b=yellow prove it__, with persuasive other evidence
+- @x2 One document that lists __@x2b* every significant finding__, // and points to the pages behind it
+small @x0 Public Company Accounting Oversight Board (PCAOB)
+--- @say
+# "We did it, but we __@ti2=yellow didn't write it down__"
+[left 38]
+image worried 1:1 w=500
+[right]
+list
+- (x@o1) @o1 "I remember it" is __@o1b=yellow not enough__ // by itself
+- (v@o2) @o2 You need __@o2b something else__ that shows it
+text @o3 The list of significant findings: // __@o3b* the engagement completion document__
+```
+
+Everything so far is true for any audit. But for a public company, [ti1] [x0] the PCAOB adds two things to the file. It also gives you less time to close it, and that's for the next video. [x1] First, say that a test isn't in the file. Then it's up to you to [x1b] prove that you did it. [x2] Second, one document has to list [x2b] every significant finding, and point to the pages behind it. [say] Take the first one. "We did it, but we [ti2] didn't write it down." [o1] Saying "I remember it" [o1b] isn't enough by itself. [o2] You need [o2b] something else that shows it. [o3] And the list of significant findings has a name that the exam likes: [o3b] the engagement completion document.
+
+## Recap (recap)
+
+```screen
+# Could __@ti1 a stranger__ follow it?
 recap
-- @r1 What you did | The test, and which items
-- @r2 What you found | Problems, and how they ended
-- @r3 Who, and when | Did the work, and reviewed it
-- @r4 What disagreed | Keep it, and explain it
-- @r5 Drafts and duplicates | Throw them out
+- @v1 :user-search: The reader | An experienced auditor who __@v1b* wasn't there__
+- @v2 :hash: The items | Numbers and dates, so anyone can __@v2b* find them__
+- @v3 :pen-line: The signatures | Two names, and two __@v3b* real dates__
+- @v4 :scale: Hard decisions | Write down __@v4b* why__
+- @v5 :trash-2: Drafts and duplicates | They __@v5b* can go__
+- @v6 :building-2: Public companies | __@v6b* Prove it__ if it isn't in the file
 ```
 
-So before you put your name on a page, ask if a stranger could follow it. [r1] Does it say what you did, and which items you did it to? [r2] Does it say what you found, and how it ended? [r3] Does it say who, and when? [r4] If something disagreed with you, it stays, along with your explanation. [r5] And the drafts and the duplicates can go.
+So before you close a page, ask if [ti1] a stranger could follow it. [v1] Your reader is an experienced auditor who [v1b] wasn't there. [v2] List the items by number and by date, so that anybody can [v2b] find them. [v3] Give two names, and two [v3b] real dates. [v4] For the hard decisions, write down [v4b] why. [v5] Drafts and duplicates [v5b] can go. [v6] And for a public company, if it isn't in the file, you have to [v6b] prove it.
 
-## One from the book (question)
+## Send-off (outro)
 
-Now try one from the practice set. The client is Polar, and the senior is putting the file together. She has four things in front of her, and she can throw out one of them. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Is it evidence, or thinking out loud?
-[left 44]
-table The item | It is
-- @i1 Replies from customers | Evidence
-- @i2 Memo on what disagreed | Required
-- @i3 Record of the meeting | Required
-- (hl@ok) @i4 Early notes | Not needed
-[right]
-answers
-- @x1 Replies to the confirmation requests... ;; Evidence for receivables
-- @ok Notes showing her preliminary thinking on the warranty reserve
-- @x2 A memo on how evidence inconsistent... ;; The file must show this
-- @x3 Her record of a meeting with Polar's audit committee... ;; What, when, and with whom
-```
-
-Ask what each one is. [i1] The replies from customers [x1] are evidence, and they support the conclusion on receivables. They stay. [i2] The memo explains how she dealt with evidence that went against her conclusion. [x2] That's the manual again, and the file has to have it. [i3] The record of the meeting [x3] shows what was said about a significant matter, when, and with whom. That stays, too. [i4] And that leaves the notes [ok] from when she was still thinking it over. Once her final conclusion is written down, she can throw those out.
-
-## Where to go next (outro)
-
-So write every page for somebody who wasn't there. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this. [next] In the next video, the file gets a deadline, and we'll see what happened to a big firm where people changed the workpapers after the reports had gone out. [date] See you there.
+Write for the stranger, and you'll thank yourself next year. [links] For practice questions and a simulation on this, go to cpabear.com. [next] Next time, the report is out, and a clock starts. We'll see how many days you have to close the file, and what you can still change after that. [date] See you there.

@@ -3,204 +3,334 @@ number: 1.3
 title: Assertions: how one number // can be wrong
 subtitle: One balance, four claims, and a test for each
 bear: pie
-strip: Existence | Rights | Completeness | Valuation
-question: MCQ-AUD-00190
+voice: Rob
+spoken: shine
+links: Planning the Audit: the chapter, practice questions, and a simulation
 ---
 
-## My truck is worth $20,000 (hook)
+## The claims inside a number (hook)
 
 ```screen
-# One sentence, and four claims
-[left 48]
-image truck 4:3 ;; A proud person points at a shiny pickup truck in a driveway while a friend bends down to look at a rental company's sticker on the bumper
+# An assertion is __@ti1 a claim inside a number__
+[left 38]
+image my-truck 1:1 w=500
 [right]
-big "My truck is worth $20,000"
-list plain
-- @a There is a truck
-- @b It is mine
-- @d It is worth $20,000
-- @c I have told you about them all
-```
-
-Your friend says, "my truck is worth $20,000." It sounds like one claim. But count them. [a] There's a truck. [b] It belongs to your friend. [d] It's worth $20,000. [c] And if you asked about all their trucks, you'd assume that they told you about every one. Any of those could be false, all by itself. The truck could be real, and shiny, and rented. [title] Every number on a balance sheet works the same way. In this video, we'll take one number apart, and find everything that's wrong with it.
-
-## What the number is telling you (claim)
-
-```screen
-# A number on a balance sheet makes claims, too
-tree
-- @num Accounts receivable, $400,000 ;; Sloth Security, December 31
-  - @e It is there ;; Existence
-  - @r It is ours ;; Rights
-  - @c It is all here ;; Completeness
-  - @v It is worth this ;; Valuation
-text @def Each claim is called an ==@def2 assertion==
-```
-
-Sloth Security puts in alarms. [num] At the end of the year, its balance sheet says that customers owe it $400,000. Sloth's managers put that number there, and they're telling you four things. [e] Somebody really owes this. [r] They owe it to us. [c] Nothing's missing. [v] And we'll get this much. [def] The word for a claim like that is an assertion. [def2] Why do auditors care about these names? Because one test can't check all four. If you know which claim you're worried about, you know which test to do. So let's go through them.
-
-## Is anybody there? (exist)
-
-```screen
-strip 1
-# Existence: does anybody really owe this?
-[left 54]
-doc Who owes Sloth at year-end
-- @l1 Honey Entertainment | $80,000
-- (hl@moon) @l1 Moonlight Motel | 30,000
-- @l1 Billed for Kodiak | 40,000
-- @l1 Everybody else | 250,000
-- (total) @l1 Total | $400,000
-[right]
-note @test What we do ;; Write to the customers
-note @res Moonlight Motel ;; The letter comes back
-```
-
-[l1] Here's the list behind that $400,000. First, does somebody really owe each of these? [test] So we write to the customers, and ask. Most of them write back, and say yes. [moon] But the letter to Moonlight Motel comes back unopened. [res] There's no motel at that address, and there never was. Somebody at Sloth made up a customer. That $30,000 doesn't exist. This is the claim that you worry about when something on the books might not be real.
-
-## Real, but not theirs (rights)
-
-```screen
-strip 2
-# Rights: does the money belong to Sloth?
-svg h=330
-<g data-at="cus"><icon name="users" x="180" y="60" size="92" /><text x="180" y="216" text-anchor="middle" font-weight="500">Real customers</text><text x="180" y="264" text-anchor="middle" class="ax">They do owe $40,000</text></g>
-<arrow data-at="col" x="350" y="106" width="300" text="Pay" />
-<g data-at="col"><icon name="building" x="840" y="60" size="92" /><text x="840" y="216" text-anchor="middle" font-weight="500">Sloth</text><text x="840" y="264" text-anchor="middle" class="ax">Collects it for a fee</text></g>
-<arrow data-at="kod" x="1010" y="106" width="300" class="green" text="Passes it on" />
-<g data-at="kod"><icon name="bell" x="1500" y="60" size="92" /><text x="1500" y="216" text-anchor="middle" font-weight="500">Kodiak Alarms</text><text x="1500" y="264" text-anchor="middle" class="ax">Owns the $40,000</text></g>
-text @trap They are real, but ==@trap2 not Sloth's==
-```
-
-Next, look at the line that says "billed for Kodiak." [cus] We write to those customers, and they're real. They say that they owe $40,000. So we're done, right? No. We read the contract. [col] Sloth only sends out the bills, and collects the money, [kod] and then it passes the money on to another company, Kodiak Alarms, and gets a small fee for the work. So this is the rented truck. [trap] It's real, it's right there in the driveway, [trap2] and it isn't yours. And look at what our first test told us. The customers said, yes, we owe this. That's true. It just didn't answer the second question.
-
-## What isn't on the list (complete)
-
-```screen
-strip 3
-# Completeness: what did Sloth leave out?
-timeline 0..10 pad=170
-- @job 1.5 December 18 ;; Alarm put in
-- @ye 5.6 December 31 ;; Year-end
-- @bill 8.5 January 9 ;; Bill sent
-- @sp span green 1.5..8.5 Owed $25,000, and not on the list
-note @nolist Do not start from the list ;; @from Start from the job sheets
-```
-
-Now for the hard one. Is anything missing? You could check every name on that list all day, and you'd never find it, because it isn't there. [nolist] So you have to start somewhere else. [from] We take the job sheets that Sloth's crews filled in, and we look for each one on the books. [job] And here's an alarm that they put in on December 18. [bill] The bill didn't go out until January 9. [ye] So at year-end, [sp] a customer owed $25,000, and it wasn't on the list. That's completeness. And of Sloth's four problems, it's the only one that makes the number too low.
-
-## Will they pay? (value)
-
-```screen
-strip 4
-# Valuation: how much will Sloth get?
-stack max=80000 Honey Entertainment owes $80,000
-- @get green 25000 $25,000 ;; What Sloth can expect
-- (hatch) @lose 55000 $55,000 ;; What it will not get
-[left 50]
-note @look What we do ;; See who is late, and who has paid
-[right]
-note @out At the right amount ;; What Sloth expects to collect
-```
-
-And the last one is Honey Entertainment. It's a real customer, it owes the money, and it owes it to Sloth. But it's nine months late, and it's closing its doors. [look] So we look at how late each customer is, and who has paid since year-end. [get] Sloth can expect about $25,000 from Honey. [lose] The other $55,000 isn't coming. [out] A receivable belongs on the balance sheet at what you expect to collect, not at what's on the bill. The exam's long name for this one is accuracy, valuation, and allocation.
-
-## The number, put right (bridge)
-
-```screen
-strip 4
-# Four problems, and four different tests
-bridge h=400 $
-- @b0 (start) On the books | 400,000
-- @b1 Made up | -30,000
-- @b2 Not theirs | -40,000
-- @b3 Left out | +25,000
-- @b4 Won't be paid | -55,000
-- @b5 (total) Really | 300,000
-```
-
-Let's put it all together. [b0] Sloth said $400,000. [b1] Take out the motel that was never there. [b2] Take out Kodiak's money. [b3] Put in the job that they billed too late. [b4] And take out what Honey won't pay. [b5] That's $300,000, so Sloth's number was a third too high. And no single test would have found all of that. The letters caught the motel. A contract caught Kodiak, a job sheet caught the missing job, and the late payments caught Honey.
-
-## A photo and a movie (movie)
-
-```screen
-# A balance is a photo, and sales are a movie
-table You ask | About a balance | About the year's sales
-- @m1 Is it real? | Existence | Occurrence
-- @m2 Is it all here? | Completeness | Completeness
-- @m3 Is the amount right? | Valuation | Accuracy
-- @m4 Is it ours? | Rights and obligations |
-- (hl@m5b) @m5 Is it in the right year? | | Cutoff
---- @both
-# These go with both, and with the notes
-table What went wrong | The claim that fails
-- @n1 A repair is recorded as a new machine | Classification
-- @n2 A note is too technical to follow | Presentation
-- @n3 A big contract is not in the notes | Completeness
-note @pc Is the client an issuer? ;; The PCAOB sorts the same ideas into five groups
-```
-
-One more thing, and the exam loves it. Some of the names change when you look at sales and expenses. A balance is a photo of one day. Sales are a movie of the whole year. [m1] In a photo, a thing exists. In a movie, it occurred. Did this sale really happen? [m2] Completeness is the same in both. [m3] Valuation becomes accuracy. [m4] Rights is only for a balance, since you can't own a sale. [m5] And cutoff is only for the movie. Did it happen in this year, or the next one? [m5b] That alarm from December was completeness for the balance, and cutoff for the sales. [both] Then there are two that go with both. [n1] Classification asks if it's in the right account. [n2] And presentation asks if it's described so that somebody can understand it. That matters most in the notes. The notes make claims, too. [n3] If a big contract should be in there, and it isn't, that's completeness again. [pc] And if the client is an issuer, the PCAOB has its own list, with five groups instead. But the ideas are the same.
-
-## Try it on inventory (try)
-
-```screen
-# Now try it on Panda's warehouse
-[left 56]
+big @say "My truck is worth $20,000"
 list numbers
-- @i1 Sealed boxes with nothing in them
-- @i1 Chairs that belong to a supplier
-- @i1 Lamps that nobody buys anymore
-- @i1 A truckload that nobody counted
+- @a __@a2 There is__ a truck
+- @b It is __@b2 mine__
+- @c Somebody would __@c2 pay that much__
+--- @mg
+# Financial statements are __@ti2 full of them__
+[left 38]
+image explains-books 3:2 w=560
 [right]
-countdown Which claim is wrong?
---- @sol
-# The same four claims, on another account
-table In Panda's warehouse | The claim that fails
-- @s1 Sealed boxes with nothing in them | Existence
-- @s2 Chairs that belong to a supplier | Rights
-- @s3 Lamps that nobody buys anymore | Valuation
-- @s4 A truckload that nobody counted | Completeness
+list plain
+- @mg1 __@mg2 Management__ gives you a number
+- @mg3 It does not __@mg4 say the claims__ out loud
+- @mg5 The auditor __@mg6* checks each one__
+--- @lk
+# One false claim: __@ti3=yellow these sales happened__
+logo luckin-coffee
+[left 38]
+image hot-coffee 1:1 w=470
+[right]
+list plain
+- @lk1 The SEC said that Luckin Coffee // __@lk2 made up sales__
+- @lk3 More than __@lk4 $300 million__, from April 2019 // to January 2020
+- @lk5 It agreed to pay __@lk6 $180 million__
+small @lk1 SEC, press release on Luckin Coffee, // December 16, 2020
 ```
 
-This works on any account, so let's try it on inventory. Panda Industries has a warehouse, [i1] and here are four things that we found in it. Which claim is wrong in each one? [stop] Stop the video, and work out all four. [pause 8] [sol] Okay. [s1] The empty boxes are existence. Panda says that something's there, and it isn't. [s2] The supplier's chairs are real, but they're not Panda's. That's rights. [s3] The lamps are there, and Panda owns them. They're just not worth what they cost, so that's valuation. [s4] And the truckload that nobody counted is completeness.
+An assertion is [ti1] a claim that's inside a number. Say that a friend tells you, [say] "My truck is worth $20,000." That's really three claims. [a] [a2] There is a truck. [b] It's [b2] theirs. [c] And somebody would [c2] pay that much for it. Any one of them could be false, and the truck would still look great. [mg] Financial statements are [ti2] full of claims like that. [mg1] [mg2] Management gives you a number. [mg3] It doesn't [mg4] say the claims out loud, but they're in there. [mg5] And the auditor has to [mg6] check each one. [lk] So what does a false one look like? Luckin Coffee is a big chain of coffee shops from China. [lk1] In 2020, the SEC said that it had [lk2] made up sales, [lk3] more than [lk4] $300 million of them. The number was there, in the books. But according to the SEC, the claim behind it was false: [ti3] those sales never happened. [lk5] The company agreed to pay [lk6] $180 million, without admitting or denying it. [title] In this video, we'll take one number from [who] a small company, and find four things wrong with it. [exist] Part of it isn't real, [rights] part of it belongs to somebody else, [comp] part of it is missing, [val] and part of it will never be paid. Then we'll look at [sales] a whole year of sales, [pres] and at the notes. And we'll see [test] which test finds which mistake.
 
-## What to ask about any number (recap)
+## One number, four claims (who)
 
 ```screen
-# What to ask about any number
-recap
-- @r1 Is it there? | @r1 Existence, or occurrence
-- @r2 Is it ours? | @r2 Rights and obligations
-- @r3 Is anything missing? | @r3 Completeness
-- @r4 Is it the right amount? | @r4 Valuation, or accuracy
-- @r5 Is it in the right year? | @r5 Cutoff
+# Sloth Security puts in __@ti1 alarms__
+[left 38]
+image alarm-install 1:1 w=490
+[right]
+big Sloth Security
+list plain
+- @w1 On December 31, its customers // owe it __@w2 $400,000__
+- @w3 That is __@w4* accounts receivable__
+- @w5 We are __@w6 its auditors__
+--- @tr
+# What is management __@ti2 telling us__?
+tree
+- @tr Accounts receivable, $400,000
+  - @t1 It is real ;; __@t1b* Existence__
+  - @t2 It is ours ;; __@t2b* Rights and obligations__
+  - @t3 It is all here ;; __@t3b* Completeness__
+  - @t4 The amount is right ;; __@t4b* Valuation__
+--- @wy
+# One test __@ti3=yellow can't check all four__
+[left 38]
+image magnifier 1:1 w=480
+[right]
+list numbers
+- @wy1 __@wy1b Which claim__ are you worried about?
+- @wy2 __@wy2b Which test__ checks that one?
 ```
 
-So here's what to ask about any number. [r1] Is it there? [r2] Is it ours? [r3] Is anything missing? [r4] Is it the right amount? [r5] And for sales and expenses, is it in the right year? If a question describes a procedure, ask which of these it could answer. That's the assertion.
+Sloth Security [ti1] puts in alarms. [w1] On December 31st, its customers owe it [w2] $400,000, [w3] and that number is on the balance sheet as [w4] accounts receivable. [w5] We're [w6] the auditors. [tr] So what is management [ti2] telling us with that one line? Four things. [t1] The money is real, so somebody owes it. That claim is called [t1b] existence. [t2] It's ours, and not somebody else's. That's [t2b] rights and obligations. [t3] It's all here, and nothing is missing. That's [t3b] completeness. [t4] And the amount is right. That's [t4b] valuation. [wy] Why do these names matter? Because one test [ti3] can't check all four. So first you ask, [wy1] [wy1b] which claim am I worried about? [wy2] And then, [wy2b] which test checks that one?
 
-## One from the book (question)
-
-Here's one from the book. Polar sold some of its customer accounts to a finance company, and if a customer doesn't pay, that's the buyer's loss. The auditor takes the list of accounts that were sold, and compares it with the year-end list. So what's the worry here? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## Is it real? (exist)
 
 ```screen
-# Whose money is it now?
+# Existence: do these customers __@ti1 owe the money__?
+[left 58]
+doc Who owes Sloth Security
+- @l1 Honey Entertainment | $80,000
+- @l1+0.3 Moonlight Motel | 30,000
+- @l1+0.6 Billed for Kodiak Alarms | 40,000
+- @l1+0.9 Everybody else | 250,000
+- (total) @l1+1.2 Total | __@l2 $400,000__
+[right]
+big The claim
+text @cl "Recorded assets, // liabilities, and equity // interests __@cl2=line exist__"
+--- @mo
+# One letter __@ti2 comes back__
+[left 38]
+image no-motel 1:1 w=490
+[right]
+list plain
+- @m1 We __@m1b write to the customers__
+- @m2 There is no Moonlight Motel // __@m2b=yellow at that address__
+- @m3 So $30,000 __@m3b=yellow* does not exist__
+```
+
+Let's start with [ti1] existence. The claim is simple. [cl] Whatever is recorded [cl2] exists. [l1] Here's the list of customers behind that $400,000. [l2] How do you check that they're real? [mo] [m1] You [m1b] write to them, and ask what they owe. Most of them write back, and say yes. But one letter [ti2] comes back unopened. It was for a customer called Moonlight Motel. [m2] And there's no motel [m2b] at that address. There never was. Somebody at Sloth made up a customer. [m3] So that $30,000 [m3b] doesn't exist. You worry about this claim when something on the books might not be real.
+
+## Is it theirs? (rights)
+
+```screen
+# Rights: whose money is it?
+svg h=400
+<trail y="150" stops="s1 190, s2 790, s3 1390" />
+<g data-at="s1"><icon name="users" x="190" y="66" size="46" /><text x="190" y="226" text-anchor="middle" font-weight="500" hl="s1b">Customers</text><text class="ax" x="190" y="278" text-anchor="middle">Owe $40,000</text></g>
+<g data-at="s2"><icon name="mail" x="790" y="66" size="46" /><text x="790" y="226" text-anchor="middle" font-weight="500" hl="s2b">Sloth Security</text><text class="ax" x="790" y="278" text-anchor="middle">Sends the bills,</text><text class="ax" x="790" y="326" text-anchor="middle">and collects the money</text></g>
+<g data-at="s3"><icon name="wallet" x="1390" y="66" size="46" /><text x="1390" y="226" text-anchor="middle" font-weight="500" hl="s3b*">Kodiak Alarms</text><text class="ax" x="1390" y="278" text-anchor="middle">Owns the money</text></g>
+--- @ask
+# A true answer to __@ti2=yellow the wrong question__
+[left 38]
+image contract 1:1 w=470
+[right]
+list
+- (v@q1) @q1 Do the customers __@q1b owe__ $40,000?
+- (x@q2) @q2 Do they owe it __@q2b to Sloth Security__?
+text @q3 The answer was __@q3b* in the contract__
+--- @rd
+# Rights and obligations __@ti3 goes both ways__
+buckets h=190
+- @as ![coins] What a company has
+  - @as2 It "holds __@as3=line the rights__ to its assets"
+- @li ![bills] What a company owes
+  - @li2 "Its liabilities are __@li3=line its obligations__"
+```
+
+Next, [s1] there's a line for $40,000 that says "billed for Kodiak Alarms." [s1b] We write to those customers, and they're real. They say, yes, we owe this. So are we done? No. We read the contract. [s2] [s2b] Sloth only sends out the bills, and collects the money. [s3] The money belongs to another company, [s3b] Kodiak Alarms. It's as if your friend's truck were real, and parked right there, but rented. [ask] Now look at what our letters told us. [q1] Do the customers [q1b] owe this money? Yes. [q2] But do they owe it [q2b] to Sloth? No. We got a true answer to [ti2] the wrong question. [q3] The right one was [q3b] in the contract. [rd] And this claim goes [ti3] both ways. [as] [as2] A company [as3] has the rights to its assets. [li] [li2] And its debts are [li3] really its own, not the owner's car loan, for example.
+
+## Is it all here? (comp)
+
+```screen
+# Completeness: what is __@ti1 not on the list__?
+[left 38]
+image forgotten-sheet 1:1 w=490
+[right]
+big The claim
+text @cc "Everything that should be recorded // or disclosed __@cc2=line has been__"
+list plain
+- @no1 A name that is missing from the list // __@no2=yellow can't be found on the list__
+--- @job
+# So we start from __@ti2 the job sheets__
+timeline 0..10 pad=170
+- @j1 1.5 __@j1b December 18__ ;; Alarm put in
+- @j2 5.6 December 31 ;; Year-end
+- @j3 8.5 __@j3b January 9__ ;; Bill sent
+- @j4 span green 1.5..8.5 Owed, and not on the list
+text @j5 $25,000 is __@j5b=yellow* missing__
+--- @dir
+# Two directions, for __@ti3 two claims__
+svg h=560
+<trail y="268" stops="pap 190, bks 1400" />
+<g data-at="pap"><icon name="files" x="190" y="184" size="46" /><text class="sm" x="190" y="332" text-anchor="middle" hl="pa2">The papers</text></g>
+<g data-at="bks"><icon name="book-text" x="1400" y="184" size="46" /><text class="sm" x="1400" y="332" text-anchor="middle" hl="bk2">The books</text></g>
+<arrow x="152" y="430" width="1250" class="gray" way="back" data-at="vou" text="Vouching: is it real?" />
+<arrow x="190" y="20" width="1250" class="green" data-at="tra" text="Tracing: is anything missing?" />
+--- @mon
+# Completeness counts for __@ti4 what a company owes__, too
+logo monsanto
+[left 38]
+image weed-killer 1:1 w=470
+[right]
+list plain
+- @mn1 It makes weed killer, and promised // two distributors __@mn2 money back__
+- @mn3 The SEC found __@mn4 $44.5 million__ of it // missing from its books for fiscal 2009
+- @mn5 A missing debt makes // profit __@mn6=yellow too high__
+small @mn3 SEC, order against Monsanto, February 9, 2016. // Monsanto neither admitted nor denied the findings
+```
+
+Now the hard one. [ti1] Is anything missing? [cc] The claim is that everything that should be there [cc2] is there. [no1] And you could check every name on that list all day, and never find the problem, [no2] because it isn't on the list. So you start somewhere else. [job] We take [ti2] the job sheets that Sloth's workers fill out, and we look for each one in the books. [j1] And here's an alarm that they put in on [j1b] December 18th. [j3] The bill didn't go out until [j3b] January 9th. [j2] So at the end of the year, [j4] a customer owed Sloth $25,000, [j5] and it was [j5b] missing. [dir] That gives you two directions, for [ti3] two different claims. [bks] If you start from [bk2] the books, [vou] and look for the papers, that's vouching. It tells you if something is real. [pap] If you start from [pa2] the papers, [tra] and look in the books, that's tracing. It tells you if something is missing. [mon] And completeness matters even more for [ti4] what a company owes. [mn1] Monsanto, which is now part of Bayer, had promised two distributors of its weed killer [mn2] some money back. [mn3] The SEC found that it left [mn4] $44.5 million of that out of its books for fiscal 2009. [mn5] And when a debt is missing, profit looks [mn6] too high. Monsanto settled, without admitting or denying it.
+
+## Is the amount right? (val)
+
+```screen
+# Honey Entertainment __@ti1=yellow is closing__
+[left 38]
+image sale 1:1 w=480
+[right]
+list
+- (v@h1) @h1 It is __@h1b a real customer__
+- (v@h2) @h2 It owes __@h2b $80,000__ to Sloth Security
+- (x@h3) @h3 It is __@h3b=yellow nine months late__
+--- @vv
+# How much will Sloth Security __@ti2 really get__?
+stack max=80000 Honey Entertainment owes $80,000
+- @g1 green 25000 __@g1b $25,000__ ;; What it can expect
+- (hatch) @g2 55000 __@g2b=yellow $55,000__ ;; What it will not get: // it needs an allowance
+text @g3 "Balances are stated at __@g4=line appropriate amounts__"
+text @g5 __@g5b* Accuracy, valuation, and allocation__
+--- @br
+# Four mistakes __@ti3 in one number__
+bridge h=440 $
+- @b0 (start) On the books | 400,000
+- @b1 Not real | -30,000
+- @b2 Not theirs | -40,000
+- @b3 Missing | +25,000
+- @b4 Will not pay | -55,000
+- @b5 (total) Really | ((@b6 300,000))
+```
+
+The last claim is about the amount. Honey Entertainment is [h1] [h1b] a real customer. [h2] It really does owe [h2b] $80,000. [h3] But it's [h3b] nine months late, and [ti1] it's closing its doors. [vv] So how much will Sloth [ti2] really get? We look at how late each customer is, and at who has paid since the year ended. [g1] For Honey, we'd expect about [g1b] $25,000. [g2] The other [g2b] $55,000 isn't coming, so Sloth needs an allowance for it. [g3] A balance has to be [g4] at the right amount, which is what you expect to collect. [g5] The full name for this claim is [g5b] accuracy, valuation, and allocation. [br] So let's fix the number. [b0] Sloth said $400,000. [b1] Take out the motel, [b2] and the money that belongs to Kodiak Alarms. [b3] Add the missing job. [b4] And take out what Honey won't pay. [b5] That leaves [b6] $300,000. One number had [ti3] four mistakes in it, and no single test could find all four.
+
+## Now a whole year of sales (sales)
+
+```screen
+# Some of the names __@ti1 change__
+table The question | For a balance | For the year's sales
+- @n1 Is it real? | @n1b Existence | @n1c __@n1d* Occurrence__
+- @n2 Is it all here? | @n2b Completeness | @n2c Completeness
+- @n3 Is the amount right? | @n3b Accuracy, valuation, // and allocation | @n3c __@n3d* Accuracy__
+- @n4 Is it ours? | @n4b Rights and obligations | @n4c __@n4d* Occurrence__, too
+--- @oc
+# Occurrence: did these sales __@ti2 really happen__?
+logo luckin-coffee
 [left 46]
-table The accounts it sold | Now
-- @p1 Is the money owed? | Yes
-- (hl@ok) @p2 Is it owed to Polar? | No
+columns h=430
+- @oc1 Period to // June 30, 2019 | ((@oc2 28%))
+- @oc3 green Period to // Sept. 30, 2019 | ((@oc4 45%))
 [right]
-answers
-- @x1 Completeness ;; Looks for what is missing
-- @x2 Existence ;; The customers do owe it
-- @ok Rights and obligations
-- @x3 Accuracy, valuation, and allocation ;; How much will be paid
+big How much too high its sales // were, the SEC said
+text @oc5 "Recorded transactions // and events __@oc6=line actually happened__"
+small @oc1 SEC, press release of December 16, 2020
+--- @ac
+# Accuracy: a real sale, and __@ti3=yellow the wrong amount__
+[left 50]
+doc The bill to a customer
+- Alarm, and one day of work
+- (total) @ac1 Total | $2,500
+[right]
+doc In the books
+- @ac2 The same sale
+- (total) @ac2 Total | ((@ac3 $5,200))
+--- @cu
+# Cutoff: a real sale, in __@ti4=yellow the wrong period__
+timeline 0..10 pad=170
+- @cu 2 __@cu1 December__ ;; Sale recorded
+- @cu+0.3 5 December 31 ;; Year-end
+- @cu2 7 __@cu3 January 3__ ;; Alarm put in
+text @cu4 "Transactions are recorded in __@cu5=line the correct period__"
+--- @cs
+# Classification: in __@ti5=yellow the wrong account__
+[left 34]
+image cash 1:1 w=440
+[right]
+table Cash comes in: $20,000 | The other side
+- @cs2 What somebody recorded | __@cs3=yellow Sales__
+- @cs4 What it really was | __@cs5* Loan from the owner__
+text @cs6 "Recorded in the __@cs7=line proper accounts__"
 ```
 
-Think about the accounts that Polar sold. [p1] The customers still owe that money, so it's real. [p2] But they don't owe it to Polar anymore. If one of those accounts is still on Polar's list, then Polar is showing something that it sold. [ok] So the assertion is rights and obligations. [x1] Completeness goes the other way. It looks for something that should be on the list, and isn't. [x2] Existence is the trap. The customers are real, and they really owe the money. The question is, to whom? [x3] And valuation asks how much of it will get paid, and nobody's asking that here.
+That was a balance, on one day. Now take [ti1] a whole year of sales. A sale isn't a thing that you have. It's something that happened, so some of the names change. [n1] [n1b] Existence [n1c] becomes [n1d] occurrence. Did this sale really happen? [n2] [n2b] [n2c] Completeness keeps its name. [n3] [n3b] Valuation [n3c] becomes just [n3d] accuracy. [n4] And there's no separate [n4b] rights claim for a sale. [n4c] It's part of [n4d] occurrence: the sale happened, and it was ours. [oc] That's the claim in the Luckin case. The SEC said that many of its sales [ti2] never happened, [oc1] so the total was too high by about [oc2] 28% in one period, [oc3] and by about [oc4] 45% in the next. [oc5] The claim is that what you recorded [oc6] actually happened. But even a real sale can be wrong. [ac] [ac1] Say that the bill was for $2,500, [ac2] and somebody typed [ac3] $5,200. That's [ti3] accuracy. [cu] Or say that a sale is in the books for [cu1] December, [cu2] and the alarm went in on [cu3] January 3rd. That's [ti4] cutoff. [cu4] It has to be in [cu5] the correct period. [cs] And say that the owner lends the company $20,000. The cash is real. [cs2] But somebody records it as [cs3] sales. [cs4] It should have been [cs5] a loan. That's [ti5] classification. [cs6] Things have to be in [cs7] the proper accounts, and that goes for a balance, too.
+
+## The notes make claims, too (pres)
+
+```screen
+# A note can be __@ti1 wrong in the same ways__
+[left 38]
+image notes 1:1 w=470
+[right]
+list plain
+- @o1 The loan payments __@o1b do not add up__ ;; Accuracy
+- @o2 A big contract is __@o2b not mentioned__ ;; Completeness
+- @o3 Nobody can __@o3b understand it__ ;; __@o3c* Presentation__
+--- @prs
+# Presentation: can a reader __@ti2 use it__?
+[left 50]
+big @y1 Hard to follow
+text @y1 "Certain indebtedness is // subject to customary financial // maintenance covenants, // __@y1b=yellow as defined therein__."
+[right]
+big @y2 __@y2b* Clear__
+text @y2 The company has to __@y3 keep $1 million__ // in cash, or the bank can // __@y4 ask for its loan back__.
+[full]
+text @y5 Sales and balances have to be // __@y6* grouped and described__ clearly, too
+--- @two
+# The AICPA has __@ti3 two lists__
+table __@l1* Transactions and events__ in the year | __@l2* Account balances__ at its end
+- @l3 Occurrence | Existence
+- @l3 Completeness | Completeness
+- @l3 Accuracy | Accuracy, valuation, and allocation
+- @l3 Cutoff | Rights and obligations
+- @l3 Classification | Classification
+- @l3 Presentation | Presentation
+text @l4 Each list covers __@l4+0.6* its notes__, too
+```
+
+Financial statements also have notes, which explain the numbers. And notes [ti1] make claims, too. [o1] Say that a table of loan payments [o1b] doesn't add up. That's accuracy again. [o2] Or a big contract should be in there, and it's [o2b] not. That's completeness. [o3] Or it's all there, and it's true, and [o3b] nobody can understand it. That one is called [o3c] presentation. [prs] Here's the same fact, [ti2] written twice. [y1] The first one is full of [y1b] legal words, and most readers would give up. [y2] [y2b] The second one just says it. The company has to [y3] keep $1 million in cash, or the bank can [y4] ask for its loan back. [y5] And it's the same for sales and balances. They have to be [y6] grouped, and described, so that a reader can use them. [two] So here are [ti3] the AICPA's two lists. [l1] One is for transactions and events, which is what happened during the year. [l2] And one is for account balances, at the end of it. [l3] Each list has six claims, and [l4] each one covers its notes, too.
+
+## Pick the test that fits (test)
+
+```screen
+# Each claim has __@ti1 its own test__
+table If you worry about | You can
+- @z1 Existence | @z1b __@z1c Write to customers__, or go and count
+- @z2 Rights | @z2b __@z2c Read the contracts__
+- @z3 Completeness | @z3b Start __@z3c from the papers__, // or look at bills paid after year-end
+- @z4 Valuation | @z4b See __@z4c who is late__, and who has paid since
+- @z5 Cutoff | @z5b Check the days __@z5c around year-end__
+--- @pc
+# The PCAOB has __@ti2 five groups__
+[left 38]
+image government 1:1 w=470
+[right]
+list numbers
+- @p1 __@p1b Existence or occurrence__
+- @p2 __@p2b Completeness__
+- @p3 __@p3b Valuation or allocation__
+- @p4 __@p4b Rights and obligations__
+- @p5 __@p5b Presentation and disclosure__
+small @pc AS 1105, for public companies. // The AICPA's two lists are in AU-C 315
+```
+
+So here's what the exam wants you to do. It gives you a worry, and you pick [ti1] the test. [z1] Worried that something isn't real? [z1b] [z1c] Write to the customers, or go and count it. [z2] That it isn't theirs? [z2b] [z2c] Read the contracts. [z3] That something is missing? [z3b] Start [z3c] from the papers. For what a company owes, look at the bills that it paid after the year ended. [z4] That the amount is wrong? [z4b] See [z4c] who's late, and who has paid since. [z5] And for cutoff, [z5b] check the sales [z5c] in the days around the end of the year. [pc] And for a public company, the PCAOB sorts the same ideas into [ti2] five groups. [p1] [p1b] Existence or occurrence, [p2] [p2b] completeness, [p3] [p3b] valuation or allocation, [p4] [p4b] rights and obligations, [p5] and [p5b] presentation and disclosure.
+
+## The questions to ask (recap)
+
+```screen
+# For any number, __@ti1 ask these questions__
+recap
+- @r1 :eye: Is it real? | __@r1b* Existence__, or occurrence for a sale
+- @r2 :key-round: Is it theirs? | __@r2b* Rights and obligations__
+- @r3 :puzzle: Is it all here? | __@r3b* Completeness__
+- @r4 :calculator: Is the amount right? | __@r4b* Accuracy, valuation, and allocation__
+- @r5 :calendar: The right time and place? | __@r5b* Cutoff, and classification__
+- @r6 :book-open-text: Can a reader use it? | __@r6b Presentation__
+```
+
+So for any number, [ti1] ask these questions. [r1] Is it real? That's [r1b] existence, or occurrence for a sale. [r2] Is it theirs? That's [r2b] rights and obligations. [r3] Is anything missing? That's [r3b] completeness. [r4] Is the amount right? That's [r4b] accuracy, valuation, and allocation. [r5] Is it in the right period, and the right account? Those are [r5b] cutoff and classification. [r6] And can a reader use it? That's [r6b] presentation.
 
 ## Where to go next (outro)
 
-From now on, when you see one number, look for the claims inside it. [links] The full chapter is free on cpabear.com, along with practice questions on assertions. [next] In the next video, a sale has three documents behind it, and they don't agree. We'll see what a good auditor does next, and why it's so easy not to. [date] See you there.
+So the next time that you see a number on a balance sheet, try to hear everything that it's telling you. [links] The full chapter is free on cpabear.com, along with practice questions on all of these. [next] In the next video, there's a big sale, and the papers behind it don't agree. Somebody has an easy explanation, and we'll see why it's so tempting to believe it. [date] See you there.

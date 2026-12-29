@@ -1,0 +1,19 @@
+{
+  "walnuts": {
+    "shape": "square",
+    "shows": "One open wooden crate full of whole brown walnuts in their shells on a tile of grass, with one walnut cracked open in two halves in front of it. No words and no label on the crate."
+  },
+  "broken-ski": {
+    "shape": "square",
+    "shows": "One pair of plain green skis stands upright in the snow on a tile. One ski is whole, and the other is snapped in the middle, its top half bent over to the side. No words."
+  },
+  "unsold-skis": {
+    "shape": "square",
+    "shows": "Four pairs of plain gray skis lean in a row against a low white wall, covered with a thin layer of dust and one small cobweb between the last two pairs, on a tile. No words and no price tags."
+  },
+  "just-over": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a green running shirt and gray shorts jumps over a thin gray high bar on two posts, with its belly only a hair above the bar and its eyes wide open. A thick gray mat lies behind the bar. Nothing is above the bear."
+  }
+}

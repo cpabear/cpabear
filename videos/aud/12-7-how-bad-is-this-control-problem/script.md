@@ -3,175 +3,315 @@ number: 12.7
 title: How bad is // this control problem?
 subtitle: Deficiency, significant deficiency, or material weakness
 bear: watering-can
-question: MCQ-AUD-01787
+voice: Rob
+spoken: shine
 links: Misstatements and Internal Control Deficiencies: the chapter, practice questions, and simulations
 ---
 
 ## Which one is worse? (hook)
 
 ```screen
-# One of these cost money, and one cost nothing
-[left 50]
-image buyer 4:3 ;; A purchasing manager alone at a computer in a bike shop office, approving a payment, an open and empty cash box on the desk behind
+# A control does not work. __@ti1 How bad is it?__
+[left 38]
+image bike-shop 1:1 w=500
 [right]
-note @cash Petty cash was stolen ;; It cost $1,500
-note @ven One person adds and pays vendors ;; It cost nothing, so far
+list plain
+- @griz Grizzly Inc. sells __@griz+0.6 mountain bikes__
+- @two2 We found __@two2+0.3 two problems__ with its controls
+--- @cash
+# Which one __@wor is worse__?
+cards h=250
+- @cash ![new-chest] The cash box was left open ;; __@c15=yellow $1,500 was stolen__
+- @ven ![pays-alone] One person adds vendors, // and pays them ;; It has cost __@v0 nothing, so far__
+text @sec! The second one: we will __@brd* write to the board__ about it
 ```
 
-Grizzly Inc. sells mountain bikes, and we've found two problems with its controls. [cash] Somebody left the petty cash box open, and $1,500 was stolen. [ven] And in the purchasing office, one person can add a new vendor to the system, and then pay it. We checked, and nothing bad has happened there. So which one is worse? If you go by what it cost, it's the cash box. But we're going to write to Grizzly's board about the other one. [title] In this video, you'll learn the two questions that rank a control problem, what can move it up or down, and who has to hear about it.
+When a control at a company doesn't work, the auditor has to decide [ti1] how bad it is. [griz] This is Grizzly Inc. It sells mountain bikes, [two2] and we found two problems there. [cash] Somebody left the petty cash box open, and [c15] $1,500 was stolen. [ven] And in the office, one person can add a new vendor to the system, and then pay it. [v0] That hasn't cost Grizzly anything. [wor] So which one is worse? If you go by what it cost, it's the cash box. [sec] But it's the second one that we'll [brd] write to the board about. [title] In this video, we'll go through [levels] the three levels, and [two] the two questions that pick one. We'll see why [could] what could happen counts, and not only what did. Then we'll look at [move] what makes a problem smaller, [combine] what makes it bigger, and [signs] four signs that it's serious. And at the end, [tell] who has to hear about it, and [audit] what it does to our audit.
 
 ## Three levels (levels)
 
 ```screen
-# There are three levels, and they build up
-table Level | What it means
-- @d Deficiency | A control is missing, or it does not work
-- @s Significant deficiency | The board should know about it
-- @m Material weakness | More than a remote chance of a material error
-[left 50]
-note @des Wrong design ;; Nobody was asked to check
+# There are __@ti1 three levels__
+svg h=440
+<g data-at="l1"><text x="0" y="248" font-weight="500" hl="l1+0.4">Deficiency</text><text class="ax" x="0" y="296">The control does not</text><text class="ax" x="0" y="340">do its job</text></g>
+<column data-at="l1" data-fx="rise" x="0" y="370" width="430" height="70" class="gray" />
+<g data-at="l2"><text x="520" y="148" font-weight="500" hl="l2+0.4">Significant deficiency</text><text class="ax" x="520" y="196">The board</text><text class="ax" x="520" y="240">should know</text></g>
+<column data-at="l2" data-fx="rise" x="520" y="270" width="430" height="170" class="gray" />
+<g data-at="l3"><text x="1040" y="38" font-weight="500" hl="l3+0.4*">Material weakness</text><text class="ax" x="1040" y="86">A material error</text><text class="ax" x="1040" y="130">could get through</text></g>
+<column data-at="l3" data-fx="rise" x="1040" y="160" width="430" height="280" class="green" />
+small @same The same three levels for private and public companies
+--- @why
+# A control can fail in __@why2 two ways__
+[left 38]
+image careless 1:1 w=500
 [right]
-note @op Wrong operation ;; Somebody was asked, and never did
+list plain
+- @ds __@ds+0.6* The design__ ;; Nobody was ever asked to check, // or the check could never work
+- @op __@op+0.6* The operation__ ;; Somebody was asked, and did not do it, // or __@wp the wrong person__ did it
+--- @rp
+# It only has to be __@rem2 more than remote__
+svg h=250
+<path d="M0 110H1480" fill="none" stroke="var(--text)" stroke-width="3" />
+<g data-at="rem"><rect x="330" y="90" width="1150" height="40" fill="var(--marker)" /><path d="M330 60V150" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /></g>
+<g data-at="rp2"><text x="905" y="48" text-anchor="middle" font-weight="500">A reasonable possibility</text></g>
+<g data-at="rem"><text x="165" y="196" text-anchor="middle">Remote</text></g>
+<text x="1480" y="196" text-anchor="end">Likely</text>
+text @rp A material weakness is a __@rp2 reasonable possibility__ that a // __@rp3 material__ error will not be stopped, or found in time
 ```
 
-Start at the bottom. [d] A deficiency means that a control doesn't stop mistakes, or catch them in time. [des] Sometimes, that's the design. The control was never there, or it couldn't have worked. [op] And sometimes it's the operation. The control is fine on paper, but nobody does it, or the wrong person does. [m] At the top, there's a material weakness. That means there's a reasonable possibility that a material misstatement gets through, and nobody stops it in time. Reasonable possibility sounds like a lot, but it only means more than remote. [s] And in the middle is the significant deficiency. It isn't as bad as a material weakness, but it's important enough that the board should know.
+There are [ti1] three levels. [l1] At the bottom, there's a deficiency. A control doesn't stop mistakes, or find them in time. [l2] In the middle is a significant deficiency. It's important enough that the board should know. [l3] And at the top is a material weakness. A material error could get through. [same] Private and public companies have the same three. [why] A control can fail in [why2] two ways. [ds] It can be the design: nobody was asked to check, or the check could never work. [op] Or it can be the operation, when somebody was asked and didn't do it, or [wp] the wrong person did, like a clerk who signs for the manager. [rp] Now, look at the top level again. The rules say that there's a [rp2] reasonable possibility that [rp3] a material error gets through. [rem] That sounds like a lot, but it only means [rem2] more than remote. It doesn't have to be likely.
 
-## Two questions (try)
+## Two questions (two)
 
 ```screen
-# How likely, and how large?
-[left 72]
-table tight Problem at Grizzly | At risk
-- @t1 The petty cash box is left open | $1,500
-- @t2 One person adds and pays vendors | $2,400,000
-- @t3 Nobody checks the warranty estimate | $600,000
-- @t4 One rare kind of lease has no review | $900,000
-small @mat Materiality is $200,000
-[right]
-countdown Find the worst ones
+# First: __@ti1 how large__ could the error be?
+svg h=440
+<g data-at="mt"><path d="M460 60V430" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="460" y="36" text-anchor="middle">Materiality, $200,000</text></g>
+<g data-at="b1"><text x="0" y="122">Petty cash</text><text x="485" y="122" hl="pno=yellow">$1,500</text></g><g data-at="b1" data-fx="fade"><rect x="380" y="86" width="3" height="50" fill="var(--quiet)" /></g>
+<g data-at="b2"><text x="0" y="214">Vendors</text></g><g data-at="b2" data-fx="sweep"><bar x="380" y="176" width="960" height="52" class="green" /></g><g data-at="b2"><text x="1360" y="214" hl="so3">$2,400,000</text></g>
+<g data-at="b3"><text x="0" y="306">Warranty</text></g><g data-at="b3" data-fx="sweep"><bar x="380" y="268" width="240" height="52" class="green" /></g><g data-at="b3"><text x="640" y="306" hl="so3+0.3">$600,000</text></g>
+<g data-at="b4"><text x="0" y="398">A rare lease</text></g><g data-at="b4" data-fx="sweep"><bar x="380" y="360" width="360" height="52" class="green" /></g><g data-at="b4"><text x="760" y="398" hl="so3+0.6">$900,000</text></g>
+--- @lk
+# Second: __@ti2 how likely__ is it?
+table | Why | How likely
+- @k1 Petty cash | Cash is __@k1+0.3 easy to take__ | More than remote
+- @k2 Vendors | One person __@k2+0.8 does it all__ | More than remote
+- @k3 Warranty | An estimate __@k3+0.6 takes judgment__ | More than remote
+- @k4 A rare lease | Once in __@k4b ten years__ | __@rmt=yellow* Remote__
+small @jdg Nobody can measure this. It is our judgment.
 --- @map
-# Both answers have to be yes
-svg h=640
-<rect x="720" y="20" width="920" height="250" fill="var(--tint)" fill-opacity="0.45" data-at="mw" data-fx="fade" />
-<text data-at="mw" x="1610" y="66" text-anchor="end" font-weight="500" fill="var(--green-text)">Material weakness</text>
-<path d="M250 20V560H1640" fill="none" stroke="var(--text)" stroke-width="3" />
-<path data-at="big" data-fx="sweep" d="M250 270H1640" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" />
-<path data-at="odds" d="M720 20V560" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" />
-<text x="225" y="50" text-anchor="end" class="ax">Large</text><text data-at="big" x="225" y="283" text-anchor="end">$200,000</text><text x="225" y="560" text-anchor="end" class="ax">Small</text>
-<text x="250" y="612" class="ax">Remote</text><text data-at="odds" x="720" y="612" text-anchor="middle">More than remote</text><text x="1640" y="612" text-anchor="end" class="ax">Likely</text>
-<g data-at="p1"><circle cx="1360" cy="510" r="16" fill="var(--quiet)" /><text x="1330" y="522" text-anchor="end">Petty cash</text></g>
-<g data-at="p2"><circle cx="1360" cy="120" r="16" fill="var(--green)" /><text x="1330" y="132" text-anchor="end">Vendors</text></g>
-<g data-at="p3"><circle cx="1130" cy="214" r="16" fill="var(--green)" /><text x="1100" y="226" text-anchor="end">Warranty</text></g>
-<g data-at="p4"><circle cx="380" cy="170" r="16" fill="var(--quiet)" /><text x="410" y="182">Leases</text></g>
-small Left to right is our judgment, not a measurement
+# A material weakness needs __@ti3 both__
+svg h=500
+<g data-at="corner" data-fx="fade"><rect x="760" y="10" width="720" height="215" fill="var(--marker)" fill-opacity="0.6" /></g>
+<g data-at="corner"><text x="1460" y="54" text-anchor="end" font-weight="500">Material weakness</text></g>
+<path d="M240 10V430H1480" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M240 225H1480M760 10V430" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
+<text class="ax" x="215" y="44" text-anchor="end">Large</text><text x="215" y="238" text-anchor="end">$200,000</text><text class="ax" x="215" y="430" text-anchor="end">Small</text>
+<text class="ax" x="240" y="484">Remote</text><text x="760" y="484" text-anchor="middle">More than remote</text><text class="ax" x="1480" y="484" text-anchor="end">Likely</text>
+<g data-at="p1"><circle cx="1290" cy="370" r="15" fill="var(--quiet)" /><text x="1262" y="383" text-anchor="end">Petty cash</text></g>
+<g data-at="p2"><circle cx="1290" cy="110" r="15" fill="var(--green)" /><text x="1262" y="123" text-anchor="end">Vendors</text></g>
+<g data-at="p3"><circle cx="1060" cy="178" r="15" fill="var(--green)" /><text x="1032" y="191" text-anchor="end">Warranty</text></g>
+<g data-at="p4"><circle cx="380" cy="150" r="15" fill="var(--quiet)" /><text x="408" y="163">A rare lease</text></g>
+--- @rk
+# So __@ti4 what do we call them__?
+table | Large? | More than remote? | Level
+- @g1 Vendors | Yes | Yes | __@g1+1.0* Material weakness__
+- @g1 Warranty | Yes | Yes | __@g1+1.6* Material weakness__
+- @g2 Petty cash | __@g2+0.3=yellow No__ | Yes | Not a material weakness
+- @g3 A rare lease | Yes | __@g3+0.3=yellow No__ | Not a material weakness
+list plain
+- @g4 For those two: __@g4b should the board know__?
+- @g5 Petty cash, __@g5+0.7=yellow probably not__. The lease, __@g6+0.3 maybe__
 ```
 
-So how do you decide? You ask two questions. How likely is it that an error gets through? And how large could that error be? Here are four problems at Grizzly. [t1] The petty cash. [t2] The vendors. Grizzly paid them $2,400,000 this year. [t3] The warranty estimate, which nobody checks. [t4] And a kind of lease that Grizzly signs about once in ten years. If it comes up, there's no review for it. [mat] Materiality is $200,000. Which of these are material weaknesses? [stop] Stop the video here, and work it out. [pause 8] [map] Let's draw it. From left to right is how likely it is. Nobody can measure that, so it's our judgment. And from bottom to top is how large it could be. [big] This is where it becomes material. [odds] And this is where it's more than remote. [mw] A material weakness needs both, so it's up here, in this corner. [p1] The cash box is likely, but it can never be large. [p4] The lease could be large, but the chance is remote. [p2] The vendors are both, [p3] and so is the warranty. The other two are still deficiencies. They just aren't in the corner.
+To pick a level, start with [ti1] how large the error could be. [mt] At Grizzly, materiality is $200,000. [b1] The petty cash box only holds $1,500. [b2] The payments to vendors were $2,400,000 this year. [b3] There's a warranty estimate of $600,000 that nobody checks. [b4] And there's a rare kind of lease, for about $900,000, that nobody would review. So [so3] three of these could be material, and [pno] the cash box can't. [lk] Then ask [ti2] how likely it is. [jdg] Nobody can measure that, so it's our judgment. [k1] Cash is easy to take. [k2] With the vendors, one person does everything. [k3] An estimate takes judgment, so it's easy to get wrong. [k4] But Grizzly only signs that lease about once in [k4b] ten years, [rmt] so the chance is remote. [map] Now put both answers on a map. It's large at the top, and likely on the right. [corner] A material weakness needs [ti3] both, so it's in this corner. [p1] The cash box is likely, but it's small. [p4] The lease is large, but it's remote. [p2] The vendors are in the corner, [p3] and so is the warranty. [rk] So [ti4] what do we call them? [g1] The vendors and the warranty are material weaknesses. [g2] The cash box isn't, [g3] and neither is the lease, because each one has a no. [g4] To choose between the two lower levels, ask if [g4b] the board should know. [g5] A box with $1,500 in it? Probably not. [g6] The lease? Maybe, because it's large.
 
-## What could happen (exposed)
+## What could happen, not what did (could)
 
 ```screen
-# Measure what is exposed, not what you found
-svg h=290
-<g data-at="f"><bar x="0" y="20" width="9" lines="1" class="green" /><text x="40" y="62" font-weight="500">$3,000</text><text x="180" y="62" class="ax">The error we found</text></g>
-<bar x="0" y="150" width="1680" class="gray" data-at="e" />
-<g data-at="e+0.6"><text x="0" y="274" font-weight="500">$600,000</text><text x="190" y="274" class="ax">The whole estimate, which nobody checks</text></g>
-[left 50]
-note @no Not this ;; "We only found $3,000"
+# "It is __@sma=yellow only $3,000__"
+svg h=330
+<g data-at="f3" data-fx="fade"><rect x="0" y="10" width="7" height="64" fill="var(--green)" /></g>
+<g data-at="f3"><text x="36" y="56"><tspan font-weight="500">$3,000</tspan>: the error we found</text></g>
+<g data-at="f6" data-fx="sweep"><bar x="0" y="150" width="1480" height="64" class="gray" /></g>
+<g data-at="f6"><text x="0" y="276"><tspan font-weight="500">$600,000</tspan>: the whole estimate, which nobody checks</text></g>
+text @nx Ask what __@nx+0.6* could get through__, not only what did
+--- @ven2
+# A clean test __@ti2=yellow does not fix a control__
+[left 38]
+image bills 1:1 w=460
 [right]
-note @yes But this ;; "What could get through?"
+list
+- (v@vok) @vok We tested the payments to vendors, // and __@vok2 every one was fine__
+- (v@gfs) @gfs That is good news for // __@gfs+0.6 the financial statements__
+- (x@brk) @brk The control is __@brk+0.3=yellow* still broken__
+--- @cap
+# Too low can be __@ti3 worse than too high__
+svg h=370
+<g data-at="cap" data-fx="sweep"><bar x="0" y="170" width="600" height="70" class="gray" /></g>
+<text x="0" y="296">The warranty: $600,000 on the books</text>
+<arrow x="0" y="84" width="600" class="gray" way="back" data-at="hi!" />
+<g data-at="hi+0.4"><text x="0" y="48">Too high: <tspan font-weight="500">at most $600,000</tspan></text></g>
+<arrow x="620" y="167" width="850" class="green" data-at="lo!" />
+<g data-at="lo+0.4"><text x="620" y="136">Too low: <tspan font-weight="500">no limit</tspan></text></g>
 ```
 
-Here's the mistake that people make. [f] In that warranty estimate, we found one error, for $3,000. [no] So somebody says, "It's only $3,000. That's a small problem." But that's just the error that we happened to see. [e] The whole estimate is $600,000, and nobody checks any of it. [yes] So we ask what could get through next time, not what got through this time. And that's why the vendors are up there, too, with no error at all. An estimate like this one is more likely to go wrong, because it depends on judgment. And payments are more likely to go wrong, because cash is easy to steal.
+Here's the mistake that people make. [f3] In that warranty estimate, we found one error, for $3,000. [sma] So somebody says that it's only $3,000, and it's a small problem. [f6] But the whole estimate is $600,000, and nobody checks any of it. [nx] So ask what could get through next time, and not only what got through this time. [ven2] It's the same with the vendors. [vok] We tested the payments, and [vok2] every one was fine. [gfs] That's good news for the financial statements. [brk] But the control is [ti2] still broken, so the level doesn't change. [cap] And one more thing about the size. The warranty is a liability, and Grizzly has $600,000 on the books. [hi] Say that the real cost is zero. Then it's $600,000 too high, and it can't get worse than that. [lo] But if it's too low, there's no limit. The real cost could be $1 million, or $3 million. So too low [ti3] can be worse than too high.
 
-## A second lock (move)
+## What makes it smaller? (move)
 
 ```screen
-# Another control can move the dot
-svg h=590
-<rect x="720" y="20" width="920" height="220" fill="var(--tint)" fill-opacity="0.45" />
-<text x="1610" y="66" text-anchor="end" font-weight="500" fill="var(--green-text)">Material weakness</text>
-<path d="M250 20V500H1640" fill="none" stroke="var(--text)" stroke-width="3" />
-<path d="M250 240H1640M720 20V500" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" />
-<text x="225" y="50" text-anchor="end" class="ax">Large</text><text x="225" y="253" text-anchor="end">$200,000</text><text x="225" y="500" text-anchor="end" class="ax">Small</text>
-<text x="250" y="552" class="ax">Remote</text><text x="720" y="552" text-anchor="middle">More than remote</text><text x="1640" y="552" text-anchor="end" class="ax">Likely</text>
-<circle cx="1360" cy="150" r="16" fill="var(--quiet)" /><text x="1390" y="162">Vendors</text>
-<arrow x="660" y="108" width="670" class="green" way="back" data-at="go" />
-<g data-at="land"><circle cx="490" cy="150" r="16" fill="var(--green)" /><text x="490" y="112" text-anchor="middle" font-weight="500">After her review</text></g>
-text @still Not a material weakness, but still a **significant deficiency**
+# A second lock on __@ti1 the same door__
+[left 38]
+image two-locks 1:1 w=500
+[right]
+list plain
+- @ctl Each month, the controller looks at // __@ctl+1.6 every new vendor__
+- @c5 And at every payment __@c5+0.5 over $5,000__
+- @cmp That is __@cmp+0.3* a compensating control__
+- @tst Test it first. It only counts // if __@tst2 it works__
+--- @mp
+# Now the vendors __@ti2 leave the corner__
+svg h=500
+<rect x="760" y="10" width="720" height="215" fill="var(--marker)" fill-opacity="0.6" /><text x="1460" y="54" text-anchor="end" font-weight="500">Material weakness</text>
+<path d="M240 10V430H1480" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M240 225H1480M760 10V430" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
+<text class="ax" x="215" y="44" text-anchor="end">Large</text><text x="215" y="238" text-anchor="end">$200,000</text><text class="ax" x="215" y="430" text-anchor="end">Small</text>
+<text class="ax" x="240" y="484">Remote</text><text x="760" y="484" text-anchor="middle">More than remote</text><text class="ax" x="1480" y="484" text-anchor="end">Likely</text>
+<circle cx="1290" cy="130" r="15" fill="var(--quiet)" /><text x="1318" y="143">Vendors</text>
+<arrow x="600" y="92" width="660" class="green" way="back" data-at="go!" />
+<g data-at="land"><circle cx="430" cy="130" r="15" fill="var(--green)" /><text x="430" y="196" text-anchor="middle">After the review</text></g>
+text @sd One person still does both jobs: __@sd2* a significant deficiency__
+--- @prc
+# How much can __@ti3 get past the review__?
+svg h=370
+<g data-at="p5"><text x="0" y="110">It looks at payments over $5,000</text></g><g data-at="p5" data-fx="sweep"><bar x="0" y="130" width="22" height="60" class="green" /></g>
+<g data-at="p30"><text x="0" y="272">What if it were only over $300,000?</text></g><g data-at="p30" data-fx="sweep"><bar x="0" y="292" width="1320" height="60" class="gray" /></g>
+<g data-at="pmt"><path d="M880 60V360" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="880" y="36" text-anchor="middle">Materiality, $200,000</text></g>
+text @nod Then __@nod+0.4=yellow the vendors stay in the corner__
 ```
 
-Now go back to the vendors, and add one fact. Every month, the controller looks at each new vendor, and at every payment over $5,000, and she calls about anything strange. That's a compensating control. It's a second lock on the same door. [go] It doesn't change how much money goes through. But it makes it a lot less likely that something big gets past everybody, [land] so we move the dot to the left, out of the corner. Test that review first, though. It only counts if she really does it. [still] So is it over? No. One person still does both jobs, and the board should know. We call it a significant deficiency. The warranty has no second lock, so it stays where it is.
+Can anything make a problem smaller? Yes. Go back to the vendors. [ctl] Every month, Grizzly's controller looks at each new vendor, [c5] and at every payment over $5,000. [cmp] That's a compensating control. It's like a second lock on [ti1] the same door. [tst] We test it first, because it only counts if [tst2] it works. [mp] Now look at the map. [go] The review makes it a lot less likely that something big gets past everybody. So the vendors move to the left, and [land] [ti2] leave the corner. [sd] It isn't over, though. One person still does both jobs, and the board should know, so we call it [sd2] a significant deficiency. [prc] And ask how much can [ti3] get past the review. [p5] This one looks at every new vendor, and every payment over $5,000, so not much. [p30] But say it only looked at payments over $300,000. [pmt] Then a wrong one for $250,000 gets through, and that's material. [nod] A review like that wouldn't move the vendors at all.
 
-## Two small holes (combine)
+## What makes it bigger? (combine)
 
 ```screen
-# Two small holes can make one big one
-cards join=+
-- @c1 :tag: Old prices stay in the system ;; Alone, a deficiency
-- @c2 :clipboard-list: Nobody checks prices after the count ;; Alone, a deficiency
-note @both Together: a material weakness ;; Nothing is left to catch a wrong price in the inventory
+# Two small holes, __@ti1 in the same place__
+[left 38]
+image two-fences 1:1 w=500
+[right]
+list plain
+- @h1 Old prices can __@h1+0.8 stay in the system__
+- @h2 Nobody __@h2+0.8 checks the prices__ // after the count
+--- @both
+# Put them __@ti2 together__
+cards h=130 join=+
+- @both :tag: Old prices stay in ;; __@dd1 A deficiency__
+- @both+0.6 :clipboard-list: Nobody checks them ;; __@dd1+0.6 A deficiency__
+note @lrg Together: __@cmw* a material weakness__ ;; __@thr=yellow Nothing is left__ to catch a wrong price, // and the inventory is far over materiality
+--- @when2
+# Judge them together when __@ti3 they share something__
+cards h=110
+- @sh1 :wallet: The same account ;; Like __@sh1+0.6 inventory__
+- @sh2 :badge-check: The same assertion ;; Like __@sh2+0.6 valuation__
+- @sh3 :blocks: The same component ;; Of internal control, // like __@sh3+0.8 monitoring__
 ```
 
-It can go the other way, too. Look at the inventory. [c1] When a price changes, the old one can stay in the system. By itself, that's a deficiency, because somebody could still catch it. [c2] And after the count, nobody checks the prices. By itself, that's a deficiency, too, because the prices might be right. [both] But put the two together. Now a wrong price goes in, and nothing's left to catch it, and Grizzly's inventory is large. So when two problems touch the same account, judge them together. They can be a material weakness, even if neither one is.
+And what makes it bigger? Look at Grizzly's inventory. [h1] When a price changes, the old one can stay in the system. By itself, that's a deficiency, because somebody could still catch it. [h2] And after the inventory is counted, nobody checks the prices. By itself, that's a deficiency, too. But they're two holes [ti1] in the same place. [both] So put them [ti2] together. [dd1] Neither one is serious alone. [lrg] But now a wrong price goes in, and [thr] nothing's left to catch it. And Grizzly has a lot of inventory, so the mistake could be large. Together, they're [cmw] a material weakness. [when2] So judge problems together when [ti3] they share something. [sh1] That's the same account, like inventory, [sh2] the same assertion, like valuation, [sh3] or the same component of internal control, like monitoring.
 
-## Four warning signs (signs)
+## Four signs (signs)
 
 ```screen
-# Four signs point to a material weakness
+# Four signs of __@ti1 a material weakness__
+[left 38]
+image boss 1:1 w=500
+[right]
 list numbers
-- @i1 Fraud by senior management, of any size
-- @i2 Old statements restated for a material error
-- @i3 A material error that we found, and the controls missed
-- @i4 A board that is not watching
---- @tell
-# Who has to hear about it?
-table | Who | How
-- @w1 The top two levels | The board and management | In writing
-- @w2 Other deficiencies | Management | In writing, or out loud
-note @when Grizzly is not public ;; No later than 60 days after the report is released
-```
-
-And there are four signs that point straight at a material weakness. [i1] Fraud by senior management, and the amount doesn't matter. [i2] Last year's statements had to be restated for a material error. [i3] We found a material error, and the controls would've missed it. That's true even if it gets corrected. [i4] Or the board isn't doing its job. We still finish the analysis, but these are hard to explain away. [tell] So who do we tell? [w1] The top two levels go to the board, in writing, even if they've been fixed by now. Management gets it in writing, too, unless management is the problem. [w2] If a smaller one deserves management's attention, we tell them, and we can just say it. [when] For a company like Grizzly, the letter goes out within 60 days after we release the report. For a public company, it's before the report is issued. And if we audit a public company's controls, one material weakness means an adverse opinion on them. One more trap: we never write that we found no significant deficiencies. We weren't looking for all of them.
-
-## The whole thing (recap)
-
-```screen
-# How to rank any control problem
-recap
-- @r1 How likely, and how large? | A material weakness needs both
-- @r2 What do you measure? | What could get through
-- @r3 What moves it down? | Another control that works
-- @r4 What moves it up? | A second problem in the same place
-- @r5 Who hears about it? | The board, in writing
-```
-
-So here's how to rank any control problem. [r1] Ask how likely it is, and how large it could be. A material weakness needs both. [r2] Measure what could get through, not what you found. [r3] Another control that really works can move it down. [r4] A second problem in the same account can move it up. [r5] And the top two levels go to the board, in writing.
-
-## One from the book (question)
-
-Here's one from the book. The client is Polar Inc., and the choices have three different amounts in them. Be careful, because the amounts don't put them in order. Think about the four signs. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The smallest amount is the worst sign
-[left 42]
-table What happened | Amount
-- @x1 Theft by a clerk | $40,000
-- @x2 An error we found | $90,000
-- @ok Fraud by the CFO | [g:$15,000]
-- @x3 Missed approvals | None
+- @i1 Fraud by __@i1+0.4* senior management__ ;; Of __@any any size__, __@cfo even $500__
+- @i2 __@i2+0.6* Old statements restated__ ;; To correct a material error
+--- @i3
+# And __@ti2 two more__
+[left 38]
+image board-asleep 1:1 w=500
 [right]
-answers
-- @x1 A $40,000 theft... ;; Polar's controls caught it
-- @x2 A $90,000 misstatement... ;; Below $350,000
-- @ok A $15,000 fraud...
-- @x3 Missed second approvals... ;; Another control would catch it
+list plain
+- @i3 3. A material error that __@i3b* we found__, // and the controls would have missed ;; Even if __@fxd the company corrects it__
+- @i4 4. A board that __@i4+0.3* is not watching__
+[full]
+text @sgn These are only signs: you still ask __@sgn2 the two questions__
 ```
 
-[x1] The clerk stole $40,000. But a clerk isn't senior management, and Polar's own controls caught it. That's a control doing its job. [x2] The $90,000 error is closer. We found it, and the controls didn't, which sounds like one of the four signs. But that sign is a material error, and materiality here is $350,000. [ok] Then there's the chief financial officer, and only $15,000. It's the smallest amount on the list, and it's the answer. This is the person who can tell everybody else to skip a control. If they'll do it for $15,000, you can't rely on much of anything. [x3] And the missed approvals have a second lock. A supervisor looks at a report every month, and would catch it.
+There are also four signs of [ti1] a material weakness. [i1] The first is fraud by senior management, of [any] any size. If the chief financial officer steals [cfo] $500, you can't trust what they approve. [i2] The second is old financial statements that had to be restated, to correct a material error. [i3] And [ti2] two more. The third is a material error that [i3b] we found, and the company's controls would've missed. That's true even if [fxd] the company corrects it. [i4] And the fourth is a board that isn't watching. [sgn] They're only signs, so you still ask [sgn2] the two questions. But you need a very good reason to say no.
+
+## Who hears about it? (tell)
+
+```screen
+# The top two levels go to the board __@ti1 in writing__
+table | The board | Management
+- @w1 Material weakness | __@w1+0.8* In writing__ | @w2 In writing
+- @w1 Significant deficiency | __@w1+1.2* In writing__ | @w2 In writing
+- @w3 Others that matter | | @w3 __@w3+1.6 In writing, or just say it__
+small On the exam, the board is "those charged with governance"
+--- @fix2
+# Report it, __@fix3 even if it is not new__
+[left 38]
+image old-folder 1:1 w=460
+[right]
+list
+- (v@fix2) @fix2 It was __@fix2+0.8 already fixed__ this year ;; Report it
+- (v@old) @old It is __@old+1.0 left over__ from last year ;; Report it again
+--- @when
+# The letter is due __@ti2 by May 14__
+timeline 0..84 pad=190
+- @d1 2 __@d1 March 1__ ;; Report date
+- @d2 16 __@d2 March 15__ ;; Report released
+- @d3 76 __@d3b* May 14__ ;; Deadline
+- @d3 span green 16..76 60 days
+list plain
+- @bst Best: __@bst+0.6 with the report__, on March 15
+- @prv At the latest: __@prv+0.8* 60 days__ after the release
+--- @pub
+# What if the company __@pub+0.4 is public__?
+table | Private: the AICPA | Public: the PCAOB
+- @pb1 Top two levels | The board and management, // in writing | __@pb1+0.6 The audit committee__ and // management, in writing
+- @pb2 When | Within 60 days after // the release | __@pb2b=yellow* Before__ the report // is issued
+- @pb3 Smaller ones | Management, if they matter, // in writing or not | Management, all of them, // __@pb3b* in writing__
+small @pb3 Public, smaller ones: when we audit the controls, too
+--- @let
+# What does __@let+0.3 the letter__ say?
+[left 38]
+image letter 1:1 w=460
+[right]
+list ticks
+- @e1 What __@e1+0.4 the levels__ mean
+- @e2 What each problem __@e2+0.4 could lead to__
+- @e3 That we give __@e3+0.4=yellow no opinion__ on the controls
+- @e4 That it is only for __@e4+0.4 people at Grizzly Inc.__
+--- @nev
+# One sentence you __@ti4=yellow can never write__
+list
+- (x@n1) @n1 We found no significant deficiencies ;; It sounds like __@prm=yellow* a promise__ that the controls are fine
+- (v@n2) @n2 We found no material weaknesses ;; You __@n2+0.6 may write this one__
+```
+
+So who has to hear about it? [w1] The top two levels go to the board, [ti1] in writing. [w2] Management gets them, too, unless it's the problem. [w3] The smaller ones that matter go to management, and you can just say it. [fix2] And you report it, [fix3] even if it isn't new. If the company has already fixed it, you still report it. [old] And if you reported it last year, and it's still broken, you report it again. [when] And when is it due? [d1] Say that our report is dated March 1, [d2] and we release it on March 15. [bst] It's best to send the letter with it. [prv] But Grizzly is a private company, so we have up to [d3] 60 days after the release. That's [ti2] [d3b] May 14. Don't count from the date on the report. [pub] What if Grizzly were public? Then we'd follow the PCAOB. [pb1] The audit committee and management get the top two levels, in writing. [pb2] And they get them [pb2b] before the report is issued. [pb3] If we audit the controls, too, management gets every smaller one [pb3b] in writing, and we tell the audit committee so. [let] Now, the letter. [e1] It says what the levels mean, [e2] and what each problem could lead to. [e3] It says that we give no opinion on the controls, because that isn't what we were hired for, [e4] and that it's only for people at Grizzly, so not for its bank. [nev] And there's one sentence that you [ti4] can never write. [n1] "We found no significant deficiencies." Somebody could read that as [prm] a promise that the controls are fine. [n2] But you may write that you found no material weaknesses.
+
+## What it does to our audit (audit)
+
+```screen
+# If a control is weak, __@ti1 we do more__
+[left 38]
+image audit 1:1 w=500
+[right]
+list plain
+- @lean We cannot __@lean+0.4=yellow rely on that control__, // so control risk __@crk goes up__
+- @s2 __@s2* Bigger__ samples
+- @s3 More work __@s3+0.3* near year-end__
+- @s4 __@s4* Stronger__ evidence
+--- @op1
+# And __@ti2 the opinion__?
+cards h=130
+- @op1 :file-text: The financial statements ;; If they are right, // the opinion can be __@op1b* clean__
+- @op2 :shield-alert: A public company's controls ;; With one material weakness, // the opinion is __@op2b=yellow* adverse__
+```
+
+What does it do to our own audit? If nobody checks the warranty estimate, we can't [lean] rely on a control there. Control risk [crk] goes up, so [ti1] we do more. [s2] We take bigger samples, [s3] we do more of the work near year-end, [s4] and we get stronger evidence. [op1] And [ti2] the opinion? If the financial statements are right in the end, it can still be [op1b] a clean one. [op2] But sometimes we audit a public company's controls, too. Then one material weakness is enough for [op2b] an adverse opinion on the controls, even when the statements are fine.
+
+## The whole thing on one screen (recap)
+
+```screen
+# How to rank a control problem
+recap
+- @r1 :ruler: How large? | Could it be __@z1* material__?
+- @r2 :dices: How likely? | Is it __@z2* more than remote__?
+- @r3 :eye: What counts | What __@z3* could__ get through, not only what did
+- @r4 :lock: Smaller | A second control that __@z4* works__
+- @r5 :combine: Bigger | Two problems in __@z5* the same account__
+- @r6 :mail: Tell | The top two levels go to the board __@z6* in writing__
+```
+
+So here's how to rank a control problem. [r1] Ask how large the error could be, and if that's [z1] material. [r2] Ask how likely it is, and if that's [z2] more than remote. Two yeses make a material weakness. [r3] Look at what [z3] could get through, and not only at what did. [r4] A second control that really [z4] works makes it smaller. [r5] Another problem in [z5] the same account makes it bigger. [r6] And the top two levels go to the board, [z6] in writing.
 
 ## Where to go next (outro)
 
-So don't rank a control problem by what it cost. Rank it by what it could let through. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] That's the last of the audit work. Next, we take everything we've found, and build the auditor's report, one section at a time. [date] See you there.
+So don't rank a control problem by what it cost. Rank it by what it could let through. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll build the auditor's report, one section at a time. [date] See you there.

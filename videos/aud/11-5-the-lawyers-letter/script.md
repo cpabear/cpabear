@@ -3,175 +3,372 @@ number: 11.5
 title: What the lawyer's letter // really says
 subtitle: Good news, or just careful words?
 bear: scale
+voice: Rob
+spoken: shine
 links: Litigation, Claims, and Assessments: the chapter, practice questions, and simulations
 ---
 
-## It sounds like good news (hook)
+## What a lawyer's letter is for (hook)
 
 ```screen
-# Does this mean Kodiak will win?
-[left 50]
-image envelope 4:3 ;; An auditor at a desk reading a one-page letter from a law firm, with the torn envelope beside it and an unsure look
+# The auditor asks __@ti1 the company's lawyer__
+[left 38]
+image letter 1:1 w=480
 [right]
-svg h=430
-<rect x="0" y="0" width="780" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif;font-size:42px"><text data-at="q" x="50" y="86"><tspan x="50">"Kodiak will be able</tspan><tspan x="50" dy="60">to assert meritorious</tspan><tspan x="50" dy="60">defenses to this action."</tspan></text></g>
-<path class="gr" d="M50 270H730" />
-<g style="font-family:'Source Serif 4',serif"><text class="ax" x="50" y="334">Kodiak's law firm,</text><text class="ax" x="50" y="380">to the auditor</text></g>
+big @let __@few How likely__ is a loss?
+list plain
+- @bs It goes __@bs+0.5 on the balance sheet__
+- @nt Or only __@nt+0.4 in the notes__
+- @no Or __@no+0.3 nowhere__
+--- @cs
+# In July 2024, __@ti2 computers crashed__ around the world
+logo crowdstrike | @dl delta
+[left 38]
+image stuck-travelers 1:1 w=500
+[right]
+list plain
+- @cs2 It began with __@cs2+0.4=yellow a bad update__
+- @dl Delta __@dl+0.4 canceled flights__ for days
+- @sue Delta sued. Two years later, // the case was __@op still going__
+--- @rp
+# CrowdStrike says that a loss is __@rp2* reasonably possible__
+logo crowdstrike
+text @q "...it is __@q1=line not possible to estimate__ the amount of any loss..."
+small @q CrowdStrike Holdings, Form 10-Q for October 31, 2026, Note 11, on the lawsuits from that day
+table That loss |
+- @res Explained in the notes | __@res+0.7 Yes__
+- @res2 Recorded, with no estimate | __@res2+0.9=yellow No__
 ```
 
-Kodiak Corp. is being sued. You're the auditor, so you've written to its lawyers, and today, you got a letter back. [q] It says, "Kodiak will be able to assert meritorious defenses to this action." That sounds good, doesn't it? The chief financial officer thinks so, too. The CFO wants to leave the whole thing out of the financial statements. [title] In this video, we'll find out what that sentence really means. And we'll see how you get a letter like this, and what to do with each thing that it says.
+When somebody sues a company, the auditor asks [ti1] the company's lawyer how the case is going. [let] The lawyer answers in a letter, and [few] a few words in it can decide where a loss goes. [bs] On the balance sheet, [nt] only in the notes, [no] or nowhere. [cs] In July 2024, [ti2] computers crashed around the world, [cs2] because of a bad update from CrowdStrike. [dl] Delta canceled flights for days, [sue] and it sued. Two years later, the case was [op] still going. [rp] In its own report, CrowdStrike says that a loss from the lawsuits is [rp2] reasonably possible, [q] and that, quote, "it is [q1] not possible to estimate the amount of any loss." [res] So the notes explain it, [res2] and a loss that nobody can estimate isn't recorded. [title] In this video, we'll see [answers] the three answers that a lawyer can give, [find] how we find a case that nobody told us about, and [send] who writes the letter. Then we'll read [claims back] the answers, and the ones that [careful] only sound good. We'll look at [hsg] a company with two stories, [moves] a case that ends after December, and [silent] a lawyer who won't answer.
 
-## Why it matters (rules)
+## Three answers, three results (answers)
 
 ```screen
-# How likely is it that Kodiak loses?
-table A loss is | What Kodiak does
-- @p Probable | <Accrue it, and disclose it
-- @r Reasonably possible | <Disclose it
-- @m Remote | <==@none Usually nothing==
-note @want Management would like to hear "remote" ;; So we need to hear it from the lawyer.
+# Three lawsuits, and __@ti1 one question__ for each
+[left 38]
+image soda-crate 1:1 w=480
+[right]
+big @kod Kodiak Corp. __@sod bottles soda__
+list plain
+- @priv It is __@priv+0.3 not a public company__
+- @w1 A worker __@w1+0.4 got hurt__
+- @w2 Another company says // it copied __@w2+0.8 a trademark__
+- @w3 A supplier wants __@w3+0.5 more money__
+--- @lk
+# How likely is a loss? There are __@ti2 only three answers__
+svg h=300
+<path d="M0 118H420" stroke="var(--line)" stroke-width="54" /><path d="M440 118H980" stroke="var(--line)" stroke-width="54" /><path data-at="z1" d="M1000 118H1420" stroke="var(--tint)" stroke-width="54" />
+<g data-at="z3"><text x="0" y="60" font-weight="500" hl="z3x">Remote</text><text x="0" y="206" class="ax" hl="z3y">The chance is slight</text></g>
+<g data-at="z2"><text x="440" y="60" font-weight="500" hl="z2x">Reasonably possible</text><text x="440" y="206" class="ax" hl="z2y">Everything in between</text></g>
+<g data-at="z1"><text x="1000" y="60" font-weight="500" hl="z1x">Probable</text><text x="1000" y="206" class="ax" hl="z1y">It is likely</text></g>
+--- @pic
+# Each answer has __@ti3 its own result__
+svg h=520
+<rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="40" y="70" font-weight="500" hl="hd">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500" hl="chk">We check</text>
+<path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
+<g data-at="p1"><text x="40" y="166" hl="p1x">Probable</text></g><g data-at="p1b"><text x="640" y="166" hl="p1c">Records it, with a note</text><text x="640" y="210" hl="p1n">No estimate? Only a note</text></g><g data-at="c1"><text x="1140" y="166" hl="c1x">The amount</text></g>
+<path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
+<g data-at="p2"><text x="40" y="290" hl="p2x">Reasonably possible</text></g><g data-at="p2b"><text x="640" y="290" hl="p2c">Explains it in a note</text></g><g data-at="c2"><text x="1140" y="290" hl="c2x">The note</text></g>
+<path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
+<g data-at="p3"><text x="40" y="414" hl="p3x">Remote</text></g><g data-at="p3b"><text x="640" y="414" hl="p3c">Usually says nothing</text></g><g data-at="c3"><text x="1140" y="414">That the lawyer</text><text x="1140" y="458" hl="c3x*">really said so</text></g>
 ```
 
-Start with the accounting, because that's what's at stake. It's in our FAR videos, but here's the short version. [p] If a loss is probable, and Kodiak can estimate it, it records a liability, and it writes about it in the notes. [r] If a loss is reasonably possible, it goes in the notes, and that's all. [m] And if it's remote, [none] there's usually nothing to do. Nobody reading the statements would ever know. [want] So you can see why a company might tell us that everything's remote. We can't just take its word for it. We need to hear it from the lawyer, and it has to be clear.
+We audit [kod] Kodiak Corp. [sod] It bottles soda, [priv] and it isn't a public company. There are three lawsuits against it. [w1] A worker got hurt. [w2] Another company says that Kodiak copied its trademark. [w3] And a supplier wants more money. For each one, there's [ti1] one question: how likely is a loss? [lk] And there are [ti2] only three answers. [z1] One is [z1x] probable, which means that a loss is [z1y] likely. [z3] One is [z3x] remote, which means that the chance is [z3y] slight. [z2] And [z2x] reasonably possible is [z2y] everything in between. [pic] Each answer that [hd] a lawyer gives us has [ti3] its own result. [p1] If it's [p1x] probable, [p1b] Kodiak [p1c] records the loss now, if it can estimate it, and adds a note. If it can't, there's [p1n] only a note. [p2] If it's [p2x] reasonably possible, [p2b] Kodiak only [p2c] explains it in a note. [p3] And if it's [p3x] remote, [p3b] it usually [p3c] says nothing at all. [chk] So what do we check? [c1] For the first, [c1x] the amount. [c2] For the second, [c2x] the note. [c3] And for the third, that the lawyer [c3x] really said so, because every company would like that answer.
 
-## Follow the lawyer's bill (find)
+## The case nobody mentioned (find)
 
 ```screen
-# Which one did Kodiak leave out?
-[left 46]
-table Kodiak's list of cases |
-- @l1 An injury at the warehouse |
-- @l2 A lawsuit over a trademark |
-- @l3 A claim from a supplier |
+# What cases are there? First, __@ask0 we ask__
+[left 38]
+image review-talk 1:1 w=500
 [right]
+list plain
+- @ask1 __@ask1+0.2 Management__ gives us a list
+- @ask2 We ask __@ask2+0.5 the lawyers who work there__
+text @bad But people don't always __@bad2=yellow* bring up bad news__
+--- @look
+# Then we __@ti1 look for ourselves__
+cards h=230
+- @m1 ![board] __@m1+0.4 The minutes__ // of the board
+- @m2 ![contract] __@m2+0.3 Contracts__, and // official letters
+- @m3 ![bills] __@m3+0.4* The legal bills__
+--- @bill
+# Who is __@ti2=yellow Moon Bear Law__?
+[left 52]
 doc Moon Bear Law ;; Bill to Kodiak Corp., November
-- @hrs Drivers' wage claim | $5,600
-- (total) @due Due | $5,600
-note @new We did not know about this firm ;; Now it gets a letter, too.
+- @it A claim by the drivers // about __@it2 their pay__ | ((@amt $5,600))
+[right]
+list
+- (x@off) @off It is __@off+0.4=yellow* not on the list__
+- (v@so) @so So Moon Bear Law // __@so+0.6* gets a letter, too__
+[full]
+text @exam On the exam: a law firm we __@exam+1.6 don't know__? __@exam2* Write to it__.
 ```
 
-But which cases do we ask about? We start by asking Kodiak, and we ask its own lawyers on staff, too. It gives us a list. [l1] There's an injury at the warehouse, [l2] a lawsuit over a trademark, [l3] and a claim from a supplier. It says that's everything. So how do you find a case that nobody told you about? [pause 1] You look at who the company is paying. We go through the legal expenses, and there's a bill from a law firm that we've never heard of. [hrs] It's for work on a wage claim, from Kodiak's drivers. [due] That isn't on the list. [new] So now we have a fourth case, and another firm to write to. We'd read the board minutes for the same reason.
+Before we write to a lawyer, we need to know what cases there are. So first, [ask0] we ask. [ask1] Management gives us a list, [ask2] and we ask the lawyers who work there. [bad] But people don't always [bad2] bring up bad news. [look] So then we [ti1] look for ourselves. [m1] We read the minutes of the board. [m2] We read contracts, and official letters. [m3] And we go through the legal bills. [bill] Here's one for [amt] $5,600, from a firm called [ti2] Moon Bear Law. [it] The drivers say that Kodiak owes them more for [it2] their pay. [off] That case isn't on the list. So now there are four, [so] and Moon Bear Law gets a letter, too. [exam] The exam likes this one. When a company pays a law firm that we don't know, [exam2] we write to it.
 
-## Who sends it, and who gets the answer (letter)
+## Who writes it, and who sends it (send)
 
 ```screen
-# The answer never goes through Kodiak
+# The client writes it, and the answer __@ti1 comes to us__
 svg h=330
-<trail y="150" stops="e1 210, e2 630, e3 1050, e4 1470" />
-<g data-at="e1"><icon name="pencil" x="210" y="60" size="52" /><text class="sm" x="210" y="214" text-anchor="middle">Kodiak writes it</text><text class="sm ax" x="210" y="262" text-anchor="middle">On its letterhead</text></g>
-<g data-at="e2"><icon name="mail" x="630" y="60" size="52" /><text class="sm" x="630" y="214" text-anchor="middle">We send it</text><text class="sm ax" x="630" y="262" text-anchor="middle">AU-C 501</text></g>
-<g data-at="e3"><icon name="scale" x="1050" y="60" size="52" /><text class="sm" x="1050" y="214" text-anchor="middle">The lawyer answers</text><text class="sm ax" x="1050" y="262" text-anchor="middle">How likely, how much</text></g>
-<g data-at="e4"><icon name="clipboard-check" x="1470" y="60" size="52" /><text class="sm" x="1470" y="214" text-anchor="middle">Straight to us</text><text class="sm ax" x="1470" y="262" text-anchor="middle">Not to Kodiak</text></g>
-note @iss At an issuer, the company sends the letter ;; That is AS 2505. The answer still comes straight to the auditor.
+<trail y="170" stops="s1 170, s2 580, s3 990, s4 1400" />
+<g data-at="s1"><icon name="pen-line" x="170" y="86" size="50" /><text x="170" y="236" text-anchor="middle" hl="s1b">Kodiak Corp.</text><text x="170" y="284" text-anchor="middle" class="ax">writes it</text></g>
+<g data-at="s2"><icon name="send" x="580" y="86" size="50" /><text x="580" y="236" text-anchor="middle" hl="s2b">The auditor</text><text x="580" y="284" text-anchor="middle" class="ax">sends it</text></g>
+<g data-at="s3"><icon name="scale" x="990" y="86" size="50" /><text x="990" y="236" text-anchor="middle" hl="s3b">The lawyer</text><text x="990" y="284" text-anchor="middle" class="ax">answers</text></g>
+<g data-at="s4"><icon name="mail-open" x="1400" y="86" size="50" /><text x="1400" y="236" text-anchor="middle" hl="s4b*">The auditor</text><text x="1400" y="284" text-anchor="middle" class="ax">gets the answer</text></g>
+--- @r0
+# Who sends it __@r0b depends on the company__
+table Kind of company | Who sends it? | The rule
+- @r1 Not a public company | __@r1b* The auditor__ | AU-C 501, from the AICPA
+- @r2 A public company | __@r2b* The company__ | AS 2505, from the PCAOB
+text @r3 Either way, the lawyer __@r3b answers the auditor__
+--- @in
+# What does the letter __@ti2 ask for__?
+[left 40]
+image letter-desk 1:1 w=480
+[right]
+list numbers
+- @l1 Kodiak Corp.'s list, // and __@l1+0.8 its own view__ of each case
+- @l2 The lawyer's view: // __@l2b how likely__, and __@l2c how much__
+- @l3 Any case __@l3+0.6* that is missing__
+- @l4 A date __@l4+0.8 close to our report__ ;; Not October, __@oct for a report in March__
 ```
 
-Now the letter itself. This one's called a letter of audit inquiry. [e1] Kodiak writes it, on its own letterhead. A lawyer can't talk about a client's cases unless the client says so. [e2] Kodiak isn't a public company, so we follow AU-C 501, and that means we're the ones who send it. [e3] The lawyer goes through the cases on the list. How is each one going? How likely is a loss, and how much could it be? And is there anything missing? [e4] Then the answer comes straight to us. It doesn't stop at Kodiak on the way. [iss] If Kodiak were an issuer, we'd be under AS 2505, and we'd ask the company to send the letter. The answer would still come to us.
+Who writes the letter? [s1] The client does, [s1b] on its own paper, because the lawyer works for Kodiak, and not for us. [s2] Then [s2b] we send it. [s3] And [s3b] the lawyer answers [s4] straight [s4b] to us. It [ti1] comes to us so that nobody can change it on the way. [r0] But who sends the letter [r0b] depends on the company. [r1] If it isn't public, the AICPA has [r1b] the auditor send it. [r2] If it is, the PCAOB has [r2b] the company send it. [r3] Either way, the lawyer [r3b] answers the auditor. [in] So what does the letter [ti2] ask for? [l1] Kodiak lists each case, and says how it thinks that the case will end. [l2] The lawyer gives us their own view: [l2b] how likely a loss is, [l2c] and how much. [l3] The lawyer also tells us if a case is missing. [l4] And we want a date that's close to our report. An answer from October doesn't help much [oct] in March.
 
-## The thing you don't ask (unasserted)
+## Claims that nobody has made (claims)
 
 ```screen
-# One question the lawyer should not get
+# Some bottles can crack, and __@ti1=yellow nobody has complained__
+[left 38]
+image cracked-bottle 1:1 w=460
+[right]
+big @un This is __@un+0.6* an unasserted claim__
+text @un2 Somebody could make it, // and __@un2+1.0 nobody has yet__
+--- @q1
+# Does it go in the notes? __@ti3 Two questions__
+stairs
+- @q1 Will somebody // __@q1b probably claim__? | @n1 No > Say nothing
+- @q2 Is a loss at least // __@q2b reasonably possible__? | @n2 No > Say nothing
+- @q3 (end) Treat it like // a lawsuit
+--- @lw
+# Who tells us about __@ti2 a claim like that__?
+[left 38]
+image locked-files 1:1 w=480
+[right]
+list
+- (v@lw1) @lw1 Kodiak Corp. __@lw1+0.4* lists it__
+- (x@lw2) @lw2 We __@lw2+0.3=yellow don't ask the lawyer__ // to list any others ;; __@lw2b Talking about it could start it__
+- (v@lw3) @lw3 The lawyer confirms that // they __@lw3+1.3* would tell Kodiak Corp.__
+```
+
+Say that Kodiak finds out that some of its bottles can crack, but [ti1] nobody has complained. [un] That's called an unasserted claim. [un2] Somebody could make it, and nobody has yet. [q1] There are [ti3] two questions. Will somebody [q1b] probably make a claim? [n1] If not, Kodiak says nothing, no matter how big it could be. [q2] If they will, is a loss at least [q2b] reasonably possible? [n2] If not, it's the same. [q3] Two yeses, and it's treated like a lawsuit. [lw] So who tells us about [ti2] a claim like that? [lw1] Kodiak does, in its own list. [lw2] We don't ask the lawyer to name others. The lawyer has to keep a client's secrets, and [lw2b] talking about a claim could start it. [lw3] The lawyer only confirms that they'd tell Kodiak if one had to be in the notes.
+
+## The first three answers (back)
+
+```screen
+# Now put each letter __@ti1 in its place__
+svg h=520
+<rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500">We check</text>
+<path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
+<text x="40" y="166" hl="b1p">Probable</text><g data-at="b1"><text x="40" y="210" class="ax" hl="b1x">The worker's injury</text></g><g data-at="b1b"><text x="640" y="166" hl="b1b2*">Records $200,000</text></g><g data-at="b1c"><text x="640" y="210" hl="b1d">Note: up to $150,000 more</text></g><text x="1140" y="166">The amount</text>
+<path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="290">Reasonably possible</text><g data-at="b2"><text x="40" y="334" class="ax" hl="b2x">The trademark</text></g><g data-at="b2b"><text x="640" y="290" hl="b2c*">Note: up to $600,000</text></g><text x="1140" y="290">The note</text>
+<path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="414">Remote</text><g data-at="b3"><text x="40" y="458" class="ax" hl="b3x">The supplier</text></g><g data-at="b3b"><text x="640" y="414" hl="b3c*">Nothing</text></g><text x="1140" y="414">That the lawyer</text><text x="1140" y="458">really said so</text>
+--- @lo
+# Why record __@ti2 the low end__?
+stack max=350 The worker's injury: probable
+- @lo2 green 200 ((@lo2+0.5 $200,000)) ;; Record it
+- @hi gray 150 ((@hi+0.5=black $150,000)) ;; Say in the note that it could be this much more
+text @best Nothing in there is __@best+0.6* a better guess__. // If one were, Kodiak Corp. __@bt+0.5 would record it__.
+--- @b2
+# The other two __@ti3 are easier__
+svg h=520
+<rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500">We check</text>
+<path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
+<text x="40" y="166">Probable</text><g><text x="40" y="210" class="ax">The worker's injury</text></g><g><text x="640" y="166">Records $200,000</text></g><g><text x="640" y="210">Note: up to $150,000 more</text></g><text x="1140" y="166">The amount</text>
+<path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="290" hl="b2p">Reasonably possible</text><g data-at="b2"><text x="40" y="334" class="ax" hl="b2x">The trademark</text></g><g data-at="b2b"><text x="640" y="290" hl="b2c*">Note: up to $600,000</text></g><text x="1140" y="290">The note</text>
+<path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="414" hl="b3p">Remote</text><g data-at="b3"><text x="40" y="458" class="ax" hl="b3x">The supplier</text></g><g data-at="b3b"><text x="640" y="414" hl="b3c*">Nothing</text></g><text x="1140" y="414">That the lawyer</text><text x="1140" y="458" hl="b3q+0.4">really said so</text>
+```
+
+The letters come back, so let's put each one [ti1] in its place. [b1] The first is about [b1x] the injury. The lawyer says that a loss is [b1p] probable, from $200,000 to $350,000. [b1b] So Kodiak [b1b2] records $200,000, [b1c] and the note says that it could be [b1d] $150,000 more. [lo] Why [ti2] the low end? [lo2] The loss is somewhere from $200,000 [hi] to $350,000, [best] and nothing in there is a better guess. If one amount were better, [bt] Kodiak would record that one. [b2] The other two [ti3] are easier. The second is about [b2x] the trademark. A loss is [b2p] reasonably possible, up to $600,000. [b2b] That's [b2c] a note, and only a note. [b3] The third is about [b3x] the supplier. [b3q] "This action will not result in any liability to the company." That's clear. It's [b3p] remote, [b3b] so Kodiak says [b3c] nothing.
+
+## Words that only sound good (careful)
+
+```screen
+# "Kodiak Corp. will be able to assert __@md=line meritorious defenses__"
+svg h=520
+<rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500" data-at="b4z">Which row?</text>
+<path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
+<text x="40" y="166">Probable</text><text x="40" y="210" class="ax">The worker's injury</text><text x="640" y="166">Records $200,000</text><text x="640" y="210">Note: up to $150,000 more</text><g data-at="b4z"><text x="1140" y="166" hl="n1=yellow">The drivers?</text></g>
+<path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="290">Reasonably possible</text><text x="40" y="334" class="ax">The trademark</text><text x="640" y="290">Note: up to $600,000</text><g data-at="b4z"><text x="1140" y="290" hl="n2=yellow">The drivers?</text></g>
+<path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="414">Remote</text><text x="40" y="458" class="ax">The supplier</text><text x="640" y="414">Nothing</text><g data-at="b4z"><text x="1140" y="414" hl="n3=yellow">The drivers?</text></g>
+--- @mean
+# What does that sentence __@ti1 really say__?
+[left 38]
+image tightrope 1:1 w=480
+[right]
+list
+- (v@v1) @v1 Kodiak Corp. has __@v1+0.6 a real argument__
+- (x@v2) @v2 Kodiak Corp. __@v2+0.7=yellow* will win__
+--- @more
+# Which of these means __@ti2 remote__?
+table tight What the lawyer writes | Remote?
+- @e1 "The plaintiff's case ... is __@e1b=line without merit__" | @e1y __@e1y* Yes__
+- @e2 "...a __@e2b=line substantial chance__ of prevailing" | @e2n __@e2n=yellow* No__
+- @e3 "...a __@e3b=line reasonable opportunity__ to succeed" | @e3n __@e3n=yellow* No__
+- @e4 "...can be __@e4b=line settled for less__ than the damages claimed" | @e4n __@e4n=yellow* No__
+--- @do
+# When it's not clear, __@ti3 ask again__
+[left 38]
+image appeals-table 1:1 w=500
+[right]
+list numbers
+- @d1 __@d1+0.3* A second letter__, or a meeting // with Kodiak Corp. in the room
+- @d2 __@d2a Still not clear?__ // __@d2b* The note__ has to say so ;; It is __@d2c not a limit on our audit__
+```
+
+Then Moon Bear Law answers about the drivers. It says that "Kodiak will be able to assert [md] meritorious defenses." That sounds good. [b4z] So which row does it go in? [n1] Is it probable? [n2] Reasonably possible? [n3] Remote? It doesn't say. [mean] All that this sentence [ti1] really says is that [v1] Kodiak has a real argument. [v2] It doesn't say that Kodiak will win. [more] So which of these means [ti2] remote? [e1] The plaintiff's case is [e1b] without merit. [e1y] That one does. [e2] A [e2b] substantial chance of prevailing? [e2n] No, because it could still lose. [e3] A [e3b] reasonable opportunity to succeed? [e3n] The same. [e4] It can be [e4b] settled for less? [e4n] No, because that doesn't say if a loss is likely. [do] So we [ti3] ask again. [d1] We send a second letter, or we meet, with Kodiak in the room. [d2] And if the lawyer [d2a] still can't tell how it will end, that's [d2c] not a limit on our audit. Nobody knows yet. We check that [d2b] the note says so.
+
+## Two stories about one case (hsg)
+
+```screen
+# Its workers sued it __@ti1 over their pay__
+logo healthcare-services-group
+[left 38]
+image clean-and-cook 1:1 w=500
+[right]
+list plain
+- @h1 It __@h1+0.6 cleans and cooks__ // for health care facilities
+- @h3 June 2015: it agrees to the outline // of __@h3b* a deal, up to $8 million__
+--- @two
+# What did each one __@ti2 tell the auditor__?
+logo healthcare-services-group
+[left 50]
+doc The lawyers' letters ;; Every quarter
+- @l1 __@l1b* Settlement talks__
+[right]
+doc The auditor's papers ;; What management said
+- @m1 __@m1b=yellow* No significant changes__
+[full]
+small @l1 SEC, order against Healthcare Services Group, Inc., August 24, 2021
+--- @eps
+# That quarter, it __@ti3=yellow recorded nothing__ for the deal
+logo healthcare-services-group
+[left 46]
+columns h=420
+- (legend) green Cents a share
+- @e1 Reported | ((@e1b 23))
+- @e2 With the deal | ((@e2b 17))
+[right]
+list plain
+- @e1c 23 cents was __@e1c+0.3 a record__
+- @set It paid __@set+0.3 $6 million__, without // admitting or denying it
+text @less When the letter and the client // __@nm* don't match__, follow it up
+```
+
+Here's a real company where the letters mattered. [h1] Healthcare Services Group cleans and cooks for health care facilities, and [ti1] its workers sued it over their pay. [h3] In June 2015, it agreed to the outline of [h3b] a deal, for up to $8 million. [two] So what did each one [ti2] tell the auditor? [l1] The SEC said that the lawyers' letters described [l1b] the settlement talks. [m1] The auditor's papers show what management said: [m1b] no significant changes. [eps] And that quarter, the company [ti3] recorded nothing for the deal. [e1] It reported [e1b] 23 cents a share, [e1c] a record. [e2] With the deal, it would have been [e2b] 17. [set] It paid a $6 million penalty, without admitting or denying what the SEC found. [less] So read the letter next to what management tells you. When they [nm] don't match, you've found something.
+
+## When the case moves (moves)
+
+```screen
+# The case ends __@ti1 after the year does__
+timeline 0..12 pad=0
+- @yr year gray 0..5.6 Year 1
+- @fe0 year gray 5.6..12 Year 2
+- @yr0 1.4 w=250 __@yr0+0.4 The injury__
+- @yr 5.6 w=300 December 31 ;; Records __@yr2 $200,000__
+- @fe 8.5 w=300 __@fe+0.4 February__ ;; Settles for __@fe2 $280,000__
+- @is 11.2 w=260 The statements ;; Come out
+--- @t3
+# So __@ti2 December's number__ changes
+svg h=520
+<rect x="0" y="0" width="560" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="40" y="70" font-weight="500">The lawyer says</text><text x="640" y="70" font-weight="500">Kodiak Corp.</text><text x="1140" y="70" font-weight="500">We check</text>
+<path d="M40 104H520M640 104H1540" stroke="var(--line)" stroke-width="3" />
+<text x="40" y="166">Probable</text><text x="40" y="210" class="ax">The worker's injury</text><g data-at="t3b"><text x="640" y="166" hl="t3c*">Records $280,000</text></g><g data-at="t3d"><text x="640" y="210" class="ax">Not $200,000</text></g><text x="1140" y="166">The amount</text>
+<path d="M640 238H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="290">Reasonably possible</text><text x="40" y="334" class="ax">The trademark</text><text x="640" y="290">Note: up to $600,000</text><text x="1140" y="290">The note</text>
+<path d="M640 362H1540" stroke="var(--line)" stroke-width="2" />
+<text x="40" y="414">Remote</text><text x="40" y="458" class="ax">The supplier</text><text x="640" y="414">Nothing</text><text x="1140" y="414">That the lawyer</text><text x="1140" y="458">really said so</text>
+--- @g
+# What if Kodiak Corp. is __@ti3 the one suing__?
+buckets h=200
+- @g1 ![gavel] It may lose
+  - @g1b Records the loss when it is __@g1c* probable__
+- @g2 ![coin-jar] It __@g2w may win__
+  - @g2b Records the gain when it is __@g2c* realized__
+  - @g3 Until then, __@g3+0.5 a careful note__ // that __@g3b* promises nothing__
+```
+
+Cases don't wait for our report. [yr0] Kodiak's worker was hurt in Year 1, [yr] and at December 31, it recorded [yr2] $200,000. [fe0] Then, [fe] in February, it settles for [fe2] $280,000, [ti1] after the year ended, [is] but before the statements come out. [t3] The lawsuit was already there in December. So [ti2] December's number changes. [t3b] Kodiak records [t3c] $280,000, [t3d] and not $200,000. [g] Now turn it around. What if Kodiak is [ti3] the one suing? [g1] A loss is recorded [g1b] as soon as it's [g1c] probable, if it can be estimated. [g2] A gain has to wait. [g2b] Even if Kodiak [g2w] wins in court, and the other side appeals, it records nothing until the gain is [g2c] realized. [g3] Until then, it can only write a careful note, one that [g3b] doesn't promise the money.
+
+## When nobody answers (silent)
+
+```screen
+# Without an answer, __@ti1 the opinion may change__
+[left 38]
+image empty-mailbox 1:1 w=480
+[right]
+table Who said no? | The opinion
+- @s1 __@s1+0.6 Kodiak Corp.__ | @s1b __@s1b+0.3=yellow* Disclaimer__, or we leave
+- @s2 __@s2+0.4 The lawyer__ | @s2b __@s2b+0.3=yellow* Qualified__, or disclaimer
+small @s2c The lawyer's row: only if we can't find out another way
+--- @lim
+# But __@ti2 some limits are fine__
+[left 38]
+image height-bar 1:1 w=480
+[right]
 list ticks
-- (v@y1) What do you think of each case on the list?
-- (v@y2) Is any case missing from the list?
-- (v@y3) Did anything limit your answer?
-- (x@n1) What claims could someone make that nobody has made yet?
-note @who Kodiak lists those itself ;; If a claim is probable, and the loss is at least reasonably possible.
-```
-
-There's one trap here. [y1] We ask about the cases on the list, [y2] we ask if any are missing, [y3] and we ask if anything limited the answer. [n1] But we don't ask the lawyer to tell us about claims that nobody has made yet. Say that Kodiak has a problem that its customers don't know about. If the lawyer wrote that down for us, it could break a confidence, and it could even start the lawsuit. [who] So Kodiak lists those, when it's probable that somebody will make the claim, and a loss is at least reasonably possible. The lawyer can disagree with that list, and confirms that they'd tell Kodiak about any claim that had to be disclosed.
-
-## Four cases (reply)
-
-```screen
-# What does Kodiak do about each one?
-[left 70]
-table tight What the lawyers wrote |
-- @c1 "A loss is probable, from $200,000 to $350,000." |
-- @c2 "A loss is reasonably possible, up to $600,000." |
-- @c3 "This action will not result in any liability." |
+- @s3 The lawyer skips cases __@s3+1.2* under an amount // that we agreed on__
+- @s4 Nobody can tell __@s4+1.1* how the case ends__, // and __@s4b the note says so__
+--- @in
+# Two other letters __@ti3=yellow don't replace it__
+[left 38]
+image law-books 1:1 w=480
 [right]
-countdown
---- @done
-# Three clear answers, and one that is not
-svg h=590
-<rect x="0" y="0" width="1010" height="572" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="mark" data-fx="sweep" x="35" y="511.4" width="873.4" height="14.8" fill="var(--marker)" />
-<g style="font-family:'Source Serif 4',serif">
-<g data-at="a1"><text class="ax" x="40" y="62">Injury at the warehouse</text><text x="40" y="110">"A loss is probable, from $200,000 to $350,000."</text></g>
-<g data-at="a2"><text class="ax" x="40" y="200">Trademark lawsuit</text><text x="40" y="248">"A loss is reasonably possible, up to $600,000."</text></g>
-<g data-at="a3"><text class="ax" x="40" y="338">Supplier's claim</text><text x="40" y="386">"This action will not result in any liability."</text></g>
-<g data-at="a4"><text class="ax" x="40" y="476">Drivers' wages</text><text x="40" y="524">"Kodiak will be able to assert meritorious defenses."</text></g>
-</g>
-<g data-at="b1"><text x="1090" y="62" font-weight="500">Accrue $200,000</text><text class="ax" x="1090" y="110">Disclose up to $150,000 more</text></g>
-<g data-at="b2"><text x="1090" y="200" font-weight="500">Disclose it</text><text class="ax" x="1090" y="248">No liability on the books</text></g>
-<g data-at="b3"><text x="1090" y="338" font-weight="500">Nothing</text><text class="ax" x="1090" y="386">A loss is remote</text></g>
-<g data-at="b4" data-hide="1" data-fx="fade"><text x="1090" y="476" font-weight="500">We don't know yet</text><text class="ax" x="1090" y="524">So we ask again</text></g>
+list numbers
+- @i1 One from __@i1+0.3 the company's own lawyer__
+- @i3 __@i3+0.3 Management's__ own letter to us
+text @rpm At RPM, __@rpm2 its own lawyer knew__, // and __@rpm3=yellow didn't tell__ the audit committee
+small @rpm SEC, Litigation Release 24994, December 2020. // RPM settled without admitting or denying it.
+--- @qt
+# What if __@ti4 the lawyer quits__?
+[left 38]
+image leaving 1:1 w=480
+[right]
+big @qt We __@why* ask why__
+text @qt2 It may be about __@qt2+0.7 advice that // Kodiak Corp. didn't take__
 ```
 
-Two weeks later, the answers come back. Here's what they say about the first three cases. [c1] "A loss is probable, from $200,000 to $350,000," and the lawyer can't say that any amount in there is more likely. [c2] "A loss is reasonably possible, up to $600,000." [c3] And, "This action will not result in any liability." What should Kodiak do about each one? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The injury is probable. [b1] With a range, and no best number in it, Kodiak accrues the low end. That's $200,000, and it discloses the other $150,000. [a2] The trademark lawsuit is reasonably possible, [b2] so it goes in the notes, and not on the balance sheet. [a3] For the supplier, there's no doubt about what that sentence means. A loss is remote, [b3] so Kodiak doesn't need to do anything. [a4] And then there's the wage claim. That's the letter you opened this morning. [mark] What does it say about how likely a loss is? [pause 1.5] [b4] It doesn't.
+And sometimes the answer never comes. Then [ti1] the opinion may change. [s1] If Kodiak won't let us ask its lawyer, management is stopping our work, [s1b] so we disclaim the opinion, or we leave. [s2] If the lawyer won't answer, [s2c] and we can't find out any other way, [s2b] it's a qualified opinion, or a disclaimer. [lim] But [ti2] some limits are fine. [s3] The lawyer may skip small cases, under an amount that we agreed on, such as $50,000. [s4] Or nobody can tell how the case ends, and [s4b] the note says so. [in] Two other letters help, but they [ti3] don't replace this one. [i1] One is from the company's own lawyer. [rpm] The SEC said that at {RPM|R P M}, a paint company, [rpm2] the company's lawyer knew about trouble with the government, and [rpm3] didn't tell the audit committee. [i3] The other is management's letter to us, at the end of the audit. [qt] And what if [ti4] the lawyer quits? We [why] ask why. [qt2] Sometimes, it's because the client didn't take the lawyer's advice.
 
-## Careful words (words)
-
-```screen
-# It sounds better than it is
-table The lawyer writes | What it tells you
-- @w1 "Meritorious defenses" | <It is worth arguing. It could still lose.
-- @w2 "A reasonable opportunity to succeed" | <Maybe
-note @ask Ask what it means, and write down the answer ;; Still not clear? It is uncertain, and it is not remote.
-```
-
-Lawyers pick their words carefully, and they're not trying to trick you. [w1] "Meritorious defenses" means that Kodiak has something to say, and a judge won't laugh at it. It doesn't mean that Kodiak will win. [w2] "A reasonable opportunity to succeed" is about the same. If you had that much of a chance on an exam, you'd keep studying. For a loss to be remote, the lawyer has to say something that leaves no room. [ask] So we go back and ask. We can write again, or we can meet with the lawyer and somebody from Kodiak, and we document what we hear. If the lawyer still can't tell, then nobody knows how this one ends. That doesn't make it remote. It has to be disclosed properly, and we check that it is.
-
-## When you get no answer (limits)
+## The whole thing on one screen (recap)
 
 ```screen
-# Which of these changes our report?
-table What happens | A scope limitation?
-- @s1 Kodiak won't let us ask | <[g:Yes:] disclaim, or withdraw
-- @s2 The lawyer won't answer | <[g:Yes:] qualify, or disclaim
-- @s3 "Only cases over $50,000" | <No, if we agreed on it
-- @s4 "Nobody can predict this one" | <No, but check the note
-```
-
-And what if you don't get an answer at all? [s1] If Kodiak won't let us write to its lawyers, that's a serious problem. Management is limiting our audit. AU-C 501 points us to a disclaimer, or to leaving the engagement. [s2] If the lawyer won't answer, and we can't get the evidence any other way, it's a scope limitation too, so we qualify the opinion, or we disclaim one. [s3] But some limits are fine. A lawyer can say, "I only covered cases over $50,000," if we agreed on that number. [s4] And if the lawyer says that nobody can predict this one, that's not a limit on our audit. That's just how it is with a lawsuit. We look at whether the note explains it.
-
-## Before you answer (recap)
-
-```screen
-# Find it, ask about it, and read every word
+# Look for one of three words
 recap
-- @r1 Look at who is being paid | A bill can show you a case
-- @r2 The client writes the letter | The answer comes straight to us
-- @r3 Remote has to be clear | Anything else, ask again
-- @r4 No answer | A scope limitation
+- @r1 :banknote: Probable | __@z1* Record it__, and explain it
+- @r2 :notebook-text: Reasonably possible | __@z2* A note__, and nothing recorded
+- @r3 :volume-x: Remote | Nothing, if the lawyer __@z3* says so clearly__
+- @r4 :send: The letter | The client writes it, __@z4* the lawyer answers us__
+- @r5 :message-circle-question-mark: Careful words | Ask __@z5* again__
+- @r6 :mail-x: No answer | __@z6* The opinion__ may change
 ```
 
-[r1] Look at the legal bills, because they can show you a case that nobody mentioned. [r2] The client writes the letter, and the lawyer answers us. [r3] A loss is only remote if the lawyer says so, in words that leave no doubt. [r4] And if nobody will answer, that's a scope limitation, and it can change our opinion.
-
-## One from the book (question)
-
-Here's one from the book. Grizzly's management says that every case is remote, and the auditor has a reply from the lawyers. There are four sentences, and only one of them backs up management. For each one, ask yourself this. If the lawyer wrote that, could Grizzly still lose? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Could Grizzly still lose?
-[left 34]
-table If it says | A loss is
-- @a "Without merit" | ==@a+0.8 Remote==
-- @b Anything softer | Not ruled out
-[right]
-answers
-- @ok "We believe that the plaintiff's case against Grizzly is without merit." ;; It leaves no room for a loss
-- @x1 "Grizzly will be able to assert meritorious defenses to this action." ;; It can argue, and still lose
-- @x2 "Grizzly has a substantial chance of prevailing in this action." ;; A chance is not an answer
-- @x3 "We believe this action can be settled for less than the damages claimed." ;; Then it still pays something
-```
-
-[a] There's one that doesn't leave any room, [ok] and it's that the case is without merit. There's nothing behind it, so a loss is remote. [b] With the others, Grizzly could still lose. [x1] You've seen the meritorious defenses before. They're worth arguing, and that's all it says. [x2] A substantial chance of prevailing sounds strong. But if you have a chance of winning, you have a chance of losing, too. [x3] And settling for less than the damages claimed is the sneaky one. It sounds like good news about the money, but it means that Grizzly would pay something. It doesn't tell you that a loss is unlikely.
+So look for one of three words. [r1] If a loss is probable, [z1] record it, and explain it in a note. [r2] If it's reasonably possible, it only goes in [z2] a note. [r3] And remote means nothing at all, but only when the lawyer [z3] says so clearly. [r4] The client writes the letter, and [z4] the lawyer answers us. [r5] When the words only sound good, ask [z5] again. [r6] And if nobody answers, [z6] the opinion may change.
 
 ## Where to go next (outro)
 
-So read what the lawyer wrote, and not what you'd like it to say. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations where you work through a lawyer's reply. [next] In the next video, a company sells something for a very good price, and we'll find out who the buyer really is. [date] See you there.
+So a letter can sound like good news, and not tell you anything. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company sells some old movie projectors for a very good price, and we find out who bought them. [date] See you there.

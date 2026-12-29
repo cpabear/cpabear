@@ -3,203 +3,303 @@ number: 8.4
 title: Confirmations 1: // keep control of the request
 subtitle: Who writes to the bank, and who opens the reply
 bear: star
-question: MCQ-AUD-00570
+voice: Rob
+spoken: shine
 links: External Confirmations: the chapter, practice questions, and simulations
 ---
 
-## The letter from the bank (hook)
+## Ask somebody outside (hook)
 
 ```screen
-# The auditors had a letter from the bank
-[left 50]
-image letter 4:3 ;; An auditor at a desk holding an official-looking letter up to the light, with a telephone and an open file beside it
+# Ask somebody __@ti1 outside the company__
+[left 38]
+image letter 1:1 w=480
 [right]
-table tight Parmalat, 2002 |
-- @sub In the account | About $4.9 billion
-- @bank At | Bank of America
-- @proof The evidence | A confirmation
-note @fake! The SEC alleged ;; No account, and a forged letter
-```
-
-Parmalat was a big Italian dairy company. Its 2002 statements included an account that belonged to a subsidiary, [sub] with about $4.9 billion in cash and securities. [bank] It was supposed to be at Bank of America in New York. [proof] And the subsidiary's auditors had a confirmation that said so. [fake] Then in 2003, the SEC sued Parmalat. It alleged that the account didn't exist, and that the confirmation had been forged. So a letter from the bank isn't enough. How do you know that it's from the bank? [title] In this video, we'll follow one request from your desk to a bank and back, and find every place where somebody else could get a hand on it.
-
-## Straight to you (direct)
-
-```screen
-# Two papers from the same bank
-svg h=500
-<g data-at="stmt"><icon name="landmark" x="240" y="30" size="72" /><icon name="factory" x="840" y="30" size="72" /><icon name="user" x="1440" y="30" size="72" /></g>
-<arrow x="340" y="25" width="390" class="gray" data-at="stmt" text="Bank statement" />
-<arrow x="940" y="25" width="390" class="gray" data-at="hand" text="The same paper" />
-<g data-at="stmt"><text x="240" y="156" text-anchor="middle" class="ax">The bank</text><text x="840" y="156" text-anchor="middle" class="ax">Kodiak</text><text x="1440" y="156" text-anchor="middle" class="ax">You</text></g>
-<path class="gr" d="M0 240H1680" />
-<g data-at="conf"><icon name="landmark" x="240" y="330" size="72" /><icon name="user" x="1440" y="330" size="72" /></g>
-<arrow x="340" y="325" width="990" class="green" data-at="conf" text="Confirmation" />
-<g data-at="conf"><text x="240" y="456" text-anchor="middle" class="ax">The bank</text><text x="1440" y="456" text-anchor="middle" class="ax">You</text></g>
-```
-
-Your client is Kodiak Partners, and it says that it has $800,000 at Black Bear Bank. [stmt] You could look at the bank statement. That was written by the bank, so it's not bad. [hand] But it went to Kodiak first, and Kodiak gave it to you. Somebody there could've changed it. [conf] A confirmation skips that stop. It's a written answer that comes from somebody outside the company, directly to the auditor. There are two parts to that, and you need both. It has to come from outside, and it has to come straight to you. If it stops at Kodiak on the way, you've lost the thing that made it better.
-
-## A very helpful controller (path)
-
-```screen
-# Four places where a client could step in
-svg h=590
-<arrow x="60" y="20" width="1560" class="green" data-at="ctl" text="You control the whole trip" />
-<trail y="288" stops="p1 200, p2 627, p3 1053, p4 1480" />
-<g data-at="p1"><icon name="clipboard-list" x="200" y="196" size="52" /><text class="sm" x="200" y="352" text-anchor="middle">Pick the<tspan x="200" dy="42">balance</tspan></text></g>
-<g data-at="p2"><icon name="search" x="627" y="196" size="52" /><text class="sm" x="627" y="352" text-anchor="middle">Find the<tspan x="627" dy="42">address</tspan></text></g>
-<g data-at="p3"><icon name="mail" x="1053" y="196" size="52" /><text class="sm" x="1053" y="352" text-anchor="middle">Send the<tspan x="1053" dy="42">request</tspan></text></g>
-<g data-at="p4"><icon name="folder-check" x="1480" y="196" size="52" /><text class="sm" x="1480" y="352" text-anchor="middle">Get the<tspan x="1480" dy="42">reply</tspan></text></g>
-<path class="gr" d="M0 448H1680" />
-<text data-at="o1" x="200" y="520" text-anchor="middle" class="ax sm">"Skip that one,<tspan x="200" dy="42">it's tiny."</tspan></text>
-<text data-at="o2" x="627" y="520" text-anchor="middle" class="ax sm">"I have the<tspan x="627" dy="42">address."</tspan></text>
-<text data-at="o3" x="1053" y="520" text-anchor="middle" class="ax sm">"I'll drop it<tspan x="1053" dy="42">in the mail."</tspan></text>
-<text data-at="o4" x="1480" y="520" text-anchor="middle" class="ax sm">"The reply<tspan x="1480" dy="42">came here."</tspan></text>
-```
-
-So let's send one. Kodiak's controller is named Ash, and Ash is very helpful. [p1] First, you pick the balance. [o1] "Oh, you can skip that one," says Ash. "It's tiny." No. You decide what gets confirmed. [p2] Then you need an address. [o2] "I have it right here." You can take it, but you check it yourself. We'll come back to that. [p3] Then you send it. [o3] "I'm going to the post office anyway." No, thank you. If Ash mails it, Ash can change it, or never mail it at all. [p4] And then the reply. [o4] "It came to our office. Here you go." That one's no good. It has to come to you. Ash may be completely honest. But if you can't rule out that somebody got in the way, the reply isn't worth much. [ctl] So you keep control, from the first step to the last.
-
-## Whose address is this? (address)
-
-```screen
-# One of these is not the bank
-[left 51]
-doc From Kodiak's list
-- Bank | Black Bear Bank
-- Contact | Audit desk
-- (hl@odd) Email | blackbear-bank.example
+big @def __@def+0.6* An external confirmation__
+list
+- (v@d1) @d1 An answer in writing
+- (v@d2) @d2 From __@d2+0.4 somebody outside__
+- (v@d3) @d3 __@d3+0.4 Straight to the auditor__
+--- @per
+# This one went __@ti2=yellow to the wrong place__
+[left 38]
+image po-boxes 1:1 w=490
 [right]
-doc From the bank's website
-- Bank | Black Bear Bank
-- Contact | Audit desk
-- @real Email | blackbearbank.example
-[full]
-text @who If you had used the first one, **who would have answered**?
+big @per Peregrine Financial Group ;; It held its customers' money
+text @sta Its auditor "__@sta+1.2=line relied on Peregrine's__ // __@sta+2.0=line accounting staff__" for the address
+text @box A post office box "__@box+1.4=line secretly controlled__" // by its chief executive
+small @sta CFTC (Commodity Futures Trading Commission), // release 6675-13, August 26, 2013
+--- @gone
+# Most of the money __@ti3=yellow was not there__
+columns h=400 lines=1
+- @gone gray What Peregrine said // it held | ((@gone+2.6=black $220 million))
+- @had green What it really held | ((@had+1.0 $5.1 million))
+small @gone The CFTC's complaint, July 10, 2012: over $220 million claimed, about $5.1 million held
 ```
 
-Here's the address that Ash gave you. It looks fine. So you go to the bank's website, and you look for yourself. [real] The bank's name is one word. [odd] Ash's version has a hyphen in the middle. Maybe it's an old address, or a typo. Or maybe somebody at Kodiak set it up last week. [who] If you'd written to that one, who would've answered you? So always check the address somewhere that the client doesn't control. Now, is there anything that the client can do? Yes. A bank usually won't talk to you without its customer's permission, so Kodiak signs the request. It just doesn't send it. And if you use an online service for this, as most auditors do with banks, you check that service's controls, too.
+How do you know that a company really has the money it says it has? You can ask somebody [ti1] outside the company, like its bank. [def] That's called an external confirmation. [d1] It's an answer in writing, [d2] from somebody outside, [d3] and it comes straight to the auditor. But that only works if the client can't get in the middle. [per] Peregrine Financial Group held money for its customers. [sta] The {CFTC|C F T C} found that for 2011, its auditor let Peregrine's own staff prepare the request to the bank, and say where to send it. [box] It went to [ti2] a post office box that the chief executive secretly controlled, and the answer that came back was forged. [gone] In July 2012, the {CFTC|C F T C} said that Peregrine claimed over $220 million of its customers' money, [had] and it held about $5.1 million. So [ti3] most of the money wasn't there. [title] In this video, you'll learn how to keep control of the request. [direct path address] We follow one from your desk to the bank and back. [forms ask neg] Then we choose the right kind of letter, [must refuse] and we find out when you have to send one, and what to do when the client says no.
+
+## Straight to the auditor (direct)
+
+```screen
+# A bank statement __@ti1=yellow stops at the client__
+svg h=460
+<g data-at="cli"><icon name="landmark" x="200" y="150" size="84" /><text x="200" y="290" text-anchor="middle">Black Bear Bank</text></g>
+<g data-at="cli+0.4"><icon name="tent" x="790" y="280" size="84" /><text x="790" y="420" text-anchor="middle">Kodiak Partners</text></g>
+<g data-at="cli+0.8"><icon name="briefcase-business" x="1380" y="150" size="84" /><text x="1380" y="290" text-anchor="middle">The auditor</text></g>
+<g data-at="stmt"><pointer from="330 240" to="690 330" class="gray" data-at="stmt" bend="0.12" /><text x="430" y="366" text-anchor="middle" class="sm">Statement</text></g>
+<g data-at="hand"><pointer from="890 330" to="1250 240" class="gray" data-at="hand" bend="0.12" /><text x="1160" y="366" text-anchor="middle" class="sm" hl="hand+0.8=yellow">The same paper</text></g>
+<g data-at="conf"><pointer from="290 130" to="1290 130" class="green" data-at="conf" bend="-0.1" /><text x="790" y="52" text-anchor="middle" hl="conf+0.8*">Confirmation</text></g>
+--- @both
+# It needs __@ti2 both__
+cards h=240
+- @out ![bank] From outside ;; Not written // by the client
+- @str ![envelope] Straight to us ;; Not carried // by the client
+--- @ln
+# A bank can tell us __@ti3 more than the balance__
+cards h=230
+- @l1 :hand-coins: Loans
+- @l2 :credit-card: Lines of credit
+- @l3 :lock: Collateral ;; What it __@l3+0.8 pledged__ // for a loan
+```
+
+[cli] Our client is Kodiak Partners. It sells tents, and it keeps its cash at Black Bear Bank. How much is there? [stmt] We could look at the bank statement. The bank wrote that, so it's not bad. [hand] But it went to Kodiak first, and [ti1] Kodiak gave it to us. Somebody there could have changed it. [conf] A confirmation goes straight from the bank to us. [both] So it needs [ti2] two things. [out] It comes from outside, [str] and it comes directly to the auditor. If it stops at Kodiak on the way, we've lost the best part. [ln] And a bank can tell us [ti3] more than the balance. [l1] Does Kodiak have a loan there, [l2] or a line of credit? [l3] And what did it pledge as collateral? Those may not be on the books at all.
+
+## Four steps to control (path)
+
+```screen
+# You control __@ti1 all four steps__
+svg h=330
+<trail y="150" stops="p1 200, p2 593, p3 987, p4 1380" />
+<g data-at="p1"><icon name="list-checks" x="200" y="44" size="56" /><text x="200" y="226" text-anchor="middle">Pick</text><text x="200" y="276" text-anchor="middle" class="sm">the balance</text></g>
+<g data-at="p2"><icon name="map-pin" x="593" y="44" size="56" /><text x="593" y="226" text-anchor="middle">Check</text><text x="593" y="276" text-anchor="middle" class="sm">the address</text></g>
+<g data-at="p3"><icon name="send" x="987" y="44" size="56" /><text x="987" y="226" text-anchor="middle">Send</text><text x="987" y="276" text-anchor="middle" class="sm">the request</text></g>
+<g data-at="p4"><icon name="mail-open" x="1380" y="44" size="56" /><text x="1380" y="226" text-anchor="middle">Receive</text><text x="1380" y="276" text-anchor="middle" class="sm">the reply</text></g>
+--- @ash
+# Ash is __@ti2=yellow very helpful__
+[left 38]
+image ash-offers 1:1 w=520 | @ash+1.0 Ash
+[right]
+table Ash says | We say
+- @o1 "Skip that one. // It's tiny." | @a1 __@a1+0.4 We choose__
+- @o2 "I'll mail them // for you." | @a2 __@a2+0.4 We send them__
+--- @rep
+# We __@ti3=yellow can't use__ this reply
+[left 38]
+image ash-reply 1:1 w=510
+[right]
+list
+- (x@r1) @r1 It came to __@r1+0.5=yellow the client's office__
+- (x@r2) @r2 Somebody could have // __@r2+0.6=yellow changed it__
+- (v@r3) @r3 The bank has to __@r3+0.6 answer us__
+--- @pap
+# On paper, __@ti4 add an envelope__
+[left 38]
+image auditor-opens 1:1 w=510
+[right]
+list
+- (v@pa1) @pa1 It has a stamp, // and __@pa1+0.8 our address__
+- (v@pa2) @pa2 So the reply __@pa2+0.6 skips the client__
+- (v@pa3) @pa3 Nobody __@pa3+0.4 got in the way__
+```
+
+So let's send one. There are four steps. [p1] You pick what to confirm, [p2] you check the address, [p3] you send the request, [p4] and you receive the reply. And the auditor controls [ti1] all four. [ash] Kodiak's controller is Ash, and Ash is [ti2] very helpful. [o1] "Oh, you can skip that one. It's tiny." [a1] No, we choose what to confirm. [o2] "I'm going to the post office. I'll mail them for you." [a2] Thank you, but we send them. If Ash mails a letter, Ash could change it, or never mail it at all. [rep] And a week later: "Good news. The bank's reply came!" [r1] It came to Kodiak's office, so [ti3] we can't use it. [r2] Somebody could have changed it. [r3] The bank has to answer us. [pap] So if you write on paper, [ti4] put in a return envelope [pa1] that has your own address on it. [pa2] Then the reply never goes to Kodiak. Ash may be completely honest. But you have to be able to show that [pa3] nobody got in the way.
+
+## Whose address is it? (address)
+
+```screen
+# One of these is __@ti1=yellow not the bank__
+table Black Bear Bank | Its website address
+- @gave From Ash | __@odd=yellow blackbear-bank.example__
+- @chek From the bank's own site | __@real blackbearbank.example__
+text @wh Who would have __@wh+0.5=yellow* answered us__?
+--- @chk
+# Look where the client __@ti4 has no control__
+cards h=230
+- @k1 :globe: The bank's website
+- @k2 :phone: A phone call ;; To a number // __@k2+1.2 we found__
+- @k3 :book-user: A business directory
+--- @perm
+# The client can say yes, __@ti2 and that is all__
+[left 38]
+image signing 1:1 w=480
+[right]
+list
+- (v@s1) @s1 The client signs, so // __@s1+0.7 the bank may answer us__
+- (x@s2) @s2 The client does not __@s2+0.5=yellow send it__
+--- @onl
+# Is it an online service? __@ti3 Check that, too__.
+cards h=220
+- @i1 :shield-check: Its controls ;; Often in its // SOC report
+- @i2 :id-card: Who answers? ;; How does it // __@i2+1.0 know them__?
+- @i3 :link: Any connection? ;; To the client // we are auditing
+small @i1 SOC: System and Organization Controls, a report on a service company's controls
+```
+
+Now, where do we send it? [gave] Ash gives us an address, and it looks fine. [chek] We look for the bank's own website anyway. [real] The bank writes its name as one word. [odd] The one from Kodiak has [ti1] a hyphen. It could be a typo, or it could belong to somebody at Kodiak. If we'd used it, [wh] who would have answered? [chk] So you check every address somewhere that [ti4] the client doesn't control. [k1] That could be the bank's website, [k2] or a call to a phone number that you found yourself, [k3] or a business directory. [perm] What can the client do? [s1] Banks often need their customer's permission, so Kodiak signs the request. [ti2] That's all. [s2] It doesn't send it. [onl] Today, most banks answer through an online service, so [ti3] you check that, too. [i1] You look at its controls, often in a SOC report. [i2] You ask how it knows who is answering. [i3] And you make sure that it has no connection to your client.
 
 ## Three ways to ask (forms)
 
 ```screen
-# Three ways to ask a customer
-svg h=470
-<rect x="0" y="0" width="520" height="350" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="580" y="0" width="520" height="350" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="1160" y="0" width="520" height="350" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif">
-<g data-at="blank"><text x="40" y="74">You owe Kodiak:</text><text x="40" y="162">$</text><path d="M72 168H330" stroke="var(--quiet)" stroke-width="3" /><text x="40" y="286" class="ax">Please fill it in.</text></g>
-<g data-at="full"><text x="620" y="74">You owe Kodiak:</text><text x="620" y="162">$42,000</text><text x="620" y="286" class="ax">Do you agree?</text></g>
-<g data-at="neg"><text x="1200" y="74">You owe Kodiak:</text><text x="1200" y="162">$42,000</text><text x="1200" y="286" class="ax">Reply only if it's wrong.</text></g>
-</g>
-<text data-at="blank" x="0" y="430" font-weight="500">Positive, blank</text>
-<text data-at="full" x="580" y="430" font-weight="500">Positive, filled in</text>
-<text data-at="neg" x="1160" y="430" font-weight="500">Negative</text>
+# Positive: __@ti1 please answer__, either way
+[left 48]
+doc Kodiak Partners ;; To Grizzly County
+- @gc What you owe | $ ______
+- @bl Please fill it in |
+text @bl __@bl+0.4* Blank__: they fill it in
+[right]
+doc Kodiak Partners ;; To Grizzly County
+- @gc What you owe | $42,000
+- @fu Do you agree? | Yes / No
+text @fu __@fu+0.4* Filled in__: they say yes or no
+--- @ne
+# Negative: answer __@ti2=yellow only if it is wrong__
+[left 34]
+image mailbox 1:1 w=420
+[right]
+doc Kodiak Partners ;; To a customer
+- What you owe | $180
+- (hl@ne2=yellow) Write back only if you disagree |
 --- @cmp
-# The harder it is to answer, the more it tells you
-table  | Blank | Filled in | Negative
-- @g1 How reliable? | Best | Good | Weakest
-- @g2 How many reply? | Fewer | More | Only if they disagree
-- @g3 No reply means | Follow up | Follow up | Taken as a yes
+# Harder to answer means __@ti3 better evidence__
+table | Blank | Filled in | Negative
+- @g1 As evidence | __@g1+0.6 Best__ | @g1b Good | @g1c __@g1c+0.4=yellow Weakest__
+- @g2 How many reply? | @g2a Fewer | @g2b __@g2b+0.3 More__ | @g2c Only if they disagree
+- @g3 No reply? | @g3a Follow up | @g3a Follow up | @g3b __@g3b+0.6=yellow* Taken as a yes__
 ```
 
-Now, the letter itself. Say that you're writing to Kodiak's customers. You have three ways to ask. [blank] You can leave the amount blank, and let the customer fill it in. [full] You can write in what Kodiak's books say, and ask if they agree. Both of those are positive confirmations. You want an answer either way. [neg] Or you can say, write back only if this is wrong. That's a negative confirmation. [cmp] Which one's best? [g1] The blank one. The customer has to go and look. With the filled-in one, a busy person might just sign it. [g2] But a blank one is more work, so fewer people send it back. [g3] And look at what happens when nobody answers. With a positive one, you follow up. With a negative one, you treat it as a yes. But did the customer check it and agree? Or did it go in the trash? You can't tell.
+Next, the letter itself. Grizzly County buys tents from Kodiak for its parks, [gc] and we want to confirm what it owes. We can ask in three ways. [bl] We can leave the amount blank, and the county fills it in. [fu] Or we can write in $42,000, and ask if they agree. Both of those are [ti1] positive, so we want an answer either way. [ne] The third way is negative. [ne2] We say, write back [ti2] only if you disagree. [cmp] Which one is the best evidence? [g1] The blank one, because they have to go and look. [g1b] The one that's filled in is good, but a busy person might sign it without checking. [g1c] And the negative one is the weakest. [g2] Now, how many people reply? [g2a] A blank one is more work, so [ti3] fewer do. [g2b] More people answer one that's filled in. [g2c] And with a negative one, you only hear from those who disagree. [g3] What if nobody answers? [g3a] With a positive one, you follow up. [g3b] With a negative one, you take silence as a yes.
 
-## When silence is enough (neg)
+## Ask what they can answer (ask)
 
 ```screen
-# When can negative ones stand alone?
-[left 58]
-list ticks
-- (v@n1) @n1 The risk is low, and the controls work
-- (v@n2) @n2 There are many small balances, all alike
-- (v@n3) @n3 You expect very few mistakes
-- (v@n4) @n4 People have no reason to ignore them
+# The county __@ti1=yellow never adds it up__
+[left 32]
+image invoice 1:1 w=400
 [right]
-note @ai Nonissuer (AICPA) ;; Only if all four are true
-note @pc Issuer (PCAOB) ;; Never by themselves
-```
-
-So when can you use negative ones? They're cheap, and with thousands of tiny balances, they make sense. For a company that isn't public, they can be your only test of the balances, but only if four things are true. [n1] The risk is low, and you've tested the controls. [n2] There are a lot of small balances that look alike. [n3] You don't expect many mistakes. [n4] And you don't know of any reason that people would ignore them. [ai] It takes all four. [pc] For a public company, the PCAOB doesn't let negative ones stand alone at all. You have to do something else, too.
-
-## Do you have to confirm? (must)
-
-```screen
-# Do you have to send them?
-table  | Nonissuer (AICPA) | Issuer (PCAOB)
-- @rec Receivables | @recA Yes, unless... | @recP Yes, or direct access
-- @cash Cash | @cashA Not required yet | @cashP Yes, or direct access
---- @un
-# Three reasons not to confirm a nonissuer's receivables
-list numbers
-- @u1 They are immaterial ;; Too small to matter
-- @u2 It would not work ;; These customers never reply
-- @u3 The risk is low ;; And other tests cover it
-text @doc Write down which one it is, and why.
-```
-
-Do you have to confirm at all? It depends on the client. [rec] Start with receivables. [recA] For a company that isn't public, the answer's yes, unless you have a reason not to. I'll show you those in a second. [recP] For a public company, you confirm, or you use direct access. That means that you, not the client, go into the bank's or the customer's records and look. And if neither one is possible for the receivables, you do other tests. [cash] Now cash. [cashP] For a public company, it's the same. [cashA] For the others, there's no rule yet, even though almost everybody does it. A new standard adds one, for periods ending on or after December 15, 2028. [un] So when can you skip the receivables? [u1] When they're immaterial. [u2] When it wouldn't work, because you know that these customers don't reply. [u3] Or when the risk is low, and your other tests take care of it. [doc] And you have to document your reason.
-
-## Find the weak links (try)
-
-```screen
-# Which two would make you start over?
-[left 62]
-list numbers
-- @t1 Kodiak signs the request
-- @t2 Ash hands the envelope to the mail carrier
-- @t3 You call a number from the bank's website
-- @t4 Ash forwards the bank's reply to you
-[right]
-countdown
---- @done
-# Two of them went through Ash
-table What happened | Is it fine? | Why
-- @d1 Kodiak signs the request | @d1 Yes | @d1 It gives permission
-- @d2 Ash mails it | @d2 No | @d2 You send it yourself
-- @d3 You call the bank | @d3 Yes | @d3 You found the number
-- @d4 Ash forwards the reply | @d4 No | @d4 It comes straight to you
-```
-
-Your turn. Here are four things that happened with Kodiak's confirmations. [t1] Kodiak signed the request. [t2] Ash handed the envelope to the mail carrier. [t3] You called the bank to check its address, at a number from its website. [t4] And the bank emailed its answer to Ash, who sent it on to you. Two of them would make you start over. Which two? [stop] Stop the video here, and work it out. [pause 8] [done] [d1] The signature is fine. The bank needs Kodiak's permission. [d2] The envelope isn't, even if you wrote the letter. [d3] The phone call is fine, because you found the number on your own. [d4] And the reply isn't. It stopped at Kodiak on its way to you.
-
-## From start to finish (recap)
-
-```screen
-# The client gives permission, and nothing else
-recap
-- @r1 You choose what to confirm | Not the client
-- @r2 You check the address | Somewhere the client cannot change
-- @r3 You send it | Blank, filled in, or negative
-- @r4 You get the reply | It never stops at the client
-```
-
-So that's the whole trip. [r1] You choose the balance. [r2] You check the address, in a place that the client can't change. [r3] You send the request, in the form that fits the risk. [r4] And the reply comes straight back to you. The client gives permission, and that's all.
-
-## One from the book (question)
-
-Here's one from the book. It's about Grizzly Inc.'s receivables. There's a big new customer, a strange address, and a controller who'd like to save you some time. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who could be at that post office box?
-[left 38]
+stack max=42000 Grizzly County owes $42,000
+- @inv gray 6000 $6,000
+- @inv gray 9000 $9,000
+- @inv gray 12000 $12,000
+- @inv gray 15000 $15,000
 list
-- @c1 A large new customer
-- @c2 A box near the client's office
-- @c3 A controller who offers to mail it
+- (x@tot) @tot Is the total $42,000?
+- (v@eac) @eac Did you still owe __@eac+0.8 these four invoices__ // on December 31?
+--- @deal
+# The amount is right. __@ti2=yellow Is the deal__?
+[left 38]
+image customer-lunch 1:1 w=490
 [right]
-answers
-- @ok Verify the customer's address... ;; Outside Grizzly's control
-- @x1 Send the request to the address... ;; Permission is not proof
-- @x2 Accept the controller's offer... ;; Then it can be changed
-- @x3 Ask Grizzly's sales manager... ;; Still inside Grizzly
+list
+- @de0 A big sale at year-end, // and __@side=yellow a quiet promise__
+- @de1 Confirm __@de1+0.4 the terms__, too
+- @de2 Is there __@de2+0.5=yellow a side agreement__?
+- @de3 Ask the person // who __@de3+0.6 made the deal__
+--- @sup
+# What does the client __@ti3 owe__?
+[left 38]
+image sewing-tent 1:1 w=490
+[right]
+table tight Kodiak Partners' canvas supplier |
+- @su1 On the books | $0
+- @su2 What we send | __@su2+0.6 A blank letter__
+text @su3 Is a bill __@su3+0.9=yellow missing__? // That is __@com* completeness__.
 ```
 
-[c1] A big new customer, [c2] with a post office box in the same city as Grizzly's own office. Anybody could rent that box. [c3] And somebody at Grizzly wants to mail the requests. [ok] So you check the address with a source outside of Grizzly, before anything goes out. [x1] Grizzly did give permission, but that doesn't tell you who's at the address. [x2] If the controller mails it, it doesn't matter that you wrote it and signed it. You've lost control. [x3] And the sales manager works for Grizzly, too, so you'd be asking the same company twice.
+A letter only works if the other side can answer it. [inv] Grizzly County tracks each invoice, and [ti1] it never adds them up. [tot] So if we ask about the total, it may not be able to answer. [eac] We ask about the four invoices, and if each one was still unpaid on December 31. [deal] And sometimes, the amount is right, and [ti2] the deal is the problem. [de0] Say that there's a big sale in the last week of the year, and [side] somebody quietly told the customer that they could send it all back. [de1] So we confirm the terms, [de2] and we ask if there's any side agreement. [de3] And we ask the person who made the deal, because a clerk who pays the bills may not know. [sup] What about the money that Kodiak [ti3] owes? [su1] Even if the books say that it owes a big supplier nothing, [su2] you can send that supplier a blank letter. [su3] With payables, you worry about the bills that aren't there. [com] That's completeness.
 
-## Where to go next (outro)
+## When is silence enough? (neg)
 
-So the next time that somebody offers to mail it for you, say thank you, and mail it yourself. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the replies come in. Three disagree, one customer never answers, and one letter comes back unopened. [date] See you there.
+```screen
+# Silence could mean __@ti1=yellow two things__
+cards h=230
+- @q1 :circle-check: They checked it ;; And they agree
+- @q2 :trash-2: They never opened it ;; And they know nothing
+text @q3 We __@q3+0.4=yellow* cannot tell__ which one it was
+--- @four
+# AICPA: negative ones alone, __@ti2 if all four are true__
+list numbers
+- @n1 The risk is low, and __@n1+1.0 the controls work__
+- @n2 There are __@n2+0.5 many small balances__, all alike
+- @n3 We expect __@n3+0.5 very few mistakes__
+- @n4 Nobody has a reason to __@n4+0.6 ignore them__
+text @pc PCAOB: __@pc+0.8=yellow* never alone__. Do other tests, too.
+small AICPA: American Institute of CPAs. PCAOB: Public Company Accounting Oversight Board
+```
+
+What does silence tell you? It could mean [ti1] two things. [q1] Maybe they checked it, and they agree. [q2] Or maybe they never opened it. [q3] You can't tell. So when can negative ones be your only substantive test? [four] For a company that isn't public, the AICPA says that [ti2] four things have to be true. [n1] The risk is low, and your tests show that the controls work. [n2] There are a lot of small balances that are alike. [n3] You expect very few mistakes. [n4] And you don't know of any reason why people would ignore the letters. [pc] For a public company, the PCAOB's answer is never. You do other substantive tests, too.
+
+## Do you have to send them? (must)
+
+```screen
+# It depends on __@ti1 whose rules__
+table | AICPA, not public | PCAOB, public
+- @rec Receivables | @re1 __@re1+0.5 Yes__, with three exceptions | @re2 __@re2+0.4 Yes__, or direct access
+- @cas Cash at a bank | @ca2 __@ca2+0.8=yellow Not required yet__ | @ca1 __@ca1+0.4 Yes__, or direct access
+small @ca3 AICPA: required for periods ending on or after December 15, 2028 (SAS 150)
+--- @exc
+# AICPA: when you can __@ti2 skip receivables__
+cards h=220
+- @e1 :scale: Too small ;; The total is // immaterial
+- @e2 :message-square-off: It would not work ;; These customers // __@e2+1.4 never reply__
+- @e3 :shield-check: Low risk ;; And other tests // cover it
+text @e4 Write down __@e4+0.5* which one, and why__
+--- @dir
+# PCAOB: what is __@ti3 direct access__?
+[left 38]
+image laptop 1:1 w=470
+[right]
+list
+- (v@x1) @x1 __@x1+0.4 We look__ in the bank's own records
+- (x@x2) @x2 The client looks, // and __@x2+0.5=yellow shows us__
+--- @x3
+# What if you __@ti4=yellow can't do either__?
+[left 38]
+image board 1:1 w=490
+[right]
+list plain
+- @x4 Receivables: do __@x4+1.0 other tests__, // with evidence from outside
+- @x5 A significant risk? // __@x6 Tell the audit committee__
+```
+
+Do you have to send them? It depends on [ti1] whose rules you follow. [rec] Take receivables. [re1] Under the AICPA's rules, yes, with three exceptions. [re2] Under the PCAOB's, yes, or you use direct access. [cas] Now take cash. [ca1] The PCAOB says the same thing. [ca2] The AICPA doesn't require it yet, though most auditors do it. [ca3] A new standard will, starting in 2028, so the exam doesn't test it yet. [exc] So when can you [ti2] skip the receivables, under the AICPA's rules? [e1] When the total is immaterial. [e2] When it wouldn't work, because these customers never reply. [e3] Or when the risk is low, and your other tests cover it. [e4] You have to write down your reason. [dir] And what is [ti3] direct access? [x1] The auditor goes into the bank's own records, and looks. [x2] It doesn't count if the client looks, and shows you. [x3] What if you [ti4] can't do either one? [x4] For receivables, you do other tests that use evidence from outside. [x5] And if there's a significant risk in the cash or the receivables, and you didn't confirm them or look for yourself, [x6] you tell the audit committee.
+
+## When management says no (refuse)
+
+```screen
+# Management does not want __@ti1=yellow you to ask__
+[left 38]
+image says-no 1:1 w=520
+[right]
+list numbers
+- @w1 Ask __@w1+0.3 why__, and check the reason
+- @w2 Think about __@w2+0.4=yellow fraud__
+- @w3 Get the evidence // __@w3+0.6 another way__
+--- @then
+# Then it depends on __@ti2 what you find__
+table What happened | What you do
+- @y1 The reason does not make sense | __@y1b Tell those charged with governance__, // like the audit committee
+- @y2 Your other tests are not enough | __@y2b=yellow Qualified opinion, or a disclaimer__
+- @y3 Your other tests are enough | __@y3b No scope limitation__ from this alone
+```
+
+Sometimes, management says, please [ti1] don't write to that customer. [w1] First, you ask why, and you check if the reason is a good one. Maybe they're in court with that customer. [w2] You think about what it means for your risks, and that includes fraud. [w3] And you get the evidence another way. [then] What happens next [ti2] depends on what you find. [y1] If the reason doesn't make sense, [y1b] you tell those charged with governance, like the audit committee. [y2] If your other tests don't give you enough evidence, you tell them, too, [y2b] and you usually have a scope limitation. That means a qualified opinion, or a disclaimer. [y3] If your other tests are enough, [y3b] the refusal doesn't limit your scope by itself.
+
+## Recap (recap)
+
+```screen
+# The client gives permission, __@ti1 and nothing else__
+recap
+- @r1 :list-checks: Pick | __@r1b* You choose__, not the client
+- @r2 :map-pin: Address | Check it __@r2b* outside the client__
+- @r3 :send: Send and receive | __@r3b* You send it__, and the reply comes to you
+- @r4 :pencil: Which letter? | __@r4b* Blank is best__. Negative is weakest.
+- @r5 :building-2: Public company | Cash and receivables: __@r5b* confirm, or look directly__
+- @r6 :hand: Management says no | __@r6b* Ask why__, and find another way
+```
+
+So the client gives permission, [ti1] and nothing else. [r1] You [r1b] choose what to confirm. [r2] You check the address [r2b] outside the client. [r3] You send the request, [r3b] and the reply comes to you. [r4] A blank letter is [r4b] the best evidence, and a negative one is the weakest. [r5] For a public company, you confirm cash and receivables, [r5b] or you look directly. [r6] And if management says no, [r6b] ask why, and find another way to get the evidence.
+
+## Send-off (outro)
+
+So if somebody at your client offers to mail your letter, say thank you, and mail it yourself. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, the replies come in. Three disagree, one customer never answers, and one letter comes back unopened. [date] See you there.

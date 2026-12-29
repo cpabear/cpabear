@@ -1,0 +1,57 @@
+{
+  "around-gate": {
+    "shape": "square",
+    "heads": [
+      [
+        0.74,
+        0.1
+      ]
+    ],
+    "bears": [
+      "brown",
+      "panda",
+      "polar"
+    ],
+    "shows": "A small green garden gate stands alone in the middle of a tile of grass, with a short piece of white fence at each side. At the left, a brown bear and a giant panda wait in line in front of the closed gate, each with one white sheet of paper in its paw. At the right, a polar bear in a charcoal suit jacket and a green tie has simply walked around the end of the fence and goes on, calm, with its nose up. No words. The whole scene fits inside the picture with empty space around it."
+  },
+  "fake-equipment": {
+    "shape": "square",
+    "shows": "A flat cardboard cutout of a big gray hospital scanning machine stands on a white tile floor. It is seen a little from the side, so that we see how thin it is and that one plain wooden stick props it up from behind. Beside it stands a small real green stool. No bears, no words, no numbers, and no logo."
+  },
+  "side-letter": {
+    "shape": "square",
+    "heads": [
+      [
+        0.27,
+        0.06
+      ],
+      [
+        0.72,
+        0.06
+      ]
+    ],
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "On the left, a polar bear in a charcoal suit jacket and a green tie shakes paws with a giant panda in a green jacket, on the right, over one white contract on a small wooden table. With its other paw, held low behind the table's edge where the contract is out of sight, the polar bear secretly hands the panda a small closed gray envelope. Nothing is above or behind their heads. No words."
+  },
+  "empty-front": {
+    "shape": "square",
+    "shows": "The front wall of a small office building, white with a green door and four windows, stands alone on a tile. It is seen from the side, so that we see that there is no building behind it: only two long wooden beams prop the thin wall up from behind. No bears, no words, and no sign."
+  },
+  "refund-window": {
+    "shape": "square",
+    "heads": [
+      [
+        0.36,
+        0.1
+      ]
+    ],
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A small ticket booth for a movie theater, white with a green striped awning, stands on a tile. In front of it, a brown bear in a green sweater holds out two plain green paper tickets with one paw and takes a few green banknotes back with the other. A giant panda in a gray vest leans out of the booth's window and hands the bear the money. No words and no numbers. The whole scene fits inside the picture with empty space around it."
+  }
+}

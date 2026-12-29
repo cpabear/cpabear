@@ -1,0 +1,25 @@
+{
+  "cable-tv": {
+    "shape": "square",
+    "shows": "An old, thick gray television with a plain dark screen stands on a low wooden stand on a tile, with a small charcoal cable box on top of it. One thick green cable comes out of the box, lies in two loops on the floor, and ends in a plug in a small white piece of wall. No words, no logo, and no buttons with marks."
+  },
+  "sibling-deal": {
+    "shape": "square",
+    "bears": ["polar", "polar"],
+    "heads": [[0.27, 0.06], [0.73, 0.06]],
+    "shows": "Two polar bears who look alike shake paws over an old charcoal movie projector with two round film reels, which stands on a low wooden table between them. The one on the left wears a charcoal suit jacket and a green tie. The one on the right wears a green knitted sweater. Both smile. Nothing is above their heads."
+  },
+  "corn-sacks": {
+    "shape": "square",
+    "shows": "Two big full cloth sacks of yellow popcorn kernels stand on a tile, one of them open at the top with a silver scoop in the kernels, and a gray and white striped bucket of popcorn stands in front of them. No words."
+  },
+  "quiet-board": {
+    "shape": "square",
+    "bears": ["polar", "brown", "panda"],
+    "shows": "A polar bear in a charcoal suit jacket and a green tie stands at the head of a small wooden table and points down firmly at one white paper on it. A brown bear in a gray sweater and a giant panda in a green cardigan sit at the two sides of the table, silent, with their paws in their laps, and look down. Nothing is on the wall or above their heads."
+  },
+  "empty-cash-box": {
+    "shape": "square",
+    "shows": "A big gray metal cash box stands wide open on a tile, and inside it lie only two green banknotes and one silver coin. A small green key is in its lock. No words and no numbers."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "six-pages": {"shape": "square", "shows": "Six white pages of plain gray lines, clipped together at the top left corner with one green clip and fanned out a little on a tile, with a charcoal pen beside them. No words."},
+  "ana": {"shape": "square", "bears": ["panda"], "heads": [[0.5, 0.05]], "shows": "A giant panda in a green cardigan sits at a small white desk, types on a gray laptop, and holds a phone to its ear with its shoulder. One white order form lies beside the laptop. Nothing stands above or behind its head."},
+  "gus": {"shape": "square", "bears": ["brown"], "heads": [[0.4, 0.05]], "shows": "A brown bear in gray work overalls and a plain charcoal cap stands beside one green bicycle, with one paw on its saddle, and holds a charcoal clipboard with one white sheet of paper in the other. Nothing stands above or behind its head."},
+  "rosa": {"shape": "square", "bears": ["polar"], "heads": [[0.5, 0.05]], "shows": "A polar bear in a gray vest and a white shirt sits at a small wooden desk with a gray monitor and slides one white bill with plain gray lines into a green envelope. Nothing stands above or behind its head."},
+  "box-by-door": {"shape": "square", "shows": "An open brown cardboard box on the floor beside a gray warehouse door, on a tile, filled to the top with loose white papers with plain gray lines, some sticking out over its edge. Nobody is there."},
+  "chart-on-board": {"shape": "square", "shows": "A white drawing board on a charcoal stand, on a tile. On it is a plain flowchart with no words: a rounded box, a plain box, a green diamond, and two more boxes below, joined by dark gray lines."}
+}

@@ -1,22 +1,22 @@
 # Where the series stands
 
-As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the four sections that do not have it yet.
+As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and so are 48 of AUD's 98, whose rewrite is under way. 257 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 98 AUD scripts are in it now,** each checked by a second reader, and 307 of them wait for Rob: the owner asked for no voice yet. In 50 AUD videos, some pictures are still being made, and a gray box stands in for each: 0.1, 1.1, 1.3, 1.4, 2.1, 2.2, 2.5, 2.6, 2.7, 3.3, 3.4, 3.6, 4.1, 4.2, 4.3, 4.5, 5.1, 5.2, 5.5, 6.3, 6.5, 6.6, 7.1, 7.2, 8.1, 8.3, 8.4, 8.5, 8.6, 8.7, 9.2, 9.4, 10.2, 10.3, 10.5, 11.4, 11.5, 11.6, 12.1, 12.5, 12.6, 12.7, 13.2, 13.4, 13.5, 13.6, 14.1, 15.3, 15.5, 15.6. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-**FAR's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
+**FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 257 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 112 | 1 | 111 | None | None (Rob: $14) |
-| AUD | 98 | 36 | 62 | 3 | None (Rob: $12) |
+| AUD | 98 | 1 | 97 | None | None (Rob: $11) |
 | REG | 100 | 1 | 99 | None | None (Rob: $12) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **126** | **435** | **3** | **255,000** |
+| **All** | **561** | **91** | **470** | **None** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -51,17 +51,7 @@ All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob
 - **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## Voice again: 3 videos, once they are rewritten
-
-The reviews changed words in these after they were voiced, so the recording and the `captions.srt` say the old ones: AUD 0.1, 5.2, 7.2. They wait for AUD's rewrite.
-
-Only the passages that changed are voiced, which is why it costs so little. That holds where the earlier recordings are kept (`~/.cache/cpabear-videos/voiced`). On a new machine, bring them back first from [cpabear/narration](https://github.com/cpabear/narration), as the [README](README.md#keep-the-recordings) says.
-
-```bash
-for n in 0-1 5-2 7-2; do .venv/bin/python videos/narrate.py videos/aud/$n-*/ || break; done
-```
-
-## To voice: 435 videos, about 255,000 credits and $38
+## To voice: 470 videos, about 255,000 credits and $36
 
 A video whose present words are voiced has a `captions.srt` beside its `script.md`, and one that waits does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -95,27 +85,28 @@ One of them tells a story that isn't over, so look it up again before you voice 
 | 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
 | 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
 
-### AUD: 47 videos with Rob so far, about 404,000 characters
+### AUD: 97 videos with Rob, about 839,000 characters, or $11
 
-The section is being rewritten, a few videos at a time, and these are done. Don't voice the other 50: their words are about to change.
+These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT`, so ask the project's owner before raising it. The 61 that had Lauren's voice need a new recording too, since every script has new words.
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
-| 1. Foundations | 1 of 4 | 1.2 | 8,400 |
-| 2. Ethics and independence | 2 of 7 | 2.3, 2.4 | 15,900 |
-| 3. Accepting, documenting, and communicating | 4 of 7 | 3.1, 3.2, 3.5, 3.7 | 33,500 |
-| 4. Planning and materiality | 2 of 6 | 4.4, 4.6 | 18,800 |
-| 5. Risk, fraud, and the law | 3 of 6 | 5.3, 5.4, 5.6 | 25,500 |
-| 6. Internal control | 7 of 10 | 6.1, 6.2, 6.4, 6.7, 6.8, 6.9, 6.10 | 60,100 |
-| 7. Evidence and data | 5 of 7 | 7.3, 7.4, 7.5, 7.6, 7.7 | 41,700 |
-| 8. Tests, analytics, and confirmations | 1 of 7 | 8.2 | 8,800 |
-| 9. Sampling | 3 of 5 | 9.1, 9.3, 9.5 | 26,800 |
-| 10. Cash, investments, revenue, and inventory | 4 of 7 | 10.1, 10.4, 10.6, 10.7 | 36,600 |
-| 11. Liabilities, estimates, and sensitive areas | 3 of 6 | 11.1, 11.2, 11.3 | 26,600 |
-| 12. Finishing the audit | 2 of 7 | 12.2, 12.4 | 17,200 |
-| 13. The auditor's report | 2 of 6 | 13.1, 13.3 | 16,500 |
-| 14. Other reporting | 3 of 4 | 14.2, 14.3, 14.4 | 25,700 |
-| 15. Reviews, attestation, and government audits | 5 of 8 | 15.1, 15.2, 15.4, 15.7, 15.8 | 42,300 |
+| 0. Start here | 1 of 1 | 0.1 | 8,900 |
+| 1. Foundations | 4 of 4 | 1.1, 1.2, 1.3, 1.4 | 34,700 |
+| 2. Ethics and independence | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 58,200 |
+| 3. Accepting, documenting, and communicating | 7 of 7 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 | 58,600 |
+| 4. Planning and materiality | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 54,400 |
+| 5. Risk, fraud, and the law | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 51,600 |
+| 6. Internal control | 10 of 10 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10 | 84,900 |
+| 7. Evidence and data | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 58,300 |
+| 8. Tests, analytics, and confirmations | 7 of 7 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7 | 60,000 |
+| 9. Sampling | 5 of 5 | 9.1, 9.2, 9.3, 9.4, 9.5 | 44,900 |
+| 10. Cash, investments, revenue, and inventory | 7 of 7 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7 | 64,200 |
+| 11. Liabilities, estimates, and sensitive areas | 6 of 6 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6 | 52,700 |
+| 12. Finishing the audit | 6 of 7 | 12.1, 12.2, 12.4, 12.5, 12.6, 12.7 | 52,900 |
+| 13. The auditor's report | 6 of 6 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6 | 52,000 |
+| 14. Other reporting | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 34,400 |
+| 15. Reviews, attestation, and government audits | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 68,600 |
 
 ### REG: 99 videos with Rob, about 914,000 characters, or $12
 

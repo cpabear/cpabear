@@ -1,0 +1,27 @@
+{
+  "stuck-travelers": {
+    "shape": "square",
+    "bears": ["brown", "panda", "polar"],
+    "shows": "Three tired bears, a brown bear, a giant panda, and a polar bear, sit in a row on their own gray and green suitcases on a tile of pale airport floor and wait. Beside them stands one big dark empty screen on a gray stand. No words and no numbers."
+  },
+  "cracked-bottle": {
+    "shape": "square",
+    "shows": "One small curved glass bottle of dark brown soda with a plain silver cap stands on a tile, with one thin crack in its side and a little pool of soda at its foot. No label and no words."
+  },
+  "tightrope": {
+    "shape": "square",
+    "bears": ["polar"],
+    "heads": [[0.5, 0.05]],
+    "shows": "A polar bear in a charcoal suit jacket and a green tie walks very carefully along a thick rope stretched low between two short wooden posts, with both arms out for balance and one white letter in its paw. Nothing is above its head."
+  },
+  "clean-and-cook": {
+    "shape": "square",
+    "bears": ["brown", "polar"],
+    "shows": "On a tile of shiny white hallway floor, a brown bear in a green work shirt mops the floor with a long mop and a gray bucket, and beside it a polar bear in a white cook's hat and a gray apron pushes a small steel cart with four bowls of soup. No words."
+  },
+  "empty-mailbox": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "A giant panda with small round glasses and a green knitted vest bends down and looks into a gray mailbox on a wooden post, on a tile of grass. The mailbox's small door is open, and there is nothing inside. The panda looks disappointed."
+  }
+}

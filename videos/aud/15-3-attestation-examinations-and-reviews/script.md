@@ -3,180 +3,321 @@ number: 15.3
 title: Attestation: // examine it or review it
 subtitle: A CPA can report on far more than financial statements
 bear: scale
-question: MCQ-AUD-01136
+voice: Rob
+spoken: shine
+links: Attestation Engagements: the chapter, practice questions, and simulations
 ---
 
-## A claim on a website (hook)
+## Reporting on almost anything (hook)
 
 ```screen
-# Can a CPA sign off on this?
-[left 48]
-image laptop 4:3 ;; An investor at a kitchen table studies a company's web page on a laptop, chin on one hand, not convinced
+# A CPA can report on __@ti1 almost anything__
+cards h=260
+- @a1 ![power-plant] __@a1+0.3 Greenhouse gases__ ;; How much a company puts out
+- @a2 ![telescope] __@a2+0.3 A forecast__ ;; What it expects next year
+- @a3 ![contract] __@a3+0.3 A loan agreement__ ;; Whether it kept its promises
+text @att When a CPA reports on something like that, it is __@at2* attestation__
+--- @scl
+# The same scale, __@ti2 for everything else__
+svg h=620
+<text class="ax" x="0" y="262">Assurance</text>
+<path class="gr" d="M0 290H1580" />
+<text x="520" y="262" text-anchor="middle" font-weight="500" data-at="scl">None</text>
+<column x="835" y="180" width="250" height="110" class="green" data-at="scl+0.3" />
+<text x="960" y="152" text-anchor="middle" font-weight="500" data-at="scl+0.3" hl="lim">Limited</text>
+<column x="1275" y="60" width="250" height="230" class="green" data-at="scl+0.6" />
+<text x="1400" y="32" text-anchor="middle" font-weight="500" data-at="scl+0.6" hl="rea">Reasonable</text>
+<text class="ax" x="0" y="366">On financial</text>
+<text class="ax" x="0" y="420">statements</text>
+<text x="520" y="366" text-anchor="middle" data-at="scl">Preparation</text>
+<text x="520" y="420" text-anchor="middle" data-at="scl">Compilation</text>
+<text x="960" y="366" text-anchor="middle" data-at="fsr">Review</text>
+<text x="1400" y="366" text-anchor="middle" data-at="fsa">Audit</text>
+<path class="gr" d="M0 466H1580" stroke-dasharray="6 10" />
+<text class="ax" x="0" y="534">On almost</text>
+<text class="ax" x="0" y="588">anything else</text>
+<text x="960" y="534" text-anchor="middle" data-at="rev" hl="rev+0.3*">Review</text>
+<text x="1400" y="534" text-anchor="middle" data-at="exa" hl="exa+0.3*">Examination</text>
+--- @goo
+# Google's parent paid for __@g1r a review__
+[left 38]
+image windmills 1:1 w=440
 [right]
-table @claim Bear Co., greenhouse gases | Tons
-- Year 1 | 12,400
-- @y2 Year 2 | 11,100
+logo google | @eyy ey
+text @g1 Its environmental numbers for 2025
+text @g2 "...we are __@g2q=line not aware of any material__ // __@g2r=line modifications__ that should be made..."
+small EY, Independent Accountants' Review Report, // June 22, 2026
+--- @spe
+# And it paid for __@g3r an examination__
+[left 38]
+image bond 1:1 w=440
+[right]
+logo google | ey
+text @g3 How it spent $5.7 billion // that it raised with bonds
+text @g4 "In our opinion, management's assertion... // is __@g4q=line fairly stated__, in all material respects."
+small Rounded, from EY, Report of // Independent Accountants, August 9, 2022
 ```
 
-[claim] Bear Co. put these numbers on its website. In one year, it cut its greenhouse gases from 12,400 tons [y2] to 11,100. It sounds great. But why should anyone believe it? There's no invoice for a ton of carbon, and it isn't on the balance sheet. Bear's board wants somebody independent to look at it, so it calls its CPA. And that sounds odd, doesn't it? What does an accountant know about carbon? [title] In this video, you'll see why a CPA can report on almost anything, what has to be there first, and the three things that nobody's allowed to review.
+A CPA can report on [ti1] almost anything, as long as it can be measured. [a1] How much greenhouse gas a company puts out. [a2] What it expects to earn next year. [a3] Whether it kept its promises to a bank. [att] When a CPA reports on something like that, it's called [at2] attestation. [scl] And it uses the same scale that you know from financial statements. [fsa] An audit gives [rea] reasonable assurance, [fsr] and a review gives [lim] limited assurance. [ti2] For everything else, [exa] the job with reasonable assurance is called an examination, [rev] and the one with limited assurance is still a review. [goo] Alphabet, Google's parent, has paid for both. [g1] For its environmental numbers, it gets [g1r] a review. [eyy] Its CPA firm, {EY|E Y}, [g2] says that it's [g2q] "not aware of any material [g2r] modifications." [spe] But in 2022, Alphabet made a claim about money. [g3] It said that it had spent $5.7 billion, raised with bonds, the way it had promised. For that, it got [g3r] an examination. [g4] And in {EY|E Y}'s opinion, the claim is [g4q] "fairly stated." [title] In this video, we'll do one of these jobs. We'll see [claim] what a CPA can say yes to, [parts] what goes into the report, [exam] and what an examination and [rvw] a review say. Then come [never] three things that nobody may review, and [ahead] numbers about the future, and [asif] about a past that didn't happen.
 
-## Something to measure against (criteria)
+## A claim we can measure (claim)
 
 ```screen
-# You need a ruler before you can measure
-table Bear Co. says... | Can we report on it?
-- @bad "We care about the planet" | @badn No
-- @good "We emitted 11,100 tons, measured as Note 1 says" | @goody Yes
---- @suit
-# Good criteria are suitable, and available
+# Bear Co. says that it __@ti1 cut its emissions__
+[left 38]
+image factory 1:1 w=460
+[right]
+stack max=12400 Year 1, tons of greenhouse gases
+- @y1 gray 12400 __@y1+0.3 12,400__
+stack max=12400 Year 2
+- @y2 green 11100 __@y2+0.3 11,100__
+- @cut (hatch) 1300 ((@cut2 1,300 less))
+text @ask Its board wants // __@as2 an independent report__ on that
+--- @say
+# We need something __@ti2 to measure against__
+[left 38]
+image measuring 1:1 w=500
+[right]
+big Can we report on this?
+list
+- (x@n1) @s1 "We __@n1+0.2=yellow care about the planet"__
+- (v@n2) @s2 "We emitted 11,100 tons, // __@n2+0.2* measured the way Note 1 says"__
+--- @cri
+# __@ti3 The criteria__ have to be __@sui* suitable__, and available
 list numbers
-- @c1 Relevant ;; It fits the subject
-- @c2 Objective ;; It isn't tilted toward one answer
-- @c3 Measurable ;; Two people get about the same result
-- @c4 Complete ;; Nothing that matters is left out
-- @c5 Available ;; The reader can see it, too
+- @c1 __@c1+0.2 Relevant__ ;; They fit the subject
+- @c2 __@c2+0.2 Objective__ ;; They do not lean one way
+- @c3 __@c3+0.2 Measurable__ ;; Two people get about the same answer
+- @c4 __@c4+0.2 Complete__ ;; Nothing that matters is left out
+- @c5 __@c5+0.2 Available__ ;; __@c6 The reader can see them__, too
+--- @few
+# Who can __@ti4 use our report__?
+buckets h=190
+- @v1 ![laptop] The criteria are __@v1+0.6 public__
+  - @v2 __@v2a Anybody can use it__
+- @v3 ![locked-files] Only __@v3+0.6 a few people__ have them
+  - @v4 An alert __@v4a* restricts it to them__
 ```
 
-You can bring in somebody who knows carbon. What you can't do without is a ruler. Look at two things that Bear could say. [bad] "We care about the planet." Could you report on that? [badn] No. There's nothing to check it against, and two people could look at the same company and disagree. [good] Now this one. "We emitted 11,100 tons, measured the way that Note 1 says." [goody] That you can work with. The ruler is called the criteria, and you can't take the job unless it's a good one. [suit] So what's a good one? [c1] It's relevant to the subject. [c2] It's objective, so it doesn't push toward the answer that Bear wants. [c3] It's measurable. You and I would get about the same number. [c4] And it's complete. Those four make the criteria suitable. [c5] And they have to be available, so the people who read the report can see them, too. If only a few of them can, the report has to restrict its use to those few.
+Bear Co. runs a factory, and its website says that it [ti1] cut its greenhouse gases. [y1] It went from 12,400 tons in Year 1 [y2] to 11,100 in Year 2. [cut] That's [cut2] 1,300 less. [ask] Its board wants somebody [as2] independent to report on that, and it asks us. We're its CPA firm. [say] So can we take this job? Only if there's something to [ti2] measure against. [s1] If Bear says, "We care about the planet," there's nothing to check, [n1] so no. [s2] But if it says, "We emitted 11,100 tons, measured the way that Note 1 says," [n2] then we can. [cri] The rules in Note 1 are [ti3] the criteria, and we have to make sure that they're [sui] suitable. [c1] That means they're relevant to the subject. [c2] They're objective, so they don't lean toward the answer that Bear wants. [c3] They're measurable, so you and I would get about the same number. [c4] And they're complete. [c5] They also have to be available, which means that [c6] the reader can see them, too. [few] That decides who can [ti4] use our report. [v1] Bear's criteria are on its website, [v2] so [v2a] anybody can use it. [v3] But what if the criteria were in a private contract? [v4] Then our report would have an alert that [v4a] restricts it to the people who have them.
 
-## Three building blocks (blocks)
+## Three parts, and one claim (parts)
 
 ```screen
-# Three building blocks make a report
-svg h=650
-<g data-at="sm"><icon name="cloud" x="32" y="104" size="64" /><text x="100" y="128" font-weight="500">The subject matter</text><text x="100" y="172" class="ax">What we report on</text></g>
-<g data-at="ma"><icon name="signature" x="32" y="290" size="64" /><text x="100" y="314" font-weight="500">The assertion</text><text x="100" y="358" class="ax">What Bear says about it</text></g>
-<g data-at="cr"><icon name="ruler" x="32" y="476" size="64" /><text x="100" y="500" font-weight="500">The criteria</text><text x="100" y="544" class="ax">What we measure it against</text></g>
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="780" y="0" width="900" height="640" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1230" y="60" text-anchor="middle" font-weight="500">Independent Accountant's Report</text>
-<path class="gr" d="M820 90H1640" />
-<rect data-at="sm" data-fx="sweep" x="1380.3" y="138.8" width="177.7" height="13.1" fill="var(--marker)" /><rect data-at="sm" data-fx="sweep" x="815.5" y="180.8" width="392.1" height="13.1" fill="var(--marker)" />
-<text x="820" y="150">We have examined the accompanying schedule of</text>
-<text x="820" y="192">greenhouse gas emissions...</text>
-<rect data-at="ma" data-fx="sweep" x="961.5" y="240.8" width="414.9" height="13.1" fill="var(--marker)" /><rect data-at="cr" data-fx="sweep" x="1066.9" y="324.8" width="441.6" height="13.1" fill="var(--marker)" />
-<text x="820" y="252">Bear Co.'s management is responsible for presenting</text>
-<text x="820" y="294">the schedule of greenhouse gas emissions in</text>
-<text x="820" y="336">accordance with the criteria set forth in Note 1.</text>
-<text x="820" y="400" class="ax">We are required to be independent...</text>
-<rect data-at="op+0.3" data-fx="sweep" x="815.5" y="450.8" width="225.8" height="13.1" fill="var(--marker)" />
-<text data-at="op" data-fx="fade" x="820" y="462">In our opinion, the schedule of greenhouse gas</text>
-<text data-at="op" data-fx="fade" x="820" y="504">emissions of Bear Co. for the year ended December 31,</text>
-<text data-at="op" data-fx="fade" x="820" y="546">Year 2, is presented in accordance with the criteria set</text>
-<text data-at="op" data-fx="fade" x="820" y="588">forth in Note 1, in all material respects.</text>
-</g>
+# Every one of these jobs has __@ti1 three parts__
+cards h=260
+- @p1 ![power-plant] __@p1+0.3 Subject matter__ ;; The schedule
+- @p2 ![checklist] __@p2+0.3 Criteria__ ;; Note 1
+- @p3 ![boss] __@p3+0.3 Responsible party__ ;; Management
+text @ind We are __@in2* independent of management__
+--- @who
+# Who __@ti2 measured the emissions__?
+buckets h=190
+- @m1 ![bookkeeper] __@m1+0.3 Bear Co. did__
+  - @m2 We ask for its __@m2a assertion__: // "We followed Note 1"
+- @m3 ![measuring] __@m3+0.3 We did__
+  - @m4 A direct examination, with __@m4a no assertion__
 ```
 
-So a job like this has three building blocks. [sm] First, the subject matter. That's what you're reporting on. Here, it's Bear's schedule of emissions. [ma] Next, there's somebody who's responsible for it, usually management. And management gives you a written assertion. In plain words, it says, "We measured this, and we did it by the rules." [cr] And then there are the criteria, the ruler in Note 1. Now watch how they turn into a report. It names the schedule. It says that management is responsible. It names the criteria. [op] And then it gives the answer. In our opinion, this schedule follows those criteria, in all material respects. If you've seen an audit opinion, this is the same sentence with new parts. An audit is subject matter and criteria, too: the financial statements, and GAAP.
+Every one of these jobs has [ti1] three parts. [p1] First, the subject matter, which is what we report on. Here, it's a schedule of Bear's emissions. [p2] Then the criteria, in Note 1. [p3] And somebody has to be responsible for that schedule. That's Bear's management, not us. [ind] And we have to be [in2] independent of it, in an examination and in a review. [who] There's one more piece, and it depends on who [ti2] measured the emissions. [m1] Usually, the company did. [m2] So we ask management for a written [m2a] assertion, which is just a claim: this schedule follows Note 1. [m3] But a company can also hire us to do the measuring ourselves. [m4] That's called a direct examination, and it needs [m4a] no assertion.
 
-## Who does the measuring? (who)
+## What an examination says (exam)
 
 ```screen
-# Somebody has to do the measuring
-tree
-- Who measured the emissions?
-  - @mg Bear did ;; Get its written assertion, then report
-    - @sc On the schedule ;; Always, if it's wrong
-    - @as On the assertion ;; It is "fairly stated"
-  - @us We did ;; A direct examination, with no assertion
+# The first lines name __@ti1 all three parts__
+[left 60]
+doc Independent Accountant's Report
+- @d1 We have __@d1a=line examined__ the accompanying
+- @d1+0.1 __@d1b=line schedule of greenhouse gas emissions__
+- @d1+0.2 of Bear Co. ... Bear Co.'s __@d2=line management__
+- @d1+0.3 __@d2b=line is responsible__ for presenting the
+- @d1+0.4 schedule... in accordance with the
+- @d1+0.5 __@d3=line criteria set forth in Note 1__.
+[right]
+note @std The AICPA's SSAEs ;; __@st2 Statements on Standards // for Attestation // Engagements__
+note @t0 In the title ;; __@t1* "Independent"__
+--- @opi
+# The last lines give __@ti2 an opinion__
+[left 60]
+doc Independent Accountant's Report
+- @o1 __@o1a=line In our opinion__, the schedule of
+- @o1+0.1 greenhouse gas emissions of
+- @o1+0.2 Bear Co. ... is presented
+- @o1+0.3 __@o2=line in accordance with__ the __@o3=line criteria__
+- @o1+0.4 set forth in Note 1, __@o4=line in all__
+- @o1+0.5 __@o5=line material respects__.
+[right]
+note @sm In place of GAAP ;; __@sm2 Note 1__
+note @alt Or on the claim ;; "...management's // assertion... is // __@al2* fairly stated"__
+--- @bad
+# What if the number is __@ti3 wrong__?
+[left 38]
+image missed-meter 1:1 w=500
+[right]
+big Bear Co. left out a building
+list plain
+- @b1 The opinion is __@b1a=yellow qualified__ or __@b1b=yellow adverse__
+- @b2 It is about __@b2a* the schedule itself__, // not about the claim
+--- @ltd
+# It is __@ti4 the same as in an audit__
+table What goes wrong | Our opinion
+- @e1 The schedule is // __@e1a materially wrong__ | __@e1b=yellow Qualified or adverse__
+- @e2 We cannot get // __@e2a the evidence__ | __@e2b=yellow* Qualified, or a disclaimer__
 ```
 
-Do you always need the assertion? It depends on who did the measuring. [mg] If Bear measured it, then you ask Bear for its assertion in writing. [sc] Your report can be about the schedule itself, [as] or it can say that management's assertion is fairly stated. Either one works. Unless something's materially wrong. Then you talk about the schedule directly, because you can't call the assertion fair. [us] But you can also be hired to do the measuring yourself. That's called a direct examination, and it doesn't need an assertion.
+Let's say that Bear wants an examination. We do about as much work as in an audit. [std] We follow the AICPA's standards for attestation, [st2] which are called the SSAEs. And in April, we write the report. [t0] The title says [t1] "independent." [d1] And the first lines name [ti1] all three parts. We've [d1a] examined [d1b] the schedule. [d2] Management [d2b] is responsible for it. [d3] And the criteria are in Note 1. [opi] Then, at the end, comes [ti2] our opinion. [o1] [o1a] In our opinion, the schedule is presented [o2] in accordance with [o3] the criteria, [o4] in all [o5] material respects. If you've read an auditor's opinion, you know this sentence. [sm] It just has a schedule where the statements were, and [sm2] Note 1 where GAAP was. [alt] We could also give our opinion on the claim, and say that management's assertion is [al2] fairly stated. [bad] But what if the schedule is [ti3] wrong? Say that Bear left out one of its buildings, and it's material. [b1] Then our opinion is [b1a] qualified, or [b1b] adverse. [b2] And it has to be about [b2a] the schedule itself, because we can't call a wrong claim fair. [ltd] So this is [ti4] the same as in an audit. [e1] If it's [e1a] materially wrong, it's [e1b] qualified or adverse. [e2] And if we can't get [e2a] the evidence, it's [e2b] qualified, or we disclaim an opinion.
 
-## How sure do they want to be? (levels)
+## What a review says (rvw)
 
 ```screen
-# The same blocks can carry two kinds of report
+# A review costs less, and __@ti1 it says less__
 table | Examination | Review
-- @l1 Works like | <An audit | <A review of statements
-- @l2 Assurance | <Reasonable | <Limited
-- @l3 The report says | <"In our opinion" | <"We are not aware of"
-- @l4 Independent? | <Yes | <Yes
+- @r1 It works like | An audit | __@r1a A review of statements__
+- @r2 We mostly | Test the numbers | __@r2a Ask and compare__
+- @r3 Assurance | __@r3a Reasonable__ | __@r3b Limited__
+- @r4 It says | __@r4a "In our opinion"__ | __@r4b* "Not aware of"__
+--- @rd
+# The board has __@ti2 a choice__
+[left 38]
+image board 1:1 w=480
+[right]
+big Which one should Bear Co. pay for?
+list plain
+- @x1 For its own use, // __@x1a a review may be enough__
+- @x2 If an investor will rely on it, // __@x2a* an examination says more__
 ```
 
-Next, how much assurance does the board want? You already know this ladder. [l1] An examination is like an audit. You do extensive work, [l2] you get reasonable assurance, [l3] and you give an opinion. A review is like the review in the last video. You mostly ask and compare, you get limited assurance, and you say that you're not aware of any changes that should be made. It costs less, and it says less. [l4] And you have to be independent for both. There's a third kind of job, too, where you give no assurance at all, and it gets its own video, right after this one.
+What if the board wants to spend less? Then it can ask for a review, and [ti1] the report will say less. [r1] It works like [r1a] a review of financial statements. [r2] We mostly [r2a] ask questions, and compare numbers. [r3] So instead of [r3a] reasonable assurance, the board gets [r3b] limited assurance. [r4] And there's no opinion. Instead of [r4a] "in our opinion," the report says that we're [r4b] not aware of any material modifications that should be made to the schedule. [rd] It's the board's [ti2] choice. [x1] If it just wants some comfort for itself, [x1a] a review might be enough. [x2] If a big investor is going to rely on that number, [x2a] an examination says more. For most subjects, we can do either one. But not for all of them.
 
-## The three exceptions (never)
+## Three things nobody can review (never)
 
 ```screen
-# Three things that you can't review
-cards
-- @p1 :trending-up: The future ;; Forecasts and projections
-- @p2 :shield-check: The controls ;; Internal control
-- @p3 :gavel: The rules ;; Compliance with laws and contracts
-text @p4 You can still examine them, or do agreed-upon procedures.
+# Three things we can __@ti1=yellow never review__
+cards h=220
+- @n3 ![telescope] __@n3+0.3=yellow The future__ ;; Forecasts and projections
+- @n4 ![cabinet-guard] __@n4+0.3=yellow The controls__ ;; A company's internal control
+- @n5 ![gavel] __@n5+0.3=yellow The rules__ ;; Compliance with laws and contracts
+text @can We can still __@cn1* examine__ them, or do __@cn2* agreed-upon procedures__
+text @mor The future has __@mr1* one more choice__, too
+--- @soc
+# That is why __@so1 a SOC report__ is an examination
+[left 38]
+image servers 1:1 w=440
+[right]
+big System and Organization Controls
+list plain
+- @so2 It is about __@so3 the controls__ // of a service company
+- @so4 So SOC 1 and SOC 2 are __@so5* examinations__
+--- @trap
+# On the exam, this answer is __@ti2=yellow always wrong__
+[left 38]
+image exam-desk 1:1 w=460
+[right]
+big "...limited assurance on // internal control..."
+text @lk Limited assurance __@lk2 means a review__
+text @lk3 And internal control __@lk4=yellow* cannot be reviewed__
 ```
 
-Here's where the exam gets people. You can examine almost any subject. But there are three that you're not allowed to review. [p1] The future, which means forecasts and projections. [p2] The controls. [p3] And the rules, which means whether a company complied with a law or a contract. So remember the future, the controls, and the rules. [p4] For those three, you can do an examination, or you can do agreed-upon procedures. But if a choice says "limited assurance on internal control," it's wrong, and you don't have to read the rest.
+Here's what the exam likes to ask. There are three things that we can [ti1] never review. [n3] The first is the future, so that's forecasts and projections. [n4] The second is the controls. [n5] And the third is the rules, which means whether a company complied with a law, or with a contract. [can] For those three, we can do [cn1] an examination. Or we can do [cn2] agreed-upon procedures, a job with no assurance at all, where we only report facts. [mor] The future has [mr1] one more choice, too, and that's coming up. [soc] That's why [so1] a SOC report is never a review. [so2] It's about [so3] the controls of a service company, like one that runs other companies' payroll. [so4] So SOC 1 and SOC 2 are both [so5] examinations. [trap] And when you see an answer like, "limited assurance on internal control," it's [ti2] always wrong. [lk] Limited assurance [lk2] means a review, [lk3] and internal control [lk4] can't be reviewed. You don't have to read any further.
 
-## Looking ahead (future)
+## What Bear expects, and what if (ahead)
 
 ```screen
-# A forecast is what Bear expects. A projection is a "what if."
+# __@ti1 A forecast__ is what Bear Co. expects
 chart h=440 x=1..5 y=0..10:5 $ xt="1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
-- @past line gray 1,5 2,5.4 at=1.3,3.4 ;; Actual sales, in millions
-- @fc line dark 2,5.4 3,5.8 4,6.2 5,6.6 dash=1 ;; Forecast
-- @pj line green 2,5.4 3,6.6 4,7.8 5,9 dash=1 ;; Projection
-[left 50]
-note @fu A forecast is for anyone ;; Bear expects it
+- @past line gray 1,5 2,5.4 at=1.3,3.2 ;; Actual sales, in millions
+- @fc line dark 2,5.4 3,5.8 4,6.2 5,6.6 dash=1 at=4.3,3.6 ;; Forecast
+- @pj line green 2,5.4 3,6.6 4,7.8 5,9 dash=1 at=3,8.8 ;; Projection
+--- @hyp
+# A projection asks __@ti5 "what if"__?
+[left 38]
+image what-if 1:1 w=500
 [right]
-note @pu A projection is for a few ;; Bear, and people dealing with it directly
-```
-
-Let's stay with the future for a minute, because there are two kinds. [past] Here are Bear's sales so far, in millions. [fc] A forecast is what Bear really expects to happen. [fu] Anybody can use it. [pj] A projection answers a "what if." What if Bear opens a second store? Nobody has decided that yet, so it's a hypothetical assumption. [pu] Only Bear, and the people who are dealing with it directly, like its bank, should use that one. If you examine either of them, your opinion covers how it's presented, and whether the assumptions are a reasonable basis for it. It never says that the numbers will come true.
-
-## Looking back (proforma)
-
-```screen
-# The weakest statements set the limit
-svg h=600
-<rect x="0" y="440" width="1680" height="3" fill="var(--text)" />
-<g data-at="k1" data-fx="fade"><column x="140" y="70" width="280" height="370" class="gray" /><text x="280" y="36" text-anchor="middle" font-weight="500">Audited</text></g><text data-at="k1" x="280" y="500" text-anchor="middle">Koala's statements</text>
-<g data-at="k2" data-fx="fade"><column x="700" y="250" width="280" height="190" class="gray" /><text x="840" y="216" text-anchor="middle" font-weight="500">Reviewed</text></g><text data-at="k2" x="840" y="500" text-anchor="middle">Sloth's statements</text>
-<g data-at="k3" data-fx="fade"><column x="1260" y="250" width="280" height="190" class="green" /><text x="1400" y="216" text-anchor="middle" font-weight="500">Reviewed, at most</text></g><text data-at="k3" x="1400" y="500" text-anchor="middle">Pro forma statements</text>
-<path data-at="k3" data-fx="fade" d="M1004 250H1236" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" />
-```
-
-One subject looks like the future, but it isn't. Koala Inc. buys Sloth Security in October, and it wants to show what the year would have looked like if it had owned Sloth since January. That's pro forma information. It starts from the past, so you can examine it, and you can review it. But there's a limit. You can't be more sure of the new numbers than you were of the old ones. [k1] Koala's own statements were audited. [k2] But Sloth is a big part of the new company, and its statements were only reviewed. [k3] So the lowest one sets the limit, and the pro forma statements can only be reviewed. If both had been audited, you could do either.
-
-## All on one page (recap)
-
-```screen
-# Which ones can you review?
-table | Examine it | Review it
-- @r1 Emissions, and most subjects | <Yes | <Yes
-- @r2 Pro forma statements | <Yes | <Yes
-- @r3 A forecast or a projection | <Yes | <No
-- @r4 Internal control | <Yes | <No
-- @r5 Compliance | <Yes | <No
-```
-
-So here's the whole thing on one page. First you need a subject, good criteria, and independence. Then you decide how sure the reader wants to be. [r1] For most subjects, you can examine or review. [r2] For pro forma statements, too, up to the level of the statements that they're built on. [r3] But not a forecast or a projection, [r4] not internal control, [r5] and not compliance. For those, a review isn't on the menu.
-
-## Your turn (question)
-
-Now try this one. Panda Industries wants limited assurance, because it costs less. So it's asking for a review. It has a list of four subjects, and only one of them can be reviewed. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Three of them are on the "never" list
-[left 47]
-table The subject | Review it?
-- @x1 The future | <No
-- @x2 The controls | <No
-- @x3 The rules | <No
-- (hl@ok+0.4) @ok The past, adjusted | <Yes
+big What if Bear Co. builds // a second factory?
+list plain
+- @nob __@nb2 Nobody has decided__ that yet
+- @hy1 It is __@hy2* a hypothetical assumption__
+--- @use
+# So who can __@us2 use them__?
+table | Forecast | Projection
+- @u1 What it shows | __@u1a What it expects__ | __@u1b A "what if"__
+- @u2 Who can use it | __@u2a* Anybody__ | Bear Co., and people who // __@u4a* deal with it directly__
+- @u5 Can we review it? | __@u5a=yellow No__ | __@u5a+0.3=yellow No__
+--- @fop
+# Our opinion __@ti3 does not promise__ the numbers
+[left 38]
+image stamp 1:1 w=440
 [right]
-answers
-- @x1 Panda's financial forecast... ;; Examine it, not review it
-- @x2 The effectiveness... ;; Internal control, too
-- @x3 Panda's compliance... ;; And compliance
-- @ok Pro forma financial information... ;; Both companies were audited
+big We examined the forecast
+list
+- (v@f1) @f1 It is __@f1a presented__ the right way
+- (v@f2) @f2 The assumptions are // __@f2a a reasonable basis__ for it
+- (x@f3) @f3 __@f3a=yellow* It will come true__
+--- @cav
+# Our report __@ti6 says that, too__
+[left 60]
+doc Independent Accountant's Report
+- @j1 There will __@j1a=line usually be differences__
+- @j1+0.1 between the forecasted and actual
+- @j1+0.2 results, because events and
+- @j1+0.3 circumstances frequently do not
+- @j1+0.4 occur as expected, and those
+- @j1+0.5 differences __@j2=line may be material__.
+[right]
+note @j3 And after our date? ;; We do not have to // __@j4* update it__
+--- @cmp
+# Or we can __@ti4 compile it__, with no assurance
+table A compilation of a forecast | 
+- @k1 Whose rules? | __@k1a SSARS__, so it is not attestation
+- @k2 Do we have to be independent? | __@k2a No__. If we are not, we say so
+- @k3 The report adds | The results __@k3a may not be achieved__
+- @k4 No list of assumptions? | __@k4a=yellow* No report__
 ```
 
-Go through the list. [x1] A forecast? That's the future, so no. [x2] Internal control over payroll? That's the controls. No. [x3] The covenants of a loan? That's compliance, the rules. No. [ok] So it's the pro forma information. Then check the limit. Panda's statements were audited, and so were the other company's. That would be enough even for an examination, so a review is fine. And notice the detail about the audits. It's there so that you'll check the limit, and not just the list.
+Now, the future. There are two ways to put numbers on it. [past] Here are Bear's sales so far, in millions. [fc] [ti1] A forecast is what Bear really expects to happen. [pj] And this higher one is a projection. [hyp] A projection asks [ti5] "what if"? What if Bear builds a second factory? [nob] [nb2] Nobody's decided that yet, [hy1] so it's called [hy2] a hypothetical assumption. [use] And that changes who can [us2] use it. [u1] A forecast shows [u1a] what Bear expects, [u2] so [u2a] anybody can use it. A projection shows [u1b] a "what if," so it's only for Bear, and for people who [u4a] deal with it directly, like its bank. [u5] And we can't review [u5a] either one. [fop] If we examine one, what does our opinion say? [f1] That it's [f1a] presented the way it should be, [f2] and that the assumptions are [f2a] a reasonable basis for it. [f3] It [ti3] never says that the numbers [f3a] will come true. [cav] In fact, our report [ti6] says so. [j1] It warns that there will [j1a] "usually be differences," and that they [j2] "may be material." [j3] And if things change after the date of our report, we [j4] don't have to update it. [cmp] And if an examination is more than Bear needs, we can [ti4] compile it. [k1] That's done under [k1a] SSARS, so it isn't attestation, and it gives no assurance. [k2] We don't even have to be independent, [k2a] but if we're not, we say so. [k3] Our report warns that the results [k3a] may not be achieved. [k4] And if Bear leaves out its list of assumptions, there's [k4a] no report.
 
-## What's next (outro)
+## As if it had happened (asif)
 
-So a CPA can report on almost anything, as long as there's a ruler. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll do a job that gives no assurance at all: agreed-upon procedures, where the report has nothing in it but facts. [date] See you there.
+```screen
+# Koala Inc. buys Sloth Security __@ti1 in October__
+[left 38]
+image two-offices 1:1 w=500
+[right]
+big Pro forma statements
+list plain
+- @q1 They show the year __@q1a as if__ // it had happened in January
+- @q2 They start from __@q2a the past__, // so we __@q2b* can review them__
+--- @add
+# We report on what __@ti3 management adds__
+table We check | For example
+- @h1 Its assumptions | Its loan would have cost __@h1a 6% a year__
+- @h2 Its adjustments | $1,000,000 × 6% = __@h2a $60,000__ of interest
+- @h3 The last column | The $60,000 is __@h3a added in correctly__
+--- @wk
+# __@ti2 The weakest statements__ set the limit
+table Whose statements? | Their CPA did | So we can do
+- @w1 Koala Inc. | __@w1a An audit__ | __@w1b An examination or a review__
+- @w2 Sloth Security | __@w2a A review__ | __@w2b Only a review__
+- (total) @w3 The two together |  | __@w3b=yellow* Only a review__
+```
+
+One more subject looks like the future, but it isn't. Koala Inc. buys Sloth Security [ti1] in October. [q1] And it wants to show the year [q1a] as if it had owned Sloth since January. Those are pro forma statements. [q2] They start from [q2a] the past, so we can examine them, and [q2b] we can review them, too. [add] Either way, we report on what [ti3] management adds. [h1] Are its assumptions reasonable? Koala says that the $1 million loan that paid for Sloth would've cost [h1a] 6% a year. [h2] Do the adjustments follow from that? That's [h2a] $60,000 of interest for the whole year. [h3] And did it [h3a] add everything up correctly? [wk] But there's a limit. We can't be more sure of the new numbers than somebody was of the old ones. [w1] Koala's statements were [w1a] audited, so [w1b] we could do either job. [w2] But Sloth is a big part of this, and its statements were [w2a] only reviewed, [w2b] so that's as far as we can go. [ti2] The weakest statements set the limit. [w3] For the two together, it's [w3b] a review.
+
+## Which job for which subject (recap)
+
+```screen
+# What can we do with it?
+recap
+- @z1 :ruler: Before we start | __@y9* Suitable criteria__, and we are __@y8* independent__
+- @z2 :search-check: Examine | Reasonable: __@y7* "In our opinion"__
+- @z3 :message-circle-question: Review | Limited: __@y6* "Not aware of"__
+- @z4 :ban: Never review | __@y5* The future, the controls, the rules__
+- @z5 :telescope: The future | We can also __@y4* compile it__
+- @z6 :history: Pro forma | __@y3* The weakest statements__ set the limit
+```
+
+So here's how to choose. [z1] Before we start, there have to be [y9] suitable criteria, and we have to be [y8] independent. [z2] An examination gives reasonable assurance, and it says, [y7] "in our opinion." [z3] A review gives limited assurance, and it says that we're [y6] not aware of anything that should change. [z4] We never review [y5] the future, the controls, or the rules. [z5] But we can also [y4] compile the future, with no assurance. [z6] And with pro forma statements, [y3] the weakest set decides how far we can go.
+
+## Where to go next (outro)
+
+So a CPA can report on almost anything, as long as there's something to measure it against. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll do agreed-upon procedures, where the report has nothing in it but facts. [date] See you there.

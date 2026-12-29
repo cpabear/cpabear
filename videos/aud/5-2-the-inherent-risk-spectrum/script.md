@@ -3,222 +3,335 @@ number: 5.2
 title: Inherent risk: // place it on the spectrum
 subtitle: How easily could this number be wrong?
 bear: painting
-question: MCQ-AUD-00247
+voice: Rob
+spoken: shine
+links: Risk Assessment Procedures: the chapter, practice questions, and a simulation
 ---
 
-## The big one or the small one? (hook)
+## What inherent risk is (hook)
 
 ```screen
-# Which number would you worry about more?
-[left 46]
-image shop 4:3 ;; A mechanic in an electric bike shop holds a new battery up to the light, with rows of shiny bikes behind them
+# Some numbers are __@ti1 easier to get wrong__
+[left 38]
+image calculator-tape 1:1 w=460
 [right]
-stack @pay max=14 Payroll
-- @pay 14 $14 million
-stack @war max=14 Battery warranty
-- @war 2 $2 million
-text @q Worry about the ==@q small one==
+big Inherent risk
+list plain
+- @how How easily a number // could be __@b1* wrong, by enough to matter__
+- @bef __@bef+0.4* Before__ you think about // the company's controls
+--- @scale
+# Put each number __@ti2 on a scale__
+svg h=440
+<bar x="0" y="226" width="1580" height="48" class="gray" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g data-at="lo"><picture name="cash" x="190" y="212" width="225" height="210" /><text x="190" y="336" text-anchor="middle" hl="lo+0.3">Hard to get wrong</text></g>
+<g data-at="hi"><picture name="vague" x="1390" y="212" width="225" height="210" /><text x="1390" y="336" text-anchor="middle" hl="hi+0.3">Easy to get wrong</text></g>
+<text x="790" y="140" text-anchor="middle" data-at="work" hl="work+0.5">More risk, more audit work</text>
+--- @nv
+# __@ask Which one__ is easier to get wrong?
+logo nvidia
+cards h=170
+- @cash ![bank] Cash ;; __@cash+0.3 $10.6 billion__ ;; @bk __@bk A bank can tell you__
+- @inv ![chip] Inventory ;; __@inv+0.3 $21.4 billion__ ;; @chip It depends on // __@chip+0.8* what people will buy__
+text @siz It is __@siz+0.3 not only about size__
+small NVIDIA's balance sheet, January 25, 2026
 ```
 
-Koala Inc. sells electric bikes. [pay] It paid its people $14 million this year. [war] And it expects to spend $2 million fixing batteries, under a warranty that it's never offered before. You're the auditor. Which one would you worry about more? Most people go for the big one. [q] But payroll is one of the safest numbers in the whole company, and the little one should keep you up at night. [title] In this video, we'll take five of Koala's accounts, and place each one on a scale from low to high. Then you'll see what happens to the ones at the top.
+Inherent risk is [ti1] how easily [how] a number in the statements could be [b1] wrong, by enough to matter, [bef] before you think about the company's controls. [scale] You put each number [ti2] on a scale, [lo] from hard to get wrong, [hi] to easy to get wrong. And the higher it sits, [work] the more work it gets. [nv] Here are two numbers from {NVIDIA|en-VID-ee-uh}'s balance sheet, in January 2026. It had [cash] $10.6 billion of cash, [inv] and $21.4 billion of inventory. [ask] Which one is easier to get wrong? [bk] A bank can tell you about the cash. [chip] But what the inventory is worth depends on what people will still want to buy, and nobody can look that up. So [siz] it isn't only about which number is bigger. [title] In this video, we'll see [before] what counts and what doesn't, [factors] the five things that make a number harder to get right, and we'll put [low huge war] five accounts of one company on the scale. [nvidia] You'll place {NVIDIA|en-VID-ee-uh} yourself. Then we'll see [sig work] what happens at the top, and [stand] how to check that you didn't miss one.
 
 ## Before any controls (before)
 
 ```screen
-# Inherent risk is judged before any controls
-svg h=206
-<bar x="0" y="84" width="1680" height="56" class="gray" />
-<text class="ax" x="0" y="190">Lower</text><text class="ax" x="1680" y="190" text-anchor="end">Higher</text>
-[left 50]
-note @like How likely is a mistake?
-[right]
-note @size How big could it be?
-[full]
-text @no "Three of us check that number" does not count here
-```
-
-So what's inherent risk? It's how easily a number could be wrong, before you think about any controls. The standard calls this scale a spectrum, from lower to higher. To place something on it, you ask two questions together. [like] How likely is a mistake here? [size] And if there is one, how big could it be? Notice what I'm not asking. [no] Suppose Koala's CFO tells you that three people check the warranty number every month. That's great, and it matters later, when you assess control risk. But it doesn't move the number on this scale. Inherent risk is assessed by itself.
-
-## Five things that make a number harder (factors)
-
-```screen
-# Five things make a number easier to get wrong
-table The factor | Ask | Such as
-- @f1 Complexity | Is it hard to work out? | Derivatives
-- @f2 Subjectivity | Does it take judgment? | Fair values
-- @f3 Change | Is something new? | A new system
-- @f4 Uncertainty | Can anyone know it yet? | A lawsuit
-- @f5 Bias or fraud | Does somebody gain? | A bonus target
-```
-
-And how do you judge whether a mistake is likely? There are five things to look for. These are the inherent risk factors. [f1] Complexity. Is the number hard to work out, like the value of a derivative? [f2] Subjectivity. Does somebody have to use judgment, like picking a fair value? [f3] Change. Is something new this year, like a system, an accounting standard, or a company that they bought? [f4] Uncertainty. Is it something that nobody can know yet, like how a lawsuit will come out? [f5] And the last one is bias or fraud. Does somebody gain if the number's wrong? That could be a bonus that depends on it, or something that's easy to steal.
-
-## Two easy ones (low)
-
-```screen
-# Payroll is big, and it is still low
-svg h=206
-<bar x="0" y="84" width="1680" height="56" class="gray" />
-<text class="ax" x="0" y="190">Lower</text><text class="ax" x="1680" y="190" text-anchor="end">Higher</text>
-<g data-at="ins" data-fx="fade" data-hide="1"><path d="M90 64V146" stroke="var(--text)" stroke-width="6" /><text x="90" y="42" text-anchor="middle" font-weight="500">Insurance</text></g>
-<g data-at="pay" data-fx="fade" data-hide="1"><path d="M330 64V146" stroke="var(--text)" stroke-width="6" /><text x="330" y="42" text-anchor="middle" font-weight="500">Payroll</text></g>
-table Koala's account | Amount | What we found
-- @i Insurance paid ahead | $1.2 million | <One policy, one bill
-- @p Payroll | $14 million | <Same people, same pay, every month
-```
-
-Let's place them. [i] Koala paid $1.2 million for insurance that covers next year. There's one policy and one bill. Nothing's complex, nothing's new, and nobody has to guess. [ins] That goes near the lower end. [p] Now the $14 million of payroll. It's the same people, with the same pay, every month. There's nothing to judge, and nothing changed. [pay] So it goes down here, too. It's a lot of money, but size by itself doesn't make a number risky. A mistake here isn't very likely, and if there is one, it's probably one paycheck, and not $14 million.
-
-## One in the middle (mid)
-
-```screen
-# Batteries are easy to count, and easy to steal
-svg h=206
-<bar x="0" y="84" width="1680" height="56" class="gray" />
-<text class="ax" x="0" y="190">Lower</text><text class="ax" x="1680" y="190" text-anchor="end">Higher</text>
-<g><path d="M90 64V146" stroke="var(--text)" stroke-width="6" /><text x="90" y="42" text-anchor="middle" font-weight="500">Insurance</text></g>
-<g><path d="M330 64V146" stroke="var(--text)" stroke-width="6" /><text x="330" y="42" text-anchor="middle" font-weight="500">Payroll</text></g>
-<g data-at="bat" data-fx="fade" data-hide="1"><path d="M800 64V146" stroke="var(--text)" stroke-width="6" /><text x="800" y="42" text-anchor="middle" font-weight="500">Batteries</text></g>
-[left 50]
-table tight Batteries in the stores |
-- @n In stock | 3,000
-- @v Each one costs | $800
-- @t On the books | $2.4 million
-[right]
-note @fac Is there a gain in it? ;; Small, valuable, and easy to sell
-```
-
-Next, the spare batteries in Koala's stores. [n] It has 3,000 of them, [v] and each one costs $800, [t] so that's $2.4 million on the books. Are they hard to count? No. Hard to price? No. [fac] But a battery fits in a backpack, and you could sell it by tonight. That's the last factor. If batteries are walking out the door, they're on the books, and they're not on the shelf. [bat] So we'd put this one around the middle. You might put it a little higher, and that's fine. It's a judgment. What matters is that you can say why.
-
-## Unlikely, but huge (huge)
-
-```screen
-# One sale can be unlikely to be wrong, and still be high
-svg h=206
-<bar x="0" y="84" width="1680" height="56" class="gray" />
-<text class="ax" x="0" y="190">Lower</text><text class="ax" x="1680" y="190" text-anchor="end">Higher</text>
-<g><path d="M90 64V146" stroke="var(--text)" stroke-width="6" /><text x="90" y="42" text-anchor="middle" font-weight="500">Insurance</text></g>
-<g><path d="M330 64V146" stroke="var(--text)" stroke-width="6" /><text x="330" y="42" text-anchor="middle" font-weight="500">Payroll</text></g>
-<g><path d="M800 64V146" stroke="var(--text)" stroke-width="6" /><text x="800" y="42" text-anchor="middle" font-weight="500">Batteries</text></g>
-<g data-at="city" data-fx="fade" data-hide="1"><path d="M1372 64V146" stroke="var(--text)" stroke-width="6" /><text x="1372" y="42" text-anchor="middle" font-weight="500">City sale</text></g>
-[left 50]
-table tight The city sale |
-- @s Amount | $6 million
-- @d Signed | December 30
-- @m Materiality | $1 million
-[right]
-note @q1 How likely? ;; Not very
-note @q2 How big? ;; 6 times materiality
-```
-
-Here's one that people get wrong. [d] On December 30, Koala signed a contract to sell bikes to a city, [s] for $6 million. The worry is that it went into the wrong year. [q1] Is that likely? Not very. The terms are standard, and Koala has done this before. So does it go in the middle? [pause 1.5] Look at the other question. [m] Materiality is $1 million. [q2] If this one's wrong, it's wrong by 6 times that. [city] So it can go up here, near the upper end. It doesn't have to be both likely and large. If a mistake is fairly unlikely, but it would be enormous, that can be enough.
-
-## The little one (war)
-
-```screen
-# The $2 million estimate goes at the top
-svg h=150
-<bar x="0" y="84" width="1680" height="56" class="gray" />
-<g><path d="M90 64V146" stroke="var(--text)" stroke-width="6" /><text x="90" y="42" text-anchor="middle" font-weight="500">Insurance</text></g>
-<g><path d="M330 64V146" stroke="var(--text)" stroke-width="6" /><text x="330" y="42" text-anchor="middle" font-weight="500">Payroll</text></g>
-<g><path d="M800 64V146" stroke="var(--text)" stroke-width="6" /><text x="800" y="42" text-anchor="middle" font-weight="500">Batteries</text></g>
-<g><path d="M1372 64V146" stroke="var(--text)" stroke-width="6" /><text x="1372" y="42" text-anchor="middle" font-weight="500">City sale</text></g>
-<g data-at="top" data-fx="fade" data-hide="1"><path d="M1592 64V146" stroke="var(--text)" stroke-width="6" /><text x="1592" y="42" text-anchor="middle" font-weight="500">Warranty</text></g>
-table tight What we found | The factor
-- @w1 The battery is new | Change
-- @w2 Out for 4 months, covered for 5 years | Uncertainty
-- @w3 The engineers have to guess | Subjectivity
-- @w4 Bonuses depend on profit | Bias
-```
-
-And now the warranty. [w1] The battery is new, and so is the warranty. That's change. [w2] Koala has been selling it for four months, and it's promised to fix it for five years. Nobody knows how many will fail. That's uncertainty. [w3] So Koala's engineers have to guess, and that's subjectivity. [w4] And the managers get a bonus that depends on profit, so a low guess is good for them. That's bias. We've got four factors, and they're all pointing the same way. [top] So the little $2 million goes above everything else.
-
-## What makes a risk significant (sig)
-
-```screen
-# Close to the upper end means significant
-svg h=206
-<bar x="0" y="84" width="1284" height="56" class="gray" />
-<g data-at="zone" data-fx="fade"><bar x="1302" y="84" width="378" height="56" class="green" /></g>
-<text class="ax" x="0" y="190">Lower</text><text class="ax" x="1680" y="190" text-anchor="end">Higher</text>
-<g><path d="M90 64V146" stroke="var(--text)" stroke-width="6" /><text x="90" y="42" text-anchor="middle" font-weight="500">Insurance</text></g>
-<g><path d="M330 64V146" stroke="var(--text)" stroke-width="6" /><text x="330" y="42" text-anchor="middle" font-weight="500">Payroll</text></g>
-<g><path d="M800 64V146" stroke="var(--text)" stroke-width="6" /><text x="800" y="42" text-anchor="middle" font-weight="500">Batteries</text></g>
-<g><path d="M1372 64V146" stroke="var(--text)" stroke-width="6" /><text x="1372" y="42" text-anchor="middle" font-weight="500">City sale</text></g>
-<g><path d="M1592 64V146" stroke="var(--text)" stroke-width="6" /><text x="1592" y="42" text-anchor="middle" font-weight="500">Warranty</text></g>
-cap @rule And some are significant wherever you would put them
-list tight
-- @r1 Fraud risks, such as management override
-- @r2 Fraud risk in revenue recognition, unless it does not apply
-- @r3 Big related party deals outside normal business
-```
-
-So why bother placing them? Because of what happens at this end. [zone] When inherent risk is close to the upper end, it's called a significant risk. For Koala, that's the city sale and the warranty. [rule] But there's a second way in, and the exam loves this one. Some risks are significant because a standard says so, and it doesn't matter where you'd put them. [r1] Every fraud risk is one, and that always includes the risk that management overrides the controls. If you think that somebody could steal enough batteries to matter, that's one, too, right there in the middle. [r2] So is the fraud risk that you presume in revenue, unless you conclude that it doesn't apply, and you write down why. [r3] And so are significant deals with related parties, when they're outside the normal course of business.
-
-## More work at the top (work)
-
-```screen
-# A significant risk gets more work
-table  | Nonissuer | Issuer
-- @c1 Its controls | <Well designed, in place? | <Well designed, in place?
-- @c2 Your procedures | <Aimed at that risk | <Aimed at that risk
-- @c3 Tests of details | <If only substantive | <@always ==@always Always==
-- @c4 Controls you rely on | <Test them this year | <Test them this year
-```
-
-What do you have to do with a significant risk? [c1] First, look at the controls over it, even if you don't plan to rely on them. Are they designed well, and are they really in place? [c2] Then your procedures have to be aimed at that one risk. A general test of the account isn't enough. [c3] And you need tests of details, where you look at the items themselves. Under AICPA standards, for a company like Koala that isn't public, that's when you're doing only substantive work. [always] For a public company, the PCAOB wants them every time, even if you also test the controls. [c4] And if you do rely on a control over this risk, you test it this year. Last year's test doesn't count.
-
-## Stand back (stand)
-
-```screen
-# Then look at what you left off
-[left 56]
-doc Material, but not significant ;; Koala Inc., planning file
-- @l1 Payroll | $14.0 million
-- @l2 Insurance | $1.2 million
-- (hl@new) @l3 Customer deposits | $1.3 million
-[right]
-note @ask Is that still right? ;; @new Deposits moved to a new system in October
-note @any If it is significant ;; @every Some substantive work, always
-```
-
-There's one last step, and it's easy to forget. You've decided which accounts are significant. That's a lower bar than a significant risk. It only takes a reasonable chance of a material mistake. Now stand back, and look at the big ones that you left off. Take each one, and ask again. [ask] Are we still sure? [l1] Payroll. Yes. [l2] Insurance. Yes. [l3] Customer deposits, $1.3 million. Hold on. [new] Koala moved those to a new system in October. That's change, and we walked right past it. So we take another look. [any] And if we do call it significant, we can't lean on the controls alone. [every] Every significant class of transactions, balance, and disclosure gets some substantive procedures, however good the controls are.
-
-## Before you answer (recap)
-
-```screen
-# From an account to a place on the scale
-recap
-- @r1 Before any controls | Ignore them for now
-- @r2 How likely, and how big? | Either can move it up
-- @r3 Five factors | Each one can push it up
-- @r4 Close to the upper end | A significant risk
-- @r5 Fraud and override | Significant wherever they fall
-```
-
-So here's the whole thing. [r1] Judge it before any controls. [r2] Ask how likely a mistake is and how big it could be, and remember that a very big one can be enough. [r3] Look for the five factors. [r4] If it's close to the upper end, it's a significant risk. [r5] And fraud risks are significant wherever you'd put them.
-
-## Your turn (question)
-
-Here's one from the book. You'll see four risks at Bear Co., and one of them is significant no matter where it falls on the scale. So don't look for the biggest number. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One of them is significant by rule
+# One company, __@ti1 one number__ at a time
 [left 38]
-note @a Close to the upper end? ;; Nothing here says so
-note @b A standard says so? ;; @b1 One of them
+image bike-shop 1:1 w=480
 [right]
-answers
-- @x1 The valuation of a large but routine... ;; Size is not enough
-- @x2 Payroll accuracy, where an outside... ;; Routine, and high volume
-- @ok The risk that management will override controls
-- @x3 Depreciation of standard equipment... ;; A simple calculation
+big Koala Inc.
+list plain
+- @sells It sells __@sells+0.3 electric bikes__
+- @priv It is __@priv+0.3 not a public company__
+- @mat A mistake of __@mat1* $1 million__ matters
+--- @three
+# "__@q1 Three people__ check that number"
+[left 38]
+image team 5:4 w=500
+[right]
+table tight That is a control |
+- @irn Inherent risk | __@no=yellow* Does not count__
+- @crn Control risk | Can help, __@crt* if we test it__
+text @alone Look at the number __@alone+0.4 by itself__
+--- @sp
+# The AICPA's __@ti2 spectrum of inherent risk__
+svg h=440
+<bar x="0" y="226" width="1580" height="48" class="gray" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g data-at="lik"><icon name="dices" x="500" y="66" size="72" /><text x="500" y="176" text-anchor="middle" hl="lik+0.4">How likely is a mistake?</text></g>
+<g data-at="big"><icon name="maximize-2" x="1080" y="66" size="72" /><text x="1080" y="176" text-anchor="middle" hl="big+0.4">How big could it be?</text></g>
+<text x="790" y="336" text-anchor="middle" data-at="tog" hl="tog+0.3">Both questions, together</text>
 ```
 
-There are two ways to be significant. [a] One is to be close to the upper end, and nothing here says that any of them is. [b] The other is that a standard says so. [b1] And that's true of just one of these. [ok] The risk that management will override the controls is a fraud risk, it's there in every company, and it's always significant. [x1] The accounts payable balance is large, but it's routine. That's Koala's payroll all over again. [x2] Bear's payroll goes through an outside service, but it's still routine. [x3] And straight-line depreciation on ordinary equipment is about as simple as accounting gets.
+Koala Inc. [sells] sells electric bikes, and we're its auditors. [priv] It isn't a public company. And in this audit, a mistake of [mat] about [mat1] $1 million is big enough to matter. We'll take [ti1] one number at a time. [three] The CFO points at one of them, and says that [q1] three people check it every month. So is its inherent risk low? [irn] No, that [no] doesn't count here, because it's a control. [crn] It can help with control risk, [crt] if we test it. [alone] For inherent risk, you look at the number by itself, as if nobody checked it. [sp] The AICPA calls the scale the [ti2] spectrum of inherent risk. To find a place on it, you ask two questions. [lik] How likely is a mistake? [big] And if there is one, how big could it be? [tog] You answer them together.
+
+## Five things to look for (factors)
+
+```screen
+# __@ti1 Five things__ make a mistake more likely
+cards h=145
+- @f1 ![puzzles] __@f1+0.1* Complexity__ ;; __@x1 A derivative__
+- @f2 ![signpost] __@f2+0.1* Subjectivity__ ;; __@x2 A fair value__
+- @f3 ![system-setup] __@f3+0.1* Change__ ;; __@x3 A new system__
+- @f4 ![vague] __@f4+0.1* Uncertainty__ ;; __@x4 A lawsuit__
+- @f5 ![laptop-thief] __@f5+0.1* Bias or fraud__ ;; __@x5 A bonus, a theft__
+```
+
+How do you know if a mistake is likely? There are [ti1] five things to look for, called the inherent risk factors. [f1] Complexity: is the number hard to work out, like [x1] the value of a derivative? [f2] Subjectivity: does somebody have to use judgment, like [x2] for a fair value? [f3] Change: is something new this year, like [x3] a system, an accounting rule, or a company that they bought? [f4] Uncertainty: is it something that nobody can know yet, like [x4] how a lawsuit will end? [f5] And bias or fraud: does somebody gain from a wrong number? [x5] That could be a bonus that depends on profit, or something that's easy to steal.
+
+## Two at the low end, one in the middle (low)
+
+```screen
+# Insurance: __@ti1 one bill__
+[left 57]
+doc Insurance bill ;; Koala Inc.
+- @l1 January 1 to December 31, Year 3 |
+- @l2 Premium, paid in full | ((@l3 $1,200,000))
+[right]
+list plain
+- @n1 __@n1+0.2 Nothing new__
+- @n2 __@n2+0.2 Nothing to guess__
+--- @pay
+# Payroll is __@ti2 a lot bigger__
+columns h=340 $ Payroll, in millions
+- @p1 First quarter | 3.5
+- @p2 Second | 3.5
+- @p3 Third | 3.5
+- @p4 Fourth | 3.5
+text @year __@fourt $14 million__ a year, and __@same* the same all year__
+text @pch A mistake is probably __@pch+0.4* in one paycheck__
+--- @two
+# A big number can sit __@ti3* at the low end__
+svg h=440
+<bar x="0" y="226" width="1580" height="48" class="gray" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g data-at="si!" data-fx="fade"><picture name="insurance" x="125" y="212" width="225" height="210" /><text x="125" y="336" text-anchor="middle" hl="si+0.6">Insurance</text></g>
+<g data-at="spy!" data-fx="fade"><picture name="pay-stubs" x="375" y="212" width="225" height="210" /><text x="375" y="336" text-anchor="middle" hl="spy+0.6">Payroll</text></g>
+--- @spare
+# Spare batteries: __@ti4 easy to steal__
+[left 38]
+image battery-shelf 1:1 w=500
+[right]
+eq @cnt 3,000 × $800 | @amt = __@amt+0.3 $2.4 million__
+list
+- (v@v1) @v1 Easy __@v1+0.2 to count__
+- (v@v2) @v2 Easy __@v2+0.2 to price__
+- (x@v3) @v3 __@v3+0.2=yellow* Easy to steal and sell__
+text @gone In the books, but __@gone+0.6 not on the shelf__
+--- @mid
+# So they go __@ti5 in the middle__
+svg h=440
+<bar x="0" y="226" width="1580" height="48" class="gray" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g><picture name="insurance" x="125" y="212" width="225" height="210" /><text x="125" y="336" text-anchor="middle">Insurance</text></g>
+<g><picture name="pay-stubs" x="375" y="212" width="225" height="210" /><text x="375" y="336" text-anchor="middle">Payroll</text></g>
+<g data-at="sb!" data-fx="fade"><picture name="battery-shelf" x="760" y="212" width="225" height="210" /><text x="760" y="336" text-anchor="middle" hl="sb+0.6">Batteries</text></g>
+<text x="790" y="414" text-anchor="middle" data-at="jd" hl="jd+0.4">A judgment you can explain</text>
+```
+
+Let's place some. [l1] Koala paid for next year's insurance, [l2] and it cost [l3] $1.2 million. There's [ti1] one policy and one bill. [n1] Nothing is new, [n2] and nobody has to guess. [pay] Payroll is [ti2] a lot bigger. [year] It's [fourt] $14 million a year. But it's the [same] same people [p1] with the same pay, [p2] quarter [p3] after [p4] quarter. If there's a mistake, [pch] it's probably in one paycheck, and not in all $14 million. [two] So the [si] insurance goes near the low end, [spy] and so does payroll. [ti3] A big number isn't always a risky one. [spare] Next, the spare batteries in Koala's shops. [cnt] There are 3,000 of them, at $800 each, [amt] so that's $2.4 million. [v1] They're easy to count, [v2] and easy to price. [v3] But one fits in a backpack, and somebody could [ti4] steal it and sell it the same day. [gone] Then it's in the books, and it's not on the shelf. [mid] So [sb] we'd put these around [ti5] the middle. Somebody else might go a little higher, and that's fine. It's a judgment, and [jd] what matters is that you can say why.
+
+## Not likely, but very big (huge)
+
+```screen
+# One sale, __@ti1 one day before__ year-end
+[left 38]
+image city-bikes 1:1 w=500
+[right]
+table tight Bikes for a city |
+- @s1 Price | __@s2 $6 million__
+- @s3 Delivered | __@s4 December 30__
+- @lk How likely is a mistake? | __@nv2 Not very__
+text @wr The worry: a sale __@wr+0.6=yellow in the wrong year__
+--- @bg
+# But look at __@ti2 the size__
+stack max=6 The city sale
+- @six green 6 __@six+0.3 $6 million__ ;; If it is in the wrong year
+stack max=6 What matters in this audit
+- @mt gray 1 __@mt+0.3 $1 million__
+text @tm __@tm+0.2* Six times__ what matters
+--- @sc
+# Not likely, but __@ti3* very big__
+svg h=440
+<bar x="0" y="226" width="1580" height="48" class="gray" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g><picture name="insurance" x="125" y="212" width="225" height="210" /><text x="125" y="336" text-anchor="middle">Insurance</text></g>
+<g><picture name="pay-stubs" x="375" y="212" width="225" height="210" /><text x="375" y="336" text-anchor="middle">Payroll</text></g>
+<g><picture name="battery-shelf" x="760" y="212" width="225" height="210" /><text x="760" y="336" text-anchor="middle">Batteries</text></g>
+<g data-at="up!" data-fx="fade"><picture name="city-bikes" x="1185" y="212" width="225" height="210" /><text x="1185" y="336" text-anchor="middle" hl="up+0.6">City sale</text></g>
+<text x="790" y="414" text-anchor="middle" data-at="both" hl="both+0.4">It does not have to be both</text>
+```
+
+Here's one that people get wrong. Koala sells bikes to a city, [s1] for [s2] $6 million. [s3] The bikes are delivered on [s4] December 30, [ti1] one day before the end of the year. [wr] So the worry is that the sale is in the wrong year. [lk] Is that likely? [nv2] Not very. The terms are standard, and Koala has done this before. [bg] But look at [ti2] the size. [six] If this sale is wrong, it's wrong by $6 million. [mt] In this audit, $1 million matters. [tm] So that's six times as much. [sc] And that takes it [up] up here, close to the top. A mistake [both] doesn't have to be likely and big. If it isn't very likely, but it would be [ti3] very big, that can be enough.
+
+## The $2 million guess (war)
+
+```screen
+# A battery __@ti1 nobody has used__ for long
+[left 38]
+image battery-bike 1:1 w=480
+[right]
+big A new battery, with a new warranty
+list plain
+- @fix Koala Inc. will __@fix+0.4 fix it for free__
+- @est It expects that to cost __@est2* $2 million__
+--- @when
+# What does it __@ti2 really know__?
+timeline -6..62
+- @m4 4 w=300 __@m4+0.4 4 months__ ;; On sale so far
+- @m60 span green 0..60 __@m60+0.4 The warranty__
+- @m60 60 w=300 __@m60+1.2 5 years__ ;; The coverage ends
+text @unk Nobody knows __@unk+0.6=yellow how many will fail__
+--- @cnt4
+# Four factors, __@ti3 all pushing up__
+table What we found | The factor
+- @w1 The battery is new | __@w1+0.5* Change__
+- @w2 It has only 4 months of history | __@w2+0.6* Uncertainty__
+- @w3 The engineers have to use judgment | __@w3+0.6* Subjectivity__
+- @w4 __@w4+0.9 Bonuses depend on profit__ | __@w5=yellow* Bias__
+--- @top
+# The smaller number goes __@ti4* at the top__
+svg h=440
+<bar x="0" y="226" width="1580" height="48" class="gray" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g><picture name="insurance" x="125" y="212" width="225" height="210" /><text x="125" y="336" text-anchor="middle">Insurance</text></g>
+<g><picture name="pay-stubs" x="375" y="212" width="225" height="210" /><text x="375" y="336" text-anchor="middle">Payroll</text></g>
+<g><picture name="battery-shelf" x="760" y="212" width="225" height="210" /><text x="760" y="336" text-anchor="middle">Batteries</text></g>
+<g><picture name="city-bikes" x="1185" y="212" width="225" height="210" /><text x="1185" y="336" text-anchor="middle">City sale</text></g>
+<g data-at="sw!" data-fx="fade"><picture name="battery-time" x="1455" y="212" width="225" height="210" /><text x="1455" y="336" text-anchor="middle" hl="sw+0.6">Warranty</text></g>
+```
+
+Now the last one. Koala has a new battery, with a new warranty. [fix] If it breaks, Koala fixes it for free, [est] and it expects that to cost [est2] $2 million. That's a small number, next to payroll. But [ti1] nobody has used this battery for long. [when] So what does Koala [ti2] really know? [m4] It's been selling the battery for four months. [m60] And the warranty lasts five years. [unk] Nobody knows how many will fail by then. [cnt4] So count the factors. [w1] The battery is new, and that's change. [w2] There's very little history, and that's uncertainty. [w3] So Koala's engineers have to use judgment, and that's subjectivity. [w4] And its managers get a bonus on profit, so a low estimate is good for them. [w5] That's bias. We have four factors, and they're [ti3] all pushing the same way. [top] So the [sw] $2 million goes above everything else, [ti4] even the $14 million.
+
+## Where would you put this one? (nvidia)
+
+```screen
+# Now __@ti1 you place one__
+logo nvidia
+[left 38]
+image graphics-card 1:1 w=460
+[right]
+big $21.4 billion of inventory
+list plain
+- @dem If demand falls, it is __@dem+0.6 worth less__
+- @fut How much? It __@fut+0.6 depends on the future__
+- @as Managers __@as+0.3 choose the assumptions__
+- @tech The technology __@tech+0.4 keeps changing__
+--- @pwc
+# What __@ti2 its auditor__ wrote
+logo nvidia | pwc
+text @q "...__@q1=line significant auditor judgment__, // __@q2=line subjectivity, and effort__..."
+small @q PwC's audit report on NVIDIA's financial statements, Form 10-K for fiscal 2026
+text @link The report does not say "inherent risk": __@link+0.8 we make that link__
+text @fac The factors that we see: // __@y1* uncertainty__, __@y2* subjectivity__, and __@y3* change__
+```
+
+Now [ti1] you place one. {NVIDIA|en-VID-ee-uh} had $21.4 billion of inventory. [dem] If demand falls, some of it is worth less than it cost, and {NVIDIA|en-VID-ee-uh} has to write it down. How much? [fut] That depends on the future. [as] Its managers choose the assumptions. [tech] And the technology keeps changing. So where would you put it? [pwc] Here's what [ti2] its auditor, PwC, wrote. [q] Checking those write-downs took, quote, [q1] "significant auditor judgment, [q2] subjectivity, and effort." [link] The report never says "inherent risk," so that link is ours. But you know the factors now, and [fac] these are the ones that we see: [y1] uncertainty, [y2] subjectivity, and [y3] change.
+
+## What happens at the top (sig)
+
+```screen
+# Close to the upper end: __@ti1* a significant risk__
+svg h=440
+<bar x="0" y="226" width="1045" height="48" class="gray" /><bar x="1063" y="226" width="517" height="48" class="green" data-at="zone" data-fx="sweep" />
+<text class="ax" x="0" y="414">Lower</text><text class="ax" x="1580" y="414" text-anchor="end">Higher</text>
+<g><picture name="insurance" x="125" y="212" width="225" height="210" /><text x="125" y="336" text-anchor="middle">Insurance</text></g>
+<g><picture name="pay-stubs" x="375" y="212" width="225" height="210" /><text x="375" y="336" text-anchor="middle">Payroll</text></g>
+<g><picture name="battery-shelf" x="760" y="212" width="225" height="210" /><text x="760" y="336" text-anchor="middle">Batteries</text></g>
+<g><picture name="city-bikes" x="1185" y="212" width="225" height="210" /><text x="1185" y="336" text-anchor="middle" hl="zc">City sale</text></g>
+<g><picture name="battery-time" x="1455" y="212" width="225" height="210" /><text x="1455" y="336" text-anchor="middle" hl="zw">Warranty</text></g>
+--- @pc
+# Two sets of rules, __@ti2 two definitions__
+buckets
+- @ai __@ai+0.2 AICPA__ ;; Koala Inc.'s audit
+  - @ai2 __@ai2* Close to the upper end__ // of the spectrum
+- @pc2 __@pc2+0.2 PCAOB__ ;; A public company's audit
+  - @spc It needs __@spc+0.3* special // audit consideration__
+text @bo For both, __@bo+0.5* every fraud risk__ is significant, // __@mdl+0.8 even from the middle__ of the scale
+--- @rule
+# Some are significant __@ti3 wherever they sit__
+cards h=190
+- @r1 ![covered-eyes] __@r1+0.3* Override__ ;; By management
+- @r2 ![bike-buyer] __@r2+0.3* Revenue__ ;; The presumed // fraud risk
+- @r3 ![handshake] __@r3+0.4* Related parties__ ;; Deals __@r3b outside // normal business__
+text @tr Look for these __@tr+0.5 before the biggest number__
+```
+
+So what happens [zone] at this end? When inherent risk is close to the upper end, it's called [ti1] a significant risk. For Koala, that's [zc] the city sale, [zw] and the warranty. [pc] The two sets of rules [ti2] define it differently. [ai] The AICPA uses [ai2] the spectrum. [pc2] For a public company, the PCAOB says it in fewer words: [spc] a risk that needs special audit consideration. [bo] And for both, every fraud risk is a significant risk, [mdl] even one from the middle of the scale, like a theft of batteries that's big enough to matter. [rule] So some of them are significant [ti3] wherever you'd put them on the scale. [r1] Management could override the controls, and that's a risk in every company. [r2] There's the fraud risk that you presume in revenue. [r3] And there are significant deals with related parties, [r3b] outside the normal course of business. On the exam, [tr] look for one of those before you look for the biggest number.
+
+## A significant risk gets more work (work)
+
+```screen
+# __@ti1 Three things__ to do
+[left 38]
+image checklist 1:1 w=460
+[right]
+list numbers
+- @c1 Look at its controls: // __@c1b* designed well, and in place__?
+- @c2 Do tests that are // __@c2b* aimed at that risk__
+- @c3 Rely on a control? // Test it __@c3b* this year__
+--- @td
+# When do you need __@ti2 tests of details__?
+table Your answer to the risk | AICPA | PCAOB
+- @k1 Substantive procedures alone | ((@a1 Yes)) | ((@p5 Yes))
+- @k2 Tests of controls, too | __@a2=yellow Not always__ | ((@p6 Yes))
+text @det Look at the items: __@det+0.6 delivery papers, repair bills__
+```
+
+A significant risk means more work, and there are [ti1] three things to do. [c1] First, look at the controls over it, even if you don't plan to rely on them. Are they [c1b] designed well, and in place? [c2] Second, do substantive procedures, which test the numbers themselves, and [c2b] aim them at that one risk. A general test of the account isn't enough. [c3] And if you do rely on a control here, test it [c3b] this year. Last year's test doesn't count. [td] Then there are [ti2] tests of details, [det] where you look at the items themselves, like the delivery papers for the city's bikes, or the repair bills. [k1] If your whole answer is substantive procedures, [a1] both sets of rules [p5] want them. [k2] If you test the controls too, the AICPA [a2] doesn't always ask for them. But the PCAOB [p6] does, every time.
+
+## Did you leave one out? (stand)
+
+```screen
+# Two terms that __@ti1 sound the same__
+buckets h=190
+- @t1 ![notes] A significant __@t1b* account__
+  - @t1c A __@t1c+0.3 reasonable possibility__ // of a material mistake
+- @t2 ![clear] A significant __@t2b* risk__
+  - @t2c Close to the upper end, // or __@t2c+0.9 a rule says so__
+--- @who
+# Ask __@ti2 outside management__, and each other
+cards h=200
+- @i1 ![lawyer] __@i1+0.2 Its lawyer__ ;; Warranties, // lawsuits
+- @i2 ![phonecall] __@i2+0.2 Sales__ ;; Deals with // customers
+- @i3 ![system-setup] __@i3+0.2 IT__ ;; __@i3b New systems__
+- @i4 ![board talk] __@i4+0.2 Our own team__ ;; What each // of us knows
+--- @back
+# Then __@ti3* stand back__
+[left 57]
+doc Material, but not on our list ;; Koala Inc., Year 2 audit
+- @d1 Prepaid insurance | $1.2 million
+- @d2 Customer deposits | __@d2b $1.3 million__
+[right]
+note @d1b Insurance ;; __@d1b+0.4 Still fine__
+note @new Deposits ;; __@new+0.4=yellow* A new system in October__
+note @add Now on the list ;; So it gets __@add2* substantive work__
+```
+
+One more pair of words, and they [ti1] sound the same. [t1] An account is significant when there's a [t1c] reasonable possibility of a material mistake in it. [t1b] That's true of many accounts. [t2] A significant [t2b] risk is [t2c] up at the top. [who] So how do you make sure that you didn't miss an account? Ask people [ti2] outside management. [i1] The company's lawyer knows about warranties and lawsuits. [i2] Sales knows about deals with customers. [i3] And at Koala, IT tells us that customer deposits moved to [i3b] a new system in October. [i4] Your own team talks, too, before the work starts. [back] Then [ti3] stand back. Look at every material number that you left off your list, and ask if that's still right. [d1] [d1b] Insurance is still fine. [d2] But customer deposits are [d2b] $1.3 million, [new] and they have that new system. That's change. [add] So now it's on the list, and every significant account gets [add2] some substantive work, however low the risk looks.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From a number to its place on the scale
+recap
+- @r1 :shield-off: Controls | __@z1* Leave them out__ for now
+- @r2 :scan-search: Two questions | How likely, and how big: // __@z2* very big can be enough__
+- @r3 :list-checks: Five factors | __@z3* Complexity, subjectivity, change, // uncertainty, bias or fraud__
+- @r4 :arrow-up-to-line: Close to the top | __@z4* A significant risk__, and more work
+- @r5 :gavel: Fraud and override | Significant __@z5* wherever they sit__
+- @r6 :eye: At the end | __@z6* Stand back__, and look at what you left off
+```
+
+So here's how you place a number. [r1] Leave the controls [z1] out of it. [r2] Ask how likely a mistake is, and how big it could be, and remember that a very big one [z2] can be enough. [r3] Look for the factors: [z3] complexity, subjectivity, change, uncertainty, and bias or fraud. [r4] Close to the upper end, it's [z4] a significant risk, and it gets more work. [r5] Fraud risks, like management override, are significant [z5] wherever they sit. [r6] And at the end, [z6] stand back, and look at what you left off.
 
 ## Where to go next (outro)
 
-So don't start with the biggest number. Start with the one that somebody had to guess. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] Now you know where the risks are. In the next video, we'll decide what to do about them, and we'll meet an auditor who did twice the work, and learned nothing. [date] See you there.
+So the risky number isn't always the biggest one. Often, it's the one that somebody had to guess. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Now you know where the risks are. In the next video, we choose a test that fits each one. [date] See you there.

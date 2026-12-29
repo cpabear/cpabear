@@ -1,209 +1,352 @@
 ---
 number: 4.2
 title: Demand, elasticity, and the // business cycle for auditors
-subtitle: Would you believe this forecast?
+subtitle: What prices, incomes, and recessions do to a client's numbers
 bear: balloons
-links: Understanding the Entity and Its Environment: the chapter, practice questions, and a simulation
-question: MCQ-AUD-00200
+voice: Rob
+spoken: shine
+links: Understanding the Entity and Its Environment: the chapter, practice questions, and simulations
 ---
 
-## Would you believe it? (hook)
+## Why an auditor looks at the economy (hook)
 
 ```screen
-# Bear will raise the price, and lose nobody
-[left 42]
-image shelf 4:3 ;; A camper in an outdoor shop holding the price tag of one tent, and looking over at a cheaper tent beside it
+# An auditor also looks __@ti1 outside the client__
+[left 38]
+image newspaper 1:1 w=480
 [right]
-table  | Year 1 | Year 2 forecast
-- @p Price | $200 | $220
-- @u Tents | 10,000 | 10,000
-- (total) @r Sales | $2,000,000 | $2,200,000
-```
-
-Bear Co. makes tents. Last year, it sold 10,000 of them, at $200 each. [p] This year, it wants to charge $220. [u] And it says that it'll still sell 10,000. [r] So its forecast has sales going up by 10%. Bear's bank is reading that forecast. And so are you, because you're Bear's auditor. Do you believe it? [title] In this video, we'll use a little economics to answer that. What happens to a client's numbers when a price changes, when people have less money, and when the whole economy turns?
-
-## Along the curve (curve)
-
-```screen
-# At a higher price, fewer people buy
-chart h=640 x=6..12 y=180..240:20 $ xt="6 6 thousand, 8 8 thousand, 10 10 thousand, 12 12 thousand" right=130
-- @line line dark 6,240 12,180 dur=2 at=6.5,194 ;; What buyers do
-- @d1 dot dark 10,200 at=10.15,203 ;; $200: 10,000 tents
-- @fc dot dark 10,220 at=10.15,222 ;; Bear's forecast
-- @d2 dot green 8,220 at=8.15,223 ;; $220: 8,000 tents
-```
-
-Every sales forecast is really a guess about this line. [line] It's called a demand curve, and it says how many tents people will buy at each price. [d1] At $200, they buy 10,000. That was last year. What does Bear think will happen at $220? [fc] It goes straight up, as if nobody would look at the price tag. [d2] But buyers move along the line. At $220, they buy 8,000. Nobody stopped liking tents. Some people bought a cheaper one, and some are going to use the old one for another summer.
-
-## How strongly do they respond? (elastic)
-
-```screen
-# Price elasticity: how strongly do buyers respond?
-eq @n 20% fewer tents | @d ÷ 10% higher price | @e **= 2**
-table  | Tent | Repair kit
-- Elasticity | @el1 2, elastic | @in1 0.5, inelastic
-- @pr Price | +10% | +10%
-- Tents or kits sold | @un1 -20% | @un2 -5%
-- (total) @rv Sales | @rv1 -12% | @rv2 +4.5%
-```
-
-How far do they move? That's what price elasticity of demand tells you. [n] The number of tents went down by 20%. [d] The price went up by 10%. [e] Divide, and you get 2. You can ignore the minus sign. [el1] Anything over 1 is elastic, which means that buyers respond strongly. [in1] Under 1 is inelastic. Think of the little kit that you patch a tent with. If there's a hole in your tent, and it's going to rain, you'll pay an extra dollar. [pr] So raise both prices by 10%. [un1] The tents drop by 20%, [un2] and the kits by only 5%. [rv] And now look at the sales. [rv1] The tents bring in 12% less money, [rv2] and the kits bring in 4.5% more. The same price increase helps one product, and hurts the other.
-
-## Challenge the forecast (forecast)
-
-```screen
-# We would expect $440,000 less
-[left 64]
-columns h=480 $
-- @y1 Year 1 | 2,000,000
-- @bf Bear says | 2,200,000
-- @of green We expect | 1,760,000
+big The economy around it
+list plain
+- @c0 It changes what people __@c0b buy__, // and __@c0c what they pay__
+- @c00 So it changes the __@c01* client's numbers__
+--- @three
+# When these move, the numbers __@ti2 should move, too__
+cards h=220
+- @c1 ![price-list] __@c1b Prices__
+- @c2 ![wallet] __@c2b People's incomes__
+- @c3 ![bank] __@c3b Interest rates__
+text @ask And if they do not, the auditor __@ask2* asks why__
+--- @win
+# One recession cut these sales by __@ti3 76%__
+logo winnebago
+[left 34]
+image motor-home 1:1 w=440
 [right]
-note @ask Ask Bear ;; What happened the last time it raised a price?
-note @wh Look in the warehouse ;; If it makes 10,000 tents, 2,000 will still be there
-```
-
-So let's go back to the forecast. [y1] Last year was $2,000,000. [bf] Bear says $2,200,000. [of] We'd say $220 times 8,000 tents, and that's $1,760,000. That's a long way from Bear's number. So what do you do with it? [ask] You ask. How did customers react the last time that it raised a price? Is there anything to show that they won't leave this time? [wh] And don't stop at sales. If Bear makes 10,000 tents, and sells 8,000, the rest will be sitting in the warehouse. They may be worth less than they cost.
-
-## Now a price cut (try)
-
-```screen
-# Now Bear wants to cut the price by 5%
-[left 58]
-table tight  | Year 1 | New forecast
-- @f1 Price | $200 | $190
-- @f2 Tents sold | 10,000 | 10,000
-- (total) @f3 Sales | $2,000,000 | $1,900,000
-text @f4 The elasticity is still 2
+columns h=430 max=1000 lines=1
+- (legend) green Sales in millions of dollars
+- @n1 2007 | ((@n1b=black 870))
+- @n2 2008 | 604
+- @n3 2009 | ((@n3b 212))
+small Rounded, from Winnebago Industries' 10-K for fiscal 2009
+--- @dol
+# And this company's stores __@ti4 sold more__
+logo dollar-tree
+[left 38]
+image price-basket 1:1 w=460
 [right]
-countdown What do you expect?
---- @done
-# A lower price can bring in more money
-table  | Year 1 | Bear's forecast | What we expect
-- Price | $200 | $190 | $190
-- Tents sold | 10,000 | 10,000 | @g1 11,000
-- (total) Sales | $2,000,000 | $1,900,000 | @g2 [g:$2,090,000]
-text @g3 5% × 2 = 10% more tents
+text @up Sales at existing stores: up __@up2 7.2%__
+text @quo "...__@q1=line increases in the demand for__ // __@q2=line basic, consumable products__..."
+small @quo Dollar Tree, 2009 annual report
+text @same One economy, and __@same2* two very different audits__
 ```
 
-Now you try one. Bear thinks it over, and it goes the other way. [f1] It'll cut the price by 5%, to $190. [f2] It still says 10,000 tents, [f3] so now it expects sales to fall. [f4] It's the same tent, and the elasticity is still 2. What would you expect? [stop] Stop the video here, and work it out. [pause 8] [done] The price goes down by 5%. [g3] With an elasticity of 2, the number of tents goes up by twice that, 10%. [g1] So Bear sells 11,000, [g2] and at $190 each, that's $2,090,000. Sales go up, and not down. Bear made the same mistake both times. It changed the price, and forgot about the buyers.
+Most of an audit is about what happens inside a company. But the auditor also looks [ti1] outside, at the economy. [c0] It changes what people [c0b] buy, and [c0c] what they're willing to pay, [c00] so it changes [c01] the client's numbers. [three] When [c1] [c1b] prices move, [c2] or [c2b] incomes, [c3] or [c3b] interest rates, the numbers [ti2] should move, too. [ask] And if they don't, the auditor [ask2] asks why. [win] Here's one recession, seen from two companies. Winnebago makes motor homes. [n1] In fiscal 2007, its sales were [n1b] $870 million. [n2] Two years later, [n3] they were [n3b] $212 million, about [ti3] 76% less. [dol] In 2009, Dollar Tree [ti4] sold more. [up] Its existing stores were up [up2] 7.2%, [quo] and it wrote about, quote, [q1] "increases in the demand for [q2] basic, consumable products." [same] It's one economy, and [same2] two very different audits. [title] In this video, we'll see [demand] what a price does to demand, [elastic] how to measure it, [forecast] how to check a client's forecast with it, and [helps] when a higher price helps. Then we'll look at [shift] what a fall in demand does, [income] what incomes do, and [cycle] what a recession does. And we'll finish with [signs] the numbers that move first, and [rates] with inflation and interest rates.
 
-## When people have less money (income)
+## A higher price, fewer tents (demand)
 
 ```screen
-# With less money, people buy less at every price
-[left 62]
-chart h=600 x=6..12 y=180..240:20 $ xt="6 6, 8 8, 10 10, 12 12 thousand" right=120
-- line dark 6,240 12,180
-- dot dark 10,200 at=10.15,203 ;; 10,000
-- @sh line green 6,228 10.8,180 dur=2
-- @q2 dot green 8.8,200 at=7.65,190 ;; 8,800
+# Meet __@ti1 a tent maker__
+[left 38]
+image tagged-tents 1:1 w=480
 [right]
-note @ie Income elasticity ;; Change in units ÷ change in income
-eq @i1 4% | @i2 × 3 | @i3 **= 12%**
+big Bear Co.
+table Last year |
+- @t1 Tents sold | ((@t1b 10,000))
+- @t2 Price of a tent | ((@t2b $200))
+- (total) @t3 Sales | ((@t3b $2,000,000))
+--- @curve
+# The __@ti2* demand curve__ slopes down
+chart h=620 x=4..13.4 y=160..260:20 $ xt="6 6 thousand, 8 8 thousand, 10 10 thousand tents"
+- @line line dark 5,250 13,170 dur=2.4 ;; Demand
+- @a1 (ring@a1b) dot dark 10,200 at=10.25,210 ;; 10,000 tents
+- @a2 (ring@a2b) dot green 8,220 at=8.25,230 ;; 8,000 tents
+- @mv! (hl@mv2) arrow 7,186 8.9,209 ;; A new price moves // us along the line
 ```
 
-What if Bear leaves the price alone, but its customers have less money? [sh] Then the whole line moves to the left. People buy fewer tents at every price. [ie] How far it moves is the income elasticity. It's the change in the number sold, divided by the change in buyers' income. For Bear's tents, let's say it's 3. [i1] If incomes fall by 4%, [i2] tents fall by three times that, [i3] or 12%. [q2] So at $200, Bear sells 8,800. And it can only sell all 10,000 if it cuts the price.
+Bear Co. makes [ti1] tents, and we're its auditors. Last year, [t1] it sold [t1b] 10,000 tents, [t2] at [t2b] $200 each. [t3] That's [t3b] $2,000,000 in sales. [curve] This is its [ti2] demand curve. [line] It shows how many tents people will buy at each price, and it slopes down, because a higher price means fewer buyers. [a1] At $200, they buy [a1b] 10,000. [a2] At $220, they buy only [a2b] 8,000. [mv] So a new price moves Bear [mv2] along this line. The line itself hasn't moved.
 
-## Read the sign (signs)
+## Price elasticity of demand (elastic)
 
 ```screen
-# Income elasticity tells you what kind of product it is
-svg h=330
-<path d="M0 150H1680" stroke="var(--text)" stroke-width="4" />
-<path d="M560 134V166M980 134V166" stroke="var(--text)" stroke-width="4" />
-<text class="ax" x="560" y="214" text-anchor="middle">0</text><text class="ax" x="980" y="214" text-anchor="middle">1</text>
-<text data-at="inf" x="280" y="96" text-anchor="middle" font-weight="500">Inferior</text><text data-at="inf" class="ax" x="280" y="214" text-anchor="middle">Store-brand groceries</text>
-<text data-at="norm" x="770" y="96" text-anchor="middle" font-weight="500">Normal</text><text data-at="norm" class="ax" x="770" y="214" text-anchor="middle">Most products</text>
-<circle data-at="lux" cx="1470" cy="150" r="14" fill="var(--green)" /><text data-at="lux" x="1330" y="96" text-anchor="middle" font-weight="500">Luxury</text><text data-at="lux" class="ax" x="1470" y="214" text-anchor="middle">Bear's tents: 3</text>
-note @rec A recession can help an inferior good ;; And it hurts a luxury
+# How strongly do __@ti1 buyers react__?
+[left 34]
+image price-list 1:1 w=420
+[right]
+big @e0 __@e0b* Price elasticity of demand__
+eq @e1 __@e1b Change in quantity__ | @e2 ÷ __@e2b change in price__
+eq @e3 __@e3b 20% fewer tents__ | @e4 ÷ __@e4b 10% higher price__ | @e5 = [g:**2**]
+small @e6 Both changes are in percent, without a minus sign
+--- @two
+# Is it __@ti2 above or below 1__?
+buckets h=280
+- @p1 ![pulls-rubber] __@p1b* Elastic__: above 1
+  - @p1c Buyers __@p1d react a lot__
+- @p2 ![pulls-rope] __@p2b* Inelastic__: below 1
+  - @p2c Buyers __@p2d react a little__
+--- @gas
+# Two prices __@ti3 that you know__
+buckets h=230
+- @g1 ![fuel-stop] Gasoline
+  - @g2 A price 28% lower, in 2014: // __@g2b little more driving__
+  - @g3 Elasticity: __@g3b* 0.02 to 0.04__
+- @g4 ![plane] Vacation flights
+  - @g5 A price 10% higher: // __@g5b over 10% less travel__
+  - @g6 Elasticity: __@g6b* above 1__
+small U.S. Energy Information Administration, Today in Energy, December 15, 2014
+```
+
+How strongly do [ti1] buyers react to a price? That's [e0] [e0b] price elasticity of demand. [e1] Take the change in [e1b] quantity, in percent, [e2] and divide it by the change in [e2b] price. [e3] Bear sells [e3b] 20% fewer tents, [e4] when the price is [e4b] 10% higher. [e5] So its elasticity is 2. [e6] One goes up and the other goes down, but we leave out the minus sign. [two] What matters is whether it's [ti2] above or below 1. [p1] Above 1, demand is [p1b] elastic. [p1c] Buyers [p1d] react a lot, like a rubber band that stretches when you pull it. [p2] Below 1, it's [p2b] inelastic. [p2c] Buyers [p2d] react only a little, like a rope that won't stretch. [gas] Take two prices [ti3] that you know. [g1] In 2014, gasoline [g2] got 28% cheaper in under six months, and the government's energy experts expected [g2b] very little extra driving. [g3] They put its elasticity at [g3b] 0.02 to 0.04. [g4] Vacation flights are the opposite. [g5] If the price is 10% higher, travel falls by [g5b] more than 10%, [g6] so that's [g6b] above 1.
+
+## Checking a forecast (forecast)
+
+```screen
+# Do you see __@ti1=yellow the problem__?
+[left 60]
+doc Sales forecast, next year ;; Prepared by the management of Bear Co.
+- @f1 Price of a tent | __@f1b $220__
+- @f2 Tents sold | __@f2b 10,000__
+- @f3 Sales | __@f3b $2,200,000__
+[right]
+note @f4 The price is 10% higher ;; __@f5=yellow* And it loses no buyers__
+--- @exp
+# What __@ti2 we expect__ instead
+columns h=500 $ lines=1
+- @x1 gray Last year // 10,000 at $200 | 2000000
+- @x2 gray Their forecast // 10,000 at $220 | ((@x2b=black 2200000))
+- @x3 green Our expectation // 8,000 at $220 | ((@x3b 1760000))
+text @x4 We expect sales to fall by __@x4b* 12%__, not to rise by 10%
+--- @ask
+# So the auditor __@ti6 challenges it__
+[left 38]
+image review-talk 1:1 w=500
+[right]
+list plain
+- @a1 Why would __@a1b* no buyer leave__?
+- @a2 Where else is this forecast used?
+list
+- @a3 To show that Bear Co. __@a3b can stay in business__?
+- @a4 To show that its factory __@a4b is not impaired__?
+--- @left
+# And __@ti3 2,000 tents__ stay in the warehouse
+[left 38]
+image too-many-tents 1:1 w=500
+[right]
+list plain
+- @l1 It makes 10,000, and __@l1b sells 8,000__
+- @l2 So the auditor looks at // __@l2b* inventory__, too
+text @l3 Would each tent sell for // __@l3b* more than it cost__?
+```
+
+Now the audit. Bear's management gives us a forecast for next year. [f1] The price goes up to [f1b] $220, [f2] it still sells [f2b] 10,000 tents, [f3] and sales are [f3b] $2,200,000. Do you see [ti1] the problem? [f4] The price is 10% higher, and the forecast [f5] doesn't lose a single buyer. [exp] So we work out [ti2] our own number. [x1] Last year, it was $2,000,000. [x2] The forecast says [x2b] $2,200,000. [x3] With an elasticity of 2, we expect 8,000 tents at $220, or [x3b] $1,760,000. [x4] That's [x4b] 12% less than last year. [ask] So [ti6] we challenge the forecast. [a1] We ask management why [a1b] no buyer would leave. [a2] And we ask where else it uses this forecast. [a3] If it also shows that Bear [a3b] can stay in business, [a4] or that its factory [a4b] isn't impaired, we doubt those, too. [left] And [ti3] think about the tents. [l1] If Bear makes 10,000 and [l1b] sells 8,000, 2,000 are left. [l2] So we look at [l2b] inventory, too. [l3] Would each of those tents sell for [l3b] more than it cost?
+
+## When a higher price helps (helps)
+
+```screen
+# Now a product that is __@ti4 inelastic__
+table The price goes up 10% | Tents | Repair kits
+- @k1 Elasticity | 2 | __@k1b 0.5__
+- @k2 Units sold | -20% | __@k2b -5%__
+- @k3 Sales | __@k3a=yellow* -12%__ | __@k3b* +4.5%__
+text @k4 Elastic: a higher price means __@k4b lower sales__. // Inelastic: it means __@k4c higher sales__.
+--- @mr
+# Where is __@ti5 profit the greatest__?
+chart h=560 x=0..14 y=0..300:100 $ xt="5 5 thousand, 10 10 thousand tents"
+- @m1 (hl@m1b) line dark 0,300 14,20 dur=1.8 at=3.4,275 ;; Marginal revenue: what one more tent brings in
+- @m2 (hl@m2b) line gray 0,100 14,100 dur=1.2 at=0.4,45 ;; Marginal cost: what one more tent costs
+- @m3! ring 10,100
+- @m4! arrow 11.2,190 10,100 over=1 ;; The best number to make
+```
+
+Does a higher price always cut sales? No. Bear also sells repair kits, and they're [ti4] inelastic. [k1] Their elasticity is [k1b] 0.5. [k2] Raise the price by 10%, and Bear sells only [k2b] 5% fewer. [k3] So tent sales [k3a] fall, and kit sales [k3b] go up by 4.5%. [k4] When demand is elastic, a higher price means [k4b] lower sales. When it's inelastic, it means [k4c] higher sales. [mr] The exam can also ask where [ti5] profit is the greatest. [m1] [m1b] Marginal revenue is what one more tent brings in. [m2] [m2b] Marginal cost is what it costs to make. [m3] Profit is greatest [m4] where the two are equal. After that, each tent costs more than it brings in.
+
+## When demand falls (shift)
+
+```screen
+# What if __@ti1 fewer people go camping__?
+chart h=640 x=5..14 y=160..240:20 $ xt="7 7 thousand, 10 10 thousand tents"
+- @s1 (hl@s1b) line gray 7,170 13,230 dur=1.4 ;; Supply
+- @s2 line dark 6,240 13,170 dur=1.6 ;; Demand
+- @s3 (hl@s3b) dot dark 10,200 at=10.5,200 ;; $200, 10,000 tents
+- @s4 (hl@s4b) line green 5,230 12,160 dur=2 ;; Lower demand
+- @s5 (hl@s5b) dot green 9,190 at=5.4,190 ;; $190, 9,000 tents
+--- @both
+# __@ti2 Both the price and the quantity__ fall
+buckets h=230
+- @b1 ![tagged-tents] __@b1b* Inventory__
+  - @b1c The price of a tent may be // __@b1d less than its cost__
+  - @b1e Write it down to its // __@b1f* net realizable value__
+- @b2 ![factory] __@b2b* The factory__
+  - @b2c Fewer tents, so machines // __@b2d stand still__
+  - @b2e Is it __@b2f* impaired__?
+--- @oil
+# If the client __@ti3 sells oil__
+[left 38]
+image oil-pump 1:1 w=480
+[right]
+list plain
+- @o1 The price of oil __@o1b=yellow falls sharply__
+- @o2 Its wells are worth what // __@o2b the oil will bring in__
+text @o3 The auditor looks first at // __@o3b* impairment of the wells__
+```
+
+So far, only Bear's price changed. But [ti1] what if fewer people go camping? We need one more line. [s1] [s1b] Supply is how many tents the makers will offer at each price. [s2] It meets demand [s3] at [s3b] $200, and 10,000 tents. [s4] Now people want fewer tents at every price, so the whole demand line [s4b] moves to the left. [s5] The lines meet at [s5b] $190, and 9,000 tents. [both] So [ti2] both of them fall, the price and the quantity. That sends the auditor to two places. [b1] The first is [b1b] inventory. [b1c] The price of a tent may now be [b1d] less than it cost to make. [b1e] Then Bear may have to write it down, to its [b1f] net realizable value. [b2] The second is [b2b] the factory. [b2c] Fewer tents mean that some machines [b2d] stand still, [b2e] so we ask if it's [b2f] impaired. [oil] The exam likes the same story with [ti3] oil. [o1] The price of oil [o1b] falls sharply, and the client is a producer. [o2] Its wells are only worth what [o2b] the oil will bring in. [o3] So the first place to look is [o3b] impairment.
+
+## When incomes change (income)
+
+```screen
+# __@ti1* Income elasticity__: people have less to spend
+eq @i1 __@i1b 3__ | @i2 × __@i2b 4% lower incomes__ | @i3 = [g:**12% fewer tents**]
+stack max=10000 Last year
+- @i4 gray 10000 __@i4b 10,000 tents__
+stack max=10000 If incomes fall by 4%
+- @i5 green 8800 __@i5b 8,800 tents__
+- @i5 (hatch) 1200 -1,200
+--- @kinds
+# The sign tells you __@ti2 what kind of good__ it is
+cards h=230
+- @j1 ![sneakers] __@j1b* Normal__ ;; Above 0: sales // __@j1c follow incomes__
+- @j2 ![motor-home] __@j2b* Luxury__ ;; Above 1: sales // __@j2c move faster__
+- @j3 ![grocery-aisle] __@j3b* Inferior__ ;; Below 0: sales // __@j3c go the other way__
 --- @cross
-# Another product's price matters, too
-svg h=330
-<path d="M0 150H1680" stroke="var(--text)" stroke-width="4" />
-<path d="M840 134V166" stroke="var(--text)" stroke-width="4" />
-<text class="ax" x="840" y="214" text-anchor="middle">0</text>
-<text data-at="com" x="400" y="96" text-anchor="middle" font-weight="500">Complements</text><text data-at="com" class="ax" x="400" y="214" text-anchor="middle">Tents and sleeping bags</text>
-<text data-at="sub" x="1280" y="96" text-anchor="middle" font-weight="500">Substitutes</text><text data-at="sub" class="ax" x="1280" y="214" text-anchor="middle">Bear's tent and a rival's</text>
-note @bag Bear's own price increase may cost it sleeping bags ;; Look at that forecast, too
+# __@ti3* Cross-price elasticity__: two products
+buckets h=220
+- @r1 ![camp-gear] __@r1b* Substitutes__: above 0
+  - @r1c Another maker's tent __@r1d costs more__
+  - @r1e Bear Co. sells __@r1f more tents__
+- @r2 ![sleeping-bags] __@r2b* Complements__: below 0
+  - @r2c Tents __@r2d cost more__
+  - @r2e Stores sell __@r2f fewer sleeping bags__
 ```
 
-The sign tells you what kind of product you've got. [norm] If it's positive, people buy more as they earn more, and that's most things. They're called normal goods. [lux] Over 1, it's a luxury, and sales swing more than paychecks do. A $200 tent is one of those. [inf] If it's negative, people buy less as they earn more. That's an inferior good, like store-brand groceries. [rec] So a recession can be good for the company that makes them. [cross] And then there's cross-price elasticity. That's what happens to your sales when the price of something else changes. [sub] Say that a rival makes its tent cheaper. Your customers go over there. Its price went down, and so did your sales. They move the same way, so it's positive, and the two are substitutes. [com] Tents and sleeping bags are the opposite. People use them together, so if one costs more, they buy less of the other. That's negative, and they're complements. [bag] So if Bear raises the price of its tents, look at the forecast for its sleeping bags.
+What people earn matters, too. [ti1] Income elasticity is the change in quantity, divided by the change in income. [i1] Say that it's [i1b] 3 for Bear's tents, [i2] and incomes fall by [i2b] 4%. [i3] Then Bear sells 12% fewer tents. [i4] That's [i4b] 10,000 last year, [i5] and [i5b] 8,800 now. So if sales didn't move, we'd want to know why. [kinds] The sign tells you [ti2] what kind of good it is. [j1] For [j1b] a normal good, it's positive. Sales [j1c] rise and fall with incomes. [j2] Above 1, it's [j2b] a luxury, like a motor home, and sales [j2c] move even faster. [j3] And if it's negative, it's [j3b] an inferior good, like store-brand groceries. When incomes rise, people [j3c] buy less of it, and when incomes fall, they buy more. [cross] Then there's [ti3] cross-price elasticity, for two products. [r1] [r1c] If another maker's tent [r1d] costs more, [r1e] Bear sells [r1f] more. Those are [r1b] substitutes, and the number is positive. [r2] [r2c] If tents [r2d] cost more, [r2e] stores also sell [r2f] fewer sleeping bags to go with them. Those are [r2b] complements, and the number is negative.
 
 ## The business cycle (cycle)
 
 ```screen
-# Tent sales swing more than the economy does
-svg h=470
-<path data-at="eco" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000 1000" d="M0 284.5L18 283.1L36 281.2L54 278.8L72 276.0L91 272.8L109 269.2L127 265.3L145 261.1L163 256.6L181 251.9L199 247.1L218 242.2L236 237.2L254 232.3L272 227.4L290 222.7L308 218.1L326 213.8L344 209.7L362 206.0L381 202.6L399 199.7L417 197.2L435 195.1L453 193.5L471 192.4L489 191.7L508 191.6L526 192.0L544 192.8L562 194.1L580 195.8L598 197.9L616 200.3L634 203.1L652 206.2L671 209.5L689 213.0L707 216.6L725 220.2L743 223.9L761 227.6L779 231.1L798 234.5L816 237.7L834 240.7L852 243.3L870 245.6L888 247.6L906 249.1L924 250.1L942 250.8L961 250.9L979 250.5L997 249.7L1015 248.4L1033 246.5L1051 244.3L1069 241.5L1088 238.4L1106 234.9L1124 231.0L1142 226.8L1160 222.4L1178 217.7L1196 212.9L1214 208.0L1232 203.1L1251 198.1L1269 193.2L1287 188.5L1305 183.9L1323 179.5L1341 175.4L1359 171.6L1378 168.2L1396 165.2L1414 162.6L1432 160.4L1450 158.7" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" />
-<path data-at="ten" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000 1000" d="M0 370.8L18 367.6L36 362.8L54 356.5L72 348.7L91 339.6L109 329.3L127 317.8L145 305.4L163 292.1L181 278.1L199 263.7L218 249.0L236 234.1L254 219.3L272 204.8L290 190.6L308 177.1L326 164.3L344 152.5L362 141.7L381 132.1L399 123.8L417 116.9L435 111.5L453 107.7L471 105.5L489 104.9L508 105.9L526 108.5L544 112.7L562 118.3L580 125.4L598 133.7L616 143.3L634 153.9L652 165.5L671 177.8L689 190.7L707 204.0L725 217.5L743 231.1L761 244.5L779 257.7L798 270.3L816 282.3L834 293.5L852 303.6L870 312.7L888 320.5L906 326.9L924 331.9L942 335.4L961 337.3L979 337.5L997 336.2L1015 333.3L1033 328.7L1051 322.7L1069 315.2L1088 306.3L1106 296.1L1124 284.9L1142 272.6L1160 259.4L1178 245.6L1196 231.2L1214 216.5L1232 201.7L1251 186.9L1269 172.3L1287 158.0L1305 144.4L1323 131.5L1341 119.4L1359 108.4L1378 98.6L1396 90.1L1414 83.0L1432 77.4L1450 73.3" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" />
-<text data-at="eco" x="1474" y="172.72308447230984">Economy</text>
-<text data-at="ten" x="1474" y="87.26409365891392">Tent sales</text>
-<path data-at="pk" d="M480 208V404" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="4 9" /><circle data-at="pk" cx="480" cy="192.0" r="12" fill="var(--text)" /><path data-at="tr" d="M980 266V404" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="4 9" /><circle data-at="tr" cx="980" cy="250.5" r="12" fill="var(--text)" />
-<text data-at="ex" x="230" y="456" text-anchor="middle" font-weight="500">Expansion</text><text data-at="pk" x="480" y="456" text-anchor="middle" font-weight="500">Peak</text><text data-at="rc" x="730" y="456" text-anchor="middle" font-weight="500">Recession</text><text data-at="tr" x="980" y="456" text-anchor="middle" font-weight="500">Trough</text><text data-at="ex2" x="1230" y="456" text-anchor="middle" font-weight="500">Expansion</text>
---- @look
-# In a recession, look here first
-table At Bear | What could go wrong
-- @r1 Receivables | Shops cannot pay for last year's tents
-- @r2 Inventory | Tents sell for less than they cost
-- @r3 Factory | It earns too little, and may be impaired
-- @r4 Bank loan | Bear breaks a covenant
-- @r5 Bear itself | Can it stay in business?
+# The economy moves __@ti1 up and down__
+svg h=560
+<path d="M40 460C200 460 320 190 480 190" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="y1" data-fx="draw" data-d="1.8" />
+<path d="M480 190C640 190 760 390 920 390" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="y3" data-fx="draw" data-d="1.8" />
+<path d="M920 390C1080 390 1200 110 1360 110" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="y5" data-fx="draw" data-d="1.8" />
+<g data-at="y1!"><text x="220" y="280" text-anchor="end" font-weight="500" hl="y1b">Expansion</text></g>
+<g data-at="y2!"><text x="480" y="130" text-anchor="middle" font-weight="500" hl="y2b">Peak</text></g>
+<g data-at="y3!"><text x="730" y="250" text-anchor="start" font-weight="500" hl="y3b">Recession</text></g>
+<g data-at="y4!"><text x="920" y="470" text-anchor="middle" font-weight="500" hl="y4b">Trough</text></g>
+<g data-at="y5!"><text x="1230" y="300" text-anchor="start" font-weight="500" hl="y5b">Expansion again</text></g>
+--- @risk
+# What a recession can do __@ti2 at Bear Co.__
+buckets h=210
+- @z1 ![waiting-bill] __@z1b Stores pay late__
+  - @z1a Is the __@z1c* allowance for // credit losses__ too low?
+- @z2 ![too-many-tents] __@z2b Tents do not sell__
+  - @z2a Is __@z2c* inventory__ // too high?
+- @z3 ![factory] __@z3b Machines stand still__
+  - @z3a Is the factory // __@z3c* impaired__?
+--- @cash
+# And if __@ti3 cash gets short__
+buckets h=230
+- @z4 ![loan] __@z4b It breaks a loan's rule__
+  - @z4a The bank may ask for // __@z4c* its money now__
+- @z5 ![hourglass] __@z5b It cannot pay its bills__
+  - @z5a Is it still // __@z5c* a going concern__?
 ```
 
-Now put the whole economy on the screen. [eco] It goes up and down, and there are four phases. [ex] In an expansion, it grows, [pk] until it gets to a peak. [rc] Then it shrinks, and that's a recession, [tr] until it hits the bottom, which is called the trough. [ex2] After that, it starts to grow again. [ten] And because a tent is a luxury, Bear's sales go higher than the economy, and they fall farther. [look] So what does a recession mean for you? A lot of risks show up at once. [r1] The shops that owe Bear money may not pay. [r2] It may have to sell tents for less than they cost. [r3] The factory may be impaired. [r4] Bear may break a promise that it made to its bank. [r5] And in the worst case, you'll be asking if it can stay in business at all.
+All of this comes together in [ti1] the business cycle. [y1] The economy grows, in [y1b] an expansion. [y2] It reaches [y2b] a peak. [y3] Then it shrinks, and that's [y3b] a recession. [y4] At [y4b] the trough, it stops falling, [y5] and [y5b] an expansion starts again. [risk] So what can a recession do [ti2] at Bear? [z1] The stores that buy its tents [z1b] pay late, or not at all, [z1a] so [z1c] the allowance for credit losses may be too low. [z2] Tents [z2b] don't sell, [z2a] so [z2c] inventory may be worth less than it cost. [z3] Machines [z3b] stand still, [z3a] so the factory may be [z3c] impaired. [cash] And what if [ti3] cash gets short? [z4] Bear may [z4b] break a rule in its loan, [z4a] and then the bank may ask for [z4c] its money now. [z5] And if Bear [z5b] can't pay its bills, [z5a] we ask if it's still [z5c] a going concern.
 
-## What moves first? (indicators)
-
-```screen
-# Some numbers turn before the economy does
-svg h=490
-<path data-at="line" data-fx="draw" pathLength="1000" style="stroke-dasharray:1000 1000" d="M0 43.7L18 44.4L36 45.2L54 46.0L72 47.0L90 48.1L108 49.4L126 50.8L144 52.4L162 54.1L180 56.1L198 58.3L216 60.7L234 63.3L252 66.2L270 69.3L288 72.7L306 76.4L324 80.3L342 84.5L360 88.9L378 93.6L396 98.5L414 103.7L432 109.1L450 114.7L468 120.4L486 126.3L504 132.3L522 138.4L540 144.5L558 150.6L576 156.6L594 162.5L612 168.3L630 173.9L648 179.3L666 184.3L684 189.0L702 193.4L720 197.3L738 200.7L756 203.6L774 206.0L792 207.9L810 209.2L828 209.9L846 210.0L864 209.5L882 208.4L900 206.7L918 204.5L936 201.7L954 198.5L972 194.7L990 190.5L1008 185.9L1026 181.0L1044 175.7L1062 170.2L1080 164.5L1098 158.6L1116 152.6L1134 146.5L1152 140.4L1170 134.3L1188 128.3L1206 122.4L1224 116.6L1242 110.9L1260 105.5L1278 100.2L1296 95.2L1314 90.4L1332 85.9L1350 81.6L1368 77.6L1386 73.9L1404 70.4L1422 67.2L1440 64.3" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" />
-<text data-at="line" x="1462" y="78.25930025545247">Economy</text>
-<path data-at="lead" d="M330 100V286" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="4 9" /><circle data-at="lead" cx="330" cy="81.6" r="13" fill="var(--green)" /><text data-at="lead" x="330" y="336" text-anchor="middle" font-weight="500">Leading: before</text><text data-at="lead" class="ax" x="330" y="386" text-anchor="middle">New orders</text><text data-at="lead" class="ax" x="330" y="430" text-anchor="middle">Building permits</text><text data-at="lead" class="ax" x="330" y="474" text-anchor="middle">Stock prices</text>
-<path data-at="co" d="M840 228V286" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="4 9" /><circle data-at="co" cx="840" cy="210.0" r="13" fill="var(--text)" /><text data-at="co" x="840" y="336" text-anchor="middle" font-weight="500">Coincident: with it</text><text data-at="co" class="ax" x="840" y="386" text-anchor="middle">GDP</text><text data-at="co" class="ax" x="840" y="430" text-anchor="middle">Personal income</text><text data-at="co" class="ax" x="840" y="474" text-anchor="middle">Payroll employment</text>
-<path data-at="lag" d="M1330 104V286" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="4 9" /><circle data-at="lag" cx="1330" cy="86.4" r="13" fill="var(--text)" /><text data-at="lag" x="1330" y="336" text-anchor="middle" font-weight="500">Lagging: after</text><text data-at="lag" class="ax" x="1330" y="386" text-anchor="middle">Unemployment rate</text><text data-at="lag" class="ax" x="1330" y="430" text-anchor="middle">Consumer prices</text><text data-at="lag" class="ax" x="1330" y="474" text-anchor="middle">Prime rate</text>
-```
-
-Bear will tell you that things will be better next year. How would you know? [line] You look at economic indicators, and the exam wants you to know which ones move first. [lead] Leading indicators turn before the economy does. Companies place orders, and builders get permits, before anybody does the work. [co] Coincident indicators move along with it, like {GDP|G D P}. [lag] And lagging indicators come later. Unemployment is the famous one. Companies wait until business is really better before they hire. So if you're testing a forecast, you want the ones that lead.
-
-## Four questions for a forecast (recap)
+## Which numbers move first (signs)
 
 ```screen
-# Ask what changed, and who it changes
-recap
-- @r1 The client's own price? | Price elasticity: over 1, or under?
-- @r2 Its customers' income? | Income elasticity: over 1 for a luxury
-- @r3 Another product's price? | Is it a substitute, or a complement?
-- @r4 The whole economy? | Leading indicators move first
-```
-
-So the next time you get a forecast, ask what changed. [r1] If it's the client's own price, find the price elasticity. When it's over 1, a higher price brings in less money. [r2] If it's the customers' income, watch out for luxuries. [r3] If it's the price of something else, ask if people use it instead of your client's product, or together with it. [r4] And if it's the whole economy, look at the numbers that move first.
-
-## Lumber (question)
-
-Here's one from the book. Polar sells lumber, and its forecast counts on a recovery next year. The auditor wants an indicator that moves before the economy does. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one turns before the economy?
-[left 50]
-table Indicator | It moves
-- (hl@a2) @a Building permits | Before
-- @b GDP | With it
-- @c Unemployment | After
-- @d Consumer prices | After
+# Some numbers __@ti1 turn first__, and some turn last
+svg h=440
+<path d="M350 400C510 400 630 100 790 100C950 100 1070 400 1230 400" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="v0" data-fx="draw" data-d="1.8" />
+<path d="M40 400C200 400 320 100 480 100C640 100 760 400 920 400" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="v1" data-fx="draw" data-d="1.8" />
+<path d="M660 400C820 400 940 100 1100 100C1260 100 1380 400 1540 400" fill="none" stroke="var(--quiet)" stroke-width="8" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="v3" data-fx="draw" data-d="1.8" />
+<g data-at="v2!"><text x="790" y="56" text-anchor="middle" font-weight="500" hl="v2b">Coincident</text></g>
+<g data-at="v1!"><text x="480" y="56" text-anchor="middle" font-weight="500" hl="v1b">Leading</text></g>
+<g data-at="v3!"><text x="1100" y="56" text-anchor="middle" font-weight="500" hl="v3b">Lagging</text></g>
+text @v4 The black line is __@v0b the economy__
+--- @ex
+# Learn __@ti2 a few of each__
+buckets h=140
+- @h1 ![builder] __@h1b* Leading__
+  - @h2 __@h2b Stock prices__
+  - @h3 __@h3b Building permits__
+  - @h4 __@h4b New orders__
+  - @h5 Long-term minus // __@h5b short-term rates__
+- @h6 ![factory-machine] __@h6b* Coincident__
+  - @h7 __@h7b Gross domestic // product (GDP)__
+  - @h8 __@h8b Industrial // production__
+  - @h9 __@h9b Payroll jobs__
+- @u1 ![empty-seat] __@u1b* Lagging__
+  - @u2 __@u2b=yellow* Unemployment rate__
+  - @u3 __@u3b Consumer prices__
+  - @u4 __@u4b The prime rate__
+--- @trap
+# Unemployment is __@ti4=yellow the one people get wrong__
+[left 44]
+image three-workers 5:4 w=620
 [right]
-answers
-- @ok Building permits issued
-- @x1 Gross domestic product ;; Moves with it
-- @x2 The unemployment rate ;; Employers hire late
-- @x3 The consumer price index ;; Lags, too
+list numbers
+- @tr1 Business __@tr1b gets better__
+- @tr2 Then companies __@tr2b* hire again__
+text @tr3 So this number __@tr3b=yellow* turns late__
+--- @use
+# Which one __@ti3 tests a forecast__?
+[left 38]
+image telescope 5:4 w=480
+[right]
+text @w1 Management says that // __@w1b sales will recover next year__
+list
+- (x@w2) @w2 Unemployment: it __@w2b=yellow turns too late__
+- (x@w3) @w3 GDP: it shows __@w3b=yellow only today__
+- (v@w4) @w4 __@w4b* New orders__ from stores: // they come __@w4c* before the sales__
 ```
 
-The auditor needs something that moves early. [a] Before anybody can build a house, they need a permit. [a2] So permits come first, and then the lumber, and then the house. [ok] And it's also about Polar's own customers, which makes it even better evidence. [b] {GDP|G D P} measures what the economy is doing right now, [x1] so it can tell you that a recovery has started, but not that one is coming. [c] Unemployment falls late, [x2] since companies wait to hire. [d] And consumer prices lag, too. [x3] They also don't say much about building.
+How do you know where the economy is? You look at indicators, and [ti1] they don't all turn at the same time. [v0] [v4] Say that the black line is [v0b] the economy. [v1] [v1b] Leading indicators turn before it. [v2] [v2b] Coincident ones turn with it. [v3] And [v3b] lagging ones turn after it. [ex] The exam wants you to know [ti2] a few of each. [h1] [h1b] Leading: [h2] [h2b] stock prices, [h3] [h3b] building permits, [h4] [h4b] new orders, [h5] and the gap between long-term and [h5b] short-term interest rates. [h6] [h6b] Coincident: [h7] [h7b] {GDP|G D P}, [h8] [h8b] industrial production, [h9] and [h9b] jobs. [u1] [u1b] Lagging: [u2] the [u2b] unemployment rate, [u3] [u3b] consumer prices, [u4] and [u4b] the prime rate. [trap] Unemployment is [ti4] the one that people get wrong. [tr1] Business has to [tr1b] get better first. [tr2] Only then do companies tend to [tr2b] hire again. [tr3] So the unemployment rate [tr3b] turns late. [use] Now, [ti3] use it. [w1] Bear's management says that [w1b] sales will recover next year. What do we check? [w2] Not unemployment, because it [w2b] turns too late. [w3] Not {GDP|G D P}, which shows [w3b] only today. [w4] We look at [w4b] new orders from stores, because they come [w4c] before the sales.
+
+## Inflation and interest rates (rates)
+
+```screen
+# Two measures of __@ti1 inflation__
+cards h=230
+- @q1 ![price-basket] __@q1b* Consumer price index (CPI)__ ;; __@q1c What shoppers pay__
+- @q2 ![canvas-rolls] __@q2b* Producer price index (PPI)__ ;; __@q2c What producers are paid__
+text @q3 Often __@q3b* the PPI moves first__: the cloth costs more, // and Bear Co. earns __@q3c less on each tent__
+--- @int
+# When __@ti2 interest rates__ go up
+table If it goes up | At Bear Co.
+- @d1 __@d1b* Federal funds rate__ ;; For loans between banks, overnight | A new loan // __@d1c costs more__
+- @d2 __@d2b* Bond yields__ ;; What investors earn on bonds | The bonds it owns are // __@d2c worth less__
+- @d3 __@d3a Discount rates__ ;; They follow bond yields | Its factory's fair value // __@d3b falls__
+```
+
+Last, inflation and interest rates. [q1] The [q1b] consumer price index, or {CPI|C P I}, is [ti1] [q1c] what shoppers pay. [q2] The [q2b] producer price index, or {PPI|P P I}, is [q2c] what producers are paid for what they make. [q3] It's often [q3b] the first to move. If the cloth for tents costs more, Bear earns [q3c] less on each tent, until it can raise its own prices. [int] Then there are [ti2] interest rates. [d1] The [d1b] federal funds rate is what banks charge each other for a loan overnight, and other rates follow it. When it goes up, a new loan [d1c] costs Bear more. [d2] When [d2b] bond yields go up, the bonds that Bear already owns are [d2c] worth less. [d3] And [d3a] discount rates go up with them. So the fair value of its factory [d3b] falls, and that brings us back to impairment.
+
+## From the news to the numbers (recap)
+
+```screen
+# What to look at when the world changes
+recap
+- @r1 :percent: Elasticity | Quantity ÷ price, in percent: __@z1* above 1 is elastic__
+- @r2 :file-chart-column: A forecast | Elastic, and a higher price: __@z2* sales fall__
+- @r3 :trending-down: Demand falls | __@z3* Inventory, and impairment__
+- @r4 :wallet: Incomes | Luxury: above 1. __@z4* Inferior: below 0__
+- @r5 :store: A recession | __@z5* Receivables, inventory, the factory, the loan__
+- @r6 :clock: Indicators | __@z6* Leading ones turn first__, and unemployment lags
+```
+
+So, [r1] elasticity is the change in quantity divided by the change in price, and [z1] above 1, demand is elastic. [r2] If a forecast raises the price of an elastic product, [z2] sales should fall. [r3] When demand falls, look at [z3] inventory, and at impairment. [r4] For a luxury, the income elasticity is above 1, and for [z4] an inferior good, it's below 0. [r5] In a recession, check [z5] receivables, inventory, the factory, and the loan. [r6] And [z6] leading indicators turn first, while unemployment turns late.
 
 ## Where to go next (outro)
 
-So before you believe a forecast, ask what the buyers will do. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation about a company in a changing economy. [next] In the next video, we'll go inside a company, read a page of facts about it, and turn them into risks. [date] See you there.
+When you know how the numbers should have moved, you notice the one that didn't. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we go inside one business, and turn each fact about it into something that could be wrong in its statements. [date] See you there.

@@ -1,0 +1,5 @@
+{
+  "battery-shelf": {"shape": "square", "shows": "A plain charcoal metal shop shelf with three shelves, on a tile, full of identical green batteries, each the size of a shoebox with a short gray handle on top, in neat rows. In the middle of the middle shelf one battery is missing, and the empty gap is easy to see. No words and no numbers."},
+  "city-bikes": {"shape": "square", "shows": "A long neat row of eight identical green electric bikes, each parked at the same angle in a gray rack, in front of a small white city hall with a clock tower whose round clock face is blank. On a tile of light gray pavement. No words, no numbers, and no flag."},
+  "battery-time": {"shape": "square", "shows": "One green battery, the size of a shoebox with a short gray handle on top, stands on a tile beside a very tall wooden hourglass, about twice as tall as the battery, with almost all of its green sand still in the top half and only a small pile at the bottom. No words and no numbers."}
+}

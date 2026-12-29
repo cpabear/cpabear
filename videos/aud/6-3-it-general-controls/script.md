@@ -1,200 +1,331 @@
 ---
 number: 6.3
-title: IT general controls: // who can change the program?
-subtitle: How one extra zero got into a payment program
+title: IT general controls: who can change the program?
+subtitle: One extra zero, and $42,000 that nobody approved
 bear: isc
-question: MCQ-AUD-00342
+voice: Rob
+spoken: shine
+links: Information Technology Controls: the chapter, practice questions, and a simulation
 ---
 
-## One extra zero (hook)
+## Under every program (hook)
 
 ```screen
-# Which line has the extra zero?
-[left 50]
-code January
-- if payment > 5000:
-- > wait_for_manager()
-- else:
-- > pay_now()
+# IT general controls __@ti1 protect every program__
+[left 38]
+image servers 1:1 w=470
 [right]
-code October
-- (hl@zero) if payment > 50000:
-- > wait_for_manager()
-- else:
-- > pay_now()
+big Three questions
+list plain
+- @g1 Who can __@g1+0.4 get in__?
+- @g2 Who can __@g2+0.4 change the programs__?
+- @g3 How are they __@g3+0.4 run__?
+--- @cos
+# Costco said some IT controls __@ti2=yellow did not work__
+logo costco
+[left 38]
+image supermarket 1:1 w=490
+[right]
+big Where the problem was
+text "in the areas of __@ua=line user access__ // and __@pc=line program change-management__"
+text @nm __@nm+0.5* No mistake__ had been found // in its numbers
+small Costco Wholesale, October 4, 2018
+--- @kp
+# Its auditor said its controls __@ti3=yellow were not effective__
+logo costco | kpmg
+[left 38]
+image audit 1:1 w=470
+[right]
+table KPMG's opinion on | Was
+- @ks The statements | __@ks+0.4 Clean__
+- @kc The controls | __@kc+0.6=yellow Adverse__
+text @qq2 Other controls "were dependent // on __@qq3=line the affected ITGCs__"
+small KPMG's report in Costco's Form 10-K for // fiscal 2018. ITGC: IT general control
 ```
 
-This is a small piece of the program that pays the bills at Ursa Security. If a payment is over $5,000, it waits for a manager. At least, that's what it said in January. By October, [zero] it said $50,000. Somebody added a zero. Nothing broke, and nobody got an error message. But for months, payments of $12,000 and $30,000 went out, and no manager ever saw them. How does a zero get into a program without anybody noticing? [title] In this video, we'll follow one change, from the day somebody asks for it to the day it goes live, and find the places where that zero should've been stopped.
+IT general controls are the rules for [g1] who can get into a company's computer systems, [g2] who can change the programs, [g3] and how those programs are run. They [ti1] protect every program that does the accounting. [cos] In October 2018, Costco told investors that some of its IT general controls [ti2] didn't work. The trouble was [ua] who could get into some of its systems, [pc] and how its programs were changed. [nm] No mistake had been found in its numbers. [kp] And still, its auditor, {KPMG|K P M G}, said that Costco's controls [ti3] weren't effective. [ks] The statements got a clean opinion, [kc] and the controls got an adverse one. So why, if nothing had gone wrong? [qq2] Because so many other controls [qq3] depended on those systems. [title] In this video, we'll see [base] what stands on IT general controls, and [zero] what one extra zero can do. Then we'll take the three parts, one at a time: [access] who can get in, [change log new] who can change the program, [ops] and how it runs. And at the end, [audit] we'll see what a weak one does to your audit.
 
-## What the control stands on (base)
-
-```screen
-# The approval stood on something else
-svg h=470
-<g data-at="i1"><icon name="stamp" x="210" y="0" size="56" /><text x="210" y="116" text-anchor="middle">Approval<tspan x="210" dy="46">over $5,000</tspan></text><path d="M210 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g data-at="i2"><icon name="files" x="630" y="0" size="56" /><text x="630" y="116" text-anchor="middle">Three-way<tspan x="630" dy="46">match</tspan></text><path d="M630 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g data-at="i3"><icon name="receipt-text" x="1050" y="0" size="56" /><text x="1050" y="116" text-anchor="middle">Duplicate<tspan x="1050" dy="46">bill check</tspan></text><path d="M1050 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g data-at="i4"><icon name="table" x="1470" y="0" size="56" /><text x="1470" y="116" text-anchor="middle">Payments<tspan x="1470" dy="46">report</tspan></text><path d="M1470 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g data-at="b" data-fx="fade"><bar x="0" y="260" width="1680" class="green" lines="120" /></g>
-<g data-at="b" data-fx="fade"><text x="0" y="396" font-weight="500">General IT controls</text></g>
-<g data-at="b" data-fx="fade"><text x="0" y="446" class="ax">Who can get in, who can change it, and whether it ran last night</text></g>
-```
-
-There was nothing wrong with the approval itself. [i1] It lives inside one program, and it works on every payment, so we call it an application control. The same program has others. [i2] It matches the bill to the order. [i3] It looks for the same bill twice. [i4] And it prints a report that the controller reads every month. But all four of them are just lines of code. If somebody can change the code, they can change any of them. [b] So underneath, you need general IT controls. The exam's blueprint calls them IT general controls. It's the same thing. They don't look at any one payment. They look after the program itself.
-
-## Five stops (path)
+## What stands on them (base)
 
 ```screen
-# Every change should make five stops
-svg h=470
-<trail y="190" stops="c1 150, c2 495, c3 840, c4 1185, c5 1530" />
-<g data-at="c1"><icon name="file-text" x="150" y="102" size="50" /><text class="sm" x="150" y="256" text-anchor="middle">Somebody<tspan x="150" dy="42">asks</tspan></text></g>
-<g data-at="c2"><icon name="terminal" x="495" y="102" size="50" /><text class="sm" x="495" y="256" text-anchor="middle">A programmer<tspan x="495" dy="42">writes it</tspan></text></g>
-<g data-at="c3"><icon name="search-check" x="840" y="102" size="50" /><text class="sm" x="840" y="256" text-anchor="middle">It gets<tspan x="840" dy="42">tested</tspan></text></g>
-<g data-at="c4"><icon name="stamp" x="1185" y="102" size="50" /><text class="sm" x="1185" y="256" text-anchor="middle">Two people<tspan x="1185" dy="42">approve it</tspan></text></g>
-<g data-at="c5"><icon name="server" x="1530" y="102" size="50" /><text class="sm" x="1530" y="256" text-anchor="middle">Somebody else<tspan x="1530" dy="42">moves it live</tspan></text></g>
-<g data-at="c3+1.5" data-fx="fade"><text x="840" y="380" class="ax" text-anchor="middle">In a copy</text></g>
-<g data-at="c4+1.5" data-fx="fade"><text x="1185" y="380" class="ax" text-anchor="middle">IT and business</text></g>
-```
-
-So how should a change get into a program? There are five stops. [c1] First, somebody who needs the change asks for it, in writing. [c2] A programmer writes it. [c3] Then it gets tested, and not on the real thing. The company keeps a separate copy of the system, so that a mistake can't touch a real payment. [c4] Next, it gets approved, and by two sides. IT says that it works. And the business owner, who might be the controller, says that it's what they asked for. [c5] And at the end, somebody moves it into the live system. They call that production. The person who does that can't be the person who wrote it. If you remember one thing from this video, make it that one.
-
-## How the zero got in (skip)
-
-```screen
-# One person had both ends
+# One program __@ti1 pays the bills__
+[left 38]
+image night-watch 1:1 w=490
+[right]
+big Ursa Security
+list plain
+- @gb It guards __@gb+0.4 buildings at night__
+- @lim A payment over $5,000 // __@lim2* waits for a manager__
+--- @four
+# It all stands on __@ti2 IT general controls__
 svg h=560
-<trail y="190" stops="z1 150, c2 495, z3 840, z4 1185, c5 1530" />
-<g data-at="z1"><icon name="file-text" x="150" y="102" size="50" /><text class="sm" x="150" y="256" text-anchor="middle">No<tspan x="150" dy="42">request</tspan></text></g>
-<g data-at="c2"><icon name="terminal" x="495" y="102" size="50" /><text class="sm" x="495" y="256" text-anchor="middle">Marlow<tspan x="495" dy="42">wrote it</tspan></text></g>
-<g data-at="z3"><icon name="search-check" x="840" y="102" size="50" /><text class="sm" x="840" y="256" text-anchor="middle">No<tspan x="840" dy="42">test</tspan></text></g>
-<g data-at="z4"><icon name="stamp" x="1185" y="102" size="50" /><text class="sm" x="1185" y="256" text-anchor="middle">No<tspan x="1185" dy="42">approval</tspan></text></g>
-<g data-at="c5"><icon name="server" x="1530" y="102" size="50" /><text class="sm" x="1530" y="256" text-anchor="middle">Marlow moved<tspan x="1530" dy="42">it live</tspan></text></g>
-<arrow x="457" y="400" width="1111" class="green" data-at="jump" text="Straight from the programmer to the live system" />
+<g data-at="a1"><rect x="0" y="0" width="360" height="330" fill="var(--track)" /><icon name="hand-coins" x="180" y="34" size="74" /><text x="180" y="172" text-anchor="middle">Holds payments</text><text x="180" y="226" text-anchor="middle">over $5,000</text></g>
+<g data-at="ap+0.0"><text class="ax sm" x="180" y="292" text-anchor="middle">Application control</text></g>
+<g data-at="a2"><rect x="380" y="0" width="360" height="330" fill="var(--track)" /><icon name="list-checks" x="560" y="34" size="74" /><text x="560" y="172" text-anchor="middle">Checks the bill</text><text x="560" y="226" text-anchor="middle">with the order</text></g>
+<g data-at="ap+0.2"><text class="ax sm" x="560" y="292" text-anchor="middle">Application control</text></g>
+<g data-at="a3"><rect x="760" y="0" width="360" height="330" fill="var(--track)" /><icon name="copy-x" x="940" y="34" size="74" /><text x="940" y="172" text-anchor="middle">Stops a bill</text><text x="940" y="226" text-anchor="middle">paid twice</text></g>
+<g data-at="ap+0.5"><text class="ax sm" x="940" y="292" text-anchor="middle">Application control</text></g>
+<g data-at="a4"><rect x="1140" y="0" width="360" height="330" fill="var(--track)" /><icon name="printer" x="1320" y="34" size="74" /><text x="1320" y="172" text-anchor="middle">Prints the list</text><text x="1320" y="226" text-anchor="middle">of unpaid bills</text></g>
+<g data-at="rp"><text class="ax sm" x="1320" y="292" text-anchor="middle">Report</text></g>
+<rect data-at="bs" data-fx="sweep" x="0" y="342" width="1500" height="200" fill="var(--tint)" />
+<g data-at="bs"><text x="750" y="412" text-anchor="middle" font-weight="500">IT general controls</text></g>
+<g data-at="b1"><text x="250" y="496" text-anchor="middle">Who can get in</text></g>
+<g data-at="b2"><text x="750" y="496" text-anchor="middle">Who can change it</text></g>
+<g data-at="b3"><text x="1250" y="496" text-anchor="middle">How it runs</text></g>
 ```
 
-Now watch the zero. Marlow is a programmer at Ursa. [z1] Nobody asked for a new limit. [c2] But in June, Marlow opened the payment program, meaning to work on something else, and typed one zero too many. [z3] Nobody tested it, [z4] and nobody approved it. [c5] Then Marlow moved the program into production. That was allowed. Marlow had access to both ends. [jump] So the zero went straight through. In this story, it was an accident. But it didn't have to be. If one person can write the code and put it to work, that person can turn off any control in the program. It's the same problem as somebody who handles the cash and keeps the records.
+Here's how that works in one small company. [gb] Ursa Security guards buildings at night, and [ti1] a program pays its bills. [lim] The program has a rule. If a payment is over $5,000, [lim2] it waits for a manager. [four] So that's one thing that it does. [a1] It holds large payments. [a2] It also compares each bill with the order. [a3] It won't let the same bill be paid twice. [a4] And it prints a list of the unpaid bills. The first three are called [ap] application controls, because each one is built into a program. The fourth is [rp] a report. [bs] But look at what's under all four. [b1] Who can get in, [b2] who can change it, [b3] and how it runs. Those are the [ti2] IT general controls, and one set of them can sit under every program that a company has.
 
-## Pick a change (log)
+## One extra zero (zero)
 
 ```screen
-# Which of these changes would worry you?
-table Change | Written by | Tested | Approved by | Moved by
-- 2201 | Marlow | Yes | IT and controller | Perry
-- 2204 | Marlow | Yes | ==@a2 IT== | Perry
-- 2207 | Marlow | ==@a3 No== | ==@a3 Nobody== | ==@a3 Marlow==
-- 2210 | Perry | Yes | IT and controller | ==@a4 Perry==
-countdown Three have a problem
+# In June, Marlow types __@ti1=yellow one extra zero__
+[left 38]
+image marlow 1:1 w=490
+[right]
+code In May
+- if payment > 5000:
+- > wait for a manager
+code In June
+- @jn if payment > __@jn2=yellow 50000__:
+- @jn > __@jn3 wait for a manager__
+--- @chart
+# With the new limit, __@ti2=yellow nothing waits__
+svg h=640
+<path d="M0 560H1240" stroke="var(--text)" stroke-width="4" />
+<column x="150" y="516" width="200" height="44" class="gray" data-at="p1" /><column x="520" y="428" width="200" height="132" class="gray" data-at="p2" /><column x="890" y="230" width="200" height="330" class="gray" data-at="p3" />
+<g data-at="p1"><text x="250" y="616" text-anchor="middle">$4,000</text></g><g data-at="p2"><text x="620" y="616" text-anchor="middle" hl="l1+1.2">$12,000</text></g><g data-at="p3"><text x="990" y="616" text-anchor="middle" hl="l1+1.6">$30,000</text></g>
+<g data-at="l1"><path d="M0 505H1240" stroke="var(--green)" stroke-width="5" /><text x="1268" y="519">$5,000</text><text class="ax sm" x="1268" y="570">The old limit</text></g>
+<g data-at="l2"><path d="M0 10H1240" stroke="var(--text)" stroke-width="5" /><text x="1268" y="25" hl="l2+0.5=yellow">$50,000</text><text class="ax sm" x="1268" y="78">The new limit</text></g>
+--- @out
+# So __@ti3=yellow $42,000 goes out__ with nobody looking
+[left 38]
+image cash 1:1 w=460
+[right]
+table Payment in June | Manager
+- @out1 $12,000 | @out1 Never sees it
+- @out2 $30,000 | @out2 Never sees it
+- (total) @out3 $42,000 | 
+text @nob Marlow did not mean to. // __@nob2=yellow What if somebody did__?
 ```
 
-So what does the auditor do? You get a list of every change that went live this year, and you get it from the system. If you asked for a stack of approved requests, the zero wouldn't be in it. Then you pick some, and check the stops. Here are four of them, and three have a problem. Can you find them? [stop] Stop the video here, and work it out. [pause 8] The first one's fine. [a2] On 2204, IT approved it, but nobody from the business did. Maybe it works perfectly, and it isn't what anybody wanted. [a3] 2207 is our zero, and it missed almost everything. [a4] And 2210 looks good, until you see that Perry wrote it, and Perry moved it. It had two approvals. But Perry could've changed it again on the way in.
-
-## When it can't wait (emer)
-
-```screen
-# An emergency can skip the line, but it has to go back
-timeline 0..10 pad=170
-- @e1 0 Saturday, 11 p.m. ;; Payments stop
-- @e2 2.5 Temporary access ;; Just for this
-- @e3 5 It's fixed ;; And written down
-- @e4 7.5 Access ends ;; The same night
-- @e5 10 Monday ;; Tested and approved
-```
-
-What if it can't wait? [e1] It's Saturday night, and the payment program crashes. Nobody's going to call a meeting. So companies have an emergency path, and that's fine, if it's done right. [e2] The programmer gets access to the live system, just for this, and everything they do gets logged. [e3] They fix it, and write down what they changed. [e4] The access gets shut off. [e5] And on Monday, the change goes back through the stops that it skipped. Somebody tests it, and both sides approve it. Then watch how often this happens. If half of the changes at Ursa are emergencies, people have found a way around the rules.
+In June, a programmer called Marlow is fixing something else in that program. [jn] And while Marlow is in there, [jn2] the limit gets [ti1] one extra zero. So now a payment [jn3] waits only if it's over $50,000. [chart] Look at what that does. Here are three payments from that month. [p1] $4,000, [p2] $12,000, [p3] and $30,000. [l1] With the old limit, the last two would wait for a manager. [l2] With the new one, [ti2] nothing waits. [out] So the $12,000 [out1] and the $30,000 [out2] go out. That's [out3] [ti3] $42,000, and no manager ever looks at it. [nob] Marlow didn't mean to do it. But [nob2] what if somebody did? Nothing at Ursa would've stopped them.
 
 ## Who can get in (access)
 
 ```screen
-# The other door: who can get in?
-[left 42]
-image badge 4:3 ;; An employee on their last day, handing a badge and a laptop to someone at a front desk
+# There are __@ti5 two ways in__
+buckets h=230
+- @lg ![laptops] __@lg+0.3* Logical access__
+  - @lg1 Passwords, and a code // __@lg2 sent to your phone__
+- @ph ![door-reader] __@ph+0.3* Physical access__
+  - @ph1 A locked room, // and __@ph2 a badge to open it__
+--- @lp0
+# Give people __@ti1 only what the job needs__
+[left 38]
+image keys 1:1 w=460
 [right]
-table tight Ask | At Ursa
-- @p1 Does the job need it? | Only what the job needs
-- @p2 Has the job ended? | Access ends, too
-- @p3 Is the list still right? | Managers review it
-- @p4 Can they do anything? | Someone else reads the log
-```
-
-Changes are one kind of general control. Access is another. Who can get into the system at all, and what can they do there? [p1] People should get what their job needs, and nothing more. That's called least privilege. [p2] When the job ends, so does the access, [p3] and every so often, managers go down the list, and ask if everybody on it still belongs there. [p4] Then there are the administrators, who can do nearly anything. You can't take that away, because somebody has to keep the system running. So you keep a log of what they do, one that they can't edit, and somebody else reads it. If they read their own log, that isn't a control.
-
-## And did it run? (ops)
-
-```screen
-# The third kind: did it run last night?
-[left 56]
-doc Nightly posting job ;; Subledgers to the general ledger
-- @n1 Monday | Finished, 2:10 a.m.
-- (hl@n2) @n2 Tuesday | Failed, 1:52 a.m.
-- @n3 Alert to IT | 1:53 a.m.
-- @n4 Rerun in full | 6:40 a.m.
+big @lp __@lp+0.6* Least privilege__
+list plain
+- @s1 A clerk __@s1+0.4 enters__ the bills
+- @s2 A manager __@s2+0.4 approves__ the payments
+- @s3 Nobody gets both, because that // is __@sod* segregation of duties__, too
+--- @ow
+# At Costco, it was __@ti2 its own users__
+logo costco
+[left 38]
+image typing 1:1 w=480
 [right]
-note @bk The backup ;; @bk2 When did anybody last try to restore it?
+list
+- (x@o1) @o1 Somebody broke in ;; It was not an attack
+- (v@o2) @o2 Some users could do too much ;; __@o3* Access is not only about strangers__
+--- @ppl
+# Access should change __@ti3 when people do__
+svg h=350
+<trail y="172" stops="w1 180, w2 580, w3 980, w4 1390" />
+<g data-at="w1"><icon name="user-plus" x="180" y="66" size="70" /><text x="180" y="244" text-anchor="middle">A new person</text><text class="ax" x="180" y="298" text-anchor="middle">What the job needs</text></g>
+<g data-at="w2"><icon name="user-cog" x="580" y="66" size="70" /><text x="580" y="244" text-anchor="middle">A new job</text><text class="ax" x="580" y="298" text-anchor="middle">Old access goes</text></g>
+<g data-at="w3"><icon name="log-out" x="980" y="66" size="70" /><text x="980" y="244" text-anchor="middle" hl="w3+0.5">The last day</text><text class="ax" x="980" y="298" text-anchor="middle">All of it goes</text></g>
+<g data-at="w4"><icon name="clipboard-check" x="1390" y="66" size="70" /><text x="1390" y="244" text-anchor="middle" hl="w4+0.6">Every few months</text><text class="ax" x="1390" y="298" text-anchor="middle" hl="w4b">A manager checks</text></g>
+--- @adm
+# Some people can do __@ti4=yellow almost anything__
+[left 38]
+image tracker 1:1 w=470
+[right]
+big An administrator's account
+list plain
+- @m1 One person, and __@m1b never shared__
+- @m2 Everything goes __@m2b in a log__
+- @m3 __@m3b* Someone else__ reads the log
 ```
 
-And the third kind is about operations. Every night, Ursa's system posts the day's work to the general ledger. [n1] On Monday, it ran. [n2] On Tuesday, it didn't. What if nobody noticed? Then a day of payments isn't in the books. [n3] So the system sends an alert, [n4] and IT confirms that the whole job ran again before anybody starts work. [bk] Backups go here, too. A company can make one every night for years, [bk2] and find out that it doesn't work on the day that it needs it. So it tests them.
+Start with who can get in. There are [ti5] two ways. [lg] Logical access is getting in through a screen, [lg1] so you need a password, [lg2] and maybe a code sent to your phone. [ph] Physical access is getting in through a door. [ph1] The computers sit in a locked room, [ph2] and you need a badge. [lp0] Either way, every person should get [ti1] only what the job needs. The exam calls that [lp] least privilege. [s1] A clerk enters the bills. [s2] A manager approves the payments. [s3] And nobody gets both, because [sod] segregation of duties counts inside a program, too. [ow] At Costco, access was part of the trouble. [o1] Nobody had broken in. It was about [ti2] the company's own users, [o2] and how much some of them were allowed to do. [o3] So access isn't only about strangers. [ppl] And access has to change [ti3] when people do. [w1] A new person gets what the job needs. [w2] When that person changes jobs, the old access goes. [w3] On the last day, all of it goes. [w4] And every few months, [w4b] a manager checks who still has what, because some of it always gets missed. [adm] Then there are the few people who run the system, and can do [ti4] almost anything in it. [m1] Each of them needs an account of their own, [m1b] never a shared one. [m2] Everything they do goes [m2b] in a log. [m3] And [m3b] somebody else reads that log. Reading your own log isn't a control.
 
-## What it does to the audit (audit)
+## Who can change it (change)
 
 ```screen
-# One test covers a year, if nobody changed the program
-timeline 0..12 pad=170
-- @t 2.5 March ;; Test one payment
-- @z 5.5 June ;; The zero goes in
-- @o 9.5 October ;; $30,000 goes out
-- @g span green 0..12 With strong change controls, March covers the year
---- @bad
-# Without them, everything above is in doubt
-svg h=470
-<g ><icon name="stamp" x="210" y="0" size="56" /><text x="210" y="116" text-anchor="middle">Approval<tspan x="210" dy="46">over $5,000</tspan></text><path d="M210 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g ><icon name="files" x="630" y="0" size="56" /><text x="630" y="116" text-anchor="middle">Three-way<tspan x="630" dy="46">match</tspan></text><path d="M630 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g ><icon name="receipt-text" x="1050" y="0" size="56" /><text x="1050" y="116" text-anchor="middle">Duplicate<tspan x="1050" dy="46">bill check</tspan></text><path d="M1050 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g ><icon name="table" x="1470" y="0" size="56" /><text x="1470" y="116" text-anchor="middle">Payments<tspan x="1470" dy="46">report</tspan></text><path d="M1470 192V244" stroke="var(--line)" stroke-width="4" /></g>
-<g data-at="bad" data-fx="fade"><bar x="0" y="260" width="1680" class="hatch" lines="120" /></g>
-<text x="0" y="396" font-weight="500">Weak general IT controls</text>
-<g data-at="more" data-fx="fade"><text x="0" y="446" class="ax">Test much more, or get the evidence some other way</text></g>
+# Change management has __@ti1 five steps__
+svg h=350
+<trail y="172" stops="c1 150, c2 460, c3 770, c4 1080, c5 1390" />
+<g data-at="c1"><icon name="message-square" x="150" y="66" size="70" /><text x="150" y="244" text-anchor="middle" hl="c1+0.3">Ask</text><text class="ax sm" x="150" y="296" text-anchor="middle">In writing</text></g>
+<g data-at="c2"><icon name="code-xml" x="460" y="66" size="70" /><text x="460" y="244" text-anchor="middle" hl="c2+0.3">Write</text><text class="ax sm" x="460" y="296" text-anchor="middle">A programmer</text></g>
+<g data-at="c3"><icon name="flask-conical" x="770" y="66" size="70" /><text x="770" y="244" text-anchor="middle" hl="c3+0.3">Test</text><text class="ax sm" x="770" y="296" text-anchor="middle">In a copy</text></g>
+<g data-at="c4"><icon name="signature" x="1080" y="66" size="70" /><text x="1080" y="244" text-anchor="middle" hl="c4+0.3">Approve</text><text class="ax sm" x="1080" y="296" text-anchor="middle">IT and the users</text></g>
+<g data-at="c5"><icon name="rocket" x="1390" y="66" size="70" /><text x="1390" y="244" text-anchor="middle" hl="c5+0.3">Put it to work</text><text class="ax sm" x="1390" y="296" text-anchor="middle">Someone else</text></g>
+--- @cp
+# Test it in __@ti2 a copy__, never the real one
+[left 38]
+image test-copy 1:1 w=490
+[right]
+list plain
+- @cp1 The copy: __@cp1+0.4 try anything__
+- @cp2 The real one: __@cp2b* production__
+text @cp3 The person who writes a change // __@cp4* does not move it__ into production
+--- @mar
+# Marlow's change __@ti3=yellow skipped three steps__
+svg h=350
+<trail y="172" stops="mar 150, mar 460, r5 1390" />
+<g data-at="mar"><icon name="message-square" x="150" y="66" size="70" /><text x="150" y="244" text-anchor="middle">Asked</text><icon name="code-xml" x="460" y="66" size="70" /><text x="460" y="244" text-anchor="middle">Wrote it</text></g>
+<g data-at="r3"><text x="770" y="244" text-anchor="middle" hl="r3+0.3=yellow*">No test</text></g>
+<g data-at="r4"><text x="1080" y="244" text-anchor="middle" hl="r4+0.3=yellow*">No approval</text></g>
+<g data-at="r5"><icon name="rocket" x="1390" y="66" size="70" /><text x="1390" y="244" text-anchor="middle" hl="r5+0.5=yellow*">Moved it, too</text></g>
 ```
 
-Why does an auditor care so much? Because of how you test a computer. [t] In March, you follow one payment of $6,000 through Ursa's system, and it waits for a manager. A computer does the same thing every time, so one test can be enough for the whole year. [g] But only if nobody changed the program. And you know that from the general controls. [z] At Ursa, somebody did change it. [o] So your test in March says nothing about October. [bad] And it isn't only the approval. If Marlow could change one line, Marlow could change any of them. So the match, the duplicate check, and the report are in doubt, too. The exam's word for that is pervasive. [more] Now you'll have to test a lot more, or find your evidence somewhere else.
+The second part is who can change the program. That's change management, and it has [ti1] five steps. [c1] Somebody asks for it, in writing. [c2] A programmer writes it. [c3] It gets tested. [c4] It gets approved, by IT, and by the people who use the program. [c5] And then somebody else puts it to work. [cp] The testing happens in [ti2] a copy, [cp1] where a mistake can't hurt anybody. [cp2] The real one, the one that pays the bills, is called [cp2b] production. [cp3] And the person who writes a change [cp4] never moves it into production. Otherwise, one person could change anything, and nobody would look. [mar] So what happened with Marlow? Somebody had asked for a change, and Marlow wrote it. But [r3] nobody tested it, [r4] and nobody approved it. [r5] Marlow moved it, too. That's [ti3] three steps skipped, and any one of them could have caught the zero.
 
-## Before you answer (recap)
+## Read the log like an auditor (log)
 
 ```screen
-# Match the control to the hole
+# Which of these changes __@ti1 is a problem__?
+table Ursa Security, June | Tested | Approved | Moved by
+- @t1 A new report, by Perry | Yes | Yes | An operator
+- @t2 A fix, by Marlow | __@t2a=yellow No__ | __@t2b=yellow No__ | __@t2c=yellow Marlow__
+- @t3 A tax rate, by Perry | Yes | Yes | __@t3a=yellow Perry__
+text @prf What Perry moved in __@prf2 might not be what was tested__
+--- @src
+# Start from __@ti2 the system's own list__
+buckets h=190
+- (no) @f1 ![checklist] The approved requests
+  - @f1b Marlow's change __@f1c=yellow is not there__
+- (yes) @f2 ![servers] __@f2+0.5* What the system recorded__
+  - @f2b __@f2c Every change__ is there
+--- @em
+# An emergency can be __@ti3 approved after__
+timeline 0..12 pad=0
+- @e1 1.2 w=330 Saturday, 11 p.m. ;; The program stops
+- @e2 4.4 w=330 11:20 p.m. ;; __@e2+0.6 Access for one night__
+- @e3 7.6 w=330 1 a.m. ;; The fix goes in
+- @e4 10.8 w=330 Monday ;; __@e4+0.4* Tested and approved__
+text @mny If it happens every week, __@mny2=yellow it is not an emergency__
+```
+
+Now you're the auditor, with a list of what changed in June. [t1] Perry wrote a new report. It was tested and approved, and somebody else moved it. That's fine. [t2] Marlow's fix has [t2a] no test, [t2b] no approval, [t2c] and Marlow moved it. [t3] And this one was tested and approved, but [t3a] Perry moved it. Is that [ti1] a problem? Yes. [prf] What went in [prf2] might not be what was tested. [src] And where should you get a list like that? [f1] Not from the approved requests. [f1b] Marlow's change [f1c] isn't there, because nobody approved it. [ti2] Start from what [f2] the system recorded, [f2b] where [f2c] every change shows up, and then look for the approval. [em] Sometimes, a change really can't wait. [e1] Say that the program stops on a Saturday night. [e2] A programmer gets special access for one night, with a log of everything. [e3] The fix goes in. [e4] And on Monday, it's tested and [ti3] approved, after the fact. That's allowed. [mny] But if it happens every week, [mny2] it isn't an emergency.
+
+## A new system, or somebody else's (new)
+
+```screen
+# A new system is __@ti3 a change, too__
+[left 38]
+image carry-records 1:1 w=490
+[right]
+big Before Ursa Security switches
+list plain
+- @i1 __@i1+0.4 Count__ the records
+- @i2 __@i2+0.4 Compare__ the totals
+- @i3 The users __@i3+0.4 sign off__
+- @i4 Maybe run both for a while: // __@par* a parallel run__
+--- @cnt
+# When records move, __@ti1 count them__
+table Ursa Security's unpaid bills | How many | Total
+- @v1 The old system | ((@v1+1 1,240)) | ((@v1b $310,000))
+- @v2 The new system | ((@v2+0.7 1,238)) | ((@v2b $306,500))
+- (total) @v3 Missing | __@v3+0.3=yellow 2__ | ((@v3b=yellow $3,500))
+text @v4 Find them __@v4b before anybody uses it__
+--- @own
+# What if the company __@ti2 did not write it__?
+cards h=240
+- @o1 ![software-box] It was bought ;; Nobody there __@o1b can change the code__, so look at access and settings
+- @o2 ![cloud-desk] It runs in the cloud ;; The seller has controls, and __@o2b a report on them__
+text @o4 Still up to the company: __@o5 who can log in__, __@o6 the settings__, and __@o7* its data__
+```
+
+A new system is [ti3] a change, too, and a big one. Before Ursa switches to a new program, [i1] somebody counts the records, [i2] and compares the totals. [i3] The people who use them sign off. [i4] And some companies run both systems for a while, which is called [par] a parallel run. [cnt] Here's why you [ti1] count. [v1] The old system had 1,240 unpaid bills, for [v1b] $310,000. [v2] The new one has 1,238, for [v2b] $306,500. [v3] So two bills are missing, [v3b] for $3,500, [v4] and somebody has to find them [v4b] before anybody uses it. [own] And what if the company [ti2] didn't write its program? [o1] If it bought one, and nobody there [o1b] can change the code, there's less to worry about. So you look at access, and at the settings. [o2] If it runs in the cloud, on somebody else's computers, the seller has controls of its own, and [o2b] usually has a report on them that you can read. [o4] But some things always stay with the company. [o5] Who can log in, [o6] how it's set up, [o7] and its own data.
+
+## How it runs (ops)
+
+```screen
+# A failure is fine, if __@ti1 somebody fixes it__
+[left 38]
+image night-alert 1:1 w=480
+[right]
+doc Tonight's payments ;; Ursa Security
+- @n1 1:52 a.m. | __@n1+0.6=yellow Failed__
+- @n2 1:53 a.m. | __@n2+0.4 Alert sent__
+- @n3 6:40 a.m. | __@n3+0.6 All of it run again__
+text @ns It is a weakness if // __@ns2=yellow nobody sees it__
+--- @bk
+# A backup counts only if __@ti2 it comes back__
+buckets h=200
+- @k1 ![safe] __@k1+0.4 Make a copy__
+  - @k1b Every night, and __@k1c somewhere else__
+- @k2 ![magnifier] __@k2+0.4* Try to use it__
+  - @k2b A few times a year, // before __@k2c you need it__
+```
+
+The third part is how the programs run, or IT operations. Ursa's payments go out every night. [n1] At 1:52 one morning, the job fails. [n2] A minute later, an alert goes to the person on call. [n3] And at 6:40, before the office opens, all of it has been run again. So a failure is fine, if [ti1] somebody fixes it. [ns] It's a weakness if [ns2] nobody sees it. [bk] It's the same with backups. [k1] You make a copy of the data, [k1b] every night, [k1c] and keep it somewhere else. [k2] And then you try to use it, [k2b] a few times a year. Because a backup is only worth something if [ti2] it comes back [k2c] when you need it.
+
+## What it does to your audit (audit)
+
+```screen
+# Does a test in March __@ti1 cover October__?
+timeline 1..12.4 pad=0
+- @y0 span gray 1..12.4 Year 1
+- @y1 3.2 w=300 March ;; You try $6,000, // and __@y1b it waits__
+- @y2 6.4 w=300 June ;; __@y2+0.5=yellow The extra zero__
+- @y3 10.2 w=340 October ;; Now $6,000 // __@y3+0.8=yellow does not wait__
+text @y4 One test can cover a year only if __@y5* nobody could change it__
+--- @wk
+# One weak base puts __@ti2=yellow all of it in doubt__
+svg h=560
+<g><rect x="0" y="0" width="360" height="330" fill="var(--track)" /><icon name="hand-coins" x="180" y="34" size="74" /><text x="180" y="172" text-anchor="middle" hl="wk2=yellow*">Holds payments</text><text x="180" y="226" text-anchor="middle">over $5,000</text></g>
+<g><text class="ax sm" x="180" y="292" text-anchor="middle">Application control</text></g>
+<g><rect x="380" y="0" width="360" height="330" fill="var(--track)" /><icon name="list-checks" x="560" y="34" size="74" /><text x="560" y="172" text-anchor="middle" hl="wk2+0.3=yellow*">Checks the bill</text><text x="560" y="226" text-anchor="middle">with the order</text></g>
+<g><text class="ax sm" x="560" y="292" text-anchor="middle">Application control</text></g>
+<g><rect x="760" y="0" width="360" height="330" fill="var(--track)" /><icon name="copy-x" x="940" y="34" size="74" /><text x="940" y="172" text-anchor="middle" hl="wk2+0.6=yellow*">Stops a bill</text><text x="940" y="226" text-anchor="middle">paid twice</text></g>
+<g><text class="ax sm" x="940" y="292" text-anchor="middle">Application control</text></g>
+<g><rect x="1140" y="0" width="360" height="330" fill="var(--track)" /><icon name="printer" x="1320" y="34" size="74" /><text x="1320" y="172" text-anchor="middle" hl="wk2+0.9=yellow*">Prints the list</text><text x="1320" y="226" text-anchor="middle">of unpaid bills</text></g>
+<g><text class="ax sm" x="1320" y="292" text-anchor="middle">Report</text></g>
+<rect x="0" y="342" width="1500" height="200" fill="var(--building)" />
+<g><text x="750" y="412" text-anchor="middle" font-weight="500" hl="wk+0.5=yellow*">IT general controls</text></g>
+<g><text x="250" y="496" text-anchor="middle">Who can get in</text></g>
+<g><text x="750" y="496" text-anchor="middle">Who can change it</text></g>
+<g><text x="1250" y="496" text-anchor="middle">How it runs</text></g>
+text @pv The exam calls that __@pv2* pervasive__
+--- @do
+# So what does __@ti3 the auditor__ do?
+fork
+- @d1 Can you rely on // IT general controls? | @d1y Yes > One test of each may be enough
+- @d2 Can you test the payments // themselves, __@d2+1.6 on paper__? | @d2y Yes > Test more of them
+- @d3 (end) Then __@d3b test the controls__, // and __@d4* they have to work__
+```
+
+[y0] So what does a weak one do to your audit? [y1] In March, you test the limit. You enter a payment for $6,000, and [y1b] it waits for a manager. It works. [y2] In June, somebody adds the zero. [y3] And in October, a payment for $6,000 doesn't wait. So does your test in March [ti1] cover October? It can't. A program does the same thing every time, [y4] so one test can cover a whole year, but only if [y5] nobody could change it. [wk] That's why Costco's auditor gave an adverse opinion. If the base is weak, [wk2] everything on top is [ti2] in doubt, every automatic control, and every report. [pv] The exam calls that [pv2] pervasive. [do] So what [ti3] do you do? [d1] First ask if you can rely on the IT general controls. [d1y] If you can, one test of each automatic control may be enough. [d2] If you can't, is there paper for the payments themselves? [d2y] Then test more of those. [d3] But if thousands of them go through with almost no paper, that won't be enough on its own. Then you have to [d3b] test the controls, and [d4] they have to work.
+
+## Six things to look for (recap)
+
+```screen
+# Who can __@ti1 change the program__?
 recap
-- @r1 A bad change got in | Request, test, approve, and a different person moves it
-- @r2 The wrong person got in | Give less, and take it back on time
-- @r3 The job didn't run | Alerts, reruns, and tested backups
-- @r4 The hole is in the base | Every control in that program is in doubt
+- @z1 :key-round: Who can get in | __@z1b* Only what the job needs__
+- @z2 :code-xml: Who can change it | __@z2b* Somebody else moves it__
+- @z3 :moon: How it runs | __@z3b* Failures get fixed__
+- @z4 :siren: An emergency | __@z4b* Approved after__
+- @z5 :list: Where to start | __@z5b* The system's own list__
+- @z6 :layers: If these are weak | __@z6b* Everything on top is in doubt__
 ```
 
-When a question gives you a weakness, ask which hole it is. [r1] If a bad change got in, look at the five stops. [r2] If the wrong person got in, look at access. [r3] If something didn't run, it's operations. [r4] And if the hole is in any of these, everything that sits on top of it is in doubt.
-
-## Your turn (question)
-
-Here's one from the book. People have left Polar, and 14 of them can still sign in. All four choices are real controls, and good ones. You want the one that fixes this hole. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Who knew that they had left?
-[left 40]
-table At Polar |
-- @k1 HR | Knew
-- @k2 The manager | Had to ask IT
-- @k3 IT | Never heard
-- @k4 14 accounts | Still open
-[right]
-answers
-- @x1 Requiring all users to change their ERP passwords... ;; They can change theirs, too
-- @ok Using HR's termination records...
-- @x2 Restricting entry to the server room... ;; They can sign in from anywhere
-- @x3 Requiring multi-factor authentication... ;; These were not administrators
-```
-
-How did those accounts stay open? [k2] At Polar, IT waits for the manager to ask. Managers get busy, and they forget. [k3] So IT never hears about it, [k4] and 14 accounts are still open. But somebody always knows when a person leaves. [k1] HR does, because it stops paying them. [ok] So let HR's records tell IT, every time, and nobody has to remember anything. [x1] New passwords every 90 days won't help. If your account still works, you can change the password, too. [x2] A locked server room keeps people away from the machines, but nobody has to touch the machine to sign in. [x3] And a stronger login for administrators does nothing about two clerks from accounts payable.
+Here's what to look for. [z1] Who can get in? [z1b] People should have only what the job needs. [z2] Who can [ti1] change the program? [z2b] Somebody else has to move the change. [z3] And how does it run? [z3b] Things fail, and somebody fixes them. [z4] In an emergency, a change can be [z4b] approved after. [z5] When you test changes, start from [z5b] the system's own list. [z6] And if these controls are weak, [z6b] everything on top is in doubt.
 
 ## Where to go next (outro)
 
-So the zero didn't get in because the approval was bad. It got in because one person could reach both ends. [links] The full chapter is free on cpabear.com, along with practice questions on all three kinds. [next] In the next video, we'll go up a level, to the controls inside the program. We'll type in a batch of invoices with a mistake in it, and see which total catches it. [date] See you there.
+So the trouble was never the zero. It was that one person could type it, and nobody else had to look. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll go inside the program, and see which control catches a batch of invoices with a mistake in it. [date] See you there.

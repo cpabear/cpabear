@@ -3,26 +3,46 @@ number: 3.3
 title: Simulation: review a draft // engagement letter
 subtitle: Ten passages, and a client with three requests
 bear: checklist
-strip: Our part | Management's part | The report | The fee
+voice: Rob
+spoken: shine
 links: This simulation, more like it, and the chapter
 ---
 
-## Would you sign this? (hook)
+## One wrong sentence (hook)
 
 ```screen
-# The partner is about to sign this letter
-doc Draft engagement letter ;; Pruett & Vance LLP, to Marlowe Cabinetry Inc.
-- @abs ...to obtain ==@abs+0.6 absolute assurance== that the financial statements are free of misstatement...
-- @unm ...our opinion will not be modified ==@unm+0.6 under any circumstances.==
-- @one Our fee for the audit will be 1% of the credit line that the bank renews...
+# An engagement letter is __@ti1 a set of promises__
+[left 38]
+image contract 1:1 w=480
+[right]
+list plain
+- @o1 One wrong sentence can promise // __@o1b=yellow what no auditor can do__
+- @o2 Or it can hand us // __@o2b=yellow the client's job__
+--- @sim
+# Marlowe Cabinetry Inc. gets __@ti2 a draft__
+[left 38]
+image cabinet-maker 1:1 w=500
+[right]
+list plain
+- @m1 It makes kitchen cabinets
+- @m2 A staff accountant __@m2b wrote the letter__
+- @m3 The partner is __@m3b about to sign it__
+- @m4 __@m4b* You check it first__
+--- @three
+# Each passage gets one of __@ti3 three answers__
+cards h=220
+- @k1 :check: Keep it ;; It is __@k1b right__ as it is
+- @k2 :pencil: Change it ;; Pick a __@k2b better version__
+- @k3 :trash-2: Delete it ;; __@k3b No version__ of it is right
+text @k4 And a passage that is right is __@k4b* part of the test__
 ```
 
-Marlowe Cabinetry makes kitchen cabinets, and it needs an audit for its bank. A staff accountant at your firm has drafted the engagement letter. [abs] It promises absolute assurance. [unm] It promises a clean opinion, no matter what. [one] And it says that you'll get paid when the bank renews the loan. The partner is about to sign it, and you're the last person who gets to read it. [title] In this simulation, we'll go through that letter one passage at a time, and decide what stays, what changes, and what has to go.
+An engagement letter is [ti1] a set of promises, between an auditor and a client. So [o1] one wrong sentence can promise something [o1b] that no auditor can do. [o2] Or it can hand us a job [o2b] that belongs to the client. [sim] On the exam, a simulation may give you [ti2] a draft, and ask you to fix it. This one is for Marlowe Cabinetry, [m1] a private company that makes kitchen cabinets. [m2] A staff accountant [m2b] wrote the letter. [m3] The partner is [m3b] about to sign it. [m4] But first, [m4b] you check it. [three] There are ten passages, and each gets one of [ti3] three answers. [k1] Keep it, because it's [k1b] right. [k2] Change it to [k2b] a better version. [k3] Or delete it, because [k3b] no version of it is right. [k4] And don't change everything. Some passages are fine, and leaving them alone is [k4b] part of the test. [title] In this video, we'll look at [view] the screen, and at [asks] three requests from the client. Then we'll check [aim limits] what we promise, [theirs access] what management promises, [bank clean fee] and what the client asked for. And at the end, we'll check [whole] the whole letter.
 
 ## What is on the screen (view)
 
 ```screen
-# Know where everything is before you start
+# Open the __@ti1 exhibits__ first
 [left 68]
 shot exam-view.png
 - @exh (until@mail) box 38,400,1912,156 ;; 1
@@ -31,233 +51,287 @@ shot exam-view.png
 - @opt box 196,1006,1556,692 ;; 4
 [right]
 list numbers
-- @exh Two exhibits ;; Notes, and an email
-- @mail The email ;; Three requests
-- @pass A passage ;; Click it
-- @opt Its choices ;; Keep, delete, or replace
+- @exh Two exhibits ;; The partner's notes, // and an email
+- @mail The email ;; It comes from the CFO
+- @pass A passage ;; Click the underlined text
+- @opt The choices ;; Keep, delete, or change
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @nt
+# What do __@ti2 the notes__ tell us?
+doc Engagement notes ;; Marlowe Cabinetry Inc.
+- @n1 Kind of company | __@n1b Private__, a new client
+- @n2 Framework | __@n2b U.S. GAAP__
+- @n3 Why an audit? | __@n3b Its bank__ asks for one
+- @n4 Fee | __@n4b $68,000, fixed__
+text @n5 Every answer in the letter has to __@n5b* fit these facts__
 ```
 
-Here it is, in our practice exam view. The link is below the video. [exh] There are two exhibits: the partner's notes, and an email from Marlowe's chief financial officer. [mail] The email is open on the right. [pass] Under the exhibits is the draft letter, and ten passages in it are underlined. Click one, [opt] and its choices open. You can keep the original text, you can delete it, or you can replace it with something else. And you don't know how many of the ten are wrong.
+This is the simulation, in our practice exam view. It's linked below the video. [exh] Along the top, there are two [ti1] exhibits: the partner's notes, and an email. Read both before you touch the letter. [mail] The email opens beside the task. [pass] To answer, you click on the underlined text, [opt] and you pick one of the choices. The first two are always to keep it and to delete it. [nt] So what do [ti2] the notes tell us? [n1] Marlowe is [n1b] private, and this is our first audit there. [n2] Its statements follow [n2b] U.S. GAAP. [n3] It needs an audit because [n3b] its bank asks for one. [n4] And the fee is [n4b] $68,000, fixed. [n5] Keep these facts beside you, because the letter has to [n5b] fit them.
 
-## What each exhibit is worth (plan)
+## Three requests from the client (asks)
 
 ```screen
-# Read the exhibits first, and ask what each one is worth
-table Exhibit | What it gives you
-- @p1 The partner's notes | Facts
-- @p2 The CFO's email | Requests
-- @p3 The draft letter | Claims to test
-[left 50]
-note @n1 In the notes ;; A nonissuer, and a fixed fee of $68,000
+# The CFO asks for __@ti1 three things__
+[left 38]
+image eager-chief 1:1 w=500 | @who The CFO
 [right]
-note @n2 In the email ;; Three things that somebody wants
-```
-
-Don't start with the letter. Start with the exhibits, and ask what each one is worth. [p1] The partner's notes are facts. [n1] Two of them will matter a lot. Marlowe is privately held, so it's a nonissuer. And on October 27, the partner and the CFO agreed on a fixed fee of $68,000. [p2] The email is different. [n2] The CFO is asking for three things, and nobody has said yes. [p3] Now look at the draft. The staff accountant took all three requests, and put them right in the letter. So that's where I'd expect trouble.
-
-## Your turn first (try)
-
-```screen
-# Try it before we work it
-[left 58]
 list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 18 minutes
-- @no Decide on all ten passages before you open **Show Correct Answer**
+- @q1 A letter to the bank that says // __@q1b=line no significant deficiencies__
+- @q2 An opinion that // __@q2b=line will be unmodified__
+- @q3 A fee of __@q3b=line 1% of the credit line__, // if the bank renews it
+--- @bk
+# Why does __@ti3 the bank__ matter?
+[left 38]
+image bank 1:1 w=460
 [right]
-countdown Come back when you're done
-```
-
-Try it yourself first. [go] Open the simulation from the link below. [time] Give it about 18 minutes, [no] and decide on all ten passages before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
-
-## The objective (objective)
-
-```screen
-strip 1
-# 1. How sure will you be, and about what?
-doc
-- @d The objective of our audit is to obtain ~~@s1 absolute~~ assurance that the financial statements are ~~@s2 free of misstatement~~...
-table tight
-- (hl@ok) @a1 Reasonable assurance, about material misstatement | An audit
-- @a2 Limited assurance | A review
-- @a3 Every error and fraud | Nobody can do that
-```
-
-The first passage is the objective. [d] The draft has two things wrong with it. [s1] It says absolute assurance, and an audit never gives you that. [s2] And it says free of misstatement, when an audit is only about misstatements that are material. So look for the choice that fixes both. [a1] This one does. [ok] Reasonable assurance, about whether the statements as a whole are free from material misstatement, whether it's from fraud or error. [a2] The next one says limited assurance. That's a review, and Marlowe asked for an audit. [a3] And the last one says that you'll detect every error and fraud, and nobody can do that.
-
-## Whose standards? (standards)
-
-```screen
-strip 1
-# 2. Whose standards are these?
-doc
-- @d We will conduct our audit in accordance with the auditing standards of the ~~@s Public Company Accounting Oversight Board~~.
-table tight
-- (hl@ok) @t1 Audit of a nonissuer | GAAS, from the AICPA
-- @t2 Audit of an issuer | PCAOB standards
-- @t3 A review or a compilation | SSARS
-```
-
-Next, the standards. [d] The draft says that you'll follow the PCAOB's. The answer is one word in the notes. [s] Marlowe is a nonissuer. [t2] The PCAOB's standards are for public companies. [t1] For a private one, [ok] you follow generally accepted auditing standards, or GAAS. [t3] There's a choice that names SSARS, but those are for reviews and compilations. And another names Government Auditing Standards, but nothing in the notes calls for them.
-
-## One that is right (limits)
-
-```screen
-strip 1
-# 3. This one is right, so leave it alone
-doc
-- @d ...an unavoidable risk exists that some material misstatements may not be detected, even though the audit is properly planned and performed...
-table tight The other choices | The word that gives it away
-- @c1 We will examine ==@w1 every== transaction | <You test a sample
-- @c2 ==@w2 Any== material fraud will be detected | <Fraud hides
-```
-
-Passage three says that you might miss something, [d] even if you do the audit properly. It looks like an excuse, and it's tempting to fix it. Don't. That's the inherent limitations, and the letter has to say it. Look at the other two choices. [c1] One says that you'll examine [w1] every transaction. You won't. [c2] The other says that [w2] any material fraud will be detected. It might not be, because somebody is hiding it. Words like "every" and "any" are a good reason to slow down. So you pick the original text. It's a real answer, and it'll be right more than once in this letter.
-
-## What the controls are for (controls)
-
-```screen
-strip 1
-# 4. Why does this audit look at controls?
-doc
-- @d ...we will test and ~~@s express an opinion on~~ the effectiveness of Marlowe's internal control...
-table tight To look at internal control and... | 
-- (hl@ok) @t1 Plan the right tests | <Yes, in every audit
-- @t2 Give an opinion on it | <Not in this engagement
-- @t3 Design and maintain it | <Management's job
-strip done 1 @t3 Only the third stays
-```
-
-The fourth passage is about internal control. [d] The draft promises to test it, [s] and to give an opinion on it. Did Marlowe ask for that? No. It asked for an audit of its financial statements. [t1] In every audit, you study the controls that matter to the statements, [ok] so that you can plan the right tests. [t2] An opinion on whether the controls work is a different engagement. One of the choices goes too far the other way, and says that you won't look at the controls at all. [t3] And one says that you'll design them, which is management's job. So in our own part of the letter, only the third passage was right.
-
-## Two letters that look alike (mgmt)
-
-```screen
-strip 2
-# 5. One letter apart: GAAP and GAAS
-doc
-- @d Management is responsible for the preparation and fair presentation of the financial statements in accordance with ==@ok U.S. GAAP==...
-[left 50]
-note @p GAAP ;; Rules for the statements
+list plain
+- @b1 The loan is __@b1b up for renewal in May__
+- @b2 The bank wants the audited // statements __@b2b by April 30__
+- @b3 So Marlowe Cabinetry Inc. // __@b3b=yellow needs good news__
+--- @tr
+# The draft __@ti2=yellow says yes__ to all three
+[left 38]
+image typing 1:1 w=480
 [right]
-note @s GAAS ;; Rules for the audit
+big @t1 A client can ask for anything
+text @t2 The letter can only say // __@t2b* what the standards allow__
 ```
 
-Now management's part. [d] Passage five says that management is responsible for the statements, and for the internal control behind them. [ok] That's right, so it stays. But read the other choices anyway, because one of them is a nice trap. It says that management prepares the statements in accordance with GAAS. [p] GAAP, with a P, is a set of rules for the statements. [s] GAAS, with an S, is a set of rules for the audit. If you're reading fast, you won't see the difference.
+Now the email. [who] The chief financial officer is friendly, and asks for [ti1] three things. [q1] First, a letter to the bank, which says that we found [q1b] no significant deficiencies in internal control. [q2] Second, a promise that our opinion [q2b] will be unmodified, because the bank won't accept anything else. [q3] And third, a new fee: [q3b] 1% of the credit line, if the bank renews it. [bk] Why does [ti3] the bank matter so much? [b1] The loan [b1b] comes up for renewal in May, [b2] and the bank wants the audited statements [b2b] by the end of April. [b3] So Marlowe [b3b] needs good news. [tr] The staff accountant wanted to help, so the draft [ti2] says yes to all three. [t1] A client can ask for anything. [t2] But the letter can only say [t2b] what the standards allow. Remember these three. We'll come back to them.
 
-## Who decides what you see? (access)
+## Passages 1 and 2: the audit (aim)
 
 ```screen
-strip 2
-# 6. Who decides what you get to see?
-doc
-- @d Management will give us access to the records ~~@s that management considers relevant~~.
+# Passage 1 promises __@ti1=yellow too much__
+big @a0 "The objective of our audit is to obtain // __@a1=yellow absolute assurance__ that the financial statements // are __@a2=yellow free of misstatement__..."
+text @a3 Change it: __@a3b reasonable assurance__, // about __@a3c material misstatement__
+--- @ch
+# The other choices describe __@ti2 other jobs__
+table The choice | What it describes
+- @c1 "...__@c1b=line limited assurance__..." | __@c1c A review__
+- @c2 "...detect __@c2b=line every error and fraud__..." | __@c2c=yellow Something nobody can do__
+- @c3 "...__@c3b=line reasonable assurance__..." | __@c3c* An audit__
+--- @st
+# Passage 2: __@ti3 whose standards__?
+table The standards of | Are for
+- @s1 PCAOB: Public Company Accounting // Oversight Board | __@s1b=yellow Public companies__
+- @s2 SSARS: Statements on Standards for // Accounting and Review Services | __@s2b=yellow Reviews__, compilations
+- @s3 GAGAS: Generally accepted // government auditing standards | __@s3b=yellow Government__ audits
+- @s4 GAAS: Generally accepted auditing standards | __@s4b* Private companies__
+```
+
+[a0] Passage 1 says that we'll get [a1] absolute assurance that the statements are [a2] free of misstatement. That promises [ti1] too much. [a3] So we change it. An audit gives [a3b] reasonable assurance, and it looks for [a3c] material misstatement. [ch] Look at why the other choices are there. They describe [ti2] other jobs. [c1] [c1b] Limited assurance is [c1c] a review. [c2] Finding [c2b] every error and fraud is [c2c] something that nobody can do. [c3] [c3b] Reasonable assurance is [c3c] an audit. [st] Passage 2 says that we'll follow the standards of the PCAOB. [ti3] Whose standards are those? [s1] They're for [s1b] public companies. [s2] SSARS is for [s2b] reviews and compilations, [s3] and GAGAS is for [s3b] government audits. [s4] Marlowe is private, so we change it to [s4b] GAAS.
+
+## Passages 3 and 4: the limits (limits)
+
+```screen
+# Passage 3 sounds weak, but __@ti1* keep it__
+[left 38]
+image shrug 1:1 w=480
+[right]
+big @b0 "...an __@b1=line unavoidable risk__ exists that some // material misstatements // __@b2=line may not be detected__..."
+text @b3 The letter __@b3b* has to say this__
+--- @ic
+# Passage 4 adds __@ti2=yellow a second opinion__
+buckets h=190
+- @i1 ![magnifier] What we do
+  - @i1a __@i1b Study__ internal control, to plan our tests
+- @i2 ![report] What we don't do
+  - @i2a Give __@i2b=yellow an opinion__ on it
+- @i3 ![locked-files] Management's job
+  - @i3a __@i3b Design it__, and keep it up
+--- @i5
+# Why not __@ti3 skip internal control__?
+[left 38]
+image unread 1:1 w=480
+[right]
+list
+- (x@i6) @i6 "...__@i6b=yellow will not obtain any understanding__ // of Marlowe's internal control"
+- (v@i7) @i7 We need it in __@i7b* every audit__
+text @i4 So change it: "...but not for the purpose // of __@i4b=line expressing an opinion__..."
+```
+
+Passage 3 says that there's [b0] [b1] an unavoidable risk that we [b2] may not detect some material misstatements. It sounds weak, so it's tempting to fix it. [ti1] Keep it. Every audit has limits, and [b3] the letter [b3b] has to say so. Passage 4 says that we'll give an opinion on Marlowe's internal control. [ic] That adds [ti2] a second opinion, and nobody asked us for one. [i1] What do we do? We [i1a] [i1b] study internal control, so that we can plan our tests. [i2] We don't give [i2a] [i2b] an opinion on it. [i3] And management's job is [i3a] [i3b] to design it, and to keep it up. [i5] So why not [ti3] skip it? [i6] One choice says that we won't [i6b] try to understand internal control at all. That's wrong, too. [i7] We need to understand it in [i7b] every audit. [i4] The right version is between those two. We look at internal control, but not for the purpose of [i4b] expressing an opinion on it.
+
+## Passage 5: one letter (theirs)
+
+```screen
+# Passage 5: __@ti1* keep it__
+doc Management is responsible for ;; Marlowe Cabinetry Inc.
+- @d1 The statements | Fair, under __@d1b U.S. GAAP__
+- @d2 Internal control | __@d2b Designed, and kept up__
+list
+- (x@d4) @d4 One choice gives the statements __@d4b=yellow to our firm__
+- (x@d3) @d3 Another puts them __@d3b=yellow under GAAS__, and gives us internal control
+--- @gg
+# One letter apart, and __@ti2=yellow not the same__
+cards h=230
+- @g1 ![explains-books] GAAP ;; How a company __@g1b writes__ its statements
+- @g2 ![notes-check] GAAS ;; How we __@g2b check__ them
+```
+
+Passage 5 is about management. [d1] It prepares the statements, and presents them fairly under [d1b] U.S. GAAP. [d2] And it designs internal control, and [d2b] keeps it up. That's right, so [ti1] we keep it. But read the other choices slowly. [d4] One of them gives the statements [d4b] to our firm, and that's never our part. [d3] Another one gives us internal control, and it puts the statements under [d3b] GAAS. [gg] That's one letter apart, and it's [ti2] not the same thing at all. [g1] GAAP is how a company [g1b] writes its statements. [g2] GAAS is how we [g2b] check them.
+
+## Passages 6 and 7: access (access)
+
+```screen
+# Who decides __@ti1 what we see__?
+big @f0 "Management will give us access // to the records that __@f1=yellow management considers relevant__..."
+text @f2 Then the client __@f2b=yellow chooses the evidence__
+--- @fx
+# Change it to __@ti2 all three parts__
+[left 38]
+image open-door 1:1 w=500
+[right]
 list numbers
-- @a1 All relevant information ;; That management knows of
-- @a2 Anything else ;; That we ask for
-- @a3 The people ;; Anyone we need to talk to
+- @x1 __@x1+0.4 All the information__ // that matters to the statements
+- @x2 __@x2+0.4 Anything more__ that we ask for
+- @x3 __@x3+0.4 Anyone__ that we need to talk to
+--- @fl
+# A real letter __@ti3 says the same__
+[left 38]
+image letter 1:1 w=460
+[right]
+big @l0 "...__@l1=line unrestricted access to persons__ // within the City from whom // __@l2=line we determine it necessary__ // to obtain audit evidence..."
+small @fl+0.6 City of Flagstaff, Arizona, audit engagement letter, May 27, 2025
+--- @rp
+# Passage 7: __@ti4* keep it__
+[left 38]
+image signing 1:1 w=480
+[right]
+list plain
+- @p1 At the end, management __@p1b signs a letter__ // about what it told us
+- @p2 We ask for it in __@p2b* every audit__
+- @p3 It __@p3b=yellow never replaces__ our tests
 ```
 
-Passage six sounds fine until you get to the end. [d] Management will give you access to the records [s] that management considers relevant. So who's deciding what you see? The people that you're auditing. You need three things. [a1] All of the relevant information that management knows about. [a2] Anything more that you ask for. [a3] And unrestricted access to people at the company. The other choices let the CFO pick which employees you talk to, or let the board hold back what's confidential. Each of those would limit the scope of your audit.
+Passage 6 gives us access to [f0] the records that [f1] management considers relevant. So [ti1] who decides what we see? [f2] The client [f2b] would choose the evidence for its own audit. [fx] We change it to a version with [ti2] all three parts. [x1] All the information that matters to the statements. [x2] Anything more that we ask for. [x3] And anyone that we need to talk to. [fl] A real letter [ti3] says it the same way. The auditor of Flagstaff, Arizona, asked for [l0] "[l1] unrestricted access to persons within the City from whom [l2] we determine it necessary to obtain audit evidence." We determine it, and not the client. [rp] Passage 7 says that at the end, we'll ask for written representations. [p1] That's a letter that management [p1b] signs, about what it told us. [ti4] We keep this one. [p2] We ask for it in [p2b] every audit, [p3] but it [p3b] never replaces our tests.
 
-## What they will tell you at the end (reps)
+## Passage 8: the letter to the bank (bank)
 
 ```screen
-strip 2
-# 7. Written representations stay in
-doc
-- @d At the conclusion of the audit, we will request certain written representations from management...
-table tight The other choices | Why not
-- @c1 Only if we propose adjustments | <Every audit needs them
-- @c2 In place of our own tests | <They support other evidence
-strip done 2 @c2 Only access changes
+# "Tell our bank that you __@ti1=yellow found nothing__"
+[left 38]
+image banker 1:1 w=500
+[right]
+big @h0 "...our audit identified // __@h1=yellow no significant deficiencies__..."
+list plain
+- @h2 Significant deficiencies are // __@h2b weak spots in internal control__
+- @h3 The bank would read: // "__@h3b=yellow the control is fine__"
+--- @lk
+# Did we __@ti2 look for all of them__?
+stack max=100 Internal control at Marlowe Cabinetry Inc.
+- @j1 green 38 __@j1b We looked__ ;; To plan the audit
+- (hatch) @j2 gray 62 __@j2b=yellow We did not look__ ;; And the bank doesn't know it
+text @j3 So we __@j3b=yellow* may not write that letter__, for any client
+--- @dl
+# So we __@ti3* delete it__
+[left 38]
+image cut-line 1:1 w=500
+[right]
+big @w0 Both other versions fail, too
+list
+- (x@w1) @w1 "...internal control __@w1b=line is effective__"
+- (x@w2) @w2 "...provided that // __@w2b=line none come to our attention__"
 ```
 
-Passage seven says that you'll ask management for written representations when the audit ends. [d] That's right, too. [c1] You don't ask for them only when you've proposed an adjustment. You ask in every audit. [c2] And they never take the place of your own tests. Somebody telling you that a number is right isn't the same as finding out. So here, two passages stay, and only the one about access changes.
+Now we come to the client's three requests. The first one is passage 8, the letter to the bank. [h0] It would say that our audit found [h1] no significant deficiencies. [h2] Those are [h2b] weak spots in internal control. It sounds true, if we really [ti1] found nothing. So what's wrong with it? [h3] The bank would read it as [h3b] "the control is fine." [lk] But did we [ti2] look for all of them? No. [j1] We [j1b] looked at what we needed to plan the audit. [j2] The rest, [j2b] we didn't look at, and the bank wouldn't know that. [j3] So the standards say that we [j3b] may not write that letter, for any client. [dl] Can a better version save it? [w0] No. [w1] One says that internal control [w1b] is effective. That's even stronger. [w2] The other says the same thing, [w2b] provided that nothing comes to our attention. So this is the one that [ti3] we delete.
 
-## The bank's letter (bank)
+## Passage 9: a promised opinion (clean)
 
 ```screen
-strip 3
-# 8. The only passage to delete
-doc
-- @d ~~@del At the bank's request, we will also issue a letter to the bank~~ ~~@del+0.5 stating that our audit identified no significant deficiencies~~...
-note @why An audit is not designed to find them all ;; So "we found none" would sound like a promise
+# "Promise us __@ti1=yellow a clean opinion__"
+[left 38]
+image stamp 1:1 w=460
+[right]
+big @y0 "...our opinion __@y1=yellow will not be modified // under any circumstances__."
+text @y2 We __@y2b haven't done the audit__ yet
+--- @ot
+# So what should it __@ti2 say__?
+table The choice | Is it right?
+- @z1 Unmodified, __@z1b=yellow unless management asks__ // for a qualified opinion | ((@z1c=black No))
+- @z2 If it can't be unmodified, // we issue __@z2b=yellow a review report__ | ((@z2c=black No))
+- @z3 We expect to issue a report, // and it __@z3b* may differ__ from what we expect | ((@z3c Yes))
 ```
 
-Now the CFO's requests. The first one is for the bank. [d] It wants a letter from you saying that the audit found no significant deficiencies in internal control. Can you write that? No. [why] The audit isn't designed to find all of them. So if you write that you found none, the bank will think that the controls are fine, and you never checked that. One of the choices adds, "provided that none come to our attention." It sounds careful, but it's still a letter that says there weren't any. So don't try to fix this sentence. [del] Delete it.
+The second request is passage 9. [y0] It says that our opinion [y1] won't be modified under any circumstances. [ti1] But a clean opinion is something that you reach at the end. [y2] We [y2b] haven't done the audit yet. [ot] So [ti2] what should it say? [z1] One choice says that it's unmodified, [z1b] unless management asks for something else. [z1c] No. The opinion follows the evidence, and not what management wants. [z2] Another says that if we can't give a clean opinion, we'll give [z2b] a review report. [z2c] No. You can't switch to a review to get away from bad news. [z3] The last one says that we expect to issue a report, and that it [z3b] may differ from what we expect. [z3c] That's the one.
 
-## Before you have done the work (report)
+## Passage 10: the fee (fee)
 
 ```screen
-strip 3
-# 9. You cannot promise a clean opinion
-doc
-- @d ~~@s We will issue an unmodified opinion~~ on the financial statements, and our opinion will not be modified ~~@s2 under any circumstances~~.
-table tight
-- (hl@ok) @c1 We expect to report, but the report may differ | <The evidence decides
-- @c2 Unmodified, unless management asks | <Not management's choice
-- @c3 If not, a review report instead | <Hides the problem from the bank
-strip done 3 @c3 One goes, one changes
+# "We'll pay you __@ti1=yellow if the bank says yes__"
+[left 38]
+image fee-bait 1:1 w=500
+[right]
+list plain
+- @e1 The bank renews: __@e1b we get 1%__
+- @e2 The bank refuses: __@e2b we get nothing__
+- @e3 So our pay depends on // __@e3b=yellow the result of our own audit__
+big @e4 __@e4b* A contingent fee__: not for an audit client
+--- @cp
+# Two choices are __@ti2=yellow still contingent__
+list
+- (x@r1) @r1 $68,000, but __@r1b=yellow only if__ our opinion is unmodified
+- (x@r2) @r2 1% of the credit line, but __@r2b=yellow no more than__ $68,000
+- (v@r3) @r3 $68,000, __@r3b* whatever happens__
+--- @r4
+# So how do we __@ti3 send the bill__?
+[left 38]
+image invoice 1:1 w=460
+[right]
+stack max=68 Fixed fee: $68,000
+- @r4+0.6 green 27.2 __@r4b $27,200__ ;; 40%, when the // work begins
+- @r5 gray 40.8 __@r5b $40,800__ ;; 60%, with the report
+text @r6 The same amount, // __@r6b* with good news or bad__
 ```
 
-The CFO's second request is an unmodified opinion, promised before you start. [d] The bank won't take anything else. [s] But you haven't tested anything yet. [s2] And under any circumstances? What if you find a big mistake, and Marlowe won't fix it? [c1] So the right choice says that you expect to issue a report, [ok] and that circumstances may arise in which it's different. [c2] Another choice lets management ask for a qualified opinion. The evidence decides that, not the client. [c3] And the last one says that if you can't give a clean opinion, you'll give a review report instead. We saw that in the last video. Doing less work to get away from a bad answer is never a good reason.
+The last request is the fee, passage 10. [e1] If the bank renews, we get [e1b] 1% of the credit line. [e2] If it doesn't, [e2b] we get nothing. [ti1] So we get paid if the bank says yes, [e3] and that depends on [e3b] the result of our own audit. [e4] That's called [e4b] a contingent fee, and you can't have one with an audit client. [cp] But watch the choices, because two of them are [ti2] still contingent. [r1] $68,000, but [r1b] only if our opinion is unmodified. [r2] Or 1%, but [r2b] no more than $68,000. A limit doesn't change what the fee depends on. [r3] The right one is $68,000, [r3b] whatever happens, just as the notes said. [r4] And how do we [ti3] send the bill? The way that both sides agreed: 40%, or [r4b] $27,200, when the work begins, [r5] and 60%, or [r5b] $40,800, with the report. [r6] It's the same amount, [r6b] with good news or bad.
 
-## What the fee depends on (fee)
+## Check the whole letter (whole)
 
 ```screen
-strip 4
-# 10. What does your fee depend on?
-table tight Choice | It depends on
-- @f1 1% of the credit line that the bank renews | <The bank
-- @f2 1% of the credit line, up to $68,000 | <The bank
-- @f3 $68,000, only if the opinion is unmodified | <Your own opinion
-- (hl@ok) @f4 $68,000, billed in two parts | <Nothing but the work
-stack max=68000 The fee that they agreed on: $68,000
-- @b1 gray 27200 $27,200 ;; 40% when fieldwork begins
-- @b2 gray 40800 $40,800 ;; 60% when the report is delivered
-strip done 4 @b2 A fixed $68,000
+# Ten passages: __@ti1 what did we do__?
+buckets h=170
+- @g1 ![checklist] Keep: __@g1b 3__
+  - @g1c 3. The limits of an audit
+  - @g1c+0.6 5. Management's part
+  - @g1c+1.2 7. A signed letter
+- @g2 ![pen-change] Change: __@g2b 6__
+  - @g2c 1, 2. The audit
+  - @g2c+0.6 4, 6. Control, access
+  - @g2c+1.2 9, 10. Report, fee
+- @g3 ![torn-contract] Delete: __@g3b* 1__
+  - @g3c 8. The letter to the bank
+--- @six
+# Does it have __@ti2 all six parts__?
+table tight A letter must have | Passage
+- @v1 The objective | 1
+- @v2 Our part | __@v2b 2 and 4__
+- @v3 The limits | 3
+- @v4 Management's part | __@v4b 5, 6, and 7__
+- @v7 The framework, U.S. GAAP | __@v7b 5__
+- @v5 The report we expect | __@v5b* 9__
+text @v6 The fee, passage 10, __@v6b is allowed but not required__
 ```
 
-And the third request is the fee. [f1] The draft says that you'll get 1% of the credit line, if the bank renews it. Now think about what that does to you. If the bank says no, you don't get paid. So you'd really want those statements to look good. That's a contingent fee, and an auditor can't take one from an audit client. [f2] Putting a cap on it doesn't help. It still depends on the bank. [f3] And this choice has the right number in it, but you only get paid if the opinion is clean. That's contingent, too. [f4] So it's the fixed fee from the notes, [ok] $68,000, [b1] with 40% when fieldwork begins, [b2] and 60% when the report is delivered. Delivered, whatever it says. That's the difference.
+Now check [ti1] the whole letter. [g1] We kept [g1b] three passages: [g1c] the limits, management's part, and the letter that it signs. [g2] We changed [g2b] six: [g2c] the objective, the standards, internal control, access, the report, and the fee. [g3] And we deleted [g3b] one, [g3c] the letter to the bank. [six] Then ask if [ti2] all six parts are there. [v1] The objective is in passage 1. [v2] Our part is in [v2b] 2 and 4. [v3] The limits are in 3. [v4] Management's part is in [v4b] 5, 6, and 7. [v7] The framework is U.S. GAAP, in [v7b] 5. [v5] And the report that we expect is in [v5b] 9. [v6] The fee [v6b] is allowed, but it's not required. So this letter is ready for the partner to sign.
 
-## The whole letter (score)
-
-```screen
-# Three stay, six change, and one goes
-buckets
-- @k Original text
-  - @k1 3. The limitations
-  - @k2 5. Management's part
-  - @k3 7. Representations
-- @c Replace
-  - @c1 1. The objective
-  - @c2 2. The standards
-  - @c3 4. Internal control
-  - @c4 6. Access
-  - @c5 9. The report
-  - @c6 10. The fee
-- @x Delete
-  - @x1 8. The bank's letter
-```
-
-So let's check it. [k] Three passages were right, and you leave them alone: [k1] the limitations, [k2] management's responsibilities, [k3] and the written representations. [c] Six had to change: [c1] the objective, [c2] the standards, [c3] internal control, [c4] access, [c5] the report, [c6] and the fee. [x] And only one gets deleted, [x1] the letter to the bank. If you changed one of the three good ones, ask yourself if there was really something wrong with it, or if you just thought that there should be.
-
-## Four habits (recap)
+## Six habits for a draft letter (recap)
 
 ```screen
-# When you review a document
+# Before you __@ti1 change a word__
 recap
-- @r1 What do the notes say? | One word can settle a passage
-- @r2 What did somebody only ask for? | A request is not a fact
-- @r3 "Every," "any," "only" | Slow down
-- @r4 Original text | It is a real answer
+- @i1 :book-open: The exhibits | Read them __@i1b* first__
+- @i2 :triangle-alert: Absolute words | Watch for __@i2b* all, every, never__
+- @i3 :search: One word | GAAP or __@i3b* GAAS__?
+- @i4 :users: Whose job? | Management __@i4b* never picks__ our evidence
+- @i5 :hand-coins: The fee | It __@i5b* can't depend__ on the result
+- @i6 :check: A right passage | __@i6b* Leave it alone__
 ```
 
-Here's what to take to any of these. [r1] Read the notes first, because one word in there, like "nonissuer," can settle a whole passage. [r2] When you see an email, ask if anybody agreed to it. [r3] Slow down when you see words like "every," "any," and "only." [r4] And don't be afraid to leave something alone.
+So before you [ti1] change a word, remember six habits. [i1] Read the exhibits [i1b] first. [i2] Watch for [i2b] absolute words, such as all, every, and never. [i3] Read slowly, because one word can be wrong. Is it GAAP, or [i3b] GAAS? [i4] Ask whose job it is. Management [i4b] never picks our evidence. [i5] Look at the fee. It [i5b] can't depend on the result. [i6] And when a passage is right, [i6b] leave it alone.
 
 ## Where to go next (outro)
 
-This letter is ready for the partner now. [links] The simulation is free on cpabear.com, along with more like it and the full chapter. [next] In the next video, the audit is under way, and we'll take a workpaper that nobody else could follow, and fix it. [date] See you there.
+A good letter promises only what you can really do. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, the audit has started, and we'll see how to write down your work so that a stranger could follow it. [date] See you there.
