@@ -7,13 +7,13 @@
     "shape": "square",
     "bears": ["polar"],
     "shows": "A grown polar bear with a green scarf sits at a small wooden desk, takes one white paper check with plain gray lines out of an opened white envelope with one paw, and holds a charcoal pen in the other, over a white list with plain gray lines. A small pile of closed white envelopes and a wooden rubber stamp stand on the desk. Nothing is above or behind the bear's head. No words and no numbers.",
-    "heads": [[0.5, 0.05]]
+    "heads": [[0.6, 0.02]]
   },
   "soap-cashier": {
     "shape": "square",
     "bears": ["brown"],
     "shows": "A grown brown bear in a charcoal vest and a flat gray cap walks along a short piece of sidewalk toward a small white bank building with four columns, and carries a gray canvas money bag with a round silver lock under one arm. The bank stands at the right, lower than the bear, and nothing is above or behind the bear's head. No sign, no words, and no numbers.",
-    "heads": [[0.36, 0.05]]
+    "heads": [[0.33, 0.03]]
   },
   "mail-crates": {
     "shape": "square",

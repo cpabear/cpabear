@@ -11,7 +11,7 @@
     "shape": "square",
     "bears": ["panda"],
     "shows": "A grown giant panda in a green work apron stands behind a low wooden counter at the door of a storeroom and holds one long light wooden board upright in one paw and a ring of silver keys in the other. Behind and to the right of the panda is a low gray rack with stacks of wooden boards, lower than the panda's head. Nothing is above or behind the panda's head. No words and no numbers.",
-    "heads": [[0.4, 0.06]]
+    "heads": [[0.54, 0.05]]
   },
   "syrup-barrels": {
     "shape": "square",
