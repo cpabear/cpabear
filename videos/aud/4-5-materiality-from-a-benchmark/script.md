@@ -1,209 +1,353 @@
 ---
 number: 4.5
 title: Materiality 1: // from a benchmark to a number
-subtitle: How big does a mistake have to be?
+subtitle: How big a mistake has to be before it matters
 bear: birthday-cake
+voice: Rob
+spoken: shine
 links: Materiality: the chapter, practice questions, and a simulation
-question: MCQ-AUD-00224
 ---
 
-## The same mistake, twice (hook)
+## How big is too big? (hook)
 
 ```screen
-# Two companies, and the same $50,000 mistake
-svg h=560
-<text data-at="a" x="0" y="36" font-weight="500">A food truck</text><text data-at="a" class="ax" x="1680" y="36" text-anchor="end">$100,000 of income</text>
-<bar data-at="a" x="0" y="62" width="1680" class="gray" />
-<g data-at="a1"><rect x="0" y="54" width="848" height="80" fill="#ffffff" /><bar x="0" y="62" width="840" lines="60" class="green" /></g>
-<text data-at="a1" x="0" y="182">Half of it is not real</text>
-<text data-at="b" x="0" y="346" font-weight="500">Grizzly Inc., a bakery</text><text data-at="b" class="ax" x="1680" y="346" text-anchor="end">$4,000,000 of income</text>
-<bar data-at="b" x="0" y="372" width="1680" class="gray" />
-<g data-at="b1"><rect x="0" y="364" width="29" height="80" fill="#ffffff" /><bar x="0" y="372" width="21" lines="3" class="green" /></g>
-<text data-at="b1" x="0" y="492">The same $50,000</text>
+# How big a mistake __@how+0.6 would matter__?
+[left 38]
+image measure 1:1 w=500
+[right]
+big Materiality
+list plain
+- @how How big a mistake has to be // before it __@chg* changes a decision__
+- @num __@num+0.3 One number__, set before the testing
+- @wk It decides __@wk+0.8 how much gets tested__
+--- @same
+# __@ti1 The same fake sale__, at two companies
+[left 50]
+image coffeetruck 1:1 w=280
+cap A coffee truck
+stack max=100000 Income for the year: __@h1 $100,000__
+- @half green 50000 $50,000 ;; __@half+0.3 Half of it__
+- @h1 gray 50000
+[right]
+image bakery 1:1 w=280
+cap A bakery company
+stack max=4000000 Income for the year: __@h2 $4,000,000__
+- @pct green 50000 $50,000 ;; __@pct+0.4 A little over 1%__
+- @h2 gray 3950000
+--- @t1
+# __@ti2 Tesco's auditor__ prints the number
+logo tesco
+[left 34]
+image supermarket 1:1 w=440
+[right]
+table Tesco PLC | Fiscal 2026
+- @t2 Materiality | ((@t2b £125 million))
+- @t3 Adjusted profit before tax | ((@t3b=black £2.6 billion))
+- @t4 The percentage | ((@t4b About 4.7%))
+small Rounded, from Tesco PLC, annual report 2026, auditor's report, page 115
+--- @br
+# Most readers __@ti3=yellow never see it__
+cards h=300
+- @br ![report] A British report ;; __@brb British rules__ ;; __@t5 Prints it__
+- @t5b ![locked-files] Most American reports ;; AICPA or PCAOB rules ;; __@t5b+0.6=yellow* Don't print it__
+text @every But every auditor __@big* has to set one__
 ```
 
-Two companies made the same mistake. Each of them recorded a sale of $50,000 that never happened. [a] The first one is a food truck, and it makes $100,000 a year. [a1] So half of its income isn't real. [b] The second one is a bakery called Grizzly, and it makes $4,000,000 a year. [b1] There's the mistake. You can hardly see it. So is $50,000 a lot of money? You can't answer that until somebody tells you whose it is. [title] In this video, we'll turn that into a number. It's called materiality, and we'll set it for Grizzly, one step at a time.
+Materiality is [how] how big a mistake has to be before it would [chg] change somebody's decision. [num] It's one number, and the auditor sets it before the testing starts, because [wk] it decides how much gets tested. [same] Here's why it can't be the same number for everybody. [ti1] Somebody records a fake sale of $50,000. At a coffee truck that earns [h1] $100,000 a year, that's [half] half of its income. At a bakery company that earns [h2] $4 million, it's [pct] a little over 1%. [t1] And at a giant? At [ti2] Tesco, the British supermarket chain, the auditor's number for 2026 was [t2] [t2b] 125 million pounds. [t3] Its profit, with some adjustments, was [t3b] 2.6 billion, [t4] so that's [t4b] close to 5%. [br] That audit follows [brb] British rules, not the AICPA's or the PCAOB's, and [t5] British reports print this number. [t5b] Most American ones don't, so [ti3] their readers never see it. [every] But every auditor [big] has to set one. [title] In this video, we'll see [mean] what the word means. Then we'll take that bakery, [pick check] and build its number, [line fire] fix it when the year goes wrong, [item] and set a lower one for the boss's own deals. And we'll look at [small] small mistakes that matter anyway, [three] and three more clients.
 
-## Somebody has to care (meaning)
+## What "material" means (mean)
 
 ```screen
-# Would it change what the reader decides?
-[left 48]
-image lender 4:3 ;; A loan officer at a bank, reading a printed financial statement at a desk, with a loaf of bread from the borrower beside the papers
+# A mistake that could __@ti1 change a judgment__
+[left 56]
+doc The AICPA ;; For a company that is not public
+- @mt Misstatements, __@om=line including omissions__...
+- @sl a __@slb=line substantial likelihood__ that,
+- @agg __@aggb=line individually or in the aggregate__,
+- @inf they would __@infb=line influence the judgment__
+- @inf made by __@rub=line a reasonable user__...
+[right]
+doc The PCAOB ;; For a public company
+- @pc ...viewed by
+- @pc __@pcb=line the reasonable investor__
+- @pc2 as having
+- @pc2 __@pc2b=line significantly altered__
+- @pc2 the "__@mix=line total mix__"
+- @pc2 of information...
+--- @who
+# Who is this __@ti2 reasonable user__?
+[left 40]
+image shareholders 1:1 w=500
 [right]
 list
-- @u1 Knows something about business
-- @u2 Reads the statements with care
-- @u3 Stands for all of the users
---- @std
-# Two standards, and one idea
-table Standard | <Client | The question to ask
-- @ai AICPA | <Nonissuer | <Would it influence the judgment of a reasonable user?
-- @pc PCAOB | <Issuer | <Would it significantly alter the total mix of information for a reasonable investor?
-note @sl Both of them need a substantial likelihood ;; More than "maybe"
+- (v@k1) @k1 Knows __@k1b something about business__
+- (v@k2) @k2 Reads the statements __@k2b with care__
+- (v@k3) @k3 Is __@k3b* the readers, as a group__
+- (x@odd) @odd Is not one lender with __@oddb=yellow an unusual worry__
+--- @two
+# The auditor looks at __@ti3 two things__
+cards h=250
+- @sz ![scale] __@sz+0.2* Size__ ;; How big is it?
+- @nt ![magnifier] __@nt+0.2* Nature__ ;; What does it do?
+text @jud It is __@judb a judgment__. No formula decides it.
 ```
 
-Here's a loan officer. Grizzly wants to borrow money, and its financial statements are on the desk. If we fixed our mistake, would the bank decide anything differently? If the answer is probably yes, the mistake is material. That's the whole idea. But whose judgment is it? A reasonable user's. [u1] Somebody who knows something about business, [u2] and who reads the statements with care. [u3] And we think of the users as a group, so it isn't about one nervous lender. [std] Grizzly is a private company, [ai] so we follow the AICPA. Is there a substantial likelihood that this would influence a reasonable user? [pc] For a public company, the PCAOB borrows its words from the securities laws. Would a reasonable investor say that it significantly changes the total mix of information? [sl] They both mean the same thing. You only need to recognize the words.
+So what counts as material? [mt] For the AICPA, it can be a mistake, or [om] something left out. There has to be [sl] a [slb] substantial likelihood, so a strong chance, that [agg] by itself, or [aggb] added to others, it [inf] would [infb] influence the judgment of [rub] a reasonable user. [pc] The PCAOB, for public companies, talks about [pcb] a reasonable investor, [pc2] and a fact that [pc2b] significantly changes [mix] the total mix of information. It's [ti1] the same idea in both. [who] Now, who's [ti2] this reasonable user? [k1] Somebody who knows [k1b] a bit about business, [k2] and really [k2b] reads the statements. [k3] And you think of them [k3b] as a group. [odd] If one lender worries about something [oddb] that nobody else cares about, that doesn't set the number. [two] And for every mistake, the auditor looks at [ti3] two things: [sz] the size of a mistake, [nt] and its nature, what it does. So this is [jud] [judb] a judgment. We'll start with the size.
 
-## Pick the line (pick)
+## Pick a line, then a percentage (pick)
 
 ```screen
-# Pick the line that they look at first
-[left 72]
-statement Grizzly Inc. ;; Income, Year 2 | 9 months | Full year
-- @r Revenue | $30,000,000 | @y $40,000,000
-- @r Cost of sales | (18,000,000) | @y (24,000,000)
-- @r Other expenses | (9,000,000) | @y (12,000,000)
-- (total) (hl@inc) @r Income before taxes | $3,000,000 | @y2 $4,000,000
+# Grizzly Inc. __@ti1 needs a number__
+[left 38]
+image bakery 1:1 w=480
 [right]
-cap Make it a full year
-eq $3,000,000 ÷ 9 × 12 | @y2 **= $4,000,000**
-cap @pc5 Take a percentage
-eq 5% × $4,000,000 | @mat **= [g:$200,000]**
-```
-
-Now let's find the number. You start with a benchmark, and that's one line from the statements. Which one? The one that your users look at first. [r] Grizzly makes money every year, and the bank wants to know if it'll keep making enough to pay the loan. [inc] So our benchmark is income before taxes. There's a problem, though. We're planning this audit in October, and we only have nine months. If we use $3,000,000, we're measuring a year with nine months of income. [y] So we annualize it. People buy about as much bread in the winter as they do in the summer, so we can divide by 9, and multiply by 12. [y2] That gives us $4,000,000. [pc5] Now we need a percentage. Firms often use 5 to 10% of income before taxes, and we'll take 5. [mat] So our materiality is $200,000. That's for the statements as a whole.
-
-## Check it (check)
-
-```screen
-# Two checks before you write it down
-columns h=300 $
-- @y0 Two years ago | 3900000
-- @y1 Last year | 4100000
-- @y2 This year, annualized | 4000000
-[left 50]
-note @sea Is the business seasonal? ;; If it is, use the budget for the year
+big Grizzly Inc.
+list plain
+- @bk It sells bread to __@gro grocery stores__
+- @npc It is __@npc+0.3 not a public company__
+- @oct It is October. We are its auditors, // and __@plan we are planning__ the audit
+--- @ln
+# First, __@ti2 a line its readers care about__
+[left 60]
+statement Grizzly Inc. ;; Income statement, January to September | Year 1
+- Revenue | $30,000,000
+- Cost of sales | (18,000,000)
+- Other expenses | (9,000,000)
+- (total) @ibt __@ibt+0.2* Income before taxes__ | @m3 __@m3b $3,000,000__
+text @bench The line you pick is __@benchb* the benchmark__
 [right]
-note @pct Where does 5% come from? ;; Your firm's guidelines. The standards don't give one.
+image banker 1:1 w=440
+--- @nine
+# But that is only __@ti3=yellow nine months__
+blocks 12 ;; January | December
+- @m9 gray 9
+- @m12 green 3
+eq $3,000,000 | @div ÷ 9 | @mul × 12 | @an = ((@anb **$4,000,000**))
+text @an This is __@annb* annualizing__: a part of a year, made into a full one
+--- @pc
+# Then __@ti4 a percentage__
+eq $4,000,000 | @five × 5% | @res = ((@resb $200,000))
+stack max=4000000 Income for the full year: $4,000,000
+- @res green 200000 __@resc* $200,000__ ;; Materiality
+- @five gray 3800000
+note @rg The firm picks the 5% ;; For income before taxes, __@rgb 5% to 10%__ is common. The standards __@std=yellow give no percentages__.
 ```
 
-Before you write that down, check two things. Does it fit the past? [y0] Grizzly made $3,900,000 two years ago, [y1] and $4,100,000 last year, [y2] so $4,000,000 looks right. [sea] And is the business seasonal? Think of a toy store. In September, it hasn't had its December yet. Nine months divided by 9 and multiplied by 12 would give you a number that's much too low. So for a toy store, you'd use the budget for the whole year instead. [pct] And here's a trap. If somebody tells you that the standards require 5%, they're wrong. The percentages come from the firms. The standards leave it to your judgment.
+Meet the bakery. [ti1] Grizzly Inc. [bk] sells bread to [gro] grocery stores, [npc] and it isn't public. [oct] It's October, and [plan] we're planning this year's audit. [ln] Start with [ti2] a line that its readers care about. The owners and the bank look at [ibt] income before taxes. It's steady, too, so that's our line. [bench] The word for it is [benchb] a benchmark. [m3] So far this year, it's [m3b] $3 million. [nine] But be careful. That's only [m9] [ti3] nine months, and the readers will see [m12] twelve. [div] So divide by nine, [mul] and multiply by twelve. [an] That's [anb] $4 million for the full year, and it's called [annb] annualizing. [pc] Next, you need [ti4] a percentage. [five] Our firm uses 5% here, [res] so materiality is [resb] $200,000. [resc] That's the size where a mistake starts to matter. [rg] Where does the 5% come from? For this line, firms often use [rgb] 5 to 10%. But that's the firm's own policy. [std] The standards don't give any percentage.
 
-## Other readers, other lines (others)
-
-```screen
-# Different readers look at different lines
-table The client | Benchmark | Firms often use
-- @b1 Steady profits | Income before taxes | 5% to 10%
-- @b2 Profits near zero, or up and down | Total revenue | 0.5% to 1%
-- @b3 A bank or an investment fund | Total assets | 0.5% to 1%
-- @b4 Net assets matter most | Total equity | 1% to 2%
-- @b5 A charity or a government | Total expenses | 0.5% to 1%
-```
-
-[b1] Income before taxes works for Grizzly because its profits are steady. What if they weren't? [b2] Say that a company makes $6,000 one year, and loses $2,000 the next. Take 5% of that, and you'd be chasing receipts for coffee. So you use revenue, with a much smaller percentage. [b3] A bank or a fund is mostly the assets that it holds, so you use total assets. [b4] If people care most about the net assets, use equity. [b5] And a charity isn't trying to make a profit at all. Its donors want to know what it does with the money, so you use total expenses. You don't have to memorize this table. Ask who's reading, and what they look at.
-
-## The fire (fire)
+## Does the number make sense? (check)
 
 ```screen
-# A fire takes away one year's income
-stack max=4000000 Income before taxes, Year 2
-- @f1 green 500000 $500,000
-- (hatch) @f1 3500000 $3,500,000 ;; Lost in the fire
-table  | Income | Materiality at 5%
-- @bad With the fire | $500,000 | $25,000
-- (hl@good) @good A normal year | $4,000,000 | $200,000
-```
-
-Now let's change the story. Say that one of Grizzly's bakeries burned down in August, and it wasn't insured. [f1] The fire cost $3,500,000, so income before taxes is only $500,000. [bad] Five percent of that is $25,000. So we'd have to look for mistakes that are eight times smaller, at the same bakery, with the same bread. Does that make sense? Would the bank suddenly care about $25,000? The fire happened once. [good] So you can use a normalized figure, which means income without the fire, or an average of the last few years. That brings us back to $200,000. It works the other way, too. If Grizzly sold a building for a big gain, you'd take that out, or your number would be much too high.
-
-## A lower number for one thing (item)
-
-```screen
-# Some things get a lower number of their own
-cap Paid to the CEO's trucking company
-stack max=215000
-- @pay green 50000 $50,000 ;; Not in the notes
-- (mark) @all 200000 $200,000
-- (mark) @low 20000 $20,000
-[left 50]
-note @rel Related parties: $20,000 ;; Users care about these more
+# __@ti1 Look back__ before you trust it
+columns h=400 $ lines=1
+- (legend) green Grizzly Inc.'s income before taxes
+- @y1 gray Two years ago | ((@y1b=black 3900000))
+- @y2 gray Last year | ((@y2b=black 4100000))
+- @y3 green This year, annualized | ((@y3b 4000000))
+--- @toy
+# Annualizing fails __@ti2=yellow when a season is coming__
+[left 32]
+image toys 1:1 w=400
+cap A toy store
 [right]
-note @mat2 So $50,000 is material here ;; And nowhere near $200,000
+columns h=360 $ lines=1
+- (legend) green Income by quarter
+- @q1 gray January to March | 50000
+- @q1+0.3 gray April to June | 50000
+- @q1+0.6 gray July to September | 50000
+- @dec green October to December | ((@decb 650000))
+text @bud Nine months × 12/9 gives __@low=yellow $200,000__, but the year // brings in __@real $800,000__. Use __@budb* the budget__.
+--- @adj
+# Fix last year's numbers __@ti3 if something changed__
+cards h=250
+- @a1 ![handshake] __@a1+0.3 It bought // a company__
+- @a2 ![trend] __@a2+0.3 The economy // changed__
+- @a3 ![factory] __@a3+0.3 Its industry // changed__
+--- @why
+# Then __@ti4 write down why__
+doc Workpaper: materiality ;; Grizzly Inc., planning, October
+- @w1 The line | __@w1b Income before taxes__
+- @w2 The amount | $4,000,000, annualized
+- @w3 The percentage | __@w3b 5%__, from firm policy
+- @w4 The reasons | __@w4b* Owners and bank follow it, and it is steady__
+- (hl@w5) @w5 Overall materiality | $200,000
 ```
 
-[all] So $200,000 is the number for the statements as a whole. But some things get a lower number of their own. Grizzly's bread is delivered by a trucking company, and the CEO owns it. [rel] The bank watches deals like that very closely. So we set a separate level for related party transactions, [low] at $20,000. [pay] Now say that Grizzly paid that company $50,000, and the notes don't mention it. Next to $200,000, that looks small. [mat2] But for this disclosure, it's material. Executive pay is another one that often gets its own number.
+Before you trust that $4 million, [ti1] look back. [y1] Grizzly made [y1b] 3.9 million two years ago, [y2] and [y2b] 4.1 million last year. [y3] So [y3b] 4 million fits. [toy] It wouldn't fit everywhere. [q1] A toy store earns a little in each quarter, [dec] and then [decb] most of its money before Christmas. [ti2] Take nine months of that, and multiply, [bud] and you get [low] $200,000. The real year is [real] four times that. So for a business with a season, use [budb] the budget. [adj] And you often start from [ti3] last year's numbers, or a budget, so adjust them if something big has changed. [a1] Maybe the company bought another one. [a2] Maybe the economy changed, [a3] or its whole industry did. [why] When you're done, [ti4] write it down, so that somebody else can see how you got there: [w1] [w1b] the line, [w2] the amount, [w3] [w3b] the percentage, [w4] and [w4b] why you chose them. [w5] That's the $200,000.
 
-## Small, but it matters (nature)
+## When income is the wrong line (line)
 
 ```screen
-# Size is not the only thing that counts
-table A bad year at Grizzly | Reported | Correction | Corrected
-- @n1 Revenue | $40,000,000 | @n2 ($50,000) | @n2 $39,950,000
-- @n1 Expenses | (39,970,000) | | @n2 (39,970,000)
-- (total) @n1 Income before taxes | $30,000 | @n2 ($50,000) | @n3! [g:($20,000)]
-note @hf Materiality: 0.5% of revenue, or $200,000 ;; The misstatement is only a quarter of it
---- @more
-# A small misstatement can be material when it...
-table What it does | Why you would want to know
-- @o1 Hides a broken loan covenant | <The bank could ask for its money
-- @o2 Is a fraud, or illegal | <Management may not be honest
-- @o3 Raises management's bonus | <Somebody had a reason to do it
-- @o4 Hides a trend | <The growth may not be real
+# __@ti1 Other companies__ need another line
+cards h=230
+- @r1 ![bank] A bank or a fund ;; __@r1b* Total assets__ ;; @r1c 0.5% to 1%
+- @r2 ![donated-food] A charity or a city ;; __@r2b* Total expenses__ ;; @r2c 0.5% to 1%
+- @r3 ![stake] Readers watch net assets ;; __@r3b* Total equity__ ;; @r3c 1% to 2%
+- @r4 ![coaster] Income is tiny, or jumps ;; __@r4b* Total revenue__ ;; @r4c 0.5% to 1%
+small These are common ranges in firms' own guidelines
+--- @bad
+# __@ti2 Grizzly Inc.'s bad year__
+table Its line | Amount | Percentage | Materiality
+- @i1 Income before taxes | ((@i1b=black $30,000)) | 5% | @i2 ((@i2b=black $1,500))
+- @v1 Total revenue | $40,000,000 | @v2 0.5% | @v3 ((@v3b $200,000))
+list plain
+- @rec With $1,500, we would be __@recb=yellow checking every receipt__
+- @same It is the same bakery, so __@sameb* the number should be close__
 ```
 
-And sometimes, the number isn't enough. Let's say that Grizzly has a terrible year. [n1] Revenue is still $40,000,000, but it only makes $30,000. So we use revenue as the benchmark. [hf] Half of 1% is $200,000 again. Now remember our sale of $50,000 that never happened. It's far below $200,000. Can we let it go? [pause 1.5] Take it out, and look. [n2] Revenue goes down by $50,000, [n3] and that small profit is a loss of $20,000. The bank would want to know that. So it's material because of what it does. [more] The same can go for a small mistake [o1] that hides a broken loan covenant. [o2] Or one that's a fraud. [o3] Or one that gets management a bonus, [o4] or covers up a trend, like three years of growth that should've been two.
+Income isn't always the right line. It depends on [ti1] what the readers watch. [r1] For a bank or an investment fund, it's [r1b] total assets, [r1c] at half a percent to 1%. [r2] A charity or a city doesn't try to make a profit, so use [r2b] total expenses, [r2c] half a percent to 1%. [r3] If the readers watch net assets, it's [r3b] equity, [r3c] at 1 to 2%. [r4] And if income is close to zero, or it jumps around, use [r4b] revenue, [r4c] at half a percent to 1%. [bad] Say that [ti2] Grizzly has a bad year. [i1] It only earns [i1b] $30,000. [i2] 5% of that is [i2b] $1,500, [rec] and we'd be [recb] checking every receipt in the building. [v1] But revenue is still $40 million. [v2] Take half of 1%, [v3] and we're back at [v3b] $200,000. [same] It's still the same bakery, so [sameb] the number should be close, too.
 
-## Three clients (try)
+## A year with a fire in it (fire)
 
 ```screen
-# Set materiality for three clients
-[left 70]
-table tight The client | What we know | Use
-- @c1 Steady shop | 6-month income: $900,000 | 5%
-- @c2 Food bank | Expenses: $6,000,000 | 1%
-- @c3 Small bank | Assets: $800,000,000 | 0.5%
+# One strange year __@ti1=yellow bends the number__
+[left 38]
+image burned-bakery 1:1 w=480
 [right]
-countdown Three numbers
---- @done
-# One number for each client
-table The client | Benchmark | Use | Materiality
-- @d1 A shop with steady profits | @e1 $1,800,000 | 5% | @g1 $90,000
-- @d2 A food bank | @e2 $6,000,000 | 1% | @g2 $60,000
-- @d3 A small bank | @e3 $800,000,000 | 0.5% | @g3 $4,000,000
+table Grizzly Inc. | This year
+- A normal year's income | $4,000,000
+- @f1 __@f1b A fire__ in one bakery | (3,500,000)
+- (total) @f2 Income before taxes | ((@f2b=black $500,000))
+text @f3 5% of that is only __@f3b=yellow $25,000__
+--- @ask
+# But the bakery __@ti2 didn't shrink__
+stack max=200000 A normal year
+- @n1 green 200000 __@n1b $200,000__
+stack max=200000 With the fire
+- @n2 gray 25000 $25,000 ;; __@n2b=yellow Only an eighth of it__
+text @know The readers know __@knowb a fire is rare__, so __@add leave it out__. // This is __@norm* normalizing__.
+--- @gain
+# It works __@ti3 the other way__, too
+columns h=370 $ lines=2
+- (legend) green Materiality, at 5% of income before taxes
+- @g0 gray The fire // Income: $500,000 | ((@g0b=black 25000))
+- @g4 green A normal year // Income: $4,000,000 | ((@g4b 200000))
+- @g1 gray __@g1b A building sold__ // Income: __@g2 $6,000,000__ | ((@g3b=black 300000))
+text @avg If every year is different, use __@avgb* an average__ of recent years
 ```
 
-Your turn. [c1] A shop with steady profits made $900,000 before taxes in the first six months, and it isn't seasonal. [c2] A food bank has expenses of $6,000,000 a year. [c3] And a small bank has assets of $800,000,000. The percentages are on the screen. What's materiality for each one? [stop] Stop the video here, and work it out. [pause 8] [done] [d1] The shop is the one with a trap. Six months is half a year, [e1] so double it first. [g1] Five percent of $1,800,000 is $90,000. [d2] For the food bank, [e2] use its expenses. [g2] One percent is $60,000. [d3] And for the bank, [e3] use its assets. [g3] Half of 1% is $4,000,000. That sounds like a lot, and next to $800,000,000, it isn't.
+Now a harder one. Go back to the good year, but there's [f1] been [f1b] a fire. It cost $3.5 million, [f2] so income falls to [f2b] $500,000. [f3] 5% of that is [f3b] $25,000. [ti1] That's [ask] a problem. [n1] A normal year gives us [n1b] $200,000, [n2] and this is only [n2b] an eighth of that. But [ti2] it's the same bakery, with the same readers, [know] and they know that [knowb] a fire doesn't happen every year. [add] So we leave it out, and use a normal year. That's called [norm] normalizing. [gain] [ti3] It works the other way, too. [g0] The fire made the number [g0b] too small. [g1] Now say there's no fire, but Grizzly [g1b] sells a building, at a gain of $2 million. Income goes up to [g2] $6 million, and the number goes to [g3b] $300,000. That's too high, because of one sale. [g4] So take the gain out, and it's [g4b] $200,000 again. [avg] And if every year is a strange one, you can use [avgb] an average.
 
-## From a reader to a number (recap)
+## A lower number for one item (item)
 
 ```screen
-# Start with the reader, and end with a number
+# __@ti1 The CEO's own truck company__
+[left 38]
+image ceo-truck 1:1 w=500
+[right]
+big @ceo It belongs to Grizzly Inc.'s CEO
+list plain
+- @c1 Grizzly Inc. paid it __@c1b $50,000__
+- @c2 The notes __@c2b=yellow don't mention it__
+- @c3 It is a quarter of __@c4 $200,000__
+--- @care
+# Readers __@ti2 want to know__ about this one
+svg h=400
+<g data-at="o1" data-fx="sweep"><bar x="0" y="190" width="325" class="green" /></g>
+<g data-at="o1"><text x="0" y="316" hl="o1b">$50,000</text><text class="ax" x="0" y="362" hl="rpt">A related party transaction</text></g>
+<g data-at="o2" data-fx="fade"><path d="M130 100V272" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /></g>
+<g data-at="o2"><text x="130" y="28" hl="o2+0.3">$20,000</text><text class="ax" x="130" y="74">For related party transactions</text></g>
+<g data-at="o3" data-fx="fade"><path d="M1300 100V272" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /></g>
+<g data-at="o3"><text x="1300" y="28" text-anchor="middle">$200,000</text><text class="ax" x="1300" y="74" text-anchor="middle">For everything else</text></g>
+text @o4 __@o4b* Material__ to this disclosure, at a quarter of the overall number
+--- @which
+# What gets __@ti3 a lower number__ of its own?
+buckets h=190
+- @x1 ![boss] __@less A smaller mistake matters__
+  - @x1 __@x1b* Related party transactions__
+  - @x2 __@x2b* What executives are paid__
+  - @x3 __@x3b* A key disclosure__ // in a regulated industry
+- @z1 ![scale] Not a reason
+  - @z1 The balance __@z1b=yellow is small__
+  - @z2 It had __@z2b=yellow errors last year__
+```
+
+$200,000 is for the statements as a whole. But one item can have [ti1] a lower number of its own. [ceo] Grizzly's CEO also owns a truck company. [c1] Grizzly paid it [c1b] $50,000 this year, [c2] and [c2b] the notes don't mention it. [c3] That's only a quarter of [c4] $200,000, so it looks small. [care] But [ti2] readers want to know when the boss is on both sides of a deal. [o1] That's [rpt] a related party transaction. So when we planned the audit, [o2] we set a separate number for those: $20,000. [o3] The rest of the statements keep $200,000. And this [o1b] $50,000 is over its own line, [o4] so it's [o4b] material. [which] What else gets [ti3] a lower number? [x1] [x1b] Related parties, [x2] [x2b] what executives are paid, [x3] and [x3b] a key disclosure in a regulated industry. The reason is always the same: [less] even a smaller mistake would matter to the readers. [z1] [z1b] A small balance isn't a reason, [z2] and neither is an account that [z2b] had errors last year.
+
+## Small mistakes that matter (small)
+
+```screen
+# __@fk=yellow $50,000__, back in __@ti1 the bad year__
+table Grizzly Inc. | As reported | Without the fake sale
+- Revenue | $40,000,000 | @s2 $39,950,000
+- Expenses | (39,970,000) | (39,970,000)
+- (total) @s1 Income before taxes | ((@s1b=black $30,000)) | @s3 ((@s3b ($20,000)))
+list plain
+- @nb It is far below __@nb+0.4 $200,000__
+- @s4 It is still __@s4b* material__: the profit __@s4c=yellow was really a loss__
+--- @sig
+# __@ti2 What does the mistake do?__
+cards h=165
+- @d1 ![tilted-scale] __@d1b* Turns a loss // into a profit__
+- @d2 ![loan] __@d2b* Hides a broken // loan agreement__
+- @d3 ![cash-chest] __@d3b* Raises // a bonus__
+- @d4 ![covered-eyes] __@d4b* Is part of fraud, // or an illegal act__
+- @d5 ![trend] __@d5b* Hides a change // in a trend__
+--- @ro
+# A real one, over __@ti3 one penny__
+logo rollins
+[left 38]
+image termites 1:1 w=480
+[right]
+table First quarter of 2016 | Per share
+- @p1 Where it was heading | ((@p1b=black $0.14))
+- @p2 What analysts expected | ((@p2b=black $0.15))
+- @p3 What it reported | ((@p3b $0.15))
+text @cut It cut __@ter three reserves__ __@cutb=yellow* without enough support__
+small SEC, order against Rollins, Inc., April 18, 2022
+--- @res
+# On size alone, it was __@ti4=yellow small__
+logo rollins
+text @q1 "__@q1b=line We came in at 14.59 cents__"
+stack max=2.56 5% of the quarter's income before taxes: about $2.6 million
+- @q2 green 1.3 __@q2b $1.3 million__, for termite claims ;; @q3 __@q3b* About 2.5%__ (we worked it out)
+- @q1 gray 1.26
+text @q4 Rollins paid __@q4b $8 million__, without admitting or denying it
+```
+
+And sometimes, the size isn't the point. [ti1] Go back to the bad year, when Grizzly [s1] reported [s1b] $30,000. We find a fake sale of [fk] $50,000. [nb] The number is $200,000, so it looks like nothing. [s2] But take it out, [s3] and the company [s3b] lost $20,000. [s4] So it's [s4b] material, because [s4c] the profit was really a loss. [sig] That's what nature means: [ti2] what does the mistake do? [d1] It can [d1b] turn a loss into a profit. [d2] It can [d2b] hide that a loan agreement was broken, [d3] [d3b] raise somebody's bonus, [d4] [d4b] be part of a fraud, or an illegal act, [d5] or [d5b] hide a change in a trend. [ro] Here's a real one. Rollins owns Orkin, the pest control company. [p1] In early 2016, it was heading for [p1b] 14 cents a share, [p2] and analysts expected [p2b] 15. That's [ti3] one penny short. The SEC says that it [cut] cut the money set aside for termite claims by $1.3 million, and [ter] two other reserves, too, [cutb] without enough support. [p3] And it reported [p3b] 15. [res] [q1] The SEC's order quotes this line: [q1b] "We came in at 14.59 cents." That rounds up. [q2] Now look at the size. [q2b] $1.3 million was [q3] [q3b] about 2.5% of the quarter's income before taxes. That's our own math, for that one reserve, [ti4] and it's only half of the usual 5%. But the SEC says that without the cuts, Rollins would have missed by a penny. [q4] The company paid [q4b] $8 million.
+
+## Three more clients (three)
+
+```screen
+# __@ti1 Which line__ would you use?
+cards h=260
+- @e1 ![shop] A clothing shop ;; Steady income, $900,000 in six months ;; @e2 __@e2b* Income before taxes__
+- @e3 ![food-volunteers] A food bank ;; Spends $6,000,000 a year ;; @e4 __@e4b* Total expenses__
+- @e5 ![bank] A small bank ;; Assets of $800,000,000 ;; @e6 __@e6b* Total assets__
+--- @math
+# The line, __@ti2 times a percentage__
+table | The line | Percentage | Materiality
+- @a1 The clothing shop | @a1 __@a1b $1,800,000__, // annualized | @a2 5% | @a3 ((@a3b $90,000))
+- @a4 The food bank | $6,000,000 | @a4 1% | @a5 ((@a5b $60,000))
+- @a6 The bank | $800,000,000 | @a6 0.5% | @a7 ((@a7b $4,000,000))
+--- @pub
+# A public company: __@ti3 one number, two opinions__
+buckets h=230
+- @u1 ![report] The financial statements
+  - @u1 __@u1b Materiality__
+- @u2 ![safe] Internal control // over financial reporting
+  - @u2 __@u2b* The same materiality__
+small This is the PCAOB's rule for an integrated audit, one that covers both
+```
+
+Let's do three more. [ti1] For each one, ask what the readers watch. [e1] A clothing shop has a steady profit, so it's [e2] [e2b] income. [e3] A food bank gives food away, so it's [e4] [e4b] expenses. [e5] And a small bank is all about its loans and deposits, so it's [e6] [e6b] assets. [math] Now [ti2] the percentages. [a1] The shop earns about the same every month. It made $900,000 in six, so double it, to [a1b] 1.8 million. [a2] At 5%, [a3] that's [a3b] $90,000. [a4] For the food bank, 1% of $6 million [a5] is [a5b] $60,000. [a6] And for the bank, half of 1% of $800 million [a7] is [a7b] $4 million. [pub] And some public companies get an integrated audit, which means [ti3] two opinions: [u1] one on [u1b] the financial statements, [u2] and one on internal control. Both use [u2b] the same materiality.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From a benchmark to a number
 recap
-- @r1 Who reads the statements? | Pick the line that they look at
-- @r2 Is it a normal, full year? | If not, annualize or normalize
-- @r3 Take a percentage | The firm's guide, and your judgment
-- @r4 Does anything need less? | A lower number for that item
-- @r5 Is it small, but bad? | Look at what it does
+- @r1 :users: The readers | A mistake that would change __@z1* a reasonable user's__ judgment
+- @r2 :list-checks: The line | What __@z2* those readers watch__ most
+- @r3 :calendar-range: The year | Annualize it, and __@z3* leave out one-time events__
+- @r4 :percent: The percentage | __@z4* From the firm__, not from the standards
+- @r5 :handshake: Special items | __@z5* A lower number__, where a smaller mistake matters
+- @r6 :scale: Every mistake | Its size, and __@z6* what it does__
 ```
 
-So start with the reader. [r1] Who uses these statements, and which line do they look at? [r2] Then ask if you have a full year, and a normal one. [r3] Take a percentage, and say why you chose it. [r4] Give a lower number to the things that users care about more. [r5] And when you find something small, look at what it does before you let it go.
-
-## Four audits (question)
-
-Here's one from the book. You're planning four audits, and only one of them calls for a normalized amount. The other three are real situations, too, and each one calls for something else. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Normalize when something happened once
-[left 47]
-table The client | It calls for
-- (hl@a2) @a One-time settlement | A normal year
-- @b Steady growth | This year's income
-- @c Not-for-profit | Total expenses
-- @d Many old errors | More testing
-[right]
-answers
-- @ok A one-time lawsuit settlement...
-- @x1 Pretax income has grown steadily... ;; Nothing to fix
-- @x2 The entity is a not-for-profit... ;; Another benchmark
-- @x3 Prior audits of the entity found... ;; Another number
-```
-
-Which of these had a year that wasn't normal? [a] A company paid to settle a lawsuit, once, and its income fell sharply. [a2] It's the fire again. [ok] So you'd use income without the settlement, or an average of recent years. [b] The one that grows 5% every year is steady, [x1] so this year's income works fine. [c] The not-for-profit needs a different benchmark, probably total expenses. [x2] That isn't the same as a normal version of its income. [d] And the one with a lot of old errors? That's a good reason to be careful. [x3] But it changes a different number, called performance materiality.
+So, here's how you get to a number. [r1] A mistake is material if it would change [z1] a reasonable user's judgment. [r2] Pick the line that [z2] those readers watch. [r3] Make it a full year, and [z3] leave out anything that won't happen again. [r4] Take a percentage, [z4] from your firm's policy, because the standards don't have one. [r5] Set [z5] a lower number for items where a smaller mistake would matter. [r6] And when you find a mistake, look at its size, and at [z6] what it does.
 
 ## Where to go next (outro)
 
-And that's the number we need next. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you set materiality for several clients, from a firm's own policy. [next] In the next video, we'll find out why nobody tests with the whole $200,000, and what to do when the year doesn't end the way you planned. [date] See you there.
+Grizzly's number is $200,000. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you set materiality for several clients. [next] In the next video, three mistakes of $80,000 get past us, and we'll see why nobody tests with the full $200,000. [date] See you there.

@@ -3,191 +3,344 @@ number: 0.1
 title: How the AUD exam works // and how to use this series
 subtitle: What is on it, and how to think about it
 bear: aud
+voice: Rob
+spoken: shine
 links: The free AUD textbook, practice questions, simulations, and flashcards
-years: as recorded
 ---
 
-## Four good answers (hook)
+## Somebody hands you their numbers (hook)
 
 ```screen
-# Bear may have left out some of its bills
-[left 46]
-image desk 4:3 ;; An auditor at a desk in a client's office, a thick binder of bills in front of them and an empty paper tray beside it, wondering what is missing
+# In AUD, __@ti1 you check the numbers__
+[left 38]
+image handed-numbers 1:1 w=500
+[right]
+big @nam Auditing and __@atw Attestation__
+list plain
+- @j1 __@j1b What could be wrong__ with them?
+- @j2 How would you __@j2b find out__?
+- @j3 And __@j3b* what do you say__ about it?
+--- @rat
+# In 2025, __@ti2 48% of AUD exams__ were passed
+columns h=220
+- (legend) gray Pass rate in 2025, in percent
+- @far FAR // Financial accounting | ((@far2=black 42%))
+- @aud AUD // Auditing | ((@aud2 48%))
+- @reg REG // Tax and law | ((@reg2=black 63%))
+text @hlf About __@hlf2* half of all tries__ at AUD pass
+text @old These are all from __@old2 before the 2027 exam__
+small AICPA, CPA Exam pass rates, 2025
+--- @try
+# One bad day is __@ti3* not the end__
+[left 38]
+image graduate 1:1 w=460
 [right]
 list plain
-- @one Ask customers what they owe
-- @two Count the inventory
-- @three Check the recorded bills
-- @four See what it paid after year-end
+- @tr1 That is 48% of exams, __@tr2=yellow not of people__
+- @tr3 Someone who fails, and then passes, // is in there __@tr4 twice__
+```
+
+AUD is the auditing part of the CPA exam, and everybody who wants a CPA license has to pass it. [nam] The name is short for Auditing [atw] and Attestation. To attest is to check what somebody else says, and report on it. So somebody hands you a set of numbers, and [ti1] you check them. [j1] AUD asks [j1b] what could be wrong, [j2] how you'd [j2b] find out, [j3] and [j3b] what you'd say about it. [rat] So how do people do on it? In 2025, [ti2] 48% of AUD exams were passed. [far] FAR was at [far2] 42%, [aud] AUD was at [aud2] 48%, [reg] and REG was at [reg2] 63%. [hlf] So about [hlf2] half of all tries at AUD pass. [old] That was [old2] before the 2027 exam. [try] And [ti3] one bad day isn't the end. [tr1] That number counts exams, [tr2] not people. [tr3] Somebody who fails, comes back, and passes [tr4] is in there twice. [title] In this video, we'll see [areas names] what's on AUD, [rules] whose rules to use, and [hours sims] what the test looks like. Then we'll [think] think like an auditor for a minute, [order use] and make a plan.
+
+## What is on AUD (areas)
+
+```screen
+# The areas __@ti1 follow an audit__
+buckets h=200
+- @et ![shield] __@et2 Ethics and the basics__
+  - @etw ((@etw2 15-25%))
+  - @et3 May you __@et4 take this client__?
+- @rk ![search] __@rk2 Risk__
+  - @rkw ((@rkw2 25-35%))
+  - @rk3 __@rk4 What could be wrong__, // and where will you look?
+--- @chk
+# Then you __@ti2 check, and report__
+buckets h=200
+- @ev ![tent-count] __@ev2 Evidence__
+  - @evw ((@evw2 30-40%))
+  - @ev3 Count things, read papers, // __@ev4 ask customers__
+- @rp ![signs-report] __@rp2 The report__
+  - @rpw ((@rpw2 10-20%))
+  - @rp3 __@rp4 Say what you found__, // for audits and for smaller jobs
+--- @all
+# Risk and evidence are __@ti3* about two thirds__
+stack max=100 The middle of each range
+- @s1 gray 20 20% ;; Ethics
+- @s2 green 30 30% ;; Risk
+- @s3 green 35 35% ;; Evidence
+- @s4 gray 15 15% ;; The report
+text @eth But __@eth2=yellow do not skip ethics__
+text @ind If you are not independent, you __@ind2 cannot give an opinion__
+small AICPA, CPA Exam Blueprints, 2027
+```
+
+The people who write the exam split AUD into four areas, and they [ti1] follow an audit. [et] First, there's [et2] ethics, and the basics of any job. [etw] That's [etw2] 15 to 25% of the exam. [et3] Are you allowed to [et4] take this client? [rk] Then comes [rk2] risk, [rkw] at [rkw2] 25 to 35%. [rk3] You ask [rk4] what could be wrong, and you plan your work around that. [chk] Then [ti2] you do the work. [ev] [ev2] Evidence is the biggest area, [evw] at [evw2] 30 to 40%. [ev3] You count things, read papers, and [ev4] write to customers. [rp] And [rp2] the report comes last, [rpw] at [rpw2] 10 to 20%. [rp3] It [rp4] says what you found. Smaller jobs than an audit are in here, too. [all] Put them side by side: [s1] ethics, [s2] risk, [s3] evidence, [s4] and the report. Risk and evidence are [ti3] about two thirds. [eth] But [eth2] don't skip ethics. [ind] An auditor has to be independent, with nothing to gain from the answer. If you aren't, you [ind2] can't give an opinion at all.
+
+## The companies you will meet (names)
+
+```screen
+# You will meet __@ti1 companies you know__
+cards h=300
+- @wm ![supermarket] {walmart} ;; One audit firm __@wm2 since 1969__: // is that allowed?
+- @lk ![hot-coffee] {luckin-coffee} ;; More than $300 million of sales: // did they __@lk2 really happen__?
+--- @two
+# How would __@ti2 you check these__?
+cards h=300
+- @jp ![customer-cards] {jpmorgan-chase} ;; __@jp2 4 million customers__: // were they real?
+- @we ![coworking] {wework} ;; Could it last // __@we2 another year__?
+text @kno By the end, you can __@kno2* answer all four__
+```
+
+These questions come up at [ti1] companies you know. [wm] One firm, {EY|E Y}, has audited Walmart [wm2] since 1969. Is it allowed to stay that long? [lk] The SEC said that Luckin Coffee made up more than $300 million of sales. How do you check if a sale [lk2] really happened? [two] And [ti2] how would you check these? [jp] JPMorgan Chase bought a startup that said it had more than [jp2] 4 million customers. Were they real people? [we] In 2023, could WeWork [we2] last another year? Somebody had to decide. [kno] By the end of the series, you'll be able to [kno2] answer all four.
+
+## Whose rules do you use? (rules)
+
+```screen
+# First, find out __@ti1 who the client is__
+buckets h=200
+- @pv ![gear-shop] __@pv2 A private company__
+  - @pv3 The exam says __@pv4 "nonissuer"__
+  - @pv5 Use __@pv6* the AICPA's rules__
+- @pb ![exchange] __@pb2 A public company__
+  - @pb3 The exam says __@pb4 "issuer"__
+  - @pb5 Use __@pb6* the PCAOB's rules__
+small PCAOB: Public Company Accounting Oversight Board
+--- @job
+# Then find out __@ti2 what the job is__
+table The job | What the CPA tells the reader
+- @a1 An audit | The numbers __@a2 are fairly presented__
+- @r1 A review | We __@r2 found nothing__ that has to change
+- @c1 A compilation | We __@c2=yellow did not check__ the numbers
+text @tel The question tells you both, __@tel2* so read those words first__
+--- @nw
+# Is your book from __@ti3 before 2027__?
+[left 38]
+image law-books 1:1 w=460
+[right]
+list plain
+- @n1 The PCAOB has new rules for // __@n1b how a firm checks its own work__, // some of them __@n1c=yellow only from July__
+- @n2 The AICPA has them for // __@n2b auditing a group of companies__
+- @n3 And more about evidence // that __@n3b AI helped to make__
+```
+
+An auditor always works under somebody's rules, so first, find out [ti1] who the client is. [pv] It may be [pv2] a private company. [pv3] The exam calls that [pv4] a nonissuer, [pv5] and [pv6] the AICPA writes the rules. [pb] Or it may be [pb2] a public company. [pb3] That's [pb4] an issuer, because it issues shares to the public, [pb5] and [pb6] the PCAOB's rules apply. [job] Then find out [ti2] what the job is. [a1] In an audit, you say if the numbers [a2] are fairly presented. [r1] In a review, you do less, and say if you [r2] found anything that has to change. [c1] And in a compilation, you put the statements together, and say that you [c2] didn't check them. [tel] The question tells you who the client is, and what the job is, so [tel2] read those words first. [nw] And if your book is [ti3] from before 2027, a few things are new. [n1] The PCAOB has new rules for [n1b] how a firm checks its own work, and some of them can only be on the exam [n1c] from July. [n2] The AICPA has them for [n2b] auditing a group of companies. [n3] And the exam says more about evidence that [n3b] {AI|A I} helped to make.
+
+## Four hours, in five parts (hours)
+
+```screen
+# You get __@ti1 four hours__, in five testlets
+svg h=360
+<g data-at="t1"><many name="circle-help" count="39" across="10" x="0" y="40" size="28" step="34" data-at="t1" /><text x="167" y="240" text-anchor="middle" hl="t1w">39 questions</text><text class="ax" x="167" y="292" text-anchor="middle">Multiple choice</text></g>
+<g data-at="t2"><many name="circle-help" count="39" across="10" x="400" y="40" size="28" step="34" data-at="t2" /><text x="567" y="240" text-anchor="middle" hl="t2w">39 questions</text><text class="ax" x="567" y="292" text-anchor="middle">Multiple choice</text></g>
+<g data-at="t3"><picture name="three-folders" x="850" y="176" width="110" height="130" /><picture name="three-folders" x="950" y="176" width="110" height="130" /><text x="900" y="240" text-anchor="middle" hl="t3w">2 simulations</text></g>
+<g data-at="t4"><picture name="three-folders" x="1090" y="176" width="110" height="130" /><picture name="three-folders" x="1175" y="176" width="110" height="130" /><picture name="three-folders" x="1260" y="176" width="110" height="130" /><text x="1175" y="240" text-anchor="middle" hl="t4w">3 simulations</text></g>
+<g data-at="t5"><picture name="three-folders" x="1400" y="176" width="110" height="130" /><picture name="three-folders" x="1500" y="176" width="110" height="130" /><text x="1450" y="240" text-anchor="middle" hl="t5w">2 simulations</text></g>
+text @haf Each kind is __@haf2* half of your score__
+--- @cmp
+# AUD has __@ti2 more questions__ than FAR or REG
+table | Multiple choice | Simulations
+- @cf FAR | 50 | 7
+- @cr REG | 72 | 8
+- @ca AUD | ((@ca2 78)) | 7
+--- @pac
+# So __@ti3 watch the clock__
+stack max=266 At our practice pace
+- @m1 gray 117 __@m1w 117 minutes__ ;; 78 questions, at 90 seconds
+- @m2 green 126 __@m2w 126 minutes__ ;; 7 simulations, at 18 minutes
+- (mark) @lin 240 Four hours
+text @slo It all takes __@slo2=yellow 243 minutes__, and you have 240
+--- @fas
+# At __@ti4 80 seconds a question__, it fits
+stack max=266 At a faster pace
+- @q1 gray 104 __@q1w 104 minutes__ ;; 78 questions, at 80 seconds
+- @q2 green 126 126 minutes ;; 7 simulations, at 18 minutes
+- (mark) @q3 240 Four hours
+text @q3 That is 230 minutes, so you have __@q4 10 minutes left__
+text @clk Practice __@clk2* with the clock on__
+--- @scr
+# A score of 75 is __@ti5=yellow not 75% right__
+[left 38]
+image over-the-bar 1:1 w=480
+[right]
+list plain
+- @z1 Scores run from __@z1b 0 to 99__
+- @z2 You pass __@z2b* at 75__
+- @z3 And there is __@z3b no curve__: how others do // does not change your score
+```
+
+What does the test look like? You get [ti1] four hours, and it comes in five parts, called testlets. [t1] The first one has [t1w] 39 multiple-choice questions, [t2] and the second one has [t2w] 39 more. [t3] Then come the simulations: [t3w] two, [t4] [t4w] three, [t5] [t5w] and two. [haf] Each kind is [haf2] half of your score. [cmp] That's a lot of [ti2] multiple choice. [cf] FAR has 50, [cr] REG has 72, [ca] and AUD has [ca2] 78. [pac] So [ti3] watch the clock. Our own practice clock gives you 90 seconds for a question, and 18 minutes for a simulation. [m1] At that pace, the questions take [m1w] 117 minutes, [m2] and the simulations take [m2w] 126. [slo] That's [slo2] 243 minutes, [lin] and you have 240. [fas] But at [ti4] 80 seconds a question, [q1] the questions take [q1w] 104 minutes. [q2] Add the simulations, [q3] and you have [q4] 10 minutes left. [clk] So practice [clk2] with the clock on. [scr] And what does a score mean? A 75 is [ti5] not 75% right. [z1] Scores run from [z1b] zero to 99, on a scale of their own, [z2] and you pass [z2b] at 75. [z3] There's [z3b] no curve, so you aren't racing anybody.
+
+## What the questions ask (sims)
+
+```screen
+# An auditor __@ti1 writes to a customer__
+[left 38]
+image letter 1:1 w=460
+[right]
+list plain
+- @l1 The company's books say that // the customer owes ((@l2=black $42,500))
+- @l3 The customer writes back: // "We owe ((@l4 $25,000))."
+text @cnf The reply is called __@cnf2* a confirmation__
+--- @skl
+# One letter, and __@ti2 four kinds of question__
+table You have to | How much of AUD | A question like
+- @k1 __@k1b Know it__ | 30-40% | What is a confirmation?
+- @k2 __@k2b Use it__ | 30-40% | How far apart are the two amounts?
+- @k3 __@k3b Take it apart__ | 15-25% | Why do they not match?
+- @k4 __@k4b* Judge it__ | 5-15% | Do you have enough evidence?
+--- @onl
+# Only AUD asks you __@ti3* to judge__
+[left 38]
+image scale 1:1 w=460
+[right]
+list plain
+- @o1 The blueprint calls it __@o1b evaluation__
+- @o2 You look at everything, // and __@o2b decide what it adds up to__
+- @o3 No other section // of the exam __@o3b tests it__
+small AICPA, CPA Exam Blueprints, 2027
+--- @sim
+# A simulation is __@ti4 a small job__
+[left 68]
+shot exam-view.png
+- @ex (until@doc) box 38,400,1912,208 ;; 1
+- @doc (until@do) box 2012,226,932,1404 ;; 2
+- @do box 122,1146,1724,552 ;; 3
+[right]
+list numbers
+- @ex Exhibits ;; The __@ex2 auditor's papers__
+- @doc The replies ;; What the __@doc2 customers wrote__
+- @do The job ;; __@do2 What do you make of it__, // and __@do3 what is next__?
 [full]
-text @only Only one of them finds a ==@only2 missing== bill.
+small CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @own
+# Is this __@ti5 the exam's own screen__?
+[left 38]
+image test-center 1:1 w=480
+[right]
+list plain
+- @no1 No, __@no2=yellow it is ours__
+- @no3 We have __@no4=yellow no connection__ // to the people who make the exam
+- @no5 They have sample tests, // so __@no6* try one before your exam__
+--- @jul
+# No exams from __@ti6=yellow July 1 to 11, 2027__
+timeline 0..5
+- @u1 span green 0.4..3 You take AUD in this window
+- @u1 0.4 w=330 __@u1b July 12, 2027__ ;; Exams start again, // on a new screen
+- @u2 3 w=330 __@u2b September 30__ ;; It closes
+- @u3 4 w=360 __@u3b* October 19__ ;; Target date for // everybody's scores
+text @dat These dates __@dat2 can move__, so check them before you book
 ```
 
-Say that you're auditing Bear Co., and you're worried about one thing. It may have left some of its bills out of the books. What do you do? [one] You could ask its customers what they owe. [two] You could count the inventory. [three] You could take the bills that it did record, and look for the invoice behind each one. [four] Or you could look at what it paid after year-end. Auditors really do all four of those things. [only] But only one of them is good at finding a bill [only2] that got left out. That's what a lot of AUD questions feel like. [title] In this video, you'll see what's on the exam and how it's scored. And before we're done, you'll know which one to pick.
+So what do the questions ask? Here's a small example. An auditor [ti1] writes to a customer, to ask how much it owes. [l1] The company's books say [l2] $42,500. [l3] The customer writes back, and says [l4] $25,000. [cnf] That reply is called [cnf2] a confirmation. [skl] Now look at [ti2] four kinds of question that you could get. [k1] Some ask if you [k1b] know it. What's a confirmation? [k2] Some ask you to [k2b] use it. How far apart are the two amounts? [k3] Some ask you to [k3b] take it apart. Why don't they match? [k4] And a few ask you to [k4b] judge it. Do you have enough evidence, or do you need more? [onl] That last kind is [ti3] only in AUD. [o1] The exam's blueprint calls it [o1b] evaluation. [o2] You look at everything, and [o2b] decide what it adds up to. [o3] No other section [o3b] tests that. [sim] A simulation can ask for all of it. It's [ti4] a small job, and this one is from the practice pages on cpabear.com. [ex] Up here are the exhibits, which are [ex2] the auditor's papers. [doc] Open one, and here's [doc2] what the customers wrote. [do] And here's the job. For each customer, [do2] what do you make of the answer, and [do3] what do you do next? [own] Is that [ti5] the exam's own screen? [no1] No, [no2] it's ours, [no3] and we have [no4] no connection to the people who make the exam. [no5] They have free sample tests, so [no6] try one before your exam. [jul] And in 2027, there are [ti6] no exams from July 1 to 11. [u1] They start again on [u1b] July 12, on a new screen, and for about a year, scores come later. [u2] Say that you take AUD by [u2b] September 30. [u3] The target date for your score is [u3b] October 19. [dat] Those dates [dat2] can move, so check them first.
 
-## Where AUD fits (fits)
+## How AUD thinks (think)
 
 ```screen
-# AUD is one of four sections you pass
-tree
-- @cpa The CPA exam ;; Three Core sections and one Discipline
-  - @core Core ;; Everyone takes all three
-    - @far FAR ;; Accounting
-    - @aud **AUD** ;; Auditing
-    - @reg REG ;; Taxation
-  - @disc Discipline ;; You choose one
-    - @bar BAR ;; Analysis
-    - @bar ISC ;; Systems
-    - @bar TCP ;; More tax
-text @job AUD asks: can you ==@think think like an auditor==?
+# What if Bear Co. __@ti1 left out a bill__?
+[left 38]
+image missing-bill 1:1 w=500
+[right]
+list plain
+- @b1 Bear Co. __@b1b sells tents__
+- @b2 Its binder has every bill // that it __@b2b wrote down__
+- @b3 You want one // that __@b3b=yellow is not in there__
+--- @fou
+# Auditors do __@ti2 all four of these__
+cards h=230
+- @c1 ![envelope] Ask customers // __@c1b what they owe__
+- @c2 ![tent-count] __@c2b Count__ // the tents
+- @c3 ![invoice] Look up __@c3b each // recorded bill__
+- @c4 ![cash] See what it // __@c4b paid in January__
+--- @wch
+# But __@ti3 which one finds the bill__?
+table The test | What it tells you about
+- @d1 Ask its customers | __@d1b Bear Co.'s sales__, not its bills
+- @d2 Count the tents | If __@d2b the tents are there__
+- @d3 Check the recorded bills | The bills __@d3b=yellow you already have__
+- (hl@d4) @d4 Look at January's payments | A December bill that __@d4b* nobody wrote down__
+--- @bst
+# The best test __@ti4 fits the worry__
+[left 38]
+image right-key 1:1 w=500
+[right]
+list numbers
+- @e1 What __@e1b* could be wrong__?
+- @e2 Which test __@e2b* would show it__?
+text @e3 Ask both __@e3b before you read the choices__
 ```
 
-First, where does AUD fit? [cpa] To pass the CPA exam, you pass four sections. [core] Everybody takes three of them, the Core sections. [far] FAR is accounting. [aud] AUD stands for Auditing and Attestation. [reg] And REG is taxation and regulation. [disc] The fourth is a Discipline, and you choose it [bar] from three. FAR asks if you can get the numbers right. [job] AUD asks something else. [think] Somebody hands you numbers that they say are right. Can you decide what to check, go and check it, and then tell people what you found?
+Now, here's how AUD thinks. You're worried that Bear Co. [ti1] left out a bill. [b1] It [b1b] sells tents, and it buys them from suppliers. [b2] You have a binder with every bill that it [b2b] wrote down. [b3] But the one that you want [b3b] isn't in there. [fou] Here are [ti2] four things that auditors really do. [c1] You could ask its customers [c1b] what they owe. [c2] You could [c2b] count the tents. [c3] You could take [c3b] each bill in the books, and find the invoice. [c4] Or you could look at [c4b] what it paid in January, after the year ended. [wch] They're all good tests. But [ti3] which one finds your bill? [d1] The customers tell you about [d1b] sales. [d2] The count tells you if [d2b] the tents are there. [d3] And the bills in the books are the ones that [d3b] you already have. [d4] But say that Bear Co. paid for some tents in January, and they came in December. If the bill isn't in December's books, then [d4b] nobody wrote it down, and you just found it. [bst] A lot of AUD questions ask for the best test, or the next step, and four good answers can look alike. The best one [ti4] fits the worry. [e1] So ask [e1b] what could be wrong, [e2] and then [e2b] which test would show it. [e3] Do that [e3b] before you read the choices.
 
-## Four hours, five testlets (hours)
+## The order of the lessons (order)
 
 ```screen
-# There are 78 questions and 7 simulations
-svg h=240
-<g data-at="t1"><g style="fill:var(--line)"><rect x="0" y="37" width="23" height="23" rx="4" /><rect x="30" y="37" width="23" height="23" rx="4" /><rect x="60" y="37" width="23" height="23" rx="4" /><rect x="90" y="37" width="23" height="23" rx="4" /><rect x="120" y="37" width="23" height="23" rx="4" /><rect x="150" y="37" width="23" height="23" rx="4" /><rect x="180" y="37" width="23" height="23" rx="4" /><rect x="210" y="37" width="23" height="23" rx="4" /><rect x="240" y="37" width="23" height="23" rx="4" /><rect x="270" y="37" width="23" height="23" rx="4" /><rect x="300" y="37" width="23" height="23" rx="4" /><rect x="330" y="37" width="23" height="23" rx="4" /><rect x="360" y="37" width="23" height="23" rx="4" /><rect x="0" y="67" width="23" height="23" rx="4" /><rect x="30" y="67" width="23" height="23" rx="4" /><rect x="60" y="67" width="23" height="23" rx="4" /><rect x="90" y="67" width="23" height="23" rx="4" /><rect x="120" y="67" width="23" height="23" rx="4" /><rect x="150" y="67" width="23" height="23" rx="4" /><rect x="180" y="67" width="23" height="23" rx="4" /><rect x="210" y="67" width="23" height="23" rx="4" /><rect x="240" y="67" width="23" height="23" rx="4" /><rect x="270" y="67" width="23" height="23" rx="4" /><rect x="300" y="67" width="23" height="23" rx="4" /><rect x="330" y="67" width="23" height="23" rx="4" /><rect x="360" y="67" width="23" height="23" rx="4" /><rect x="0" y="97" width="23" height="23" rx="4" /><rect x="30" y="97" width="23" height="23" rx="4" /><rect x="60" y="97" width="23" height="23" rx="4" /><rect x="90" y="97" width="23" height="23" rx="4" /><rect x="120" y="97" width="23" height="23" rx="4" /><rect x="150" y="97" width="23" height="23" rx="4" /><rect x="180" y="97" width="23" height="23" rx="4" /><rect x="210" y="97" width="23" height="23" rx="4" /><rect x="240" y="97" width="23" height="23" rx="4" /><rect x="270" y="97" width="23" height="23" rx="4" /><rect x="300" y="97" width="23" height="23" rx="4" /><rect x="330" y="97" width="23" height="23" rx="4" /><rect x="360" y="97" width="23" height="23" rx="4" /></g><text x="191.5" y="176" text-anchor="middle" font-weight="500">Testlet 1</text><text class="ax" x="191.5" y="222" text-anchor="middle">39 questions</text></g>
-<g data-at="t1"><g style="fill:var(--line)"><rect x="430" y="37" width="23" height="23" rx="4" /><rect x="460" y="37" width="23" height="23" rx="4" /><rect x="490" y="37" width="23" height="23" rx="4" /><rect x="520" y="37" width="23" height="23" rx="4" /><rect x="550" y="37" width="23" height="23" rx="4" /><rect x="580" y="37" width="23" height="23" rx="4" /><rect x="610" y="37" width="23" height="23" rx="4" /><rect x="640" y="37" width="23" height="23" rx="4" /><rect x="670" y="37" width="23" height="23" rx="4" /><rect x="700" y="37" width="23" height="23" rx="4" /><rect x="730" y="37" width="23" height="23" rx="4" /><rect x="760" y="37" width="23" height="23" rx="4" /><rect x="790" y="37" width="23" height="23" rx="4" /><rect x="430" y="67" width="23" height="23" rx="4" /><rect x="460" y="67" width="23" height="23" rx="4" /><rect x="490" y="67" width="23" height="23" rx="4" /><rect x="520" y="67" width="23" height="23" rx="4" /><rect x="550" y="67" width="23" height="23" rx="4" /><rect x="580" y="67" width="23" height="23" rx="4" /><rect x="610" y="67" width="23" height="23" rx="4" /><rect x="640" y="67" width="23" height="23" rx="4" /><rect x="670" y="67" width="23" height="23" rx="4" /><rect x="700" y="67" width="23" height="23" rx="4" /><rect x="730" y="67" width="23" height="23" rx="4" /><rect x="760" y="67" width="23" height="23" rx="4" /><rect x="790" y="67" width="23" height="23" rx="4" /><rect x="430" y="97" width="23" height="23" rx="4" /><rect x="460" y="97" width="23" height="23" rx="4" /><rect x="490" y="97" width="23" height="23" rx="4" /><rect x="520" y="97" width="23" height="23" rx="4" /><rect x="550" y="97" width="23" height="23" rx="4" /><rect x="580" y="97" width="23" height="23" rx="4" /><rect x="610" y="97" width="23" height="23" rx="4" /><rect x="640" y="97" width="23" height="23" rx="4" /><rect x="670" y="97" width="23" height="23" rx="4" /><rect x="700" y="97" width="23" height="23" rx="4" /><rect x="730" y="97" width="23" height="23" rx="4" /><rect x="760" y="97" width="23" height="23" rx="4" /><rect x="790" y="97" width="23" height="23" rx="4" /></g><text x="621.5" y="176" text-anchor="middle" font-weight="500">Testlet 2</text><text class="ax" x="621.5" y="222" text-anchor="middle">39 questions</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="909" y="20" width="74" height="100" rx="8" /><rect x="997" y="20" width="74" height="100" rx="8" /></g><text x="990" y="176" text-anchor="middle" font-weight="500">Testlet 3</text><text class="ax" x="990" y="222" text-anchor="middle">2 simulations</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="1145" y="20" width="74" height="100" rx="8" /><rect x="1233" y="20" width="74" height="100" rx="8" /><rect x="1321" y="20" width="74" height="100" rx="8" /></g><text x="1270" y="176" text-anchor="middle" font-weight="500">Testlet 4</text><text class="ax" x="1270" y="222" text-anchor="middle">3 simulations</text></g>
-<g data-at="t2"><g style="fill:var(--line)"><rect x="1469" y="20" width="74" height="100" rx="8" /><rect x="1557" y="20" width="74" height="100" rx="8" /></g><text x="1550" y="176" text-anchor="middle" font-weight="500">Testlet 5</text><text class="ax" x="1550" y="222" text-anchor="middle">2 simulations</text></g>
-stack max=100 Your score
-- @mcq gray 50 50% ;; Testlets 1 and 2
-- @tbs green 50 50% ;; Testlets 3 to 5
---- @time
-# Watch the time on multiple choice
-stack max=266 Our practice pace
-- @m117 gray 117 117 minutes ;; 78 questions
-- @m126 gray 126 126 minutes ;; 7 simulations
-- (mark) @line 240 Four hours
-table fit For each multiple-choice question | It all takes
-- @slow 90 seconds | 243 minutes
-- (hl@fast) @fast 80 seconds | 230 minutes
+# The lessons __@ti1 follow one audit__, too
+svg h=400
+<trail y="258" stops="p1 130, p2 394, p3 658, p4 922, p5 1186, p6 1450" />
+<g data-at="p1"><picture name="telescope" x="130" y="210" width="230" height="180" /><text x="130" y="340" text-anchor="middle" hl="p1b">The big picture</text></g>
+<g data-at="p2"><picture name="shield" x="394" y="210" width="180" height="180" /><text x="394" y="340" text-anchor="middle" hl="p2b">Ethics</text></g>
+<g data-at="p3"><picture name="search" x="658" y="210" width="180" height="180" /><text x="658" y="340" text-anchor="middle" hl="p3b">Risk</text></g>
+<g data-at="p4"><picture name="tent-count" x="922" y="210" width="190" height="180" /><text x="922" y="340" text-anchor="middle" hl="p4b">Evidence</text></g>
+<g data-at="p5"><picture name="report" x="1186" y="210" width="180" height="180" /><text x="1186" y="340" text-anchor="middle" hl="p5b">The report</text></g>
+<g data-at="p6"><picture name="three-folders" x="1450" y="210" width="180" height="180" /><text x="1450" y="340" text-anchor="middle" hl="p6b">Other jobs</text></g>
+--- @fst
+# In a hurry? __@ti2* Do these two first__
+buckets h=230
+- @f1 ![signs-report] __@f1b One audit, start to finish__
+  - @f1c See where each piece fits
+- @f2 ![magnifier] __@f2b How one number can be wrong__
+  - @f2c The questions to ask // about any number
 ```
 
-You get four hours, and the questions come in five groups, called testlets. [t1] The first two are multiple choice, 39 questions in each. That's 78 in all, and FAR only has 50. [t2] The last three are simulations: two, then three, then two. [mcq] Multiple choice is half of your score, [tbs] and those seven simulations are the other half. [time] Now look at the time. Our own practice clock gives you 90 seconds for a multiple-choice question, and 18 minutes for a simulation. [m117] So the questions take 117 minutes, [m126] and the simulations take 126. [line] That's more than four hours. [slow] It's only three minutes over, but there's nothing left to check your work. [fast] At 80 seconds a question, you'd have ten minutes to spare. The exam doesn't set a pace for you, so practice with the clock on.
-
-## What a simulation is (sims)
-
-```screen
-# A simulation is a small job with documents
-shot exam-view.png w=1080
-- @ex box 38,400,1912,208 ;; 1
-- @doc box 2012,226,932,1404
-- @task box 122,1146,1724,552
-small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
-```
-
-So what's a simulation? It's a small job. In this one, from the practice pages on cpabear.com, an auditor has asked six customers what they owe. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one has what the customers wrote back. [task] And down here is the job. For each customer, what do you make of the answer, and what do you do next? In others, somebody hands you a draft of a letter or a report, and you fix the parts that are wrong. [note] Our screen is laid out like the exam's, so you can get used to it. The exam moves to an updated screen in July 2027, but the move doesn't change what it tests. And we have no connection to the people who make the exam.
-
-## What it covers (areas)
-
-```screen
-# The four areas follow an audit
-stack max=100
-- @a1 gray 20 I ;; 15-25%
-- @a2 gray 30 II ;; 25-35%
-- @a3 green 35 III ;; 30-40%
-- @a4 gray 15 IV ;; 10-20%
-table tight Area | The question behind it
-- @b1 I. Ethics and general principles | @c1 Should you take the job?
-- @b2 II. Risk and planning | @c2 Where could the numbers be wrong?
-- @b3 III. Procedures and evidence | @c3 Are they wrong?
-- @b4 IV. Conclusions and reports | @c4 What do you tell people?
-```
-
-What's on it? The AICPA, which writes the exam, publishes a blueprint. This series follows the one for 2027. It splits AUD into four areas, and they go in the same order as an audit. [a1] [b1] The first is ethics and general principles. [c1] Should you take this job, and can people trust you to do it? [a2] [b2] The second is risk and planning. [c2] Where could the numbers be wrong? [a3] [b3] The third is the biggest, up to 40% of the exam. It's the procedures, and the evidence that you get from them. [c3] You had a worry. Were you right? [a4] [b4] And the last one is the report. [c4] What do you tell people, and in which words?
-
-## How it asks (skills)
-
-```screen
-# AUD is the only section that tests evaluation
-stack max=100
-- @rem gray 35 30-40% ;; Remembering
-- @app gray 35 30-40% ;; Application
-- @ana gray 20 15-25% ;; Analysis
-- @eva green 10 5-15% ;; Evaluation
-table tight Level | A customer says that it owes less
-- @rem Remembering and understanding | Know what a confirmation is
-- @app Application | Choose the customers to write to
-- @ana Analysis | Find out why the two numbers differ
-- @eva (hl@eva2) Evaluation | Decide if you have enough evidence
-```
-
-The blueprint also says how hard the questions push. Say that a customer writes back, and says that it owes less than the books say. [rem] About a third of AUD is remembering and understanding. You'd know that asking a customer in writing is called a confirmation. [app] Another third is application. You'd choose which customers to write to. [ana] About a fifth is analysis. You'd find out why the two numbers differ. [eva] And then there's a level that no other section has. It's called evaluation. [eva2] You've heard from everybody, and you've looked into the ones that didn't agree. Is that enough evidence to sign your name? You can't memorize the answer to that. You need to know what the evidence is for.
-
-## Who is the client? (who)
-
-```screen
-# Read the kind of client before anything else
-table The question says | It means | The rules come from
-- @n1 A nonissuer | @n2 Not registered with the SEC | @n3 The AICPA
-- @i1 An issuer | @i2 A public company | @i3 The PCAOB and the SEC
-note @many Most of the rules are the same ;; The exam likes the ones that differ
-```
-
-Two habits will help you on almost every question. Here's the first one. Find out who the client is. [n1] If the question says nonissuer, [n2] that's a private company, or a charity, or a city. [n3] Its audit follows the AICPA's standards. [i1] If it says issuer, [i2] think of a public company. [i3] That audit follows the PCAOB, and the SEC has rules on independence, too. [many] Most of what you'll learn works for both. But some of it doesn't, like how long an auditor has to close the file. And the exam likes to ask about the parts that differ.
-
-## Back to the missing bills (why)
-
-```screen
-# What would each test find?
-table The test | It can find
-- @w1 Ask customers what they owe | @f1 Customers who do not owe it
-- @w2 Count the inventory | @f2 Goods that are not there
-- @w3 Check the recorded bills | @f3 Bills that are not real
-- (hl@f4) @w4 See what it paid after year-end | @f4! Bills that were left out
-```
-
-The second habit is to ask what each procedure is for. Let's go back to Bear's missing bills. [w1] Ask the customers, [f1] and you'll find money that they don't really owe. That's a different worry. [w2] Count the inventory, [f2] and you'll find goods that aren't there. [w3] Check the bills that Bear recorded, [f3] and you'll find out if those are real. But you want the ones that aren't recorded. You could check every line of that list, and never see one. [w4] So look at what Bear paid in January and February. [f4] If it paid for something that it got in December, that bill should have been on the books at year-end. All four are good procedures. Only one answers the worry. And if you know why somebody would do a test, you can work that out, even when you've never seen the question before.
-
-## How the series is arranged (series)
-
-```screen
-# The series goes in the order of an audit
-table Units | What they teach
-- @u1 1 | One whole audit, and the ideas that every unit uses
-- @u2 2 and 3 | Ethics, and taking on a client
-- @u4 4 to 6 | Planning, risk, and internal control
-- @u7 7 to 11 | Evidence, and the accounts one at a time
-- @u12 12 to 14 | Finishing the audit, and the report
-- @u15 15 | Reviews, attestation, and government audits
-```
-
-This series follows the AUD textbook on cpabear.com, except that the big ideas come first. [u1] Unit 1 is one whole audit, and a few ideas that you'll use in every unit after it. So start there. [u2] Then it's ethics, and deciding to take a client. [u4] Units 4 to 6 are planning, risk, and internal control. [u7] Units 7 to 11 are the biggest part. That's the evidence, and how to audit cash, inventory, revenue, and the rest. [u12] Then we finish the audit, and write the report. [u15] And the last unit is the work that isn't a regular audit.
+The lessons [ti1] follow one audit, too. [p1] They start with [p1b] the big picture, [p2] and then [p2b] ethics. [p3] After that comes [p3b] risk, and what a company does to prevent mistakes. [p4] Then there's [p4b] evidence, one account at a time, [p5] and [p5b] the report. [p6] And last are [p6b] the other jobs, like reviews, and audits of government money. [fst] Even if you're in a hurry, [ti2] do these two first. [f1] One follows [f1b] an audit from start to finish, [f1c] so you can see where each piece fits. [f2] The other is about [f2b] how one number can be wrong. [f2c] Nearly every lesson after that uses it.
 
 ## How to use a lesson (use)
 
 ```screen
-# One lesson, and what to do with it
-svg h=290
-<trail y="124" stops="w 190, r 623, p 1057, f 1490" />
-<g data-at="w"><icon name="play" x="190" y="40" size="46" /><text class="sm" x="190" y="188" text-anchor="middle"><tspan font-weight="500">1. Watch</tspan><tspan class="ax" x="190" dy="42">Stop for</tspan><tspan class="ax" x="190" dy="42">the question</tspan></text></g>
-<g data-at="r"><icon name="book-open" x="623" y="40" size="46" /><text class="sm" x="623" y="188" text-anchor="middle"><tspan font-weight="500">2. Read</tspan><tspan class="ax" x="623" dy="42">The same part</tspan><tspan class="ax" x="623" dy="42">of the chapter</tspan></text></g>
-<g data-at="p"><icon name="pencil" x="1057" y="40" size="46" /><text class="sm" x="1057" y="188" text-anchor="middle"><tspan font-weight="500">3. Practice</tspan><tspan class="ax" x="1057" dy="42">Questions and</tspan><tspan class="ax" x="1057" dy="42">simulations</tspan></text></g>
-<g data-at="f"><icon name="layers" x="1490" y="40" size="46" /><text class="sm" x="1490" y="188" text-anchor="middle"><tspan font-weight="500">4. Come back</tspan><tspan class="ax" x="1490" dy="42">Flashcards, a few</tspan><tspan class="ax" x="1490" dy="42">days later</tspan></text></g>
-note @alone Probably not enough by itself ;; Use it to get started, or beside the prep materials you already have.
+# There are __@ti1 four steps__ for each lesson
+cards h=230
+- @w ![laptop] __@w2 1. Watch__ ;; Follow the audit as we work it
+- @r ![student] __@r2 2. Read__ ;; The same part // of the chapter
+- @p ![answer-sheet] __@p2 3. Practice__ ;; Questions, // then a simulation
+- @f ![flash-cards] __@f2 4. Come back__ ;; A few days later, with flashcards
+text @nq The lessons have __@nq2=yellow no questions__: find them __@cpb* on cpabear.com__
+--- @mis
+# When you miss one, __@ti2* find out why__
+[left 38]
+image study-table 1:1 w=480
+[right]
+list plain
+- @h1 You picked a test: // what __@h1b does it show__?
+- @h2 What was the question // __@h2b worried about__?
+- @h3 Say why the right answer // __@h3b fits better__
+--- @hon
+# CPA Bear is __@ti3 probably not enough__ by itself
+[left 38]
+image two-books 1:1 w=480
+[right]
+list plain
+- @yng It is __@yng2 a young project__
+- @get Use it __@get2 to get started__
+- @bes Or use it __@bes2* beside the prep materials__ // you already have
 ```
 
-And here's how to use each lesson. [w] Watch it, and when a question comes up, really stop the video and work it out. [r] Then read the same part of the chapter, which has the details that a short video leaves out. [p] Practice next, while it's fresh. When you get one wrong, ask what the choice that you picked would have been good for. [f] Then come back a few days later with the flashcards, and see what you still remember. One more thing, to be honest with you. [alone] CPA Bear is a young project, and it's probably not enough to pass the exam by itself. It works best as a way to get started, or beside the prep materials you already have.
+Here's how to use [ti1] each lesson. [w] [w2] Watch it first, and just follow the audit. [r] Then [r2] read the same part of the chapter. [p] [p2] Practice next, while it's fresh. [nq] The lessons have [nq2] no questions at the end, so go to [cpb] cpabear.com: multiple choice first, and then a simulation. [f] And a few days later, [f2] come back with the flashcards. [mis] When you miss a question, [ti2] find out why. [h1] What does the test that you picked [h1b] really show? [h2] What was the question [h2b] worried about? [h3] Then say, in your own words, why the right answer [h3b] fits better. [hon] To be honest, CPA Bear is [ti3] probably not enough to pass by itself. [yng] It's still [yng2] a young project. [get] Use it [get2] to get started, [bes] or [bes2] beside the prep materials you already have.
 
 ## The whole thing on one screen (recap)
 
 ```screen
-# The AUD exam, and your plan
+# What is AUD, and what is your plan?
 recap
-- @r1 Time | @r1 Four hours
-- @r2 Questions | @r2 78 multiple choice, 7 simulations
-- @r3 Score | @r3 Half and half
-- @r4 First habit | @r4 Issuer or nonissuer?
-- @r5 Second habit | @r5 What is this procedure for?
+- @g1 :percent: Risk and evidence | @g1 __@gg1* About two thirds__ of the exam
+- @g2 :building-2: The client | @g2 __@gg2* Issuer or nonissuer__: whose rules?
+- @g3 :clock: Four hours | @g3 Practice __@gg3* with the clock on__
+- @g4 :scale: Only in AUD | @g4 You __@gg4* judge__ what the evidence adds up to
+- @g5 :search: The best test | @g5 Ask __@gg5* what would show the problem__
+- @g6 :list-ordered: The order | @g6 __@gg6* One whole audit__ first
 ```
 
-Here it is on one screen. [r1] You get four hours, [r2] for 78 multiple-choice questions and seven simulations. [r3] Each kind is half of your score. [r4] When you read a question, find out who the client is. [r5] And when you read the choices, ask what each one would find.
+Here's the whole thing. [g1] Risk and evidence are [gg1] about two thirds of AUD. [g2] Find out if the client is [gg2] an issuer or a nonissuer, because that tells you whose rules to use. [g3] You get four hours for 78 questions and seven simulations, so practice [gg3] with the clock on. [g4] Only AUD asks you to [gg4] judge what the evidence adds up to. [g5] For the best test, ask what could be wrong, and [gg5] what would show the problem. [g6] And start with [gg6] one whole audit.
 
 ## Where to go next (outro)
 
-That's the AUD exam. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll follow one audit from the first phone call to the signed report, so that everything after it has a place to go. [date] See you there.
+So that's the exam, and that's the plan. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, Bear Co. wants a loan, and its bank wants an audit. We'll go along, from the first phone call to the signed report, and see how you check a whole year in a few weeks. [date] See you there.

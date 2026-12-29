@@ -276,7 +276,7 @@ text: Two bars of Polar's $10,000,000 of sales. By delivery, State A has $3,000,
 slide: reg/14.4/back/2
 stack max=10000000 Where the goods arrive
 - green 3000000 $3,000,000 ;; State A: 30%
-- (hatch) 2000000 $2,000,000 ;; State C: not taxable
+- (hatch) 2000000 $2,000,000 ;; State C: // not taxable
 - gray 5000000 $5,000,000 ;; State B
 stack max=10000000 With State A's throwback rule
 - green 5000000 $5,000,000 ;; State A: 50%

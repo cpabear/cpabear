@@ -8,16 +8,18 @@
    layout for a phone, and what a chapter's own rules would change.
 
    A drawing is laid out in pixels of a slide, whose labels are 36 of them
-   tall. --u is how large such a pixel is here: 36 of them make 15px beside
-   the 18px of the text, growing and shrinking with the reader's text size,
-   and fewer when the column is too narrow for the whole drawing. It is made
-   of rem and of the column's width, never em, so it is the same length in
-   every part of a drawing. */
+   tall. --u is how large such a pixel is here. A drawing fills the column,
+   which makes its labels about as large as the text beside them: 15.8px in
+   the 748px of a small laptop's column, and 19px at most beside text of 18px,
+   which grows and shrinks with the reader's text size. It is made of rem and
+   of the column's width, never em, so it is the same length in every part of
+   a drawing. */
 
 .cpab-drawing {
   container: drawing / inline-size;
-  margin: 2.25em 0;
+  margin: 3.5em 0; /* clearly apart from the text around it */
   font-family: var(--ifm-font-family-base);
+  text-wrap: pretty; /* no title or label ends in a word alone, as on the slides */
 
   /* The names in the shared rules (kit.css has the slides' values) */
   --text: var(--ifm-font-color-base);
@@ -71,36 +73,35 @@
   --track-pale: #232629;
 }
 
-.cpab-drawing .drawn {
-  --wide: 1800;
+.cpab-drawing :is(.drawn, figcaption) {
+  --wide: 1680;
   --u: min(
-    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0232,
+    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0293,
     100cqw / var(--wide)
   );
+}
 
+.cpab-drawing .drawn {
   display: flex;
   flex-wrap: wrap;
   gap: calc(72 * var(--u)) calc(120 * var(--u));
-  width: calc(var(--wide) * var(--u));
-  margin: 0 auto;
+  width: calc(var(--wide) * var(--u)); /* it starts where the text does */
   color: var(--text);
   font-size: calc(36 * var(--u));
   line-height: 1.35;
 }
 
 .cpab-drawing .drawn.phone {
-  --wide: 820;
-
-  margin: 0; /* starts where its title and the text do */
+  --wide: 760;
 }
 
-/* A column of 36em has room for the wide drawing with labels of 13px or more
-   (at the default text size). */
+/* A column of 38em has room for the wide drawing with labels of 14.6px or
+   more (at the default text size). */
 .cpab-drawing .drawn.wide {
   display: none;
 }
 
-@container drawing (min-width: 36em) {
+@container drawing (min-width: 38em) {
   .cpab-drawing .drawn.wide {
     display: flex;
   }
@@ -111,13 +112,8 @@
 }
 
 .cpab-drawing figcaption {
-  --wide: 1800;
-
-  max-width: calc(
-    var(--cpab-text-base) * var(--cpab-text-scale) * 0.0232 * var(--wide)
-  );
-  margin: 0 auto 1.25em;
-  font-size: 0.945em;
+  margin: 0 0 1.25em;
+  font-size: max(1em, 36 * var(--u)); /* no smaller than the labels under it */
   font-weight: 600;
   line-height: 1.35;
 }

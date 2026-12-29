@@ -331,7 +331,7 @@ timeline 0..24 pad=0
 - year gray 0..12 2026
 - year gray 12..24 2027
 - 15.5 w=300 April 15 ;; Last day to put money in
-- 21.5 w=300 October 15 ;; Last day to take an excess out, if extended
+- 21.5 w=380 October 15 ;; Last day to take an excess out, if extended
 - span green 0..15.5 Contribute for 2026
 ```
 
@@ -1098,6 +1098,16 @@ chart h=540 x=150..352 y=0..40000:10000 $ xt="201.75 Bottom, 276.75 Top"
 - line gray 201.75,30000 216.75,22400 231.75,15600 246.75,9600 261.75,4400 276.75,0 352,0 at=290,6500 ;; An SSTB
 - dot green 231.75,26000 at=224,33500 ;; $26,000
 - dot gray 231.75,15600 at=205,7500 ;; $15,600
+small Up: the deduction. Across: her taxable income before it. The phase-in range runs from $201,750 to $276,750.
+[phone]
+chart h=540 x=170..340 y=0..40000:10000 $ xt="201.75 Bottom, 276.75 Top"
+- vline gray 201.75
+- vline gray 276.75
+- line dark 170,30000 201.75,30000
+- line green 201.75,30000 276.75,20000 340,20000 at=281,24500 ;; Not an SSTB
+- line gray 201.75,30000 216.75,22400 231.75,15600 246.75,9600 261.75,4400 276.75,0 340,0 at=288,6500 ;; An SSTB
+- dot green 231.75,26000 at=212,34000 ;; $26,000
+- dot gray 231.75,15600 at=206,5500 ;; $15,600
 small Up: the deduction. Across: her taxable income before it. The phase-in range runs from $201,750 to $276,750.
 ```
 

@@ -1,0 +1,4 @@
+{
+  "both-ways": {"shape": "square", "bears": ["polar"], "heads": [[0.5, 0.05]], "shows": "A polar bear in a charcoal suit jacket and a green tie stands behind a small wooden desk, holds one long white page in each paw, one at its left and one at its right, and looks closely from one to the other. Both pages have plain gray lines. Nothing is above or behind its head. The whole scene fits inside the picture with empty space around it. No words and no numbers."},
+  "checks-in-safe": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a gray suit jacket and a green tie puts a small stack of white paper bank checks with green borders and plain gray lines into an open charcoal steel safe with a round silver dial. The safe is as high as the panda's chest and stands beside it, with its thick door open. The panda and the safe fit inside the picture with empty space around them. No words and no numbers."}
+}

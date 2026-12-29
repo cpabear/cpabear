@@ -7,12 +7,13 @@ description: "Subsequent events: recognized (Type I) and nonrecognized (Type II)
 
 Financial statements describe the company at the balance sheet date, but they are not finished until weeks or months later. Things happen in that gap: a lawsuit settles, a customer goes bankrupt, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end, and some are entirely new. Accounting Standards Codification (ASC) 855 sorts them into two types. The first type changes the numbers in the statements; the second is at most disclosed. FAR asks you to identify a subsequent event, classify it, and compute any adjustment or disclosure. This chapter covers the evaluation period, the two types with examples, and what happens when statements are reissued.
 
-```mermaid
-graph TD
-    A[Balance Sheet Date] -->|Evaluation Window| B[Financial Statements Issued / Available to Be Issued]
-    A --> C{Subsequent Event?}
-    C -->|Conditions existed at balance sheet date| D[Type I: Recognized]
-    C -->|Conditions arose after balance sheet date| E[Type II: Nonrecognized]
+```drawing
+# Two questions about anything that happens after year-end
+text: Two questions, in order. Did it happen before the statements were issued, or available to be issued? If not, it is not a subsequent event. Did its cause exist at the balance sheet date? If not, it is Type II, nonrecognized, and at most disclosed. If so, it is Type I, recognized, and it changes the numbers.
+fork
+- Did it happen before the statements were // issued, or available to be issued? | No > Not a subsequent event
+- Did its cause exist at the // balance sheet date? | No > Type II, nonrecognized: // disclose it if it matters
+- (end) Type I, recognized: adjust
 ```
 
 ## The Evaluation Period {/* #the-evaluation-period */}
@@ -27,6 +28,21 @@ graph TD
 There is one narrow exception among the other entities. A state or local government sometimes issues bonds to finance a specific third party, such as a hospital, that must repay them. If those bonds trade in a public market, the third party (a **conduit bond obligor**) evaluates events through the date its statements are **issued**, even though it is not an SEC filer. It still discloses that date.
 
 Financial statements are **available to be issued** when they are complete in a form and format that complies with generally accepted accounting principles (GAAP) and all approvals necessary for issuance have been obtained. An entity that is not an SEC filer must disclose the date through which it evaluated subsequent events and whether that date is the date the statements were issued or the date they were available to be issued.
+
+The two end dates can be weeks apart. Say that a company's statements for the year ended December 31 are complete and approved on February 20 and are issued on March 1. A fire on February 25 is a subsequent event if the company files with the SEC. For most other companies, the evaluation ended on February 20, and the fire is not one.
+
+```drawing
+# The same fire is inside one window and outside the other
+text: A timeline from December 31 to March 1. An SEC filer evaluates events until its statements are issued on March 1, so a fire on February 25 is a subsequent event. Most other entities stop on February 20, when the statements are available to be issued, so for them the fire is not one.
+slide: far/13.3/window
+timeline 0..60 pad=130
+- 0 w=300 December 31 ;; The year ends
+- 38 w=400 February 20 ;; Available to be issued
+- 50 ^ w=300 February 25 ;; The fire
+- 60 w=300 March 1 ;; Issued
+- span row=1 gray 0..38 Most other entities
+- span row=2 green 0..60 SEC filers
+```
 
 State and local governments follow a similar rule under GASB Statement No. 105 (eligible for testing since July 1, 2026): they evaluate events through the date the statements are available to be issued and disclose that date.
 
@@ -87,6 +103,8 @@ Dr. Loss from litigation[lo]  100,000
 
 What matters is when the event behind the claim happened, not when the suit was filed. A December accident that leads to a suit filed in January is still a Type I event.
 
+Announcing the year's earnings does not end the evaluation period. Morgan Stanley announced its 2014 earnings on January 20, 2015. On February 25, before it had filed its Form 10-K, it raised its legal reserves by \$2.8 billion, mostly for a settlement with the Department of Justice over old mortgage business. That business was years old at December 31, 2014, so the cost went into 2014. It took \$2.7 billion, or \$1.35 a share, off the income that the company had already announced ([Form 10-K for 2014](https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/R32.htm)).
+
 <MultipleChoice id="MCQ-FAR-00676">
 
 Panda Industries' financial statements for the year ended December 31, Year 1, will be issued on March 1, Year 2. Its draft Year 1 statements include a \$50,000 accrued liability for a lawsuit over a customer's injury in October, Year 1. In January and February, Year 2, these events occurred:
@@ -145,11 +163,28 @@ On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of 
 
 > _Subsequent Event Disclosure:_ On January 25, a fire destroyed the Company's main warehouse, resulting in an estimated uninsured loss of approximately \$2,000,000. This event occurred after the balance sheet date and is not reflected in the accompanying financial statements.
 
+The size of the loss does not change the answer. In January 2025, wildfires destroyed or damaged thousands of homes and cars in southern California. Allstate, which insured some of them, had ended its year on December 31, 2024, and had not yet issued its statements. It estimated its losses at \$1.07 billion, after expected reinsurance, and disclosed them in a note rather than in its 2024 results ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/899051/000089905125000015/R11.htm)).
+
 :::tip[Exam Tip]
 
 Two customer bankruptcies after year-end can be treated differently. Ask **why** the customer failed. If the cause (a deteriorating financial condition) existed at year-end, adjust the allowance. If the cause arose afterward (a fire in January), disclose only.
 
 :::
+
+Take two ski shops that each owe Kodiak Corp. \$50,000 at December 31 and go bankrupt on January 20. One had lost money since the summer, so Kodiak adjusts its allowance at year-end. The other was doing well until a pipe burst in January and ruined its inventory, so Kodiak records nothing at year-end:
+
+```drawing
+# Two bankruptcies on the same day, two different answers
+text: Two customers that go bankrupt on January 20. The first had lost money since the summer, so its problem existed at year-end, and Kodiak adjusts the allowance. At the second, a pipe burst in January, so nothing was wrong at year-end, and Kodiak only discloses it.
+slide: far/13.3/test/2
+buckets h=260
+- ![quiet-shop] It had lost money // since the summer
+  - The problem existed at year-end
+  - Type I: __adjust the allowance__
+- ![broken-pipe] A pipe burst // in January
+  - At year-end, nothing was wrong
+  - Type II: __=yellow disclose only__
+```
 
 <MultipleChoice id="MCQ-FAR-00677">
 
@@ -175,6 +210,18 @@ A note that describes a nonrecognized event in words is usually enough. Occasion
 Pro forma data give effect to the event **as if it had occurred on the balance sheet date**. They are presented alongside the historical statements, not in place of them: the historical balance sheet still reports the company as it was at year-end, without the event. The entity may also consider supplementing the historical statements with full pro forma financial statements, often shown as an extra column beside the historical balance sheet.
 
 On February 1, Year 2, Bear Co. issues \$5,000,000 of bonds for cash. At December 31, Year 1, Bear reported total liabilities of \$6,000,000 and cash of \$1,000,000. Bear's balance sheet still shows those amounts, because the bonds did not exist at year-end. If Bear judges the issue significant enough for pro forma data, it shows what the December 31, Year 1, balance sheet would have looked like had the bonds been issued that day: total liabilities of \$11,000,000 and cash of \$6,000,000.
+
+```drawing
+# The bonds would almost double Bear's liabilities
+text: Two pairs of columns for December 31, Year 1, in millions of dollars. Cash is $1 million as reported and $6 million pro forma. Total liabilities are $6 million as reported and $11 million pro forma.
+slide: far/13.3/disclose/4
+columns h=380 $
+- (legend) gray As reported
+- (legend) green Pro forma, with the bonds
+- Cash | 1 | 6
+- Total liabilities | 6 | 11
+small In millions of dollars, at December 31, Year 1
+```
 
 <MultipleChoice id="MCQ-FAR-00678">
 
@@ -249,6 +296,19 @@ The asymmetry comes from ASC 450 itself: reflecting a gain contingency in the st
 
 Grizzly Inc. sued a competitor in Year 1 for infringing its patent. On February 10, Year 2, before Grizzly's Year 1 statements are issued, the competitor agrees to pay Grizzly \$300,000 to settle. Grizzly records no receivable and no gain at December 31, Year 1. It discloses the settlement in its Year 1 statements and recognizes the \$300,000 gain in Year 2. Had Grizzly been the defendant and agreed to pay \$300,000, it would have adjusted its Year 1 accrual.
 
+```drawing
+# A loss goes back to Year 1, and a gain waits for Year 2
+text: A timeline of two years. The parties settle for $300,000 on February 10, Year 2. If Grizzly pays, the loss is in Year 1. If Grizzly is paid, Year 1 has only a note, and the gain is in Year 2.
+slide: far/13.3/trap/2
+timeline 0..2 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- 1.22 w=620 February 10, Year 2 ;; They settle for $300,000
+- span row=2 gray 0..1 If Grizzly pays: a loss
+- span row=1 gray 0..1 If Grizzly is paid: only a note
+- span row=1 green 1.22..2 Then the gain
+```
+
 <MultipleChoice id="MCQ-FAR-00681">
 
 Bear Co.'s Year 1 financial statements will be issued on March 10, Year 2. In its draft statements, Bear accrued a \$50,000 loss for a customer's lawsuit over a product failure in November, Year 1. Bear is also the plaintiff in an unrelated patent suit against a competitor, and at year-end its counsel considered it probable that Bear would win about \$150,000. In February, Year 2, a court ordered Bear to pay the customer \$75,000, and Bear will not appeal. Later in February, the competitor agreed to pay Bear \$200,000 to settle the patent suit. What amounts should Bear report as litigation loss and litigation gain in its Year 1 income statement, respectively?
@@ -273,6 +333,21 @@ A cash dividend becomes a liability on the date the board **declares** it, not o
 A dividend declared on or before the balance sheet date is a liability at that date, reported as dividends payable, even if the record and payment dates fall in the next year. A dividend declared **after** the balance sheet date is a nonrecognized subsequent event, even when it is declared before the statements are issued and is paid out of the past year's earnings. At year-end the company had no obligation to pay it, so the balance sheet shows no liability, and the company discloses the declaration if it is material. Unlike a stock dividend, a cash dividend does not change the number of shares, so it does not restate earnings per share. The same declaration test explains why dividends in arrears on cumulative preferred stock are disclosed rather than accrued: until the board declares them, nothing is owed.
 
 Bear Co. has 200,000 shares outstanding. On December 12, Year 1, its board declares a dividend of \$0.40 a share, payable January 10, Year 2, so Bear reports \$80,000 of dividends payable at December 31, Year 1. On January 25, Year 2, before the statements are issued, the board declares another \$0.40 dividend. That \$80,000 is not a liability at December 31, Year 1; Bear discloses it.
+
+```drawing
+# At year-end, Bear owes one of the two dividends
+text: A timeline from December of Year 1 to February of Year 2. The first dividend is declared on December 12 and paid on January 10, so it is an $80,000 liability at December 31. The second is declared on January 25, after year-end, so it is a liability only from that day.
+slide: far/13.3/dividends
+timeline 0..70 pad=0
+- year gray 0..30 Year 1
+- year gray 30..70 Year 2
+- 11 w=320 December 12 ;; First declared
+- 29.2 w=320 December 31 ;; Year-end
+- 40 ^ w=320 January 10 ;; First paid
+- 55 w=320 January 25 ;; Second declared
+- span green 11..40 The first: $80,000 owed
+- span gray 55..70 The second
+```
 
 <MultipleChoice id="MCQ-FAR-00682">
 
@@ -321,6 +396,20 @@ When the criteria for held-for-sale classification are first met after the balan
 ## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}
 
 Financial statements are sometimes **reissued** after they were first issued, for example when they are included in a later filing or presented again as comparative statements. In reissued statements, the entity does **not** recognize events that occurred between the original issuance date (or available-to-be-issued date) and the reissuance date, unless GAAP or regulatory requirements call for the adjustment.
+
+Say that a company's statements for the year ended December 31 are issued on March 1 and reissued on September 1. The reissued statements still reflect the events through March 1, and they do not recognize what happened after it.
+
+```drawing
+# Reissuing the statements does not open the window again
+text: A timeline. The year ends on December 31, the statements are issued on March 1, and they are issued again on September 1. Type I events from December 31 to March 1 are recognized. Events from March 1 to September 1 are not.
+slide: far/13.3/again
+timeline 0..8 pad=130
+- 0 w=320 December 31 ;; The year ends
+- 2 w=300 March 1 ;; Issued
+- 8 w=320 September 1 ;; Reissued
+- span green 0..2 Evaluated
+- span gray 2..8 Not recognized in the reissued statements
+```
 
 **Revised** financial statements, such as statements corrected for an error or restated for the retrospective application of a new standard, are a form of reissued statements. An entity that is not an SEC filer discloses in the revised statements both the date through which subsequent events were evaluated in the original statements and the date through which they were evaluated in the revised statements.
 

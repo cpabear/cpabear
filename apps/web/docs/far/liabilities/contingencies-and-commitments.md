@@ -19,6 +19,22 @@ A **contingency** is an existing condition, situation, or set of circumstances i
 
 Typical loss contingencies are pending or threatened litigation, actual or possible claims and assessments, obligations for product warranties and defects, guarantees of the debts of others, and the threat that a foreign government will expropriate the entity's assets. Not every estimate is a contingency, though. Depreciation uses an estimated useful life, but there is nothing uncertain about the asset wearing out; the estimate only allocates a known cost. Amounts owed for services already received, such as utilities or advertising billed after year-end, are present obligations even when their amounts are estimated, so they are ordinary accrued liabilities. And a general business risk, such as a possible recession, is not a contingency at all, because no condition exists yet (see [What the Notes Disclose](#what-the-notes-disclose)).
 
+```drawing
+# Only one of these is a contingency
+text: Three costs that a company may face. A customer's lawsuit over a product already sold is a contingency, because the condition exists and only the outcome is open. December's electric bill is an accrued liability, already owed even if the amount is an estimate. A possible recession is neither, because nothing has happened yet.
+slide: far/7.4/what/3
+buckets h=200
+- ![courthouse] A lawsuit over a product already sold
+  - Only the outcome is open
+  - __A contingency__
+- ![bills] December's electric bill
+  - Already owed
+  - An accrued liability
+- ![share-drop] A possible recession
+  - Nothing has happened yet
+  - Neither one
+```
+
 <MultipleChoice id="MCQ-FAR-00353">
 
 Bear Co. is preparing its financial statements for the year ended December 31, Year 1. Which of the following is a loss contingency that Bear must evaluate for accrual or disclosure?
@@ -141,6 +157,8 @@ A loss contingency is **accrued** (recognized as a liability and an expense) whe
 
 If a loss is probable but cannot be reasonably estimated, or if it is only reasonably possible, the contingency is **disclosed** in the notes but not accrued. The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range of loss, or states that an estimate cannot be made.
 
+Being sued is not enough for an accrual, and neither is losing a trial. At the end of 2021, 3M faced claims that earplugs it had sold to the military were defective, and it had already lost some trials. It had recorded no liability, because it believed that any liability was "not probable and reasonably estimable at this time" ([Form 10-K for 2021](https://www.sec.gov/Archives/edgar/data/66740/000006674022000010/R26.htm)). In the second quarter of 2022, it recorded a charge of \$1.2 billion. In August 2023, it settled for \$6.0 billion, to be paid through 2029, and it recorded another \$4.2 billion that quarter ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/66740/000006674024000016/R28.htm)).
+
 <MultipleChoice id="MCQ-FAR-00358">
 
 Kodiak Corp. is the defendant in a suit filed in Year 1 that seeks \$3,000,000 in damages. At December 31, Year 1, counsel advises that an unfavorable outcome is probable but that, because discovery has just begun, the amount of the loss cannot be reasonably estimated. How should Kodiak report the suit in its Year 1 financial statements?
@@ -189,7 +207,21 @@ Dr. Litigation loss[lo] 200,000
 
 Kodiak Partners also **discloses** the nature of the lawsuit and the reasonably possible additional loss of up to \$300,000 above the accrued amount. If counsel had instead named \$350,000 as the most likely outcome, Kodiak would accrue \$350,000 and disclose a reasonably possible additional loss of up to \$150,000.
 
+```drawing
+# How much Kodiak accrues, and how much it discloses
+text: Two bars of the range up to $500,000. When no amount in the range is a better estimate, Kodiak accrues the $200,000 minimum and discloses up to $300,000 more. When counsel names $350,000 as the most likely outcome, Kodiak accrues $350,000 and discloses up to $150,000 more.
+slide: far/7.4/range/4
+stack max=500000 No amount is a better estimate
+- green 200000 $200,000 ;; Accrued: the minimum
+- (hatch) 300000 $300,000 ;; Disclosed: // up to this much more
+stack max=500000 Counsel names $350,000 as the most likely
+- green 350000 $350,000 ;; Accrued: the best estimate
+- (hatch) 150000 $150,000 ;; Disclosed: // up to this much more
+```
+
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
+
+Microsoft's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R24.htm) gives both kinds of number in two sentences. At June 30, 2026, it had accrued \$553 million for its legal matters, and it disclosed that losses of up to about \$400 million more than that were reasonably possible.
 
 <MultipleChoice id="MCQ-FAR-00360">
 
@@ -235,6 +267,8 @@ When one amount in a range is a better estimate than any other, it is accrued; G
 
 For an accrued loss, the note describes the nature of the accrual and, when needed to keep the statements from being misleading, the amount accrued. Use a descriptive name such as "estimated litigation liability," not "reserve." If it is reasonably possible that the loss will exceed the accrual, the note also gives the nature of the contingency and an estimate of the additional loss or range, or says that an estimate cannot be made. An unaccrued loss that is reasonably possible, or probable but not estimable, gets the same disclosure.
 
+The note cannot wait until a matter is settled. From late 2014, the Justice Department investigated whether Mylan had overcharged Medicaid for the EpiPen. According to the SEC, Mylan's reports said nothing about the investigation until October 2016, when it announced a \$465 million settlement, but it should have disclosed the possible loss from the third quarter of 2015 and accrued one from the second quarter of 2016. In 2019, Mylan agreed to pay \$30 million to settle, without admitting or denying the [SEC's allegations](https://www.sec.gov/newsroom/press-releases/2019-194).
+
 **General or unspecified business risks** are not contingencies. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation, so it is neither accrued nor disclosed under ASC 450. A board that wants to signal such a risk may **appropriate retained earnings**, but the appropriation stays in equity, and no cost or loss may ever be charged against it.
 
 <MultipleChoice id="MCQ-FAR-00362">
@@ -276,6 +310,16 @@ For an accrued loss, the note describes the nature of the accrual and, if it is 
 An **unasserted claim** is one that no one has made yet, although the event behind it has already happened: a defect the company has found but customers have not, or an injury the victim has not yet reported. Two questions are asked in order. First, is it **probable that a claim will be asserted**? If not, the matter is neither accrued nor disclosed, even if a claim would probably succeed. If assertion is probable, apply the usual test to the outcome: accrue a probable, estimable loss, and disclose a reasonably possible one.
 
 In December, Polar Co. discovers that 400 space heaters it sold in the fall have a faulty thermostat. No customer has complained yet. Counsel expects claims once the defect is noticed and expects Polar to lose them, and Polar plans to replace every thermostat at \$125 each. Polar accrues \$50,000 (400 × \$125). Had counsel concluded that a claim was unlikely ever to be asserted, Polar would record and disclose nothing.
+
+```drawing
+# An unasserted claim gets one more question
+text: Two questions, in order. Will somebody probably make the claim? If not, there is no entry and no note. Is the loss probable, and can it be estimated? If not, it is disclosed, unless the loss is remote. With two yes answers, the loss is accrued.
+slide: far/7.4/claims/2
+stairs
+- Will somebody // probably claim? | No > No entry, and no note
+- Is the loss probable // and estimable? | No > Disclose it ;; Unless it is remote
+- (end) Accrue it
+```
 
 Because a lawyer who volunteered a client's unasserted claims could invite them, the auditor's letter to counsel handles them differently: management lists the ones it considers probable of assertion, and the lawyer confirms an understanding instead of listing them. The [sample letter](../../aud/completing-the-audit-and-reporting/sample-audit-letters.mdx#audit-inquiry-letter-to-legal-counsel) in AUD includes one, which is disclosed but not accrued because an unfavorable outcome is only reasonably possible.
 
@@ -324,6 +368,30 @@ Dr. Loss from product defects[lo] 75,000
 An insurance policy, an indemnity from a supplier, or another party's share of a cleanup can make a loss less painful, but it does not make the liability smaller. The liability is measured on its own. The recovery is a separate **asset**, recognized only when it is **probable**, and only up to the amount of the loss recognized; any recovery expected above that amount is a gain contingency. On the balance sheet the two are reported **gross**. The company owes the plaintiff and the insurer owes the company, so the conditions for offsetting, which require amounts owed between the same two parties, are almost never met. In the income statement, the recovery may reduce the related loss.
 
 Suppose Kodiak's policy covers the lawsuit above a \$75,000 deductible and the insurer has accepted the claim. Kodiak reports the \$200,000 liability and a \$125,000 insurance receivable separately, and its net expense is \$75,000. Netting them into a \$75,000 liability would understate both assets and liabilities by \$125,000.
+
+```drawing
+# The two amounts are owed by, and to, different parties
+text: The insurer owes Kodiak $125,000, which is an asset. Kodiak owes the plaintiff $200,000, which is a liability. The insurer and the plaintiff are different parties, so the two amounts are not netted.
+slide: far/7.4/insurance/2
+svg w=1800 h=350
+<g><picture name="insurance" x="170" y="250" width="260" height="240" /><text x="170" y="310" text-anchor="middle" font-weight="500">Insurer</text></g>
+<g><picture name="office" x="904" y="250" width="240" height="240" /><text x="904" y="310" text-anchor="middle" font-weight="500">Kodiak</text></g>
+<g><picture name="hurt-guest" x="1638" y="250" width="240" height="240" /><text x="1638" y="310" text-anchor="middle" font-weight="500">Plaintiff</text></g>
+<road y="130" from="330" to="750" />
+<road y="130" from="1060" to="1480" class="green" />
+<g><text x="540" y="200" text-anchor="middle" font-weight="500">Owes $125,000</text><text class="ax" x="540" y="250" text-anchor="middle">Kodiak's asset</text></g>
+<g><text x="1270" y="200" text-anchor="middle" font-weight="500">Owes $200,000</text><text class="ax" x="1270" y="250" text-anchor="middle">Kodiak's liability</text></g>
+[phone]
+svg h=640
+<g><picture name="insurance" x="110" y="200" width="200" height="190" /><text x="110" y="254" text-anchor="middle" font-weight="500">Insurer</text></g>
+<g><picture name="office" x="710" y="200" width="190" height="190" /><text x="710" y="254" text-anchor="middle" font-weight="500">Kodiak</text></g>
+<road y="80" from="230" to="600" />
+<g><text x="415" y="145" text-anchor="middle" font-weight="500">Owes $125,000</text><text class="ax" x="415" y="192" text-anchor="middle">Kodiak's asset</text></g>
+<g><picture name="office" x="110" y="550" width="190" height="190" /><text x="110" y="604" text-anchor="middle" font-weight="500">Kodiak</text></g>
+<g><picture name="hurt-guest" x="710" y="550" width="190" height="190" /><text x="710" y="604" text-anchor="middle" font-weight="500">Plaintiff</text></g>
+<road y="430" from="230" to="600" class="green" />
+<g><text x="415" y="495" text-anchor="middle" font-weight="500">Owes $200,000</text><text class="ax" x="415" y="542" text-anchor="middle">Kodiak's liability</text></g>
+```
 
 <MultipleChoice id="MCQ-FAR-00366">
 
@@ -419,6 +487,19 @@ Dr. Litigation loss[lo] 60,000
     Cr. Cash[a] 260,000
 ```
 
+```drawing
+# The day the statements are issued divides the two years
+text: A timeline. Kodiak's year ends on December 31, and it issues its Year 1 statements on March 1, Year 2. If it settles for $260,000 on February 10, before they are issued, the whole $260,000 is a Year 1 loss. If it settles in August, the $200,000 in the Year 1 statements stands, and the other $60,000 is a Year 2 loss.
+slide: far/7.4/after
+timeline 0..10 pad=0
+- 1.2 ^ w=360 December 31, Year 1 ;; The year ends
+- 3.1 w=460 February 10: settled // for $260,000 ;; $260,000 in Year 1
+- 5 ^ w=420 March 1, Year 2 ;; The statements are issued
+- 8 w=460 August: settled // for $260,000 ;; $200,000 in Year 1, // $60,000 in Year 2
+- span green 1.2..5 News of the suit counts in Year 1
+- span gray 5..10 News of the suit counts in Year 2
+```
+
 A settlement below the accrual works the same way in reverse: the excess liability is removed with a credit to income (usually by reducing the litigation loss) in the year of settlement.
 
 <MultipleChoice id="MCQ-FAR-00370">
@@ -469,7 +550,33 @@ Dr. Environmental remediation expense[x] 750,000
     Cr. Environmental remediation liability[l] 750,000
 ```
 
+```drawing
+# Three parties pay for the one that cannot
+text: Two bars of the $2,000,000 cleanup. By shares, Bear has $600,000 (30%), the two other paying parties have $1,000,000 (50%), and the insolvent party has $400,000 (20%). In the end, Bear pays $750,000 and the two others pay $1,250,000.
+slide: far/7.4/cleanup/3
+stack max=2000000 Shares of the $2,000,000 cleanup
+- green 600000 $600,000 ;; Bear: 30%
+- gray 1000000 $1,000,000 ;; Two others: 50%
+- (hatch) 400000 $400,000 ;; Insolvent: 20%
+stack max=2000000 Who pays
+- green 750000 $750,000 ;; Bear: $600,000 + $150,000
+- gray 1250000 $1,250,000 ;; Two others: $1,000,000 + $250,000
+```
+
 A remediation liability is not an [asset retirement obligation](./current-liabilities-and-contingencies.md#asset-retirement-obligations-asc-410-20). An ARO comes from the normal operation of a long-lived asset, such as a legal duty to cap a landfill or remove a platform at the end of its life, and its fair value is added to the asset's cost. A remediation liability comes from improper operation, such as a leak or a spill, so its cost is expensed.
+
+```drawing
+# Did it come from normal use, or did something go wrong?
+text: Two obligations. Taking out a well at the end of its life comes from normal use, so it is an asset retirement obligation, and its cost is added to the asset. A leak or a spill means something went wrong, so it is a remediation liability, and its cost is an expense.
+slide: far/7.3/why/4
+buckets h=210
+- ![oil-pump] Normal use
+  - Taking out a well at the end of its life
+  - Asset retirement obligation: // __add it to the asset__
+- ![tank-leak] Something went wrong
+  - Cleaning up after a leak or a spill
+  - Remediation liability: // __expense it__
+```
 
 <MultipleChoice id="MCQ-FAR-00372">
 
@@ -524,6 +631,8 @@ Dr. Cash[a] 27,000
 ```
 
 Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, credit guarantee fee income), and it discloses the \$900,000 maximum potential payment.
+
+The two numbers can be very far apart. At December 31, 2025, the most that Ford could have had to pay on its financial guarantees was \$5.4 billion, and the liability on its books for guarantees and limited indemnities was \$92 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R133.htm)).
 
 **Exceptions to recognition, not to disclosure.** A parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are disclosed but not recognized. Product warranties are a kind of guarantee too, but they follow the warranty rules in [Commitments and Warranties](./commitments-and-warranties.md#warranties).
 
@@ -629,6 +738,17 @@ Gain contingencies are never accrued. A probable or reasonably possible gain may
 
 The gain is recognized only when **realized**, typically when a court judgment is final or a settlement is reached. A jury verdict that the defendant has appealed is still a gain contingency.
 
+```drawing
+# Polar's gain waits for the end of the case
+text: A timeline of Polar Co.'s patent case. While counsel thinks that Polar will probably win, and even after a jury agrees and the competitor appeals, the notes may disclose the gain, and nothing is recorded. The gain is recorded when the judgment is final.
+slide: far/7.4/gains/2
+timeline 0..10
+- 1 w=440 Counsel: a win is probable ;; No entry
+- 4.8 w=460 A jury agrees ;; The competitor appeals: // still no entry
+- 8.6 w=400 The judgment is final ;; Record the gain
+- span gray 1..8.6 A note, at most
+```
+
 <MultipleChoice id="MCQ-FAR-00378">
 
 Polar Co. was the plaintiff in three lawsuits during Year 1. Its Year 1 financial statements will be issued on March 5, Year 2.
@@ -688,6 +808,14 @@ Dr. Insurance receivable[a] 400,000
 ```
 
 The claim settles for \$650,000 in February, Year 2, before Panda issues its Year 1 statements. The settlement resolves a gain contingency, so it does not reach back to Year 1: Panda debits the receivable and credits a gain on involuntary conversion for \$250,000 in Year 2.
+
+```drawing
+# The insurer's $650,000 is split between two years
+text: A bar of the $650,000 that the insurer pays. The first $400,000 only makes up for the loss, so it is a receivable in Year 1. The other $250,000 is a gain, recorded in Year 2, when the claim settles.
+stack max=650000
+- gray 400000 $400,000 ;; Year 1: a receivable, up to the loss
+- green 250000 $250,000 ;; Year 2: a gain
+```
 
 <MultipleChoice id="MCQ-FAR-00380">
 

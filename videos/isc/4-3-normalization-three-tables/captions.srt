@@ -1,635 +1,635 @@
 1
-00:00:03,063 --> 00:00:06,643
+00:00:05,913 --> 00:00:09,493
 This is the spreadsheet that Bear
 Co. used before it had a database.
 
 2
-00:00:06,643 --> 00:00:09,463
+00:00:09,493 --> 00:00:12,313
 There's a row for each invoice,
 and everything's on it.
 
 3
-00:00:09,463 --> 00:00:14,243
+00:00:12,313 --> 00:00:17,093
 Now Polar wants more tents, and with
 this order, it would owe $45,000.
 
 4
-00:00:14,243 --> 00:00:15,263
+00:00:17,093 --> 00:00:18,113
 Is that too much?
 
 5
-00:00:15,403 --> 00:00:18,823
+00:00:18,253 --> 00:00:21,673
 This row says the limit's
 $40,000, so it is.
 
 6
-00:00:18,823 --> 00:00:21,923
+00:00:21,673 --> 00:00:24,773
 And this row says $50,000, so it isn't.
 
 7
-00:00:22,083 --> 00:00:23,243
+00:00:24,933 --> 00:00:26,093
 Which one's right?
 
 8
-00:00:23,243 --> 00:00:24,683
+00:00:26,093 --> 00:00:27,533
 The sheet can't tell you.
 
 9
-00:00:24,683 --> 00:00:26,663
+00:00:27,533 --> 00:00:29,513
 Nobody did anything strange here.
 
 10
-00:00:26,663 --> 00:00:30,303
+00:00:29,513 --> 00:00:33,153
 Somebody raised the limit, typed it
 into the newest row, and went home.
 
 11
-00:00:31,853 --> 00:00:35,533
+00:00:34,703 --> 00:00:38,383
 In this video, you'll take this
 one sheet apart, a step at a time.
 
 12
-00:00:35,533 --> 00:00:38,134
+00:00:38,383 --> 00:00:40,984
 It turns into three
 tables, and then a fourth,
 
 13
-00:00:38,134 --> 00:00:40,913
+00:00:40,984 --> 00:00:43,763
 until every fact is
 written down just once.
 
 14
-00:00:42,526 --> 00:00:45,426
+00:00:45,376 --> 00:00:48,276
 That's one of three things that
 go wrong with a sheet like this.
 
 15
-00:00:45,426 --> 00:00:47,626
+00:00:48,276 --> 00:00:50,476
 You change one row and miss the other.
 
 16
-00:00:47,626 --> 00:00:48,966
+00:00:50,476 --> 00:00:51,816
 That's an update anomaly.
 
 17
-00:00:49,286 --> 00:00:53,706
+00:00:52,136 --> 00:00:56,556
 Now say that invoice 5006 was a
 mistake, so you delete the row.
 
 18
-00:00:53,806 --> 00:00:55,386
+00:00:56,656 --> 00:00:58,236
 Kodiak doesn't have another one.
 
 19
-00:00:55,386 --> 00:00:57,886
+00:00:58,236 --> 00:01:00,736
 So you've lost Kodiak's credit limit, too.
 
 20
-00:00:58,026 --> 00:00:59,466
+00:01:00,876 --> 00:01:02,316
 That's a delete anomaly.
 
 21
-00:00:59,766 --> 00:01:03,326
+00:01:02,616 --> 00:01:06,176
 And Sun Bear Sporting was just approved,
 but it hasn't bought anything.
 
 22
-00:01:03,426 --> 00:01:04,526
+00:01:06,276 --> 00:01:07,376
 Where do you put it?
 
 23
-00:01:04,526 --> 00:01:06,886
+00:01:07,376 --> 00:01:09,736
 There's no invoice, so there's no row.
 
 24
-00:01:06,886 --> 00:01:08,586
+00:01:09,736 --> 00:01:11,436
 That's an insert anomaly.
 
 25
-00:01:08,866 --> 00:01:11,006
+00:01:11,716 --> 00:01:13,856
 All three come from the same mistake.
 
 26
-00:01:11,006 --> 00:01:12,683
+00:01:13,856 --> 00:01:15,533
 The limit's a fact about the customer,
 
 27
-00:01:12,683 --> 00:01:14,846
+00:01:15,533 --> 00:01:17,696
 and we've been writing it on the invoice.
 
 28
-00:01:16,396 --> 00:01:19,436
+00:01:19,246 --> 00:01:22,286
 It's like having your friend's
 number in three address books.
 
 29
-00:01:19,436 --> 00:01:21,536
+00:01:22,286 --> 00:01:24,386
 The cure is called normalization.
 
 30
-00:01:21,536 --> 00:01:25,096
+00:01:24,386 --> 00:01:27,946
 You take the table apart,
 until each fact has one home.
 
 31
-00:01:25,096 --> 00:01:28,470
+00:01:27,946 --> 00:01:31,320
 And you do it in three steps,
 called the first, second,
 
 32
-00:01:28,470 --> 00:01:30,256
+00:01:31,320 --> 00:01:33,106
 and third normal forms.
 
 33
-00:01:31,913 --> 00:01:33,173
+00:01:34,763 --> 00:01:36,023
 Start with what they bought.
 
 34
-00:01:33,173 --> 00:01:37,173
+00:01:36,023 --> 00:01:40,023
 This one box says tents,
 20, and stoves, 50.
 
 35
-00:01:37,173 --> 00:01:38,733
+00:01:40,023 --> 00:01:41,583
 That's too much for one box.
 
 36
-00:01:38,733 --> 00:01:41,393
+00:01:41,583 --> 00:01:44,243
 You can't sort it, and you
 can't add up the tents.
 
 37
-00:01:41,393 --> 00:01:44,593
+00:01:44,243 --> 00:01:47,443
 So first normal form says,
 one value in each box.
 
 38
-00:01:44,693 --> 00:01:46,587
+00:01:47,543 --> 00:01:49,437
 You give each product a row of its own,
 
 39
-00:01:46,587 --> 00:01:49,613
+00:01:49,437 --> 00:01:52,463
 and you copy the customer and
 the limit onto every one.
 
 40
-00:01:49,613 --> 00:01:52,592
+00:01:52,463 --> 00:01:55,442
 What you don't do is add
 columns called product 1,
 
 41
-00:01:52,592 --> 00:01:54,413
+00:01:55,442 --> 00:01:57,263
 product 2, and product 3.
 
 42
-00:01:54,413 --> 00:01:56,422
+00:01:57,263 --> 00:01:59,272
 That's the same trouble turned sideways,
 
 43
-00:01:56,422 --> 00:01:58,773
+00:01:59,272 --> 00:02:01,623
 and sooner or later somebody buys four.
 
 44
-00:01:58,773 --> 00:02:00,593
+00:02:01,623 --> 00:02:03,443
 And every row needs a key.
 
 45
-00:02:00,773 --> 00:02:05,293
+00:02:03,623 --> 00:02:08,143
 The invoice number won't do anymore,
 because 5001 is on two rows now.
 
 46
-00:02:05,293 --> 00:02:08,073
+00:02:08,143 --> 00:02:10,923
 So it takes the invoice
 and the product together.
 
 47
-00:02:09,623 --> 00:02:11,071
+00:02:12,473 --> 00:02:13,921
 But look at what we just did.
 
 48
-00:02:11,071 --> 00:02:13,811
+00:02:13,921 --> 00:02:16,661
 There used to be four rows,
 and now there are eight.
 
 49
-00:02:13,811 --> 00:02:15,931
+00:02:16,661 --> 00:02:18,781
 Polar's limit is on four of them.
 
 50
-00:02:15,931 --> 00:02:19,271
+00:02:18,781 --> 00:02:22,121
 So it got worse, and that's
 fine, because we aren't done.
 
 51
-00:02:19,271 --> 00:02:22,251
+00:02:22,121 --> 00:02:25,101
 For each column, ask what you'd
 need to know to fill it in.
 
 52
-00:02:22,251 --> 00:02:23,671
+00:02:25,101 --> 00:02:26,521
 How many tents did they buy?
 
 53
-00:02:23,771 --> 00:02:25,851
+00:02:26,621 --> 00:02:28,701
 You'd need the invoice and the product.
 
 54
-00:02:25,851 --> 00:02:26,931
+00:02:28,701 --> 00:02:29,781
 That's the whole key.
 
 55
-00:02:26,931 --> 00:02:28,391
+00:02:29,781 --> 00:02:31,241
 What's the product called?
 
 56
-00:02:28,391 --> 00:02:30,331
+00:02:31,241 --> 00:02:33,181
 You only need the product number.
 
 57
-00:02:30,331 --> 00:02:31,431
+00:02:33,181 --> 00:02:34,281
 And who's the customer?
 
 58
-00:02:31,431 --> 00:02:33,131
+00:02:34,281 --> 00:02:35,981
 You only need the invoice.
 
 59
-00:02:33,231 --> 00:02:35,056
+00:02:36,081 --> 00:02:37,906
 Those two depend on part of the key,
 
 60
-00:02:35,056 --> 00:02:37,331
+00:02:37,906 --> 00:02:40,181
 so that's called a partial dependency.
 
 61
-00:02:37,471 --> 00:02:39,811
+00:02:40,321 --> 00:02:42,661
 Second normal form says
 you can't have any.
 
 62
-00:02:41,361 --> 00:02:42,621
+00:02:44,211 --> 00:02:45,471
 So they move out.
 
 63
-00:02:42,621 --> 00:02:45,321
+00:02:45,471 --> 00:02:48,171
 What depends on the
 invoice goes in one table.
 
 64
-00:02:45,321 --> 00:02:47,281
+00:02:48,171 --> 00:02:50,131
 What needs both stays here.
 
 65
-00:02:47,281 --> 00:02:50,221
+00:02:50,131 --> 00:02:53,071
 And what depends on the product
 gets a table of its own.
 
 66
-00:02:50,221 --> 00:02:53,741
+00:02:53,071 --> 00:02:56,591
 The keys tie them back together,
 so you haven't lost anything.
 
 67
-00:02:53,741 --> 00:02:55,501
+00:02:56,591 --> 00:02:58,351
 Why does the price stay in the middle?
 
 68
-00:02:55,501 --> 00:02:57,861
+00:02:58,351 --> 00:03:00,711
 Because it's what Bear charged that day.
 
 69
-00:02:57,861 --> 00:03:00,083
+00:03:00,711 --> 00:03:02,933
 If the price of a tent goes up next month,
 
 70
-00:03:00,083 --> 00:03:02,241
+00:03:02,933 --> 00:03:05,091
 the old invoices shouldn't change.
 
 71
-00:03:03,848 --> 00:03:07,388
+00:03:06,698 --> 00:03:10,238
 So that's three tables,
 and there's one more step.
 
 72
-00:03:07,388 --> 00:03:08,728
+00:03:10,238 --> 00:03:11,578
 Look at the invoices.
 
 73
-00:03:08,728 --> 00:03:12,348
+00:03:11,578 --> 00:03:15,198
 The key's just one number now, so
 nothing can depend on part of it.
 
 74
-00:03:12,348 --> 00:03:14,488
+00:03:15,198 --> 00:03:17,338
 But the credit limit is still in there.
 
 75
-00:03:14,628 --> 00:03:16,928
+00:03:17,478 --> 00:03:19,778
 How does an invoice tell
 you the credit limit?
 
 76
-00:03:16,928 --> 00:03:20,288
+00:03:19,778 --> 00:03:23,138
 It tells you which customer, and
 the customer tells you the limit.
 
 77
-00:03:20,288 --> 00:03:23,128
+00:03:23,138 --> 00:03:25,978
 So the limit doesn't really
 belong to the invoice.
 
 78
-00:03:23,268 --> 00:03:26,212
+00:03:26,118 --> 00:03:29,062
 When a field gets to the key by
 going through another field,
 
 79
-00:03:26,212 --> 00:03:28,108
+00:03:29,062 --> 00:03:30,958
 that's a transitive dependency.
 
 80
-00:03:28,308 --> 00:03:31,108
+00:03:31,158 --> 00:03:33,958
 Third normal form says you
 can't have those, either.
 
 81
-00:03:32,658 --> 00:03:34,658
+00:03:35,508 --> 00:03:37,508
 So we make one more cut.
 
 82
-00:03:34,658 --> 00:03:37,598
+00:03:37,508 --> 00:03:40,448
 The name and the limit go
 to a table of customers.
 
 83
-00:03:37,598 --> 00:03:40,218
+00:03:40,448 --> 00:03:43,068
 The invoice keeps only
 the customer's number.
 
 84
-00:03:40,218 --> 00:03:42,698
+00:03:43,068 --> 00:03:45,548
 And that's the foreign
 key from the last video.
 
 85
-00:03:42,698 --> 00:03:46,818
+00:03:45,548 --> 00:03:49,668
 That's three tables after the second
 step, and four after the third.
 
 86
-00:03:48,395 --> 00:03:49,695
+00:03:51,245 --> 00:03:52,545
 Now watch what that does.
 
 87
-00:03:49,695 --> 00:03:52,495
+00:03:52,545 --> 00:03:55,345
 Polar has one row, so
 there's room for one limit.
 
 88
-00:03:52,495 --> 00:03:55,755
+00:03:55,345 --> 00:03:58,605
 Is it $40,000, or $50,000?
 
 89
-00:03:55,755 --> 00:03:57,575
+00:03:58,605 --> 00:04:00,425
 Splitting the table won't tell you that.
 
 90
-00:03:57,575 --> 00:04:00,955
+00:04:00,425 --> 00:04:03,805
 But now you can't have both, so
 somebody has to go and find out.
 
 91
-00:04:01,135 --> 00:04:03,995
+00:04:03,985 --> 00:04:06,845
 Bear's credit file says $50,000.
 
 92
-00:04:03,995 --> 00:04:07,175
+00:04:06,845 --> 00:04:10,025
 And the next time it changes,
 there's only one place to change it.
 
 93
-00:04:07,175 --> 00:04:10,375
+00:04:10,025 --> 00:04:13,225
 Sun Bear Sporting can go on the
 list, with no invoice at all.
 
 94
-00:04:10,375 --> 00:04:14,135
+00:04:13,225 --> 00:04:16,985
 And if you delete invoice
 5006, Kodiak's still here.
 
 95
-00:04:15,697 --> 00:04:17,297
+00:04:18,547 --> 00:04:20,147
 There's one more thing to check.
 
 96
-00:04:17,297 --> 00:04:19,917
+00:04:20,147 --> 00:04:22,767
 You've cut up a table, so
 did you drop anything?
 
 97
-00:04:19,917 --> 00:04:24,155
+00:04:22,767 --> 00:04:27,005
 That one sheet gave you three customers,
 four invoices, three products,
 
 98
-00:04:24,155 --> 00:04:25,577
+00:04:27,005 --> 00:04:28,427
 and eight lines.
 
 99
-00:04:25,577 --> 00:04:27,341
+00:04:28,427 --> 00:04:30,191
 Match them up again on their keys,
 
 100
-00:04:27,341 --> 00:04:31,017
+00:04:30,191 --> 00:04:33,867
 and you should get the same eight
 rows, with Polar's limit fixed.
 
 101
-00:04:31,157 --> 00:04:34,017
+00:04:34,007 --> 00:04:36,867
 If you do, the split is called lossless.
 
 102
-00:04:34,017 --> 00:04:36,624
+00:04:36,867 --> 00:04:39,474
 If a row's missing, or there's
 one that was never there,
 
 103
-00:04:36,624 --> 00:04:38,397
+00:04:39,474 --> 00:04:41,247
 you cut it in the wrong place.
 
 104
-00:04:38,397 --> 00:04:40,537
+00:04:41,247 --> 00:04:43,387
 And if you're the auditor, turn it around.
 
 105
-00:04:40,537 --> 00:04:43,901
+00:04:43,387 --> 00:04:46,751
 When you see the same fact on a lot
 of rows, that's where you look,
 
 106
-00:04:43,901 --> 00:04:46,677
+00:04:46,751 --> 00:04:49,527
 because sooner or later
 two of them won't match.
 
 107
-00:04:48,246 --> 00:04:49,837
+00:04:51,096 --> 00:04:52,687
 There's an old way to remember this,
 
 108
-00:04:49,837 --> 00:04:52,086
+00:04:52,687 --> 00:04:54,936
 and it sounds like what
 you'd say in court.
 
 109
-00:04:52,186 --> 00:04:56,386
+00:04:55,036 --> 00:04:59,236
 Every fact depends on the key, the
 whole key, and nothing but the key.
 
 110
-00:04:56,486 --> 00:04:59,558
+00:04:59,336 --> 00:05:02,408
 For first normal form, there's
 one value in each box,
 
 111
-00:04:59,558 --> 00:05:01,206
+00:05:02,408 --> 00:05:04,056
 and a key for each row.
 
 112
-00:05:01,206 --> 00:05:04,966
+00:05:04,056 --> 00:05:07,816
 For second, a field needs the whole
 key, and not just part of it.
 
 113
-00:05:04,966 --> 00:05:07,626
+00:05:07,816 --> 00:05:10,476
 And for third, it needs
 nothing but the key.
 
 114
-00:05:07,626 --> 00:05:10,746
+00:05:10,476 --> 00:05:13,596
 So go in order, and stop at
 the first one that fails.
 
 115
-00:05:12,296 --> 00:05:16,129
+00:05:15,146 --> 00:05:18,979
 Here's one from the chapter, with a
 table of employees at Kodiak Corp.
 
 116
-00:05:16,269 --> 00:05:18,849
+00:05:19,119 --> 00:05:21,699
 Take the steps in order,
 and see where it breaks.
 
 117
-00:05:18,849 --> 00:05:20,969
+00:05:21,699 --> 00:05:23,819
 Stop the video here, and work it out.
 
 118
-00:05:29,785 --> 00:05:30,759
+00:05:32,635 --> 00:05:33,609
 Take them in order.
 
 119
-00:05:30,759 --> 00:05:32,659
+00:05:33,609 --> 00:05:35,509
 Does every box have one value?
 
 120
-00:05:32,659 --> 00:05:33,999
+00:05:35,509 --> 00:05:36,849
 Yes, it says so.
 
 121
-00:05:33,999 --> 00:05:34,919
+00:05:36,849 --> 00:05:37,769
 That's first.
 
 122
-00:05:35,059 --> 00:05:37,459
+00:05:37,909 --> 00:05:40,309
 Does anything depend on part of the key?
 
 123
-00:05:37,459 --> 00:05:38,239
+00:05:40,309 --> 00:05:41,089
 It can't.
 
 124
-00:05:38,239 --> 00:05:40,619
+00:05:41,089 --> 00:05:43,469
 The key's one field, so
 it doesn't have parts.
 
 125
-00:05:40,619 --> 00:05:41,599
+00:05:43,469 --> 00:05:44,449
 That's second.
 
 126
-00:05:41,779 --> 00:05:44,439
+00:05:44,629 --> 00:05:47,289
 Does anything go through a
 field that isn't the key?
 
 127
-00:05:44,439 --> 00:05:46,599
+00:05:47,289 --> 00:05:49,449
 The employee tells you
 the department's number,
 
 128
-00:05:46,599 --> 00:05:48,319
+00:05:49,449 --> 00:05:51,169
 and the number tells you its name.
 
 129
-00:05:48,319 --> 00:05:50,619
+00:05:51,169 --> 00:05:53,469
 So yes, and that breaks the third one.
 
 130
-00:05:52,169 --> 00:05:54,009
+00:05:55,019 --> 00:05:56,859
 Third normal form is your answer.
 
 131
-00:05:54,009 --> 00:05:57,209
+00:05:56,859 --> 00:06:00,059
 The foreign key is the department's
 number, and not its name.
 
 132
-00:05:57,209 --> 00:05:58,769
+00:06:00,059 --> 00:06:01,619
 The name just came along with it.
 
 133
-00:05:58,769 --> 00:06:00,303
+00:06:01,619 --> 00:06:03,153
 The name is on a lot of rows,
 
 134
-00:06:00,303 --> 00:06:03,109
+00:06:03,153 --> 00:06:05,959
 but first normal form
 doesn't look down the rows.
 
 135
-00:06:03,109 --> 00:06:04,849
+00:06:05,959 --> 00:06:07,699
 It looks inside each box.
 
 136
-00:06:04,949 --> 00:06:08,529
+00:06:07,799 --> 00:06:11,379
 And there's no part of a key to
 depend on, when the key is one field.
 
 137
-00:06:10,105 --> 00:06:13,825
+00:06:12,955 --> 00:06:16,675
 So you ask what each fact is really
 about, and you put it there, once.
 
 138
-00:06:13,825 --> 00:06:16,256
+00:06:16,675 --> 00:06:19,106
 The full chapter is free on cpabear.com,
 
 139
-00:06:16,256 --> 00:06:19,385
+00:06:19,106 --> 00:06:22,235
 along with practice
 questions on all of this.
 
 140
-00:06:19,385 --> 00:06:22,952
+00:06:22,235 --> 00:06:25,802
 In the next video, we'll open the
 database that Polar buys things with,
 
 141
-00:06:22,952 --> 00:06:26,385
+00:06:25,802 --> 00:06:29,235
 hold it up against its own rules,
 and find six things wrong.
 
 142
-00:06:26,385 --> 00:06:27,205
+00:06:29,235 --> 00:06:30,055
 See you there.

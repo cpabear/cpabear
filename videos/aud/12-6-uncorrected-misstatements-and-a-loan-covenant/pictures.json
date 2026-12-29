@@ -1,0 +1,5 @@
+{
+  "desk-seller": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green vest and a gray bow tie stands in a small showroom, open at the front like a stage set, and rests one paw on a new white office desk. A green office chair on wheels stands behind the desk, and a second gray one stands beside it. Nothing is on the desk, and there are no signs."},
+  "chair-wheel": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in green work overalls sits on the floor beside a gray office chair that is turned upside down, and pushes a new black wheel onto one of the chair's five metal feet with both paws. An open green toolbox stands beside it."},
+  "rug-hole": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a charcoal suit jacket and a green tie kneels on a wooden floor and lifts one corner of a flat green rug, and under the rug there is a round dark hole in the floor boards, half of it now showing. The bear looks down at the hole, surprised."}
+}

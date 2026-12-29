@@ -21,6 +21,30 @@ $$
 
 Here $FV$ is the future value, $PMT$ is the periodic payment, $r$ is the interest rate per period, and $n$ is the number of periods. A bond combines the two: its price is the PV of the face value (a single sum) plus the PV of the interest payments (an annuity).
 
+Each payment is divided by $1 + r$ once for every period it is away, so the later it comes, the less it is worth today. At 10%, \$100,000 due in one year is worth \$90,909 today, \$100,000 due in two years is worth \$82,645, and \$100,000 due in three years is worth \$75,131. A company that promises all three payments records a liability for their total, \$248,685, not for \$300,000:
+
+```drawing
+# Each payment is brought back to today
+text: A line from today to Year 3, with a payment of $100,000 at the end of each year. At 10%, the first is divided by 1.10 once and is worth $90,909 today, the second twice and is worth $82,645, and the third three times and is worth $75,131. The total is $248,685.
+slide: far/8.1/back
+svg h=590
+<path d="M190 330H1500" stroke="var(--text)" stroke-width="4" />
+<path d="M190 317V343M600 317V343M1010 317V343M1420 317V343" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="392" text-anchor="middle" font-weight="500">Today</text><text x="600" y="392" text-anchor="middle" font-weight="500">Year 1</text><text x="1010" y="392" text-anchor="middle" font-weight="500">Year 2</text><text x="1420" y="392" text-anchor="middle" font-weight="500">Year 3</text>
+<text x="600" y="296" text-anchor="middle">$100,000</text><text x="1010" y="296" text-anchor="middle">$100,000</text><text x="1420" y="296" text-anchor="middle">$100,000</text>
+<path d="M600 242C600 130 240 130 240 288" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" /><path d="M226 270L240 292L254 270" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><text x="600" y="452" text-anchor="middle">÷ 1.10 once</text>
+<path d="M1010 242C1010 75 190 75 190 288" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" /><path d="M176 270L190 292L204 270" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><text x="1010" y="452" text-anchor="middle">÷ 1.10 twice</text>
+<path d="M1420 242C1420 -20 140 -20 140 288" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" /><path d="M126 270L140 292L154 270" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><text x="1420" y="452" text-anchor="middle">÷ 1.10 three times</text>
+<text x="600" y="512" text-anchor="middle" font-weight="500">$90,909</text><text x="1010" y="512" text-anchor="middle" font-weight="500">$82,645</text><text x="1420" y="512" text-anchor="middle" font-weight="500">$75,131</text>
+<text x="190" y="512" text-anchor="middle">Worth today:</text>
+[phone]
+columns h=340 $
+- Year 1 | 90909
+- Year 2 | 82645
+- Year 3 | 75131
+small What each year's $100,000 is worth today, at 10%
+```
+
 ---
 
 ## Notes Payable at Present Value {/* #notes-payable-at-present-value */}
@@ -59,6 +83,19 @@ Year 1 interest expense is \$41,322 × 10% = \$4,132:
 ```journal
 Dr. Interest expense[x]         4,132
     Cr. Discount on notes payable[cl]   4,132
+```
+
+Year 2's expense is the rest of the discount, \$4,546, which is about 10% of the \$45,454 that Polar then owes. No cash leaves in either year. The interest builds up in the debt instead, and the debt reaches the \$50,000 face amount on the day it is due:
+
+```drawing
+# The interest builds up inside the debt
+text: What Polar owes, net of the discount. It starts at $41,322, grows by $4,132 of interest in Year 1 and by $4,546 in Year 2, and is $50,000 when the note is due.
+slide: far/8.2/grow
+bridge h=360 $
+- (start) On day one | 41322
+- (green) Year 1's interest | +4132
+- (green) Year 2's interest | +4546
+- (total) When it is due | 50000
 ```
 
 A note given in exchange for property, goods, or services follows the same idea. When the note bears no interest, or a rate that is unreasonably low, the note and the asset are recorded at the **fair value of the property, goods, or services** or at the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearer measure. Only when neither amount can be determined does the buyer impute an interest rate, one close to what an independent lender would charge it, and record the present value of the note. Grizzly Inc. gives a 2-year, \$60,000 noninterest-bearing note for a truck with a cash price of \$50,000. The truck and the note are recorded at \$50,000, and the \$10,000 discount is amortized to interest expense over the two years using the effective interest method:
@@ -115,6 +152,21 @@ Dr. Notes payable[l] 100,000
 ```
 
 At December 31, Year 1, Panda reports the \$231,000 balance in two parts: \$110,000, the principal in the Year 2 installment, as a current liability, and \$121,000 as a noncurrent liability.
+
+```drawing
+# Three equal payments of $133,100, and what is in each
+text: Of the $133,100 payment in Year 1, $33,100 is interest and $100,000 is principal. Year 2 has $23,100 of interest and $110,000 of principal, which is the current liability at the end of Year 1. Year 3 has $12,100 of interest and $121,000 of principal, which is noncurrent at the end of Year 1.
+slide: far/8.2/equal/3
+stack max=133100 Year 1
+- green 33100 $33,100 ;; Interest
+- gray 100000 $100,000 ;; Principal
+stack max=133100 Year 2
+- green 23100 $23,100 ;; Interest
+- gray 110000 $110,000 ;; Principal: __current__ at the end of Year 1
+stack max=133100 Year 3
+- green 12100 $12,100 ;; Interest
+- gray 121000 $121,000 ;; Principal: __noncurrent__ at the end of Year 1
+```
 
 <MultipleChoice id="MCQ-FAR-00419">
 
@@ -264,6 +316,19 @@ Dr. Cash[a] 216,222
 
 The bonds' **carrying value** is face value minus any unamortized discount, or plus any unamortized premium. It moves toward face value as the discount or premium is amortized, and it equals face value at maturity.
 
+Grizzly's bonds start at \$461,391. If the market rate had been 6% instead of 10%, the same bonds would have sold for \$542,651, at a premium. Either way, they end at the \$500,000 that Grizzly has to pay back:
+
+```drawing
+# With a discount or a premium, it ends at face value
+text: The carrying value of Grizzly's bonds over their ten half-years. With a discount, it rises from $461,391 to $500,000. With a premium, it falls from $542,651 to $500,000.
+slide: far/8.3/premium/4
+chart h=540 x=0..10 y=440..560:20 $ xt="0 Issued, 10 Maturity" right=190
+- line dark 0,542.7 1,538.9 2,535.1 3,531.2 4,527.1 5,522.9 6,518.6 7,514.1 8,509.6 9,504.9 10,500 at=2.4,552 ;; With a premium
+- line green 0,461.4 1,464.5 2,467.7 3,471.1 4,474.6 5,478.4 6,482.3 7,486.4 8,490.7 9,495.2 10,500 at=2.4,449 ;; With a discount
+- ring 10,500
+small Carrying value, in thousands of dollars
+```
+
 **Debt issue costs** (legal, accounting, and underwriting fees) are presented as a **direct deduction** from the carrying amount of the debt, just like a discount, not as a deferred asset. They are amortized to interest expense over the life of the debt using the effective interest method, so they raise the effective rate of the borrowing. If Grizzly Inc. pays \$12,000 of fees to issue its bonds, it records:
 
 ```journal
@@ -272,6 +337,8 @@ Dr. Debt issue costs[cl]       12,000
 ```
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
+
+Bond prices are quoted as a percentage of face value. On April 30, 2013, Apple sold \$3 billion of 30-year bonds [at 99.418% of face](https://www.sec.gov/Archives/edgar/data/320193/000119312513191849/d527270d424b2.htm), or about \$2,982.5 million, so the discount was about \$17.5 million. The banks that sold the bonds kept \$21 million more, which left Apple with about \$2,961.5 million. The banks' fee is called an "underwriting discount", but it is an issue cost, not part of the bond discount. Under current GAAP, both are deducted from the debt.
 
 <MultipleChoice id="MCQ-FAR-00423">
 
@@ -317,6 +384,21 @@ $$
 $$
 \text{Amortization} = \text{Interest Expense} - \text{Cash Interest Paid}
 $$
+
+Each of the bond's two rates goes with an amount of its own. For Grizzly's first half-year:
+
+```drawing
+# Two rates, and two jobs
+text: The stated rate, 4% for a half-year, goes with the $500,000 face value and gives the $20,000 of cash interest. The market rate, 5% for a half-year, goes with the $461,391 carrying value and gives the $23,070 of interest expense.
+slide: far/8.4/rates/2
+buckets h=190
+- ![cash] Stated rate: 4% a half-year
+  - Times the __face value__, $500,000
+  - Cash paid: $20,000
+- ![ledger] Market rate: 5% a half-year
+  - Times the __carrying value__, $461,391
+  - Interest expense: $23,070
+```
 
 **Period 1 for Grizzly Inc.:**
 
@@ -453,6 +535,20 @@ Dr. Interest expense[x]         4,000
     Cr. Cash[a]                         6,000
 ```
 
+The buyers held the bonds for four of the six months, so \$4,000 is what they keep, and the other \$2,000 is their own money coming back:
+
+```drawing
+# Two months came before the sale
+text: The bonds are sold on March 1, two months after the last interest date, and the buyers pay $2,000 for those two months. The $4,000 for March through June is Kodiak's interest expense. On July 1, Kodiak pays all $6,000.
+slide: far/8.5/dates/2
+timeline 0..6 pad=140
+- 0 January 1 ;; Last interest date
+- 2 w=340 March 1 ;; The bonds are sold
+- 6 July 1 ;; Kodiak pays $6,000
+- span gray 0..2 $2,000 from the buyers
+- span green 2..6 $4,000 of interest expense
+```
+
 <MultipleChoice id="MCQ-FAR-00427">
 
 On April 1, Year 1, Polar Co. issued 500 of its \$1,000, 6% bonds at 103 plus accrued interest. The bonds are dated January 1, Year 1, mature in 10 years, and pay interest each January 1 and July 1. What amount of cash did Polar receive from the bond issue?
@@ -539,6 +635,20 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for more than one year from the balance sheet date.
 2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is probable that the borrower will cure it within that period.
 
+A waiver of a few weeks is not enough. In March 2025, the auditor's report on iRobot, which makes the Roomba, raised doubt about its ability to continue as a going concern, and that broke a covenant of its term loan. The lenders waived the breach, but only until May 6, 2025. In its next balance sheet, at March 29, 2025, iRobot [moved the whole loan to current liabilities](https://www.sec.gov/Archives/edgar/data/1159167/000115916725000051/irbt-20250329.htm), and the total of its current liabilities went from about \$218 million three months earlier to about \$428 million:
+
+```drawing
+# When does the waiver end?
+text: A timeline from iRobot's balance sheet date, March 29, 2025. A waiver that ends within a year, by March 29, 2026, leaves the loan current, and iRobot's ended on May 6, 2025. Only a waiver that ends later would keep the loan noncurrent.
+slide: far/8.7/waive/2
+timeline 0..18 pad=100
+- 0 w=330 March 29, 2025 ;; Balance sheet date
+- 1.25 ^ w=330 May 6, 2025 ;; iRobot's waiver ends
+- 12 w=330 March 29, 2026 ;; One year later
+- span gray 0..12 Ends in here: the loan is __current__
+- span green 12..18 Ends in here: __noncurrent__
+```
+
 <MultipleChoice id="MCQ-FAR-00429">
 
 At December 31, Year 1, Bear Co. violated a covenant in its loan agreement, which made its \$2,000,000 long-term note payable callable by the lender on demand. Bear will issue its Year 1 financial statements on March 15, Year 2. Which of the following would allow Bear to continue to report the note as a noncurrent liability at December 31, Year 1?
@@ -578,6 +688,16 @@ Compliance is measured with the definitions in the agreement. Earnings before in
 ## Changing the Terms of Debt {/* #changing-the-terms-of-debt */}
 
 Borrowers and lenders often renegotiate debt: a lower rate, a longer maturity, a smaller principal. The accounting depends on two questions, asked in order. First, is the change a **troubled debt restructuring**? If not, is it a **modification** or an **extinguishment**?
+
+```drawing
+# Two questions, in this order
+text: If the debtor is in financial difficulty and the lender granted a concession, the change is a troubled debt restructuring. If not, it is an extinguishment when the present value of the payments changes by 10% or more, and a modification when it changes by less.
+slide: far/8.6/order/2
+fork
+- Is the debtor in financial difficulty, // and did the lender grant a concession? | Yes > Troubled debt restructuring
+- Does the present value of the payments // change by 10% or more? | Yes > Extinguishment
+- (end) Modification
+```
 
 ### Troubled Debt Restructuring {/* #troubled-debt-restructuring */}
 
@@ -659,6 +779,18 @@ Dr. Notes payable[l]          500,000
 Dr. Interest payable[l]        50,000
     Cr. Restructured note payable[l]  440,000
     Cr. Gain on restructuring[g]      110,000
+```
+
+The test adds up every payment still to come, the interest included, and discounts none of them:
+
+```drawing
+# What Sloth will never pay is its gain
+text: A bar of the $550,000 on Sloth's books. It will still pay $400,000 of principal and $40,000 of interest. The other $110,000 will never be paid and is the gain.
+slide: far/8.6/forgive/3
+stack max=550000 The debt on Sloth's books: $550,000
+- gray 400000 $400,000 ;; Principal still to pay
+- dark 40000 $40,000 ;; Interest
+- (hatch) 110000 $110,000 ;; Never to be paid: // __the gain__
 ```
 
 Creditors no longer apply separate TDR accounting. ASU 2022-02 eliminated the creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model in ASC 326. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
@@ -745,6 +877,8 @@ If the change is not a TDR, ASC 470-50 asks whether the new terms are **substant
 | Third-party costs | Treated as issue costs of the new debt | Expensed as incurred |
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
+
+One exchange can have both answers. In 2020, the movie theater chain AMC exchanged old notes for new ones due in 2026 and [judged the change lender by lender](https://www.sec.gov/Archives/edgar/data/1411579/000155837022002577/R17.htm). For about \$1.8 billion of the old notes, AMC was in financial difficulty and the lenders granted a concession, so that part was a troubled debt restructuring. The other \$235 million or so was not, and its cash flows changed by less than 10% in present value, so that part was a modification. AMC recognized no gain on either. In the restructuring, about \$1.3 billion of new notes took the place of the \$1.8 billion, but a smaller principal is not a gain by itself.
 
 <MultipleChoice id="MCQ-FAR-00435">
 
@@ -913,6 +1047,8 @@ A liability is extinguished only when the debtor pays the creditor and is reliev
 ## Convertible Bonds and Induced Conversions {/* #convertible-bonds-and-induced-conversions */}
 
 **Convertible bonds** let the holder exchange the bonds for a fixed number of the issuer's common shares. For most convertible debt, the issuer records the entire proceeds as a single liability, exactly like ordinary bonds. (The main exceptions are a conversion feature that must be separated as a derivative and debt issued at a substantial premium.) When holders convert under the original terms, the issuer moves the carrying amount of the debt, including any unamortized discount or premium, into equity. **No gain or loss** is recognized.
+
+Investors accept a lower rate in return for the right to convert, sometimes no interest at all. In 2025, GameStop borrowed \$4.2 billion with convertible notes that [pay no regular interest](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R22.htm). Its [balance sheet](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R3.htm) at January 31, 2026, shows about \$4.16 billion of long-term debt: all of the money borrowed, less only the unamortized issue costs. None of it went to equity for the right to convert.
 
 Sometimes an issuer wants holders to convert early, so it sweetens the deal for a limited time, for example by offering more shares than the original terms require. This is an **induced conversion**. The issuer recognizes an **expense** equal to the fair value of all securities and other consideration transferred in excess of the fair value of the securities issuable under the original conversion terms, measured on the date the holder accepts the offer.
 

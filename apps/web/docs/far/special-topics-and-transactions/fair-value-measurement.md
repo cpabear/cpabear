@@ -21,6 +21,27 @@ Three features of the definition drive almost every exam question.
 
 **It is market-based, not entity-specific.** Fair value uses the assumptions that **market participants** would use in pricing the asset or liability, including assumptions about risk. Market participants are buyers and sellers in the principal (or most advantageous) market who are independent of the entity, knowledgeable, and able and willing to transact. What the entity itself intends to do with the asset does not matter.
 
+Take a barrel of maple syrup that Bear Co. owns. Sold today in a rush, it would bring \$60. Sold in the usual way, in the market where syrup trades, it would bring \$100. Another barrel like it would cost Bear \$118, and in Bear's own candy it is worth \$125. Its fair value is \$100, the only one of the four that is a selling price, in an orderly sale, to market participants.
+
+```drawing
+# One barrel of syrup and four values
+text: Four columns for the same barrel of maple syrup. Sold today in a rush, $60. Sold in an orderly sale in the market, $100, which is its fair value. The price of buying another one, $118. Its worth in Bear's own candy, $125.
+slide: far/13.4/means
+columns h=380 $ max=125
+- gray Sold in a rush | 60
+- green Orderly sale | 100
+- gray To buy another | 118
+- gray Used by Bear | 125
+text Fair value: __$100__
+[phone]
+columns h=440 $ max=125
+- gray Rushed // sale | 60
+- green Orderly // sale | 100
+- gray To buy // another | 118
+- gray Used // by Bear | 125
+text Fair value: __$100__
+```
+
 <MultipleChoice id="MCQ-FAR-00690">
 
 At December 31, Year 1, Panda Industries holds 500 units of a raw material that it needs to measure at fair value. The following prices per unit apply on that date:
@@ -124,6 +145,25 @@ $$
 \text{Fair Value} = \$103 - \$1 \text{ (transport)} = \$102
 $$
 
+So Market B gives two numbers, one for each question:
+
+```drawing
+# Two questions, two numbers for Market B
+text: A table for Market B. To choose the market, both costs come off the price of $103, the $1 of transport and the $1 of transaction costs, which leaves $101. To measure fair value, only the transport comes off, which leaves $102.
+slide: far/13.4/market
+table Market B | To choose the market | To measure fair value
+- Price | $103 | $103
+- Transport costs | (1) | (1)
+- Transaction costs | (1) | __=yellow Not deducted__
+- (total) What is left | $101 | $102
+[phone]
+table Market B | To choose | To measure
+- Price | $103 | $103
+- Transport | (1) | (1)
+- Transaction costs | (1) | __=yellow None__
+- (total) What is left | $101 | $102
+```
+
 <MultipleChoice id="MCQ-FAR-00693">
 
 Polar Co. holds 1,000 units of a commodity that trades in two active markets. Market X has the greatest volume and level of activity for the commodity, so it is Polar's principal market. Per unit, the two markets show:
@@ -156,6 +196,17 @@ Polar has a principal market, so it measures fair value there without looking fo
 For a **nonfinancial asset**, such as land, a building, or equipment, fair value assumes the asset is put to its **highest and best use** by market participants. That is the use that is physically possible, legally permissible, and financially feasible, and that produces the highest value. The highest and best use may be to use the asset on its own or in combination with other assets. An entity's current use is presumed to be the highest and best use unless market or other factors suggest a different use would be worth more.
 
 Grizzly Inc. owns land that it uses as a parking lot. As a parking lot, the land would sell for \$2,000,000. Zoning permits residential development, and market participants would pay \$3,000,000 for the land as a development site, after the cost of preparing it. The land's fair value is **\$3,000,000**, even though Grizzly plans to keep running the parking lot. For the same reason, an asset acquired in a business combination that the acquirer does not plan to use is still measured at the value market participants would get from it.
+
+```drawing
+# The same land, worth more to others
+text: Two uses of Grizzly's land. As a parking lot, which is what Grizzly plans, it would sell for $2,000,000. As a development site for homes, market participants would pay $3,000,000, and that is its fair value.
+slide: far/13.4/plans
+buckets h=250
+- ![parking-lot] Grizzly keeps its parking lot
+  - Worth $2,000,000
+- ![home-sites] Others would build homes
+  - Worth __$3,000,000__
+```
 
 The highest and best use concept does not apply to financial assets or to liabilities.
 
@@ -210,6 +261,16 @@ Fair value is measured for the unit of account, here the individual share, using
 ## Valuation Approaches {/* #valuation-approaches */}
 
 ASC 820 describes three approaches for measuring fair value. The entity uses whichever technique is appropriate and for which sufficient data are available, and it maximizes the use of observable inputs.
+
+```drawing
+# Three approaches, three questions
+text: Three approaches. The market approach asks what similar items sell for. The cost approach asks what it would cost to replace the asset. The income approach asks what future cash is worth today.
+slide: far/13.4/ways
+cards h=230
+- ![market-stall] Market approach ;; What do similar // ones sell for?
+- ![syrup-filler] Cost approach ;; What would it // cost to replace?
+- ![cash] Income approach ;; What is its future // cash worth today?
+```
 
 ### Market Approach {/* #market-approach */}
 
@@ -290,6 +351,15 @@ The patent example used one set of cash flows, the most likely amounts, discount
 
 Panda Industries expects a contract to pay it \$100,000, \$200,000, or \$400,000 in one year, with probabilities of 20%, 50%, and 30%. The expected cash flow is \$20,000 + \$100,000 + \$120,000 = \$240,000. If market participants would discount expected cash flows like these at 5%, the risk-free rate plus a risk premium, fair value is \$240,000 × 0.952381 = \$228,571. The most likely amount, \$200,000, plays no part in this technique.
 
+```drawing
+# Every outcome adds its share to the expected cash flow
+text: A bar of the expected cash flow of $240,000, in three parts. 30% of $400,000 is $120,000, 50% of $200,000 is $100,000, and 20% of $100,000 is $20,000.
+stack max=240000 Expected cash flow: $240,000
+- green 120000 $120,000 ;; 30% of $400,000
+- gray 100000 $100,000 ;; 50% of $200,000
+- green 20000 $20,000 ;; 20% of $100,000
+```
+
 <MultipleChoice id="MCQ-FAR-00698">
 
 Kodiak Corp. measures the fair value of an investment using the expected present value technique. The investment will pay a single amount in two years, depending on market conditions: \$50,000 (20% probability), \$150,000 (60% probability), or \$300,000 (20% probability). Market participants would discount the expected cash flow at 8%, a rate that includes a risk premium; the risk-free rate is 4%. Present value factors for two periods are:
@@ -352,6 +422,15 @@ Not all fair values are equally reliable. A quoted price for the identical asset
 
 A measurement is classified **in its entirety** at the **lowest level input that is significant** to it. If a measurement uses mostly Level 2 inputs but a significant Level 3 input, the whole measurement is Level 3.
 
+```drawing
+# Two questions find the level
+text: Two questions, in order. Is it an unadjusted price, quoted for the identical item in an active market? If so, it is Level 1. Can every significant input be observed? If so, it is Level 2. Otherwise, it is Level 3.
+flow
+- Is it an unadjusted price for the // identical item in an active market? | Yes > **Level 1**
+- Can every significant input // be observed in a market? | Yes > **Level 2**
+- (end) **Level 3**
+```
+
 | Scenario | Level |
 | -------- | ----- |
 | NYSE-traded equity security | Level 1 |
@@ -365,6 +444,10 @@ A measurement is classified **in its entirety** at the **lowest level input that
 The level depends on the **inputs**, not on the valuation approach. A DCF model is Level 2 if all its significant inputs are observable market data, and Level 3 if a significant input is the entity's own forecast.
 
 :::
+
+One portfolio can have bonds at all three levels. At the end of 2025, Travelers, an insurance company, held about \$89.8 billion of bonds. About \$3.9 billion was at Level 1, nearly all of it in U.S. Treasury bonds. About \$85.6 billion was at Level 2, where a price taken from similar bonds belongs, and that included all \$31.4 billion of its bonds of states and cities. Only about \$0.3 billion, in corporate and other bonds, was at Level 3 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/R73.htm)).
+
+The level of an item can change as its market does. Alphabet, Google's parent, owned shares of SpaceX while it was a private company, with no quoted price. Alphabet puts private shares that it has remeasured at Level 2 or Level 3. Then SpaceX went public. At June 30, 2026, Alphabet reported about \$94.1 billion of SpaceX shares, all at Level 1, even though most of them were under short-term restrictions on their sale ([Form 10-Q for the second quarter of 2026](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/GOOG-10-Q-Q2-2026.pdf)).
 
 <MultipleChoice id="MCQ-FAR-00700">
 
@@ -449,6 +532,21 @@ Dr. Notes payable[l]                      20,000
 ```
 
 The fair value of a liability reflects **nonperformance risk**, the risk that the obligation will not be paid, which includes the entity's own credit risk. So for a liability measured under the fair value option, the part of the change in fair value caused by **instrument-specific credit risk** (the entity's own credit standing) is reported in **other comprehensive income (OCI)**, not net income. Without that rule, a company whose credit was deteriorating would report a gain in earnings.
+
+Suppose instead that \$5,000 of the \$20,000 decline came from Cub's own weaker credit. Cub would report \$15,000 of the gain in net income and \$5,000 in OCI:
+
+```drawing
+# The cause of the decline decides where the gain goes
+text: A bar of the $20,000 decline in the note's fair value, in two parts. $15,000 comes from market interest rates and goes to net income. $5,000 comes from Cub's own credit and goes to OCI.
+slide: far/13.4/debt/5
+stack max=20000 The note's value falls by $20,000
+- gray 15000 $15,000: market interest rates ;; In net income
+- green 5000 $5,000: Cub's own credit ;; In __OCI__
+[phone]
+stack max=20000 The note's value falls by $20,000
+- gray 15000 $15,000: market rates ;; In net income
+- green 5000 $5,000: Cub's own credit ;; In __OCI__
+```
 
 <MultipleChoice id="MCQ-FAR-00703">
 

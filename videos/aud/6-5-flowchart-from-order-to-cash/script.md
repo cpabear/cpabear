@@ -1,243 +1,407 @@
 ---
 number: 6.5
 title: Draw the flowchart: // from order to cash
-subtitle: Six pages, five shapes, and three holes
+subtitle: One sale, one shape at a time, until the holes show
 bear: painting
-question: MCQ-AUD-00372
+voice: Rob
+spoken: shine
+links: Business Processes and Walkthroughs: the chapter, practice questions, and simulations
 ---
 
-## Six pages (hook)
+## What a flowchart is for (hook)
 
 ```screen
-# There are three holes in these six pages
-[left 45]
-svg h=620
-<rect x="120" y="0" width="500" height="580" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif"><text x="164" y="76" font-weight="500">How we sell a bike</text><text x="164" y="124" class="ax">Page 1 of 6</text></g>
-<path d="M164 180H572" stroke="var(--track)" stroke-width="14" /><path d="M164 220H560" stroke="var(--track)" stroke-width="14" /><path d="M164 260H576" stroke="var(--track)" stroke-width="14" /><path d="M164 300H430" stroke="var(--track)" stroke-width="14" /><path d="M164 360H566" stroke="var(--track)" stroke-width="14" /><path d="M164 400H574" stroke="var(--track)" stroke-width="14" /><path d="M164 440H552" stroke="var(--track)" stroke-width="14" /><path d="M164 480H566" stroke="var(--track)" stroke-width="14" /><path d="M164 520H380" stroke="var(--track)" stroke-width="14" />
+# A drawing of __@what how a process works__
+svg h=330
+<g data-at="shp"><rect x="4" y="60" width="200" height="110" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><text x="104" y="128" text-anchor="middle">A step</text></g>
+<g data-at="shp2"><path d="M214 115H372M356 105L372 115L356 125" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M420 60H650L610 170H380Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="515" y="128" text-anchor="middle">A document</text></g>
+<g data-at="shp3"><path d="M638 115H786M770 105L786 115L770 125" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M940 25L1088 115L940 205L792 115Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="940" y="107" text-anchor="middle">A</text><text x="940" y="149" text-anchor="middle">question</text></g>
+list plain
+- @how It shows __@how+0.3* how a number gets // into the financial statements__
+- @whr And __@whr+0.3* where it could go wrong__
+--- @hsy
+# When one part of the path __@prb+1.2=yellow breaks__
+logo hershey
+svg h=420
+<trail y="250" stops="hsy+1 170, sys 620, sys+1.2 1070, sys+2.2 1460" />
+<g data-at="hsy+1"><picture name="supermarket" x="170" y="215" width="250" height="200" /><text x="170" y="324" text-anchor="middle">Order</text></g>
+<g data-at="sys"><picture name="warehouse" x="620" y="215" width="250" height="200" /><text x="620" y="324" text-anchor="middle" hl="prb2=yellow*">Warehouse</text></g>
+<g data-at="sys+1.2"><picture name="truck" x="1070" y="215" width="220" height="200" /><text x="1070" y="324" text-anchor="middle">Truck</text></g>
+<g data-at="sys+2.2"><picture name="invoice" x="1460" y="215" width="220" height="200" /><text x="1460" y="324" text-anchor="middle">Bill</text></g>
+text @lst Its annual report spoke of "__@lst+0.4=line lost sales__"
+small Hershey Foods Corporation, Form 10-K for 1999
+```
+
+A flowchart is a drawing of [what] how a process works. [shp] Each shape is a step, [shp2] a document, [shp3] or a question, and the arrows show what comes next. An auditor draws one to see [how] how a number gets into the financial statements, and [whr] where it could go wrong on the way. [hsy] That path matters. In 1999, Hershey, the candy company, switched on a new computer system [sys] for taking orders, shipping, and billing. [prb] The orders came in, but it had trouble [prb2] in its warehouses and with filling the orders, right before Halloween. [lst] And it lost sales. [title] In this video, we'll [pick] pick a process, [draw money] draw it one shape at a time, and [holes] find three holes in it. Then [wrong] we'll ask what they could do to the numbers, [fix] close them, try [page6] one more page, and [forms] see when something else works better than a flowchart.
+
+## Pick the process first (pick)
+
+```screen
+# Start with __@big a number that matters__
+table The number | The process that makes it
+- @otc Sales and receivables | __@otc+1.6* Order to cash__
+- @ptp Purchases and payables | __@ptp+1.6* Purchase to pay__
+- @pay Wages | __@pay+0.6* Payroll__
+- @cls Every account | __@cls+1.2* The close__, in every audit
+text @svc If __@svc+0.4 another company__ does part of the work, // draw __@svc2* that part, too__
+--- @bbb
+# __@bbb+0.3 Black Bear Bikes__ tells us how it sells
+[left 38]
+image six-pages 1:1 w=500
 [right]
-list
-- @a A shop sends an order
-- @b Somebody types it in
-- @c The bikes ship
-- @d The shop gets a bill
-- @e The money comes in
+big Black Bear Bikes
+list plain
+- @sel It sells bikes __@sel+0.4 to bike shops__
+- @pgs It gave the auditor __@pgs+0.6 six pages__
+- @snd They __@snd+0.3=yellow sound fine__ when you read them
 ```
 
-You ask a client how it sells a bike, and you get back six pages. [a] A shop sends an order. [b] Somebody types it in. [c] The bikes ship, [d] the shop gets a bill, [e] and the money comes in. It's clear, it's friendly, and everything in it is true. But there are three holes in this process. You could read these pages twice, and never see one. [title] In this video, we'll take the same six pages, and draw them, one shape at a time. By the time we're done, the holes will be hard to miss.
+You don't draw everything that a company does. You start with [big] a number that matters, and ask which process makes it. [otc] Sales and receivables come from order to cash. [ptp] Purchases and payables come from purchase to pay. [pay] Wages come from payroll. [cls] And one process touches every account, the close at the end of the year. That one matters in every audit. [svc] And if another company does part of the work, like a payroll service, [svc2] that part belongs in your drawing, too. [bbb] Our client is Black Bear Bikes. [sel] It sells bikes to bike shops, so sales is the number that we're after. [pgs] It gave us six pages that describe how it sells a bike. [snd] And they sound fine when you read them. So let's draw them.
 
-## Five shapes (shapes)
+## The order comes in (draw)
 
 ```screen
-# You only need five shapes
-svg h=430
-<g data-at="s1" data-fx="fade"><rect x="45" y="31" width="210" height="118" rx="59" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="150" y="236" text-anchor="middle" font-weight="500">Start or end</text></g>
-<g data-at="s2" data-fx="fade"><rect x="390" y="31" width="210" height="118" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="495" y="236" text-anchor="middle" font-weight="500">Step</text><text x="495" y="286" class="ax" text-anchor="middle">Somebody does it</text></g>
-<g data-at="s3" data-fx="fade"><path d="M840 19.2L957.6 90L840 160.8L722.4 90Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="840" y="236" text-anchor="middle" font-weight="500">Decision</text><text x="840" y="286" class="ax" text-anchor="middle">Two ways out</text></g>
-<g data-at="s4" data-fx="fade"><path d="M1106 31H1298L1264 149H1072Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1185" y="236" text-anchor="middle" font-weight="500">Document</text><text x="1185" y="286" class="ax" text-anchor="middle">In or out</text></g>
-<g data-at="s5" data-fx="fade"><path d="M1452.3 36.92V143.08A77.7 13 0 0 0 1607.7 143.08V36.92" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1530" cy="36.92" rx="77.7" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1530" y="236" text-anchor="middle" font-weight="500">File</text><text x="1530" y="286" class="ax" text-anchor="middle">Data is kept</text></g>
-<g data-at="old" data-fx="fade"><path d="M1130 339H1240V397C1212.5 373 1163 431 1130 405Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1262" y="384" class="ax">The older way</text></g>
+# It starts with __@ord+0.8 an order__
+svg h=640
+<g data-at="st!" data-fx="fade"><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g data-at="ord!" data-fx="fade"><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g data-at="st2!"><text x="0" y="470" hl="st2+0.1*">A rounded box</text><text x="290" y="470">Where a process starts, or ends</text></g><g data-at="par!"><text x="0" y="540" hl="par+0.3*">A slanted box</text><text x="290" y="540">A document, or anything else that goes in or comes out</text></g><g data-at="wav!"><path d="M1150 176H1310V282C1270 250 1200 326 1150 290Z" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text class="ax" x="1230" y="370" text-anchor="middle">The older way</text></g>
+--- @typ
+# Then somebody __@typ+1 types it in__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g data-at="typ!" data-fx="fade"><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g data-at="typ!" data-fx="fade"><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g data-at="fil!" data-fx="fade"><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g data-at="stp!"><text x="0" y="540" hl="stp+0.8*">A plain box</text><text x="290" y="540">A step</text></g><g data-at="cyl!"><text x="0" y="610" hl="cyl+0.2*">A cylinder</text><text x="290" y="610">A file, where data is kept</text></g>
+--- @crd
+# Then comes __@dia+0.1 a question__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g data-at="crd!" data-fx="fade"><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g data-at="gsh!" data-fx="fade"><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g data-at="gsh!" data-fx="fade"><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g data-at="dia2!"><text x="0" y="540" hl="dia2+0.1*">A diamond</text><text x="290" y="540">A question</text></g><g data-at="two!"><text x="290" y="610" hl="two+0.1*">Two ways out</text></g>
 ```
 
-You only need five shapes. [s1] A rounded box is where the process starts, or where it ends. [s2] A plain rectangle is a step, something that a person or a system does. [s3] A diamond is a decision, so there should always be at least two ways out of it. [s4] A slanted box is a document, or anything else that goes in or comes out. [s5] And a cylinder is a file, a place where data is kept. [old] In older audit files, you'll see a document with a wavy bottom. It means the same thing.
+[st] It starts when a shop wants bikes, [st2] and a rounded box is where a process starts, or ends. [ord] The shop sends an order. That's a document, [par] so it gets a slanted box. [wav] In an older audit file, you might see one with a wavy bottom. It means the same thing. [typ] Ana, in sales, types it in. [stp] A step like that is a plain box. [fil] Now the order's in the computer, [cyl] and a cylinder is a file. [crd] Next, the computer checks the shop's credit limit. [dia] That's a question, [dia2] so it's a diamond, and it should have [two] two ways out. If the answer is yes, [gsh] Gus, in the warehouse, ships the bikes.
 
-## The order comes in (draw1)
+## The money comes in (money)
 
 ```screen
-# First, the order
-svg h=660
-<g data-at="a" data-fx="fade"><rect x="55" y="148" width="150" height="84" rx="42" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="130" y="110" text-anchor="middle">Start</text></g>
-<g data-at="b" data-fx="fade"><path d="M451 148H583L549 232H417Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M205 190L412 190M401 179L412 190L401 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="500" y="110" text-anchor="middle">Order</text></g>
-<g data-at="c" data-fx="fade"><rect x="795" y="148" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M588 190L790 190M779 179L790 190L779 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="870" y="110" text-anchor="middle">Type it in</text></g>
-<g data-at="k" data-fx="fade"><path d="M814.5 320.96V389.04A55.5 13 0 0 0 925.5 389.04V320.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="870" cy="320.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M870 234L870 300M859 289L870 300L881 289" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="790" y="367" text-anchor="end">Order file</text></g>
-<g data-at="d" data-fx="fade"><path d="M1200 139.6L1284 190L1200 240.4L1116 190Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M946 190L1112 190M1101 179L1112 190L1101 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1200" y="110" text-anchor="middle">Within the limit?</text></g>
-<g data-at="e" data-fx="fade"><rect x="1455" y="148" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M1286 190L1450 190M1439 179L1450 190L1439 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1368" y="168" class="ax" text-anchor="middle">Yes</text><text x="1530" y="110" text-anchor="middle">Ship it</text></g>
+# Then, __@bil+1 the bill__ and __@pd+0.8 the cash__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g data-at="sdc!" data-fx="fade"><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g data-at="bil!" data-fx="fade"><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g data-at="bil!" data-fx="fade"><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g data-at="inv!" data-fx="fade"><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g data-at="pd!" data-fx="fade"><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g data-at="led!" data-fx="fade"><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle" hl="fin*">Ledger</text></g>
+--- @fiv
+# __@pnt* Five words__ __@fiv+0.6 to look for__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<text data-at="ini" x="400" y="160" text-anchor="middle" hl="ini+0.1*">Initiated</text><text data-at="aut" x="1110" y="136" text-anchor="middle" hl="aut+0.1*">Authorized</text><text data-at="rec" x="572" y="494" text-anchor="middle" hl="rec+0.1*">Recorded</text><text data-at="prc" x="348" y="494" text-anchor="middle" hl="prc+0.1*">Processed</text><text data-at="rpt" x="108" y="494" text-anchor="middle" hl="rpt+0.1*">Reported</text>
+--- @sid
+# Some data comes in __@sid+0.8 from the side__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<g data-at="lim!" data-fx="fade"><path d="M1110 116L1110 154M1101.8 140.3L1110 154L1118.2 140.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M992 25V95A118 15 0 0 0 1228 95V25" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1110" cy="25" rx="118" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="83" text-anchor="middle" hl="lim+0.6*">Credit limits</text></g>
+<g data-at="prl!" data-fx="fade"><path d="M572 458L572 518M563.8 504.3L572 518L580.2 504.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M484 365V439A88 15 0 0 0 660 439V365" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="572" cy="365" rx="88" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="425" text-anchor="middle" hl="prl+0.4*">Price list</text></g>
+<text data-at="ind" x="0" y="70" hl="ind+0.1*">Indirect flows</text><text data-at="wpr!" x="0" y="372" hl="wpr+0.3=yellow">One wrong price,</text><text data-at="wpr!" x="0" y="420">many wrong invoices</text>
 ```
 
-Our client is Black Bear Bikes, and it sells to bike shops. Let's go down its first two pages, and draw. [a] It starts when a shop wants some bikes. [b] The shop sends an order. What shape is that? It's a document, so it's slanted. [c] Ana, in sales, types it in. That's a step. [k] Now the order is in the system, and that's a file, so it's a cylinder. [d] Next, the system asks if the shop is within its credit limit. That's a question, so it's a diamond. [e] And if it is, the warehouse ships the bikes.
+When the bikes go out, Gus prints [sdc] a shipping document. In the office, [bil] Rosa opens the order file, and bills the shop. [inv] Out comes an invoice. [pd] The shop pays it, [led] and the bill and the payment both go into the ledger. [fin] That's where we stop, because that's the number that we started from. [fiv] Now check that nothing's missing. There are five words to look for. The sale is [ini] initiated when the order comes in. It's [aut] authorized when the credit is approved. It's [rec] recorded on an invoice, [prc] processed when it's paid and posted, [rpt] and reported when it gets to the ledger, and the financial statements. If you can't [pnt] point to all five, your chart isn't finished. [sid] And some data comes in from the side. [lim] The credit limits decide what happens at the diamond. [prl] And every invoice takes its prices from a price list. Those are [ind] indirect flows. Nothing gets posted from them, so they're easy to forget. But [wpr] one wrong price goes onto every invoice for that bike.
 
-## And the money comes in (draw2)
-
-```screen
-# Then, the bill and the cash
-svg h=660
-<g><rect x="55" y="148" width="150" height="84" rx="42" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="130" y="110" text-anchor="middle">Start</text></g>
-<g><path d="M451 148H583L549 232H417Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M205 190L412 190M401 179L412 190L401 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="500" y="110" text-anchor="middle">Order</text></g>
-<g><rect x="795" y="148" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M588 190L790 190M779 179L790 190L779 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="870" y="110" text-anchor="middle">Type it in</text></g>
-<g><path d="M814.5 320.96V389.04A55.5 13 0 0 0 925.5 389.04V320.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="870" cy="320.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M870 234L870 300M859 289L870 300L881 289" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="790" y="367" text-anchor="end">Order file</text></g>
-<g><path d="M1200 139.6L1284 190L1200 240.4L1116 190Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M946 190L1112 190M1101 179L1112 190L1101 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1200" y="110" text-anchor="middle">Within the limit?</text></g>
-<g><rect x="1455" y="148" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M1286 190L1450 190M1439 179L1450 190L1439 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1368" y="168" class="ax" text-anchor="middle">Yes</text><text x="1530" y="110" text-anchor="middle">Ship it</text></g>
-<g data-at="f" data-fx="fade"><path d="M1481 478H1613L1579 562H1447Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M1530 234L1530 472M1519 461L1530 472L1541 461" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1530" y="614" text-anchor="middle">Shipping</text><text x="1530" y="658" text-anchor="middle">document</text></g>
-<g data-at="g" data-fx="fade"><rect x="795" y="478" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M870 404L870 472M859 461L870 472L881 461" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="870" y="614" text-anchor="middle">Bill it</text></g>
-<g data-at="h" data-fx="fade"><path d="M571 478H703L669 562H537Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M794 520L708 520M719 531L708 520L719 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="620" y="614" text-anchor="middle">Invoice</text></g>
-<g data-at="i" data-fx="fade"><rect x="295" y="478" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M532 520L450 520M461 531L450 520L461 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="370" y="614" text-anchor="middle">Get paid</text></g>
-<g data-at="j" data-fx="fade"><path d="M74.5 485.96V554.04A55.5 13 0 0 0 185.5 554.04V485.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="130" cy="485.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M294 520L192 520M203 531L192 520L203 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="130" y="614" text-anchor="middle">Ledger</text></g>
-```
-
-Now the next three pages. [f] The warehouse prints a shipping document, and that goes with the truck. [g] Meanwhile, Rosa, in billing, opens the order file, and bills the shop. [h] So out comes an invoice. [i] The shop pays it. [j] And all of that gets posted to the ledger. That's where we can stop, because that's what we're auditing. The auditor started from a number, sales, and asked how it got there. Now here's the whole sale on one screen. Before I go on, look at it for a few seconds. Does anything bother you? [pause 3]
-
-## Hole one (no)
+## Three holes (holes)
 
 ```screen
-# A decision with only one way out
-[left 52]
-svg h=470
-<path d="M170 59.2L287.6 130L170 200.8L52.4 130Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" />
-<text x="170" y="30" text-anchor="middle">Within the limit?</text>
-<path d="M290 130L540 130M529 119L540 130L529 141" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="415" y="106" class="ax" text-anchor="middle">Yes</text>
-<rect x="545" y="71" width="210" height="118" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" />
-<text x="650" y="40" text-anchor="middle">Ship it</text>
-<g data-at="no" data-fx="fade" data-hide="1"><path d="M170 204L170 300" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="194" y="262" class="ax">No</text><text x="170" y="378" text-anchor="middle" font-weight="500" style="fill:var(--green);font-size:84px">?</text></g>
+# A question with __@h1+0.6=yellow only one way out__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<g><path d="M1110 116L1110 154M1101.8 140.3L1110 154L1118.2 140.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M992 25V95A118 15 0 0 0 1228 95V25" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1110" cy="25" rx="118" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="83" text-anchor="middle">Credit limits</text></g>
+<g><path d="M572 458L572 518M563.8 504.3L572 518L580.2 504.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M484 365V439A88 15 0 0 0 660 439V365" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="572" cy="365" rx="88" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="425" text-anchor="middle">Price list</text></g>
+<g data-at="qn1!"><path d="M1110 316V362" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linecap="round" /><text x="1110" y="414" text-anchor="middle" font-weight="500" ring="qn1+0.4*">?</text></g>
+--- @ask
+# So __@ask+0.3 ask__ what happens
+[left 38]
+image ana 1:1 w=500 | @an Ana
 [right]
-note @said What Ana said ;; @said2 "I let it through, and tell the owner later"
-note @wrong What could go wrong? ;; A sale to a shop that can't pay
-```
-
-Hole number one is the diamond. The client's pages say, "The system checks that the shop is within its limit, and then we ship." That sounds complete, doesn't it? But a diamond needs two ways out, [no] and we've only drawn one. What happens when the answer is no? The pages don't say. [said] So you ask Ana. [said2] And Ana says, "Oh, then I let it through, and tell the owner later." [wrong] Now you know something that isn't in the six pages. Black Bear can sell to a shop that's never going to pay, and that receivable isn't worth what the books say.
-
-## Hole two (drawer)
-
-```screen
-# A document that goes nowhere
-[left 66]
+big @q1 "I __@q1+0.3=yellow* let it through__, // and tell the owner later."
+text @q2 So the bikes go to a shop // that __@q2+1.5=yellow might never pay__
+text @six The six pages __@six+0.8 never mentioned it__
+--- @h2
+# A document that __@qn2+0.2=yellow goes nowhere__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<g><path d="M1110 116L1110 154M1101.8 140.3L1110 154L1118.2 140.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M992 25V95A118 15 0 0 0 1228 95V25" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1110" cy="25" rx="118" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="83" text-anchor="middle">Credit limits</text></g>
+<g><path d="M572 458L572 518M563.8 504.3L572 518L580.2 504.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M484 365V439A88 15 0 0 0 660 439V365" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="572" cy="365" rx="88" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="425" text-anchor="middle">Price list</text></g>
+<g data-at="qn2!"><path d="M1262 570H1216" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linecap="round" /><text x="1176" y="583" text-anchor="middle" font-weight="500" ring="qn2+0.4*">?</text></g>
+--- @bxd
+# It goes in __@bxd+1.4=yellow a box by the door__
+[left 38]
+image box-by-door 1:1 w=500
+[right]
 table One order, at $900 a bike | Bikes | Amount
-- @o Ordered | 12 | $10,800
-- @s Shipped | 10 | 9,000
-- @b Billed | 12 | 10,800
-- (total) @x Billed, and never shipped | 2 | ==@x+0.6 $1,800==
+- @o12 The shop orders | __@o12+0.6 12__ | $10,800
+- @s10 Gus ships | ((@s10+1.4 10)) | $9,000
+- @b12 Rosa bills | ((@b12+0.7=black 12)) | $10,800
+- @dif (total) Billed, and never shipped | 2 | __@dif+0.4=yellow* $1,800__
+--- @wk
+# The same hole is __@wk+0.8=yellow open all year__
+stack @one max=93600 One short order
+- @one gray 1800 ((@one+0.5 $1,800))
+stack @wk2 max=93600 One short order a week
+- @wk2 dark 93600 ((@yrr $93,600)) ;; Sales that __@nvr=yellow* never happened__
+--- @h3
+# One person with __@bks the bikes__ and __@cnt+0.8 the count__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<g><path d="M1110 116L1110 154M1101.8 140.3L1110 154L1118.2 140.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M992 25V95A118 15 0 0 0 1228 95V25" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1110" cy="25" rx="118" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="83" text-anchor="middle">Credit limits</text></g>
+<g><path d="M572 458L572 518M563.8 504.3L572 518L580.2 504.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M484 365V439A88 15 0 0 0 660 439V365" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="572" cy="365" rx="88" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="425" text-anchor="middle">Price list</text></g>
+<g data-at="cnt!" data-fx="fade"><path d="M1462 286L1494 340M1479.9 332.4L1494 340L1494.1 324.0" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1451 358V446A61 15 0 0 0 1573 446V358" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1512" cy="358" rx="61" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1512" y="404" text-anchor="middle">Bike</text><text x="1512" y="446" text-anchor="middle">count</text></g>
+--- @mis
+# If a bike __@mis+0.4=yellow goes missing__...
+[left 38]
+image gus 1:1 w=500 | @mis+0.2 Gus
 [right]
-svg h=400
-<path d="M171 17H343L309 123H137Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" />
-<text x="240" y="184" text-anchor="middle">Shipping document</text>
-<path d="M240 214L240 286" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<g data-at="box" data-fx="fade"><text x="240" y="350" text-anchor="middle" font-weight="500">A box by the door</text></g>
+list plain
+- @chg The same person could __@chg+0.8=yellow* change the count__
+- @nob And __@nob+0.2 nobody else would know__
+- @sod That is a problem with // __@sod+0.1* segregation of duties__
+--- @thr
+# Three things to look for __@thr+0.8 on any chart__
+cards h=230
+- @t1 ![ana] A question // __@t1+0.4* with one way out__
+- @t2 ![box-by-door] A document // that __@t2+0.7* goes nowhere__
+- @t3 ![gus] One person with // __@t3+0.8* the goods and the records__
 ```
 
-Hole number two is over on the right. Look at the shipping document. An arrow goes in, and nothing comes out. So where does it go? You ask, and it turns out that it goes [box] into a box by the warehouse door. Does that matter? Let's try one order. [o] A shop orders 12 bikes, at $900 each. [s] There are only 10 in the warehouse, so 10 go out, and the shipping document says so. [b] But Rosa never sees it. Rosa bills from the order, and the order says 12. [x] So Black Bear just recorded $1,800 of sales for two bikes that are still waiting to be built. The one piece of paper that knew better was in the box.
+Now look at the whole thing for a few seconds. Does anything bother you? [h1] Look at the diamond. There's a "yes." [qn1] Where's the "no"? What happens when a shop is over its limit? [ask] We ask [an] Ana. [q1] "I let it through, and tell the owner later." [q2] So the bikes go to a shop that might never pay for them. [six] The six pages never mentioned that. The drawing made us ask. [h2] Now follow the shipping document. An arrow goes in, [qn2] and nothing comes out. [bxd] We ask Gus, and it goes in a box by the door. Rosa never sees it. Does that matter? [o12] A shop orders 12 bikes, at $900 each. [s10] The warehouse only has 10, so Gus ships 10. [b12] But Rosa bills from the order, so the bill says 12. [dif] That's $1,800 of sales, for two bikes that never left. [wk] And the hole is open all year. [one] One order is $1,800. [wk2] But if it happens once a week, that's [yrr] $93,600 by the end of the year, in sales that [nvr] never happened. [h3] The third hole isn't a shape. It's a name. Gus has [bks] the bikes, and Gus also [cnt] keeps the count of them. [mis] If a bike goes missing, [chg] the same person could change the count, [nob] and nobody else would know. That's a problem with [sod] segregation of duties. [thr] So on any chart, look for these three. [t1] A question with only one way out. [t2] A document that goes nowhere. [t3] And one person who has the goods, and the records of them.
 
-## Hole three (gus)
+## What could go wrong? (wrong)
 
 ```screen
-# One person with the bikes and the count
-svg h=430
-<rect x="105" y="21" width="210" height="118" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="210" y="200" text-anchor="middle">Type it in</text>
-<g data-at="n1" data-fx="fade"><text x="210" y="306" text-anchor="middle" font-weight="500">Ana</text></g>
-<rect x="525" y="21" width="210" height="118" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="630" y="200" text-anchor="middle">Bill it</text>
-<g data-at="n2" data-fx="fade"><text x="630" y="306" text-anchor="middle" font-weight="500">Rosa</text></g>
-<rect x="945" y="21" width="210" height="118" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1050" y="200" text-anchor="middle">Ship it</text>
-<path data-at="both" data-fx="fade" data-hide="1" d="M1016 293H1084" stroke="var(--marker)" stroke-width="54" stroke-linecap="round" />
-<g data-at="n3" data-fx="fade"><text x="1050" y="306" text-anchor="middle" font-weight="500">Gus</text></g>
-<path d="M1392.3 26.92V133.08A77.7 13 0 0 0 1547.7 133.08V26.92" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1470" cy="26.92" rx="77.7" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1470" y="200" text-anchor="middle">Inventory file</text>
-<path data-at="both" data-fx="fade" data-hide="1" d="M1436 293H1504" stroke="var(--marker)" stroke-width="54" stroke-linecap="round" />
-<g data-at="n4" data-fx="fade"><text x="1470" y="306" text-anchor="middle" font-weight="500">Gus</text></g>
+# Tie each one to __@tie an assertion__
+table What could go wrong | Assertion
+- @w1 A shop __@w1+0.8 cannot pay__ | __@v1* Valuation__
+- @w2 Billed, and __@w2+1 never shipped__ | __@v2* Occurrence__
+- @w3 Shipped, and __@w3+1.2 never billed__ | __@v3* Completeness__
+- @w5 Counted, and __@w5+1.6 not there__ | __@v5* Existence__
+- @w4 __@w4+0.2 A wrong price__ on the bill | __@v4* Accuracy__
+--- @hnd
+# Look hardest at __@ho0 the hand-offs__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<g><path d="M1110 116L1110 154M1101.8 140.3L1110 154L1118.2 140.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M992 25V95A118 15 0 0 0 1228 95V25" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1110" cy="25" rx="118" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="83" text-anchor="middle">Credit limits</text></g>
+<g><path d="M572 458L572 518M563.8 504.3L572 518L580.2 504.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M484 365V439A88 15 0 0 0 660 439V365" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="572" cy="365" rx="88" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="425" text-anchor="middle">Price list</text></g>
+<g><path d="M1462 286L1494 340M1479.9 332.4L1494 340L1494.1 324.0" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1451 358V446A61 15 0 0 0 1573 446V358" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1512" cy="358" rx="61" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1512" y="404" text-anchor="middle">Bike</text><text x="1512" y="446" text-anchor="middle">count</text></g>
+<text data-at="ho1" x="952" y="216" text-anchor="middle" hl="ho1+0.1*">Ana</text><text data-at="ho1+0.6" x="1268" y="280" text-anchor="middle" hl="ho1+0.8*">Gus</text><text data-at="los!" x="0" y="372" hl="los+0.1=yellow*">Lost, added twice,</text><text data-at="los!" x="0" y="420" hl="los+1.4=yellow*">or changed</text>
 ```
 
-You can't see the third hole in the shapes. You have to write a name next to each one. [n1] Ana types in the orders. [n2] Rosa sends the bills. [n3] Gus runs the warehouse, and ships the bikes. And one file isn't on our chart yet, because the pages only mention it once. Who keeps the count of what's in the warehouse? [n4] Gus does. [both] So Gus has the bikes, and the records of the bikes. If one goes missing, Gus can lower the count by one, and everything agrees. We talked about this in the video on segregation of duties. On a flowchart, you find it by reading the names.
+For each hole, the auditor asks what it could do to the financial statements, and [tie] ties it to an assertion. [w1] If a shop can't pay, receivables are worth less than they say. That's [v1] valuation. [w2] Bikes that were billed and never shipped aren't sales. That's [v2] occurrence. [w3] Turn it around. Bikes that were shipped and never billed are missing from sales. That's [v3] completeness. And with those papers in a box, nobody would notice. [w5] If Gus keeps counting a bike that's gone, the company reports a bike that it doesn't have. That's [v5] existence. [w4] And a wrong price is [v4] accuracy. [hnd] Look hardest where something gets typed in, or [ho0] handed from one person to the next, like [ho1] from Ana to Gus. It can be two programs, too, when one sends its data to the other every night. That's where things get [los] lost, added twice, or changed.
 
-## The same chart, fixed (fixed)
-
-```screen
-# Close the holes
-svg h=660
-<g><rect x="55" y="148" width="150" height="84" rx="42" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="130" y="110" text-anchor="middle">Start</text></g>
-<g><path d="M451 148H583L549 232H417Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M205 190L412 190M401 179L412 190L401 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="500" y="110" text-anchor="middle">Order</text></g>
-<g><rect x="795" y="148" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M588 190L790 190M779 179L790 190L779 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="870" y="110" text-anchor="middle">Type it in</text></g>
-<g><path d="M814.5 320.96V389.04A55.5 13 0 0 0 925.5 389.04V320.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="870" cy="320.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M870 234L870 300M859 289L870 300L881 289" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="790" y="367" text-anchor="end">Order file</text></g>
-<g><path d="M1200 139.6L1284 190L1200 240.4L1116 190Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M946 190L1112 190M1101 179L1112 190L1101 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1200" y="110" text-anchor="middle">Within the limit?</text></g>
-<g><rect x="1455" y="148" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M1286 190L1450 190M1439 179L1450 190L1439 201" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1368" y="168" class="ax" text-anchor="middle">Yes</text><text x="1530" y="110" text-anchor="middle">Ship it</text></g>
-<g><path d="M1481 478H1613L1579 562H1447Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M1530 234L1530 472M1519 461L1530 472L1541 461" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1530" y="614" text-anchor="middle">Shipping</text><text x="1530" y="658" text-anchor="middle">document</text></g>
-<g><rect x="795" y="478" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M870 404L870 472M859 461L870 472L881 461" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="870" y="614" text-anchor="middle">Bill it</text></g>
-<g><path d="M571 478H703L669 562H537Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M794 520L708 520M719 531L708 520L719 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="620" y="614" text-anchor="middle">Invoice</text></g>
-<g><rect x="295" y="478" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M532 520L450 520M461 531L450 520L461 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="370" y="614" text-anchor="middle">Get paid</text></g>
-<g><path d="M74.5 485.96V554.04A55.5 13 0 0 0 185.5 554.04V485.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="130" cy="485.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><path d="M294 520L192 520M203 531L192 520L203 509" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="130" y="614" text-anchor="middle">Ledger</text></g>
-<g data-at="x1" data-fx="fade" data-hide="1"><path d="M1200 246L1200 306M1189 295L1200 306L1211 295" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1222" y="288" class="ax">No</text><rect x="1125" y="312" width="150" height="84" rx="3" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="1200" y="442" text-anchor="middle">Someone else decides</text></g>
-<g data-at="x2" data-fx="fade" data-hide="1"><path d="M1442 520L952 520M963 531L952 520L963 509" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1197" y="572" text-anchor="middle">Bill what shipped</text></g>
-```
-
-What would fix them? [x1] When the answer is no, the order stops, and somebody other than Ana decides. [x2] The shipping document goes to Rosa, and Rosa bills what really left the building. And for the third one, somebody who isn't in the warehouse keeps the count. Now, fixing it is the client's job, not ours. What the chart gives us is a list of questions to go and ask. And when we do, we don't just take people's word for it. That's the next video.
-
-## Where to look (lanes)
+## Close the holes (fix)
 
 ```screen
-# Look where the work changes hands
-svg h=610
-<text x="0" y="112" font-weight="500">Sales</text>
-<text x="0" y="312" font-weight="500">Warehouse</text>
-<path class="gr" d="M0 200H1680" />
-<text x="0" y="512" font-weight="500">Billing</text>
-<path class="gr" d="M0 400H1680" />
-<path d="M321 58H453L419 142H287Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="370" y="184" text-anchor="middle">Order</text>
-<rect x="615" y="58" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="690" y="184" text-anchor="middle">Type it in</text><path d="M458 100L611 100M600 89L611 100L600 111" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<rect x="935" y="258" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1010" y="384" text-anchor="middle">Ship it</text>
-<rect x="1255" y="458" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1330" y="584" text-anchor="middle">Bill it</text>
-<path d="M769 100H1010V254M999 243L1010 254L1021 243" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1089 300H1330V454M1319 443L1330 454L1341 443" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<g data-at="h1" data-fx="fade" data-hide="1"><path d="M769 100H1010V254M999 243L1010 254L1021 243" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1040" y="170" class="ax">Hand-off</text></g>
-<g data-at="h2" data-fx="fade" data-hide="1"><path d="M1089 300H1330V454M1319 443L1330 454L1341 443" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1360" y="370" class="ax">Hand-off</text></g>
-```
-
-One more way to draw it. If a process goes through a lot of departments, give each one its own lane. That's called a process diagram. And it's good at showing you something. A number can only go wrong when somebody creates it, changes it, moves it, or adds it up. The moves are the easy ones to miss, and here you can see them. [h1] Sales hands it to the warehouse. [h2] The warehouse hands it to billing. Every time the line drops into another lane, something could get lost, or copied twice, or changed on the way. So those are the places where you ask, what could go wrong?
-
-## Draw this one (try)
-
-```screen
-# Your turn: draw what happens when a bike comes back
-[left 56]
-doc Page 6 ;; When a bike comes back
-- @p1 The warehouse fills out a slip |
-- @p2 The manager approves it |
-- @p3 Rosa credits the shop |
-- @p4 It's in the shop's record |
+# The same chart, with __@mgt+0.6 three changes__
+svg h=640
+<g><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g><path d="M174 236L300 236M286.3 244.2L300 236L286.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M335 190H495L465 282H305Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="400" y="249" text-anchor="middle">Order</text></g>
+<g><picture name="ana" x="800" y="176" width="170" height="150" /></g>
+<g><path d="M486 236L708 236M694.3 244.2L708 236L694.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="249" text-anchor="middle">Type it in</text></g>
+<g><path d="M800 286L800 342M791.8 328.3L800 342L808.2 328.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 365V439A90 15 0 0 0 890 439V365" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="800" cy="365" rx="90" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="425" text-anchor="middle">Order file</text></g>
+<g><path d="M889 236L984 236M970.3 244.2L984 236L970.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1110 161L1230 236L1110 311L990 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="228" text-anchor="middle">Credit</text><text x="1110" y="270" text-anchor="middle">OK?</text></g>
+<g><picture name="gus" x="1400" y="176" width="170" height="150" /></g>
+<g><path d="M1234 236L1308 236M1294.3 244.2L1308 236L1294.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1268" y="216" class="ax" text-anchor="middle">Yes</text><rect x="1315" y="190" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1400" y="249" text-anchor="middle">Ship it</text></g>
+<g><path d="M1380 286L1380 512M1371.8 498.3L1380 512L1388.2 498.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1286 515H1508L1474 625H1252Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1380" y="562" text-anchor="middle">Shipping</text><text x="1380" y="604" text-anchor="middle">document</text></g>
+<g><picture name="rosa" x="966" y="544" width="150" height="126" /></g>
+<g><path d="M800 458L800 518M791.8 504.3L800 518L808.2 504.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="715" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="800" y="583" text-anchor="middle" hl="f2b+0.1*">Bill it</text></g>
+<g><path d="M711 570L664 570M677.7 561.8L664 570L677.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M510 524H664L634 616H480Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="583" text-anchor="middle">Invoice</text></g>
+<g><path d="M486 570L438 570M451.7 561.8L438 570L451.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="263" y="524" width="170" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="348" y="583" text-anchor="middle">Get paid</text></g>
+<g><path d="M259 570L196 570M209.7 561.8L196 570L209.7 578.2" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M28 533V607A80 15 0 0 0 188 607V533" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="108" cy="533" rx="80" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="108" y="593" text-anchor="middle">Ledger</text></g>
+<g><path d="M1110 116L1110 154M1101.8 140.3L1110 154L1118.2 140.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M992 25V95A118 15 0 0 0 1228 95V25" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1110" cy="25" rx="118" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1110" y="83" text-anchor="middle">Credit limits</text></g>
+<g><path d="M572 458L572 518M563.8 504.3L572 518L580.2 504.3" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M484 365V439A88 15 0 0 0 660 439V365" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="572" cy="365" rx="88" ry="15" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="572" y="425" text-anchor="middle">Price list</text></g>
+<g data-at="f1!" data-fx="fade"><path d="M1110 316L1110 348M1101.8 334.3L1110 348L1118.2 334.3" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1134" y="345" class="ax">No</text><rect x="1032" y="352" width="164" height="104" rx="4" fill="#ffffff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="1114" y="396" text-anchor="middle" hl="f1+1.4*">Owner</text><text x="1114" y="438" text-anchor="middle" hl="f1+1.4*">decides</text></g>
+<g data-at="f1y!" data-fx="fade"><path d="M1200 404H1345V290M1336.8 303.7L1345 290L1353.2 303.7" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1262" y="388" class="ax" text-anchor="middle">Yes</text></g>
+<g data-at="f1n!" data-fx="fade"><path d="M1114 460L1114 488M1105.8 474.3L1114 488L1122.2 474.3" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1138" y="488" class="ax">No</text><rect x="1050" y="494" width="128" height="54" rx="27" fill="#ffffff" stroke="var(--green)" stroke-width="4" /><text x="1114" y="534" text-anchor="middle">Stop</text></g>
+<g data-at="f2!" data-fx="fade"><path d="M1262 570L892 570M905.7 561.8L892 570L905.7 578.2" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /></g>
+<g data-at="f3!" data-fx="fade"><path d="M1451 358V446A61 15 0 0 0 1573 446V358" fill="#ffffff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1512" cy="358" rx="61" ry="15" fill="#ffffff" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="1512" y="404" text-anchor="middle" hl="f3b+0.1*">Bike</text><text x="1512" y="446" text-anchor="middle" hl="f3b+0.1*">count</text><path d="M1466 512L1492 468M1492.1 484.0L1492 468L1477.9 475.6" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="1512" y="323" text-anchor="middle" hl="f3+1.4*">Not Gus</text></g>
+--- @tel
+# What __@tel+0.4 the auditor__ does
+[left 38]
+image explains-books 6:5 w=560
 [right]
-countdown Four shapes, and one question
---- @done
-# Four shapes, and one question
-svg h=430
-<g data-at="r1" data-fx="fade"><path d="M161 48H293L259 132H127Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="210" y="186" text-anchor="middle">Return slip</text></g>
-<g data-at="r2" data-fx="fade"><path d="M630 39.6L714 90L630 140.4L546 90Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="630" y="22" text-anchor="middle">Approved?</text><path d="M298 90L540 90M529 79L540 90L529 101" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /></g>
-<g data-at="r3" data-fx="fade"><rect x="975" y="48" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1050" y="186" text-anchor="middle">Credit the shop</text><path d="M716 90L969 90M958 79L969 90L958 101" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="840" y="66" class="ax" text-anchor="middle">Yes</text></g>
-<g data-at="r4" data-fx="fade"><path d="M1414.5 55.96V124.04A55.5 13 0 0 0 1525.5 124.04V55.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1470" cy="55.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1470" y="186" text-anchor="middle">Shop's record</text><path d="M1138 90L1408 90M1397 79L1408 90L1397 101" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /></g>
-<g data-at="r5" data-fx="fade" data-hide="1"><path d="M630 146L630 236" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="652" y="200" class="ax">No</text><text x="630" y="300" text-anchor="middle" font-weight="500" style="fill:var(--green);font-size:72px">?</text></g>
+list plain
+- @tel2 __@tel2+0.2* Tells management__ about the holes
+- @pln __@pln+0.4* Tests more__, where the holes were
+- @oct A change in October __@oct+1.2=yellow* does not fix March__
+--- @mv
+# And if __@mv+0.6 the system changes__?
+cards h=220
+- @old ![old-computer] The old system ;; __@old+0.6 4,812__ unpaid invoices ;; @dol $9,630,000
+- @nw ![servers] The new system ;; __@nw+0.6* 4,812__ unpaid invoices ;; @dol __@dol+0.4* $9,630,000__
+text @apv Compare __@apv+0.2 the count and the dollars__, before anybody uses the new one
 ```
 
-Now you draw one. This is page 6, about what happens when a bike comes back. [p1] The warehouse fills out a slip. [p2] The manager approves it. [p3] Rosa credits the shop, [p4] and that goes in the shop's record. Which four shapes do you need? And what would you ask? [stop] Stop the video here, and work it out. [pause 8] [done] [r1] The slip is a document, so it's slanted. [r2] The approval is a decision, so it's a diamond. [r3] The credit is a step, so it's a rectangle. [r4] And the shop's record is a file, so it's a cylinder. And the question? [r5] What happens if the manager says no?
+So how do you close them? Management does that, not the auditor. [mgt] It makes three changes. [f1] An order over the limit goes to the owner, not Ana. [f1y] If the owner says yes, it ships. [f1n] If not, it stops there. [f2] A copy of the shipping document goes to Rosa, so the bill says [f2b] what really left. [f3] And another copy goes to somebody outside the warehouse, who [f3b] keeps the count. So if a bike goes missing, the numbers won't match. [tel] And what does the auditor do? [tel2] The auditor tells management about the holes, and [pln] tests more where the holes were. [oct] Because a change that starts in October doesn't fix a sale from March. [mv] And if the company moves to a new system, like Hershey did, look at the move, too. [old] If the old system had 4,812 unpaid invoices, [nw] the new one should have the same number, [dol] and the same dollars. [apv] Somebody should compare them before the new system is used.
 
-## Before you answer (recap)
+## A page with no holes (page6)
 
 ```screen
-# Three things to look for on any flowchart
+# Page six: __@bck+0.6 a bike comes back__
+svg h=540
+<g data-at="bck!" data-fx="fade"><rect x="2" y="190" width="166" height="92" rx="46" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="85" y="249" text-anchor="middle">Start</text></g>
+<g data-at="rs!" data-fx="fade"><path d="M174 236L262 236M248.3 244.2L262 236L248.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M297 183H475L443 289H265Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="370" y="228" text-anchor="middle">Return</text><text x="370" y="270" text-anchor="middle">slip</text><picture name="gus" x="370" y="168" width="170" height="150" /></g>
+<g data-at="ap!" data-fx="fade"><path d="M466 236L566 236M552.3 244.2L566 236L552.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M710 156L850 236L710 316L570 236Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="710" y="228" text-anchor="middle">Give a</text><text x="710" y="270" text-anchor="middle">credit?</text><text x="710" y="145" text-anchor="middle" class="ax">Sales manager</text></g>
+<g data-at="cr!" data-fx="fade"><path d="M854 236L966 236M952.3 244.2L966 236L952.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="908" y="216" class="ax" text-anchor="middle">Yes</text><rect x="970" y="190" width="180" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1060" y="249" text-anchor="middle">Record it</text><picture name="rosa" x="1060" y="176" width="170" height="150" /></g>
+<g data-at="ac!" data-fx="fade"><path d="M1154 236L1262 236M1248.3 244.2L1262 236L1248.3 227.8" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><path d="M1268 189V283A108 15 0 0 0 1484 283V189" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1376" cy="189" rx="108" ry="15" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1376" y="240" text-anchor="middle">The shop's</text><text x="1376" y="282" text-anchor="middle">account</text></g>
+<g data-at="nc!" data-fx="fade"><path d="M710 322L710 398M701.8 384.3L710 398L718.2 384.3" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><text x="734" y="372" class="ax">No</text><path d="M611 401H841L809 511H579Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="710" y="448" text-anchor="middle">A letter</text><text x="710" y="490" text-anchor="middle">to the shop</text></g>
+--- @chk
+# Check __@chk+0.4 the same three things__
+list numbers
+- @k1 Does each question have __@k1+1 two ways out__? ;; __@y1* Yes__
+- @k2 Does each document __@k2+0.6 go somewhere__? ;; __@y2* To the manager, then to Rosa__
+- @k3 Is one person __@k3+0.7 holding both__? ;; @y3 __@y3+1.6* No, three people do it__
+--- @tru
+# A chart shows what __@tld people told you__
+[left 38]
+image client-visit 1:1 w=500
+[right]
+list plain
+- @tld It is __@tld+0.4=yellow* what they say__ they do
+- @flo To see if it is true, // __@flo+0.9* follow a real sale__
+```
+
+Let's try one more page, the last one. [bck] A shop sends a bike back. [rs] Gus fills in a return slip, [ap] and the sales manager decides if the shop gets a credit. [cr] If it's a yes, Rosa records the credit [ac] in the shop's account. [nc] If it's a no, the shop gets a letter. [chk] Now check the same three things. [k1] Does the question have two ways out? [y1] It does. [k2] Does the document go somewhere? [y2] It goes to the manager, and then to Rosa. [k3] Does one person have the goods and the records? [y3] Gus has the bike, the manager approves, and Rosa keeps the records. So this page has no holes. [tru] But remember what a chart is. It shows what [tld] people told you. [flo] To see if it's true, you have to follow a real sale, and that's a different job.
+
+## Narrative, flowchart, or diagram? (forms)
+
+```screen
+# Three ways to __@wri write down a process__
+cards h=220
+- @nar ![six-pages] A narrative ;; __@nar+0.8* Words__ ;; __@nar2 Simple steps__, or mostly judgment
+- @flw ![chart-on-board] A flowchart ;; __@flw+0.6* Shapes__ ;; Many steps, and __@flw2 many decisions__
+- @prm ![team] A process diagram ;; __@prm+1* Lanes__ ;; Work that __@prm2 crosses departments__
+--- @lan
+# One __@lan+0.4 lane__ for each department
+svg h=560
+<path class="gr" d="M0 180H1540M0 370H1540" />
+<text x="0" y="104" font-weight="500">Sales</text><text x="0" y="288" font-weight="500">Warehouse</text><text x="0" y="478" font-weight="500">Billing</text>
+<g data-at="l1!" data-fx="fade"><rect x="300" y="45" width="200" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><text x="400" y="104" text-anchor="middle">Type it in</text></g>
+<g data-at="l2!" data-fx="fade"><path d="M506 91H710V222M700 208L710 224L720 208" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="610" y="230" width="200" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><text x="710" y="289" text-anchor="middle">Ship it</text></g>
+<g data-at="l3!" data-fx="fade"><path d="M816 276H1020V412M1010 398L1020 414L1030 398" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" /><rect x="920" y="420" width="200" height="92" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" /><text x="1020" y="479" text-anchor="middle">Bill it</text></g>
+text @crs When an arrow __@crs* crosses a line__, somebody hands something over
+```
+
+A flowchart isn't the only way to [wri] write this down. [nar] Those six pages were a narrative. It's just words, and it's fine for [nar2] a simple process, or one that's mostly judgment. [flw] A flowchart is better when there are a lot of steps and [flw2] decisions, because the holes show. [prm] And a process diagram often gives each department a lane of its own, so it's good for work that [prm2] crosses departments. [lan] Here's our sale in lanes. [l1] Sales types it in, [l2] the warehouse ships it, [l3] and billing sends the bill. When an arrow [crs] crosses a line, somebody's handing something over. And you know what to ask there.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From six pages to three holes
 recap
-- @r1 A diamond with one way out | Ask about the no
-- @r2 A document that goes nowhere | Ask who uses it
-- @r3 The same name on the goods and the records | Ask who checks
+- @r1 :target: Pick | A __@z1* number that matters__, and the process behind it
+- @r2 :shapes: Draw | From __@z2* the start__ to __@z3* the ledger__
+- @r3 :database: The side | __@z4* Prices and limits__ change every sale
+- @r4 :circle-question-mark: Look for | No "no," __@z5* a dead end__, or __@z6* one person with both__
+- @r5 :triangle-alert: Ask | What could go wrong, and __@z7* which assertion__?
+- @r6 :arrow-left-right: Hand-offs | Where things get __@z8* lost or changed__
 ```
 
-So on any flowchart, look for three things. [r1] A decision with only one way out. [r2] A document that nobody uses. [r3] And one person who has both the goods and the records.
-
-## Your turn (question)
-
-And here's one from the book, about Grizzly's payroll. It walks you through the process in a sentence, and asks you for just one of the shapes. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Draw all of it, and the answer is there
-[left 50]
-svg h=600
-<g data-at="k1" data-fx="fade"><path d="M51 18H183L149 102H17Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="230" y="54">Time sheets</text><text x="230" y="100" class="ax">Go in</text></g>
-<g data-at="k2" data-fx="fade"><rect x="25" y="178" width="150" height="84" rx="3" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="230" y="214">Enter the hours</text><text x="230" y="260" class="ax">A step</text></g>
-<g data-at="k3" data-fx="fade"><path d="M44.5 345.96V414.04A55.5 13 0 0 0 155.5 414.04V345.96" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="100" cy="345.96" rx="55.5" ry="13" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="230" y="374" font-weight="500">Employee master file</text><text x="230" y="420" class="ax">Data is kept</text></g>
-<g data-at="k4" data-fx="fade"><path d="M100 489.6L184 540L100 590.4L16 540Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="230" y="534">Release the run?</text><text x="230" y="580" class="ax">Yes or no</text></g>
-[right]
-answers
-- @ok A cylinder
-- @x3 A diamond ;; The manager's decision
-- @x1 A parallelogram ;; The time sheets
-- @x2 A rectangle ;; The clerk's step
-```
-
-Let's draw all of it. [k1] The time sheets go in, [x1] so they're a parallelogram. That's the book's name for the slanted box. [k2] The clerk enters the hours. That's a step, [x2] and it's a rectangle. [k3] Then the system looks up a pay rate. Where? In the employee master file. It was there yesterday, and it'll be there tomorrow. It's a place where data is kept, [ok] so it's a cylinder. [k4] And the manager decides whether to release the pay. [x3] That's your diamond. All four shapes are in the question. You just had to know which one they asked for.
+So here's how you do it. [r1] Pick [z1] a number that matters, and find the process behind it. [r2] Draw it from [z2] the start to [z3] the ledger. [r3] Put in what comes from the side, like [z4] prices and credit limits. [r4] Then look for the holes. A question with no "no," [z5] a dead end, or [z6] one person who has the goods and the records. [r5] For each one, ask what could go wrong, and [z7] which assertion that is. [r6] And look hardest at the hand-offs, where things get [z8] lost or changed.
 
 ## Where to go next (outro)
 
-So the six pages were all true, and the holes were in what they left out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll go and see a company, pick one sale, and walk it all the way through. [date] See you there.
+So the story sounded fine, and the drawing showed three holes in it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll follow one real order from start to end, and ask to see every paper on the way. [date] See you there.

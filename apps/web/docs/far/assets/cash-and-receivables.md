@@ -13,6 +13,23 @@ Cash and receivables are the most liquid assets on the balance sheet, and they a
 
 The "original maturity" test trips up many candidates. Bear Co. buys a Treasury bill on December 1 that matures on February 1. Because only two months remained when Bear bought it, the bill is a cash equivalent. Polar Co. buys a note on March 1 that matures on August 1. Five months remain at purchase, so the note is **not** a cash equivalent, even when only one month remains at a later balance sheet date.
 
+```drawing
+# The months count from the day of purchase
+text: A timeline. Polar Co. buys its note on March 1 of Year 1, five months before it matures on August 1, so it is not a cash equivalent. Bear Co. buys its Treasury bill on December 1, two months before it matures on February 1 of Year 2, so it is a cash equivalent.
+slide: far/3.1/months/3
+timeline pad=0 2..14
+- year gray 2..12 Year 1
+- year gray 12..14 Year 2
+- 2 March 1 ;; Polar Co. buys
+- 7 w=330 August 1 ;; Its note matures
+- 11 December 1 ;; Bear Co. buys
+- 13 February 1 ;; Its bill matures
+- span gray 2..7 Five months: not a cash equivalent
+- span green 11..13 Two: it is
+```
+
+The test can decide the line for a great deal of money. At the end of 2025, Berkshire Hathaway reported about \$52 billion of cash and cash equivalents in all and, on a line of its own, about \$321 billion of short-term investments in Treasury bills. It counts a bill as a cash equivalent only if the bill matures within three months of the day Berkshire bought it ([annual report for 2025](https://www.berkshirehathaway.com/2025ar/2025ar.pdf)). The rest are the same kind of bill from the same government, with longer to run when Berkshire bought them.
+
 | Item | Typical treatment |
 | --- | --- |
 | Currency, coins, and demand deposits | Cash |
@@ -56,6 +73,8 @@ Cash equivalents are short-term, highly liquid investments with an original matu
 ### Restricted Cash and Overdrafts {/* #restricted-cash-and-overdrafts */}
 
 **Restricted cash** is set aside for a stated purpose, such as debt service, collateral, or plant expansion. If the restriction is material, report it separately from unrestricted cash, as a current or noncurrent asset depending on what the cash is for and when it will be used. Cash set aside to buy or build a long-term asset, such as a plant, is noncurrent even if it will be spent within a year. In the statement of cash flows, however, restricted cash is included with cash and cash equivalents in the beginning and ending balances.
+
+Lyft shows both treatments. At the end of 2025, it had about \$1.1 billion of cash and cash equivalents and another \$705 million of restricted cash, most of it held as collateral for insurance ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1759509/000162828026006960/R3.htm)). On the balance sheet, the restricted cash is on a line of its own, outside current assets. The statement of cash flows explains the change in the two together, about \$1.8 billion at year-end.
 
 **Bank overdrafts** are generally reported as **current liabilities**. If an entity has more than one account at the same bank, a negative balance may be offset against a positive balance at that bank. An overdraft may not be netted against an account at a different bank.
 
@@ -154,6 +173,39 @@ Dr. Petty cash[a] 200
 ## Bank Reconciliations {/* #bank-reconciliations */}
 
 The cash balance in the general ledger rarely agrees with the bank statement on the same date, because each side knows about items the other has not yet recorded. A **bank reconciliation** brings both balances to the same **true (adjusted) cash balance**, the amount reported on the balance sheet.
+
+```drawing
+# Each side knows something the other does not
+text: The company's books on the left and the bank's record on the right, each with an arrow to the true cash balance between them. The books still lack the bank's fees, interest, and returned checks. The bank still lacks the latest deposits and the checks that nobody has cashed.
+slide: far/3.2/two/3
+svg h=480
+<picture name="ledger" x="255" y="290" width="330" height="260" />
+<picture name="bank" x="1350" y="290" width="330" height="260" />
+<text x="255" y="352" text-anchor="middle" font-weight="500">The company's books</text>
+<text class="ax" x="255" y="406" text-anchor="middle">Not in them yet: bank fees,</text>
+<text class="ax" x="255" y="450" text-anchor="middle">interest, and returned checks</text>
+<text x="1350" y="352" text-anchor="middle" font-weight="500">The bank's record</text>
+<text class="ax" x="1350" y="406" text-anchor="middle">Not in it yet: the last deposits,</text>
+<text class="ax" x="1350" y="450" text-anchor="middle">and checks not cashed</text>
+<road y="180" from="455" to="610" class="green" />
+<road y="180" from="1140" to="980" class="green" />
+<text x="790" y="172" text-anchor="middle" font-weight="500">The true</text>
+<text x="790" y="222" text-anchor="middle" font-weight="500">cash balance</text>
+[phone]
+svg h=560
+<picture name="ledger" x="150" y="210" width="230" height="190" />
+<picture name="bank" x="670" y="210" width="230" height="190" />
+<text x="150" y="268" text-anchor="middle" font-weight="500">The books</text>
+<text x="670" y="268" text-anchor="middle" font-weight="500">The bank</text>
+<text class="ax" x="0" y="340">The books still lack bank fees,</text>
+<text class="ax" x="0" y="384">interest, and returned checks.</text>
+<text class="ax" x="0" y="456">The bank still lacks the last deposits,</text>
+<text class="ax" x="0" y="500">and checks not cashed.</text>
+<road y="126" from="285" to="325" class="green" />
+<road y="126" from="535" to="495" class="green" />
+<text x="410" y="118" text-anchor="middle" font-weight="500">The true</text>
+<text x="410" y="164" text-anchor="middle" font-weight="500">balance</text>
+```
 
 The trick is to sort each reconciling item by who does not yet know about it:
 
@@ -255,6 +307,24 @@ $$
 Use deposits and checks only. The bank statement's credits may also include a note the bank collected or interest it paid, and its charges may include service fees or NSF checks. Those are book-side reconciling items, so take them out of the bank's totals first.
 
 At November 30, Bear Co. had deposits in transit of \$4,000 and outstanding checks of \$6,500. In December, Bear recorded deposits of \$70,000 and checks of \$58,000. The bank's December statement shows credits of \$72,500, including a \$1,500 note it collected for Bear, and charges of \$61,300, including a \$300 NSF check. The bank credited \$71,000 of deposits, so \$3,000 is in transit at December 31 (\$4,000 + \$70,000 - \$71,000). It paid \$61,000 of checks, so \$3,500 is outstanding (\$6,500 + \$58,000 - \$61,000).
+
+```drawing
+# What is left at the end is still on its way
+text: Two T accounts for Bear Co. in December. Deposits in transit start at $4,000, rise by $70,000 of deposits recorded, fall by $71,000 credited by the bank, and end at $3,000. Outstanding checks start at $6,500, rise by $58,000 of checks written, fall by $61,000 paid by the bank, and end at $3,500.
+slide: far/3.2/find/2
+[left 47]
+tacct Deposits in transit
+- left Nov. 30 | 4,000
+- left Recorded | 70,000
+- right Credited | 71,000
+- left (total) Dec. 31 | 3,000
+[right]
+tacct Outstanding checks
+- right Nov. 30 | 6,500
+- right Written | 58,000
+- left Paid | 61,000
+- right (total) Dec. 31 | 3,500
+```
 
 <MultipleChoice id="MCQ-FAR-00181">
 
@@ -368,7 +438,25 @@ Installment and deferred receivables from customers are current assets when thei
 
 U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model in ASC 326 for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
 
+The first quarter of 2020 showed how far ahead of the write-offs the expense can run. JPMorgan Chase adopted CECL on January 1, and the change alone, which was not an expense, raised its allowance by about \$4.3 billion. Over the next three months, it wrote off only about \$1.5 billion of loans, net of recoveries. But the pandemic had begun, and its forecast now had the economy shrinking fast, so it recorded a provision (its name for credit loss expense) of about \$8.3 billion. The allowance on its loans and lending commitments together, about \$14.3 billion at the start of the year, ended March at about \$25.4 billion ([Form 10-Q for the first quarter of 2020](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/1q20-10-q.pdf)).
+
 The **direct write-off method**, which records expense only when a specific account proves uncollectible, is not acceptable under GAAP when credit losses are material. It recognizes the expense in the wrong period and overstates receivables until the write-off.
+
+Say that Bear Co. sells \$3,000 of skis on credit to a shop in June of Year 1, and the shop closes in November of Year 2 without having paid:
+
+```drawing
+# Waiting puts the loss in the wrong year
+text: A timeline of two years. Bear Co. makes the sale in June of Year 1, and the shop closes in November of Year 2. With an allowance, the expected loss is recorded in Year 1, with the sale. With direct write-off, the loss is recorded in Year 2.
+slide: far/3.3/early/2
+timeline pad=0 0..24
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 5.5 w=360 June ;; The sale
+- 22 w=360 November ;; The shop closes
+table What goes in each year | Year 1 | Year 2
+- With an allowance | The sale and the expected loss | Nothing new
+- With direct write-off | The sale alone | __=yellow The loss__
+```
 
 <MultipleChoice id="MCQ-FAR-00185">
 
@@ -466,6 +554,33 @@ Dr. Credit loss expense[x] 5,000
 ```
 
 Polar reports accounts receivable of \$200,000 less an allowance of \$6,000, or \$194,000 net. Notice that net receivables did not change when the account was written off: gross receivables and the allowance fell by the same amount.
+
+Before the adjustment, always check which side the allowance's balance is on. Had Polar written off \$2,000 more during the year, with the same aging at the end of it, the allowance would have a \$1,000 debit balance (\$5,000 - \$6,500 + \$500). Credit loss expense would then have to cover that shortfall too, for \$7,000 in all:
+
+```drawing
+# From a debit balance, it takes more expense to get there
+text: Two bars that end at the $6,000 credit balance the aging requires. From a $1,000 credit balance, the expense is $5,000. From a $1,000 debit balance, on the other side of zero, it is $7,000.
+slide: far/3.3/debit/2
+svg h=440
+<g><line x1="300" y1="60" x2="300" y2="270" style="stroke:var(--line);stroke-width:3" /><line x1="300" y1="336" x2="300" y2="430" style="stroke:var(--line);stroke-width:3" /><text x="300" y="36" text-anchor="middle" style="fill:var(--quiet)">Zero</text></g>
+<g><line x1="1420" y1="60" x2="1420" y2="430" style="stroke:var(--line);stroke-width:3" /><text x="1420" y="36" text-anchor="middle" style="fill:var(--quiet)">Required: $6,000</text></g>
+<text x="487" y="122">From a $1,000 credit</text>
+<g><bar x="487" y="146" width="927" class="gray" height="70" /></g>
+<text x="1400" y="122" text-anchor="end" font-weight="500">Expense: $5,000</text>
+<text x="113" y="312">From a $1,000 debit</text>
+<g><bar x="113" y="336" width="1301" class="green" height="70" /></g>
+<text x="1400" y="312" text-anchor="end" font-weight="500">Expense: $7,000</text>
+[phone]
+svg h=520
+<g><line x1="150" y1="60" x2="150" y2="280" style="stroke:var(--line);stroke-width:3" /><line x1="150" y1="400" x2="150" y2="510" style="stroke:var(--line);stroke-width:3" /><text x="150" y="36" text-anchor="middle" style="fill:var(--quiet)">Zero</text></g>
+<g><line x1="810" y1="60" x2="810" y2="510" style="stroke:var(--line);stroke-width:3" /><text x="816" y="36" text-anchor="end" style="fill:var(--quiet)">Required: $6,000</text></g>
+<text x="260" y="112">From a $1,000 credit</text>
+<text x="260" y="162" font-weight="500">Expense: $5,000</text>
+<g><bar x="260" y="186" width="544" class="gray" height="70" /></g>
+<text x="40" y="332">From a $1,000 debit</text>
+<text x="40" y="382" font-weight="500">Expense: $7,000</text>
+<g><bar x="40" y="410" width="764" class="green" height="70" /></g>
+```
 
 <MultipleChoice id="MCQ-FAR-00187">
 
@@ -592,6 +707,18 @@ Dr. Notes receivable[a] 50,000
 
 The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, ASC 606 lets the seller skip this discounting as a practical expedient.
 
+```drawing
+# The note grows to its face amount
+text: The carrying amount of Sloth Security's note. It starts at $42,867 at the sale, grows by $3,429 of interest in the first year and $3,704 in the second, and reaches $50,000 at maturity.
+slide: far/3.4/grow
+bridge h=340 max=51000 min=38000 $
+- (start) At the sale | 42867
+- Interest, // year 1 | +3429
+- Interest, // year 2 | +3704
+- (total) At maturity | 50000
+small The columns start at $38,000
+```
+
 <MultipleChoice id="MCQ-FAR-00191">
 
 On January 1, Year 1, Panda Industries sold merchandise and accepted a \$133,100 non-interest-bearing note due December 31, Year 3. The merchandise has no established cash price, and the market rate of interest for a note of this kind is 10%. The present value of \$1 at 10% for three periods is 0.751315. Panda amortizes the discount using the effective interest method. What amount should Panda report as interest income on the note for Year 2?
@@ -660,6 +787,23 @@ Dr. Loss on sale of note receivable[lo] 236
     Cr. Interest receivable[a] 300
 ```
 
+Why a loss, when the note still pays interest? In its last four months, the note earns \$600 (\$20,000 × 9% × 4/12), but the bank charges \$836 for them, at a higher rate and on the whole maturity value. Grizzly covers the difference:
+
+```drawing
+# The bank charges more than the note will still earn
+text: A timeline from March 1 to September 1. Grizzly Inc. earns $300 of interest in the first two months. It takes the $20,000 note to the bank on May 1, and the bank waits four months for the $20,900. Under it, a bar of the bank's $836 charge: $600 is the interest that the note still earns, and $236 is Grizzly's loss.
+slide: far/3.4/bank/2
+timeline pad=0 0..6
+- 0 w=330 March 1 ;; $20,000 note
+- 2 w=330 May 1 ;; To the bank
+- 6 w=330 September 1 ;; $20,900 due
+- span gray 0..2 Grizzly earns $300
+- span green 2..6 The bank waits four months
+stack max=836 The bank's charge: $836
+- gray 600 $600 ;; Interest the note still earns
+- dark 236 $236 ;; Grizzly's loss
+```
+
 Discounting is a transfer of a receivable, so the sale-or-borrowing test in the next section applies to it. Banks often discount notes **with recourse**: if the maker does not pay at maturity, the company that discounted the note must. When the transfer still qualifies as a sale, the company records its recourse obligation as a liability at fair value, which increases the loss. When it does not qualify, the note stays on the books, and the proceeds are recorded as a borrowing.
 
 <MultipleChoice id="MCQ-FAR-00193">
@@ -691,6 +835,17 @@ Dr. Loss on sale of note receivable[lo] 590
 ### Using the Cash Price to Value a Note {/* #using-the-cash-price-to-value-a-note */}
 
 When a note received in a sale states no interest or an unreasonably low rate, the seller has to split the note into a sale and a loan. Discounting at the market rate is one way to do it, used when the goods have no established cash price. When they do have one, the cash selling price is the better evidence: it is what the customer would have paid without financing, so it is the revenue, and everything the note adds above it is interest. (The general rule for a note exchanged for goods or services is to use the fair value of the goods or the market value of the note, whichever is more clearly determinable.) The rate that discounts the note's payments to the cash price, its **implicit rate**, then drives interest income under the effective interest method.
+
+```drawing
+# Which amount is the sale?
+text: Three questions about a note from a sale. Is its rate below the market rate? If not, the sale is the face amount. Is it due more than a year after the sale? If not, the face amount is allowed. Is the goods' cash price unknown? If the goods have an established one, that is the sale. If all three answers are yes, the sale is the note's present value.
+slide: far/3.4/price/4
+fork
+- Is the rate below the market rate? | No > Face amount
+- Is it due more than a year after the sale? | No > Face amount is allowed
+- Is the cash price unknown? | No > The cash price
+- (end) Present value
+```
 
 On the balance sheet, the unamortized discount is a direct deduction from the face amount of the note, not a separate liability or deferred credit, so the note appears at its carrying amount.
 
@@ -744,6 +899,19 @@ Companies also raise cash from receivables before customers pay. The accounting 
 
 Under ASC 860, a transfer is a **sale** only if the transferor gives up control. All three conditions must be met: the receivables are legally isolated from the transferor (beyond the reach of its creditors, even in bankruptcy), the transferee has the right to pledge or exchange them, and the transferor does not keep effective control (for example, through an agreement to repurchase them). If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the balance sheet, and the cash received is recorded as a liability.
 
+```drawing
+# Three yeses make it a sale
+text: Three questions, in order. Are the receivables out of reach of the seller's creditors? Can the buyer pledge or exchange them? Has the seller given up effective control? A no to any of them makes the transfer a secured borrowing. Three yeses make it a sale.
+slide: far/3.5/test/2
+stairs
+- Out of reach // of creditors? | No > Secured borrowing
+- Can the buyer // resell them? | No > Secured borrowing
+- Has the seller // given up control? | No > Secured borrowing
+- (end) Sale
+```
+
+Two phone companies show the difference on a balance sheet. T-Mobile sells some of its customers' monthly bills and phone installments to outside companies that it does not control. At the end of 2025, about \$1.65 billion of those receivables were off its balance sheet, and its losses on these sales for the year were \$58 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R15.htm)). Verizon moves receivables like these into separate companies that borrow against them. It still controls those companies, so everything stays on its own balance sheet: about \$30 billion of receivables and about \$27 billion of debt ([Form 10-K for 2025](https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf)).
+
 Two common borrowing arrangements are the simplest. In a **pledge**, the company uses its receivables in general as collateral for a loan. It records only the loan and discloses the pledge. In an **assignment**, specific receivables are assigned to a lender as collateral. The company records the loan, reclassifies the assigned receivables to a separate account (Accounts receivable assigned), and discloses the arrangement. As customers pay the assigned accounts, the company credits Accounts receivable assigned, and the cash it passes on to the lender reduces the note. Panda Industries assigns \$50,000 of receivables to its bank as collateral for a \$40,000 loan, and the bank charges a 1% finance fee, which it keeps from the cash it lends. A fee paid to the lender is a discount on the note: Panda reports the note net of the unamortized fee and amortizes the fee to interest expense over the loan's term.
 
 ```journal
@@ -761,6 +929,27 @@ Dr. Cash[a] 111,600
 Dr. Due from factor[a] 6,000
 Dr. Loss on sale of receivables[lo] 2,400
     Cr. Accounts receivable[a] 120,000
+```
+
+Two amounts keep the cash below \$120,000, but only the fee is a loss. The holdback is still Bear's money:
+
+```drawing
+# Where the $120,000 goes
+text: From $120,000 of receivables, the factor keeps a 2% fee of $2,400, which is Bear Co.'s loss, and holds back 5%, or $6,000, which it will pay later. Bear gets $111,600 in cash today.
+slide: far/3.5/factor/2
+bridge h=380 max=121000 min=104000 $
+- (start) Receivables | 120000
+- Fee: // a loss | -2400
+- Held back: // due from factor | -6000
+- (total) Cash today | 111600
+small The columns start at $104,000
+[phone]
+bridge h=380 max=121000 min=104000 $
+- (start) Sold | 120000
+- Fee | -2400
+- Held // back | -6000
+- (total) Cash // today | 111600
+small The columns start at $104,000
 ```
 
 If the same transfer were with recourse and the recourse obligation had a fair value of \$1,500, Bear would also credit a recourse liability for \$1,500, and the loss would be \$3,900.

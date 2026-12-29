@@ -13,6 +13,17 @@ The income statement is an accrual-basis statement: revenues are recognized when
 
 **Revenues** and **expenses** come from the entity's ongoing major or central operations (the wording the Codification uses to define revenue): sales revenue, service revenue, and interest revenue for a bank on one side; cost of goods sold, salaries, and depreciation on the other. **Gains** and **losses** are increases and decreases in equity from other transactions and events, typically peripheral or incidental ones such as selling a piece of equipment or settling a lawsuit. The distinction drives where an item appears on the statement, and it also drives how the item is reported.
 
+```drawing
+# Only revenues and expenses come from the main business
+text: Four pictures in two pairs. Revenues, such as selling the goods, and expenses, such as paying wages, come from the main business. Gains, such as selling an old truck for more than its carrying amount, and losses, such as settling a lawsuit, come from other events.
+slide: far/2.2/four
+cards h=200
+- ![bike-buyer] Revenues ;; Selling goods
+- ![pay-window] Expenses ;; Paying wages
+- ![truck-sale] Gains ;; Selling a truck
+- ![gavel] Losses ;; Settling a lawsuit
+```
+
 **Revenues and expenses are reported gross. Gains and losses are reported net.** When Bear Co. sells equipment that cost \$50,000, with accumulated depreciation of \$30,000, for \$25,000, it does not report \$25,000 of revenue and \$20,000 of expense. It reports a single gain of \$5,000:
 
 $$
@@ -104,7 +115,34 @@ A **multiple-step** statement separates operating from nonoperating activities a
 
 Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
+```drawing
+# The multiple-step statement stops on the way down
+text: A running total. Sales of $500,000 less cost of goods sold of $300,000 leave gross profit of $200,000. Less operating expenses of $90,000, that leaves operating income of $110,000. Less $8,000 of other items and $30,600 of income tax, net income is $71,400.
+slide: far/2.2/multi/3
+bridge h=400 $
+- (start) Sales | 500000
+- Cost of // goods sold | -300000
+- (total) green Gross // profit | 200000
+- Operating // expenses | -90000
+- (total) green Operating // income | 110000
+- Other // items, net | -8000
+- Income // tax | -30600
+- (total) Net // income | 71400
+[phone]
+stack max=500000 Sales: $500,000
+- gray 300000 $300,000 ;; Cost of goods sold
+- green 200000 $200,000 ;; Gross profit
+stack max=500000 Gross profit: $200,000
+- gray 90000 $90,000 ;; Operating expenses
+- green 110000 $110,000 ;; Operating income
+stack max=500000 Operating income: $110,000
+- gray 38600 $38,600 ;; Other items and income tax
+- green 71400 $71,400 ;; Net income
+```
+
 Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
+
+Real companies use both. ExxonMobil's statement has the single-step shape. For 2025, it added up \$332 billion of revenues and other income, subtracted \$291 billion of costs and other deductions at once, and reported \$41 billion of income before income taxes, with no line for gross profit or operating income ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/R3.htm)). The statement of lululemon stops along the way. For fiscal 2025, it went from \$11.1 billion of net revenue to \$6.3 billion of gross profit, \$2.2 billion of income from operations, and \$1.6 billion of net income ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
 
 <MultipleChoice id="MCQ-FAR-00046">
 
@@ -219,6 +257,22 @@ An unusual or infrequent item stays in income from continuing operations. Grizzl
 
 The first lines of a multiple-step statement are small calculations of their own. **Net sales** is gross sales less sales returns and allowances and sales discounts, which reduce revenue rather than count as expenses. **Cost of goods sold** for a company using a periodic inventory system is beginning inventory plus net purchases, less ending inventory. Net purchases add the cost of bringing goods in, **freight-in**, and subtract purchase returns and allowances and purchase discounts. The cost of shipping goods out to customers, **freight-out**, is different: it is a selling expense, reported below gross profit.
 
+```drawing
+# Freight-in and freight-out go to different lines of the income statement
+text: Goods travel from a supplier to the company and from the company to its customer. The freight-in on the first trip becomes part of cost of goods sold. The freight-out on the second trip is a selling expense.
+slide: far/2.2/sales/2
+svg h=320
+<g><picture name="factory" x="130" y="230" width="240" height="220" /><text x="130" y="290" text-anchor="middle">Supplier</text></g>
+<g><picture name="warehouse" x="840" y="230" width="240" height="220" /><text x="840" y="290" text-anchor="middle">The company</text></g>
+<g><picture name="moving" x="1550" y="230" width="240" height="220" /><text x="1550" y="290" text-anchor="middle">Customer</text></g>
+<road y="130" from="290" to="680" /><g><text x="485" y="90" text-anchor="middle" font-weight="500">Freight-in</text><text class="ax" x="485" y="186" text-anchor="middle">Cost of goods sold</text></g>
+<road y="130" from="1000" to="1390" /><g><text x="1195" y="90" text-anchor="middle" font-weight="500">Freight-out</text><text class="ax" x="1195" y="186" text-anchor="middle">Selling expense</text></g>
+[phone]
+cards h=170
+- ![factory] Freight-in, from the supplier ;; Part of cost of goods sold
+- ![moving] Freight-out, to the customer ;; A selling expense
+```
+
 Panda Industries reports gross sales of \$900,000, sales returns and allowances of \$20,000, and sales discounts of \$10,000. Its inventory was \$80,000 at the start of the year and \$95,000 at the end, and it had purchases of \$500,000, freight-in of \$15,000, purchase returns of \$8,000, purchase discounts of \$7,000, and freight-out of \$12,000:
 
 | Panda Industries | Amount |
@@ -236,6 +290,20 @@ Panda Industries reports gross sales of \$900,000, sales returns and allowances 
 | **Gross profit** | **\$385,000** |
 
 The \$12,000 of freight-out appears with selling expenses, below gross profit, and does not affect cost of goods sold.
+
+The computation works because everything that Panda had to sell during the year was either sold or still on hand at the end:
+
+```drawing
+# What is not left at year-end was sold
+text: Two bars of the same length, $580,000. The first is what Panda had to sell: $80,000 of beginning inventory and $500,000 of net purchases. The second is where it went: $485,000 to cost of goods sold, and $95,000 to ending inventory.
+slide: far/2.2/sales/4
+stack max=580000 What Panda had to sell: $580,000
+- gray 80000 $80,000 ;; Beginning // inventory
+- gray 500000 $500,000 ;; Net purchases
+stack max=580000 Where it went
+- green 485000 $485,000 ;; Cost of goods sold
+- gray 95000 $95,000 ;; Ending inventory
+```
 
 <MultipleChoice id="MCQ-FAR-00049">
 
@@ -332,13 +400,13 @@ text: The same 60 cafes, twice. In the first picture, 3 of them are closed, and 
 slide: far/2.3/koala
 [left 50]
 cap It closes 3 of them
-svg h=332
-<many picture="shop" count="60" across="12" x="0" y="0" size="56" step="68" closed="19 40 47" />
+svg h=322
+<many picture="shop" count="60" across="12" x="0" y="0" size="54" step="66" closed="19 40 47" />
 big Continuing operations ;; It still runs cafes
 [right]
 cap It sells all 60
-svg h=332
-<many picture="shop" count="60" across="12" x="0" y="0" size="56" step="68" gone="60" />
+svg h=322
+<many picture="shop" count="60" across="12" x="0" y="0" size="54" step="66" gone="60" />
 big __Discontinued operations__ ;; It leaves a whole line of business
 ```
 
@@ -376,7 +444,15 @@ timeline -60..82 pad=0
 - 41 ^ February 10 ;; Meets the criteria
 - 60 March 1 ;; Statements issued
 buckets
-- Year 2 statements ;; Continuing operations, and a note about the sale
+- Year 2 statements ;; Continuing operations, with a note
+- Year 3 statements ;; __Discontinued operations__, for both years
+[phone]
+timeline upright 0..82
+- 0 December 31, Year 2 ;; Held and used
+- 41 February 10, Year 3 ;; Meets the criteria
+- 60 March 1, Year 3 ;; Year 2 statements issued
+buckets
+- Year 2 statements ;; Continuing operations, with a note
 - Year 3 statements ;; __Discontinued operations__, for both years
 ```
 
@@ -583,6 +659,23 @@ The same table must include certain expense amounts that GAAP already requires t
 
 For example, if Grizzly Inc., a public company, reports "Cost of sales" of \$600,000 on its income statement, its note might show that the caption includes \$380,000 of inventory purchases, \$150,000 of employee compensation, and \$40,000 of depreciation, with the remaining \$30,000 described as freight and other costs.
 
+```drawing
+# What is inside Grizzly's $600,000 of cost of sales
+text: The $600,000 of cost of sales in four parts. Inventory purchases are $380,000, employee compensation is $150,000, depreciation is $40,000, and the last $30,000 is described in words.
+slide: far/2.2/inside/2
+columns h=360 $
+- Purchases of // inventory | 380000
+- Employee // compensation | 150000
+- Depreciation | 40000
+- Freight and other, // described in words | 30000
+[phone]
+stack max=600000
+- green 380000 $380,000 ;; Purchases of inventory
+- dark 150000 $150,000 ;; Employee compensation
+- gray 40000 $40,000 ;; Depreciation
+- (hatch) 30000 $30,000 ;; Freight and other, described in words
+```
+
 ASU 2024-03 applies to annual reporting periods beginning after December 15, 2026, and to interim periods within annual reporting periods beginning after December 15, 2027. ASU 2025-01 clarified that wording, so that every public business entity, including one whose fiscal year does not end in December, first applies the disclosures in an annual period. A calendar-year company first includes them in its 2027 annual financial statements and in its quarterly reports in 2028. Under the AICPA's policy on new pronouncements, ASU 2024-03 is eligible for testing starting January 1, 2027, the first calendar quarter after its earliest mandatory effective date. It does not apply to private companies or not-for-profit entities.
 
 <MultipleChoice id="MCQ-FAR-00057">
@@ -635,6 +728,25 @@ Dr. Accounts payable[l]                 115,000
 ```
 
 Over the life of the transaction, Grizzly's net loss is \$2,000, the difference between the \$110,000 originally recorded and the \$112,000 paid.
+
+```drawing
+# Each year has its own gain or loss
+text: A line chart of what Grizzly owes in dollars for its €100,000 payable. It is $110,000 at the purchase, when a euro costs $1.10, and $115,000 at year-end, at $1.15, a loss of $5,000 for the first year. It is $112,000 at the payment, at $1.12, a gain of $3,000 for the second year.
+slide: far/14.5/settle/2
+chart h=520 x=0..70 y=106000..118000:4000 $ xt="5 Purchase, 35 Year-end, 65 Payment"
+- line dark 5,110000 35,115000 at=6,115600 to=19 ;; First year: $5,000 loss
+- line green 35,115000 65,112000 at=48,116600 ;; Next year: $3,000 gain
+- dot dark 5,110000 at=5.5,108400 ;; At $1.10: $110,000
+- dot dark 35,115000 at=29,112400 ;; At $1.15: $115,000
+- dot green 65,112000 at=50,110900 ;; At $1.12: $112,000
+[phone]
+chart h=520 x=0..70 y=106000..118000:4000 $ xt="5 Bought, 35 Year-end, 65 Paid"
+- line dark 5,110000 35,115000 at=2,116800 ;; $5,000 loss
+- line green 35,115000 65,112000 at=44,116800 to=50 ;; $3,000 gain
+- dot dark 5,110000 at=8,108300 ;; $110,000
+- dot dark 35,115000 at=27,112200 ;; $115,000
+- dot green 65,112000 at=46,110700 ;; $112,000
+```
 
 :::tip[Which way did the dollar move?]
 

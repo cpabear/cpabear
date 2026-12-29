@@ -3,192 +3,316 @@ number: 15.8
 title: Single audits 2: questioned costs // and the schedule of findings
 subtitle: From one odd purchase to an opinion on the program
 bear: graduate
-question: MCQ-AUD-01226
+voice: Rob
+spoken: shine
+links: Uniform Guidance for Single Audits: the chapter, practice questions, and a simulation
 ---
 
-## Who paid for this laptop? (hook)
+## When we question a cost (hook)
 
 ```screen
-# Should taxpayers pay for this?
-[left 48]
-image laptop-classroom 4:3 ;; A flashy, very expensive laptop on a tiny desk in an after-school classroom, next to crayons and juice boxes
+# Some costs __@ti1 raise a question__
+[left 38]
+image receipts 1:1 w=460
 [right]
-table After-school program | Cost
-- @h1 One laptop | $4,100
-- @h2 One that would do the job | $900
+big A __@qc2* questioned cost__
+list plain
+- @qc A federal program paid for it, // and it looks wrong
+- @sto That does not mean // that somebody __@sto2=yellow stole it__
+- @ask It means that // __@ask2 somebody has to explain it__
+--- @ms
+# Mississippi, __@ti2 $94 million__
+[left 38]
+image statehouse 1:1 w=480
+[right]
+big Its state auditor questioned about __@ms2 $94 million__
+list plain
+- @ms3 It went to __@ms3b two nonprofit groups__
+- @ms4 From the state department // that __@ms4b helps poor families__
+small @ms1 Mississippi Office of the State Auditor, // single audit for fiscal year 2019, finding 2019-030
+--- @ops
+# How can __@ti3 both be true__?
+table The auditor's opinion on | It was
+- @op1 The welfare program | __@op1b=yellow* Adverse__
+- @op2 The state's financial statements | __@op2b* Clean__
 ```
 
-An after-school program needed a laptop to keep track of who shows up. [h1] It bought this one, for $4,100. [h2] One that does the job costs about $900. And federal money paid for it. The program belongs to Bruin Community Foundation, and in the last video, it came out as one of the three that we have to test. So what do we do with a laptop like that? [title] In this video, we'll go through what this program bought, put a number on what we don't like, and follow that number all the way to our reports.
+When a federal program pays for something, [qc] and it looks wrong, we have a name for it: [qc2] a questioned cost. [sto] It doesn't mean that anybody [sto2] stole anything. [ask] It means that [ti1] it raises a question, and [ask2] somebody has to explain it. [ms] Here's a big one. [ms1] In the single audit for 2019, Mississippi's state auditor questioned [ti2] about [ms2] $94 million. [ms3] It had gone to [ms3b] two nonprofit groups, [ms4] from the state department that [ms4b] helps poor families. [ops] So what did the opinions say? [op1] For the welfare program, the opinion was [op1b] adverse, so it didn't follow the rules. [op2] For the state's own financial statements, [op2b] it was clean. [ti3] How can both be true? [title] In this video, we'll take one small program, and test [rules] the rules, [controls] the controls, and [items] what it bought. Then we'll estimate [likely] what we didn't see, and decide [must] what to report, [schedule] how to write it, [material] what it does to our opinion, [reports] which reports go out, and [filing] when they're due.
 
 ## Which rules do we test? (rules)
 
 ```screen
-# Test the rules that matter to this program
+# One major program, __@ti1 after school__
+[left 38]
+image after-school 1:1 w=480
+[right]
+big Bruin Community Foundation's club
+list plain
+- @as1 It spent __@as1b $600,000__ of federal money
+- @sup The Compliance Supplement has // __@sup2 12 types of rules__
+- @dm We test the ones with // __@dm2* a direct and material effect__
+--- @rl
+# For this program, __@ti2 four rules matter__
 table The rule | What we ask
-- @r1 Allowable costs | Can this grant pay for it?
-- @r2 Eligibility | Do these kids qualify?
-- @r3 Period of performance | Was it spent while the grant was running?
-- @r4 Reporting | Were the reports right, and on time?
+- @r1 Allowable costs | Can the grant __@r1b pay for it__?
+- @r2 Eligibility | Do these children __@r2b qualify__?
+- @r3 Period of performance | Was it spent __@r3b while the grant ran__?
+- @r4 Reporting | Were its reports __@r4b right, and on time__?
+--- @oth
+# Other programs need __@ti3 other rules__
+buckets h=190
+- @o1 ![handshake] It pays other groups
+  - @o1b Does it check on them?
+- @o2 ![coins] It adds its own money
+  - @o2b Did it put in its match?
+- @o3 ![cash] It gets cash early
+  - @o3b Does it spend it soon?
 ```
 
-First, which rules? Every year, the government puts out a book for auditors, called the Compliance Supplement. It sorts the rules on federal money into 12 types. We don't test all 12. We test the ones that could have a direct and material effect on this program. [r1] Can this grant pay for it? [r2] Do these kids qualify? [r3] Was the money spent while the grant was running? [r4] Were the reports right, and on time? This program doesn't own any buildings, and it doesn't pass money on to anybody, so we leave those rules out.
+Remember Bruin Community Foundation? We picked its [ti1] after-school program, [as1] which spent [as1b] $600,000 of federal money. So which rules do we test? [sup] Every year, the government puts out a book for auditors, the Compliance Supplement, and it sorts the rules into [sup2] 12 types. [dm] We only test the ones that could have [dm2] a direct and material effect on this program. [rl] For after school, [ti2] that's four of them. [r1] Can the grant [r1b] pay for it? [r2] Do these children [r2b] qualify? [r3] Was the money spent [r3b] while the grant was running? [r4] And were the reports [r4b] right, and on time? [oth] Other programs need [ti3] other rules. [o1] If a program pays other groups to do the work, [o1b] does it check on them? [o2] If it has to add money of its own, [o2b] did it? [o3] And if it gets its cash early, [o3b] does it spend it soon?
 
-## Controls come first (controls)
-
-```screen
-# In a single audit, we plan to test the controls
-flow
-- @c1 Are the controls likely to work? | @c2 Yes > Test them ;; Aim for low control risk | No
-- (end) @c4 Don't test them. Report them. ;; Control risk goes to the maximum
-```
-
-Next, the controls. In an audit of financial statements, you can often skip testing them, and just test the numbers. Here, you can't. [c1] For each of those rules, [c2] we have to plan on low control risk, and then test the controls. There's one way out. If the controls probably don't work, there's no point in testing them. [c4] We report a significant deficiency or a material weakness, put control risk at the maximum, and think about testing more of the spending. That's what happens here. The program has a new manager, who approves their own purchases. Nobody else looks.
-
-## One payment at a time (items)
+## This time, we test the controls (controls)
 
 ```screen
-# Three of these four don't hold up
-table What it bought | Cost | What we find | Questioned
-- @i1 Snacks | $850 | <A receipt, and it's allowed | -
-- @i2 Staff holiday party | 3,400 | <The grant doesn't allow it | $3,400
-- @i3 Art supplies | 1,500 | <No receipt | 1,500
-- @i4 Laptop | 4,100 | <The price isn't reasonable | 4,100
-- (total) (double) @i5 Questioned costs | | | $9,000
-```
-
-So we take a sample of what it spent, and go one payment at a time. Here are four of them. Everything else that we looked at was fine. [i1] Snacks. There's a receipt, and the grant allows them. That's fine. [i2] A holiday party for the staff. The grant doesn't allow that. [i3] Art supplies. Those are allowed, but nobody can find a receipt. [i4] And our laptop. It has a receipt, and a computer is allowed, but the price isn't reasonable. We question all of it, and the people who gave the grant decide how much has to come back. So there are three ways to end up in the last column. It broke a rule, there's no support for it, or it doesn't look reasonable. We call those questioned costs. [i5] In our sample, they add up to $9,000.
-
-## Known and likely (likely)
-
-```screen
-# We know about $9,000, but it's likely $36,000
-stack max=36000 Questioned costs in after school
-- @k1 green 9000 $9,000 ;; Known
-- (hatch) @k2 27000 $27,000 ;; If the rest is the same
-- (mark) @k3 25000 $25,000
-eq @k2+0.5 $9,000 × 4 | @k2+1 **= $36,000 likely**
-```
-
-But we didn't look at everything. We tested $150,000, and the program spent $600,000. [k1] So that $9,000 is from one-fourth of the money. We found it, so it's known. What about the other three-fourths? We can't just hope that it's clean. [k2] If the rest looks like our sample, there's $36,000 in all. That's likely questioned costs. [k3] Now here's the rule. If known or likely questioned costs are over $25,000, for one type of rule in a major program, they have to be reported. $9,000 isn't over. But $36,000 is. So this goes in the report. And what number do we write down? The one that we know about, $9,000.
-
-## The schedule (schedule)
-
-```screen
-# The schedule has three parts, and ours goes in the third
-[left 54]
-svg h=700
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="842" height="690" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="421" y="60" text-anchor="middle" font-weight="500">Schedule of Findings and Questioned Costs</text>
-<path class="gr" d="M40 90H802" />
-<text data-at="s1" data-fx="fade" x="40" y="146" font-weight="500">1. Summary of the auditor's results</text>
-<rect data-at="s1" data-fx="fade" x="40" y="172" width="619.2" height="7" rx="3.5" fill="var(--line)" />
-<text data-at="s2" data-fx="fade" x="40" y="244" font-weight="500">2. Financial statement findings</text>
-<text data-at="s2" data-fx="fade" x="40" y="288" class="ax">None</text>
-<text data-at="s3" data-fx="fade" x="40" y="360" font-weight="500">3. Federal award findings and questioned costs</text>
-<text data-at="s4" data-fx="fade" x="40" y="412">After-school program, federal award no. 1042</text>
-<text data-at="s4" data-fx="fade" x="40" y="464">Of $150,000 tested, $9,000 was not allowed, not</text>
-<text data-at="s4" data-fx="fade" x="40" y="506">supported, or not reasonable. The manager</text>
-<text data-at="s4" data-fx="fade" x="40" y="548">approved their own purchases.</text>
-<rect data-at="s5+0.3" data-fx="sweep" x="35.5" y="588.8" width="366.5" height="13.1" fill="var(--marker)" />
-<text data-at="s5" data-fx="fade" x="40" y="600">Questioned costs: $9,000</text>
-<rect data-at="s6+0.3" data-fx="sweep" x="35.5" y="640.8" width="287" height="13.1" fill="var(--marker)" />
-<text data-at="s6" data-fx="fade" x="40" y="652">Repeat finding: No</text>
-</g>
+# With federal programs, __@ti1 we plan to test them__
+table | Do we test the controls?
+- @ct1 Financial statements | If we want to __@ct1b rely on them__, or have to
+- @ct2 A major program | Yes, __@ct2b* for each rule that matters__
+text @ct3 The goal is __@ct3b low control risk__
+--- @ex
+# But what if __@ti2=yellow nobody else looks__?
+[left 38]
+image own-approval 1:1 w=480
 [right]
+big After school has a new manager
+list plain
+- @ow1 Who approves __@ow1b=yellow their own purchases__
+- @ow2 So this control // __@ow2b* probably does not work__
+--- @don
+# We do not test it. __@ti3 We report it.__
+[left 38]
+image broken-bridge 1:1 w=480
+[right]
+list numbers
+- @d1 __@d1b Report it__: a significant deficiency, // or a material weakness
+- @d2 Set control risk __@d2b at the maximum__
+- @d3 Think about __@d3b testing more spending__
+```
+
+Next, the controls. In an audit of financial statements, [ct1] you test controls if you want to [ct1b] rely on them, or if there's no other way. [ct2] For a major program, [ti1] you plan to test them [ct2b] for each rule that matters. [ct3] You're aiming for [ct3b] low control risk. [ex] There's one exception, and we're looking at it. [ow1] After school has a new manager, who approves [ow1b] their own purchases, and [ti2] nobody else looks. [ow2] So this control [ow2b] probably doesn't work. [don] Then there's no point in testing it. [ti3] We report it. [d1] It's [d1b] a significant deficiency, or a material weakness. [d2] We set control risk [d2b] at the maximum, [d3] and we think about [d3b] testing more of what it spent.
+
+## What did the money buy? (items)
+
+```screen
+# Would you pay for these __@ti1 with public money__?
+cards h=230
+- @p1 ![snack-tray] Snacks ;; $850
+- @p2 ![holiday-party] A staff party ;; $3,400
+- @p3 ![class-supplies] Art supplies ;; $1,500
+- @p4 ![fancy-laptop] One laptop ;; $4,100
+small @smp We tested $150,000 of the $600,000, and the rest of what we tested was fine
+--- @res
+# Three of the four __@ti2=yellow do not hold up__
+table What it bought | What we find | Questioned
+- @i1 Snacks | @i1 __@i1b Allowed__, with a receipt | @i1b $0
+- @i2 Staff party | @i2 __@i2b=yellow Not allowed__ | @i2b 3,400
+- @i3 Art supplies | @i3 Allowed, and __@i3b=yellow no receipt__ | @i3b 1,500
+- @i4 Laptop | @i4 A $900 one __@i4b=yellow would do__ | @i4b 4,100
+- (total) (double) @i5 Questioned costs | | @i5 __@i5b* $9,000__
+--- @way
+# __@ti3 Three ways__ to become a questioned cost
+[left 38]
+image magnifier 1:1 w=460
+[right]
+list numbers
+- @w1 It __@w1b* breaks a rule__
+- @w2 __@w2b* Nothing supports it__
+- @w3 It is __@w3b* not reasonable__
+note @w4 How much has to come back? ;; __@w4b* The agency__ that gave the grant decides
+```
+
+So let's look at the payments. [smp] We test $150,000 of what it spent, and almost all of it is fine. But look at these four. [p1] Snacks for the children. [p2] A holiday party for the staff. [p3] Art supplies. [p4] And one laptop, for $4,100. Would you pay for all of these [ti1] with public money? [res] Here's what we find. [i1] The snacks are [i1b] allowed, and there's a receipt. [i2] The staff party [i2b] isn't allowed. [i3] The art supplies are allowed, but [i3b] nobody can find a receipt. [i4] And a laptop is fine, but one that does the job costs [i4b] about $900. [ti2] So three of them don't hold up, [i5] and that's [i5b] $9,000. [way] Those are [ti3] the three ways to become a questioned cost. [w1] It [w1b] breaks a rule, [w2] [w2b] nothing supports it, [w3] or it's [w3b] not reasonable. [w4] We question all of the laptop, and [w4b] the agency that gave the grant decides how much has to come back.
+
+## What about the rest? (likely)
+
+```screen
+# We only saw __@ti1 one-fourth__ of it
+stack max=600 After school's $600,000
+- @sa1 green 150 $150,000 ;; We tested it
+- (hatch) @sa2 450 $450,000 ;; We __@sa2b=yellow did not__
+eq @k0 $9,000 × 4 | @k2 = __@k2b* $36,000 likely__
+--- @lim
+# The line is __@ti2 $25,000__
+stack max=40 Questioned costs
+- @k1 green 9 $9,000 ;; Known
+- (hatch) @k1+0.8 27 $27,000 ;; Likely in the rest
+- (mark) @k3 25 $25,000
+small @one All three costs broke __@one2 one type of rule__, allowable costs, in one program
 list
-- @s4+0.5 The four parts ;; Should be, is, why, and so what
-- @s5 The questioned costs
-- @s6 Is it a repeat?
-- @s7 What to do about it ;; And what the officials say
+- (x@ln1) @ln1 Is the known amount over? __@ln1b $9,000 is not__
+- (v@ln2) @ln2 Is the likely amount over? __@ln2b* $36,000 is__
+text @ln3 One is enough, so we report __@ln4* the known amount, $9,000__
+--- @onl
+# What if __@ti4 only the party__ was wrong?
+table What we find | Known | Likely | Report it?
+- @y1 All three | $9,000 | $36,000 | Yes
+- @y2 Only the party | $3,400 | __@y3 $13,600__ | @y4 ((@y4b=black* No))
+note @y5 The weak control __@y5b* still goes in the report__ ;; It does not need an amount
+--- @msk
+# It does not always __@ti3 come from a sample__
+stack max=34.8 Mississippi's welfare program, one year
+- @mk1 green 28.4 $28.4 million ;; Known
+- (hatch) @mk2 6.4 The rest
+text @mk3 __@mk3b=yellow The records could not be relied on__, // so the likely amount was __@mk4 all $34.8 million__
+small @mk1 Mississippi Office of the State Auditor, single audit for fiscal year 2019, welfare payments for 2018
 ```
 
-It goes on a schedule of findings and questioned costs, and that has three parts. [s1] Part one is a summary: which opinions we gave, which programs were major, and where the Type A line was. [s2] Part two is for findings about the financial statements, and we don't have any. [s3] Part three is for federal awards. That's ours. [s4] We name the program and the award. Then we tell the same four-part story as in the Yellow Book: what should be, what is, why, and so what. [s5] We add the questioned costs, [s6] and whether it's a repeat from an earlier audit. [s7] Then there's a recommendation, and what Bruin's officials say about it.
+But [sa1] we only tested $150,000. That's [ti1] one-fourth of the program. [sa2] What about the money that [sa2b] we didn't look at? We can't say that it's fine. So we estimate. [k0] If the rest is like our sample, we multiply by 4, [k2] and we get [k2b] $36,000. [lim] Now there are two numbers. [k1] The $9,000 is what we call known, and with the rest in it, the $36,000 is likely. [k3] And the line is [ti2] $25,000, for one type of rule in one major program. [one] All three of ours are about [one2] allowable costs, so they count together. [ln1] The known amount [ln1b] isn't over the line. [ln2] The likely amount [ln2b] is. [ln3] One is enough, so we report it. And the number that we write down is [ln4] the known one. [onl] What if [ti4] only the party was wrong? [y1] Before, we had $9,000, and $36,000. [y2] Now we know about $3,400. [y3] Times 4, that's $13,600. [y4] Both are under the line, so there's [y4b] no questioned cost to report. [y5] But the weak control [y5b] still goes in. [msk] It doesn't [ti3] always come from a sample. In Mississippi, for one year of the welfare program, [mk1] the known amount was about $28.4 million. [mk2] For the rest, [mk3] the two groups' records [mk3b] couldn't be relied on. So the likely amount was [mk4] everything they were paid, $34.8 million.
 
-## Is it material? (material)
+## What has to be reported? (must)
 
 ```screen
-# Small for Bruin, but not for after school
-svg h=390
-<text data-at="m2" x="0" y="40">$36,000 out of all of Bruin's federal money, $20 million</text>
-<g data-at="m2+0.3" data-fx="sweep"><rect x="0" y="66" width="4" height="75" fill="var(--green)" /><bar x="14" y="66" width="1666" class="gray" /></g>
-<text data-at="m1" x="0" y="250">$36,000 out of the after-school program, $600,000</text>
-<g data-at="m1+0.3" data-fx="sweep"><bar x="0" y="276" width="101" class="green" /><bar x="113" y="276" width="1567" class="gray" /></g>
-[left 50]
-note @m3 After school ;; Qualified opinion
+# It is not only about __@ti1 the money__
+cards h=220
+- @m1 ![own-approval] Weak controls ;; Over a major program
+- @m2 ![law-books] Broken rules ;; When it is material
+- @m3 ![receipts] Questioned costs ;; Over $25,000
+- @m4 ![fake-receipt] Fraud ;; Known or likely
+--- @st
+# A finding can have __@ti2 no amount__
+[left 38]
+image graduate 1:1 w=460
 [right]
-note @m4 Health centers, meals, and the statements ;; Unmodified opinions
+big Stanford's auditor picked __@st1 25 students__
+list plain
+- @st2 For __@st2b 4 of them__, a code was missing // in the school's report to the government
+- @st3 "Questioned Costs: __@st3b=line None noted.__"
+- @st4 And the opinion was __@st4b* still clean__
+small @st1 Stanford University, Uniform Guidance report, // fiscal year 2024, finding 2024-001
 ```
 
-Does a problem like that change our opinion? It depends on what you hold it up against. [m2] Next to all of Bruin's federal money, $36,000 is a rounding error. [m1] But for compliance, we don't look at Bruin as a whole. We look at each major program by itself. In a $600,000 program, it's 6%. No rule sets a percentage for this, so it's our judgment. And we say that it's material, but not pervasive. [m3] So after school gets a qualified opinion. [m4] And that's as far as it goes. Health centers and meals are fine, and so are the financial statements, so all of those stay unmodified. One bad program doesn't drag the others down.
+So what has to go in the report? [ti1] It isn't only about the money. [m1] Weak controls over a major program, if it's a significant deficiency, or a material weakness. [m2] Broken rules, when it's material. [m3] Questioned costs over that line. [m4] And fraud, known or likely. [st] That means that a finding can have [ti2] no amount at all. At Stanford, in 2024, the auditor picked [st1] 25 students who got federal aid. [st2] For [st2b] 4 of them, the school's report to the government was missing a code. It says if somebody checked the student's application. [st3] And the finding says, "Questioned costs: [st3b] none noted." [st4] The opinion was [st4b] still clean.
 
-## Two opinions, two without (reports)
-
-```screen
-# Four reports, and two of them have an opinion
-table The report | Does it give an opinion?
-- @o1 The financial statements, and the SEFA | <Yes
-- @o2 The Yellow Book report | <No, just what we found
-- @o3 Compliance, for each major program | <Yes
-- @o4 Internal control over compliance | <No, just what we found
-```
-
-So what does Bruin get from us in the end? Four reports. [o1] The first is on the financial statements, and it also says whether the SEFA, Bruin's list of what it spent, is fairly stated in relation to them. That's an opinion. [o2] The second is the Yellow Book report. It's on internal control and compliance for the statements, and it doesn't have an opinion. [o3] The third is on compliance for each major program, and it does. [o4] And the fourth is on the controls over that compliance. No opinion there, either. It's usually combined with the third one. If you mix them up, ask yourself two things. Is it about controls? Then there's no opinion. Is it from the Yellow Book? No opinion.
-
-## Sending it in (filing)
+## Write it down (schedule)
 
 ```screen
-# Whichever date comes first
-timeline 0..3 pad=200
-- @t1 0 December 31 ;; Bruin's year ends
-- @t2 1 March 31 ;; It gets our reports
-- @t3 span green 1..2 30 days
-- @t3 2 April 30 ;; It's due
-- @t4 3 September 30 ;; Nine months after year-end
-text @t5 Bruin sends the package, with its own plan to fix each finding.
-```
-
-Last, it all gets sent in, and there's a deadline. [t1] Bruin's year ends on December 31. [t2] It gets our reports on March 31. [t3] It has 30 days from there, so that's April 30. [t4] Or it has nine months from the end of the year, and that's September 30. It's whichever comes first, so April 30. [t5] And Bruin does its own share of this. It writes a plan to fix each finding, and it reports on where the old ones stand. Then the whole package goes to the Federal Audit Clearinghouse.
-
-## From a laptop to an opinion (recap)
-
-```screen
-# From one laptop to our opinion
-svg h=500
-<trail y="236" stops="z1 180, z2 510, z3 840, z4 1170, z5 1500" />
-<g data-at="z1"><icon name="search" x="180" y="136" size="56" /><text x="180" y="312" text-anchor="middle">Test<tspan x="180" dy="46">the spending</tspan></text></g>
-<g data-at="z2"><icon name="receipt-text" x="510" y="136" size="56" /><text x="510" y="312" text-anchor="middle">Known<tspan x="510" dy="46">$9,000</tspan></text></g>
-<g data-at="z3"><icon name="trending-up" x="840" y="136" size="56" /><text x="840" y="312" text-anchor="middle">Likely<tspan x="840" dy="46">$36,000</tspan></text></g>
-<g data-at="z4"><icon name="clipboard-list" x="1170" y="136" size="56" /><text x="1170" y="312" text-anchor="middle">Over $25,000,<tspan x="1170" dy="46">so it's a finding</tspan></text></g>
-<g data-at="z5"><icon name="stamp" x="1500" y="136" size="56" /><text x="1500" y="312" text-anchor="middle">Qualified, for<tspan x="1500" dy="46">that program</tspan></text></g>
-```
-
-So here's how far one laptop can go. [z1] We test what the program spent. [z2] We add up what we know is wrong. [z3] We work out what's likely in the rest. [z4] If either one is over $25,000, it's a finding, and it goes on the schedule. [z5] And if it's material to the program, it changes the opinion on that one program.
-
-## Your turn (question)
-
-Now here's a county at the end of its single audit. Its auditor has already given an opinion on the financial statements, and on the SEFA. The question asks for one more thing with an opinion in it. Ask yourself those two questions about each choice. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Two are about controls, and one is just a list
-[left 54]
-table What it's about | An opinion?
-- @x1 The Yellow Book | <No
-- @x2 Controls | <No
-- @x3 Findings | <No
-- (hl@ok+0.4) @ok Each major program | <Yes
+# The schedule has __@ti1 three parts__
+[left 58]
+doc Schedule of Findings and Questioned Costs ;; Bruin Community Foundation, Year 2
+- @s1 **1.** Summary of the auditor's results
+- @s2 **2.** Financial statement findings
+- (hl@s3b) @s3 **3.** Federal award findings
 [right]
-answers
-- @x1 The GAGAS report on internal control and compliance ;; It says what we found
-- @x2 The report on internal control over compliance ;; Where the deficiency goes
-- @x3 The schedule of findings and questioned costs ;; It lists the opinions
-- @ok The report on compliance for each major program
+list plain
+- @s0 __@s0b The auditor__ writes it
+- @s1b Opinions, major programs, // and the Type A threshold
+- @s2b We have none
+- @s3b Ours goes here
+--- @fin
+# You __@ti2 know the first four parts__
+table The part | Bruin Community Foundation's finding
+- @f1 Criteria | Costs must be __@f1b allowed, supported, and reasonable__
+- @f2 Condition | Some of what we tested __@f2b was not__
+- @f3 Cause | The manager approves __@f3b their own purchases__
+- @f4 Effect | The grant __@f4b paid for the wrong things__
+- @f5 Questioned costs | __@f5b* $9,000__
+text @f6 Then: is it __@f6b a repeat__, what we __@f7 recommend__, and what __@f8 its officials say__
 ```
 
-[x1] The GAGAS report is the Yellow Book one. It tells you what we tested and what we found, and that's all. [x2] The report on internal control over compliance is about controls. The county's significant deficiency goes there, but there's no opinion on it. [x3] The schedule might fool you, because it lists the opinions that the auditor gave. But it doesn't give one. [ok] That leaves the report on compliance for each major program. There's a separate opinion in it for every one of them.
+All of it goes on [s0] a schedule of findings and questioned costs. [s0b] The auditor writes this one, and it has [ti1] three parts. [s1] First, a summary: [s1b] our opinions, the major programs, and the Type A threshold. [s2] Second, findings about the financial statements. [s2b] We have none. [s3] And third, findings about the federal money. [s3b] That's ours. [fin] And you [ti2] know the first four parts, from the Yellow Book. [f1] The criteria: costs have to be [f1b] allowed, supported, and reasonable. [f2] The condition: some of them [f2b] weren't. [f3] The cause: the manager approves [f3b] their own purchases. [f4] The effect: the grant [f4b] paid for the wrong things. [f5] Then come the questioned costs, [f5b] $9,000. [f6] We say if it's [f6b] a repeat from an earlier audit, what we [f7] recommend, and what [f8] Bruin's officials say about it.
+
+## Does it change our opinion? (material)
+
+```screen
+# It depends __@ti1 what you compare it with__
+svg h=470
+<g data-at="c1"><text x="0" y="40">$36,000 out of all $20 million</text><text x="1580" y="40" text-anchor="end" class="ax">Less than 1%</text></g>
+<g data-at="c1+0.3" data-fx="sweep"><rect x="0" y="66" width="4" height="70" fill="var(--green)" /><bar x="14" y="66" width="1566" height="70" class="gray" /></g>
+<g data-at="c2"><text x="0" y="260">$36,000 out of the $600,000 in after school</text></g><g data-at="c3"><text x="1580" y="260" text-anchor="end" hl="c3b">6%</text></g>
+<g data-at="c2+0.3" data-fx="sweep"><bar x="0" y="286" width="95" height="70" class="green" /><bar x="107" y="286" width="1473" height="70" class="gray" /></g>
+<g data-at="c4"><text x="0" y="440" font-weight="500" hl="c4+0.3">We judge each major program by itself</text></g>
+<g data-at="jud"><text x="1580" y="440" text-anchor="end" class="ax">No set percentage, so we use judgment</text></g>
+--- @bad
+# One bad program __@ti2 does not change the others__
+[left 38]
+image bad-crate 1:1 w=480
+[right]
+table | Our opinion
+- @b1 After school | __@b1b=yellow* Qualified__
+- @b2 Health centers and meals | __@b2b* Unmodified__
+- @b3 The financial statements | __@b3b* Unmodified__
+--- @typ
+# Which opinion is it?
+table In that program | Material | Material and pervasive
+- @t1 It broke the rules | @t1 __@t1b Qualified__ | @t1c __@t1c+0.2 Adverse__
+- @t2 We cannot get the evidence | @t2 __@t2b Qualified__ | @t2c __@t2c+0.2 Disclaimer__
+note @msa Mississippi's welfare program: __@msb* adverse__ ;; And its financial statements were still clean
+```
+
+So does this change our opinion? It depends on [ti1] what you compare it with. [c1] Next to all of Bruin's federal money, it's almost nothing. [c2] But in the after-school program, [c3] it's [c3b] 6 percent. [c4] And that's how we look at compliance: one major program at a time. [jud] No rule gives you a percentage, so it's our judgment, and we say that it's material. [bad] So [b1] after school gets [b1b] a qualified opinion. [b2] Health centers and meals [b2b] stay clean, [b3] and so do [b3b] the financial statements. [ti2] One bad program doesn't change the others. [typ] The type works the way that you already know. [t1] If the program broke the rules, and it's material, it's [t1b] qualified. If it's pervasive, too, it's [t1c] adverse. [t2] If we can't get the evidence, it's [t2b] qualified, or [t2c] a disclaimer. [msa] So now you know how both could be true in Mississippi. [msb] The opinion was adverse, for that program.
+
+## Which reports give an opinion? (reports)
+
+```screen
+# Does it __@ti1 give an opinion__?
+table The report | An opinion?
+- @o1 The financial statements, and the SEFA | ((@o1b* Yes))
+- @o2 The Yellow Book report | @o2b No
+- @o3 Compliance, for each major program | ((@o3b* Yes))
+- @o4 Internal control over that compliance | @o4b No
+text @tip In a single audit, a report on controls gives __@tip2 no opinion__
+```
+
+So what does Bruin get from us? Four reports, and the exam likes to ask which ones [ti1] give an opinion. [o1] The financial statements, with the SEFA, [o1b] yes. [o2] The Yellow Book report, [o2b] no. [o3] Compliance for each major program, [o3b] yes. [o4] And internal control over that compliance, [o4b] no. That one's usually combined with the third. [tip] So in a single audit, a report on controls gives [tip2] no opinion.
+
+## Send it in, on time (filing)
+
+```screen
+# Bruin __@ti1 writes something, too__
+[left 38]
+image plan 1:1 w=460
+[right]
+big Bruin Community Foundation's part
+list plain
+- @q1 __@q1b* A corrective action plan__ // for each finding
+- @q2 __@q2b* A summary schedule // of prior audit findings__
+text @q3 It all goes to __@q3b the Federal Audit Clearinghouse__
+--- @dl
+# Two dates, and __@ti2 the first one counts__
+timeline 0..10 pad=60
+- @t1 0.2 w=300 December 31 ;; The year ends
+- @t2 3.2 w=260 March 31 ;; It gets our reports
+- @t3 4.2 ^ w=300 __@t3b* April 30__ ;; 30 days later
+- @t4 9.2 w=320 September 30 ;; Nine months after year-end
+note @t5 What if it gets our reports on September 15? ;; 30 days later is October 15, so it is due on __@t6* September 30__
+--- @lt
+# Late? __@ti3=yellow It costs something__
+[left 38]
+image missed-date 1:1 w=460
+[right]
+list plain
+- @lt1 It is __@lt1b=yellow not a low-risk auditee__, // so we cover 40% again
+- @lt2 Agencies can __@lt2b=yellow hold back payments__
+note @kp And our own papers? ;; We keep them for __@kp2* three years__ or more
+```
+
+Last, Bruin [ti1] writes something, too. [q1] It needs [q1b] a corrective action plan, to fix each finding. [q2] And it needs [q2b] a summary schedule of prior audit findings, which says what happened to the old ones. We check that. [q3] Then everything goes to [q3b] the Federal Audit Clearinghouse. [dl] When is it due? There are two dates. [t1] Bruin's year ends on December 31. [t2] It gets our reports on March 31, [t3] and 30 days later is [t3b] April 30. [t4] Nine months after the end of the year is September 30. [ti2] The first one counts, so it's April 30. [t5] But if our reports came on September 15, the 30 days would run to October 15. Then the nine months come first, [t6] and it's due on September 30. [lt] What if it's late? [ti3] It costs something. [lt1] Bruin [lt1b] can't be a low-risk auditee, so we'd cover 40 percent again. [lt2] And agencies can [lt2b] hold back payments. [kp] As for our own papers, we keep them for [kp2] at least three years.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From one payment to an opinion
+recap
+- @z1 :search: Test | The rules that matter, __@z1b* and the controls__
+- @z2 :receipt-text: Question | Against the rules, no support, or __@z2b* not reasonable__
+- @z3 :trending-up: Report | Known or likely, __@z3b* over $25,000__
+- @z4 :clipboard-list: Write | Part three of __@z4b* the schedule__
+- @z5 :scale: Judge | __@z5b* Each major program__ by itself
+- @z6 :calendar-check: Send | 30 days, or nine months: __@z6b* the first one__
+```
+
+So here's the way from one payment to an opinion. [z1] Test the rules that matter, [z1b] and the controls. [z2] Question a cost that breaks a rule, has no support, or is [z2b] not reasonable. [z3] If the known or the likely amount is [z3b] over $25,000, report it. [z4] It goes in part three of [z4b] the schedule. [z5] Judge [z5b] each major program by itself. [z6] And send it all in by [z6b] the first of the two dates.
 
 ## The end of the series (outro)
 
-And that's the last video in the AUD series. We started with one audit, from start to finish, and we've ended with one for public money. [links] The full chapter is free on cpabear.com, along with its practice questions, and the rest of the AUD book. [date] If there's a topic that still feels shaky, go back to its video, and then do the questions for its chapter. Good luck on the exam.
+And that's the last video in the AUD series. We started with one audit, from start to finish, and we've ended with one that follows public money. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. If there's a topic that you're still not sure about, go back to its video in the list, and then do the questions and simulations for its chapter. When you're ready for your next section, it has its own videos, too. [date] Thank you for studying with us, and good luck on the exam.

@@ -15,6 +15,8 @@ $$\text{Ending capital} = \text{Beginning capital} + \text{Contributions} + \tex
 
 Partnerships are **not separate taxable entities**. Income and losses pass through to the partners, who report them on their own tax returns. The partnership files an information return but pays no federal income tax, which is why partnership financial statements show no income tax expense.
 
+So a partnership's net income is hard to compare with a corporation's. Goldman Sachs was a partnership until May 1999, and it reported net earnings of about \$2.4 billion for 1998. [Its prospectus](https://www.sec.gov/Archives/edgar/data/886982/0000950123-99-004070.txt) estimates the same year as if it had been a corporation, and there net earnings are about \$1.3 billion. Two of the reasons are what the partners were paid, which had been a share of income and not an expense, and income tax, little of which the partnership had paid itself.
+
 | Feature | Partnership | Corporation |
 |---|---|---|
 | **Taxation** | Pass-through (no entity-level tax) | Taxed at entity level (C corporation) or pass-through (S corporation) |
@@ -96,6 +98,15 @@ Dr. Equipment[a] 120,000
     Cr. Polar, Capital[e] 100,000
 ```
 
+```drawing
+# Polar gets credit for what is left after the mortgage
+text: A bar of the equipment's $120,000 fair value. The $20,000 mortgage, which the partnership now owes, comes off first. The other $100,000 is Polar's capital.
+slide: far/9.5/formation/2
+stack max=120000 The equipment, at its fair value of $120,000
+- gray 20000 $20,000 ;; Mortgage
+- green 100000 $100,000 ;; Polar's capital
+```
+
 After formation, total partnership capital is \$180,000 (Bear \$80,000 + Polar \$100,000). Polar's original cost for the equipment does not matter for the partnership's books.
 
 <MultipleChoice id="MCQ-FAR-00485">
@@ -134,6 +145,19 @@ Dr. Cash[a] 90,000
 Dr. Equipment[a] 30,000
     Cr. Bear, Capital[e] 60,000
     Cr. Polar, Capital[e] 60,000
+```
+
+```drawing
+# Equal shares of the same $120,000
+text: Two bars of $120,000. In the first, Bear puts in $90,000 and Polar $30,000. In the second, the total is split equally: Bear has $60,000, and Polar has the $30,000 it put in and a $30,000 bonus from Bear.
+slide: far/9.5/bonus/2
+stack max=120000 What they put in: $120,000
+- gray 90000 $90,000 ;; Bear
+- dark 30000 $30,000 ;; Polar
+stack max=120000 Split into equal shares: still $120,000
+- gray 60000 $60,000 ;; Bear
+- dark 30000 $30,000 ;; Polar
+- green 30000 $30,000 ;; Polar's bonus, from Bear
 ```
 
 <MultipleChoice id="MCQ-FAR-00486">
@@ -275,6 +299,20 @@ $$
 
 At 10%, Polar's interest allowance is \$18,000.
 
+```drawing
+# Each balance counts for four months
+text: A timeline of Polar's capital in the year. It is $150,000 from January 1 to May 1, $210,000 from May 1, when Polar puts in $60,000, to September 1, and $180,000 from September 1, when Polar takes out $30,000, to December 31.
+slide: far/9.5/twists
+timeline 0..12 pad=130
+- 0 January 1
+- 4 May 1 ;; Puts in $60,000
+- 8 September 1 ;; Takes out $30,000
+- 12 December 31
+- span gray 0..4 $150,000
+- span green 4..8 $210,000
+- span dark 8..12 $180,000
+```
+
 **A bonus to a managing partner.** An agreement may give a partner a bonus equal to a percentage of net income, measured either before or after the bonus. A bonus of 20% of net income after the bonus must satisfy $B = 20\% \times (\text{Net income} - B)$, so $B = \text{Net income} \times 0.20 \div 1.20$. With net income of \$120,000, the bonus is \$20,000, which is 20% of the \$100,000 left after it, not \$24,000. Like a salary allowance, the bonus is a step in dividing net income, not an expense, and the rest of net income is divided by the other terms of the agreement.
 
 <MultipleChoice id="MCQ-FAR-00490">
@@ -316,6 +354,15 @@ A bonus of 25% of net income after the bonus satisfies B = 25% × (\$150,000 - B
 ## Admitting a New Partner {/* #admitting-a-new-partner */}
 
 A new partner can join in one of two ways, and the accounting is completely different.
+
+```drawing
+# Who gets the new partner's money?
+text: The new partner can pay one of the partners, which is a sale between two people, or the partnership, which has new money to use in the business.
+slide: far/9.6/buy/2
+cards h=360
+- ![pays-tara] One of the partners ;; A sale between two people
+- ![pays-in] The partnership ;; New money in the business
+```
 
 **Buying an interest from an existing partner.** The payment goes to the selling partner personally, not to the partnership, so the partnership's assets do not change. The partnership simply transfers capital from the seller's account to the buyer's account, whatever price the two agree on. If Panda pays Bear \$70,000 for half of Bear's \$120,000 capital interest, the partnership records only:
 
@@ -361,6 +408,18 @@ Dr. Cash[a] 160,000
     Cr. Grizzly, Capital[e] 90,000
     Cr. Bear, Capital[e] 35,000
     Cr. Polar, Capital[e] 35,000
+```
+
+```drawing
+# Grizzly's share comes first, and the rest is a bonus
+text: Two bars. The new total is $360,000: 75%, or $270,000, is Bear's and Polar's, and 25%, or $90,000, is Grizzly's. Of the $160,000 that Grizzly paid, $90,000 is its own capital and $70,000 is a bonus to Bear and Polar.
+slide: far/9.6/more
+stack max=360000 New total: $200,000 + $160,000 = $360,000
+- gray 270000 $270,000 ;; Bear and Polar, 75%
+- green 90000 $90,000 ;; Grizzly, 25%
+stack max=360000 What Grizzly paid: $160,000
+- green 90000 $90,000 ;; Grizzly's capital
+- dark 70000 $70,000 ;; Bonus to Bear and Polar
 ```
 
 **Bonus to the new partner.** Cub contributes only \$40,000 for a 25% interest, perhaps because Cub brings valuable skills. Total capital after admission is \$240,000, so Cub's share is \$60,000. The \$20,000 difference is a bonus to Cub, taken from Bear and Polar in their profit-and-loss ratio (\$10,000 each):
@@ -414,6 +473,15 @@ Dr. Cash[a] 160,000
 ```
 
 After these entries, capital is Bear \$260,000 + Polar \$220,000 + Grizzly \$160,000 = \$640,000, and Grizzly's share is 25%, as agreed.
+
+```drawing
+# Goodwill is what the books are missing
+text: A bar of the $640,000 that the whole partnership is worth at Grizzly's price. The books have $360,000 of it, Grizzly's cash included. The other $280,000 is goodwill for Bear and Polar.
+slide: far/9.6/goodwill
+stack max=640000 The whole partnership, at Grizzly's price: $640,000
+- gray 360000 $360,000 ;; On the books, with Grizzly's cash
+- green 280000 $280,000 ;; Goodwill, for Bear and Polar
+```
 
 **Goodwill to the new partner.** Sloth contributes \$30,000 for a 20% interest, and the partners agree that Sloth brings goodwill (an established client base, for example). Now the existing partners' capital is the basis for valuing the business: their \$200,000 represents the remaining 80%, so implied total capital is \$250,000 (\$200,000 ÷ 0.80). Sloth's 20% share is \$50,000, and the \$20,000 Sloth did not contribute in cash is recorded as goodwill brought in by Sloth:
 
@@ -529,6 +597,8 @@ Bear's capital becomes \$94,000 and Polar's \$46,000.
 
 When a partner withdraws and is paid from partnership assets, the payment rarely equals the partner's capital balance. The difference is handled with either the bonus or the goodwill method.
 
+The amount is whatever the partners agree on. Apple began as a partnership of three people, with shares of 45%, 45%, and 10%, under an agreement signed on April 1, 1976. Eleven days later, the partner with 10% withdrew, and the other two [agreed to pay \$800](https://www.christies.com.cn/lot/lot-6570347) for that share.
+
 Grizzly withdraws from a three-partner firm. Capital balances are Bear \$100,000, Polar \$80,000, and Grizzly \$70,000, and the partners share profits and losses equally. The partnership pays Grizzly \$85,000.
 
 **Bonus method.** Grizzly receives \$15,000 more than the capital balance. That bonus comes from the remaining partners in their profit-and-loss ratio:
@@ -592,6 +662,8 @@ Grizzly's capital is now \$70,000, which the partnership pays out. Bear's capita
 
 The last step is the one to remember. After gains and losses have been allocated, each capital balance is exactly what that partner is owed, so the profit-and-loss ratio no longer matters.
 
+Creditors come before capital, and partners who have already been paid their capital may have to give some of it back. The New York law firm Dewey & LeBoeuf, a partnership, filed for bankruptcy in May 2012. Some partners had already left and had been paid back their capital. The bankruptcy court [held](https://www.nysb.uscourts.gov/sites/default/files/opinions/247093_21_opinion.pdf) that those payments were distributions of equity, not the payment of a debt, so the partners could not keep them on the ground that the firm owed them the money. In an [earlier settlement](https://www.nysb.uscourts.gov/sites/default/files/opinions/228947_538_opinion.pdf), about 400 of roughly 670 former partners had agreed to pay back about \$71 million in all.
+
 ### A Simple Liquidation {/* #a-simple-liquidation */}
 
 Bear, Polar, and Panda decide to liquidate Kodiak Partners. They share profits and losses 50:30:20. Before liquidation, the partnership has cash of \$30,000, noncash assets of \$270,000, liabilities of \$60,000, and capital balances of Bear \$120,000, Polar \$72,000, and Panda \$48,000. The noncash assets are sold for \$180,000, a loss of \$90,000:
@@ -649,6 +721,40 @@ Change the facts: capital balances are Bear \$130,000, Polar \$80,000, and Panda
 | Polar | \$80,000 | (\$63,000) | \$17,000 |
 | Panda | \$30,000 | (\$42,000) | **(\$12,000)** |
 | **Total** | **\$240,000** | **(\$210,000)** | **\$30,000** |
+
+```drawing
+# Panda's loss is larger than its capital
+text: Bear has $130,000, loses $105,000, and has $25,000 left. Polar has $80,000, loses $63,000, and has $17,000 left. Panda has only $30,000, loses $42,000, and owes the partnership $12,000.
+slide: far/9.6/below
+svg h=570
+<bar x="30" y="70" width="170" height="311" class="hatch" /><column x="30" y="385" width="170" height="75" class="gray" />
+<text x="115" y="52" text-anchor="middle" class="ax">$130,000</text>
+<text x="222" y="388" class="ax">Loss ($105,000)</text>
+<text x="222" y="436" font-weight="500">Left $25,000</text>
+<text x="115" y="545" text-anchor="middle" font-weight="500">Bear</text>
+<bar x="530" y="220" width="170" height="185" class="hatch" /><column x="530" y="409" width="170" height="51" class="gray" />
+<text x="615" y="202" text-anchor="middle" class="ax">$80,000</text>
+<text x="722" y="388" class="ax">Loss ($63,000)</text>
+<text x="722" y="436" font-weight="500">Left $17,000</text>
+<text x="615" y="545" text-anchor="middle" font-weight="500">Polar</text>
+<bar x="1030" y="370" width="170" height="86" class="hatch" />
+<text x="1115" y="352" text-anchor="middle" class="ax">$30,000</text>
+<text x="1222" y="428" class="ax">Loss ($42,000)</text>
+<text x="1222" y="498" font-weight="500">Owes $12,000</text>
+<text x="1115" y="545" text-anchor="middle" font-weight="500">Panda</text>
+<rect x="1030" y="462" width="170" height="36" fill="var(--tint)" /><path d="M1030 496H1200" fill="none" style="stroke:var(--green);stroke-width:5" />
+<path d="M0 460H1500" fill="none" style="stroke:var(--text);stroke-width:4" />
+[phone]
+stack max=130000 Bear's capital: $130,000
+- (hatch) 105000 $105,000 ;; Loss
+- gray 25000 $25,000 ;; Left
+stack max=130000 Polar's capital: $80,000
+- (hatch) 63000 $63,000 ;; Loss
+- gray 17000 $17,000 ;; Left
+stack max=130000 Panda's capital: $30,000
+- (hatch) 30000 $30,000 ;; Loss
+- green 12000 $12,000 ;; More loss, which Panda owes
+```
 
 After the \$60,000 of liabilities is paid, cash is \$30,000, which equals total capital. Panda has a \$12,000 **deficiency**, and there are two possible outcomes.
 

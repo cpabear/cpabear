@@ -3,158 +3,335 @@ number: 10.4
 title: Revenue: // the risk you presume is there
 subtitle: Follow the shipments across the year-end line
 bear: hourglass
-question: MCQ-AUD-00684
-links: Fraud Risk: the chapter, practice questions, and a simulation
+voice: Rob
+spoken: shine
+links: Fraud Risk: the chapter, practice questions, and simulations
 ---
 
-## Three days to go (hook)
+## Sold, and still in the warehouse (hook)
 
 ```screen
-# With three days left, Grizzly was short
-stack max=350000 What it still had to sell
-- @short 300000 $300,000
-stack max=350000 What it sold in those three days
-- @sold green 350000 $350,000
-note @made It beat its target ;; By $50,000
+# These grills were __@ti1=yellow sold, but not sent__
+[left 38]
+image stored-grills 1:1 w=490
+[right]
+logo sunbeam
+text @h9 It made grills, blankets, and mixers
+text @h0 In 1997, stores could:
+list
+- @h1 __@h1b Buy now__
+- @h2 __@h2b Pay later__
+- @h3 __@h3b=yellow* Leave the goods with Sunbeam__
+--- @sec
+# Were they __@ti2=yellow really sales__?
+logo sunbeam
+table Booked as sales in 1997 |
+- @g1 Second quarter | __@g1b $14 million__
+- @g2 Fourth quarter | __@g2b $29 million__
+big @q Second quarter: "...little more than // __@q1=line projected orders__ disguised as sales."
+text @st Sunbeam settled, __@st1 without admitting or denying it__
+small @sec SEC, order against Sunbeam Corporation, May 15, 2001
 ```
 
-Grizzly Inc. sells snow blowers. If it gets to $42,000,000 of revenue this year, its managers get a bonus. [short] With three days to go, it's $300,000 short. [sold] And then, in those three days, it sells $350,000. [made] So it made it, with $50,000 to spare. Maybe that was just a great week. Or maybe some of those sales belong to next year, or they aren't sales at all. [title] In this video, you'll learn why you start every audit thinking that revenue could be a fraud, how somebody would fake it, and how to test the last few days of the year.
+Can you sell something that's [ti1] still in your warehouse? In 1997, a company called Sunbeam [h9] made grills, blankets, and mixers, and it needed a big year. [h0] So it told stores that they could [h1] [h1b] buy now, [h2] [h2b] pay later, [h3] and [h3b] leave the goods with Sunbeam until they wanted them. [sec] It put them in the books as sales. [g1] That was [g1b] $14 million in one quarter, [g2] and [g2b] $29 million in another. But [ti2] were they sales? [q] The SEC found that the first ones were little more than [q1] projected orders disguised as sales, and that the later ones were wrong for the same reasons. [st] Sunbeam settled [st1] without admitting or denying it. [title] In this video, we'll see why every audit [presume] starts by presuming that revenue could be fraud, and [rebut] when you can say that the risk isn't there. We'll take four sales, and see [cutoff] which year each one belongs to. We'll test them [both] in both directions. Then we'll look at goods that are [hold] sold but still here, and goods that are [shelf] shipped but not sold. And at the end, we'll [whole] step back and look at the whole year.
 
-## Start by presuming (presume)
+## Start by presuming the risk (presume)
 
 ```screen
-# Presume that the risk is there
-table  | Revenue recognition | Management override
-- @q1 Is it a fraud risk? | @p1 You presume so | @o1 Always
-- @q2 Can you rule it out? | @p2 Yes, and you document why | @o2 Never
-note @why Why revenue? ;; It is big, it takes judgment, and people are under pressure to hit it
+# With revenue, you __@ti1 start with a risk__
+[left 38]
+image audit 1:1 w=490
+[right]
+big @a0 The auditor presumes that there is a risk // of fraud in __@a0b* how revenue is recognized__
+list
+- @a1 Private company (AICPA): __@a1b AU-C 240__
+- @a2 Public company (PCAOB): __@a2b AS 2401__
+--- @why
+# Why is it __@ti2 always revenue__?
+cards h=250
+- @w1 ![receipts] __@w1b Biggest number__ ;; most of the time
+- @w2 ![commission-win] __@w2b=yellow A target__ ;; and a bonus
+- @w3 ![books-close] __@w3b One day__ ;; can change the year
+--- @which
+# So __@ti3 which revenue__, and how?
+table Grizzly Inc.'s revenue | <Risk? | <What could be wrong
+- @x1 The last week of December | <__@x1b=yellow Yes__ | <__@x1c Cutoff__: is it this year's?
+- @x2 Big orders, special terms | <__@x2b=yellow Yes__ | <__@x2c Occurrence__: is it a sale?
+- @x3 Small repairs, all year | <Not here | <
+text @x4 Write down __@x4b* which revenue, and which assertion__
 ```
 
-In most of an audit, you look for risks. With revenue, you start with one. [q1] [p1] The standards say to presume that there's a risk of fraud in how it's recognized. That goes for a private company, and for a public one. [why] Why revenue? It's usually the biggest number, it takes judgment, and somebody's usually under pressure to hit a target, like the managers at Grizzly. [q2] [p2] You can rule it out, but only if it really doesn't fit, and you write down why. Think of a company with one building, and one tenant who pays the same rent every month. [o1] Don't mix this up with management override. That's a fraud risk in every audit, [o2] and you can never rule it out. The exam likes to swap those two.
+In most of an audit, you go looking for risks. With revenue, [ti1] you start with one. [a0] You presume that there's a risk of fraud in [a0b] how it's recognized. [a1] The [a1b] {AICPA|A I C P A} says so for a private company, [a2] and the [a2b] {PCAOB|P C A O B} says so for a public one. [why] But why [ti2] always revenue? [w1] It's usually [w1b] the biggest number on the income statement. [w2] Somebody usually [w2b] has a target to hit. [w3] And if you move a sale by just [w3b] one day, it can land in another year. [which] But "revenue is risky" isn't enough. You have to say [ti3] which revenue. Grizzly Inc. sells snow blowers. [x1] In the last week of December, [x1b] there's a risk, [x1c] because a sale could belong to next year. [x2] In a big order with special terms, [x2b] there's another one, [x2c] because it may not be a sale at all. [x3] But small repairs, all through the year? Probably not. [x4] So write down [x4b] which revenue, and which assertion.
 
-## Five ways to fake it (ways)
+## What does it take to rebut it? (rebut)
 
 ```screen
-# Each trick needs its own test
-table The trick | How you catch it
-- @w1 A sale that never happened | @w1b Confirm it with the customer
-- @w2 A side agreement | @w2b Confirm the terms, too
-- @w3 Channel stuffing | @w3b Look for returns in January
-- @w4 Goods on consignment | @w4b Read the dealer's agreement
-- @w5 Next year's sale, this year | @w5b Test the cutoff
+# Can you __@ti1 rebut the presumption__?
+stairs
+- @s1 Is there only // one type of revenue? | No > Keep the risk
+- @s2 Is it simple, with // little to judge? | No > Keep the risk
+- @s3 (end) It can be rebutted
+- @s4 (note) Write down why
+--- @two
+# One building, __@ti2 one rent__
+[left 30]
+image apartments 1:1 w=400
+[right]
+table | <Kodiak Corp. | <Grizzly Inc.
+- @t1 It sells | <Rent | <Snow blowers, // parts, repairs
+- @t2 The price | <__@t2b The same__ // every month | <Discounts // and returns
+- @t3 The risk | <__@t3b* Can be rebutted__ | <@t4 __@t4b=yellow* It stays__
+--- @not
+# These are __@ti3=yellow not reasons__
+list
+- (x@n1) @n1 "We've known __@n1b=yellow the managers__ for years."
+- (x@n2) @n2 "There was __@n2b=yellow nothing wrong last year__."
+text @n4 The reason has to be // __@n4b* in the revenue itself__
+--- @never
+# One fraud risk __@ti4=yellow can't be rebutted__
+table | <Revenue recognition | <Management override
+- @n3 Is it a fraud risk? | <Presumed | <__@n3b Always__
+- @n5 Can you rebut it? | <Yes, with a reason ;; that you write down | <__@n5b=yellow* Never__
 ```
 
-So how would somebody at Grizzly fake it? In an earlier video, we looked for clues in the numbers, like receivables that grow faster than sales. But a clue only tells you where to look. Now you need a test, and it depends on the trick. [w1] The first one is to just make up a sale. [w1b] So you write to the customer, and ask. [w2] Or the sale's real, but somebody told the customer, on the side, that it can all come back. [w2b] You won't see that in the contract. So you ask the customer to confirm the terms, and that there's no other deal. [w3] Or you push customers to take goods early, before they need them. That's called channel stuffing. [w3b] So see what comes back in January. [w4] Or you ship goods to a dealer on consignment, and call it a sale. The dealer hasn't bought anything yet. [w4b] The shipping papers look fine, so you have to read the agreement. [w5] And the last one is the easiest. You take a sale from January, and put it in December. [w5b] That's a cutoff problem, and it's the one that we'll test now.
+Can you ever say that the risk [ti1] isn't there? You can. That's called rebutting the presumption, and it doesn't happen often. [s1] First, does the company have only one type of revenue? [s2] And is it simple, so that there's almost nothing to judge? [s3] If the answer to both is yes, you may decide that the presumption doesn't fit. [s4] And then you have to write down why. [two] So take Kodiak Corp. [t1] All it has is [ti2] the rent from one building, [t2] and that's [t2b] the same every month. [t3] There, you could [t3b] rebut it. [t4] At Grizzly, there are three types of revenue, with discounts and returns, so [t4b] it stays. [not] And these are [ti3] not good reasons. [n1] "We've known [n1b] the managers for years." [n2] "There was [n2b] nothing wrong last year." [n4] The reason has to be [n4b] in the revenue itself. [never] And don't mix this up with [n3] management override, which means that managers go around the controls. That's a fraud risk [n3b] in every audit, and you [ti4] can't rebut it, [n5] [n5b] ever. The exam likes to swap those two.
 
-## Which side of the line? (cutoff)
+## Which side of December 31? (cutoff)
 
 ```screen
-# Two dates should be on the same side of the line
-svg h=520
-<circle cx="14" cy="24" r="13" fill="var(--text)" /><text x="42" y="36">Recorded</text><circle cx="290" cy="24" r="13" fill="var(--green)" /><text x="318" y="36">Control passes</text>
-<g data-at="ye" data-fx="fade"><path d="M1085 62V446" stroke="var(--text)" stroke-width="4" /><text x="1085" y="36" text-anchor="middle" font-weight="500">Year-end</text></g>
-<path d="M530 446H1660" stroke="var(--line)" stroke-width="3" />
-<path d="M560 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="560" y="502" text-anchor="middle">Dec 28</text>
-<path d="M710 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="710" y="502" text-anchor="middle">29</text>
-<path d="M860 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="860" y="502" text-anchor="middle">30</text>
-<path d="M1010 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="1010" y="502" text-anchor="middle">31</text>
-<path d="M1160 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="1160" y="502" text-anchor="middle">Jan 1</text>
-<path d="M1310 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="1310" y="502" text-anchor="middle">2</text>
-<path d="M1460 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="1460" y="502" text-anchor="middle">3</text>
-<path d="M1610 438V454" stroke="var(--quiet)" stroke-width="3" /><text class="ax sm" x="1610" y="502" text-anchor="middle">4</text>
-<g data-at="s1"><text x="0" y="128" font-weight="500">Sale 1</text><text class="ax" x="0" y="172">FOB shipping point</text></g>
-<circle data-at="s1b" data-fx="fade" cx="710" cy="132" r="24" fill="none" stroke="var(--green)" stroke-width="9" />
-<circle data-at="s1a" data-fx="fade" cx="710" cy="132" r="13" fill="var(--text)" />
-<text data-at="s1r" data-fx="fade" x="752" y="145" font-weight="500">Right</text>
-<g data-at="s2"><text x="0" y="248" font-weight="500">Sale 2</text><text class="ax" x="0" y="292">FOB shipping point</text></g>
-<path data-at="s2b" data-fx="fade" d="M880 252H1290" stroke="var(--quiet)" stroke-width="4" />
-<circle data-at="s2b" data-fx="fade" cx="1310" cy="252" r="15" fill="var(--green)" />
-<circle data-at="s2a" data-fx="fade" cx="860" cy="252" r="15" fill="var(--text)" />
-<text data-at="s2r" data-fx="fade" x="1352" y="265" font-weight="500">Too early</text>
-<g data-at="s3"><text x="0" y="368" font-weight="500">Sale 3</text><text class="ax" x="0" y="412">FOB destination</text></g>
-<path data-at="s3b" data-fx="fade" d="M880 372H1440" stroke="var(--quiet)" stroke-width="4" />
-<circle data-at="s3b" data-fx="fade" cx="1460" cy="372" r="15" fill="var(--green)" />
-<circle data-at="s3a" data-fx="fade" cx="860" cy="372" r="15" fill="var(--text)" />
-<text data-at="s3r" data-fx="fade" x="1502" y="385" font-weight="500">Too early</text>
+# Grizzly Inc. had __@ti1=yellow three days left__
+[left 38]
+image last-minute 1:1 w=490
+[right]
+table Grizzly Inc.'s revenue |
+- @e1 With three days to go | $41,700,000
+- @e2 In the last three days | 350,000
+- (total) @e3 In the books | __@e3b $42,050,000__
+text @e4 The managers get a bonus // at __@e4b=yellow $42,000,000__
+--- @terms
+# When does the customer __@ti2 get control__?
+table | <Control usually passes | <So look at
+- @f1 FOB shipping point | <__@f1b* When it ships__ | <@f1c The shipping papers
+- @f2 FOB destination | <__@f2b* When it arrives__ | <@f2c The delivery receipt
+text @f3 Take the last few days of December, // and __@f3b the first few of January__
+--- @ab
+# The second one __@ti3=yellow was still on the truck__
+svg h=500
+<text x="595" y="34" text-anchor="middle" class="ax">December</text><text x="975" y="34" text-anchor="middle" class="ax">January</text>
+<text x="500" y="82" text-anchor="middle" class="ax">29</text><text x="595" y="82" text-anchor="middle" class="ax">30</text><text x="690" y="82" text-anchor="middle" class="ax">31</text><text x="785" y="82" text-anchor="middle" class="ax">1</text><text x="880" y="82" text-anchor="middle" class="ax">2</text><text x="975" y="82" text-anchor="middle" class="ax">3</text><text x="1070" y="82" text-anchor="middle" class="ax">4</text><text x="1165" y="82" text-anchor="middle" class="ax">5</text>
+<path d="M460 106H1205" stroke="var(--line)" stroke-width="3" /><path d="M737.5 10V490" stroke="var(--text)" stroke-width="4" />
+<g data-at="n1"><text x="0" y="206" font-weight="500">$18,000</text><text x="0" y="254" class="ax">FOB shipping point</text></g>
+<path data-at="s1a" data-fx="fade" d="M595 210H880" stroke="var(--quiet)" stroke-width="5" />
+<circle data-at="s1a" data-fx="fade" cx="595" cy="210" r="15" fill="var(--green)" /><text x="595" y="178" text-anchor="middle" data-at="s1a" data-fx="fade" hl="c1*">Ships</text>
+<circle data-at="s1a" data-fx="fade" cx="880" cy="210" r="15" fill="var(--quiet)" /><text x="880" y="178" text-anchor="middle" data-at="s1a" data-fx="fade">Arrives</text>
+<rect data-at="b1" data-fx="fade" x="581" y="250" width="28" height="28" rx="5" fill="var(--text)" /><text x="567" text-anchor="end" y="277" data-at="b1" data-fx="fade">In the books</text>
+<text x="1560" y="223" text-anchor="end" font-weight="500" data-at="r1" data-fx="fade" hl="r1+0.4">right</text>
+<g data-at="n2"><text x="0" y="396" font-weight="500">$25,000</text><text x="0" y="444" class="ax">FOB destination</text></g>
+<path data-at="s2a" data-fx="fade" d="M595 400H880" stroke="var(--quiet)" stroke-width="5" />
+<circle data-at="s2a" data-fx="fade" cx="595" cy="400" r="15" fill="var(--quiet)" /><text x="595" y="368" text-anchor="middle" data-at="s2a" data-fx="fade">Ships</text>
+<circle data-at="s2a" data-fx="fade" cx="880" cy="400" r="15" fill="var(--green)" /><text x="880" y="368" text-anchor="middle" data-at="s2a" data-fx="fade" hl="c2*">Arrives</text>
+<rect data-at="b2" data-fx="fade" x="581" y="440" width="28" height="28" rx="5" fill="var(--text)" /><text x="567" text-anchor="end" y="467" data-at="b2" data-fx="fade">In the books</text>
+<text x="1560" y="413" text-anchor="end" font-weight="500" data-at="r2" data-fx="fade" hl="r2+0.4=yellow*">$25,000 too high</text>
+--- @cd
+# These two are __@ti4=yellow on the wrong side__
+svg h=500
+<text x="595" y="34" text-anchor="middle" class="ax">December</text><text x="975" y="34" text-anchor="middle" class="ax">January</text>
+<text x="500" y="82" text-anchor="middle" class="ax">29</text><text x="595" y="82" text-anchor="middle" class="ax">30</text><text x="690" y="82" text-anchor="middle" class="ax">31</text><text x="785" y="82" text-anchor="middle" class="ax">1</text><text x="880" y="82" text-anchor="middle" class="ax">2</text><text x="975" y="82" text-anchor="middle" class="ax">3</text><text x="1070" y="82" text-anchor="middle" class="ax">4</text><text x="1165" y="82" text-anchor="middle" class="ax">5</text>
+<path d="M460 106H1205" stroke="var(--line)" stroke-width="3" /><path d="M737.5 10V490" stroke="var(--text)" stroke-width="4" />
+<g data-at="n3"><text x="0" y="206" font-weight="500">$40,000</text><text x="0" y="254" class="ax">FOB shipping point</text></g>
+<path data-at="s3a" data-fx="fade" d="M880 210H1165" stroke="var(--quiet)" stroke-width="5" />
+<circle data-at="s3a" data-fx="fade" cx="880" cy="210" r="15" fill="var(--green)" /><text x="880" y="178" text-anchor="middle" data-at="s3a" data-fx="fade" hl="c3*">Ships</text>
+<circle data-at="s3a" data-fx="fade" cx="1165" cy="210" r="15" fill="var(--quiet)" /><text x="1165" y="178" text-anchor="middle" data-at="s3a" data-fx="fade">Arrives</text>
+<rect data-at="b3" data-fx="fade" x="676" y="250" width="28" height="28" rx="5" fill="var(--text)" /><text x="662" text-anchor="end" y="277" data-at="b3" data-fx="fade">In the books</text>
+<text x="1560" y="223" text-anchor="end" font-weight="500" data-at="r3" data-fx="fade" hl="r3+0.4=yellow*">$40,000 too high</text>
+<g data-at="n4"><text x="0" y="396" font-weight="500">$12,000</text><text x="0" y="444" class="ax">FOB shipping point</text></g>
+<path data-at="s4a" data-fx="fade" d="M690 400H1165" stroke="var(--quiet)" stroke-width="5" />
+<circle data-at="s4a" data-fx="fade" cx="690" cy="400" r="15" fill="var(--green)" /><text x="708" y="368" text-anchor="end" data-at="s4a" data-fx="fade" hl="c4*">Ships</text>
+<circle data-at="s4a" data-fx="fade" cx="1165" cy="400" r="15" fill="var(--quiet)" /><text x="1165" y="368" text-anchor="middle" data-at="s4a" data-fx="fade">Arrives</text>
+<rect data-at="b4" data-fx="fade" x="866" y="440" width="28" height="28" rx="5" fill="var(--text)" /><text x="908" y="467" data-at="b4" data-fx="fade">In the books</text>
+<text x="1560" y="413" text-anchor="end" font-weight="500" data-at="r4" data-fx="fade" hl="r4+0.4=yellow*">$12,000 too low</text>
+--- @net
+# So did they __@ti5=yellow hit the target__?
+table Grizzly Inc.'s revenue |
+- @y1 In the books | $42,050,000
+- @y2 Recorded too early | (65,000)
+- @y3 Recorded too late | 12,000
+- (total) @y4 This year's revenue | __@y4b $41,997,000__
+text @y5 They missed it, by __@y5b=yellow* $3,000__
 ```
 
-You test cutoff with the papers. [ye] Look at the last few days before year-end, and the first few days after. For each sale, find two dates: when it was recorded, and when control passed to the customer. [s1] Sale 1 is FOB shipping point, so control passes when it ships. [s1a] It was recorded on December 29, [s1b] and that's the day it left. [s1r] That one's right. [s2] Sale 2 has the same terms. [s2a] It was recorded on December 30, [s2b] and it shipped on January 2. [s2r] It crosses the line, so it's too early. [s3] Sale 3 is FOB destination, so control passes when it gets there. [s3a] It was recorded and shipped on December 30. [s3b] But it was delivered on January 3. [s3r] So that's too early, too. If you only look at shipping dates, you'll miss that one.
+Back to Grizzly. With [ti1] three days left in the year, [e1] it had $41,700,000 of revenue. [e2] In those three days, it recorded another $350,000. [e3] That's [e3b] $42,050,000. [e4] And its managers get a bonus at [e4b] $42,000,000. So test the cutoff. For each sale, ask when the customer [ti2] [terms] got control. [f1] If it's {FOB|F O B} shipping point, that's usually [f1b] when it ships, [f1c] so look at the shipping papers. [f2] If it's {FOB|F O B} destination, that's [f2b] when it arrives, [f2c] so you need the delivery receipt. [f3] And check both sides: the last few days of December, and [f3b] the first few of January. [ab] [n1] This one's for $18,000, {FOB|F O B} shipping point. [s1a] [b1] It shipped on December 30, [c1] so that's when control passed, and it's in the books that day. [r1] It's right. [n2] This one's for $25,000, {FOB|F O B} destination. [s2a] [b2] It shipped the same day, and it's in the books that day, too. But at year-end, it was [ti3] still on the truck. [c2] Control passed when it arrived, on January 2. [r2] So revenue is $25,000 too high. [cd] [n3] The next one's for $40,000. [b3] It's in the books on December 31. [s3a] But it didn't ship until [c3] January 2. [r3] That's $40,000 too high. [n4] And the last one goes the other way. [s4a] It [c4] shipped on December 31, [b4] but nobody recorded it until January 2. [r4] That's $12,000 too low. So both are [ti4] on the wrong side. [net] [y1] Now put it together. [y2] Take out the two that were too early, [y3] and add the one that was too late. [y4] Revenue is really [y4b] $41,997,000. [ti5] And the target? [y5] They missed it, by [y5b] $3,000.
+
+## Test in both directions (both)
+
+```screen
+# From the books, __@ti1 did it happen__?
+svg h=430
+<rect x="0" y="0" width="590" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="990" y="0" width="590" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="36" y="66" font-weight="500">Sales journal, December</text><path d="M36 96H554" stroke="var(--line)" stroke-width="3" /><text x="1026" y="66" font-weight="500">Shipping log, December</text><path d="M1026 96H1544" stroke="var(--line)" stroke-width="3" />
+<text x="36" y="160">$18,000</text>
+<text x="1026" y="160">$18,000</text>
+<text x="36" y="226">$25,000</text>
+<text x="1026" y="226">$25,000</text>
+<text x="36" y="292" hl="m1=yellow*">$40,000</text>
+<text x="1026" y="358" hl="m3=yellow*">$12,000</text>
+</g>
+<pointer from="612 147" to="972 147" class="green" data-at="a1" bend="0" />
+<pointer from="612 213" to="972 213" class="green" data-at="a1" bend="0" />
+<text x="790" y="292" text-anchor="middle" data-at="m1+0.6" data-fx="fade">Not shipped yet</text>
+<text x="790" y="358" text-anchor="middle" data-at="m3+0.6" data-fx="fade">Never picked</text>
+text @a1 Vouching: it tests __@a1b* occurrence__
+--- @trace
+# From the shipments, __@ti2 is it all there__?
+svg h=430
+<rect x="0" y="0" width="590" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="990" y="0" width="590" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="36" y="66" font-weight="500">Sales journal, December</text><path d="M36 96H554" stroke="var(--line)" stroke-width="3" /><text x="1026" y="66" font-weight="500">Shipping log, December</text><path d="M1026 96H1544" stroke="var(--line)" stroke-width="3" />
+<text x="36" y="160">$18,000</text>
+<text x="1026" y="160">$18,000</text>
+<text x="36" y="226">$25,000</text>
+<text x="1026" y="226">$25,000</text>
+<text x="36" y="292">$40,000</text>
+<text x="1026" y="358" hl="m2=yellow*">$12,000</text>
+</g>
+<pointer from="972 147" to="612 147" class="green" data-at="a2" bend="0" />
+<pointer from="972 213" to="612 213" class="green" data-at="a2" bend="0" />
+<text x="790" y="358" text-anchor="middle" data-at="m2+0.6" data-fx="fade">Not recorded yet</text>
+text @a2 Tracing: it tests __@a2b* completeness__
+--- @fob
+# One of them passes __@ti3=yellow both tests__
+[left 38]
+image shipping-log 1:1 w=490
+[right]
+big @z1 The $25,000 sale is in the books, // and it is in __@z1b the shipping log__
+text @z2 You only find it if you __@z2b* read the terms__
+```
+
+How would you find those? It depends on where you start. [a1] If you start with the sales journal, and go to the shipping log, you're asking if [ti1] it really happened. That's vouching, and it tests [a1b] occurrence. [m1] It finds the $40,000, because it hadn't shipped by December 31. But it can never find [m3] the $12,000. That sale isn't in the journal, so you'd never pick it. [trace] [a2] So go the other way, from the shipping log to the journal. Now you're asking if [ti2] everything's there. That's tracing, and it tests [a2b] completeness. [m2] And there's the $12,000. [fob] What about the $25,000? [z1] It's in the journal, and it's in [z1b] the shipping log, so it passes [ti3] both ways. [z2] You only find that one if you [z2b] read the terms.
 
 ## Sold, but still here (hold)
 
 ```screen
-# Bill and hold: all four have to be true
-[left 40]
-image crates 4:3 ;; An auditor reading the customer's name on the tag of a crated snow blower
+# Can they __@ti1 bill it and hold it__?
+[left 38]
+image tagged-blowers 1:1 w=490
 [right]
-table It must be true | What you look at
-- @h1 The customer asked for it | @h1b Its letter
-- @h2 It is set apart | @h2b The goods
-- @h3 It is ready to go | @h3b The goods
-- @h4 Nobody else can have it | @h4b The contract
+big @k1 A chain bought 200 snow blowers, // and asked Grizzly Inc. __@k1b to keep them__
+text @k2 Its new store isn't open yet. // All four of these __@k2b* have to be true__...
+--- @four
+# Look for __@ti2 all four__
+table | <It has to be true | <Your evidence
+- @j1 1 | <There is __@j1b a real reason__ | <@j1c The chain's own letter
+- @j2 2 | <The goods are __@j2b set apart__ | <@j2c Go and look at the tags
+- @j3 3 | <They are __@j3b ready to go__ | <@j3c Go and look at the crates
+- @j4 4 | <__@j4b* Nobody else__ can have them | <@j4c The contract
+text @j5 Then confirm it all __@j5b with the chain__
+--- @sun
+# At Sunbeam, __@ti6 whose idea was it__?
+table | <Grizzly Inc. | <{sunbeam}
+- @v1 Who asked for it? | <The customer | <__@v1b=yellow Sunbeam offered it__
+- @v2 Who paid for storage? | <The customer | <__@v2b=yellow Sunbeam__
+- @v3 Can it all come back? | <No | <__@v3b=yellow* Yes__
+small @sun SEC, order against Sunbeam Corporation, May 15, 2001
+--- @inc
+# About half of its 1997 income __@ti4=yellow went away__
+logo sunbeam
+columns h=390 $
+- @i1 Reported first, in millions | 189
+- @i2 green Corrected, in millions | 93
+text @i3 The SEC put __@i3b=yellow at least $62 million__ of the first one down to fraud
+small @inc SEC, order against Sunbeam Corporation, May 15, 2001
 ```
 
-What if the goods never leave? Say that a hardware chain bought 200 snow blowers, and asked Grizzly to hold on to them until its new store opens. Grizzly sends the bill, and keeps the goods. That's called bill and hold. It can be fine, but it's also an easy way to fake a sale, so all four of these have to be true. [h1] The customer wanted it this way, or there's some other real reason. [h1b] Read the letter that asks for it. [h2] The goods are set apart for that customer. [h3] They're finished, and ready to go. [h2b] [h3b] So walk over there, and look. [h4] And Grizzly can't use them, or sell them to anyone else. [h4b] That's in the contract. If one of the four is missing, it isn't revenue yet.
+Now, what about goods that never leave? [k1] A chain of hardware stores buys 200 snow blowers, and asks Grizzly [k1b] to keep them, [k2] because its new store isn't open yet. Grizzly sends the bill. That's called [ti1] bill and hold, and it can be a real sale, but only if four things [k2b] are true. [four] You need [ti2] all of them. [j1] There's [j1b] a real reason for it, [j1c] like a letter from the chain that asks for it. [j2] The goods are [j2b] set apart for that customer, [j2c] so go and look at the tags. [j3] They're [j3b] finished and ready to go. [j3c] You can see that, too. [j4] And [j4b] nobody else can have them, [j4c] so read the contract. [j5] Then confirm it all [j5b] with the chain, and see that the goods are delivered and paid for later. [sun] Now compare that with Sunbeam. [v1] [ti6] The stores didn't ask. [v1b] Sunbeam offered it. [v2] [v2b] Sunbeam paid for the storage, the shipping, and the insurance. [v3] And the stores [v3b] could send it all back. [inc] [i1] Sunbeam first reported income of $189 million for that year. [i2] Later, it corrected that to $93 million, so about [ti4] half was gone. Bill and hold was only a part of it. [i3] The SEC put [i3b] at least $62 million of the first number down to fraud.
 
-## Which year? (try)
+## Shipped, but not sold (shelf)
 
 ```screen
-# How far off is this year's revenue?
-table Amount | FOB | Shipped | Delivered | Recorded
-- @t1 $18,000 | Shipping | Dec 30 | Jan 2 | Dec 30
-- @t2 25,000 | Destination | Dec 30 | Jan 2 | Dec 30
-- @t3 40,000 | Shipping | Jan 2 | Jan 5 | Dec 31
-- @t4 12,000 | Shipping | Dec 31 | Jan 3 | Jan 2
-countdown Four sales
---- @done
-# Two are too early, and one is too late
-table Amount | Control passes | Recorded | This year's revenue is
-- @a1 $18,000 | December | December | @b1 Right
-- @a2 25,000 | January | December | @b2 $25,000 too high
-- @a3 40,000 | January | December | @b3 $40,000 too high
-- @a4 12,000 | December | January | @b4 $12,000 too low
-- (total) @net Altogether | | | [g:$53,000 too high]
+# A shipment __@ti1=yellow isn't always a sale__
+[left 38]
+image hardware-shop 1:1 w=490
+[right]
+big @o0 Grizzly Inc. ships snow blowers // to a dealer, __@o0b on consignment__
+list
+- @o4 The dealer pays only for __@o4b what it sells__
+- @o5 It can __@o5b=yellow send back the rest__
+--- @cons
+# Only what the dealer sold __@ti3 is revenue__
+stack max=100000 Grizzly Inc. shipped, on consignment
+- @o1 gray 100000 $100,000
+stack max=100000 The dealer sold, by December 31
+- @o2 green 30000 $30,000
+text @o3 Revenue this year: __@o3b* $30,000__
+--- @fix
+# Move the rest __@ti2 back to inventory__
+table Grizzly Inc. recorded a $100,000 sale | <Fix it by
+- @u1 Revenue, and accounts receivable | <__@u1b=yellow $70,000 less__
+- @u2 Cost of goods sold: 70% of $60,000 | <__@u2b $42,000 less__
+- @u4 Inventory | <__@u4b* $42,000 more__
+text @u3 To find it, read __@u3b the dealer's agreement__
 ```
 
-Your turn. Here are four more of Grizzly's sales. [t1] [t2] [t3] [t4] For each one, find the day that control passed, and compare it with the day it was recorded. How far off is this year's revenue? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The first one shipped in December, and that's when control passed. [b1] So it's right. [a2] The second one is FOB destination, and it got there in January. [b2] That's $25,000 too early. [a3] The third one shipped in January. [b3] That's another $40,000. [a4] And the last one goes the other way. It shipped on December 31, but it wasn't recorded until January. [b4] So this year is missing $12,000. [net] Altogether, revenue is $53,000 too high. And Grizzly only beat its target by $50,000. Take these out, and it missed.
+Some goods do leave, and they still [ti1] aren't sold. [o0] Say that Grizzly ships snow blowers to a dealer [o0b] on consignment. [o4] The dealer only pays for [o4b] what it sells, [o5] and it can [o5b] send back the rest. [cons] [o1] The shipment's worth $100,000. [o2] By December 31, the dealer has sold $30,000 of it. [ti3] [o3] So that's Grizzly's revenue: [o3b] $30,000. [fix] If it recorded the whole shipment, [u1] revenue and receivables have to come down by [u1b] $70,000. The goods cost $60,000, [u2] and 70% of that, [u2b] $42,000, comes out of cost of goods sold, [u4] and [ti2] goes back to [u4b] inventory. [u3] The shipping papers won't tell you any of that. You have to read [u3b] the dealer's agreement.
+
+## Step back, and look at the year (whole)
+
+```screen
+# Could they have __@ti1 made that many__?
+text @l0 Panda Industries started with 2,000 sleds, // and it can __@l0b make 60,000__ in a year
+stack max=66000 The most it could sell
+- @l1 gray 62000 62,000 sleds
+stack max=66000 What its revenue says
+- @l2 green 66000 66,000 sleds
+text @l3 Where did __@l3b=yellow* 4,000 sleds__ come from?
+--- @jan
+# In January, the snow blowers __@ti2=yellow come back__
+text @jan Goods sent back to Grizzly Inc., by month
+columns h=390 $
+- @d1 October | 40000
+- @d2 November | 50000
+- @d3 December | 60000
+- @d4 green January | 410000
+--- @why
+# Why are they __@ti5 coming back now__?
+list
+- (?) @m0 Were they __@m0b broken__?
+- (?) @m1 Channel stuffing: were customers // pushed to __@m1b=yellow buy too early__?
+- (?) @m2 Did somebody promise that // they could __@m2b=yellow* send them back__?
+--- @side
+# Somebody made __@ti3=yellow a side agreement__
+[left 38]
+image hidden-note 1:1 w=490
+[right]
+big @m3 The contract says: sold
+text @m4 A note from the salesperson says: // __@m4b=yellow* send back what you don't sell__
+--- @ask
+# So __@ti4 confirm the terms__, too
+table You ask the customer | <What you find out
+- @p1 "Is this what you owe?" | <Yes, and __@p1b=yellow nothing else__
+- @p2 "Are these the terms? // Is there any other deal?" | <__@p2b* The side agreement__
+```
+
+Last, look at the whole year. First, could they have [ti1] made that many? [l0] Say that Panda Industries makes sleds. It started with 2,000, and its factory can [l0b] make 60,000 in a year. [l1] So it never had more than 62,000 to sell. [l2] But the revenue in its books comes to 66,000 sleds. [l3] So where did the other [l3b] 4,000 come from? [jan] Then look at what comes back, month by month. [d1] Every month, [d2] a few of Grizzly's customers [d3] send something back. [d4] But in January, it's $410,000. That's when [ti2] everything comes back. [why] So why [ti5] now? [m0] Maybe they were [m0b] broken. [m1] Maybe customers were pushed to [m1b] buy before they needed to, which is called channel stuffing. [m2] Or maybe somebody promised that they could [m2b] send them back. [side] That's [ti3] a side agreement. [m3] The contract says that it's a sale. [m4] But a salesperson has told the customer, in a note, that it can [m4b] send back whatever it doesn't sell. You probably won't find that note in Grizzly's files. [ask] So write to the customer. [p1] If you only ask what it owes, it'll say yes, and [p1b] you'll never hear about the note. [p2] So [ti4] confirm the terms, too, and ask if there's any other deal. [p2b] That's how a side agreement comes out.
 
 ## From the risk to one sale (recap)
 
 ```screen
-# Start with the risk, and end with the papers
+# Presume it, then __@ti1 go and test it__
 recap
-- @r1 Presume the risk | Rule it out only with a reason
-- @r2 Think of the trick | Each one needs its own test
-- @r3 Ask the customer | The balance, and the terms
-- @r4 Test the cutoff | Recorded, against control
-- @r5 Question a bill and hold | All four, or no revenue
+- @rr1 :shield-alert: Presume | Start with __@l11* a fraud risk in revenue__
+- @rr2 :file-pen: Rebut | Only if it is simple. __@l12* Write down why__
+- @rr3 :calendar-days: Cutoff | When did __@l13* control pass__?
+- @rr4 :arrow-left-right: Directions | Books to shipments, __@l14* and back__
+- @rr5 :warehouse: Bill and hold | __@l15* All four__, or no revenue yet
+- @rr6 :mail: Terms | Ask the customer about __@l16* any other deal__
 ```
 
-[r1] So presume that revenue is a fraud risk. [r2] Think about how somebody could fake it, and pick the test that would catch that. [r3] Ask the customer what it owes, and what it was promised. [r4] Test the sales around year-end, and match the date it was recorded with the date that control passed. [r5] And if the goods are still in the warehouse, check all four conditions.
-
-## One from the book (question)
-
-Here's one from the book. Panda has four bill-and-hold sales, and only one of them can be revenue this year. Go down the four conditions, and see which sales break one. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# One broken condition is enough
-[left 42]
-table It must be | Broken by
-- @c1 Asked for | @c1b The quota
-- @c2 Ready | @c2b Awaiting assembly
-- @c3 Set apart | @c3b Other orders
-[right]
-answers
-- @ok Units the customer asked Panda to hold, finished... ;; Nothing is broken
-- @x1 Units the customer asked Panda to hold, still... ;; Not ready to go
-- @x2 Units held at the request... ;; The customer never asked
-- @x3 Units the customer asked Panda to hold, used... ;; Panda can still sell them
-```
-
-Look for what's broken in each one. [c1] Did the customer ask for it? [c1b] [x2] In one of them, it was Panda's own sales manager, trying to make a quota. That's not a real reason, so it's out. [c2] Is it ready to go? [c2b] [x1] One of them is still waiting to be put together, so it isn't. [c3] Is it set apart? [c3b] [x3] Panda uses one of them to fill other orders. If anyone can get those units, they don't belong to this customer yet. [ok] That leaves the units that the customer asked for, finished and set aside. Nothing's broken, so that's revenue in Year 1. And you'd still want to see the letter, and see the goods.
+So [ti1] that's how you go from a risk to a test. [rr1] Presume [l11] that there's a fraud risk in revenue, and say which revenue it is. [rr2] Rebut it only if the revenue is simple, and [l12] write down why. [rr3] For cutoff, ask [l13] when control passed. [rr4] Test from the books to the shipments, [l14] and back again. [rr5] For bill and hold, [l15] all four things have to be true. [rr6] And when you write to a customer, ask about [l16] any other deal.
 
 ## Where to go next (outro)
 
-So Grizzly had a great last week, until you checked which side of the line its sales were on. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on cutoff. [next] In the next video, we'll go into the warehouse, and watch somebody count. [date] See you there.
+A sale isn't a sale because somebody typed it in. It's a sale when the customer has control of the goods, and nobody has promised to take them back. [links] The full chapter is free on cpabear.com, with more practice questions and simulations. [next] In the next video, we'll go into a warehouse, and watch somebody count the inventory. [date] See you there.

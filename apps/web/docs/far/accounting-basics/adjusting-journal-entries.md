@@ -13,6 +13,21 @@ Three features make adjusting entries easy to spot. They are recorded at period-
 
 Every adjustment is either an accrual or a deferral. **Accruals** record revenue or expense before cash changes hands. **Deferrals** adjust amounts for which cash changed hands first.
 
+```drawing
+# Ask which came first, the work or the cash
+text: Two kinds of adjustment. When the work came first, as with wages not paid yet or a job not billed yet, it is an accrual. When the cash came first, as with insurance paid a year ahead or a subscription collected a year ahead, it is a deferral.
+slide: far/1.2/map/2
+buckets h=190
+- ![hourglass] The work came first
+  - This is __an accrual__
+  - Wages, not paid yet
+  - Consulting, not billed yet
+- ![cash] The cash came first
+  - This is __a deferral__
+  - Insurance, paid a year ahead
+  - A subscription, sold a year ahead
+```
+
 ### Accrued Revenue {/* #accrued-revenue */}
 
 Revenue has been earned, but cash has not been received and the customer may not yet have been billed. Kodiak Partners earns \$8,000 of consulting revenue in December and bills the client in January. On December 31, it records:
@@ -48,6 +63,20 @@ Dr. Interest expense[x]            900
 ```
 
 The rate on a note is an annual rate even when the note runs for less than a year, so always multiply by the fraction of the year. Count the months from the date the note was signed, or from the last interest payment, to the balance sheet date. The interest for the months after year-end belongs to the next period, even though it will be paid in the same check.
+
+```drawing
+# Only two of the six months are in Year 1
+text: Panda's note runs from November 1 of Year 1 to April 30 of Year 2. The two months up to December 31 are Year 1's, with $900 of interest. The four months after it are Year 2's, with $1,800. All $2,700 is paid on April 30.
+slide: far/1.2/accrue/4
+timeline -1..7 pad=0
+- year gray -1..2 Year 1
+- year gray 2..7 Year 2
+- 0 w=300 November 1 ;; Panda borrows $60,000
+- 1.999 w=300 December 31 ;; Year-end
+- 6 w=300 April 30 ;; All $2,700 is paid
+- span green 0..2 $900 of interest
+- span gray 2..6 $1,800 of interest
+```
 
 <MultipleChoice id="MCQ-FAR-00892">
 
@@ -90,6 +119,17 @@ Dr. Unearned revenue[l]          9,000
     Cr. Subscription revenue[r]      9,000
 ```
 
+```drawing
+# Three of the 12 months are earned
+text: The $36,000 that Cub Entertainment collected on October 1, as a bar. By December 31, $9,000 is earned, which is revenue, and $27,000 is still owed to the subscriber, which is a liability.
+slide: far/1.2/unearned/2
+stack max=36000 The subscription sold on October 1: $36,000
+- green 9000 $9,000 ;; Earned: revenue
+- gray 27000 $27,000 ;; Still owed: a liability
+```
+
+Netflix has the same liability every month, because it bills its members before each month starts. At the end of 2025, it had billed about \$1.8 billion that it had not earned yet, mostly monthly fees. That is about two weeks of its revenue for the year (we worked it out). It reports the amount as deferred revenue, a current liability, and expected most of it to become revenue within the next month ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/R6.htm)).
+
 ### Deferred Expense {/* #deferred-expense */}
 
 Cash has already been paid, but part of what was bought is still unused at year-end. The payment creates an asset, and the adjustment moves the used portion to expense. On July 1, Bear Co. pays \$24,000 for one year of insurance coverage:
@@ -121,6 +161,16 @@ Dr. Depreciation expense[x]      6,750
 ```
 
 The van's carrying amount at December 31 is \$43,250 (\$50,000 - \$6,750). Like the other adjustments, the entry pairs one income statement account with one balance sheet account and involves no cash.
+
+```drawing
+# Year 1 uses up $6,750 of the van's cost
+text: The van's $50,000 cost, as a bar. The first $6,750 is used up in Year 1 and is depreciation expense. The next $38,250 is used up in later years. The last $5,000 is the salvage value, which is never depreciated. The last two parts together are the carrying amount, $43,250.
+slide: far/1.2/equip/2
+stack max=50000 What the van cost: $50,000
+- green 6750 $6,750 ;; Year 1
+- gray 38250 $38,250 ;; Later years
+- (hatch) 5000 $5,000 ;; Salvage value
+```
 
 <MultipleChoice id="MCQ-FAR-00893">
 
@@ -154,6 +204,8 @@ Dr. Depreciation expense[x] 2,250
 | Collected before earned | Liability decreases (unearned revenue) | Revenue increases |
 | Paid before incurred | Asset decreases (prepaid) | Expense increases |
 
+An airline has most of these at once. At the end of 2025, the balance sheet of American Airlines Group had about \$7.2 billion of "air traffic liability," for tickets sold for flights that had not left yet, and about \$2.1 billion of accrued salaries and wages, which its people had earned and it had not paid yet. Costs that it had paid ahead were in another line, prepaid expenses and other, of about \$0.8 billion. And accumulated depreciation and amortization was about \$25.2 billion, the part of its planes and equipment that had already gone to expense ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/R5.htm)).
+
 <MultipleChoice id="MCQ-FAR-00894">
 
 Kodiak Partners reports unadjusted pretax income of \$150,000 for Year 1 and has made no adjusting entries. At December 31, Year 1, interest of \$2,000 has accrued on a note receivable, and employees have earned \$7,000 of wages that Kodiak will pay on January 6, Year 2. On October 1, Year 1, Kodiak paid \$18,000 for one year of insurance and debited prepaid insurance. On December 1, Year 1, a client paid \$12,000 in advance for four months of services beginning that day, and Kodiak credited unearned revenue. What amount should Kodiak report as pretax income for Year 1?
@@ -178,6 +230,23 @@ Because each adjustment touches both statements, a missing adjusting entry misst
 When you work an adjustment problem, start by asking whether cash or performance came first. If performance came first, you are accruing a receivable or a payable. If cash came first, you are reducing an unearned revenue liability or a prepaid asset.
 
 The direction of a deferral adjustment also depends on how the cash was first recorded. Some companies post a prepayment straight to expense, or a customer's advance straight to revenue, and adjust at year-end. The adjustment then runs the other way: it moves the part not yet used or earned back to the balance sheet. Had Bear Co. debited the \$24,000 to insurance expense on July 1, its December 31 entry would debit prepaid insurance and credit insurance expense for \$12,000. The adjusted balances are the same either way, but a missed adjustment now has the opposite effect: prepaid insurance is understated by \$12,000, and pretax income is understated by \$12,000.
+
+```drawing
+# Either way, Year 1's insurance expense is $12,000
+text: Bear Co.'s Insurance Expense account, two ways. When the $24,000 went to prepaid insurance on July 1, the December 31 entry debits expense for $12,000. When the $24,000 went to expense on July 1, the December 31 entry credits expense for $12,000. Both accounts end with a debit balance of $12,000.
+slide: far/1.2/flip
+[left 50]
+text The asset was debited on July 1
+tacct Insurance expense
+- left Dec 31 | 12,000
+- left (total) Balance | 12,000
+[right]
+text The expense was debited on July 1
+tacct Insurance expense
+- left Jul 1 | 24,000
+- right Dec 31 | 12,000
+- left (total) Balance | 12,000
+```
 
 <MultipleChoice id="MCQ-FAR-00895">
 
@@ -216,6 +285,28 @@ Suppose Panda Industries forgets to accrue the \$12,000 of wages its employees e
 | Retained earnings, end of year | Overstated \$12,000 | Correct |
 | Wages payable, end of year | Understated \$12,000 | Correct |
 
+Say that Panda's net income should have been \$80,000 in Year 1 and \$90,000 in Year 2. The error reports \$92,000 and then \$78,000, and both pairs add up to \$170,000:
+
+```drawing
+# One year is too high, and the next is too low
+text: Panda's net income, as it should be and with the missed accrual. Year 1 should be $80,000 and is reported as $92,000. Year 2 should be $90,000 and is reported as $78,000. The two years add up to $170,000 either way.
+slide: far/1.2/skip/4
+columns h=260 $
+- (legend) gray As it should be
+- (legend) green With the error
+- Year 1 | 80,000 | 92,000
+- Year 2 | 90,000 | 78,000
+[phone]
+stack max=92000 Year 1, as it should be
+- gray 80000 $80,000
+stack max=92000 Year 1, with the error
+- green 92000 $92,000
+stack max=92000 Year 2, as it should be
+- gray 90000 $90,000
+stack max=92000 Year 2, with the error
+- green 78000 $78,000
+```
+
 A missed deferral works the same way. If Bear Co. never moves the expired \$12,000 out of prepaid insurance at the end of Year 1, that cost reaches expense when the policy runs out in Year 2, overstating Year 1 income and understating Year 2 income by the same amount. Not every error counterbalances, though. A missed depreciation entry leaves accumulated depreciation understated and retained earnings overstated until it is corrected or the asset is retired, because nothing in the next year's routine entries brings it back.
 
 <MultipleChoice id="MCQ-FAR-00896">
@@ -238,6 +329,8 @@ The missed accrual is a counterbalancing error. In Year 1, interest expense is u
 ## Correcting Entries Are Different {/* #correcting-entries-are-different */}
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.
+
+Entries that look like ordinary adjustments can need correcting, too. In November 2024, Macy's found that one employee had hidden about \$151 million of delivery expense over about three years with what it called "erroneous accounting accrual entries." The expense was missing from the years it belonged to, so income was too high and liabilities were too low. Macy's went back and corrected each year, and its net income for fiscal 2023 went from \$105 million to \$45 million ([Form 8-K of December 11, 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/m-20241211xexx991.htm)).
 
 <MultipleChoice id="MCQ-FAR-00897">
 

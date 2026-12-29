@@ -1,0 +1,7 @@
+{
+  "flour-count": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron stands beside a low wooden pallet stacked with plump, plain white flour sacks, points at one sack with a pen, and holds a charcoal clipboard with a white paper. It counts carefully. Nothing is above or behind the panda's head. The whole scene fits inside the picture with empty space around it."},
+  "toothbrushes": {"shape": "square", "shows": "One open brown cardboard box, packed full of plain toothbrushes that stand upright with their bristles up, with green, white, and gray handles. Three more toothbrushes lie on the tile in front of the box. No words."},
+  "sugar": {"shape": "square", "shows": "Three plump white sacks of sugar stacked on a tile, the front one open at the top, with a small pile of white sugar cubes and a wooden scoop in front of them. No words."},
+  "butter": {"shape": "square", "shows": "A shallow brown cardboard case, open, full of neat pale yellow blocks of butter, with one block out in front on a small gray dish, half unwrapped from plain white paper. No words."},
+  "vanilla": {"shape": "square", "shows": "Two small dark brown glass bottles with green caps and plain white labels, beside three long dark vanilla pods tied with a string and one cream-colored vanilla flower, on a tile. No words."}
+}

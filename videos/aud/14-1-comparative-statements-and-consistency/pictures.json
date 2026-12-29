@@ -1,0 +1,5 @@
+{
+  "deck": {"shape": "square", "shows": "A small backyard deck of smooth gray-brown boards on a tile of grass, with a simple white railing along two sides and one green garden chair on it. In front of it lie a small heap of wood shavings and a few crumpled clear plastic bags. No words."},
+  "coat-workshop": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a gray sweater sits at a wooden workbench and sews the sleeve of a thick green winter coat on a white sewing machine. Behind the bench, at the side, two finished winter coats, one green and one gray, hang on a low clothes rail. Nothing is above or behind the bear's head. No words."},
+  "coat-count": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a charcoal suit jacket and a green tie stands beside a clothes rail full of thick green and gray winter coats, points at one coat with a pencil, and holds a white clipboard. The whole rail fits inside the picture with empty space around it. No words and no numbers."}
+}

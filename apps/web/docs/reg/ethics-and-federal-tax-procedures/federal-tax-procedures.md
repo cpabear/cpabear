@@ -187,10 +187,10 @@ text: Appeals from the Tax Court and the district courts go to the Court of Appe
 slide: reg/1.5/courts/4
 tree
 - Supreme Court ;; Takes very few tax cases
-  - Court of Appeals for // the taxpayer's circuit
+  - Court of Appeals, // taxpayer's circuit
     - Tax Court
     - District Court
-  - Court of Appeals for // the Federal Circuit
+  - Court of Appeals, // Federal Circuit
     - Court of Federal Claims
 ```
 
@@ -361,8 +361,8 @@ A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R
 text: Two questions about an uncertain position. Does it have a reasonable basis, about a 20% chance? If not, disclosure does not help. Does it have substantial authority, about a 40% chance? If not, it has to be disclosed on Form 8275. If so, there is no need to disclose it.
 slide: reg/2.1/line/2
 fork
-- Does it have a reasonable basis? ;; About 20% | No > Disclosure does not help
-- Does it have substantial authority? ;; About 40% | No > __Disclose it__ on Form 8275
+- Is there a reasonable basis? ;; About 20% | No > Disclosure does not help
+- Is there substantial authority? ;; About 40% | No > __Disclose it__ on Form 8275
 - (end) No need to disclose it
 ```
 

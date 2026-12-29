@@ -72,9 +72,41 @@ with this rollforward:
 
 **Count to owned goods.** The count captured what was in the building, which is not the same as what Kodiak owns. The Sloth Bear sleeping bags (\$8,000) were Kodiak's from the moment they shipped FOB shipping point, and the goods at Bear Valley Outfitters (\$9,000) remain Kodiak's until Bear Valley sells them; both are added. The Sun Bear Boats kayaks (\$6,000) belong to the consignor and come out. Owned inventory is \$256,000. None of these needs an entry: the records already treat each item correctly.
 
+```drawing
+# From goods counted to goods owned
+text: The count of $245,000, plus $8,000 of sleeping bags in transit, plus $9,000 of goods on consignment at Bear Valley, less $6,000 of Sun Bear's kayaks, is owned inventory of $256,000.
+slide: far/4.6/sheet/3
+bridge h=430 min=235000 $
+- (start) Count | 245000
+- Sleeping bags // in transit | +8000
+- Goods at // Bear Valley | +9000
+- Sun Bear's // kayaks | -6000
+- (total) Owned | 256000
+small The columns start at $235,000
+[phone]
+table From the count | Amount
+- Count | $245,000
+- Sleeping bags in transit | 8,000
+- Goods at Bear Valley | 9,000
+- Sun Bear's kayaks | (6,000)
+- (total) Owned | $256,000
+```
+
 **Records to owned goods.** Two items are wrong in both the perpetual records and the ledger. The Cub Gear lanterns shipped FOB destination and were still in transit at year-end, so Kodiak did not own them yet; recording the invoice on December 31 was a cutoff error that overstates both inventory and payables by \$5,000. The Moon Bear backpacks were received and owned at year-end but recorded nowhere; Kodiak accrues them at the purchase order price as goods received not invoiced. With both fixed, the perpetual records show \$257,800.
 
 **The residual is shrinkage.** The corrected records (\$257,800) exceed the owned goods counted (\$256,000) by \$1,800, 0.7% of inventory. That is the shrinkage, and it should be traced to the item-level count differences before it is written off.
+
+The \$16,300 that the staff wanted to write off was three things. The count was \$11,000 short of what Kodiak owns (\$8,000 + \$9,000 - \$6,000), the ledger was \$3,500 too high because of its own errors, and only the last \$1,800 was shrinkage.
+
+```drawing
+# Most of the $16,300 was never missing
+text: The staff's $16,300 in three parts. $11,000 corrects the count, $3,500 is the ledger's own errors, net, and only $1,800 is shrinkage.
+slide: far/4.6/left/2
+stack max=16300 The staff's write-off: $16,300
+- gray 11000 $11,000 ;; Corrects the count
+- dark 3500 $3,500 ;; The ledger's errors
+- green 1800 $1,800 ;; Shrinkage
+```
 
 <MultipleChoice id="MCQ-FAR-00935">
 
@@ -230,6 +262,8 @@ Net purchases come from the ledger's purchase accounts: purchases, plus freight-
 Because cost of goods sold is a residual, it absorbs whatever the count does not find. Shrinkage is never recorded on its own; it is already inside cost of goods sold. To size it, compare the count with an independent estimate of what should be on hand, usually from the [gross profit method](../assets/inventory.md#gross-profit-method): estimated cost of goods sold is net sales times (1 - the gross profit rate), and estimated ending inventory is goods available for sale less that amount. An estimate well above the count points to shrinkage, or to a count or cutoff error, to investigate. The estimate is a test, not a substitute: the annual financial statements use the count.
 
 Panda Industries begins the year with \$50,000 of inventory and records purchases of \$400,000, freight-in of \$10,000, purchase returns of \$6,000, and purchase discounts of \$4,000, so net purchases are \$400,000 and goods available for sale \$450,000. The count is \$60,000, so cost of goods sold is \$390,000. Net sales were \$600,000, and Panda's gross profit rate is steady at 36%, so the estimate of cost of goods sold is \$384,000 and of ending inventory \$66,000. The \$6,000 gap is the likely shrinkage, and it is already part of the \$390,000.
+
+Because the count sets cost of goods sold, a false count goes straight into profit: each dollar added to ending inventory is a dollar less of cost of goods sold. Crazy Eddie, a chain of electronics stores in the 1980s, overstated its inventory at March 2, 1986, by about \$10 million through the "falsification of count sheets or inventory tickets," as its founder admitted in pleading guilty in a criminal case ([SEC litigation release](https://www.sec.gov/files/litigation/litreleases/lr15251.txt)).
 
 <MultipleChoice id="MCQ-FAR-00939">
 
@@ -426,6 +460,20 @@ Never force one record to the other's total. Reconcile cost and accumulated depr
 
 **The impairment is missing from the register.** The ledger recorded it correctly, so this is a register error with no ledger entry. It still matters: left alone, the register would depreciate the packaging machine at \$15,000 in 2027 instead of \$9,000 (its \$45,000 new carrying amount over the remaining 5 years), and the 2027 ledger would be wrong.
 
+```drawing
+# A net $8,000 hides two large differences
+text: Two bars. The ledger's cost is $65,000 higher than the register's, $25,000 for the forklift and $40,000 for the warehouse addition. Its accumulated depreciation is $57,000 higher, $25,000 for the forklift, $30,000 for the impairment, and $2,000 for the mixer. The ledger is wrong about the forklift and the mixer, and the register about the other two.
+slide: far/5.6/explain
+stack max=65000 Cost: the ledger is $65,000 higher
+- green 25000 $25,000 ;; Forklift
+- gray 40000 $40,000 ;; Warehouse addition
+stack max=65000 Accumulated depreciation: $57,000 higher
+- green 25000 $25,000 ;; Forklift
+- gray 30000 $30,000 ;; Impairment
+- green 2000 $2,000 ;; Mixer
+small Green: the ledger is wrong. Gray: the register is wrong.
+```
+
 **The rest agrees with its sources.** The trucks cost \$120,000 and were depreciated for 10 months, \$20,000 (\$120,000 ÷ 5 × 10/12). Depreciation for the year should be \$64,250: \$13,750 on buildings (\$12,500 plus \$1,250 on the addition) and \$50,500 on equipment (\$15,000, \$2,000, \$13,500, and \$20,000).
 
 <MultipleChoice id="MCQ-FAR-00944">
@@ -526,6 +574,8 @@ Dr. Depreciation expense[x] 250
 
 The staff's plan to update the register to agree with the ledger would have put the scrapped forklift back into the register and forced the other differences onto assets without knowing which ones they belong to. A subledger is corrected item by item from source documents, never forced to a total.
 
+Records that do not match the assets cannot support a balance sheet. In November 2026, the U.S. Government Accountability Office reported that the Department of Defense's records of its spare parts for the F-35 fighter jet, an estimated 26 million parts worth about \$31 billion, "are inaccurate and incomplete," which keeps the parts off its financial statements ([GAO report](https://files.gao.gov/reports/GAO-27-108713/index.html)). Governments have accounting rules of their own, but the idea is the same.
+
 <MultipleChoice id="MCQ-FAR-00946">
 
 On April 30, Year 2, Grizzly Inc. sold a machine for \$9,000 cash. The machine cost \$48,000, and its accumulated depreciation was \$36,000 at January 1, Year 2. Grizzly depreciates it straight-line at \$6,000 a year, from the month an asset is placed in service through the month it is sold, and depreciation for January through April was posted to the ledger. The disposal entry removed \$36,000 of accumulated depreciation and recorded a \$3,000 loss. What amount, if any, should Grizzly report as a loss on the sale in its Year 2 income statement?
@@ -576,6 +626,17 @@ Solve each rollforward for its disposal line. Cost: \$480,000 + \$90,000 + \$30,
 ### Testing Additions {/* #testing-additions */}
 
 The additions line is where capitalization errors collect, so reviewers test it in both directions. Vouching each addition to its invoice and work order finds costs that were capitalized but should have been expensed, such as ordinary repairs and maintenance, which keep an asset in working order without extending its life or adding capacity (the rules are in [Costs After Acquisition](../assets/property-plant-and-equipment.md#costs-after-acquisition)). Scanning repairs and maintenance expense for large items finds the opposite: costs that belong in an asset, such as the freight, installation, and testing needed to get a new machine ready for use, or an overhaul that extends an asset's life.
+
+```drawing
+# Test additions from both sides
+text: Two directions. Going from the additions to their invoices finds repairs recorded as assets. Going through repairs expense finds an asset's costs recorded as repairs.
+slide: far/5.6/adds
+buckets h=210
+- ![magnifier] From additions to invoices
+  - Finds repairs // recorded as assets
+- ![receipts] From repairs expense
+  - Finds an asset's costs // recorded as repairs
+```
 
 Either error also misstates depreciation, because the register depreciates whatever cost it holds. A repair recorded as an addition has been depreciated since the month it was recorded, so correcting it moves the cost to expense and reverses the depreciation taken on it. A capitalizable cost that was expensed is added to the asset and depreciated from the month the asset was placed in service, not from the month the error is found.
 
@@ -639,6 +700,19 @@ A project left in CIP after it is placed in service is easy to miss. The ledger'
 
 Bear Co.'s CIP at December 31 holds \$90,000 for a packing line that began operating on October 1 and has a 10-year life. Bear transfers the \$90,000 to equipment and records \$2,250 of depreciation (\$90,000 ÷ 10 × 3/12).
 
+If Bear pays the project's last invoice on December 15, the answer is the same, because the line has been in use since October 1.
+
+```drawing
+# Depreciation starts when the line is in use
+text: A timeline from October to December. Bear Co.'s packing line is in use from October 1, so it has three months of depreciation, $2,250. The last invoice, paid on December 15, does not matter.
+slide: far/5.6/adds/4
+timeline pad=0 8..12.6
+- 9 October 1 ;; The line is in use
+- 11.5 ^ December 15 ;; The last invoice is paid
+- 12 December 31
+- span green 9..12 Three months of depreciation, $2,250
+```
+
 <MultipleChoice id="MCQ-FAR-00950">
 
 At December 31, Year 2, Grizzly Inc.'s construction in progress account shows \$360,000: \$240,000 for a production line that began operating on July 1, Year 2, and \$120,000 for a warehouse expansion still under construction. The \$240,000 includes \$8,000 of interest capitalized through June 30. Grizzly paid the line's final invoice on October 5, Year 2. The line has a 10-year life with no salvage value, and Grizzly depreciates from the month an asset is placed in service. What amounts should Grizzly report as construction in progress at December 31, Year 2, and as Year 2 depreciation on the production line, respectively?
@@ -675,6 +749,22 @@ A PP&E rollforward is also where the investing section of the statement of cash 
 On the other side, a disposal's investing inflow is its cash proceeds, which equal the book value removed in the rollforward plus any gain or less any loss. Proceeds and purchases are reported separately, never netted.
 
 Polar Co.'s equipment additions for the year are \$400,000, including a \$100,000 machine bought with a note payable to the seller, and its payables for equipment rose from \$20,000 to \$35,000. Polar paid \$285,000 for equipment (\$400,000 - \$100,000 - \$15,000).
+
+```drawing
+# Not every addition was paid for in cash
+text: Polar Co.'s additions of $400,000, less the $100,000 machine bought with a note, less the $15,000 rise in payables for equipment, are $285,000 of cash paid.
+bridge h=430 $
+- (start) Additions | 400000
+- Bought // with a note | -100000
+- Rise in // payables | -15000
+- (total) Cash paid | 285000
+[phone]
+table From the additions | Amount
+- Additions | $400,000
+- Bought with a note | (100,000)
+- Rise in payables | (15,000)
+- (total) Cash paid | $285,000
+```
 
 <MultipleChoice id="MCQ-FAR-00951">
 
@@ -832,6 +922,18 @@ Dr. Legal fees expense[x] 9,500
 **The GRNI list double counts RR-4415.** It was run on December 30, and Honey Bear's invoice was entered in payables on December 31. Goods received not invoiced are \$10,500 (\$6,000 + \$4,500). A GRNI list must be run at the same cutoff as the payables balance.
 
 **The search for unrecorded liabilities was too narrow.** Searching only January payments over \$5,000 misses invoices that are still unpaid and smaller items. The unpaid invoices on hand include Ursa Legal's \$9,500 bill for December services, an expense of 2026 that must be accrued. The Cub Nut Co. invoice is for almonds shipped January 5, a 2027 purchase, and is correctly left out. With SB-5521, which the vendor statement turned up, unrecorded liabilities total \$17,300.
+
+```drawing
+# What had happened by December 31?
+text: A timeline around the end of 2026. The film shipped on December 29 is owed at year-end. The almonds shipped on January 5 are not. The lawyer's bill, dated January 14, is for work in December, so it is owed.
+slide: far/7.6/cutoff/2
+timeline pad=0 0..20
+- year green 0..6 2026
+- year gray 6..20 2027
+- 4 w=330 December 29 ;; Film is shipped: // owed
+- 10 w=330 January 5 ;; Almonds are shipped: // not owed
+- 17.5 w=360 January 14 ;; A bill for December's // legal work: owed
+```
 
 <MultipleChoice id="MCQ-FAR-00955">
 
@@ -1046,6 +1148,19 @@ An invoice that arrives after the statements have been issued is a different mat
 
 Grizzly accrued \$18,000 for December electricity, estimated from November's bill. The invoice arrives on January 12 for \$19,200, and Grizzly issues its statements on February 20, so it raises the year-end accrual to \$19,200, and the extra \$1,200 is an expense of the year just ended. Had the invoice arrived in March, after the statements were issued, the \$1,200 would be an expense of the new year.
 
+```drawing
+# Which year gets the $1,200?
+text: A timeline. Grizzly issues its statements on February 20. An invoice that comes before then, on January 12, adjusts the old year's accrual. An invoice that comes after, in March, is an expense of the new year.
+slide: far/7.6/trueup/2
+timeline pad=0 0..12
+- 1 w=300 December 31 ;; $18,000 accrued
+- 6.5 ^ w=420 February 20 ;; The statements are issued
+- 3.6 w=360 January 12 ;; The invoice: $19,200
+- 10 w=360 March ;; If it came here
+- span green 1..6.5 The old year's expense
+- span gray 6.5..12 The new year's expense
+```
+
 <MultipleChoice id="MCQ-FAR-00961">
 
 Bear Co. accrued \$25,000 at December 31, Year 2, for legal services its attorneys performed in December, based on the attorneys' estimate. On February 10, Year 3, Bear received the invoice: \$35,000, of which \$31,000 is for December services and \$4,000 for services in January, Year 3. Bear issued its Year 2 financial statements on March 5, Year 3. What amount should Bear report as accrued legal fees at December 31, Year 2?
@@ -1123,6 +1238,8 @@ The most common trap is the plug, in either form: a residual booked to miscellan
 The second trap is fixing the wrong record. The record that matches the source document is right, whichever it is. Reversing a valid void or a debit memo the vendor has not yet processed makes the records agree by making both wrong. The mirror-image error is booking entries for timing items such as payments in the mail.
 
 The third trap is forgetting that a reconciliation cannot find what is in neither record. Goods received with no invoice and services billed weeks later turn up only in receiving reports and post-year-end invoices. On the exam, a fact pattern that mentions shipping terms, receiving dates, or January invoices is pointing at cutoff.
+
+Sometimes such costs are left out on purpose. When PPG, the paint company, closed its books for the first quarter of 2018, the SEC found, a senior accounting officer told subordinates to leave about \$312,000 of legal and property tax accruals for the next quarter. The costs were in neither record, so no comparison of the two would have shown them. Somebody reported it inside the company, and PPG corrected the quarter before it filed and later restated 2016 and 2017. It settled without admitting or denying the findings ([SEC order](https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf)).
 
 Cutoff applies to payments, too. A check recorded as written on December 31 but held in the office until January has paid nothing: the company still has the cash and still owes the vendor. Holding checks this way flatters the current ratio of a company whose ratio is above 1, because it shrinks current assets and current liabilities by the same amount. At year-end, the held checks are added back to both cash and accounts payable.
 

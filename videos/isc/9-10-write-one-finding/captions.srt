@@ -1,688 +1,688 @@
 1
-00:00:03,015 --> 00:00:06,775
+00:00:05,865 --> 00:00:09,625
 You found 30 people at Polar who'd
 never had the security training.
 
 2
-00:00:06,775 --> 00:00:07,935
+00:00:09,625 --> 00:00:10,785
 So you wrote it up.
 
 3
-00:00:08,155 --> 00:00:09,575
+00:00:11,005 --> 00:00:12,425
 "Some people aren't trained."
 
 4
-00:00:09,575 --> 00:00:13,164
+00:00:12,425 --> 00:00:16,014
 Polar read it, put all 30 of them
 in a room on a Friday afternoon,
 
 5
-00:00:13,164 --> 00:00:14,875
+00:00:16,014 --> 00:00:17,725
 and gave them the course.
 
 6
-00:00:14,875 --> 00:00:16,775
+00:00:17,725 --> 00:00:19,625
 Then somebody marked it closed.
 
 7
-00:00:16,895 --> 00:00:19,275
+00:00:19,745 --> 00:00:22,125
 A year later, you come
 back, and count again.
 
 8
-00:00:19,275 --> 00:00:20,675
+00:00:22,125 --> 00:00:23,525
 There are 26 of them.
 
 9
-00:00:20,675 --> 00:00:23,255
+00:00:23,525 --> 00:00:26,105
 They're different people,
 and it's the same problem.
 
 10
-00:00:23,375 --> 00:00:25,315
+00:00:26,225 --> 00:00:28,165
 Did Polar do anything wrong?
 
 11
-00:00:26,066 --> 00:00:26,926
+00:00:28,916 --> 00:00:29,776
 Not really.
 
 12
-00:00:26,926 --> 00:00:28,446
+00:00:29,776 --> 00:00:31,296
 They fixed what you wrote down.
 
 13
-00:00:28,446 --> 00:00:30,385
+00:00:31,296 --> 00:00:33,236
 So the trouble's in the sentence.
 
 14
-00:00:31,935 --> 00:00:34,589
+00:00:34,786 --> 00:00:37,439
 In this video, we'll write
 it again, in five parts,
 
 15
-00:00:34,589 --> 00:00:36,736
+00:00:37,439 --> 00:00:39,586
 so that the right thing gets fixed.
 
 16
-00:00:36,736 --> 00:00:39,076
+00:00:39,586 --> 00:00:41,926
 And then we'll decide how serious it is.
 
 17
-00:00:40,668 --> 00:00:43,128
+00:00:43,518 --> 00:00:45,978
 Here's the page, and it has five parts.
 
 18
-00:00:43,128 --> 00:00:44,868
+00:00:45,978 --> 00:00:47,718
 The first one's called the condition.
 
 19
-00:00:44,868 --> 00:00:45,908
+00:00:47,718 --> 00:00:48,758
 What did you find?
 
 20
-00:00:45,908 --> 00:00:47,408
+00:00:48,758 --> 00:00:50,258
 "Some people" won't do.
 
 21
-00:00:47,408 --> 00:00:49,348
+00:00:50,258 --> 00:00:52,198
 Which people, and out of how many?
 
 22
-00:00:49,608 --> 00:00:53,668
+00:00:52,458 --> 00:00:56,518
 It's 30 out of 330, and that
 includes every contractor.
 
 23
-00:00:53,668 --> 00:00:55,668
+00:00:56,518 --> 00:00:58,518
 Now a manager can go and check it.
 
 24
-00:00:55,668 --> 00:00:57,408
+00:00:58,518 --> 00:01:00,258
 The second part's the criteria.
 
 25
-00:00:57,408 --> 00:00:58,848
+00:01:00,258 --> 00:01:01,698
 What should've happened?
 
 26
-00:00:58,848 --> 00:01:00,628
+00:01:01,698 --> 00:01:03,478
 This is where you point to the rule.
 
 27
-00:01:00,628 --> 00:01:04,368
+00:01:03,478 --> 00:01:07,218
 Polar's own policy says everybody
 takes the course, every year.
 
 28
-00:01:04,548 --> 00:01:06,849
+00:01:07,398 --> 00:01:09,699
 It has to be a rule that
 the company's agreed to,
 
 29
-00:01:06,849 --> 00:01:08,788
+00:01:09,699 --> 00:01:11,638
 or a standard that applies to it.
 
 30
-00:01:08,788 --> 00:01:11,080
+00:01:11,638 --> 00:01:13,930
 If all you've got is that you'd
 have done it differently,
 
 31
-00:01:11,080 --> 00:01:12,468
+00:01:13,930 --> 00:01:15,318
 you don't have a finding.
 
 32
-00:01:12,468 --> 00:01:14,088
+00:01:15,318 --> 00:01:16,938
 So far, it's just a gap.
 
 33
-00:01:14,228 --> 00:01:17,369
+00:01:17,078 --> 00:01:20,219
 On one side, there's what the
 policy says, and on the other side,
 
 34
-00:01:17,369 --> 00:01:18,768
+00:01:20,219 --> 00:01:21,618
 there's what you saw.
 
 35
-00:01:20,385 --> 00:01:23,385
+00:01:23,235 --> 00:01:26,235
 Next is the cause, and that's
 the part that was missing.
 
 36
-00:01:23,385 --> 00:01:24,565
+00:01:26,235 --> 00:01:27,415
 Why did it happen?
 
 37
-00:01:24,845 --> 00:01:26,505
+00:01:27,695 --> 00:01:29,355
 Don't stop at the first answer.
 
 38
-00:01:26,505 --> 00:01:28,285
+00:01:29,355 --> 00:01:31,135
 Take Rosa, a contractor.
 
 39
-00:01:28,285 --> 00:01:29,745
+00:01:31,135 --> 00:01:32,595
 She never got the course.
 
 40
-00:01:29,745 --> 00:01:30,285
+00:01:32,595 --> 00:01:33,135
 Why?
 
 41
-00:01:30,285 --> 00:01:31,965
+00:01:33,135 --> 00:01:34,815
 Because nobody enrolled her.
 
 42
-00:01:31,965 --> 00:01:34,125
+00:01:34,815 --> 00:01:36,975
 That's true, but it doesn't help you.
 
 43
-00:01:34,325 --> 00:01:35,485
+00:01:37,175 --> 00:01:38,335
 Why didn't they?
 
 44
-00:01:35,485 --> 00:01:39,565
+00:01:38,335 --> 00:01:42,415
 Because the training system copies its
 names from HR, and she isn't there.
 
 45
-00:01:39,565 --> 00:01:40,525
+00:01:42,415 --> 00:01:43,375
 And why not?
 
 46
-00:01:40,525 --> 00:01:42,690
+00:01:43,375 --> 00:01:45,540
 Because contractors go
 through procurement,
 
 47
-00:01:42,690 --> 00:01:44,665
+00:01:45,540 --> 00:01:47,515
 and procurement doesn't tell HR.
 
 48
-00:01:44,945 --> 00:01:48,465
+00:01:47,795 --> 00:01:51,315
 Now you can stop, because somebody
 could change that on Monday.
 
 49
-00:01:48,585 --> 00:01:51,265
+00:01:51,435 --> 00:01:54,115
 If you end up at "people
 were careless," keep going.
 
 50
-00:01:51,265 --> 00:01:52,945
+00:01:54,115 --> 00:01:55,795
 You can't fix careless.
 
 51
-00:01:52,945 --> 00:01:56,265
+00:01:55,795 --> 00:01:59,115
 But you can usually find out what
 was counting on them to be careful.
 
 52
-00:01:57,867 --> 00:02:01,327
+00:02:00,717 --> 00:02:04,177
 The fourth part's the effect, and
 people mix it up with the cause.
 
 53
-00:02:01,327 --> 00:02:02,727
+00:02:04,177 --> 00:02:05,577
 So put them on a line.
 
 54
-00:02:02,727 --> 00:02:04,487
+00:02:05,577 --> 00:02:07,337
 In the middle, there's what you found.
 
 55
-00:02:04,487 --> 00:02:06,767
+00:02:07,337 --> 00:02:09,617
 The cause is what came before it.
 
 56
-00:02:06,767 --> 00:02:08,867
+00:02:09,617 --> 00:02:11,717
 And the effect is what could come after.
 
 57
-00:02:09,027 --> 00:02:12,584
+00:02:11,877 --> 00:02:15,434
 If you read "former employees could
 copy the customer list," is that a
 
 58
-00:02:12,584 --> 00:02:13,987
+00:02:15,434 --> 00:02:16,837
 cause, or an effect?
 
 59
-00:02:15,249 --> 00:02:16,289
+00:02:18,099 --> 00:02:19,139
 It's an effect.
 
 60
-00:02:16,289 --> 00:02:17,929
+00:02:19,139 --> 00:02:20,779
 It's what could happen next.
 
 61
-00:02:17,929 --> 00:02:20,429
+00:02:20,779 --> 00:02:23,279
 It doesn't tell you why
 their access was still open.
 
 62
-00:02:21,979 --> 00:02:23,479
+00:02:24,829 --> 00:02:26,329
 So here's our page again.
 
 63
-00:02:23,479 --> 00:02:24,699
+00:02:26,329 --> 00:02:27,549
 The cause goes in.
 
 64
-00:02:24,699 --> 00:02:26,199
+00:02:27,549 --> 00:02:29,049
 And so does the effect.
 
 65
-00:02:26,299 --> 00:02:29,519
+00:02:29,149 --> 00:02:32,369
 Write that one for somebody who's
 never heard of a training system.
 
 66
-00:02:29,619 --> 00:02:32,859
+00:02:32,469 --> 00:02:35,709
 They want to know what it could
 cost them, and why nobody noticed.
 
 67
-00:02:34,409 --> 00:02:36,230
+00:02:37,259 --> 00:02:39,080
 The last part's the recommendation.
 
 68
-00:02:36,330 --> 00:02:37,630
+00:02:39,180 --> 00:02:40,480
 What should Polar do?
 
 69
-00:02:37,850 --> 00:02:39,290
+00:02:40,700 --> 00:02:42,140
 They could train the 30 people.
 
 70
-00:02:39,290 --> 00:02:40,110
+00:02:42,140 --> 00:02:42,960
 They should.
 
 71
-00:02:40,110 --> 00:02:43,190
+00:02:42,960 --> 00:02:46,040
 But that only fixes the condition,
 and we know how that went.
 
 72
-00:02:43,190 --> 00:02:45,550
+00:02:46,040 --> 00:02:48,400
 They could remind procurement to tell HR.
 
 73
-00:02:45,550 --> 00:02:49,490
+00:02:48,400 --> 00:02:52,340
 Then it all depends on somebody
 remembering, and one day, they won't.
 
 74
-00:02:49,670 --> 00:02:53,250
+00:02:52,520 --> 00:02:56,100
 Or, they could stop opening email
 accounts for people who aren't enrolled.
 
 75
-00:02:53,490 --> 00:02:56,510
+00:02:56,340 --> 00:02:59,360
 Everybody needs email, so
 everybody gets the course.
 
 76
-00:02:56,610 --> 00:02:58,530
+00:02:59,460 --> 00:03:01,380
 Nobody has to remember anything.
 
 77
-00:02:58,770 --> 00:03:00,670
+00:03:01,620 --> 00:03:03,520
 That's the one that fixes the cause.
 
 78
-00:03:02,220 --> 00:03:04,603
+00:03:05,070 --> 00:03:07,453
 So that goes on the page,
 with one thing to do,
 
 79
-00:03:04,603 --> 00:03:06,380
+00:03:07,453 --> 00:03:09,230
 and one person who owns it.
 
 80
-00:03:06,500 --> 00:03:09,240
+00:03:09,350 --> 00:03:12,090
 You recommend, and Polar's
 management decides.
 
 81
-00:03:09,240 --> 00:03:11,580
+00:03:12,090 --> 00:03:14,430
 They write their answer
 beside it, with a date.
 
 82
-00:03:13,196 --> 00:03:14,556
+00:03:16,046 --> 00:03:17,406
 Now, is this one urgent?
 
 83
-00:03:14,556 --> 00:03:18,556
+00:03:17,406 --> 00:03:21,406
 Say that Polar gives each finding
 two scores, from one to five.
 
 84
-00:03:18,556 --> 00:03:20,256
+00:03:21,406 --> 00:03:23,106
 How likely is it to go wrong?
 
 85
-00:03:20,376 --> 00:03:24,416
+00:03:23,226 --> 00:03:27,266
 In the last fake phishing email,
 nine of the 20 contractors clicked.
 
 86
-00:03:24,416 --> 00:03:25,676
+00:03:27,266 --> 00:03:28,526
 Let's call that a four.
 
 87
-00:03:25,676 --> 00:03:27,216
+00:03:28,526 --> 00:03:30,066
 And how bad would it be?
 
 88
-00:03:27,216 --> 00:03:29,178
+00:03:30,066 --> 00:03:32,028
 They're working on the
 new customer system,
 
 89
-00:03:29,178 --> 00:03:31,316
+00:03:32,028 --> 00:03:34,166
 so they can open every customer's file.
 
 90
-00:03:31,316 --> 00:03:32,796
+00:03:34,166 --> 00:03:35,646
 Let's call that a four, too.
 
 91
-00:03:32,976 --> 00:03:37,116
+00:03:35,826 --> 00:03:39,966
 Four times four is 16, and on
 Polar's scale, that's high.
 
 92
-00:03:37,296 --> 00:03:40,196
+00:03:40,146 --> 00:03:43,046
 Every company has its own
 scale, so use theirs.
 
 93
-00:03:41,746 --> 00:03:43,226
+00:03:44,596 --> 00:03:46,336
 Now watch what moves it.
 
 94
-00:03:43,226 --> 00:03:46,386
+00:03:46,336 --> 00:03:49,496
 Say that you can't sign in at
 Polar without a second factor.
 
 95
-00:03:46,486 --> 00:03:50,926
+00:03:49,596 --> 00:03:54,036
 A stolen password isn't enough anymore,
 so the likelihood drops to two.
 
 96
-00:03:50,926 --> 00:03:53,006
+00:03:54,036 --> 00:03:56,116
 That's eight, and it's medium.
 
 97
-00:03:53,006 --> 00:03:57,006
+00:03:56,116 --> 00:04:00,116
 They're still the same customer
 files, so the impact doesn't change.
 
 98
-00:03:57,366 --> 00:03:58,726
+00:04:00,476 --> 00:04:01,836
 And here's another finding.
 
 99
-00:03:58,726 --> 00:04:01,842
+00:04:01,836 --> 00:04:04,952
 The screen in the lobby hasn't
 been updated in two years,
 
 100
-00:04:01,842 --> 00:04:03,826
+00:04:04,952 --> 00:04:06,936
 so it'd be easy to get into.
 
 101
-00:04:03,826 --> 00:04:04,866
+00:04:06,936 --> 00:04:07,976
 That's a four.
 
 102
-00:04:04,986 --> 00:04:08,329
+00:04:08,096 --> 00:04:11,439
 But it's on a network of its own,
 and all it shows is the weather,
 
 103
-00:04:08,329 --> 00:04:09,826
+00:04:11,439 --> 00:04:12,936
 so the impact's a one.
 
 104
-00:04:09,926 --> 00:04:12,646
+00:04:13,036 --> 00:04:15,756
 Four times one is four, and that's low.
 
 105
-00:04:12,866 --> 00:04:15,786
+00:04:15,976 --> 00:04:18,896
 So likelihood is about
 how easy it is to get in.
 
 106
-00:04:15,786 --> 00:04:17,766
+00:04:18,896 --> 00:04:20,876
 And impact is about what's in there.
 
 107
-00:04:19,375 --> 00:04:22,195
+00:04:22,485 --> 00:04:25,305
 So let's go back, and
 send Polar the good one.
 
 108
-00:04:22,195 --> 00:04:23,555
+00:04:25,305 --> 00:04:26,665
 It goes out in September.
 
 109
-00:04:23,555 --> 00:04:25,715
+00:04:26,665 --> 00:04:28,825
 In October, they train the 30 people.
 
 110
-00:04:25,715 --> 00:04:26,755
+00:04:28,825 --> 00:04:29,865
 Is it closed?
 
 111
-00:04:27,517 --> 00:04:27,997
+00:04:30,627 --> 00:04:31,107
 No.
 
 112
-00:04:27,997 --> 00:04:29,397
+00:04:31,107 --> 00:04:32,507
 That's the condition again.
 
 113
-00:04:29,397 --> 00:04:31,877
+00:04:32,507 --> 00:04:34,987
 On January 1, the new rule starts.
 
 114
-00:04:31,877 --> 00:04:33,577
+00:04:34,987 --> 00:04:36,687
 No course, no email.
 
 115
-00:04:33,577 --> 00:04:35,857
+00:04:36,687 --> 00:04:38,967
 The IT manager tells
 you that it's working.
 
 116
-00:04:35,857 --> 00:04:37,237
+00:04:38,967 --> 00:04:40,347
 Now is it closed?
 
 117
-00:04:38,147 --> 00:04:38,767
+00:04:41,257 --> 00:04:41,877
 Not yet.
 
 118
-00:04:38,767 --> 00:04:40,967
+00:04:41,877 --> 00:04:44,077
 That's what they told you,
 and you haven't seen it.
 
 119
-00:04:40,967 --> 00:04:42,447
+00:04:44,077 --> 00:04:45,557
 So in June, you come back,
 
 120
-00:04:42,447 --> 00:04:45,907
+00:04:45,557 --> 00:04:49,017
 and you only look at people
 who joined after January 1.
 
 121
-00:04:45,907 --> 00:04:48,167
+00:04:49,017 --> 00:04:51,277
 They're the ones who show
 you if the fix works.
 
 122
-00:04:48,167 --> 00:04:51,047
+00:04:51,277 --> 00:04:54,157
 You pick 15, and every
 one of them is enrolled.
 
 123
-00:04:51,047 --> 00:04:52,227
+00:04:54,157 --> 00:04:55,337
 Now it's closed.
 
 124
-00:04:52,227 --> 00:04:53,847
+00:04:55,337 --> 00:04:56,957
 Polar could also have said no.
 
 125
-00:04:53,847 --> 00:04:57,284
+00:04:56,957 --> 00:05:00,394
 If management decides to live with
 a risk, and somebody signs for it,
 
 126
-00:04:57,284 --> 00:04:59,107
+00:05:00,394 --> 00:05:02,217
 that goes in the report, too.
 
 127
-00:04:59,107 --> 00:05:00,967
+00:05:02,217 --> 00:05:04,077
 But it doesn't change the rating.
 
 128
-00:05:02,554 --> 00:05:03,754
+00:05:05,664 --> 00:05:06,864
 So here's the whole thing.
 
 129
-00:05:03,754 --> 00:05:06,414
+00:05:06,864 --> 00:05:09,524
 The condition is what
 you found, with numbers.
 
 130
-00:05:06,414 --> 00:05:08,134
+00:05:09,524 --> 00:05:11,244
 The criteria's the rule.
 
 131
-00:05:08,134 --> 00:05:12,074
+00:05:11,244 --> 00:05:15,184
 The cause is why, and the effect is
 what could happen because of it.
 
 132
-00:05:12,074 --> 00:05:15,474
+00:05:15,184 --> 00:05:18,584
 The recommendation fixes the cause,
 and it has somebody's name on it.
 
 133
-00:05:15,474 --> 00:05:18,814
+00:05:18,584 --> 00:05:21,924
 And for the rating, it's
 how likely, times how bad.
 
 134
-00:05:20,428 --> 00:05:22,048
+00:05:23,538 --> 00:05:25,158
 Here's one from the practice set.
 
 135
-00:05:22,168 --> 00:05:25,583
+00:05:25,278 --> 00:05:28,693
 Bear Co. has a server that still
 uses the password it came with,
 
 136
-00:05:25,583 --> 00:05:27,748
+00:05:28,693 --> 00:05:30,858
 and you're given four facts about it.
 
 137
-00:05:27,748 --> 00:05:30,761
+00:05:30,858 --> 00:05:33,871
 Three of them are about how likely
 it is that somebody gets in,
 
 138
-00:05:30,761 --> 00:05:32,728
+00:05:33,871 --> 00:05:35,838
 and only one's about the damage.
 
 139
-00:05:32,728 --> 00:05:34,768
+00:05:35,838 --> 00:05:37,878
 Stop the video here, and work it out.
 
 140
-00:05:43,595 --> 00:05:47,355
+00:05:46,705 --> 00:05:50,465
 For each fact, ask if it's about
 getting in, or about what's there.
 
 141
-00:05:47,355 --> 00:05:49,275
+00:05:50,465 --> 00:05:52,385
 The payroll records are what's there.
 
 142
-00:05:49,275 --> 00:05:52,815
+00:05:52,385 --> 00:05:55,925
 If somebody gets in, that's the
 damage, so this one's the impact.
 
 143
-00:05:53,015 --> 00:05:56,195
+00:05:56,125 --> 00:05:59,305
 If anyone on the internet can
 reach it, more people can try.
 
 144
-00:05:56,195 --> 00:05:57,395
+00:05:59,305 --> 00:06:00,505
 That's likelihood.
 
 145
-00:05:57,395 --> 00:06:00,315
+00:06:00,505 --> 00:06:03,425
 A password that's on the vendor's
 website makes it easier.
 
 146
-00:06:00,315 --> 00:06:01,635
+00:06:03,425 --> 00:06:04,745
 That's likelihood, too.
 
 147
-00:06:01,735 --> 00:06:03,715
+00:06:04,845 --> 00:06:06,825
 And monitoring's another control.
 
 148
-00:06:03,815 --> 00:06:07,015
+00:06:06,925 --> 00:06:10,125
 It would catch somebody quickly,
 so it brings the likelihood down.
 
 149
-00:06:08,633 --> 00:06:11,906
+00:06:11,743 --> 00:06:15,016
 And before you send your next finding,
 read only the recommendation,
 
 150
-00:06:11,906 --> 00:06:14,473
+00:06:15,016 --> 00:06:17,583
 and ask yourself if
 you'd be back in a year.
 
 151
-00:06:14,473 --> 00:06:16,942
+00:06:17,583 --> 00:06:20,052
 The full chapter is free on cpabear.com,
 
 152
-00:06:16,942 --> 00:06:20,053
+00:06:20,052 --> 00:06:23,163
 along with practice
 questions on all of this.
 
 153
-00:06:20,353 --> 00:06:23,064
+00:06:23,463 --> 00:06:26,174
 In the next video, somebody's
 buying an old ferry,
 
 154
-00:06:23,064 --> 00:06:25,113
+00:06:26,174 --> 00:06:28,223
 and the bid has to go by email.
 
 155
-00:06:25,233 --> 00:06:27,000
+00:06:28,343 --> 00:06:30,110
 It takes one key to keep it secret,
 
 156
-00:06:27,000 --> 00:06:29,413
+00:06:30,110 --> 00:06:32,523
 and a different one to prove who sent it.
 
 157
-00:06:29,413 --> 00:06:30,333
+00:06:32,523 --> 00:06:33,443
 See you there.

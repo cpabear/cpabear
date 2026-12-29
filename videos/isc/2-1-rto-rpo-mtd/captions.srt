@@ -1,686 +1,686 @@
 1
-00:00:03,016 --> 00:00:05,416
+00:00:05,866 --> 00:00:08,266
 It's 2 o'clock on a Tuesday afternoon,
 
 2
-00:00:05,416 --> 00:00:08,376
+00:00:08,266 --> 00:00:11,226
 and the order system at
 Koala Inc. just went down.
 
 3
-00:00:08,616 --> 00:00:12,976
+00:00:11,466 --> 00:00:15,826
 Koala sells tea online, day and
 night, so the phone starts to ring.
 
 4
-00:00:13,156 --> 00:00:16,016
+00:00:16,006 --> 00:00:18,866
 The sales manager wants to
 know when it'll be back.
 
 5
-00:00:16,016 --> 00:00:18,396
+00:00:18,866 --> 00:00:21,246
 The accountant wants
 to know what got lost.
 
 6
-00:00:18,396 --> 00:00:20,722
+00:00:21,246 --> 00:00:23,572
 They sound alike, but
 one of them looks ahead,
 
 7
-00:00:20,722 --> 00:00:22,656
+00:00:23,572 --> 00:00:25,506
 and the other one looks behind.
 
 8
-00:00:24,206 --> 00:00:26,047
+00:00:27,056 --> 00:00:28,897
 In this video, you'll measure both,
 
 9
-00:00:26,047 --> 00:00:29,167
+00:00:28,897 --> 00:00:32,017
 and see how they decide how
 often a company copies its data,
 
 10
-00:00:29,167 --> 00:00:31,766
+00:00:32,017 --> 00:00:34,616
 and where it goes when
 the building floods.
 
 11
-00:00:33,340 --> 00:00:35,180
+00:00:36,190 --> 00:00:38,030
 Let's put the whole day on one line.
 
 12
-00:00:35,180 --> 00:00:37,020
+00:00:38,030 --> 00:00:39,870
 It failed here, at 2.
 
 13
-00:00:37,200 --> 00:00:41,660
+00:00:40,050 --> 00:00:44,510
 Koala copies its orders every six
 hours, and the last copy was at noon.
 
 14
-00:00:41,660 --> 00:00:45,420
+00:00:44,510 --> 00:00:48,270
 So whatever customers ordered
 between noon and 2 is gone.
 
 15
-00:00:45,420 --> 00:00:47,280
+00:00:48,270 --> 00:00:50,130
 That's two hours of orders.
 
 16
-00:00:47,280 --> 00:00:49,560
+00:00:50,130 --> 00:00:52,410
 The system's running
 again at 10 that night,
 
 17
-00:00:49,560 --> 00:00:51,400
+00:00:52,410 --> 00:00:54,250
 so it was down for eight hours.
 
 18
-00:00:51,640 --> 00:00:53,560
+00:00:54,490 --> 00:00:56,410
 One outage, and two clocks.
 
 19
-00:00:53,560 --> 00:00:56,620
+00:00:56,410 --> 00:00:59,470
 The first runs backward,
 to the last good copy.
 
 20
-00:00:56,620 --> 00:00:59,640
+00:00:59,470 --> 00:01:02,490
 The second runs forward,
 until everything works again.
 
 21
-00:00:59,780 --> 00:01:03,433
+00:01:02,630 --> 00:01:06,283
 You need both, because a system can
 come back in five minutes and still
 
 22
-00:01:03,433 --> 00:01:05,000
+00:01:06,283 --> 00:01:07,850
 be missing a whole day.
 
 23
-00:01:06,567 --> 00:01:08,887
+00:01:09,417 --> 00:01:11,737
 Two hours and eight
 hours are what happened.
 
 24
-00:01:08,887 --> 00:01:12,222
+00:01:11,737 --> 00:01:15,072
 An objective is what the company
 settled on, before anything went wrong,
 
 25
-00:01:12,222 --> 00:01:14,267
+00:01:15,072 --> 00:01:17,117
 as the most that it could live with.
 
 26
-00:01:14,567 --> 00:01:17,867
+00:01:17,417 --> 00:01:20,717
 Koala decided that it could
 lose four hours of orders.
 
 27
-00:01:17,867 --> 00:01:20,540
+00:01:20,717 --> 00:01:23,390
 That's its recovery
 point objective, or RPO:
 
 28
-00:01:20,540 --> 00:01:24,147
+00:01:23,390 --> 00:01:26,997
 the most data you can accept
 losing, measured in time.
 
 29
-00:01:24,307 --> 00:01:27,227
+00:01:27,157 --> 00:01:30,077
 And it decided that it
 could be down for 12 hours.
 
 30
-00:01:27,227 --> 00:01:29,839
+00:01:30,077 --> 00:01:32,689
 That's its recovery
 time objective, or RTO:
 
 31
-00:01:29,839 --> 00:01:33,267
+00:01:32,689 --> 00:01:36,117
 the longest acceptable time
 to get the system back.
 
 32
-00:01:33,727 --> 00:01:36,587
+00:01:36,577 --> 00:01:39,437
 If you mix those up, listen
 to the word in the middle.
 
 33
-00:01:36,587 --> 00:01:39,387
+00:01:39,437 --> 00:01:42,237
 The point is the point in
 time that you go back to.
 
 34
-00:01:39,387 --> 00:01:41,567
+00:01:42,237 --> 00:01:44,417
 And the time is how long it takes.
 
 35
-00:01:43,168 --> 00:01:44,788
+00:01:46,018 --> 00:01:47,638
 So how did Koala do?
 
 36
-00:01:44,788 --> 00:01:48,390
+00:01:47,638 --> 00:01:51,240
 It copied at noon, it failed
 at 2, and it lost two hours,
 
 37
-00:01:48,390 --> 00:01:49,968
+00:01:51,240 --> 00:01:52,818
 when it could accept four.
 
 38
-00:01:50,068 --> 00:01:51,448
+00:01:52,918 --> 00:01:54,298
 That looks like a pass.
 
 39
-00:01:51,448 --> 00:01:52,968
+00:01:54,298 --> 00:01:55,818
 But when's the next copy?
 
 40
-00:01:52,968 --> 00:01:54,228
+00:01:55,818 --> 00:01:57,078
 Not until 6.
 
 41
-00:01:54,228 --> 00:01:56,988
+00:01:57,078 --> 00:01:59,838
 So say that it had failed
 at five minutes to 6.
 
 42
-00:01:57,088 --> 00:02:00,868
+00:01:59,938 --> 00:02:03,718
 Then almost six hours of orders would
 be gone, and that's past the limit.
 
 43
-00:02:00,868 --> 00:02:03,243
+00:02:03,718 --> 00:02:06,093
 So judge a schedule by
 the worst moment to fail,
 
 44
-00:02:03,243 --> 00:02:05,368
+00:02:06,093 --> 00:02:08,218
 which is right before the next copy.
 
 45
-00:02:05,368 --> 00:02:09,128
+00:02:08,218 --> 00:02:11,978
 With an RPO of four hours, you
 copy at least every four hours.
 
 46
-00:02:09,128 --> 00:02:10,268
+00:02:11,978 --> 00:02:13,118
 Koala doesn't.
 
 47
-00:02:10,268 --> 00:02:12,947
+00:02:13,118 --> 00:02:15,797
 So an auditor would call
 that a design deficiency,
 
 48
-00:02:12,947 --> 00:02:15,028
+00:02:15,797 --> 00:02:17,878
 even if every copy runs on time.
 
 49
-00:02:16,638 --> 00:02:18,878
+00:02:19,488 --> 00:02:21,728
 So who came up with 12 hours?
 
 50
-00:02:18,878 --> 00:02:21,298
+00:02:21,728 --> 00:02:24,148
 Koala did a business impact analysis.
 
 51
-00:02:21,298 --> 00:02:24,077
+00:02:24,148 --> 00:02:26,927
 It listed what it can't do
 without, and for each one,
 
 52
-00:02:24,077 --> 00:02:27,178
+00:02:26,927 --> 00:02:30,028
 it asked what an outage would
 cost as the hours go by.
 
 53
-00:02:27,458 --> 00:02:29,038
+00:02:30,308 --> 00:02:31,888
 At first, it isn't much.
 
 54
-00:02:29,038 --> 00:02:30,698
+00:02:31,888 --> 00:02:33,548
 Most people try again later.
 
 55
-00:02:30,698 --> 00:02:33,758
+00:02:33,548 --> 00:02:36,608
 By the next morning, they're buying
 their tea from somebody else.
 
 56
-00:02:33,858 --> 00:02:36,598
+00:02:36,708 --> 00:02:39,448
 And after about a day, some
 of them won't be back.
 
 57
-00:02:36,758 --> 00:02:39,998
+00:02:39,608 --> 00:02:42,848
 That's the maximum
 tolerable downtime, or MTD.
 
 58
-00:02:40,298 --> 00:02:43,765
+00:02:43,148 --> 00:02:46,615
 It's the total time you can be
 down before the damage is severe,
 
 59
-00:02:43,765 --> 00:02:45,178
+00:02:46,615 --> 00:02:48,028
 or can't be undone.
 
 60
-00:02:45,458 --> 00:02:47,818
+00:02:48,308 --> 00:02:50,668
 For Koala, that's 24 hours.
 
 61
-00:02:47,818 --> 00:02:49,558
+00:02:50,668 --> 00:02:52,408
 Now look where the RTO is.
 
 62
-00:02:49,558 --> 00:02:52,643
+00:02:52,408 --> 00:02:55,493
 It can't be longer than the
 MTD, and it's usually shorter,
 
 63
-00:02:52,643 --> 00:02:55,658
+00:02:55,493 --> 00:02:58,508
 because you want to be back
 well before that line.
 
 64
-00:02:57,250 --> 00:02:59,030
+00:03:00,100 --> 00:03:01,880
 What does everybody do in the meantime?
 
 65
-00:02:59,030 --> 00:03:01,870
+00:03:01,880 --> 00:03:04,720
 There are two plans for that,
 and they're easy to mix up.
 
 66
-00:03:02,010 --> 00:03:04,506
+00:03:04,860 --> 00:03:07,356
 The business continuity plan
 covers the whole company,
 
 67
-00:03:04,506 --> 00:03:06,630
+00:03:07,356 --> 00:03:09,480
 and it keeps the important work going.
 
 68
-00:03:06,750 --> 00:03:10,390
+00:03:09,600 --> 00:03:13,240
 At Koala, people answer the phone,
 and write the orders on paper.
 
 69
-00:03:10,550 --> 00:03:12,929
+00:03:13,400 --> 00:03:15,779
 The disaster recovery plan
 covers the technology,
 
 70
-00:03:12,929 --> 00:03:15,470
+00:03:15,779 --> 00:03:18,320
 and it's usually one
 part of the bigger plan.
 
 71
-00:03:15,650 --> 00:03:18,024
+00:03:18,500 --> 00:03:20,874
 So where the staff will
 sit is in the first one,
 
 72
-00:03:18,024 --> 00:03:20,750
+00:03:20,874 --> 00:03:23,600
 and where the servers will
 run is in the second.
 
 73
-00:03:22,313 --> 00:03:24,673
+00:03:25,163 --> 00:03:27,523
 And if the building's
 flooded, where is that?
 
 74
-00:03:24,673 --> 00:03:26,684
+00:03:27,523 --> 00:03:29,534
 The recovery plan has to name a place,
 
 75
-00:03:26,684 --> 00:03:29,973
+00:03:29,534 --> 00:03:32,823
 and what's already there
 decides how soon you can start.
 
 76
-00:03:30,113 --> 00:03:33,933
+00:03:32,963 --> 00:03:36,783
 A hot site has everything, up
 to date and ready to take over.
 
 77
-00:03:33,933 --> 00:03:35,573
+00:03:36,783 --> 00:03:38,423
 That's minutes to hours.
 
 78
-00:03:35,673 --> 00:03:37,954
+00:03:38,523 --> 00:03:40,804
 Cloud-based recovery keeps
 copies with a provider,
 
 79
-00:03:37,954 --> 00:03:40,133
+00:03:40,804 --> 00:03:42,983
 and starts them up when you need them.
 
 80
-00:03:40,133 --> 00:03:42,213
+00:03:42,983 --> 00:03:45,063
 That can be minutes to hours, too.
 
 81
-00:03:42,433 --> 00:03:45,081
+00:03:45,283 --> 00:03:47,931
 A warm site has the hardware
 and the connections,
 
 82
-00:03:45,081 --> 00:03:47,888
+00:03:47,931 --> 00:03:50,738
 but you still have to load
 the systems and the data,
 
 83
-00:03:47,888 --> 00:03:49,473
+00:03:50,738 --> 00:03:52,323
 so it's hours to days.
 
 84
-00:03:49,473 --> 00:03:52,633
+00:03:52,323 --> 00:03:55,483
 And a cold site is a room
 with power and cooling.
 
 85
-00:03:52,633 --> 00:03:54,413
+00:03:55,483 --> 00:03:57,263
 Everything else has to be delivered.
 
 86
-00:03:54,413 --> 00:03:56,113
+00:03:57,263 --> 00:03:58,963
 That's days to weeks.
 
 87
-00:03:56,213 --> 00:03:59,933
+00:03:59,063 --> 00:04:02,783
 So which ones can Koala count
 on to be back in 12 hours?
 
 88
-00:04:00,752 --> 00:04:01,912
+00:04:03,602 --> 00:04:04,762
 Only the first two.
 
 89
-00:04:01,912 --> 00:04:04,892
+00:04:04,762 --> 00:04:07,742
 A warm site might make it,
 but you can't promise that.
 
 90
-00:04:06,442 --> 00:04:08,782
+00:04:09,292 --> 00:04:11,632
 So why doesn't everybody have a hot site?
 
 91
-00:04:08,782 --> 00:04:11,662
+00:04:11,632 --> 00:04:14,512
 Because you pay for it on every
 day that nothing happens.
 
 92
-00:04:11,662 --> 00:04:15,422
+00:04:14,512 --> 00:04:18,272
 Hot costs the most, warm is in the
 middle, and cold costs the least.
 
 93
-00:04:15,422 --> 00:04:19,242
+00:04:18,272 --> 00:04:22,092
 In the cloud, you pay mainly for
 storage, until the day you turn it on.
 
 94
-00:04:21,039 --> 00:04:23,939
+00:04:23,889 --> 00:04:26,789
 Whichever one you pick, ask
 if anybody has tried it.
 
 95
-00:04:23,939 --> 00:04:27,239
+00:04:26,789 --> 00:04:30,089
 In a tabletop exercise, people
 talk through what they'd do.
 
 96
-00:04:27,359 --> 00:04:29,459
+00:04:30,209 --> 00:04:32,309
 In a simulation, they rehearse it.
 
 97
-00:04:29,459 --> 00:04:32,198
+00:04:32,309 --> 00:04:35,048
 In a parallel test, the
 recovery site really runs,
 
 98
-00:04:32,198 --> 00:04:34,679
+00:04:35,048 --> 00:04:37,529
 while the normal system keeps working.
 
 99
-00:04:34,679 --> 00:04:37,919
+00:04:37,529 --> 00:04:40,769
 And in a full interruption
 test, you switch over for real.
 
 100
-00:04:38,099 --> 00:04:40,579
+00:04:40,949 --> 00:04:43,429
 Each one tells you more
 than the one before it.
 
 101
-00:04:40,679 --> 00:04:43,399
+00:04:43,529 --> 00:04:46,249
 But the last one can cause
 an outage of its own.
 
 102
-00:04:45,001 --> 00:04:47,801
+00:04:47,851 --> 00:04:50,651
 Now you try it, with three
 more systems at Koala.
 
 103
-00:04:47,801 --> 00:04:51,081
+00:04:50,651 --> 00:04:53,931
 You've got the three numbers for
 each, and how often it's copied.
 
 104
-00:04:51,081 --> 00:04:52,541
+00:04:53,931 --> 00:04:55,391
 Two of them have a problem.
 
 105
-00:04:52,541 --> 00:04:54,881
+00:04:55,391 --> 00:04:57,731
 Stop the video here, and find both.
 
 106
-00:05:02,652 --> 00:05:05,408
+00:05:05,502 --> 00:05:08,258
 Payroll looks odd, because
 it can lose a day of data,
 
 107
-00:05:05,408 --> 00:05:07,686
+00:05:08,258 --> 00:05:10,536
 but it has to be back in half a day.
 
 108
-00:05:07,686 --> 00:05:08,586
+00:05:10,536 --> 00:05:11,436
 That's fine.
 
 109
-00:05:08,746 --> 00:05:11,317
+00:05:11,596 --> 00:05:14,167
 One's about data and
 the other's about time,
 
 110
-00:05:11,317 --> 00:05:13,146
+00:05:14,167 --> 00:05:15,996
 so neither one limits the other.
 
 111
-00:05:13,146 --> 00:05:16,566
+00:05:15,996 --> 00:05:19,416
 Shipping can lose only one hour,
 and it's copied every four.
 
 112
-00:05:16,746 --> 00:05:18,886
+00:05:19,596 --> 00:05:21,736
 So it isn't copied often enough.
 
 113
-00:05:19,186 --> 00:05:21,911
+00:05:22,036 --> 00:05:24,761
 And purchasing gets 48 hours to come back,
 
 114
-00:05:21,911 --> 00:05:24,466
+00:05:24,761 --> 00:05:27,316
 but the damage is severe after 36.
 
 115
-00:05:24,586 --> 00:05:27,406
+00:05:27,436 --> 00:05:30,256
 You could meet that objective,
 and still be too late.
 
 116
-00:05:29,017 --> 00:05:30,457
+00:05:31,867 --> 00:05:33,307
 So that's three numbers.
 
 117
-00:05:30,457 --> 00:05:34,297
+00:05:33,307 --> 00:05:37,147
 The RPO looks back at the data,
 and it decides how often you copy.
 
 118
-00:05:34,297 --> 00:05:36,072
+00:05:37,147 --> 00:05:38,922
 The RTO looks ahead at the clock,
 
 119
-00:05:36,072 --> 00:05:38,697
+00:05:38,922 --> 00:05:41,547
 and it decides what
 kind of place you need.
 
 120
-00:05:38,697 --> 00:05:42,337
+00:05:41,547 --> 00:05:45,187
 The MTD is the limit that
 the RTO has to stay inside.
 
 121
-00:05:42,337 --> 00:05:45,477
+00:05:45,187 --> 00:05:48,327
 And all three come out of the
 business impact analysis.
 
 122
-00:05:47,027 --> 00:05:48,382
+00:05:49,877 --> 00:05:51,232
 Here's one from the chapter.
 
 123
-00:05:48,382 --> 00:05:52,042
+00:05:51,232 --> 00:05:54,892
 Kodiak has a billing system, and
 it's choosing a way to recover it.
 
 124
-00:05:52,042 --> 00:05:54,222
+00:05:54,892 --> 00:05:57,072
 Management wants two things, not one.
 
 125
-00:05:54,222 --> 00:05:56,262
+00:05:57,072 --> 00:05:59,112
 Stop the video here, and work it out.
 
 126
-00:06:05,161 --> 00:06:08,161
+00:06:08,011 --> 00:06:11,011
 It wants the lowest cost that
 still meets the objective.
 
 127
-00:06:08,161 --> 00:06:10,761
+00:06:11,011 --> 00:06:13,611
 So check the time first,
 and then the price.
 
 128
-00:06:10,901 --> 00:06:12,761
+00:06:13,751 --> 00:06:15,611
 Who can be back in four hours?
 
 129
-00:06:12,761 --> 00:06:13,961
+00:06:15,611 --> 00:06:16,811
 The hot site can.
 
 130
-00:06:14,061 --> 00:06:17,681
+00:06:16,911 --> 00:06:20,531
 The warm site takes hours to
 days, so you can't count on it.
 
 131
-00:06:17,681 --> 00:06:18,961
+00:06:20,531 --> 00:06:21,811
 The cold site can't.
 
 132
-00:06:18,961 --> 00:06:21,162
+00:06:21,811 --> 00:06:24,012
 And the cloud can, because
 these servers can be
 
 133
-00:06:21,162 --> 00:06:23,121
+00:06:24,012 --> 00:06:25,971
 copied and started somewhere else.
 
 134
-00:06:23,261 --> 00:06:24,361
+00:06:26,111 --> 00:06:27,211
 That leaves two.
 
 135
-00:06:24,561 --> 00:06:27,258
+00:06:27,411 --> 00:06:30,108
 The hot site costs the
 most, and in the cloud,
 
 136
-00:06:27,258 --> 00:06:30,801
+00:06:30,108 --> 00:06:33,651
 Kodiak pays mainly for storage
 until it needs the servers.
 
 137
-00:06:30,801 --> 00:06:32,521
+00:06:33,651 --> 00:06:35,371
 So it's cloud-based recovery.
 
 138
-00:06:32,661 --> 00:06:35,302
+00:06:35,511 --> 00:06:38,152
 If you picked the hot site,
 you had the time right,
 
 139
-00:06:35,302 --> 00:06:37,581
+00:06:38,152 --> 00:06:40,431
 and you missed the words lowest cost.
 
 140
-00:06:37,761 --> 00:06:40,021
+00:06:40,611 --> 00:06:42,871
 The warm site still has to load the data,
 
 141
-00:06:40,021 --> 00:06:42,421
+00:06:42,871 --> 00:06:45,271
 and the cold site has
 nothing to load it on.
 
 142
-00:06:44,029 --> 00:06:46,949
+00:06:46,879 --> 00:06:49,799
 So the next time something
 goes down, look both ways.
 
 143
-00:06:46,949 --> 00:06:48,719
+00:06:49,799 --> 00:06:51,569
 How far back is the last good copy,
 
 144
-00:06:48,719 --> 00:06:51,429
+00:06:51,569 --> 00:06:54,279
 and how far ahead is the
 moment it works again?
 
 145
-00:06:51,649 --> 00:06:53,858
+00:06:54,499 --> 00:06:56,708
 The full chapter is free on cpabear.com,
 
 146
-00:06:53,858 --> 00:06:58,029
+00:06:56,708 --> 00:07:00,879
 along with practice questions and a
 simulation on these three numbers.
 
 147
-00:06:58,189 --> 00:07:00,789
+00:07:01,039 --> 00:07:03,639
 In the next video, we'll
 go back to those copies.
 
 148
-00:07:00,889 --> 00:07:02,988
+00:07:03,739 --> 00:07:05,838
 A database is gone,
 there are four backups,
 
 149
-00:07:02,988 --> 00:07:05,629
+00:07:05,838 --> 00:07:08,479
 and you have to work out
 which ones to restore.
 
 150
-00:07:05,729 --> 00:07:06,589
+00:07:08,579 --> 00:07:09,439
 See you there.

@@ -1,665 +1,665 @@
 1
-00:00:03,100 --> 00:00:05,513
+00:00:05,950 --> 00:00:08,363
 On the morning of February 21, 2024,
 
 2
-00:00:05,513 --> 00:00:08,904
+00:00:08,363 --> 00:00:11,754
 ransomware locked the systems
 of Change Healthcare,
 
 3
-00:00:08,904 --> 00:00:13,020
+00:00:11,754 --> 00:00:15,870
 which handles pharmacy claims
 all over the United States.
 
 4
-00:00:13,260 --> 00:00:15,547
+00:00:16,110 --> 00:00:18,397
 This is its parent company's own account,
 
 5
-00:00:15,547 --> 00:00:19,920
+00:00:18,397 --> 00:00:22,770
 to a Senate committee that spring,
 with the investigation still going on.
 
 6
-00:00:20,240 --> 00:00:22,499
+00:00:23,090 --> 00:00:25,349
 Criminals had got in nine days before,
 
 7
-00:00:22,499 --> 00:00:26,780
+00:00:25,349 --> 00:00:29,630
 through a remote access system with
 no multi-factor authentication.
 
 8
-00:00:27,040 --> 00:00:30,940
+00:00:29,890 --> 00:00:33,790
 On the 21st, the company didn't
 know yet how they'd got in.
 
 9
-00:00:30,940 --> 00:00:34,175
+00:00:33,790 --> 00:00:37,025
 So it cut the connection to
 Change's data centers, right away,
 
 10
-00:00:34,175 --> 00:00:36,320
+00:00:37,025 --> 00:00:39,170
 to keep the attack from spreading.
 
 11
-00:00:36,540 --> 00:00:38,500
+00:00:39,390 --> 00:00:41,350
 Who gets to make a decision like that?
 
 12
-00:00:40,050 --> 00:00:42,930
+00:00:42,900 --> 00:00:45,780
 You want to settle that long
 before the morning comes.
 
 13
-00:00:42,930 --> 00:00:46,870
+00:00:45,780 --> 00:00:49,720
 So let's leave the real case there,
 and go to a bakery that we made up.
 
 14
-00:00:46,870 --> 00:00:51,550
+00:00:49,720 --> 00:00:54,400
 Its plan settled nearly everything,
 and somebody left one line blank.
 
 15
-00:00:53,112 --> 00:00:57,412
+00:00:55,962 --> 00:01:00,262
 This is our bakery, Honey Loaf,
 and it makes bread for 300 stores.
 
 16
-00:00:57,412 --> 00:01:00,172
+00:01:00,262 --> 00:01:03,022
 Its computers write down
 everything that happens.
 
 17
-00:01:00,172 --> 00:01:03,192
+00:01:03,022 --> 00:01:06,042
 On an ordinary day, that's
 about 10,000 things.
 
 18
-00:01:03,192 --> 00:01:04,332
+00:01:06,042 --> 00:01:07,182
 Somebody signs in.
 
 19
-00:01:04,332 --> 00:01:06,112
+00:01:07,182 --> 00:01:08,962
 Somebody mistypes a password.
 
 20
-00:01:06,112 --> 00:01:08,532
+00:01:08,962 --> 00:01:11,382
 The firewall turns a stranger away.
 
 21
-00:01:08,532 --> 00:01:11,832
+00:01:11,382 --> 00:01:14,682
 Each one's called an event, and
 nearly all of them are fine.
 
 22
-00:01:12,052 --> 00:01:13,368
+00:01:14,902 --> 00:01:16,218
 A system reads through them,
 
 23
-00:01:13,368 --> 00:01:15,992
+00:01:16,218 --> 00:01:18,842
 and it picks out 40 that
 somebody should look at.
 
 24
-00:01:15,992 --> 00:01:18,692
+00:01:18,842 --> 00:01:21,542
 And once in a while, one
 of those is an incident.
 
 25
-00:01:18,692 --> 00:01:19,812
+00:01:21,542 --> 00:01:22,662
 What's the difference?
 
 26
-00:01:19,912 --> 00:01:21,932
+00:01:22,762 --> 00:01:24,782
 An event is anything that happens.
 
 27
-00:01:21,932 --> 00:01:24,913
+00:01:24,782 --> 00:01:27,763
 An incident puts your information
 or your systems at risk,
 
 28
-00:01:24,913 --> 00:01:27,032
+00:01:27,763 --> 00:01:29,882
 or it breaks your security policy.
 
 29
-00:01:27,152 --> 00:01:30,552
+00:01:30,002 --> 00:01:33,402
 So when the firewall blocks
 a stranger, that's an event.
 
 30
-00:01:30,552 --> 00:01:33,152
+00:01:33,402 --> 00:01:36,002
 When the stranger's inside,
 that's an incident.
 
 31
-00:01:34,834 --> 00:01:37,814
+00:01:37,684 --> 00:01:40,664
 One night in March, at
 1:10 in the morning,
 
 32
-00:01:37,814 --> 00:01:41,094
+00:01:40,664 --> 00:01:43,944
 there are 200 wrong passwords
 on the controller's account.
 
 33
-00:01:41,094 --> 00:01:42,238
+00:01:43,944 --> 00:01:45,088
 Then there's the right one,
 
 34
-00:01:42,238 --> 00:01:45,334
+00:01:45,088 --> 00:01:48,184
 and it comes from a country where
 Honey Loaf doesn't have anybody.
 
 35
-00:01:45,654 --> 00:01:48,414
+00:01:48,504 --> 00:01:51,264
 Three minutes later, the
 payroll file gets copied.
 
 36
-00:01:48,534 --> 00:01:50,934
+00:01:51,384 --> 00:01:53,784
 Each of those is one line in a log.
 
 37
-00:01:50,934 --> 00:01:52,754
+00:01:53,784 --> 00:01:55,604
 Put together, they're an incident.
 
 38
-00:01:52,754 --> 00:01:53,694
+00:01:55,604 --> 00:01:56,544
 How bad is it?
 
 39
-00:01:53,694 --> 00:01:57,394
+00:01:56,544 --> 00:02:00,244
 There are four levels, critical,
 high, medium, and low.
 
 40
-00:01:57,394 --> 00:01:59,114
+00:02:00,244 --> 00:02:01,964
 Stop the video, and pick one.
 
 41
-00:02:06,954 --> 00:02:08,954
+00:02:09,804 --> 00:02:11,804
 Low is for malware that got caught.
 
 42
-00:02:08,954 --> 00:02:09,934
+00:02:11,804 --> 00:02:12,784
 You write it down.
 
 43
-00:02:10,194 --> 00:02:12,974
+00:02:13,044 --> 00:02:15,824
 Medium is something odd that
 nobody's confirmed yet.
 
 44
-00:02:13,094 --> 00:02:16,334
+00:02:15,944 --> 00:02:19,184
 High is an attacker who's probably
 got an important account.
 
 45
-00:02:16,334 --> 00:02:18,834
+00:02:19,184 --> 00:02:21,684
 If it had stopped at
 1:12, it'd be this one.
 
 46
-00:02:18,934 --> 00:02:21,803
+00:02:21,784 --> 00:02:24,653
 But at 1:15, the log shows
 the payroll file going out,
 
 47
-00:02:21,803 --> 00:02:24,114
+00:02:24,653 --> 00:02:26,964
 and it has everybody's bank account in it.
 
 48
-00:02:24,114 --> 00:02:26,054
+00:02:26,964 --> 00:02:28,904
 That's confirmed, so it's critical.
 
 49
-00:02:26,054 --> 00:02:28,714
+00:02:28,904 --> 00:02:31,564
 At 1:20, the night operator declares it.
 
 50
-00:02:28,714 --> 00:02:31,029
+00:02:31,564 --> 00:02:33,879
 And now it's not up to
 anybody how fast to move,
 
 51
-00:02:31,029 --> 00:02:32,894
+00:02:33,879 --> 00:02:35,744
 because the level decides that.
 
 52
-00:02:34,490 --> 00:02:36,210
+00:02:37,340 --> 00:02:39,060
 So the operator opens the plan.
 
 53
-00:02:36,210 --> 00:02:39,926
+00:02:39,060 --> 00:02:42,776
 A plan like this says what counts as
 an incident, how bad each kind is,
 
 54
-00:02:39,926 --> 00:02:41,490
+00:02:42,776 --> 00:02:44,340
 and how fast to move.
 
 55
-00:02:41,490 --> 00:02:42,590
+00:02:44,340 --> 00:02:45,440
 And it says who.
 
 56
-00:02:42,590 --> 00:02:45,070
+00:02:45,440 --> 00:02:47,920
 There's an incident
 commander, who decides.
 
 57
-00:02:45,070 --> 00:02:47,210
+00:02:47,920 --> 00:02:50,060
 That's the person who can pull the plug.
 
 58
-00:02:47,210 --> 00:02:50,710
+00:02:50,060 --> 00:02:53,560
 There's a lawyer, who says who
 has to be told, and by when.
 
 59
-00:02:50,810 --> 00:02:53,810
+00:02:53,660 --> 00:02:56,660
 Somebody talks to the stores,
 so that nobody else does.
 
 60
-00:02:53,810 --> 00:02:57,030
+00:02:56,660 --> 00:02:59,880
 And there's an analyst on call,
 who cuts the attacker off.
 
 61
-00:02:57,030 --> 00:02:58,746
+00:02:59,880 --> 00:03:01,596
 It even says how to talk to each other,
 
 62
-00:02:58,746 --> 00:03:02,150
+00:03:01,596 --> 00:03:05,000
 because if somebody's in your systems,
 they may be reading your email.
 
 63
-00:03:02,150 --> 00:03:04,650
+00:03:05,000 --> 00:03:07,500
 That's called out-of-band communication.
 
 64
-00:03:04,650 --> 00:03:05,670
+00:03:07,500 --> 00:03:08,520
 It's a good plan.
 
 65
-00:03:05,670 --> 00:03:09,230
+00:03:08,520 --> 00:03:12,080
 The operator calls the analyst,
 and it rings, and it rings.
 
 66
-00:03:09,230 --> 00:03:10,550
+00:03:12,080 --> 00:03:13,400
 So who's next?
 
 67
-00:03:10,550 --> 00:03:11,590
+00:03:13,400 --> 00:03:14,440
 There isn't anybody.
 
 68
-00:03:11,590 --> 00:03:12,810
+00:03:14,440 --> 00:03:15,660
 That line's blank.
 
 69
-00:03:14,367 --> 00:03:15,807
+00:03:17,217 --> 00:03:18,657
 Here's what the plan said.
 
 70
-00:03:15,807 --> 00:03:19,147
+00:03:18,657 --> 00:03:21,997
 The clock starts when the
 incident's declared, at 1:20.
 
 71
-00:03:19,147 --> 00:03:21,067
+00:03:21,997 --> 00:03:23,917
 Contain it within 2 hours.
 
 72
-00:03:21,067 --> 00:03:23,447
+00:03:23,917 --> 00:03:26,297
 And tell the insurance company within 24.
 
 73
-00:03:23,667 --> 00:03:25,087
+00:03:26,517 --> 00:03:27,937
 And here's what happened.
 
 74
-00:03:25,087 --> 00:03:28,167
+00:03:27,937 --> 00:03:31,017
 The analyst was asleep,
 with the phone on silent.
 
 75
-00:03:28,167 --> 00:03:30,547
+00:03:31,017 --> 00:03:33,397
 The operator didn't have
 anybody else to call.
 
 76
-00:03:30,547 --> 00:03:33,840
+00:03:33,397 --> 00:03:36,690
 The analyst got up at
 7, saw 14 missed calls,
 
 77
-00:03:33,840 --> 00:03:36,707
+00:03:36,690 --> 00:03:39,557
 and had the account locked by 9:20.
 
 78
-00:03:36,707 --> 00:03:38,167
+00:03:39,557 --> 00:03:41,017
 That's 8 hours.
 
 79
-00:03:38,167 --> 00:03:41,947
+00:03:41,017 --> 00:03:44,797
 So for 6 hours, the plan said that
 this should be over, and it wasn't.
 
 80
-00:03:42,047 --> 00:03:43,316
+00:03:44,897 --> 00:03:46,166
 Then everybody was busy,
 
 81
-00:03:43,316 --> 00:03:46,387
+00:03:46,166 --> 00:03:49,237
 and nobody called the insurer
 until the next morning.
 
 82
-00:03:46,387 --> 00:03:48,147
+00:03:49,237 --> 00:03:50,997
 That's 31 hours.
 
 83
-00:03:48,147 --> 00:03:49,887
+00:03:50,997 --> 00:03:52,737
 It's only 7 hours late.
 
 84
-00:03:49,987 --> 00:03:52,459
+00:03:52,837 --> 00:03:55,309
 But the policy wants to
 hear from them promptly,
 
 85
-00:03:52,459 --> 00:03:54,827
+00:03:55,309 --> 00:03:57,677
 and being late can cost them the cover.
 
 86
-00:03:54,927 --> 00:03:57,147
+00:03:57,777 --> 00:03:59,997
 So how does an auditor know all this?
 
 87
-00:03:57,247 --> 00:03:58,527
+00:04:00,097 --> 00:04:01,377
 From the times.
 
 88
-00:03:58,527 --> 00:04:01,404
+00:04:01,377 --> 00:04:04,254
 Every step leaves one, on
 the alert, the ticket,
 
 89
-00:04:01,404 --> 00:04:03,447
+00:04:04,254 --> 00:04:06,297
 and the email to the insurer.
 
 90
-00:04:03,447 --> 00:04:05,167
+00:04:06,297 --> 00:04:08,017
 You put those beside the plan.
 
 91
-00:04:06,760 --> 00:04:08,260
+00:04:09,610 --> 00:04:11,110
 So what does the auditor write?
 
 92
-00:04:08,260 --> 00:04:11,520
+00:04:11,110 --> 00:04:14,370
 It's the same two kinds of finding
 that we had with the catalogs.
 
 93
-00:04:11,520 --> 00:04:14,260
+00:04:14,370 --> 00:04:17,110
 The plan said 2 hours, and it took 8.
 
 94
-00:04:14,260 --> 00:04:16,900
+00:04:17,110 --> 00:04:19,750
 It said 24, and it took 31.
 
 95
-00:04:17,040 --> 00:04:20,060
+00:04:19,890 --> 00:04:22,910
 Those are operating
 deviations, so find out why.
 
 96
-00:04:20,240 --> 00:04:22,240
+00:04:23,090 --> 00:04:25,090
 And for the 8 hours, you know why.
 
 97
-00:04:22,540 --> 00:04:25,680
+00:04:25,390 --> 00:04:28,530
 The plan had one name on
 it, with nobody behind it.
 
 98
-00:04:25,680 --> 00:04:27,380
+00:04:28,530 --> 00:04:30,230
 That's a design deficiency.
 
 99
-00:04:27,540 --> 00:04:31,520
+00:04:30,390 --> 00:04:34,370
 The next time that one person's asleep,
 or on a plane, it'll happen again.
 
 100
-00:04:31,520 --> 00:04:34,380
+00:04:34,370 --> 00:04:37,230
 So fix the plan, and not only the person.
 
 101
-00:04:35,944 --> 00:04:38,204
+00:04:38,794 --> 00:04:41,054
 That whole night fits into four phases.
 
 102
-00:04:38,204 --> 00:04:39,024
+00:04:41,054 --> 00:04:41,874
 You prepare.
 
 103
-00:04:39,024 --> 00:04:41,144
+00:04:41,874 --> 00:04:43,994
 That's the plan, and the phone list.
 
 104
-00:04:41,144 --> 00:04:43,704
+00:04:43,994 --> 00:04:46,554
 You detect it, and you
 work out how bad it is.
 
 105
-00:04:43,704 --> 00:04:46,280
+00:04:46,554 --> 00:04:49,130
 You contain it, you get rid
 of whatever let them in,
 
 106
-00:04:46,280 --> 00:04:47,984
+00:04:49,130 --> 00:04:50,834
 and you bring things back.
 
 107
-00:04:47,984 --> 00:04:49,284
+00:04:50,834 --> 00:04:52,134
 And you learn from it.
 
 108
-00:04:49,384 --> 00:04:51,184
+00:04:52,234 --> 00:04:54,034
 Those four come from NIST.
 
 109
-00:04:51,184 --> 00:04:54,852
+00:04:54,034 --> 00:04:57,702
 Its newer guide sorts the same work
 under the six functions of the
 
 110
-00:04:54,852 --> 00:04:58,044
+00:04:57,702 --> 00:05:00,894
 Cybersecurity Framework,
 so you may see either one.
 
 111
-00:04:58,304 --> 00:05:00,864
+00:05:01,154 --> 00:05:03,714
 But what if there were
 no incidents all year?
 
 112
-00:05:01,024 --> 00:05:03,984
+00:05:03,874 --> 00:05:06,834
 An auditor goes through the
 alerts, to see if that's true.
 
 113
-00:05:04,104 --> 00:05:07,704
+00:05:06,954 --> 00:05:10,554
 If it is, there's nothing to
 test, and that isn't a failure.
 
 114
-00:05:07,804 --> 00:05:10,804
+00:05:10,654 --> 00:05:13,654
 But it also means that you
 don't know if the plan works.
 
 115
-00:05:10,804 --> 00:05:11,944
+00:05:13,654 --> 00:05:14,794
 So practice.
 
 116
-00:05:11,944 --> 00:05:15,383
+00:05:14,794 --> 00:05:18,233
 Put everybody around a table, and
 say, it's 1:20 in the morning,
 
 117
-00:05:15,383 --> 00:05:17,424
+00:05:18,233 --> 00:05:20,274
 and the analyst doesn't answer.
 
 118
-00:05:17,424 --> 00:05:18,324
+00:05:20,274 --> 00:05:21,174
 What do you do?
 
 119
-00:05:18,504 --> 00:05:19,974
+00:05:21,354 --> 00:05:22,824
 That's a tabletop exercise,
 
 120
-00:05:19,974 --> 00:05:23,104
+00:05:22,824 --> 00:05:25,954
 and it'd have found that
 blank line in five minutes.
 
 121
-00:05:24,688 --> 00:05:25,928
+00:05:27,538 --> 00:05:28,778
 So here's what to keep.
 
 122
-00:05:25,928 --> 00:05:30,248
+00:05:28,778 --> 00:05:33,098
 An event is anything that happens, and
 an incident puts something at risk.
 
 123
-00:05:30,248 --> 00:05:32,808
+00:05:33,098 --> 00:05:35,658
 How bad it is decides how fast you move.
 
 124
-00:05:32,948 --> 00:05:36,928
+00:05:35,798 --> 00:05:39,778
 To test it, take the plan's hours,
 and put the real ones beside them.
 
 125
-00:05:36,928 --> 00:05:38,928
+00:05:39,778 --> 00:05:41,778
 And when something's late, ask why.
 
 126
-00:05:39,028 --> 00:05:41,388
+00:05:41,878 --> 00:05:44,238
 It might be the person,
 and it might be the plan.
 
 127
-00:05:42,942 --> 00:05:44,242
+00:05:45,792 --> 00:05:47,092
 Here's one from the chapter.
 
 128
-00:05:44,382 --> 00:05:45,622
+00:05:47,232 --> 00:05:48,472
 Kodiak has a plan.
 
 129
-00:05:45,622 --> 00:05:49,122
+00:05:48,472 --> 00:05:51,972
 It's been approved, everybody's read
 it, and nothing's ever happened.
 
 130
-00:05:49,122 --> 00:05:51,042
+00:05:51,972 --> 00:05:53,892
 So what don't they know yet?
 
 131
-00:05:51,142 --> 00:05:53,122
+00:05:53,992 --> 00:05:55,972
 Stop the video here, and work it out.
 
 132
-00:06:02,039 --> 00:06:03,239
+00:06:04,889 --> 00:06:06,089
 They know what it says.
 
 133
-00:06:03,239 --> 00:06:05,459
+00:06:06,089 --> 00:06:08,309
 What they don't know is if they can do it.
 
 134
-00:06:05,459 --> 00:06:09,039
+00:06:08,309 --> 00:06:11,889
 And the question wants to find that
 out before something real happens.
 
 135
-00:06:09,039 --> 00:06:11,178
+00:06:11,889 --> 00:06:14,028
 So you walk the team
 through a made-up attack,
 
 136
-00:06:11,178 --> 00:06:13,079
+00:06:14,028 --> 00:06:15,929
 and you see where they get stuck.
 
 137
-00:06:13,079 --> 00:06:15,139
+00:06:15,929 --> 00:06:17,989
 Management's approved it once already.
 
 138
-00:06:15,139 --> 00:06:17,559
+00:06:17,989 --> 00:06:20,409
 Doing that again tells you
 that they still like it.
 
 139
-00:06:17,559 --> 00:06:20,014
+00:06:20,409 --> 00:06:22,864
 If you wait for a real
 incident, you'll find out,
 
 140
-00:06:20,014 --> 00:06:21,759
+00:06:22,864 --> 00:06:24,609
 but it's the expensive way.
 
 141
-00:06:21,759 --> 00:06:25,219
+00:06:24,609 --> 00:06:28,069
 And if everybody opens the email,
 you know that they've got the plan.
 
 142
-00:06:25,219 --> 00:06:26,999
+00:06:28,069 --> 00:06:29,849
 Honey Loaf's operator had it, too.
 
 143
-00:06:28,659 --> 00:06:31,999
+00:06:31,509 --> 00:06:34,849
 So the next time somebody shows you
 a plan, look for the blank line.
 
 144
-00:06:31,999 --> 00:06:34,379
+00:06:34,849 --> 00:06:37,229
 The full chapter is free on cpabear.com,
 
 145
-00:06:34,379 --> 00:06:38,379
+00:06:37,229 --> 00:06:41,229
 along with practice questions
 and a simulation on all of this.
 
 146
-00:06:38,539 --> 00:06:40,339
+00:06:41,389 --> 00:06:43,189
 In the next video, you do the comparing.
 
 147
-00:06:40,339 --> 00:06:43,737
+00:06:43,189 --> 00:06:46,587
 It's a full simulation, with a
 plan, the times from a real ticket,
 
 148
-00:06:43,737 --> 00:06:46,299
+00:06:46,587 --> 00:06:49,149
 and a manager who says
 that it all went well.
 
 149
-00:06:46,299 --> 00:06:47,159
+00:06:49,149 --> 00:06:50,009
 See you there.

@@ -1,187 +1,337 @@
 ---
 number: 12.1
 title: After year-end: // adjust, disclose, or leave it out?
-subtitle: How an auditor looks for events that come after the balance sheet
+subtitle: One question that settles it, and how long you have to look
 bear: hourglass
-question: MCQ-AUD-00807
+voice: Rob
+spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---
 
-## The minutes of a meeting (hook)
+## What a subsequent event is (hook)
 
 ```screen
-# Why would we read about February?
-[left 58]
-doc Minutes of the board ;; Polar Inc., February 24, Year 2
-- @m1 The January minutes were approved.
-- @m1+0.2 (hl@fire) A fire destroyed the main warehouse
-- @m1+0.3 (hl@fire+0.3) on February 16.
-- @m3 The Year 2 budget was approved.
+# A __@ti1 subsequent event__ comes after year-end
+[left 38]
+image weigh-dates 1:1 w=500
 [right]
-table tight The audit |
-- @yr Year | Year 1
-- @ends Ended | December 31
-- @rep Our report | March 6
-text @which So what do we do about the fire?
-```
-
-We're auditing Polar Inc., which makes heaters. [yr] It's the audit of Year 1, [ends] and that year ended on December 31. [rep] Our report is due on March 6, and nearly everything is done. So why is somebody on our team sitting in the boardroom, [m1] reading the minutes of a meeting [m3] that took place in February? [fire] Because of a line like this one. A fire destroyed the main warehouse. It happened in Year 2, and we're auditing Year 1. [which] So does it change the numbers? Does it go in a note? Or is it none of our business? [title] In this video, you'll learn the one question that settles it, where an auditor goes looking, and when you can stop.
-
-## The weeks in between (window)
-
-```screen
-# We search until the date of our report
-timeline 0..10 pad=190
-- @ye 0 December 31 ;; Year-end
-- @rd 7.6 March 6 ;; Date of our report
-- @se span green 0..7.6 We search for subsequent events
-table tight Who looks | Until
-- @we We do | The date of our report
-- @mg Polar does | Its statements are available to be issued
-- @sec An SEC filer would | Its statements are issued
-```
-
-Things that happen in between are called subsequent events. [ye] The year ends on December 31. [rd] We date our report March 6, because that's the day we'll have all of our evidence. [se] And from the one to the other, it's our job to look for them. [we] After the date of our report, we stop searching. [mg] Polar has to look, too. It doesn't file with the SEC, so it looks until its statements are available to be issued, and its notes have to say what date that was. Here, it's also March 6. [sec] A company that does file with the SEC looks until its statements are issued. And what if we hear about something after March 6 anyway? That's the next video.
-
-## One question (test)
-
-```screen
-# Did the condition exist at year-end?
-timeline -3..2 pad=170
-- @late span green -3..0.65 A customer pays late
-- @dec 0 ^ December 31
-- @bk 0.65 January 20 ;; Bankrupt
-- @fi 1.6 February 16 ;; Fire
-[left 50]
-note @adj Recognized, or Type 1 ;; Adjust the numbers
+big Something that happens
+list plain
+- @w1 After __@w1b the balance sheet date__
+- @w2 Up to the date // of __@w2b the auditor's report__
+--- @three
+# What does the company __@ti2 do with it__?
+cards h=230
+- @c1 ![ledger] Adjust ;; Change __@c1b last year's numbers__
+- @c2 ![notes] Disclose ;; Put it __@c2b in a note__
+- @c3 ![broken-window] Leave it out ;; It is __@c3b too small__
+--- @sb
+# Starbucks had __@ti3 already told the press__
+logo starbucks
+timeline -45..80 pad=0
+- @y13 year gray -45..0 Fiscal 2013
+- @y14 year gray 0..80 Fiscal 2014
+- @y13 0 w=260 __@y13+0.6 September 29__ ;; Year-end
+- @y14 31 w=230 __@y14+0.5 October 30__ ;; First results
+- @awd 44 ^ w=560 __@awd+0.2 November 12, 2013__ ;; It has to pay Kraft
+- @k2 50 w=240 __@k2+0.8 November 18__ ;; Annual report
+--- @k3
+# Almost all of the profit __@ti4=yellow was gone__
+logo starbucks
+stack max=1721.4 Profit for fiscal 2013, after tax
+- @k3 gray 1721.4 __@m1 $1.7 billion__ ;; Announced on October 30
+stack max=1721.4
+- @k4 green 8.3 __@m3 $8.3 million__ ;; In the annual report
+text @k5 The charge: __@m2 $2.8 billion__, before tax
+small Starbucks, press release of October 30, 2013, and Form 10-K for fiscal 2013
+--- @why
+# Why did it change __@ti5 a year that was over__?
+logo starbucks
+[left 38]
+image hot-coffee 1:1 w=460
 [right]
-note @dis Nonrecognized, or Type 2 ;; Disclose it, if it is material
-[full]
-text @cause A bankruptcy can be either one, so look for the **cause**
+list plain
+- @old The fight __@old2* began in 2010__
+- @six The annual report __@six2 was not out yet__
+- @pr The first numbers were // __@pr2 a press release__, not a report
 ```
 
-So we have the fire. And here's another one that we heard about. [late] A customer that owes Polar $70,000 has been paying late since October. [bk] On January 20, it goes bankrupt. Ask one question. [dec] Did the condition exist at the balance sheet date? The bankruptcy came in January, but the customer was in trouble long before that. On December 31, that $70,000 was already in doubt. The bankruptcy is just better evidence of it. [adj] So Polar adjusts its Year 1 numbers. That's a recognized event, or Type 1. [fi] Now the fire. On December 31, the warehouse was standing there, and nothing was wrong with it. [dis] So the numbers stay the way they are. It's a nonrecognized event, or Type 2, and if it's material, Polar discloses it. [cause] Don't go by the name of the event, though. If a healthy customer goes bankrupt because its own plant burned down in February, that's Type 2.
+A [ti1] subsequent event is something that happens [w1] after [w1b] the balance sheet date, [w2] and up to the date of [w2b] the auditor's report. [three] What does the company [ti2] do with it? Sometimes, [c1] it changes [c1b] last year's numbers. Sometimes, [c2] it only writes [c2b] a note. And sometimes, [c3] the event is [c3b] too small, and the company leaves it out. [sb] Here's one that nobody could leave out. [y13] Starbucks ended its fiscal 2013 on September 29. [y14] A month later, it [ti3] told the press what it had earned. [awd] Then an arbitrator ordered it to pay Kraft, in a fight over packaged coffee. [k2] Six days after that, the annual report came out. [k3] The profit had been [m1] $1.7 billion. [k5] The charge was [m2] $2.8 billion before tax, [k4] and almost all of the profit [ti4] was gone. Just [m3] $8.3 million was left. [why] So why did it change [ti5] a year that was already over? Because the fight [old2] began in 2010. [old] The award only showed how much it would cost. [six] And the annual report [six2] wasn't out yet. The first numbers were just [pr] a [pr2] press release, so nothing had to be restated. [title] In this video, we'll see [weeks] how long you have to look, and [test cause] the one question that settles it. Then come [prices stock] prices that move, and [note] what a note has to say. After that, [look] we'll see where the auditor looks, and [sort] sort five events as they come in. And last, [longer] the one search that goes on longer.
 
-## Prices that move (prices)
+## How long do you have to look? (weeks)
 
 ```screen
-# The balance sheet uses the price on December 31
-chart h=500 x=0..4 y=0..600000:200000 $ xt="0 October 31, 2 December 31, 4 February 28"
-- @line line dark 0,470000 1,510000 2,500000 3,460000 4,400000 dur=2.4
-- @dot dot green 2,500000 at=2.1,560000 ;; $500,000 on the balance sheet
-- @low dot gray 4,400000 at=3.45,300000 ;; $400,000
-small Polar's shares in other companies
-text @same Exchange rates and tax rates work the same way
---- @inv
-# But a sale in January can tell you about December
-stack max=90000 Old models that cost $90,000
-- @nrv gray 50000 $50,000 ;; What they sold for in January
-- @wd green 40000 $40,000 ;; Written down in Year 1
-[left 50]
-note @old Out of date by December ;; The sale is evidence about year-end
+# Polar Inc. __@ti1 makes outdoor heaters__
+[left 38]
+image heater 1:1 w=480
 [right]
-note @new Beaten by a rival in February ;; That is a new condition
+list plain
+- @pr It is __@pr+0.6 not a public company__
+- @ye Its year __@ye+0.5 ended December 31__
+- @us We are its auditors, and our // report will be dated __@us2 March 6__
+--- @win
+# Two searches, and __@ti2 where they stop__
+timeline -45..80 pad=0
+- @win year gray -45..0 Year 1
+- @win+0.3 year gray 0..80 Year 2
+- @win 0 w=280 __@d1 December 31__ ;; Year-end
+- @o2 65 w=280 __@o2 March 6__ ;; Our report
+- @ours span green 0..65 We look, up to __@o3* the report date__
+- @mg span gray row=2 0..65 Management looks until the statements __@m2* are available__
+note @dt Polar Inc. tells its readers __@dt2 that date__ ;; Its statements are available to be issued on March 6
+note @sec A company that files with the SEC ;; Its management looks until the statements __@iss are issued__
 ```
 
-Prices are where people slip. [line] Polar owns some shares in other companies. [low] By the end of February, the market has fallen, and they're worth $400,000. Should Polar use the newer number? [dot] No. On December 31, they really were worth $500,000. The fall is something new, so it doesn't change the balance sheet. [same] It's the same with an exchange rate, or a tax rate that becomes law in February. All of those are nonrecognized, and Polar discloses them if they're material. [inv] Inventory is different, because its value at year-end is an estimate. Polar had some old models that cost $90,000. [nrv] In January, they sold for $50,000, after selling costs. [old] Those models were already out of date in December. So the sale shows what they were worth on December 31, [wd] and Polar writes them down by $40,000. [new] But what if the price fell because a rival launched something better in February? Then it's a new condition, and the December number stands. It's the same question every time.
+We'll follow one company. Polar Inc. [ti1] makes outdoor heaters. [pr] It isn't a public company, [ye] and its year ended on December 31. [us] We're its auditors, and our report will be dated [us2] March 6. [win] So who watches the weeks after [d1] December 31, and [ti2] where do they stop? [mg] Management does it first. It looks until the statements [m2] are available to be issued, [dt] and the notes give readers [dt2] that date. [sec] At a company that files with the SEC, management looks until the statements [iss] are issued. [ours] Then there's us. We look, too, [o3] up to the date [o2] of our report.
 
-## Where we look (look)
+## One question settles it (test)
 
 ```screen
-# Five ways to find out what happened
-[left 44]
-image minutes 4:3 ;; An auditor alone at a long boardroom table, reading a thick binder of minutes, snow outside the window
+# Polar Inc. gets __@ti1 two pieces of bad news__
+cards h=250
+- @a ![closed-office] A customer goes bankrupt ;; January 20. It owes __@a2 $70,000__
+- @b ![burned-warehouse] A warehouse burns down ;; __@b2 February 16__
+big @q Did __@q2* the cause__ already exist on __@q3* December 31__?
+--- @cust
+# The customer was __@ti2 already in trouble__
+timeline -45..80 pad=0
+- year gray -45..0 Year 1
+- year gray 0..80 Year 2
+- 0 w=280 December 31 ;; Year-end
+- @jan 20 w=240 __@jan January 20__ ;; Bankrupt
+- @late span gray -45..20 It has been late __@late2 since October__
+note @adj __@adj2* Yes, so adjust__ ;; Write __@sev the $70,000__ down to __@col what Polar Inc. can still collect__
+note @t1 A __@t1b recognized__ event ;; Or __@t1c* Type 1__
+--- @fire
+# The warehouse was __@ti3 fine at year-end__
+timeline -45..80 pad=0
+- year gray -45..0 Year 1
+- year gray 0..80 Year 2
+- 0 w=280 December 31 ;; Year-end
+- @fire 47 w=240 February 16 ;; The fire
+- @fire span gray -45..47 Nothing is wrong with the warehouse
+note @dis __@dis2=yellow* No, so do not adjust__ ;; It is material, so __@nt describe it in a note__
+note @t2 A __@t2b nonrecognized__ event ;; Or __@t2c* Type 2__
+```
+
+Early in the new year, Polar gets [ti1] two pieces of bad news. [a] On January 20, a customer goes bankrupt, and it owes Polar [a2] $70,000. [b] And on [b2] February 16, a fire destroys a warehouse. For each one, [q] ask the same question. Did [q2] the cause already exist on [q3] December 31? [cust] Take the customer. It hasn't paid on time [late] [late2] since October, so it was [ti2] already in trouble. The bankruptcy [jan] in January just proved it. [adj] The answer is [adj2] yes, so Polar changes its year-end numbers. It writes [sev] the $70,000 down to [col] what it can still collect. [t1] The exam calls that a [t1b] recognized event, or [t1c] Type 1. [fire] Now the fire. On December 31, the warehouse was [ti3] fine. [dis] So the answer is [dis2] no. The numbers stay as they are, and because the fire is material, Polar [nt] describes it in a note. [t2] That's a [t2b] nonrecognized event, or [t2c] Type 2.
+
+## Same news, different cause (cause)
+
+```screen
+# The same news __@ti1 can go either way__
+table In the new year | Adjust, because | Do not adjust, because
+- @r1 A customer goes bankrupt | @c1 It was __@c1b* late since October__ | @c2 Its only factory __@c2b=yellow* burned in January__
+- @r2 A lawsuit is settled | @l1 The accident was __@l1b* last summer__ | @l2 The accident was __@l2b=yellow* in January__
+text @two Look at __@ti3 what caused it__, not at the news
+--- @more
+# More that __@ti2 you may see__
+buckets h=190
+- @x1 ![magnifier] Adjust
+  - @x1 __@x1b A mistake__ that was already // in the year-end numbers
+- @x2 ![notes] Disclose, if it is __@mt material__
+  - @x2 New __@x2b stock or debt__
+  - @x3 __@x3b Another company__ that Polar Inc. // buys after year-end
+```
+
+But be careful, because [ti1] the same news can go either way. [r1] Our customer had been [c1] [c1b] late since October. What if it was healthy instead, and [c2] its only factory [c2b] burned in January? Then the cause is new, and Polar doesn't adjust. [r2] Or say that a lawsuit is settled. If the accident was [l1] [l1b] last summer, Polar adjusts to what it really paid. If the accident was [l2] [l2b] in January, it doesn't. [two] So look at [ti3] what caused it. [more] Here are more that [ti2] you may see. [x1] Somebody finds [x1b] a mistake that was already in the year-end numbers. Adjust. [x2] Polar sells [x2b] new stock, or borrows money, [x3] or buys [x3b] another company. Those are new, so they go in a note, if they're [mt] material.
+
+## When prices move after year-end (prices)
+
+```screen
+# Polar Inc. __@ti1=yellow loses $100,000__ on its shares
+[left 38]
+image share-drop 1:1 w=460
+[right]
+stack max=500000 Shares that it owns in other companies
+- @p1 gray 500000 __@p1b $500,000__ ;; December 31
+stack max=500000
+- @p2 green 400000 __@p2b $400,000__ ;; February 28
+text @bs The balance sheet still says __@bs2* $500,000__
+text @nt The drop goes __@nt2 in a note__, if it is material
+--- @fix
+# Three things are __@ti2 fixed at year-end__
+table On the balance sheet | Polar Inc. uses
+- @f1 Shares, at fair value | __@f1b* The price__ on December 31
+- @f2 Foreign currency | __@f2b* The exchange rate__ on December 31
+- @f3 Deferred taxes | The tax rates __@f3b* enacted by__ December 31
+text @feb A rate that is enacted in February belongs to __@feb2* Year 2__
+```
+
+Next, prices. Polar owns shares in other companies. [p1] On December 31, they were worth [p1b] $500,000. [p2] By the end of February, that's down to [p2b] $400,000. So it has [ti1] lost $100,000. Does Polar change its balance sheet? [bs] No. [bs2] $500,000 really was the price that day. What moved it came later. [nt] The drop goes [nt2] in a note, if it's material. [fix] So three things on Polar's balance sheet are [ti2] fixed at year-end. [f1] The first is [f1b] share prices. [f2] The second is [f2b] exchange rates. [f3] And for deferred taxes, it's the tax rates that were [f3b] enacted by that day. [feb] If a new rate is enacted in February, it belongs to [feb2] Year 2.
+
+## The old heaters (stock)
+
+```screen
+# The old heaters __@ti1=yellow sell at a loss__
+[left 38]
+image old-heaters 1:1 w=480
+[right]
+list plain
+- @c They cost __@c2 $90,000__
+- @s In January, they sell for __@s2 $50,000__, // after selling costs
+- @y In December, they were // __@y2 already out of date__
+eq @w1 $90,000 - $50,000 | @w = ((@w2 $40,000))
+text @w For Year 1, Polar Inc. writes them down
+--- @riv
+# What if __@ti2 a rival__ caused the loss?
+table Why the heaters lost value | The Year 1 number
+- @v1 They were out of date __@v1b in December__ | @v1 __@v1c* Write it down__
+- @v2 A rival's new heater came out __@v2b in January__ | @v3 __@v3b=yellow* Leave it alone__
+text @est A share has a price, but the value of inventory is __@est2* an estimate__
+text @sl A sale can show that __@sl2 the estimate was wrong__
+```
+
+So can you ignore what inventory sells for after year-end? Careful. [c] Polar had some old heaters that cost [c2] $90,000. [s] In January, it sells them for [s2] $50,000, after selling costs. That's [ti1] a loss. [y] And in December, they were [y2] already out of date. The sale just shows how much they'd lost. [w1] So for Year 1, [w] Polar writes them down by [w2] $40,000. [riv] Now change the cause. [v1] Before, they were out of date [v1b] in December, so Polar [v1c] wrote them down. This time, [ti2] a rival [v2] brings out a better heater [v2b] in January, and the price falls. Then the loss comes from something new, [v3] and the Year 1 number [v3b] stays. [est] So why isn't inventory like shares? A share has a price, but the value of inventory is [est2] an estimate. And [sl] a sale can show you that the estimate [sl2] was wrong.
+
+## What the note has to say (note)
+
+```screen
+# A Type 2 note says __@ti1 two things__
+[left 38]
+image notes 1:1 w=460
 [right]
 list numbers
-- @l1 Learn how Polar looks for them
-- @l2 Ask management
-- @l3 Read the minutes
-- @l4 Read the latest interim statements
-- @l5 Get letters from the lawyer and management
---- @trap
-# Later papers can still be about December
-table After year-end, we look at | To find
-- @t1 The minutes of a meeting | New events
-- @t2 A lawyer's letter, dated near March 6 | New events
-- @t3 A customer's reply about its balance | The balance on December 31
-- @t4 Papers for the last sales of the year | December sales, cut off correctly
-```
-
-So how do we find these things? [l1] We learn what Polar does to catch them itself. [l2] We ask management. Has Polar borrowed money? Sold a building? Issued stock? Made any unusual accounting adjustments? [l3] We read the minutes of every meeting since year-end, and if one hasn't been written up yet, we ask what was said. [l4] And we read the latest interim statements. [l5] And two letters cover the same weeks. The lawyer's letter should be dated close to March 6, and management's representation letter is dated March 6. [trap] But the exam has a trap here. After year-end, we do a lot of work, and not all of it is a search for new events. [t1] Reading the minutes is. [t2] So is the lawyer's letter. [t3] But when a customer writes back about what it owed on December 31, [t4] or when we test sales cutoff, we're testing the year-end balances. The paper came later. The question is still about December.
-
-## Five events (sort)
-
-```screen
-# Adjust, disclose, or leave it out?
-[left 64]
-table tight Date | What happened
-- @s1 January 15 | <Last fall's lawsuit settles
-- @s2 January 28 | <Polar sells new stock
-- @s3 February 9 | <Last summer's theft is found
-- @s4 February 20 | <A $900 window breaks
-- @s5 March 10 | <A flood closes a store
+- @n1 __@n1b* What happened__
+- @n2 What it will cost: __@n2b* an estimate__, // or a statement that // __@n2c* no estimate can be made__
+--- @sands
+# Three days before __@ti2 the annual report__
+logo las-vegas-sands
+timeline -45..80 pad=0
+- @sands year gray -45..0 2019
+- @sands year gray 0..80 2020
+- @sands 0 w=280 December 31, 2019 ;; Year-end
+- @sfeb 35 ^ w=640 __@sf2 February 4, 2020__ ;; Macao says that __@sf3 its casinos must close__
+- @sf7 38 w=360 __@sf7b February 7, 2020__ ;; Annual report for 2019
+--- @q
+# Its note had __@ti3 both parts__
+logo las-vegas-sands
+[left 38]
+image closed-casino 1:1 w=460
 [right]
-countdown Sort all five
---- @lanes
-# Two change the numbers, and one goes in a note
-svg h=600
-<path class="gr" d="M0 210H1680M0 330H1680M0 450H1680M0 570H1680" fill="none" />
-<text x="0" y="283" font-weight="500">Adjust</text>
-<text x="0" y="403" font-weight="500">Disclose</text>
-<text x="0" y="523" font-weight="500">Leave out</text>
-<g data-at="lanes+0.4" data-fx="fade"><path d="M1370 60V570" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" /><text x="1370" y="36" text-anchor="middle" font-weight="500">March 6</text></g>
-<g data-at="e1"><text x="330" y="36" text-anchor="middle" class="ax">January 15</text><text x="330" y="100" text-anchor="middle">Lawsuit<tspan x="330" dy="46">settles</tspan></text></g>
-<g data-at="e2"><text x="600" y="36" text-anchor="middle" class="ax">January 28</text><text x="600" y="100" text-anchor="middle">New<tspan x="600" dy="46">stock</tspan></text></g>
-<g data-at="e3"><text x="870" y="36" text-anchor="middle" class="ax">February 9</text><text x="870" y="100" text-anchor="middle">Old theft<tspan x="870" dy="46">found</tspan></text></g>
-<g data-at="e4"><text x="1140" y="36" text-anchor="middle" class="ax">February 20</text><text x="1140" y="100" text-anchor="middle">Broken<tspan x="1140" dy="46">window</tspan></text></g>
-<g data-at="e5"><text x="1575" y="36" text-anchor="middle" class="ax">March 10</text><text x="1575" y="100" text-anchor="middle">Flood</text></g>
-<circle data-at="d1" data-fx="fade" data-hide="1" cx="330" cy="270" r="18" fill="var(--green)" />
-<circle data-at="d2" data-fx="fade" data-hide="1" cx="600" cy="390" r="18" fill="var(--text)" />
-<circle data-at="d3" data-fx="fade" data-hide="1" cx="870" cy="270" r="18" fill="var(--green)" />
-<circle data-at="d4" data-fx="fade" data-hide="1" cx="1140" cy="510" r="18" fill="var(--quiet)" />
-<circle data-at="d5" data-fx="fade" data-hide="1" cx="1575" cy="510" r="18" fill="var(--quiet)" />
+list plain
+- @q0 The casinos in Macao __@q0b had to close__
+- @q1 The effect "__@q1b=line will be material__, but // __@q2=line cannot be reasonably estimated__ // __@q3=line at this time__"
+- @q4 The 2019 numbers __@q5* did not change__
+small Las Vegas Sands, Form 10-K for 2019, Note 1
+--- @miss
+# What if Polar Inc. __@ti4=yellow leaves the note out__?
+table The missing note is | Our opinion
+- @m1 Material | __@m1b* Qualified__
+- @m2 Material and pervasive | __@m2b* Adverse__
+text @eom An emphasis-of-matter paragraph in __@own our report__ is __@eom2=yellow* no substitute__
 ```
 
-Now you sort some. Here are five more things that happened at Polar. [s1] A lawsuit about something from last fall settles, for more than Polar had accrued. [s2] Polar sells new stock. [s3] A theft from last summer comes to light. [s4] A storm breaks a window. [s5] And a flood closes one of its stores. [stop] Stop the video here, and work it out. [pause 8] [lanes] Ready? [e1] The settlement came in January, but the thing it's about happened last fall. [d1] Adjust. [e2] Nobody had sold that stock on December 31. [d2] So it's a disclosure, if it's material. [e3] We found the theft in February, but the money was gone last summer, and the year-end balances were already wrong. [d3] Adjust. [e4] The window is a new condition, so it would be a disclosure. But nobody will decide anything because of $900. [d4] Leave it out. [e5] And look at the date of the flood. By then, our report was dated, and we'd stopped searching. [d5] Leave it out, too.
+Back to the fire. What does a Type 2 note [ti1] have to say? Two things. [n1] The first is [n1b] what happened. [n2] The second is what it will cost. That can be [n2b] an estimate, or [n2c] a statement that no estimate can be made. [sands] Here's a real one. Las Vegas Sands runs casinos in Macao. [sfeb] On [sf2] February 4, 2020, the government there said that [sf3] its casinos must close, because of the coronavirus. [sf7] Three days later, the company filed [ti2] its annual report [sf7b] for 2019. [q] The note had [ti3] both parts. [q0] It said that the casinos [q0b] had to close, [q1] and that the effect, quote, [q1b] "will be material, but [q2] cannot be reasonably estimated [q3] at this time." [q4] And the 2019 numbers [q5] didn't change. [miss] Now say that Polar [ti4] leaves its note out. Then its statements are misstated. [m1] If that's material, our opinion is [m1b] qualified. [m2] If it's pervasive, too, it's [m2b] adverse. [eom] Could we just write about the fire [own] in our own report? No. An emphasis-of-matter paragraph is [eom2] no substitute for their note.
 
-## The whole thing (recap)
+## Where the auditor looks (look)
 
 ```screen
-# Look for the cause, not the date you heard about it
+# We found the fire __@ti1 in the minutes__
+[left 38]
+image minutes-table 1:1 w=480
+[right]
+doc Minutes of the board ;; Polar Inc., __@d0 February 24__, Year 2
+- @d0 The board approved the budget.
+- @d1 The board discussed __@d1b=line the fire__
+- @d1 __@d1c=line of February 16__ at the warehouse.
+text @nm No minutes yet for a meeting? __@nm2* Ask what happened__
+--- @four
+# There are __@ti2 four procedures__
+cards h=230
+- @g1 ![checklist] How does // __@g1b management look__?
+- @g2 ![minutes-table] __@g2b The minutes__ // since year-end
+- @g3 ![ledger] The latest // __@g3b interim statements__
+- @g4 ![phonecall] __@g4b Questions__ for // management
+text @std The rules: __@st1 AU-C 560__ (AICPA), and __@st2 AS 2801__ (PCAOB)
+--- @ask
+# __@ti3 What do we ask__ management?
+[left 38]
+image review-talk 1:1 w=500
+[right]
+list plain
+- @k1 New __@k1b loans, guarantees, and commitments__
+- @k2 New __@k2b stock__, or a merger
+- @k3 Things that it sold, bought, or __@k3b lost__
+- @k4 News about __@k4b lawsuits and estimates__
+- @k5 __@k5b Unusual adjustments__ since year-end
+--- @two
+# Two letters come __@ti4 at the end__
+cards h=250
+- @h1 ![lawyer] From the lawyer ;; Dated __@h1b* close to__ our report
+- @h2 ![letter-desk] From management ;; Dated __@h2b* the same day__ as our report
+text @cut Cutoff tests use January's papers, too, but they are __@cut2 about December__
+```
+
+And how did we even hear about the fire? [ti1] It was in the minutes. The board met on [d0] February 24, [d1] and it talked about [d1b] the fire of [d1c] February 16. [nm] If a meeting has no minutes yet, we [nm2] ask what happened there. [four] In all, there are [ti2] four procedures. [g1] We learn how [g1b] management looks for these events. [g2] We read [g2b] the minutes since year-end. [g3] We read [g3b] the latest interim statements. [g4] And we [g4b] ask questions. [std] That's [st1] AU-C 560 from the AICPA, and [st2] AS 2801 from the PCAOB has the same ideas for public companies. [ask] [ti3] What do we ask about? [k1] New [k1b] loans, guarantees, and commitments. [k2] New [k2b] stock, or a merger. [k3] Things that Polar sold, bought, or [k3b] lost. [k4] News about [k4b] lawsuits and estimates. [k5] And any [k5b] unusual adjustments since year-end. [two] Then two letters come [ti4] at the end. [h1] One is from the lawyer, dated [h1b] close to our report. [h2] The other is from management, dated [h2b] the same day as our report. And here's a trap. [cut] Cutoff tests look at January's papers, too, but they aren't part of this search. They're [cut2] about December's balances.
+
+## Five events, one at a time (sort)
+
+```screen
+# What does Polar Inc. do with __@ti1 these five__?
+timeline -45..80 pad=0
+- year gray -45..0 Year 1
+- year gray 0..80 Year 2
+- 0 w=280 December 31 ;; Year-end
+- @e1 15 ^ w=300 __@e1 January 15__ ;; Lawsuit settled
+- @e2 28 w=300 __@e2 January 28__ ;; New stock sold
+- @e3 40 ^ w=300 __@e3 February 9__ ;; Theft found
+- @e4 51 w=270 __@e4 February 20__ ;; Broken window
+- 65 ^ w=270 March 6 ;; Our report
+- @e5 69 w=240 __@e5 March 10__ ;; Flood
+--- @ans
+# __@ti2 Look for each cause__
+table What happened | The cause | The answer
+- @s1 A lawsuit cost more | An accident __@s1b last fall__ | @s1c __@s1c* Adjust__
+- @s2 It sold new stock | New, and __@s2b material__ | @s2c __@s2c* Disclose it__
+- @s3 It found a theft | It was __@s3b last summer__ | @s3c __@s3c* Adjust__
+- @s4 A window broke | New, but __@s4b only $900__ | @s4c __@s4c=yellow* Leave it out__
+- @s5 A flood closed its shop | New, and __@s5b after our report__ | @s5c __@s5c=yellow* Our search is over__
+--- @law
+# What does the lawsuit __@ti3 do to Year 1__?
+[left 38]
+image gavel 1:1 w=460
+[right]
+stack max=160000 What Polar Inc. owes for the accident
+- @law1 gray 100000 __@law1b $100,000__ ;; Recorded at year-end
+stack max=160000
+- @law2 green 160000 __@law2b $160,000__ ;; Settled in January
+text @law3 Year 1 gets __@law4* another $60,000__ of expense
+```
+
+Now sort [ti1] these five as they come in. [e1] On January 15, Polar settles a lawsuit, for more than it recorded. [e2] On January 28, it sells new stock. [e3] On February 9, it finds out that somebody stole inventory. [e4] On February 20, a window breaks. [e5] And on March 10, a flood closes its shop. [ans] For each one, [ti2] look for the cause. [s1] The lawsuit is about an accident [s1b] last fall, so Polar [s1c] adjusts. [s2] The stock is new, and it's [s2b] material, so Polar [s2c] discloses it. [s3] The theft happened [s3b] last summer, so Polar [s3c] adjusts. [s4] The window is new, too, but it's [s4b] only $900. [s4c] Leave it out. [s5] And the flood came [s5b] after the date of our report, so [s5c] our search is over. [law] And what does that lawsuit [ti3] do to Year 1? [law1] Polar had recorded [law1b] $100,000. [law2] It settled for [law2b] $160,000. [law3] So Year 1 gets [law4] another $60,000 of expense.
+
+## A search that goes on longer (longer)
+
+```screen
+# For a new offering, __@ti1 we look longer__
+[left 38]
+image shareholders 1:1 w=480
+[right]
+list plain
+- @l1 To sell shares to the public, a company // files __@l1b a registration statement__
+- @l2 If our report is in it, we search // until __@l2b* its effective date__
+- @l3 We read __@l3b the whole prospectus__
+- @l4 The officers __@l4b write to us again__
+```
+
+There's one search where [ti1] we look longer. [l1] To sell shares to the public, a company files [l1b] a registration statement with the SEC. [l2] If our report is in it, we don't stop at the report date. We go on until [l2b] the registration statement takes effect. [l3] We read [l3b] the whole prospectus, [l4] and we get written representations from the officers [l4b] again.
+
+## What to remember (recap)
+
+```screen
+# After year-end, in six lines
 recap
-- @r1 It was there at year-end | Adjust
-- @r2 It came later | Disclose, if it is material
-- @r3 It is a price or a rate | Use the one on December 31
-- @r4 Where do we look? | Ask management, and read the minutes
-- @r5 When do we stop? | The date of our report
+- @r1 :calendar-range: The weeks | From year-end __@z1* to the report date__
+- @r2 :circle-question-mark: The question | Did __@z2* the cause__ exist at year-end?
+- @r3 :pencil: Yes: Type 1 | __@z3* Adjust__ the numbers
+- @r4 :notebook-text: No: Type 2 | __@z4* Disclose it__, if it is material
+- @r5 :tag: Prices and rates | Use the ones __@z5* on December 31__
+- @r6 :search: The search | Minutes, interim statements, __@z6b questions__, and __@z6* two letters__
 ```
 
-So let's put it together. [r1] If the condition was there at year-end, adjust. [r2] If it came later, disclose it, but only if it's material. [r3] For a market price, an exchange rate, or a tax rate, use the one on December 31. [r4] To find out, we ask management, and we read the minutes and the interim statements. [r5] And the search ends on the date of our report.
-
-## One from the book (question)
-
-Here's one from the book. The company is Kodiak Partners, and it has four events in February. All of them are material, so you don't have to worry about size. Only one of them changes the Year 1 numbers. For each one, find the cause, and ask when it began. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one cause was there in December
-[left 42]
-table The cause | Began in
-- @x1 A fire | February
-- @x2 A falling market | February
-- @ok A sale recorded twice | [g:December]
-- @x3 An injury | January
-[right]
-answers
-- @x1 A customer that was current... ;; Its fire came after year-end
-- @x2 Kodiak's investments... ;; Keep the price on December 31
-- @ok Kodiak's controller finds... 
-- @x3 A customer sues Kodiak... ;; Nobody was hurt until January
-```
-
-[x1] Start with the bankrupt customer. It was current at year-end, and what sank it was a fire in February. That's new, so Kodiak only discloses it. [x2] The market fell in February, too, so the investments stay at their December 31 price. [ok] Then there's the sale that was recorded twice. The controller found it in February, but the mistake was made in December, and it was sitting in the year-end numbers. That's the one that Kodiak adjusts. [x3] And the lawsuit is the one to be careful with. A lawsuit is often an adjustment. But this one is about an injury in January, and on December 31, nobody had been hurt yet.
+So here's what to remember. [r1] You look at the weeks from year-end [z1] to the report date. [r2] And you ask one question. Did [z2] the cause exist at year-end? [r3] If it did, it's Type 1, and the company [z3] adjusts. [r4] If it didn't, it's Type 2, and the company [z4] discloses it, if it's material. [r5] Prices and rates stay as they were [z5] on December 31. [r6] And to find these events, you read the minutes and the interim statements, you [z6b] ask questions, and you get [z6] two letters.
 
 ## Where to go next (outro)
 
-So the next time you read about a fire, or a lawsuit, or a bankruptcy, ask when the trouble began. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, our report is signed, the client has it, and then the phone rings. [date] See you there.
+So don't sort by the date of the news. Sort by its cause. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, our report is signed, the client has it, and then the phone rings. [date] See you there.

@@ -138,7 +138,7 @@ An **other-matter paragraph** refers to a matter **other than** those presented 
 |---|---|
 | The prior period was audited by a **predecessor** whose report is not reissued | The prior period was audited by other auditors, with the date and type of their opinion (and the reasons, if it was modified) and the nature of any emphasis-of-matter or other-matter paragraph in their report |
 | The prior period was **reviewed or compiled** rather than audited | The level of service, the date of that report, and any material modifications noted in it. For a review, that a review is substantially less in scope than an audit and provides no basis for an opinion; for a compilation, that the accountant did not provide any assurance |
-| The auditor's **updated opinion on a prior period differs** from the one originally issued | The date and type of the earlier opinion, the reasons for it, and that the updated opinion differs |
+| The auditor's **updated opinion on a prior period differs** from the one originally issued | The date and type of the earlier opinion, the substantive reasons for the different opinion, and that the updated opinion differs |
 | Use of the report must be **restricted** to specified parties (for example, some contractual or regulatory basis statements) | An alert restricting use of the report |
 
 Information that accompanies the statements is **not** reported in an other-matter paragraph. Each kind has its own section of the report instead:

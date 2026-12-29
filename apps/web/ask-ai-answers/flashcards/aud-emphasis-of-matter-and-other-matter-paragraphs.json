@@ -293,16 +293,16 @@
       "hash": "67a2472c4572",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-detail.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-detail.v2",
           "preset": "card-detail",
-          "text": "When two years appear side by side, a reader assumes that the auditor stands behind both in the same way. In these cases that is not true, or the auditor's view has changed. The notes would not say so, because the subject is the audit and not the business.\n\n1. **A predecessor audited it, and its report is not reissued.** The paragraph says that other auditors audited the prior period. It gives the date and type of their opinion, the reasons if it was modified, and the nature of any emphasis-of-matter or other-matter paragraph they used.\n2. **It got less than an audit.** The wording depends on the service:\n\n| Prior year was | The paragraph says |\n|---|---|\n| Reviewed | A review is substantially less in scope than an audit and gives no basis for an opinion |\n| Compiled | The accountant provided no assurance |\n| Neither, and not audited | The auditor did no work on it and assumes no responsibility |\n\nFor a review or a compilation, it also gives the date of that report and any material modifications noted in it.\n\n3. **The auditor's updated opinion differs.** The paragraph gives the date and type of the earlier opinion, the reasons for it, and the fact that the new opinion differs.\n\nIf the predecessor's report **is** reissued, the first paragraph is not needed, since readers have that report in front of them.",
+          "text": "When two years appear side by side, a reader assumes that the auditor stands behind both in the same way. In these cases that is not true, or the auditor's view has changed. The notes would not say so, because the subject is the audit and not the business.\n\n1. **A predecessor audited it, and its report is not reissued.** The paragraph says that other auditors audited the prior period. It gives the date and type of their opinion, the reasons if it was modified, and the nature of any emphasis-of-matter or other-matter paragraph they used.\n2. **It got less than an audit.** The wording depends on the service:\n\n| Prior year was | The paragraph says |\n|---|---|\n| Reviewed | A review is substantially less in scope than an audit and gives no basis for an opinion |\n| Compiled | The accountant provided no assurance |\n| Neither, and not audited | The auditor did no work on it and assumes no responsibility |\n\nFor a review or a compilation, it also gives the date of that report and any material modifications noted in it.\n\n3. **The auditor's updated opinion differs.** The paragraph gives the date and type of the earlier opinion, the reasons for the different one, and the fact that the new opinion differs.\n\nIf the predecessor's report **is** reissued, the first paragraph is not needed, since readers have that report in front of them.",
           "followups": [
             "How do issuers usually handle a predecessor's report?",
             "How should prior-year statements that nobody examined be marked?",
             "Does this paragraph change the current year's opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-29"
         },
         {
           "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-example.v2",
@@ -333,7 +333,7 @@
         "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-plain": 1,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-example": 2,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-matters": 2,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-detail": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.other-matter-prior-period.card-detail": 2
       }
     },
     {

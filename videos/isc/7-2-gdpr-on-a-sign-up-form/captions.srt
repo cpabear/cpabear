@@ -1,714 +1,714 @@
 1
-00:00:03,000 --> 00:00:04,920
+00:00:05,850 --> 00:00:07,770
 Cub Entertainment streams movies.
 
 2
-00:00:04,920 --> 00:00:08,560
+00:00:07,770 --> 00:00:11,410
 Everybody who works there is in the
 United States, and so are its servers.
 
 3
-00:00:08,560 --> 00:00:10,580
+00:00:11,410 --> 00:00:13,430
 This is what you fill in to sign up.
 
 4
-00:00:10,580 --> 00:00:11,680
+00:00:13,430 --> 00:00:14,530
 Your email address.
 
 5
-00:00:11,680 --> 00:00:13,640
+00:00:14,530 --> 00:00:16,490
 Your passport number, for some reason.
 
 6
-00:00:13,640 --> 00:00:14,620
+00:00:16,490 --> 00:00:17,470
 Your phone number.
 
 7
-00:00:14,620 --> 00:00:16,760
+00:00:17,470 --> 00:00:19,610
 And a box that's been ticked for you.
 
 8
-00:00:16,760 --> 00:00:19,100
+00:00:19,610 --> 00:00:21,950
 Elena filled it in last month, in Madrid.
 
 9
-00:00:19,100 --> 00:00:21,144
+00:00:21,950 --> 00:00:23,994
 Now an advertiser keeps calling her phone,
 
 10
-00:00:21,144 --> 00:00:23,920
+00:00:23,994 --> 00:00:26,770
 and she's asked Cub what
 it's doing with her data.
 
 11
-00:00:24,060 --> 00:00:28,020
+00:00:26,910 --> 00:00:30,870
 Cub says that it's a U.S. company,
 so European law doesn't apply.
 
 12
-00:00:28,020 --> 00:00:28,940
+00:00:30,870 --> 00:00:31,790
 Is that right?
 
 13
-00:00:30,490 --> 00:00:33,689
+00:00:33,340 --> 00:00:36,539
 In this video, we'll find
 out who the GDPR reaches,
 
 14
-00:00:33,689 --> 00:00:37,350
+00:00:36,539 --> 00:00:40,200
 and then we'll mark up that
 form, one line at a time.
 
 15
-00:00:38,938 --> 00:00:42,698
+00:00:41,788 --> 00:00:45,548
 The GDPR is the European
 Union's law on personal data.
 
 16
-00:00:42,698 --> 00:00:46,538
+00:00:45,548 --> 00:00:49,388
 So draw a line at the edge of the
 EU, and see what's on each side.
 
 17
-00:00:46,538 --> 00:00:47,918
+00:00:49,388 --> 00:00:50,768
 Cub's on the outside.
 
 18
-00:00:47,918 --> 00:00:51,698
+00:00:50,768 --> 00:00:54,548
 But it sells subscriptions,
 in euros, to people in Spain.
 
 19
-00:00:51,838 --> 00:00:54,458
+00:00:54,688 --> 00:00:57,308
 It's offering a service to
 people who are in the EU.
 
 20
-00:00:54,458 --> 00:00:56,518
+00:00:57,308 --> 00:00:59,368
 That's enough, so Cub's wrong.
 
 21
-00:00:56,518 --> 00:00:57,778
+00:00:59,368 --> 00:01:00,628
 Now a U.S. bank.
 
 22
-00:00:57,778 --> 00:01:00,658
+00:01:00,628 --> 00:01:03,508
 It has customers who are French,
 and they live in Chicago.
 
 23
-00:01:00,658 --> 00:01:01,798
+00:01:03,508 --> 00:01:04,648
 Is the bank covered?
 
 24
-00:01:03,010 --> 00:01:03,510
+00:01:05,860 --> 00:01:06,360
 No.
 
 25
-00:01:03,510 --> 00:01:04,930
+00:01:06,360 --> 00:01:07,780
 It isn't about the passport.
 
 26
-00:01:04,930 --> 00:01:06,510
+00:01:07,780 --> 00:01:09,360
 It's about where the people are.
 
 27
-00:01:06,610 --> 00:01:08,090
+00:01:09,460 --> 00:01:10,940
 Next, a U.S. app.
 
 28
-00:01:08,090 --> 00:01:09,550
+00:01:10,940 --> 00:01:12,400
 It doesn't sell anything.
 
 29
-00:01:09,550 --> 00:01:11,930
+00:01:12,400 --> 00:01:14,780
 It just tracks what people
 do while they're in Italy.
 
 30
-00:01:11,930 --> 00:01:14,530
+00:01:14,780 --> 00:01:17,380
 That's monitoring their
 behavior, and that counts, too.
 
 31
-00:01:14,530 --> 00:01:16,370
+00:01:17,380 --> 00:01:19,220
 And the last one's the other way around.
 
 32
-00:01:16,370 --> 00:01:19,590
+00:01:19,220 --> 00:01:22,440
 The company's in Munich, and all
 of its customers are in Canada.
 
 33
-00:01:19,590 --> 00:01:23,410
+00:01:22,440 --> 00:01:26,260
 It's covered, because the company
 itself is established in the EU.
 
 34
-00:01:23,410 --> 00:01:26,490
+00:01:26,260 --> 00:01:29,340
 It doesn't matter where the customers
 are, or where the servers are.
 
 35
-00:01:28,119 --> 00:01:29,499
+00:01:30,969 --> 00:01:32,349
 Be careful with one thing.
 
 36
-00:01:29,499 --> 00:01:31,519
+00:01:32,349 --> 00:01:34,369
 Cub's website opens in Madrid.
 
 37
-00:01:31,519 --> 00:01:33,926
+00:01:34,369 --> 00:01:36,776
 But so does nearly every
 website in the world,
 
 38
-00:01:33,926 --> 00:01:37,399
+00:01:36,776 --> 00:01:40,249
 and that doesn't mean that they
 all have to follow the GDPR.
 
 39
-00:01:37,659 --> 00:01:41,039
+00:01:40,509 --> 00:01:43,889
 You're looking for signs that the
 company means to do business there.
 
 40
-00:01:41,039 --> 00:01:42,259
+00:01:43,889 --> 00:01:45,109
 The price is in euros.
 
 41
-00:01:42,259 --> 00:01:43,899
+00:01:45,109 --> 00:01:46,749
 You can sign up in Spanish.
 
 42
-00:01:43,899 --> 00:01:46,639
+00:01:46,749 --> 00:01:49,489
 A store might deliver
 to addresses in the EU.
 
 43
-00:01:46,639 --> 00:01:49,819
+00:01:49,489 --> 00:01:52,669
 Put those together, and Cub
 isn't just visible in Spain.
 
 44
-00:01:49,819 --> 00:01:50,919
+00:01:52,669 --> 00:01:53,769
 It's selling there.
 
 45
-00:01:52,546 --> 00:01:54,006
+00:01:55,396 --> 00:01:56,856
 So now the form.
 
 46
-00:01:54,006 --> 00:01:58,146
+00:01:56,856 --> 00:02:00,996
 The GDPR has six principles, and
 Cub manages to break all of them.
 
 47
-00:01:58,146 --> 00:01:59,306
+00:02:00,996 --> 00:02:02,156
 Three are on this page.
 
 48
-00:01:59,306 --> 00:02:00,410
+00:02:02,156 --> 00:02:03,260
 See if you can find them.
 
 49
-00:02:03,050 --> 00:02:04,590
+00:02:05,900 --> 00:02:07,440
 Start with the passport number.
 
 50
-00:02:04,590 --> 00:02:05,750
+00:02:07,440 --> 00:02:08,600
 Cub streams movies.
 
 51
-00:02:05,750 --> 00:02:07,950
+00:02:08,600 --> 00:02:10,800
 It doesn't need your passport for that.
 
 52
-00:02:07,950 --> 00:02:09,570
+00:02:10,800 --> 00:02:12,420
 That's data minimization.
 
 53
-00:02:09,570 --> 00:02:11,490
+00:02:12,420 --> 00:02:14,340
 It doesn't mean that you collect nothing.
 
 54
-00:02:11,490 --> 00:02:14,650
+00:02:14,340 --> 00:02:17,500
 It means that you collect what
 the purpose needs, and stop.
 
 55
-00:02:14,770 --> 00:02:16,350
+00:02:17,620 --> 00:02:19,200
 The phone number sounds reasonable.
 
 56
-00:02:16,350 --> 00:02:17,450
+00:02:19,200 --> 00:02:20,300
 It's for signing in.
 
 57
-00:02:17,450 --> 00:02:19,550
+00:02:20,300 --> 00:02:22,400
 But then Cub gave it to an advertiser.
 
 58
-00:02:19,550 --> 00:02:21,270
+00:02:22,400 --> 00:02:24,120
 That's purpose limitation.
 
 59
-00:02:21,270 --> 00:02:23,326
+00:02:24,120 --> 00:02:26,176
 You can't collect
 something for one reason,
 
 60
-00:02:23,326 --> 00:02:26,470
+00:02:26,176 --> 00:02:29,320
 and then use it for another
 one that doesn't fit with it.
 
 61
-00:02:26,470 --> 00:02:27,530
+00:02:29,320 --> 00:02:30,380
 And then the box.
 
 62
-00:02:27,730 --> 00:02:30,827
+00:02:30,580 --> 00:02:33,677
 Everything you do with somebody's
 data has to be lawful, fair,
 
 63
-00:02:30,827 --> 00:02:32,250
+00:02:33,677 --> 00:02:35,100
 and out in the open.
 
 64
-00:02:32,250 --> 00:02:36,298
+00:02:35,100 --> 00:02:39,148
 Consent is one way to make it lawful,
 but it has to be freely given,
 
 65
-00:02:36,298 --> 00:02:38,810
+00:02:39,148 --> 00:02:41,660
 specific, informed, and unambiguous.
 
 66
-00:02:38,810 --> 00:02:41,760
+00:02:41,660 --> 00:02:44,610
 If the box was ticked for
 her, and it says everything,
 
 67
-00:02:41,760 --> 00:02:43,750
+00:02:44,610 --> 00:02:46,600
 what exactly did she agree to?
 
 68
-00:02:43,750 --> 00:02:45,650
+00:02:46,600 --> 00:02:48,500
 Consent isn't the only way, though.
 
 69
-00:02:45,650 --> 00:02:47,610
+00:02:48,500 --> 00:02:50,460
 There are six lawful bases.
 
 70
-00:02:47,610 --> 00:02:51,310
+00:02:50,460 --> 00:02:54,160
 Cub uses her email address to give her
 the service that she's paying for,
 
 71
-00:02:51,310 --> 00:02:52,830
+00:02:54,160 --> 00:02:55,680
 and that's a contract.
 
 72
-00:02:52,830 --> 00:02:54,210
+00:02:55,680 --> 00:02:57,060
 It doesn't need a box.
 
 73
-00:02:55,800 --> 00:02:57,900
+00:02:58,650 --> 00:03:00,750
 Most people never read
 the bottom of the page.
 
 74
-00:02:57,900 --> 00:02:59,060
+00:03:00,750 --> 00:03:01,910
 The other three are down there.
 
 75
-00:02:59,060 --> 00:02:59,920
+00:03:01,910 --> 00:03:02,770
 Take a look.
 
 76
-00:03:02,707 --> 00:03:04,807
+00:03:05,557 --> 00:03:07,657
 Her details can't be changed.
 
 77
-00:03:04,807 --> 00:03:08,527
+00:03:07,657 --> 00:03:11,377
 So if she moves, or somebody
 typed it wrong, it stays wrong.
 
 78
-00:03:08,627 --> 00:03:10,027
+00:03:11,477 --> 00:03:12,877
 That breaks accuracy.
 
 79
-00:03:10,207 --> 00:03:13,807
+00:03:13,057 --> 00:03:16,657
 Cub has to keep the data right,
 and correct it without delay.
 
 80
-00:03:13,807 --> 00:03:15,487
+00:03:16,657 --> 00:03:18,337
 It keeps her account forever.
 
 81
-00:03:15,587 --> 00:03:17,367
+00:03:18,437 --> 00:03:20,217
 That's storage limitation.
 
 82
-00:03:17,487 --> 00:03:19,079
+00:03:20,337 --> 00:03:21,929
 When you don't need it anymore,
 
 83
-00:03:19,079 --> 00:03:21,907
+00:03:21,929 --> 00:03:24,757
 you can't keep it in a form
 that says whose it is.
 
 84
-00:03:21,907 --> 00:03:25,727
+00:03:24,757 --> 00:03:28,577
 Encrypting it doesn't help, because
 the problem isn't who can read it.
 
 85
-00:03:25,727 --> 00:03:27,927
+00:03:28,577 --> 00:03:30,777
 The problem is that it's still there.
 
 86
-00:03:27,927 --> 00:03:30,007
+00:03:30,777 --> 00:03:32,857
 And the staff can see her password.
 
 87
-00:03:30,127 --> 00:03:34,167
+00:03:32,977 --> 00:03:37,017
 That's integrity and confidentiality,
 which means security.
 
 88
-00:03:34,267 --> 00:03:37,527
+00:03:37,117 --> 00:03:40,377
 Notice that only one of
 the six is about security.
 
 89
-00:03:37,527 --> 00:03:41,187
+00:03:40,377 --> 00:03:44,037
 You can lock data up perfectly,
 and still break the other five.
 
 90
-00:03:42,802 --> 00:03:44,522
+00:03:45,652 --> 00:03:47,372
 Here's how Cub might fix it.
 
 91
-00:03:44,522 --> 00:03:46,002
+00:03:47,372 --> 00:03:48,852
 The passport number's gone.
 
 92
-00:03:46,002 --> 00:03:49,262
+00:03:48,852 --> 00:03:52,112
 The phone number's up to her,
 and it's only for signing in.
 
 93
-00:03:49,262 --> 00:03:52,982
+00:03:52,112 --> 00:03:55,832
 There's one box, for one thing,
 and nobody's ticked it for her.
 
 94
-00:03:52,982 --> 00:03:54,882
+00:03:55,832 --> 00:03:57,732
 She can take it back just as easily.
 
 95
-00:03:54,882 --> 00:03:57,262
+00:03:57,732 --> 00:04:00,112
 She can change her details
 whenever she wants.
 
 96
-00:03:57,262 --> 00:04:00,762
+00:04:00,112 --> 00:04:03,612
 And when she leaves, her account's
 deleted, once nothing needs it.
 
 97
-00:04:00,882 --> 00:04:04,222
+00:04:03,732 --> 00:04:07,072
 It also stores the passwords so
 that its staff can't read them.
 
 98
-00:04:04,222 --> 00:04:05,622
+00:04:07,072 --> 00:04:08,472
 Did Cub lose anything?
 
 99
-00:04:05,622 --> 00:04:08,402
+00:04:08,472 --> 00:04:11,252
 It can still stream movies,
 and still get paid.
 
 100
-00:04:08,402 --> 00:04:11,722
+00:04:11,252 --> 00:04:14,572
 And a passport number that it
 never collected can't be stolen.
 
 101
-00:04:13,292 --> 00:04:15,192
+00:04:16,142 --> 00:04:18,042
 Cub's analysts have a good question.
 
 102
-00:04:15,192 --> 00:04:18,632
+00:04:18,042 --> 00:04:21,482
 They want to know what people
 watch, and they don't care who.
 
 103
-00:04:18,632 --> 00:04:21,092
+00:04:21,482 --> 00:04:23,942
 So Cub gives them a list with codes in it.
 
 104
-00:04:21,272 --> 00:04:25,312
+00:04:24,122 --> 00:04:28,162
 Viewer 7731 watched 40 movies.
 
 105
-00:04:25,312 --> 00:04:28,512
+00:04:28,162 --> 00:04:31,362
 The names are in another file,
 and the analysts can't open it.
 
 106
-00:04:28,512 --> 00:04:30,632
+00:04:31,362 --> 00:04:33,482
 Is that still personal data?
 
 107
-00:04:31,898 --> 00:04:32,458
+00:04:34,748 --> 00:04:35,308
 Yes.
 
 108
-00:04:32,458 --> 00:04:34,598
+00:04:35,308 --> 00:04:37,448
 Put the two together,
 and it's Elena again.
 
 109
-00:04:34,758 --> 00:04:37,923
+00:04:37,608 --> 00:04:40,773
 That's called pseudonymization,
 and it lowers the risk,
 
 110
-00:04:37,923 --> 00:04:40,038
+00:04:40,773 --> 00:04:42,888
 but the GDPR still applies.
 
 111
-00:04:40,138 --> 00:04:43,321
+00:04:42,988 --> 00:04:46,171
 Personal data is anything about
 a person who can be identified,
 
 112
-00:04:43,321 --> 00:04:46,258
+00:04:46,171 --> 00:04:49,108
 even through a number, a
 location, or an online ID.
 
 113
-00:04:47,865 --> 00:04:50,345
+00:04:50,715 --> 00:04:53,195
 So who's responsible for all of this?
 
 114
-00:04:50,725 --> 00:04:52,305
+00:04:53,575 --> 00:04:55,155
 Cub is the controller.
 
 115
-00:04:52,305 --> 00:04:55,465
+00:04:55,155 --> 00:04:58,315
 It decides why it collects
 the data, and how it's used.
 
 116
-00:04:55,625 --> 00:04:59,645
+00:04:58,475 --> 00:05:02,495
 The data sits at a company called
 Ursa Cloud, and that's the processor.
 
 117
-00:04:59,765 --> 00:05:02,885
+00:05:02,615 --> 00:05:05,735
 It works on Cub's instructions,
 under a contract.
 
 118
-00:05:03,025 --> 00:05:05,425
+00:05:05,875 --> 00:05:08,275
 HIPAA had a name for a
 company like this, too.
 
 119
-00:05:05,565 --> 00:05:08,225
+00:05:08,415 --> 00:05:11,075
 That was the business
 associate, in the last video.
 
 120
-00:05:08,485 --> 00:05:11,815
+00:05:11,335 --> 00:05:14,665
 And if Ursa wants to pass some of
 the work to another processor,
 
 121
-00:05:11,815 --> 00:05:14,265
+00:05:14,665 --> 00:05:17,115
 it needs Cub's written permission first.
 
 122
-00:05:14,445 --> 00:05:17,765
+00:05:17,295 --> 00:05:20,615
 The controller doesn't only have
 to follow the six principles.
 
 123
-00:05:17,765 --> 00:05:20,105
+00:05:20,615 --> 00:05:22,955
 It has to be able to show that it does.
 
 124
-00:05:20,265 --> 00:05:22,185
+00:05:23,115 --> 00:05:25,035
 That's called accountability.
 
 125
-00:05:22,345 --> 00:05:26,745
+00:05:25,195 --> 00:05:29,595
 Some people count it as a seventh,
 but the exam's blueprint counts six.
 
 126
-00:05:28,295 --> 00:05:29,305
+00:05:31,145 --> 00:05:32,155
 Here they are in order.
 
 127
-00:05:29,305 --> 00:05:31,748
+00:05:32,155 --> 00:05:34,598
 Did she agree, or is there
 some other lawful basis,
 
 128
-00:05:31,748 --> 00:05:33,805
+00:05:34,598 --> 00:05:36,655
 and does she know what's going on?
 
 129
-00:05:33,805 --> 00:05:35,245
+00:05:36,655 --> 00:05:38,095
 Is it used for what you said?
 
 130
-00:05:35,245 --> 00:05:36,985
+00:05:38,095 --> 00:05:39,835
 Did you need it in the first place?
 
 131
-00:05:36,985 --> 00:05:37,965
+00:05:39,835 --> 00:05:40,815
 Is it right?
 
 132
-00:05:37,965 --> 00:05:39,085
+00:05:40,815 --> 00:05:41,935
 Do you still need it?
 
 133
-00:05:39,085 --> 00:05:40,165
+00:05:41,935 --> 00:05:43,015
 And is it safe?
 
 134
-00:05:42,335 --> 00:05:44,972
+00:05:45,185 --> 00:05:47,822
 Here's one from the chapter,
 about where the line goes.
 
 135
-00:05:45,092 --> 00:05:47,052
+00:05:47,942 --> 00:05:49,902
 Sun Bear Analytics is in Dublin.
 
 136
-00:05:47,052 --> 00:05:49,712
+00:05:49,902 --> 00:05:52,562
 Its customers aren't, and
 neither are its servers.
 
 137
-00:05:49,712 --> 00:05:53,372
+00:05:52,562 --> 00:05:56,222
 Put each piece on its side of the
 line, and see what's left inside.
 
 138
-00:05:53,372 --> 00:05:55,412
+00:05:56,222 --> 00:05:58,262
 Stop the video here, and work it out.
 
 139
-00:06:04,245 --> 00:06:05,645
+00:06:07,095 --> 00:06:08,495
 The office is in Dublin.
 
 140
-00:06:05,645 --> 00:06:06,865
+00:06:08,495 --> 00:06:09,715
 That's inside the line.
 
 141
-00:06:07,145 --> 00:06:10,485
+00:06:09,995 --> 00:06:13,335
 The customers are in the United
 States, and so are the servers.
 
 142
-00:06:10,485 --> 00:06:12,385
+00:06:13,335 --> 00:06:15,235
 So only one thing's inside.
 
 143
-00:06:12,385 --> 00:06:13,325
+00:06:15,235 --> 00:06:16,175
 Is that enough?
 
 144
-00:06:13,325 --> 00:06:13,985
+00:06:16,175 --> 00:06:16,835
 Yes.
 
 145
-00:06:14,185 --> 00:06:17,523
+00:06:17,035 --> 00:06:20,373
 The company is established in the
 EU, so its processing is covered,
 
 146
-00:06:17,523 --> 00:06:18,905
+00:06:20,373 --> 00:06:21,755
 wherever it happens.
 
 147
-00:06:19,005 --> 00:06:20,885
+00:06:21,855 --> 00:06:23,735
 It's like the toy maker in Munich.
 
 148
-00:06:20,885 --> 00:06:24,687
+00:06:23,735 --> 00:06:27,537
 Where the people are only matters
 for a company that's outside the EU,
 
 149
-00:06:24,687 --> 00:06:26,105
+00:06:27,537 --> 00:06:28,955
 and Sun Bear isn't.
 
 150
-00:06:26,265 --> 00:06:29,225
+00:06:29,115 --> 00:06:32,075
 Moving the servers to Virginia
 doesn't move the company.
 
 151
-00:06:29,225 --> 00:06:31,205
+00:06:32,075 --> 00:06:34,055
 And nobody asks for a passport.
 
 152
-00:06:31,365 --> 00:06:34,605
+00:06:34,215 --> 00:06:37,455
 Citizenship wouldn't bring it
 in, and it wouldn't keep it out.
 
 153
-00:06:36,269 --> 00:06:39,740
+00:06:39,119 --> 00:06:42,590
 So before you argue about whose law
 it is, look at where the company is,
 
 154
-00:06:39,740 --> 00:06:41,369
+00:06:42,590 --> 00:06:44,219
 and where the people are.
 
 155
-00:06:41,369 --> 00:06:43,734
+00:06:44,219 --> 00:06:46,584
 The full chapter is free on cpabear.com,
 
 156
-00:06:43,734 --> 00:06:46,809
+00:06:46,584 --> 00:06:49,659
 along with practice
 questions on all of this.
 
 157
-00:06:46,809 --> 00:06:49,409
+00:06:49,659 --> 00:06:52,259
 In the next video, the
 rules aren't a law at all.
 
 158
-00:06:49,409 --> 00:06:51,089
+00:06:52,259 --> 00:06:53,939
 A contract enforces them.
 
 159
-00:06:51,229 --> 00:06:53,567
+00:06:54,079 --> 00:06:56,417
 We'll follow one card number
 through a coffee shop,
 
 160
-00:06:53,567 --> 00:06:57,069
+00:06:56,417 --> 00:06:59,919
 and find out why somebody's checking
 the tablet that plays the music.
 
 161
-00:06:57,169 --> 00:06:58,069
+00:07:00,019 --> 00:07:00,919
 See you there.

@@ -240,7 +240,7 @@ cards h=200
 - ![shop] Inventory ;; Its basis, or its value if that is lower
 - ![share-price] Stock held for // over a year ;; __Its full value__
 - ![painting-sale] A painting put to // an unrelated use ;; Its basis
-- ![foundation-grant] Property for a private // nonoperating foundation ;; Its basis, unless it is publicly traded stock
+- ![foundation-grant] A gift to a private // nonoperating // foundation ;; Its basis, unless it is publicly traded stock
 ```
 
 C corporations get one more rule. Inventory given to a public charity that uses it solely for the care of the ill, the needy, or infants, with a written statement from the charity confirming that use, qualifies for an **enhanced** amount: basis plus half of the appreciation, but never more than twice the basis. Only C corporations may use this rule for general inventory.
@@ -363,7 +363,7 @@ chart h=540 x=0..160000 y=0..80000:20000 $ xt="0 $0, 60000 $60K, 100000 $100K, 1
 - line green 65000,42250 100000,65000 160000,65000
 - dot dark 60000,65000 at=52000,74000 ;; $65,000
 - dot dark 80000,52000 at=84000,44000 ;; $52,000
-- dot dark 140000,65000 at=140000,74000 ;; $65,000
+- dot dark 140000,65000 at=130000,74000 ;; $65,000
 small Taxable income before the DRD, along the bottom
 ```
 

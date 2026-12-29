@@ -1,186 +1,343 @@
 ---
 number: 12.5
 title: Add up the errors: // the summary of misstatements
-subtitle: Three small errors, one moving line, and the opinion
+subtitle: Three small errors, a limit that moves, and the opinion
 bear: pie
-question: MCQ-AUD-01781
+voice: Rob
+spoken: shine
 links: Misstatements and Internal Control Deficiencies: the chapter, practice questions, and simulations
 ---
 
-## Too small to matter? (hook)
+## Small errors can change the opinion (hook)
 
 ```screen
-# Three errors, and Panda won't fix them
-[left 48]
-image shrug 4:3 ;; A finance chief shrugging with open hands beside an auditor who holds out a one-page list, in a furniture workshop office
+# The errors that __@ti1 nobody fixed__
+[left 38]
+image audit 1:1 w=500
 [right]
-table tight What we found | Amount
-- @h1 A bill nobody recorded | $40,000
-- @h2 A warranty estimate | $60,000
-- @h3 Inventory prices | $70,000
-text @h4 Our materiality is $200,000
+big @sum The __@sum+0.6* summary of // uncorrected misstatements__
+list plain
+- @lst The errors that we found, // and the company __@lsn has not fixed__
+- @dec It helps decide __@op* our opinion__
+--- @peb
+# Together, they can __@ti2 outweigh a big one__
+[left 38]
+image pebbles 1:1 w=500
+[right]
+list plain
+- @peb Each one may __@pb1 look small__
+- @pb2 But they __@pb2* add up__
+- @pb3 And one small error can matter // because of __@pb4* what it does__
+--- @fm
+# Fannie Mae left out __@ti3 part of an expense__
+logo fannie-mae
+[left 34]
+image house 1:1 w=440
+[right]
+stack max=439 In 1998, its systems asked for __@f4 $439 million__
+- @f240 gray 240 $240 million ;; Recorded
+- @f199 green 199 __@f1 $199 million__ ;; Left out
+text @pct Left out: __@p43 4.3%__ of its earnings before taxes
+small @fm SEC, complaint against Fannie Mae, May 23, 2006
+--- @eps
+# And look at __@ti4 what that did__
+logo fannie-mae
+svg h=400
+<text x="0" y="34" font-weight="500">Earnings per share, 1998</text>
+<g data-at="eps"><path d="M0 264H1480" fill="none" stroke="var(--text)" stroke-width="3" /></g>
+<g data-at="low"><path d="M412 250V278" stroke="var(--text)" stroke-width="3" /><text x="412" y="330" text-anchor="middle">$3.13</text><text class="ax" x="412" y="380" text-anchor="middle" hl="non=yellow*">Any bonus</text></g>
+<g data-at="top"><path d="M1236 250V278" stroke="var(--text)" stroke-width="3" /><text x="1236" y="330" text-anchor="middle">$3.23</text><text class="ax" x="1236" y="380" text-anchor="middle" hl="tp2">The top bonus</text></g>
+<g data-at="rep"><circle cx="1243" cy="264" r="13" fill="var(--green)" /><text x="1243" y="162" text-anchor="middle" ring="r32">$3.2309</text><text class="ax" x="1243" y="222" text-anchor="middle">Reported</text></g>
+<g data-at="full"><circle cx="165" cy="264" r="13" fill="var(--text)" /><text x="165" y="162" text-anchor="middle" ring="f31=black">$3.10</text><text class="ax" x="0" y="222">With the whole expense, the SEC said</text></g>
+small @set Fannie Mae settled in 2006, and did not admit or deny it
 ```
 
-Panda Industries makes furniture, and we've nearly finished its audit. There are three errors that Panda hasn't fixed. [h1] One is $40,000, [h2] one is $60,000, [h3] and one is $70,000. [h4] When we planned this audit, we set materiality at $200,000. So Panda's finance chief looks at our list, and shrugs. "Every one of these is too small to matter," they say. "Please just sign the report." Would you? [title] In this video, we'll put the errors in one schedule, hold the total up against materiality, and see why "too small" is the wrong way to look at it.
+At the end of an audit, there are usually some errors that [ti1] nobody fixed. They go on a list, called [sum] the summary of uncorrected misstatements. [lst] It has the errors that we found, and that the company [lsn] hasn't corrected. [dec] And it helps decide [op] our opinion. [peb] Each one [pb1] may look small. [pb2] But small errors add up, and together, they can [ti2] outweigh a big one. [pb3] And sometimes, a single small error matters because of [pb4] what it does. [fm] Take Fannie Mae, which buys home loans from banks. The SEC said that in 1998, its own systems asked for [f4] $439 million more expense. [f240] It recorded $240 million, [f199] and [ti3] left out [f1] 199. [pct] That was only [p43] 4.3% of its earnings before taxes. [eps] But look at [ti4] what it did. [low] The smallest bonus needed $3.13 a share, [top] and the [tp2] top bonus needed $3.23. [rep] Fannie Mae reported [r32] just barely more than that. [full] With the whole expense, it would've been [f31] $3.10, [non] too low for any bonus, the SEC said. [set] Fannie Mae settled, and it didn't admit or deny any of it. [title] In this video, we'll look at [kinds] three kinds of errors, and [keep] which ones go on the list. Then we'll [fill] fill it in, see [line] why the limit moves, and [last] deal with last year's errors. And we'll see [small] when a small one matters, and [report] what it does to our report.
 
-## Three kinds of error (kinds)
+## Three kinds of errors (kinds)
 
 ```screen
-# How sure are we of each one?
-table What we found | Type | How we got the amount
-- @k1 The bill | @t1 Factual | @g1 It is on the bill
-- @k2 The warranty | @t2 Judgmental | @g2 From our range
-- @k3 The inventory | @t3 Projected | @g3 From our sample
---- @range
-# Measure to the nearest end of the range
-svg h=420
-<path d="M80 250H1600" fill="none" stroke="var(--text)" stroke-width="3" />
-<g data-at="range+0.6"><path d="M320 226V274" stroke="var(--text)" stroke-width="3" /><text x="320" y="330" text-anchor="middle" font-weight="500">$90,000</text><text x="320" y="378" text-anchor="middle" class="ax">Panda's estimate</text></g>
-<rect data-at="ends" data-fx="sweep" x="920" y="232" width="400" height="36" fill="var(--marker)" />
-<g data-at="ends+0.3"><path d="M920 226V274M1320 226V274" stroke="var(--text)" stroke-width="3" /><text x="920" y="330" text-anchor="middle" font-weight="500">$150,000</text><text x="1320" y="330" text-anchor="middle" font-weight="500">$190,000</text><text x="1120" y="378" text-anchor="middle" class="ax">Our range</text></g>
-<arrow x="330" y="140" width="580" class="green" data-at="near" />
-<g data-at="near+0.4"><text x="620" y="100" text-anchor="middle" font-weight="500" fill="var(--green-text)">$60,000</text></g>
+# Panda Industries __@ti1 did not fix three errors__
+[left 38]
+image chair-factory 1:1 w=500
+[right]
+list plain
+- @mk It makes __@mk+0.2 garden furniture__
+- @prv It is __@prv+0.4 not a public company__
+- @mt Our materiality is __@mt2* $200,000__
+--- @three
+# Three errors, __@ti2 three kinds__
+cards h=250
+- @k1 ![bills] __@k1b* Factual__ ;; A repair bill that // __@nob nobody recorded__ ;; $40,000
+- @k2 ![chair-fix] __@k2b* Judgmental__ ;; A warranty cost that // is __@unr not reasonable__ ;; $60,000
+- @k3 ![chair-check] __@k3b* Projected__ ;; Wrong prices, // found __@smp in a sample__ ;; $70,000
+--- @rng
+# How wrong is __@ti3 the warranty__?
+svg h=400
+<g data-at="rng"><path d="M0 250H1500" fill="none" stroke="var(--text)" stroke-width="3" /></g>
+<g data-at="ours" data-fx="sweep"><rect x="840" y="232" width="400" height="36" fill="var(--marker)" /></g>
+<g data-at="ours+0.4"><path d="M840 226V274M1240 226V274" stroke="var(--text)" stroke-width="3" /><text x="840" y="330" text-anchor="middle" hl="near2">$150,000</text><text x="1240" y="330" text-anchor="middle">$190,000</text><text class="ax" x="1040" y="380" text-anchor="middle">What we think is reasonable</text></g>
+<g data-at="rec"><path d="M240 226V274" stroke="var(--text)" stroke-width="3" /><text x="240" y="330" text-anchor="middle">$90,000</text><text class="ax" x="240" y="380" text-anchor="middle">Panda Industries recorded</text></g>
+<arrow x="250" y="130" width="580" class="green" data-at="near!" />
+<g data-at="near+0.4"><text x="540" y="92" text-anchor="middle" ring="n60">$60,000</text></g>
+text @ins A number __@ins2* inside the range__ is not a misstatement at all
+--- @smpl
+# How wrong is __@ti4 the inventory__?
+stack max=200000 What we found in the sample
+- @smpl green 6000 __@s6 $6,000__
+stack max=200000 What it points to, in all of the inventory
+- @proj green 70000 __@s70 $70,000__
+list plain
+- @use Use the $70,000. The $6,000 is __@use2 already in it__
+- @lrg It is our best estimate, and the real amount __@lrg2=yellow could be larger__
 ```
 
-They're three different kinds of error. [k1] The first is a repair bill for December, and nobody recorded it. [t1] That's a factual misstatement. [g1] We have the bill in our hands, so there's nothing to argue about. [k2] The second is Panda's warranty estimate. [t2] That's judgmental, because Panda sees it one way, and we see it another. [g2] We'll come back to that one. [k3] The third is inventory. We tested a sample, and found $6,000 of pricing errors. But we didn't test everything, so we projected them to the whole inventory, and that gave us $70,000. [t3] So it's called a projected misstatement. [g3] It's our best estimate, and it does count. [range] Now, the warranty. Panda recorded $90,000. [ends] Our work says that anything from $150,000 to $190,000 would be reasonable. So how wrong is Panda? [near] Measure to the nearest end, not to the middle, and not to the far end. If Panda had said $150,000, we'd have been fine with it. So the misstatement is $60,000.
+Here's our client. Panda Industries [mk] makes garden furniture, [prv] and it's not a public company. [mt] When we planned the audit, we set materiality at [mt2] $200,000. We've found three errors that Panda [ti1] didn't fix, and they come in [three] [ti2] three kinds. [k1] The first is a repair bill from December that [nob] nobody recorded. That's [k1b] a factual misstatement. We have the bill, so there's no doubt about it. [k2] The second is the warranty, what Panda thinks it'll cost to fix the chairs that it sold. That's [k2b] judgmental. It's an estimate, and we think it's [unr] not reasonable. [k3] The third is inventory. We checked the prices on [smp] a sample of it, and some were wrong. That's [k3b] projected. [rng] So how wrong is [ti3] the warranty? [rec] Panda recorded $90,000. [ours] Our work says that anything from $150,000 to $190,000 is reasonable. [near] So measure to [near2] the nearest end, and not to the middle. It's [n60] $60,000 too low. [ins] And what if Panda had recorded $155,000? That's [ins2] inside the range, so there's no misstatement. [smpl] Now, [ti4] the inventory. In our sample, we found [s6] $6,000 of errors. [proj] For all of the inventory, that points to [s70] $70,000. [use] So use the 70. The six is [use2] already in it. [lrg] And it's only an estimate, so the real amount [lrg2] could be larger.
 
 ## Which errors go on the list? (keep)
 
 ```screen
-# Nearly everything goes on a list
-buckets
-- @a0 Left off
-  - @a1 Clearly trivial: $2,000 of petty cash
-- @b0 Corrected
-  - @b1 $45,000 of sales, recorded twice
-- @c0 Not corrected
-  - @c1 The bill, the warranty, and the inventory
-note @why Corrected errors still matter ;; Panda's controls did not catch them
+# __@ti1 Nearly all of them__ go on the list
+[left 38]
+image receipts 1:1 w=440
+[right]
+big @triv Leave out only what is __@trv* clearly trivial__
+list plain
+- @two Such as __@tw2 $2,000__ of travel receipts // in the wrong year
+- @imm An error can be __@imn immaterial__, // and __@imo* still go on the list__
+--- @five
+# Clearly trivial is __@ti2 a very low bar__
+svg h=300
+<g data-at="five"><text x="0" y="34">Materiality: $200,000</text></g>
+<g data-at="five" data-fx="sweep"><bar x="0" y="66" width="1500" height="72" class="gray" /></g>
+<g data-at="eight" data-fx="sweep"><bar x="0" y="184" width="60" height="72" class="green" /></g>
+<g data-at="eight+0.3"><text x="90" y="232">Clearly trivial: under <tspan font-weight="500">$8,000</tspan></text></g>
+text @many Many firms use __@mn5 5% of materiality__, or less
+--- @ask
+# Ask the company to __@ti3 fix every one__
+[left 38]
+image plan 1:1 w=440
+[right]
+list plain
+- @fx It did fix one: $25,000 of sales, __@fx2 recorded twice__
+- @clue We keep a record of it, // because __@ctl* its controls missed it__
+- @mw A material error that we had to find: // a sign of __@mw2* a material weakness__
+--- @why
+# When it says no, __@ti4 ask why__
+[left 38]
+image tilted-scale 1:1 w=480
+[right]
+list
+- (v@up) @up Fixes what makes its profit __@up2 look too low__
+- (x@dn) @dn Refuses to fix what makes it __@dn2=yellow look too high__
+text @bias Together, that may be __@bias+0.8=yellow* bias__
 ```
 
-Which errors go on the list? Nearly all of them. [a0] We only leave one off if it's clearly trivial, and that's a very low bar. Many firms use 5% of materiality, or less. [a1] We set ours at $8,000, so $2,000 of petty cash doesn't make the list. Don't mix that up with immaterial. An error can be far too small to change anybody's mind, and still have to go on. Then we ask Panda to correct every error on the list, not just the big ones. [b0] It did correct one: [b1] $45,000 of sales that were recorded twice. We keep that on a list of its own, [why] because it tells us that a control didn't work. [c0] That leaves the ones [c1] that Panda won't correct. When management says no, ask why. If it's happy to fix everything that raises its profit, and it says no to everything that lowers it, that may be bias.
+So which errors go on the list? [ti1] Nearly all of them. [triv] We only leave one out if it's [trv] clearly trivial, [two] like [tw2] $2,000 of travel receipts that went into the wrong year. [imm] That's not the same as [imn] immaterial. An error can be too small to change anybody's mind, and [imo] still go on the list. [five] So clearly trivial is [ti2] a very low bar. [many] Many firms use [mn5] 5% of materiality, or less. [eight] For Panda, we said $8,000. [ask] Next, we ask Panda to [ti3] fix every error on the list, not only the big ones. [fx] It did fix one, $25,000 of sales that were [fx2] recorded twice. [clue] We keep a record of that one, too, because [ctl] Panda's controls missed it. [mw] And if we ever find an error that's material, and the controls would've missed it, that's a sign of [mw2] a material weakness, even after it's fixed. [why] When Panda says no, [ti4] ask why. [up] Say that it fixes every error that makes its profit look [up2] too low. [dn] And it refuses to fix the ones that make it look [dn2] too high. [bias] That may be bias, so look harder at the rest of its numbers.
 
 ## Fill in the schedule (fill)
 
 ```screen
-# What does each one do to pretax income?
-[left 66]
+# What does each one __@ti1 do to income__?
+table Not fixed | Income before taxes | Assets | Liabilities
+- @s1 The bill | @s1 ((@i1 +$40,000)) | @s1 0 | @l1 ((@l1b=black -$40,000))
+- @s2 The warranty | @s2 ((@i2 +60,000)) | @s2 0 | @s2+0.8 -60,000
+- @s3 The inventory | @s3 ((@i3 +70,000)) | @s3+0.4 +70,000 | @s3+0.4 0
+- (total) @tot The total | @tot ((@i4 +$170,000)) | @tot +$70,000 | @tot -$100,000
+small @s1 + is overstated, and - is understated
+--- @rent
+# The right total, on __@ti2 the wrong line__
+stack max=4250000 As recorded: $4,250,000 of expenses
+- @rec2 green 2400000 $2,400,000 ;; Selling, __@r150 with $150,000 of office rent__
+- @rec2 gray 1850000 $1,850,000 ;; Administrative
+stack max=4250000 As it should be: $4,250,000 of expenses
+- @shd green 2250000 $2,250,000 ;; Selling
+- @shd gray 2000000 $2,000,000 ;; Administrative, __@shd+0.8 with the rent__
+list plain tight
+- @same Income __@sm2* does not change__, so judge it against __@lns* the lines that it moves__
+- @mil Next to these two lines, it is __@mil+0.8 not material__
+--- @gp
+# Which line? __@ti3 It makes a difference__
+table The $150,000 is on the wrong line | Income | A subtotal
+- @g1 In selling, and it is administrative | No change | @g1+0.6 No change
+- @g2 In selling, and it is cost of sales | No change | @g2 __@g3=yellow* Gross profit is too high__
+text @rat Then a reader who looks at __@rt2 gross profit, or a ratio__, sees the wrong picture
+```
+
+Now we fill in the schedule. For each error, ask what it does to [ti1] income before taxes. [s1] The bill is missing, so expenses are too low, and income is [i1] $40,000 too high. [l1] Panda also owes [l1b] $40,000 more than it says. [s2] The warranty works the same way, for [i2] $60,000. [s3] Inventory is $70,000 too high. So cost of sales is too low, and income is [i3] too high again. [tot] All together, income is [i4] $170,000 too high. [rent] There's one more error, and it's a different kind. The total is right, and it's on [ti2] the wrong line. [rec2] Panda put [r150] $150,000 of office rent in its selling expenses, [shd] and it belongs in administrative. [same] Income [sm2] doesn't change, so we don't add it to the 170. We judge it against [lns] the lines that it moves. [mil] Here, both lines are in the millions, so we decide that it isn't material. [gp] But [ti3] it makes a difference which line it is. [g1] Between these two, no subtotal moves. [g2] If that cost really belonged in cost of sales, [g3] gross profit would be too high. [rat] And [rt2] a loan promise or a bonus could depend on that.
+
+## The limit moved (line)
+
+```screen
+# Set materiality again, __@ti1 before you judge__
+table | Income before taxes | 5% of it
+- @plan When we planned the audit | @m4 $4,000,000 | @m2 ((@m2b=black $200,000))
+- @act What it really earned | @m3 $3,200,000 | @now ((@m16 $160,000))
+text @slow Sales were __@slow+0.3=yellow slow at the end__ of the year, so the limit __@now+0.5* went down__
+--- @one
+# First, __@ti2 one at a time__
+stack max=200000 The bill
+- @b1 gray 40000 $40,000
+- (mark) @lim 160000 $160,000
+stack max=200000 The warranty
+- @b2 gray 60000 $60,000
+- (mark) @lim 160000
+stack max=200000 The inventory
+- @b3 gray 70000 $70,000
+- (mark) @lim 160000
+--- @tog
+# Then, __@ti3 all together__
+stack max=200000
+- @tog gray 40000 $40,000 ;; Bill
+- @tog+0.3 gray 60000 $60,000 ;; Warranty
+- @tog+0.6 green 70000 $70,000 ;; Inventory
+- (mark) @lm2 160000 $160,000
+list plain
+- @ovr They are __@ov2 $10,000 over__, so they are __@agg* material in the aggregate__
+- @jst Just under the limit? __@jst2 Do more work__
+--- @off
+# One big error is __@ti4=yellow not canceled__ by another
+svg h=350
+<g data-at="sls"><text x="0" y="34">Sales are too high: income +$180,000</text></g>
+<g data-at="sls" data-fx="sweep"><bar x="0" y="62" width="1350" height="72" class="gray" /></g>
+<g data-at="oth"><text x="0" y="222">Expenses are too high: income -$170,000</text></g>
+<g data-at="oth" data-fx="sweep"><bar x="0" y="250" width="1275" height="72" class="gray" /></g>
+<g data-at="lm3" data-fx="fade"><path d="M1200 46V150" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /></g><g data-at="lm3"><text x="1200" y="30" text-anchor="middle" hl="alo">$160,000</text></g>
+list plain
+- @net The net is __@net+0.4 only $10,000__
+- @big But sales are still __@alo* materially wrong__
+```
+
+So is $170,000 material? Don't decide yet. [plan] When we planned the audit, we expected Panda to earn [m4] $4 million, and 5% of that is [m2] [m2b] $200,000. [act] But [slow] sales were slow at the end of the year, and it really earned [m3] $3.2 million. So we set materiality again, [ti1] before we judge anything. [now] Now it's [m16] $160,000. [one] First, look at the errors [ti2] one at a time. [b1] The bill, [b2] the warranty, [b3] the inventory. [lim] Every one is under the limit. [tog] Then put them [ti3] all together. [lm2] They're [ovr] [ov2] $10,000 over. The words for that are [agg] "material in the aggregate." [jst] And what if they were just under it? Then we'd [jst2] do more work, because there may be errors that we didn't find. [off] But a big error doesn't go away because of another one. [sls] Say that sales are $180,000 too high, [oth] and expenses are $170,000 too high. [net] The net is only $10,000. [big] But sales are [lm3] over the limit [alo] all by themselves, so the other error [ti4] doesn't cancel it.
+
+## Last year's errors, two ways (last)
+
+```screen
+# The warranty was wrong __@ti1 last year__, too
+[left 34]
+image review-talk 1:1 w=440
+[right]
+stack max=60000 How much too low is it?
+- @ly gray 45000 __@l45 $45,000__ ;; Already wrong last year
+- @ny green 15000 __@l15 $15,000__ ;; New this year
+text @chf "So this year, we are only __@chf+1 $15,000__ more wrong"
+--- @ways
+# There are __@ti2 two ways to look at it__
+svg h=600
+<g data-at="way1"><text x="0" y="34" font-weight="500">1. This year's income</text><text class="ax" x="1500" y="34" text-anchor="end">Only what went wrong this year</text></g>
+<g data-at="way1b" data-fx="sweep"><bar x="0" y="100" width="300" height="72" class="gray" /></g>
+<g data-at="p15" data-fx="sweep"><bar x="312" y="100" width="112" height="72" class="green" /></g>
+<g data-at="p15+0.5" data-fx="sweep"><bar x="436" y="100" width="525" height="72" class="gray" /></g>
+<g data-at="way1b"><text x="0" y="222" class="sm">$40,000</text></g><g data-at="p15"><text x="312" y="222" class="sm">$15,000</text></g><g data-at="p15+0.5"><text x="560" y="222" class="sm">$70,000</text></g>
+<g data-at="t125"><text x="1002" y="152" ring="t125+0.3">$125,000</text></g>
+<g data-at="u160" data-fx="fade"><path d="M1224 84V192" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /></g>
+<g data-at="u160"><text x="1252" y="152" class="ax">Under $160,000</text></g>
+<g data-at="way2"><text x="0" y="344" font-weight="500">2. The balance sheet at the end of the year</text><text class="ax" x="1500" y="344" text-anchor="end">Everything that is still wrong</text></g>
+<g data-at="way2b" data-fx="sweep"><bar x="0" y="410" width="300" height="72" class="gray" /></g>
+<g data-at="p60" data-fx="sweep"><bar x="312" y="410" width="450" height="72" class="green" /></g>
+<g data-at="p60+0.5" data-fx="sweep"><bar x="774" y="410" width="525" height="72" class="gray" /></g>
+<g data-at="way2b"><text x="0" y="532" class="sm">$40,000</text></g><g data-at="p60"><text x="312" y="532" class="sm">$60,000</text></g><g data-at="p60+0.5"><text x="774" y="532" class="sm">$70,000</text></g>
+<g data-at="t170"><text x="1345" y="462" ring="t170+0.3">$170,000</text></g>
+<g data-at="o160" data-fx="fade"><path d="M1224 394V502" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /></g>
+<g data-at="o160"><text x="1224" y="552" class="ax" text-anchor="middle">Over $160,000</text></g>
+--- @names
+# Material __@ti3 either way__ is material
+table The way | It asks | The total | Material?
+- @nm1 __@nm1+0.2* Rollover__ | What is wrong with this year's income? | $125,000 | No
+- @nm2 __@nm2+0.2* Iron curtain__ | What is wrong with the balance sheet now? | $170,000 | @nm2 __@nm3=yellow* Yes__
+text @sec The SEC's staff wants __@sec+0.8 public companies__ to look both ways. // Our firm does the same for Panda Industries.
+--- @grow
+# Say it gets __@ti4 $50,000 worse__ every year
+svg h=500
+<g data-at="grow" data-fx="rise"><column x="60" y="310" width="200" height="90" class="gray" /></g>
+<g data-at="grow+0.5" data-fx="rise"><column x="420" y="220" width="200" height="180" class="gray" /></g>
+<g data-at="grow+1" data-fx="rise"><column x="780" y="130" width="200" height="270" class="gray" /></g>
+<g data-at="yr4" data-fx="rise"><column x="1140" y="40" width="200" height="360" class="green" /></g>
+<path d="M0 402H1480" fill="none" stroke="var(--line)" stroke-width="2" />
+<g><text class="ax" x="160" y="454" text-anchor="middle">Year 1</text><text class="ax" x="520" y="454" text-anchor="middle">Year 2</text><text class="ax" x="880" y="454" text-anchor="middle">Year 3</text><text class="ax" x="1240" y="454" text-anchor="middle">Year 4</text></g>
+<g data-at="grow"><text x="160" y="290" text-anchor="middle">$50,000</text></g><g data-at="grow+0.5"><text x="520" y="200" text-anchor="middle">$100,000</text></g><g data-at="grow+1"><text x="880" y="110" text-anchor="middle">$150,000</text></g><g data-at="yr4"><text x="1240" y="20" text-anchor="middle" ring="g200">$200,000</text></g>
+text @inc This year's income is off by __@inc+0.8 only $50,000__, and the balance sheet by __@g200 all of it__
+```
+
+Now Panda's finance chief makes a point. The warranty was wrong [ti1] last year, too. [ly] It was already [l45] $45,000 too low, and nobody fixed it. [ny] So this year, it only got [l15] $15,000 worse. [chf] Shouldn't we count just that? [ways] There are [ti2] two ways to look at it. [way1] One is this year's income. [way1b] That's 40, [p15] plus only the 15, plus 70. [t125] $125,000, [u160] and that's under the limit. [way2] The other is the balance sheet at the end of the year. [way2b] That's 40, [p60] plus the whole 60, plus 70. [t170] $170,000, [o160] and that's over. [names] [nm1] The first way is called rollover, [nm2] and the second is called the iron curtain. If the total is material [ti3] either way, it's material, [nm3] so Panda has to fix something. [sec] The SEC's staff wants public companies to look both ways, and our firm does the same here. [grow] Why both? Say that an estimate gets [ti4] $50,000 worse every year. [yr4] By Year 4, the balance sheet is wrong by [g200] $200,000. [inc] But each year's income is only off by 50, so if that's all you look at, you never see it.
+
+## Small, and still material (small)
+
+```screen
+# Now ask __@ti1 what each error does__
+cards h=210
+- @c1 ![bank] Hides a broken // __@c1b* loan covenant__
+- @c2 ![bonus-reach] Earns managers __@c2b* a bonus__
+- @c3 ![covered-eyes] Was __@c3b* hidden // on purpose__
+- @c4 ![stake] Is large for // __@c4b* one segment__
+--- @ltp
+# It can turn __@ti2=yellow a loss into a profit__
+svg h=560
+<path d="M0 220H1300" fill="none" stroke="var(--text)" stroke-width="3" />
+<g data-at="rp" data-fx="rise"><column x="100" y="90" width="230" height="130" class="gray" /></g>
+<g data-at="rp"><text x="215" y="64" text-anchor="middle" hl="rp2">$10,000 profit</text><text class="ax" x="215" y="274" text-anchor="middle">Reported</text></g>
+<g data-at="ls" data-fx="fade"><column x="900" y="222" width="230" height="260" class="green" /></g>
+<g data-at="ls"><text x="1015" y="540" text-anchor="middle" hl="ls2*">$20,000 loss</text><text class="ax" x="1015" y="196" text-anchor="middle">With the bill</text></g>
+<g data-at="b30"><text x="615" y="150" text-anchor="middle">A $30,000 bill</text></g><pointer from="450 178" to="800 330" class="green" data-at="b30+0.3" bend="0.3" />
+text @story Small next to __@big20 $20 million of sales__, and it changes __@st2* the whole story__
+--- @exam
+# On the exam, __@ti3 read the next sentence__
+doc A question ;; What the exam likes to do
+- @x1 The error is $30,000, and
+- @x1 materiality is $160,000.
+- @x2 Without the error, the company
+- @x2 __@x2+0.8=line would have broken its loan covenant__.
+text @x3 The last fact is __@x4* the question__
+```
+
+Even when the total is under the limit, there's one more thing to ask, and it's the Fannie Mae question: [ti1] what does each error do? [c1] Does it hide a broken [c1b] loan covenant, a promise to the bank? [c2] Does it earn the managers [c2b] a bonus? [c3] Did somebody [c3b] do it on purpose? Then it's fraud, and that can matter at any size. [c4] Is it large for [c4b] one segment, one part of the business? [ltp] Or does it turn [ti2] a loss into a profit? Say that a company has [big20] $20 million of sales, [rp] and reports [rp2] a profit of only $10,000. [b30] It left out a bill for 30. [ls] So it really had [ls2] a loss of $20,000. [story] That's a small error, and it changes [st2] the whole story. [exam] The exam loves this. [x1] It gives you an error that's far below materiality. Then [ti3] read the next sentence, [x2] because it adds one more fact. [x3] That fact is [x4] the question.
+
+## What it does to our report (report)
+
+```screen
+# We ask again, and this time __@ti1 we ask the board__
+[left 40]
+image board 1:1 w=500
+[right]
 list numbers
-- @q1 The $40,000 repair bill is missing
-- @q2 The warranty is $60,000 too low
-- @q3 Inventory is $70,000 too high
-- @q4 $150,000 of rent is on the wrong expense line
+- @t1 Show it the errors // that __@t1b are not fixed__
+- @t2 Say what they could do // to __@t2b* our opinion__
+- @t3 Ask it to __@t3b* have them fixed__
+small On the exam, the board is "those charged with governance"
+--- @fix
+# Then __@ti2 the answer decides__ the opinion
+fork
+- @q1 Is what is left material? ;; We __@tst test the fixes__ first | @q1n No > Our opinion can be __@q1n+0.6 clean__
+- @q2 (no) Is it __@per* pervasive__? ;; Or only in __@few a few accounts__? | @q2y No > __@q2y+0.4* Qualified__
+- (end) __@adv* Adverse__
+--- @imm2
+# And if what is left __@ti3 is not material__?
+[left 38]
+image signing 1:1 w=480
 [right]
-countdown
---- @done
-# Pretax income is $170,000 too high
-table tight Not corrected | Pretax income | Assets | Liabilities
-- @s1 Repair bill | +40,000 | 0 | -40,000
-- @s2 Warranty | +60,000 | 0 | -60,000
-- @s3 Inventory | +70,000 | +70,000 | 0
-- @s4 Rent on the wrong line | 0 | 0 | 0
-- @s5 (total) (hl@s5+0.6) Total | +170,000 | +70,000 | -100,000
-small + is overstated, and - is understated
+big @rl The list goes with __@rl2* the representation letter__
+list plain
+- @sg Management signs that the errors are // __@sg2* immaterial, one by one and together__
+- @cln And our opinion can be __@cln+0.6 clean__
 ```
 
-Now, the schedule. Panda isn't correcting these three, [q1] [q2] [q3] and there's one more to add. [q4] It put $150,000 of rent on the wrong expense line. For each of the four, what does it do to pretax income? Too high, too low, or nothing? [stop] Stop the video here, and work it out. [pause 8] [done] All right. [s1] The bill is missing, so expenses are too low, and income is $40,000 too high. Liabilities are too low by the same amount. [s2] The warranty works the same way, for $60,000. [s3] Inventory is $70,000 too high, so cost of sales is too low, and income is too high again. [s4] The rent is still an expense. It's just on the wrong line, so it does nothing to income. We judge it against the lines that it changes. [s5] So all together, Panda's pretax income is $170,000 too high.
+So what does this do to our report? We take the list to [ti1] the board. [t1] We show it the errors that [t1b] aren't fixed, with each material one by itself. [t2] We say what they could do to [t2b] our opinion. [t3] And we ask it to [t3b] have them fixed. [fix] Then [ti2] the answer decides. [q1] Say that Panda goes through its inventory, and fixes the prices. We [tst] test it again. Only $100,000 is left, [q1n] so our opinion can be clean. But if Panda says no, the statements are materially misstated. [q2] Here, the problem is only in [few] a few accounts, [q2y] so the opinion is qualified. If it ran all through the statements, the exam's word is [per] pervasive, and our opinion would be [adv] adverse. [imm2] And what if everything that's left [ti3] isn't material? [rl] Then the list goes with [rl2] the representation letter. [sg] Management signs that it believes the errors are [sg2] immaterial, one by one and together, [cln] and our opinion can be clean.
 
-## The line has moved (line)
-
-```screen
-# The line moved while we were working
-[left 60]
-table 5% of income | Income | Materiality
-- @p1 Expected | $4,000,000 | $200,000
-- @p2 Earned | $3,200,000 | [g:$160,000]
-[right]
-note @again Set it again ;; With real results, before we judge
---- @stack
-# None is material alone, and together they are
-stack max=220000 Pretax income overstated by $170,000
-- @e1 gray 40000 $40,000 ;; Bill
-- @e2 gray 60000 $60,000 ;; Warranty
-- @e3 green 70000 $70,000 ;; Inventory
-- (mark) @m2 160000 Materiality: $160,000
-[left 50]
-note @alone Look at each one ;; All three are below the line
-[right]
-note @all Then look at the total ;; It is $10,000 over
-```
-
-$170,000 is under $200,000. So was the finance chief right? Not so fast. [p1] We set that line at the start of the year, at 5% of the income that we expected. [p2] But Panda had a slow fall, and it earned only $3,200,000. [again] So before we judge anything, we set materiality again, with the real number. It's $160,000. [stack] Now put them side by side. [e1] The bill. [e2] The warranty. [e3] The inventory. [m2] And here's the line. [alone] Take them one at a time, and each one is below it. [all] But put them together, and they're over it, by $10,000. That's why we never stop at the first question. We ask if any one error is material, and then we ask if all of them are, together. Errors left over from last year go in, too. And it doesn't work the other way around. If one error is material all by itself, another one in the opposite direction doesn't make it go away.
-
-## When small is still material (small)
+## The whole thing on one screen (recap)
 
 ```screen
-# A small error can still be material
-table What the error does | Why a reader would care
-- @f1 Keeps a loan promise | The bank could call the loan
-- @f2 Earns managers a bonus | They gain from the error
-- @f3 Turns a loss into a profit | The story changes
-- @f4 Hides something on purpose | It is fraud
-- @f5 Lands in one segment | It is large there
-```
-
-And even if the total had been small, there's one more thing to check. Size isn't everything. Say that the whole list came to only $30,000. It can still be material, [f1] if it's what keeps Panda inside a promise that it made to its bank. [f2] Or if it gets the managers their bonus. [f3] Or if it turns a small loss into a small profit. [f4] Or if somebody did it on purpose. [f5] Or if it's small for the company, but large for one segment. The exam loves this. It gives you an error that's below materiality, and then it slips in one more fact. That fact is the question.
-
-## So what happens to the opinion? (opinion)
-
-```screen
-# We ask again, and then we decide
-svg h=260
-<trail y="110" stops="o1 230, o2 640, o3 1050, o4 1460" />
-<g data-at="o1"><icon name="users" x="230" y="26" size="46" /><text class="sm" x="230" y="174" text-anchor="middle">Tell the board, and<tspan x="230" dy="42">ask for a correction</tspan></text></g>
-<g data-at="o2"><icon name="pencil" x="640" y="26" size="46" /><text class="sm" x="640" y="174" text-anchor="middle">Panda corrects<tspan x="640" dy="42">the errors</tspan></text></g>
-<g data-at="o3"><icon name="search-check" x="1050" y="26" size="46" /><text class="sm" x="1050" y="174" text-anchor="middle">We test the<tspan x="1050" dy="42">inventory again</tspan></text></g>
-<g data-at="o4"><icon name="file-text" x="1460" y="26" size="46" /><text class="sm" x="1460" y="174" text-anchor="middle">A clean<tspan x="1460" dy="42">opinion</tspan></text></g>
-[left 50]
-note @no If Panda still says no ;; Qualified, because it is only a few accounts
-[right]
-note @adv If it were everywhere ;; Adverse
-```
-
-So where does that leave our report? [o1] We take the list to the board, tell them what it could do to our opinion, and ask for the corrections again. [o2] Say that it works, and Panda fixes them. [o3] If Panda goes through the inventory itself and fixes the prices, we test it again, because we can't just take its word for it. [o4] Then we can give a clean opinion. [no] But if Panda still says no, the statements are materially misstated. Here, it's only a few accounts, so the opinion is qualified. [adv] If the errors ran all through the statements, it would be adverse. And when we decide that the errors aren't material, we still attach the list to the representation letter, and management signs that it thinks so, too.
-
-## The whole thing (recap)
-
-```screen
-# Before you say that it is too small
+# From an error to an opinion
 recap
-- @r1 Which errors count? | All but the clearly trivial
-- @r2 What does it do to income? | Too high, too low, or nothing
-- @r3 Where is the line? | Set it again, with real results
-- @r4 Is it material? | One by one, then together
-- @r5 Is it small? | Ask what else it changes
+- @r1 :list-checks: The list | Everything that is __@z1* more than clearly trivial__
+- @r2 :plus: The amount | What it does __@z2* to income__, and projected errors count
+- @r3 :refresh-cw: The limit | Set it again, __@z3* with real results__
+- @r4 :layers: The test | One by one, and then __@z4* together__
+- @r5 :history: Last year | Look at __@z5* this year's income, and the balance sheet__
+- @r6 :search: A small one | Ask __@z6* what it does__
 ```
 
-So, before anybody tells you that it's too small to matter. [r1] Put every error on the list, unless it's clearly trivial. [r2] Work out what each one does to income, and that includes the projected ones. [r3] Set materiality again, with the real results. [r4] Judge the errors one by one, and then together. [r5] And if the total is small, ask what else it changes.
-
-## One from the book (question)
-
-Here's one from the book. It's a summary for Bear Co., with three errors that management won't correct. Find the effect of each one on pretax income, add them up, and hold the total against materiality. Then be careful with the reasons in the choices. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Together, they make income $345,000 too high
-[left 54]
-stack max=345000
-- @b1 gray 140000 $140,000 ;; Inventory
-- @b2 gray 95000 $95,000 ;; Wages
-- @b3 green 110000 $110,000 ;; Projected
-- (mark) @b4 300000 $300,000
-text @x3 Without the estimate: $235,000
-[right]
-answers
-- @ok Material in the aggregate...
-- @x1 Immaterial, because each... ;; Stops too early
-- @x2 Immaterial, because the accrual... ;; All three raise income
-- @x3 Immaterial, because the projected... ;; An estimate counts
-```
-
-[b1] Inventory is too high, so income is $140,000 too high. [b2] The wages that Bear didn't accrue are an expense that's missing, so that's another $95,000 too high. [b3] And the projected error adds $110,000. That's $345,000 all together, [b4] and materiality is $300,000. [ok] So they're material in the aggregate, even though none of them is material alone. [x1] It's true that each one is below $300,000. But that's only the first question. [x2] The accrual is a trap. The liability is too low, and the assets are too high, so it sounds as if they cancel out. But both of them push income up. [x3] And if you leave out the projected error, you get $235,000, which is under the line. It's an estimate, but it's our best one, so it counts.
+So, from the top. [r1] The list has every error that's [z1] more than clearly trivial. [r2] For each one, find what it does [z2] to income, and the projected ones count. [r3] Set materiality again, [z3] with the real results. [r4] Judge the errors one by one, and then [z4] together. [r5] When some of them started last year, look at [z5] this year's income, and at the balance sheet. [r6] And when an error is small, ask [z6] what it does.
 
 ## Where to go next (outro)
 
-So the next time somebody says that an error is too small, ask what it's sitting next to. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll do a whole simulation, where a few small errors are hiding a broken loan covenant. [date] See you there.
+The next time somebody tells you that an error is too small to matter, ask what it changes. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work a whole simulation, where a few small errors are hiding a broken loan promise. [date] See you there.

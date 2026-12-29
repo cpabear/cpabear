@@ -7,11 +7,24 @@ description: "Lessee accounting under ASC 842: finance and operating leases, the
 
 Before Accounting Standards Codification (ASC) 842, a lessee could keep most of its leases off the balance sheet. Today a lessee recognizes almost every lease as an asset and a liability, and the classification question (finance lease or operating lease) decides only how the cost shows up in the income statement. FAR tests lessee accounting: classifying the lease, measuring the lease liability and right-of-use asset, recording the entries, computing lease cost, and handling residual value guarantees, purchase options, and variable payments. Lessor accounting is a BAR topic, covered in the BAR [Leases](../../bar/technical-accounting-combinations-and-reporting/leases.md) chapter.
 
+The change was large for companies that rent their stores. When Walgreens adopted ASC 842 on September 1, 2019, it recorded \$24 billion of lease liabilities, and its total assets went from \$67.6 billion to \$89.1 billion ([Form 10-K for fiscal 2020](https://www.sec.gov/Archives/edgar/data/1618921/000161892120000082/R47.htm)).
+
 ## What Is a Lease? {/* #what-is-a-lease */}
 
 A **lease** is a contract that conveys the right to control the use of an identified asset for a period of time in exchange for consideration. The key question is whether the customer has the **right to control the use** of the asset: it directs how and for what purpose the asset is used, and it obtains substantially all of the asset's economic benefits during the period of use. A contract to have a supplier deliver goods using whatever trucks it chooses is a service, not a lease of the trucks.
 
 The asset must also be **identified**, either named in the contract or implicitly specified when it is made available. A supplier's right to swap in a different asset during the period of use means there is no identified asset if the right is **substantive**: the supplier has the practical ability to substitute and would benefit economically from doing so. A portion of a larger asset's capacity, such as 20% of a power plant's output, is an identified asset only if it is physically distinct or is substantially all of the asset's capacity.
+
+```drawing
+# Three questions decide whether a contract holds a lease
+text: Three questions, in order. Is the asset identified, with no substantive right for the supplier to swap it? Does the customer get substantially all of its economic benefits? Does the customer direct how and for what purpose it is used? If the answer to any of them is no, there is no lease. With three yes answers, it is a lease.
+slide: far/11.1/lease/3
+fork
+- Is the asset identified? ;; No substantive right to swap it | No > No lease
+- Does the customer get substantially // all of its benefits? | No > No lease
+- Does the customer direct its use? ;; How, and for what purpose | No > No lease
+- (end) A lease
+```
 
 <MultipleChoice id="MCQ-FAR-00546">
 
@@ -123,6 +136,17 @@ Three items deserve a closer look, because the exam tests them by name.
 
 **Residual value guarantees.** In a residual value guarantee, the lessee promises the lessor that the asset will be worth at least a stated amount at the end of the lease and agrees to make up any shortfall. The lessee includes only the amount it **expects to owe**, not the full guaranteed amount. Grizzly Inc. guarantees that a leased truck will be worth \$10,000 at the end of the lease and expects it to be worth \$7,000. Grizzly includes the expected \$3,000 shortfall in its lease payments. (For the 90% classification test, by contrast, the full guaranteed amount is used.)
 
+```drawing
+# One $10,000 guarantee counts as two different amounts
+text: Two bars of the $10,000 guarantee. In the lease payments, only the $3,000 that Grizzly expects to owe is counted, because it expects the truck to be worth the other $7,000. In the 90% test, the whole $10,000 is counted.
+slide: far/11.2/guar/2
+stack max=10000 In the lease payments
+- green 3000 $3,000 ;; Counted
+- (hatch) 7000 $7,000 ;; What the truck should be worth
+stack max=10000 In the 90% test
+- green 10000 $10,000 ;; Counted
+```
+
 **Variable payments.** Payments that vary with an **index or rate**, such as rent adjusted annually for the consumer price index, are included using the index or rate at commencement. Later changes in the index are recognized in expense as they occur; the liability is not remeasured for them alone. Payments based on **usage or performance**, such as rent equal to a percentage of the lessee's sales, are **excluded** from the lease liability entirely and expensed as incurred.
 
 <MultipleChoice id="MCQ-FAR-00549">
@@ -182,6 +206,30 @@ The lessee discounts the lease payments at the rate implicit in the lease when t
 The **ROU asset** starts at the amount of the lease liability, adjusted for three items: add lease payments made at or before commencement and **initial direct costs** (incremental costs of obtaining the lease, such as commissions), and subtract **lease incentives** received.
 
 The first adjustment matters whenever payments are due at the **start** of each period. Kodiak Partners leases a machine for 3 years at \$10,000 per year, paid each January 1, and its discount rate is 10%. The first payment is made at commencement, so the lease liability is the PV of the two remaining payments, \$17,355 (\$10,000 × 1.73554). The ROU asset is \$27,355: the \$17,355 liability plus the \$10,000 paid at commencement, which equals the PV of all three payments as an annuity due.
+
+```drawing
+# The first payment is in the asset, but not in the liability
+text: A timeline and a bar. Kodiak pays $10,000 at the start of each of three years. The first payment is made at commencement, and the other two are still to come. The ROU asset of $27,355 is the $10,000 paid at commencement and the $17,355 lease liability, the present value of the other two.
+slide: far/11.2/due/3
+timeline 0..3 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- 0.02 w=380 $10,000 ;; Paid at commencement
+- 1.01 w=380 $10,000 ;; Still to come
+- 2.01 w=380 $10,000 ;; Still to come
+stack max=27355 The ROU asset: $27,355
+- gray 10000 $10,000 ;; Paid at commencement
+- green 17355 $17,355 ;; The lease liability
+[phone]
+timeline 0..3
+- 0 Start of Year 1 ;; $10,000, paid at commencement
+- 1 Start of Year 2 ;; $10,000, still to come
+- 2 Start of Year 3 ;; $10,000, still to come
+stack max=27355 The ROU asset: $27,355
+- gray 10000 $10,000 ;; Paid at commencement
+- green 17355 $17,355 ;; The lease liability
+```
 
 <MultipleChoice id="MCQ-FAR-00551">
 
@@ -275,6 +323,32 @@ Dr. Lease liability[l]         17,934
 
 At the end of Year 1, both the lease liability and the ROU asset are \$83,163 (\$101,097 - \$17,934). Because the payments are level and there is no prepaid rent, lease incentive, or initial direct cost, the two balances stay equal throughout the lease.
 
+Each later year works the same way. The interest shrinks as the liability is paid down, the ROU asset amortization grows by the same amount, and lease expense never moves:
+
+```drawing
+# The two parts change, and the expense stays at $24,000
+text: Stacked columns of Polar's lease expense, $24,000 in each of five years. Interest on the liability is $6,066 in Year 1, then $4,990, $3,849, $2,640, and $1,358. ROU asset amortization is the rest: $17,934 in Year 1, then $19,010, $20,151, $21,360, and $22,642.
+slide: far/11.3/plug/3
+columns h=400 $ stacked
+- (legend) green ROU asset amortization
+- (legend) gray Interest on the liability
+- Year 1 | 17934 | 6066
+- Year 2 | 19010 | 4990
+- Year 3 | 20151 | 3849
+- Year 4 | 21360 | 2640
+- Year 5 | 22642 | 1358
+[phone]
+columns h=400 $ stacked
+- (legend) green ROU asset amortization
+- (legend) gray Interest on the liability
+- Year 1 | 17.9 | 6.1
+- Year 2 | $19.0 | $5.0
+- Year 3 | 20.2 | 3.8
+- Year 4 | 21.4 | 2.6
+- Year 5 | 22.6 | 1.4
+small In thousands of dollars
+```
+
 Initial direct costs and lease incentives change the straight-line amount, because the single lease cost spreads the **total cost of the lease** evenly over its term. If Polar had also paid a \$5,000 commission to arrange the lease, the ROU asset would start at \$106,097, and lease cost would be \$25,000 per year (\$120,000 of payments plus the \$5,000 commission, divided by 5 years). Variable payments that are not in the lease liability, such as usage-based rent, are added to lease cost in the period they are incurred.
 
 <MultipleChoice id="MCQ-FAR-00553">
@@ -310,6 +384,17 @@ Grizzly Inc. leases equipment for three years under an operating lease, paying \
 
 Grizzly has recognized \$30,000 of cost but paid only \$20,000, so it has \$10,000 of accrued rent, and the ROU asset is \$10,000 below the liability.
 
+```drawing
+# Accrued rent keeps the asset $10,000 below the liability
+text: A line chart of Grizzly's lease liability and ROU asset. Both start at $80,812. At the end of Year 1, the liability is $64,853 and the asset $54,853. At the end of Year 2, they are $38,096 and $28,096. Both are zero at the end of Year 3, when the last and largest payment has been made.
+slide: far/11.3/rise/4
+chart h=500 x=0..3 y=0..90000:30000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3"
+- line dark 0,80812 1,64853 2,38096 3,0 at=1.9,68000 ;; Lease liability
+- line green 0,80812 1,54853 2,28096 3,0 at=0.35,38000 ;; ROU asset
+```
+
+The New York Knicks and the New York Rangers play their home games at Madison Square Garden under [leases](https://www.sec.gov/Archives/edgar/data/1636519/000162828026056812/R18.htm) that run through June 30, 2055, with rent that rises 3% a year. The company that owned both teams still reported the same lease cost, \$67.6 million, in each of fiscal 2024, 2025, and 2026 ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1636519/000162828026056812/R28.htm)). The fiscal 2026 rent was only about \$45 million, which we worked out from the terms of the leases, so rent was still accruing.
+
 <MultipleChoice id="MCQ-FAR-00554">
 
 On January 1, Year 1, Bear Co. leased a warehouse for four years and classified the lease as an operating lease. Payments, due each December 31, are \$40,000 for Year 1, \$30,000 for Year 2, \$20,000 for Year 3, and \$10,000 for Year 4. Bear's incremental borrowing rate is 6%, and the lease liability and right-of-use asset at commencement were \$89,149. Bear paid no initial direct costs and received no lease incentives. The warehouse has a remaining economic life of 30 years. What amount should Bear report as the right-of-use asset in its December 31, Year 1, balance sheet?
@@ -330,6 +415,8 @@ Straight-line lease cost is \$100,000 ÷ 4 = \$25,000 a year. Interest on the li
 ### Impairment of the ROU Asset {/* #impairment-of-the-rou-asset */}
 
 An ROU asset is a long-lived asset, so it is tested for impairment under the same rules as property and equipment. When events suggest its carrying amount may not be recoverable, such as a decision to close a leased store, the lessee compares the undiscounted cash flows of the asset group with its carrying amount and, if they fall short, writes the assets down to fair value. Impairment reduces the ROU asset only. The lease liability still equals the present value of the remaining payments and does not change.
+
+In late 2020, Dropbox made remote work its main way of working and planned to sublet part of its offices. It wrote down its ROU assets by about \$216 million and other lease-related assets, such as leasehold improvements, by about \$182 million. The rent was still owed: its operating lease liabilities were about \$848 million at the end of the year ([Form 10-K for 2020](https://www.sec.gov/Archives/edgar/data/1467623/000146762321000012/R17.htm)).
 
 For an operating lease, impairment also ends the straight-line pattern. From then on, the single lease cost each period is the sum of two pieces: amortization of the remaining ROU asset, usually straight-line over the remaining term, and interest on the lease liability. Because the interest declines as the liability is paid down, the cost is front-loaded, like a finance lease's.
 
@@ -485,6 +572,17 @@ Year 1 interest is \$126,371 × 6% = \$7,582, so the liability at December 31, Y
 | Cash flow statement     | Operating section                  | Principal in financing; interest in operating |
 | Total expense over life | Equals total lease payments        | Equals total lease payments                   |
 
+Grizzly's machine shows the difference in timing. As a finance lease, it costs \$23,404 in Year 1 and less in each year after that. Had the same lease been an operating lease, it would have cost \$22,000 every year. Over four years, either one costs \$88,000, the total of the payments:
+
+```drawing
+# The finance lease costs more early and less later
+text: A line chart of the yearly expense of Grizzly's machine. As a finance lease, it is $23,404 in Year 1, $22,499 in Year 2, $21,548 in Year 3, and $20,549 in Year 4. As an operating lease, it would be $22,000 in every year. Both add up to $88,000.
+slide: far/11.4/chart
+chart h=480 x=1..4 y=20000..24000:1000 $ xt="1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4" | phone: chart h=480 x=1..4 y=20000..24000:1000 $ xt="1 Year 1, 4 Year 4"
+- line dark 1,22000 4,22000 at=3.3,22700 ;; Operating
+- line green 1,23404 2,22499 3,21548 4,20549 at=1.5,23500 ;; Finance
+```
+
 <MultipleChoice id="MCQ-FAR-00559">
 
 Polar Co. signs a five-year lease of equipment that calls for equal payments at the end of each year. Compared with classifying the lease as a finance lease, what effect would classifying it as an operating lease have on Polar's total lease expense for Year 1 and on its Year 1 cash outflows from operating activities, respectively?
@@ -561,6 +659,18 @@ Landlords often pay part of the cost of a tenant's build-out through a **tenant 
 
 Bear Co. signs a 10-year operating lease of office space, with a lease liability of \$400,000. At commencement the landlord pays Bear \$50,000 toward improvements Bear will make and own, and Bear spends \$150,000 on improvements with a 15-year useful life. Bear records leasehold improvements of \$150,000, amortized over the 10-year lease term at \$15,000 a year, and an ROU asset of \$400,000 - \$50,000 = \$350,000.
 
+```drawing
+# The landlord's $50,000 comes off the lease, not the improvements
+text: Two assets. The improvements are recorded at their full cost of $150,000 and amortized over 10 years. The ROU asset is the $400,000 liability less the $50,000 allowance, or $350,000.
+slide: far/11.6/allowance/2
+buckets h=210
+- ![inside-walls] The improvements
+  - At full cost: __$150,000__
+  - Amortized over 10 years
+- ![office] The lease
+  - ROU asset: $400,000 - $50,000 = __$350,000__
+```
+
 <MultipleChoice id="MCQ-FAR-00562">
 
 On January 1, Year 1, Grizzly Inc. signed an eight-year operating lease of a store and recorded a lease liability of \$600,000; it made no payments at or before commencement. At commencement, the landlord paid Grizzly an \$80,000 allowance toward improvements that Grizzly then made and owns, at a cost of \$240,000. The improvements have a 12-year useful life. What amounts should Grizzly record initially as the right-of-use asset and the leasehold improvements, respectively?
@@ -600,6 +710,8 @@ For Grizzly's finance lease above, the analysis at the end of Year 1 would read:
 | Lease liability | \$59,912 |
 
 The \$6,088 is the interest the schedule will recognize in Years 2 through 4 (\$2,996 + \$2,045 + \$1,047).
+
+The longer the leases, the wider this gap. At the end of 2025, Chipotle expected to pay about \$7.5 billion of rent, and after \$2.4 billion of imputed interest, its lease liability was about \$5.1 billion. About \$3.0 billion of the payments were for option periods that it was reasonably certain to use, which count in the lease term ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/R16.htm)).
 
 <MultipleChoice id="MCQ-FAR-00563">
 

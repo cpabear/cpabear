@@ -59,7 +59,7 @@ An offer must be made with **intent to be bound** (judged objectively), must be 
 text: Three questions in order. Does it show an intent to be bound, judged objectively? Are its terms definite? Was it communicated to the offeree? A no to any of them means there is no offer, and three yes answers make an offer.
 slide: reg/3.3/offer/2
 stairs
-- Does it show an // intent to be bound? | No > Not an offer
+- Does it show // intent to be bound? | No > Not an offer
 - Are its terms // definite? | No > Not an offer
 - Did it reach // the offeree? | No > Not an offer
 - (end) It is // an offer
@@ -467,12 +467,12 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 text: Bear Co. pays Cub Painting $20,000. If it pays before it hears from Polar Bank, the payment counts, and the bank must collect from Cub. If it pays after the bank's notice, the payment does not count, and Bear still owes the bank $20,000.
 slide: reg/3.6/hand/3
 buckets h=190
-- ![cash] Bear pays Cub // before the notice
+- ![cash] Paid before the notice
   - The payment counts
   - The bank collects from Cub
-- ![letter] Bear pays Cub // after the notice
+- ![letter] Paid after the notice
   - The payment __=yellow does not count__
-  - Bear still owes the bank $20,000
+  - Bear still owes $20,000
 ```
 
 <MultipleChoice id="MCQ-REG-00133">

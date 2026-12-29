@@ -1,648 +1,648 @@
 1
-00:00:03,054 --> 00:00:05,534
+00:00:05,904 --> 00:00:08,384
 Cub Bakery used to be
 a customer of Panda's.
 
 2
-00:00:05,534 --> 00:00:10,034
+00:00:08,384 --> 00:00:12,884
 Then it left, and Panda promised to
 delete everything within 90 days.
 
 3
-00:00:11,584 --> 00:00:15,344
+00:00:14,434 --> 00:00:18,194
 On day 91, you look at the list
 of customers, and it's gone.
 
 4
-00:00:15,504 --> 00:00:18,624
+00:00:18,354 --> 00:00:21,474
 On day 100, you look again, and it's back.
 
 5
-00:00:18,804 --> 00:00:20,416
+00:00:21,654 --> 00:00:23,266
 Its orders are there, and its prices,
 
 6
-00:00:20,416 --> 00:00:22,724
+00:00:23,266 --> 00:00:25,574
 and the names of the
 people who worked there.
 
 7
-00:00:23,104 --> 00:00:24,344
+00:00:25,954 --> 00:00:27,194
 Nobody typed that in.
 
 8
-00:00:24,464 --> 00:00:25,944
+00:00:27,314 --> 00:00:28,794
 So where did it come from?
 
 9
-00:00:26,798 --> 00:00:27,788
+00:00:29,648 --> 00:00:30,638
 Keep that in mind.
 
 10
-00:00:27,788 --> 00:00:29,648
+00:00:30,638 --> 00:00:32,498
 First, we'll start with something easier.
 
 11
-00:00:31,198 --> 00:00:34,933
+00:00:34,048 --> 00:00:37,783
 In this video, we'll go looking for
 25 customers that Polar says it
 
 12
-00:00:34,933 --> 00:00:38,337
+00:00:37,783 --> 00:00:41,187
 deleted, decide which of the
 ones that we find are a problem,
 
 13
-00:00:38,337 --> 00:00:41,098
+00:00:41,187 --> 00:00:43,948
 and then work out how
 Cub Bakery came back.
 
 14
-00:00:42,668 --> 00:00:45,628
+00:00:45,518 --> 00:00:48,478
 Polar makes the same promise, 90 days.
 
 15
-00:00:45,628 --> 00:00:48,348
+00:00:48,478 --> 00:00:51,198
 When a contract ends, the
 billing system opens a ticket,
 
 16
-00:00:48,348 --> 00:00:49,628
+00:00:51,198 --> 00:00:52,478
 with a date on it.
 
 17
-00:00:49,628 --> 00:00:52,868
+00:00:52,478 --> 00:00:55,718
 An engineer runs a script that
 deletes the customer's data,
 
 18
-00:00:52,868 --> 00:00:56,328
+00:00:55,718 --> 00:00:59,178
 attaches the log to show that
 it ran, and closes the ticket.
 
 19
-00:00:56,588 --> 00:00:59,448
+00:00:59,438 --> 00:01:02,298
 That one control answers for two criteria.
 
 20
-00:00:59,568 --> 00:01:02,775
+00:01:02,418 --> 00:01:05,625
 C1.2 is about getting rid of
 confidential information,
 
 21
-00:01:02,775 --> 00:01:04,868
+00:01:05,625 --> 00:01:07,718
 such as a customer's prices.
 
 22
-00:01:04,868 --> 00:01:06,848
+00:01:07,718 --> 00:01:09,698
 Is it gone when you said it would be?
 
 23
-00:01:07,188 --> 00:01:10,688
+00:01:10,038 --> 00:01:13,538
 P4.3 is about getting rid
 of personal information.
 
 24
-00:01:10,868 --> 00:01:14,068
+00:01:13,718 --> 00:01:16,918
 By now, Polar runs payroll
 for its customers, too.
 
 25
-00:01:14,268 --> 00:01:16,483
+00:01:17,118 --> 00:01:19,333
 So it holds things about their employees,
 
 26
-00:01:16,483 --> 00:01:18,888
+00:01:19,333 --> 00:01:21,738
 and its report covers privacy as well.
 
 27
-00:01:18,988 --> 00:01:22,551
+00:01:21,838 --> 00:01:25,401
 You pick 25 of the 180 customers
 whose date came up that year,
 
 28
-00:01:22,551 --> 00:01:24,668
+00:01:25,401 --> 00:01:27,518
 and you look at their tickets.
 
 29
-00:01:24,668 --> 00:01:25,708
+00:01:27,518 --> 00:01:28,558
 Is that enough?
 
 30
-00:01:25,708 --> 00:01:26,288
+00:01:28,558 --> 00:01:29,138
 No.
 
 31
-00:01:26,508 --> 00:01:29,028
+00:01:29,358 --> 00:01:31,878
 A ticket only says that
 somebody closed it.
 
 32
-00:01:29,028 --> 00:01:31,771
+00:01:31,878 --> 00:01:34,621
 So you type each customer's
 name into the live system,
 
 33
-00:01:31,771 --> 00:01:33,268
+00:01:34,621 --> 00:01:36,118
 and see what comes up.
 
 34
-00:01:34,840 --> 00:01:36,300
+00:01:37,690 --> 00:01:39,150
 Here are all 25.
 
 35
-00:01:36,300 --> 00:01:37,683
+00:01:39,150 --> 00:01:40,533
 Each bar is one customer,
 
 36
-00:01:37,683 --> 00:01:41,700
+00:01:40,533 --> 00:01:44,550
 and its height is how long the data
 stayed after the contract ended.
 
 37
-00:01:41,840 --> 00:01:44,140
+00:01:44,690 --> 00:01:46,990
 The line's the promise, 90 days.
 
 38
-00:01:44,140 --> 00:01:46,220
+00:01:46,990 --> 00:01:49,070
 22 of them are gone in time.
 
 39
-00:01:46,220 --> 00:01:47,500
+00:01:49,070 --> 00:01:50,350
 And three are still there.
 
 40
-00:01:47,500 --> 00:01:50,460
+00:01:50,350 --> 00:01:53,310
 So is that three failures in 25?
 
 41
-00:01:51,168 --> 00:01:51,828
+00:01:54,018 --> 00:01:54,678
 Not yet.
 
 42
-00:01:51,828 --> 00:01:53,308
+00:01:54,678 --> 00:01:56,158
 You don't know why they're there.
 
 43
-00:01:53,308 --> 00:01:54,728
+00:01:56,158 --> 00:01:57,578
 Maybe somebody forgot.
 
 44
-00:01:54,728 --> 00:01:57,088
+00:01:57,578 --> 00:01:59,938
 Or maybe somebody was
 told not to delete them.
 
 45
-00:01:58,659 --> 00:02:00,059
+00:02:01,509 --> 00:02:02,909
 You ask the manager.
 
 46
-00:02:00,179 --> 00:02:02,639
+00:02:03,029 --> 00:02:05,489
 "Oh, two of those are on legal hold."
 
 47
-00:02:02,639 --> 00:02:05,099
+00:02:05,489 --> 00:02:07,949
 You know what that is, from 10.4.
 
 48
-00:02:05,519 --> 00:02:06,711
+00:02:08,369 --> 00:02:09,561
 When there's a lawsuit,
 
 49
-00:02:06,711 --> 00:02:10,359
+00:02:09,561 --> 00:02:13,209
 the company's lawyer can order it
 to keep something past its date.
 
 50
-00:02:10,459 --> 00:02:12,699
+00:02:13,309 --> 00:02:15,549
 And Polar's control has a place for that.
 
 51
-00:02:12,919 --> 00:02:15,159
+00:02:15,769 --> 00:02:18,009
 If there's a hold, the script waits.
 
 52
-00:02:15,539 --> 00:02:18,439
+00:02:18,389 --> 00:02:21,289
 But so far, you only
 have the manager's word.
 
 53
-00:02:18,539 --> 00:02:21,159
+00:02:21,389 --> 00:02:24,009
 So you ask for the notices,
 and you read them.
 
 54
-00:02:21,659 --> 00:02:24,599
+00:02:24,509 --> 00:02:27,449
 Each customer's in a lawsuit,
 and there's a subpoena.
 
 55
-00:02:24,739 --> 00:02:26,079
+00:02:27,589 --> 00:02:28,929
 Who approved the hold?
 
 56
-00:02:26,239 --> 00:02:28,979
+00:02:29,089 --> 00:02:31,829
 The general counsel, the only one who can.
 
 57
-00:02:29,139 --> 00:02:29,979
+00:02:31,989 --> 00:02:32,829
 And when?
 
 58
-00:02:30,139 --> 00:02:32,259
+00:02:32,989 --> 00:02:35,109
 Before the data was due to be deleted.
 
 59
-00:02:32,479 --> 00:02:33,599
+00:02:35,329 --> 00:02:36,449
 That matters.
 
 60
-00:02:33,939 --> 00:02:36,094
+00:02:36,789 --> 00:02:38,944
 If it was signed the week after you asked,
 
 61
-00:02:36,094 --> 00:02:39,399
+00:02:38,944 --> 00:02:42,249
 it wouldn't explain why nobody
 deleted anything back then.
 
 62
-00:02:39,799 --> 00:02:42,039
+00:02:42,649 --> 00:02:44,889
 And both are in the register of holds.
 
 63
-00:02:42,039 --> 00:02:44,579
+00:02:44,889 --> 00:02:47,429
 So the control did exactly what it should.
 
 64
-00:02:44,779 --> 00:02:49,239
+00:02:47,629 --> 00:02:52,089
 Those two are neither one, not
 a bad day, and not bad design.
 
 65
-00:02:50,802 --> 00:02:51,862
+00:02:53,652 --> 00:02:54,712
 And the third one?
 
 66
-00:02:52,002 --> 00:02:53,422
+00:02:54,852 --> 00:02:56,272
 Nobody's suing anybody.
 
 67
-00:02:53,422 --> 00:02:54,782
+00:02:56,272 --> 00:02:57,632
 It was due on May 4.
 
 68
-00:02:54,782 --> 00:02:56,742
+00:02:57,632 --> 00:02:59,592
 The ticket was closed on May 2.
 
 69
-00:02:56,742 --> 00:02:57,962
+00:02:59,592 --> 00:03:00,812
 And there's no log.
 
 70
-00:02:58,142 --> 00:02:59,322
+00:03:00,992 --> 00:03:02,172
 That's your clue.
 
 71
-00:02:59,322 --> 00:03:04,842
+00:03:02,172 --> 00:03:07,692
 On August 25, when you looked, the
 data was still there, 113 days late.
 
 72
-00:03:05,002 --> 00:03:07,907
+00:03:07,852 --> 00:03:10,757
 It turns out that an engineer
 had two tickets that day,
 
 73
-00:03:07,907 --> 00:03:10,722
+00:03:10,757 --> 00:03:13,572
 ran the script for one,
 and closed them both.
 
 74
-00:03:10,722 --> 00:03:12,362
+00:03:13,572 --> 00:03:15,212
 So it's a deviation.
 
 75
-00:03:12,462 --> 00:03:14,042
+00:03:15,312 --> 00:03:16,892
 Is it only this once?
 
 76
-00:03:14,042 --> 00:03:16,622
+00:03:16,892 --> 00:03:19,472
 You test 15 more, and they're all gone.
 
 77
-00:03:16,722 --> 00:03:18,182
+00:03:19,572 --> 00:03:21,032
 Then you do something better.
 
 78
-00:03:18,182 --> 00:03:21,197
+00:03:21,032 --> 00:03:24,047
 You ask the system for
 every ticket that was
 
 79
-00:03:21,197 --> 00:03:23,982
+00:03:24,047 --> 00:03:26,832
 closed with no log, out of all 180.
 
 80
-00:03:23,982 --> 00:03:24,942
+00:03:26,832 --> 00:03:27,792
 There's one.
 
 81
-00:03:24,942 --> 00:03:29,142
+00:03:27,792 --> 00:03:31,992
 So it's one failure in 40, with
 a cause that happened once.
 
 82
-00:03:29,142 --> 00:03:32,302
+00:03:31,992 --> 00:03:35,152
 Both criteria are met, and
 the opinion doesn't change.
 
 83
-00:03:32,302 --> 00:03:35,342
+00:03:35,152 --> 00:03:38,192
 And that one customer
 still goes in the results.
 
 84
-00:03:36,958 --> 00:03:39,178
+00:03:39,808 --> 00:03:42,028
 So how did Cub Bakery come back?
 
 85
-00:03:39,178 --> 00:03:41,338
+00:03:42,028 --> 00:03:44,188
 Panda's promise is a little bit bigger.
 
 86
-00:03:41,338 --> 00:03:44,504
+00:03:44,188 --> 00:03:47,354
 "We'll delete your data from
 all our systems within 90 days,
 
 87
-00:03:44,504 --> 00:03:45,838
+00:03:47,354 --> 00:03:48,688
 backups included."
 
 88
-00:03:45,958 --> 00:03:49,218
+00:03:48,808 --> 00:03:52,068
 On day 90, the script runs,
 and it runs perfectly.
 
 89
-00:03:49,218 --> 00:03:50,758
+00:03:52,068 --> 00:03:53,608
 The live system's clean.
 
 90
-00:03:50,758 --> 00:03:55,798
+00:03:53,608 --> 00:03:58,648
 But Panda makes a backup every night,
 and it keeps each one for 35 days.
 
 91
-00:03:55,798 --> 00:03:58,718
+00:03:58,648 --> 00:04:01,568
 You can't open up a backup
 and take out one customer.
 
 92
-00:03:58,718 --> 00:04:01,574
+00:04:01,568 --> 00:04:04,424
 So the last backup with
 Cub Bakery in it sits
 
 93
-00:04:01,574 --> 00:04:05,498
+00:04:04,424 --> 00:04:08,348
 there for another 35 days, until day 125.
 
 94
-00:04:05,498 --> 00:04:07,678
+00:04:08,348 --> 00:04:10,528
 And the promise ran out on day 90.
 
 95
-00:04:07,678 --> 00:04:10,292
+00:04:10,528 --> 00:04:13,142
 Then, on day 100, something goes wrong,
 
 96
-00:04:10,292 --> 00:04:13,778
+00:04:13,142 --> 00:04:16,628
 and Panda has to restore
 a backup from day 85.
 
 97
-00:04:13,778 --> 00:04:18,038
+00:04:16,628 --> 00:04:20,888
 That backup has everything in it, and
 so Cub Bakery's back on the screen.
 
 98
-00:04:19,651 --> 00:04:20,991
+00:04:22,501 --> 00:04:23,841
 So was that a bad day?
 
 99
-00:04:20,991 --> 00:04:22,771
+00:04:23,841 --> 00:04:25,621
 Ask the question from 12.1.
 
 100
-00:04:22,891 --> 00:04:27,151
+00:04:25,741 --> 00:04:30,001
 If the script ran perfectly on day
 90, every time, would it be enough?
 
 101
-00:04:27,151 --> 00:04:27,711
+00:04:30,001 --> 00:04:30,561
 No.
 
 102
-00:04:27,811 --> 00:04:29,751
+00:04:30,661 --> 00:04:32,601
 It'd miss the backups every time.
 
 103
-00:04:29,751 --> 00:04:33,551
+00:04:32,601 --> 00:04:36,401
 So this one's bad design, even if
 nobody ever restores anything.
 
 104
-00:04:33,551 --> 00:04:34,571
+00:04:36,401 --> 00:04:37,421
 How do you fix it?
 
 105
-00:04:34,571 --> 00:04:35,751
+00:04:37,421 --> 00:04:38,601
 Count backwards.
 
 106
-00:04:35,751 --> 00:04:37,491
+00:04:38,601 --> 00:04:40,341
 The promise is day 90.
 
 107
-00:04:37,491 --> 00:04:40,491
+00:04:40,341 --> 00:04:43,341
 The last backup needs 35 days to run out.
 
 108
-00:04:40,491 --> 00:04:43,151
+00:04:43,341 --> 00:04:46,001
 So the script has to run by day 55.
 
 109
-00:04:43,151 --> 00:04:46,571
+00:04:46,001 --> 00:04:49,421
 That's one way, or you can keep
 the backups for a shorter time.
 
 110
-00:04:46,711 --> 00:04:49,511
+00:04:49,561 --> 00:04:52,361
 Another way is to promise
 what you really do.
 
 111
-00:04:49,651 --> 00:04:51,611
+00:04:52,501 --> 00:04:54,461
 Gone from the live system in 90 days,
 
 112
-00:04:51,611 --> 00:04:54,051
+00:04:54,461 --> 00:04:56,901
 and from the backups when they expire.
 
 113
-00:04:54,051 --> 00:04:56,371
+00:04:56,901 --> 00:04:59,221
 And you've seen the third one, in 10.4.
 
 114
-00:04:56,531 --> 00:05:00,631
+00:04:59,381 --> 00:05:03,481
 Give every customer their own
 encryption key, and destroy that key.
 
 115
-00:05:00,631 --> 00:05:03,631
+00:05:03,481 --> 00:05:06,481
 The copies are still there,
 and nobody can read them.
 
 116
-00:05:05,226 --> 00:05:07,883
+00:05:08,076 --> 00:05:10,733
 So that's four customers
 whose data was still there,
 
 117
-00:05:07,883 --> 00:05:09,726
+00:05:10,733 --> 00:05:12,576
 and three different answers.
 
 118
-00:05:09,726 --> 00:05:13,326
+00:05:12,576 --> 00:05:16,176
 Two had a legal hold, and you saw
 the notices, so the control worked.
 
 119
-00:05:13,646 --> 00:05:17,266
+00:05:16,496 --> 00:05:20,116
 One got skipped, once, and
 that's an operating deviation.
 
 120
-00:05:17,266 --> 00:05:20,504
+00:05:20,116 --> 00:05:23,354
 And at Panda, the script was
 never going to reach the backups,
 
 121
-00:05:20,504 --> 00:05:22,446
+00:05:23,354 --> 00:05:25,296
 so that's a design deficiency.
 
 122
-00:05:22,566 --> 00:05:24,886
+00:05:25,416 --> 00:05:27,736
 It looks the same on
 the screen every time.
 
 123
-00:05:24,886 --> 00:05:26,546
+00:05:27,736 --> 00:05:29,396
 You have to ask why it's there.
 
 124
-00:05:28,096 --> 00:05:29,175
+00:05:30,946 --> 00:05:32,025
 Here's one from the book.
 
 125
-00:05:29,175 --> 00:05:32,935
+00:05:32,025 --> 00:05:35,785
 It's Grizzly this time, with
 another promise, and other backups.
 
 126
-00:05:32,935 --> 00:05:34,995
+00:05:35,785 --> 00:05:37,845
 Stop the video here, and work it out.
 
 127
-00:05:43,963 --> 00:05:44,903
+00:05:46,813 --> 00:05:47,753
 Start at the end.
 
 128
-00:05:44,903 --> 00:05:49,163
+00:05:47,753 --> 00:05:52,013
 Everything has to be gone by day
 75, and that includes the backups.
 
 129
-00:05:49,163 --> 00:05:51,579
+00:05:52,013 --> 00:05:54,429
 The last backup that has
 the customer in it is
 
 130
-00:05:51,579 --> 00:05:53,923
+00:05:54,429 --> 00:05:56,773
 kept for 30 days after the script runs.
 
 131
-00:05:53,923 --> 00:05:57,323
+00:05:56,773 --> 00:06:00,173
 So count back 30 days, and you get day 45.
 
 132
-00:05:57,323 --> 00:05:58,443
+00:06:00,173 --> 00:06:01,293
 What about 30?
 
 133
-00:05:58,443 --> 00:06:01,263
+00:06:01,293 --> 00:06:04,113
 That's how long a backup is
 kept, and not a deadline.
 
 134
-00:06:01,263 --> 00:06:04,659
+00:06:04,113 --> 00:06:07,509
 If you wait for day 75, the
 live system's clean in time,
 
 135
-00:06:04,659 --> 00:06:07,163
+00:06:07,509 --> 00:06:10,013
 but the backups go on until day 105.
 
 136
-00:06:07,163 --> 00:06:10,803
+00:06:10,013 --> 00:06:13,653
 And 105 adds the 30 days, when
 you have to take them off.
 
 137
-00:06:10,923 --> 00:06:13,223
+00:06:13,773 --> 00:06:16,073
 Why can't Grizzly just destroy the key?
 
 138
-00:06:13,223 --> 00:06:16,943
+00:06:16,073 --> 00:06:19,793
 Because there's one key
 for all 1,400 customers,
 
 139
-00:06:16,943 --> 00:06:19,923
+00:06:19,793 --> 00:06:22,773
 and the other 1,399 still need it.
 
 140
-00:06:21,552 --> 00:06:23,806
+00:06:24,402 --> 00:06:26,656
 So when somebody tells you
 that it's been deleted,
 
 141
-00:06:23,806 --> 00:06:25,372
+00:06:26,656 --> 00:06:28,222
 ask where the copies are.
 
 142
-00:06:25,372 --> 00:06:29,308
+00:06:28,222 --> 00:06:32,158
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 143
-00:06:29,308 --> 00:06:32,332
+00:06:32,158 --> 00:06:35,182
 and a simulation on keeping
 information private.
 
 144
-00:06:32,492 --> 00:06:34,218
+00:06:35,342 --> 00:06:37,068
 In the next video,
 you've done the testing,
 
 145
-00:06:34,218 --> 00:06:36,012
+00:06:37,068 --> 00:06:38,862
 and now you have to write it down.
 
 146
-00:06:36,012 --> 00:06:39,912
+00:06:38,862 --> 00:06:42,762
 We'll take one bad line from a
 report, and fix it word by word.
 
 147
-00:06:39,912 --> 00:06:40,792
+00:06:42,762 --> 00:06:43,642
 See you there.

@@ -19,6 +19,21 @@ Two of those judgments sound alike but are not the same. **Liquidity** is an ent
 
 A company can be strong on one and weak on the other. Suppose Polar Co. has \$900,000 of current assets and \$300,000 of current liabilities, so it can cover its near-term obligations three times over. It also owes \$5,000,000 of long-term debt, against only \$500,000 of stockholders' equity. Polar looks liquid today, yet a lender considering a ten-year loan would worry about its solvency. The reverse happens too: a company with little debt can still run short of cash if its customers are slow to pay.
 
+```drawing
+# Strong this year, weak in the long run
+text: Two pairs of columns on one scale. For liquidity, Polar has $900,000 of current assets against $300,000 of current liabilities. For solvency, it has $5,000,000 of long-term debt against $500,000 of equity.
+[left 50]
+text Liquidity: the next year
+columns h=230 max=5000000 $
+- green Current // assets | 900,000
+- gray Current // liabilities | 300,000
+[right]
+text Solvency: the long term
+columns h=230 max=5000000 $
+- gray Long-term // debt | 5,000,000
+- green Equity | 500,000
+```
+
 The chapter on financial ratio analysis turns these ideas into measures, such as the current ratio for liquidity and the debt-to-equity ratio for solvency.
 
 <MultipleChoice id="MCQ-FAR-00001">
@@ -61,6 +76,18 @@ A complete set of GAAP financial statements includes the five statements below, 
 
 Each statement answers a different kind of exam question. Classification questions (current or noncurrent, asset or expense) usually come back to the balance sheet. Questions about revenues, expenses, gains, and losses belong to the income statement, while other comprehensive income (OCI) for the period belongs to the statement of comprehensive income. The statement of cash flows sorts activity into operating, investing, and financing, and the statement of changes in stockholders' equity tracks stock issuances, dividends, treasury stock, and the rollforward of accumulated other comprehensive income (AOCI), the running total of OCI that sits in equity on the balance sheet.
 
+The dates at the top of the statements differ, too. Four of them cover a whole period, and only the balance sheet is about a single day, so it takes two balance sheets to see what changed in between:
+
+```drawing
+# Only the balance sheet is about a single day
+text: A line for Year 2. One balance sheet is dated December 31, Year 1, and the next is dated December 31, Year 2. The other four statements cover all of Year 2, from one of those days to the other.
+slide: far/1.3/five/3
+timeline 0..12
+- 0 w=460 December 31, Year 1 ;; A balance sheet
+- 12 w=460 December 31, Year 2 ;; The next balance sheet
+- span green 0..12 Four statements: all of Year 2
+```
+
 <MultipleChoice id="MCQ-FAR-00002">
 
 During Year 2, Grizzly Inc. issued common stock for cash, bought treasury stock, and declared a cash dividend payable in January, Year 3. It also reported net income and an unrealized loss on available-for-sale (AFS) debt securities. In which of its Year 2 financial statements will a reader find how each of Grizzly's equity accounts changed during the year?
@@ -88,6 +115,21 @@ Dr. Cash[a]                      24,000
 ```
 
 The balance sheet changes immediately: cash goes up, and so does a liability for services Sloth still owes. The statement of cash flows also shows the \$24,000 right away, as an operating inflow. The income statement is affected only later, as Sloth earns the revenue at \$4,000 per month.
+
+```drawing
+# The cash comes at once, and the revenue comes by the month
+text: Six months of security monitoring. Sloth collects all $24,000 on the first day, and then earns $4,000 of revenue in each month. By the end of the sixth month, all $24,000 is earned and the liability is gone.
+slide: far/1.3/one/4
+timeline 0..6
+- 0 w=340 The first day ;; $24,000 of cash
+- 6 w=340 Six months later ;; Nothing is owed
+- span green 0..1 $4,000
+- span green 1..2 $4,000
+- span green 2..3 $4,000
+- span green 3..4 $4,000
+- span green 4..5 $4,000
+- span green 5..6 $4,000
+```
 
 A good study habit follows from this. For every transaction you practice, ask two questions: what is the journal entry, and which statements change right now?
 
@@ -118,11 +160,55 @@ Dr. Unearned revenue[l] 6,000
 
 The statements share numbers as well as transactions. Accountants say they **articulate**, and three links come up again and again. First, net income from the income statement flows into retained earnings: in the statement of changes in stockholders' equity, beginning retained earnings plus net income, less dividends declared, equals the ending retained earnings shown on the balance sheet. Second, other comprehensive income flows into accumulated other comprehensive income (AOCI), not into retained earnings. Third, the statement of cash flows explains the change in cash and cash equivalents (including any restricted cash) between the beginning and ending balance sheets.
 
+Here are the five statements of Sloth Security for one year, cut down to the lines that tie together. Follow the green lines from one statement to the next:
+
+```drawing
+# Each green line joins the same amount on two statements
+text: Sloth Security's five statements, with lines between the amounts they share. Net income of $18,000 goes from the income statement to retained earnings in the statement of changes in equity, where $28,000 plus $18,000 less $6,000 of dividends is $40,000, the retained earnings on the balance sheet. OCI of $1,000 goes from the statement of comprehensive income to AOCI, which rises from $2,000 to $3,000, the AOCI on the balance sheet. The statement of cash flows takes cash from $20,000 to $25,000, the cash on the balance sheet.
+slide: far/1.3/income
+svg h=850
+<path d="M455 187H555" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M455 455H555" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M1025 287H1125" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M1025 507H1075V335H1125" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M455 827H1675V239H1645" style="fill:none;stroke:var(--green);stroke-width:4" />
+<text x="0" y="34" font-weight="500">Income statement</text><line x1="0" y1="52" x2="440" y2="52" style="stroke:var(--text);stroke-width:3" /><text x="0" y="100">Revenues</text><text x="440" y="100" text-anchor="end">120,000</text><text x="0" y="148">Expenses</text><text x="440" y="148" text-anchor="end">(102,000)</text><line x1="290" y1="162" x2="440" y2="162" style="stroke:var(--quiet);stroke-width:2" /><text x="0" y="200">Net income</text><text x="440" y="200" text-anchor="end">18,000</text>
+<text x="0" y="354" font-weight="500">Comprehensive income</text><line x1="0" y1="372" x2="440" y2="372" style="stroke:var(--text);stroke-width:3" /><text x="0" y="420">Net income</text><text x="440" y="420" text-anchor="end">18,000</text><text x="0" y="468">OCI</text><text x="440" y="468" text-anchor="end">1,000</text><line x1="290" y1="482" x2="440" y2="482" style="stroke:var(--quiet);stroke-width:2" /><text x="0" y="520">Total</text><text x="440" y="520" text-anchor="end">19,000</text>
+<text x="0" y="674" font-weight="500">Cash flows</text><line x1="0" y1="692" x2="440" y2="692" style="stroke:var(--text);stroke-width:3" /><text x="0" y="740">Beginning cash</text><text x="440" y="740" text-anchor="end">20,000</text><text x="0" y="788">Change in cash</text><text x="440" y="788" text-anchor="end">5,000</text><line x1="290" y1="802" x2="440" y2="802" style="stroke:var(--quiet);stroke-width:2" /><text x="0" y="840">Ending cash</text><text x="440" y="840" text-anchor="end">25,000</text>
+<text x="570" y="34" font-weight="500">Changes in equity</text><line x1="570" y1="52" x2="1010" y2="52" style="stroke:var(--text);stroke-width:3" /><text class="ax" x="570" y="100">Retained earnings</text><text x="570" y="148">Beginning</text><text x="1010" y="148" text-anchor="end">28,000</text><text x="570" y="200">Net income</text><text x="1010" y="200" text-anchor="end">18,000</text><text x="570" y="248">Dividends</text><text x="1010" y="248" text-anchor="end">(6,000)</text><line x1="860" y1="262" x2="1010" y2="262" style="stroke:var(--quiet);stroke-width:2" /><text x="570" y="300">Ending</text><text x="1010" y="300" text-anchor="end">40,000</text><text class="ax" x="570" y="372">AOCI</text><text x="570" y="420">Beginning</text><text x="1010" y="420" text-anchor="end">2,000</text><text x="570" y="468">OCI</text><text x="1010" y="468" text-anchor="end">1,000</text><line x1="860" y1="482" x2="1010" y2="482" style="stroke:var(--quiet);stroke-width:2" /><text x="570" y="520">Ending</text><text x="1010" y="520" text-anchor="end">3,000</text>
+<text x="1140" y="186" font-weight="500">Balance sheet</text><line x1="1140" y1="204" x2="1630" y2="204" style="stroke:var(--text);stroke-width:3" /><text x="1140" y="252">Cash</text><text x="1630" y="252" text-anchor="end">25,000</text><text x="1140" y="300">Retained earnings</text><text x="1630" y="300" text-anchor="end">40,000</text><text x="1140" y="348">AOCI</text><text x="1630" y="348" text-anchor="end">3,000</text>
+[phone]
+svg w=760 h=1610
+<path d="M700 187H746V727H700" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M36 405H14V995H36" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M700 827H746V1535H700" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M36 1047H14V1583H36" style="fill:none;stroke:var(--green);stroke-width:4" />
+<path d="M700 1317H723V1487H700" style="fill:none;stroke:var(--green);stroke-width:4" />
+<text x="50" y="34" font-weight="500">Income statement</text><line x1="50" y1="52" x2="686" y2="52" style="stroke:var(--text);stroke-width:3" /><text x="50" y="100">Revenues</text><text x="686" y="100" text-anchor="end">120,000</text><text x="50" y="148">Expenses</text><text x="686" y="148" text-anchor="end">(102,000)</text><line x1="536" y1="162" x2="686" y2="162" style="stroke:var(--quiet);stroke-width:2" /><text x="50" y="200">Net income</text><text x="686" y="200" text-anchor="end">18,000</text>
+<text x="50" y="304" font-weight="500">Comprehensive income</text><line x1="50" y1="322" x2="686" y2="322" style="stroke:var(--text);stroke-width:3" /><text x="50" y="370">Net income</text><text x="686" y="370" text-anchor="end">18,000</text><text x="50" y="418">OCI</text><text x="686" y="418" text-anchor="end">1,000</text><line x1="536" y1="432" x2="686" y2="432" style="stroke:var(--quiet);stroke-width:2" /><text x="50" y="470">Total</text><text x="686" y="470" text-anchor="end">19,000</text>
+<text x="50" y="574" font-weight="500">Changes in equity</text><line x1="50" y1="592" x2="686" y2="592" style="stroke:var(--text);stroke-width:3" /><text class="ax" x="50" y="640">Retained earnings</text><text x="50" y="688">Beginning</text><text x="686" y="688" text-anchor="end">28,000</text><text x="50" y="740">Net income</text><text x="686" y="740" text-anchor="end">18,000</text><text x="50" y="788">Dividends</text><text x="686" y="788" text-anchor="end">(6,000)</text><line x1="536" y1="802" x2="686" y2="802" style="stroke:var(--quiet);stroke-width:2" /><text x="50" y="840">Ending</text><text x="686" y="840" text-anchor="end">40,000</text><text class="ax" x="50" y="912">AOCI</text><text x="50" y="960">Beginning</text><text x="686" y="960" text-anchor="end">2,000</text><text x="50" y="1008">OCI</text><text x="686" y="1008" text-anchor="end">1,000</text><line x1="536" y1="1022" x2="686" y2="1022" style="stroke:var(--quiet);stroke-width:2" /><text x="50" y="1060">Ending</text><text x="686" y="1060" text-anchor="end">3,000</text>
+<text x="50" y="1164" font-weight="500">Cash flows</text><line x1="50" y1="1182" x2="686" y2="1182" style="stroke:var(--text);stroke-width:3" /><text x="50" y="1230">Beginning cash</text><text x="686" y="1230" text-anchor="end">20,000</text><text x="50" y="1278">Change in cash</text><text x="686" y="1278" text-anchor="end">5,000</text><line x1="536" y1="1292" x2="686" y2="1292" style="stroke:var(--quiet);stroke-width:2" /><text x="50" y="1330">Ending cash</text><text x="686" y="1330" text-anchor="end">25,000</text>
+<text x="50" y="1434" font-weight="500">Balance sheet</text><line x1="50" y1="1452" x2="686" y2="1452" style="stroke:var(--text);stroke-width:3" /><text x="50" y="1500">Cash</text><text x="686" y="1500" text-anchor="end">25,000</text><text x="50" y="1548">Retained earnings</text><text x="686" y="1548" text-anchor="end">40,000</text><text x="50" y="1596">AOCI</text><text x="686" y="1596" text-anchor="end">3,000</text>
+```
+
+You can check the same links in any company's report. Mattel, the maker of Barbie and Hot Wheels, earned about \$398 million in 2025. That net income is also the first line of its statement of cash flows. And because Mattel declared no dividends, it is the whole change in retained earnings, which went from about \$3.6 billion to \$4.0 billion. The cash at the end of its statement of cash flows, about \$1,243 million, is the cash on its balance sheet ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/R3.htm)).
+
 Because the statements tie together, you can work backward from one to another. Suppose Bear Co.'s retained earnings rose from \$500,000 to \$560,000 during the year, and Bear declared \$40,000 of dividends. If nothing else affected retained earnings, net income must have been \$100,000:
 
 $$\$500{,}000 + \text{Net income} - \$40{,}000 = \$560{,}000$$
 
 Notice that retained earnings fall by the dividends declared, whether or not they have been paid; the payments appear in the statement of cash flows. Simulations use these links both ways: to fill in a missing amount, and to find an error when one statement does not tie to another.
+
+```drawing
+# When does a dividend count?
+text: Two statements, two dates. Retained earnings fall when the dividend is declared. The statement of cash flows shows the payment when the dividend is paid.
+slide: far/1.3/income/3
+buckets h=190
+- ![board] Retained earnings
+  - They fall when // the dividend is __declared__
+- ![cash] Cash flows
+  - The payment shows when // the dividend is __paid__
+```
 
 <MultipleChoice id="MCQ-FAR-00004">
 
@@ -187,6 +273,20 @@ A related presentation rule is that assets and liabilities are generally reporte
 Because the first condition requires the same two parties, a receivable from one customer cannot be netted against a payable to a different supplier. Nor can an asset be netted against a liability just because the two are related: cash set aside in a sinking fund to repay bonds does not reduce bonds payable, and a building is not reported net of the mortgage loan secured by it. A few other topics allow specific exceptions, but these conditions are the general rule.
 
 For example, Bear Co. sells to Polar Co. and also buys supplies from it. At year-end, Polar owes Bear \$80,000 and Bear owes Polar \$30,000. Their contract gives each company a legally enforceable right to settle net, and Bear intends to do so. Bear may report a single \$50,000 receivable from Polar. Without the intent to settle net, it would report the \$80,000 receivable and the \$30,000 payable separately.
+
+```drawing
+# With a right of setoff, two amounts can become one
+text: Bear's balance sheet, two ways. Reported separately, it has an $80,000 receivable from Polar and a $30,000 payable to Polar. Offset, the $30,000 comes off the receivable, and Bear reports only a $50,000 receivable.
+[left 50]
+stack max=80000 Reported separately: the receivable
+- gray 80000 $80,000 ;; Polar owes Bear
+stack max=80000 And the payable
+- gray 30000 $30,000 ;; Bear owes Polar
+[right]
+stack max=80000 Offset: one receivable
+- green 50000 $50,000 ;; Reported
+- (hatch) 30000 $30,000 ;; Set off
+```
 
 <MultipleChoice id="MCQ-FAR-00006">
 

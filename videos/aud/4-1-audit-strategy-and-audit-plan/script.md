@@ -1,228 +1,359 @@
 ---
 number: 4.1
 title: Audit strategy and audit plan: // fix last year's file
-subtitle: What changed, and which paper does it go on?
+subtitle: What goes on each paper, and what makes you change it
 bear: books
+voice: Rob
+spoken: shine
 links: Planning the Audit: the chapter, practice questions, and a simulation
-question: MCQ-AUD-00177
 ---
 
-## Change the dates, and start? (hook)
+## What planning decides (hook)
 
 ```screen
-# Last year's audit went fine. Use it again?
-[left 46]
-image handover 4:3 ;; A manager handing a thick binder to a young auditor, while movers behind them carry in new computers
+# Before the tests, __@ti1 somebody plans__
+[left 38]
+image planning-table 1:1 w=500
 [right]
-doc Audit plan, Year 1 ;; Koala Inc.
-- @cash Cash | Confirm two accounts
-- @inv Inventory | Count on December 31
-- (hl@bad) @cut Sales cutoff | Test 10 sales
+big Planning an audit
+list plain
+- @w1 What to look at, and __@w1b how closely__
+- @w2 Who does it, and __@w2b when__
+--- @pap
+# The answers go on __@ti2 two papers__
+cards h=250
+- @st ![telescope] __@st+0.1* The audit strategy__ ;; __@st2 What matters, and why__
+- @pl ![checklist] __@pl+0.1* The audit plan__ ;; __@pl2 How to do it, step by step__
+--- @ms
+# When __@ti3 the client changes__, both papers change
+logo marks-and-spencer
+[left 38]
+image by-hand 1:1 w=500
+[right]
+list plain
+- @ms2 It sells __@ms2b food and clothes__ // in Britain
+- @brk April 2025: someone // __@brk2=yellow broke into its network__
+- @hand For months, people did work // __@hand2 by hand__
+--- @tab
+# So its auditor __@ti4 changed the audit__
+logo marks-and-spencer
+buckets h=190
+- @c1 ![signpost] The strategy
+  - @c1 Rely on __@c1b=yellow* almost no controls__
+  - @c2 Bring in __@c2b* specialists__
+- @c3 ![packages] The plan
+  - @c3 __@c3b* More counts__ of inventory
+  - @c4 Confirmations from __@c4b* suppliers__
+--- @quo
+# The auditor's report says so
+logo marks-and-spencer
+[left 38]
+image report 1:1 w=440
+[right]
+text @quo The cyber incident // "__@q1=line necessitated a change__ // __@q2=line in our audit strategy__"
+small @quo Marks and Spencer Group plc, annual report 2026, // independent auditor's report
+text @brit A British audit, under other standards. // In the U.S., auditors __@us* update both papers, too__.
 ```
 
-It's October, and you've been put on the audit of Koala Inc., a company that makes wooden toys. Somebody hands you last year's file, and it's a good one. [cash] It says what to do about cash, [inv] about inventory, [cut] and about sales at the end of the year. So can you change the dates, and start? Look at that last line. [bad] It says to test 10 sales. What it doesn't say is that last year, 3 of those 10 were recorded in the wrong year. [title] In this video, we'll go through last year's file and fix what doesn't fit anymore. And we'll put each change on the right paper, because there are two of them, and the exam will ask you which is which.
+Before an auditor tests anything, [ti1] somebody has to plan. [w1] What do we look at, and [w1b] how closely? [w2] Who does it, and [w2b] when? [pap] The answers go on [ti2] two papers. [st] The audit strategy is the big picture, [st2] what matters, and why. [pl] The audit plan is [pl2] how to do it, step by step. [ms] And when [ti3] the client changes, both papers change. Take Marks & Spencer, [ms2] which sells [ms2b] food and clothes in Britain. [brk] In April 2025, someone [brk2] broke into its network, [hand] and for months, its people did [hand2] by hand what the computers used to do. [tab] So its auditor [ti4] changed the audit. [c1] In the strategy, it had relied on controls the year before. Now it relied on [c1b] almost none of them. [c2] And it brought in [c2b] specialists. [c3] In the plan, there were [c3b] more counts of inventory, [c4] and confirmations straight from [c4b] suppliers. [quo] The auditor's report says that the incident, quote, [q1] "necessitated a change [q2] in our audit strategy." [brit] That's a British audit, under other standards. But auditors in the U.S. have to [us] update both papers, too. [title] In this video, we'll open [koala] last year's file, see [two] what goes on each paper, and find [changed revise] what has to change. Then we'll see [which] how to tell the two apart, [team] who does the work, [tell] who hears about it, [other] two special cases, and [nov] what to do when the plan is wrong.
 
-## Two papers (papers)
+## Last year's file (koala)
 
 ```screen
-# One paper sets the direction, and one lists the work
-svg h=490
-<rect x="0" y="0" width="800" height="470" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="880" y="0" width="800" height="470" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif">
-<text data-at="strat" x="40" y="70" font-weight="500">Overall audit strategy</text><path class="gr" d="M40 104H760" />
-<text data-at="plan" x="920" y="70" font-weight="500">Audit plan</text><path class="gr" d="M920 104H1640" />
-<text data-at="s1" x="40" y="178">Scope</text><text data-at="s1" x="255" y="178">Koala</text>
-<text data-at="s2" x="40" y="254">Dates</text><text data-at="s2" x="255" y="254">Report due March 15</text>
-<text data-at="s3" x="40" y="330">Focus</text><text data-at="s3" x="255" y="330">Inventory</text>
-<text data-at="s4" x="40" y="406">Team</text><text data-at="s4" x="255" y="406">Three people</text>
-<text data-at="p1" x="920" y="178">Cash</text><text data-at="p1" x="1160" y="178">Confirm two accounts</text>
-<text data-at="p2" x="920" y="254">Inventory</text><text data-at="p2" x="1160" y="254">Count on December 31</text>
-<text data-at="p3" x="920" y="330">Sales cutoff</text><text data-at="p3" x="1160" y="330">Test 10 sales</text>
-</g>
+# We audited this company __@ti1 last year__, too
+[left 38]
+image toys 1:1 w=480
+[right]
+big Koala Inc.
+list plain
+- @toy It makes __@toy2 wooden toys__
+- @npc It is __@npc2 not a public company__
+- @aic So we follow __@aic2 the AICPA's standards__
+--- @pre
+# Even for an old client, __@ti2 three checks__ come first
+cards h=230
+- @p1 ![client-visit] __@p1b* The client__ ;; Do we still want it?
+- @p2 ![scale] __@p2b* Ethics__ ;; Are we independent?
+- @p3 ![contract] __@p3b* The terms__ ;; Is there an engagement letter?
+--- @easy
+# The easy way is __@ti3=yellow the wrong way__
+[left 38]
+image copied-file 1:1 w=500
+[right]
+list numbers
+- @cp1 Open __@cp1b last year's file__
+- @cp2 Change __@cp2b the year__
+- @cp3 Do it __@cp3b=yellow all again__
+text @good It is a good __@good2* place to begin__, // and a bad __@bad=yellow* place to stop__
+```
+
+Let's plan one. Koala Inc. [toy] makes [toy2] wooden toys, and [ti1] we audited it last year, too. [npc] It [npc2] isn't a public company, [aic] so we follow [aic2] the AICPA's standards. [pre] Before we plan, there are [ti2] three checks, even for an old client. [p1] First, [p1b] the client. Do we still want to work for it? [p2] Second, [p2b] ethics. Are we still independent? [p3] And third, [p3b] the terms. Have we agreed on them in an engagement letter? [easy] Now we can plan. The easy way is [ti3] the wrong way. [cp1] You open [cp1b] last year's file, [cp2] change [cp2b] the year, [cp3] and do it [cp3b] all again. [good] That file is a good [good2] place to begin. But it's a bad [bad] place to stop, because it knows nothing about this year.
+
+## What goes on each paper (two)
+
+```screen
+# The strategy sets __@ti1 scope, timing, and direction__
+[left 34]
+image telescope 5:4 w=460
+[right]
+doc Audit strategy ;; Koala Inc., last year
+- @s1 __@s1b* Scope__ | __@s1c All of Koala Inc.__
+- @s2 __@s2b* Timing__ | __@s2c Report due March 15__
+- @s3 __@s3b* Direction__ | __@s3c Inventory, above all__
+- @s4 __@s4b* People__ | __@s4c Three__
+--- @plan
+# The plan says __@ti2 what, when, and how much__
+table Last year's audit plan | __@n1* Nature__ | __@n2* Timing__ | __@n3* Extent__
+- @r1 Inventory | __@r1a Count it__ | __@r1b December 31__ | __@r1c One warehouse__
+- @r2 Sales | __@r2a Match to // shipping papers__ | __@r2b Around year-end__ | __@r2c 10 sales__
+- @r3 Cash | __@r3a Confirm // with the bank__ | After year-end | __@r3c Two accounts__
+--- @kinds
+# It has __@ti3 more than one kind__ of step
+tree
+- The audit plan
+  - @k1 __@k1b* Risk assessment // procedures__ ;; Find where a // mistake could be
+  - @k2 __@k2b* Further audit // procedures__ ;; Go and test for it
+    - @k3 __@k3b Tests of // controls__
+    - @k4 __@k4b Substantive // procedures__
+  - @k5 __@k5b Other steps__ that // the standards // require
+--- @order
+# The strategy __@ti4 comes first__
+svg h=520
+<g data-at="order"><picture name="telescope" x="240" y="300" width="400" height="270" /></g>
+<g data-at="o2"><picture name="checklist" x="790" y="300" width="300" height="280" /></g>
+<g data-at="o3"><picture name="magnifier" x="1330" y="300" width="300" height="280" /></g>
+<trail y="360" stops="order 240, o2 790, o3 1330" />
+<g data-at="order"><text x="240" y="430" text-anchor="middle" font-weight="500">The strategy</text></g>
+<g data-at="o2"><text x="790" y="430" text-anchor="middle" font-weight="500" hl="o2b">The plan</text></g>
+<g data-at="o3"><text x="1330" y="430" text-anchor="middle" font-weight="500">The tests</text></g>
+text @wr Both papers go __@wr2* in the audit file__, and both are __@wr3* kept up to date__
+```
+
+Start with the strategy. It sets [ti1] the scope, the timing, and the direction of the audit. [s1] [s1b] Scope is what we cover, and last year, that was [s1c] all of Koala. [s2] [s2b] Timing is the calendar, with [s2c] the report due on March 15. [s3] [s3b] Direction is where we put our attention. For a toy maker, that's [s3c] inventory, above all. [s4] And it says [s4b] which people we need. Last year, it was [s4c] three. [plan] Then the audit plan says [ti2] what, when, and how much. The exam calls those [n1] nature, [n2] timing, and [n3] extent. [r1] Last year, we [r1a] counted inventory, on [r1b] December 31, in [r1c] one warehouse. [r2] We [r2a] matched sales to their shipping papers, [r2b] around year-end, for [r2c] 10 sales. [r3] And we [r3a] confirmed cash with the bank, for [r3c] two accounts. [kinds] A plan has [ti3] more than one kind of step. [k1] [k1b] Risk assessment procedures look for where a mistake could be. [k2] [k2b] Further audit procedures go and test for it. Those are [k3] [k3b] tests of controls, [k4] and [k4b] substantive procedures. [k5] And there are [k5b] other steps that the standards require. [order] The strategy [ti4] comes first, [o2] because it guides [o2b] the plan, [o3] and the plan guides the tests. [wr] Both go [wr2] in the audit file, and both are [wr3] kept up to date.
+
+## What is different this year (changed)
+
+```screen
+# A lot __@ti1 happened at Koala Inc.__
+timeline -0.4..12.4 pad=0
+- year gray 0..12 Year 2
+- @feb 1.4 w=300 __@feb2 February__ ;; Found: __@feb3=yellow 3 of 10 sales__ // in the wrong year
+- @may 4 w=300 __@may2 May 1__ ;; A __@may3 new accounting // system__
+- @aug 7 w=300 __@aug2 August 1__ ;; It buys __@aug3 Cub Toys__
+- @oct 9.8 w=300 __@oct2 October__ ;; We open __@oct3 the file__
+[left 38]
+image old-computer 1:1 w=330
+[right]
+text @say Last year's plan was made __@say2 before all of this__
+--- @five
+# Every year, ask about __@ti2 five things__
+cards h=165
+- @a1 ![law-books] __@a1b New // standards__
+- @a2 ![servers] __@a2b* New systems__
+- @a3 ![handover] __@a3b* Businesses // bought // or sold__
+- @a4 ![leaving] __@a4b New people // in key jobs__
+- @a5 ![marked-return] __@a5b* What we found // last year__
+```
+
+[ti1] A lot has happened since then. [feb] In [feb2] February, near the end of that audit, we found that [feb3] 3 of those 10 sales were recorded in the wrong year. [may] On [may2] May 1, Koala moved to [may3] a new accounting system. [aug] On [aug2] August 1, it bought [aug3] Cub Toys, a smaller toy maker with a warehouse of its own. [oct] Now it's [oct2] October, and we [oct3] open the file. [say] Last year's plan was written [say2] before all of this. [five] So every year, ask about [ti2] five things. [a1] Are there [a1b] new accounting standards? [a2] [a2b] New systems? [a3] Were any [a3b] businesses bought or sold? [a4] Are there [a4b] new people in key jobs? [a5] And [a5b] what went wrong last year, in the numbers or in the controls? Koala has three of the five.
+
+## Each change goes on both papers (revise)
+
+```screen
+# The new system __@ti1 moved every balance__
+svg h=330
+<g data-at="rv"><picture name="old-computer" x="190" y="270" width="280" height="260" /></g>
+<g data-at="mv"><picture name="servers" x="1390" y="270" width="280" height="260" /></g>
+<road y="160" from="370" to="1210" around="790" data-at="mv" />
+<g data-at="mv+0.4" data-fx="left"><icon name="book-open-text" x="790" y="120" size="80" /></g>
+<g data-at="rv"><text x="190" y="316" text-anchor="middle">Until April 30</text></g>
+<g data-at="mv"><text x="1390" y="316" text-anchor="middle">From May 1</text></g>
+<g data-at="mv"><text x="790" y="262" text-anchor="middle" hl="mv2">Every balance</text></g>
+table Paper | What we add
+- @sy1 Strategy | __@sy1b* An IT specialist__ on the team
+- @sy2 Plan | Match __@sy2b* old and new balances__, and follow __@sy3 one purchase__
+--- @cub
+# Cub Toys brings __@ti2 a second warehouse__
+[left 38]
+image toy-count 1:1 w=500
+[right]
+table Paper | What we add
+- @cu1 Strategy | Cub Toys is __@cu1b* in scope__
+- @cu2 Plan | Count at __@cu2b* two // warehouses__, not one
+--- @late
+# Late sales need __@ti3 a bigger test__
 [left 50]
-note @sdt Scope, timing, and direction ;; Of the whole audit
+table Paper | What we add
+- @lt1 Strategy | More attention // to __@lt1b* cutoff__: each sale // __@lt1c in the right year__
+- @lt2 Plan | Test __@lt2b* 30 sales__, not 10
 [right]
-note @nte Nature, timing, and extent ;; Of each procedure
-```
-
-[strat] The first paper is the overall audit strategy. [s1] Which companies are we auditing? [s2] When is the report due? [s3] Where do we need to be careful? [s4] And who's on the team? [sdt] So it sets the scope, the timing, and the direction of the whole audit. [plan] The second is the audit plan, and that's the work itself. [p1] It says what to do, [p2] when to do it, [p3] and how much of it to do. Think of a road trip. The strategy is where you're going, when you have to be there, and who's driving. The plan is the directions, turn by turn. [nte] And the standards have three words for what's in the directions: the nature, the timing, and the extent of each procedure. The strategy comes first, since you can't write directions until you know where you're going.
-
-## What is different? (changed)
-
-```screen
-# Ask what is different this year
-timeline 0..12
-- @last 1.5 February ;; We find 3 sales in the wrong year
-- @sys 4.3 May 1 ;; Koala gets // a new system
-- @cub 7.1 August 1 ;; Koala buys Cub Toys
-- @now 9.9 October ;; You open the file
-note @same And ask what did not change ;; Koala has the same bank, and the same two accounts.
-```
-
-Before we copy anything, we ask one question. What's different this year? [last] Well, there's what we found in February, those 3 sales in the wrong year. [sys] In May, Koala moved to a new accounting system. [cub] In August, it bought another toy company, called Cub Toys. [now] And last year's file doesn't know about any of it. So those are the things to look for: old mistakes, new systems, and companies that were bought or sold. Add new accounting standards, and key people who came or left. [same] And some things stayed the same. Koala still has one bank and two accounts, so that part of the plan can stay just as it is.
-
-## The new system (system)
-
-```screen
-# One change, and four additions
-svg h=550
-<rect x="0" y="0" width="800" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="880" y="0" width="800" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif">
-<text x="40" y="70" font-weight="500">Overall audit strategy</text><path class="gr" d="M40 104H760" />
-<text x="920" y="70" font-weight="500">Audit plan</text><path class="gr" d="M920 104H1640" />
-<text class="ax" x="40" y="178">Scope</text><text class="ax" x="255" y="178">Koala</text>
-<text class="ax" x="40" y="254">Dates</text><text class="ax" x="255" y="254">Report due March 15</text>
-<text class="ax" x="40" y="330">Focus</text><text class="ax" x="255" y="330">Inventory</text><text data-at="foc" x="421" y="330">, new system</text>
-<text class="ax" x="40" y="406">Team</text><text class="ax" x="255" y="406">Three people</text><text data-at="ppl" x="474" y="406">, an IT specialist</text>
-<text class="ax" x="920" y="178">Cash</text><text class="ax" x="1160" y="178">Confirm two accounts</text>
-<text class="ax" x="920" y="254">Inventory</text><text class="ax" x="1160" y="254">Count</text><text class="ax" x="1269" y="254">on December 31</text>
-<text class="ax" x="920" y="330">Sales cutoff</text><text class="ax" x="1160" y="330">Test</text><text class="ax" x="1236" y="330">10</text><text class="ax" x="1282" y="330">sales</text>
-<text data-at="cmp" x="920" y="406">New system</text><text data-at="cmp" x="1160" y="406">Match old and new balances</text>
-<text data-at="walk" x="920" y="482">Purchasing</text><text data-at="walk" x="1160" y="482">Walk one purchase through</text>
-</g>
-[left 50]
-note @dec Two decisions ;; About the whole audit
+columns h=430 lines=1
+- (legend) green Sales to test around year-end
+- @lt0 Last year | ((@lt0b=black 10))
+- @lt2 This year | ((@lt2c 30))
+--- @cash
+# And cash has __@ti4 not changed__
+[left 38]
+image bank 1:1 w=480
 [right]
-note @pro Two procedures ;; For somebody to do
+list ticks
+- @ca1 __@ca1b The same bank__
+- @ca2 __@ca2b The same two accounts__
+text @ca3 Last year's steps __@ca3b* still fit__, // but only because __@ca4* we asked__
 ```
 
-Let's take the new system first. A lot can go wrong when a company moves its books, [foc] so it goes on the strategy, under focus. And nobody on our team is an expert in systems, [ppl] so we'll bring in an IT specialist. [dec] Those are two decisions about the audit. But they don't tell anybody what to do on Monday morning. That's the plan's job. [cmp] Somebody has to match the balances in the old system with the ones that landed in the new one. [walk] And somebody has to walk one purchase through the new system, to see how it works now. [pro] So those are procedures, and they go in the plan. One change, and it touched both papers.
+Each of the three goes on both papers. When [rv] the system changed, [ti1] every balance [mv] had to move from [mv2] the old one to the new one. One could get lost, or be moved twice. [sy1] So the strategy adds [sy1b] an IT specialist to the team. [sy2] And in the plan, we match [sy2b] the old balances to the new ones, and we follow [sy3] one purchase through the new system. [cub] Next, Cub Toys, with [ti2] a second warehouse. [cu1] In the strategy, Cub is now [cu1b] in scope. [cu2] And in the plan, we count toys at [cu2b] two warehouses, not one. [late] Then there are the late sales. [lt1] The strategy gives more attention to [lt1b] cutoff, which means that each sale is [lt1c] in the right year. [lt0] The plan had us test [lt0b] 10 sales. With 3 wrong out of 10, [ti3] that's not enough. [lt2] So this year, we [lt2b] test [lt2c] 30. [cash] And cash? It [ti4] hasn't changed. [ca1] It's [ca1b] the same bank, [ca2] and [ca2b] the same two accounts. [ca3] So last year's steps [ca3b] still fit. But we only know that because [ca4] we asked.
 
-## Cub Toys and the sales (rest)
+## Strategy or plan? (which)
 
 ```screen
-# Black is new, and gray can stay
-svg h=550
-<rect x="0" y="0" width="800" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="880" y="0" width="800" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif">
-<text x="40" y="70" font-weight="500">Overall audit strategy</text><path class="gr" d="M40 104H760" />
-<text x="920" y="70" font-weight="500">Audit plan</text><path class="gr" d="M920 104H1640" />
-<text class="ax" x="40" y="178">Scope</text><text class="ax" x="255" y="178">Koala</text><text data-at="sco" x="357" y="178">and Cub Toys</text>
-<text class="ax" x="40" y="254">Dates</text><text class="ax" x="255" y="254">Report due March 15</text>
-<text class="ax" x="40" y="330">Focus</text><text class="ax" x="255" y="330">Inventory</text><text class="ax" x="421" y="330">, new system</text><text data-at="foc2" x="637" y="330">, cutoff</text>
-<text class="ax" x="40" y="406">Team</text><text class="ax" x="255" y="406">Three people</text><text class="ax" x="474" y="406">, an IT specialist</text>
-<text class="ax" x="920" y="178">Cash</text><text class="ax" x="1160" y="178">Confirm two accounts</text>
-<text class="ax" x="920" y="254">Inventory</text><text class="ax" x="1160" y="254">Count</text><text data-at="cnt" x="1269" y="254">at two warehouses</text>
-<text class="ax" x="920" y="330">Sales cutoff</text><text class="ax" x="1160" y="330">Test</text><text class="ax" x="1236" y="330">10</text><text data-at="thirty" x="1292" y="330">30 sales</text>
-<text class="ax" x="920" y="406">New system</text><text class="ax" x="1160" y="406">Match old and new balances</text>
-<text class="ax" x="920" y="482">Purchasing</text><text class="ax" x="1160" y="482">Walk one purchase through</text>
-<path data-at="ten" data-fx="fade" data-hide="1" d="M1232 319H1278" stroke="var(--text)" stroke-width="4" />
-</g>
+# Timing is on __@ti1=yellow both papers__
+buckets h=210
+- @b1 ![calendar] __@b1b* The strategy__: the calendar
+  - @b2 The report is due // __@b2b March 15__
+  - @b3 Interim work is finished // by __@b3b November 20__
+- @b4 ![packages] __@b4b* The plan__: one step
+  - @b5 Count inventory on // __@b5b December 31__
+--- @try
+# Which paper does __@ti2 each one__ go on?
+table On our list | Paper
+- @d1 Set __@d1b materiality__ | @d1c! __@d1c* Strategy__
+- @d2 Finish interim work by __@d2b November 20__ | @d2c! __@d2c* Strategy__
+- @d3 __@d3b Recount 15 boxes__ at Cub Toys | @d3c! __@d3c* Plan__
+- @d4 Ask the warehouse manager about __@d4b returns__ | @d4c! __@d4c* Plan__
 ```
 
-Next, Cub Toys. [sco] Last year, we audited one company. This year, there are two, and that's the scope. [cnt] Cub also has its own warehouse, so the plan needs a second count. And then there are the sales. [foc2] Cutoff goes on the strategy, as a place to be careful. [ten] And in the plan, 10 sales isn't enough anymore. [thirty] We'll test 30. Now look at everything that's still gray. The report is due on the same day, and the cash is in the same bank. You don't have to rewrite the whole file. You just can't roll it forward without looking.
+On the exam, the word that fools people is timing, because it's on [ti1] both papers. [b1] In [b1b] the strategy, it's the calendar of the whole audit. [b2] The report is due on [b2b] March 15, [b3] and interim work, the part we do before year-end, is finished by [b3b] November 20. [b4] In [b4b] the plan, it's when we do one step, [b5] like counting inventory on [b5b] December 31. [try] So try [ti2] these four. [d1] We set [d1b] materiality. [d1c] That shapes the whole audit, so it's strategy. [d2] We'll finish interim work by [d2b] November 20. [d2c] Strategy again, because that's the calendar. [d3] We'll [d3b] recount 15 boxes of toys at Cub's warehouse. [d3c] That's one step, so it's the plan. [d4] And we'll ask the warehouse manager how many toys [d4b] come back from stores. [d4c] That's the plan, too. It doesn't test a balance, but it's a risk assessment procedure.
 
-## The word on both papers (timing)
+## Who does the work (team)
 
 ```screen
-# "Timing" is on both papers
-table  | Strategy | Plan
-- @a Timing | @a1 The report is due March 15 | @a2 Count on December 31
-- @b Risk | @b1 Sales cutoff is a higher risk | @b2 Test 30 sales, not 10
-flow
-- @f1 Does it describe one procedure? | @f1y Yes > Audit plan
-- @f2 (end) Overall audit strategy
+# The partner __@ti1 is responsible for all of it__
+buckets h=210
+- @g1 ![teacher] __@g1b* Direction__
+  - @g1c What to do, and // __@g1d which risks to watch__
+- @g2 ![tutoring] __@g2b* Supervision__
+  - @g2c Follow the work, // __@g2d deal with problems__
+- @g3 ![audit] __@g3b* Review__
+  - @g3c Does it support // __@g3d the conclusion__?
+--- @more
+# How much? It __@ti2 follows the risk__
+cards h=230
+- @h1 ![system-setup] The new system ;; A new staff member ;; @h1b __@h1c* More supervision__
+- @h2 ![bank] Cash ;; __@h2b A senior who knows it__ ;; @h2c __@h2d* Less supervision__
+--- @time
+# Start from the hours it __@ti3 really took__
+bridge h=460
+- @t1 (start) Last year, // actual | ((@t1b=black 320))
+- @t2 New // system | __@t2b +50__
+- @t3 Cub Toys | __@t3b +60__
+- @t4 More // sales | __@t4b +20__
+- @t5 (total) This year's // budget | ((@t5b 450))
+--- @pbc
+# Tell Koala Inc. __@ti4 what to get ready__
+doc "Prepared by client" list (PBC) ;; Koala Inc., Year 2
+- @e1 __@e1b Old balances, matched to new__ | IT manager, November 1
+- @e2 __@e2b The contract to buy Cub Toys__ | Controller, November 1
+- @e3 __@e3b Inventory lists, by warehouse__ | Controller, January 5
+text @own Each item has __@own2* an owner__, and __@due* a due date__
 ```
 
-Here's where people get caught. [a] The word "timing" is on both papers. [a1] In the strategy, it's the calendar for the whole audit. When is the report due? When do we meet with the audit committee? [a2] In the plan, it's about one procedure. When do we count the inventory? [b] Risk works the same way. [b1] The strategy says where it is, [b2] and the plan says what we do about it. So don't go by the word. [f1] Ask if it describes one procedure. [f1y] If it does, it's in the plan. [f2] If it's about the whole audit, it's strategy. And what about using a specialist? That sounds like a small detail. But it's a decision about who does the work, so it's strategy.
+Other people do most of the steps, but the engagement partner [ti1] is responsible for the whole audit. So we plan three more things. [g1] [g1b] Direction means that we tell people what to do, and [g1c] [g1d] which risks to watch for. [g2] [g2b] Supervision means that we follow the work, and [g2c] [g2d] deal with problems. [g3] And in [g3b] a review, we check that the finished work [g3c] [g3d] supports the conclusion. [more] How much of it do we need? That [ti2] follows the risk, and the people. [h1] The new system is a higher risk, with a new staff member on it, [h1b] so we plan [h1c] more. [h2] Cash is a lower risk, with [h2b] a senior who knows it well, [h2c] so we plan [h2d] less. [time] The time budget starts from the hours that last year's work [ti3] really took, [t1] which is [t1b] 320. [t2] Add [t2b] 50 for the new system, [t3] [t3b] 60 for Cub, [t4] and [t4b] 20 for the bigger sales test. [t5] This year's budget is [t5b] 450 hours. [pbc] And we tell Koala [ti4] what to get ready, on a list called prepared by client, or {PBC|P B C}. [e1] We want [e1b] the old balances matched to the new ones, [e2] [e2b] the contract for Cub Toys, [e3] and [e3b] inventory lists. [own] Each item has [own2] an owner, and [due] a due date.
 
-## You sort them (sort)
+## Who hears about the plan (tell)
 
 ```screen
-# Which paper does each one go on?
-[left 62]
-table tight  | For Koala's audit
-- @t1 1 | <Set materiality
-- @t2 2 | <Finish interim work by November 20
-- @t3 3 | <Recount 15 items at Cub's warehouse
-- @t4 4 | <Ask the warehouse manager about returns
+# Tell the board __@ti1 the outline__
+[left 38]
+image board 1:1 w=500
 [right]
-countdown Strategy, or plan?
---- @done
-# Asking a question is a procedure, too
-table  | Why | Paper
-- @a1 Set materiality | @b1 For the whole audit | @d1 Strategy
-- @a2 Interim work by November 20 | @b2 A key date | @d2 Strategy
-- @a3 Recount 15 items | @b3 The extent of one test | @d3 Plan
-- @a4 Ask about returns | @b4 Risk assessment procedure | @d4 Plan
-```
-
-You try it. Here are four notes for Koala's file. [t1] Set materiality. [t2] Finish the interim work by November 20. [t3] Recount 15 items at Cub's warehouse. [t4] And ask the warehouse manager how returns are handled. Which ones go on the strategy, and which ones in the plan? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] Materiality [b1] is one number for all of the statements, [d1] so it's strategy. [a2] The interim date [b2] is part of the calendar, [d2] so that's strategy, too. [a3] 15 items [b3] is how much of one test to do. [d3] That's the plan. [a4] The last one is harder, since asking a question doesn't feel like a test. But it's how we learn about the business, and where the risks are. [b4] That's called a risk assessment procedure, [d4] and those go in the plan, right beside the tests.
-
-## Count the hours (hours)
-
-```screen
-# The changes take 130 more hours
-[left 60]
-bridge h=520
-- @h0 (start) Year 1 | 320
-- @h1 System | +50
-- @h2 Cub Toys | +60
-- @h3 Sales | +20
-- @h4 (total) Year 2 | 450
+big @cg Those charged with governance
+list ticks
+- @v1 The planned __@v1b* scope and timing__
+- @v2 The __@v2b* significant risks__ we found
+--- @keep
+# Keep __@ti2 the details__ to ourselves
+[left 38]
+image surprise-visit 1:1 w=500
 [right]
-note @act Start from the real hours ;; Not from last year's budget
-note @req Ask Koala for more ;; A list of what it will prepare, with a name and a due date
+list
+- (x@x1) @x1 Where we will count __@x1b=yellow by surprise__
+- (x@x2) @x2 Which __@x2b=yellow journal entries__ we will test
+text @why If they can predict a test, // it is __@why2* less effective__
 ```
 
-Every one of those changes takes somebody's time, so we need a time budget. [h0] Start with the hours that last year really took. For Koala, that was 320. [act] Use the real hours, not what somebody hoped for in last year's budget. [h1] Then add 50 for the new system, [h2] 60 for Cub Toys, [h3] and 20 for the sales. [h4] That's 450. [req] We also send Koala a list of what we need, with a name and a due date on every line. You'll hear people call it the {PBC|P B C} list, for "prepared by client." This year it needs something new, a schedule that shows how the balances moved from the old system to the new one.
+Somebody else has to hear about the plan: [cg] the people charged with governance, such as Koala's board. We give them [ti1] the outline. [v1] That's the planned [v1b] scope and timing, [v2] and the [v2b] significant risks that we found. [keep] But we keep [ti2] the details to ourselves. [x1] We don't say where we'll count toys [x1b] by surprise, [x2] or which [x2b] journal entries we'll test. [why] If they can predict a test, it's [why2] less effective.
 
-## November (revise)
+## A first audit, and 30 branches (other)
 
 ```screen
-# The new system doesn't make anybody check
-buckets
-- @st Overall audit strategy
-  - @st1 ~~@st2 Rely on Koala's check of each bill~~
-  - @st3! Rely on our own tests
-- @pl Audit plan
-  - @pl1 ~~@pl2 Look at 20 bills~~
-  - @pl3! Look at 60 bills
-note @both! Neither paper is finished until the audit is ;; Update both, and keep them in the file
+# A first audit also needs __@ti1 opening balances__
+timeline -1..24.6 pad=0
+- @y0 year gray 0..12 Year 1: another auditor
+- @y1 year green 12..24 Year 2: our first audit
+- @op 12 w=420 __@op2* December 31__ ;; __@op3 What Year 1 left behind__
+list plain
+- @ob1 Could a mistake in them __@ob1b* change this year's numbers__?
+- @ob2 Were the accounting policies __@ob2b* the same__ in both years?
+--- @iss
+# A public company: attention __@ti2 follows risk, not size__
+[left 48]
+svg h=430
+<many name="store" count="30" across="6" x="20" y="16" size="60" step="84" green="17 17" data-at="big" />
+[right]
+list plain
+- @is0 The PCAOB's rule, for issuers
+- @is1 30 branches, // each __@is1b under 2%__ of sales
+- @is2 __@is2b One billing system__: test it
+- @big One __@big2* unusually large sale__ // in the last week: test that sale
 ```
 
-It's November now. We walk that purchase through the new system, and there's a problem. [st] Koala is supposed to check every bill before it pays. [st1] We were going to rely on that. But the new system doesn't make anybody do it. So which paper do we fix? [pause 1.5] [st2] The strategy, because we can't rely on that check anymore. [st3] We'll have to get there with our own tests. [pl] And that means the plan, too. [pl1] We were going to look at 20 bills, [pl2] and that won't be enough. [pl3] Let's say 60. [both] Planning doesn't end when the testing starts. Whenever you learn something that changes the risks, you go back and update both.
+Two kinds of audit need a little more. First, a client that's new to us. Its year starts with [ti1] opening balances, [y0] which another auditor audited in Year 1. [y1] In our first year, [op] [op2] we need evidence about [op3] those balances, too. [ob1] Could a mistake in them [ob1b] change this year's numbers? [ob2] And were the accounting policies [ob2b] the same in both years? [iss] Second, a public company with many locations. [is0] The PCAOB's rule is that our attention [ti2] follows risk, not size. [is1] Say that there are 30 branches, and each has [is1b] under 2% of the sales. [is2] They all use [is2b] one billing system, so we test that system, and we don't go to every branch. [big] But one branch recorded [big2] an unusually large sale in the last week of the year. So we test that sale.
 
-## Before you copy a file (recap)
+## When the plan is wrong (nov)
 
 ```screen
-# Fix last year's file in four steps
+# In November, we find out __@ti1=yellow we were wrong__
+[left 38]
+image bills 1:1 w=460
+[right]
+list plain
+- @u1 In the old system, someone __@u1b checked // each bill__ before it was paid
+- @u2 The new one __@u2b=yellow* does not make anyone check__
+--- @fix
+# So __@ti2 both papers__ change again
+table Paying bills | October | November
+- @f1 __@f1b* Strategy__ | Rely on // the control | @f1c __@f1d* Do not rely // on it__
+- @f2 __@f2b* Plan__ | ((@f2c=black 20 bills)) | @f2d ((@f2e 60 bills))
+text @log Both changes, and __@log2* the reasons__, go in the file
+--- @never
+# Planning __@ti3 never really stops__
+[left 38]
+image hourglass 1:1 w=440
+[right]
+text @nv1 A business is bought in November, // when the plan is __@nv1b already written__
+list ticks
+- @nv2 Update __@nv2b* the strategy__
+- @nv3 Update __@nv3b* the plan__
+```
+
+In November, we're testing how Koala pays its bills, and [ti1] we find out that we were wrong. [u1] In the old system, somebody had to [u1b] check each bill before it was paid, and we planned to rely on that. [u2] But the new system [u2b] doesn't make anybody check. [fix] So [ti2] both papers change again. [f1] In [f1b] the strategy, [f1c] we [f1d] don't rely on that control anymore. [f2] And in [f2b] the plan, instead of [f2c] 20 bills, [f2d] we look at [f2e] 60. [log] We write down both changes, and [log2] the reasons for them. [never] So planning [ti3] goes on for the whole audit. [nv1] What if a client buys a business in November, when the plan is [nv1b] already written? [nv2] You update [nv2b] the strategy, [nv3] and [nv3b] the plan.
+
+## Both papers on one screen (recap)
+
+```screen
+# From last year's file to this year's plan
 recap
-- @r1 What is different this year? | Mistakes, systems, companies, people, rules
-- @r2 Is it about the whole audit? | Overall audit strategy
-- @r3 Is it about one procedure? | Audit plan: nature, timing, and extent
-- @r4 Did something new come up? | Update both papers
+- @r1 :handshake: Before planning | __@z1* The client, ethics, and the terms__
+- @r2 :telescope: The strategy | __@z2* Scope, timing, and direction__
+- @r3 :clipboard-list: The plan | __@z3* Nature, timing, and extent__ of each step
+- @r4 :folder-open: Last year's file | A start: ask __@z4* what has changed__
+- @r5 :users: The team | More supervision __@z5* where risk is higher__
+- @r6 :refresh-cw: New facts | Change __@z6* both papers__, and write down why
 ```
 
-So when somebody hands you last year's file, [r1] ask what's different: old mistakes, new systems, new companies, new people, new rules. [r2] If it's about the whole audit, it goes on the strategy. [r3] If it's about one procedure, it goes in the plan, with its nature, timing, and extent. [r4] And when something new comes up, even in the middle of the audit, go back to both.
-
-## Sort one from the book (question)
-
-Here's one from the book, about an audit of Polar Inc. You get four decisions. Three of them belong on one paper, and you want the one that belongs on the other. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one is about a single procedure
-[left 42]
-table Decision | What it sets
-- @a Dates | Reporting objectives
-- @b Specialist | Resources
-- @c Locations | Scope
-- (hl@d2) @d Sample size | Extent of one test
-[right]
-answers
-- @x1 The dates for communicating... ;; A key date, so strategy
-- @ok The sample size...
-- @x2 The decision to use... ;; Who does the work, so strategy
-- @x3 The locations and subsidiaries... ;; Scope, so strategy
-```
-
-The question wants the audit plan, so look for the one that describes a single procedure. [a] The dates for talking to the audit committee [x1] are part of the calendar for the whole audit. That's strategy. [b] Using a valuation specialist is a decision about who does the work, [x2] so that's strategy, too, even though it's only for goodwill. [c] The locations [x3] are the scope. [d] And that leaves the sample size. [d2] It's how many receivables to confirm, so it's the extent of one test. [ok] That goes in the plan.
+So, [r1] before you plan, check [z1] the client, your ethics, and the terms. [r2] The strategy sets [z2] the scope, the timing, and the direction. [r3] The plan gives [z3] the nature, timing, and extent of each step. [r4] Start from last year's file, and ask [z4] what has changed. [r5] Supervise and review more [z5] where the risk is higher. [r6] And when you learn something new, change [z6] both papers, and write down why.
 
 ## Where to go next (outro)
 
-So last year's file is a good place to start. It just isn't this year's audit. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you sort the decisions for another audit. [next] In the next video, we'll look outside the company, at prices, paychecks, and recessions, and what they do to a client's numbers. [date] See you there.
+A good plan isn't one that never changes. It's one that changes as soon as the client does. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we look outside the client, at prices, incomes, and recessions, and at what they do to the numbers. [date] See you there.

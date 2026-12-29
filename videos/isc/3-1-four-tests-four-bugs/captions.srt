@@ -1,706 +1,706 @@
 1
-00:00:03,022 --> 00:00:05,502
+00:00:05,872 --> 00:00:08,352
 Grizzly Inc. wants its
 customers to pay faster.
 
 2
-00:00:05,502 --> 00:00:09,442
+00:00:08,352 --> 00:00:12,292
 So the billing manager asks for one
 small change to the billing program.
 
 3
-00:00:09,642 --> 00:00:12,882
+00:00:12,492 --> 00:00:15,732
 Give people 2% off, if
 they pay within 10 days.
 
 4
-00:00:12,882 --> 00:00:14,902
+00:00:15,732 --> 00:00:17,752
 A developer writes it, and runs it.
 
 5
-00:00:14,902 --> 00:00:16,782
+00:00:17,752 --> 00:00:19,632
 No errors, no warnings.
 
 6
-00:00:16,782 --> 00:00:18,322
+00:00:19,632 --> 00:00:21,172
 So can it go live?
 
 7
-00:00:18,442 --> 00:00:19,382
+00:00:21,292 --> 00:00:22,232
 Not yet.
 
 8
-00:00:19,382 --> 00:00:21,002
+00:00:22,232 --> 00:00:23,852
 There are four mistakes in it.
 
 9
-00:00:21,002 --> 00:00:23,686
+00:00:23,852 --> 00:00:26,536
 And if you ran that same
 check a hundred times,
 
 10
-00:00:23,686 --> 00:00:26,662
+00:00:26,536 --> 00:00:29,512
 it'd tell you the same
 thing a hundred times.
 
 11
-00:00:26,662 --> 00:00:27,682
+00:00:29,512 --> 00:00:30,532
 No errors.
 
 12
-00:00:29,232 --> 00:00:32,292
+00:00:32,082 --> 00:00:35,142
 In this video, we'll send this
 change through four tests.
 
 13
-00:00:32,292 --> 00:00:34,552
+00:00:35,142 --> 00:00:37,402
 Each one is there for a
 different kind of mistake,
 
 14
-00:00:34,552 --> 00:00:36,592
+00:00:37,402 --> 00:00:39,442
 and you'll see what each one catches.
 
 15
-00:00:38,182 --> 00:00:41,465
+00:00:41,032 --> 00:00:44,315
 AUD followed one change from the
 request to the day it went live,
 
 16
-00:00:41,465 --> 00:00:44,582
+00:00:44,315 --> 00:00:47,432
 and said that it gets tested
 in a copy of the system.
 
 17
-00:00:44,582 --> 00:00:46,422
+00:00:47,432 --> 00:00:49,272
 Here, we'll open up that one step.
 
 18
-00:00:46,602 --> 00:00:48,902
+00:00:49,452 --> 00:00:51,752
 A careful company keeps three copies.
 
 19
-00:00:48,902 --> 00:00:51,062
+00:00:51,752 --> 00:00:53,912
 In development, programmers
 write the change.
 
 20
-00:00:51,182 --> 00:00:53,362
+00:00:54,032 --> 00:00:56,212
 In staging, other people try to break it.
 
 21
-00:00:53,562 --> 00:00:56,882
+00:00:56,412 --> 00:00:59,732
 And production is the real thing,
 with real customers in it.
 
 22
-00:00:57,122 --> 00:00:59,422
+00:00:59,972 --> 00:01:02,272
 Programmers shouldn't be
 able to touch that one.
 
 23
-00:00:59,522 --> 00:01:02,982
+00:01:02,372 --> 00:01:05,832
 Somebody else moves the change over,
 once it's been tested and approved.
 
 24
-00:01:04,532 --> 00:01:07,472
+00:01:07,382 --> 00:01:10,322
 Now, staging should be as close
 to production as you can get it,
 
 25
-00:01:07,472 --> 00:01:09,992
+00:01:10,322 --> 00:01:12,842
 down to the same version
 of the same software.
 
 26
-00:01:10,212 --> 00:01:12,692
+00:01:13,062 --> 00:01:15,542
 If it isn't, passing there
 doesn't tell you much.
 
 27
-00:01:12,692 --> 00:01:14,592
+00:01:15,542 --> 00:01:17,442
 You want realistic amounts, too.
 
 28
-00:01:14,752 --> 00:01:17,172
+00:01:17,602 --> 00:01:20,022
 But some things you
 don't copy as they are.
 
 29
-00:01:17,172 --> 00:01:19,413
+00:01:20,022 --> 00:01:22,263
 The names and the bank
 accounts get masked,
 
 30
-00:01:19,413 --> 00:01:21,634
+00:01:22,263 --> 00:01:24,484
 because a lot of people
 can get into staging,
 
 31
-00:01:21,634 --> 00:01:23,772
+00:01:24,484 --> 00:01:26,622
 and none of them needs to see those.
 
 32
-00:01:25,344 --> 00:01:27,484
+00:01:28,194 --> 00:01:30,334
 The first test is the smallest.
 
 33
-00:01:27,484 --> 00:01:30,631
+00:01:30,334 --> 00:01:33,481
 The developer takes one piece, the
 one that works out the discount,
 
 34
-00:01:30,631 --> 00:01:31,864
+00:01:33,481 --> 00:01:34,714
 and runs it alone.
 
 35
-00:01:32,084 --> 00:01:35,704
+00:01:34,934 --> 00:01:38,554
 It's an invoice for $1,000, paid on day 5.
 
 36
-00:01:35,944 --> 00:01:38,264
+00:01:38,794 --> 00:01:41,114
 Two percent of that is $20.
 
 37
-00:01:38,264 --> 00:01:40,204
+00:01:41,114 --> 00:01:43,054
 It says $200.
 
 38
-00:01:40,204 --> 00:01:41,264
+00:01:43,054 --> 00:01:44,114
 And there it is.
 
 39
-00:01:41,264 --> 00:01:43,144
+00:01:44,114 --> 00:01:45,994
 Somebody typed 20%.
 
 40
-00:01:43,424 --> 00:01:45,044
+00:01:46,274 --> 00:01:47,894
 Why was there no error message?
 
 41
-00:01:45,304 --> 00:01:48,144
+00:01:48,154 --> 00:01:50,994
 Because the program did
 exactly what it was told.
 
 42
-00:01:48,424 --> 00:01:51,584
+00:01:51,274 --> 00:01:54,434
 This is a unit test, and it's
 the developer's own job.
 
 43
-00:01:51,764 --> 00:01:54,364
+00:01:54,614 --> 00:01:57,214
 It takes a minute, and it's
 found our first mistake.
 
 44
-00:01:54,364 --> 00:01:56,728
+00:01:57,214 --> 00:01:59,578
 So the developer fixes
 it, the piece passes,
 
 45
-00:01:56,728 --> 00:01:58,964
+00:01:59,578 --> 00:02:01,814
 and the change moves on to staging.
 
 46
-00:01:59,424 --> 00:02:01,724
+00:02:02,274 --> 00:02:04,574
 By the way, there's another
 mistake on this screen.
 
 47
-00:02:01,724 --> 00:02:02,684
+00:02:04,574 --> 00:02:05,534
 Did you see it?
 
 48
-00:02:03,353 --> 00:02:04,533
+00:02:06,203 --> 00:02:07,383
 Hold that thought.
 
 49
-00:02:06,140 --> 00:02:08,980
+00:02:08,990 --> 00:02:11,830
 In staging, the quality
 assurance team takes over.
 
 50
-00:02:08,980 --> 00:02:10,520
+00:02:11,830 --> 00:02:13,370
 People call them QA.
 
 51
-00:02:10,520 --> 00:02:11,900
+00:02:13,370 --> 00:02:14,750
 They join the pieces up.
 
 52
-00:02:12,000 --> 00:02:16,080
+00:02:14,850 --> 00:02:18,930
 Billing works out a discount of $20,
 and sends it to the general ledger.
 
 53
-00:02:16,200 --> 00:02:20,160
+00:02:19,050 --> 00:02:23,010
 But Billing counts in cents,
 so what it sends is 2,000.
 
 54
-00:02:20,160 --> 00:02:21,980
+00:02:23,010 --> 00:02:24,830
 The ledger counts in dollars.
 
 55
-00:02:21,980 --> 00:02:25,940
+00:02:24,830 --> 00:02:28,790
 It reads 2,000, and records
 a discount of $2,000.
 
 56
-00:02:26,080 --> 00:02:27,780
+00:02:28,930 --> 00:02:30,630
 So which one's broken?
 
 57
-00:02:29,017 --> 00:02:29,657
+00:02:31,867 --> 00:02:32,507
 Neither.
 
 58
-00:02:29,657 --> 00:02:32,057
+00:02:32,507 --> 00:02:34,907
 Test either of them alone, and it passes.
 
 59
-00:02:32,057 --> 00:02:34,097
+00:02:34,907 --> 00:02:36,947
 The mistake is in the gap between them,
 
 60
-00:02:34,097 --> 00:02:37,097
+00:02:36,947 --> 00:02:39,947
 so you only see it when one
 hands something to the other.
 
 61
-00:02:37,097 --> 00:02:38,837
+00:02:39,947 --> 00:02:41,687
 That's an integration test.
 
 62
-00:02:40,387 --> 00:02:42,975
+00:02:43,237 --> 00:02:45,825
 Then QA tests the whole system at once.
 
 63
-00:02:42,975 --> 00:02:44,779
+00:02:45,825 --> 00:02:47,629
 They compare it with the specification,
 
 64
-00:02:44,779 --> 00:02:48,155
+00:02:47,629 --> 00:02:51,005
 which is the written list of
 everything that the system has to do.
 
 65
-00:02:48,395 --> 00:02:51,878
+00:02:51,245 --> 00:02:54,728
 One line on Grizzly's list says that
 the customer statements have to be
 
 66
-00:02:51,878 --> 00:02:53,515
+00:02:54,728 --> 00:02:56,365
 ready by 6 in the morning.
 
 67
-00:02:53,515 --> 00:02:58,295
+00:02:56,365 --> 00:03:01,145
 So QA loads a full month of invoices,
 and starts the run at 10 at night.
 
 68
-00:02:58,495 --> 00:03:00,535
+00:03:01,345 --> 00:03:03,385
 Six o'clock comes, and it's still going.
 
 69
-00:03:00,535 --> 00:03:02,535
+00:03:03,385 --> 00:03:05,385
 It finishes at 9:30.
 
 70
-00:03:02,535 --> 00:03:05,255
+00:03:05,385 --> 00:03:08,105
 The discount is right now,
 and so is the ledger.
 
 71
-00:03:05,255 --> 00:03:08,635
+00:03:08,105 --> 00:03:11,485
 But looking up every payment date
 has made the whole thing slow.
 
 72
-00:03:08,635 --> 00:03:10,855
+00:03:11,485 --> 00:03:13,705
 And with one invoice, who'd ever know?
 
 73
-00:03:10,855 --> 00:03:12,292
+00:03:13,705 --> 00:03:15,142
 You need the complete system,
 
 74
-00:03:12,292 --> 00:03:14,895
+00:03:15,142 --> 00:03:17,745
 doing as much work as
 it'll really have to do.
 
 75
-00:03:16,495 --> 00:03:20,135
+00:03:19,345 --> 00:03:22,985
 So now it's fast, and it does
 everything in the specification.
 
 76
-00:03:20,135 --> 00:03:24,075
+00:03:22,985 --> 00:03:26,925
 There's one test left, and it belongs
 to the people who asked for this.
 
 77
-00:03:24,075 --> 00:03:27,735
+00:03:26,925 --> 00:03:30,585
 Before anybody built it, the billing
 manager wrote down what it had to do.
 
 78
-00:03:27,855 --> 00:03:29,675
+00:03:30,705 --> 00:03:32,525
 Those are the acceptance criteria.
 
 79
-00:03:29,815 --> 00:03:32,175
+00:03:32,665 --> 00:03:35,025
 Pay on day 10, and you get the discount.
 
 80
-00:03:32,175 --> 00:03:34,315
+00:03:35,025 --> 00:03:37,165
 Pay on day 11, and you don't.
 
 81
-00:03:34,315 --> 00:03:36,815
+00:03:37,165 --> 00:03:39,665
 And it goes to the account
 for sales discounts.
 
 82
-00:03:37,055 --> 00:03:40,555
+00:03:39,905 --> 00:03:43,405
 Now a billing clerk types in an
 invoice that was paid on day 10.
 
 83
-00:03:40,655 --> 00:03:42,075
+00:03:43,505 --> 00:03:44,925
 And there's no discount.
 
 84
-00:03:42,335 --> 00:03:44,615
+00:03:45,185 --> 00:03:47,465
 Here's the line that was
 on the screen before.
 
 85
-00:03:44,715 --> 00:03:48,955
+00:03:47,565 --> 00:03:51,805
 Everybody in IT had read "within
 10 days" as fewer than 10.
 
 86
-00:03:48,955 --> 00:03:52,955
+00:03:51,805 --> 00:03:55,805
 The code said that, the specification
 said that, and so did the tests.
 
 87
-00:03:52,955 --> 00:03:55,795
+00:03:55,805 --> 00:03:58,645
 They all agreed with each
 other, and they were all wrong.
 
 88
-00:03:55,795 --> 00:03:57,755
+00:03:58,645 --> 00:04:00,605
 That's why the users run this one.
 
 89
-00:03:57,755 --> 00:03:59,975
+00:04:00,605 --> 00:04:02,825
 It's called user acceptance testing.
 
 90
-00:03:59,975 --> 00:04:03,555
+00:04:02,825 --> 00:04:06,405
 And when it passes, the
 business owner signs, not IT.
 
 91
-00:04:03,695 --> 00:04:06,395
+00:04:06,545 --> 00:04:09,245
 If IT signs, it's grading its own work.
 
 92
-00:04:08,005 --> 00:04:09,585
+00:04:10,855 --> 00:04:12,435
 Let's look at all four together.
 
 93
-00:04:09,585 --> 00:04:13,145
+00:04:12,435 --> 00:04:15,995
 The tests go from small to
 large, and from left to right.
 
 94
-00:04:13,405 --> 00:04:16,145
+00:04:16,255 --> 00:04:18,995
 The wrong rate didn't get
 past the developer's desk.
 
 95
-00:04:16,145 --> 00:04:19,567
+00:04:18,995 --> 00:04:22,417
 The mix-up between cents and
 dollars got through the unit test,
 
 96
-00:04:19,567 --> 00:04:21,525
+00:04:22,417 --> 00:04:24,375
 because each piece was fine.
 
 97
-00:04:21,525 --> 00:04:25,525
+00:04:24,375 --> 00:04:28,375
 The slow night got through two
 tests, and day 10 got through three.
 
 98
-00:04:25,645 --> 00:04:27,625
+00:04:28,495 --> 00:04:30,475
 And nothing got to production.
 
 99
-00:04:27,785 --> 00:04:29,685
+00:04:30,635 --> 00:04:32,535
 Now look at who runs each one.
 
 100
-00:04:29,685 --> 00:04:33,345
+00:04:32,535 --> 00:04:36,195
 The further it goes, the further it
 gets from the person who wrote it.
 
 101
-00:04:34,920 --> 00:04:38,360
+00:04:37,770 --> 00:04:41,210
 So the developer fixes day
 10, and now it passes.
 
 102
-00:04:38,360 --> 00:04:39,300
+00:04:41,210 --> 00:04:42,150
 Are we done?
 
 103
-00:04:40,007 --> 00:04:42,647
+00:04:42,857 --> 00:04:45,497
 Not yet, because that
 fix is a change, too.
 
 104
-00:04:42,827 --> 00:04:46,185
+00:04:45,677 --> 00:04:49,035
 So QA pulls out all the tests that
 the system passed last quarter,
 
 105
-00:04:46,185 --> 00:04:47,667
+00:04:49,035 --> 00:04:50,517
 and runs them again.
 
 106
-00:04:47,667 --> 00:04:48,987
+00:04:50,517 --> 00:04:51,837
 Invoice numbers are fine.
 
 107
-00:04:48,987 --> 00:04:50,367
+00:04:51,837 --> 00:04:53,217
 Sales tax is fine.
 
 108
-00:04:50,367 --> 00:04:51,527
+00:04:53,217 --> 00:04:54,377
 And credit memos?
 
 109
-00:04:51,527 --> 00:04:55,667
+00:04:54,377 --> 00:04:58,517
 They worked this morning, and now
 every one of them is 2% too small.
 
 110
-00:04:55,767 --> 00:04:57,367
+00:04:58,617 --> 00:05:00,217
 That's a regression test.
 
 111
-00:04:57,367 --> 00:04:58,511
+00:05:00,217 --> 00:05:01,361
 You rerun the old tests,
 
 112
-00:04:58,511 --> 00:05:01,427
+00:05:01,361 --> 00:05:04,277
 to see if the change broke
 something that used to work.
 
 113
-00:05:01,567 --> 00:05:03,707
+00:05:04,417 --> 00:05:06,557
 It isn't a fifth step after the others.
 
 114
-00:05:03,707 --> 00:05:06,467
+00:05:06,557 --> 00:05:09,317
 You can do it at any level,
 whenever something changes.
 
 115
-00:05:08,089 --> 00:05:10,689
+00:05:10,939 --> 00:05:13,539
 Now you're the auditor, on
 another change like this one.
 
 116
-00:05:10,689 --> 00:05:11,729
+00:05:13,539 --> 00:05:14,579
 Here's its ticket.
 
 117
-00:05:11,729 --> 00:05:12,829
+00:05:14,579 --> 00:05:15,679
 What's wrong with it?
 
 118
-00:05:13,009 --> 00:05:14,969
+00:05:15,859 --> 00:05:17,819
 The developer ran the unit test.
 
 119
-00:05:14,969 --> 00:05:17,289
+00:05:17,819 --> 00:05:20,139
 QA did the next one,
 and the one after that.
 
 120
-00:05:17,289 --> 00:05:19,829
+00:05:20,139 --> 00:05:22,679
 And the IT manager signed the acceptance.
 
 121
-00:05:21,143 --> 00:05:22,383
+00:05:23,993 --> 00:05:25,233
 It's the last line.
 
 122
-00:05:22,383 --> 00:05:25,503
+00:05:25,233 --> 00:05:28,353
 Every test was done, in the
 right order, in the right place.
 
 123
-00:05:25,503 --> 00:05:27,463
+00:05:28,353 --> 00:05:30,313
 But nobody in billing ever tried it.
 
 124
-00:05:27,643 --> 00:05:30,503
+00:05:30,493 --> 00:05:33,353
 So the people who asked for
 the change never got to look.
 
 125
-00:05:30,503 --> 00:05:32,723
+00:05:33,353 --> 00:05:35,573
 And check the date on
 the acceptance criteria.
 
 126
-00:05:32,903 --> 00:05:35,432
+00:05:35,753 --> 00:05:38,282
 If somebody wrote them after
 the program was built,
 
 127
-00:05:35,432 --> 00:05:37,583
+00:05:38,282 --> 00:05:40,433
 they'll describe whatever got built.
 
 128
-00:05:39,164 --> 00:05:41,422
+00:05:42,014 --> 00:05:44,272
 On the exam, you'll
 usually get a short story,
 
 129
-00:05:41,422 --> 00:05:43,264
+00:05:44,272 --> 00:05:46,114
 and you have to name the test.
 
 130
-00:05:43,264 --> 00:05:45,604
+00:05:46,114 --> 00:05:48,454
 So ask what somebody's trying to find out.
 
 131
-00:05:45,604 --> 00:05:47,804
+00:05:48,454 --> 00:05:50,654
 If it's one piece, it's a unit test.
 
 132
-00:05:47,804 --> 00:05:51,184
+00:05:50,654 --> 00:05:54,034
 If it's one piece handing something
 to another, that's integration.
 
 133
-00:05:51,324 --> 00:05:55,044
+00:05:54,174 --> 00:05:57,894
 The whole system against its
 specification is a system test.
 
 134
-00:05:55,044 --> 00:05:58,304
+00:05:57,894 --> 00:06:01,154
 The users, and what they
 asked for, that's acceptance.
 
 135
-00:05:58,304 --> 00:06:02,164
+00:06:01,154 --> 00:06:05,014
 And if they're running old tests again
 after a change, it's regression.
 
 136
-00:06:03,714 --> 00:06:04,990
+00:06:06,564 --> 00:06:07,840
 Here's one from the chapter.
 
 137
-00:06:04,990 --> 00:06:08,250
+00:06:07,840 --> 00:06:11,100
 It's Bear Co. this time,
 and a new sales tax module.
 
 138
-00:06:08,370 --> 00:06:09,940
+00:06:11,220 --> 00:06:12,790
 Look at what's been tested already,
 
 139
-00:06:09,940 --> 00:06:12,170
+00:06:12,790 --> 00:06:15,020
 and then at what the team is checking now.
 
 140
-00:06:12,270 --> 00:06:14,250
+00:06:15,120 --> 00:06:17,100
 Stop the video here, and work it out.
 
 141
-00:06:23,146 --> 00:06:27,086
+00:06:25,996 --> 00:06:29,936
 The developers have tested the module
 alone, so the unit test is done.
 
 142
-00:06:27,086 --> 00:06:29,820
+00:06:29,936 --> 00:06:32,670
 Now QA wants to know
 if the tax gets passed
 
 143
-00:06:29,820 --> 00:06:32,146
+00:06:32,670 --> 00:06:34,996
 correctly to two other modules.
 
 144
-00:06:32,306 --> 00:06:35,646
+00:06:35,156 --> 00:06:38,496
 One piece hands a number to another,
 so it's integration testing.
 
 145
-00:06:35,646 --> 00:06:38,706
+00:06:38,496 --> 00:06:41,556
 If you picked unit testing,
 that's the step before this one.
 
 146
-00:06:38,906 --> 00:06:42,439
+00:06:41,756 --> 00:06:45,289
 System testing would take in the
 whole system and its specification,
 
 147
-00:06:42,439 --> 00:06:44,466
+00:06:45,289 --> 00:06:47,316
 and this is only three modules.
 
 148
-00:06:44,466 --> 00:06:48,126
+00:06:47,316 --> 00:06:50,976
 And acceptance testing asks the
 users if it's what they wanted.
 
 149
-00:06:48,126 --> 00:06:49,666
+00:06:50,976 --> 00:06:52,516
 Nobody has asked them yet.
 
 150
-00:06:51,240 --> 00:06:54,847
+00:06:54,090 --> 00:06:57,697
 So when somebody tells you that a
 change was tested, ask which test,
 
 151
-00:06:54,847 --> 00:06:56,240
+00:06:57,697 --> 00:06:59,090
 and ask who ran it.
 
 152
-00:06:56,360 --> 00:06:58,582
+00:06:59,210 --> 00:07:01,432
 The full chapter is free on cpabear.com,
 
 153
-00:06:58,582 --> 00:07:02,340
+00:07:01,432 --> 00:07:05,190
 along with practice questions
 and a simulation on all of this.
 
 154
-00:07:02,440 --> 00:07:05,472
+00:07:05,290 --> 00:07:08,322
 In the next video, an auditor
 gets a pile of change tickets,
 
 155
-00:07:05,472 --> 00:07:07,660
+00:07:08,322 --> 00:07:10,510
 and every one of them looks perfect.
 
 156
-00:07:07,820 --> 00:07:10,180
+00:07:10,670 --> 00:07:13,030
 We'll find the two changes
 that aren't in the pile.
 
 157
-00:07:10,180 --> 00:07:11,000
+00:07:13,030 --> 00:07:13,850
 See you there.

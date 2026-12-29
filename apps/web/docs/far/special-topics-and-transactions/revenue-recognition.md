@@ -59,6 +59,16 @@ A modification is treated as a **separate contract** when both conditions are me
 
 If the modification is not a separate contract, it is accounted for in one of two ways. If the remaining goods or services are distinct from those already transferred, the entity accounts for it **prospectively**, as if it had terminated the old contract and created a new one. If they are not distinct, the entity records a **cumulative catch-up adjustment** to revenue on the existing contract. Under the prospective method, the consideration not yet recognized under the original contract and the consideration added by the modification are pooled and allocated to the goods or services still to be delivered; revenue already recognized is not adjusted.
 
+```drawing
+# Two questions, in order, decide how a modification is recorded
+text: Two questions, in order. Are the added goods distinct, and sold at their standalone selling price? If yes, they are a separate contract. If no, is what is left to deliver distinct from what was already delivered? If yes, the change is accounted for prospectively, and the price of everything left is pooled. If no, there is a cumulative catch-up, and revenue to date is adjusted.
+slide: far/10.2/change/2
+flow
+- Are the added goods distinct, and // at their standalone selling price? | Yes > **Separate contract** ;; The old one does not change
+- Is what is left distinct // from what was delivered? | Yes > **Prospective** ;; The price of what is left is pooled
+- (end) **Cumulative catch-up** ;; Revenue to date is adjusted
+```
+
 <MultipleChoice id="MCQ-FAR-00508">
 
 Polar Co. contracts to sell a customer 1,000 units of a product for \$50 each; each unit is a distinct good. After Polar has delivered 400 units, the parties modify the contract: the customer will buy 200 more units at \$35 each. Polar's standalone selling price for the product at the time of the modification is \$45, and the \$35 price does not reflect it. During the rest of Year 1, Polar delivers 500 more units. What amount of revenue should Polar recognize for those 500 units?
@@ -125,6 +135,8 @@ Variable amounts (discounts, rebates, refunds, bonuses, penalties) are estimated
 
 Variable consideration is included only to the extent it is **probable** that a **significant reversal** of cumulative revenue will not occur when the uncertainty is resolved. This limit is called the **constraint**, and it is reassessed at each reporting date.
 
+These estimates can take away almost half of the price. In 2025, Bristol Myers Squibb had gross product sales of about \$88.1 billion. It took off about \$41.3 billion for charge-backs, rebates, returns, and discounts, amounts that it estimates when it makes a sale, and its net product sales were about \$46.8 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/R57.htm)).
+
 <MultipleChoice id="MCQ-FAR-00510">
 
 On January 1, Year 1, Grizzly Inc. contracts to build a custom machine for a customer for \$400,000, plus a \$50,000 bonus if the machine is delivered by June 30, Year 1. The bonus is earned in full or not at all, and Grizzly estimates an 80% chance of earning it. Based on its experience with similar machines, Grizzly concludes that including the bonus will not lead to a significant reversal of revenue. Grizzly will also bill the customer \$24,000 of sales tax, which it collects for the state. What transaction price should Grizzly use for the contract?
@@ -147,6 +159,20 @@ Grizzly estimates variable consideration with whichever method better predicts t
 If the timing of payments gives the customer or the entity a significant financing benefit, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed if the period between payment and transfer is expected to be **one year or less**.
 
 The adjustment works in both directions. When the entity delivers first and the customer pays later, revenue is the cash selling price, and the rest is interest income. When the customer pays well in advance, the entity is the borrower: it accrues interest expense on the contract liability, and the revenue it recognizes when it transfers the goods includes that interest.
+
+Suppose Polar Co. sells a machine with a cash price of \$200,000, and the rate is 5%. A customer that pays two years after delivery owes \$220,500, and a customer that pays \$200,000 two years before delivery has lent Polar that amount for two years:
+
+```drawing
+# The $20,500 of interest is income one way and expense the other
+text: Two bars of $220,500. When the customer pays $220,500 two years after delivery, Polar has $200,000 of revenue and $20,500 of interest income. When the customer pays $200,000 two years before delivery, Polar adds $20,500 of interest expense to the contract liability, and its revenue at delivery is all $220,500.
+slide: far/10.3/time/2
+stack max=220500 Paid after delivery: revenue of $200,000
+- green 200000 $200,000 ;; Revenue
+- gray 20500 $20,500 ;; Interest income
+stack max=220500 Paid before delivery: revenue of $220,500
+- green 200000 $200,000 ;; The cash received
+- green 20500 $20,500 ;; Interest expense
+```
 
 <MultipleChoice id="MCQ-FAR-00511">
 
@@ -231,6 +257,22 @@ Sometimes a seller expects to accept less than the price written in the contract
 A price concession is different from a credit loss, and the difference decides where a shortfall is reported. A price concession is the seller's decision to accept less, so it reduces revenue. A credit loss arises from the customer's inability to pay what it owes, a credit risk, so it is measured under the credit loss guidance and reported as **credit loss expense**, never as a reduction of revenue. That holds from the start: the allowance for expected credit losses recorded when a receivable is first recognized is also credit loss expense.
 
 Panda Industries sells equipment to a distributor in a new region for a stated price of \$500,000. To build the relationship, Panda expects to accept \$400,000, and it expects the distributor to pay that amount. The transaction price is \$400,000, and Panda recognizes \$400,000 of revenue when the distributor obtains control of the equipment. If the distributor later runs into financial trouble and Panda expects to collect only \$300,000, the \$100,000 shortfall is credit loss expense, and revenue stays at \$400,000.
+
+```drawing
+# Only one shortfall comes off revenue
+text: A bar of the $500,000 stated price. The last $100,000 is the price concession that Panda expected from the start, so revenue is $400,000. The $100,000 before that is what the distributor turns out to be unable to pay, a credit loss expense. Panda now expects to collect the first $300,000.
+slide: far/10.3/less
+stack max=500000 The stated price: $500,000
+- green 300000 $300,000 ;; What Panda now // expects to collect
+- dark 100000 $100,000 ;; Credit loss // expense
+- (hatch) 100000 $100,000 ;; Price // concession
+- (mark) 400000 Revenue: $400,000
+[phone]
+stack max=500000 Price $500,000, revenue $400,000
+- green 300000 $300,000 ;; What Panda now expects to collect
+- dark 100000 $100,000 ;; Credit loss expense
+- (hatch) 100000 $100,000 ;; Price concession
+```
 
 <MultipleChoice id="MCQ-FAR-00514">
 
@@ -345,6 +387,22 @@ The part of the change allocated to a performance obligation that is already sat
 
 Bear Co. sells a machine and a training program for \$90,000, plus a \$10,000 bonus if the customer's production line meets an output target within a year. The bonus depends on both the machine and the training, and Bear excludes it from the transaction price because a significant reversal is possible. The standalone selling prices are \$80,000 for the machine and \$20,000 for the training, so the \$90,000 is allocated \$72,000 and \$18,000. Bear delivers the machine in Year 1. Early in Year 2, before the training begins, the line meets the target. The \$10,000 is allocated 80% and 20%: Bear recognizes \$8,000 of machine revenue in Year 2 at once, and the \$2,000 for training is recognized as the training is delivered.
 
+```drawing
+# The delivered part of the bonus is revenue at once
+text: A timeline and a bar. The bonus is left out of the price when the contract begins. The machine is delivered in Year 1. Early in Year 2, the target is met and the price goes up by $10,000, before the training. Of the $10,000, $8,000 belongs to the machine, already delivered, and is revenue at once. The other $2,000 belongs to the training and is revenue later.
+slide: far/10.4/later/2
+timeline 0..24 pad=0
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 2.6 w=340 The contract ;; Bonus left out
+- 9 w=340 The machine ;; Delivered
+- 14.5 w=340 Target met ;; Price up $10,000
+- 20.6 w=340 The training ;; Still to come
+stack max=10000 The $10,000, split as at inception
+- green 8000 $8,000 ;; Machine, 80%: revenue at once
+- gray 2000 $2,000 ;; Training, 20%
+```
+
 <MultipleChoice id="MCQ-FAR-00518">
 
 On July 1, Year 1, Polar Co. agreed to sell products A and B to a customer for \$120,000, plus \$30,000 if a regulator approves the customer's new facility, which will use both products. Polar excluded the \$30,000 from the transaction price because a significant reversal was possible. At contract inception, the standalone selling prices were \$100,000 for A and \$50,000 for B. Polar delivered A in Year 1. In March, Year 2, before B was delivered, the regulator approved the facility. By then, the standalone selling prices had changed to \$125,000 for A and \$25,000 for B. What amount of revenue should Polar recognize for product A in March, Year 2, because of the approval?
@@ -408,6 +466,19 @@ Year 1 gross profit is \$200,000 (\$800,000 - \$600,000).
 
 In later years, progress is measured **cumulatively**, using the latest estimate of total costs. Revenue for the year is cumulative revenue to date less the revenue recognized in earlier years. A revised cost estimate is a change in estimate, so its whole effect falls in the current year (a **cumulative catch-up**), and earlier years are not restated. Suppose that by the end of Year 2 Kodiak has incurred \$1,170,000 in total and now expects total costs of \$1,800,000. Progress is 65% (\$1,170,000 ÷ \$1,800,000), cumulative revenue is \$1,300,000, and Year 2 revenue is \$500,000 (\$1,300,000 - \$800,000). Against Year 2 costs of \$570,000, Year 2 shows a gross loss of \$70,000, even though the contract is still profitable: cumulative gross profit is \$130,000, which is 65% of the \$200,000 now expected.
 
+```drawing
+# In Year 2, Kodiak has earned less than it already recorded
+text: Two bars of the profit expected on the whole contract. In Year 1, the contract was expected to make $500,000, and Kodiak recorded 40% of it, $200,000. In Year 2, it is expected to make only $200,000, and 65% of that is $130,000. The difference of $70,000 is Year 2's gross loss.
+slide: far/10.5/second/5
+stack max=500000 Year 1: the contract should make $500,000
+- gray 200000 $200,000 ;; 40%: recorded in Year 1
+- (hatch) 300000 $300,000 ;; Still to come
+stack max=500000 Year 2: it should make only $200,000
+- green 130000 $130,000 ;; 65%: earned to date
+- (hatch) 70000 $70,000 ;; Still to come
+small Gross loss: $200,000 - $130,000 = $70,000
+```
+
 :::warning[Loss recognition on long-term contracts]
 
 For construction-type and production-type contracts, when a contract becomes unprofitable, the **entire estimated loss is recognized immediately**, whether revenue is recognized over time or at a point in time.
@@ -415,6 +486,23 @@ For construction-type and production-type contracts, when a contract becomes unp
 Suppose instead that in Year 2 Kodiak Partners revises total estimated costs not to \$1,800,000 but to \$2,200,000. The contract now has an expected loss of \$200,000 (\$2,200,000 of costs against \$2,000,000 of revenue). The full \$200,000 loss must be reflected by the end of Year 2. Because Year 1 already recognized \$200,000 of gross profit, Year 2 reports a loss of **\$400,000**: \$200,000 to reverse the Year 1 profit plus the \$200,000 expected loss.
 
 :::
+
+```drawing
+# Year 2's $400,000 loss has two halves
+text: A running total of the contract's gross profit. Year 1 recorded a profit of $200,000. Year 2 takes the $200,000 back and then records the whole expected loss of $200,000, a loss of $400,000 for the year. The two years together show a loss of $200,000.
+slide: far/10.5/loss/3
+bridge h=380 $
+- (start) Year 1 // profit | 200000
+- Reversed // in Year 2 | -200000
+- Expected // loss | -200000
+- (total) Both // years | -200000
+[phone]
+stack max=400000 Year 2's loss: $400,000
+- gray 200000 $200,000 ;; Year 1's profit, taken back
+- dark 200000 $200,000 ;; The whole expected loss
+stack max=400000 Both years together: a loss of $200,000
+- dark 200000 $200,000 ;; The whole expected loss
+```
 
 <MultipleChoice id="MCQ-FAR-00519">
 
@@ -504,6 +592,18 @@ Kodiak satisfies the obligation over time but cannot reasonably measure progress
 ### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
 If none of the over-time criteria are met, revenue is recognized at the **point in time** when control transfers. Indicators of transfer include a present right to payment, the customer's legal title, physical possession, the significant risks and rewards of ownership, and the customer's acceptance of the asset.
+
+Boeing has both kinds of revenue, as its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R148.htm) shows. An airline gets control of a plane on the day it accepts it, however long the plane took to build. In its defense business, Boeing transfers control to the customer continuously, as it does the work:
+
+```drawing
+# What counts is when control passes, not how long the work takes
+text: Boeing's revenue for 2025. Its commercial airplanes business had $41.5 billion, 100% of it recognized at a point in time, when the customer accepted the plane. Its defense business had $27.2 billion, 99% of it recognized over time, as the work was done.
+slide: far/10.5/hook
+cards h=250
+- ![plane-keys] Commercial: $41.5 billion ;; 100% at a point in time
+- ![plane-ribs] Defense: $27.2 billion ;; 99% over time
+small Boeing's revenue in 2025
+```
 
 Bear Co. ships inventory FOB (free on board) shipping point on December 28 for \$75,000. The inventory cost \$50,000. Control transfers at shipment, so Bear Co. recognizes the sale on December 28:
 
@@ -634,6 +734,19 @@ Polar Co. has two contracts at December 31, Year 1:
 
 Contract A has \$300,000 of unbilled work, a contract asset, and \$150,000 of billings not yet collected, a receivable. Contract B has billed \$150,000 more than it has earned, a contract liability. Polar reports a \$300,000 contract asset, a \$150,000 receivable, and a \$150,000 contract liability, not a net contract asset of \$150,000.
 
+```drawing
+# Contract A is ahead of its bills, and Contract B is behind them
+text: Two bars. Contract A has $1,200,000 of work done: $750,000 billed and collected, $150,000 billed and not collected, which is a receivable, and $300,000 not billed, which is a contract asset. Contract B has billed $650,000: $500,000 for work done, and $150,000 for work still to do, which is a contract liability.
+slide: far/10.9/balances/2
+stack max=1200000 Contract A: $1,200,000 of work done
+- gray 750000 $750,000 ;; Billed and collected
+- dark 150000 $150,000 ;; Receivable
+- green 300000 $300,000 ;; Contract asset
+stack max=1200000 Contract B: $650,000 billed
+- gray 500000 $500,000 ;; Work done
+- (hatch) 150000 $150,000 ;; Contract liability
+```
+
 <MultipleChoice id="MCQ-FAR-00525">
 
 Grizzly Inc. recognizes revenue over time on two construction contracts. At December 31, Year 2, its records show:
@@ -719,6 +832,8 @@ When another party is involved in providing goods or services to a customer, the
 
 Cub Entertainment operates a ticket marketplace. For standard listings, Cub never takes possession of the tickets and has no pricing discretion. It simply connects the seller and buyer and earns a 15% commission. Cub is an **agent** and recognizes revenue equal to its commission.
 
+The answer can cut a company's revenue by more than half. When Groupon filed to go public in June 2011, it [reported](https://www.sec.gov/Archives/edgar/data/0001490281/000104746911005613/a2203913zs-1.htm) revenue of about \$713 million for 2010, everything customers had paid for its coupons. In September, it [restated](https://www.sec.gov/Archives/edgar/data/1490281/000104746911008207/a2205238zs-1a.htm) that to about \$313 million, only the part it kept, "because we are acting as an agent of the merchant in the transaction." The restaurants and shops provided the meals and services, and Groupon only arranged the sales. ASC 606 came later, but the question was the same.
+
 <MultipleChoice id="MCQ-FAR-00527">
 
 Cub Entertainment operates an online ticket marketplace. During Year 1, it sold \$500,000 of tickets listed by other sellers, who set the prices; Cub never controls those tickets and keeps a 15% commission. Cub also bought tickets to a concert series from the promoter for \$150,000, which it cannot return, and resold all of them for \$200,000 at prices it set. What amount should Cub report as revenue for Year 1?
@@ -751,6 +866,20 @@ A **repurchase agreement** is a contract in which an entity sells an asset and p
 | **Put option** | **Customer** has the right to require repurchase | Repurchase price below the original selling price: lease if the customer has a significant economic incentive to exercise; otherwise, a sale with a right of return. Repurchase price at or above the original selling price: financing arrangement if it exceeds the asset's expected market value; otherwise, a sale with a right of return |
 
 When a repurchase agreement is a **financing arrangement**, the entity keeps the asset on its books and records a financial liability for the consideration received.
+
+The two prices show what the customer is paying for. Say that Grizzly Inc. sells 50 bikes to a dealer for \$50,000 and has to buy them all back in a year:
+
+```drawing
+# The price of the buyback decides what the deal is
+text: Two bars. If Grizzly buys the bikes back for $40,000, the dealer has paid $10,000 to use them for a year, so the deal is a lease. If Grizzly buys them back for $55,000, it has borrowed $50,000 and pays $5,000 of interest, so the deal is a financing arrangement.
+slide: far/10.7/buyback/2
+stack max=55000 Bought back for $40,000: a lease
+- gray 40000 $40,000 ;; Paid back
+- green 10000 $10,000 ;; Rent for the year
+stack max=55000 Bought back for $55,000: a financing arrangement
+- gray 50000 $50,000 ;; Borrowed
+- green 5000 $5,000 ;; Interest
+```
 
 <MultipleChoice id="MCQ-FAR-00528">
 
@@ -915,6 +1044,8 @@ Dr. Contract liability[l]       5,000
     Cr. Revenue[r]                     5,000
 ```
 
+For a company with many cards, breakage is real money. Starbucks recognized about \$222 million of it as revenue in fiscal 2026, the sum of two amounts in its [Form 10-K](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/R29.htm). Like Cub, it recognizes the part it expects never to be used in proportion to what customers do use, and it does not wait for the cards to expire.
+
 <MultipleChoice id="MCQ-FAR-00533">
 
 During Year 1, Cub Entertainment sold \$250,000 of gift cards. Cub expects 10% of the value of the cards never to be redeemed, and no unclaimed property law requires it to remit unredeemed amounts, so it expects to be entitled to the breakage. Customers redeemed \$90,000 of the cards during Year 1. What amount should Cub report as a contract liability for the gift cards at December 31, Year 1?
@@ -951,6 +1082,26 @@ Functional property is useful on its own, so the licensor satisfies its promise 
 A license fee based on the customer's later **sales or usage**, a royalty, follows its own rule. The licensor does not estimate future royalties as variable consideration. It recognizes royalty revenue when the later of two events occurs: the customer's sale or usage, or the satisfaction (in whole or in part) of the performance obligation the royalty relates to.
 
 Bear Co. licenses its logo to a clothing maker for five years for \$100,000 upfront plus a 5% royalty on sales of clothing that bears the logo. The logo is symbolic, so the \$100,000 is recognized at \$20,000 a year. In Year 1 the maker sells \$400,000 of logo clothing, so Bear also recognizes \$20,000 of royalties, for \$40,000 of license revenue. Had Bear instead licensed functional software for \$100,000, it would have recognized the whole fee when the license began.
+
+```drawing
+# The same $100,000 fee, at two speeds
+text: Two bars of a $100,000 license fee. For functional software, all $100,000 is revenue when the license begins. For the logo, which is symbolic, $20,000 is revenue in each of the five years.
+slide: far/10.8/licenses/2
+stack max=100000 Functional software
+- green 100000 $100,000 ;; When the license begins
+stack max=100000 Logo
+- green 20000 $20,000 ;; Year 1
+- gray 20000 $20,000 ;; Year 2
+- gray 20000 $20,000 ;; Year 3
+- gray 20000 $20,000 ;; Year 4
+- gray 20000 $20,000 ;; Year 5
+[phone]
+stack max=100000 Functional software
+- green 100000 $100,000 ;; When the license begins
+stack max=100000 Logo
+- green 20000 $20,000 ;; Year 1
+- gray 80000 $80,000 ;; Years 2 to 5: $20,000 a year
+```
 
 <MultipleChoice id="MCQ-FAR-00534">
 

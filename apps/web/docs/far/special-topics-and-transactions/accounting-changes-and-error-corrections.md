@@ -19,6 +19,21 @@ Financial statements are useful for comparison only if a company applies the sam
 
 The pattern is worth remembering. Changes in estimate are a normal part of accounting, so they affect only the current and future periods. Changes in principle and reporting entity are applied retrospectively so that all periods presented are comparable. Errors are corrected retrospectively because the earlier statements were wrong.
 
+```drawing
+# A change goes forward, or it goes back
+text: A timeline of five years, with a change on January 1, Year 3. A prospective change affects Year 3 and the years after it. A retrospective change reaches back to Years 1 and 2 as well.
+slide: far/13.1/ways/2
+timeline 0..5 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- year gray 3..4 Year 4
+- year gray 4..5 Year 5
+- 2 w=420 January 1, Year 3 ;; The change
+- span row=1 gray 2..5 Prospective: a new estimate
+- span row=2 green 0..5 Retrospective: a new principle or entity, or an error
+```
+
 ---
 
 ## Changes in Accounting Estimate {/* #changes-in-accounting-estimate */}
@@ -38,9 +53,41 @@ Dr. Depreciation expense[x]    18,000
     Cr. Accumulated depreciation[ca]    18,000
 ```
 
+From Year 5 on, the book value falls faster. Nothing before Year 5 moves:
+
+```drawing
+# The line gets steeper, and the first four years stay as they were
+text: A line chart of the equipment's book value. It falls from $120,000 to $72,000 over the first four years, $12,000 a year. Under the old plan, it would have reached zero after 10 years. Under the new plan, it falls by $18,000 a year and reaches zero after 8 years.
+slide: far/13.1/estimate/2
+chart h=500 x=0..10 y=0..120000:40000 $ xt="0 Bought, 4 End of Year 4, 8 Year 8, 10 Year 10"
+- line dark 0,120000 4,72000
+- line gray dash=1 4,72000 10,0 at=7,75000 to=6.4 ;; Old plan: $12,000 a year
+- line green 4,72000 8,0 at=1.1,26000 to=6.3 ;; New plan: $18,000 a year
+[phone]
+chart h=560 x=0..10 y=0..120000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8" right=30
+- line dark 0,120000 4,72000
+- line gray dash=1 4,72000 10,0 at=5.2,104000 to=6 ;; Old: $12,000
+- line green 4,72000 8,0 at=0.3,22000 to=6.4 ;; New: $18,000
+small Depreciation for a year, under each plan
+```
+
+Amazon has changed one estimate in both directions. From January 1, 2024, it said that its servers would last six years instead of five, which raised its net income for 2024 by about \$2.5 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R10.htm)). From January 1, 2025, it went back to five years for some of its servers and networking equipment, because technology was moving faster, above all in artificial intelligence. That lowered its net income for 2025 by about \$1.0 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/R10.htm)). Neither time did it change an earlier year.
+
 A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
 
 Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) and depreciated it by double-declining balance, at 40% a year. After 2 years, depreciation of \$40,000 and \$24,000 leaves a book value of \$36,000. Panda then switches to straight-line. Nothing is restated; the \$36,000 is spread over the 3 remaining years, so depreciation is \$12,000 a year from Year 3 on.
+
+```drawing
+# The $36,000 that is left is spread evenly
+text: Columns of Panda's depreciation in each of five years. Under double-declining balance, $40,000 in Year 1 and $24,000 in Year 2. After the switch to straight-line, $12,000 in each of Years 3, 4, and 5.
+slide: far/13.1/method/2
+columns h=380 $ max=40000
+- gray Year 1 | 40000
+- gray Year 2 | 24000
+- green Year 3 | 12000
+- green Year 4 | 12000
+- green Year 5 | 12000
+```
 
 For a change in estimate that affects several future periods, such as a change in useful life, the entity discloses its effect on income from continuing operations, net income, and per-share amounts for the current period. Routine estimates made every period, such as credit loss allowances, need no disclosure unless the effect of the change is material.
 
@@ -158,6 +205,33 @@ Dr. Retained earnings[e]       25,000
 
 If Year 1 and Year 2 financial statements are presented for comparison, they are restated using weighted-average.
 
+The part of the \$25,000 that built up before Year 1 goes to retained earnings at January 1, Year 1, the beginning of the earliest period presented. The rest is in the restated income of Years 1 and 2.
+
+```drawing
+# The change in Year 3 reaches back to the first year presented
+text: A timeline. Polar changes its method on January 1, Year 3. Years 1 and 2, which it presents for comparison, are restated. The effect on all the years before them is one adjustment to retained earnings at January 1, Year 1.
+slide: far/13.1/principle/4
+timeline 0..4 pad=0
+- year gray 0..1 Before Year 1
+- year green 1..2 Year 1
+- year green 2..3 Year 2
+- year gray 3..4 Year 3
+- 1 w=560 January 1, Year 1 ;; Retained earnings adjusted // for all earlier years
+- 3 w=420 January 1, Year 3 ;; Polar changes // its method
+- span green 1..3 Restated using weighted-average
+[phone]
+timeline 0..4 pad=0
+- year gray 0..1 Before Year 1
+- span gray 0..1 One adjustment to retained earnings at January 1, Year 1
+- year green 1..2 Year 1
+- year green 2..3 Year 2
+- span green 1..3 Restated using weighted-average
+- year gray 3..4 Year 3
+- span gray 3..4 Polar changes its method on January 1
+```
+
+Whirlpool made this kind of change on January 1, 2021, when it moved its U.S. inventories from LIFO to FIFO and adjusted the earlier years that it presented. Net earnings for 2020, first reported as \$1,081 million, became \$1,075 million, and those for 2019 went from \$1,184 million to \$1,168 million ([Form 8-K of April 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000070/whr-20210422_d2.htm)). It also had to say why FIFO was preferable. One of its reasons was that FIFO "provides better comparability with our peers" ([Form 10-Q for the first quarter of 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000067/whr-20210331.htm)).
+
 :::warning[Exception: Change to LIFO]
 
 A change **to** LIFO from another method is not applied retrospectively, because LIFO layers for earlier years usually cannot be reconstructed. The beginning inventory in the year of change becomes the **first LIFO layer**, and no cumulative adjustment is made.
@@ -206,7 +280,19 @@ Retrospective application is required unless it is **impracticable**, and ASC 25
 
 When retrospective application is impracticable, the change goes back as far as it can. If the cumulative effect on all prior periods can be determined, but not the effects on each prior period presented, the new principle is applied to the carrying amounts of assets and liabilities at the beginning of the earliest period for which that is practicable, which may be the current year, with the offset to retained earnings at that date. The periods before it are not restated. If even the cumulative effect cannot be determined, the new principle is applied prospectively from the earliest date practicable. The change to LIFO in the warning above is the standard example of this second case. Either way, the entity discloses why retrospective application is impracticable and how it applied the change instead.
 
+```drawing
+# What is known about the past decides how far back to go
+text: Two questions, in order. Is the cumulative effect on all prior periods known? If not, the new principle is applied prospectively. Is the effect on each period presented known, too? If not, the opening balances are adjusted, as far back as practicable. If both are known, every period presented is restated.
+slide: far/13.1/limits/2
+fork
+- Is the cumulative effect on // all prior periods known? | No > Apply it prospectively
+- And the effect on // each period presented? | No > Adjust opening balances, // as far back as practicable
+- (end) Restate every period presented
+```
+
 Suppose Panda Industries changes from FIFO to weighted-average on January 1, Year 3, but its purchase records for earlier years are too incomplete to compute weighted-average costs for any past date. Panda applies weighted-average prospectively: the FIFO cost of the inventory on hand at January 1, Year 3, becomes its starting weighted-average cost, and no prior period or opening balance is adjusted.
+
+Macy's had old records that could not answer the question. On February 4, 2024, it moved its inventory from one LIFO method, which works from retail prices, to another, which works from cost. It did not restate earlier years, because its systems had not kept the information by period ([Form 10-Q for the third quarter of 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R10.htm)).
 
 <MultipleChoice id="MCQ-FAR-00603">
 
@@ -262,7 +348,19 @@ A change in reporting entity produces statements that are, in effect, those of a
 
 An **error** in previously issued financial statements can come from a mathematical mistake, a mistake in applying generally accepted accounting principles (GAAP), or oversight or misuse of facts that existed when the statements were prepared. A change from a non-GAAP method (such as the cash basis) to a GAAP method (such as the accrual basis) is also an **error correction**, not a change in principle.
 
+```drawing
+# Three ways for issued statements to be wrong
+text: Three sources of an error in issued statements. A mathematical mistake, a mistake in applying GAAP, and a fact that existed and was overlooked or misused.
+slide: far/13.2/counts
+cards h=250
+- ![receipts] A mathematical // mistake
+- ![law-books] A mistake in // applying GAAP
+- ![covered-eyes] A fact overlooked // or misused
+```
+
 A material error in prior-period statements is corrected by **restatement**. The prior-period statements presented are restated, and the cumulative effect on earlier periods is a **prior period adjustment** to the beginning balance of retained earnings (net of tax) for the earliest period presented. The correction never runs through current-year income.
+
+Hertz had to do this for several years at once. In July 2015, it restated 2012, 2013, and earlier periods, after finding material errors in 17 areas of its accounting. With revisions it had made in early 2014, the corrections took \$235 million off the pretax income it had reported, according to an [SEC order](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf) that Hertz settled in 2018 without admitting or denying the findings. The corrections went to the years in which the errors were made.
 
 Grizzly Inc. discovers in Year 3 that it failed to record \$40,000 of depreciation expense in Year 1. The tax rate is 21%, so the after-tax effect is \$40,000 × (1 - 0.21) = \$31,600.
 
@@ -329,6 +427,20 @@ Dr. Inventory[a] 10,000
 ```
 
 If Polar discovers the error after the Year 2 books are closed, no entry is needed, because retained earnings has already corrected itself. The Year 1 and Year 2 statements are still restated if they are presented for comparison. Other common counterbalancing errors are failures to record accrued expenses, accrued revenue, and prepaid items. Errors such as unrecorded depreciation are **non-counterbalancing**: they do not reverse until the asset is disposed of, so they always require a correcting entry.
+
+```drawing
+# Retained earnings is off for a year, and then it is right again
+text: A timeline of Polar's understated inventory. Retained earnings is $10,000 too low from the end of Year 1 until the Year 2 books are closed. An error found in that time needs an entry. From Year 3 on, retained earnings is right again, and an error found then needs no entry.
+slide: far/13.2/turn/3
+timeline 0..3 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- span row=2 green 1..2 $10,000 too low
+- span row=2 gray 2..3 Right again
+- span row=1 green 1..2 Found here: an entry
+- span row=1 gray 2..3 Found here: no entry
+```
 
 <MultipleChoice id="MCQ-FAR-00606">
 
@@ -428,6 +540,21 @@ Dr. Machine[a] 60,000
 ```
 
 Bear then records \$12,000 of depreciation for Year 3. If Bear also presented Year 2, it would restate Year 2 depreciation upward by \$12,000 and increase retained earnings at January 1, Year 2, by \$48,000 (\$60,000 - \$12,000).
+
+```drawing
+# Left alone, the error would take five years to reverse
+text: Pairs of columns for five years, the expense that Bear's books would show without a correction beside the depreciation they should show. Year 1 has $60,000 where it should have $12,000. Years 2 to 5 have nothing where each should have $12,000. Both add up to $60,000.
+slide: far/13.2/asset/2
+columns h=420 $
+- (legend) gray On the books, if nobody finds the error
+- (legend) green What should be there
+- Year 1 | 60 | 12
+- Year 2 | 0 | 12
+- Year 3 | 0 | 12
+- Year 4 | 0 | 12
+- Year 5 | 0 | 12
+small In thousands of dollars
+```
 
 <MultipleChoice id="MCQ-FAR-00609">
 

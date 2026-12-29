@@ -1,192 +1,341 @@
 ---
 number: 12.2
 title: Facts that surface // after the report is signed
-subtitle: What you know, when you learned it, and who has the report
+subtitle: What you learned, when it was true, and who has the report
 bear: bicycle
-question: MCQ-AUD-00815
+voice: Rob
+spoken: shine
 links: Subsequent Events: the chapter, practice questions, and simulations
 ---
 
-## The phone rings in April (hook)
+## When a fact turns up late (hook)
 
 ```screen
-# The audit is over, and the phone rings
-[left 50]
-image phone 4:3 ;; An auditor at a tidy desk in spring sunlight, frowning at a ringing phone, last winter's audit binders already on the shelf
+# The report is signed, and __@ti1 a new fact turns up__
+[left 38]
+image report 1:1 w=460
 [right]
-table tight Bear Co., Year 1 |
-- @dated Report dated | March 5
-- @rel Report released | March 12
-- @call The phone rings | April 3
-text @who One customer never existed
-```
-
-[dated] Our report on Bear Co. is dated March 5. [rel] We released it on March 12, and Bear's bank has had it ever since. [call] Now it's April 3, and the phone rings. It's Bear's new controller, who has been calling customers about old bills. One of them is on the December 31 list for $300,000. [who] And that customer never existed. You signed that report a month ago, and the audit is over. So can you say thank you, and hang up? [title] In this video, we'll cut one line of dates into three parts, and you'll see what an auditor has to do in each of them.
-
-## Two dates, three parts (line)
-
-```screen
-# Two dates cut the line into three parts
-timeline 0..12 pad=170
-- @ye 0 December 31 ;; Year-end
-- @se span green 0..4.6 We search
-- @rd 4.6 March 5 ;; Report date
-- @re span gray 4.6..8 We respond
-- @rl 8 March 12 ;; Release date
-- @af span gray 8..12 And we warn readers
-[left 50]
-note @ends After the report date ;; No duty to look for anything new
+list plain
+- @w1 It could __@w1b change the numbers__
+- @w2 People may __@w2b already be using them__
+- @a1 So what does __@a1b the auditor__ have to do?
+- @a2 And what does __@a2b the company__ have to do?
+--- @kg
+# WK Kellogg __@ti2=yellow counted some costs twice__
+logo wk-kellogg
+[left 38]
+image cereal 1:1 w=460
 [right]
-note @perm The release date ;; The day we let Bear use the report
+list plain
+- @k1 February 2025: __@k1b a clean report__ // on its 2024 statements
+- @k2 That summer: it finds the mistake // __@k2b on its own__
+- @k3 Cost of goods sold for 2024 // was __@k3b $11 million too high__
+--- @kd
+# The report came back __@ti3 with two dates__
+logo wk-kellogg
+big @kq "__@kq1=line February 25, 2025__, except for ... // as to which the date is __@kq2=line August 7, 2025__"
+text @kx Its auditor answers for __@kx2 the correction__ up to the second date
+small WK Kellogg Co, Form 10-K/A for 2024, report of its auditor
 ```
 
-[ye] It starts at year-end. [se] From there, we search. We ask questions, and we read minutes. That was the last video. [rd] On the date of our report, the search ends. [ends] After that, we don't have to perform any more procedures. [re] But if something comes to us, we can't pretend that we didn't hear it. We have to respond. [rl] Then there's the release date. [perm] That's the day we give Bear permission to use the report. Until then, it's in our hands, and we can change it. [af] After that, other people are relying on it, and somebody has to tell them.
+This is about a fact that [ti1] turns up after an auditor's report is signed. [w1] It could [w1b] change the numbers, [w2] and people may [w2b] already be using them. So what does [a1] [a1b] the auditor have to do, and what does [a2] [a2b] the company have to do? [kg] {WK|W K} Kellogg makes cereal. [k1] In February 2025, its auditor gave [k1b] a clean report on its 2024 statements. [k2] That summer, the company found out, [k2b] on its own, that it had [ti2] counted some costs twice. [k3] Its cost of goods sold was [k3b] $11 million too high, so its profit was too low. [kd] It corrected the statements, and the auditor's report came back [ti3] with two dates. [kq] It says [kq1] February 25, except for the correction, "as to which the date is [kq2] August 7, 2025." [kx] So for [kx2] the correction, the auditor's work goes on to August. [title] In this video, we'll look at [periods] three stretches of time. First comes [before] a fact that turns up before the report goes out, and [dates] two ways to date it again. Then [after] a fact that turns up later, [call] a phone call about a customer, and [newrep] what a new report says. After that, there's [skipped] a test that we never did, and last, [sort] four facts to sort.
 
-## Does every phone call count? (fact)
+## Two dates, and three stretches of time (periods)
 
 ```screen
-# Two tests for a new fact
-flow
-- @q1 Did it exist on the report date? | @a1 No > A new event: no duty to act | Yes
-- @q2 Might it have changed our report? | @a2 No > No duty to act | Yes
-- @fin (end) A subsequently discovered fact: we have to respond
+# Bear Co. __@ti1 sells tents__
+[left 38]
+image tent-count 1:1 w=500
+[right]
+list plain
+- @b1 It is __@b1b not a public company__
+- @b2 Our report is dated __@b2b March 5__
+- @b3 We release it on __@b3b March 12__
+- @b4 Now __@b4b its bank__ has it
+--- @line
+# Two dates make __@ti2 three stretches of time__
+timeline -6..34 pad=0
+- @p1 year gray -6..0 __@p1b Search__
+- @p2 year gray 0..7 __@p2b Signed__
+- @p3 year gray 7..34 __@p3b Released__
+- @p2 0 w=220 March 5 ;; Report date
+- @p3 7 w=230 March 12 ;; Release date
+note @n1 After March 5, we __@n1b* stop looking__ ;; But we act when a fact __@n1c comes to us__
+note @n2 After March 12, __@n2b* readers have it__ ;; So Bear Co. may have to tell them
 ```
 
-Does every phone call count? No. There are two tests. [q1] First, did it exist on the date of our report? Let's say that the controller calls because a warehouse burned down yesterday. That's bad news, but it wasn't true on March 5. There was nothing for us to miss. [a1] And now that the report is out, we have no duty to act on it. [q2] Second, if we'd known about it then, might it have changed our report? [a2] A $300 mistake wouldn't have. Now try the made-up customer. It was made up on March 5, too, and $300,000 is material to Bear. So it passes both tests. [fin] That's called a subsequently discovered fact, and we have to respond to it. Bear isn't a public company, so these are the AICPA's rules. The PCAOB's work the same way.
+Our client is Bear Co. It [ti1] sells tents, [b1] and it [b1b] isn't public. [b2] We dated our report [b2b] March 5, because by then we had enough evidence. [b3] And we released it on [b3b] March 12. That's the day we let Bear use it. [b4] So now, [b4b] its bank has a copy. [line] Those two dates make [ti2] three stretches of time. [p1] Up to March 5, we [p1b] search for new events. [p2] For the next week, the report is [p2b] signed, but it hasn't gone out. [p3] After March 12, it's [p3b] released, and people are using it. [n1] Once the report is dated, we [n1b] stop looking. We don't have to do any more procedures. But if a fact [n1c] comes to us, we can't ignore it. [n2] And after the release, [n2b] readers have the report, so Bear may have to tell them, too.
 
 ## Before the report goes out (before)
 
 ```screen
-# March 8: the report is still in our hands
-svg h=250
-<trail y="110" stops="t1 280, t2 840, t3 1400" />
-<g data-at="t1"><icon name="users" x="280" y="26" size="46" /><text class="sm" x="280" y="174" text-anchor="middle">Talk to<tspan x="280" dy="42">management</tspan></text></g>
-<g data-at="t2"><icon name="scale" x="840" y="26" size="46" /><text class="sm" x="840" y="174" text-anchor="middle">Do the statements<tspan x="840" dy="42">need to change?</tspan></text></g>
-<g data-at="t3"><icon name="pencil" x="1400" y="26" size="46" /><text class="sm" x="1400" y="174" text-anchor="middle">How will Bear<tspan x="1400" dy="42">fix them?</tspan></text></g>
-[left 50]
-note @yes Bear adds the note ;; We check it, and date the report again
+# March 9: we hear about __@ti1 a lawsuit__
+[left 38]
+image lawyer 1:1 w=480
 [right]
-note @no Bear refuses ;; We modify the opinion, and then release it
+list plain
+- @s1 In January, a customer __@s1b fell__ // in one of Bear Co.'s stores
+- @s2 That customer now __@s2b wants money__ for it
+--- @tl
+# We still have __@s4b the report__ in our hands
+timeline -6..34 pad=0
+- year gray -6..0 Search
+- year gray 0..7 Signed
+- year gray 7..34 Released
+- 0 w=220 March 5 ;; Report date
+- 7 w=230 March 12 ;; Release date
+- @s2c -2 ^ w=200 __@s2c+0.2 March 3__ ;; Lawsuit
+- @s3 4 ^ w=200 __@s3+0.2 March 9__ ;; We hear
+note @s4 Our report is dated, but __@s4c* not released__ ;; So we can still change it
+--- @both
+# Here, __@ti2 old and new both count__
+table What we learn | When it happened | Does it count?
+- @o1 A lawsuit | @o1 __@o1b March 3__, before our report date | @o1c ((@o1d Yes))
+- @o2 A flood | @o2 __@o2b March 10__, after our report date | @o2c ((@o2d Yes))
+text @o3 A new event counts if the statements __@o3b* now have to disclose it__
+--- @steps
+# So __@ti3 what do we do__?
+[left 38]
+image review-talk 1:1 w=500
+[right]
+list numbers
+- @t1 Talk to __@t1b management__, and to the board // if we need to
+- @t2 Decide if __@t2b the statements__ have // to change. Here, they need // __@t2c a new note__
+- @t3 Ask __@t3b what Bear Co. will do__
+--- @dec
+# Now __@ti4 Bear Co. decides__
+buckets h=190
+- @d1 ![notes] It adds Note 15
+  - @d1 We test the note, and // __@d1b* date the report again__
+- @d2 ![signing-no] It refuses
+  - @d2 We __@d2b=yellow* modify our opinion__, // and then release the report
 ```
 
-Start with the easier case. Go back to March 8. The report is dated, but it hasn't gone out. We learn that somebody sued Bear on March 3, over an accident in one of its stores in January. Nobody had told us. [t1] First, we talk to management, and to the board if we need to. [t2] Then we work out whether the statements have to change. The accident came after year-end, so the numbers stay, but a lawsuit this big belongs in the notes. [t3] And we ask what Bear is going to do about it. [yes] If Bear adds the note, we do the work on that note, and we date the report again. [no] If Bear won't, the report is still in our hands. So we modify our opinion before we let it go.
+We'll start with the second stretch, and [ti1] a lawsuit. [s1] In January, a customer [s1b] fell in one of Bear's stores, [s2] and now wants [s2b] money for it. [tl] The customer sued [s2c] on March 3, [s3] but we only hear about it on March 9. We still have [s4b] the report in our hands. [s4] It's dated, but it's [s4c] not released. [both] Here, [ti2] old and new both count. [o1] The lawsuit was there [o1b] before our report date, so [o1c] it [o1d] counts. [o2] What about a flood on [o2b] March 10? That's brand new, [o2c] and it can [o2d] count, too, [o3] if the statements [o3b] now have to disclose it. [steps] So [ti3] what do we do about the lawsuit? [t1] We talk to [t1b] management, and to the board if we need to. [t2] We decide if [t2b] the statements have to change. The fall was after year-end, so the numbers stay. But the claim is material, so they need [t2c] a new note. [t3] And we ask [t3b] what Bear will do. [dec] Then it's up to [ti4] Bear. [d1] If it adds the note, we test it, and [d1b] date the report again. [d2] If it refuses, we [d2b] modify our opinion before the report goes out.
 
-## Date it again (dual)
+## Two ways to date it again (dates)
 
 ```screen
-# One report can have two dates
+# One report, __@ti1 two dates__
 [left 54]
 doc Independent Auditor's Report ;; The last lines
-- @firm Honeycomb & Hollow LLP
-- @firm+0.2 Chicago, Illinois
-- @one March 5, Year 2,
-- @two (hl@two+0.4) except for Note 15, as to which
-- @two+0.2 (hl@two+0.7) the date is March 10, Year 2
+- Honeycomb & Hollow LLP
+- @one __@one2=line March 5, Year 2__,
+- @two __@two2=line except for Note 15__, as to which
+- @two the date is __@two3=line March 11, Year 2__
 [right]
-note @why Dual dating ;; Only Note 15 gets the later date
+note @d0 Note 15 is ready ;; We test it on __@d0b March 11__
+note @dd This is __@dd2* dual dating__ ;; Only Note 15 gets the later date
 --- @reach
-# A date says how far our work reaches
-stack max=100 Dual dating
-- @dg gray 72 Everything else ;; To March 5
-- @dn green 28 Note 15 ;; To March 10
-stack max=100 One later date
-- @all gray 100 Everything ;; To March 10
-[left 50]
-note @costs One date costs more work ;; More questions, more minutes, new letters
-[right]
-note @usual Dual dating is the usual choice ;; We answer for one note
+# How far does __@ti2 our work reach__?
+timeline -6..12 pad=0
+- year gray -6..0 Search
+- year gray 0..7 Signed
+- year gray 7..12 Released
+- 0 w=300 March 5 ;; Report date
+- 6 w=300 March 11 ;; Note 15 is ready
+- @r1 span green -6..0 Two dates: __@r1b everything__
+- @r2 span green 0..6 __@r2b Note 15 only__
+- @r3 span gray row=2 -6..6 One later date: __@r3b everything__
+note @r2 Two dates ;; After March 5, we answer for __@r2c* Note 15 only__
+note @r3 One later date ;; We answer for __@r3c* everything up to March 11__
+--- @cost
+# One later date __@ti3=yellow takes more work__
+table From March 5 to March 11 | Two dates | One later date
+- @c1 Questions, minutes, interim statements | @c1 No | @c1 __@c1b* Again__
+- @c2 Representation letter | @c2 Perhaps, about Note 15 | @c2 __@c2b* A new one__
+- @c3 The lawyer | @c3 No | @c3 Usually, __@c3b* an update__
+text @us Two dates are __@us2 the usual choice__
 ```
 
-So how do you date it again? [firm] Here's the end of our report. [one] We can leave March 5 where it is, [two] and add, "except for Note 15, as to which the date is March 10." [why] It's called dual dating. We could do the same for something brand new, like a flood on March 9, if Bear adds a note about it before the report goes out. [reach] The date tells the reader how far our work reaches. [dg] With two dates, nearly everything still stops at March 5. [dn] Only the new note goes to March 10. [all] Or we could put one date on the whole report, March 10. But then we're saying that we searched for everything up to March 10. [costs] So we'd have to ask the questions again, read any new minutes, get a new representation letter, and usually hear from the lawyer again. [usual] That's why most auditors dual date. The extra work stops at one note.
+Bear adds the note, [d0] and we test it on [d0b] March 11. So which date goes on the report? It can have [ti1] both. It says [one] [one2] March 5, [two] "except for [two2] Note 15, as to which the date is [two3] March 11." [dd] That's called [dd2] dual dating. [reach] A date tells readers [ti2] how far our work reaches. [r1] With two dates, [r1b] everything else stops on March 5, [r2] and only [r2b] [r2c] Note 15 goes on to March 11. [r3] The other way is to put one later date on [r3b] the whole report. Then we answer for [r3c] everything up to March 11. [cost] And that [ti3] takes more work. [c1] We ask our questions [c1b] again, and we read any new minutes. [c2] We get [c2b] a new representation letter, dated March 11. [c3] And we usually get [c3b] an update from the lawyer. [us] So two dates are [us2] the usual choice.
 
 ## After the report goes out (after)
 
 ```screen
-# April 3: the bank already has the report
-buckets
-- @co Bear fixes it
-  - @c1 We audit the correction
-  - @c2 New report, with an emphasis-of-matter paragraph
-  - @c3 Bear tells everyone who has the old one
-- @re Bear does nothing
-  - @n1 We warn management and the board
-  - @n2 Then we act to stop people from relying on our report
+# Now we __@ti1 ask two questions__
+fork
+- @q1 Did it exist __@q1b on March 5__? ;; The date of our report | @q1n No > __@q1c=yellow* No duty to act__
+- @q2 Might it have __@q2b changed our report__? ;; If we had known it then | @q2n No > __@q2c=yellow* No duty to act__
+- (end) @q3 We __@q3b have to act__
+--- @ns
+# Norfolk Southern filed __@ti2 on February 3, 2023__
+logo norfolk-southern
+[left 38]
+image freight-train 1:1 w=480
+[right]
+list plain
+- @f1 __@f1b 2:24 p.m.__ The SEC receives // its annual report, with // __@f1c a clean report__ from its auditor
+- @f2 __@f2b About 8:54 p.m.__ One of its trains // derails in __@f2c East Palestine, Ohio__
+small SEC, filing index, February 3, 2023; // NTSB, report RIR-24-05
+--- @read
+# Did it exist __@ti3 when the report was signed__?
+logo norfolk-southern
+timeline 12..24 pad=0
+- @read year gray 12..24 February 3, 2023
+- @read 14.4 w=300 2:24 p.m. ;; Annual report
+- @read 20.9 w=300 About 8:54 p.m. ;; Derailment
+- @h1 span gray 14.4..20.9 __@h1b About 6 and a half hours__
+list plain
+- @u1 The first charge, __@u1b $387 million__, went into 2023
+- @u2 The 2022 numbers __@u2b did not change__
+- @u3 Its auditor had __@u3b* no duty to act__: that is __@own our own // reading__ of the rule
 ```
 
-Now, the phone call on April 3. The first three steps are the same. [co] Say that Bear restates. [c1] We audit the correction, [c2] and we issue a new report. It has an emphasis-of-matter paragraph, which says that the statements were restated, and points to the note that explains why. [c3] But the bank still has the old report. So we also check that Bear is telling everybody who got it, and quickly. [re] And what if Bear won't restate, or won't tell the bank? [n1] Then we notify management and the board that we're going to try to stop people from relying on our report. [n2] If they still don't move, we do it. That may mean telling the regulators and the bank ourselves, and we'd usually call our own lawyer first.
+Now the third stretch. The report is out, and [ti1] we ask two questions. [q1] First, did the fact exist [q1b] on March 5, the date of our report? [q1n] If it didn't, we have [q1c] no duty to act. [q2] Second, might it have [q2b] changed our report, if we'd known? [q2n] If not, there's [q2c] no duty, either. [q3] But if both answers are yes, we [q3b] have to act. [ns] Here's how much that first question matters. [f1] [ti2] On February 3, 2023, at [f1b] 2:24 in the afternoon, the SEC received Norfolk Southern's annual report, with [f1c] a clean report from its auditor. [f2] At about [f2b] 8:54 that evening, one of its trains derailed in [f2c] East Palestine, Ohio, and people had to leave their homes. [read] That was [h1] [h1b] about 6 and a half hours later. [u1] The first charge for it, [u1b] $387 million, went into 2023. [u2] The 2022 numbers [u2b] didn't change. And the auditor? [ti3] When it signed its report, the derailment hadn't happened. [u3] So it had [u3b] no duty to act on that report. That's [own] our own reading of the rule, and not a ruling.
 
-## When the mistake is ours (omit)
+## The phone rings (call)
 
 ```screen
-# What if we skipped a test?
+# April 3: __@ti1 the phone rings__
+[left 38]
+image phonecall 1:1 w=460 | @nc The new controller
+[right]
+list plain
+- @c1 In December, Bear Co. recorded // __@c1b a sale of $300,000__
+- @c1c The customer still __@c1d has not paid__
+--- @c2
+# That customer __@c2b=yellow never existed__
+[left 38]
+image empty-lot 1:1 w=500
+[right]
+list plain
+- @c3 At its address, there is __@c3b an empty lot__
+- @c4 So there was __@c4b=yellow no sale__, and there is // __@c5=yellow no money to collect__
+--- @two
+# We ask __@ti2 our two questions__
+timeline -6..34 pad=0
+- year gray -6..0 Search
+- year gray 0..7 Signed
+- year gray 7..34 Released
+- 0 w=220 March 5 ;; Report date
+- @two 29 w=220 April 3 ;; We find out
+- @e1 span gray -6..34 There is no such customer
+note @e1 Did it exist __@e1b on March 5__? ;; __@e1c* Yes__
+note @e2 Might it have __@e2b changed our report__? ;; __@e2c* Yes__, because $300,000 is material to Bear Co.
+--- @fix
+# Bear Co. has __@ti3 two jobs__, and so do we
+[left 38]
+image tells-bank 1:1 w=500
+[right]
+table Bear Co. | We
+- @g1 __@g1b Corrects__ the statements | @g3 Test the correction, and write __@g3b a new report__
+- @g2 __@g2b Tells__ the bank, and its other readers | @g4 Check that it tells them __@g4b in time__
+--- @not
+# What if Bear Co. __@ti4=yellow does nothing__?
+[left 38]
+image covered-eyes 1:1 w=500
+[right]
 list numbers
-- @o1 Does our other work make up for it? ;; Then we are done
-- @o2 If not, do people still rely on the report? ;; Do the test now
-- @o3 Did the test turn up an old fact? ;; Respond, as we just did
-- @o4 Is it too late to do the test? ;; Call our lawyer
+- @h1 We __@h1b tell management and the board__ // that we are going to act
+- @h2 If they still do nothing, we try to __@h2b stop // people from relying__ on our report
+- @h3 We may tell __@h3b the bank and regulators__, // usually after we __@h3c ask a lawyer__
 ```
 
-There's one more kind of surprise, and this time, the problem is us. A year later, somebody at our own firm looks through the file, and finds a test that we never did. We don't have to go hunting through old audits for this. But now we know. [o1] First, look at the rest of our work. Maybe we forgot to confirm the receivables, but we watched the cash come in after year-end. Then we can still support our opinion. [o2] If we can't, and people are relying on the report, we do the test now, or another one that does the same job. [o3] If it turns up something that was there all along, we're back to the phone call. [o4] And if it's too late to do the test, we call our lawyer.
+Back to Bear. On April 3, [ti1] the phone rings, and it's Bear's [nc] new controller. [c1] In December, Bear recorded [c1b] a sale of $300,000, [c1c] and nobody [c1d] has paid for it. [c2] Now we know why. That customer [c2b] never existed. [c3] At its address, there's just [c3b] an empty lot. [c4] So there was [c4b] no sale, and there's [c5] nothing to collect. [two] So we ask [ti2] our two questions. [e1] Did that exist [e1b] on March 5? [e1c] Yes. There was no such customer then, either. [e2] And might it have [e2b] changed our report? [e2c] Yes, because $300,000 is material to Bear. [fix] So we have to act. We talk to management and the board, and Bear has [ti3] two jobs. [g1] It [g1b] corrects the statements. [g2] And it [g2b] tells everyone who's relying on the old ones, such as the bank. [g3] We test the correction, and write [g3b] a new report. [g4] And we check that Bear tells people [g4b] in time. [not] But what if Bear [ti4] does nothing? [h1] First, we [h1b] tell management and the board that we're going to act ourselves. [h2] If that doesn't work, we try to [h2b] stop people from relying on our report. [h3] That may mean telling [h3b] the bank, or a regulator. And usually, we [h3c] ask a lawyer first.
 
-## Three calls (try)
+## What the new report says (newrep)
 
 ```screen
-# Do we have to act?
-[left 64]
-table tight Date | What we learn
-- @p1 March 9 | <The bank called the loan March 1
-- @p2 March 20 | <A flood hit a store March 18
-- @p3 May 2 | <Goods were counted twice
+# A new report __@ti1 explains itself__
+[left 38]
+image two-reports 1:1 w=500
 [right]
-countdown
---- @done
-# Ask what was true on March 5
-table | True on March 5? | What happens
-- @s1 The loan | @y1 Yes, and we still have the report | @w1 Bear revises, or we modify
-- @s2 The flood | @y2 No | @w2 No duty to act
-- @s3 The count | @y3 Yes, and the bank has the report | @w3 Bear restates, and tells readers
+table When | The new report adds
+- @a1 The statements __@a1b were corrected__ | @a1c An __@a1d* emphasis-of-matter__ paragraph that points to the note
+- @a2 __@a2b Our opinion__ is different now | @a2c __@a2d* The old date__, __@a2e* the old opinion__, and __@a2f* why__
+small @aic Bear Co. is not public, so these are __@aic2 the AICPA's rules__
+--- @kp
+# WK Kellogg __@ti2 took this path__
+logo wk-kellogg
+timeline 0..12 pad=0
+- @kp year gray 0..12 2025
+- @m1 1.86 w=300 __@m1b February 25__ ;; Clean report
+- @m2 7 ^ w=560 __@m2b July 31__ ;; It tells its investors
+- @m3 7.23 w=460 __@m3b August 7__ ;; Corrected statements
+text @pcr Its auditor follows __@pcr2 the PCAOB's rules__, but the path is the same
+small WK Kellogg Co, Form 8-K, item 4.02, July 31, 2025, and Form 10-K/A for 2024
+--- @pr
+# Its profit had looked __@ti3 too small__
+logo wk-kellogg
+stack max=81 Profit for 2024, after tax
+- @m4 gray 72 __@m4b $72 million__ ;; First
+stack max=81
+- @m5 green 81 __@m5b $81 million__ ;; Corrected
+text @m6 A mistake counts __@m6b* in either direction__
+small WK Kellogg Co, Form 10-K/A for 2024, Note 1
 ```
 
-Your turn. We learn three things about Bear, and all of them are material. Our report still has the same dates. [p1] On March 9, we learn that the bank called Bear's loan on March 1. [p2] On March 20, we hear about a flood, two days before. [p3] And on May 2, we find out that a truckload of goods was counted twice at year-end. Which ones do we have to act on, and how? [stop] Stop the video here, and work it out. [pause 8] [done] Look at what was true on March 5. [s1] The bank had already called the loan, [y1] and our report hasn't gone out. [w1] So Bear revises, or we modify our opinion. [s2] The flood hadn't happened yet. [y2] [w2] We have no duty to act. [s3] The goods were counted twice on December 31, so that was true on March 5. [y3] But now the bank has our report. [w3] So Bear restates, and the people who are relying on the old one have to be told.
+What does a new report say? It has to [ti1] explain itself, and for Bear, [aic] we follow [aic2] the AICPA's rules. [a1] If the statements [a1b] were corrected for a material mistake, [a1c] we add [a1d] an emphasis-of-matter paragraph, which says so, and points to the note. [a2] And if [a2b] our opinion is different from last time, [a2c] we give [a2d] the old date, [a2e] the old opinion, and [a2f] the reasons for the change. [kp] {WK|W K} Kellogg [ti2] took this path. [m1] The clean report came on [m1b] February 25. [m2] On [m2b] July 31, the company told investors not to rely on those statements anymore. [m3] And on [m3b] August 7, it filed the corrected ones, and the report with two dates. [pcr] It's public, so its auditor follows [pcr2] the PCAOB's rules, but the path is the same. [pr] Its profit had looked [ti3] too small. [m4] It went from [m4b] $72 million [m5] to [m5b] $81 million. [m6] So a mistake counts [m6b] in either direction.
 
-## The whole line (recap)
+## The test we never did (skipped)
 
 ```screen
-# When did you learn it, and who has the report?
+# We find __@ti1=yellow a test that we never did__
+[left 38]
+image one-missed 1:1 w=500
+[right]
+list plain
+- @w1 We planned to ask Bear Co.'s customers // __@w1b to confirm__ what they owed
+- @w2 We __@w2b=yellow never sent the letters__
+- @w3 __@w3b Nothing suggests__ that // the statements are wrong
+--- @sup
+# Can we __@ti2 still support our opinion__?
+fork
+- @v1 Is our opinion __@v1b weaker__ without it? | @v1n No > Other work __@v1c covers it__
+- @v2 Is anyone __@v2b relying__ on our report, or likely to? | @v2n No > We do not have to go back
+- (end) @v3 Do that test now, or __@v3b* another one__
+text @v4 If we cannot do either one, we __@v4b ask a lawyer__
+--- @rules
+# Where are __@ti3 these rules__?
+table What happened | Not public: AICPA | Public: PCAOB
+- @x1 A fact turned up after the report | @x1 __@x1b* AU-C 560__ | @x1c __@x1d* AS 2905__
+- @x2 We never did a test | @x2 __@x2b* AU-C 585__ | @x2c __@x2d* AS 2901__
+- @x3 A report has two dates | @x3 __@x3b* AU-C 560__ | @x3c __@x3d* AS 3110__
+```
+
+The last surprise is our own. A year later, we look through Bear's file, and find [ti1] a test that we never did. [w1] We'd planned to ask Bear's customers [w1b] to confirm what they owed, [w2] and we [w2b] never sent the letters. This time, the phone never rang, [w3] so [w3b] nothing suggests that the statements are wrong. [sup] So can we [ti2] still support our opinion? [v1] Is it [v1b] weaker without that test? [v1n] Maybe not. If we saw those customers pay after year-end, [v1c] that may be enough. [v2] But if it is weaker, is anyone [v2b] relying on our report, or likely to? [v2n] If not, we can stop there. [v3] If so, we do that test now, or [v3b] another one that answers the same question. [v4] And if we can't, we [v4b] ask a lawyer. [rules] And [ti3] where are these rules? [x1] For a fact that turned up, it's [x1b] AU-C 560 from the AICPA, [x1c] and [x1d] AS 2905 from the PCAOB. [x2] For a test we never did, it's [x2b] AU-C 585, [x2c] and [x2d] AS 2901. [x3] And for two dates, it's [x3b] AU-C 560 again, [x3c] and [x3d] AS 3110.
+
+## Four facts to sort (sort)
+
+```screen
+# What do we do with __@ti1 these four__?
+timeline -6..34 pad=0
+- year gray -6..0 Search
+- year gray 0..7 Signed
+- year gray 7..34 Released
+- 0 w=220 March 5 ;; Report date
+- 7 w=230 March 12 ;; Release date
+- @i1 4 ^ w=300 __@i1 March 9__ ;; A called loan
+- @i2 15 ^ w=300 __@i2 March 20__ ;; A flood
+- @i3 23 ^ w=300 __@i3 March 28__ ;; A $300 mistake
+- @i4 31 ^ w=250 __@i4 April 5__ ;; A __@i4b double count__
+--- @so
+# __@ti2 When was it true__, and who has the report?
+table What we learn | What decides it | What happens
+- @z1 A called loan | @z1 __@z1b Not released__ yet | @z1c The statements change, __@z1d* or we modify__
+- @z2 A flood | @z2 __@z2b New__, after release | @z2c __@z2d=yellow* No duty to act__
+- @z3 A $300 mistake | @z3 __@z3b Too small__ | @z3c __@z3d=yellow* No duty to act__
+- @z4 A double count | @z4 __@z4b True__ on March 5 | @z4c Bear Co. corrects it, __@z4d* and tells readers__
+```
+
+Now [ti1] four facts to sort. [i1] On March 9, we learn that the bank called one of Bear's big loans on March 1. That means Bear has to pay it back now. [i2] On March 20, we hear about a flood two days before. [i3] On March 28, somebody finds a mistake of $300. [i4] And on April 5, Bear finds goods that were counted [i4b] twice at year-end. [so] For each one, ask [ti2] when it was true, and who has the report. [z1] Take the loan. Our report is [z1b] not released, so [z1c] Bear changes the statements, [z1d] or we modify our opinion. [z2] The flood is [z2b] new, and the report is out. [z2c] We have [z2d] no duty to act. [z3] The $300 mistake is [z3b] too small to change our report. [z3c] So there's [z3d] no duty, again. [z4] And those goods? That [z4b] was already true on March 5, and it's material. [z4c] So Bear corrects the statements, and [z4d] tells its readers.
+
+## What to remember (recap)
+
+```screen
+# After the report date, in six lines
 recap
-- @r1 Up to the report date | Search
-- @r2 After it | Respond to what was already true
-- @r3 Not released yet | Revise, or modify the opinion
-- @r4 Already released | Restate, and tell the readers
-- @r5 One new note | Dual date the report
+- @r1 :search: Up to the report date | __@y1* We search__ for new events
+- @r2 :pencil: Before the release | Old facts __@y2* and new events__ both count
+- @r3 :send: After the release | Only what was true __@y3* on the report date__
+- @r4 :megaphone: If it counts | The company corrects, __@y4* and tells its readers__
+- @r5 :calendar-range: Two dates | We answer for __@y5* one note__ after the first date
+- @r6 :clipboard-list: A test we never did | Can we __@y6* still support__ our opinion?
 ```
 
-So here's the whole line. [r1] Up to the date of our report, we search. [r2] After that, we stop searching, but we respond to what was already true by then. [r3] If the report hasn't gone out, Bear revises, or we modify the opinion. [r4] If it has gone out, the statements have to be fixed, and the readers have to know. [r5] And if one note is all that changed, dual date it.
-
-## Your turn (question)
-
-Now one from the book. The client is Grizzly Industries, and the dates are just like ours. In April, the auditor hears about four things, and all of them are bad news. But only one of them means that the auditor has to respond. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one was already true on March 5
-[left 44]
-table In April, we hear of | On March 5
-- @x1 A fire | Not yet
-- @x2 A lost customer | Not yet
-- @x3 A new tariff | Not yet
-- @ok Inventory already sold | [g:Already true]
-[right]
-answers
-- @x1 A fire on April 2 destroyed... ;; New in April
-- @x2 Grizzly lost its largest... ;; New in April
-- @x3 A new tariff in April... ;; New in April
-- @ok Year-end inventory included...
-```
-
-For each one, ask if it was true on March 5. [x1] The fire was on April 2. So on March 5, the warehouse was still there. [x2] Grizzly lost its largest customer in April. That hurts, but it's new. [x3] So is the tariff. [ok] And then there's the inventory. Some of the goods that Grizzly counted at year-end had already been sold and shipped. That was wrong on December 31, and it was still wrong on March 5. If we'd known, we might have changed our report. So that's the one that we have to respond to. The other three may be worse for Grizzly, but on March 5, they weren't true.
+So here's what to remember. [r1] Up to the report date, [y1] we search. [r2] Before the release, old facts [y2] and new events can both count, and we can still change the report. [r3] After the release, a fact only counts if it was true [y3] on the report date, and might have changed our report. [r4] If it does count, the company corrects the statements, [y4] and tells its readers. [r5] Two dates mean that we answer for just [y5] one note after the first date. [r6] And for a test that we never did, ask if we can [y6] still support our opinion.
 
 ## Where to go next (outro)
 
-So don't hang up on the controller. Ask what was true on the date of your report. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, every number is right, and there's money in the bank. We'll ask if the company will still be here in a year. [date] See you there.
+So when a new fact turns up, ask when it was true, and who already has the report. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the numbers are right, and there's money in the bank. But will the company still be here in a year? [date] See you there.

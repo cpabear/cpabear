@@ -3,168 +3,336 @@ number: 1.2
 title: Audit, review, // compilation, or preparation?
 subtitle: Four services, and what each one is worth to a bank
 bear: coffee
-question: MCQ-AUD-00092
+voice: Rob
+spoken: shine
+links: Accounting and Review Services: the chapter, practice questions, and simulations
 ---
 
-## The bank sends it back (hook)
+## Four jobs, one balance sheet (hook)
 
 ```screen
-# The same numbers, and two answers
+# A CPA can do __@ti1 four different jobs__
+cards h=210
+- @j1 ![preparer] __@j1+0.2 Preparation__
+- @j2 ![letter-desk] __@j2+0.2 Compilation__
+- @j3 ![calculator-tape] __@j3+0.2 Review__
+- @j4 ![audit] __@j4+0.2 Audit__
+text @same All four can end in __@same2* the same balance sheet__
+--- @scl
+# __@scl2 Assurance__: how sure a reader can be
+svg h=500
+<text class="ax" x="0" y="262">Assurance</text>
+<path class="gr" d="M0 290H1580" />
+<text x="520" y="262" text-anchor="middle" font-weight="500" data-at="non" hl="no2">None</text>
+<column x="835" y="180" width="250" height="110" class="gray" data-at="lim" />
+<text x="960" y="152" text-anchor="middle" font-weight="500" data-at="lim" hl="li2">Limited</text>
+<column x="1275" y="60" width="250" height="230" class="green" data-at="rea" />
+<text x="1400" y="32" text-anchor="middle" font-weight="500" data-at="rea" hl="re2">Reasonable</text>
+<text class="ax" x="0" y="366">On financial</text>
+<text class="ax" x="0" y="420">statements</text>
+<text x="520" y="366" text-anchor="middle" data-at="non">Preparation</text>
+<text x="520" y="420" text-anchor="middle" data-at="non">Compilation</text>
+<text x="960" y="366" text-anchor="middle" data-at="lim">Review</text>
+<text x="1400" y="366" text-anchor="middle" data-at="rea">Audit</text>
+--- @ms
+# Microsoft got __@ti3 two kinds of reports__
+logo microsoft | deloitte
 [left 50]
-doc Cub Entertainment ;; Balance sheet, December 31
-- Assets | $900,000
-- Debt | 400,000
-- (total) Equity | $500,000
-text @no The bank says **no**
+doc Audit report ;; July 29, on the full year
+- @au "In our opinion,
+- @au the financial statements
+- @au __@au2=line present fairly__..."
 [right]
-doc Cub Entertainment ;; Balance sheet, December 31
-- @again Assets | $900,000
-- @again Debt | 400,000
-- (total) @again Equity | $500,000
-text @yes The bank says ==@yes yes==
+doc Review report ;; October 28, on one quarter
+- @rv "...we are __@rv2=line not aware of__
+- @rv any material modifications
+- @rv that should be made..."
+[full]
+small @rv Microsoft, 2026 annual report, and Form 10-Q for September 30, 2026
 ```
 
-Cub Entertainment has three arcades, and it wants a loan. So it sends the bank its financial statements. [no] And the bank sends them back. A month later, Cub tries again. [again] It's the same company, and the same date. Every number is the same. [yes] And this time, the bank says yes. So what changed? You won't find it on the balance sheet. [title] In this video, we'll see what the bank was looking for. And after that, when somebody tells you who needs the statements, you'll know which of four services to pick.
+When a company needs financial statements, a CPA can do [ti1] four different jobs. There's [j1] a preparation, [j2] a compilation, [j3] a review, [j4] and an audit. [same] And all four can end in [same2] exactly the same balance sheet. So what's different? [scl] It's [scl2] assurance, which means how sure a reader can be that the numbers are right. [non] With a preparation or a compilation, it's [no2] none. [lim] With a review, it's [li2] limited. [rea] And with an audit, it's [re2] reasonable, which is high, but still not a guarantee. [ms] You can hear the difference in what a CPA is willing to say. In 2026, Microsoft got [ti3] two kinds of reports from its auditor, Deloitte. [au] After an audit of the full year, Deloitte said that the statements [au2] "present fairly." [rv] After a review of just one quarter, it said, "we are [rv2] not aware of any material modifications that should be made." That's a much smaller promise. [title] In this video, we'll meet [who] a company that runs movie theaters, and four people who want its statements. We'll do [prep] a preparation, [comp] a compilation, [rev] a review, [aud] and an audit. Then we'll see [ind] what happens when the CPA isn't independent, [ny] how New York decides what a charity needs, and [att] what to do when it isn't about financial statements at all.
 
-## How much is behind it? (ladder)
+## Meet Cub Entertainment (who)
 
 ```screen
-# Assurance is how far a CPA will back the numbers
-svg h=600
-<g data-at="top" data-fx="fade"><path d="M0 40H1680" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" /><text x="0" y="90" class="ax">A guarantee, which nobody gives</text></g>
-<rect x="0" y="446" width="1680" height="3" fill="var(--text)" />
-<g data-at="none" data-fx="fade"><text x="210" y="416" text-anchor="middle" font-weight="500">None</text><text x="630" y="416" text-anchor="middle" font-weight="500">None</text></g>
-<g data-at="lim" data-fx="fade"><column x="935" y="296" width="230" height="150" class="gray" /><text x="1050" y="266" text-anchor="middle" font-weight="500">Limited</text></g>
-<g data-at="rea" data-fx="fade"><column x="1355" y="146" width="230" height="300" class="green" /><text x="1470" y="116" text-anchor="middle" font-weight="500">Reasonable</text></g>
-<text data-at="none" x="210" y="502" text-anchor="middle">Preparation</text><text data-at="none" x="630" y="502" text-anchor="middle">Compilation</text><text data-at="lim" x="1050" y="502" text-anchor="middle">Review</text><text data-at="rea" x="1470" y="502" text-anchor="middle">Audit</text>
-<g data-at="law" data-fx="fade"><path d="M95 536V552H1165V536" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="630" y="596" text-anchor="middle" class="ax">The SSARSs, for nonissuers only</text></g>
+# Cub Entertainment runs __@ti1 movie theaters__
+[left 38]
+image cinema 1:1 w=490
+[right]
+big Cub Entertainment
+list plain
+- @c1 It has __@c1b three theaters__
+- @c2 It is private, so it is __@c2b* a nonissuer__
+- @c3 Its CPA is named __@c3b Nora__
+--- @four
+# Four people want __@ti2 its statements__
+table Who | Why
+- @o1 The owner | __@o1b To run__ the company
+- @o2 A landlord | __@o2b To rent out__ a fourth theater
+- @o3 The bank | To give __@o3b a line of credit__
+- @o4 The same bank, later | To lend __@o4b $3 million__
+--- @rl
+# Two sets of __@ti3 AICPA standards__
+buckets h=190
+- @ss ![letter-desk] Preparation, compilation, review
+  - @ss2 __@ss3* SSARS__: Statements on Standards // for Accounting and Review Services
+  - @ss4 Only for __@ss5 nonissuers__
+- @ga ![audit] Audit
+  - @ga+0.4 __@ga2* GAAS__: generally accepted // auditing standards
+text @sg First, both sides sign __@sg2 an engagement letter__
 ```
 
-What changed is how far a CPA was willing to stand behind the numbers. The word for that is assurance, and there are three levels of it. [none] A preparation gives none at all. A compilation gives none, either. [lim] A review gives limited assurance. [rea] And an audit gives reasonable assurance. That's high, [top] but it still isn't a guarantee. Nobody gives you that. [law] The first three follow the SSARSs, which are AICPA standards. They're only for nonissuers, such as a private company like Cub. An audit has standards of its own. Now let's meet four people who want something from Cub's CPA. Her name is Nora.
+This is Cub Entertainment. [ti1] It runs movie theaters. [c1] There are [c1b] three of them, [c2] and it's a private company, so it's [c2b] a nonissuer. [c3] Its CPA is called [c3b] Nora. [four] And four people want [ti2] its statements. [o1] The owner wants them [o1b] to run the company. [o2] A landlord wants them before [o2b] renting Cub a fourth theater. [o3] The bank wants them for [o3b] a line of credit, which is money that Cub can borrow when it needs it. [o4] And two years later, the same bank wants them for [o4b] $3 million. [rl] Nora follows [ti3] the AICPA's standards. [ss] For a preparation, a compilation, or a review, [ss2] those are called [ss3] SSARS, [ss4] and they're only for [ss5] nonissuers. [ga] For an audit, it's [ga2] GAAS. [sg] And whichever one it is, both sides sign [sg2] an engagement letter first.
 
-## The owner wants to see (prep)
+## A preparation, for the owner (prep)
 
 ```screen
-# A preparation: put my numbers in order
-[left 52]
+# The owner just wants __@ti1 to see the numbers__
+[left 38]
+image owner-popcorn 1:1 w=490 | @ow The owner
+[right]
+big __@pr* A preparation__
+list
+- (v@p1) @p1 Nora __@p1b puts the records together__ // into statements
+- (x@p2) @p2 She does not __@p2b=yellow check__ the numbers
+- (x@p3) @p3 She does not __@p3b=yellow write a report__
+--- @leg
+# So __@ti2 every page__ has to say it
 doc Cub Entertainment ;; Income statement, May
-- @num Sales | $46,000
-- @num Costs | (39,000)
-- (total) @num Net income | $7,000
-- (hl@leg2) @leg No assurance is provided
-[right]
-note @who Who asks ;; Cub's owner, every month
-note @rep What goes out ;; Statements, and no report
+- @sa Tickets and snacks | $146,000
+- Costs | (131,000)
+- (total) Net income | $15,000
+- @na __@na2=line No assurance is provided on these financial statements__
+text @els If the page can't say it: a disclaimer, __@els2 a compilation__, or withdraw
 ```
 
-[who] The first one is Cub's owner. Every month, she'd like to know if the arcades are making money. She doesn't need anybody to check. She just needs somebody who's good at it to put the numbers in order. That's a preparation. [num] Nora takes Cub's records, and makes statements out of them. [rep] She doesn't write a report. So what if one of these pages ends up on somebody else's desk? [leg] There's a line on every page. [leg2] It says that no assurance is provided. So the page speaks for itself.
+The first one is easy. [ow] Every month, Cub's owner wants [ti1] to see how the theaters are doing. That's all. So this is [pr] a preparation. [p1] Nora takes Cub's records, and [p1b] puts them together into financial statements. [p2] She doesn't [p2b] check the numbers, [p3] and she doesn't [p3b] write a report. [leg] But what if this page ends up on somebody else's desk? That person might think that a CPA had checked it. So [ti2] every page has to say it. [sa] Here's the income statement for May. [na] And at the bottom, it says, [na2] "No assurance is provided on these financial statements." [els] And if there's no way to put that on the page, Nora writes a disclaimer, [els2] or does a compilation instead, or she withdraws.
 
-## The landlord wants a report (comp)
+## A compilation, for the landlord (comp)
 
 ```screen
-# A compilation: a report, and still no assurance
-[left 46]
-image landlord 4:3 ;; A landlord in an empty shop leafing through a thin report, while an arcade owner waits beside a game machine on a hand truck
+# The landlord wants __@ti1 a CPA's report__
+[left 40]
+image landlord 3:2 w=560
 [right]
-list plain
-- (v) @read Read the statements
-- (x) @ver Verify the numbers
-- (v) @rep Write a report
-- (x) @ass Give assurance
+big __@co* A compilation__
+list
+- (v@k1) @k1 Nora __@k1b reads__ the statements, // and looks for obvious mistakes
+- (x@k2) @k2 She does not __@k2b=yellow check__ the numbers
+- (v@k3) @k3 She __@k3b writes a report__
+--- @rnt
+# A mistake that __@ti3 anybody could see__
+[left 38]
+image theater 1:1 w=480
+[right]
+table  | Rent for the year
+- Theater 1 | $120,000
+- Theater 2 | $96,000
+- @rt Theater 3 | ((@rt2 $0))
+text @rt3 Did somebody __@rt4 forget the rent__?
+--- @rep
+# A report is __@ti2=yellow not the same as assurance__
+[left 58]
+doc Nora's compilation report
+- @t1 "...did __@t1b=line not audit or review__ the
+- @t1 financial statements..."
+- @t2 "...do not express an opinion,
+- @t2 a conclusion, nor provide
+- @t2 __@t2b=line any assurance__..."
+[right]
+text @t3 The assurance is still __@t3b=yellow* none__
 ```
 
-Next, Cub wants to rent a fourth place, and the landlord would like to see something from a CPA. This is a compilation. [read] Nora reads the statements, and looks for anything that's obviously wrong. If an arcade had no rent on its income statement, she'd say something. [ver] But she doesn't check that the numbers are true. [rep] And this time, there's a report. The landlord sees a page with a CPA's signature on it, and feels better. Should he? Well, read what it says. She didn't audit these statements, and she didn't review them. [ass] So she gives no assurance. That's a trap on the exam, too. A report and assurance are two different things.
+Next, the landlord. He'd like to see [ti1] a report with a CPA's name on it. So Nora does [co] a compilation. [k1] She [k1b] reads the statements, and looks for obvious mistakes. [k2] She still doesn't [k2b] check that the numbers are true. [k3] But this time, she [k3b] writes a report. [rnt] What's an obvious mistake? It's one that [ti3] anybody could see. [rt] Theater 3 has [rt2] no rent this year. [rt3] So she asks, did somebody [rt4] forget it? [rep] Now the landlord sees her signature, and he feels better. Should he? Well, read what it says. [t1] She did [t1b] not audit these statements, or review them. [t2] And she doesn't provide [t2b] any assurance. [t3] So it's still [t3b] none. The exam likes this one. A report and assurance [ti2] are two different things.
 
-## The bank wants a review (review)
+## A review, for the bank (rev)
 
 ```screen
-# A review: does anything look odd?
-[left 52]
-columns h=400
-- @sal Sales | 10%
-- @rep green Repairs | 60%
+# The bank wants somebody __@ti1 to ask questions__
+[left 38]
+image banker 1:1 w=480
 [right]
-note @why Why so much? ;; @mach A burst pipe cost $10,000
-note @fix Take it out ;; Repairs are up by 10%, too
-note @lim Her conclusion ;; Limited assurance
-```
-
-Now the bank. Cub wants a line of credit, and the bank says that a review is enough. So Nora compares, and she asks. Those are the two main things in a review. [sal] Cub's sales went up by 10%. [rep] But what it spent on repairs went up by 60%, from $20,000 to $32,000. That doesn't fit. So she asks the owner. [why] Why so much? [mach] And it turns out that a pipe burst in one of the arcades, and it cost $10,000 to fix. [fix] Take that out, and repairs are up by 10%, just like sales. So now it makes sense, and nothing in the statements has to change. At the end, the managers sign a letter about what they've told her, and Nora writes her conclusion. [lim] She's not aware of any material modifications that should be made. In plain words, she doesn't know of anything big that has to change. That's limited assurance. She looked for things that seemed odd. She didn't prove that the rest was right.
-
-## A bigger loan (audit)
-
-```screen
-# An audit: now show me
-table In a review, she asks | In an audit, she also checks
-- @a1 What was this repair for? | @b1 She looks at the bill, and the payment
-- @a2 Do customers owe you this? | @b2 She writes to the customers
-- @a3 Who approves the payments? | @b3 She tests if they really do
-[left 56]
-note @c1 Limited assurance ;; Not aware of any material modifications
-[right]
-note @c2 Reasonable assurance ;; Statements are presented fairly
-```
-
-Two years later, Cub wants to buy the whole building, for $3,000,000. And the bank says that this time, it wants an audit. So what's the difference? In a review, Nora asks. In an audit, she says, show me. [a1] The first time, she asked what a big repair was for. [b1] Now she'd look at the plumber's bill, and at the payment. [a2] She asked if customers really owed the money. [b2] Now she writes to them. [a3] She might ask who approves the payments. [b3] If she wants to rely on that, she has to test it. It's a lot more work, so she can say a lot more. [c1] In a review, all she says is that she's not aware of any material modifications. [c2] In an audit, she gives an opinion: the statements are presented fairly, in all material respects.
-
-## Her husband owns some of it (spouse)
-
-```screen
-# Nora's husband owns 10% of Cub
+big __@re* A review__
+list numbers
+- @q1 __@q1b Ask__ the managers ;; Inquiry
+- @q2 __@q2b Compare__ the numbers ;; Analytical procedures
+--- @od
+# One of these __@ti2 looks odd__
 [left 50]
-list plain
-- @one Preparation
-- @one Compilation
-- @one Review
-- @one Audit
+columns h=430
+- @sal Tickets and snacks | 10%
+- @rpr green Repairs | ((@rpr2 60%))
 [right]
-countdown Which can she still do?
---- @start2
-# She can do the two with no assurance
-table  | Can she do it? | Must she tell the reader?
-- @p1 Preparation | @p1 Yes | @p2 No
-- @c1 Compilation | @c1 Yes | @c2 Yes, in the report
-- @r1 Review | @r1 No |
-- @r1 Audit | @r1 No |
+big Change from last year
+list plain
+- @sal2 Tickets and snacks: __@sal3 up 10%__
+- @rpr3 Repairs: from $20,000 // to __@rpr4 $32,000__
+--- @why
+# So Nora __@ti3 asks the owner__
+[left 46]
+image leaky-question 3:2 w=640
+[right]
+list plain
+- @pi A pipe burst, and // it cost __@pi2 $10,000__
+- @wo Without it, repairs are $22,000, // up __@wo2 10%__, too
+- @ok It __@ok2 makes sense__ now
+--- @say
+# What can she say __@ti4 at the end__?
+[left 58]
+doc Nora's review report
+- @nw "...not aware of any
+- @nw __@nw2=line material modifications__
+- @nw that should be made..."
+[right]
+big __@li2* Limited assurance__
+list
+- (x@n1) @n1 She did not __@n1b=yellow test the controls__
+- (x@n2) @n2 Or __@n2b=yellow write to customers__
+- (x@n3) @n3 Or __@n3b=yellow count__ anything
+--- @qt
+# The company's own auditor __@ti5 follows other rules__
+table Who does the review | Whose company | The rules
+- @u1 A CPA who is not the auditor | Private | __@u1b SSARS__
+- @u2 The company's own auditor | @u3 Private | @u3 __@u3b* AU-C 930__
+- @u4 The company's own auditor | @u4 Public, like Microsoft | @u4 __@u4b* PCAOB AS 4105__
 ```
 
-Now let's change one thing. Say that Nora's husband owns 10% of Cub. So she isn't independent. [one] Which of the four can she still do? [stop] Stop the video, and decide on all four. [pause 8] [start2] Start from what each one promises. [r1] In a review or an audit, she tells you how far you can trust the numbers. If her family owns part of the company, that isn't worth much. So she can't do either one. [c1] In a compilation, she promises nothing, so she can still do it. [c2] But her report has to say that she's not independent. [p1] And a preparation is fine, too. [p2] Does she have to tell anybody? No. There isn't even a report to say it in.
+Now the bank. For a line of credit, it doesn't need everything checked, but it wants somebody [ti1] to ask some questions. That's [re] a review, and it has two main parts. [q1] Nora [q1b] asks the managers about the numbers, which is called inquiry. [q2] And she [q2b] compares the numbers with each other, and with last year. Those are analytical procedures. [od] And something [ti2] looks odd. [sal] Tickets and snacks [sal2] went [sal3] up by 10%. [rpr] But repairs went up by [rpr2] 60%, [rpr3] from $20,000 to [rpr4] $32,000. [why] So she [ti3] asks the owner. [pi] It turns out that a pipe burst in one of the theaters, and it cost [pi2] $10,000 to fix. [wo] Take that out, and repairs are up [wo2] 10%, just like sales. [ok] Now it [ok2] makes sense. [say] So what can she say [ti4] at the end? [nw] She's not aware of any [nw2] material modifications that should be made. In plain words, she doesn't know of anything big that has to change. That's [li2] limited assurance. She asked, and she compared. But she didn't [n1] [n1b] test the controls, [n2] or [n2b] write to customers, [n3] or [n3b] count anything. [qt] Now here's a trap. [u1] Nora isn't Cub's auditor, so her review [u1b] follows SSARS. [u2] But when a company's own auditor reviews just one quarter, that's an interim review, and it [ti5] follows other rules. [u3] For a private company, that's [u3b] AU-C 930. [u4] And for a public one, like Microsoft, it's the PCAOB's [u4b] AS 4105.
 
-## Four people, four services (recap)
+## An audit, for the big loan (aud)
 
 ```screen
-# Ask who will rely on it, and for what
-svg h=610
-<rect x="0" y="336" width="1680" height="3" fill="var(--text)" />
-<g data-at="r1" data-fx="fade"><text x="210" y="306" text-anchor="middle" font-weight="500">None</text></g>
-<g data-at="r2" data-fx="fade"><text x="630" y="306" text-anchor="middle" font-weight="500">None</text></g>
-<g data-at="r3" data-fx="fade"><column x="935" y="196" width="230" height="140" class="gray" /><text x="1050" y="166" text-anchor="middle" font-weight="500">Limited</text></g>
-<g data-at="r4" data-fx="fade"><column x="1355" y="56" width="230" height="280" class="green" /><text x="1470" y="26" text-anchor="middle" font-weight="500">Reasonable</text></g>
-<g data-at="r1"><text x="210" y="392" text-anchor="middle" font-weight="500">Preparation</text><icon name="user" x="210" y="430" size="60" /><text x="210" y="544" text-anchor="middle">The owner</text><text x="210" y="592" text-anchor="middle" class="ax">No report</text></g>
-<g data-at="r2"><text x="630" y="392" text-anchor="middle" font-weight="500">Compilation</text><icon name="key-round" x="630" y="430" size="60" /><text x="630" y="544" text-anchor="middle">The landlord</text><text x="630" y="592" text-anchor="middle" class="ax">A report</text></g>
-<g data-at="r3"><text x="1050" y="392" text-anchor="middle" font-weight="500">Review</text><icon name="landmark" x="1050" y="430" size="60" /><text x="1050" y="544" text-anchor="middle">A line of credit</text><text x="1050" y="592" text-anchor="middle" class="ax">A conclusion</text></g>
-<g data-at="r4"><text x="1470" y="392" text-anchor="middle" font-weight="500">Audit</text><icon name="building" x="1470" y="430" size="60" /><text x="1470" y="544" text-anchor="middle">A $3,000,000 loan</text><text x="1470" y="592" text-anchor="middle" class="ax">An opinion</text></g>
+# Now the loan is __@ti1 $3 million__
+[left 38]
+image new-theater 1:1 w=490
+[right]
+list plain
+- @bl Cub Entertainment wants // __@bl2 to build__ a big new theater
+- @nx The bank could lose a lot, // so it wants __@nx2* an audit__
+--- @sh
+# In an audit, Nora says: __@ti2 show me__
+table In a review, she asks | In an audit, she also checks
+- @a1 Why were repairs so high? | @a2 __@a2b The plumber's bill__, and the payment
+- @a3 How many popcorn machines // do you have? | @a4 She goes, and __@a4b counts them__
+- @a5 Do people really owe // you this money? | @a6 She __@a6b writes to them__
+--- @op
+# So she can __@ti3 promise more__
+[left 38]
+image counts-popcorn 1:1 w=490
+[right]
+big __@op1* An opinion__
+list plain
+- @op2 The statements // __@op3=line "present fairly,__ // __@op3+0.8=line in all material respects"__
+- @op4 That is __@op5* reasonable assurance__
 ```
 
-So who needs the statements, and what will they do with them? [r1] The owner just wanted to see her numbers, so she got a preparation. [r2] The landlord wanted a CPA's report, but not a CPA's promise. That's a compilation. [r3] The bank with a line of credit wanted somebody to ask some hard questions. That's a review. [r4] And with $3,000,000 on the table, it wanted somebody to go and check. That's an audit. So back to those two balance sheets. The first time, Cub sent the bank a preparation. The second time, it sent a review.
+Now it's two years later. Cub wants [bl] [bl2] to build a big new theater, [ti1] and it needs $3 million. [nx] The bank could lose a lot this time, so it wants [nx2] an audit. What's the difference? In a review, Nora asks. [sh] In an audit, she says, [ti2] show me. [a1] Why were repairs so high? [a2] Now she looks at [a2b] the plumber's bill, and at the payment. [a3] How many popcorn machines do you have? [a4] Now she goes to the theaters, and [a4b] counts them. [a5] Do people really owe you this money? [a6] Now she [a6b] writes to them, and asks. [op] It's a lot more work, so she can [ti3] promise a lot more. [op1] She gives an opinion. [op2] It says that the statements [op3] "present fairly, in all material respects." [op4] And that's [op5] reasonable assurance.
 
-## One from the book (question)
-
-Here's one from the book. A firm is doing a review of Grizzly Industries, and you have to pick the procedure that it would most likely do. All four of them are real procedures. So ask which one is asking or comparing, and which ones are checking. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
+## When the CPA is not independent (ind)
 
 ```screen
-# A review asks and compares
-answers
-- @ok Analytical procedures comparing expenses with the prior year
-- @x1 Confirmation of receivable balances with Grizzly's major customers ;; Checks with an outsider
-- @x2 Tests of the operating effectiveness of controls over sales ;; Checks the controls
-- @x3 Observation of Grizzly's year-end physical inventory count ;; Checks the goods
+# Nora's husband __@ti1 buys 10%__ of Cub Entertainment
+[left 38]
+image couple 1:1 w=440 | @hu Husband | @nr Nora
+[right]
+list plain
+- @in1 Her family now owns // __@in2 part of the client__
+- @in3 So Nora is __@in4=yellow* not independent__
+--- @can
+# Which jobs can she __@ti2 still do__?
+table The job | Can she do it? | Does she have to tell the reader?
+- @r1 Preparation | @r1b __@r1c Yes__ | @r1d __@r1e No__
+- @r2 Compilation | @r2b __@r2c Yes__ | @r2d __@r2e* Yes, in the report__
+- @r3 Review | @r3b __@r3c=yellow* No__ |
+- @r4 Audit | @r4b __@r4c=yellow* No__ |
+--- @rs
+# The compilation report __@ti3 says it in one line__
+[left 58]
+doc Nora's compilation report
+- @rs1 "We are __@rs2=line not independent__
+- @rs1 with respect to
+- @rs1 Cub Entertainment."
+[right]
+big Can she say why?
+text @al Yes: __@al2 every reason__, // or none
 ```
 
-A review is mostly asking and comparing. [ok] So it's the one that compares expenses with the prior year. That's just what Nora did with the repairs. [x1] Writing to customers is checking, because you're getting evidence from somebody outside. That's for an audit. [x2] So is testing the controls. In a review, you don't even have to learn how they work. [x3] And watching the inventory count is an audit procedure, too. Now, the question says that the bank will accept reviewed statements. That doesn't change what a review is. It only tells you why Grizzly wanted one.
+Now let's change one thing. [hu] [nr] Say that Nora's husband [ti1] buys 10% of Cub. [in1] Her family now owns [in2] part of the client, [in3] so Nora is [in4] not independent. [can] Which of the four can she [ti2] still do? Start at the bottom. [r4] In an audit, she tells you how far you can trust the numbers. If her family makes money from the company, that isn't worth much, [r4b] so it's [r4c] a no. [r3] It's the same for a review, [r3b] [r3c] no. [r2] In a compilation, she doesn't promise anything, [r2b] so [r2c] yes, she can. [r2d] But the reader has to [r2e] know. [r1] And a preparation? [r1b] That's [r1c] a yes, too. [r1d] And she doesn't have to tell anybody, because [r1e] there's no report to say it in. [rs] So in a compilation, the report [ti3] says it in one line. [rs1] "We are [rs2] not independent with respect to Cub Entertainment." She can also say why. [al] But then she has to give [al2] every reason, not just the ones that sound good.
+
+## New York and its charities (ny)
+
+```screen
+# New York __@ti1 decides for its charities__
+[left 38]
+image street-collection 1:1 w=480
+[right]
+list plain
+- @ny1 Many charities have to __@ny2 register__ // before they ask for money in New York
+- @ny3 Each year, they send in // __@ny4 a financial report__
+- @ny5 What kind? It depends // on __@ny6* their size__
+--- @sz
+# The bigger it is, __@ti2 the more assurance__
+svg h=440
+<bar x="0" y="0" width="263" class="gray" data-at="z1" />
+<bar x="283" y="0" width="770" class="gray" data-at="z2" />
+<bar x="1073" y="0" width="507" class="green" data-at="z3" />
+<g data-at="z1"><text x="0" y="140" font-weight="500" hl="z1b">Its own report</text><text class="ax" x="0" y="192">$250,000</text><text class="ax" x="0" y="240">or less</text></g>
+<g data-at="z2"><text x="283" y="140" font-weight="500" hl="z2b">A CPA's review</text><text class="ax" x="283" y="192">Up to $1 million</text></g>
+<g data-at="z3"><text x="1073" y="140" font-weight="500" hl="z3b">An audit</text><text class="ax" x="1073" y="192">Over $1 million</text></g>
+<g class="ax" data-at="z1"><text class="ax" x="0" y="350">Revenue and support in one year.</text><text class="ax" x="0" y="400">New York Executive Law, section 172-b</text></g>
+--- @dg
+# A dog shelter grows, and __@ti3 its report changes__
+[left 38]
+image animal-rescue 1:1 w=490
+[right]
+table Raised in | Amount | What it sends in
+- @d1 Year 1 | $600,000 | @d2 __@d2b* A review__
+- @d3 Year 2 | $1,200,000 | @d4 __@d4b* An audit__
+text @ag Even after a review, the state // can still __@ag2 ask for an audit__
+```
+
+So who decides which one you need? Often it's the reader, like Cub's bank. But sometimes it's the law. [ny1] In New York, many charities have to [ny2] register with the state before they ask people for money. [ny3] Every year, they send in [ny4] a financial report. [ti1] And New York decides what kind, [ny5] by [ny6] their size. [sz] [z1] At $250,000 a year or less, a charity can send [z1b] its own report. [z2] Above that, and up to $1 million, it needs [z2b] a CPA's review. [z3] And over $1 million, it's [z3b] an audit. So the bigger the charity, [ti2] the more assurance. [dg] Let's try one. [d1] A dog shelter raises $600,000 this year. [d2] So it sends in [d2b] a review. [d3] Next year, it raises $1.2 million. [d4] [ti3] Now it needs [d4b] an audit. [ag] And even after a review, the state can still [ag2] ask for one.
+
+## When it isn't about statements (att)
+
+```screen
+# A film studio asks __@ti1 about ticket sales__
+[left 38]
+image projector 1:1 w=480
+[right]
+big __@ap* Agreed-upon procedures__
+list plain
+- @f1 The studio gets __@f1b a share__ // of every ticket
+- @f2 They agree on __@f2b the steps__: compare // ten days of tickets with the bank deposits
+- @f3 Nora does them, and reports // __@f3b what she found__
+--- @tb
+# __@tb2* Attestation__: a subject that is not the statements
+table The job | Assurance | What the reader gets
+- @e1 Examination | @e1b __@e1c Reasonable__ | @e1d An opinion
+- @e2 Review | @e2b __@e2c Limited__ | @e2d A conclusion
+- @e3 Agreed-upon procedures | @e3b __@e3c=yellow* None__ | @e3d The findings
+text @ae The AICPA's __@ae2* SSAEs__: Statements on Standards for Attestation Engagements
+text @id Nora has to be __@id2* independent__ for all three
+```
+
+One last case. A film studio wants to know about [ti1] Cub's ticket sales. [f1] It gets [f1b] a share of every ticket, so it wants somebody to look. But it isn't asking about the financial statements. [f2] So they all agree on [f2b] the steps: compare ten days of tickets with the bank deposits. [f3] Nora does exactly that, and reports [f3b] what she found. This is called [ap] agreed-upon procedures. [tb] It's one kind of [tb2] attestation, which means a CPA's report on some subject other than the financial statements. [ae] It has its own AICPA standards, [ae2] the SSAEs, and there are three kinds. [e1] An examination is like an audit, [e1b] so the assurance is [e1c] reasonable, [e1d] and there's an opinion. [e2] A review [e2b] is [e2c] limited again, [e2d] with a conclusion. [e3] And agreed-upon procedures [e3b] give [e3c] none. [e3d] You get the findings, and you decide what they mean. [id] And here, Nora has to be [id2] independent for all three, even the one with no assurance.
+
+## Which one do you need? (recap)
+
+```screen
+# Who will read it, and __@ti1 how sure do they have to be__?
+recap
+- @r1 :file-text: Preparation | No assurance, and __@r1b* a line on every page__
+- @r2 :pen-line: Compilation | No assurance, and __@r2b* a report__
+- @r3 :message-circle-question: Review | Limited: __@r3b* she asks and compares__
+- @r4 :search-check: Audit | Reasonable: __@r4b* she checks__
+- @r5 :user-x: Not independent | __@r5b* Preparation or compilation__ only
+- @r6 :clipboard-list: Another subject | Attestation: __@r6b independent for all three__
+```
+
+So when somebody needs statements, ask who will read them, and [ti1] how sure they have to be. [r1] A preparation gives no assurance, and there's [r1b] a line on every page. [r2] A compilation gives none, either, and there's [r2b] a report. [r3] In a review, the CPA [r3b] asks and compares, and the assurance is limited. [r4] In an audit, the CPA [r4b] checks, and it's reasonable. [r5] A CPA who isn't independent can only do [r5b] the first two. [r6] And when the subject isn't the statements, it's attestation, and the CPA has to be [r6b] independent for all three kinds.
 
 ## Where to go next (outro)
 
-So when you see a CPA's name on some financial statements, ask what the CPA was hired to do. [links] The full chapter is free on cpabear.com, along with practice questions on all four services. [next] In the next video, we'll open up one number, the money that customers owe a company, and find out how many ways it can be wrong. [date] See you there.
+So the next time you see a CPA's name on some financial statements, look for what that CPA was hired to do. [links] The full chapter is free on cpabear.com, along with practice questions on all four services. [next] In the next video, we'll open up one single number, the money that customers owe a company, and find out how many ways it can be wrong. [date] See you there.

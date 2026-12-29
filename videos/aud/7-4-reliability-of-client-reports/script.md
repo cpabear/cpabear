@@ -3,291 +3,326 @@ number: 7.4
 title: Can you rely // on this report?
 subtitle: Four checks on a schedule that a computer made
 bear: questions
-question: MCQ-AUD-00484
-strip: Complete? | Accurate? | Authentic? | Biased?
+voice: Rob
+spoken: shine
+links: Reliability of Data and Information: the chapter, practice questions, and simulations
 ---
 
-## It adds up (hook)
+## Is it good enough to use? (hook)
 
 ```screen
-# The schedule and the ledger agree to the dollar
-svg h=560
-<rect x="0" y="0" width="720" height="330" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g data-at="sch" style="font-family:'Source Serif 4',serif">
-<text x="40" y="70" font-weight="500">Lease schedule</text>
-<path class="gr" d="M40 104H680" />
-<text x="40" y="178">Leases</text>
-<text x="680" y="178" text-anchor="end">40</text>
-<text x="40" y="262">Lease liability</text>
-<text x="680" y="262" text-anchor="end">$9,000,000</text>
-</g>
-<rect x="960" y="0" width="720" height="330" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g data-at="led" style="font-family:'Source Serif 4',serif">
-<text x="1000" y="70" font-weight="500">General ledger</text>
-<path class="gr" d="M1000 104H1640" />
-<text x="1000" y="178">Lease liability</text>
-<text x="1640" y="178" text-anchor="end">$9,000,000</text>
-</g>
-<arrow x="0" y="430" width="1680" class="green" data-at="came" text="The entry was made from the schedule" />
-```
-
-[sch] The controller at Panda Industries hands you a schedule. Panda rents 40 stores, and the controller says that an {AI|A I} tool read the leases and put the whole thing together in four minutes. It's neat, and it adds up. The lease liability is $9 million. [led] You check the general ledger, and there it is, $9 million. It agrees to the dollar. That feels like evidence, doesn't it? But then you ask where the number in the ledger came from. [came] And somebody made that entry from this schedule. So of course they agree. All you've done is check the schedule against itself. [title] In this video, we'll run four checks on this schedule, and one of them will change the audit.
-
-## Four questions (four)
-
-```screen
-# Ask four questions about anything that a client gives you
-[left 40]
-image lease-check 4:3 ;; An auditor holds up one crisp page beside a messy pile of old paper contracts
+# Before you use a report, __@ti1 test the report__
+[left 38]
+image report 1:1 w=460
 [right]
-table Question | What could be wrong
-- @q1 Complete? | Something is missing
-- @q2 Accurate? | Something is wrong
-- @q3 Authentic? | It is not what it claims to be
-- @q4 Biased? | Somebody shaped it
+list plain
+- @o1 A client gives you __@o1b lists, schedules, and spreadsheets__
+- @o2 None of them is evidence // until you know that __@o2b* it is reliable__
+--- @jp
+# JPMorgan Chase was about to __@ti2 buy Frank__
+logo jpmorgan-chase
+[left 38]
+image form 1:1 w=450
+[right]
+list plain
+- @j1 Frank was a startup that helped students // __@j1b fill in aid forms__
+- @j2 It said that it had // __@j2b more than 4 million customers__
+--- @cnt
+# An outside firm __@ti3 checked the list__
+logo jpmorgan-chase
+[left 38]
+image checklist 1:1 w=450
+[right]
+list
+- (v@c1) @c1 The rows: __@c1b about 4.3 million__
+- (v@c2) @c2 The boxes: __@c2b all filled in__
+eq @c3 So in 2021, it paid [g:__@c3b $175 million__]
+--- @fk
+# But were they __@ti4=yellow real people__?
+logo jpmorgan-chase
+[left 38]
+image same-faces 1:1 w=480
+[right]
+columns h=300
+- @f1 gray On the list | 4.3
+- @f2 green Real, at most | ((@f2b=black 0.3))
+small @f1 In millions, rounded. SEC press release 2023-74, April 4, 2023; U.S. sentencing memorandum, September 15, 2025
 ```
 
-It doesn't matter if a report comes from a person, a system, or an {AI|A I} tool. You ask the same four questions. [q1] Is it complete, or is something missing? [q2] Is it accurate, or is something in it wrong? [q3] Is it authentic? Is it really what it claims to be, or has somebody made it up, or changed it? [q4] And could management have shaped it, on purpose or not? That last one is called susceptibility to management bias. Let's take them one at a time.
+When a client gives you a report, you can't use it as evidence until [ti1] you've tested the report. [o1] It may be [o1b] a list, a schedule, or a spreadsheet. [o2] Before you rely on it, you have to know that [o2b] it's reliable. [jp] In 2021, JPMorgan Chase was about to [ti2] buy Frank, [j1] a startup that helped students [j1b] fill in aid forms. [j2] Frank said that it had [j2b] more than 4 million customers. [cnt] The bank wanted proof, so an outside firm [ti3] checked the customer list. [c1] It counted the rows, and there were [c1b] about 4.3 million. [c2] It checked that the boxes were [c2b] filled in, and they were. That's what it was asked to do. [c3] So the bank paid [c3b] $175 million. [fk] But were they [ti4] real people? [f1] The people on that list had been made up, with a computer. A jury found that it was fraud. [f2] The real number of customers, the SEC said, was [f2b] less than 300,000. So the count was right, and the list was still no good. [title] In this video, we'll ask [four] four questions about a report that an {AI|A I} tool made. We'll see [comp] if anything's missing, [acc] if anything's wrong, [auth] if it's really what the tool made, and [bias] if somebody pushed it one way. Then we'll look at [tool] the tool itself, [out] information from outside, and [query] what a filter can hide.
 
-## Is anything missing? (complete)
+## Four questions to ask (four)
 
 ```screen
-# Count what went in, and look for what never did
-strip 1
-strip done 1 @ok All 40 leases
-svg h=500
-<rect x="6" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M20 34H68M20 54H68M20 74H50" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="106" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M120 34H168M120 54H168M120 74H150" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="206" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M220 34H268M220 54H268M220 74H250" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="306" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M320 34H368M320 54H368M320 74H350" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="406" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M420 34H468M420 54H468M420 74H450" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="506" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M520 34H568M520 54H568M520 74H550" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="606" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M620 34H668M620 54H668M620 74H650" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="706" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M720 34H768M720 54H768M720 74H750" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="806" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M820 34H868M820 54H868M820 74H850" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="906" y="6" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M920 34H968M920 54H968M920 74H950" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="6" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M20 156H68M20 176H68M20 196H50" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="106" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M120 156H168M120 176H168M120 196H150" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="206" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M220 156H268M220 176H268M220 196H250" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="306" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M320 156H368M320 176H368M320 196H350" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="406" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M420 156H468M420 176H468M420 196H450" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="506" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M520 156H568M520 176H568M520 196H550" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="606" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M620 156H668M620 176H668M620 196H650" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="706" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<rect data-at="two" data-fx="fade" data-hide="1" x="706" y="128" width="76" height="98" rx="5" fill="var(--marker)" />
-<path d="M720 156H768M720 176H768M720 196H750" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="806" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M820 156H868M820 176H868M820 196H850" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="906" y="128" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M920 156H968M920 176H968M920 196H950" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="6" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M20 278H68M20 298H68M20 318H50" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="106" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M120 278H168M120 298H168M120 318H150" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="206" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M220 278H268M220 298H268M220 318H250" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="306" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M320 278H368M320 298H368M320 318H350" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="406" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M420 278H468M420 298H468M420 318H450" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="506" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M520 278H568M520 298H568M520 318H550" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="606" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M620 278H668M620 298H668M620 318H650" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="706" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M720 278H768M720 298H768M720 318H750" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="806" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M820 278H868M820 298H868M820 318H850" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="906" y="250" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M920 278H968M920 298H968M920 318H950" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="6" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M20 400H68M20 420H68M20 440H50" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="106" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M120 400H168M120 420H168M120 440H150" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="206" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<rect data-at="two" data-fx="fade" data-hide="1" x="206" y="372" width="76" height="98" rx="5" fill="var(--marker)" />
-<path d="M220 400H268M220 420H268M220 440H250" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="306" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M320 400H368M320 420H368M320 440H350" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="406" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M420 400H468M420 420H468M420 440H450" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="506" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M520 400H568M520 420H568M520 440H550" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="606" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M620 400H668M620 420H668M620 440H650" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="706" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M720 400H768M720 420H768M720 440H750" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="806" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M820 400H868M820 420H868M820 440H850" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<rect x="906" y="372" width="76" height="98" rx="5" fill="#ffffff" style="filter:drop-shadow(0 3px 8px rgb(28 30 33 / 14%))" />
-<path d="M920 400H968M920 420H968M920 440H950" stroke="var(--line)" stroke-width="5" stroke-linecap="round" />
-<g data-at="all"><text x="1160" y="62" text-anchor="end" font-weight="500">40</text><text x="1188" y="62">contracts on file</text></g>
-<g data-at="read"><text x="1160" y="172" text-anchor="end" font-weight="500">38</text><text x="1188" y="172">read by the tool</text></g>
-<g data-at="two"><text x="1160" y="282" text-anchor="end" font-weight="500">2</text><text x="1188" y="282">typed in by hand</text></g>
-<g data-at="pay"><text x="1160" y="422" text-anchor="end" font-weight="500">40</text><text x="1188" y="422">landlords paid each month</text></g>
+# Ask these about __@ti1 any report__
+cards
+- @q1 :list-checks: __@q1b Complete?__ ;; Is anything missing?
+- @q2 :target: __@q2b Accurate?__ ;; Is anything wrong?
+- @q3 :fingerprint-pattern: __@q3b Authentic?__ ;; Is it what it says it is?
+- @q4 :scale: __@q4b Biased?__ ;; Did somebody shape it?
+text @q4c The exam's words for the last one: // __@q4d* susceptibility to management bias__
+--- @fr
+# Which one did Frank's list __@ti4=yellow fail__?
+table The question | Frank's list
+- @u1 Complete? | __@u1b Yes__, the count agreed
+- @u2 Authentic? | __@u2b=yellow* No__, the people were made up
+--- @pan
+# Panda Industries __@ti2 runs 40 cafes__
+[left 38]
+image robot-reader 1:1 w=500
+[right]
+list plain
+- @p1 It __@p1b rents__ the space for all of them
+- @p2 An AI tool __@p2b read the leases__, // and made a lease schedule
+- @p3 You want to use that schedule // __@p3b* as evidence__
+--- @agr
+# It agrees with the ledger, __@ti3 to the dollar__
+[left 45]
+doc Lease schedule ;; Made by the AI tool
+- @g1 Leases | 40
+- (hl@g2b) @g2 Lease liability | $9,000,000
+[right]
+doc General ledger ;; December 31, Year 2
+- (hl@g3b) @g3 Lease liability | $9,000,000
+[full]
+text @g4 The entry __@g4b=yellow was made from the schedule__, so of course they agree
 ```
 
-Start with the count. [all] Panda has 40 signed leases on file. How many of them did the tool read? You don't guess. You look at the tool's own log. [read] It read 38. [two] It couldn't read the other 2, because one was a bad scan, and one had changes written on it by hand. A tool can skip a contract like that, and the schedule still looks finished. Here, somebody noticed, and typed those 2 in. So all 40 are there. But what about a lease that nobody ever put in the folder? The tool can't tell you about that one, and neither can the count. [pay] But somebody still has to pay the rent. So you look at who Panda pays every month, and you find 40 landlords. All 40 are on the schedule. [ok] So nothing's missing.
+It doesn't matter if a report comes from a person, a system, or an {AI|A I} tool. You ask [ti1] the same four questions. [q1] Is it [q1b] complete, or is something missing? [q2] Is it [q2b] accurate, or is something wrong? [q3] Is it [q3b] authentic, so is it really what it says it is? [q4] And is it [q4b] biased, so did somebody shape it? [q4c] The exam calls that one [q4d] susceptibility to management bias. [fr] So which one did Frank's list [ti4] fail? [u1] It was complete, [u1b] because the count agreed. [u2] It wasn't authentic, because [u2b] the people on it were made up. [pan] So let's try them on a company that we made up. Panda Industries [ti2] runs 40 cafes, [p1] and it [p1b] rents the space for all of them. [p2] An {AI|A I} tool [p2b] read the leases, and put them all in one schedule. [p3] And you want to use it [p3b] as evidence. [agr] It looks good. [g1] It has 40 leases, [g2] and a lease liability of [g2b] $9 million. [g3] The ledger says [g3b] $9 million, too. It agrees [ti3] to the dollar. [g4] But somebody made that entry [g4b] from this schedule. So of course they agree. You've only checked the schedule against itself.
 
-## Did it read them right? (accurate)
+## Is anything missing? (comp)
 
 ```screen
-# Go back to the signed lease
-strip 2
-strip done 2 @ok 10 out of 10
-[left 50]
+# How many leases did the tool __@ti1 read__?
+stack max=40 40 signed leases on file
+- @s1 gray 38 __@s1b 38__ ;; Read by the tool
+- @s2 green 2 __@s2b 2__ ;; Not read
+list plain
+- @s3 You count the contracts on file, // and compare them with __@s3b* the tool's own log__
+--- @why
+# Why did it __@ti2=yellow skip two__?
+[left 38]
+image waiting-contracts 1:1 w=490
+[right]
+list plain
+- @w1 One was __@w1b a bad scan__
+- @w2 One had __@w2b changes written by hand__
+- @w3 Somebody typed those two in, // so __@w3b* all 40 are there__
+--- @nev
+# What if a lease was __@ti3 never on file__?
+[left 38]
+image bills 1:1 w=470
+[right]
+list
+- (x@n1) @n1 The tool __@n1b=yellow can't tell you__
+- (v@n2) @n2 But somebody __@n2b pays the rent__
+- (v@n3) @n3 Panda Industries pays 40 landlords, // and __@n3b* all 40 are on the schedule__
+```
+
+First, is anything missing? [s3] You count the signed contracts, and compare them with [s3b] the tool's own log. [s1] There are 40 on file, and the tool [ti1] read [s1b] 38 of them. [s2] So it skipped [s2b] 2. [why] An {AI|A I} tool can [ti2] skip a contract, and the schedule still looks finished. [w1] One of these was [w1b] a bad scan, [w2] and one had [w2b] changes written on it by hand. [w3] Here, somebody noticed, and typed them in, so [w3b] all 40 are there. [nev] But what about a lease that was [ti3] never on file? [n1] The tool [n1b] can't tell you about that one. [n2] But if there's a cafe, somebody [n2b] pays the rent. [n3] So you look at who Panda pays every month. You find 40 landlords, and [n3b] all 40 are on the schedule. So it's complete.
+
+## Is anything wrong? (acc)
+
+```screen
+# An AI tool can __@ti1=yellow be wrong, and look right__
+[left 40]
+big @m0 What can it do?
+list plain
+- @m1 __@m1b Misread__ a number
+- @m2 __@m2b=yellow Make up__ a term that // is not in the contract
+[right]
+svg h=330
+<many name="file-text" count="40" across="8" x="60" y="10" size="44" step="62" green="3 8 12 14 19 23 26 30 35 38" data-at="smp" />
+[full]
+text @smp So you __@smp2* pick a sample__, and go back to the signed leases
+--- @doc
+# Store 14, __@ti2 line by line__
+[left 45]
 doc Signed lease ;; Store 14
 - @r1 Rent | $100,000 a year
 - @t1 First term | 5 years
-- @o1 Option to renew | 5 more years
+- @k1 Option to renew | 5 years
 [right]
-doc Panda's schedule ;; Store 14
-- @r2 Rent | $100,000 a year
-- @t2 First term | 5 years
-- @o2 Option to renew | 5 more years
+doc The schedule ;; Store 14
+- (hl@r2b) @r2 Rent | $100,000 a year
+- (hl@t2b) @t2 First term | 5 years
+- (hl@k2b) @k2 Option to renew | 5 years
+[full]
+text @ten 10 leases checked, and __@ten2* all 10 agree__
 ```
 
-Next, did the tool read them right? It can misread a number. It can even come up with one that isn't in the contract at all, and it'll look just as neat as the others. So you pick a sample, and you go back to the signed leases. Look at the things that drive the liability. [r1] The rent [r2] agrees. [t1] The first term [t2] agrees. [o1] And the option to renew [o2] agrees, too. Then you take those terms, and the number of years that Panda counted, and you work out the liability yourself. [ok] You check 10 leases, and all 10 are right. So far, this is a good schedule. A lot of people would stop here.
+Next, is it accurate? [m0] An {AI|A I} tool can be [ti1] wrong, and still look right. [m1] It can [m1b] misread a number. [m2] It can even [m2b] make up a term that isn't in the contract at all. [smp] So you [smp2] pick a sample, and go back to the signed leases. [doc] Here's store 14. You go [ti2] line by line, through the terms that drive the liability. [r1] The rent is $100,000 a year, [r2] and [r2b] it agrees. [t1] The first term is 5 years, [t2] and [t2b] that agrees. [k1] And Panda can renew for 5 more years. [k2] [k2b] That agrees, too. [ten] You check 10 leases, and [ten2] all 10 are right. A lot of people would stop here.
 
-## Is this what the tool made? (authentic)
+## Is it really what the tool made? (auth)
 
 ```screen
-# Compare it with what the tool really produced
-strip 3
-strip done 3 @ok 12 changed by hand
-svg h=550
-<rect x="0" y="0" width="740" height="524" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif">
-<text x="40" y="70" font-weight="500">The tool's run log</text>
-<path class="gr" d="M40 104H700" />
-<g data-at="log">
-<text x="40" y="164" class="ax">Store</text>
-<text x="700" y="164" text-anchor="end" class="ax">Years counted</text>
-<text x="40" y="244">Store 7</text>
-<text x="700" y="244" text-anchor="end">10 years</text>
-<text x="40" y="316">Store 14</text>
-<text x="700" y="316" text-anchor="end">10 years</text>
-<text x="40" y="388">Store 22</text>
-<text x="700" y="388" text-anchor="end">5 years</text>
-<text x="40" y="460">Store 31</text>
-<text x="700" y="460" text-anchor="end">10 years</text>
-</g></g>
-<rect x="940" y="0" width="740" height="524" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g style="font-family:'Source Serif 4',serif">
-<rect data-at="diff" data-fx="sweep" data-hide="1" x="1518.3" y="231.4" width="126.7" height="14.8" fill="var(--marker)" />
-<rect data-at="diff" data-fx="sweep" data-hide="1" x="1518.3" y="303.4" width="126.7" height="14.8" fill="var(--marker)" />
-<rect data-at="diff" data-fx="sweep" data-hide="1" x="1518.3" y="447.4" width="126.7" height="14.8" fill="var(--marker)" />
-<text x="980" y="70" font-weight="500">Panda's schedule</text>
-<path class="gr" d="M980 104H1640" />
-<g data-at="sch">
-<text x="980" y="164" class="ax">Store</text>
-<text x="1640" y="164" text-anchor="end" class="ax">Years counted</text>
-<text x="980" y="244">Store 7</text>
-<text x="1640" y="244" text-anchor="end">5 years</text>
-<text x="980" y="316">Store 14</text>
-<text x="1640" y="316" text-anchor="end">5 years</text>
-<text x="980" y="388">Store 22</text>
-<text x="1640" y="388" text-anchor="end">5 years</text>
-<text x="980" y="460">Store 31</text>
-<text x="1640" y="460" text-anchor="end">5 years</text>
-</g></g>
+# How did the schedule __@ti1 get to you__?
+svg h=320
+<trail y="180" stops="t1 230, t2 790, t3 1350" />
+<g data-at="t1"><icon name="bot" x="230" y="92" size="54" /><text x="230" y="248" text-anchor="middle" font-weight="500">The AI tool</text></g>
+<text x="230" y="298" text-anchor="middle" data-at="t1w" hl="t1w">Its own log</text>
+<g data-at="t2"><icon name="user" x="790" y="92" size="54" /><text x="790" y="248" text-anchor="middle" font-weight="500">The controller</text></g>
+<text x="790" y="298" text-anchor="middle" data-at="t2w" hl="t2w">An Excel file</text>
+<g data-at="t3"><icon name="file-text" x="1350" y="92" size="54" /><text x="1350" y="248" text-anchor="middle" font-weight="500">You</text></g>
+<text x="1350" y="298" text-anchor="middle" data-at="t3w" hl="t3w">Your copy</text>
+text @t4 So ask for __@t4b* the tool's own log__, and compare
+--- @log
+# How many years of rent __@ti2 did each one count__?
+table | The tool's log | The schedule
+- @l1 Store 7 | 10 years | @x1 __@x1b=yellow 5 years__
+- @l2 Store 14 | 10 years | @x2 __@x2b=yellow 5 years__
+- @l3 Store 22 | 5 years | @x3 5 years
+- @l4 Store 31 | 10 years | @x4 __@x4b=yellow 5 years__
+--- @dif
+# Somebody changed it __@ti3 after the tool was done__
+svg h=270
+<many name="file-text" count="40" across="20" x="0" y="14" size="54" step="78" green="7 9 11 14 18 21 25 28 31 33 36 39" data-at="dif2" />
+<text x="0" y="238" data-at="dif2" hl="dif3*">12 of the 40 leases were changed</text>
+list plain
+- @d1 The file's history shows who did it: // __@d1b=yellow* the chief financial officer (CFO)__
 ```
 
-But is this really what the tool made? You didn't get it from the tool. You got it from the controller. So ask for the tool's own run log, and put the two side by side. [log] Here's how many years of rent the tool counted for each store. The tool was set up to count the first term and the option. [sch] And here's what's on the schedule that you were given. [diff] They're not the same. Store 7 went from 10 years to 5. So did store 14, and so did 31. In all, 12 of the 40 leases were changed after the tool was finished. [ok] Now, that's not a forgery. The log shows every change, and it shows who made it. It was the {CFO|C F O}. So you know what you're looking at. What you don't know is why.
+Third, is this [ti1] really what the tool made? Think about how it got to you. [t1] The tool wrote [t1w] its own log. [t2] The controller put that in [t2w] an Excel file. [t3] And you got [t3w] a copy of it. Anybody could have changed it on the way. [t4] So ask for [t4b] the tool's own log, and compare. [log] The tool counted the first term, and the option to renew, because Panda has always renewed. [l1] So for store 7, how many years [ti2] did it count? 10. [x1] But the schedule says [x1b] 5. [l2] Store 14, 10 years, [x2] and now [x2b] 5. The schedule still lists its option to renew, but it doesn't count it anymore. [l3] [x3] Store 22 is the same. [l4] And store 31 [x4] went from 10 [x4b] to 5. [dif] In all, [dif2] [dif3] 12 of the 40 leases were changed [ti3] after the tool was done. [d1] And the Excel file's history shows who changed them: [d1b] the {CFO|C F O}.
 
-## Which way do they lean? (biased)
+## Which way do the changes go? (bias)
 
 ```screen
-# All 12 changes push the liability down
-strip 4
-strip done 4 @ok It looks like it
+# One change __@ti1 can be right__
+[left 38]
+image lastday 1:1 w=480
+[right]
+list plain
+- @y1 If Panda Industries __@y1b is leaving__ store 7, // then 5 years is right
+- @y2 So look at __@y2b all 12 together__
+- @y3 Every one __@y3b=yellow* leaves out the option to renew__
+--- @lia
+# What do the 12 changes do __@ti2 to the liability__?
 svg h=570
-<column x="60" y="176" width="300" height="284" class="gray" />
-<g data-at="opt" data-fx="fade"><column x="540" y="176" width="300" height="284" class="gray" /><bar x="540" y="57" width="300" height="120" class="hatch" /></g>
-<path d="M0 461.5H900" stroke="var(--text)" stroke-width="3" />
-<path data-at="lim" data-fx="fade" data-hide="1" d="M0 145H900" stroke="var(--green)" stroke-width="5" />
-<g><text x="210" y="516" text-anchor="middle">Panda's schedule</text><text x="210" y="562" text-anchor="middle" font-weight="500">$9.0 million</text></g>
-<g data-at="opt" data-fx="fade"><text x="690" y="516" text-anchor="middle">Options put back</text><text x="690" y="562" text-anchor="middle" font-weight="500">$12.8 million</text></g>
-<g data-at="lim"><text x="950" y="137">The bank's limit on leases</text><text x="950" y="183" font-weight="500">$10 million</text></g>
+<column x="60" y="173" width="300" height="267" class="gray" data-at="sc" />
+<text x="210" y="498" text-anchor="middle" data-at="sc">The schedule</text><text x="210" y="546" text-anchor="middle" font-weight="500" data-at="sc" hl="sc2">$9.0 million</text>
+<g data-at="op"><column x="540" y="173" width="300" height="267" class="gray" /><bar x="540" y="60" width="300" height="113" class="hatch" />
+<text x="690" y="498" text-anchor="middle">Options put back</text></g><text x="690" y="546" text-anchor="middle" font-weight="500" data-at="op" hl="op2=yellow">$12.8 million</text>
+<path d="M20 143H960" stroke="var(--text)" stroke-width="4" stroke-linecap="round" data-at="lim" data-fx="left" data-hide="1" />
+<text x="1000" y="137" data-at="lim">The bank's limit</text><text x="1000" y="187" font-weight="500" data-at="lim" hl="lim2=yellow*">$10 million</text>
+<text class="sm" x="1000" y="300" data-at="op">12 leases, each with<tspan x="1000" dy="42">$100,000 a year for</tspan><tspan x="1000" dy="42">5 more years, at 6%</tspan></text>
+--- @mot
+# The CFO had __@ti3 a way, and a reason__
+[left 38]
+image crossed-out 1:1 w=490
+[right]
+note @z1 __@z1b Opportunity__ ;; The CFO can change the schedule
+note @z2 __@z2b Incentive__ ;; At $12.8 million, Panda Industries // is over the bank's limit
+text @z3 That __@z3b=yellow* does not prove__ // that anybody did anything wrong
+--- @nxt
+# So what do you __@ti4 do now__?
+list numbers
+- @a1 Take the 12 leases __@a1b one at a time__
+- @a2 Ask what shows that Panda Industries __@a2b is leaving__
+- @a3 No proof? __@a3b* Ask for a correction__
 ```
 
-Are changes like this always wrong? No. If Panda really plans to leave store 7, then 5 years is right. So don't look at one change. Look at all 12, and ask which way they lean. Every one of them takes out the option to renew. Not one goes the other way. [opt] If you put those options back, the liability isn't $9 million. It's about $12.8 million. [lim] And Panda's bank says that its lease liability can't go over $10 million. So the {CFO|C F O} could change the schedule, and had a good reason to want to. That's what you're looking for, an opportunity and an incentive. [ok] That doesn't prove that anybody did anything wrong. But you can't rely on this schedule the way it is. You take those 12 leases, one at a time, and you ask what shows that Panda is leaving.
+So the last question is about bias. [y1] A change like this [ti1] can be right. If Panda really [y1b] is leaving store 7, then it's 5 years. [y2] So don't look at one change. Look at [y2b] all 12, and ask which way they go. [y3] Every one of them [y3b] leaves out the option to renew. [lia] So what does that do [ti2] to the liability? [sc] On the schedule, it's [sc2] $9 million. [op] Put the options back, and that's 5 more years of rent for 12 leases, at $100,000 a year each. At 6%, it's worth about $3.8 million today, so the liability is really about [op2] $12.8 million. [lim] And Panda's bank says that it can't go over [lim2] $10 million. [mot] So the {CFO|C F O} had [ti3] a way to change it, and a reason. [z1] When you ask about bias, look for both: [z1b] opportunity, [z2] and [z2b] incentive. [z3] That [z3b] doesn't prove that anybody did anything wrong. But you can't rely on this schedule the way it is. [nxt] So what do you [ti4] do now? [a1] You take those 12 leases [a1b] one at a time. [a2] You ask what shows that Panda [a2b] is leaving. [a3] And if nothing does, [a3b] you ask Panda to put the option back.
 
-## Now try a filter (query)
+## Can you trust the tool? (tool)
 
 ```screen
-# What does this filter leave out?
-[left 62]
-code What customers owe, December 31, Year 2
-- @c1 SELECT customer, balance
-- @c2 FROM   receivables
-- @c3 WHERE  invoice_date > 'Jan 1, Year 2'
-- @c4 > AND  status = 'Active'
+# Who looks after __@ti1 the tool__?
+[left 38]
+image servers 1:1 w=470
 [right]
-countdown
---- @done
-# It leaves out the ones most likely to go bad
-table The filter | What it leaves out
-- @a1 After January 1, Year 2 | @b1 Old bills that nobody has paid
-- @a2 Active customers only | @b2 Customers in a dispute
-note @fix Read the filter, test its edges, and run it yourself
+list numbers
+- @b1 Who can change __@b1b its prompts and settings__?
+- @b2 Was it tested after __@b2b the model changed__?
+- @b3 Does anybody __@b3b* check what it makes__?
+--- @wk
+# If the controls are weak, __@ti2 do more yourself__
+table What you find | What you do
+- @g1 __@g1b Good controls__ over the tool | Test some of its output
+- @g2 __@g2b=yellow Weak controls__ | __@g2c Test a lot more__ of it
+- @g3 __@g3b=yellow Nobody can explain__ the output | Work from __@g3c* the signed leases__
+--- @own
+# Does this go for __@ti3 your own firm's AI__, too?
+[left 38]
+image team 4:3 w=560
+[right]
+big @y1 Yes, __@y1b* the same rules__
+text @y2 Your firm may have approved it. // You still __@y2b check it against the leases__.
 ```
 
-It won't always be an {AI|A I} tool. Most reports come from a query, and somebody wrote the filter. So here's one for you. You asked for everything that customers owe at the end of Year 2, and Panda ran this. [c1] It pulls each customer and its balance [c2] from the receivables. [c3] It takes invoices from after January 1, Year 2, [c4] and customers that are marked active. What's missing? [stop] Stop the video here, and work it out. [pause 8] [done] Two things. [a1] The date leaves out January 1. But the bigger problem is everything before it. [b1] If a bill from Year 1 still hasn't been paid, it's not on your list. [a2] And the word active [b2] leaves out any customer that Panda has marked as something else, like one that's in a dispute. Those are the balances that you worry about most, and they're the ones that disappeared. What's left looks great. [fix] So whenever you get a report, ask to see the filter, check what happens at the edges, and run it yourself.
+There's one more thing to ask about, and that's [ti1] the tool itself. [b1] Who can change [b1b] its prompts and its settings? [b2] Did the company test it again after [b2b] the model changed? [b3] And does anybody [b3b] check what it makes, before it goes in the ledger? [wk] [g1] If those controls [g1b] are good, you can test some of the output. [g2] If they're [g2b] weak, [ti2] you test [g2c] a lot more of it. [g3] And if [g3b] nobody can explain the output, you leave it alone, and work from [g3c] the signed leases. [own] What if [ti3] your own firm has an {AI|A I} tool, and it reads the leases for you? [y1] Then [y1b] the same rules go for you. [y2] The firm may have approved the tool, but you still [y2b] check it against the leases, like you'd check the work of a new staff member.
 
-## Before you answer (recap)
+## What about information from outside? (out)
+
+```screen
+# Outside does not __@ti1=yellow always mean reliable__
+buckets h=230
+- @b1 ![bank] A rate from the central bank
+  - @b2 Independent, and used by everybody
+  - @b3 __@b3b* Needs little checking__
+- @b4 ![consultant] A study that the company paid for
+  - @b5 The company read the draft first
+  - @b6 __@b6b=yellow* Needs a lot more checking__
+--- @via
+# What if it comes __@ti2 through the company__?
+[left 38]
+image envelope 1:1 w=450
+[right]
+list plain
+- @v1 A bank statement comes from outside, // but __@v1b=yellow the client sends it to you__
+- @v2 Ask how the company __@v2b got it, and kept it__
+- @v3 Test its controls over it, or test it: // __@v3b* compare it with the bank's own copy__
+small @v2 For public companies, PCAOB AS 1105, for years that begin on or after December 15, 2025
+```
+
+You ask the same questions about information from outside, because outside doesn't [ti1] always mean reliable. [b1] A rate from the central bank [b2] is independent, and everybody uses it. [b3] So it [b3b] needs little checking. [b4] But what about a study that the company paid for? [b5] If its managers read the draft before it was finished, they could have changed it. [b6] So that one needs [b6b] a lot more checking. [via] And some things come from outside, but [ti2] through the company, [v1] like a bank statement that [v1b] the client sends you. [v2] For public companies, the PCAOB says to understand how the company [v2b] got it, and what it did with it. [v3] Then you test the controls over it, or you test if it was changed. For example, you [v3b] get the same statement from the bank, and compare.
+
+## What can a filter hide? (query)
+
+```screen
+# You ask for __@ti1 what customers owe__
+code Panda Industries, December 31, Year 2
+- @i1 SELECT customer, balance
+- @i2 FROM   receivables
+- @i3 (hl@i3b) WHERE  invoice_date > 'Jan 1, Year 2'
+- @i4 (hl@i4b) > AND  status = 'Active'
+text @f0 A query has __@f0b a filter__, and somebody wrote it
+--- @hid
+# What did it __@ti2=yellow leave out__?
+table The filter | What is missing
+- @h1 After January 1, Year 2 | @h1b __@h1c=yellow Old bills__ that nobody has paid
+- @h2 Active customers only | @h2b Customers __@h2c=yellow in a dispute__
+text @h3 Read the filter, test the dates at its edges, and __@h3b* run it yourself__
+--- @xl
+# The total was __@ti3=yellow typed in__
+[left 52]
+doc Bonus spreadsheet ;; Panda Industries
+- @e1 Managers | $500,000
+- @e2 Baristas | $260,000
+- @e3 Office staff | $150,000
+- (hl@e4b) @e4 Total | $840,000
+[right]
+text @e5 The lines add up to __@e5b $910,000__
+text @e6 It agrees with the ledger, // and is __@e6b=yellow $70,000 too low__
+big @e7 So __@e7b* add it up yourself__
+```
+
+A lot of reports don't come from an {AI|A I} tool. They come from a query. [f0] A query has [f0b] a filter, and somebody wrote it. Panda also sells coffee to offices, on credit, so you ask for [ti1] what those customers owe. [i1] The query takes each customer and balance, [i2] from the receivables. [i3] It takes invoices [i3b] after January 1, [i4] and [i4b] active customers. So [hid] what did it [ti2] leave out? [h1] By date, it left out [h1b] [h1c] old bills that nobody has paid. [h2] And by status, it left out customers [h2b] [h2c] in a dispute. Those are the ones that may never pay, and they're gone. [h3] So read the filter, test what happens at its edges, and [h3b] run it yourself. [xl] And a spreadsheet can hide a mistake, too. [e1] [e2] [e3] Here are three lines of bonuses, [e4] and a total of [e4b] $840,000. [e5] But they add up to [e5b] $910,000. Somebody [ti3] typed in the total, so it never changed. [e6] It agrees with the ledger, and it's still [e6b] $70,000 too low. [e7] So [e7b] add it up yourself.
+
+## Four questions, and four checks (recap)
 
 ```screen
 # Each question has its own check
 recap
-- @r1 Complete? | Count it, and check another source
-- @r2 Accurate? | Go back to the signed papers
-- @r3 Authentic? | Compare it with the system's own copy
-- @r4 Biased? | See which way the changes lean
+- @r1 :list-checks: Complete? | __@z1* Count it__, and look at another source
+- @r2 :target: Accurate? | Go back to __@z2* the signed papers__
+- @r3 :fingerprint-pattern: Authentic? | Compare it with __@z3* the system's own copy__
+- @r4 :scale: Biased? | See __@z4* which way the changes go__
+- @r5 :globe: From outside? | Who made it, and __@z5* who touched it__?
+- @r6 :filter: From a query? | __@z6 Read the filter__
 ```
 
-So let's put it together. [r1] For completeness, count, and then compare with something that comes from somewhere else, like the rent payments. [r2] For accuracy, go back to the original papers. [r3] For authenticity, get what the system really produced, and compare. [r4] And for bias, look at the choices that people made, and which way they lean.
-
-## One from the book (question)
-
-Here's one from the chapter. It's a report about journal entries, and it comes with a filter on the posting date. Some entries were dated December 31, but they weren't posted until January. Ask yourself what that filter does to them, and which of our four questions that is. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The entries are real, and they are not in the report
-[left 44]
-table tight The adjustments |
-- @k1 Dated | December 31
-- @k2 Posted | Mid-January
-- @k3 In the report? | No
-[right]
-answers
-- @ok Incompleteness, because the year-end adjustments are left out
-- @x1 Inaccuracy, because January postings will show the wrong amounts ;; Their amounts are fine
-- @x2 Inauthenticity, because entries posted after year-end are not genuine ;; They are normal at year-end
-- @x3 Management bias, because Kodiak's staff chose the date filter ;; Nothing shows a motive
-```
-
-[k1] The adjustments are dated December 31, [k2] but they were posted in January, [k3] so a filter on the posting date never picks them up. [ok] The report isn't complete. And year-end adjustments are some of the entries that you most want to see. [x1] It's not accuracy, because nothing says that an amount is wrong. [x2] It's not authenticity, because posting adjustments in January is how most companies close their books. [x3] And bias is the one to be careful with. Yes, somebody at the company chose the filter, and that could be worth a question. But what you know for sure is that entries are missing.
+So let's put it together. [r1] For completeness, [z1] count it, and look at another source, like the rent payments. [r2] For accuracy, go back to [z2] the signed papers. [r3] For authenticity, compare it with [z3] the system's own copy. [r4] For bias, see [z4] which way the changes go. [r5] If it comes from outside, ask who made it, and [z5] who touched it on the way. [r6] And if it comes from a query, [z6] read the filter.
 
 ## Where to go next (outro)
 
-So when a report looks perfect, ask where it came from before you use it. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll ask a client for its payroll data, and we'll clean it up before it fools us. [date] See you there.
+So when a report looks perfect, find out where it came from before you use it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll ask a client for its payroll data, and clean it up before we test it. [date] See you there.

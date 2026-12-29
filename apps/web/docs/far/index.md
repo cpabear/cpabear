@@ -12,6 +12,18 @@ The **Financial Accounting and Reporting (FAR)** section of the CPA Exam tests w
 
 FAR is one of three Core sections of the Uniform CPA Examination, along with AUD (Auditing and Attestation) and REG (Taxation and Regulation). Each candidate also takes one Discipline section: BAR (Business Analysis and Reporting), ISC (Information Systems and Controls), or TCP (Tax Compliance and Planning). In most jurisdictions, you must pass all four sections within a rolling 30-month window.
 
+FAR is hard for everyone, so plan for it. In 2025, about 42% of the FAR exams taken were passed, the lowest rate of the three Core sections. In the first three quarters of 2026, it was about 43.5% ([AICPA pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates)). All of those exams were given before the 2027 blueprints took effect.
+
+```drawing
+# In 2025, 42% of the FAR exams taken were passed
+text: The share of exams passed in 2025 in each Core section: 42% for FAR, 48% for AUD, and 63% for REG.
+slide: far/0.1/hook/2
+columns h=240
+- green FAR | 42%
+- gray AUD | 48%
+- gray REG | 63%
+```
+
 :::info[Exam Structure]
 
 The FAR exam is **4 hours** long and contains **50 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 25 MCQs each, then three of simulations (2, 3, and 2 TBSs).
@@ -98,6 +110,18 @@ Dr. Cash[a]                   150,000
 **Use active recall.** Passive reading is not enough. After studying a topic, close the book and write down everything you remember, revisit the topic a few days later, and use flashcards for key definitions and formulas.
 
 **Practice under exam conditions.** The exam includes multiple-choice questions (MCQs) and task-based simulations (TBSs). Both formats reward speed and accuracy, so time yourself.
+
+A good pace to practice at is 90 seconds for a multiple-choice question and 18 minutes for a simulation. At that pace, four hours are enough, with some time left to check your work:
+
+```drawing
+# At that pace, 39 minutes are left to check your work
+text: The exam's 240 minutes, as a bar. The 50 multiple-choice questions take 75 minutes at 90 seconds each. The 7 simulations take 126 minutes at 18 minutes each. That leaves 39 minutes to check your work.
+slide: far/0.1/hours/3
+stack max=240 Four hours is 240 minutes
+- gray 75 75 minutes ;; 50 questions
+- green 126 126 minutes ;; 7 simulations
+- (hatch) 39 39 minutes ;; To check
+```
 
 **Study in proportion to weight.** Spending three weeks on governmental accounting while ignoring revenue recognition would be a strategic error. Do not skip not-for-profit topics, though. They are unfamiliar to most candidates, and the blueprint tests the not-for-profit financial statements, contributions, and functional expense reporting in some depth.
 

@@ -134,7 +134,7 @@ When the same auditor audited both years presented, the current report expresses
 |---|---|
 | Nothing has changed | Expresses the same opinion on the prior period in the current report |
 | The prior period was restated to correct a material misstatement | Expresses an opinion on the restated prior period and includes an emphasis-of-matter paragraph about the restatement |
-| The opinion on the prior period now differs from the one originally issued (for example, a qualification has been resolved because the statements were revised) | Expresses the new opinion and adds an **other-matter paragraph** giving the date and type of the earlier opinion, the substantive reasons for it, and the fact that the updated opinion differs |
+| The opinion on the prior period now differs from the one originally issued (for example, a qualification has been resolved because the statements were revised) | Expresses the new opinion and adds an **other-matter paragraph** giving the date and type of the earlier opinion, the substantive reasons for the different opinion, and the fact that the updated opinion differs |
 
 **Example.** Kodiak Partners restates its 20X4 financial statements to correct a material revenue recognition error. The same firm audited both years. The 20X5 report expresses an opinion on the restated 20X4 statements and includes an emphasis-of-matter paragraph about the restatement.
 
@@ -147,13 +147,13 @@ Honeycomb & Hollow LLP audited the Year 1 financial statements of Grizzly Indust
 - No mention of the earlier opinion, since the updated opinion is unmodified
   > When the updated opinion on a prior period differs from the one originally issued, the auditor must explain the change, so readers of the earlier report know the qualification no longer applies.
 - [o] An other-matter paragraph on the earlier qualified opinion and the change
-  > The paragraph gives the date of the earlier report, the type of opinion expressed, the substantive reasons for it, and states that the updated opinion differs from it.
+  > The paragraph gives the date of the earlier report, the type of opinion expressed, and the substantive reasons for the different opinion, and states that the updated opinion differs.
 - An emphasis-of-matter paragraph about the Year 1 investment balance
   > An emphasis-of-matter paragraph points to a matter disclosed in the financial statements. A change in the auditor's opinion is a matter about the audit and the report, not about Grizzly's notes.
 - The qualified opinion on Year 1, repeated as it was originally issued
   > A continuing auditor updates its opinion on the prior period in light of what it learned in the current audit. Repeating an opinion it no longer holds would mislead readers.
 
-A continuing auditor reports on both years and updates the opinion on the prior period. Here the evidence that was missing a year ago is now available, so the opinion on Year 1 becomes unmodified. Because that differs from the opinion originally issued, AU-C 700 requires an other-matter paragraph that discloses the date of the previous report, the type of opinion previously expressed, the substantive reasons for it, and that the updated opinion differs. No emphasis-of-matter paragraph is needed, because nothing in the statements was restated or changed.
+A continuing auditor reports on both years and updates the opinion on the prior period. Here the evidence that was missing a year ago is now available, so the opinion on Year 1 becomes unmodified. Because that differs from the opinion originally issued, AU-C 700 requires an other-matter paragraph that discloses the date of the previous report, the type of opinion previously expressed, the substantive reasons for the different opinion (the missing evidence is now available), and that the updated opinion differs. No emphasis-of-matter paragraph is needed, because nothing in the statements was restated or changed.
 
 </MultipleChoice>
 

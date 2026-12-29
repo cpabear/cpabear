@@ -3,189 +3,334 @@ number: 1.4
 title: Skepticism: the shipment // that did not add up
 subtitle: Why the easy answer feels so good
 bear: camera
+voice: Rob
+spoken: shine
 links: Professional Skepticism and Professional Judgment: the chapter, practice questions, and a simulation
-question: MCQ-AUD-00037
 ---
 
-## Three papers for one sale (hook)
+## An auditor asks questions (hook)
 
 ```screen
-# Do these three tell the same story?
-svg h=430
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<g data-at="p1" data-fx="fade"><rect x="0" y="0" width="530" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="36" y="62" font-weight="500">Invoice</text><text x="36" y="106" class="ax">Polar to Kodiak</text><path class="gr" d="M36 136H494" /></g>
-<g data-at="p1" data-fx="fade"><text x="36" y="206">Heaters</text><text x="494" y="206" text-anchor="end">120</text></g>
-<g data-at="p1" data-fx="fade"><text x="36" y="286">Price</text><text x="494" y="286" text-anchor="end">$84,000</text></g>
-<g data-at="p1" data-fx="fade"><text x="36" y="366">Date</text><text x="494" y="366" text-anchor="end">December 30</text></g>
-<g data-at="p2" data-fx="fade"><rect x="575" y="0" width="530" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="611" y="62" font-weight="500">Shipping record</text><text x="611" y="106" class="ax">Polar's warehouse</text><path class="gr" d="M611 136H1069" /></g>
-<g data-at="p2" data-fx="fade"><text x="611" y="206">Heaters</text><text x="1069" y="206" text-anchor="end">120</text></g>
-<g data-at="p2" data-fx="fade"><text x="611" y="286">Weight</text><text x="1069" y="286" text-anchor="end">4,800 pounds</text></g>
-<g data-at="p2" data-fx="fade"><text x="611" y="366">Left</text><text x="1069" y="366" text-anchor="end">December 30</text></g>
-<g data-at="p3" data-fx="fade"><rect x="1150" y="0" width="530" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1186" y="62" font-weight="500">Freight bill</text><text x="1186" y="106" class="ax">The trucking company</text><path class="gr" d="M1186 136H1644" /></g>
-<g data-at="p3" data-fx="fade"><text x="1186" y="206">Goods</text><text x="1644" y="206" text-anchor="end">Heaters</text></g>
-<g data-at="p3" data-fx="fade"><text x="1186" y="286">Weight</text><text x="1644" y="286" text-anchor="end">1,600 pounds</text></g>
-<g data-at="p3" data-fx="fade"><text x="1186" y="366">Picked up</text><text x="1644" y="366" text-anchor="end">January 4</text></g>
-</g>
-note @one One heater weighs 40 pounds ;; @look Take a good look at all three
-```
-
-You're auditing Polar Inc., a private company that makes heaters. Its year ends on December 31, and you've picked one of its last sales. [p1] Here's the invoice. Polar sold 120 heaters to Kodiak, for $84,000. [p2] Here's what Polar's warehouse wrote down when they left. [p3] And here's the bill from the trucking company that picked them up. [one] One heater weighs 40 pounds. [look] So, do these three tell the same story? Two of them do. The easy thing is to say that two out of three is good enough, and move on. [title] In this video, we'll see what the third one is trying to tell us, and why so many people would have moved on.
-
-## Two things don't fit (gaps)
-
-```screen
-# The weight and the date don't agree
-svg h=430
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<g data-at="start" data-fx="fade"><rect x="0" y="0" width="530" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="36" y="62" font-weight="500">Invoice</text><text x="36" y="106" class="ax">Polar to Kodiak</text><path class="gr" d="M36 136H494" /></g>
-<g data-at="start" data-fx="fade"><text x="36" y="206">Heaters</text><text x="494" y="206" text-anchor="end">120</text></g>
-<g data-at="start" data-fx="fade"><text x="36" y="286">Price</text><text x="494" y="286" text-anchor="end">$84,000</text></g>
-<g data-at="start" data-fx="fade"><text x="36" y="366">Date</text><text x="494" y="366" text-anchor="end">December 30</text></g>
-<g data-at="start" data-fx="fade"><rect x="575" y="0" width="530" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="611" y="62" font-weight="500">Shipping record</text><text x="611" y="106" class="ax">Polar's warehouse</text><path class="gr" d="M611 136H1069" /></g>
-<g data-at="start" data-fx="fade"><text x="611" y="206">Heaters</text><text x="1069" y="206" text-anchor="end">120</text></g>
-<rect data-at="w" data-fx="sweep" x="869.9" y="274.8" width="201.6" height="13.1" fill="var(--marker)" />
-<g data-at="start" data-fx="fade"><text x="611" y="286">Weight</text><text x="1069" y="286" text-anchor="end">4,800 pounds</text></g>
-<rect data-at="d" data-fx="sweep" x="870.2" y="354.8" width="201.3" height="13.1" fill="var(--marker)" />
-<g data-at="start" data-fx="fade"><text x="611" y="366">Left</text><text x="1069" y="366" text-anchor="end">December 30</text></g>
-<g data-at="start" data-fx="fade"><rect x="1150" y="0" width="530" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="1186" y="62" font-weight="500">Freight bill</text><text x="1186" y="106" class="ax">The trucking company</text><path class="gr" d="M1186 136H1644" /></g>
-<g data-at="start" data-fx="fade"><text x="1186" y="206">Goods</text><text x="1644" y="206" text-anchor="end">Heaters</text></g>
-<rect data-at="w" data-fx="sweep" x="1444.9" y="274.8" width="201.6" height="13.1" fill="var(--marker)" />
-<g data-at="start" data-fx="fade"><text x="1186" y="286">Weight</text><text x="1644" y="286" text-anchor="end">1,600 pounds</text></g>
-<rect data-at="d" data-fx="sweep" x="1498.0" y="354.8" width="148.5" height="13.1" fill="var(--marker)" />
-<g data-at="start" data-fx="fade"><text x="1186" y="366">Picked up</text><text x="1644" y="366" text-anchor="end">January 4</text></g>
-</g>
-[left 50]
-note @w2 1,600 pounds ;; That is 40 heaters, not 120
+# Professional skepticism is __@ti1 a way of thinking__
+[left 38]
+image audit 1:1 w=500
 [right]
-note @d2 January 4 ;; That is next year
+list plain
+- @a You __@a2 ask questions__
+- @b You look for __@b2 what doesn't fit__
+- @c You don't believe a paper // __@c2=yellow just because it looks right__
+--- @bd
+# The bank had __@ti2=yellow no record__ of it
+logo bdo
+[left 36]
+image lost-records 1:1 w=470
+[right]
+list plain
+- @bd1 General Employment Enterprises // said that it had __@bd2 $2.3 million__ in a CD, // or certificate of deposit
+- @bd3 That was __@bd4 nearly all of its cash__
+- @bd5 A bank employee said that there was // "__@bd6=line no record of a CD__"
+small @bd1 SEC, order against BDO USA, September 9, 2015
+--- @wh
+# So BDO __@ti3 asked questions__
+logo bdo
+[left 38]
+image letter 1:1 w=470
+[right]
+list plain
+- @wh1 The company's explanations // __@wh2=yellow didn't agree__
+- @wh3 A letter said that // __@wh4 the money was there__
+text @wh5 The letter was signed by // __@wh6 the bank's own president__
+--- @en
+# And then it __@ti4=yellow stopped asking__
+logo bdo
+[left 46]
+list plain
+- @en1 BDO signed __@en2=yellow a clean report__
+- @en3 The deposit had __@en4=yellow never existed__
+- @en5 BDO gave up about __@en6 $600,000__ // of fees and interest
+- @en9 And it paid a penalty // of __@en10 $1.5 million__
+[right]
+big @en7 What the SEC found
+text @en7 BDO "never received // __@en8=line rational explanations__ // as to why the $2.3 million // went missing"
 ```
 
-Start with the weight. [w] Polar says 4,800 pounds, and the trucking company says 1,600. [w2] At 40 pounds each, that's only 40 heaters. So where are the other 80? [d] Now the date. Polar says that they left on December 30. The driver picked them up on January 4. [d2] Does that matter? We read the contract, and it says that the heaters become Kodiak's when the truck picks them up. So if the trucking company is right, there was no sale in Year 2 at all. And look at who wrote each paper. Polar wrote the first two. The third one came from outside, from somebody who gets paid by the pound.
+Professional skepticism is [ti1] a way of thinking. [a] As an auditor, you [a2] ask questions. [b] You look for [b2] what doesn't fit. [c] And you don't believe a paper [c2] just because it looks right. [bd] Here's a real one. [bd1] General Employment Enterprises, a company that finds workers for other businesses, said that it had [bd2] $2.3 million in a {CD|C D}. That's money that you leave with a bank for a fixed time. [bd3] It was [bd4] nearly all of the company's cash. But in 2009, the money didn't come back when it should have. [bd5] And somebody at the bank said that they had [bd6] [ti2] no record of it. [wh] So the auditor, {BDO|B D O}, [ti3] asked questions. [wh1] The explanations that it heard [wh2] didn't agree. [wh3] But it also had a letter that said [wh4] the money was there, [wh5] and that letter was signed by [wh6] the bank's own president. [en] And then {BDO|B D O} [ti4] stopped asking, [en1] and it signed [en2] a clean report. [en3] The deposit had [en4] never existed. [en5] {BDO|B D O} gave up about [en6] $600,000 of fees and interest, [en9] and paid a penalty of [en10] $1.5 million. It admitted the facts, and that it broke the law. [en7] The SEC said that {BDO|B D O} never got [en8] a good explanation of where the money went. [title] In this video, we'll look at a smaller story: [papers] three papers for one sale. We'll see [mid] what skepticism is, and what it isn't, [say] what to do with an easy explanation, [bias] and why it feels so good to believe it. Then, [help] what really helps, [press] how pressure makes it harder, [judge] and how you decide, [file] and what to write down.
 
-## Neither honest nor dishonest (attitude)
+## Three papers for one sale (papers)
 
 ```screen
-# Skepticism is in the middle
+# Polar Inc. makes __@ti1 heaters__
+[left 38]
+image heater 1:1 w=500
+[right]
+big We are its auditors
+list plain
+- @p1 Its year ends on __@p1b December 31, Year 2__
+- @p2 One of its last sales is // 120 heaters, for __@p2b $84,000__
+- @p3 The buyer is __@p3b* Kodiak Partners__
+--- @tb
+# Do these three papers __@ti2 agree__?
+table For this sale | The invoice | The shipping record | The trucker's bill
+- @t1 Who wrote it | @t1 Polar Inc. | @t2 Polar Inc. | @t3 The trucking company
+- @t1b How much | @t1b 120 heaters | @t2b 4,800 pounds | @t3b __@t3d=yellow* 1,600 pounds__
+- @t1c When | @t1c December 30 | @t2c December 30 | @t3c __@t3e=yellow* January 4__
+--- @wt
+# The truck carried only __@ti3=yellow 40 heaters__
+[left 38]
+image heater-scale 1:1 w=490
+[right]
+list plain
+- @w1 One heater weighs __@w1b 40 pounds__
+- @w2 1,600 ÷ 40 = ((@w2b 40 heaters))
+- @w3 The other 80 // __@w3b=yellow* are not on the truck__
+--- @dt
+# And it came __@ti4=yellow after the year ended__
+timeline 0..10 pad=170
+- @d1 1.6 __@d1b December 30__ ;; Polar Inc.'s papers
+- @d2 4.6 December 31 ;; Year-end
+- @d3 8 __@d3b January 4__ ;; The truck comes
+text @d4 The sale happens __@d5 when the truck picks them up__
+text @d6 So was there __@d7=yellow any sale in Year 2__?
+```
+
+Polar makes [ti1] heaters, the tall kind that you see outside restaurants. We're its auditors, [p1] and its year ends on [p1b] December 31st. [p2] We pick one of the last sales of the year, 120 heaters, for [p2b] $84,000, [p3] to [p3b] Kodiak Partners. [tb] There are three papers for it. Do they [ti2] agree? [t1] Here's the invoice, which is the bill that Polar sent. [t1b] It says 120 heaters, [t1c] on December 30th. [t2] Here's the shipping record, from Polar's own warehouse. [t2b] It says 4,800 pounds, [t2c] on the same day. [t3] And here's the bill from the trucking company. [t3b] It says [t3d] 1,600 pounds, [t3c] picked up on [t3e] January 4th. [wt] Start with the weight. [w1] One heater weighs [w1b] 40 pounds. [w2] So 1,600 pounds is [w2b] 40 heaters. [ti3] That's all that was on the truck. [w3] Where are [w3b] the other 80? [dt] Now the date. [d1] Polar says [d1b] December 30th. [d3] The trucker says [d3b] January 4th, [ti4] and by then, [d2] it's a new year. We read the contract. [d4] The heaters belong to the buyer [d5] when the truck picks them up. [d6] So if the trucker is right, [d7] nothing was sold in Year 2 at all.
+
+## Neither honest nor dishonest (mid)
+
+```screen
+# Skepticism is __@ti1 in the middle__
 svg h=330
-<path d="M210 90H1470" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" />
-<g data-at="left"><circle cx="210" cy="90" r="14" fill="var(--text)" /><text x="210" y="172" text-anchor="middle" font-weight="500">Trust everything</text><text x="210" y="226" text-anchor="middle" class="ax">The driver got it wrong</text></g>
-<g data-at="right"><circle cx="1470" cy="90" r="14" fill="var(--text)" /><text x="1470" y="172" text-anchor="middle" font-weight="500">Doubt everything</text><text x="1470" y="226" text-anchor="middle" class="ax">Polar is lying</text></g>
-<g data-at="mid"><circle cx="840" cy="90" r="20" fill="var(--green)" /><text x="840" y="172" text-anchor="middle" font-weight="500">Let the evidence decide</text><text x="840" y="226" text-anchor="middle" class="ax">We don't know yet</text></g>
-note @law Every audit, from start to finish ;; AU-C 200 for nonissuers, and AS 1000 for issuers
-```
-
-So what do we make of it? [left] You could say, Polar's an honest company, so the driver must have made a mistake. [right] Or you could say, they're lying, and now you don't believe a thing that they tell you. Both of those feel like answers. But you've decided before you know anything. [mid] Professional skepticism is in the middle. You don't assume that management is dishonest, and you don't assume that it's honest. You ask questions, you notice what doesn't fit, and you let the evidence decide. [law] And that's required in every audit, all the way through. You don't wait until something smells bad. It's AU-C 200 for a private company like Polar, and AS 1000 for a public one.
-
-## He has an explanation (excuse)
-
-```screen
-# The first explanation is not evidence
-[left 48]
-image manager 4:3 ;; A relaxed sales manager in a warehouse doorway waves away a sheet of paper, while an auditor keeps holding it and looks at the boxes behind him
+<path d="M190 90H1390" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" />
+<g data-at="lef"><circle cx="190" cy="90" r="14" fill="var(--text)" /><text x="190" y="172" text-anchor="middle" font-weight="500">Trust everything</text><text x="190" y="226" text-anchor="middle" class="ax" hl="lef2=yellow">"The trucker is wrong"</text></g>
+<g data-at="rig"><circle cx="1390" cy="90" r="14" fill="var(--text)" /><text x="1390" y="172" text-anchor="middle" font-weight="500">Doubt everything</text><text x="1390" y="226" text-anchor="middle" class="ax" hl="rig2=yellow">"They are lying to us"</text></g>
+<g data-at="cen"><circle cx="790" cy="90" r="20" fill="var(--green)" /><text x="790" y="172" text-anchor="middle" font-weight="500" hl="cen2*">Let the evidence decide</text><text x="790" y="226" text-anchor="middle" class="ax">"We don't know yet"</text></g>
+--- @de
+# It has __@ti2 three parts__
+[left 38]
+image review-talk 1:1 w=500
 [right]
-note @say The sales manager says ;; "That trucker always gets it wrong."
-note @may It could be true ;; @back So what would back it up?
-countdown Think of two places to look
+list numbers
+- @de1 A __@de1b questioning mind__
+- @de2 Being __@de2b alert__ to signs of a mistake, // or of fraud
+- @de3 A __@de3b* critical look__ // at the audit evidence
+small @de4 AU-C 200 for a private company, // AS 1000 for a public one
+--- @tr
+# So which of these __@ti3 is right__?
+list
+- (x@tr1b) @tr1 They were honest before, // so __@tr1c=yellow trust them__
+- (x@tr2b) @tr2 They may be dishonest, // so __@tr2c=yellow doubt every word__
+- (x@tr3b) @tr3 Start when you __@tr3c=yellow see a sign of fraud__
+- (v@tr4b) @tr4 Assume neither one, // and __@tr4c* let the evidence decide__
 ```
 
-So we ask. Polar's sales manager laughs, [say] and says, "Oh, that trucker always gets it wrong." He's friendly, and he sounds sure. And you know what? [may] It could be true. But right now, all we have is somebody telling us so. [back] What would back it up? You need something that Polar didn't write. [stop] So stop the video, and think of two places where you could look. [pause 8]
+So what do we make of this? [lef] You could say, Polar's an honest company, so [lef2] the trucker must be wrong. [rig] Or you could doubt everything, and say, [rig2] they're lying to us. Either way, you've made up your mind too early. [cen] Skepticism is [ti1] in the middle. You say, we don't know yet, and you [cen2] let the evidence decide. [de] The auditing rules give it [ti2] three parts. [de1] The first is a [de1b] questioning mind. [de2] The second is being [de2b] alert. You notice the signs that something could be wrong, by mistake or on purpose. [de3] And the third is that you look at your evidence [de3b] critically. Where did this come from? Who wrote it? [de4] You need it in every audit, from the first plan to the last review. [tr] And the exam likes to test [ti3] the wrong versions. [tr1] They were honest before, [tr1b] so we [tr1c] trust them. No. [tr2] They may be dishonest, [tr2b] so we [tr2c] doubt every word. No. [tr3] We'll start when we [tr3b] [tr3c] see a sign of fraud. No, because you need skepticism to see the sign. [tr4] We assume neither one, [tr4b] and we [tr4c] let the evidence decide. Yes.
 
-## Look where Polar can't write (next)
+## An explanation is not evidence (say)
 
 ```screen
-# Three more places say the same thing
+# The sales manager has __@ti1 an easy answer__
+[left 40]
+image waves-off 1:1 w=520
+[right]
+big @say "That trucker // always gets it wrong."
+list plain
+- @s1 It __@s1b could be true__
+- @s2 But so far, it is __@s2b=yellow only words__
+--- @ot
+# Look where Polar Inc. __@ti2 can't write__
 table Where we look | What it says
-- @a1 The driver's pickup slip | @b1 40 heaters, on January 4
-- @a2 Kodiak's receiving report | @b2 40 heaters, on January 6
-- @a3 Our own notes from the count | @b3 120 heaters, by the door on December 31
---- @c0
-# There was no sale in Year 2
-columns h=300 $
-- @c1 Year 2, on the books | 84,000
-- @c2 Year 2, really | 0
-- @c3 green Year 3, really | 28,000
-[left 50]
-note @why2 Was it on purpose? ;; We do not know yet
+- @o1 The driver's pickup slip | @o1b __@o1c 40 heaters__, on January 4
+- @o2 The buyer's record of what came in | @o2b __@o2c 40 heaters__, on January 6
+- @o3 Our own notes from December 31 | @o3b 120 heaters, __@o3c=yellow* still in the warehouse__
+--- @cn
+# We had seen them __@ti3 ourselves__
+[left 38]
+image sold-heaters 1:1 w=500
 [right]
-note @mis It is wrong either way ;; @more So look for more like it
+list plain
+- @cn1 On December 31, we watched // Polar Inc. __@cn2 count its inventory__
+- @cn3 All 120 stood by the door, // with a tag that said __@cn4=yellow "sold"__
+--- @fx
+# There was __@ti4=yellow no sale__ in Year 2
+[left 54]
+columns h=430 $
+- @f1 Year 2, // on the books | 84,000
+- @f2 Year 2, // really | ((@f2b 0))
+- @f3 green Year 3, // really | 28,000
+[right]
+big @f4 Was it on purpose?
+text @f4 __@f5 We do not know yet__
+text @f6 It is a misstatement // __@f7=yellow either way__
 ```
 
-Here's where we'd look. [a1] The driver has a slip that somebody signed at pickup. [b1] It says 40 heaters, on January 4. [a2] Kodiak writes down what comes in the door. [b2] It got 40 heaters, on January 6. [a3] And we were in Polar's warehouse on December 31, for the inventory count. [b3] Our own notes say that there were 120 heaters by the door, marked as sold. So the trucker had it right. [c0] What does that do to sales? [c1] Polar recorded $84,000 in Year 2. [c2] It should have been zero. [c3] And even in January, it only shipped 40 heaters, at $700 each. That's $28,000. [why2] Did somebody do this on purpose? Maybe a clerk typed in the whole order too early. Maybe somebody needed one more sale before the year was over. We don't know yet. [mis] But it's a misstatement either way, [more] and we have to ask if there are more like it.
+So we ask. The sales manager smiles, [ti1] and has an easy answer. [say] "Oh, that trucker always gets it wrong." [s1] And it [s1b] could be true. [s2] But so far, [s2b] it's only words. You need something that backs it up, [ot] from a place where Polar [ti2] can't write. [o1] The driver has a slip from the pickup. [o1b] It says [o1c] 40 heaters, on January 4th. [o2] The buyer keeps a record of what comes in. [o2b] It got [o2c] 40 heaters, on January 6th. [o3] And our own notes say that on December 31st, [o3b] all 120 heaters were [o3c] still in the warehouse. [cn] We saw them [ti3] ourselves, [cn1] when we went to watch Polar [cn2] count its inventory. [cn3] The heaters stood by the door, each with a tag [cn4] that said "sold." So the trucker had it right. [fx] There was [ti4] no sale in Year 2. [f1] Polar recorded $84,000, [f2] and it should have been [f2b] zero. [f3] In Year 3, it sold 40 heaters at $700 each, which is $28,000. [f4] Was it on purpose, or did a clerk just type in the whole order too early? [f5] We don't know yet. [f6] But it's a misstatement [f7] either way, and there could be more like it.
 
-## Why it's so easy to miss (bias)
+## Why the easy answer feels so good (bias)
 
 ```screen
-# Every easy answer has a bias behind it
-table The easy answer | The bias
-- @q1 "Two of the three agree." | @n1 Confirmation
-- @q2 "Sales are close to last year's." | @n2 Anchoring
-- @q3 "The fraud in the news was about cash." | @n3 Availability
-- @q4 "I've known this client for five years." | @n4 Overconfidence
-- @q5 "The software matched it." | @n5 Automation
+# "Two of the three papers __@ti1=yellow agree__"
+[left 38]
+image one-odd-paper 1:1 w=500
+[right]
+big @b1 Confirmation bias
+list plain
+- @b2 You see what agrees // __@b2b with what you think__
+- @b3 You __@b3b=yellow explain away__ the rest
+--- @an
+# Two more that __@ti2 sound good__
+buckets h=190
+- @an1 ![calculator-tape] __@an1b* Anchoring__
+  - @an2 "Sales are close to last year's"
+  - @an3 You stay too close // to __@an3b the first number__
+- @av1 ![newspaper] __@av1b* Availability__
+  - @av2 "The fraud in the news // was about cash"
+  - @av3 You look for // __@av3b what you just heard about__
+--- @ov
+# And two that __@ti3=yellow make you stop__
+buckets h=190
+- @ov1 ![customer-lunch] __@ov1b* Overconfidence__
+  - @ov2 "I have known this client // for five years"
+  - @ov3 You are __@ov3b=yellow too sure__ of yourself
+- @au1 ![exhibits] __@au1b* Automation__
+  - @au2 "The software matched it"
+  - @au3 You __@au3b=yellow trust the screen__
+--- @ai
+# Ask __@ti4 the same question__ of software
+[left 38]
+image desk 1:1 w=480
+[right]
+list
+- (v@ai1b) @ai1 It compared the invoice // with the shipping record
+- (x@ai2b) @ai2 It never saw __@ai2c=yellow the trucker's bill__
+big @ai3 How do I know that this is // __@ai4 complete and accurate__?
 ```
 
-So why would a smart person let this go? Because every easy answer sounds like a good reason. [q1] "Two of the three agree." [n1] That's confirmation bias. You see what fits what you already think, and you explain away the rest. [q2] "Sales are close to last year's." [n2] That's anchoring. You started from last year's number, and you never got far from it. [q3] "The big fraud in the news was about cash." [n3] That's availability. You look for the thing that you just heard about. [q4] "I've known this client for five years." [n4] That's overconfidence. Those five years don't tell you what happened last week. [q5] And "the software matched it." [n5] That's automation bias. The software compared the invoice with Polar's own record, and nobody asked about the third paper.
+So why would a smart person stop asking? Because the easy answer always sounds like a good reason. [b1] "Two of the three papers [ti1] agree." That's called confirmation bias. [b2] You see what agrees [b2b] with what you already think, [b3] and you [b3b] explain away the rest. [an] Two more [ti2] sound good, too. [an1] "Sales are close to last year's, [an2] so they're fine." That's [an1b] anchoring. [an3] You started from [an3b] last year's number, and you never got far from it. [av1] "The big fraud in the news [av2] was about cash, so let's look at cash." That's [av1b] availability. [av3] You look for [av3b] what you just heard about. [ov] Now two that [ti3] make you stop looking. [ov1] "I've known this client [ov2] for five years." That's [ov1b] overconfidence. [ov3] You're [ov3b] too sure that you already know the answer. [au1] And, "the software [au2] matched it." That's [au1b] automation bias. [au3] You [au3b] trust the screen. [ai] But what did the software really do? [ai1] It compared the invoice with the shipping record, [ai1b] and Polar wrote both of them. [ai2] It never saw [ai2b] [ai2c] the trucker's bill. [ti4] So for a report from any system, or from an AI tool, ask the same question. [ai3] How do I know that this is [ai4] complete and accurate?
 
-## You can't just try harder (guard)
+## Don't just try harder (help)
 
 ```screen
-# Do not try harder: change how you work
-cards
-- @g1 :users: Talk it over ;; Someone sees what you missed
-- @g2 :scale: Switch sides ;; Argue the other side
-- @g3 :target: Decide first ;; What would change your mind?
-- @g4 :search-check: Ask an outsider ;; Nothing to defend
---- @doc
-# Write down what did not agree
+# Change __@ti1 how you work__
+cards h=200
+- @h1 ![board] __@h1b Talk it over__ ;; Somebody sees // what you missed
+- @h2 ![plan] __@h2b Decide first__ ;; What would change // your mind?
+- @h3 ![magnifier] __@h3b Ask an outsider__ ;; They have nothing // to defend
+--- @sd
+# Ask one person to __@ti2 argue the other side__
+[left 38]
+image other-side 1:1 w=500
+[right]
+list plain
+- @sd1 "Say that this sale __@sd1b=yellow isn't real__"
+- @sd2 "What __@sd2b would we see__, then?"
+- @sd3 A trucker's bill // __@sd3b* with the wrong date on it__
+```
+
+You can't fix a bias by trying harder, because you don't notice it when it happens. You have to change [ti1] how you work. [h1] So [h1b] talk it over as a team, and somebody else may see what you missed. [h2] [h2b] Decide what would change your mind before you look. [h3] And when it's a hard one, [h3b] ask somebody outside the team, who has nothing to defend. [sd] Or ask one person to [ti2] argue the other side. [sd1] Say that this sale [sd1b] isn't real. [sd2] What [sd2b] would we see, then? [sd3] Probably a trucker's bill [sd3b] with the wrong date on it. And that's exactly what we have.
+
+## Pressure makes it harder (press)
+
+```screen
+# Three kinds of __@ti1 pressure__
+[left 38]
+image overtime 1:1 w=490
+[right]
+list plain
+- @e1 The __@e1b hours__ are used up
+- @e2 The report is __@e2b due on Friday__
+- @e3 Nobody wants to __@e3b lose the client__
+text @e4 None of these is __@e5=yellow an excuse__
+--- @sh
+# Pressure leads to __@ti2=yellow shortcuts__
+[left 38]
+image careless 1:1 w=490
+[right]
+list
+- (x@sh1b) @sh1 Take the __@sh1c first explanation__
+- (x@sh2b) @sh2 Copy __@sh2c last year's work__
+- (x@sh3b) @sh3 Say that it is // __@sh3c just like another client__
+--- @fi
+# So __@ti3 the firm__ has to help, too
+buckets h=190
+- @fi1 ![calendar] Time
+  - @fi2 More hours __@fi2b where the risk is__
+- @fi3 ![coins] Pay
+  - @fi4 Partners are paid // for __@fi4b good work__, // and not only for fees
+small @fi AICPA, Statement on Quality Management Standards No. 1
+```
+
+Some mistakes come from [ti1] pressure, too. [e1] The [e1b] hours in the budget are used up. [e2] The report is [e2b] due on Friday. [e3] And nobody wants to [e3b] lose a good client. [e4] None of that is [e5] an excuse. [sh] When people are in a hurry, they take [ti2] shortcuts. [sh1] They take [sh1b] [sh1c] the first explanation, [sh2] or they copy [sh2b] [sh2c] last year's work. [sh3] Or they say, this one's [sh3b] [sh3c] just like that other client. [fi] One auditor can't fix this alone, so [ti3] the firm has to help. [fi1] It has to give a team enough time, [fi2] with more hours [fi2b] where the risk is. [fi3] And it has to look at how it pays people. [fi4] If partners are paid only for keeping clients, and not [fi4b] for good work, then keeping clients is what they'll do.
+
+## Skepticism asks, and judgment decides (judge)
+
+```screen
+# Professional judgment is __@ti0 how you decide__
+[left 38]
+image signpost 1:1 w=480
+[right]
+list plain
+- @k1 You use __@k1b your training__, // and __@k1c your knowledge__
+- @k2 You use __@k2b your experience__
+- @k3 And you stay __@k3b* inside the rules__
+--- @tt
+# Skepticism and judgment __@ti1 take turns__
+svg h=400
+<trail y="150" stops="j1 150, j2 580, j3 1010, j4 1440" />
+<g data-at="j1"><icon name="eye" x="150" y="66" size="46" /><text x="150" y="226" text-anchor="middle" font-weight="500" hl="j1b">Skepticism</text><text class="ax" x="150" y="278" text-anchor="middle">Something</text><text class="ax" x="150" y="326" text-anchor="middle">doesn't fit</text></g>
+<g data-at="j2"><icon name="scale" x="580" y="66" size="46" /><text x="580" y="226" text-anchor="middle" font-weight="500" hl="j2b">Judgment</text><text class="ax" x="580" y="278" text-anchor="middle">Where do</text><text class="ax" x="580" y="326" text-anchor="middle">we look?</text></g>
+<g data-at="j3"><icon name="eye" x="1010" y="66" size="46" /><text x="1010" y="226" text-anchor="middle" font-weight="500" hl="j3b">Skepticism</text><text class="ax" x="1010" y="278" text-anchor="middle">Do we</text><text class="ax" x="1010" y="326" text-anchor="middle">believe it?</text></g>
+<g data-at="j4"><icon name="scale" x="1440" y="66" size="46" /><text x="1440" y="226" text-anchor="middle" font-weight="500" hl="j4b">Judgment</text><text class="ax" x="1440" y="278" text-anchor="middle">Is it wrong, and</text><text class="ax" x="1440" y="326" text-anchor="middle">does it matter?</text></g>
+--- @kn
+# You are judged on __@ti2 what you knew__
+timeline 0..10 pad=170
+- @kn1 3.5 __@kn1b February 15__ ;; Report on Bear Co.
+- @kn2 8 __@kn2b In July__ ;; A flaw is found
+- @kn3 span green 0..3.5 What counts
+text @kn4 A good decision is __@kn5 still a good decision__
+```
+
+So skepticism is how you ask. And [ti0] how you decide is called professional judgment. [k1] You use [k1b] your training, [k1c] your knowledge, [k2] and [k2b] your experience, [k3] and you stay [k3b] inside the rules. [tt] The two of them [ti1] take turns. [j1] [j1b] Skepticism says, something doesn't fit. [j2] [j2b] Judgment says, let's look at the driver's slip. [j3] [j3b] Skepticism asks, do we believe it? [j4] And [j4b] judgment decides if the number is wrong, and if it matters. [kn] But what if you decide carefully, and it turns out badly? Then you're judged on [ti2] what you knew. [kn1] Say that you sign the report on Bear Co. on [kn1b] February 15th. You checked what it expects to pay for repairs, and the number was reasonable. [kn2] Then in [kn2b] July, somebody finds a flaw in the product that nobody knew about. [kn3] What counts is what you knew up to the date of your report, [kn4] so a good decision is [kn5] still a good decision.
+
+## Write down what didn't agree (file)
+
+```screen
+# The file has to show __@ti1 the odd paper__, too
 [left 56]
-doc Workpaper: sale to Kodiak ;; Polar Inc., December 31, Year 2
-- @d1 Did not agree | Freight bill
-- @d2 We checked | Three more places
-- @d3 We found | Not a Year 2 sale
-- (hl@d5) @d4 Sales too high by | $84,000
+doc Sale to Kodiak Partners ;; Polar Inc., December 31, Year 2
+- @g1 Did not agree | __@g1b=yellow The trucker's bill__
+- @g2 We checked | Three more places
+- @g3 We found | Not a Year 2 sale
+- (total) @g4 Sales too high by | ((@g5 $84,000))
 [right]
-note @why Not only the answer ;; Also what pointed the other way
+big @g6 Not only the answer
+text @g6 Also what // __@g7 pointed the other way__
+--- @lo
+# If you __@ti2=yellow leave it out__, nobody can ask
+[left 38]
+image filing-cabinet 1:1 w=480
+[right]
+list plain
+- @lo1 Somebody else __@lo1b will read this file__
+- @lo2 They have to see __@lo2b what you saw__
+- @lo3 And __@lo3b* how you dealt with it__
 ```
 
-Now, here's something that surprises people. Telling yourself to be less biased doesn't work. You have to change how you do the work. [g1] Talk it over as a team, so somebody else can see what you missed. [g2] Ask one person to argue the other side. [g3] Decide what would change your mind before you look. [g4] And when it's a hard one, ask somebody outside the team. They have nothing to defend. [doc] And then, write it down. [d1] We say what didn't agree, [d2] where we looked, [d3] and what we found. [d4] Polar's sales are too high [d5] by $84,000. [why] If something important points away from your conclusion, the file has to show how you dealt with it. If you leave out the freight bill, the next person who reads the file will never know that there was a question.
+When you've decided, you write it down, and [ti1] that includes the paper that didn't fit. [g1] So our file says what didn't agree, [g1b] the trucker's bill. [g2] It says where we looked, [g3] and what we found. [g4] Polar's sales are too high by [g5] $84,000. [g6] And that's a rule. If something important [g7] points away from your conclusion, the file has to show how you dealt with it. [lo] If you [ti2] leave it out, nobody will ever know that there was a question. [lo1] Somebody else [lo1b] will read this file. [lo2] They have to see [lo2b] what you saw, [lo3] and [lo3b] what you did about it.
 
-## When the papers disagree (recap)
+## When something doesn't fit (recap)
 
 ```screen
-# When the papers disagree
+# When __@ti1 something doesn't fit__
 recap
-- @r1 Before you start | @r1 Assume neither honest nor dishonest
-- @r2 Something doesn't fit | @r2 Stop, and ask why
-- @r3 Somebody explains it | @r3 Find what backs it up
-- @r4 You feel sure | @r4 Look for what says you're wrong
-- @r5 You have an answer | @r5 Write down what didn't agree
+- @r1 :scale: Before you start | Assume nothing __@r1b* about honesty__
+- @r2 :message-circle: You get an explanation | Find __@r2b* what backs it up__
+- @r3 :brain: You feel sure | Look for __@r3b* what says you're wrong__
+- @r4 :clock: You are in a hurry | It is __@r4b* never an excuse__
+- @r5 :pencil: You have decided | Write down __@r5b what didn't agree__
 ```
 
-So here's what to do. [r1] Before you start, don't assume that management is honest, and don't assume that it isn't. [r2] When something doesn't fit, stop and ask why. [r3] When somebody has an explanation, find something that backs it up. [r4] When you feel sure, go and look for what would prove you wrong. [r5] And when you have your answer, write down what didn't agree with it.
-
-## One from the book (question)
-
-Here's one from the book. Panda has had eight good audits in a row, and you've never caught its managers in a lie. So what attitude should you bring to this year's audit? Read each choice, and ask if it has already made up its mind. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Eight good years don't decide this one
-answers
-- @x1 Rely on them, given management's honesty in prior audits ;; Too much trust
-- @x2 Assume management may be dishonest and doubt every statement ;; Too much doubt
-- @ok Assume neither honesty nor dishonesty; let evidence decide
-- @x3 Apply skepticism only once a fraud risk factor is identified ;; Too late
-```
-
-[ok] The right one is in the middle. You assume neither one, and you let the evidence decide. [x1] Relying on them because they were honest before is the trap, since it sounds so reasonable. What you know about Panda can help you plan. But it isn't evidence for this year. [x2] Doubting every statement goes too far the other way. You'd never finish, and you'd still have made up your mind before you looked. [x3] And if you wait for a fraud risk factor, you've waited too long. You need skepticism to notice it in the first place.
+So here's what to do when [ti1] something doesn't fit. [r1] Before you start, don't assume that management is honest, [r1b] and don't assume that it's dishonest. [r2] When somebody explains it, find [r2b] what backs it up, in a place where they can't write. [r3] When you feel sure, look for [r3b] what says you're wrong. [r4] When you're in a hurry, remember that it's [r4b] never an excuse. [r5] And when you've decided, write down [r5b] what didn't agree.
 
 ## Where to go next (outro)
 
-So the next time that two out of three agree, go and look at the third one. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix a memo that trusts management too much. [next] In the next video, a client hires a new CFO, and he's the auditor's brother-in-law. We'll look at the seven threats to independence, and what to do about them. [date] See you there.
+So the next time that two out of three agree, go and look at the third one. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you fix a memo that trusts management too much. [next] In the next video, we'll look at what can pull an auditor to the client's side. There are seven threats to independence, and we'll see what to do about each one. [date] See you there.

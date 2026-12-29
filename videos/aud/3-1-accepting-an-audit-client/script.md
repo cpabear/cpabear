@@ -3,204 +3,338 @@ number: 3.1
 title: Should we // take this client?
 subtitle: Three questions to ask before you say yes
 bear: balloons
-question: MCQ-AUD-00103
+voice: Rob
+spoken: shine
+links: Engagement Acceptance: the chapter, practice questions, and a simulation
 ---
 
-## A good offer (hook)
+## Choosing a client (hook)
 
 ```screen
-# A new client, a good fee, and an answer by Friday
-[left 50]
-image offer 4:3 ;; A cheerful tent maker leaning across a desk to shake hands, while a CPA keeps one hand on a closed folder and thinks about it
+# Before an audit, a firm __@ti1 chooses its client__
+[left 38]
+image handshake 1:1 w=500
 [right]
-table Koala Inc., tent maker | 
-- @why It needs an audit for | <Its bank
-- @fee The fee | <$90,000
-- @last Its last auditor | <Let go
-- @when It wants an answer | <By Friday
-```
-
-The owner of Koala Inc. calls your firm. The company makes tents, [why] and its bank wants audited financial statements. [fee] The fee is $90,000. [last] She's let the last auditor go, because they were slow and expensive. [when] And she'd like your answer by Friday. You could really use the work. So do you take it? There are three questions to ask first, and one of them is a phone call that you have to make. [title] In this video, we'll ask all three about Koala, and we'll see where a firm should walk away.
-
-## Three questions (three)
-
-```screen
-# All of this comes before you say yes
-flow
-- @a Are the preconditions there? | No > @a2 Decline
-- @b Can we do it, and do we trust them? | No > @b2 Decline
-- @c Is the last auditor's answer clean? | No > @c2 Weigh it heavily
-- @d (end) Accept, and put the terms in writing
-```
-
-The easiest way to stay out of a bad audit is to stay away from a bad client. So here's the plan. [a] First, are the preconditions there? Those are the things that every audit needs before it can start. [a2] If one is missing, you say no. [b] Second, are we the right firm for this, and do we trust these people? [b2] If not, it's no again. [c] And third, what does the last auditor say? [c2] Bad news there doesn't decide it for you, but it counts for a lot. [d] You only accept after all three.
-
-## Measured against what? (framework)
-
-```screen
-# First precondition: a framework that fits
-table Whose statements? | An acceptable framework
-- @biz A business | @biz2 U.S. GAAP from the FASB, or IFRS
-- @gov A county | @gov2 U.S. GAAP from the GASB
-- @tax A business, for its owners and its bank | @tax2 The tax basis can fit, too
-note @koala Koala uses U.S. GAAP ;; So it meets this one
-```
-
-There are two preconditions. The first is an acceptable financial reporting framework. Your opinion will say that the numbers are fair. Fair by which rules? Without good ones, you have nothing to measure against. [biz] For a business, [biz2] U.S. GAAP from the FASB is fine, and so is IFRS. [gov] A county [gov2] uses the GASB's rules. Those are fine for a county, but they don't fit a tent maker. [tax] And if the statements only go to the owners and a bank that accepts them, [tax2] even the tax basis can work. [koala] Koala uses U.S. GAAP. So far, so good.
-
-## She crosses one out (signed)
-
-```screen
-# Second precondition: management accepts its part
-[left 58]
-doc Management is responsible for ;; Koala Inc.
-- @one The statements | Fairly presented
-- @two ~~@no Internal control~~ | Kept running
-- @three Access | To records and people
+big __@acc* Engagement acceptance__
+list plain
+- @yes Do we __@yes+0.4 take__ this new client?
+- @kee Do we __@kee+0.5 keep__ one that we have?
+- @bad The best way to avoid a bad audit // is to __@bad2 avoid a bad client__
+--- @sm
+# Super Micro's auditor __@ti2 did not finish__
+logo supermicro | @ey1 ey
+[left 38]
+image servers 1:1 w=470
 [right]
-note @exit If one is missing, decline ;; @law Unless law or regulation requires an audit
-note @more More testing will not fix it ;; @para Nor will a note in the report
-```
-
-The second one is about management. It has to acknowledge and understand three responsibilities. [one] It prepares the financial statements, and presents them fairly. [two] It runs the internal control behind them. [three] And it gives you access, to all of the information, and to anyone that you want to talk to. So you put that in front of Koala's owner, [no] and she crosses out the second one. "Controls?" she says. "That's what I'm paying you for." Can you still take the job? [exit] No. A precondition is missing, so you decline, [law] unless a law or a regulation requires the audit. [more] Can't you just test more? No. [para] And you can't explain it away in the report, either. The whole audit rests on this: management is responsible for the numbers, and you check them. So you tell her that, and this time she signs.
-
-## Do not count the tents (limit)
-
-```screen
-# A limit this big also means no
-stack max=100 Koala's total assets
-- @inv green 60 60% ;; Tents we may not count
-- gray 40 40% ;; Everything else
-[left 50]
-note @see What you can see coming ;; No evidence for most of the assets
+big @sm It makes computer servers
+list plain
+- @ey1 In 2023, it hired // __@ey1+0.8 the audit firm EY__
+- @ey2 In October 2024, in the middle // of its first audit, EY __@ey3=yellow resigned__
+--- @why
+# EY said it could not __@ti3 rely on__ what it was told
+logo ey
+[left 38]
+image closed-case 1:1 w=470
 [right]
-note @no A disclaimer of opinion ;; So do not accept the audit
+text @qu "...no longer be able to rely on // __@man=line management's__ and __@man+0.8=line the Audit Committee's__ // representations..."
+small @qu EY's letter, in Super Micro's Form 8-K, October 30, 2024
+--- @dis
+# Super Micro __@ti4 disagreed__
+logo supermicro
+timeline -1..9.4 pad=0
+- @dis year gray -1..6 2024
+- @bdo year gray 6..9.4 2025
+- @dis 0 w=300 __@ye June 30__ ;; The year ends
+- @dis 3.8 ^ w=300 October 24 ;; EY resigns
+- @sc 5.07 w=380 __@sc+0.4 December 2__ ;; The special // committee reports
+- @bdo 7.85 ^ w=420 __@bdo2 February 25__ ;; Annual report filed
+text @sc "__@nof=line no evidence of fraud or misconduct__ on the part // of management or the Board of Directors"
+small @sc Super Micro's special committee, press release of December 2, 2024
+--- @les
+# When an auditor __@les1 can't rely on__ management
+[left 38]
+image leaving 1:1 w=500
+[right]
+list
+- (x@les2) @les2 It does not __@les2+0.4=yellow just test more__
+- (v@lea) @lea It __@lea+0.3* leaves__
 ```
 
-Then she says one more thing. "The warehouse is a mess, so please don't come to our inventory count." [inv] The tents are 60% of everything that Koala owns. [see] So you already know how this ends. You won't have enough evidence, and you'll have to disclaim an opinion. That means telling the bank that you can't give one. [no] When you can see that coming, and it's management's own limit, you don't accept. Again, the exception is an audit that the law requires. She thinks about it, and says that you can come and count.
+Before an audit firm does any work, it [ti1] chooses its client. That decision is called [acc] engagement acceptance. [yes] Do we take this new client? [kee] And every year, do we keep the ones that we have? It matters, because [bad] the best way to avoid a bad audit is to [bad2] avoid a bad client. [sm] And that decision can come back in the middle of an audit. Super Micro makes computer servers. [ey1] In 2023, it hired the audit firm {EY|E Y}. [ey2] And in October 2024, with [ti2] its first audit still not finished, {EY|E Y} [ey3] resigned. [why] An auditor has to [ti3] rely on a lot of what management tells it. [qu] {EY|E Y} wrote that new information had led it to, quote, "no longer be able to rely on [man] management's and the Audit Committee's representations." [dis] Super Micro [ti4] disagreed. [sc] In December, a special committee of its board said that it had found [nof] no evidence of fraud or misconduct by management or the board. By then, it had a new auditor. [bdo] The annual report was filed in February, [bdo2] about eight months after [ye] the year had ended. [les] You don't have to decide who was right. Look at what an auditor does when it [les1] can't rely on management. [les2] It doesn't just test more. [lea] It leaves. [title] In this video, a tent maker wants an audit, and we'll ask three questions about it. [fit signed count] Can this audit be done at all? [firm] Is it right for our firm? [call memo] And what does the last auditor say? Then we'll look at [papers] the last auditor's files, and at what you do if you find something out too late.
 
-## Is it right for us? (firm)
+## A tent maker wants an audit (koala)
 
 ```screen
-# Now ask about them, and about yourself
-table Ask about | Look for | Koala
-- @int Management's integrity | Sanctions, fraud, aggressive accounting | @int2 Nothing public
-- @comp Competence and resources | People, expertise, and time | @comp2 Yes
-- @ind Independence | Ties to the client | @ind2 None
+# Koala Inc. wants __@ti1 an answer by Friday__
+[left 38]
+image tent-owner 1:1 w=500 | @own The owner
+[right]
+big @k0 Koala Inc. makes tents
+list plain
+- @aic Not a public company, so we follow // the AICPA (American Institute of CPAs)
+- @bk Its bank wants // __@bk+0.6 audited statements__
+- @fee It will pay __@fee+0.4 $90,000__
+- @old It let its last auditor go: // "__@old2=line slow and expensive__"
+--- @three
+# Ask __@ti2 three questions__ first
+fork
+- @q1 Can this audit __@q1+0.5 be done at all__? | @x1 No > __@x1+0.6=yellow Decline__
+- @q2 Is it __@q2+0.4 right for our firm__? | @x2 No > __@x2+0.6=yellow Decline__
+- @q3 Does __@q3+0.6 the last auditor__ give a good answer? | @x3 No > Weigh it __@x3b* heavily__
+- @ok (end) Accept, and put the terms in writing
 ```
 
-So the preconditions are there. You need them, but they aren't enough. [int] Next, you ask about integrity. Has a regulator ever punished these people? Is there a known fraud, or a reputation for pushing the accounting? [int2] You look, and there's nothing public. [comp] Then, can you do the work? Do you have the people, the expertise, and the time? [comp2] You already audit two tent makers, so yes. [ind] And are you independent? [ind2] Nobody at your firm has any ties to Koala. But notice how little you know about the owner's honesty. You only know that nobody has said anything in public. So who would know?
+Our own client is made up. [k0] Koala makes tents. [aic] It isn't a public company, so our rules come from the AICPA. [bk] Its bank wants audited financial statements, [fee] and Koala will pay $90,000 for them. [own] The owner says that she let the last auditor go [old] because they were [old2] slow and expensive. And she wants [ti1] an answer by Friday. [three] Before you give one, ask [ti2] three questions. [q1] Can this audit be done at all? [x1] If it can't, you say no. [q2] Is it right for our firm? [x2] If it isn't, that's another no. [q3] And what does the last auditor say? [x3] A bad answer there isn't an automatic no, but you weigh it [x3b] heavily. [ok] You accept only after all three.
+
+## A framework that fits (fit)
+
+```screen
+# Two things have to be __@ti1* there first__
+cards h=270
+- @p1 ![law-books] An acceptable __@p1+0.6 framework__ ;; Rules for the statements
+- @p2 ![contract] Management // __@p2+0.6 accepts its part__ ;; Three responsibilities
+text @pc These are __@pc+0.4* the preconditions__ of an audit
+--- @who
+# Fair, by __@ti2 whose rules__?
+cards h=220
+- @f1 ![factory] A business ;; __@f1b FASB__: U.S. GAAP // or IASB: IFRS
+- @f2 ![statehouse] A state or a county ;; __@f2b GASB__: Governmental // Accounting Standards Board
+- @f3 ![government] A federal agency ;; __@f3b FASAB__: Federal Accounting // Standards Advisory Board
+text @pre Presumed acceptable, but only for __@pre2* the kind of entity they were written for__
+--- @toy
+# A toy factory cannot use __@toy+0.8=yellow the GASB's rules__
+[left 38]
+image toys 1:1 w=460
+[right]
+list plain
+- @toyb The GASB's rules are __@toyc for governments__
+- @toyd So __@toyd+0.6 a precondition is missing__
+- @toye And we __@toye+0.5=yellow* decline__
+```
+
+The first question is about what has to be [ti1] there before an audit can start. There are two things. [p1] An acceptable financial reporting framework, [p2] and management that accepts its part. [pc] The exam calls them the preconditions. [who] Start with the framework. Our report will say that the statements are presented fairly. But fairly by [ti2] whose rules? [f1] For a business, it's [f1b] U.S. GAAP, from the FASB, or IFRS, from the IASB. [f2] A state or a county uses the rules of [f2b] the GASB. [f3] And a federal agency uses those of [f3b] the {FASAB|FAZ-ab}. [pre] All of these are presumed acceptable, but only for [pre2] the kind of entity that they were written for. [toy] What if a toy factory wants to use the GASB's rules? [toyb] They were written for [toyc] governments, not for a toy factory. [toyd] So a precondition is missing, [toye] and you decline.
+
+## When it is not GAAP (special)
+
+```screen
+# Can a company use __@ti1 the tax basis__?
+[left 38]
+image tax-return 1:1 w=460
+[right]
+big @spf __@spf+0.4* A special purpose framework__
+list numbers
+- @fa1 __@fa1+0.3 What kind of entity__ is it?
+- @fa2 __@fa2+0.3 Who reads__ the statements, and why?
+- @fa3 __@fa3+0.3 A complete set__, or one statement?
+- @fa4 Does __@fa4+0.3 a law__ say which rules to use?
+--- @kod
+# For Kodiak Partners, __@ti2 the tax basis works__
+[left 38]
+image partners 1:1 w=480
+[right]
+list ticks
+- @kd1 Only __@kd1+0.3 its partners and its bank__ // read the statements
+- @kd2 The bank __@kd2+0.3 accepts__ the tax basis
+text @kd3 Then __@kd3+0.4* AU-C 800__ adds rules of its own
+text @kg Koala Inc. uses U.S. GAAP, so it __@kg+1.0 passes__
+```
+
+Can a company use [ti1] the tax basis, the rules for its tax return? Sometimes. [spf] That's called a special purpose framework, and you ask four things. [fa1] What kind of entity is it? [fa2] Who are the statements for, and why do they need them? [fa3] Is it a complete set, or a single statement? [fa4] And does a law or a regulation say which rules to use? [kod] For Kodiak Partners, a private business, [ti2] it works. [kd1] Only its partners and its bank read the statements, [kd2] and the bank accepts the tax basis. [kd3] The audit then follows AU-C 800, too, which adds more rules. [kg] Koala is simpler. It uses U.S. GAAP, so it passes.
+
+## What management has to accept (signed)
+
+```screen
+# Management accepts __@ti1 three responsibilities__
+doc What management is responsible for ;; Koala Inc.
+- @r1 The __@r1+0.2 statements__ | Prepared, and presented fairly
+- @r2 __@r2+0.4 Internal control__ | Designed, and kept working
+- @r3 __@r3+0.4 Access__ | To information, and to people
+--- @acc
+# What does __@ti3 access__ mean?
+cards h=220
+- @ac1 ![filing-cabinet] All __@ac1+0.3 the information__ ;; that matters to the statements
+- @ac2 ![phonecall] __@ac2+0.3 Anything more__ ;; that we ask for
+- @ac3 ![team] __@ac3+0.3 Anyone__ ;; that we need to talk to
+text @ac4 Not only what __@ac4+0.6=yellow management thinks__ we need
+--- @cr
+# She crosses out __@ti2=yellow the second one__
+[left 38]
+image cross-out 1:1 w=500
+[right]
+big @cr2 "That's what I'm __@cr2+0.7=line paying you for__."
+list
+- (x@mo) @mo Can we just __@mo+0.3=yellow test more__?
+- (x@pa) @pa Can we __@pa+0.3=yellow explain it__ in the report?
+text @no A precondition is missing, so __@no2* we decline__
+small @law Unless a law or a regulation requires the audit
+--- @tell
+# So we tell her __@ti4 who does what__
+cards h=240
+- @tm ![explains-books] Management ;; __@tm+0.7 Answers for__ the numbers
+- @ta ![audit] The auditor ;; __@ta+0.5 Checks__ the numbers
+text @all This time, the owner accepts __@all+0.6* all three__
+```
+
+The second precondition is about management. It has to accept [ti1] three responsibilities, and understand them. [r1] It prepares the statements, and presents them fairly. [r2] It designs the internal control behind them, and keeps it working. [r3] And it gives us access. [acc] What does [ti3] access mean? [ac1] All the information that matters to the statements. [ac2] Anything more that we ask for. [ac3] And anyone in the company that we need to talk to. [ac4] It's not only what management thinks we need. [cr] Koala's owner reads the list, and crosses out [ti2] the second one. [cr2] "Internal control?" she says. "That's what I'm paying you for." [mo] Can we take the job, and test more? No. [pa] And we can't explain it away in the report. [no] A precondition is missing, so [no2] we decline, [law] unless a law or a regulation requires the audit. [tell] So we tell her [ti4] who does what. [tm] Management answers for the numbers, [ta] and we check them. This time, [all] she accepts all three.
+
+## A limit that ends it (count)
+
+```screen
+# "Please __@ti1=yellow don't come__ to our inventory count"
+[left 38]
+image no-count 1:1 w=500
+[right]
+big @mess The warehouse is a mess
+stack max=100 Koala Inc.'s total assets
+- @inv green 60 __@inv+0.5 60%__ ;; Tents
+- @inv+0.8 gray 40 40% ;; The rest
+--- @see
+# You can see __@ti2 where this ends__
+svg h=300
+<trail y="150" stops="s1 170, s2 580, s3 1000, s4 1410" />
+<g data-at="s1"><icon name="eye-off" x="170" y="66" size="50" /><text class="sm" x="170" y="214" text-anchor="middle" hl="s1b">No count</text></g>
+<g data-at="s2"><icon name="file-question-mark" x="580" y="66" size="50" /><text class="sm" x="580" y="214" text-anchor="middle" hl="s2b">No evidence for<tspan x="580" dy="42">most of the assets</tspan></text></g>
+<g data-at="s3"><icon name="circle-off" x="1000" y="66" size="50" /><text class="sm" x="1000" y="214" text-anchor="middle" hl="s3b">A disclaimer:<tspan x="1000" dy="42">no opinion at all</tspan></text></g>
+<g data-at="s4"><icon name="hand" x="1410" y="66" size="50" /><text class="sm" x="1410" y="214" text-anchor="middle" hl="s4b=yellow">So decline<tspan x="1410" dy="42">the audit now</tspan></text></g>
+list plain
+- @lim Management __@lim+0.4* set the limit__ itself
+- @exc One exception again: __@exc+0.6 a law or a regulation__ requires the audit
+- @come The owner of Koala Inc. __@come+0.4 lets us come__ to the count
+```
+
+Then she asks for one more thing. "[mess] The warehouse is a mess, so please [ti1] don't come to our inventory count." [inv] But the tents are 60% of everything that Koala owns. [see] So think about [ti2] where this ends. [s1] You [s1b] can't see the count. [s2] Say that nothing else can prove that the tents are there. Then you have no evidence for [s2b] most of the assets. [s3] And you'd have to [s3b] disclaim an opinion, which means telling the bank that you can't give one. [s4] When you can see that coming, and [lim] management set the limit itself, you [s4b] decline now. [exc] The exception is the same: an audit that a law or a regulation requires. The owner thinks it over, and [come] lets us come to the count.
+
+## Is it right for our firm? (firm)
+
+```screen
+# Then look at the client, and __@ti1 at ourselves__
+table We ask about | What we look for
+- @i1 __@i1+0.4* Integrity__: the owners and managers | @i1b Sanctions, fraud, __@i1c=yellow aggressive accounting__
+- @i2 __@i2+0.4* Competence__: our own firm | @i2b The people, __@i2c the skills, and the time__
+- @i3 __@i3+0.4* Independence__: our own firm | @i3b __@i3c=yellow Ties__ that we should not have
+--- @ko
+# So far, Koala Inc. __@ti2 passes__
+[left 38]
+image team 1:1 w=500
+[right]
+list ticks
+- @j1 No sanctions, // and __@j1+0.6 no fraud that we know of__
+- @j2 We already audit __@j2+0.5 two tent makers__
+- @j3 We are __@j3+0.4 independent__
+text @but But we know the owner only // __@but+1.0=yellow from what she told us__
+```
+
+So the audit can be done. The second question is whether it's right for our firm. You look at the client, and then [ti1] at yourself. [i1] First, integrity: how honest are the people who own and run it? Look for [i1b] sanctions, for fraud, and for a history of [i1c] aggressive accounting. [i2] Next, competence: do we have [i2b] the people, [i2c] the skills, and the time? [i3] And independence: do we have [i3b] any [i3c] ties that we shouldn't have? [ko] Koala [ti2] passes. [j1] We find no sanctions, and no fraud. [j2] We already audit two tent makers, [j3] and we're independent. [but] But most of what we know about the owner is what she told us, and one firm knows her better than we do.
 
 ## Call the last auditor (call)
 
 ```screen
-# The new auditor calls the old one
-svg h=300
-<trail y="150" stops="ask 240, dial 840, write 1440" />
-<g data-at="ask"><icon name="key-round" x="240" y="66" size="46" /><text class="sm" x="240" y="214" text-anchor="middle">Ask Koala to let the<tspan x="240" dy="42">last auditor talk</tspan></text></g>
-<g data-at="dial"><icon name="phone" x="840" y="66" size="46" /><text class="sm" x="840" y="214" text-anchor="middle">Call the<tspan x="840" dy="42">last auditor</tspan></text></g>
-<g data-at="write"><icon name="notebook-text" x="1440" y="66" size="46" /><text class="sm" x="1440" y="214" text-anchor="middle">Write down what you<tspan x="1440" dy="42">asked and heard</tspan></text></g>
-[left 50]
-note @refuse If Koala says no, or sets limits ;; Ask why, and weigh it heavily
+# The client says yes, and then __@ti1 we call__
+[left 58]
+image two-calls 16:9 w=800 | @suc The successor | @prd The predecessor
 [right]
-note @partly If the answers are limited ;; The last auditor should say so
-```
-
-The last auditor would. The exam calls them the predecessor, and you're the successor. And you have to make this call before you accept. [ask] First, you ask Koala for permission. The last auditor can't talk about a client's business without it. [dial] Then you call. It's your job to start this. You don't wait for them. [write] And you write down what you asked, and what they said. [refuse] What if Koala won't allow it, or says to leave one subject out? Then you ask why, and you weigh that heavily. People don't often hide good news. [partly] And what if the last auditor can't tell you everything, say, because of a lawsuit? Then they should say so, and you weigh that, too.
-
-## What they said (memo)
-
-```screen
-# The memo of the call
-doc Koala Inc.: call with the last auditor
-- @m1 Management's integrity | We have doubts
-- @m2 (hl@h2) Disagreements | It would not correct a $400,000 error in inventory
-- @m3 (hl@h3) Fraud and broken laws | We reported a suspected fraud to the board
-- @m4 Internal control | Two material weaknesses
-- @m5 Related parties, unusual transactions | Nothing to add
-- @m6 Why it changed auditors | We would not drop the correction
---- @then
-# Two reasons for the same change
-table | Why Koala changed auditors
-- @she The owner | Slow and expensive
-- @they The last auditor | We would not drop a $400,000 correction
-text @dec So the answer to Koala is ==@dec no==.
-```
-
-Koala agrees, and you make the call. There are six things to ask about. [m1] Management's integrity. They have doubts. [m2] Disagreements with management. Inventory was too high by $400,000, [h2] and she wouldn't correct it. [m3] Anything that they told the board about fraud, or about breaking the law. [h3] They reported a suspected fraud. [m4] Problems with internal control. There were two big ones. [m5] Related parties and unusual transactions. Nothing there. [m6] And last, why do they think that Koala changed auditors? [then] Put that beside what you heard on the first day. [she] The owner said that they were slow and expensive. [they] They say that it was about the $400,000. You can't be sure who's right. But a refused correction and a suspected fraud go straight to her integrity, and she didn't mention either one. [dec] So you say no, even at $90,000.
-
-## The questions, or the papers? (papers)
-
-```screen
-# Do not mix up the call and the workpapers
-table | The call | The workpapers
-- @pw When | Before you accept | After you accept
-- (hl@pr) @pr Required? | Yes | No
-- @pa Koala's permission | Needed | Needed
-- @pp What it is for | Whether to accept | Opening balances
-note @own Your report never leans on their work ;; The opinion is yours alone
-```
-
-Let's say that the answers had been clean, and you took the job. Now you'd like to see the last auditor's workpapers. The exam likes to mix up these two steps. [pw] The call comes before you accept. The workpapers usually come after. [pr] The call is required. Looking at the workpapers isn't. [pa] You need the client's permission for both. [pp] The call helps you decide. The workpapers help with opening balances, and the last auditor chooses which ones you see. [own] And your report can't use their work as a reason to believe yours. Koala is a private company. For a public one, the PCAOB has you make the same call, before you accept.
-
-## Take it or not? (try)
-
-```screen
-# Three more offers: what do you do?
-[left 62]
+list plain
+- @mk We __@mk+0.4 make the call__
+- @per The client must __@per+0.6* allow__ // an answer in full
+--- @ask
+# "So, can we __@ti3 call your last auditor__?"
+[left 38]
+image phonecall 1:1 w=500
+[right]
+list
+- (v@al) @al __@al+0.3 Yes, ask them anything__: we call
+- (x@al2) @al2 __@al2+0.3=yellow No__, or only some things: // we ask why
+small @al3 The predecessor can't talk about a client without the client's permission
+--- @six
+# Six things that __@ti2 we have to ask__
 list numbers
-- @t1 A toy factory's statements follow the GASB's rules
-- @t2 A client tells the last auditor not to discuss one suspected fraud
-- @t3 The last auditor is suing the client over fees, and says its answer is limited
+- @a1 The __@a1+0.3 honesty__ of management
+- @a2 __@a2+0.2 Disagreements__ with management
+- @a3 Reports to the board on __@a3+0.7 fraud__, or on __@a3b breaking the law__
+- @a4 __@a4+0.3 Serious weaknesses__ in internal control
+- @a5 __@a5+0.3 Related parties__, and unusual transactions
+- @a6 __@a6+0.3 Why__ the client is changing auditors
+--- @doc
+# Then __@doc+0.4 write it down__
+[left 38]
+image notes 1:1 w=480
 [right]
-countdown
---- @done
-# Only the first one is an automatic no
-table The offer | What you do
-- @a1 The wrong framework | @b1 Decline: a precondition is missing
-- @a2 A subject is off limits | @b2 Ask why, and weigh it heavily
-- @a3 A limited answer | @b3 Weigh it, then decide
+list plain
+- @doc2 What we asked, and __@doc2+0.8 what we heard__
+- @pub Public companies: the PCAOB // (Public Company Accounting // Oversight Board) also puts // this call __@pub2* before we accept__
 ```
 
-Your turn. Here are three more offers. [t1] A toy factory uses the GASB's rules, and won't change. [t2] A client says that you can ask the last auditor about anything but one suspected fraud. [t3] And a last auditor is suing the client, and says that its answer is limited because of that. What do you do about each one? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The GASB writes rules for governments, not for factories. [b1] A precondition is missing, so you decline. [a2] In the second one, the client picked the subject that you most need to hear about. [b2] You ask why, and it weighs heavily. [a3] In the third, a fight over fees doesn't prove that the client is dishonest. [b3] So you weigh it, and then you decide.
+So before we accept, [ti1] we have to call the last auditor. [suc] The exam calls us the successor, [prd] and the last auditor the predecessor. [mk] We make the call, but [per] the client has to allow the predecessor to answer us in full. [ask] So you ask the owner: [ti3] can we call your last auditor? [al] If she says "yes, ask them anything", you call. [al2] If she says no, you ask why. [al3] The predecessor can't talk about a client without permission. Koala's owner says yes. Then there are six things [six] that [ti2] we have to ask about. [a1] The honesty of management. [a2] Disagreements, over accounting or over the audit. [a3] What the predecessor told the board about fraud, or about [a3b] breaking the law. [a4] Serious weaknesses in internal control. [a5] Related parties, and unusual transactions. [a6] And why the client is changing auditors. [doc] Then write it down: [doc2] what you asked, and what you heard. [pub] For a public company, the PCAOB's rules also put this call [pub2] before you accept.
 
-## Before you say yes (recap)
+## What the last auditor said (memo)
 
 ```screen
-# Before you accept an audit
+# The owner said "__@ti1=line slow and expensive__"
+doc Call with the last auditor ;; Koala Inc.
+- @m1 Honesty | It has __@m1+0.6=yellow doubts__
+- @m2 Disagreements | They would not fix __@m2b=yellow a $400,000 error__
+- @m3 Fraud | It told the board about __@m3+0.9=yellow a suspected fraud__
+- @m4 Control | Two __@m4+0.6=yellow material weaknesses__
+- @m5 Related parties | __@m5+0.7 Nothing unusual__
+- @m6 Why the change | "We would not __@m6b=line drop the correction__."
+--- @de
+# So do we __@ti2 take this client__?
+[left 38]
+image tent-owner 1:1 w=500
+[right]
+list numbers
+- @d1 Can it be done? __@d1b Yes__
+- @d2 Is it right for our firm? __@d2b=yellow Not anymore__
+- @d3 What did the last auditor say? __@d3b=yellow Doubts__
+big @d4 Honeycomb & Hollow LLP __@d4+0.6* declines__
+--- @wh
+# When the answer is __@ti3 cut short__
+table What happens | What we do
+- @w1 The client says: // "__@w1x=line Don't ask about the suspected fraud__" | @w1b Ask why, and // weigh it __@w1c=yellow* heavily__
+- @w2 The predecessor is __@w2x suing the client__, // so it can't say much | @w2b It says that its answer // is __@w2c limited__, and we decide
+```
+
+Remember, the owner said [ti1] slow and expensive. Here's what the last auditor told us. [m1] On honesty, it has doubts. [m2] Management wouldn't fix [m2b] a $400,000 error in inventory. [m3] It told the board about a suspected fraud, [m4] and about two material weaknesses. [m5] On related parties, it knew of nothing unusual. [m6] And why did Koala change auditors? "We would not [m6b] drop the correction." [de] So [ti2] do we take this client? [d1] Can the audit be done? [d1b] Yes, now that she's accepted her part. [d2] Is it right for our firm? [d2b] Not anymore. We can't trust what management tells us. [d3] And the last auditor [d3b] has doubts, too. [d4] So our firm declines. [wh] Sometimes, the answer is [ti3] cut short. [w1] Say that the client tells you: don't ask about [w1x] the suspected fraud. [w1b] Ask why, and weigh it [w1c] heavily. [w2] Or the predecessor is [w2x] suing the client over its fees, so it can't tell you much. [w2b] It has to say that its answer is [w2c] limited, and then you decide with what you have.
+
+## After you say yes (papers)
+
+```screen
+# The last auditor's files usually __@ti1 come later__
+[left 38]
+image pass-file 1:1 w=500
+[right]
+list plain
+- @pp1 The call: __@pp1+0.4* before__ we accept, and __@pp1b required__
+- @pp2 The files: usually __@pp2+0.7* after__, // and __@pp2b not required__
+text @pp3 They help with __@pp3+0.5 the opening balances__
+small @pp4 Our report never relies on the last auditor's work
+--- @late
+# And if you __@ti2 find out too late__?
+svg h=290
+<trail y="140" stops="l1 230, l2 790, l3 1350" />
+<g data-at="l1"><icon name="search" x="230" y="56" size="50" /><text class="sm" x="230" y="204" text-anchor="middle" hl="l1b">The team learns it<tspan x="230" dy="42">during the audit</tspan></text></g>
+<g data-at="l2"><icon name="message-square" x="790" y="56" size="50" /><text class="sm" x="790" y="204" text-anchor="middle" hl="l2b">The partner tells<tspan x="790" dy="42">the firm, promptly</tspan></text></g>
+<g data-at="l3"><icon name="building-2" x="1350" y="56" size="50" /><text class="sm" x="1350" y="204" text-anchor="middle" hl="l3b">The firm decides<tspan x="1350" dy="42">whether to go on</tspan></text></g>
+text @wd If it withdraws, it tells __@wd+0.7 management and the board__ why
+```
+
+What about the last auditor's files? [ti1] They usually come later. [pp1] The call is before you accept, and [pp1b] it's required. [pp2] The files are usually after, and [pp2b] they aren't. The client has to allow it again, and the predecessor decides what you see. [pp3] They help with the opening balances, [pp4] but your report never relies on the last auditor's work. [late] And what if you [ti2] find out too late? [l1] Say that in the middle of an audit, you learn [l1b] that the chief executive once settled fraud charges, and nobody told you. [l2] The partner in charge [l2b] tells the firm, promptly. [l3] Then the firm decides [l3b] whether to go on. [wd] If it withdraws, it tells management and the board why.
+
+## Recap (recap)
+
+```screen
+# Before you say __@ti1 yes__
 recap
-- @r1 The preconditions | A framework, and management's part
-- @r2 The firm's own questions | Integrity, competence, independence
-- @r3 The last auditor | You call before you accept
-- @r4 Their workpapers | After you accept, and not required
+- @r1 :scale: The framework | __@r1b* Fits__ the kind of entity
+- @r2 :clipboard-check: Management | Accepts __@r2b* all three__ responsibilities
+- @r3 :ban: A severe limit on our work | __@r3b* Decline__, unless a law requires the audit
+- @r4 :building-2: Our firm | __@r4b* Integrity__, competence, independence
+- @r5 :phone: The last auditor | Call __@r5b* before__ you accept
+- @r6 :hand: An answer cut short | Weigh it __@r6b* heavily__
 ```
 
-So before you say yes, [r1] look for the preconditions: a framework that fits, and management that accepts its responsibilities. [r2] Then ask if you trust them, if you can do the work, and if you're independent. [r3] Then call the last auditor, with the client's permission. [r4] And leave the workpapers for later.
+Let's put it together. Before you [ti1] say yes, [r1] check that the framework [r1b] fits the kind of entity. [r2] Management has to accept [r2b] all three of its responsibilities: the statements, internal control, and access. [r3] If it puts a severe limit on your work, [r3b] decline, unless a law requires the audit. [r4] Then look at [r4b] integrity, competence, and independence. [r5] Call the last auditor [r5b] before you accept, and only with the client's permission. [r6] And if the answer is cut short, weigh it [r6b] heavily.
 
-## One from the book (question)
+## Send-off (outro)
 
-Here's one from the book. Panda Industries wants to change auditors, and it's already given its permission. What does the new firm have to do before it accepts? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which one has to come before you accept?
-[left 46]
-table When | What happens
-- @c Before | Panda gives permission
-- @i Before | The successor calls
-- (hl@ok) @q Before | It asks why the change
-- @w After | It may read the workpapers
-[right]
-answers
-- @x1 Review the predecessor's audit documentation... ;; After, and optional
-- @x2 Wait for the predecessor to initiate contact... ;; The successor calls
-- @ok Ask the predecessor why Panda is changing auditors
-- @x3 Obtain the predecessor's consent... ;; The client's permission is what counts
-```
-
-Put the steps in order. [c] First comes permission. It's Panda's to give, and the question says that it did. [x3] The last auditor's consent doesn't matter. Panda can hire anyone it likes. [i] Then there's the call, and the new auditor makes it. [x2] So you don't wait for the phone to ring. [q] And on that call, you ask why Panda is changing auditors. [ok] That's one of the things you have to ask, and it has to be before you accept. [w] The workpapers would help, [x1] but you look at those after you accept, and nobody requires it.
-
-## Where to go next (outro)
-
-So the next time somebody offers you a good fee and wants an answer by Friday, make the call first. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll say yes to a client, and we'll read the letter that both sides sign, one clause at a time. [date] See you there.
+Now you know how an auditor picks a client, and when to say no. [links] For questions and a simulation on this, go to cpabear.com. [next] Next time, we say yes to a client, and we read the letter that both sides sign, clause by clause. [date] See you there.

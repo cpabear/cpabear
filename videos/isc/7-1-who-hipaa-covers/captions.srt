@@ -1,740 +1,740 @@
 1
-00:00:03,030 --> 00:00:06,850
+00:00:05,880 --> 00:00:09,700
 On Monday, Hazel saw a doctor at
 a clinic called Grizzly Health.
 
 2
-00:00:07,050 --> 00:00:09,690
+00:00:09,900 --> 00:00:12,540
 By Tuesday, seven people want her record.
 
 3
-00:00:09,690 --> 00:00:10,710
+00:00:12,540 --> 00:00:13,560
 A heart doctor.
 
 4
-00:00:10,710 --> 00:00:11,930
+00:00:13,560 --> 00:00:14,780
 Her insurance company.
 
 5
-00:00:11,930 --> 00:00:12,770
+00:00:14,780 --> 00:00:15,620
 Her son.
 
 6
-00:00:12,770 --> 00:00:14,130
+00:00:15,620 --> 00:00:16,980
 The state health department.
 
 7
-00:00:14,130 --> 00:00:15,130
+00:00:16,980 --> 00:00:17,980
 A university.
 
 8
-00:00:15,130 --> 00:00:16,250
+00:00:17,980 --> 00:00:19,100
 A drug company.
 
 9
-00:00:16,250 --> 00:00:17,670
+00:00:19,100 --> 00:00:20,520
 And Hazel herself.
 
 10
-00:00:17,890 --> 00:00:19,186
+00:00:20,740 --> 00:00:22,036
 She hasn't signed anything,
 
 11
-00:00:19,186 --> 00:00:22,270
+00:00:22,036 --> 00:00:25,120
 and the clerk at the front desk
 has to answer all of them.
 
 12
-00:00:22,270 --> 00:00:24,530
+00:00:25,120 --> 00:00:27,380
 Which ones can the clerk say yes to?
 
 13
-00:00:24,710 --> 00:00:27,690
+00:00:27,560 --> 00:00:30,540
 And is there anybody that
 the clerk can't say no to?
 
 14
-00:00:29,240 --> 00:00:32,713
+00:00:32,090 --> 00:00:35,563
 In this video, we'll follow that
 one record out of the building,
 
 15
-00:00:32,713 --> 00:00:36,960
+00:00:35,563 --> 00:00:39,810
 and see what HIPAA lets out, what it
 holds back, and what it insists on.
 
 16
-00:00:38,512 --> 00:00:40,892
+00:00:41,362 --> 00:00:43,742
 First, does HIPAA even apply here?
 
 17
-00:00:40,892 --> 00:00:42,599
+00:00:43,742 --> 00:00:45,449
 It's a federal law that protects health
 
 18
-00:00:42,599 --> 00:00:44,792
+00:00:45,449 --> 00:00:47,642
 information when you can tell whose it is.
 
 19
-00:00:44,792 --> 00:00:48,332
+00:00:47,642 --> 00:00:51,182
 That's called protected
 health information, or PHI.
 
 20
-00:00:48,432 --> 00:00:51,012
+00:00:51,282 --> 00:00:53,862
 But not everybody who
 has some is bound by it.
 
 21
-00:00:51,012 --> 00:00:53,252
+00:00:53,862 --> 00:00:56,102
 There are three kinds of covered entity.
 
 22
-00:00:53,252 --> 00:00:57,312
+00:00:56,102 --> 00:01:00,162
 Health plans, like a health insurer,
 an employer's plan, or Medicare.
 
 23
-00:00:57,432 --> 00:01:01,412
+00:01:00,282 --> 00:01:04,262
 Clearinghouses, in the middle, which
 turn claims into a standard format.
 
 24
-00:01:01,412 --> 00:01:04,413
+00:01:04,262 --> 00:01:07,263
 And providers, like doctors,
 hospitals, and pharmacies,
 
 25
-00:01:04,413 --> 00:01:07,412
+00:01:07,263 --> 00:01:10,262
 if they send things like
 claims electronically.
 
 26
-00:01:07,412 --> 00:01:09,652
+00:01:10,262 --> 00:01:12,502
 Grizzly Health does, so it's covered.
 
 27
-00:01:09,652 --> 00:01:13,112
+00:01:12,502 --> 00:01:15,962
 Now think of an app that records
 your heart rate for its own service.
 
 28
-00:01:13,112 --> 00:01:14,875
+00:01:15,962 --> 00:01:17,725
 The company isn't any of these three,
 
 29
-00:01:14,875 --> 00:01:16,952
+00:01:17,725 --> 00:01:19,802
 and it isn't working for one of them.
 
 30
-00:01:16,952 --> 00:01:18,812
+00:01:19,802 --> 00:01:21,662
 So HIPAA doesn't reach it.
 
 31
-00:01:20,364 --> 00:01:22,184
+00:01:23,214 --> 00:01:25,034
 And it goes further than the clinic.
 
 32
-00:01:22,184 --> 00:01:24,123
+00:01:25,034 --> 00:01:26,973
 Grizzly Health hires a billing company,
 
 33
-00:01:24,123 --> 00:01:26,664
+00:01:26,973 --> 00:01:29,514
 which needs patients'
 records to do its work.
 
 34
-00:01:26,664 --> 00:01:28,404
+00:01:29,514 --> 00:01:31,254
 So that's a business associate.
 
 35
-00:01:28,404 --> 00:01:30,871
+00:01:31,254 --> 00:01:33,721
 They have to sign a business
 associate agreement,
 
 36
-00:01:30,871 --> 00:01:34,104
+00:01:33,721 --> 00:01:36,954
 and parts of HIPAA apply to
 the billing company directly.
 
 37
-00:01:34,104 --> 00:01:37,184
+00:01:36,954 --> 00:01:40,034
 The billing company keeps
 its files at a cloud host.
 
 38
-00:01:37,184 --> 00:01:40,902
+00:01:40,034 --> 00:01:43,752
 That's a business associate, too, and
 it signs with the billing company,
 
 39
-00:01:40,902 --> 00:01:42,304
+00:01:43,752 --> 00:01:45,154
 not with the clinic.
 
 40
-00:01:42,304 --> 00:01:45,684
+00:01:45,154 --> 00:01:48,534
 What if the files are encrypted,
 and the host has no key?
 
 41
-00:01:45,684 --> 00:01:46,784
+00:01:48,534 --> 00:01:49,634
 It still counts.
 
 42
-00:01:46,784 --> 00:01:49,144
+00:01:49,634 --> 00:01:51,994
 It can't read them, but
 it could lose them.
 
 43
-00:01:49,144 --> 00:01:52,184
+00:01:51,994 --> 00:01:55,034
 And some people handle records
 with no agreement at all.
 
 44
-00:01:52,184 --> 00:01:56,484
+00:01:55,034 --> 00:01:59,334
 Grizzly Health's own clerks are its
 workforce, so it trains them itself.
 
 45
-00:01:56,624 --> 00:01:59,984
+00:01:59,474 --> 00:02:02,834
 The heart doctor is another
 provider, treating the same patient.
 
 46
-00:01:59,984 --> 00:02:02,824
+00:02:02,834 --> 00:02:05,674
 And the mail carrier only
 carries the envelope.
 
 47
-00:02:02,824 --> 00:02:05,184
+00:02:05,674 --> 00:02:08,034
 Carrying isn't the same as storing.
 
 48
-00:02:06,780 --> 00:02:07,860
+00:02:09,630 --> 00:02:10,710
 Now for the seven.
 
 49
-00:02:07,860 --> 00:02:09,560
+00:02:10,710 --> 00:02:12,410
 HIPAA starts with a no.
 
 50
-00:02:09,560 --> 00:02:12,923
+00:02:12,410 --> 00:02:15,773
 The clinic can't disclose PHI,
 unless the rule allows it,
 
 51
-00:02:12,923 --> 00:02:14,560
+00:02:15,773 --> 00:02:17,410
 or the patient signs.
 
 52
-00:02:14,560 --> 00:02:16,360
+00:02:17,410 --> 00:02:19,210
 But the rule allows a lot.
 
 53
-00:02:16,520 --> 00:02:18,660
+00:02:19,370 --> 00:02:21,510
 The heart doctor needs
 the record to treat her.
 
 54
-00:02:18,660 --> 00:02:20,960
+00:02:21,510 --> 00:02:23,810
 That's treatment, so nobody has to sign.
 
 55
-00:02:21,120 --> 00:02:23,180
+00:02:23,970 --> 00:02:26,030
 Her insurer needs it to pay the claim.
 
 56
-00:02:23,180 --> 00:02:24,280
+00:02:26,030 --> 00:02:27,130
 That's payment.
 
 57
-00:02:24,280 --> 00:02:25,560
+00:02:27,130 --> 00:02:28,410
 But look at the page.
 
 58
-00:02:25,560 --> 00:02:28,280
+00:02:28,410 --> 00:02:31,130
 The insurer gets only
 what the claim needs.
 
 59
-00:02:28,280 --> 00:02:29,812
+00:02:31,130 --> 00:02:32,662
 That's called minimum necessary,
 
 60
-00:02:29,812 --> 00:02:32,640
+00:02:32,662 --> 00:02:35,490
 and it doesn't limit what
 goes to the heart doctor.
 
 61
-00:02:32,640 --> 00:02:34,583
+00:02:35,490 --> 00:02:37,433
 You don't want a clerk
 guessing which half of
 
 62
-00:02:34,583 --> 00:02:36,460
+00:02:37,433 --> 00:02:39,310
 the record a doctor can do without.
 
 63
-00:02:36,560 --> 00:02:38,784
+00:02:39,410 --> 00:02:41,634
 And the third reason is
 health care operations,
 
 64
-00:02:38,784 --> 00:02:40,620
+00:02:41,634 --> 00:02:43,470
 which means running the clinic.
 
 65
-00:02:40,720 --> 00:02:44,080
+00:02:43,570 --> 00:02:46,930
 That covers quality reviews,
 training, and audits.
 
 66
-00:02:44,080 --> 00:02:47,900
+00:02:46,930 --> 00:02:50,750
 So this one could be you, and you'd
 get only what the audit needs.
 
 67
-00:02:47,900 --> 00:02:52,700
+00:02:50,750 --> 00:02:55,550
 People call these three TPO:
 treatment, payment, and operations.
 
 68
-00:02:54,287 --> 00:02:55,647
+00:02:57,137 --> 00:02:58,497
 Next, her son.
 
 69
-00:02:55,647 --> 00:02:58,587
+00:02:58,497 --> 00:03:01,437
 He drives her to her appointments,
 and he helps with her care.
 
 70
-00:02:58,687 --> 00:03:00,589
+00:03:01,537 --> 00:03:03,439
 The clinic can talk to him about it,
 
 71
-00:03:00,589 --> 00:03:03,507
+00:03:03,439 --> 00:03:06,357
 but Hazel has to get a
 chance to agree or object.
 
 72
-00:03:03,627 --> 00:03:05,267
+00:03:06,477 --> 00:03:08,117
 The health department is different.
 
 73
-00:03:05,467 --> 00:03:08,774
+00:03:08,317 --> 00:03:11,624
 One of Hazel's tests was positive
 for a disease that spreads,
 
 74
-00:03:08,774 --> 00:03:11,947
+00:03:11,624 --> 00:03:14,797
 and state law says that the
 clinic has to report it.
 
 75
-00:03:12,067 --> 00:03:13,407
+00:03:14,917 --> 00:03:16,257
 Nobody asks Hazel.
 
 76
-00:03:13,507 --> 00:03:16,710
+00:03:16,357 --> 00:03:19,560
 HIPAA has a whole group of
 these, for the public's benefit,
 
 77
-00:03:16,710 --> 00:03:20,687
+00:03:19,560 --> 00:03:23,537
 like court orders, reports of abuse,
 and stopping a serious threat.
 
 78
-00:03:20,827 --> 00:03:23,787
+00:03:23,677 --> 00:03:26,637
 And what if somebody in the
 waiting room overhears her name?
 
 79
-00:03:24,027 --> 00:03:27,407
+00:03:26,877 --> 00:03:30,257
 If the clinic was being reasonably
 careful, that's allowed, too.
 
 80
-00:03:28,976 --> 00:03:31,299
+00:03:31,826 --> 00:03:34,149
 The university is studying blood pressure,
 
 81
-00:03:31,299 --> 00:03:33,516
+00:03:34,149 --> 00:03:36,366
 and it wants thousands of records.
 
 82
-00:03:33,516 --> 00:03:35,336
+00:03:36,366 --> 00:03:38,186
 So here's Hazel's record.
 
 83
-00:03:35,556 --> 00:03:38,663
+00:03:38,406 --> 00:03:41,513
 The clinic can give out a
 limited data set, for research,
 
 84
-00:03:38,663 --> 00:03:40,616
+00:03:41,513 --> 00:03:43,466
 public health, or operations.
 
 85
-00:03:40,856 --> 00:03:43,676
+00:03:43,706 --> 00:03:46,526
 The name comes off, and so
 does the street address.
 
 86
-00:03:43,676 --> 00:03:46,856
+00:03:46,526 --> 00:03:49,706
 But the town, the ZIP code,
 and the date can stay.
 
 87
-00:03:47,236 --> 00:03:50,756
+00:03:50,086 --> 00:03:53,606
 With all of that still there,
 somebody might work out who she is.
 
 88
-00:03:50,856 --> 00:03:55,530
+00:03:53,706 --> 00:03:58,380
 So it's still PHI, and the university
 has to sign a data use agreement,
 
 89
-00:03:55,530 --> 00:03:58,656
+00:03:58,380 --> 00:04:01,506
 where it promises not to identify anybody.
 
 90
-00:03:59,116 --> 00:04:02,255
+00:04:01,966 --> 00:04:05,105
 To get out from under the rule,
 the clinic has to go further,
 
 91
-00:04:02,255 --> 00:04:03,616
+00:04:05,105 --> 00:04:06,466
 and de-identify it.
 
 92
-00:04:03,956 --> 00:04:07,196
+00:04:06,806 --> 00:04:10,046
 Now the town's gone, too, and
 the state is all that's left.
 
 93
-00:04:07,396 --> 00:04:09,556
+00:04:10,246 --> 00:04:12,406
 The date's gone, except for the year.
 
 94
-00:04:09,736 --> 00:04:13,648
+00:04:12,586 --> 00:04:16,498
 If nobody could reasonably tell that
 it's Hazel, it isn't PHI anymore,
 
 95
-00:04:13,648 --> 00:04:15,536
+00:04:16,498 --> 00:04:18,386
 and the limits don't apply.
 
 96
-00:04:17,426 --> 00:04:19,146
+00:04:20,276 --> 00:04:21,996
 That leaves the drug company.
 
 97
-00:04:19,146 --> 00:04:21,786
+00:04:21,996 --> 00:04:24,636
 It'd like a list of patients
 with high blood pressure,
 
 98
-00:04:21,786 --> 00:04:24,286
+00:04:24,636 --> 00:04:27,136
 so that it can advertise
 a new medicine to them.
 
 99
-00:04:24,286 --> 00:04:27,926
+00:04:27,136 --> 00:04:30,776
 That isn't treatment, and it isn't
 payment, or running the clinic.
 
 100
-00:04:27,926 --> 00:04:29,026
+00:04:30,776 --> 00:04:31,876
 It's marketing.
 
 101
-00:04:29,026 --> 00:04:31,786
+00:04:31,876 --> 00:04:34,636
 So it gets nothing, until Hazel signs.
 
 102
-00:04:31,786 --> 00:04:34,826
+00:04:34,636 --> 00:04:37,676
 That's the rule for most uses
 that aren't on the list.
 
 103
-00:04:34,826 --> 00:04:37,466
+00:04:37,676 --> 00:04:40,316
 The patient has to
 authorize them in writing.
 
 104
-00:04:37,466 --> 00:04:38,726
+00:04:40,316 --> 00:04:41,576
 And watch the word.
 
 105
-00:04:38,726 --> 00:04:42,026
+00:04:41,576 --> 00:04:44,876
 HIPAA says authorization, and not consent.
 
 106
-00:04:42,026 --> 00:04:45,466
+00:04:44,876 --> 00:04:48,316
 In the next video, you'll see
 a law that does say consent.
 
 107
-00:04:47,056 --> 00:04:48,856
+00:04:49,906 --> 00:04:51,706
 Now put everybody on one map.
 
 108
-00:04:48,856 --> 00:04:50,556
+00:04:51,706 --> 00:04:53,406
 The heart doctor, for treatment.
 
 109
-00:04:50,556 --> 00:04:51,996
+00:04:53,406 --> 00:04:54,846
 The insurer, for payment.
 
 110
-00:04:51,996 --> 00:04:54,036
+00:04:54,846 --> 00:04:56,886
 The health department, because of the law.
 
 111
-00:04:54,036 --> 00:04:56,276
+00:04:56,886 --> 00:04:59,126
 The university, for a limited data set.
 
 112
-00:04:56,536 --> 00:04:58,576
+00:04:59,386 --> 00:05:01,426
 Her son, unless she objects.
 
 113
-00:04:58,576 --> 00:05:01,176
+00:05:01,426 --> 00:05:04,026
 And the drug company, only if she signs.
 
 114
-00:05:01,436 --> 00:05:04,636
+00:05:04,286 --> 00:05:07,486
 HIPAA permits most of these,
 but it doesn't require them.
 
 115
-00:05:04,636 --> 00:05:05,696
+00:05:07,486 --> 00:05:08,546
 A state's law might.
 
 116
-00:05:06,036 --> 00:05:08,476
+00:05:08,886 --> 00:05:11,326
 HIPAA requires only two disclosures.
 
 117
-00:05:08,596 --> 00:05:11,416
+00:05:11,446 --> 00:05:14,266
 One is to Hazel, when she
 asks for her own record.
 
 118
-00:05:11,556 --> 00:05:13,736
+00:05:14,406 --> 00:05:16,586
 And the other one hasn't
 come to the door yet.
 
 119
-00:05:13,736 --> 00:05:16,562
+00:05:16,586 --> 00:05:19,412
 It's HHS, the Department of
 Health and Human Services,
 
 120
-00:05:16,562 --> 00:05:19,976
+00:05:19,412 --> 00:05:22,826
 when it's investigating whether
 the clinic follows the rules.
 
 121
-00:05:19,976 --> 00:05:23,976
+00:05:22,826 --> 00:05:26,826
 So when a question says permitted
 or required, slow down.
 
 122
-00:05:25,557 --> 00:05:28,157
+00:05:28,407 --> 00:05:31,007
 Everything so far comes
 from the Privacy Rule.
 
 123
-00:05:28,157 --> 00:05:31,837
+00:05:31,007 --> 00:05:34,687
 It covers what people say, what's
 on paper, and what's on a computer.
 
 124
-00:05:31,837 --> 00:05:32,617
+00:05:34,687 --> 00:05:35,467
 All of it.
 
 125
-00:05:32,777 --> 00:05:34,537
+00:05:35,627 --> 00:05:37,387
 The Security Rule is narrower.
 
 126
-00:05:34,537 --> 00:05:38,043
+00:05:37,387 --> 00:05:40,893
 It covers only electronic PHI,
 and it says how to protect it,
 
 127
-00:05:38,043 --> 00:05:40,257
+00:05:40,893 --> 00:05:43,107
 with three kinds of safeguards.
 
 128
-00:05:40,257 --> 00:05:43,477
+00:05:43,107 --> 00:05:46,327
 Administrative ones, like a
 risk analysis and training.
 
 129
-00:05:43,477 --> 00:05:46,117
+00:05:46,327 --> 00:05:48,967
 Physical ones, like a
 lock on the server room.
 
 130
-00:05:46,117 --> 00:05:49,857
+00:05:48,967 --> 00:05:52,707
 And technical ones, like sign-ins,
 and encryption when it's sent.
 
 131
-00:05:50,017 --> 00:05:54,397
+00:05:52,867 --> 00:05:57,247
 Each organization starts from its own
 risk analysis, and picks what fits.
 
 132
-00:05:54,497 --> 00:05:58,251
+00:05:57,347 --> 00:06:01,101
 So a paper chart left open on the
 counter is a problem under the Privacy
 
 133
-00:05:58,251 --> 00:06:00,297
+00:06:01,101 --> 00:06:03,147
 Rule, but not the Security Rule.
 
 134
-00:06:01,887 --> 00:06:03,067
+00:06:04,737 --> 00:06:05,917
 So here's what to keep.
 
 135
-00:06:03,067 --> 00:06:06,012
+00:06:05,917 --> 00:06:08,862
 HIPAA covers plans,
 clearinghouses, and providers,
 
 136
-00:06:06,012 --> 00:06:08,727
+00:06:08,862 --> 00:06:11,577
 and the companies that
 handle records for them.
 
 137
-00:06:08,727 --> 00:06:11,767
+00:06:11,577 --> 00:06:14,617
 Treatment, payment, and operations
 don't need a signature.
 
 138
-00:06:11,767 --> 00:06:14,307
+00:06:14,617 --> 00:06:17,157
 For family, the patient
 gets a chance to object.
 
 139
-00:06:14,467 --> 00:06:16,647
+00:06:17,317 --> 00:06:19,497
 Marketing needs a signed authorization.
 
 140
-00:06:16,647 --> 00:06:20,007
+00:06:19,497 --> 00:06:22,857
 And only two can insist,
 the patient and HHS.
 
 141
-00:06:21,584 --> 00:06:22,924
+00:06:24,434 --> 00:06:25,774
 Here's one from the chapter.
 
 142
-00:06:22,924 --> 00:06:25,132
+00:06:25,774 --> 00:06:27,982
 Panda Medical Group gets four requests,
 
 143
-00:06:25,132 --> 00:06:27,624
+00:06:27,982 --> 00:06:30,474
 and the patient hasn't signed anything.
 
 144
-00:06:27,624 --> 00:06:31,724
+00:06:30,474 --> 00:06:34,574
 Read the last sentence twice, because
 it isn't asking what Panda may do.
 
 145
-00:06:31,864 --> 00:06:33,884
+00:06:34,714 --> 00:06:36,734
 Stop the video here, and work it out.
 
 146
-00:06:42,699 --> 00:06:44,633
+00:06:45,549 --> 00:06:47,483
 Panda could say yes to all four.
 
 147
-00:06:44,633 --> 00:06:46,853
+00:06:47,483 --> 00:06:49,703
 The question is which one it has to.
 
 148
-00:06:46,853 --> 00:06:48,433
+00:06:49,703 --> 00:06:51,283
 The specialist is treatment.
 
 149
-00:06:48,433 --> 00:06:50,553
+00:06:51,283 --> 00:06:53,403
 That's permitted, but not required.
 
 150
-00:06:50,553 --> 00:06:52,313
+00:06:53,403 --> 00:06:55,163
 The insurer is payment.
 
 151
-00:06:52,313 --> 00:06:56,073
+00:06:55,163 --> 00:06:58,923
 Panda may send the claim details, and
 it will, since it wants to be paid.
 
 152
-00:06:56,073 --> 00:06:58,113
+00:06:58,923 --> 00:07:00,963
 The daughter helps with her father's care.
 
 153
-00:06:58,113 --> 00:07:01,013
+00:07:00,963 --> 00:07:03,863
 That's permitted if he's had
 a chance to agree or object,
 
 154
-00:07:01,013 --> 00:07:02,613
+00:07:03,863 --> 00:07:05,463
 and it's never required.
 
 155
-00:07:02,833 --> 00:07:05,553
+00:07:05,683 --> 00:07:08,403
 That leaves HHS, looking into a complaint.
 
 156
-00:07:05,553 --> 00:07:07,733
+00:07:08,403 --> 00:07:10,583
 It's one of the two that HIPAA requires.
 
 157
-00:07:07,733 --> 00:07:10,433
+00:07:10,583 --> 00:07:13,283
 The other one is the patient,
 and he isn't on this list.
 
 158
-00:07:12,019 --> 00:07:16,359
+00:07:14,869 --> 00:07:19,209
 So before you ask what's in the record,
 ask who wants it, and what for.
 
 159
-00:07:16,599 --> 00:07:18,884
+00:07:19,449 --> 00:07:21,734
 The full chapter is free on cpabear.com,
 
 160
-00:07:18,884 --> 00:07:22,739
+00:07:21,734 --> 00:07:25,589
 along with practice questions
 and a simulation on all of this.
 
 161
-00:07:22,959 --> 00:07:27,130
+00:07:25,809 --> 00:07:29,980
 In the next video, a U.S. company with
 no office in Europe finds out that
 
 162
-00:07:27,130 --> 00:07:28,979
+00:07:29,980 --> 00:07:31,829
 a European law covers it.
 
 163
-00:07:28,979 --> 00:07:31,373
+00:07:31,829 --> 00:07:34,223
 We'll read its sign-up
 form one line at a time,
 
 164
-00:07:31,373 --> 00:07:33,119
+00:07:34,223 --> 00:07:35,969
 and see what has to change.
 
 165
-00:07:33,119 --> 00:07:34,039
+00:07:35,969 --> 00:07:36,889
 See you there.

@@ -33,7 +33,7 @@ In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group L
 # Both default rules in one company, in 2013
 text: Three stages, from owners to subsidiaries, at the end of 2013. Fiat, with 58.5%, and a health care trust, with 41.5%, owned Chrysler Group LLC. It had two members, so it was taxed as a partnership. It owned LLCs of its own, each with one member, so they were disregarded.
 slide: reg/12.7/hook/3
-svg h=370
+svg w=1800 h=370
 <g><icon name="building-2" x="60" y="40" size="80" /><text x="130" y="72" font-weight="500">Fiat</text><text class="ax" x="130" y="120">58.5%</text></g>
 <g><icon name="heart-pulse" x="60" y="230" size="80" /><text x="130" y="262" font-weight="500">Health care trust</text><text class="ax" x="130" y="310">41.5%</text></g>
 <road curve="300 80 480 80 500 120 680 120" class="green" />
@@ -158,9 +158,9 @@ tree
 [phone]
 table The LLC files | It is taxed as
 - Nothing, with one member | Disregarded
-- Nothing, with two or more | A partnership
-- Form 8832 | A C corporation
-- Form 2553 | An S corporation
+- Nothing, with two or more | Partnership
+- Form 8832 | C corporation
+- Form 2553 | S corporation
 ```
 
 After an LLC changes its classification by election, it generally cannot change again for 60 months. An election that takes effect on the date the LLC is formed is not a change, so it does not start the 60 months.

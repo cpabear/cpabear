@@ -18,7 +18,7 @@ interface Placed {
 
 /** A timeline that runs down the page, for a narrow one: "timeline upright 0..24", with the same lines as any other. Each event
     and each period has its words at the right of the line, one under another in the order they come, so no two can meet. */
-const upright = (page: Page, items: Item[]): string => {
+const upright = (page: Page, items: Item[], width: number): string => {
   const ROW = LINE + 4, APART = 30, WIDE = 34; // the lines of its words, the room between two events, and how wide a period's band is
   const KEY = 28; // the square before a period's words, in its band's color, so that a reader can tell which band they are about
   const read = items.flatMap((item): Placed[] => {
@@ -32,7 +32,7 @@ const upright = (page: Page, items: Item[]): string => {
   const inset = (r: Placed) => (r.kind === "span" ? KEY + 16 : 0);
   const order = { year: 0, event: 1, span: 2 }, sorted = [...read].sort((a, b) => a.from - b.from || order[a.kind] - order[b.kind]);
   let y = 0;
-  const placed = sorted.map((r) => { const at = y, tall = r.words ? Math.max(1, r.words.split(/ ;; /).reduce((n, part) => n + linesIn(part, 820 - left - inset(r)), 0)) * ROW : 0; y += tall + (r.words ? APART : 0); return { ...r, at, mid: at + ROW / 2 }; });
+  const placed = sorted.map((r) => { const at = y, tall = r.words ? Math.max(1, r.words.split(/ ;; /).reduce((n, part) => n + linesIn(part, width - left - inset(r)), 0)) * ROW : 0; y += tall + (r.words ? APART : 0); return { ...r, at, mid: at + ROW / 2 }; });
   const tall = y - APART, events = placed.filter((r) => r.kind === "event");
   /** Where a time is: at its event, or between the two around it, by how far it is from one to the other. */
   const where = (v: number, end: boolean): number => {
@@ -48,12 +48,12 @@ const upright = (page: Page, items: Item[]): string => {
   };
   const bar = (color: Color, x: number, wide: number, a: number, b: number, edge = true): string => `<div style="left:${px(x)};width:${px(wide)};top:${px(a)};height:${px(Math.max(b - a, 20))};background:${edge ? `linear-gradient(${EDGE[color]}, ${EDGE[color]}) top / 100% ${EDGE.size}px no-repeat, ` : ""}linear-gradient(to bottom, ${BODY[color]}, ${PALE[color]})"></div>`;
   const years = placed.filter((r) => r.kind === "year");
-  return `<div class="tl" style="height:${px(tall)};width:820px">`
+  return `<div class="tl" style="height:${px(tall)};width:${px(width)}">`
     + (years.length ? years.map((r, i) => bar(r.color, line - 20, 44, r.at, years[i + 1] ? years[i + 1].at - 6 : tall)).join("") : `<div class="axis" style="left:${px(line)};right:auto;width:4px;top:0;height:${px(tall)}"></div>`)
     + placed.filter((r) => r.kind === "span").map((r) => bar(r.color, (r.row - 1) * (WIDE + 14), WIDE, where(r.from, false), where(r.to, true))).join("")
     + events.map((r) => `<div class="tick" style="left:${px(years.length ? line - 20 : line - 13)};width:${years.length ? 44 : 30}px;top:${px(r.mid - 2)};height:4px"></div>`).join("")
     + placed.filter((r) => r.kind === "span" && r.words).map((r) => bar(r.color, left, KEY, r.mid - KEY / 2, r.mid + KEY / 2)).join("")
-    + placed.filter((r) => r.words).map((r) => `<div class="ev" style="left:${px(left + inset(r))};width:${px(820 - left - inset(r))};top:${px(r.at)}">${pair(page, r.words, { bold: r.kind === "event" })}</div>`).join("")
+    + placed.filter((r) => r.words).map((r) => `<div class="ev" style="left:${px(left + inset(r))};width:${px(width - left - inset(r))};top:${px(r.at)}">${pair(page, r.words, { bold: r.kind === "event" })}</div>`).join("")
     + `</div>`;
 };
 
@@ -61,7 +61,7 @@ const DRIFT = 340; // the width of the light that passes along a period, as in t
 export const timeline: Block = (page, args, items, t, width) => {
   // timeline 0..24, then: - @a 0 Day one ;; Contract signed, - @b span green 3..9 Service, and - @c year gray 0..12 Year 1,
   // which puts a band for the year in place of the line, with its name where it starts
-  if (/^upright\b/.test(args)) return upright(page, items);
+  if (/^upright\b/.test(args)) return upright(page, items, width);
   const { fx, hide, moves } = timesOf(page), [o, words] = options(args);
   const { low, high } = scaleOf(words.split(/\s/)[0]);
   const pad = Number(o.pad ?? 130);

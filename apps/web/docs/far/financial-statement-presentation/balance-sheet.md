@@ -21,6 +21,22 @@ A **classified** balance sheet separates assets and liabilities into **current**
 
 The dividing line is **one year from the balance sheet date or the operating cycle, whichever is longer**. The **operating cycle** is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash. For most companies it is shorter than a year, so the one-year test applies. A company with a long cycle, such as a winery aging its product, uses the longer cycle.
 
+If the winery's cycle is three years, all the wine that it expects to sell within those three years is current:
+
+```drawing
+# The line falls after one year, or after one cycle if that is longer
+text: Two bars, each of the next five years. For most companies, whose cycle is shorter than a year, only the first year is current, and the other four are noncurrent. For a winery with a cycle of three years, the first three years are current, and the last two are noncurrent.
+slide: far/2.1/line/4
+stack max=5 Most companies: a cycle shorter than a year
+- green 1 Current ;; One year
+- gray 4 Noncurrent
+stack max=5 A winery: a cycle of three years
+- green 3 Current ;; One cycle
+- gray 2 Noncurrent
+```
+
+Whiskey works the same way. Brown-Forman, the maker of Jack Daniel's, ages most of its whiskey in barrels for three years or more. At April 30, 2026, it had about \$1.6 billion of whiskey in barrels and reported all of it as a current asset. Its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/14693/000001469326000024/R10.htm) gives industry practice as the reason, and the operating cycle rule leads to the same answer.
+
 <MultipleChoice id="MCQ-FAR-00086">
 
 Kodiak Corp. distills whiskey and ages it in barrels for four years before selling it, so its operating cycle is about four and a half years. At December 31, Year 2, Kodiak holds whiskey inventory that it expects to sell over the next four years. How should Kodiak classify this inventory in its December 31, Year 2, balance sheet?
@@ -104,6 +120,27 @@ The one-year (or operating cycle) test has a few refinements for receivables and
 **Prepaid expenses** are current assets even though they will never turn into cash, because paying in advance spares current assets that would otherwise be used during the coming year. A prepayment that covers several years, though, is current only for the part that will be used up in the coming year (or operating cycle); the rest is a noncurrent asset.
 
 On December 31, Year 2, Bear Co. pays \$36,000 for a three-year insurance policy that starts on January 1, Year 3, and lends \$50,000 to its chief financial officer, repayable in Year 5. Bear also sells furniture on 24-month installment terms, its normal practice, and holds \$80,000 of such receivables, \$35,000 of which are due after Year 3. Bear reports \$12,000 of prepaid insurance and all \$80,000 of the installment receivables as current assets, and the other \$24,000 of prepaid insurance and the \$50,000 loan to the officer as noncurrent assets.
+
+```drawing
+# Who owes the money, and why, decides where it goes
+text: Two receivables of Bear Co. Its customers owe $80,000 on Bear's normal terms, so all of it is current. An officer owes $50,000, due in Year 5, so it is noncurrent.
+slide: far/2.1/assets/2
+cards h=230
+- ![living-room] Customers owe $80,000 // on Bear's normal terms ;; __All of it is current__
+- ![boss] An officer owes $50,000, // due in Year 5 ;; Noncurrent
+```
+
+The insurance is a single payment that becomes two assets, because only the first 12 months of the policy fall within the coming year:
+
+```drawing
+# One payment for insurance, two assets
+text: Thirty-six blocks, one for each month of the policy, from January, Year 3, to December, Year 5. The first 12 are the $12,000 of prepaid insurance that is current. The other 24 are the $24,000 that is noncurrent.
+slide: far/2.1/assets/4
+cap $36,000 for 36 months
+blocks 36 ;; January, Year 3 | December, Year 5
+- green 12
+eq **$12,000** current | [q:**$24,000** noncurrent]
+```
 
 <MultipleChoice id="MCQ-FAR-00088">
 
@@ -238,7 +275,48 @@ Two classification rules for debt come up often.
 
 **Short-term debt expected to be refinanced.** A short-term obligation is classified as **current** unless the entity intends to refinance it on a long-term basis **and** demonstrates the ability to do so before the financial statements are issued (or available to be issued). Under ASC 470-10, it demonstrates that ability either by actually refinancing the obligation on a long-term basis after the balance sheet date, or by entering into a qualifying financing agreement that clearly permits long-term refinancing.
 
+Panda Industries, for example, owes \$100,000 on a note due February 15, Year 3. On February 1, it issues \$75,000 of five-year notes, and on February 15 it uses that money and \$25,000 of its own cash to pay the old note. It issues its Year 2 statements on March 10. In its December 31, Year 2, balance sheet, \$75,000 of the old note is noncurrent, and only the \$25,000 that it paid from its own cash is current:
+
+```drawing
+# The new notes came before the statements were issued
+text: A timeline. December 31 is year-end. On February 1, Panda issues new five-year notes of $75,000. On February 15, it pays the old note. On March 10, it issues its statements. Under it, a bar of the $100,000 note at December 31: $75,000 is noncurrent, and $25,000 is current.
+slide: far/2.1/refi/2
+timeline pad=0 0..75
+- 0 December 31 ;; Year-end
+- 32 ^ February 1 ;; New five-year notes, $75,000
+- 46 February 15 ;; The old note is paid
+- 69 ^ March 10 ;; Statements are issued
+stack max=100 The $100,000 note at December 31
+- gray 75 $75,000 ;; Noncurrent
+- green 25 $25,000 ;; Current
+```
+
+The order matters. If Panda had paid the whole note with cash and issued the new notes afterward, all \$100,000 would be current at December 31, because paying the note used up current assets that the new notes only replaced.
+
+An agreement can show the ability too. At the end of 2025, Marriott owed about \$1.2 billion of commercial paper, which generally comes due in 45 days or less, and it reported all of that paper as long-term debt. According to its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/R18.htm), it intends to refinance the paper on a long-term basis, and a \$4.5 billion bank facility that runs to December 2027 gives it the ability to.
+
 **Debt covenant violations.** Long-term debt becomes **current** if the borrower has violated a covenant at the balance sheet date and the violation makes the debt callable by the lender. It stays noncurrent only if the lender waives the right to demand repayment for more than one year from the balance sheet date, or if the agreement gives a grace period and it is probable that the violation will be cured within it.
+
+Suppose that Bear Co. has violated a covenant on a bank loan due in Year 7, so the bank could call the loan at December 31, Year 2. If the bank waives that right until July 1, Year 3, the loan is still current, because the waiver covers only six months. If the waiver runs until February 1, Year 4, the loan stays noncurrent:
+
+```drawing
+# A waiver has to run past the one-year line
+text: A timeline from the balance sheet date, December 31, Year 2, into Year 4, with a line one year later. A waiver until July 1, Year 3, ends before that line, so the loan is current. A waiver until February 1, Year 4, runs past it, so the loan is noncurrent.
+slide: far/2.1/covenant/4
+timeline pad=0 0..18
+- year gray 0..12 Year 3
+- year gray 12..18 Year 4
+- 0 December 31, Year 2 ;; The balance sheet date
+- 12 One year later
+- span green 0..6 Until July 1: current
+- span row=2 gray 0..13 Until February 1: noncurrent
+[phone]
+timeline upright 0..18
+- 0 December 31, Year 2 ;; The balance sheet date
+- 6 Waived until July 1, Year 3 ;; Too short: current
+- 12 December 31, Year 3 ;; One year later
+- 13 Waived until February 1, Year 4 ;; Long enough: noncurrent
+```
 
 <MultipleChoice id="MCQ-FAR-00092">
 
@@ -380,6 +458,15 @@ The current portion of long-term debt is current because it will be paid with cu
 
 Kodiak Corp. has \$600,000 of bonds payable due on June 30, Year 3. At December 31, Year 2, its bond sinking fund, reported with investments and funds, holds \$600,000 set aside to retire them, so Kodiak reports the bonds as a noncurrent liability. If the fund held only \$450,000 and Kodiak planned to pay the other \$150,000 from its general cash, the \$150,000 would be a current liability and the \$450,000 would stay noncurrent.
 
+```drawing
+# Only the part that Kodiak pays with cash is current
+text: A bar of the $600,000 of bonds due June 30, Year 3, when the sinking fund holds $450,000. The fund will pay $450,000, which is noncurrent. Cash will pay the other $150,000, which is current.
+slide: far/2.1/liabs/3
+stack max=600000 The bonds: $600,000, due June 30, Year 3
+- gray 450000 $450,000 ;; The sinking fund pays it: // noncurrent
+- green 150000 $150,000 ;; Cash pays it: // current
+```
+
 <MultipleChoice id="MCQ-FAR-00097">
 
 At December 31, Year 2, Panda Industries' records include the following liabilities:
@@ -479,6 +566,23 @@ $$
 $$
 
 Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. Its working capital is \$238,000 (\$548,000 - \$310,000), and its current ratio is about 1.77 (\$548,000 ÷ \$310,000). A current ratio above 1.0 means current assets exceed current liabilities. The financial ratio analysis chapter covers the other liquidity ratios.
+
+Now suppose that Bear left a \$150,000 bank loan in noncurrent liabilities, although it had violated a covenant and the bank could call the loan at year-end. Its current liabilities are really \$460,000, so its working capital is \$88,000, not \$238,000, and its current ratio is about 1.19, not 1.77. Total liabilities and net income are the same either way, so neither one would reveal the mistake.
+
+```drawing
+# One misplaced loan makes Bear look safer than it is
+text: Three bars. Current assets are $548,000. With the loan left out, current liabilities are $310,000, and working capital is $238,000. With the loan of $150,000, current liabilities are $460,000, and working capital is $88,000.
+slide: far/2.1/matters/2
+stack max=548000 Current assets
+- gray 548000 $548,000
+stack max=548000 Current liabilities, with the loan left out
+- gray 310000 $310,000
+- (hatch) 238000 $238,000 ;; Working capital
+stack max=548000 Current liabilities, with the loan
+- gray 310000 $310,000
+- green 150000 $150,000 ;; The loan
+- (hatch) 88000 $88,000 ;; Working // capital
+```
 
 <MultipleChoice id="MCQ-FAR-00099">
 

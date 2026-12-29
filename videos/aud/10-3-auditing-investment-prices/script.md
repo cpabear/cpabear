@@ -1,184 +1,308 @@
 ---
 number: 10.3
 title: Investments: // test a price nobody quotes
-subtitle: The less you can look up, the more you have to test
+subtitle: From a price that you can look up to a price from a model
 bear: crystal-ball
-question: MCQ-AUD-00671
+voice: Rob
+spoken: shine
 links: Auditing Cash and Investments: the chapter, practice questions, and simulations
 ---
 
-## Three prices (hook)
+## The price that somebody typed in (hook)
 
 ```screen
-# Who says that it is worth $2,000,000?
-table Polar's investments | Worth | Who says so
-- @a Listed shares | $480,000 | @a1 The stock exchange
-- @b Corporate bonds | 1,020,000 | @b1 A pricing service
-- @c A stake in Fern Foods | 2,000,000 | @c1 Polar's spreadsheet
-```
-
-Polar Inc. has three investments. [a] There are some shares that trade on the stock exchange, [a1] so you can look up the price tonight. [b] There are some corporate bonds, [b1] and a pricing service says what they're worth. [c] And there's a stake in Fern Foods, a private company. It's on the books at $2,000,000. Nobody trades it, and nobody quotes a price for it. [c1] That number came out of Polar's own spreadsheet. So how do you audit a price that you can't look up? [title] In this video, we'll test all three, and we'll save the hardest one for last. We'll open up the spreadsheet, and see what happens when one number in it changes.
-
-## The three levels (levels)
-
-```screen
-# The level tells you how much to worry
-table Level | The price comes from | Risk
-- @l1 1 | @l1a Quoted prices in an active market | @l1b Low
-- @l2 2 | @l2a Other inputs you can observe | @l2b Higher
-- @l3 3 | @l3a A model, with inputs you cannot observe | @l3b Highest
-note @std Private company or public? ;; @std2 AU-C 540, or AS 2501, with the same three approaches
-```
-
-You may remember the fair value hierarchy from FAR. For an auditor, it's a map of where to spend your time. [l1] Level 1 [l1a] is a quoted price in an active market. [l1b] There's hardly any judgment in it, so the risk is low. [l2] Level 2 [l2a] uses other things that you can observe, like trades of similar bonds. [l3] And level 3 [l3a] comes from a model, with inputs that you can't look up anywhere. [l3b] That's where the judgment is, so that's where the risk is. [l2b] Level 2 is in between. [std] If Polar's a private company, you follow {AU-C|A U C} 540, and if it's public, it's the PCAOB's AS 2501. [std2] For this, they point you to the same approaches.
-
-## The easy one (easy)
-
-```screen
-# Is it there, and is the price right?
-[left 50]
-doc Broker's confirmation ;; Polar Inc., December 31
-- @conf Listed shares | 10,000
-- @pl Pledged or restricted | None
-[right]
-doc Stock exchange ;; Closing prices, December 31
-- @price (hl@price+0.6) Price per share | $48.00
-[full]
-eq @q 10,000 shares | × $48.00 | @q1 **= $480,000**
-```
-
-We'll start with the easy one. Before you ask what the shares are worth, ask if they're there. [conf] The broker holds them, so you ask the broker to confirm how many there are, and to send the answer to you. [pl] And you ask if any of them are pledged or restricted. If Polar kept the certificates in its own safe, you'd go and look at them, at the same time as you count the cash. That way, nobody can sell one to cover a hole in the other. [price] Then get the price, from the exchange and not from Polar, and make sure that it's the closing price on December 31. [q] Multiply it out, [q1] and it's $480,000. It matches the books, and you're done.
-
-## The one in the middle (service)
-
-```screen
-# Do not trust a price just because it came from outside
-[left 54]
-table 1,000 bonds | Price | Total
-- @s1 The service | $1,020 | $1,020,000
-- @s2 Another one | 1,018 | 1,018,000
-- (total) @s3 Difference | $2 | $2,000
+# What if __@ti1 nobody quotes a price__?
+[left 38]
+image no-price 1:1 w=490
 [right]
 list
-- @k1 Does it know this kind of bond?
-- @k2 What is the price based on?
-- @k3 Can Polar influence it?
+- (v@h1) @h1 Shares on an exchange: // __@h1b look it up__
+- (?) @h2 A swap, or a private company: // __@h2b=yellow* somebody has to work it out__
+--- @iq
+# This fund's prices __@ti2=yellow weren't independent__
+[left 38]
+image turns-dial 1:1 w=490
+[right]
+big @iq The Infinity Q fund owned swaps // that nobody quotes a price for
+text @i1 What it said: a pricing service // values them __@i1b independently__
+text @i2 What the SEC found: its manager's // investment chief put in __@i2b=yellow* wrong numbers__
+small @i2 SEC, order against EisnerAmper LLP, March 6, 2026
+--- @res
+# And the auditor __@ti3 said it was fine__
+table The Infinity Q fund |
+- @r1 October 2020 | __@r1b A clean report__
+- @r2 February 2021 | It stops paying investors out
+- @r3 It was overvalued by | __@r3b=yellow hundreds of millions of dollars__
+text @r4 In 2026, the SEC sanctioned the audit firm, // which settled __@r5b without admitting or denying it__
+small @res SEC, order against EisnerAmper LLP, March 6, 2026
 ```
 
-Next, the bonds. [s1] The pricing service says that each one is worth $1,020. It's an outside company, so is that enough? Not by itself. [k1] Ask if it knows this kind of bond. [k2] Ask what the price is based on. A trade of the very same bond is the best evidence. A trade of a similar one is weaker, so you'd ask how they picked it. [k3] And ask if Polar has some connection to the service, so that it could nudge the price. [s2] Then get a second source for some of the prices. Here, the other one says $1,018. [s3] That's $2 a bond, or $2,000 in all, and that's close enough to give you comfort.
+How do you audit an investment when [ti1] nobody quotes a price for it? [h1] For shares on an exchange, you can [h1b] look it up. [h2] But for a swap, or a private company, somebody [h2b] has to work it out. [iq] The Infinity Q fund owned swaps like that. [i1] It told its investors, and its auditor, that a pricing service valued them [i1b] independently. [i2] But the SEC found that [ti2] they weren't independent at all. The manager's own investment chief had been putting [i2b] wrong numbers into the service's model. [res] [r1] In October 2020, the auditor gave the fund [r1b] a clean report. [ti3] [r2] Four months later, it stopped paying its investors out. [r3] It had been overvalued by [r3b] hundreds of millions of dollars. [r4] In 2026, the SEC sanctioned the audit firm, which settled [r5b] without admitting or denying it. [title] In this video, we'll audit three investments. First, we'll ask [exists] if they're really there. Then we'll put them into [levels] three levels. We'll look up [one] an easy price, check [two] a price that somebody sells, and take apart [three] one that comes from a model. We'll see what happens when you [rate] change one number. And at the end, we'll see [after] what you can learn by waiting.
 
-## Open the spreadsheet (model)
+## First, is it really there? (exists)
 
 ```screen
-# Two numbers carry the whole $2,000,000
-table Polar's model for Fern Foods |
-- @m1 Cash every year | $200,000
-- @m2 Discount rate | ÷ 10%
-- (total) @m3 Fair value | $2,000,000
-note @ask The math is right ;; @ask2 But why $200,000, and why 10%?
---- @open
-# Somebody chose those two numbers, so test each one
-[left 44]
-image model 4:3 ;; An auditor and a valuation specialist leaning over a wide printed spreadsheet, with one small number circled at the bottom
+# Polar Inc. has __@ti1 three investments__
+[left 38]
+image soup-pot 1:1 w=490
+[right]
+big @p0 Polar Inc. makes __@p0b soup__
+table At December 31 |
+- @p1 10,000 shares, on an exchange | $480,000
+- @p2 1,000 corporate bonds | 1,020,000
+- @p3 10% of Fern Farms (private) | __@p3b=yellow 2,000,000__
+--- @ask
+# Ask __@ti2 whoever holds them__
+table | <Ask | <About what
+- @a1 The shares and the bonds | <__@a1b The broker__ | <@a2 What, how many, and // are any of them __@a2b pledged__?
+- @a3 The 10% of Fern Farms | <__@a3b Fern Farms__ | <The same
+- @a4 A certificate in a safe | <Nobody: __@a4b* go and look__ | <@a5 On the day // that you __@a5b count the cash__
+--- @md
+# Is existence __@ti3 worth asking about__?
+stack max=2500 From Madoff's firm: one fund's statement, January 31, 2005
+- @md1 gray 2500 $2.5 billion of shares
+stack max=2500 In the firm's account at the depository, that same day
+- @md2 green 18 Less than $18 million
+big @q "__@q1=line A simple inquiry__ to one of several third parties // could have immediately revealed the fact..."
+small @md SEC Office of Inspector General, Report OIG-509, August 31, 2009
+```
+
+[p0] Polar Inc. makes [p0b] soup, and it has [ti1] three investments. [p1] It owns 10,000 shares of a listed company, [p2] 1,000 corporate bonds, [p3] and 10% of Fern Farms, a private company that grows its tomatoes. That one's in the books for [p3b] $2,000,000. [ask] Before you ask what they're worth, ask if they're there. So you confirm them with [ti2] whoever holds them. [a1] For the shares and the bonds, that's [a1b] the broker. [a2] Ask what it holds, how many, and if any are [a2b] pledged to a lender. [a3] For the 10%, ask [a3b] Fern Farms. [a4] And if Polar keeps a certificate in its own safe, [a4b] go and look, [a5] on the day that you [a5b] count the cash, so that nothing can stand in for something else. [md] Is that [ti3] worth the trouble? Bernard Madoff's firm sent out statements for shares that it had never bought. [md1] In January 2005, one fund's statement showed about $2.5 billion of them. [md2] That same day, the firm's account at the depository, where shares are kept, had less than $18 million. [q] The SEC's own examiners missed it, and its inspector general said that [q1] "a simple inquiry" outside the firm could have shown it.
+
+## Three levels of price (levels)
+
+```screen
+# Now ask __@ti1 where the price comes from__
+stairs
+- @s1 Is this same thing quoted // in an active market? | Yes > Level 1
+- @s2 Are the inputs something // that you can observe? | Yes > Level 2
+- @s3 (end) Level 3
+- @s4 (note) Unobservable // inputs
+--- @sort
+# Polar Inc. has __@ti2 one of each__
+cards h=250
+- @c1 ![share-price] __@c1b Level 1__ ;; The shares: ;; an exchange
+- @c2 ![bond] __@c2b Level 2__ ;; The bonds: ;; similar bonds
+- @c3 ![tomatoes] __@c3b=yellow Level 3__ ;; Fern Farms: ;; only a model
+--- @more
+# One guess __@ti4=yellow can decide the level__
+table What the price is made from | Level
+- @o1 Treasury notes: dealers quote them all day | __@o1b 1__
+- @o2 A swap: from interest rates in the market | __@o2b 2__
+- @o3 The same swap, plus one important guess | __@o3b=yellow 3__
+text @o4 The weakest input that matters // __@o4b* sets the level for all of it__
+--- @risk
+# A higher level means __@ti3 more judgment__
+table | <Somebody's judgment | <What the auditor does
+- @k1 Level 1 | <Almost none | <__@k1b Look it up__
+- @k2 Level 2 | <Some | <Ask __@k2b how it was made__
+- @k3 Level 3 | <A lot | <Test __@k3b* the model__
+```
+
+Now for the price. The first question is [ti1] where it comes from. [s1] Is this same thing quoted in an active market? If it is, that's level 1. [s2] If it isn't, is the price made from things that you can observe, like trades of something similar, or interest rates? Then it's level 2. [s3] And if somebody had to make their own estimate of what goes in, it's level 3. [s4] Those are called unobservable inputs. [sort] Polar has [ti2] one of each. [c1] The listed shares are [c1b] level 1. [c2] The bonds are priced from trades of similar bonds, so they're [c2b] level 2. [c3] And for Fern Farms, there's only a model, so it's [c3b] level 3. [more] Some aren't as easy to place. [o1] Dealers quote Treasury notes all day, in an active market, so they're [o1b] level 1, too. [o2] A simple swap may be priced from market interest rates, and that's [o2b] level 2. [o3] But if somebody adds [ti4] one important guess, the whole price is [o3b] level 3. [o4] The weakest input that matters [o4b] sets the level for all of it. [risk] Why do the levels matter? Because a higher level takes [ti3] more judgment, and that's where the risk is. [k1] For level 1, you can [k1b] look it up. [k2] For level 2, you ask [k2b] how the price was made. [k3] And for level 3, you test [k3b] the model.
+
+## Level 1: look it up (one)
+
+```screen
+# The shares take __@ti1 one minute__
+[left 38]
+image share-price 1:1 w=480
+[right]
+eq 10,000 × $48 | @e1 = $480,000
+list
+- (v@e2) @e2 Get the price from __@e2b an outside source__
+- (v@e3) @e3 Do __@e3b the multiplication__ yourself
+--- @day
+# Right source, but is it __@ti2=yellow the right day__?
+chart h=520 x=0..8 y=44..54:2 $ xt="0 December 31, 8 January 8"
+- @d1 line dark 0,48 2,48.4 5,50.2 6,50 7,50.8 8,51
+- @d1 (ring@d1b) dot green 0,48 at=0.25,46.9 ;; $48
+- @d2 (hl@d2b=yellow) dot dark 8,51 at=7.4,52.8 ;; $51
+text @d3 Use __@d3b* the measurement date__
+```
+
+So let's start with the easy one. [ti1] It takes about a minute. [e1] 10,000 shares at $48 is $480,000. [e2] Get the closing price from [e2b] an outside source, and not from Polar. [e3] And do [e3b] the multiplication yourself. [day] But check [ti2] the day. [d1] The shares closed at [d1b] $48 on December 31. [d2] If somebody printed the price on January 8, it'd say [d2b] $51, and that's $30,000 too much. It's a real price, from a good source, for the wrong day. [d3] You always want the price on [d3b] the measurement date.
+
+## Level 2: a price that somebody sells (two)
+
+```screen
+# A pricing service __@ti1 sells prices__
+[left 38]
+image price-list 1:1 w=470
+[right]
+big @f0 Polar Inc. buys its bond prices. // So ask about __@f0b the service__:
+list
+- (?) @f1 Does it __@f1b know bonds like these__?
+- (?) @f2 Is its method a __@f2b fair value method__?
+- (?) @f3 Can Polar Inc. __@f3b=yellow* influence the price__?
+--- @base
+# What is the price __@ti2 based on__?
+table The price comes from | <As evidence
+- @g1 Trades of this same bond, // in an active market | <__@g1b Strongest__
+- @g2 Trades of similar bonds | <__@g2b Weaker__: how did it choose them?
+- @g3 No recent trades | <__@g3b=yellow Ask more__: what went into the price?
+--- @comp
+# Then __@ti3 compare it with a second one__
+table 1,000 bonds | Each | In total
+- @m1 The pricing service | $1,020 | $1,020,000
+- @m2 A second source | 1,018 | 1,018,000
+- (total) @m3 Difference | $2 | __@m3b $2,000__
+text @m4 Close enough: __@m4b* two sources agree__
+--- @quote
+# What if it is __@ti4 a broker's quote__?
+[left 38]
+image consultant 1:1 w=490
 [right]
 list
-- @t1 The cash ;; Compare it with Fern's budgets and history
-- @t2 The rate ;; Compare it with similar companies
-- @t3 The method ;; Bring in a valuation specialist
+- (?) @b1 Is it for __@b1b the right day__?
+- (?) @b2 Is it __@b2b* binding__, with no disclaimers?
+- (?) @b3 Is the broker __@b3b independent__ // of the company?
+text @b4 If it is __@b4b=yellow only indicative__, // look for another source
+--- @adj
+# What if management __@ti5=yellow changes the price__?
+table One share of another company | Price
+- @n1 The pricing service says | $40
+- @n2 "That is old," says management. It uses | __@n2b=yellow $46__
+list
+- (?) @n3 Why did they change it?
+- (?) @n4 Would __@n4b* market participants__ do the same?
+- (?) @n5 Do their changes __@n5b=yellow always go up__?
 ```
 
-And now, the one that nobody quotes. Here's what's in Polar's spreadsheet. [m1] It expects this stake to bring in $200,000 a year, every year. [m2] It uses a discount rate of 10%. When the cash is the same every year, forever, you can just divide one by the other, [m3] and you get $2,000,000. [ask] The math is right. But that's not the hard part. [ask2] Where did the $200,000 come from, and why 10%? [open] Those are the significant assumptions, so test each one. [t1] For the cash, look at Fern's budgets, and at what it's really brought in so far. Let's say that $200,000 holds up. [t2] For the rate, look at what investors want from companies like Fern. [t3] And if the method is complicated, bring in a valuation specialist.
+The bonds are harder. Polar gets its price from a pricing service, which [ti1] sells prices to a lot of companies. [f0] So you ask about [f0b] the service. [f1] Does it [f1b] know bonds like these? [f2] Is its method [f2b] a fair value method? [f3] And can Polar [f3b] influence the price? At Infinity Q, somebody could. [base] Then ask what the price is [ti2] based on. [g1] Trades of the same bond are [g1b] the strongest evidence. [g2] Trades of similar bonds are [g2b] weaker, so ask how it chose them. [g3] And if nothing's traded lately, [g3b] ask more: how was the price worked out, and from what? [comp] Then [ti3] get a second price. [m1] The service says $1,020 a bond, [m2] and another source says $1,018. [m3] On 1,000 bonds, that's a difference of [m3b] $2,000, [m4] so [m4b] the two agree. [quote] You may also get [ti4] a broker's quote. [b1] Is it for [b1b] the right day? [b2] Is it [b2b] binding, so that the broker would really have to trade at that price, with no small print that takes it back? [b3] And is the broker [b3b] independent, or does the company own it? [b4] If the quote's [b4b] only indicative, look for another source. [adj] And sometimes, management [ti5] changes the price. [n1] Say that the service has $40 for a share, [n2] and management says that's old, and uses [n2b] $46. [n3] Ask why. [n4] Would [n4b] market participants, the other buyers and sellers, do the same? [n5] And look at all of their changes. If they [n5b] always go up, that tells you something.
 
-## Change one number (sensitivity)
-
-```screen
-# A small change in the rate moves it a lot
-columns h=440 $
-- @c1 gray At 8% | 2500000
-- @c2 gray Polar's 10% | 2000000
-- @c3 green At 12.5% | 1600000
-note @bias Which way does each choice push the value? ;; If it is always up, that is a sign of bias
-```
-
-So you look at similar companies, and they're closer to 12.5%. That doesn't sound like much. But watch what it does. [c2] At Polar's 10%, the stake is worth $2,000,000. [c3] At 12.5%, it's worth $1,600,000. That's $400,000 gone, and the cash didn't change at all. [c1] And if somebody used 8%, it'd be $2,500,000. That's why level 3 needs so much attention. A small change that sounds reasonable just moved the value by almost as much as all of the listed shares are worth. [bias] So look at all of management's choices together. If every one of them happens to push the value up, that's a sign of bias.
-
-## What happened after year-end? (after)
+## Level 3: a price from a model (three)
 
 ```screen
-# Judge the price on the day it was measured
-timeline 0..10 pad=150
-- @d1 1 December 31 ;; The date you test
-- @d2 4.6 January ;; A similar company sells
-- @d3 8.4 February ;; The market falls
-[left 50]
-note @g1 The sale helps you ;; It shows what buyers would pay
+# For Fern Farms, there is __@ti1 only a spreadsheet__
+[left 38]
+image tomatoes 1:1 w=480
 [right]
-note @g2 The fall does not count ;; Though it may need a disclosure
-```
-
-There are three ways to test an estimate like this. You can test how Polar did it. You can work out your own number. We've done some of both. And the third way is to wait, and see what happens. [d1] The price that you're testing is for December 31. [d2] In January, a company a lot like Fern gets sold, and the price fits with a rate of about 12.5%. [g1] That's great evidence, because it shows what buyers were willing to pay at about that time. So Polar's $2,000,000 looks about $400,000 too high, and you'd ask Polar to correct it. [d3] Then in February, the whole market falls. Does that make the December number wrong? [g2] No. Nobody knew that in December. You're judging the value on that date, not guessing where it goes next. If the fall is big enough, Polar may have to disclose it.
-
-## Would you take it? (try)
-
-```screen
-# Is this price good enough by itself?
-[left 72]
-table Price | Date | From
-- @p1 Closing price | Jan 8 | The exchange
-- @p2 Nonbinding quote | Dec 31 | A broker
-- @p3 Binding quote | Dec 31 | Its own broker
-- @p4 Closing price | Dec 31 | The exchange
+table The 10% of Fern Farms |
+- @t1 Cash a year, every year | __@t1b $200,000__
+- @t2 Divided by the discount rate | __@t2b 10%__
+- (total) @t3 Its value | ((@t3b=black $2,000,000))
+text @t4 The math is right. // __@t4b=yellow* Are the numbers?__
+--- @parts
+# So __@ti2 open the model__
+[left 38]
+image open-machine 1:1 w=490
 [right]
-countdown Yes or no
---- @done
-# Only one of them stands on its own
-table The price you get | Good enough? | What is wrong
-- @a1 Closing price, January 8 | @b1 No | It is the wrong date
-- @a2 A quote that is not binding | @b2 No | Nobody has to pay it
-- @a3 A broker that Polar owns | @b3 No | Polar can influence it
-- @a4 Closing price, December 31 | @b4 [g:Yes] | <
+list numbers
+- @u1 The method: does it __@u1b fit this investment__?
+- @u2 The data: __@u2b compare it with documents__
+- @u3 The assumptions: __@u3b* are they reasonable__?
+text @u5 Too hard to judge? Bring in // __@u5b a valuation specialist__
+--- @terms
+# What if __@ti5=yellow nobody checks the data__?
+[left 38]
+image contract 1:1 w=480
+[right]
+big @g8 Infinity Q's swaps had term sheets: // __@g8b the deal, in writing__
+text @g9 The SEC found that the auditor // __@g9b=yellow* didn't compare the model with them__
+small @g9 SEC, order against EisnerAmper LLP, March 6, 2026
+--- @assume
+# Two assumptions __@ti4 carry this price__
+table Fern Farms | <The question | <Where to look
+- @u6 $200,000 a year | <Is it __@u6b likely__? | <@u6c Its budgets, and its history
+- @u7 A rate of 10% | <Would __@u7b buyers__ use it? | <@u7c Similar companies
+--- @cash
+# The $200,000 __@ti3 holds up__
+text @cash Polar Inc.'s cash from its 10% of Fern Farms
+columns h=350 $
+- @w1 Three years ago | 188000
+- @w2 Two years ago | 205000
+- @w3 Last year | 198000
+- @w4 green The model | 200000
+text @w5 But for companies like Fern Farms, // the rate is __@w5b=yellow* closer to 12.5%__
 ```
 
-Your turn. Polar gives you four prices for December 31. [p1] One's from the exchange, for January 8. [p2] One's a broker's quote, and it says that it isn't binding. [p3] One's a binding quote, from a broker that belongs to Polar. [p4] And one's the closing price on December 31. Which ones are good enough by themselves? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The first one comes from a good source, [b1] but it's the wrong day. [a2] The second one is weak. [b2] If the broker doesn't have to buy at that price, it's easy to say. You'd look for another source. [a3] The third one is binding, and it's the right date. [b3] But Polar owns the broker, so it's really Polar talking. [a4] [b4] Only the last one stands on its own.
+And now, the one that nobody quotes. For Fern Farms, all that Polar has is [ti1] a spreadsheet. [t1] It says that this stake brings in [t1b] $200,000 a year, every year. [t2] If the cash is the same forever, you can divide it by a discount rate, and Polar uses [t2b] 10%. [t3] So that's [t3b] $2,000,000. [t4] The math is right. But are [t4b] the numbers? [parts] So you [ti2] open the model. [u1] Does the method [u1b] fit this investment? [u2] Is the data right? [u2b] Compare it with documents. [u3] And [u3b] are the assumptions reasonable? [u5] If that's too hard to judge, bring in [u5b] a valuation specialist. [terms] Does anybody [ti5] skip the data? [g8] Infinity Q's swaps had term sheets, with [g8b] the deal in writing. [g9] And the SEC found that the auditor [g9b] didn't compare the model with them. [assume] Here, two assumptions [ti4] carry the whole price. [u6] Is $200,000 a year [u6b] likely? [u6c] Look at Fern's budgets, and at its history. [u7] And would [u7b] a buyer use 10%? [u7c] Look at similar companies. [cash] [w1] So here's what this stake really earned [w2] in the last [w3] three years, [w4] next to the model. [ti3] $200,000 holds up. [w5] But for companies like Fern, investors want [w5b] closer to 12.5%.
 
-## The harder it is to look up (recap)
+## Change one number (rate)
 
 ```screen
-# Match the work to the level
+# What does __@ti1 one small change__ do?
+chart h=560 x=7..14 y=0..3000000:1000000 $ xt="8 8%, 10 10%, 12.5 12.5%"
+- @v1 line gray 7,2857143 7.5,2666667 8,2500000 8.5,2352941 9,2222222 9.5,2105263 10,2000000 10.5,1904762 11,1818182 11.5,1739130 12,1666667 12.5,1600000 13,1538462 13.5,1481481 14,1428571
+- @v1 (ring@v1b) dot dark 10,2000000 at=10.2,2270000 ;; $2,000,000
+- @v2 (ring@v2b) dot green 12.5,1600000 at=11.2,1330000 ;; $1,600,000
+- @v3 (hl@v3b=yellow) dot dark 8,2500000 at=8.2,2760000 ;; $2,500,000
+text @v4 The discount rate moves, and __@v4b* the cash is the same__
+--- @sens
+# Work on the one that __@ti3 moves it most__
+stack max=400000 With the lowest cash of the three years
+- @q1 gray 120000 $120,000 less
+stack max=400000 With the rate that buyers want
+- @q2 green 400000 $400,000 less
+text @q3 Fern Farms: test __@q3b* the discount rate__ hardest
+--- @bias
+# Which way does __@ti2 every choice__ push?
+[left 38]
+image tilted-scale 1:1 w=480
+[right]
+table Polar Inc.'s choice | <Value goes
+- @x1 A low discount rate | <__@x1b=yellow up__
+- @x2 A lot of future cash | <__@x2b=yellow up__
+- @x3 A changed price | <__@x3b=yellow up__
+text @x4 One is a choice. All of them // together are __@x4b=yellow* a sign of bias__
+```
+
+So does that matter? Watch what [ti1] one small change does. [v1] At Polar's 10%, the stake is worth [v1b] $2,000,000. [v2] At 12.5%, it's worth [v2b] $1,600,000. That's $400,000 gone. [v3] And if somebody had picked 8%, it'd be [v3b] $2,500,000. [v4] And [v4b] the cash is the same in all three. [sens] So ask which assumption [ti3] moves the number most. [q1] If you use the lowest cash of the three years, the stake loses $120,000. [q2] If you use the rate that buyers want, it loses $400,000. [q3] So [q3b] the discount rate is where you spend your time. [bias] Then step back, and ask which way [ti2] every choice pushes. [x1] A low discount rate makes the value go [x1b] up. [x2] So does [x2b] a lot of cash in the future, [x3] and so does [x3b] a change to an outside price. [x4] Each one may have a good reason. But if they all go the same way, that's [x4b] a sign of bias.
+
+## What you can learn by waiting (after)
+
+```screen
+# There are __@ti1 three ways to test__ an estimate
+list numbers
+- @z1 Test __@z1b how management did it__
+- @z2 Make __@z2b your own estimate__, and compare
+- @z3 Wait, and see __@z3b* what happens after year-end__
+small @z4 AU-C 540 for a private company, and the PCAOB's AS 2501 for a public one
+--- @jan
+# A sale in January __@ti2 tells you something__
+[left 38]
+image handshake 1:1 w=490
+[right]
+big @y1 A farm like Fern Farms is sold, // at a price that __@y1b fits 12.5%__
+table The 10% of Fern Farms |
+- @y2 In the books | $2,000,000
+- @y3 What the evidence says | 1,600,000
+- (total) @y4 Ask Polar Inc. to correct | ((@y4b $400,000))
+--- @feb
+# A fall in February __@ti3=yellow doesn't__
+[left 38]
+image share-drop 1:1 w=480
+[right]
+list
+- (x@o1) @o1 It doesn't change __@o1b=yellow December's price__
+- (?) @o2 It may need __@o2b a disclosure__
+text @o3 You judge the value on that day. // You don't __@o3b* predict what comes next__
+--- @notes
+# Last, __@ti4 read the notes__
+table What the notes must show | <Level 1 | <Level 2 | <Level 3
+- @f1 The level | <Yes | <Yes | <Yes
+- @f2 How it was valued, and from what | < | <__@f2b Yes__ | <__@f2c Yes__
+- @f3 What changed during the year | < | < | <__@f3b* Yes__
+```
+
+So far, we've used the first of [ti1] three ways to test an estimate. [z1] You test [z1b] how management did it. [z2] You can also make [z2b] your own estimate, and compare. [z3] And you can wait, and see [z3b] what happens after year-end. [z4] It's the same three for a private company and for a public one. [jan] So let's wait. [y1] In January, a farm a lot like Fern is sold, and the price [y1b] fits a rate of 12.5%. That [ti2] tells you something about December, because it's what buyers were really paying. [y2] The books say $2,000,000. [y3] The evidence says $1,600,000. [y4] So you ask Polar to correct [y4b] $400,000. [feb] Then in February, the whole market falls. Is December's price wrong now? [ti3] No. [o1] That came later, so it doesn't change [o1b] December's price. [o2] If it's big enough, Polar may have to add [o2b] a disclosure. [o3] But you judge what it was worth on that day, and you don't have to [o3b] predict what comes next. [notes] Last, [ti4] read the notes. [f1] They give the level of each class of investments. [f2] For [f2b] levels 2 [f2c] and 3, they say how it was valued, and from what. [f3] And for [f3b] level 3, they show what changed during the year.
+
+## Match the work to the price (recap)
+
+```screen
+# The harder to look up, __@ti1 the more you test__
 recap
-- @r0 First | Confirm that the investment is there
-- @r1 Level 1 | Agree the price, and multiply
-- @r2 Level 2 | Question the source, and compare
-- @r3 Level 3 | Test the inputs, or build your own
-- @r4 Always | Use the measurement date
+- @j1 :search-check: First | Confirm __@l1* that it is there__
+- @j2 :monitor: Level 1 | Look it up, for __@l2* the right day__
+- @j3 :tags: Level 2 | Ask __@l3* how the price was made__, and compare
+- @j4 :sliders-horizontal: Level 3 | Test __@l4* what went into the model__
+- @j5 :trending-up: Bias | Which way does __@l5* every choice__ push?
+- @j6 :hourglass: Later | A sale can help you. __@l6* A market fall doesn't count__
 ```
 
-[r0] First, confirm that the investment is there. [r1] For level 1, look up the price yourself, and multiply. [r2] For level 2, find out how the price was made, and compare it with another source. [r3] For level 3, test the method, the assumptions, and the data, or build your own estimate. [r4] And always ask what it was worth on the measurement date.
-
-## One from the book (question)
-
-Here's one from the book. Kodiak has four investments, and they're all about the same size. So the dollars won't help you. Ask where each price comes from. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Find the one that comes from a model
-[left 42]
-table Kodiak's | Level
-- @a Listed shares | <1
-- @b Treasury notes | <1
-- @c Corporate bonds | <2
-- @d Private company | <[g:3]
-[right]
-answers
-- @ok A stake in a private company... ;; A model, and nobody quotes it
-- @x1 Shares of a company listed... ;; You can look it up
-- @x2 Treasury notes priced... ;; An active market, too
-- @x3 Corporate bonds priced... ;; You can observe the inputs
-```
-
-Give each one a level. [a] [x1] The listed shares are level 1. You can look up the closing price. [b] The Treasury notes might look harder, because they come from dealers. [x2] But those are quotes in an active market, so they're level 1, too. [c] [x3] The bonds come from a pricing service that uses trades of similar bonds. That's level 2. There's some judgment, but you can check it against another source. [d] [ok] And the private company is worth whatever the model says, so it's level 3. That's the one with the highest risk, because somebody chose the cash flows and the rate, and a small change in either one moves the value a lot.
+So [ti1] the harder a price is to look up, the more you test it. [j1] First, confirm [l1] that the investment is there. [j2] For level 1, look up the price, for [l2] the right day. [j3] For level 2, ask [l3] how the price was made, and compare it with a second one. [j4] For level 3, test [l4] what went into the model: the method, the data, and the assumptions. [j5] Look at which way [l5] every choice pushes. [j6] And after year-end, a sale of something similar can help you, but [l6] a market fall doesn't change December.
 
 ## Where to go next (outro)
 
-So when nobody quotes a price, you don't have to guess, and you don't have to take management's word for it. You open up the model. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on fair value, the equity method, and credit losses. [next] In the next video, we'll look at revenue, where you start by assuming that there's a risk of fraud. [date] See you there.
+When nobody quotes a price, you don't have to guess, and you don't have to take somebody's word for it. You can open the model. [links] The full chapter is free on cpabear.com, with more practice questions and simulations. [next] In the next video, we'll audit revenue, and there, you start by assuming that there's a risk of fraud. [date] See you there.

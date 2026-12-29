@@ -1,659 +1,659 @@
 1
-00:00:03,029 --> 00:00:05,816
+00:00:05,879 --> 00:00:08,666
 In January 2017, GitLab was having trouble
 
 2
-00:00:05,816 --> 00:00:08,589
+00:00:08,666 --> 00:00:11,439
 with the spare copy of its database.
 
 3
-00:00:08,589 --> 00:00:11,629
+00:00:11,439 --> 00:00:14,479
 So the team cleared it, to
 copy everything over again.
 
 4
-00:00:11,849 --> 00:00:15,046
+00:00:14,699 --> 00:00:17,896
 Then an engineer went to clear
 it once more, and by mistake,
 
 5
-00:00:15,046 --> 00:00:16,809
+00:00:17,896 --> 00:00:19,659
 they cleared the real one.
 
 6
-00:00:16,949 --> 00:00:19,611
+00:00:19,799 --> 00:00:22,461
 They saw it and stopped
 a second or two later,
 
 7
-00:00:19,611 --> 00:00:22,389
+00:00:22,461 --> 00:00:25,239
 but about 300 gigabytes were already gone.
 
 8
-00:00:22,509 --> 00:00:25,569
+00:00:25,359 --> 00:00:28,419
 The team went to look for the
 backups, and they weren't there.
 
 9
-00:00:25,749 --> 00:00:29,188
+00:00:28,599 --> 00:00:32,038
 What saved them was a copy that
 somebody happened to make by hand,
 
 10
-00:00:29,188 --> 00:00:30,769
+00:00:32,038 --> 00:00:33,619
 about six hours before.
 
 11
-00:00:32,319 --> 00:00:34,585
+00:00:35,169 --> 00:00:37,435
 So what can a second copy save you from,
 
 12
-00:00:34,585 --> 00:00:36,919
+00:00:37,435 --> 00:00:39,769
 and when do you need a real backup?
 
 13
-00:00:37,019 --> 00:00:39,045
+00:00:39,869 --> 00:00:41,895
 We'll work that out
 with a smaller company,
 
 14
-00:00:39,045 --> 00:00:41,839
+00:00:41,895 --> 00:00:44,689
 and then come back to see
 why nobody at GitLab knew.
 
 15
-00:00:43,460 --> 00:00:47,040
+00:00:46,310 --> 00:00:49,890
 This is Polar Inc. It keeps its
 accounting records on one disk,
 
 16
-00:00:47,040 --> 00:00:48,960
+00:00:49,890 --> 00:00:51,810
 with a mirror of them on another.
 
 17
-00:00:49,180 --> 00:00:52,960
+00:00:52,030 --> 00:00:55,810
 When somebody enters an invoice, it's
 written to both at the same time.
 
 18
-00:00:53,080 --> 00:00:55,420
+00:00:55,930 --> 00:00:58,270
 So the mirror isn't last night's copy.
 
 19
-00:00:55,420 --> 00:00:57,700
+00:00:58,270 --> 00:01:00,550
 It's an exact copy of right now.
 
 20
-00:00:58,140 --> 00:01:02,240
+00:01:00,990 --> 00:01:05,090
 If the two disks are inside one
 server, you'll see it called RAID 1.
 
 21
-00:01:02,580 --> 00:01:04,960
+00:01:05,430 --> 00:01:07,810
 So what happens when the first disk dies?
 
 22
-00:01:04,960 --> 00:01:06,260
+00:01:07,810 --> 00:01:09,110
 The mirror takes over.
 
 23
-00:01:06,520 --> 00:01:10,040
+00:01:09,370 --> 00:01:12,890
 Polar's back almost at once,
 and it's lost almost nothing.
 
 24
-00:01:10,320 --> 00:01:13,580
+00:01:13,170 --> 00:01:16,430
 Remember the two clocks, for
 downtime and for lost data?
 
 25
-00:01:13,700 --> 00:01:15,540
+00:01:16,550 --> 00:01:18,390
 A mirror's very good at both.
 
 26
-00:01:15,760 --> 00:01:18,640
+00:01:18,610 --> 00:01:21,490
 So somebody in finance
 asks a fair question.
 
 27
-00:01:18,780 --> 00:01:21,860
+00:01:21,630 --> 00:01:24,710
 If we have this, why are we
 still paying for backups?
 
 28
-00:01:23,481 --> 00:01:24,981
+00:01:26,331 --> 00:01:27,831
 Now both disks are fine.
 
 29
-00:01:24,981 --> 00:01:26,061
+00:01:27,831 --> 00:01:28,911
 Nothing's broken.
 
 30
-00:01:26,061 --> 00:01:29,221
+00:01:28,911 --> 00:01:32,071
 But at 3 in the afternoon,
 somebody runs the wrong script,
 
 31
-00:01:29,221 --> 00:01:30,721
+00:01:32,071 --> 00:01:33,571
 and it deletes the invoices.
 
 32
-00:01:30,901 --> 00:01:32,081
+00:01:33,751 --> 00:01:34,931
 What does the mirror do?
 
 33
-00:01:32,081 --> 00:01:33,261
+00:01:34,931 --> 00:01:36,111
 It does its job.
 
 34
-00:01:33,261 --> 00:01:36,261
+00:01:36,111 --> 00:01:39,111
 It copies every change,
 and this is a change.
 
 35
-00:01:36,261 --> 00:01:39,661
+00:01:39,111 --> 00:01:42,511
 So the invoices are gone from
 there as well, at the same moment.
 
 36
-00:01:39,661 --> 00:01:42,961
+00:01:42,511 --> 00:01:45,811
 It's the same when a program
 posts the wrong amounts all week,
 
 37
-00:01:42,961 --> 00:01:45,121
+00:01:45,811 --> 00:01:47,971
 and when ransomware locks the files.
 
 38
-00:01:45,121 --> 00:01:47,841
+00:01:47,971 --> 00:01:50,691
 The mirror can't tell a
 good change from a bad one.
 
 39
-00:01:47,841 --> 00:01:50,181
+00:01:50,691 --> 00:01:53,031
 So what you need is a copy from before.
 
 40
-00:01:50,181 --> 00:01:51,661
+00:01:53,031 --> 00:01:54,511
 Here's last night's backup.
 
 41
-00:01:51,661 --> 00:01:55,101
+00:01:54,511 --> 00:01:57,951
 It still has the invoices, because
 it never heard about 3 o'clock.
 
 42
-00:01:55,101 --> 00:01:58,541
+00:01:57,951 --> 00:02:01,391
 It's out of date, and today,
 that's exactly what you want.
 
 43
-00:01:58,541 --> 00:02:01,721
+00:02:01,391 --> 00:02:04,571
 You restore it, and you redo
 the work since last night.
 
 44
-00:02:01,721 --> 00:02:03,741
+00:02:04,571 --> 00:02:06,591
 So that's the answer for finance.
 
 45
-00:02:03,741 --> 00:02:05,821
+00:02:06,591 --> 00:02:08,671
 The mirror's there for
 when the equipment fails,
 
 46
-00:02:05,821 --> 00:02:08,301
+00:02:08,671 --> 00:02:11,151
 and the backup's there for
 when the data's wrong.
 
 47
-00:02:09,851 --> 00:02:11,030
+00:02:12,701 --> 00:02:13,880
 There's another problem.
 
 48
-00:02:11,030 --> 00:02:14,710
+00:02:13,880 --> 00:02:17,560
 If both disks are in one room,
 one fire gets them both.
 
 49
-00:02:14,710 --> 00:02:17,730
+00:02:17,560 --> 00:02:20,580
 So companies also keep a live
 copy in another building.
 
 50
-00:02:17,730 --> 00:02:20,448
+00:02:20,580 --> 00:02:23,298
 That can be a mirror, too,
 or it can be replication,
 
 51
-00:02:20,448 --> 00:02:23,330
+00:02:23,298 --> 00:02:26,180
 where one system sends
 its changes to the other.
 
 52
-00:02:23,330 --> 00:02:26,650
+00:02:26,180 --> 00:02:29,500
 There are two ways to do that, and
 the difference is whether you wait.
 
 53
-00:02:26,790 --> 00:02:31,090
+00:02:29,640 --> 00:02:33,940
 In synchronous replication, Polar sends
 each change to the second system,
 
 54
-00:02:31,090 --> 00:02:34,310
+00:02:33,940 --> 00:02:37,160
 and it doesn't finish until the
 second system says, got it.
 
 55
-00:02:34,310 --> 00:02:35,630
+00:02:37,160 --> 00:02:38,480
 So nothing's lost.
 
 56
-00:02:35,630 --> 00:02:39,850
+00:02:38,480 --> 00:02:42,700
 But every change waits for that answer,
 and that suits a short distance.
 
 57
-00:02:40,010 --> 00:02:43,803
+00:02:42,860 --> 00:02:46,653
 In asynchronous replication,
 Polar saves the change, moves on,
 
 58
-00:02:43,803 --> 00:02:46,210
+00:02:46,653 --> 00:02:49,060
 and sends the copy a moment later.
 
 59
-00:02:46,210 --> 00:02:49,510
+00:02:49,060 --> 00:02:52,360
 That's fast, even if the other
 building's across the country.
 
 60
-00:02:49,510 --> 00:02:51,848
+00:02:52,360 --> 00:02:54,698
 But if the first system
 dies in that moment,
 
 61
-00:02:51,848 --> 00:02:54,190
+00:02:54,698 --> 00:02:57,040
 the last few changes never got there.
 
 62
-00:02:54,190 --> 00:02:55,730
+00:02:57,040 --> 00:02:58,580
 And notice what's the same.
 
 63
-00:02:55,870 --> 00:02:57,910
+00:02:58,720 --> 00:03:00,760
 Both of them copy your mistakes.
 
 64
-00:02:59,516 --> 00:03:01,676
+00:03:02,366 --> 00:03:04,526
 So how many copies do you need?
 
 65
-00:03:01,676 --> 00:03:04,676
+00:03:04,526 --> 00:03:07,526
 There's a rule of thumb
 for that, called 3-2-1.
 
 66
-00:03:04,676 --> 00:03:07,156
+00:03:07,526 --> 00:03:10,006
 Keep three copies of anything important.
 
 67
-00:03:07,156 --> 00:03:09,716
+00:03:10,006 --> 00:03:12,566
 The live data is one,
 and then two backups,
 
 68
-00:03:09,716 --> 00:03:11,836
+00:03:12,566 --> 00:03:14,686
 in case one of them turns out to be bad.
 
 69
-00:03:12,356 --> 00:03:15,286
+00:03:15,206 --> 00:03:18,136
 Use two types of storage,
 such as disk and tape,
 
 70
-00:03:15,286 --> 00:03:18,676
+00:03:18,136 --> 00:03:21,526
 because one type can fail
 the same way everywhere.
 
 71
-00:03:18,816 --> 00:03:22,616
+00:03:21,666 --> 00:03:25,466
 And keep one copy somewhere else,
 because a building can burn down.
 
 72
-00:03:23,056 --> 00:03:26,376
+00:03:25,906 --> 00:03:29,226
 The mirror isn't one of those
 backups, for the reason we just saw.
 
 73
-00:03:26,576 --> 00:03:29,936
+00:03:29,426 --> 00:03:32,786
 And many companies keep one
 offline, or make it immutable,
 
 74
-00:03:29,936 --> 00:03:33,356
+00:03:32,786 --> 00:03:36,206
 which means that nobody can
 change it for a set time.
 
 75
-00:03:33,596 --> 00:03:36,716
+00:03:36,446 --> 00:03:39,566
 That's because ransomware goes
 looking for the backups, too.
 
 76
-00:03:38,280 --> 00:03:40,420
+00:03:41,130 --> 00:03:43,270
 A backup also has to be old enough.
 
 77
-00:03:40,520 --> 00:03:43,440
+00:03:43,370 --> 00:03:46,290
 Polar keeps one for each
 of the last 14 days,
 
 78
-00:03:43,440 --> 00:03:45,760
+00:03:46,290 --> 00:03:48,610
 and one for each of the last five weeks.
 
 79
-00:03:45,760 --> 00:03:47,420
+00:03:48,610 --> 00:03:50,270
 Each dot is a backup.
 
 80
-00:03:47,740 --> 00:03:51,072
+00:03:50,590 --> 00:03:53,922
 Now it finds out that a program
 has been changing the amounts on
 
 81
-00:03:51,072 --> 00:03:52,600
+00:03:53,922 --> 00:03:55,450
 invoices, for 20 days.
 
 82
-00:03:52,700 --> 00:03:54,340
+00:03:55,550 --> 00:03:57,190
 Which backup do you restore?
 
 83
-00:03:54,340 --> 00:03:57,620
+00:03:57,190 --> 00:04:00,470
 You want clean data, and as little
 work to redo as you can get.
 
 84
-00:03:57,620 --> 00:03:59,740
+00:04:00,470 --> 00:04:02,590
 Stop the video here, and pick a dot.
 
 85
-00:04:07,505 --> 00:04:09,645
+00:04:10,355 --> 00:04:12,495
 The program started 20 days ago.
 
 86
-00:04:09,645 --> 00:04:13,645
+00:04:12,495 --> 00:04:16,495
 So all 14 of the daily ones
 already have the mistake in them.
 
 87
-00:04:13,645 --> 00:04:15,765
+00:04:16,495 --> 00:04:18,615
 So do the last two weekly ones.
 
 88
-00:04:15,765 --> 00:04:18,125
+00:04:18,615 --> 00:04:20,975
 The first clean one is 21 days old.
 
 89
-00:04:18,125 --> 00:04:20,945
+00:04:20,975 --> 00:04:23,795
 Restore that, and enter
 three weeks of work again.
 
 90
-00:04:21,165 --> 00:04:25,365
+00:04:24,015 --> 00:04:28,215
 If Polar kept only the daily ones,
 there'd be no clean copy at all.
 
 91
-00:04:25,365 --> 00:04:28,745
+00:04:28,215 --> 00:04:31,595
 So keep some of them for longer than
 it takes you to notice a problem.
 
 92
-00:04:29,045 --> 00:04:31,670
+00:04:31,895 --> 00:04:34,520
 A common way to do that is to
 keep monthly ones as well,
 
 93
-00:04:31,670 --> 00:04:32,965
+00:04:34,520 --> 00:04:35,815
 for a year or more.
 
 94
-00:04:32,965 --> 00:04:37,545
+00:04:35,815 --> 00:04:40,395
 Monthly, weekly, and daily, and
 that's called grandfather-father-son.
 
 95
-00:04:39,185 --> 00:04:40,445
+00:04:42,035 --> 00:04:43,295
 Now back to GitLab.
 
 96
-00:04:40,645 --> 00:04:44,146
+00:04:43,495 --> 00:04:46,996
 Its second database was there to
 take over, and in its own words,
 
 97
-00:04:44,146 --> 00:04:45,925
+00:04:46,996 --> 00:04:48,775
 not for disaster recovery.
 
 98
-00:04:46,205 --> 00:04:49,125
+00:04:49,055 --> 00:04:51,975
 For that, it had regular
 backups, or it thought it did.
 
 99
-00:04:49,405 --> 00:04:51,685
+00:04:52,255 --> 00:04:54,535
 The job had been stopping with an error.
 
 100
-00:04:51,685 --> 00:04:53,645
+00:04:54,535 --> 00:04:56,495
 Each time, it sent an email about it,
 
 101
-00:04:53,645 --> 00:04:55,725
+00:04:56,495 --> 00:04:58,575
 but those emails were being rejected.
 
 102
-00:04:55,945 --> 00:04:58,960
+00:04:58,795 --> 00:05:01,810
 The company wrote that it was never
 aware of the backups failing,
 
 103
-00:04:58,960 --> 00:05:00,365
+00:05:01,810 --> 00:05:03,215
 until it was too late.
 
 104
-00:05:01,915 --> 00:05:05,772
+00:05:04,765 --> 00:05:08,622
 What it did have was a copy that
 an engineer had made by hand,
 
 105
-00:05:05,772 --> 00:05:09,115
+00:05:08,622 --> 00:05:11,965
 to test something, about six
 hours before the deletion.
 
 106
-00:05:09,335 --> 00:05:11,500
+00:05:12,185 --> 00:05:14,350
 It restored that, and about six hours of
 
 107
-00:05:11,500 --> 00:05:13,695
+00:05:14,350 --> 00:05:16,545
 changes to the database were lost.
 
 108
-00:05:13,995 --> 00:05:18,135
+00:05:16,845 --> 00:05:20,985
 So if you're looking at a company's
 backups, don't stop at the schedule.
 
 109
-00:05:18,355 --> 00:05:20,715
+00:05:21,205 --> 00:05:23,565
 Ask who hears about it when one fails.
 
 110
-00:05:20,875 --> 00:05:24,015
+00:05:23,725 --> 00:05:26,865
 And ask to see the last time
 that somebody restored one.
 
 111
-00:05:25,597 --> 00:05:28,497
+00:05:28,447 --> 00:05:31,347
 So when something goes
 wrong, ask what it was.
 
 112
-00:05:28,497 --> 00:05:31,737
+00:05:31,347 --> 00:05:34,587
 If you lost the equipment, a live
 copy gets you running again.
 
 113
-00:05:31,897 --> 00:05:34,358
+00:05:34,747 --> 00:05:37,208
 If the data's wrong, a
 live copy is wrong, too,
 
 114
-00:05:34,358 --> 00:05:36,717
+00:05:37,208 --> 00:05:39,567
 so you go back to a backup from before.
 
 115
-00:05:36,717 --> 00:05:41,117
+00:05:39,567 --> 00:05:43,967
 Keep three copies, on two types of
 storage, with one somewhere else.
 
 116
-00:05:41,117 --> 00:05:43,777
+00:05:43,967 --> 00:05:46,627
 And keep them for longer
 than it takes to notice.
 
 117
-00:05:45,353 --> 00:05:46,853
+00:05:48,203 --> 00:05:49,703
 Here's one from the practice set.
 
 118
-00:05:46,853 --> 00:05:51,613
+00:05:49,703 --> 00:05:54,463
 Kodiak has both, a mirror 30 miles
 away and a full backup every night.
 
 119
-00:05:51,613 --> 00:05:54,474
+00:05:54,463 --> 00:05:57,324
 There are four bad days to
 choose from, and on one of them,
 
 120
-00:05:54,474 --> 00:05:56,193
+00:05:57,324 --> 00:05:59,043
 the mirror's all it needs.
 
 121
-00:05:56,193 --> 00:05:58,233
+00:05:59,043 --> 00:06:01,083
 Stop the video here, and work it out.
 
 122
-00:06:06,971 --> 00:06:10,730
+00:06:09,821 --> 00:06:13,580
 Take them one at a time, and ask if
 the bad thing got to the mirror.
 
 123
-00:06:10,870 --> 00:06:12,690
+00:06:13,720 --> 00:06:15,540
 A clerk deletes the invoices.
 
 124
-00:06:12,690 --> 00:06:14,530
+00:06:15,540 --> 00:06:17,380
 That's a change, so it's copied.
 
 125
-00:06:14,670 --> 00:06:16,710
+00:06:17,520 --> 00:06:19,560
 Ransomware scrambles the files.
 
 126
-00:06:16,710 --> 00:06:17,890
+00:06:19,560 --> 00:06:20,740
 That's copied, too.
 
 127
-00:06:18,010 --> 00:06:20,530
+00:06:20,860 --> 00:06:23,380
 A program posts the wrong
 entries for a week.
 
 128
-00:06:20,530 --> 00:06:22,550
+00:06:23,380 --> 00:06:25,400
 The mirror has every one of them.
 
 129
-00:06:22,550 --> 00:06:24,645
+00:06:25,400 --> 00:06:27,495
 For all three, Kodiak has to go back to a
 
 130
-00:06:24,645 --> 00:06:26,990
+00:06:27,495 --> 00:06:29,840
 backup from before the trouble started.
 
 131
-00:06:27,210 --> 00:06:28,390
+00:06:30,060 --> 00:06:31,240
 Now the fire.
 
 132
-00:06:28,390 --> 00:06:31,885
+00:06:31,240 --> 00:06:34,735
 It burns the servers in one building,
 and the mirror's 30 miles away,
 
 133
-00:06:31,885 --> 00:06:34,130
+00:06:34,735 --> 00:06:36,980
 with everything up to the last second.
 
 134
-00:06:34,330 --> 00:06:35,870
+00:06:37,180 --> 00:06:38,720
 So that's the one.
 
 135
-00:06:35,990 --> 00:06:37,451
+00:06:38,840 --> 00:06:40,301
 If you picked any of the others,
 
 136
-00:06:37,451 --> 00:06:40,550
+00:06:40,301 --> 00:06:43,400
 you were trusting the mirror to
 know which changes were good.
 
 137
-00:06:42,216 --> 00:06:45,168
+00:06:45,066 --> 00:06:48,018
 One day, somebody will tell you
 that they don't need backups,
 
 138
-00:06:45,168 --> 00:06:46,996
+00:06:48,018 --> 00:06:49,846
 because everything's mirrored.
 
 139
-00:06:47,096 --> 00:06:48,496
+00:06:49,946 --> 00:06:51,346
 Now you know what to ask.
 
 140
-00:06:48,496 --> 00:06:51,056
+00:06:51,346 --> 00:06:53,906
 What happens when someone
 deletes the wrong thing?
 
 141
-00:06:51,156 --> 00:06:53,492
+00:06:54,006 --> 00:06:56,342
 The full chapter is free on cpabear.com,
 
 142
-00:06:53,492 --> 00:06:56,456
+00:06:56,342 --> 00:06:59,306
 along with practice
 questions on all of this.
 
 143
-00:06:56,556 --> 00:07:00,787
+00:06:59,406 --> 00:07:03,637
 In the next video, a provider promises
 that a system will be up 99.9% of
 
 144
-00:07:00,787 --> 00:07:03,568
+00:07:03,637 --> 00:07:06,418
 the time, and we'll work
 out how long it can be
 
 145
-00:07:03,568 --> 00:07:06,056
+00:07:06,418 --> 00:07:08,906
 down before it breaks that promise.
 
 146
-00:07:06,056 --> 00:07:06,936
+00:07:08,906 --> 00:07:09,786
 See you there.

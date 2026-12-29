@@ -1,0 +1,5 @@
+{
+  "gate-locked": {"shape": "square", "shows": "A wide wooden farm gate in a low gray stone wall, on a tile of green grass. Both halves of the gate are closed, and a big green padlock on a short chain holds them together. The wall has no gap. No bear."},
+  "gate-gap": {"shape": "square", "shows": "A wide wooden farm gate in a low gray stone wall, on a tile of green grass. The gate is closed with a big green padlock, but just beside it a wide piece of the wall is missing, with a few loose stones on the grass and a brown footpath that leads straight through the hole. No bear."},
+  "small-slips": {"shape": "square", "bears": ["brown"], "heads": [[0.45, 0.05]], "shows": "A brown bear in a gray vest sits at a small wooden counter and fills in one small white slip with a pen. Beside its elbow stands a tall leaning stack of the same small white slips, and in front of the counter lies one green tent bag that came back. No words."}
+}

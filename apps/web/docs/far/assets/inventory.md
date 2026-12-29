@@ -15,6 +15,17 @@ The cost of inventory includes the purchase price and the costs of bringing the 
 
 A manufacturer allocates fixed production overhead to units on the basis of the plant's **normal capacity**. When production is abnormally low, because of a strike or a long shutdown, the fixed overhead per unit is not increased: the overhead left unallocated is expensed in the period. When production is abnormally high, the rate per unit is lowered so that inventory is not carried above actual cost.
 
+Polar Co. sews tents. Its fixed production overhead is \$300,000 a year, and in a normal year it makes 15,000 tents, so each tent takes \$20. In a year with a long strike, it makes only 10,000. Each tent still takes \$20, not \$30, so \$200,000 goes into inventory, and the other \$100,000 is an expense of the year.
+
+```drawing
+# The unused capacity is an expense
+text: The factory's fixed overhead of $300,000 in the year of the strike, in two parts. The 10,000 tents take $200,000, still $20 each. The other $100,000 is an expense of the year.
+slide: far/4.1/cost/3
+stack max=300000 Fixed overhead for the year: $300,000
+- gray 200000 $200,000 ;; Into the 10,000 tents
+- green 100000 $100,000 ;; An expense of the year
+```
+
 <MultipleChoice id="MCQ-FAR-00205">
 
 Panda Industries normally produces 10,000 units a year, but a two-month strike cut its Year 2 production to 8,000 units. It had no beginning inventory and sold 6,000 of the units in Year 2. Its Year 2 costs were:
@@ -110,6 +121,53 @@ For goods in transit, the shipping terms decide. Under free on board (FOB) terms
 | FOB shipping point | When the seller hands the goods to the carrier | The buyer |
 | FOB destination | When the buyer receives the goods | The seller |
 
+At December 31, Year 1, two trucks are on their way to Panda Industries. One carries \$30,000 of canvas, shipped FOB shipping point on December 29. The other carries \$20,000 of poles, shipped FOB destination, and arrives on January 3. A count of Panda's warehouse finds neither, but Panda already owns the canvas.
+
+```drawing
+# FOB names the place where title passes
+text: Two trucks between a supplier and Panda Industries. Shipped FOB shipping point, the $30,000 of canvas is Panda's from December 29, when it leaves the supplier, so Panda adds $30,000. Shipped FOB destination, the $20,000 of poles is the supplier's until it reaches Panda on January 3, so Panda leaves it out.
+slide: far/4.1/buy/2
+svg h=712 w=1680
+<g><text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text></g>
+<g><icon name="warehouse" x="54" y="148" size="72" /><icon name="warehouse" x="1626" y="148" size="72" /><text x="0" y="258" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="258" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text></g>
+<road y="184" from="172" to="1508" around="840" />
+<road y="184" from="172" to="1508" around="840" class="green" />
+<g><icon name="truck" x="840" y="144" size="78" /></g>
+<g><text x="840" y="258" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$30,000 of canvas</text></g>
+<arrow x="140" y="74" width="620" height="64" class="green" size="34" text="Title passes here" date="December 29" />
+<path d="M143 74V218" pathLength="1000" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
+<g><text x="1680" y="32" text-anchor="end" font-weight="500">The buyer's: add $30,000</text></g>
+<wave y="357" />
+<g><text x="0" y="476" text-anchor="start" font-weight="500">FOB destination</text></g>
+<g><icon name="warehouse" x="54" y="592" size="72" /><icon name="warehouse" x="1626" y="592" size="72" /><text x="0" y="702" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="702" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text></g>
+<road y="628" from="172" to="1508" around="840" />
+<g><icon name="truck" x="840" y="588" size="78" /></g>
+<g><text x="840" y="702" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text></g>
+<path d="M1537 550V662" pathLength="1000" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="920" y="518" width="620" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
+<g><text x="1680" y="476" text-anchor="end" font-weight="500">The seller's: leave it out</text></g>
+[phone]
+svg h=880 w=820
+<text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text>
+<icon name="warehouse" x="40" y="164" size="72" /><icon name="warehouse" x="780" y="164" size="72" /><text x="0" y="274" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="274" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="200" from="130" to="690" around="410" />
+<road y="200" from="130" to="690" around="410" class="green" />
+<icon name="truck" x="410" y="160" size="78" />
+<arrow x="100" y="80" width="600" height="64" class="green" size="34" text="Title passes here" date="December 29" />
+<path d="M103 80V234" style="stroke:var(--green);stroke-width:6;fill:none" />
+<text x="0" y="344" text-anchor="start" font-weight="500">The buyer's: add $30,000 of canvas</text>
+<wave y="430" />
+<text x="0" y="546" text-anchor="start" font-weight="500">FOB destination</text>
+<icon name="warehouse" x="40" y="678" size="72" /><icon name="warehouse" x="780" y="678" size="72" /><text x="0" y="788" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="788" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="714" from="130" to="690" around="410" />
+<icon name="truck" x="410" y="674" size="78" />
+<path d="M717 626V748" style="stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="160" y="594" width="560" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
+<text x="0" y="858" text-anchor="start" font-weight="500">The seller's: leave out $20,000 of poles</text>
+```
+
+For a large retailer, goods on their way are a big part of inventory. TJX, which owns T.J. Maxx, Marshalls, and HomeGoods, records inventory when title transfers, which is typically when the goods are shipped. At January 31, 2026, \$1.8 billion of its \$7.3 billion of inventory was still in transit, and comparable amounts were already in its accounts payable ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/R11.htm)).
+
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
 
 <MultipleChoice id="MCQ-FAR-00997">
@@ -144,7 +202,30 @@ The rule that goods belong to whoever holds title has two exceptions worth knowi
 
 In a **repurchase agreement**, a company sells inventory and either must buy it back (a forward) or has the right to buy it back (a call option). A buyer that must or may have to return the goods cannot direct their use, so control has not passed and no sale is recorded. When the repurchase price is **at least the original selling price**, the arrangement is a **financing**: the seller keeps the goods in its inventory, records the cash received as a liability, and recognizes the excess of the repurchase price over the cash received as interest over the term. (A repurchase price below the original selling price makes the arrangement a lease.) Grizzly Inc. transfers goods that cost \$60,000 to a finance company on December 1 for \$80,000 and must buy them back on March 1 for \$83,000. Grizzly keeps the goods in inventory at \$60,000, records an \$80,000 liability, and accrues interest of \$1,000 a month, so the liability is \$81,000 at December 31.
 
+```drawing
+# Grizzly has borrowed $80,000
+text: A timeline from December 1 to March 1. Grizzly receives $80,000 on December 1, owes $81,000 on December 31, and pays $83,000 on March 1. Interest is $1,000 a month, and the goods stay in Grizzly's inventory at $60,000 the whole time.
+slide: far/4.1/control
+timeline 0..3 pad=120
+- span row=2 gray 0..3 The goods stay in Grizzly's inventory, at $60,000
+- span row=1 green 0..3 Interest, $1,000 a month
+- 0 December 1 ;; Receives $80,000
+- 1 December 31 ;; Owes $81,000
+- 3 March 1 ;; Pays $83,000
+```
+
 In a **bill-and-hold** arrangement, the seller bills the customer but keeps the goods at the customer's request. The customer obtains control, and the goods leave the seller's inventory, only when all four of these criteria are met: the reason for the arrangement is substantive (the customer has no space for the goods yet, say); the goods are identified separately as the customer's; they are ready for physical transfer; and the seller cannot use them or direct them to another customer. If any one fails, the goods stay in the seller's inventory, and no revenue is recognized.
+
+```drawing
+# Bill-and-hold: all four must be true
+text: The four criteria. There is a real reason to wait, the goods are set aside as the customer's, they are ready to go, and the seller cannot use them or sell them to anybody else.
+slide: far/4.1/control/4
+cards h=200
+- ![inside-walls] A real reason // to wait
+- ![tagged-tents] Set aside as // the customer's
+- ![delivery-truck] Ready to go
+- ![roped-tents] Not for // anybody else
+```
 
 <MultipleChoice id="MCQ-FAR-00209">
 
@@ -240,6 +321,26 @@ Goods available for sale are 300 units costing \$3,600. Bear sells 220 units, so
 
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. So when prices are rising, FIFO produces the highest ending inventory and the highest net income, LIFO produces the lowest of both, and weighted average falls in between. A simple memory aid: when prices rise, LIFO means lowest. The exam often asks which method gives the highest income or the highest ending inventory rather than for every journal entry.
 
+```drawing
+# The same 300 units, and which 80 are left
+text: Bear Co.'s 300 units, twice, in three rows of 100, one for each purchase. Under FIFO, the 80 units left are from October, at $14, or $1,120. Under LIFO, they are from January, at $10, or $800.
+slide: far/4.2/fifo
+[left 50]
+cap FIFO
+svg w=760 h=290
+<text x="0" y="56">January, $10</text><text x="0" y="156">March, $12</text><text x="0" y="256">October, $14</text>
+<many name="package" count="5" across="5" x="280" y="10" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="110" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="210" size="68" step="88" green="2 3 4 5" />
+big __80 units at $14: $1,120__
+small Each box is 20 units
+[right]
+cap LIFO
+svg w=760 h=290
+<text x="0" y="56">January, $10</text><text x="0" y="156">March, $12</text><text x="0" y="256">October, $14</text>
+<many name="package" count="5" across="5" x="280" y="10" size="68" step="88" green="4" /><many name="package" count="5" across="5" x="280" y="110" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="210" size="68" step="88" />
+big __80 units at $10: $800__
+small The green boxes are left
+```
+
 <MultipleChoice id="MCQ-FAR-00212">
 
 Bear Co. uses a perpetual inventory system and the moving-average method. Its records for January, Year 2, show:
@@ -270,6 +371,8 @@ A moving average is recomputed after each purchase, and each sale is costed at t
 
 Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
 
+Caterpillar's 2009 results show how much a liquidation can add. Its sales fell 37% that year, and it cut its inventory sharply, which reached layers from earlier years with lower costs. That raised its profit before tax by \$300 million, and its profit per share by \$0.39, to \$1.43 ([2009 results](https://www.sec.gov/Archives/edgar/data/18230/000001823010000040/ex_99-1.htm)). Caterpillar calls it a LIFO decrement, another name for the same thing.
+
 Tracking layers unit by unit is impractical for a company with thousands of products, so most LIFO companies use **dollar-value LIFO**, which measures layers in dollars with a price index. Grizzly Inc. adopted dollar-value LIFO when its inventory was \$100,000 (a base-year index of 1.00). At the end of Year 1, inventory at year-end prices is \$132,000, and the price index is 1.10:
 
 1. Convert ending inventory to base-year prices: \$132,000 ÷ 1.10 = \$120,000.
@@ -277,6 +380,22 @@ Tracking layers unit by unit is impractical for a company with thousands of prod
 3. Price each layer at the index for the year it was added: (\$100,000 × 1.00) + (\$20,000 × 1.10) = \$122,000.
 
 Ending inventory under dollar-value LIFO is \$122,000. In a later year when inventory at base-year prices falls, no layer is added, and the decrease comes out of the most recent layer first, then older ones.
+
+Suppose that Grizzly's inventory at base-year prices is \$135,000 at the end of Year 2 and \$112,000 at the end of Year 3. Year 2 adds a \$15,000 layer. The \$23,000 decrease in Year 3 takes all of that layer and \$8,000 of the Year 1 layer, so ending inventory is (\$100,000 × 1.00) + (\$12,000 × 1.10) = \$113,200.
+
+```drawing
+# The newest layer comes off first
+text: Grizzly's inventory at base-year prices, in layers. At the end of Year 1, the $100,000 base and a $20,000 layer from Year 1. At the end of Year 2, a $15,000 layer from Year 2 on top. At the end of Year 3, the Year 2 layer is gone, and $12,000 of the Year 1 layer is left on the $100,000 base.
+slide: far/4.3/three/2
+columns h=600 $ stacked | phone: columns h=700 $ stacked
+- (legend) gray Base layer
+- (legend) green Year 1 layer
+- (legend) dark Year 2 layer
+- Year 1 | 100 | 20
+- Year 2 | 100 | 20 | 15
+- Year 3 | 100 | 12
+small At the end of each year, in thousands of dollars at base-year prices
+```
 
 <MultipleChoice id="MCQ-FAR-00213">
 
@@ -368,6 +487,20 @@ Dr. Loss on inventory write-down[lo]    6,500
 
 The written-down amount becomes the new cost basis. GAAP does not allow the write-down to be reversed if prices later recover (other than a recovery within the same fiscal year in interim reports).
 
+If Bear still has the goods at the end of Year 2, when their NRV is back up to \$46,000, they stay on its books at \$41,500.
+
+```drawing
+# The write-down is the new cost
+text: A line chart, in thousands of dollars. Bear Co.'s inventory is on the books at its cost of $48 until the end of Year 1, when it is written down to its NRV of $41.5. By the end of Year 2, NRV is back up to $46, and the inventory stays at $41.5.
+slide: far/4.4/basis
+chart h=480 x=0..2 y=36..52:4 $ right=150 xt="0 Bought, 1 End of Year 1, 2 End of Year 2"
+- line dark 1,41.5 2,46 at=1.15,47.5 ;; NRV
+- line green 0,48 1,48 1,41.5 2,41.5 at=0.03,43.8 ;; On the books
+- dot dark 2,46 at=2.03,46 ;; $46
+- dot green 2,41.5 at=2.03,41.5 ;; $41.5
+small In thousands of dollars
+```
+
 <MultipleChoice id="MCQ-FAR-00216">
 
 Panda Industries uses FIFO and applies the lower of cost and net realizable value to each product separately. At December 31, Year 2, its inventory consisted of the following:
@@ -422,6 +555,35 @@ Then compare market with cost and report the lower amount.
 
 Grizzly Inc. uses LIFO. One item has a cost of \$100, a replacement cost of \$70, an expected selling price of \$110, costs to sell of \$20, and a normal profit margin of \$15. The ceiling is \$90 (\$110 - \$20) and the floor is \$75 (\$90 - \$15). Replacement cost of \$70 is below the floor, so market is \$75. Because market is below cost, the item is written down by \$25 to \$75.
 
+With the same ceiling and floor, a replacement cost of \$95 would make market \$90, and one of \$80 would make it \$80.
+
+```drawing
+# Market stays between the floor and the ceiling
+text: Three replacement costs, against the floor of $75 and the ceiling of $90. At $95, market is the ceiling, $90. At $80, market is $80. At Grizzly's $70, market is the floor, $75.
+slide: far/4.4/line/2
+svg h=600 w=1680
+<text class="ax" x="0" y="36">Replacement</text><text class="ax" x="0" y="80">cost</text>
+<text class="ax" x="700" y="36" text-anchor="middle">Floor</text><text x="700" y="84" text-anchor="middle">$75</text><text class="ax" x="1120" y="36" text-anchor="middle">Ceiling</text><text x="1120" y="84" text-anchor="middle">$90</text>
+<text class="ax" x="1680" y="36" text-anchor="end">Market</text>
+<path d="M700 116V580M1120 116V580" fill="none" style="stroke:var(--quiet)" stroke-width="2" />
+<text x="0" y="215">$95</text><path d="M420 200H1400" fill="none" style="stroke:var(--line)" stroke-width="4" /><circle cx="1260" cy="200" r="15" style="fill:var(--text)" />
+<path d="M1242 200H1120" fill="none" style="stroke:var(--green)" stroke-width="8" /><circle cx="1120" cy="200" r="17" style="fill:var(--green)" /><text x="1680" y="215" text-anchor="end">$90</text>
+<text x="0" y="365">$80</text><path d="M420 350H1400" fill="none" style="stroke:var(--line)" stroke-width="4" /><circle cx="840" cy="350" r="17" style="fill:var(--green)" /><text x="1680" y="365" text-anchor="end">$80</text>
+<text x="0" y="515">$70, Grizzly's</text><path d="M420 500H1400" fill="none" style="stroke:var(--line)" stroke-width="4" /><circle cx="560" cy="500" r="15" style="fill:var(--text)" />
+<path d="M578 500H700" fill="none" style="stroke:var(--green)" stroke-width="8" /><circle cx="700" cy="500" r="17" style="fill:var(--green)" /><text x="1680" y="515" text-anchor="end">$75</text>
+[phone]
+svg h=600 w=820
+<text class="ax" x="0" y="36">Replacement</text><text class="ax" x="0" y="80">cost</text>
+<text class="ax" x="370" y="36" text-anchor="middle">Floor</text><text x="370" y="84" text-anchor="middle">$75</text><text class="ax" x="550" y="36" text-anchor="middle">Ceiling</text><text x="550" y="84" text-anchor="middle">$90</text>
+<text class="ax" x="820" y="36" text-anchor="end">Market</text>
+<path d="M370 116V580M550 116V580" fill="none" style="stroke:var(--quiet)" stroke-width="2" />
+<text x="0" y="215">$95</text><path d="M240 200H680" fill="none" style="stroke:var(--line)" stroke-width="4" /><circle cx="610" cy="200" r="14" style="fill:var(--text)" />
+<path d="M594 200H550" fill="none" style="stroke:var(--green)" stroke-width="8" /><circle cx="550" cy="200" r="16" style="fill:var(--green)" /><text x="820" y="215" text-anchor="end">$90</text>
+<text x="0" y="365">$80</text><path d="M240 350H680" fill="none" style="stroke:var(--line)" stroke-width="4" /><circle cx="430" cy="350" r="16" style="fill:var(--green)" /><text x="820" y="365" text-anchor="end">$80</text>
+<text x="0" y="515">$70</text><path d="M240 500H680" fill="none" style="stroke:var(--line)" stroke-width="4" /><circle cx="310" cy="500" r="14" style="fill:var(--text)" />
+<path d="M326 500H370" fill="none" style="stroke:var(--green)" stroke-width="8" /><circle cx="370" cy="500" r="16" style="fill:var(--green)" /><text x="820" y="515" text-anchor="end">$75</text>
+```
+
 <MultipleChoice id="MCQ-FAR-00218">
 
 Kodiak Partners uses LIFO and applies the lower of cost or market to each item separately. At December 31, Year 2, its inventory included:
@@ -464,6 +626,8 @@ Dr. Inventory[a]    74,000
 Dr. Estimated liability on purchase commitment[l]   16,000
     Cr. Cash[a]   90,000
 ```
+
+One charge can hold both an inventory write-down and a loss on commitments. In April 2025, the U.S. government told NVIDIA that it needed a license to export its H20 chips, which were designed mainly for China, to that market. In the quarter that ended that month, NVIDIA took a charge of \$4.5 billion: \$1.9 billion for the chips it held, and \$2.6 billion for those it had ordered from its suppliers ([Form 10-Q for the first quarter of fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/R15.htm)).
 
 <MultipleChoice id="MCQ-FAR-00219">
 
@@ -538,6 +702,18 @@ $$
 
 Bear Co. has beginning inventory of \$50,000 and purchases of \$200,000, so goods available for sale are \$250,000. Net sales for the period are \$275,000, and the historical gross profit percentage is 40%. Estimated cost of goods sold is \$165,000 (\$275,000 × 60%), so estimated ending inventory is \$85,000 (\$250,000 - \$165,000).
 
+```drawing
+# From sales back to the goods that are left
+text: Two bars. Bear Co.'s net sales of $275,000 are $165,000 of estimated cost, 60%, and $110,000 of gross profit, 40%. Its goods available for sale of $250,000, less the same $165,000, leave estimated ending inventory of $85,000.
+slide: far/4.5/flood/2
+stack max=275000 Net sales: $275,000
+- dark 165000 $165,000 ;; 60%, the estimated cost // of goods sold
+- gray 110000 $110,000 ;; 40%, gross profit
+stack max=275000 Goods available for sale: $250,000
+- dark 165000 $165,000 ;; Already sold
+- green 85000 $85,000 ;; Estimated ending inventory
+```
+
 The gross profit method is **not** acceptable for annual financial statements under GAAP. It is used for interim reporting, insurance claims, and reasonableness checks.
 
 :::tip[Markup on cost versus gross profit on sales]
@@ -596,6 +772,8 @@ Polar Co. has the following data:
 | **Ending inventory at retail** | | **\$30,000** |
 
 Under the conventional method, the ratio is 60% (\$150,000 ÷ \$250,000), and ending inventory at cost is \$18,000 (\$30,000 × 60%). Under the average cost version, the markdowns are also included, so the ratio is 62.5% (\$150,000 ÷ \$240,000) and ending inventory is \$18,750.
+
+Target uses the retail method, together with LIFO, for the vast majority of its inventory, which was \$12.3 billion at January 31, 2026. It describes the method as "an averaging method that has been widely used in the retail industry due to its practicality" ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/R19.htm)).
 
 <MultipleChoice id="MCQ-FAR-00222">
 

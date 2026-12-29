@@ -1,725 +1,725 @@
 1
-00:00:03,105 --> 00:00:04,745
+00:00:05,955 --> 00:00:07,595
 Grizzly Inc. makes tents.
 
 2
-00:00:04,745 --> 00:00:08,165
+00:00:07,595 --> 00:00:11,015
 Its office has a guard at the front
 door, and the guard's very good.
 
 3
-00:00:08,165 --> 00:00:09,665
+00:00:11,015 --> 00:00:12,515
 There's a strong lock.
 
 4
-00:00:09,665 --> 00:00:12,345
+00:00:12,515 --> 00:00:15,195
 And there's a camera that
 sees everybody who walks in.
 
 5
-00:00:12,345 --> 00:00:14,285
+00:00:15,195 --> 00:00:17,135
 Last month, somebody got in anyway.
 
 6
-00:00:14,285 --> 00:00:15,965
+00:00:17,135 --> 00:00:18,815
 So which one of these let them in?
 
 7
-00:00:17,668 --> 00:00:18,748
+00:00:20,518 --> 00:00:21,598
 It was the camera.
 
 8
-00:00:18,748 --> 00:00:20,568
+00:00:21,598 --> 00:00:23,418
 It's connected to the company's network,
 
 9
-00:00:20,568 --> 00:00:23,648
+00:00:23,418 --> 00:00:26,498
 and it still had the password that
 it came with from the factory.
 
 10
-00:00:25,198 --> 00:00:28,122
+00:00:28,048 --> 00:00:30,972
 In this video, we'll find the other
 doors that nobody's guarding,
 
 11
-00:00:28,122 --> 00:00:30,958
+00:00:30,972 --> 00:00:33,808
 and we'll put a different
 kind of attacker at each one.
 
 12
-00:00:32,574 --> 00:00:34,414
+00:00:35,424 --> 00:00:37,264
 So forget the front door for a minute.
 
 13
-00:00:34,414 --> 00:00:36,134
+00:00:37,264 --> 00:00:38,984
 What else is connected to Grizzly?
 
 14
-00:00:36,294 --> 00:00:39,794
+00:00:39,144 --> 00:00:42,644
 There are vendors, whose software
 runs in Grizzly's warehouse.
 
 15
-00:00:39,794 --> 00:00:42,334
+00:00:42,644 --> 00:00:45,184
 There are customers, who
 order on the web site.
 
 16
-00:00:42,474 --> 00:00:46,214
+00:00:45,324 --> 00:00:49,064
 The customer list is in the cloud, so
 it's on somebody else's computers.
 
 17
-00:00:46,354 --> 00:00:49,654
+00:00:49,204 --> 00:00:52,504
 The sales people have phones,
 with the company's email on them.
 
 18
-00:00:49,834 --> 00:00:53,254
+00:00:52,684 --> 00:00:56,104
 And then there are devices, like
 that camera, and the thermostat.
 
 19
-00:00:53,494 --> 00:00:56,314
+00:00:56,344 --> 00:00:59,164
 All of that together is
 called the attack surface.
 
 20
-00:00:56,314 --> 00:00:58,716
+00:00:59,164 --> 00:01:01,566
 It's every place where
 somebody could try to get in,
 
 21
-00:00:58,716 --> 00:01:01,654
+00:01:01,566 --> 00:01:04,504
 and it gets bigger each time
 that you plug something in.
 
 22
-00:01:03,251 --> 00:01:04,471
+00:01:06,101 --> 00:01:07,321
 Now, who's coming?
 
 23
-00:01:04,471 --> 00:01:07,191
+00:01:07,321 --> 00:01:10,041
 The exam wants you to ask
 two things about anybody.
 
 24
-00:01:07,291 --> 00:01:10,871
+00:01:10,141 --> 00:01:13,721
 Are they internal or external, and
 are they working for a government?
 
 25
-00:01:10,871 --> 00:01:11,811
+00:01:13,721 --> 00:01:14,661
 Try these four.
 
 26
-00:01:12,051 --> 00:01:15,131
+00:01:14,901 --> 00:01:17,981
 Somebody left Grizzly in June,
 and they can still sign in.
 
 27
-00:01:15,331 --> 00:01:18,911
+00:01:18,181 --> 00:01:21,761
 Somebody works there, and emails
 the price list to the wrong person.
 
 28
-00:01:19,051 --> 00:01:21,491
+00:01:21,901 --> 00:01:24,341
 Somebody steals a sales rep's password.
 
 29
-00:01:21,591 --> 00:01:25,531
+00:01:24,441 --> 00:01:28,381
 And somebody's paid by another country
 to get the design of a new fabric.
 
 30
-00:01:27,371 --> 00:01:29,786
+00:01:30,221 --> 00:01:32,636
 The first one's internal,
 even though they've left,
 
 31
-00:01:29,786 --> 00:01:31,991
+00:01:32,636 --> 00:01:34,841
 because Grizzly gave them that access.
 
 32
-00:01:31,991 --> 00:01:33,451
+00:01:34,841 --> 00:01:36,301
 The second one is, too.
 
 33
-00:01:33,451 --> 00:01:35,871
+00:01:36,301 --> 00:01:38,721
 An insider doesn't have to mean any harm.
 
 34
-00:01:36,031 --> 00:01:38,412
+00:01:38,881 --> 00:01:41,262
 The third one's using a
 real employee's account,
 
 35
-00:01:38,412 --> 00:01:41,651
+00:01:41,262 --> 00:01:44,501
 but Grizzly never let that
 person in, so they're external.
 
 36
-00:01:41,651 --> 00:01:44,971
+00:01:44,501 --> 00:01:47,821
 And the last one is external,
 and backed by a nation-state.
 
 37
-00:01:46,521 --> 00:01:47,778
+00:01:49,371 --> 00:01:50,628
 Let's go door by door.
 
 38
-00:01:47,898 --> 00:01:51,698
+00:01:50,748 --> 00:01:54,548
 I'll put one kind of attacker at each,
 so that you can tell them apart.
 
 39
-00:01:51,798 --> 00:01:55,258
+00:01:54,648 --> 00:01:58,108
 That's only our example, since
 any of them could try any door.
 
 40
-00:01:55,778 --> 00:01:59,098
+00:01:58,628 --> 00:02:01,948
 At the vendors' door, there's an
 update for the warehouse software.
 
 41
-00:01:59,218 --> 00:02:01,978
+00:02:02,068 --> 00:02:04,828
 It's from the right company,
 and the signature's fine.
 
 42
-00:02:01,978 --> 00:02:05,518
+00:02:04,828 --> 00:02:08,368
 But somebody got into that company
 first, and added something.
 
 43
-00:02:05,518 --> 00:02:07,018
+00:02:08,368 --> 00:02:09,868
 You'd never see it from here.
 
 44
-00:02:07,158 --> 00:02:10,338
+00:02:10,008 --> 00:02:13,188
 Whoever did that is very
 good, and very patient.
 
 45
-00:02:10,458 --> 00:02:14,398
+00:02:13,308 --> 00:02:17,248
 It's called an advanced
 persistent threat, or APT.
 
 46
-00:02:14,678 --> 00:02:17,675
+00:02:17,528 --> 00:02:20,525
 They're often backed by a
 government, and they want to get in,
 
 47
-00:02:17,675 --> 00:02:19,598
+00:02:20,525 --> 00:02:22,448
 and stay hidden for a long time.
 
 48
-00:02:19,798 --> 00:02:22,018
+00:02:22,648 --> 00:02:24,868
 You can't check every line of an update.
 
 49
-00:02:22,118 --> 00:02:25,418
+00:02:24,968 --> 00:02:28,268
 But you can decide what that
 software is allowed to reach.
 
 50
-00:02:26,968 --> 00:02:28,688
+00:02:29,818 --> 00:02:31,538
 Next are the customers.
 
 51
-00:02:28,868 --> 00:02:31,068
+00:02:31,718 --> 00:02:33,918
 It's the first day of the spring sale.
 
 52
-00:02:31,068 --> 00:02:33,168
+00:02:33,918 --> 00:02:36,018
 At eleven, look at the visits.
 
 53
-00:02:33,288 --> 00:02:35,008
+00:02:36,138 --> 00:02:37,858
 Now look at the orders.
 
 54
-00:02:36,823 --> 00:02:38,023
+00:02:39,673 --> 00:02:40,873
 That's not a crowd.
 
 55
-00:02:38,023 --> 00:02:41,943
+00:02:40,873 --> 00:02:44,793
 It's a flood of fake visits, so
 that real customers can't get in.
 
 56
-00:02:41,943 --> 00:02:45,223
+00:02:44,793 --> 00:02:48,073
 It's distributed denial
 of service, or DDoS.
 
 57
-00:02:45,223 --> 00:02:48,685
+00:02:48,073 --> 00:02:51,535
 And that morning, a group posts
 that Grizzly should stop buying its
 
 58
-00:02:48,685 --> 00:02:50,743
+00:02:51,535 --> 00:02:53,593
 cotton from a certain supplier.
 
 59
-00:02:50,743 --> 00:02:52,723
+00:02:53,593 --> 00:02:55,573
 They don't want money, or data.
 
 60
-00:02:52,723 --> 00:02:54,363
+00:02:55,573 --> 00:02:57,213
 They want people to notice.
 
 61
-00:02:54,363 --> 00:02:55,783
+00:02:57,213 --> 00:02:58,633
 They're hacktivists.
 
 62
-00:02:55,883 --> 00:02:59,044
+00:02:58,733 --> 00:03:01,894
 It helps to limit how many requests
 you'll take from one visitor,
 
 63
-00:02:59,044 --> 00:03:01,743
+00:03:01,894 --> 00:03:04,593
 though a big flood comes
 from thousands of them.
 
 64
-00:03:03,293 --> 00:03:04,678
+00:03:06,143 --> 00:03:07,528
 The third door is the cloud.
 
 65
-00:03:04,678 --> 00:03:06,818
+00:03:07,528 --> 00:03:09,668
 Here's where Grizzly
 keeps its customer list.
 
 66
-00:03:06,818 --> 00:03:08,278
+00:03:09,668 --> 00:03:11,128
 See if you can find the problem.
 
 67
-00:03:10,049 --> 00:03:11,269
+00:03:12,899 --> 00:03:14,119
 Anybody can read it.
 
 68
-00:03:11,269 --> 00:03:14,809
+00:03:14,119 --> 00:03:17,659
 That's called a misconfiguration,
 and nobody had to break in.
 
 69
-00:03:14,809 --> 00:03:16,129
+00:03:17,659 --> 00:03:18,979
 And whose fault is that?
 
 70
-00:03:16,129 --> 00:03:18,989
+00:03:18,979 --> 00:03:21,839
 The provider looks after the
 building and the machines.
 
 71
-00:03:18,989 --> 00:03:22,448
+00:03:21,839 --> 00:03:25,298
 But who can read your files is your
 setting, so this one's on Grizzly,
 
 72
-00:03:22,448 --> 00:03:24,709
+00:03:25,298 --> 00:03:27,559
 and something should keep checking it.
 
 73
-00:03:24,709 --> 00:03:26,949
+00:03:27,559 --> 00:03:29,799
 It doesn't take an expert
 to find it, either.
 
 74
-00:03:26,949 --> 00:03:28,969
+00:03:29,799 --> 00:03:31,819
 A script kiddie doesn't have much skill.
 
 75
-00:03:28,969 --> 00:03:31,057
+00:03:31,819 --> 00:03:33,907
 They've got a tool that
 somebody else made,
 
 76
-00:03:31,057 --> 00:03:34,149
+00:03:33,907 --> 00:03:36,999
 and they try every door on the
 internet to see what opens.
 
 77
-00:03:34,149 --> 00:03:37,689
+00:03:36,999 --> 00:03:40,539
 And what if somebody finds it, takes
 nothing, and writes to tell you?
 
 78
-00:03:37,689 --> 00:03:38,749
+00:03:40,539 --> 00:03:41,599
 That's kind of them.
 
 79
-00:03:38,749 --> 00:03:42,569
+00:03:41,599 --> 00:03:45,419
 But they didn't have permission,
 so on the exam, that's a gray hat.
 
 80
-00:03:42,569 --> 00:03:44,060
+00:03:45,419 --> 00:03:46,910
 A white hat has permission,
 
 81
-00:03:44,060 --> 00:03:47,069
+00:03:46,910 --> 00:03:49,919
 and a black hat is in it
 for gain, or to do harm.
 
 82
-00:03:48,619 --> 00:03:49,479
+00:03:51,469 --> 00:03:52,329
 Door four.
 
 83
-00:03:49,479 --> 00:03:52,479
+00:03:52,329 --> 00:03:55,329
 A sales rep leaves a phone
 on a table at a trade show.
 
 84
-00:03:52,479 --> 00:03:53,899
+00:03:55,329 --> 00:03:56,749
 And who's at the next booth?
 
 85
-00:03:54,019 --> 00:03:55,359
+00:03:56,869 --> 00:03:58,209
 Another tent company.
 
 86
-00:03:55,359 --> 00:03:57,619
+00:03:58,209 --> 00:04:00,469
 They'd love to see next year's prices.
 
 87
-00:03:57,619 --> 00:03:59,239
+00:04:00,469 --> 00:04:02,089
 So the phone should be encrypted,
 
 88
-00:03:59,239 --> 00:04:02,259
+00:04:02,089 --> 00:04:05,109
 and Grizzly should be able
 to erase it from the office.
 
 89
-00:04:03,827 --> 00:04:05,367
+00:04:06,677 --> 00:04:08,217
 And now we're back at the camera.
 
 90
-00:04:05,487 --> 00:04:07,387
+00:04:08,337 --> 00:04:10,237
 What would anybody want with it?
 
 91
-00:04:07,487 --> 00:04:09,047
+00:04:10,337 --> 00:04:11,897
 They weren't watching the lobby.
 
 92
-00:04:09,047 --> 00:04:12,787
+00:04:11,897 --> 00:04:15,637
 They'd collected thousands of
 cameras, all with factory passwords.
 
 93
-00:04:12,787 --> 00:04:14,407
+00:04:15,637 --> 00:04:17,257
 That's called a botnet.
 
 94
-00:04:14,507 --> 00:04:17,347
+00:04:17,357 --> 00:04:20,197
 And they pointed all of them
 at one store's web site.
 
 95
-00:04:17,547 --> 00:04:19,647
+00:04:20,397 --> 00:04:22,497
 You've seen what that looks
 like from the other end.
 
 96
-00:04:19,907 --> 00:04:21,327
+00:04:22,757 --> 00:04:24,177
 Some people do it for money.
 
 97
-00:04:21,327 --> 00:04:23,307
+00:04:24,177 --> 00:04:26,157
 They'll stop when the store pays.
 
 98
-00:04:23,307 --> 00:04:24,807
+00:04:26,157 --> 00:04:27,657
 That's organized crime.
 
 99
-00:04:24,807 --> 00:04:27,756
+00:04:27,657 --> 00:04:30,606
 So change the factory password
 before you plug a camera in,
 
 100
-00:04:27,756 --> 00:04:31,647
+00:04:30,606 --> 00:04:34,497
 and give the cameras a network of
 their own, away from everything else.
 
 101
-00:04:33,197 --> 00:04:34,577
+00:04:36,047 --> 00:04:37,427
 That's five doors.
 
 102
-00:04:34,577 --> 00:04:37,717
+00:04:37,427 --> 00:04:40,567
 But there's one kind of attacker
 who doesn't need any of them.
 
 103
-00:04:37,717 --> 00:04:39,337
+00:04:40,567 --> 00:04:42,187
 The insider's already in.
 
 104
-00:04:39,337 --> 00:04:42,417
+00:04:42,187 --> 00:04:45,267
 It might be for money, or because
 they didn't get the promotion.
 
 105
-00:04:42,417 --> 00:04:43,777
+00:04:45,267 --> 00:04:46,627
 Or it's just a mistake.
 
 106
-00:04:43,777 --> 00:04:46,691
+00:04:46,627 --> 00:04:49,541
 So people should only get the
 access that their job needs,
 
 107
-00:04:46,691 --> 00:04:49,017
+00:04:49,541 --> 00:04:51,867
 and lose it on the day that they leave.
 
 108
-00:04:50,602 --> 00:04:54,422
+00:04:53,452 --> 00:04:57,272
 What we just did is called threat
 modeling, and it's four questions.
 
 109
-00:04:54,422 --> 00:04:55,482
+00:04:57,272 --> 00:04:58,332
 What are we working on?
 
 110
-00:04:55,482 --> 00:04:56,502
+00:04:58,332 --> 00:04:59,352
 That was the map.
 
 111
-00:04:56,502 --> 00:04:57,442
+00:04:59,352 --> 00:05:00,292
 What can go wrong?
 
 112
-00:04:57,442 --> 00:04:59,082
+00:05:00,292 --> 00:05:01,932
 That was who's at each door.
 
 113
-00:04:59,082 --> 00:05:00,262
+00:05:01,932 --> 00:05:03,112
 What are we going to do about it?
 
 114
-00:05:00,262 --> 00:05:02,002
+00:05:03,112 --> 00:05:04,852
 And did we do a good enough job?
 
 115
-00:05:02,182 --> 00:05:04,280
+00:05:05,032 --> 00:05:07,130
 You ask that last one
 again every so often,
 
 116
-00:05:04,280 --> 00:05:08,162
+00:05:07,130 --> 00:05:11,012
 because Grizzly keeps adding doors,
 and attackers keep getting new tools.
 
 117
-00:05:09,712 --> 00:05:12,732
+00:05:12,562 --> 00:05:15,582
 For the second question, there's
 a checklist called STRIDE.
 
 118
-00:05:12,832 --> 00:05:15,092
+00:05:15,682 --> 00:05:17,942
 Each letter breaks one
 thing that you want.
 
 119
-00:05:15,192 --> 00:05:17,712
+00:05:18,042 --> 00:05:20,562
 Somebody signs in as you: spoofing.
 
 120
-00:05:17,712 --> 00:05:19,912
+00:05:20,562 --> 00:05:22,762
 A price gets changed: tampering.
 
 121
-00:05:20,032 --> 00:05:24,132
+00:05:22,882 --> 00:05:26,982
 A manager says, I never approved that,
 and nobody can prove that they did.
 
 122
-00:05:24,132 --> 00:05:25,632
+00:05:26,982 --> 00:05:28,482
 That's repudiation.
 
 123
-00:05:25,632 --> 00:05:27,272
+00:05:28,482 --> 00:05:30,122
 The customer list gets out.
 
 124
-00:05:27,272 --> 00:05:29,112
+00:05:30,122 --> 00:05:31,962
 That's information disclosure.
 
 125
-00:05:29,112 --> 00:05:31,812
+00:05:31,962 --> 00:05:34,662
 The store's flooded, so
 that's denial of service.
 
 126
-00:05:31,992 --> 00:05:35,372
+00:05:34,842 --> 00:05:38,222
 And a clerk ends up with an administrator's
 rights that nobody ever gave
 
 127
-00:05:35,372 --> 00:05:37,532
+00:05:38,222 --> 00:05:40,382
 them, which is elevation of privilege.
 
 128
-00:05:39,128 --> 00:05:42,128
+00:05:41,978 --> 00:05:44,978
 So here's the whole thing, with
 everybody where we put them.
 
 129
-00:05:42,128 --> 00:05:44,603
+00:05:44,978 --> 00:05:47,453
 At the vendors' door,
 an APT, who's patient,
 
 130
-00:05:44,603 --> 00:05:46,948
+00:05:47,453 --> 00:05:49,798
 and maybe working for a government.
 
 131
-00:05:46,948 --> 00:05:49,568
+00:05:49,798 --> 00:05:52,418
 At the customers' door,
 somebody with a cause.
 
 132
-00:05:49,568 --> 00:05:52,688
+00:05:52,418 --> 00:05:55,538
 In the cloud, a beginner
 who's trying every handle.
 
 133
-00:05:52,868 --> 00:05:54,588
+00:05:55,718 --> 00:05:57,438
 A competitor, with the phone.
 
 134
-00:05:54,768 --> 00:05:56,748
+00:05:57,618 --> 00:05:59,598
 Criminals, collecting cameras.
 
 135
-00:05:56,868 --> 00:05:58,728
+00:05:59,718 --> 00:06:01,578
 And one who's already inside.
 
 136
-00:05:58,888 --> 00:06:01,288
+00:06:01,738 --> 00:06:04,138
 Your company's map won't
 look like this one.
 
 137
-00:06:01,288 --> 00:06:03,548
+00:06:04,138 --> 00:06:06,398
 A hospital's won't look like a bank's.
 
 138
-00:06:03,548 --> 00:06:05,628
+00:06:06,398 --> 00:06:08,478
 But you'd draw it in the same way.
 
 139
-00:06:07,183 --> 00:06:08,483
+00:06:10,033 --> 00:06:11,333
 Here's one from the chapter.
 
 140
-00:06:08,483 --> 00:06:11,483
+00:06:11,333 --> 00:06:14,333
 Remember the two questions,
 and ask them one at a time.
 
 141
-00:06:11,483 --> 00:06:13,563
+00:06:14,333 --> 00:06:16,413
 Stop the video here, and work it out.
 
 142
-00:06:22,482 --> 00:06:24,702
+00:06:25,332 --> 00:06:27,552
 First, did Bear let this person in?
 
 143
-00:06:24,702 --> 00:06:25,882
+00:06:27,552 --> 00:06:28,732
 They don't work for Bear.
 
 144
-00:06:25,882 --> 00:06:27,672
+00:06:28,732 --> 00:06:30,522
 But Bear gave their company the access,
 
 145
-00:06:27,672 --> 00:06:29,662
+00:06:30,522 --> 00:06:32,512
 and that's how they got to the list.
 
 146
-00:06:29,662 --> 00:06:31,142
+00:06:32,512 --> 00:06:33,992
 So they're internal.
 
 147
-00:06:31,142 --> 00:06:34,642
+00:06:33,992 --> 00:06:37,492
 If you said external, you were
 probably thinking about who pays them.
 
 148
-00:06:34,642 --> 00:06:36,282
+00:06:37,492 --> 00:06:39,132
 It's about who was let in.
 
 149
-00:06:36,442 --> 00:06:38,722
+00:06:39,292 --> 00:06:41,572
 Second, are they working for a government?
 
 150
-00:06:38,722 --> 00:06:40,542
+00:06:41,572 --> 00:06:43,392
 They want to sell the list to criminals.
 
 151
-00:06:40,542 --> 00:06:42,702
+00:06:43,392 --> 00:06:45,552
 That's bad, but it isn't a government.
 
 152
-00:06:42,702 --> 00:06:44,522
+00:06:45,552 --> 00:06:47,372
 So one choice misses both.
 
 153
-00:06:44,522 --> 00:06:47,742
+00:06:47,372 --> 00:06:50,592
 So it's internal, and not
 nation-state sponsored.
 
 154
-00:06:49,320 --> 00:06:51,160
+00:06:52,170 --> 00:06:54,010
 When you get to work tomorrow, look up.
 
 155
-00:06:51,160 --> 00:06:54,640
+00:06:54,010 --> 00:06:57,490
 If there's a camera, ask whether
 anybody ever changed its password.
 
 156
-00:06:54,800 --> 00:06:58,768
+00:06:57,650 --> 00:07:01,618
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 157
-00:06:58,768 --> 00:07:02,200
+00:07:01,618 --> 00:07:05,050
 and a simulation about a
 company with doors like these.
 
 158
-00:07:02,340 --> 00:07:05,540
+00:07:05,190 --> 00:07:08,390
 In the next video, we'll
 stand at one door, and watch.
 
 159
-00:07:05,540 --> 00:07:07,190
+00:07:08,390 --> 00:07:10,040
 Three requests get to a firewall,
 
 160
-00:07:07,190 --> 00:07:09,325
+00:07:10,040 --> 00:07:12,175
 it checks each one
 against a list of rules,
 
 161
-00:07:09,325 --> 00:07:11,920
+00:07:12,175 --> 00:07:14,770
 and one of them gets
 through that shouldn't.
 
 162
-00:07:11,920 --> 00:07:12,780
+00:07:14,770 --> 00:07:15,630
 See you there.

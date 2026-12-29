@@ -3,171 +3,324 @@ number: 3.5
 title: Closing the audit file: // 60 days or 14
 subtitle: When the clock starts, and what you can do after it stops
 bear: hourglass
-question: MCQ-AUD-01350
-years: as recorded
+voice: Rob
+spoken: shine
+links: Engagement Documentation: the chapter and practice questions
 ---
 
-## The files that changed (hook)
+## After the audit, the file closes (hook)
 
 ```screen
-# The reports were out, and then the files changed
-[left 42]
-image after-hours 4:3 ;; An auditor alone at a desk late at night, sliding a new page into a thick binder taken from a shelf of finished files
+# After the audit, __@ti1 the file closes__
+[left 38]
+image wrap-file 1:1 w=500
 [right]
-table tight KPMG, 2019 | 
-- @wp Changed workpapers | <After the reports were out
-- @ex Shared the answers | <To training exams
-- (total) @pay The penalty | <$50 million
-small Source: SEC press release 2019-95
+big The audit file
+list plain
+- @what What you __@b1 tested__, and what you __@b2 found__
+- @proof It is __@b3* the proof behind the report__
+- @lock After a deadline, // __@b4=yellow nothing can come out__
+--- @kp
+# At KPMG, inspections __@ti2 kept finding problems__
+logo kpmg
+[left 38]
+image magnifier 1:1 w=460
+[right]
+big @insp Inspectors read __@afr finished files__
+list plain
+- @who They are from the Public Company // Accounting Oversight Board (__@pc PCAOB__)
+- @rate In KPMG's files, they found // "a __@hi=line high rate__ of audit deficiency findings"
+small @rate SEC press release 2019-95, June 17, 2019
+--- @swap
+# So some of its people __@ti3 changed old papers__
+logo kpmg
+[left 38]
+image swap-page 1:1 w=480
+[right]
+list numbers
+- @s1 They got __@s1a secret lists__ of which // audits would be inspected next
+- @s2 They __@s2a went back__ to those files
+- @s3 They revised the papers // __@s3a=yellow* after the reports were out__
+--- @cost
+# KPMG paid, and __@ti4 admitted the facts__
+logo kpmg
+[left 38]
+image gavel 1:1 w=460
+[right]
+big ((@fifty $50 million)), in 2019
+list plain
+- @forx For __@fx1 changing audit papers__ // after the fact
+- @cheat And for cheating on // the firm's own training exams
+small SEC press release 2019-95, June 17, 2019
 ```
 
-An audit firm finds out which of its audits the inspectors are going to look at. Those audits are over, and the reports went out a while ago. So somebody says, let's open those files again, and make them look better. That really happened, at {KPMG|K P M G}. In 2019, the SEC charged the firm [wp] over workpapers that were changed after the reports had been issued, [ex] and over people who shared the answers to training exams. [pay] {KPMG|K P M G} admitted the facts, and paid a penalty of $50 million. [title] In this video, we'll see when an audit file closes, what you can do before then, and what you can never do after.
+Every audit leaves a file behind it. [what] It shows what you [b1] tested, and what you [b2] found, so [proof] it's [b3] the proof behind the report. After the audit, [ti1] that file has to close. [lock] And once it has, [b4] nothing can come out. [kp] Here's why anybody cares. [insp] Inspectors come in later, and read [afr] finished files. [who] For public companies, they're from the [pc] PCAOB. [rate] At {KPMG|K P M G}, one of the biggest audit firms in the world, [ti2] they kept finding problems, at what the SEC called [hi] a high rate. [swap] So some of its people [ti3] did something about it. [s1] They got hold of [s1a] secret lists of which audits would be inspected next. [s2] They [s2a] went back to those files, and [s3] they revised the papers, [s3a] after the reports were already out. [cost] In 2019, {KPMG|K P M G} paid a penalty of [fifty] $50 million. [forx] That was for [fx1] changing the papers, [cheat] and for cheating on its own training exams. And it [ti4] admitted the facts. [title] In this video, we'll find out [dates clocks] when a file has to close, [tidy] what you can do before that, and [late reasons] what you can still do after. Then we'll see [keep] how long you keep it, [andersen] and what happened when a firm shredded its papers instead.
 
-## Two dates in March (dates)
+## Two dates that sound the same (dates)
 
 ```screen
-# The clock starts when the client can use the report
-timeline 0..12
-- @work 0.8 February 24 ;; Last test done
-- @dated 5 February 28 ;; Report dated
-- @rel 9.6 w=360 March 10 ;; Report released
-- @clk span green 9.6..12 The clock
-[left 50]
+# We audit __@ti1 two companies__
+cards h=300
+- @g1 ![canoe-shop] __@g1+0.3 Grizzly Inc.__ ;; Makes canoes ;; __@gp A private company__
+- @h1 ![cinema] __@h1+0.3 Honey Entertainment__ ;; Runs movie theaters ;; __@hp A public company__
+--- @rep
+# First, __@ti2 the date on the report__
+[left 38]
+image report 1:1 w=460
+[right]
+big @rep The report date: __@f28 February 28__
 list ticks
-- @d1 The evidence is in
-- @d2 The workpapers are reviewed
+- @e1 You have __@e1a enough evidence__, // and somebody has reviewed it
+- @e2 The statements are finished, __@e2a notes included__
+- @e3 Management has said that they are __@e3a its own__
+--- @rel
+# The clock starts on __@ti3* the release date__
+timeline -3..17.5 pad=0
+- year gray -3..17.5 Year 2
+- @d1 0 w=300 __@d1+0.3 February 24__ ;; Our last test
+- @d2 4 ^ w=360 __@d2+0.3 February 28__ ;; The report date
+- @d3 14 w=440 __@d3+0.3 March 10__ ;; The report release date
+note @perm Report release date ;; The day that you __@pm let the client use the report__
+```
+
+Let's say that we audit [ti1] two companies. [g1] Grizzly Inc. makes canoes, and it's [gp] private. [h1] Honey Entertainment runs movie theaters, and it's [hp] public. [rep] Every report has [ti2] a date on it. Here, it's [f28] February 28, for both. You can't pick just any date. By then, [e1] you need [e1a] enough evidence, and somebody has to have reviewed it. [e2] The statements have to be finished, [e2a] with their notes. [e3] And management has to have said that those statements are [e3a] its own. [rel] So here's the order. [d1] We finish our last test on February 24. [d2] The report is dated February 28. [d3] And on March 10, both reports go out. That's called the release date, [perm] the day that you [pm] let the client use the report. The two dates sound the same, and the exam knows it. The clock for closing the file starts on [ti3] the release date.
+
+## How long you have (clocks)
+
+```screen
+# On March 10, __@ti1 two clocks__ start
+timeline -10..70 pad=0
+- year gray -10..70 Year 2
+- 0 w=260 March 10 ;; Both reports go out
+- @hny 14 w=300 __@m24 March 24__ ;; Honey Entertainment
+- @grz 60 w=300 __@m9 May 9__ ;; Grizzly Inc.
+- @hny span green 0..14 14 days
+- @grz span gray row=2 0..60 60 days
+note @dcd Documentation completion date ;; The last day to __@fin finish putting the file together__
+--- @who2
+# __@ti2 Whose rule__ is it?
+table | Grizzly Inc. | Honey Entertainment
+- @w1 The company is | __@w1a Private__ | @w4 __@w4a Public__
+- @w2 The rule comes from | __@w2a The AICPA__ | @w5 __@w5a The PCAOB__
+- @w3 The file closes within | ((@w3a 60 days)) | @w6 ((@w6a 14 days))
+small American Institute of CPAs (AICPA), AU-C 230. PCAOB, AS 1215.
+--- @old
+# __@ti3=yellow 45 days__ is the old rule
+stack max=45 For public companies
+- @old gray 45 __@o45 45 days__ ;; What the PCAOB used to allow
+stack max=45
+- @new14 green 14 __@n14* 14 days__ ;; What it allows now
+text @every Every firm is on 14 days for fiscal years that begin // on or after __@dec15 December 15, 2025__
+```
+
+How long do you have? [ti1] That depends on the client. [hny] For Honey, you have 14 days, so its file has to close by [m24] March 24. [grz] For Grizzly, you have 60 days, so that's [m9] May 9. [dcd] The exam calls this the documentation completion date. It's the last day to [fin] finish putting the file together. [who2] Why are they different? It's a question of [ti2] whose rule it is. [w1] Grizzly is [w1a] private, so [w2] you follow [w2a] the AICPA, [w3] and that gives you [w3a] 60 days. [w4] Honey is [w4a] public, so [w5] you follow [w5a] the PCAOB, [w6] and you get [w6a] 14. [old] And if your notes say [ti3] 45 days for a public company, they're old. The PCAOB used to allow [o45] 45. [new14] Now it's [n14] 14. [every] Small firms got one more year to get used to that, but for any fiscal year that begins on or after [dec15] December 15, 2025, it's 14 for everybody.
+
+## What you can do before it closes (tidy)
+
+```screen
+# Until then, you can __@ti1 tidy up__
+[left 38]
+image refile 1:1 w=480
 [right]
 list ticks
-- @d3 The statements are finished
-- @d4 Management takes responsibility
+- @a1 Put the papers __@a1a in order__
+- @a2 Add __@a2a cross-references__
+- @a3 Sign off on the __@a3a checklists__
+- @a4 Throw out __@a4a old drafts__
+--- @m15
+# On March 15, __@ti2 what can we still do__?
+cards h=270
+- @w1 ![typing] __@w1a Write up a test__ from February 24 ;; __@w1b We all agreed on the result__ by February 28 ;; @y1! __@y1+0.4* Yes__
+- @w2 ![packages] Test __@w2a ten more shipments__ ;; It would be new evidence ;; @n1! __@n1+0.4=yellow* No__
+--- @need
+# What if you really __@ti3 need new work__?
+[left 38]
+image search 1:1 w=460
+[right]
+big @fact A subsequently discovered fact
+list plain
+- @fact2 It was __@fct already true__ on the report date
+- @do You __@doa do the work__
+- @lab You __@laba* label it as an addition__: // __@lw when__ you did it, __@lwh who__ did it, and __@ly why__
 ```
 
-Let's go back to Grizzly, from the last video. [work] The last test is done on February 24. [dated] The report is dated February 28. What has to be true by then? [d1] You have all of your evidence. [d2] Somebody has reviewed the workpapers. [d3] The financial statements are finished, notes and all, [d4] and management has said that they're responsible for them. So most of the file is done before you even date the report. [rel] Then on March 10, your firm lets Grizzly use it. That's called the report release date. A question will often give you both dates, so be careful. [clk] The clock starts on this one.
+So what do you do with those days? Mostly, you [ti1] tidy up. [a1] You put the papers [a1a] in order, [a2] and add [a2a] cross-references, so that one page points to another. [a3] You sign off on [a3a] the checklists. [a4] And you throw out [a4a] old drafts that a newer page has replaced. What you can't do is go back to auditing. [m15] Say that it's [ti2] March 15, and both files are still open. [w1] The senior wants to [w1a] write up a test from February 24. The work was done, and the team talked about it and [w1b] agreed on the result, all before the report date. [y1] So that's fine. [w2] Then the senior wants to test [w2a] ten more shipments. [n1] That isn't tidying up. It's new evidence, for a report that's already out. [need] Now, sometimes you really do [ti3] need new work. [fact] You might find out about [fact2] something that was [fct] already true on the report date, and nobody told you. [do] Then you [doa] do the work, [lab] and you [laba] label it as an addition. You write down [lw] when you did it, [lwh] who did it, and [ly] why.
 
-## Two clocks (clock)
-
-```screen
-# Same release date, two different clocks
-timeline 0..60 pad=125
-- @both 0 w=250 March 10 ;; Both released
-- @mar 14 w=300 March 24 ;; Honey closes
-- @may 60 w=250 May 9 ;; Grizzly closes
-- @pub span green 0..14 Public: 14 days
-- @priv span gray row=2 0..60 Private: 60 days
-note @old Did you learn 45 days? ;; That was the old rule for public companies
-```
-
-How long do you have? It depends on who the client is. [both] Say that your firm released two reports on March 10. One is Grizzly's, and the other is for Honey Entertainment, which is a public company. [priv] Grizzly is private, so you follow the AICPA. You have 60 days to put the final file together, [may] and that takes you to May 9. [pub] Honey is public, so you follow the PCAOB, and you only have 14 days. [mar] Its file closes on March 24. That last day has a name, the documentation completion date. [old] And if your notes say 45 days for a public company, they're out of date. The PCAOB cut it to 14, for fiscal years beginning on or after December 15, 2024. Firms that issued reports for 100 or fewer public companies in 2024 got one more year.
-
-## What you can still do (tidy)
+## What you can do after it closes (late)
 
 ```screen
-# Finish the paperwork, but don't start new work
-timeline 0..12
-- @t1 1.2 w=420 February 24 ;; Test done and agreed
-- @t2 4.2 w=300 February 28 ;; Report dated
-- @t3 7.5 w=300 March 10 ;; Report released
-- @t4 10.9 w=330 March 15 ;; She writes it up
-table On March 15 | In the file?
-- @a1 Sort, cross-reference, and sign off | <Yes
-- @a2 Write up the February 24 test | <Yes, the evidence isn't new
-- @a3 Test ten more shipments | <No, that's new work
-```
-
-So what are you allowed to do in those days? It's mostly housekeeping. [a1] You sort the file, you add cross-references, you sign off on the checklists, and you throw out old drafts. Now here's a harder one. [t1] On February 24, the senior tested Grizzly's last few shipments of the year. She talked it over with her manager, and they agreed on the result. [t2] The report was dated, [t3] and it was released. [t4] It's March 15 now, and she never wrote the test up. Can she do it now? [a2] Yes. She had the evidence, and the team had agreed on it, before the report date. Only the writing is late. [a3] But what if she decides to test ten more shipments? That's new work, and you can't file it as if it had supported the report. If you ever do have to test something after the report date, because you've learned something new, you label it as an addition.
-
-## After the file closes (locked)
-
-```screen
-# Once it closes, you can add, but never take away
+# After the deadline, __@ti1 it only grows__
+[left 38]
+image case-closed 1:1 w=460
+[right]
+big The file is closed
+list
+- (x@del) @del You cannot __@del+0.4=yellow delete__ a page
+- (x@rpl) @rpl You cannot __@rpl+0.4=yellow replace__ one
+- (v@add) @add You can still __@add+0.4* add__ one
+--- @jul
+# In July, __@ti2 an inspector has a question__
+[left 55]
+doc Sales testing ;; Honey Entertainment, Year 1
+- Sales tested | __@s40 40__
+- Errors found | None
+- (hl@how) How we chose them |
+- Prepared by the senior | February 18
+- Reviewed by the partner | February 23
+[right]
+image asks-page 1:1 w=470
+text @how How did you choose these?
+--- @memo
+# The old page stays, and __@ti3 a memo goes in__
 [left 47]
-doc Revenue testing ;; Honey Entertainment
-- @o1 Sales tested | 40
-- @o2 Prepared | February 18
-- @o3 Reviewed | February 23
-- (total) @o4 ==@stay It stays in the file==
+doc Sales testing ;; Honey Entertainment
+- Sales tested | 40
+- Errors found | None
+- How we chose them |
+- Prepared | February 18
+- Reviewed | February 23
 [right]
-doc Memo added to the file ;; Honey Entertainment
-- @when When | July 8
-- @who Written by | The senior
-- @who2 Reviewed by | The partner
-- @why Why | Inspectors asked how we chose the sales
+doc Memo ;; Added on __@on8 July 8, Year 2__
+- @mw __@mwa Who__ | By the senior, // reviewed by the partner
+- @my __@mya Why__ | The PCAOB's inspectors // asked about this page
+- @mh What | How we chose the 40 sales
+--- @never
+# __@ti4=yellow Two shortcuts__ that you can never take
+cards h=270
+- @c1 ![swap-page] __@c1a=yellow Swap in a better page__ ;; __@c1b Some people at KPMG did__
+- @c2 ![calendar] __@c2a=yellow Date the memo February__ ;; It was written in July
 ```
 
-Now it's July. Honey's file closed back in March, and the PCAOB's inspectors are looking at it. [o1] They open the page on revenue, and they see that you tested 40 sales. [o2] They can see when it was prepared, [o3] and when it was reviewed. But they can't tell how you picked those 40. You did it properly. You just didn't write it down very well. So do you fix the page? No. [o4] That page stays exactly the way it was. [stay] After the file closes, nothing gets deleted, and nothing gets replaced. What you can do is add something. You write a memo, and it says three things: [when] when it was added, [who] who wrote it [who2] and who reviewed it, [why] and why. Put that next to the story we started with. An honest addition tells everybody that it's an addition.
+After the deadline, the rule gets simple. The file [ti1] can grow, and it can't shrink. [del] You can't delete a page, [rpl] and you can't replace one. [add] But you can still add one. [jul] Here's how that works. In July, [ti2] an inspector is reading Honey's file. They stop at the page on sales. It says that we tested [s40] 40 sales, [how] but it never says how we chose them. We did choose them properly. We just didn't write it down. [memo] So the old page stays exactly as it is, and [ti3] we add a memo. It has [on8] the date that we really wrote it, July 8. It says [mw] [mwa] who wrote it, and who reviewed it. And it says [my] [mya] why: the inspectors asked. [mh] Then it answers the question. [never] There are [ti4] two shortcuts here, and you can't take either one. [c1] You can't [c1a] swap in a better page. [c1b] That's what those people at {KPMG|K P M G} did. [c2] And you can't [c2a] put a February date on something that you wrote in July.
+
+## Why you would add something (reasons)
+
+```screen
+# __@ti1 Two reasons__ to add something late
+cards h=270
+- @r1 ![magnifier] __@r1a Somebody checks the file__ ;; An inspector, or __@prv another firm__, in a peer review ;; __@r1b You explain work that you did__
+- @r2 ![search] __@r2a You learn an old fact__ ;; It was already true on the report date ;; __@r2b You add what you did about it__
+--- @fake
+# One of Grizzly Inc.'s __@ti2 customers was never real__
+buckets h=190
+- @b1 ![letter] This stays
+  - @b1 __@b1a Its signed confirmation__
+  - @b2 Our old conclusion, __@b2a=yellow even though it was wrong__
+- @b3 ![add-memo] This goes in
+  - @b3 A memo with __@b3a today's date__
+  - @b4 __@b4a What we learned__, and what we did
+```
+
+You'll usually add something for one of [ti1] two reasons. [r1] The first is that somebody [r1a] checks the file. It might be an inspector, or it might be [prv] another firm, in what's called a peer review. They need [r1b] a better explanation of work that you already did. [r2] The second is that you [r2a] learn an old fact, one that was already true on the report date, and you have to [r2b] add what you did about it. [fake] Say that in August, we find out that one of Grizzly's customers [ti2] was never real. But there's a signed confirmation from that customer in our file. It's embarrassing, and you'd love to take it out. [b1] It [b1a] stays. [b2] So does our old conclusion, [b2a] even though it was wrong. [b3] What goes in is a memo, with [b3a] today's date, [b4] that says [b4a] what we learned, and what we did about it.
+
+## Two files, on May 1 (try)
+
+```screen
+# __@ti1 When does each file close__?
+table | Cub Co. | Ursa Corp.
+- @t1 The company is | __@t1a Private__ | __@t1b Public__
+- @t2 Report date | __@t2a=yellow March 27__ | March 27
+- @t3 Report release date | __@t3a April 1__ | April 1
+- @t4 The file closes | @cub! ((@c31 May 31)) | @urs! ((@u15 April 15))
+--- @may
+# On May 1, we find __@ti2 an old draft__ in each file
+timeline -9..67 pad=0
+- year gray -9..67 Year 2
+- 0 w=200 April 1 ;; Released
+- 14 w=300 April 15 ;; Ursa Corp. closed
+- @may 30 ^ w=240 __@may+0.3 May 1__ ;; Today
+- 60 w=230 May 31 ;; Cub Co. closes
+- span green 0..60 Cub Co.: 60 days
+- span gray row=2 0..14 Ursa Corp.
+list
+- (v@cd) @cd! Cub Co.: __@cda* throw it out__
+- (x@ud) @ud! Ursa Corp.: __@uda=yellow* it stays__
+```
+
+Let's try it on two more clients. [t1] Cub Co. is [t1a] private, and Ursa Corp. is [t1b] public. [t2] Both reports are dated [t2a] March 27, [t3] and both are released on [t3a] April 1. So [ti1] when does each file close? [t4] First, which date do you start from? Not March 27. You count from April 1. [cub] Cub is private, so it gets 60 days. That's [c31] May 31. [urs] Ursa is public, so it gets 14, and that's [u15] April 15. [may] Now it's May 1, and in each file, you find [ti2] an old draft that nobody needs. Can you throw it out? [cd] Cub's file is still open, so yes, [cda] out it goes. [ud] Ursa's file closed two weeks ago. Useless or not, [uda] that draft stays.
 
 ## How long you keep it (keep)
 
 ```screen
-# Then the file has to last for years
-timeline 0..7.6 pad=170
-- @k0 0 w=330 March 10, Year 2 ;; Both released
-- @k5 5 w=360 March 10, Year 7 ;; Grizzly's ends
-- @k7 7 w=360 March 10, Year 9 ;; Honey's ends
-- @five span gray 0..5 Private: 5 years
-- @seven span green row=2 0..7 Public: 7 years
-cards
-- @c1 :lock: Confidential ;; And safe from changes
-- @c2 :folder-check: Readable ;; To the last day
-```
-
-And then you keep it. [k0] The years are counted from that same day, the day the report was released, and not from the day that the file closed. [five] For Grizzly, it's at least 5 years, [k5] so the file stays until March of Year 7. [seven] For Honey, it's 7, [k7] which is March of Year 9. The firm can keep it for longer if it wants to. And keeping it means more than putting it in a box. [c1] It has to be confidential, and nobody should be able to change it without leaving a trace. [c2] And you have to be able to find it and read it, right to the end.
-
-## Your turn (try)
-
-```screen
-# It's May 1. Can you throw out an old draft?
-[left 62]
-table tight | Cub Co. | Ursa Corp.
-- @t1 The company is | Private | Public
-- @t2 Report dated | March 27 | March 27
-- @t3 Report released | April 1 | April 1
-- @a1! File closes | @a2! May 31 | @a1! April 15
-- @a1! Throw out the draft? | @yes! Yes | @no! No
+# __@ti1 Five years__, or __@ti2 seven__
+timeline 1.4..10 pad=0
+- @k0 2.19 w=300 __@k0+0.4 March 10, Year 2__ ;; Both reports go out
+- @k5 7.19 w=280 __@k5a March 10, Year 7__ ;; Grizzly Inc.
+- @k7 9.19 w=280 __@k7a March 10, Year 9__ ;; Honey Entertainment
+- @k5 span gray 2.19..7.19 5 years
+- @k7 span green row=2 2.19..9.19 7 years
+--- @min
+# Those are __@mn1 minimums__
+[left 38]
+image government 1:1 w=460
 [right]
-countdown
+big @elm El Mirage, a city in Arizona
+list plain
+- @elc A city is __@el1 not a public company__, // so its auditor could stop at 5 years
+- @elq Its auditor promises "at __@el2=line least seven years__"
+small @elq City of El Mirage, Arizona, audit engagement letter, June 9, 2025
+--- @safe
+# Until then, the file has to stay __@ti3 safe__
+cards h=230
+- @p1 ![cabinet-guard] __@p1a Private__ ;; Only the right people can open it
+- @p2 ![locked-files] __@p2a Unchanged__ ;; Nobody can quietly edit it
+- @p3 ![laptop] __@p3a Readable__ ;; You can still find it and open it
+--- @elec
+# What that means for __@ti4 electronic files__
+table The risk | What a firm does about it
+- @q1 The wrong person gets in | __@q1a Access controls__
+- @q2 Somebody changes a page | __@q2a An audit trail__: a record of every change
+- @q3 A page did not scan | __@q3a Check every scan__ before the paper goes
 ```
 
-Try one. Your firm has two more clients. [t1] Cub is private, and Ursa is public. [t2] Both reports are dated March 27, [t3] and both were released on April 1. Now it's May 1. In each file, somebody finds an old draft of a memo that isn't needed anymore. Can you throw them out? [stop] Stop the video here, and work it out. [pause 8] [a1] Start with Ursa. It's public, so it's 14 days from April 1, and the file closed on April 15. [no] The draft stays. You could have thrown it out in April, but now you're too late, even though it's no use to anyone. [a2] For Cub, count 60 days. There are 29 left in April, and 31 in May, so the file closes on May 31. [yes] It's still open, and the draft can go.
+A closed file still has a long life ahead of it. [k0] You count from the same day, the release date. [k5] For a private company like Grizzly, you keep it [ti1] five years, until [k5a] March of Year 7. [k7] For a public one like Honey, it's [ti2] seven, until [k7a] March of Year 9. [min] And those are [mn1] minimums. A firm can keep its papers longer, and some laws say that it has to. [elm] Take El Mirage, a city in Arizona. [elc] A city [el1] isn't a public company, so five years would do. [elq] But its auditor promises to keep the papers for [el2] at least seven. [safe] All that time, the firm has to [ti3] look after it. [p1] It stays [p1a] private. [p2] It stays [p2a] unchanged. [p3] And it stays [p3a] readable, so you can find it and open it years from now. [elec] For [ti4] electronic files, that takes some work. [q1] You need [q1a] access controls, so that only the right people get in. [q2] You need [q2a] an audit trail that records every change. [q3] And if you scan paper, [q3a] check that every page came out before you throw the paper away.
 
-## The rules side by side (recap)
+## The firm that shredded its papers (andersen)
 
 ```screen
-# From the day the client can use the report
+# In 2001, __@ti1 Enron was falling apart__
+[left 38]
+image shredder 1:1 w=480
+[right]
+list plain
+- @sec The SEC was __@sec1 asking questions__
+- @aa Enron's auditor was __@aa1 Arthur Andersen__
+- @pol Andersen told its people to follow // its __@pol1 document retention policy__
+text @des "__@des1=line substantial destruction__ of // paper and electronic documents"
+small @des Arthur Andersen LLP v. United States, // 544 U.S. 696 (2005)
+--- @pw
+# What did __@ti2 the policy itself__ say?
+text @qt "in cases of __@thr=line threatened litigation__, ... // __@nod=line no related information will be destroyed__"
+small @qt Andersen's own policy, quoted in 544 U.S. 696 (2005)
+timeline 0..12
+- @o1 1.5 w=360 __@o1+0.3 October 2001__ ;; The shredding begins
+- @o2 6 w=360 __@o2+0.3 November 8__ ;; The SEC's subpoena arrives
+- @o3 10.5 w=360 __@o3+0.3 November 9__ ;; "No more shredding"
+--- @court
+# How the case __@ti3 ended__
+cards h=250
+- @j1 ![jury] __@j1a 2002__ ;; A jury convicted Andersen
+- @j2 ![courthouse] __@j2a 2005__ ;; The Supreme Court __@rev* reversed the conviction__ ;; The jury had been told // the wrong thing about the law
+text @les If you expect an investigation, __@les1* you destroy nothing__
+```
+
+There's one time when none of those dates matter. [ti1] In 2001, the energy company Enron was falling apart. [sec] The SEC was [sec1] asking questions. [aa] And that October, Enron's auditor, [aa1] Arthur Andersen, [pol] told its people to follow the firm's [pol1] document retention policy. What came next, the Supreme Court later called [des] [des1] "substantial destruction of paper and electronic documents." [pw] The strange part is what [ti2] the policy said. [qt] When somebody is [thr] threatening to sue, [nod] "no related information will be destroyed." But [o1] the shredding went on from October [o2] until the SEC's subpoena came on November 8. [o3] The next day, an e-mail went out: no more shredding. [court] So [ti3] what happened to the firm? [j1] In [j1a] 2002, a jury convicted Andersen. [j2] And in [j2a] 2005, the Supreme Court, with every justice agreeing, [rev] reversed that conviction, because the jury had been told the wrong thing about the law. You don't need the legal details. [les] Just remember that if you expect an investigation, [les1] you destroy nothing, no matter what the calendar says.
+
+## The whole thing on one screen (recap)
+
+```screen
+# From the release date to the last day
 recap
-- @r1 The clock starts | Report release date
-- @r2 Private company | 60 days to finish, 5 years to keep
-- @r3 Public company | 14 days to finish, 7 years to keep
-- @r4 Before the file closes | Tidy up, but no new work
-- @r5 After it closes | Add, with when, who, and why
+- @r1 :calendar-check: The clock starts | On __@z1* the release date__, not the report's date
+- @r2 :timer: The file closes | __@z2* 60 days__ if it is private, __@z3* 14__ if it is public
+- @r3 :folder-open: Before it closes | __@z4* Tidy up__, with no new testing
+- @r4 :lock: After it closes | __@z5* Only add__: when, who, and why
+- @r5 :archive: Keep it | __@z6* 5 years__ if it is private, __@z7* 7__ if it is public
+- @r6 :triangle-alert: If trouble is coming | __@z8=yellow* Destroy nothing__
 ```
 
-So here it is. [r1] Everything counts from the release date. [r2] A private company gives you 60 days, and then 5 years. [r3] A public company gives you 14 days, and then 7 years. The shorter deadline goes with the longer wait. [r4] Until the file closes, you can tidy it up. [r5] After that, you never take anything out. You add, and you say when, who, and why.
-
-## One from the book (question)
-
-Now one from the practice set. It's about Polar, and it gives you two dates in March. Work out which kind of company Polar is, and which date counts. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Which clock, and from which day?
-[left 40]
-table tight Ask | Polar
-- @w1 What kind? | <Public
-- @w2 How long? | <14 days
-- @w3 From when? | <March 9
-- (total) @ok The file closes | <March 23
-[right]
-answers
-- @x1 March 16, Year 2 ;; Counts from the report date
-- @ok March 23, Year 2
-- @x2 April 23, Year 2 ;; The old 45 days
-- @x3 May 8, Year 2 ;; 60 days, for a private company
-```
-
-[w1] Polar is an issuer. That's a public company, [w2] so it's 14 days. [w3] The report was dated March 2, but Polar could use it from March 9. That's the release date. [ok] 14 days after March 9 is March 23. [x1] If you got March 16, you counted from the date on the report. [x2] April 23 is the old rule, 45 days. [x3] And May 8 is 60 days, which would be right if Polar were private.
+So, one more time. [r1] The clock starts on [z1] the release date, not the date on the report. [r2] You have [z2] 60 days for a private company, and [z3] 14 for a public one. [r3] Before the file closes, you can [z4] tidy up, but you don't do new testing. [r4] After it closes, you can [z5] only add, and you say when, who, and why. [r5] You keep it for [z6] 5 years, or [z7] 7 for a public company. [r6] And if you expect an investigation, [z8] destroy nothing.
 
 ## Where to go next (outro)
 
-So check the kind of company first, and then find the release date. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll sit down with the audit committee, and see what the auditor has to tell them before, during, and after the audit. [date] See you there.
+A closed file tells the truth about the work, mistakes included, and that's what makes it worth something. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll sit down with an audit committee, and see what we have to tell it, and when. [date] See you there.

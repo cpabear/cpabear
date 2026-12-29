@@ -3,182 +3,353 @@ number: 7.1
 title: Which evidence // would you trust?
 subtitle: Six pieces of evidence for one balance
 bear: scale
-question: MCQ-AUD-00451
+voice: Rob
+spoken: shine
+links: Audit Evidence: the chapter, practice questions, and simulations
 ---
 
-## Six out of six (hook)
+## What audit evidence is (hook)
 
 ```screen
-# Six pieces of evidence, and all of them say $240,000
-svg h=560
-<g data-at="p1"><icon name="user" x="260" y="0" size="64" /><text x="260" y="122" text-anchor="middle">Controller's</text><text x="260" y="164" text-anchor="middle">word</text></g>
-<g data-at="p2"><icon name="table" x="840" y="0" size="64" /><text x="840" y="122" text-anchor="middle">Controller's</text><text x="840" y="164" text-anchor="middle">spreadsheet</text></g>
-<g data-at="p3"><icon name="notebook-text" x="1420" y="0" size="64" /><text x="1420" y="122" text-anchor="middle">Bear's</text><text x="1420" y="164" text-anchor="middle">ledger</text></g>
-<g data-at="p4"><icon name="files" x="260" y="300" size="64" /><text x="260" y="422" text-anchor="middle">Scan of a</text><text x="260" y="464" text-anchor="middle">signed letter</text></g>
-<g data-at="p5"><icon name="signature" x="840" y="300" size="64" /><text x="840" y="422" text-anchor="middle">The signed</text><text x="840" y="464" text-anchor="middle">original</text></g>
-<rect data-at="one" data-fx="sweep" data-hide="1" x="1297.3" y="409.4" width="245.3" height="14.8" fill="var(--marker)" />
-<rect data-at="one" data-fx="sweep" data-hide="1" x="1333.5" y="451.4" width="172.9" height="14.8" fill="var(--marker)" />
-<g data-at="p6"><icon name="mail" x="1420" y="300" size="64" /><text x="1420" y="422" text-anchor="middle">Panda's reply,</text><text x="1420" y="464" text-anchor="middle">sent to us</text></g>
+# Evidence has to be __@ti1 two things__
+[left 38]
+image audit 1:1 w=500
+[right]
+big __@ev* Audit evidence__
+list plain
+- @ev What you use to decide // if __@ev3 the numbers are right__
+- @suf Sufficient: is there __@suf2* enough__ of it?
+- @app Appropriate: is it __@app2* any good__?
+--- @sat
+# Satyam said it had __@ti2 a lot of cash__
+svg h=160
+<picture name="bank" x="85" y="156" width="160" height="152" />
+<picture name="bank" x="367" y="156" width="160" height="152" />
+<picture name="bank" x="649" y="156" width="160" height="152" />
+<picture name="bank" x="931" y="156" width="160" height="152" />
+<picture name="bank" x="1213" y="156" width="160" height="152" />
+<picture name="bank" x="1495" y="156" width="160" height="152" />
+stack max=1000 What the company, a technology firm in India, said it had at six banks
+- @bil gray 1000 __@bil2 More than $1 billion__
+stack max=1000 What was really there, as its chairman admitted in January 2009
+- @adm green 70 __@adm2 About $70 million__
+--- @two
+# Two replies __@ti3 about one bank__, in 2008
+svg h=540
+<picture name="bank" x="150" y="410" width="260" height="260" />
+<picture name="audit" x="1410" y="420" width="300" height="300" />
+<road y="140" from="320" to="1230" around="775" data-at="co" />
+<picture name="office" x="775" y="226" width="190" height="200" />
+<text x="775" y="282" text-anchor="middle" data-at="co">Through the company</text>
+<text x="1070" y="102" text-anchor="middle" data-at="co" ring="c1*">$176 million</text>
+<road y="420" from="320" to="1230" data-at="di" class="green" />
+<text x="775" y="490" text-anchor="middle" data-at="di">Straight from the bank</text>
+<text x="1070" y="382" text-anchor="middle" data-at="di" ring="c0=black">None</text>
+<text x="150" y="470" text-anchor="middle" class="sm">The bank</text>
+<text x="1410" y="480" text-anchor="middle" class="sm">The auditor</text>
+small @two PCAOB Release No. 105-2011-002, April 5, 2011
+--- @quo
+# The two replies __@ti4=yellow did not agree__
+[left 38]
+image two-replies 1:1 w=490
+[right]
+text @quo "The engagement team __@nos=line took no steps__ // to investigate further this potentially // __@inv=line conflicting audit evidence__."
+small @quo PCAOB, April 5, 2011
+text @pth It matters __@pth2* how the evidence reached you__
 ```
 
-Bear Co. says that one of its customers, Panda Industries, owes it $240,000. You're the auditor, and by Friday, you've got six pieces of evidence. [p1] The controller told you. [p2] There's a spreadsheet, [p3] a ledger, [p4] a scan of a letter, [p5] the letter itself, [p6] and a reply from Panda. Every one of them says $240,000. So you're done, right? Six out of six. Well, not so fast. Five of those six came to you through the same person. [one] Only one of them didn't. [title] In this video, we'll put all six in order, from the one that you'd trust least to the one that you'd trust most.
+Audit evidence is [ev] everything that an auditor uses to decide if [ev3] the numbers are right. Our opinion rests on it, so it has to be [ti1] two things. [suf] Sufficient, which means that there's [suf2] enough of it. [app] And appropriate, which means that it's [app2] good. Some of it is a lot better than the rest, and here's a case that shows why. [sat] Satyam was a large technology company in India. It said that it had [ti2] a lot of cash: [bil] more than [bil2] $1 billion, at six banks. [adm] It really had about [adm2] $70 million. [two] The PCAOB said that Satyam's auditor had a warning in 2008: [ti3] two replies about the same bank. [co] One had come through the company, and it showed about [c1] $176 million in deposits. [di] The other had come straight from the bank, and it showed [c0] none. None at all. [quo] So the two replies [ti4] didn't agree. And the auditor, it said, [nos] took no steps to look into this, quote, "potentially [inv] conflicting audit evidence." [pth] So it matters what a piece of paper says, and it matters [pth2] how it reached you. [title] In this video, we'll take six pieces of evidence, and [order] put them in order, from the weakest to the strongest. We'll see what makes a good one [drop] lose its value, and what [relevant] even the best one can't tell you. Then we'll look at [entity] a report that the company made, [enough] how much evidence is enough, and [old] what to do when you can't get it.
 
-## Two questions about any evidence (two)
+## One number to check (six)
 
 ```screen
-# Is there enough of it, and is it any good?
-tree
-- @ev Audit evidence
-  - @suf Sufficient ;; Is it enough?
-  - @app Appropriate ;; Is it any good?
-    - @rel Relevant ;; Does it answer the question?
-    - @rely ==@rely+0.5 Reliable== ;; Can you believe it?
+# Panda Industries __@ti1 has not paid yet__
+cards h=290
+- @bc ![chair-factory] Bear Co. ;; Makes __@bc2 garden chairs__
+- @pi ![beach-hotel] Panda Industries ;; Runs __@pi2 hotels__
+text @rec Bear Co.'s balance sheet says that Panda Industries owes it __@amt* $240,000__
+--- @pcs
+# Three pieces of evidence __@ti2 from Bear Co.__
+cards h=270
+- @p1 ![controller-says] __@m1 The controller__ // told us
+- @p2 ![typed-sheet] The controller's // __@m2 spreadsheet__
+- @p3 ![ledger] Bear Co.'s // __@m3 ledger__
+--- @cus
+# And three __@ti3 from the customer__
+cards h=250
+- @p4 ![big-copier] __@m4 A scan__ of a letter // that it signed
+- @p5 ![letter] __@m5 The original__ // of that letter
+- @p6 ![mailbox] __@m6 A reply__ that it sent // straight to us
+text @rel Reliable: __@rel2* how much can you believe it__?
 ```
 
-[ev] The standards ask for sufficient appropriate audit evidence. That sounds like one thing, but it's two questions. [suf] Sufficient means, do you have enough? [app] Appropriate means, is it any good? And good evidence has to be two things. [rel] It has to be relevant, so it has to answer the question that you're asking. [rely] And it has to be reliable, so you have to be able to believe it. Let's start there, because that's where your six pieces of evidence are so different.
+Here's the number that we'll check. [bc] Bear Co. makes [bc2] garden chairs. [pi] Panda Industries runs [pi2] hotels, and it bought a lot of those chairs, and [ti1] hasn't paid yet. [rec] So Bear's balance sheet says that Panda owes it [amt] $240,000. [pcs] We're the auditors, and we have six pieces of evidence for that number. Three are [ti2] from Bear. [p1] [m1] The controller told us about it. [p2] There's [m2] a spreadsheet, [p3] and there's Bear's [m3] ledger. [cus] And three are [ti3] from Panda. [p4] Bear's office gave us [m4] a scan of a letter that Panda signed, [p5] and [m5] the original of that letter. [p6] And Panda sent [m6] a reply straight to us. All six say $240,000. But we shouldn't trust them all the same. [rel] The word for that is reliable: [rel2] how much can you believe it?
 
-## Put them in order (stairs)
+## Put them in order (order)
 
 ```screen
-# Every step up fixes one weakness
-svg h=620
-<column x="14" y="516" width="240" height="36" class="gray" data-at="s1" data-fx="fade" />
-<g data-at="s1" data-fx="fade" data-hide="1"><icon name="user" x="134" y="368" size="46" /><text x="134" y="454" text-anchor="middle">Controller's</text><text x="134" y="496" text-anchor="middle">word</text></g>
-<column x="296" y="454" width="240" height="98" class="gray" data-at="s2" data-fx="fade" />
-<g data-at="s2" data-fx="fade" data-hide="1"><icon name="table" x="416" y="306" size="46" /><text x="416" y="392" text-anchor="middle">Controller's</text><text x="416" y="434" text-anchor="middle">spreadsheet</text></g>
-<text data-at="s2+1" data-fx="fade" x="416" y="604" text-anchor="middle" class="ax">Written</text>
-<column x="578" y="392" width="240" height="160" class="gray" data-at="s3" data-fx="fade" />
-<g data-at="s3" data-fx="fade" data-hide="1"><icon name="notebook-text" x="698" y="244" size="46" /><text x="698" y="330" text-anchor="middle">Bear's</text><text x="698" y="372" text-anchor="middle">ledger</text></g>
-<text data-at="s3+1" data-fx="fade" x="698" y="604" text-anchor="middle" class="ax">Good controls</text>
-<column x="860" y="330" width="240" height="222" class="gray" data-at="s4" data-fx="fade" />
-<g data-at="s4" data-fx="fade" data-hide="1"><icon name="files" x="980" y="182" size="46" /><text x="980" y="268" text-anchor="middle">Scan of a</text><text x="980" y="310" text-anchor="middle">signed letter</text></g>
-<text data-at="s4+1" data-fx="fade" x="980" y="604" text-anchor="middle" class="ax">From outside</text>
-<column x="1142" y="268" width="240" height="284" class="gray" data-at="s5" data-fx="fade" />
-<g data-at="s5" data-fx="fade" data-hide="1"><icon name="signature" x="1262" y="120" size="46" /><text x="1262" y="206" text-anchor="middle">The signed</text><text x="1262" y="248" text-anchor="middle">original</text></g>
-<text data-at="s5+1" data-fx="fade" x="1262" y="604" text-anchor="middle" class="ax">Original</text>
-<column x="1424" y="206" width="240" height="346" class="green" data-at="s6" data-fx="fade" />
-<g data-at="s6" data-fx="fade" data-hide="1"><icon name="mail" x="1544" y="58" size="46" /><text x="1544" y="144" text-anchor="middle">Panda's reply,</text><text x="1544" y="186" text-anchor="middle">sent to us</text></g>
-<text data-at="s6+1" data-fx="fade" x="1544" y="604" text-anchor="middle" class="ax">Direct</text>
-<path d="M0 553.5H1680" stroke="var(--text)" stroke-width="3" />
+# The weakest ones come __@ti1 from inside__
+svg h=640
+<column x="2" y="438" width="196" height="40" class="gray" data-at="s1" data-fx="fade" />
+<picture name="controller-says" x="100" y="432" width="150" height="150" data-at="s1" />
+<text class="sm" x="100" y="528" text-anchor="middle" data-at="s1">Controller's<tspan x="100" dy="42">word</tspan></text>
+<text class="sm" x="100" y="628" text-anchor="middle" data-at="s1" hl="w1=yellow*">Only talk</text>
+<column x="278" y="382" width="196" height="96" class="gray" data-at="s2" data-fx="fade" />
+<picture name="typed-sheet" x="376" y="376" width="150" height="150" data-at="s2" />
+<text class="sm" x="376" y="528" text-anchor="middle" data-at="s2">Controller's<tspan x="376" dy="42">spreadsheet</tspan></text>
+<text class="sm" x="376" y="628" text-anchor="middle" data-at="s2" hl="w2*">In writing</text>
+<column x="554" y="326" width="196" height="152" class="gray" data-at="s3" data-fx="fade" />
+<picture name="ledger" x="652" y="320" width="150" height="150" data-at="s3" />
+<text class="sm" x="652" y="528" text-anchor="middle" data-at="s3">Bear Co.'s<tspan x="652" dy="42">ledger</tspan></text>
+<text class="sm" x="652" y="628" text-anchor="middle" data-at="s3" hl="w3*">Good controls</text>
+<text class="ax" x="928" y="528" text-anchor="middle">?</text>
+<text class="ax" x="1204" y="528" text-anchor="middle">?</text>
+<text class="ax" x="1480" y="528" text-anchor="middle">?</text>
+<path d="M0 479.5H1578" stroke="var(--text)" stroke-width="3" />
+--- @out
+# The strongest ones come __@ti2 from outside__
+svg h=640
+<column x="2" y="438" width="196" height="40" class="gray" />
+<picture name="controller-says" x="100" y="432" width="150" height="150" />
+<text class="sm" x="100" y="528" text-anchor="middle">Controller's<tspan x="100" dy="42">word</tspan></text>
+<text class="sm" x="100" y="628" text-anchor="middle">Only talk</text>
+<column x="278" y="382" width="196" height="96" class="gray" />
+<picture name="typed-sheet" x="376" y="376" width="150" height="150" />
+<text class="sm" x="376" y="528" text-anchor="middle">Controller's<tspan x="376" dy="42">spreadsheet</tspan></text>
+<text class="sm" x="376" y="628" text-anchor="middle">In writing</text>
+<column x="554" y="326" width="196" height="152" class="gray" />
+<picture name="ledger" x="652" y="320" width="150" height="150" />
+<text class="sm" x="652" y="528" text-anchor="middle">Bear Co.'s<tspan x="652" dy="42">ledger</tspan></text>
+<text class="sm" x="652" y="628" text-anchor="middle">Good controls</text>
+<column x="830" y="270" width="196" height="208" class="gray" data-at="s4" data-fx="fade" />
+<picture name="big-copier" x="928" y="264" width="150" height="150" data-at="s4" />
+<text class="sm" x="928" y="528" text-anchor="middle" data-at="s4">Scan of a<tspan x="928" dy="42">signed letter</tspan></text>
+<text class="sm" x="928" y="628" text-anchor="middle" data-at="s4" hl="w4*">From outside</text>
+<column x="1106" y="214" width="196" height="264" class="gray" data-at="s5" data-fx="fade" />
+<picture name="letter" x="1204" y="208" width="150" height="150" data-at="s5" />
+<text class="sm" x="1204" y="528" text-anchor="middle" data-at="s5">The signed<tspan x="1204" dy="42">original</tspan></text>
+<text class="sm" x="1204" y="628" text-anchor="middle" data-at="s5" hl="w5*">The original</text>
+<column x="1382" y="158" width="196" height="320" class="green" data-at="s6" data-fx="fade" />
+<picture name="mailbox" x="1480" y="152" width="150" height="150" data-at="s6" />
+<text class="sm" x="1480" y="528" text-anchor="middle" data-at="s6">Reply, sent<tspan x="1480" dy="42">to us</tspan></text>
+<text class="sm" x="1480" y="628" text-anchor="middle" data-at="s6" hl="w6*">Straight to us</text>
+<path d="M0 479.5H1578" stroke="var(--text)" stroke-width="3" />
+--- @gr
+# Five __@ti3 general rules__
+table More reliable | Less reliable
+- @g1 From __@h1* outside__ the company | From inside it
+- @g2 From inside, with __@h2* good controls__ | With weak controls
+- @g3 We got it __@h3* ourselves__ | Somebody handed it to us
+- @g4 __@h4* Written__ | Spoken
+- @g5 __@h5* The original__ | A copy, or a scan
+text @exc Every one of them __@exc2=yellow has exceptions__
 ```
 
-Before I do it, try it in your head. Which one goes at the bottom? And which one goes at the top? [pause 2] The standards don't rank these six for you. They give you five comparisons, and we'll use one for each step up. [s1] At the bottom is what the controller told you. It's only talk. If it turns out to be wrong, you've got nothing to go back to. [s2] One step up is the controller's own spreadsheet. It's the same person, but now it's in writing, and that beats talk. Still, anybody can type a number into a spreadsheet. [s3] So the next step is Bear's customer ledger. It comes from a system, and you've tested the controls over that system, and they work. [s4] Now we leave the company. This is a scan of a letter that Panda signed, and it says what Panda owes. Somebody outside of Bear is telling you that. But it's only a scan, [s5] and the signed original is better than any copy of it. [s6] And at the top is Panda's reply. You wrote to Panda, and Panda wrote back to you. Nobody at Bear ever touched it. So here's how to use this. When you have to pick between two pieces of evidence, ask what one of them has that the other one doesn't.
+How do you put them in order? The standards don't rank all six for us, but they give us five general rules. We'll start at the bottom, [ti1] inside the company. [s1] The weakest is what the controller told us. It's only talk, so if it's wrong, we have [w1] nothing to go back to. [s2] Next is the controller's spreadsheet. It's the same person, but now it's [w2] in writing, and that beats talk. Still, anybody can type a number into a cell. [s3] Then comes Bear's ledger. That's from inside the company, too, but we've tested the controls over it, and [w3] they work. [out] Now we [ti2] leave the company. [s4] The scan is a letter that Panda signed, and somebody [w4] outside of Bear is more independent than Bear is. [s5] [w5] The original is better still, because a scan is easier to change. [s6] And at the top is the reply that came [w6] straight to us. Nobody at Bear ever touched it. [gr] So here are those [ti3] five rules, and the exam asks about them all the time. [g1] [h1] Outside the company beats inside. [g2] If it's from inside, [h2] good controls make it better. [g3] Getting it [h3] ourselves beats getting it from somebody else. [g4] [h4] Written beats spoken. [g5] And [h5] an original beats a copy. [exc] But they're only general rules. Every one of them [exc2] has exceptions.
 
-## It can fall (drops)
+## When a good one turns bad (drop)
 
 ```screen
-# Learn one new fact, and it drops
-svg h=580
-<column x="60" y="226" width="340" height="214" class="gray" />
-<rect data-at="d1" data-fx="fade" data-hide="1" x="54" y="222" width="352" height="68" fill="#ffffff" />
-<bar x="60" y="226" width="340" height="64" class="hatch" data-at="d1+0.2" data-fx="fade" data-hide="1" />
-<text x="230" y="202" text-anchor="middle" font-weight="500">Bear's ledger</text>
-<g data-at="d1" data-fx="fade"><text x="230" y="498" text-anchor="middle">The controls</text><text x="230" y="540" text-anchor="middle">do not work</text></g>
-<rect data-at="d1+0.2" data-fx="fade" data-hide="1" x="56" y="290" width="348" height="5" fill="var(--text)" />
-<column x="660" y="60" width="340" height="380" class="gray" />
-<rect data-at="d2" data-fx="fade" data-hide="1" x="654" y="56" width="352" height="134" fill="#ffffff" />
-<bar x="660" y="60" width="340" height="130" class="hatch" data-at="d2+0.2" data-fx="fade" data-hide="1" />
-<text x="830" y="36" text-anchor="middle" font-weight="500">Panda's reply</text>
-<g data-at="d2" data-fx="fade"><text x="830" y="498" text-anchor="middle">It went to the</text><text x="830" y="540" text-anchor="middle">controller first</text></g>
-<rect data-at="d2+0.2" data-fx="fade" data-hide="1" x="656" y="190" width="348" height="5" fill="var(--text)" />
-<column x="1260" y="60" width="340" height="380" class="gray" />
-<rect data-at="d3" data-fx="fade" data-hide="1" x="1254" y="56" width="352" height="234" fill="#ffffff" />
-<bar x="1260" y="60" width="340" height="230" class="hatch" data-at="d3+0.2" data-fx="fade" data-hide="1" />
-<text x="1430" y="36" text-anchor="middle" font-weight="500">Panda's reply</text>
-<g data-at="d3" data-fx="fade"><text x="1430" y="498" text-anchor="middle">Bear's CEO</text><text x="1430" y="540" text-anchor="middle">owns Panda</text></g>
-<rect data-at="d3+0.2" data-fx="fade" data-hide="1" x="1256" y="290" width="348" height="5" fill="var(--text)" />
-<path d="M0 441.5H1680" stroke="var(--text)" stroke-width="3" />
+# Who had the reply __@ti1=yellow first__?
+[left 38]
+image first-reader 1:1 w=500
+[right]
+list
+- (v@fr) @fr It comes __@fr2 from outside__ the company
+- (x@hd) @hd But __@hd2=yellow the controller__ handed it to us
+text @sam The PCAOB said that Satyam's auditor // got __@sam2 some of its replies__ this way
+--- @dr
+# One new fact, and __@ti3=yellow it drops__
+svg h=600
+<column x="60" y="100" width="320" height="330" class="gray" />
+<rect data-at="d2" data-fx="fade" data-hide="1" x="54" y="96" width="332" height="134" fill="#ffffff" />
+<bar x="60" y="100" width="320" height="130" class="hatch" data-at="d2+0.2" data-fx="fade" data-hide="1" />
+<rect data-at="d2+0.2" data-fx="fade" data-hide="1" x="56" y="230" width="328" height="5" fill="var(--text)" />
+<text x="220" y="76" text-anchor="middle" font-weight="500">The reply</text>
+<text x="220" y="486" text-anchor="middle" data-at="d2">It went to the</text>
+<text x="220" y="530" text-anchor="middle" data-at="d2" hl="e2=yellow*">controller first</text>
+<column x="620" y="216" width="320" height="214" class="gray" />
+<rect data-at="d1" data-fx="fade" data-hide="1" x="614" y="212" width="332" height="68" fill="#ffffff" />
+<bar x="620" y="216" width="320" height="64" class="hatch" data-at="d1+0.2" data-fx="fade" data-hide="1" />
+<rect data-at="d1+0.2" data-fx="fade" data-hide="1" x="616" y="280" width="328" height="5" fill="var(--text)" />
+<text x="780" y="192" text-anchor="middle" font-weight="500">Bear Co.'s ledger</text>
+<text x="780" y="486" text-anchor="middle" data-at="d1">The controls</text>
+<text x="780" y="530" text-anchor="middle" data-at="d1" hl="e1=yellow*">do not work</text>
+<column x="1180" y="100" width="320" height="330" class="gray" />
+<rect data-at="d3" data-fx="fade" data-hide="1" x="1174" y="96" width="332" height="214" fill="#ffffff" />
+<bar x="1180" y="100" width="320" height="210" class="hatch" data-at="d3+0.2" data-fx="fade" data-hide="1" />
+<rect data-at="d3+0.2" data-fx="fade" data-hide="1" x="1176" y="310" width="328" height="5" fill="var(--text)" />
+<text x="1340" y="76" text-anchor="middle" font-weight="500">The reply</text>
+<text x="1340" y="486" text-anchor="middle" data-at="d3">Bear Co.'s CEO owns</text>
+<text x="1340" y="530" text-anchor="middle" data-at="d3" hl="e3=yellow*">the customer</text>
+<path d="M0 431.5H1578" stroke="var(--text)" stroke-width="3" />
+<text x="0" y="608" data-at="same" hl="same2">The number on the paper never changed</text>
+--- @odd
+# One page is __@ti2=yellow not like the others__
+[left 38]
+image odd-page 1:1 w=500
+[right]
+list
+- (x@ex) @ex We are not expected to be // __@ex2 experts in spotting a fake__
+- (v@but) @but But if something makes us doubt it, // we __@inv* have to investigate__
+- (v@ask) @ask Here, __@ask2 ask the other company__ // what it signed
 ```
 
-But these are rules of thumb. They have exceptions, and a good paper can drop. [d1] Say you find out that the controls over the ledger don't work. Then anybody could have changed it, and now it's no better than that spreadsheet. [d2] Or say that Panda's reply went to Bear's controller, and the controller handed it to you. It's still from outside, but you didn't get it directly, and you can't be sure that nobody touched it. [d3] Or say that Bear's {CEO|C E O} owns Panda. Then the company that's answering isn't independent of the company that you're asking about. Notice that the number on the paper never changed. What changed is who's behind it, or how it got to you. You're not expected to be an expert in spotting forgeries. But if something makes you doubt a document, you have to look into it.
+Here's one kind of exception. [fr] Panda's reply is [fr2] from outside the company. But say that it went to Bear, and [hd] [hd2] the controller opened it [ti1] first, and then handed it to us. Now we can't be sure that nobody changed it. [sam] The PCAOB said that Satyam's auditor got [sam2] some of its replies that way. [dr] So we learn one new fact, and [ti3] our evidence drops. [d2] The reply drops, because [e2] it came through the controller. [d1] The ledger drops if we find out that [e1] its controls don't work. Now anybody could've changed it. [d3] And say that Bear's {CEO|C E O} [e3] owns Panda. Then the company that answered isn't independent. [same] The number on the paper [same2] never changed. What changed is who's behind it, or how it got to us. [odd] And sometimes it's the paper itself. Say that one page of a contract [ti2] doesn't look like the others. [ex] We're not expected to be [ex2] experts in spotting a fake. [but] But when something makes us doubt a document, we [inv] have to investigate. [ask] Here, we'd [ask2] ask the other company what it signed.
 
-## The best paper, and the wrong question (relevant)
+## What even the best one can't tell you (relevant)
 
 ```screen
-# Even the best paper answers only its own question
-table You want to know | The assertion | Does Panda's reply tell you?
-- @q1 Is the debt real? | Existence | @a1 Yes
-- @q2 Can Panda pay it? | Valuation | @a2 No
-- @q3 Did Bear leave a customer out? | Completeness | @a3 No
-note @next For valuation, look at two other things ;; Cash received after year-end, and Bear's allowance
+# Does the reply tell us __@ti1 everything__?
+[left 52]
+doc Reply to the auditor ;; Panda Industries
+- @let At December 31, Year 1,
+- @let we owed Bear Co. __@let2* $240,000__.
+[right]
+note @clean Nothing is wrong with it ;; It is written, original, // and it came straight to us
+--- @ask3
+# Three questions, and __@ti3 one answer__
+table What we want to know | The assertion | The reply
+- @q1 __@q1b Is the debt real__? | Existence | ((@a1 Yes))
+- @q2 __@q2b Will the customer pay__? | Valuation | @a2 __@a2b=yellow Can't tell__
+- @q3 __@q3b Did Bear Co. leave anybody out__? | Completeness | @a3 __@a3b=yellow Can't tell__
+text @rv Relevant: __@rv2* does it answer our question__?
+--- @val
+# For valuation, look __@ti2 somewhere else__
+[left 38]
+image unpaid-chairs 1:1 w=500
+[right]
+list numbers
+- @v1 Did the customer __@v1b pay in January__?
+- @v2 Is the allowance for // credit losses __@v2b big enough__?
+text @nev Strong evidence for one assertion // __@nev2=yellow* never replaces__ evidence for another
 ```
 
-So Panda's reply is at the top. Does that mean you're finished with this balance? Let's ask it some questions. [q1] Is the debt real? [a1] Yes. Panda says so, and that's strong evidence that the receivable exists. [q2] Can Panda pay it? [a2] It doesn't say. You can owe somebody $240,000, admit it in writing, and not have a dollar in the bank. [q3] And did Bear forget to record some other customer? [a3] You can't tell from a letter to this one. This is where relevance comes in. The most reliable paper in the world is no use for a question that it doesn't answer. And strong evidence about one assertion never makes up for having none about another. [next] So for valuation, you'd look at the cash that came in after year-end, and at Bear's allowance for credit losses.
+Now say that [clean] nothing's wrong with Panda's reply. It says, "At December 31, [let] we owed Bear [let2] $240,000." Does that tell us [ti1] everything that we want to know? [ask3] Let's ask it three questions. [q1] First, [q1b] is the debt real? That's existence, and the answer is [a1] yes. That's [ti3] the one that it answers. [q2] [q2b] Will Panda pay it? That's valuation, and [a2] [a2b] we can't tell. You can admit that you owe $240,000, and not have a dollar in the bank. [q3] And [q3b] did Bear leave out some other customer? [a3] A letter to this one [a3b] can't tell us that, either. [rv] So reliable is only half of appropriate. The other half is relevant: does it [rv2] answer the question that we're asking? [val] For valuation, we look [ti2] somewhere else. [v1] Did Panda [v1b] pay in January? [v2] And is Bear's allowance for credit losses [v2b] big enough? [nev] The exam loves this one. Strong evidence for one assertion [nev2] never replaces evidence for another.
+
+## A report that Bear made (entity)
+
+```screen
+# __@ti1 Test the report__ before you use it
+[left 52]
+doc What customers owe Bear Co. ;; December 31, Year 1
+- @ag Not due yet | $610,000
+- 1 to 30 days late | $190,000
+- Over 30 days late | $100,000
+- (total) Total | $900,000
+[right]
+list numbers
+- @e1 __@e1b* Is it complete__? ;; Agree the total to __@e1c the ledger__
+- @e2 __@e2b* Is it accurate__? ;; Check some dates // against __@e2c the bills__
+--- @e3
+# Is it __@e3b detailed enough__?
+stack max=100000 What the report says
+- @e3c gray 100000 $100,000 ;; __@e3d=yellow Over 30 days late__
+stack max=100000 What we need to know
+- @e4 gray 62000 $62,000 ;; 31 to 90 days
+- @e4+0.5 gray 26000 $26,000 ;; 91 days to a year
+- @e5 green 12000 $12,000 ;; __@e5b Over a year__
+text @e6 Then __@e6b* ask for a better report__
+--- @att
+# Four things to ask about __@ti2 any data__
+cards h=180
+- @at1 ![three-folders] __@y1* Completeness__ ;; Is anything missing?
+- @at2 ![calculator-tape] __@y2* Accuracy__ ;; Is anything wrong?
+- @at3 ![stamp] __@y3* Authenticity__ ;; Is it what it says it is?
+- @at4 ![covered-eyes] __@y4* Susceptibility to // management bias__ ;; Did they shape it?
+small @att AICPA, AU-C 500
+```
+
+A lot of our evidence is a report from the company's own computer. [ag] Here's what every customer owes Bear, sorted by how late it is. We'd like to use it to check that allowance. We can, but [ti1] we have to test it first. [e1] Is it [e1b] complete? We can agree the total to [e1c] the ledger. [e2] Is it [e2b] accurate? We pick some customers, and check the dates against [e2c] the bills. [e3] And is it [e3b] detailed enough for what we need? [e3c] This one puts everybody who's [e3d] over 30 days late on one line. [e4] We need to see how late they really are, [e5] because [e5b] $12,000 of that is over a year late, and may never be paid. [e6] So we [e6b] ask for a better report. [att] For [ti2] any kind of data, the {AICPA's|A I C P A's} standard names four things to look at. [at1] [y1] Completeness: is anything missing? [at2] [y2] Accuracy: is anything wrong? [at3] [y3] Authenticity: is it really what it says it is? [at4] And [y4] susceptibility to management bias, which asks if management could have shaped it.
 
 ## How much is enough? (enough)
 
 ```screen
-# When do you need more?
-[left 42]
-image pile 4:3 ;; A smiling controller adds one more stack to the tall pile of printouts on an auditor's desk
+# When do we need __@ti1 more evidence__?
+[left 38]
+image more-paper 1:1 w=500
 [right]
-table What you have | What to do
-- @risk Higher risk | Get more
-- @weak Weaker evidence | Get more
-- @same More of the same printouts | @same1 Look elsewhere
-- @cost One good test, but costly | @cost1 Do it
+list plain
+- @n1 When __@n1b* the risk is higher__
+- @n2 When __@n2b* the evidence is weaker__
+text @pr What if the controller __@pr2 prints us 10 more pages__?
+text @pile A tall pile of weak evidence // __@pile2=yellow* is still weak__
+--- @two
+# Two tests, and __@ti3 equally good__ evidence
+cards h=230
+- @tw1 ![calculator-tape] Work out a loan's interest // __@tw1b from the balance and the rate__ ;; Minutes
+- @tw2 ![bills] Check __@tw2b all 12 payments__, // one at a time ;; Hours
+text @tw3 Then __@tw3b* pick the cheaper one__
+--- @cst
+# A builder has $2 million of machines, __@ti2 far away__
+[left 38]
+image excavator 1:1 w=480
+[right]
+list plain
+- @c1 A trip to see them would cost __@c1b $12,000__
+- @c2 Nothing else can show // that __@c2b they are there__
+- @c3 So __@c3b* we go__
+text @c4 Cost alone is __@c4b=yellow never a reason__ to skip a test // that nothing can replace
+--- @per
+# Evidence __@per2* persuades__. It rarely __@prv=yellow proves__.
+[left 38]
+image jury 3:2 w=560
+[right]
+big @ras So an audit gives // __@ras2* reasonable assurance__
+text @gua It is __@gua2=yellow not a guarantee__
 ```
 
-That leaves the other word, sufficient. How much is enough? [risk] When the risk is higher, you need more. [weak] When the evidence is weaker, you need more, too. But more of what? [same] Say the controller prints you ten more pages. [same1] That doesn't get you anywhere, because a pile of weak paper is still weak. So look for something better. [cost] And what about money? You're allowed to think about it. If two tests are about equally good, go ahead and do the cheaper one. But if there's only one test that works, [cost1] you do it. The fact that it's expensive isn't a reason to skip it.
+Now for the other word, sufficient. When do we need [ti1] more evidence? [n1] When [n1b] the risk is higher. [n2] And when [n2b] the evidence is weaker. But more of what? Say that the controller [pr] [pr2] prints us 10 more pages of that spreadsheet. [pile] That doesn't help, because a tall pile of weak evidence [pile2] is still weak. And what about the cost? [two] Say that two tests would give us [ti3] equally good evidence about a loan's interest. [tw1] We can work it out [tw1b] from the balance and the rate, [tw2] or we can check [tw2b] all 12 payments, one at a time. [tw3] Then it's fine to [tw3b] pick the cheaper one. [cst] But say that a builder has $2 million of machines at a site that's [ti2] far away. [c1] A trip to see them would cost [c1b] $12,000, [c2] and nothing else can show that [c2b] they're really there. [c3] Then [c3b] we go. [c4] Cost alone is [c4b] never a reason to skip a test that nothing can replace. [per] And don't wait for proof. Most evidence [per2] persuades. It rarely [prv] proves. [ras] That's why an audit gives [ras2] reasonable assurance, [gua] and [gua2] not a guarantee.
 
-## Three pairs (try)
+## Old evidence, and missing evidence (old)
 
 ```screen
-# Which one would you rather have?
-[left 66]
-table tight  | This one | Or this one
-- @t1 1 | <A bank statement from the client | <The same one, straight from the bank
-- @t2 2 | <A bill that the client wrote | <A bill that a supplier sent it
-- @t3 3 | <A manager says the goods are there | <You go and look at the goods
+# Can we use __@ti1 last year's evidence__?
+buckets h=190
+- @ly ![dusty-files] A balance
+  - @l1 Last year, a customer confirmed // that it owed Bear Co. __@l1b $90,000__
+  - @l2 It has paid. Now it owes // __@l2b=yellow something new__
+- @lw ![lawyer] A lawyer's opinion
+  - @lw It is about a contract // that __@lw2 has not changed__
+  - @lw3 So it __@lw3b may still help__
+text @chk Either way, check that it is __@chk2* still relevant, and still reliable__
+--- @mis
+# What if we __@ti2=yellow can't get enough__?
+[left 38]
+image lost-records 1:1 w=480
 [right]
-countdown
---- @done
-# It was the second one every time
-table The better one | What it has that the other one does not
-- @r1 The statement straight from the bank | @w1 It is direct
-- @r2 The supplier's bill | @w2 It is from outside
-- @r3 The goods that you saw yourself | @w3 It is direct, and it is not just talk
+big @scp __@scp2* A scope limitation__
+list plain
+- @ql __@ql2 A qualified opinion__
+- @ds Or __@ds2 a disclaimer__, if it could reach // through most of the statements
+--- @dis
+# What if two pieces __@ti3=yellow disagree__?
+[left 38]
+image two-replies 1:1 w=490
+[right]
+list
+- (x@pk) @pk Pick __@pk2=yellow the one that you like__
+- (v@wk) @wk Do more work, until you know __@wk2* why__
+- (v@els) @els Ask __@els2* what else__ it changes
 ```
 
-Your turn. Here are three pairs. [t1] A bank statement that the client gave you, or the same statement straight from the bank. [t2] A bill that the client wrote, or a bill that a supplier sent to the client. [t3] A manager tells you that the goods are in the warehouse, or you go and look. For each pair, pick one, and say why. [stop] Stop the video here, and work it out. [pause 8] [done] It's the second one every time, but the reasons are different. [r1] With the bank statement, both of them come from the bank. [w1] But only one of them came to you directly. [r2] With the bills, [w2] the supplier's comes from outside the company. [r3] And with the goods, [w3] you saw them with your own eyes. You didn't have to take anybody's word for it.
+Can we use [ti1] last year's evidence? [ly] For a balance, almost never. [l1] Say that a customer confirmed last year that it owed Bear [l1b] $90,000. [l2] It's paid that since, and now it owes [l2b] something new. [lw] But a lawyer's opinion on a contract that [lw2] hasn't changed [lw3] [lw3b] may still help. [chk] Either way, we check that it's [chk2] still relevant, and still reliable. [mis] And what if we just [ti2] can't get enough evidence? Say that the records are lost, and nothing else can take their place. [scp] That's called [scp2] a scope limitation. [ql] It leads to [ql2] a qualified opinion, [ds] or to [ds2] a disclaimer, if it could reach through most of the statements. [dis] And what if two pieces of evidence [ti3] disagree, like those two replies? [pk] We don't get to pick [pk2] the one that we like. [wk] We do more work until we know [wk2] why, [els] and we ask [els2] what else it changes.
 
-## Before you answer (recap)
+## Questions for any piece of evidence (recap)
 
 ```screen
-# Ask these before you rely on a paper
+# Before you rely on it
 recap
-- @r1 Does it answer my question? | If not, stop there
-- @r2 Who made it? | Better from outside
-- @r3 How did it reach me? | Better directly
-- @r4 What form is it in? | Better written, and original
+- @r1 :circle-question-mark: What does it answer? | Only __@z1* its own question__
+- @r2 :building-2: Who made it? | Better from __@z2* outside__, or with __@z3* good controls__
+- @r3 :route: How did it reach you? | Better __@z4* straight to you__
+- @r4 :file-text: What form is it in? | Better __@z5* written__, and __@z6* original__
+- @r5 :layers: Is there enough? | More for __@z7* higher risk__ and __@z8* weaker evidence__
+- @r6 :git-compare: Do two pieces disagree? | Find out __@z9 why__
 ```
 
-Let's put that together. [r1] First ask if it answers your question at all, because if it doesn't, nothing else matters. [r2] Then ask who made it. Outside is better than inside, and if it's from inside, good controls help. [r3] Ask how it got to you, because direct is better than secondhand. [r4] And ask what form it's in. Written beats spoken, and an original beats a copy.
-
-## One from the book (question)
-
-Here's one from the chapter. This time, the client owes the money. It's Kodiak Partners, and it borrowed $800,000 from a bank. You want the best evidence of what it still owes, and on what terms. For each choice, ask what's missing. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Only one of these never passes through Kodiak
-[left 40]
-table tight What the bank's reply has |
-- @k1 From outside | Yes
-- @k2 Direct | Yes
-- @k3 In writing | Yes
-- @k4 An original | Yes
-[right]
-answers
-- @ok A confirmation sent by the bank directly to the auditor
-- @x1 A copy of the signed note agreement kept in Kodiak's legal files ;; A copy, and it says nothing about changes since
-- @x2 The controller's oral explanation of the balance and the terms ;; Only talk
-- @x3 The amortization schedule prepared by Kodiak's treasury staff ;; Made inside Kodiak
-```
-
-[ok] It's the bank's reply. [k1] It's from outside the company, [k2] it comes straight to you, [k3] it's in writing, [k4] and it's an original. It has everything that we looked for. [x1] The signed note is the one that might have fooled you. It's a good paper, but it's a copy from Kodiak's own files. And it tells you what Kodiak agreed to on day one, not what it's paid since then, or whether the terms have changed. [x3] The amortization schedule was made by Kodiak's own staff, so it's only as good as what they put into it. [x2] And the controller's explanation is only talk.
+So before you rely on a piece of evidence, ask a few questions. [r1] What does it answer? It's only relevant to [z1] its own question. [r2] Who made it? [z2] Outside is better, and inside, you want [z3] good controls. [r3] How did it reach you? It's better when it comes [z4] straight to you. [r4] What form is it in? [z5] Written is better than spoken, and [z6] an original is better than a copy. [r5] Is there enough of it? You need more for [z7] higher risk, and for [z8] weaker evidence. [r6] And if two pieces disagree, find out [z9] why.
 
 ## Where to go next (outro)
 
-So next time everything agrees, ask where it all came from. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll take a sales journal and a pile of shipping papers, and you'll see that where a test starts decides what it can find. [date] See you there.
+So when everything agrees, don't count the papers. Ask where each one came from. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take a list of sales and a pile of shipping papers, and see that where a test starts decides what it can find. [date] See you there.

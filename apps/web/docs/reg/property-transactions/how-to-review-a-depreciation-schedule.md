@@ -507,7 +507,7 @@ An asset keeps the convention it was placed in service under. Equipment that wen
 ```drawing
 # Under mid-quarter, a later sale keeps more of the year
 text: Four bars, one for a sale in each quarter, across the four quarters of the year. Each is green from January 1 to the middle of the quarter of the sale. A sale in the first quarter keeps 12.5% of the year's depreciation, one in the second quarter 37.5%, one in the third 62.5%, and one in the last 87.5%.
-svg h=624
+svg w=1800 h=624
 <g><text class="ax" x="684" y="36" text-anchor="middle">Jan to Mar</text><text class="ax" x="931" y="36" text-anchor="middle">Apr to Jun</text><text class="ax" x="1179" y="36" text-anchor="middle">Jul to Sep</text><text class="ax" x="1426" y="36" text-anchor="middle">Oct to Dec</text></g>
 <g><text x="0" y="126" font-weight="500">Sold in the first quarter</text></g><bar x="560" y="86" width="115" class="green" /><bar x="693" y="86" width="857" class="hatch" /><g><text x="1800" y="126" text-anchor="end" font-weight="500">12.5%</text></g>
 <g><text x="0" y="280" font-weight="500">Sold in the second quarter</text></g><bar x="560" y="240" width="362" class="green" /><bar x="940" y="240" width="610" class="hatch" /><g><text x="1800" y="280" text-anchor="end" font-weight="500">37.5%</text></g>

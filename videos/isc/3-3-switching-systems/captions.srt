@@ -1,676 +1,676 @@
 1
-00:00:03,049 --> 00:00:05,353
+00:00:05,899 --> 00:00:08,203
 Over one weekend in April 2018,
 
 2
-00:00:05,353 --> 00:00:11,009
+00:00:08,203 --> 00:00:13,859
 a British bank called TSB moved its
 customers onto a new computer system.
 
 3
-00:00:11,189 --> 00:00:12,849
+00:00:14,039 --> 00:00:15,699
 And the data got there.
 
 4
-00:00:13,049 --> 00:00:15,834
+00:00:15,899 --> 00:00:18,684
 One of its regulators looked
 into all of this later,
 
 5
-00:00:15,834 --> 00:00:18,809
+00:00:18,684 --> 00:00:21,659
 and said that the data
 itself moved successfully.
 
 6
-00:00:19,089 --> 00:00:22,129
+00:00:21,939 --> 00:00:24,979
 But the new system started
 to fail right away.
 
 7
-00:00:22,309 --> 00:00:26,629
+00:00:25,159 --> 00:00:29,479
 The branches, the phones, the
 website, and the app all had trouble.
 
 8
-00:00:26,629 --> 00:00:28,706
+00:00:29,479 --> 00:00:31,556
 TSB had 5.2 million customers,
 
 9
-00:00:28,706 --> 00:00:32,189
+00:00:31,556 --> 00:00:35,039
 and a significant share
 of them were affected.
 
 10
-00:00:32,349 --> 00:00:34,169
+00:00:35,199 --> 00:00:37,019
 Could it go back to the old system?
 
 11
-00:00:34,169 --> 00:00:37,069
+00:00:37,019 --> 00:00:39,919
 The regulator called that
 essentially impossible.
 
 12
-00:00:37,069 --> 00:00:39,989
+00:00:39,919 --> 00:00:42,839
 It took until December before
 things were normal again.
 
 13
-00:00:39,989 --> 00:00:44,309
+00:00:42,839 --> 00:00:47,159
 And the regulators fined
 it £48.65 million.
 
 14
-00:00:45,859 --> 00:00:48,692
+00:00:48,709 --> 00:00:51,542
 In this video, we'll look at
 four ways to switch systems,
 
 15
-00:00:48,692 --> 00:00:51,779
+00:00:51,542 --> 00:00:54,629
 and what each one leaves you
 when something goes wrong.
 
 16
-00:00:51,879 --> 00:00:54,599
+00:00:54,729 --> 00:00:57,449
 Then we'll check that the
 data really came along.
 
 17
-00:00:56,215 --> 00:00:58,222
+00:00:59,065 --> 00:01:01,072
 Bear Co. is replacing its billing system,
 
 18
-00:00:58,222 --> 00:01:00,295
+00:01:01,072 --> 00:01:03,145
 and it has the same choice to make.
 
 19
-00:01:00,495 --> 00:01:02,655
+00:01:03,345 --> 00:01:05,505
 The first way is a direct cutover.
 
 20
-00:01:02,655 --> 00:01:05,175
+00:01:05,505 --> 00:01:08,025
 On Friday evening, the
 old system shuts down.
 
 21
-00:01:05,175 --> 00:01:07,675
+00:01:08,025 --> 00:01:10,525
 And on Monday morning,
 everybody's on the new one.
 
 22
-00:01:07,675 --> 00:01:08,995
+00:01:10,525 --> 00:01:11,845
 It's the cheapest way.
 
 23
-00:01:08,995 --> 00:01:12,735
+00:01:11,845 --> 00:01:15,585
 You only ever pay for one system,
 and nobody does their work twice.
 
 24
-00:01:12,955 --> 00:01:15,715
+00:01:15,805 --> 00:01:18,565
 But if the new one fails
 on Monday, what do you do?
 
 25
-00:01:15,835 --> 00:01:16,995
+00:01:18,685 --> 00:01:19,845
 The old one's gone.
 
 26
-00:01:16,995 --> 00:01:18,955
+00:01:19,845 --> 00:01:21,805
 That's the highest risk of the four.
 
 27
-00:01:19,055 --> 00:01:22,135
+00:01:21,905 --> 00:01:24,985
 TSB moved most of its data in one go, too.
 
 28
-00:01:23,758 --> 00:01:25,958
+00:01:26,608 --> 00:01:28,808
 The second way is the most careful.
 
 29
-00:01:25,958 --> 00:01:27,558
+00:01:28,808 --> 00:01:30,408
 It's a parallel conversion.
 
 30
-00:01:27,558 --> 00:01:30,518
+00:01:30,408 --> 00:01:33,368
 The old system keeps running,
 the new one starts beside it,
 
 31
-00:01:30,518 --> 00:01:33,378
+00:01:33,368 --> 00:01:36,228
 and for three months, every
 bill goes through both.
 
 32
-00:01:33,378 --> 00:01:34,938
+00:01:36,228 --> 00:01:37,788
 Why would anybody pay for that?
 
 33
-00:01:34,938 --> 00:01:36,518
+00:01:37,788 --> 00:01:39,368
 Because you can compare them.
 
 34
-00:01:36,518 --> 00:01:38,738
+00:01:39,368 --> 00:01:41,588
 In October, they agree, to the dollar.
 
 35
-00:01:38,738 --> 00:01:40,378
+00:01:41,588 --> 00:01:43,228
 In November, they don't.
 
 36
-00:01:40,478 --> 00:01:43,658
+00:01:43,328 --> 00:01:46,508
 The new one is $755 short.
 
 37
-00:01:43,658 --> 00:01:46,598
+00:01:46,508 --> 00:01:49,448
 So something's wrong, and you've
 found out while the old one is still
 
 38
-00:01:46,598 --> 00:01:47,838
+00:01:49,448 --> 00:01:50,688
 doing the real work.
 
 39
-00:01:47,958 --> 00:01:49,778
+00:01:50,808 --> 00:01:52,628
 That's the lowest risk of the four.
 
 40
-00:01:49,778 --> 00:01:51,157
+00:01:52,628 --> 00:01:54,007
 It's also the highest cost,
 
 41
-00:01:51,157 --> 00:01:54,218
+00:01:54,007 --> 00:01:57,068
 because the billing clerks
 are doing everything twice.
 
 42
-00:01:55,814 --> 00:01:57,394
+00:01:58,664 --> 00:02:00,244
 The other two are in between.
 
 43
-00:01:57,394 --> 00:01:59,234
+00:02:00,244 --> 00:02:02,084
 Bear Co. has four offices.
 
 44
-00:01:59,234 --> 00:02:03,074
+00:02:02,084 --> 00:02:05,924
 In a pilot, Denver goes first, and
 the other three stay where they are.
 
 45
-00:02:03,074 --> 00:02:05,694
+00:02:05,924 --> 00:02:08,544
 If the new system falls over,
 it falls over in Denver,
 
 46
-00:02:05,694 --> 00:02:07,134
+00:02:08,544 --> 00:02:09,984
 and you fix it there.
 
 47
-00:02:07,134 --> 00:02:09,274
+00:02:09,984 --> 00:02:12,124
 Once it's working, the
 rest of them switch.
 
 48
-00:02:09,274 --> 00:02:10,674
+00:02:12,124 --> 00:02:13,524
 So what could you still miss?
 
 49
-00:02:10,814 --> 00:02:12,974
+00:02:13,664 --> 00:02:15,824
 Denver only sends a few hundred bills.
 
 50
-00:02:12,974 --> 00:02:15,108
+00:02:15,824 --> 00:02:17,958
 The new system might be fine with those,
 
 51
-00:02:15,108 --> 00:02:17,694
+00:02:17,958 --> 00:02:20,544
 and choke when all four offices are on it.
 
 52
-00:02:19,293 --> 00:02:21,437
+00:02:22,143 --> 00:02:24,287
 A phased conversion looks a lot like that,
 
 53
-00:02:21,437 --> 00:02:23,513
+00:02:24,287 --> 00:02:26,363
 so watch what's on the left now.
 
 54
-00:02:23,513 --> 00:02:24,973
+00:02:26,363 --> 00:02:27,823
 It isn't offices anymore.
 
 55
-00:02:24,973 --> 00:02:26,533
+00:02:27,823 --> 00:02:29,383
 It's parts of the system.
 
 56
-00:02:26,693 --> 00:02:29,553
+00:02:29,543 --> 00:02:32,403
 Everybody at Bear Co. gets
 the new billing first.
 
 57
-00:02:29,553 --> 00:02:32,813
+00:02:32,403 --> 00:02:35,663
 A few months later, everybody gets
 payables, and then inventory,
 
 58
-00:02:32,813 --> 00:02:33,873
+00:02:35,663 --> 00:02:36,723
 and then the ledger.
 
 59
-00:02:34,053 --> 00:02:36,273
+00:02:36,903 --> 00:02:39,123
 Each step is small enough to handle.
 
 60
-00:02:36,273 --> 00:02:39,956
+00:02:39,123 --> 00:02:42,806
 But for a year, the new billing
 has to pass its numbers to the old
 
 61
-00:02:39,956 --> 00:02:42,373
+00:02:42,806 --> 00:02:45,223
 ledger, and somebody has to build that.
 
 62
-00:02:42,373 --> 00:02:45,853
+00:02:45,223 --> 00:02:48,703
 So a pilot is one place,
 with the whole system.
 
 63
-00:02:45,853 --> 00:02:48,753
+00:02:48,703 --> 00:02:51,603
 Phased is every place, with one piece.
 
 64
-00:02:50,362 --> 00:02:52,822
+00:02:53,212 --> 00:02:55,672
 So put all four on one picture.
 
 65
-00:02:52,822 --> 00:02:55,562
+00:02:55,672 --> 00:02:58,412
 Up is more risk, and to
 the right is more cost.
 
 66
-00:02:55,562 --> 00:02:56,762
+00:02:58,412 --> 00:02:59,612
 Direct is up here.
 
 67
-00:02:56,762 --> 00:02:58,662
+00:02:59,612 --> 00:03:01,512
 It's cheap, and it's scary.
 
 68
-00:02:58,662 --> 00:02:59,862
+00:03:01,512 --> 00:03:02,712
 Parallel is down here.
 
 69
-00:02:59,862 --> 00:03:01,682
+00:03:02,712 --> 00:03:04,532
 It's safe, and it's expensive.
 
 70
-00:03:01,682 --> 00:03:03,882
+00:03:04,532 --> 00:03:06,732
 And pilot and phased
 are both in the middle.
 
 71
-00:03:03,882 --> 00:03:06,388
+00:03:06,732 --> 00:03:09,238
 Which one should Bear
 Co. pick for billing?
 
 72
-00:03:07,520 --> 00:03:08,670
+00:03:10,370 --> 00:03:11,520
 It could go either way,
 
 73
-00:03:08,670 --> 00:03:12,080
+00:03:11,520 --> 00:03:14,930
 but every sale that it reports
 starts with one of those bills.
 
 74
-00:03:12,080 --> 00:03:14,360
+00:03:14,930 --> 00:03:17,210
 When the financial statements
 depend on a system,
 
 75
-00:03:14,360 --> 00:03:16,820
+00:03:17,210 --> 00:03:19,670
 it's easy to see why a company
 would pay for parallel.
 
 76
-00:03:16,820 --> 00:03:20,580
+00:03:19,670 --> 00:03:23,430
 For the software that books the meeting
 rooms, you'd probably just switch.
 
 77
-00:03:22,195 --> 00:03:23,095
+00:03:25,045 --> 00:03:25,945
 Let's try a few.
 
 78
-00:03:23,095 --> 00:03:24,475
+00:03:25,945 --> 00:03:27,325
 You say it before I do.
 
 79
-00:03:24,475 --> 00:03:25,787
+00:03:27,325 --> 00:03:28,637
 A chain has 40 stores,
 
 80
-00:03:25,787 --> 00:03:29,155
+00:03:28,637 --> 00:03:32,005
 and one of them tries the
 new system for two months.
 
 81
-00:03:30,408 --> 00:03:31,251
+00:03:33,258 --> 00:03:34,101
 That's a pilot.
 
 82
-00:03:31,251 --> 00:03:35,211
+00:03:34,101 --> 00:03:38,061
 Payroll gets run in both systems,
 and somebody compares every check.
 
 83
-00:03:36,482 --> 00:03:37,202
+00:03:39,332 --> 00:03:40,052
 Parallel.
 
 84
-00:03:37,202 --> 00:03:40,362
+00:03:40,052 --> 00:03:43,212
 Purchasing goes live in the spring,
 and the ledger in the fall.
 
 85
-00:03:41,630 --> 00:03:42,490
+00:03:44,480 --> 00:03:45,340
 That's phased.
 
 86
-00:03:42,490 --> 00:03:44,990
+00:03:45,340 --> 00:03:47,840
 And the old one gets switched
 off on Sunday night.
 
 87
-00:03:45,787 --> 00:03:46,767
+00:03:48,637 --> 00:03:49,617
 That's direct.
 
 88
-00:03:49,062 --> 00:03:52,642
+00:03:51,912 --> 00:03:55,492
 Whichever way you go, the old data
 has to move into the new system.
 
 89
-00:03:52,642 --> 00:03:54,122
+00:03:55,492 --> 00:03:56,972
 First, you clean it up.
 
 90
-00:03:54,122 --> 00:03:57,222
+00:03:56,972 --> 00:04:00,072
 There's no point in moving
 customers who left ten years ago.
 
 91
-00:03:57,342 --> 00:03:59,802
+00:04:00,192 --> 00:04:02,652
 Then you move it, and
 prove that it got there.
 
 92
-00:04:00,042 --> 00:04:05,182
+00:04:02,892 --> 00:04:08,032
 Bear Co. has 4,800 unpaid invoices,
 so count them on both sides.
 
 93
-00:04:05,182 --> 00:04:07,482
+00:04:08,032 --> 00:04:10,332
 4,800, and 4,800.
 
 94
-00:04:07,482 --> 00:04:10,782
+00:04:10,332 --> 00:04:13,632
 If that were off, an invoice
 got lost, or came in twice.
 
 95
-00:04:10,902 --> 00:04:12,302
+00:04:13,752 --> 00:04:15,152
 Now add up the dollars.
 
 96
-00:04:12,302 --> 00:04:15,622
+00:04:15,152 --> 00:04:18,472
 $2,150,000 on both sides.
 
 97
-00:04:15,622 --> 00:04:17,482
+00:04:18,472 --> 00:04:20,332
 So no amount has changed.
 
 98
-00:04:17,482 --> 00:04:18,442
+00:04:20,332 --> 00:04:21,292
 Is that enough?
 
 99
-00:04:19,763 --> 00:04:20,483
+00:04:22,613 --> 00:04:23,333
 One more.
 
 100
-00:04:20,483 --> 00:04:22,463
+00:04:23,333 --> 00:04:25,313
 Add up all of the customer numbers.
 
 101
-00:04:22,463 --> 00:04:24,283
+00:04:25,313 --> 00:04:27,133
 That sum doesn't mean anything.
 
 102
-00:04:24,283 --> 00:04:25,563
+00:04:27,133 --> 00:04:28,413
 It's only good for this.
 
 103
-00:04:25,563 --> 00:04:27,043
+00:04:28,413 --> 00:04:29,893
 It's called a hash total.
 
 104
-00:04:27,043 --> 00:04:29,083
+00:04:29,893 --> 00:04:31,933
 And it's off by 720.
 
 105
-00:04:29,083 --> 00:04:31,682
+00:04:31,933 --> 00:04:34,532
 So the invoices are all there,
 and the amounts are right,
 
 106
-00:04:31,682 --> 00:04:34,323
+00:04:34,532 --> 00:04:37,173
 but at least one of them
 is on the wrong customer.
 
 107
-00:04:35,881 --> 00:04:37,041
+00:04:38,731 --> 00:04:39,891
 Here's what happened.
 
 108
-00:04:37,041 --> 00:04:43,361
+00:04:39,891 --> 00:04:46,211
 Invoice 20715 belonged to customer 48192.
 
 109
-00:04:43,601 --> 00:04:47,421
+00:04:46,451 --> 00:04:50,271
 In the new system, it's on customer 48912.
 
 110
-00:04:47,601 --> 00:04:50,981
+00:04:50,451 --> 00:04:53,831
 Two digits traded places,
 and that's your 720.
 
 111
-00:04:51,441 --> 00:04:56,238
+00:04:54,291 --> 00:04:59,088
 Nobody lost a dollar, but one customer
 is about to get a bill for $6,400
 
 112
-00:04:56,238 --> 00:04:57,841
+00:04:59,088 --> 00:05:00,691
 that isn't theirs.
 
 113
-00:04:57,841 --> 00:05:00,381
+00:05:00,691 --> 00:05:03,231
 So you fix it, and run the totals again.
 
 114
-00:05:00,861 --> 00:05:03,770
+00:05:03,711 --> 00:05:06,620
 Then the people who own the
 numbers, like the controller,
 
 115
-00:05:03,770 --> 00:05:07,881
+00:05:06,620 --> 00:05:10,731
 compare the old closing balances with
 the new opening ones, and they sign.
 
 116
-00:05:08,101 --> 00:05:09,761
+00:05:10,951 --> 00:05:12,611
 It shouldn't be IT.
 
 117
-00:05:09,941 --> 00:05:13,494
+00:05:12,791 --> 00:05:16,344
 The old data gets kept, so that
 anybody can still look something up,
 
 118
-00:05:13,494 --> 00:05:15,181
+00:05:16,344 --> 00:05:18,031
 but nobody can change it.
 
 119
-00:05:15,481 --> 00:05:16,540
+00:05:18,331 --> 00:05:19,390
 And a few months later,
 
 120
-00:05:16,540 --> 00:05:19,941
+00:05:19,390 --> 00:05:22,791
 somebody should ask if the new system
 does what it was bought to do.
 
 121
-00:05:20,201 --> 00:05:22,321
+00:05:23,051 --> 00:05:25,171
 That's the post-implementation review.
 
 122
-00:05:23,910 --> 00:05:26,010
+00:05:26,760 --> 00:05:28,860
 So here's one question
 that sorts them out.
 
 123
-00:05:26,010 --> 00:05:28,930
+00:05:28,860 --> 00:05:31,780
 If the new system fails,
 what do you have left?
 
 124
-00:05:28,930 --> 00:05:30,450
+00:05:31,780 --> 00:05:33,300
 With direct, nothing.
 
 125
-00:05:30,450 --> 00:05:32,370
+00:05:33,300 --> 00:05:35,220
 It's the riskiest and the cheapest.
 
 126
-00:05:32,370 --> 00:05:35,610
+00:05:35,220 --> 00:05:38,460
 With parallel, you have the
 whole old system, still running.
 
 127
-00:05:35,610 --> 00:05:37,810
+00:05:38,460 --> 00:05:40,660
 That's the safest, and you pay for it.
 
 128
-00:05:37,810 --> 00:05:40,470
+00:05:40,660 --> 00:05:43,320
 With a pilot, only one
 place is in trouble.
 
 129
-00:05:40,470 --> 00:05:42,790
+00:05:43,320 --> 00:05:45,640
 With phased, only one piece is.
 
 130
-00:05:42,790 --> 00:05:46,407
+00:05:45,640 --> 00:05:49,257
 And whichever one you pick, prove the
 data with a count, a dollar total,
 
 131
-00:05:46,407 --> 00:05:47,650
+00:05:49,257 --> 00:05:50,500
 and a hash total.
 
 132
-00:05:49,233 --> 00:05:52,813
+00:05:52,083 --> 00:05:55,663
 Here's one from the chapter, about a
 payroll system and a holiday weekend.
 
 133
-00:05:52,813 --> 00:05:56,333
+00:05:55,663 --> 00:05:59,183
 Work out which approach it is
 first, and then what goes with it.
 
 134
-00:05:56,333 --> 00:05:58,393
+00:05:59,183 --> 00:06:01,243
 Stop the video here, and work it out.
 
 135
-00:06:07,227 --> 00:06:10,967
+00:06:10,077 --> 00:06:13,817
 The old one stops, and the new
 one starts, all in one weekend.
 
 136
-00:06:10,967 --> 00:06:12,627
+00:06:13,817 --> 00:06:15,477
 So that's a direct cutover.
 
 137
-00:06:12,787 --> 00:06:14,487
+00:06:15,637 --> 00:06:17,337
 And what's left if it fails?
 
 138
-00:06:14,487 --> 00:06:15,207
+00:06:17,337 --> 00:06:18,057
 Nothing.
 
 139
-00:06:15,207 --> 00:06:19,767
+00:06:18,057 --> 00:06:22,617
 So the risk is that the new system
 fails, with no old one to go back to.
 
 140
-00:06:19,767 --> 00:06:23,107
+00:06:22,617 --> 00:06:25,957
 Entering everything twice is what
 you'd pay for with parallel.
 
 141
-00:06:23,107 --> 00:06:27,087
+00:06:25,957 --> 00:06:29,937
 Problems that only show up once every
 location is on it, that's a pilot.
 
 142
-00:06:27,087 --> 00:06:29,909
+00:06:29,937 --> 00:06:32,759
 And if you're explaining
 differences between two systems,
 
 143
-00:06:29,909 --> 00:06:32,887
+00:06:32,759 --> 00:06:35,737
 they're both still running,
 so that's parallel again.
 
 144
-00:06:34,494 --> 00:06:36,599
+00:06:37,344 --> 00:06:39,449
 So before anybody turns
 the old system off,
 
 145
-00:06:36,599 --> 00:06:39,614
+00:06:39,449 --> 00:06:42,464
 ask them what they'll do if
 the new one doesn't work.
 
 146
-00:06:39,614 --> 00:06:42,098
+00:06:42,464 --> 00:06:44,948
 The full chapter is free on cpabear.com,
 
 147
-00:06:42,098 --> 00:06:46,254
+00:06:44,948 --> 00:06:49,104
 along with practice questions
 and a simulation on all of this.
 
 148
-00:06:46,414 --> 00:06:48,354
+00:06:49,264 --> 00:06:51,204
 In the next video, we go the other way.
 
 149
-00:06:48,354 --> 00:06:51,048
+00:06:51,204 --> 00:06:53,898
 The changes are tiny, there
 are more than a dozen a day,
 
 150
-00:06:51,048 --> 00:06:53,474
+00:06:53,898 --> 00:06:56,324
 and nobody presses a
 button to send them out.
 
 151
-00:06:53,474 --> 00:06:55,014
+00:06:56,324 --> 00:06:57,864
 So where did the approval go?
 
 152
-00:06:55,014 --> 00:06:55,874
+00:06:57,864 --> 00:06:58,724
 See you there.

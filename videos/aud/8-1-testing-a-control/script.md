@@ -3,215 +3,360 @@ number: 8.1
 title: Testing a control: // how, when, and how often
 subtitle: A signature is a start, but it is not proof
 bear: checklist
-question: MCQ-AUD-00495
+voice: Rob
+spoken: shine
 links: Tests of Controls: the chapter, practice questions, and simulations
 ---
 
-## Twenty-five signatures (hook)
+## What a test of controls is for (hook)
 
 ```screen
-# Can you rely on Robin all year?
-[left 50]
-image robin 4:3 ;; An auditor with a notepad across the desk from an accounts payable supervisor, who has one hand on a tall stack of invoices
+# When can an auditor __@ti1 rely on a control__?
+[left 38]
+image stamp 1:1 w=470
 [right]
-table tight In September |
-- @word Robin says | Every one
-- @insp Payments you looked at | 25
-- @sign Signed by Robin | 25
-```
-
-At Koala Inc., no supplier gets paid until Robin signs. Robin supervises accounts payable, and checks every invoice against what Koala ordered, and what came in. You're the auditor. It's September, and you ask if that really happens. [word] "Every one," says Robin. [insp] So you pull the papers for 25 payments, [sign] and all 25 are signed. Can you rely on this control for the whole year? Not yet. There are two holes in what you have. [title] In this video, you'll learn how to test a control, when to test it, and how often, and you'll find both of those holes.
-
-## Do you have to? (why)
-
-```screen
-# If you want to lean on a control, test it
-stack max=100 You rely on the control
-- @c1 green 38 Test the control
-- @c2 gray 34 Test the payments
-stack max=100 You do not
-- @s1 gray 100 Test the payments ;; Control risk is at the maximum
---- @must
-# Three times when you have to test
-table You have to test when | At Koala
-- @m1 You plan to rely on the control | @m1b Yes
-- @m2 Other tests alone are not enough | @m2 No
-- @m3 It is an integrated audit of an issuer | @m3 No
-```
-
-First, do you even have to test it? You already know that this control is well designed, and that Koala uses it. That's part of every audit. A test of controls asks something more. Did it work, all year long? [c1] If the answer is yes, you can lean on it, [c2] and do less testing of the payments themselves. Less, but never none. [s1] Or you can skip the control, and do all of your work on the payments. Then control risk is at the maximum, as if the control did nothing. Sometimes that's faster, like when there are only a few big payments. [must] So mostly, it's your choice. But there are three times when it isn't. [m1] You plan to rely on the control. [m1b] That's us. [m2] Or your other tests can't give you enough. Think of an online store, where everything happens inside a system, and there's no paper to look at. [m3] Or it's an integrated audit of a public company, so your report covers internal control, too.
-
-## Four ways to test it (how)
-
-```screen
-# Four ways to test, from weakest to strongest
-svg h=640
-<path d="M0 465.5H1680" stroke="var(--text)" stroke-width="3" />
-<g data-at="ask" data-fx="fade"><column x="55" y="394" width="230" height="70" class="gray" /></g>
-<g data-at="watch" data-fx="fade"><column x="495" y="314" width="230" height="150" class="gray" /></g>
-<g data-at="look" data-fx="fade"><column x="935" y="224" width="230" height="240" class="gray" /></g>
-<g data-at="redo" data-fx="fade"><column x="1375" y="124" width="230" height="340" class="green" /></g>
-<g data-at="ask"><icon name="user" x="170" y="318" size="52" /><text x="170" y="530" text-anchor="middle" font-weight="500">Inquiry</text><text x="170" y="580" text-anchor="middle" class="ax">What Robin says</text></g>
-<g data-at="watch"><icon name="binoculars" x="610" y="238" size="52" /><text x="610" y="530" text-anchor="middle" font-weight="500">Observation</text><text x="610" y="580" text-anchor="middle" class="ax">While you watch</text></g>
-<g data-at="look"><icon name="signature" x="1050" y="148" size="52" /><text x="1050" y="530" text-anchor="middle" font-weight="500">Inspection</text><text x="1050" y="580" text-anchor="middle" class="ax">What Robin signed</text></g>
-<g data-at="redo"><icon name="repeat" x="1490" y="48" size="52" /><text x="1490" y="530" text-anchor="middle" font-weight="500">Reperformance</text><text x="1490" y="580" text-anchor="middle" class="ax">What you get</text></g>
-```
-
-There are four ways to test a control, and they aren't equally good. [ask] The weakest is inquiry. You ask. But that's only Robin's word, so it's never enough by itself. [watch] Next is observation. You stand there and watch. But people are careful when an auditor is watching, and it only tells you about that one day. Use it when a control leaves nothing behind, like who opens the mail. [look] Then there's inspection. You look at the papers for the signature. That's strong, because the paper is there for any day that you pick. [redo] And the strongest is reperformance. You do the check yourself, and see if you get what Robin got.
-
-## What a signature misses (sign)
-
-```screen
-# Robin signed this one. Would you?
-svg h=450
-<rect x="0" y="0" width="500" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="590" y="0" width="500" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="1180" y="0" width="500" height="420" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="bad" data-fx="sweep" x="1215.5" y="166" width="175.9" height="15" fill="var(--marker)" />
-<g style="font-family:'Source Serif 4',serif">
-<g data-at="po" data-fx="fade"><text x="40" y="72" font-weight="500">Purchase order</text><path class="gr" d="M40 106H460" /><text x="40" y="180">100 chairs</text></g>
-<g data-at="rr" data-fx="fade"><text x="630" y="72" font-weight="500">Receiving report</text><path class="gr" d="M630 106H1050" /><text x="630" y="180">100 chairs</text></g>
-<g data-at="inv" data-fx="fade"><text x="1220" y="72" font-weight="500">Invoice</text><path class="gr" d="M1220 106H1640" /><text x="1220" y="180">120 chairs</text></g>
-<g data-at="sig" data-fx="fade"><text x="1220" y="350" class="ax">Approved</text><text x="1640" y="350" text-anchor="end" font-style="italic">Robin</text></g>
-</g>
-[left 50]
-note @s1 The signature ;; Somebody looked at it
-[right]
-note @s2 Doing it again ;; Whether the check worked
-```
-
-And here's why that matters. Say that one of your 25 payments looked like this. [po] Koala ordered 100 chairs. [rr] It received 100 chairs. [inv] The supplier billed it for 120. [sig] And there's Robin's signature. If all you do is look for a signature, this one passes. [bad] If you match the papers yourself, it fails. So this is the first hole. [s1] A signature tells you that somebody looked. [s2] Only doing it again tells you whether the check worked. So you go back, and you match all 25 yourself. And at Koala, all 25 agree.
-
-## A person or a program? (auto)
-
-```screen
-# People get tired, and programs do not
-table The check is done by | A person | A program
-- @same Same way every time? | @p1 No | @a1 Yes, until it changes
-- @test So you test | @p2 A sample | @a2 As little as one
-- @p3 As long as | @p3 It covers the year | @a3 ==@a3 The IT controls work==
-```
-
-How many do you need to test? It depends on who does the check. [same] A person gets tired, [p1] and has bad days. [a1] A program does the same thing every time, until somebody changes it. [test] So for a person, [p2] you test a sample, [p3] and it has to come from all over the year. [a2] For a program, one test may be enough, [a3] as long as the IT general controls work. Those control who can get into the program, and who can change it. Robin's a person. So let's look at the calendar.
-
-## The three months you didn't see (interim)
-
-```screen
-# What about October, November, and December?
-timeline 0..12 pad=130
-- @jan 0 January 1
-- @sep 9 September 30 ;; The interim test
-- @dec 12 December 31 ;; Year-end
-- @span1 span green 0..9 25 payments, and no deviations
-- @span2 span gray 9..12 Not tested
-[full]
-list numbers
-- @one Find out what changed ;; Any significant change to the control
-- @two Decide what more you need ;; For the months that are left
-```
-
-Here's Koala's year. [jan] [span1] You tested payments from January [sep] through September. That's called testing at an interim date. [span2] But look at what's left. There are three months that you know nothing about, [dec] and you want to rely on the control all the way to year-end. That's the second hole. So you have to roll your results forward, and the standard asks for two things. [one] First, get evidence about any significant changes since September. [two] And second, decide what more you need for the time that's left.
-
-## What changed? (change)
-
-```screen
-# The process stayed the same, but the person did not
-timeline 9..12 pad=190
-- @s0 9 September 30 ;; You left
-- @left 9.8 October 24 ;; Robin leaves
-- @new 12 December 31 ;; Year-end
-- @new span green 9.8..12 A new supervisor checks the invoices
-[left 50]
-note @ask Ask, and then inspect ;; Who signed in the fourth quarter?
-[right]
-note @more Test some more payments ;; From the new supervisor's weeks
---- @how
-# You decide how much more to test
-table You need more when | At Koala
-- @h1 A lot of the year is left | @h1+0.8 Three months
-- @h2 Your first tests found problems | @h2+0.8 None
-- @h3 You plan to cut a lot of other work | @h3+0.8 Yes
-```
-
-So you go back to Koala in January, and you ask what's changed. [s0] The process is the same. The papers are the same. [left] But Robin left in October, [new] and somebody new has been checking the invoices ever since. [ask] You don't just take their word for it. You inspect the fourth-quarter papers, and see who signed. [more] Then you test some more payments, from the new supervisor's weeks. Do you have to do all 25 over again? No. [how] The standard doesn't give you a number. [h1] You need more when a lot of the year is left, [h2] or when your first tests found problems, [h3] or when you're planning to cut back a lot on your other work. It's your judgment. But "nothing" is never the answer.
-
-## Can you use last year's test? (prior)
-
-```screen
-# Can you use a test from an earlier audit?
-svg h=600
-<g data-at="start"><text x="860" y="44" text-anchor="middle" font-weight="500">Year 1</text><text x="1100" y="44" text-anchor="middle" font-weight="500">Year 2</text><text x="1340" y="44" text-anchor="middle" font-weight="500">Year 3</text><text x="1580" y="44" text-anchor="middle" font-weight="500">Year 4</text></g>
-<path class="gr" d="M0 76H1680" /><path class="gr" d="M0 176H1680" /><path class="gr" d="M0 276H1680" /><path class="gr" d="M0 376H1680" />
-<text data-at="same" x="0" y="140">Nothing changed</text>
-<text data-at="chg" x="0" y="240">Changed in Year 2</text>
-<text data-at="sigr" x="0" y="340">Addresses a significant risk</text>
-<text data-at="iss" x="0" y="440">Any control at an issuer</text>
-<circle data-at="same" data-fx="fade" cx="860" cy="128" r="17" fill="var(--green)" /><circle data-at="skip" data-fx="fade" cx="1100" cy="128" r="15" fill="none" stroke="var(--quiet)" stroke-width="4" /><circle data-at="skip" data-fx="fade" cx="1340" cy="128" r="15" fill="none" stroke="var(--quiet)" stroke-width="4" /><circle data-at="four" data-fx="fade" cx="1580" cy="128" r="17" fill="var(--green)" />
-<circle data-at="chg" data-fx="fade" cx="860" cy="228" r="17" fill="var(--green)" /><circle data-at="chg2" data-fx="fade" cx="1100" cy="228" r="17" fill="var(--green)" /><circle data-at="chg2" data-fx="fade" cx="1340" cy="228" r="15" fill="none" stroke="var(--quiet)" stroke-width="4" /><circle data-at="chg2" data-fx="fade" cx="1580" cy="228" r="15" fill="none" stroke="var(--quiet)" stroke-width="4" />
-<circle data-at="sigr" data-fx="fade" cx="860" cy="328" r="17" fill="var(--green)" /><circle data-at="sigr" data-fx="fade" cx="1100" cy="328" r="17" fill="var(--green)" /><circle data-at="sigr" data-fx="fade" cx="1340" cy="328" r="17" fill="var(--green)" /><circle data-at="sigr" data-fx="fade" cx="1580" cy="328" r="17" fill="var(--green)" />
-<circle data-at="iss2" data-fx="fade" cx="860" cy="428" r="17" fill="var(--green)" /><circle data-at="iss2" data-fx="fade" cx="1100" cy="428" r="17" fill="var(--green)" /><circle data-at="iss2" data-fx="fade" cx="1340" cy="428" r="17" fill="var(--green)" /><circle data-at="iss2" data-fx="fade" cx="1580" cy="428" r="17" fill="var(--green)" />
-<g data-at="same" data-fx="fade"><circle cx="17" cy="558" r="17" fill="var(--green)" /><text x="52" y="571" class="ax">Test it</text></g>
-<g data-at="skip" data-fx="fade"><circle cx="262" cy="558" r="15" fill="none" stroke="var(--quiet)" stroke-width="4" /><text x="297" y="571" class="ax">Check that it has not changed</text></g>
-```
-
-Now, how often? Do you need to do this every year? Koala isn't a public company, so the AICPA's rules apply. [same] Say that you test a control in Year 1. [skip] You can use that evidence in Year 2 and Year 3, as long as nothing has changed. And you have to check that each year. Asking isn't enough. You ask, and you also observe or inspect. [four] But you can't do that forever. You have to test it at least once in every third audit, so by Year 4, it's time again. And you should test some of your controls every year, so they don't all come due at once. [chg] What if a control changes? [chg2] Then you test the new version, that year. [sigr] And if it addresses a significant risk, you test it every year. [iss] For a public company, it's simpler. The PCAOB doesn't have a three-year rule. [iss2] You need evidence every year, for every control that you rely on, though what you know from earlier audits can make the test smaller.
-
-## Three controls (try)
-
-```screen
-# It is Year 3. Which ones do you have to test?
-[left 64]
-table tight Control | Last test | This year
-- @t1 New vendors | Year 1 | Nothing changed
-- @t2 Price changes | Year 2 | New software
-- @t3 Late sales | Year 2 | A significant risk
-[right]
-countdown
---- @done
-# Two of the three, and one is due next year
-table Control | Test it? | Why
-- @d1 New vendors | @e1 No | @e1 Year 1 still counts
-- @d2 Price changes | @e2 Yes | @e2 It changed
-- @d3 Late sales | @e3 Yes | @e3 Every year
-```
-
-Try this one. It's the Year 3 audit, and you want to rely on three controls. [t1] The approval of new vendors was tested in Year 1, and nothing's changed. [t2] The approval of price changes was tested last year, but it runs on new software now. [t3] And the review of sales at the end of the year hasn't changed, but it addresses a significant risk. Which ones do you have to test this year? [stop] Stop the video here, and work it out. [pause 8] [done] [d1] New vendors? [e1] You don't have to. Year 1 still counts for this audit, but it won't for the next one. [d2] Price changes? [e2] Yes. It's a different control now. [d3] And the review of late sales? [e3] Yes. A significant risk means a new test, every year.
-
-## All of it on one screen (recap)
-
-```screen
-# Did it work, all year long?
-recap
-- @r1 Do you have to test it? | If you plan to rely on it
-- @r2 How? | Ask, and then watch, inspect, or redo
-- @r3 When? | Early is fine, if you roll it forward
-- @r4 How often? | By the third audit, or every year
-```
-
-So here's the whole thing. [r1] If you want to rely on a control, you test it. [r2] Asking is never enough by itself, so you also watch, inspect, or do it over. [r3] You can test early in the year, but then you have to find out what changed, and decide what more you need. [r4] And how often? For a control that hasn't changed, at least once in every third audit. For a significant risk, or a public company, every year.
-
-## One from the book (question)
-
-Here's one from the book. It's about Polar Inc., which isn't a public company, and its auditor tested a control through September. Look at what the auditor plans to rely on, and what's missing. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The last three months need two steps
+big A control
+list plain
+- @pre __@pre+0.2 Prevents__ a mistake, // __@cat or catches it__
+- @sec Such as a second person // who __@sec+0.8 checks every bill__
+--- @toc
+# First, the auditor __@ti0* tests the control__
+cards h=220
+- @how ![magnifier] __@how+0.2 How__ ;; do we test it?
+- @whn ![calendar] __@whn+0.2 When__ ;; in the year?
+- @oft ![hourglass] __@oft+0.3 How often__ ;; do we do it again?
+--- @old
+# Inspectors __@ti2 open the auditors' files__
 [left 42]
-table tight Year 1 | Evidence
-- @jan January to September | No deviations
-- (hl@oct) @oct October to December | None yet
+image file-inspectors 1:1 w=540
 [right]
-answers
-- @ok Obtain evidence about significant changes... ;; The two steps that roll it forward
-- @x1 Nothing more... ;; Three months have no evidence
-- @x2 Repeat the full interim sample... ;; More than the standard asks
-- @x3 Obtain a written representation... ;; Only management's word
+big @old The PCAOB ;; Public Company Accounting // Oversight Board
+list plain
+- @eig In 2012, it reported on // __@eig+0.6 eight audit firms__
+- @one In one of those audits, the work // on controls __@one+1.4=yellow fell short__
+--- @six
+# The test stopped __@six2=yellow six months early__
+timeline 0..12 pad=60
+- @six year gray 0..12 The year under audit
+- @six 6 The controls are tested
+- @gap 12 Year-end
+- @six span green 0..6 Tested
+- @gap span gray 6..12 Only questions
+text @ask Even for the controls with __@ask+1.1=yellow higher risk__
+--- @quo
+# Asking was __@ti4=yellow not enough__
+[left 38]
+image review-talk 1:1 w=500
+[right]
+text @quo "__@q1=line Inquiry alone does not provide__ // __@q2=line sufficient evidence__ to support a // conclusion about the effectiveness // of a control."
+small @quo PCAOB Release No. 2012-006, December 10, 2012
+list
+- (x@l1) @l1 The team __@l1+0.4=yellow only asked__
+- (x@l2) @l2 It left __@l2+0.4=yellow half of the year__ open
 ```
 
-[jan] The auditor has nine good months. [oct] And it wants to rely on the control for twelve. So it needs something for October through December, and that's our two steps. [ok] Get evidence about significant changes, and decide what more is needed. [x1] What about doing nothing? Nine good months don't tell you about the other three. [x2] Repeating the whole sample goes too far the other way. Testing a few more might be part of it, but nobody says that it has to be the whole thing. [x3] And a written representation is management saying that nothing changed. That's still just somebody's word.
+A control is a step that [pre] prevents mistakes, [cat] or catches them. [sec] Think of a second person who checks every bill. When a control works, an auditor can [ti1] rely on it, and test fewer of the bills. [toc] But first, the auditor has to [ti0] test the control. [how] How do you do it? [whn] When? [oft] And how often? [old] Auditors don't always get it right. The PCAOB [ti2] inspects the audits of public companies, and [eig] in 2012, it reported on eight firms. [one] One audit team had tested the company's controls, and [six] it had stopped [six2] six months before year-end. [gap] For the rest of the year, it only asked questions, [ask] even about the controls with higher risk. [quo] The PCAOB said that this [ti4] wasn't enough. "[q1] Inquiry alone does not provide [q2] sufficient evidence." So that work had two problems. [l1] The team only asked. [l2] And it left half of the year open. [title] In this video, we test one person's signature, and we fix both of those problems. [why] When do you have to test a control? [four program review] How do you test it? [miss] What if it fails? [rest last] And what about the rest of the year, and last year?
 
-## Where to go next (outro)
+## When you have to test one (why)
 
-So the next time that you see a signature, ask two things. Did the check really work? And what happened after I left? [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll test the rent from 400 apartments, and most of the work will be a little multiplication. [date] See you there.
+```screen
+# Robin approves __@ti1 every invoice__
+[left 38]
+image canvas-rolls 1:1 w=470
+[right]
+big @koa Koala Inc. makes tents
+list plain
+- @aic Not a public company, so we follow // the AICPA (American Institute of CPAs)
+- @rob Robin runs accounts payable
+- @sig No supplier is paid until // __@sig+0.6 Robin signs__
+--- @mat
+# Robin __@ti2 compares three papers__
+doc Invoice package ;; Koala Inc.
+- @po Purchase order | What Koala Inc. __@po+0.5 ordered__
+- @rr Receiving report | What __@rr+0.4 came in__
+- @inv Invoice | What the supplier __@inv+0.5 billed__
+- @ok Approved | __@ok+0.8 Robin__
+--- @two
+# Testing it is often __@ti3 your choice__
+stack max=100 We test Robin's control, and it works
+- @c0 green 30 Test the control
+- @c1 gray 38 Test __@c1+0.4 fewer__ payments
+stack max=100 We leave the control alone
+- @s0 gray 100 Test the payments
+text @s1 Not tested, so control risk is __@s1b* at the maximum__
+--- @must
+# Three times when you __@ti4* have to test__
+cards h=250
+- @m1 ![handshake] You plan // __@m1+0.6 to rely on it__ ;; and do less other work
+- @m2 ![servers] Other tests // __@m2+0.4 cannot do it alone__ ;; highly automated, // with little on paper
+- @m3 ![shareholders] An __@m3+0.4 integrated audit__ // of a public company ;; AS 2201, // the PCAOB's rule
+text @we We want to rely on Robin, so __@we2 we test__
+```
+
+[koa] Koala makes tents, and it buys a lot of canvas. [aic] It isn't a public company, so we follow the AICPA's rules. [rob] Robin runs accounts payable there, and [ti1] approves every invoice. [sig] No supplier gets paid until Robin signs. [mat] Before that, Robin [ti2] compares three papers: [po] what Koala ordered, [rr] what came in, [inv] and what the supplier billed. [ok] If all three agree, Robin signs. [two] Do you have to test that? Often, it's [ti3] your choice. [c0] If you test the control, and it works, [c1] you can test fewer payments. Fewer, but never none. [s0] Or you leave the control alone, and test the payments only. [s1] Then control risk is [s1b] at the maximum. [must] But there are three times when you [ti4] have to test. [m1] When you plan to rely on the control. [m2] When your other tests can't do the job alone, because nearly everything happens inside a system. [m3] And in an integrated audit of a public company, where you give an opinion on internal control, too. [we] Here, we want to rely on Robin, so [we2] we test.
+
+## Four ways to test a control (four)
+
+```screen
+# __@ti1 Ask__, and then __@ti2 watch__
+[left 38]
+image robin-matches 1:1 w=520 | @wat Robin
+[right]
+list plain
+- @inq Inquiry: "Does it happen every time?" // "__@inq2=line Every one__," says Robin.
+- @inq3 It is __@inq3+0.4=yellow never enough__ by itself
+- @wat Observation: we watch Robin work
+- @obs2 It shows __@obs2+0.4=yellow one day__, and Robin // knows that we are there
+--- @ins
+# Then look for __@ti3 the signature__
+[left 38]
+image careless 1:1 w=500
+[right]
+table tight Inspection |
+- @pay Payments that we look at | 25
+- @sgn Signed by Robin | ((@sgn+0.5 25))
+text @sgn2 A signature proves that Robin signed. // It doesn't prove that Robin __@sgn3=yellow compared__.
+--- @rep
+# What if __@ti4=yellow one of the 25__ looked like this?
+svg h=440
+<rect x="0" y="6" width="470" height="410" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="555" y="6" width="470" height="410" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="1110" y="6" width="470" height="410" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<g style="font-family:'Source Serif 4',serif">
+<text x="36" y="72" font-weight="500">Purchase order</text><path class="gr" d="M36 104H434" /><text data-at="p1" x="36" y="180" hl="p1+0.4">100 rolls</text>
+<text x="591" y="72" font-weight="500">Receiving report</text><path class="gr" d="M591 104H989" /><text data-at="p2" x="591" y="180" hl="p2+0.4">100 rolls</text>
+<text x="1146" y="72" font-weight="500">Invoice</text><path class="gr" d="M1146 104H1544" /><text data-at="p3" x="1146" y="180" hl="p3+0.8=yellow*">120 rolls</text>
+<g data-at="p4"><text x="1146" y="350" class="ax">Approved</text><text x="1544" y="350" text-anchor="end" font-style="italic">Robin</text></g>
+</g>
+text @red Reperformance: we __@red2* match the papers ourselves__
+text @all25 At Koala Inc., all 25 payments __@all25+0.8 agree__
+--- @bar
+# From the __@b1=yellow weakest__ to __@b4 the strongest__
+svg h=560
+<path d="M0 420H1580" stroke="var(--text)" stroke-width="3" />
+<g data-at="b1"><column x="60" y="350" width="220" height="70" class="gray" /><icon name="message-circle" x="170" y="272" size="52" /><text x="170" y="480" text-anchor="middle">Inquiry</text><text x="170" y="530" text-anchor="middle" class="sm">Never alone</text></g>
+<g data-at="b2"><column x="473" y="270" width="220" height="150" class="gray" /><icon name="eye" x="583" y="192" size="52" /><text x="583" y="480" text-anchor="middle">Observation</text><text x="583" y="530" text-anchor="middle" class="sm">One moment</text></g>
+<g data-at="b3"><column x="886" y="180" width="220" height="240" class="gray" /><icon name="file-search" x="996" y="102" size="52" /><text x="996" y="480" text-anchor="middle">Inspection</text><text x="996" y="530" text-anchor="middle" class="sm">Needs a paper trail</text></g>
+<g data-at="b4"><column x="1299" y="90" width="220" height="330" class="green" /><icon name="repeat" x="1409" y="12" size="52" /><text x="1409" y="480" text-anchor="middle">Reperformance</text><text x="1409" y="530" text-anchor="middle" class="sm">We do it again</text></g>
+```
+
+There are four ways to test it. First, you [ti1] ask. That's inquiry. [inq] "Does this happen every time?" [inq2] "Every one," says Robin. [inq3] That's a start, but it's never enough by itself. [wat] Next, you [ti2] watch Robin work. That's observation, and [obs2] it shows you one day, when Robin knows that you're there. [ins] Third is inspection. You look for [ti3] the signature. [pay] We pick 25 payments, [sgn] and Robin signed all 25. [sgn2] But all that proves is that Robin signed. Did Robin really [sgn3] compare the papers? [rep] Say that [ti4] one of the 25 looked like this. [p1] Koala ordered 100 rolls. [p2] 100 came in. [p3] And the supplier billed 120. [p4] Robin signed it anyway. [red] So here's the fourth way: [red2] match the papers yourself. That's reperformance. [all25] We do it for all 25, and at Koala, they agree. [bar] So, in order: [b1] Asking is the weakest. [b2] Watching covers one moment. [b3] Inspecting is stronger, if the control leaves something behind. [b4] And doing it again is the strongest.
+
+## When a program does the checking (program)
+
+```screen
+# __@ti1 A person__, or __@ti2 a program__?
+table | A person | A program
+- @w1 Works the same // way every time? | @w1a __@w1a+0.2=yellow No__ | @w1b Yes, __@w1b+0.6 until it changes__
+- @w2 So we test | @w2a __@w2a+0.4 A sample__ from // all over the year | @w2b As few as __@w2b+0.4 one__
+- @w3 As long as | | @w3 The __@w3+0.4* ITGCs__ work
+small @w3 ITGCs: information technology (IT) general controls, over access and program changes
+--- @ben
+# Next year, that test __@ti3 can still count__
+cards h=230
+- @be1 ![laptop] Year 1 ;; We test the program: // __@be1+0.6 the baseline__
+- @be2 ![system-setup] Year 2 ;; We test the ITGCs __@be2+0.5 again__
+- @be3 ![locked-files] Year 2 ;; The program // has __@be3+0.6 not changed__
+text @be4 __@be4+0.2* Benchmarking__, in the PCAOB's integrated audit
+small @be5 Automated controls only, and not forever
+```
+
+How many times do you test? That depends on who does the checking. [w1] [ti1] A person gets tired, [w1a] so it isn't the same every time. [w1b] [ti2] A program does the same thing until somebody changes it. [w2] So for a person, [w2a] you test a sample from all over the year. [w2b] For a program, one test may be enough, [w3] as long as the IT general controls work. Those control who can get in, and who can change the program. [ben] In an integrated audit, that one test [ti3] can still count the next year. [be1] You test the program once, and that's the baseline. [be2] The next year, you test the general controls again, [be3] and check that the program hasn't changed. [be4] That's called benchmarking. [be5] It never works for people, and even a program needs a new baseline sooner or later.
+
+## When the control is a review (review)
+
+```screen
+# When somebody __@ti1 looks it over__, and signs
+svg h=440
+<g data-at="v1"><text x="0" y="62">Testing review controls</text><bar x="620" y="20" width="714" class="green" /><text x="1360" y="62" hl="v1+0.8*">51%</text></g>
+<g data-at="v2"><text x="0" y="172">Picking the controls</text><bar x="620" y="130" width="490" class="gray" /><text x="1136" y="172">35%</text></g>
+<g data-at="v3"><text x="0" y="282">Checking the data</text><bar x="620" y="240" width="322" class="gray" /><text x="968" y="282">23%</text></g>
+<g data-at="v4"><text x="0" y="392">Testing other controls</text><bar x="620" y="350" width="280" class="gray" /><text x="926" y="392">20%</text></g>
+text @src Shares of the staff's comments: __@src+0.6=yellow one comment can be in two groups__
+small @src PCAOB staff, Staff Update on 2025 Inspections, October 2026. 2025 is an estimate.
+--- @con
+# A controller looks for __@ti2 big differences__
+[left 38]
+image controller-calls 1:1 w=510
+[right]
+big @con Each month, __@con+0.8 spending against budget__
+list plain
+- @c50 Every difference over __@c50+0.5 $50,000__ // gets a question
+- @cin Then the controller signs
+--- @thr
+# Test __@ti3 what happened next__, not the signature
+list numbers
+- @n1 What does the reviewer __@n1+0.4 look for__?
+- @n2 Pick differences over $50,000, and see // __@n2+1.0* how each one was solved__
+- @n3 Is the report behind it __@n3+0.8 complete and accurate__?
+--- @pre
+# Could it catch __@ti4 a material misstatement__?
+columns h=400 $ lines=1
+- @mt gray Our materiality | 400000
+- @t1 green The controller // asks at | ((@t1+0.5 50000))
+- @t2 gray What if it // were this? | ((@t2+0.9=black 1000000))
+list
+- (v@t1b) @t1b At $50,000, the review is __@t1b+0.8* precise enough__
+- (x@t2b) @t2b At $1,000,000, it is __@t2b+0.8=yellow no use to us__
+```
+
+Now for a control that needs more than that. In a review, somebody [ti1] looks something over, and signs. Every year, the PCAOB's staff writes comments on audits of internal control. [v1] In 2025, about half of those comments were about testing reviews. [v2] Picking the controls, [v3] checking the data behind them, [v4] and testing other controls came up less often. [src] And these overlap, because one comment can be in two groups. [con] So how do you test a review? Say that a controller looks for [ti2] big differences between spending and budget. [c50] Anything over $50,000 gets a question, [cin] and then the controller signs. [thr] The signature isn't what you test. Test [ti3] what happened next. [n1] Find out what the controller looks for. [n2] Pick some differences over $50,000, and see how each one was solved. [n3] And check that the report itself is complete and accurate. [pre] Then ask if the review could catch [ti4] a material misstatement. [mt] Say that materiality is $400,000. [t1] A controller who asks at $50,000 [t1b] is precise enough. [t2] What if the controller only asked at $1 million? [t2b] Then the review is no use to you, no matter how often somebody signs.
+
+## When the control was missed (miss)
+
+```screen
+# What if Robin __@ti1=yellow missed three__?
+blocks 40 ;; Payment 1 | Payment 40
+- @m40 green 37
+- @m3 gray 3
+list plain
+- @m3 Three were signed, and __@m3+0.8=yellow never matched__
+- @dev Each one is __@dev+0.4* a deviation__
+--- @whd
+# First, find out __@ti2 why it happened__
+cards h=230
+- @r1 ![waiting-line] One busy // __@r1+0.5 afternoon__?
+- @r2 ![shrug] A rule that somebody // __@r2+0.5 misunderstood__?
+- @r3 ![kept-money] Something done // __@r3+0.5=yellow on purpose__?
+--- @rat
+# Then compare it with __@ti3 what we can accept__
+stack max=10 In our sample, 3 of 40
+- @rt1 gray 7.5 __@rt1+1.0=yellow 7.5%__
+stack max=10 The tolerable rate
+- @rt2 green 5 __@rt2+1.0 5%__
+--- @rt3
+# So we __@ti4=yellow can't rely on it__ as we planned
+[left 38]
+image audit 1:1 w=500
+[right]
+list plain
+- @smp Even if the three // payments were __@smp+0.4 small__
+- @res Control risk __@res+0.4 goes up__
+- @mre We __@mre+0.2* test more payments__
+- @icd We ask if it is // a __@icd+0.8* control deficiency__
+```
+
+What if it goes the other way? [m40] Say that we test 40 payments, and [m3] [ti1] three of them were signed, but never matched. [dev] Each one of those is a deviation. [whd] First, find out [ti2] why. [r1] Was it one busy afternoon? [r2] Did somebody misunderstand the rule? [r3] Or was it done on purpose? [rat] Then compare the rate with [ti3] what you can accept. [rt1] Three out of 40 is 7.5%. [rt2] Before the test, we decided to accept up to 5%. That's the tolerable rate. [rt3] So we [ti4] can't rely on Robin the way that we planned, [smp] even if all three payments were small. [res] Control risk goes up, [mre] and we test more payments. [icd] We also ask if it's a deficiency in Koala's internal control.
+
+## The rest of the year (rest)
+
+```screen
+# We stopped testing __@ti1=yellow in September__
+timeline 0..12 pad=60
+- @jan year gray 0..12 The year under audit
+- @sep 9 September 30 ;; The interim date
+- @dec 12 December 31
+- @jan span green 0..9 25 payments, all matched
+- @gap span gray 9..12 Not tested
+text @dec We want to rely on the control __@dec+0.5 for the whole year__
+--- @two
+# So we take __@ti2* two more steps__
+[left 40]
+image robin-leaves 1:1 w=540
+[right]
+list numbers
+- @s1 Has the control __@s1+0.5 changed__? // Ask, __@s1b and inspect__
+- @s2 __@s2+0.4 How much more__ do we test?
+text @lef In October, Robin left Koala Inc.
+--- @mor
+# We test more when __@ti3 more is at stake__
+cards h=230
+- @h1 ![longday] A lot of the year // is __@h1+0.4 still left__
+- @h2 ![broken-bridge] The risk // is __@h2+0.4 higher__
+- @h3 ![scissors] We plan to // __@h3+0.4 cut other work__ a lot
+--- @mid
+# A new control in July is __@ti4* a second control__
+timeline 0..12 pad=60
+- @mid 6 July 1 ;; Cub Entertainment // changes its refunds
+- @old1 span gray 0..6 A supervisor approves refunds
+- @new1 span green 6..12 The system limits refunds
+text @two2 Test __@two2+0.4 each one__ for the months when it worked
+--- @one1
+# Some controls work on __@ti5 one day__
+[left 38]
+image tent-count 1:1 w=500
+[right]
+list ticks
+- @o1 Every count tag has // __@o1+0.3 its own number__
+- @o2 A supervisor __@o2+0.3 counts again__
+text @onc We test these __@onc+0.4 at the count__
+```
+
+Now for the calendar. [jan] We tested payments from January [sep] [ti1] through September. That's an interim date. [gap] But three months are still open, [dec] and we want to rely on the control for the whole year. That was the second problem. [two] To fix it, you take [ti2] two steps. [s1] First, find out if the control has changed. You ask, [s1b] and you look at the invoices from the fall. They have a new signature. [lef] Robin left in October. [s2] Second, decide how much more to test. We pick some payments that the new person signed. [mor] The rules don't give you a number. You [ti3] test more when [h1] a lot of the year is left, [h2] when the risk is higher, [h3] or when you plan to cut a lot of your other work. [mid] And what if the control itself is new? [old1] At Cub Entertainment, a supervisor approved each refund through June. [new1] In July, the system took over. [two2] Those are [ti4] two controls, so you test each one for its own months. [one1] Other controls only work on [ti5] one day. At a year-end count, [o1] every tag has a number, [o2] and a supervisor counts again. [onc] You test that at the count.
+
+## Can last year's test still count? (last)
+
+```screen
+# Can we use __@ti0 an old test__?
+[left 38]
+image old-folder 1:1 w=520
+[right]
+big @aic2 For Koala Inc., __@aic2+0.8 the AICPA's rules__
+list plain
+- @yes2 __@yes2+0.2* Yes__, within limits
+--- @yrs
+# AICPA: an old test __@ti1 can count__
+svg h=420
+<g data-at="yrs"><text x="840" y="44" text-anchor="middle">Year 1</text><text x="1063" y="44" text-anchor="middle">Year 2</text><text x="1286" y="44" text-anchor="middle">Year 3</text><text x="1509" y="44" text-anchor="middle">Year 4</text></g>
+<path class="gr" d="M0 76H1580" /><path class="gr" d="M0 190H1580" /><path class="gr" d="M0 304H1580" />
+<text data-at="yrs" x="0" y="147">Nothing has changed</text>
+<text data-at="chg" x="0" y="261">It changes in Year 2</text>
+<text data-at="sig" x="0" y="375">For a significant risk</text>
+<g data-at="y1"><icon name="flask-conical" x="840" y="110" size="50" class="green" /></g><g data-at="y2"><icon name="eye" x="1063" y="113" size="44" class="gray" /></g><g data-at="y3"><icon name="eye" x="1286" y="113" size="44" class="gray" /></g><g data-at="y4"><icon name="flask-conical" x="1509" y="110" size="50" class="green" /></g>
+<g data-at="chg"><icon name="flask-conical" x="840" y="224" size="50" class="green" /></g><g data-at="chg2"><icon name="flask-conical" x="1063" y="224" size="50" class="green" /></g>
+<g data-at="sig2"><icon name="flask-conical" x="840" y="338" size="50" class="green" /><icon name="flask-conical" x="1063" y="338" size="50" class="green" /><icon name="flask-conical" x="1286" y="338" size="50" class="green" /><icon name="flask-conical" x="1509" y="338" size="50" class="green" /></g>
+text @y1 A flask is a test. An eye means: __@y2b+0.4 ask, and look__, to see that nothing changed
+--- @pca
+# PCAOB: evidence __@ti2* every year__
+[left 38]
+image two-kinds 1:1 w=480
+[right]
+list plain
+- @pc1 For every control that we __@pc1+0.6 rely on__
+- @pc2 What we learned before can // make the test __@pc2+0.6 smaller__
+- @pc3 The AICPA's __@pc3+0.4=yellow third-audit rule__ // is not in these rules
+--- @try
+# It is Year 3 at Koala Inc. __@ti3 What do we test?__
+table The control | What we know | Test it now?
+- @t1 Approving new suppliers | Tested in Year 1, // and nothing changed | @t1b It can wait
+- @t2 Approving price changes | __@t2+1.0=yellow New software__ | @t2b __@t2b+0.2 Yes__
+- @t3 Reviewing late sales | __@t3+1.2=yellow A significant risk__ | @t3b __@t3b+0.2 Yes, every year__
+```
+
+Do you need to do all of this every year, or can you use [ti0] an old test? [aic2] Koala follows the AICPA's rules, [yes2] and they say yes, within limits. [yrs] Here's how it [ti1] can count. [y1] You test a control in Year 1. [y2] If it hasn't changed, you can use that test in Year 2, [y3] and in Year 3. [y2b] But each year, you ask, and you also observe or inspect, to be sure that nothing changed. [y4] And you test it at least once in every third audit, so by Year 4, it's time. You also test some controls in every audit. [chg] If the control changes, [chg2] you test it that year. [sig] And if it's for a significant risk, [sig2] you test it every year. [pca] The PCAOB wants evidence [ti2] every year, [pc1] for each control that you rely on. [pc2] What you know from before can only make the test smaller. [pc3] There's no third-audit rule. [try] So let's say it's Year 3 at Koala. [ti3] What do you test? [t1] The approval of new suppliers was tested in Year 1, and nothing's changed. [t1b] It can wait. [t2] Price changes run on new software, [t2b] so test that. [t3] And the review of late sales is for a significant risk. [t3b] Test it, this year and every year.
+
+## One sample, two tests (both)
+
+```screen
+# One invoice can __@ti1 answer two questions__
+doc Sales invoice, 1 of 50 ;; Koala Inc.
+- @j1 Did a supervisor approve the credit? | __@j1+0.8 The control__
+- @j2 Does the amount agree with the // order and the shipping document? | __@j2+1.0 The sale__
+text @dp A __@dp+0.4* dual-purpose test__ needs a sample big enough __@dp2 for both__
+--- @sep2
+# Then judge the results __@ti2* separately__
+table What we find | What it is
+- @x1 Right amount, but no approval | __@x1b=yellow A deviation__
+- @x2 Approved, but the wrong price | __@x2b=yellow A misstatement__
+```
+
+One last thing. The same sample can [ti1] do two jobs. Say that you pick 50 of Koala's sales invoices. [j1] Did a supervisor approve the customer's credit? That tests the control. [j2] Does the amount agree with the order and the shipping document? That tests the sale itself. [dp] It's called a dual-purpose test, and the sample has to be big enough [dp2] for both. [sep2] Then you judge the results [ti2] separately. [x1] The amount is right, but nobody approved it? [x1b] That's a deviation. [x2] It's approved, but the price is wrong? [x2b] That's a misstatement.
+
+## Recap (recap)
+
+```screen
+# Before you __@ti1 rely on a control__
+recap
+- @r1 :scale: You plan to rely on it | __@r1b* Test it__ first
+- @r2 :message-circle: Asking | __@r2b=yellow* Never enough__ by itself
+- @r3 :file-search: A review | Test __@r3b* the follow-up__, not the signature
+- @r4 :percent: Too many deviations | Rely less, and __@r4b* test more payments__
+- @r5 :calendar-clock: An early test | Find what changed, and __@r5b* test some more__
+- @r6 :history: Last year's test | AICPA: at least __@r6b* every third audit__ // PCAOB: evidence __@r6c* every year__
+```
+
+Let's put it together. Before you [ti1] rely on a control, [r1] and do less of your other work, [r1b] test it. [r2] Asking is [r2b] never enough by itself, so watch, inspect, or do it again. [r3] When the control is a review, test [r3b] what happened after it. [r4] If there are too many deviations, you rely less, and you [r4b] test more payments. [r5] If you tested early, find out what changed, and [r5b] test some more. [r6] And how often? Under the AICPA's rules, at least once in [r6b] every third audit, and every year for a significant risk. Under the PCAOB's, you need evidence [r6c] every year.
+
+## Send-off (outro)
+
+A signature is a good start. Now you know how to find out what's behind it. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we'll check a year of rent from 400 apartments, and we'll know what the number should be before we look. [date] See you there.

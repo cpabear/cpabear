@@ -3,286 +3,375 @@ number: 13.4
 title: Simulation: // write a qualified report
 subtitle: Work out the effects, and then fix the draft
 bear: laptop
-strip: Balance sheet | Income | The opinion | The basis
+voice: Rob
+spoken: shine
 links: This simulation, more like it, and the chapter
 ---
 
-## Three stories on one page (hook)
+## What a qualified report says (hook)
 
 ```screen
-# This draft can't make up its mind
-[left 44]
-svg h=500
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="686" height="480" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="h1" data-fx="sweep" x="35.5" y="172.8" width="258.2" height="13.1" fill="var(--marker)" />
-<rect data-at="h2" data-fx="sweep" x="265.2" y="216.8" width="340" height="13.1" fill="var(--marker)" />
-<rect data-at="h2" data-fx="sweep" x="35.5" y="260.8" width="326.7" height="13.1" fill="var(--marker)" />
-<rect data-at="h3" data-fx="sweep" x="35.5" y="330.8" width="412" height="13.1" fill="var(--marker)" />
-<text x="343" y="50" text-anchor="middle" class="ax">Calloway Reyes LLP</text><path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500" style="font-size:32px">Adverse Opinion</text>
-<text x="40" y="228" style="font-size:32px">In our opinion, except for the possible</text>
-<text x="40" y="272" style="font-size:32px">effects of the matter...</text>
-<text x="40" y="342" font-weight="500" style="font-size:32px">Basis for Qualified Opinion</text>
-<rect x="40" y="370" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="388" width="520" height="7" rx="3.5" fill="var(--line)" />
-</g>
+# What is __@ti1 a qualified report__?
+[left 38]
+image one-crack 1:1 w=480
 [right]
-note @h1 The heading ;; Says adverse
-note @h2 The opinion ;; Worded as if evidence were missing
-note @h3 The next heading ;; Says qualified
+text @fair The statements are fair, // __@fair+1* except for one thing__
+list numbers
+- @j1 Work out __@j1a how big__ it is
+- @j2 Say it in __@j2a exactly the right words__
+--- @ca
+# In California, it was mostly __@ca2 missing evidence__
+[left 38]
+image statehouse 1:1 w=480
+[right]
+note @ca The State of California ;; Year ended June 30, 2024
+note @mi What was missing? ;; Support for // __@mi2* unemployment benefits__
+small @ca California State Auditor, // report 2024-001.1, September 2025
+--- @one
+# One problem, and __@ti2 three kinds of opinion__
+table California's statements | The auditor's opinion
+- @f1 The unemployment fund | __@f1a=yellow* None__: a disclaimer
+- @f2 The larger group that it is part of | __@f2a* Qualified__
+- @f3 Everything else | Unmodified
+text @why How much of the statements __@why2 does the problem reach__?
+small California State Auditor, report 2024-001.1, September 2025
 ```
 
-Somebody on our staff has drafted an auditor's report on Thornbury Medical Devices. Read it from the top. [h1] The heading says that the opinion is adverse. [h2] But the sentence under it says "except for the possible effects," and that's how you'd word it if you couldn't get the evidence. [h3] And then the next heading says that the opinion is qualified. That's three different stories on one page. [title] In this simulation, we'll work out the numbers first, and then we'll fix that report, one line at a time.
+A qualified report [ti1] says that the financial statements are fair, [fair] except for one thing. So writing one takes two steps. [j1] You work out [j1a] how big that one thing is, and then [j2] you say it in [j2a] exactly the right words. [ca] California got a report like that. For the year through June 2024, the problem was mostly [ca2] missing evidence, [mi] for the [mi2] unemployment benefits that the state had paid. [one] So the State Auditor's report had [ti2] three kinds of opinion: [f1] [f1a] none on the unemployment fund, [f2] a [f2a] qualified opinion on the larger group that the fund is part of, [f3] and clean opinions on the rest. [why] The question is always how much of the statements [why2] the problem reaches. [title] In this video, we'll work a whole simulation. We'll look at [view] what's on the screen, [memo] read the memo, [asset] fix the balance sheet, [income] then income, [check] and check the numbers. After that, we'll fix [opinion] the opinion, [basis] the basis under it, [amounts] and the sentence with the dollars, [drop] and take out one paragraph. [other] At the end, we'll look at other reasons to qualify.
 
 ## What is on the screen (view)
 
 ```screen
-# One exhibit, and two parts
+# Thornbury Medical Devices, Inc.
+[left 38]
+image analyzer 1:1 w=480
+[right]
+text @bl It makes machines // that __@bl2 test blood__
+text @no It is __@no2 not a public company__
+text @cr We work for its auditor, // Calloway Reyes LLP
+--- @shot
+# There is __@ti1 one exhibit__, and __@cells+0.2 a table__
 [left 68]
 shot exam-view.png
-- @memo (until@cells) box 2008,228,940,1404
-- @cells box 1254,1149,398,516
+- @mem (until@cells) box 2008,228,940,1404 ;; 1
+- @cells box 1254,1149,398,516 ;; 2
 [right]
 list numbers
-- @memo The memo ;; It opens beside the task
-- @cells Part 1 ;; Six amounts
-- @report Part 2 ;; The draft report, farther down
+- @mem The memo ;; It opens beside the task
+- @cells Part 1 ;; __@cells+1 Six amounts__
+- @rep Part 2 ;; __@rep+1 Farther down__
 [full]
 small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+--- @six
+# Part 2: __@ti2 six pieces of a draft report__
+cards h=260
+- @c1 ![pen-change] __@c1a* Revise it__ ;; Pick from a list
+- @c2 ![report] __@c2a* Keep it__ ;; Some pieces are right
+- @c3 ![strike-line] __@c3a* Delete it__ ;; Some do not belong
 ```
 
-Here it is, in our practice exam view. The link is below the video. [memo] There's only one exhibit, a memo from the audit senior, and it opens beside the task. [cells] Part 1 is a schedule with six amounts to fill in. [report] Part 2 is farther down. It's the draft report, with some of the text underlined. For each piece, you can choose a revision from a list, leave it the way it is, or delete it.
+The company is Thornbury Medical Devices. [bl] It makes machines that [bl2] test blood in a lab, [no] and it's [no2] not a public company. [cr] We work for its auditor, Calloway Reyes. [shot] Here's the simulation, in our practice exam view. [mem] There's [ti1] only one exhibit, a memo, and it opens beside the task. [cells] Part 1 is a table with six amounts to fill in. [rep] Part 2 is farther down on the page. [six] It's a draft of our report, with [ti2] six pieces underlined. For each one, [c1] you can [c1a] pick a revision from a list, [c2] you can [c2a] keep the words as they are, [c3] or you can [c3a] delete them.
 
-## Read the memo (plan)
+## Read the memo first (memo)
 
 ```screen
-# Read the memo before you touch a cell
-[left 62]
-doc Memo ;; Thornbury Medical Devices, Year 2
-- @c Development costs, Year 1 | $800,000
-- @c+1 Development costs, Year 2 | 1,200,000
-- @am Years to amortize each one | 4
-- @tax Deferred tax on the balance | 25%
-- @eq ~~@eqx Laboratory equipment~~ | ~~@eqx 300,000~~
+# Read __@ti1 the whole memo__ first
+[left 60]
+doc Memo ;; __@an The next blood analyzer__
+- @c1 Costs capitalized, Year 1 | __@c1a $800,000__
+- @c2 Costs capitalized, Year 2 | __@c2a 1,200,000__
+- @am Years to amortize each | 4
+- @tx Deferred tax liability | 25%
 [right]
-note @con The partner decided ;; Material, but ==@con+1 not pervasive==
-```
-
-Read the memo once, all the way through, before you touch a cell. [c] Thornbury is developing a blood analyzer, and it's been putting the costs on its balance sheet. $800,000 in Year 1, and $1,200,000 in Year 2. [am] It spreads each year's costs over four years, starting with the year after. [tax] And it records deferred tax on the balance, at 25%. [eq] Then there's $300,000 of laboratory equipment. That can be used on other projects, so it does belong on the balance sheet, and Thornbury got it right. [eqx] Let it go. [con] And don't miss the last line. The partner has decided that this is material, but not pervasive. Hold on to that for part 2.
-
-## Your turn first (try)
-
-```screen
-# Try it before we work it
-[left 58]
-list numbers
-- @go Open the simulation linked below the video
-- @time Give yourself about 18 minutes
-- @no Finish both parts before you open **Show Correct Answer**
+note @am Amortization ;; It starts __@am2 the year after__
+note @tx Tax ;; 25% of __@tx2 what is left__ // in the account
+--- @eq
+# This one is __@eq2 really an asset__
+[left 38]
+image lab 1:1 w=480
 [right]
-countdown Come back when you're done
+big @eq $300,000
+text @eq Test equipment for the lab
+note @oth Other projects can use it ;; So __@oth2* leave it alone__
+--- @rd
+# Can __@ti2 the other costs__ be an asset?
+[left 38]
+image prototype 1:1 w=480
+[right]
+list plain
+- @k1 (x@r1) Engineers' salaries
+- @k2 (x@r1+0.3) Prototypes
+- @k3 (x@r1+0.6) Testing
+note @r1 Research and development ;; Under U.S. GAAP, an expense __@r2* when incurred__
+text @pr "Commercially promising" __@pr2=yellow does not change that__
 ```
 
-Try it yourself first. [go] Open the simulation from the link below. [time] Give it about 18 minutes, [no] and finish both parts before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
+Read [ti1] the whole memo before you fill in anything. Thornbury is developing [an] its next blood analyzer, and it put the costs on its balance sheet: [c1] [c1a] $800,000 in Year 1, [c2] and [c2a] $1,200,000 in Year 2. [am] It spreads each year's costs over four years, starting [am2] the year after. [tx] Its tax return deducts the costs right away, so it also has a deferred tax liability: 25% of [tx2] what's left in the account. [eq] The memo also has $300,000 of test equipment for the lab. [oth] Other projects can use that, too, so it [eq2] really is an asset, and [oth2] you can leave it alone. [rd] What about [ti2] the other costs? [k1] They're engineers' salaries, [k2] prototypes, [k3] and testing. [r1] That's all research and development, and under GAAP, it's an expense [r2] when you incur it. [pr] Management says that the analyzer is commercially promising, but that [pr2] doesn't change the rule.
 
-## None of it is an asset (asset)
+## Fix the balance sheet (asset)
 
 ```screen
-strip 1
-# None of this should be on the balance sheet
-bridge h=430 $
+# How much of it __@ti1 has to go__?
+bridge h=480 $
 - @b0 (start) Year 1 costs | 800,000
 - @b1 Year 2 costs | +1,200,000
 - @b2 Amortization | -200,000
-- @b3 (total) On the balance sheet | 1,800,000
+- @b3 (total) The account | ((@b3a 1,800,000))
 --- @split
-strip 1
-# If the asset goes, two other things go with it
+# Two more numbers __@ti2 go with it__
 stack max=1800 Capitalized development costs: $1,800,000
-- @eq gray 1350 $1,350,000 ;; Stockholders' equity
-- @dt green 450 $450,000 ;; Deferred tax liability
-text @adds Three cells done, and ==@adds+0.6 they have to add up==
-strip done 1 @adds $1,800,000
-```
-
-Welcome back. Start with the balance sheet at the end of Year 2. [b0] The account began with $800,000 in Year 1. [b1] Year 2 added $1,200,000. [b2] And in Year 2, Thornbury took the first amortization, a quarter of the $800,000. [b3] That leaves $1,800,000. So how much of it should be there? None. Design, prototypes, and testing are research and development, and GAAP says to expense those costs when you incur them. It doesn't matter how promising the analyzer is. So the first cell is the whole balance. [split] Now, if that asset goes away, what goes with it? [dt] The deferred tax does. That's 25% of it, or $450,000. [eq] The rest got into equity, so equity is too high by $1,350,000. [adds] That's three of the six cells, and they have to add up.
-
-## Only Year 2 (income)
-
-```screen
-strip 2
-# Year 2 already took $200,000 of expense
-[left 50]
-table tight Year 2 expense | Amount
-- @g Under GAAP | $1,200,000
-- @e On the books | 200,000
-- (total) @d Not taken | $1,000,000
+- @dt green 450 $450,000 ;; Deferred tax liability, __@dt2 25%__
+- @se gray 1350 $1,350,000 ;; __@se2 Stockholders' equity__, the rest
+eq $1,800,000 | @a1 - $450,000 | @a2 = __@a3* $1,350,000__
+--- @half
+# __@ti3 Three of the six__ are done
+[left 60]
+table Part 1 | Too high by
+- @h1 Capitalized development costs | $1,800,000
+- @h2 Deferred tax liability | 450,000
+- Income before taxes | 
+- Income tax expense | 
+- Net income | 
+- @h3 Stockholders' equity | 1,350,000
 [right]
-table tight Overstatement | Amount
-- @p Income before tax | $1,000,000
-- @t Income tax, 25% | 250,000
-- (total) @n Net income | $750,000
-strip done 2 @n $750,000
+note @nx Next ;; __@nx2 Year 2 income__
 ```
 
-Now the income statement, and only for Year 2. This is where most people slip. [g] Under GAAP, Year 2 would have the full $1,200,000 of expense. So it's tempting to say that income is too high by $1,200,000. [e] But Thornbury did take some expense, the $200,000 of amortization, and GAAP wouldn't have that at all. [d] So the difference is $1 million. [p] That's how much income before income taxes is overstated. [t] The tax on it is overstated by 25%, or $250,000. [n] And net income is too high by $750,000.
+So start with the balance sheet at the end of Year 2. [b0] Take the $800,000 from Year 1, [b1] and add the $1,200,000 from Year 2. [b2] Then take away the amortization for Year 2, which is a quarter of the $800,000. [b3] That leaves [b3a] $1,800,000 in the account. How much of that [ti1] has to go? All of it. That's the first of our six cells. [split] And when an asset goes, [ti2] something on the other side of the balance sheet goes with it. [dt] The deferred tax liability is [dt2] 25% of the account, so that's $450,000. [se] The rest is sitting in [se2] stockholders' equity. [a1] So take the $450,000 away, [a2] and equity is too high by [a3] $1,350,000. [half] That's [ti3] three of the six cells: [h1] the account, [h2] the deferred tax liability, [h3] and equity. [nx] The other three are all [nx2] Year 2 income.
 
-## Check it (check)
+## Then fix income (income)
 
 ```screen
-strip 2
-# The two years add up to equity
-bridge h=430 $
+# Income is __@ti1 for Year 2 only__
+[left 34]
+image books-close 1:1 w=430
+[right]
+table Year 2 expense | Amount
+- @g Under U.S. GAAP | __@g2 $1,200,000__
+- @e Already on the books | __@e2=yellow 200,000__
+- (total) @d Still missing | ((@d2 $1,000,000))
+--- @p
+# Now take __@ti2 the tax__ out
+[left 46]
+table Too high by | Amount
+- @p1 Income before taxes | $1,000,000
+- @t Income tax expense, 25% | __@t2 250,000__
+- (total) @n Net income | __@n2* $750,000__
+[right]
+note @trap $1,200,000 is __@tr2=yellow the trap__ ;; It forgets the amortization
+```
+
+For income, we look [ti1] at Year 2 only. [g] Under GAAP, the whole $1,200,000 is an expense in Year 2. So is income too high by [g2] $1,200,000? Not quite. [e] Thornbury already took some expense, [e2] the $200,000 of amortization, and that wouldn't be there at all. [d] So the expense that's still missing is [d2] $1 million. [p] [p1] That's how much income before taxes is too high. [t] Then [ti2] the tax on it, at 25%, is too high by [t2] $250,000, [n] and net income is too high by [n2] $750,000. [trap] If you put $1,200,000 for income before taxes, that's [tr2] the trap: you forgot the amortization.
+
+## Check it before part 2 (check)
+
+```screen
+# Equity holds __@ti1 both years' mistakes__
+bridge h=470 $
 - @y1 (start) Year 1 net income | 600,000
 - @y2 Year 2 net income | +750,000
-- @tot (total) Equity | 1,350,000
+- @tot (total) Equity | ((@tot2 1,350,000))
+text @y0 Year 1: $800,000, less 25% tax
+--- @all
+# Part 1 is __@ti2 done__
+[left 56]
+table Too high by | Amount
+- @s1 Capitalized development costs | $1,800,000
+- @s2 Deferred tax liability | 450,000
+- @s3 Income before taxes | 1,000,000
+- @s4 Income tax expense | 250,000
+- @s5 Net income | 750,000
+- @s6 Stockholders' equity | 1,350,000
+[right]
+note @five Hold on to them ;; __@five2 Five of these six__ // go in the report
 ```
 
-Before you go on, check it. The Year 1 statements aren't in this report, but Year 1 is still sitting in equity. There was no amortization in Year 1, so income was too high by the whole $800,000. [y1] After tax, that's $600,000. [y2] Add the $750,000 from Year 2, [tot] and you get $1,350,000. That's the number we already had for equity. If yours don't agree, look at the amortization again.
+Before part 2, check your numbers in another way. The Year 1 statements aren't in this report, but equity still holds [ti1] both years' mistakes. [y0] In Year 1, there was no amortization yet, so income was too high by the whole $800,000. [y1] After tax, that's $600,000. [y2] Add the $750,000 from Year 2, [tot] and you get [tot2] $1,350,000, the same number that we have for equity. [all] So part 1 is [ti2] done. [s1] The account is $1,800,000, [s2] the deferred tax liability is $450,000, [s3] income before taxes is $1 million, [s4] the tax is $250,000, [s5] net income is $750,000, [s6] and equity is $1,350,000. [five] Hold on to them, because [five2] five of these six go in the report.
 
 ## Fix the opinion (opinion)
 
 ```screen
-strip 3
-# We know the effects, so nothing is "possible"
-[left 50]
-svg h=500
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="790" height="480" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="hx+0.6" data-fx="sweep" x="35.5" y="216.8" width="279.7" height="13.1" fill="var(--marker)" />
-<text x="395" y="50" text-anchor="middle" class="ax">Calloway Reyes LLP</text><path class="gr" d="M40 68H750" />
-<text x="395" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500" style="font-size:32px">Adverse Opinion</text>
-<text data-at="hx+0.3" data-fx="fade" x="40" y="228" font-weight="500" style="font-size:32px">Qualified Opinion</text>
-<text x="40" y="288" style="font-size:32px">In our opinion, except for the possible effects of</text>
-<text x="40" y="332" style="font-size:32px">the matter described in the Basis for Qualified</text>
-<text x="40" y="376" style="font-size:32px">Opinion section of our report, the accompanying</text>
-<text x="40" y="420" style="font-size:32px">financial statements present fairly...</text>
-<path data-at="hx" data-fx="sweep" d="M36.0 174.1H297.5" stroke="var(--quiet)" stroke-width="4" />
-<path data-at="sx" data-fx="sweep" d="M480.3 278.1H612.3" stroke="var(--quiet)" stroke-width="4" />
-</g>
+# Which opinion __@ti1 is it__?
+table  | Material only | Material and pervasive
+- @w1 The numbers __@w2* are wrong__ | __@qq* Qualified__ | __@ad Adverse__
+- @w3 Evidence is missing | Qualified | Disclaimer
+--- @far
+# How far __@far2 does it reach__?
+cards h=360
+- @far ![one-crack] __@one1 One place__ in the statements ;; Material only
+- @many ![many-cracks] __@many2=yellow A large part__ of the statements ;; Material and pervasive
+--- @st
+# The problem is __@st2 one asset__
+stack max=21400
+- @st gray 21400 $21,400,000 ;; The company's total assets
+stack max=21400
+- @st1 green 1800 $1,800,000 ;; This asset
+text @mt Over materiality of $250,000: __@mt2* material__
+text @np One asset, and the accounts that go with it: __@np2* not pervasive__
+--- @hd
+# The heading __@ti2=yellow is wrong__
+[left 38]
+image pen-change 1:1 w=460
 [right]
-table tight It says | When
-- @w1 "the effects" | Misstated
-- @w2 "the possible effects" | Unknown
-- @w3 "because of the..." | Adverse
-strip done 3 @w3 Qualified
+note @hd The draft says ;; ~~@hx Adverse Opinion~~
+note @hx We change it to ;; __@hx2* Qualified Opinion__
+--- @po
+# Do we __@tp know the effects__?
+[left 60]
+doc Qualified Opinion
+- @po In our opinion, __@po2=yellow except for the possible__
+- @po __@po2+0.4=yellow effects of the matter__ described in
+- @po the Basis for Qualified Opinion
+- @po section of our report, the...
+[right]
+note @po3 "Possible" ;; We could not get the evidence, // so __@po4=yellow we do not know__
+note @kn But we do ;; We just __@kn2* worked them out__
+--- @fx
+# Three ways to __@ti3 start the sentence__
+table "In our opinion, ..." | It means
+- @fx1 "...except for the __@fx2=line effects__ of..." | __@fx3* We know them.__ Qualified
+- @fy1 "...except for the __@fy2=line possible__ effects of..." | Evidence is missing. Qualified
+- @sg "...because of the __@sg2=line significance__ of..." | Pervasive. __@sg3=yellow Adverse__
 ```
 
-Now the report. We know that it's a misstatement, and the partner said that it isn't pervasive. So you already know the opinion. The heading says adverse. [hx] It should say Qualified Opinion. Then comes the sentence itself, "except for the possible effects of the matter." [w1] When you know that something is wrong, you write "the effects." [w2] You'd write "the possible effects" if you couldn't find out. [sx] But we did find out. We just worked out six numbers. So "possible" comes out. [w3] The list has one more choice, "because of the significance of the matter." That's how an adverse opinion begins, so leave that one alone, too.
+Now the report. Which opinion [ti1] is it? [w1] Here, the numbers [w2] are wrong, [w3] and no evidence is missing, so it's [qq] qualified or [ad] adverse. [far] Which one depends on [far2] how far it reaches. Is it in [one1] one place, [many] or does it reach [many2] a large part of the statements? [st] Thornbury has total assets of $21,400,000, [st1] and [st2] this asset is $1,800,000 of that. [mt] That's well over materiality of $250,000, so it's [mt2] material. [np] But it's one asset, and the accounts that go with it, so our partner decided that it's [np2] not pervasive. Our opinion is qualified. [hd] Now look at the draft. The heading [ti2] is wrong. [hx] It says adverse opinion, so we change it to [hx2] qualified opinion. [po] Under it, the draft says that the statements are fair, [po2] except for the possible effects of the matter. [po3] We'd write "possible" if we couldn't get the evidence, and [po4] we didn't know the effects. [kn] But [tp] we do know them. We just [kn2] worked them out. [fx] So there are three ways to [ti3] start this sentence. [fx1] The answer is [fx2] except for the effects, because [fx3] we know what they are. [fy1] Except for the [fy2] possible effects is for missing evidence. [sg] And because of [sg2] the significance of the matter is how you'd start [sg3] an adverse opinion.
 
-## Fix the basis (basis)
+## Explain why, in the basis (basis)
 
 ```screen
-strip 4
-# One of these sentences is already right
-svg h=330
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="1680" height="316" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="g+0.4" data-fx="sweep" x="51.5" y="123.4" width="1175.9" height="14.7" fill="var(--marker)" />
-<text x="56" y="80" style="font-size:36px">Accounting principles generally accepted in the United States of America require that</text>
-<text x="56" y="136" style="font-size:36px">research and development costs be charged to expense when incurred.</text>
-<text x="56" y="214" style="font-size:36px">Management has not determined the effects of this departure, and accordingly we</text>
-<text x="56" y="270" style="font-size:36px">have not quantified them.</text>
-<path data-at="m+0.8" data-fx="sweep" d="M52.0 202.8H1433.5" stroke="var(--quiet)" stroke-width="4" />
-<path data-at="m+1.1" data-fx="sweep" d="M52.0 258.8H494.8" stroke="var(--quiet)" stroke-width="4" />
-</g>
-[left 50]
-note @g The rule ;; Right, so keep the original text
+# The basis __@ti1 explains the problem__
+[left 60]
+doc Basis for Qualified Opinion
+- @g1 ...Accounting principles generally
+- @g1 accepted in the United States of
+- @g1 America require that research and
+- @g1 development costs be __@g2=line charged to__
+- @g1 __@g2+0.4=line expense when incurred.__
 [right]
-note @m The amounts ;; We worked them out, so give them
---- @fill
-strip 4
-# Part 1 goes straight into the report
-table tight "...would have been decreased by..." | Amount
-- @f1 Capitalized development costs | $1,800,000
-- @f2 Deferred tax liability | 450,000
-- @f3 Income tax expense | 250,000
-- @f4 Net income | 750,000
-- @f5 Stockholders' equity | 1,350,000
+note @g3 Is it true? ;; Yes
+note @g4 Does the reader need it? ;; Yes, so we __@g5* keep it__
+--- @e1
+# The next sentence __@ti2=yellow gives no numbers__
+[left 60]
+doc Basis for Qualified Opinion
+- @e1 ...Management __@e2=yellow has not determined__
+- @e1 __@e2+0.4=yellow the effects__ of this departure,
+- @e1 and accordingly __@e3=yellow* we have not__
+- @e1 __@e3+0.4=yellow* quantified them.__
+[right]
+note @e4 But we worked them out ;; So the report __@e5* has to give them__
+note @im The only exception ;; It is __@im2 impracticable__, // and the report says so
 ```
 
-Next is the basis for the qualified opinion. It has to tell the reader what's wrong, and by how much. [g] The first sentence gives the GAAP rule, that research and development gets expensed when it's incurred. That's right. So choose "original text." Being underlined doesn't make it wrong. [m] The second sentence says that management hasn't worked out the effects, so we haven't, either. That won't do. If it's practicable to put amounts on it, the report has to give them, whether or not management did. And we know that it's practicable, because we just did it. [fill] So here's where part 1 goes. The right choice lists five items, in this order. [f1] The development costs, [f2] the deferred tax liability, [f3] income tax expense, [f4] net income, [f5] and equity. It also says that they would have been decreased, and that fits, since every one of them is too high.
+After the opinion comes the basis. That's where the report [ti1] explains the problem. [g1] The first underlined sentence says what GAAP requires: research and development costs are [g2] charged to expense when incurred. [g3] That's true, [g4] and the reader needs it to see what's wrong. So we [g5] keep it, just as it is. [e1] The next sentence [ti2] gives no numbers. It says that management [e2] hasn't determined the effects, so [e3] we haven't quantified them. [e4] But we just did. When an amount is wrong, the report [e5] has to say by how much, even if management never worked it out. [im] The only exception is when that's [im2] impracticable, and then the report has to say so.
 
-## Two lines near the end (ending)
+## The sentence with the dollars (amounts)
 
 ```screen
-strip 4
-# One word goes in, and one paragraph comes out
-svg h=390
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="1680" height="372" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="q+0.5" data-fx="sweep" x="432.9" y="123.4" width="159.7" height="14.7" fill="var(--marker)" />
-<text data-at="q1" data-fx="fade" x="56" y="80" style="font-size:36px">We believe that the audit evidence we have obtained is sufficient and appropriate to</text>
-<text data-at="q" data-fx="fade" x="56" y="136" style="font-size:36px">provide a basis for our qualified audit opinion.</text>
-<text x="56" y="222" font-weight="500" style="font-size:36px">Emphasis of Matter</text>
-<text x="56" y="278" style="font-size:36px">We draw attention to Note 5, which describes the Company's policy of capitalizing</text>
-<text x="56" y="334" style="font-size:36px">development costs. Our opinion is not modified with respect to this matter.</text>
-<path data-at="ex" data-fx="sweep" d="M52.0 210.8H389.4" stroke="var(--quiet)" stroke-width="4" />
-<path data-at="ex+0.3" data-fx="sweep" d="M52.0 266.8H1432.8" stroke="var(--quiet)" stroke-width="4" />
-<path data-at="ex+0.6" data-fx="sweep" d="M52.0 322.8H1318.2" stroke="var(--quiet)" stroke-width="4" />
-</g>
-[left 50]
-note @q The evidence was fine ;; The accounting was not
+# The right choice __@ti4 has room for the dollars__
+[left 60]
+doc Basis for Qualified Opinion
+- @if If these costs had been __@if2=line expensed as__
+- @if __@if2+0.4=line incurred,__ [five accounts]... would
+- @if have been __@if3=line decreased by__ $[amount],
+- @if $[amount], $[amount], $[amount], and
+- @if $[amount], respectively...
 [right]
-note @e Emphasis ;; Only for something presented properly
-strip done 4 @e Five amounts
+note @bl Five blanks ;; They are for amounts // __@bl2* from part 1__
+--- @tab
+# Five names, and __@ti1 five amounts__
+table In the sentence, in this order | Decreased by
+- @o1 Capitalized development costs | $1,800,000
+- @o2 The deferred tax liability | 450,000
+- @o3 Income tax expense | 250,000
+- @o4 Net income | 750,000
+- @o5 Stockholders' equity | 1,350,000
+--- @res
+# Keep them __@ti2 in the same order__
+[left 38]
+image notes-check 1:1 w=460
+[right]
+note @res "Respectively" ;; The first amount goes with __@res2* the first name__
+note @out Income before taxes ;; It was in part 1, and it is __@out2=yellow not in this sentence__
+--- @bel
+# One more word __@ti3 in the basis__
+[left 60]
+doc Basis for Qualified Opinion
+- @bel ...We believe that the audit evidence
+- @bel we have obtained is sufficient and
+- @bel appropriate to provide a basis for our
+- @bel __@bel2=line qualified__ audit opinion.
+[right]
+note @enough Our evidence __@enough2* is enough__ ;; What is wrong is the accounting
 ```
 
-Two more. [q1] The basis ends by saying that our evidence is sufficient and appropriate to provide a basis for our audit opinion. That's almost right. [q] It has to say our "qualified" audit opinion. Another choice says that we couldn't get enough evidence, and that isn't true. We had plenty. It was the accounting that was wrong. [e] And the last thing in the draft is an emphasis-of-matter paragraph about the same note. [ex] Delete it. A paragraph like that points readers to something that's presented properly. It can't make up for something that isn't, and the basis has already told them about it.
+So the right choice is the one that [ti4] has room for the dollars. [if] It says, if these costs had been [if2] expensed as incurred, five accounts would have been [if3] decreased by, and then it has [bl] five blanks. They're for amounts [bl2] from part 1. [tab] So we fill in [ti1] five amounts. [o1] The account itself, $1,800,000. [o2] The deferred tax liability, $450,000. [o3] Income tax expense, $250,000. [o4] Net income, $750,000. [o5] And stockholders' equity, $1,350,000. [res] The sentence ends with the word respectively, so keep them [ti2] in the same order. The first amount goes with [res2] the first name. [out] Income before taxes was in part 1, but it's [out2] not in this sentence. [bel] The last sentence [ti3] in the basis needs one more word. We believe that we have enough evidence for our [bel2] qualified audit opinion. [enough] And that's true. Our evidence [enough2] is enough. It's the accounting that's wrong.
 
-## The finished report (final)
+## The paragraph that has to go (drop)
 
 ```screen
-# Now the page tells one story
-[left 44]
-svg h=600
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="686" height="590" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="r1" data-fx="sweep" x="35.5" y="172.8" width="279.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r2" data-fx="sweep" x="213.6" y="216.8" width="381.5" height="13.1" fill="var(--marker)" />
-<rect data-at="r3" data-fx="sweep" x="243.2" y="326.8" width="401.4" height="13.1" fill="var(--marker)" />
-<rect data-at="r3" data-fx="sweep" x="35.5" y="370.8" width="441.3" height="13.1" fill="var(--marker)" />
-<rect data-at="r4" data-fx="sweep" x="314.4" y="414.8" width="202.8" height="13.1" fill="var(--marker)" />
-<rect data-at="r4" data-fx="sweep" x="35.5" y="458.8" width="324.5" height="13.1" fill="var(--marker)" />
-<rect data-at="r5" data-fx="sweep" x="275.3" y="502.8" width="358.1" height="13.1" fill="var(--marker)" />
-<text x="343" y="50" text-anchor="middle" class="ax">Calloway Reyes LLP</text><path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="500" style="font-size:32px">Qualified Opinion</text>
-<text x="40" y="228" style="font-size:32px">...except for the effects of the matter...</text>
-<text x="40" y="294" font-weight="500" style="font-size:32px">Basis for Qualified Opinion</text>
-<text x="40" y="338" style="font-size:32px">...require that research and development</text>
-<text x="40" y="382" style="font-size:32px">costs be charged to expense...</text>
-<text x="40" y="426" style="font-size:32px">...would have been decreased by</text>
-<text x="40" y="470" style="font-size:32px">$1,800,000, $450,000...</text>
-<text x="40" y="514" style="font-size:32px">...a basis for our qualified audit opinion.</text>
-</g>
+# This paragraph __@ti1=yellow contradicts the opinion__
+[left 60]
+doc Emphasis of Matter
+- @em We draw attention to __@em2=line Note 5,__ which
+- @em describes the Company's policy of
+- @em capitalizing development costs. Our
+- @em opinion is __@nm=yellow not modified__ with respect
+- @em to this matter.
 [right]
-list
-- @r1 The opinion ;; Qualified
-- @r2 The wording ;; The effects, not the possible ones
-- @r3 The rule ;; What GAAP requires
-- @r4 The amounts ;; From part 1
-- @r5 The evidence ;; Enough for a **qualified** opinion
+note @why1 But it is modified ;; For __@why2* this same matter__
+--- @use
+# Where does __@ti2 the reader find out__?
+[left 38]
+image strike-line 1:1 w=460
+[right]
+table The company reported it | We put it in
+- @u1 The right way | An emphasis of matter
+- @u2 The wrong way | __@u2a* The basis__
+text @del So we __@del2=yellow* delete the paragraph__
 ```
 
-Now read it again from the top, the way a banker would. [r1] It's a qualified opinion. [r2] The statements are fairly presented, except for the effects of this matter. [r3] Here's what GAAP requires. [r4] Here's how far off the numbers are. [r5] And here's why you can believe us. It's one story, from the first line to the last.
+The last piece is a whole paragraph. [em] It's called an emphasis of matter. It points to [em2] Note 5, where the company describes how it capitalizes these costs, and it says that our opinion is [nm] not modified because of it. [why1] But it is modified, for [why2] this same matter. So the paragraph [ti1] contradicts the opinion. [use] Where should [ti2] the reader find out? [u1] If the company reported something the right way, and it's very important, that can go in an emphasis of matter. [u2] If it's reported the wrong way, it goes in [u2a] the basis, and it's there already. A note about a mistake doesn't fix the mistake. [del] So we [del2] delete the whole paragraph, and part 2 is done.
 
-## Take these with you (recap)
+## Other reasons to qualify (other)
 
 ```screen
-# When you have to fix a report
+# A different problem needs __@ti1 a different basis__
+table What went wrong | What the basis gives
+- @o1 An amount is wrong | __@o1a* The effects__, in dollars
+- @o2 A disclosure is left out | __@o2a* The disclosure itself__, if practicable
+- @o3 Evidence is missing | __@o3a* The reasons__ we could not get it
+text @ot Another problem that would change the opinion? // We __@ot2 describe that one, too__
+--- @tl
+# Tell the board __@ti2 before we issue it__
+[left 42]
+image board 1:1 w=500
+[right]
+note @gv Those charged with governance ;; Often the board
+list numbers
+- @t1 __@t1a What is wrong__
+- @t2 __@t2a The words__ that we plan to use
+text @nv They __@nv2=yellow cannot veto__ our report
+text @fix They can get management // to __@fix2* correct the statements__
+```
+
+What if the problem is something else? Then [ti1] the basis is different, too. [o1] For a wrong amount, it gives [o1a] the effects, in dollars. [o2] For a disclosure that's left out, it says what's missing, and if it's practicable, it gives [o2a] the disclosure itself. [o3] For missing evidence, it gives [o3a] the reasons that we couldn't get it. [ot] And if we know about another problem that would change the opinion, we [ot2] describe that one, too. [tl] There's one more step [ti2] before we issue the report. We tell [gv] those charged with governance, often the board, [t1] [t1a] what's wrong, [t2] and [t2a] the words that we plan to use. [nv] They [nv2] can't veto our report. [fix] But they can get management to [fix2] correct the statements, and then there's nothing left to qualify.
+
+## The whole simulation (recap)
+
+```screen
+# From __@ti1 a memo to a report__
 recap
-- @k1 Find the partner's conclusion | It decides the heading
-- @k2 Look for "possible" | Only when the evidence is missing
-- @k3 Undo what was recorded | Not only what should have been
-- @k4 Check against equity | Both years, after tax
-- @k5 Keep what is right | Underlined is not the same as wrong
+- @r1 :file-text: Read the memo | What is wrong, and __@z1* how far it reaches__
+- @r2 :scale: The balance sheet | __@z2* The whole account__, its tax, and equity
+- @r3 :calendar: Income | __@z3* One year__, less what is on the books
+- @r4 :pen-line: The opinion | Except for __@z4* the effects__
+- @r5 :list: The basis | What GAAP requires, and __@z5* the dollars__
+- @r6 :trash-2: Emphasis of matter | __@z6=yellow* Never__ for the same problem
 ```
 
-So here's what to take to the next one. [k1] Look for the conclusion in the exhibits, because it decides the heading. [k2] Look for the word "possible," and ask if the evidence is really missing. [k3] When you work out the effects, take out what the client recorded, like that amortization, as well as putting in what it left out. [k4] Check yourself against equity. [k5] And if a line is right, leave it alone.
+So that's how you get from [ti1] a memo to a report. [r1] Read the whole memo: what's wrong, and [z1] how far it reaches. [r2] On the balance sheet, take out [z2] the whole account, its tax, and the rest from equity. [r3] For income, take [z3] one year, less what's already on the books. [r4] The opinion says except for [z4] the effects, because we know them. [r5] The basis says what GAAP requires, and it gives [z5] the dollars. [r6] And an emphasis paragraph is [z6] never for the same problem.
 
 ## Where to go next (outro)
 
-That's a whole report, with the numbers behind it. [links] This simulation is free on cpabear.com, along with more like it and the full chapter. [next] We just deleted an emphasis-of-matter paragraph. In the next video, you'll see where one does belong. [date] See you there.
+Now the heading, the opinion, and the basis all tell the reader the same thing. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we'll see where an emphasis paragraph does belong, and how it's different from an other-matter paragraph. [date] See you there.

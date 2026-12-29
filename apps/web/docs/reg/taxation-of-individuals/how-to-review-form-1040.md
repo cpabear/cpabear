@@ -170,7 +170,7 @@ Form 1040 totals income on line 9, subtracts the adjustments from Schedule 1 (li
 # The lines that hold the return together
 text: Five steps in the order of the form: total income on line 9, adjustments on line 10, AGI on line 11a, deductions on line 14, and taxable income on line 15.
 slide: reg/10.6/plan
-svg h=400
+svg w=1800 h=400
 <trail y="258" stops="150, 525, 900, 1275, 1650" />
 <g><picture name="w2" x="150" y="210" width="200" height="180" /><text x="150" y="330" text-anchor="middle">Total income</text><text class="ax" x="150" y="380" text-anchor="middle">Line 9</text></g>
 <g><picture name="form" x="525" y="210" width="200" height="180" /><text x="525" y="330" text-anchor="middle">Less adjustments</text><text class="ax" x="525" y="380" text-anchor="middle">Line 10</text></g>

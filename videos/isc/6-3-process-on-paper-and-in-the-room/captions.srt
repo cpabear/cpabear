@@ -1,725 +1,725 @@
 1
-00:00:03,033 --> 00:00:06,033
+00:00:05,883 --> 00:00:08,883
 We asked a clerk at Polar Inc.
 how an invoice gets paid.
 
 2
-00:00:06,033 --> 00:00:09,673
+00:00:08,883 --> 00:00:12,523
 We got the same six steps that are
 in the manual, in the same order.
 
 3
-00:00:09,673 --> 00:00:10,833
+00:00:12,523 --> 00:00:13,683
 The clerk wasn't lying.
 
 4
-00:00:10,833 --> 00:00:12,313
+00:00:13,683 --> 00:00:15,163
 That's how it's supposed to work.
 
 5
-00:00:12,513 --> 00:00:14,593
+00:00:15,363 --> 00:00:17,443
 Then we pulled up a chair, and watched.
 
 6
-00:00:14,773 --> 00:00:17,033
+00:00:17,623 --> 00:00:19,883
 Five of the six steps were different.
 
 7
-00:00:17,033 --> 00:00:19,733
+00:00:19,883 --> 00:00:22,583
 And one of those five
 isn't really a problem.
 
 8
-00:00:21,283 --> 00:00:24,971
+00:00:24,133 --> 00:00:27,821
 In this video, we'll find all five,
 and decide what each one means:
 
 9
-00:00:24,971 --> 00:00:27,574
+00:00:27,821 --> 00:00:30,424
 which one wastes time,
 which one leaves a hole,
 
 10
-00:00:27,574 --> 00:00:31,283
+00:00:30,424 --> 00:00:34,133
 and which one just means that
 somebody should fix the manual.
 
 11
-00:00:32,878 --> 00:00:34,098
+00:00:35,728 --> 00:00:36,948
 This is a walkthrough.
 
 12
-00:00:34,098 --> 00:00:35,541
+00:00:36,948 --> 00:00:38,391
 AUD showed you how one goes:
 
 13
-00:00:35,541 --> 00:00:38,378
+00:00:38,391 --> 00:00:41,228
 you follow something real from
 the beginning to the end,
 
 14
-00:00:38,378 --> 00:00:40,998
+00:00:41,228 --> 00:00:43,848
 and at every stop you
 ask, and then you look.
 
 15
-00:00:40,998 --> 00:00:42,918
+00:00:43,848 --> 00:00:45,768
 So which invoice do you pick?
 
 16
-00:00:42,918 --> 00:00:46,678
+00:00:45,768 --> 00:00:49,528
 Polar treats big ones and small ones
 differently, so one isn't enough.
 
 17
-00:00:46,678 --> 00:00:50,478
+00:00:49,528 --> 00:00:53,328
 We'll take Ursa Packaging's, for $14,600.
 
 18
-00:00:50,478 --> 00:00:52,978
+00:00:53,328 --> 00:00:55,828
 That one's big, so a
 manager has to approve it.
 
 19
-00:00:52,978 --> 00:00:57,218
+00:00:55,828 --> 00:01:00,068
 And we'll take a little one from
 Kodiak Freight, for $1,250.
 
 20
-00:00:58,824 --> 00:00:59,964
+00:01:01,674 --> 00:01:02,814
 First, the manual.
 
 21
-00:00:59,964 --> 00:01:03,364
+00:01:02,814 --> 00:01:06,214
 Purchasing adds the vendors, and it's
 the only one that can change them.
 
 22
-00:01:03,364 --> 00:01:06,064
+00:01:06,214 --> 00:01:08,914
 A clerk in accounts payable
 keys in each invoice.
 
 23
-00:01:06,404 --> 00:01:07,824
+00:01:09,254 --> 00:01:10,674
 Next, the match.
 
 24
-00:01:07,984 --> 00:01:11,244
+00:01:10,834 --> 00:01:14,094
 We drew it in the system's lane, and
 that's where the match screen is.
 
 25
-00:01:11,244 --> 00:01:13,664
+00:01:14,094 --> 00:01:16,514
 But for now, it doesn't run by itself.
 
 26
-00:01:13,844 --> 00:01:15,608
+00:01:16,694 --> 00:01:18,458
 The clerk opens it for every invoice,
 
 27
-00:01:15,608 --> 00:01:18,144
+00:01:18,458 --> 00:01:20,994
 and checks it against
 the order and the goods.
 
 28
-00:01:18,264 --> 00:01:21,824
+00:01:21,114 --> 00:01:24,674
 If it's over $10,000, a manager
 approves it in the system.
 
 29
-00:01:21,824 --> 00:01:23,724
+00:01:24,674 --> 00:01:26,574
 The controller signs the checks.
 
 30
-00:01:23,724 --> 00:01:27,224
+00:01:26,574 --> 00:01:30,074
 And once a month, somebody agrees
 the payables to the general ledger.
 
 31
-00:01:27,224 --> 00:01:28,464
+00:01:30,074 --> 00:01:31,314
 Now let's go and watch it.
 
 32
-00:01:30,074 --> 00:01:32,134
+00:01:32,924 --> 00:01:34,984
 Both invoices come in by email.
 
 33
-00:01:32,134 --> 00:01:34,103
+00:01:34,984 --> 00:01:36,953
 The clerk types each
 one into a spreadsheet,
 
 34
-00:01:34,103 --> 00:01:36,254
+00:01:36,953 --> 00:01:39,104
 and then types it again into the system.
 
 35
-00:01:36,474 --> 00:01:40,134
+00:01:39,324 --> 00:01:42,984
 For Ursa's, the clerk opens the
 match screen, and everything agrees.
 
 36
-00:01:40,314 --> 00:01:42,394
+00:01:43,164 --> 00:01:45,244
 For Kodiak's, nobody opens it.
 
 37
-00:01:42,534 --> 00:01:45,914
+00:01:45,384 --> 00:01:48,764
 The clerks only match
 the ones over $5,000.
 
 38
-00:01:46,094 --> 00:01:48,814
+00:01:48,944 --> 00:01:51,664
 Ursa's needs the manager,
 but the manager's away.
 
 39
-00:01:48,814 --> 00:01:52,894
+00:01:51,664 --> 00:01:55,744
 An email comes back, "OK to pay",
 and the clerk releases the invoice.
 
 40
-00:01:53,094 --> 00:01:55,474
+00:01:55,944 --> 00:01:58,324
 When do we get to watch
 the checks being signed?
 
 41
-00:01:55,474 --> 00:01:56,394
+00:01:58,324 --> 00:01:59,244
 We don't.
 
 42
-00:01:56,534 --> 00:01:58,634
+00:01:59,384 --> 00:02:01,484
 Polar stopped writing checks in March.
 
 43
-00:01:58,634 --> 00:02:00,054
+00:02:01,484 --> 00:02:02,904
 Now it pays by bank transfer,
 
 44
-00:02:00,054 --> 00:02:03,294
+00:02:02,904 --> 00:02:06,144
 and the treasurer approves each
 batch on the bank's website.
 
 45
-00:02:03,414 --> 00:02:06,774
+00:02:06,264 --> 00:02:09,624
 And when we ask about new vendors,
 the clerk says, "I add them,
 
 46
-00:02:06,774 --> 00:02:08,434
+00:02:09,624 --> 00:02:11,284
 when Purchasing's busy."
 
 47
-00:02:08,534 --> 00:02:11,534
+00:02:11,384 --> 00:02:14,384
 So only the last step is
 what it says on paper.
 
 48
-00:02:11,534 --> 00:02:13,934
+00:02:14,384 --> 00:02:16,784
 Write that down too,
 even though it agrees.
 
 49
-00:02:15,553 --> 00:02:17,733
+00:02:18,403 --> 00:02:20,583
 So what do you call each of these five?
 
 50
-00:02:17,733 --> 00:02:19,333
+00:02:20,583 --> 00:02:22,183
 Two questions sort them out.
 
 51
-00:02:19,333 --> 00:02:21,513
+00:02:22,183 --> 00:02:24,363
 First, does it touch a control?
 
 52
-00:02:21,513 --> 00:02:24,933
+00:02:24,363 --> 00:02:27,783
 If it doesn't, and it only wastes
 time, it's an inefficiency.
 
 53
-00:02:24,933 --> 00:02:27,493
+00:02:27,783 --> 00:02:30,343
 If it does, ask the second question.
 
 54
-00:02:27,493 --> 00:02:30,553
+00:02:30,343 --> 00:02:33,403
 Would the control in the manual
 work, if people followed it?
 
 55
-00:02:30,553 --> 00:02:33,593
+00:02:33,403 --> 00:02:36,443
 If it would, but they
 don't, that's a deviation.
 
 56
-00:02:33,593 --> 00:02:35,113
+00:02:36,443 --> 00:02:37,963
 If there isn't a control there,
 
 57
-00:02:35,113 --> 00:02:38,973
+00:02:37,963 --> 00:02:41,823
 or it couldn't work even if everybody
 followed it, that's a control gap.
 
 58
-00:02:38,973 --> 00:02:41,463
+00:02:41,823 --> 00:02:44,313
 And sometimes the process
 changed for a good reason,
 
 59
-00:02:41,463 --> 00:02:43,213
+00:02:44,313 --> 00:02:46,063
 and the risk is still covered.
 
 60
-00:02:43,213 --> 00:02:45,393
+00:02:46,063 --> 00:02:48,243
 Then it's only the manual that's wrong.
 
 61
-00:02:46,944 --> 00:02:48,424
+00:02:49,794 --> 00:02:51,274
 Take the spreadsheet first.
 
 62
-00:02:48,424 --> 00:02:52,084
+00:02:51,274 --> 00:02:54,934
 It's 3 minutes for each
 invoice, 1,500 times a month.
 
 63
-00:02:52,084 --> 00:02:56,304
+00:02:54,934 --> 00:02:59,154
 That's 75 hours a month,
 or $36,000 a year.
 
 64
-00:02:56,304 --> 00:02:57,324
+00:02:59,154 --> 00:03:00,174
 And who reads it?
 
 65
-00:02:57,324 --> 00:02:58,344
+00:03:00,174 --> 00:03:01,194
 Only the clerk.
 
 66
-00:02:58,664 --> 00:03:01,504
+00:03:01,514 --> 00:03:04,354
 The system already has a
 report with the same list.
 
 67
-00:03:01,504 --> 00:03:05,484
+00:03:04,354 --> 00:03:08,334
 It isn't a control, so it's an
 inefficiency, and Polar should just stop.
 
 68
-00:03:07,034 --> 00:03:08,554
+00:03:09,884 --> 00:03:11,404
 The match is different.
 
 69
-00:03:08,554 --> 00:03:10,854
+00:03:11,404 --> 00:03:13,704
 That's a real control, and it would work.
 
 70
-00:03:10,854 --> 00:03:12,594
+00:03:13,704 --> 00:03:15,444
 People just aren't doing it.
 
 71
-00:03:12,594 --> 00:03:16,234
+00:03:15,444 --> 00:03:19,084
 So that's a deviation, and the
 next thing to ask is how often.
 
 72
-00:03:16,654 --> 00:03:20,074
+00:03:19,504 --> 00:03:22,924
 In October, 80 percent of the
 invoices were never matched.
 
 73
-00:03:20,074 --> 00:03:23,454
+00:03:22,924 --> 00:03:26,304
 They're the small ones, so it's
 only 23 percent of the money.
 
 74
-00:03:23,454 --> 00:03:26,387
+00:03:26,304 --> 00:03:29,237
 But a bill for something that
 never came could go right through,
 
 75
-00:03:26,387 --> 00:03:27,734
+00:03:29,237 --> 00:03:30,584
 if it's small enough.
 
 76
-00:03:27,974 --> 00:03:29,094
+00:03:30,824 --> 00:03:31,944
 Why did it happen?
 
 77
-00:03:29,234 --> 00:03:32,454
+00:03:32,084 --> 00:03:35,304
 The clerks got busy, and
 their manager said it was OK.
 
 78
-00:03:32,454 --> 00:03:34,114
+00:03:35,304 --> 00:03:36,964
 Nobody ever looked at the risk.
 
 79
-00:03:35,711 --> 00:03:37,191
+00:03:38,561 --> 00:03:40,041
 Now, that email.
 
 80
-00:03:37,191 --> 00:03:38,991
+00:03:40,041 --> 00:03:41,841
 The manager did say yes.
 
 81
-00:03:38,991 --> 00:03:40,211
+00:03:41,841 --> 00:03:43,061
 So is it a problem?
 
 82
-00:03:40,331 --> 00:03:44,891
+00:03:43,181 --> 00:03:47,741
 In October, there were 120
 invoices over $10,000.
 
 83
-00:03:44,891 --> 00:03:47,991
+00:03:47,741 --> 00:03:50,841
 For 42 of them, the system
 says that a clerk approved it.
 
 84
-00:03:48,111 --> 00:03:50,271
+00:03:50,961 --> 00:03:53,121
 The manager may have said yes to all 42,
 
 85
-00:03:50,271 --> 00:03:52,831
+00:03:53,121 --> 00:03:55,681
 but you can't prove that from the system.
 
 86
-00:03:52,971 --> 00:03:56,371
+00:03:55,821 --> 00:03:59,221
 The manual says to approve it
 there, so that's a deviation.
 
 87
-00:03:56,371 --> 00:03:58,691
+00:03:59,221 --> 00:04:01,541
 But why could the clerk release it at all?
 
 88
-00:03:58,691 --> 00:04:01,431
+00:04:01,541 --> 00:04:04,281
 Because the system lets a
 clerk override the block.
 
 89
-00:04:01,571 --> 00:04:05,631
+00:04:04,421 --> 00:04:08,481
 That's a control gap, because next
 time, there might not be any email.
 
 90
-00:04:05,631 --> 00:04:07,411
+00:04:08,481 --> 00:04:10,261
 So one difference can be both.
 
 91
-00:04:07,531 --> 00:04:10,931
+00:04:10,381 --> 00:04:13,781
 Take away the override, and let
 the manager approve from a phone.
 
 92
-00:04:12,534 --> 00:04:13,974
+00:04:15,384 --> 00:04:16,824
 Next, the vendors.
 
 93
-00:04:13,974 --> 00:04:17,434
+00:04:16,824 --> 00:04:20,284
 In October, there were 38
 changes to the vendor file.
 
 94
-00:04:17,434 --> 00:04:21,074
+00:04:20,284 --> 00:04:23,924
 Clerks made 11 of them, and two
 of those changed a bank account.
 
 95
-00:04:21,394 --> 00:04:23,794
+00:04:24,244 --> 00:04:26,644
 The manual says that clerks can only look.
 
 96
-00:04:23,794 --> 00:04:26,114
+00:04:26,644 --> 00:04:28,964
 But nobody ever set the
 system up that way.
 
 97
-00:04:26,274 --> 00:04:29,085
+00:04:29,124 --> 00:04:31,935
 So there was never a control
 for anybody to follow,
 
 98
-00:04:29,085 --> 00:04:32,134
+00:04:31,935 --> 00:04:34,984
 and that makes it a control
 gap, not a deviation.
 
 99
-00:04:32,414 --> 00:04:34,612
+00:04:35,264 --> 00:04:37,462
 The same person can change
 where the money goes,
 
 100
-00:04:34,612 --> 00:04:36,334
+00:04:37,462 --> 00:04:39,184
 and then release the invoice.
 
 101
-00:04:36,334 --> 00:04:37,874
+00:04:39,184 --> 00:04:40,724
 And don't wait for the report.
 
 102
-00:04:38,014 --> 00:04:41,834
+00:04:40,864 --> 00:04:44,684
 Call those two vendors now, at a
 number that you looked up yourself.
 
 103
-00:04:43,384 --> 00:04:44,324
+00:04:46,234 --> 00:04:47,174
 And the checks?
 
 104
-00:04:44,324 --> 00:04:46,984
+00:04:47,174 --> 00:04:49,834
 There aren't any, so the
 controller doesn't sign them.
 
 105
-00:04:47,204 --> 00:04:50,039
+00:04:50,054 --> 00:04:52,889
 But the treasurer has to approve
 every batch at the bank,
 
 106
-00:04:50,039 --> 00:04:52,004
+00:04:52,889 --> 00:04:54,854
 after somebody else sends it in.
 
 107
-00:04:52,264 --> 00:04:56,204
+00:04:55,114 --> 00:04:59,054
 That covers the same risk, so it's
 only the manual that's out of date.
 
 108
-00:04:56,364 --> 00:04:58,494
+00:04:59,214 --> 00:05:01,344
 But nobody's ever tested the new control,
 
 109
-00:04:58,494 --> 00:05:01,764
+00:05:01,344 --> 00:05:04,614
 and nobody compares the bank's
 total with the system's.
 
 110
-00:05:01,764 --> 00:05:03,504
+00:05:04,614 --> 00:05:06,354
 Polar still has to do both.
 
 111
-00:05:05,153 --> 00:05:06,253
+00:05:08,003 --> 00:05:09,103
 So here they all are.
 
 112
-00:05:06,253 --> 00:05:07,973
+00:05:09,103 --> 00:05:10,823
 The vendors are a control gap.
 
 113
-00:05:07,973 --> 00:05:10,093
+00:05:10,823 --> 00:05:12,943
 The spreadsheet is an inefficiency.
 
 114
-00:05:10,093 --> 00:05:12,073
+00:05:12,943 --> 00:05:14,923
 The match is a deviation.
 
 115
-00:05:12,073 --> 00:05:14,913
+00:05:14,923 --> 00:05:17,763
 The approval is both a
 deviation and a gap.
 
 116
-00:05:14,913 --> 00:05:17,233
+00:05:17,763 --> 00:05:20,083
 The checks are a documentation update.
 
 117
-00:05:17,233 --> 00:05:18,973
+00:05:20,083 --> 00:05:21,823
 And the last step is the same.
 
 118
-00:05:20,549 --> 00:05:23,009
+00:05:23,399 --> 00:05:25,859
 Here are three more,
 from Polar's purchasing.
 
 119
-00:05:23,289 --> 00:05:27,396
+00:05:26,139 --> 00:05:30,246
 A buyer sent out a $24,000 order
 while the manager was on leave,
 
 120
-00:05:27,396 --> 00:05:30,829
+00:05:30,246 --> 00:05:33,679
 and orders that big need
 the manager's approval.
 
 121
-00:05:30,929 --> 00:05:33,568
+00:05:33,779 --> 00:05:36,418
 A buyer could split one
 big order into small ones,
 
 122
-00:05:33,568 --> 00:05:37,019
+00:05:36,418 --> 00:05:39,869
 so nobody has to approve it,
 and nobody's looking for that.
 
 123
-00:05:37,129 --> 00:05:39,597
+00:05:39,979 --> 00:05:42,447
 And the manual still says
 that requests are on paper,
 
 124
-00:05:39,597 --> 00:05:42,829
+00:05:42,447 --> 00:05:45,679
 but they're approved in the system
 now, and that works better.
 
 125
-00:05:43,089 --> 00:05:45,329
+00:05:45,939 --> 00:05:48,179
 Stop the video here, and name each one.
 
 126
-00:05:53,008 --> 00:05:54,828
+00:05:55,858 --> 00:05:57,678
 The first one's a deviation.
 
 127
-00:05:54,828 --> 00:05:56,988
+00:05:57,678 --> 00:05:59,838
 The rule is good, and it wasn't followed.
 
 128
-00:05:56,988 --> 00:06:00,588
+00:05:59,838 --> 00:06:03,438
 The second one's a control gap, because
 there's no control there at all.
 
 129
-00:06:00,588 --> 00:06:03,428
+00:06:03,438 --> 00:06:06,278
 And the third one's only
 a documentation update.
 
 130
-00:06:05,026 --> 00:06:06,746
+00:06:07,876 --> 00:06:09,596
 So here's what to do with each one.
 
 131
-00:06:06,746 --> 00:06:09,406
+00:06:09,596 --> 00:06:12,256
 Drop an inefficiency, or
 let the system do it.
 
 132
-00:06:09,406 --> 00:06:12,386
+00:06:12,256 --> 00:06:15,236
 For a deviation, ask why, and how often.
 
 133
-00:06:12,386 --> 00:06:14,386
+00:06:15,236 --> 00:06:17,236
 For a gap, build a control.
 
 134
-00:06:14,386 --> 00:06:17,846
+00:06:17,236 --> 00:06:20,696
 And for an old manual, write
 it again, and test what's new.
 
 135
-00:06:17,966 --> 00:06:20,246
+00:06:20,816 --> 00:06:23,096
 And remember what a
 walkthrough can't tell you.
 
 136
-00:06:20,246 --> 00:06:22,872
+00:06:23,096 --> 00:06:25,722
 If one invoice goes through perfectly,
 
 137
-00:06:22,872 --> 00:06:26,766
+00:06:25,722 --> 00:06:29,616
 that says nothing about the
 other 17,999 that year.
 
 138
-00:06:26,766 --> 00:06:28,246
+00:06:29,616 --> 00:06:31,096
 You'd have to test a sample.
 
 139
-00:06:30,055 --> 00:06:31,335
+00:06:32,905 --> 00:06:34,185
 This one's from the chapter.
 
 140
-00:06:31,335 --> 00:06:35,113
+00:06:34,185 --> 00:06:37,963
 A supervisor at Panda Industries tells
 you how the system stops an order
 
 141
-00:06:35,113 --> 00:06:37,235
+00:06:37,963 --> 00:06:40,085
 when a customer's over the credit limit,
 
 142
-00:06:37,235 --> 00:06:39,455
+00:06:40,085 --> 00:06:42,305
 and you want to know if it's true.
 
 143
-00:06:39,455 --> 00:06:41,635
+00:06:42,305 --> 00:06:44,485
 Stop the video here, and work it out.
 
 144
-00:06:50,487 --> 00:06:52,387
+00:06:53,337 --> 00:06:55,237
 You could ask the credit manager too.
 
 145
-00:06:52,387 --> 00:06:55,267
+00:06:55,237 --> 00:06:58,117
 But that's two people telling
 you how it's supposed to work,
 
 146
-00:06:55,267 --> 00:06:56,847
+00:06:58,117 --> 00:06:59,697
 and you still haven't seen it.
 
 147
-00:06:56,847 --> 00:07:00,027
+00:06:59,697 --> 00:07:02,877
 You could read the narrative, but
 that's the very thing you're checking.
 
 148
-00:07:00,187 --> 00:07:02,327
+00:07:03,037 --> 00:07:05,177
 A signed statement sounds strong,
 
 149
-00:07:02,327 --> 00:07:05,507
+00:07:05,177 --> 00:07:08,357
 but it's still only the
 supervisor's word, in writing.
 
 150
-00:07:05,507 --> 00:07:08,807
+00:07:08,357 --> 00:07:11,657
 So find a real order that went
 over the limit, and follow it.
 
 151
-00:07:08,807 --> 00:07:10,107
+00:07:11,657 --> 00:07:12,957
 Did the system stop it?
 
 152
-00:07:10,107 --> 00:07:12,567
+00:07:12,957 --> 00:07:15,417
 Did the credit manager approve
 it before it went out?
 
 153
-00:07:12,707 --> 00:07:14,467
+00:07:15,557 --> 00:07:17,317
 That's what tracing it shows you.
 
 154
-00:07:16,060 --> 00:07:18,580
+00:07:18,910 --> 00:07:21,430
 So sit down beside somebody, and watch.
 
 155
-00:07:18,580 --> 00:07:22,625
+00:07:21,430 --> 00:07:25,475
 The full chapter is free on cpabear.com,
 along with practice questions,
 
 156
-00:07:22,625 --> 00:07:25,500
+00:07:25,475 --> 00:07:28,350
 and a simulation on a
 process like Polar's.
 
 157
-00:07:25,500 --> 00:07:28,140
+00:07:28,350 --> 00:07:30,990
 And how should Polar fix the
 typing and the matching?
 
 158
-00:07:28,140 --> 00:07:30,845
+00:07:30,990 --> 00:07:33,695
 In the next video, it could
 buy a robot, change a setting,
 
 159
-00:07:30,845 --> 00:07:32,600
+00:07:33,695 --> 00:07:35,450
 or pay somebody else to do it.
 
 160
-00:07:32,600 --> 00:07:34,260
+00:07:35,450 --> 00:07:37,110
 We'll work out what each one costs.
 
 161
-00:07:34,260 --> 00:07:35,120
+00:07:37,110 --> 00:07:37,970
 See you there.

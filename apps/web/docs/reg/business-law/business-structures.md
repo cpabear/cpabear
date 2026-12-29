@@ -484,8 +484,8 @@ svg h=580
 svg h=480
 <g><picture name="rita" x="130" y="340" width="200" height="200" /><text x="130" y="400" text-anchor="middle" font-weight="500">Shareholder</text><text class="ax" x="130" y="446" text-anchor="middle">Sues for Panda</text></g>
 <g><picture name="board" x="412" y="340" width="220" height="200" /><text x="412" y="400" text-anchor="middle" font-weight="500">Board</text><text class="ax" x="412" y="446" text-anchor="middle">Will not sue</text></g>
-<g><picture name="victor" x="690" y="340" width="200" height="200" /><text x="690" y="400" text-anchor="middle" font-weight="500">Director</text><text class="ax" x="690" y="446" text-anchor="middle">Owes $400,000</text></g>
-<path d="M130 126V104Q130 64 170 64H650Q690 64 690 104V126M676 112L690 126L704 112" fill="none" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" />
+<g><picture name="victor" x="678" y="340" width="200" height="200" /><text x="678" y="400" text-anchor="middle" font-weight="500">Director</text><text class="ax" x="678" y="446" text-anchor="middle">Owes $400,000</text></g>
+<path d="M130 126V104Q130 64 170 64H638Q678 64 678 104V126M664 112L678 126L692 112" fill="none" stroke="var(--green)" stroke-width="5" stroke-linejoin="round" />
 <g><text x="410" y="38" text-anchor="middle" font-weight="500">A derivative suit</text></g>
 ```
 
@@ -626,7 +626,7 @@ text: Three questions about the directors, in order. Were they free of any confl
 slide: reg/5.6/rule/2
 stairs
 - Were they free // of conflicts? | No > Not protected
-- Did they inform // themselves first? | No > Not protected
+- Had they informed // themselves? | No > Not protected
 - Did they honestly // believe in it? | No > Not protected
 - (end) Protected, // even after a loss
 ```

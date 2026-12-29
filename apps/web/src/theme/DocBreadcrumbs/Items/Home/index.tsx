@@ -1,17 +1,20 @@
 import React from "react";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
-import { translate } from "@docusaurus/Translate";
 import {
+  useDoc,
   useDocsSidebar,
   useSidebarBreadcrumbs,
 } from "@docusaurus/plugin-content-docs/client";
 import { LibraryBig } from "lucide-react";
 import { withCodes } from "@site/src/components/SectionCode";
+import { placeOf } from "@site/src/components/seo";
 import styles from "./styles.module.css";
 
 // Swizzled (ejected) home breadcrumb. It shows lucide's library-big icon (a
-// shelf of books) instead of the default house, and adds the exam section
+// shelf of books) instead of the default house, which leads to the six sections
+// of the textbook (/textbook), or on a practice set to those of the practice
+// pages (/practice), rather than to the home page. It also adds the exam section
 // (FAR, AUD, REG, BAR, ISC, TCP) as a second crumb, so a chapter reads
 // "FAR > Special Topics and Transactions > Revenue Recognition (ASC 606)".
 // The section comes from the first item of the page's sidebar, which is the
@@ -37,19 +40,16 @@ function useSectionCrumb(): { label: string; href: string } | null {
 }
 
 export default function HomeBreadcrumbItem(): React.JSX.Element {
-  const homeHref = useBaseUrl("/");
+  const { practice } = placeOf(useDoc().metadata.permalink);
+  const indexHref = useBaseUrl(practice ? "/practice" : "/textbook");
   const section = useSectionCrumb();
   return (
     <>
       <li className="breadcrumbs__item">
         <Link
-          aria-label={translate({
-            id: "theme.docs.breadcrumbs.home",
-            message: "Home page",
-            description: "The ARIA label for the home page in the breadcrumbs",
-          })}
+          aria-label={practice ? "Practice" : "Textbook"}
           className="breadcrumbs__link"
-          href={homeHref}
+          href={indexHref}
         >
           <LibraryBig
             size="0.95rem"

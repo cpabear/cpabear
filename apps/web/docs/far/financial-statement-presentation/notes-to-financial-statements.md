@@ -40,9 +40,24 @@ A typical excerpt:
 >
 > _Inventory:_ Bear Co. values inventory at the lower of cost and net realizable value. Cost is determined using the first-in, first-out (FIFO) method.
 >
-> _Property, Plant, and Equipment:_ PP&E is recorded at historical cost and depreciated using the straight-line method over estimated useful lives of 5 to 40 years. Land is not depreciated.
+> _Property, Plant, and Equipment:_ PP&E is recorded at historical cost and depreciated using the straight-line method over estimated useful lives of 5 to 30 years. Land is not depreciated.
 >
 > _Revenue Recognition:_ Revenue is recognized when control of goods or services transfers to the customer, in an amount that reflects the consideration the Company expects to be entitled to in exchange for those goods or services.
+
+The amounts behind these policies go in later notes, such as the inventory and property notes in the next section:
+
+```drawing
+# Note 1 says how, and a later note says how much
+text: Two groups. Note 1 gives the methods: inventory by FIFO, at the lower of cost and net realizable value, and property by the straight-line method over 5 to 30 years. Notes 3 and 4 give the amounts: finished goods of $195,000 and depreciation expense of $155,000.
+slide: far/2.12/inventory/3
+buckets h=190
+- ![signpost] Note 1: the methods
+  - Inventory: FIFO, at the lower of cost // and net realizable value
+  - Property: straight-line, // over 5 to 30 years
+- ![ledger] Notes 3 and 4: the amounts
+  - Finished goods: $195,000
+  - Depreciation expense: $155,000
+```
 
 <MultipleChoice id="MCQ-FAR-00147">
 
@@ -161,6 +176,17 @@ The \$130,000 in the note should also match depreciation expense in the income s
 ### Long-Term Debt and Leases {/* #long-term-debt-and-leases */}
 
 The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
+
+Suppose that Polar's truck lease calls for \$100,000 of payments over the next five years, and that its lease liability is \$87,000:
+
+```drawing
+# The lease payments add up to more than the liability
+text: A bar of Polar Inc.'s $100,000 of undiscounted lease payments. The lease liability on the balance sheet is $87,000 of it, and the other $13,000 is interest still to be recognized.
+slide: far/2.10/accts/4
+stack max=100000 Undiscounted payments: $100,000
+- green 87000 $87,000 ;; Lease liability, on the balance sheet
+- (hatch) 13000 $13,000 ;; Interest
+```
 
 <MultipleChoice id="MCQ-FAR-00150">
 
@@ -329,6 +355,18 @@ The income tax note explains the gap between the statutory rate and the company'
 - Income (or loss) from continuing operations before tax, split between **domestic and foreign**
 - Income tax expense from continuing operations, split among **federal, state, and foreign**
 
+CVS Health adopted these rules for 2025. Its [Form 10-K](https://s206.q4cdn.com/752775519/files/doc_financials/2025/q4/2025-Form-10-K.pdf) shows \$2,166 million of income taxes paid as one line in the statement of cash flows. The income tax note splits the same \$2,166 million by who received it:
+
+```drawing
+# Where CVS Health's income taxes went in 2025
+text: A bar of the $2,166 million of income taxes that CVS Health paid in 2025, net of refunds: $1,583 million federal, $457 million state, and $126 million foreign.
+slide: far/2.10/tax/2
+stack max=2166 Income taxes paid: $2,166 million
+- green 1583 $1,583 million ;; Federal
+- dark 457 $457 million ;; State
+- gray 126 $126 million ;; Foreign
+```
+
 **Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense. It uses eight required categories: state and local income tax (net of the federal effect), foreign tax effects, the effect of changes in tax laws or rates enacted in the current period, the effect of cross-border tax laws, tax credits, changes in valuation allowances, nontaxable or nondeductible items, and changes in unrecognized tax benefits. Any reconciling item equal to at least **5% of pretax income times the statutory rate** must be shown separately by its nature, including an item that falls outside the eight categories; smaller items outside the categories are grouped as other adjustments. Other entities describe the significant reconciling items qualitatively instead of in a table.
 
 Bear Co., a public business entity, has pretax income of \$1,000,000 and a 21% federal statutory rate, so the 5% threshold is \$10,500 (5% × \$210,000):
@@ -392,6 +430,8 @@ Public entities report information about their **operating segments** under ASC 
 
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
+For example, Under Armour's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/0001336917/000133691726000073/R27.htm) says that it leases an aircraft from an entity that its president and chief executive officer controls, that the lease payments were \$1.6 million in the year ended March 31, 2026, and that the company determined the payments were at fair market lease rates.
+
 <MultipleChoice id="MCQ-FAR-00157">
 
 Grizzly Inc. leases its headquarters building from the spouse of its chief executive officer. Grizzly paid \$90,000 of rent in Year 2, about half the market rent for similar space, and owed \$15,000 of rent at December 31, Year 2. Which of the following should Grizzly disclose in the notes to its Year 2 financial statements?
@@ -441,6 +481,18 @@ Besides disaggregating revenue into categories, which the [revenue recognition](
 **Remaining performance obligations.** The note discloses the total transaction price allocated to performance obligations that are unsatisfied, or partly unsatisfied, at the balance sheet date, and when the entity expects to recognize it as revenue, either in time bands (such as within one year and after one year) or qualitatively. This is the contracted revenue still to come, whether or not it has been billed or collected. An entity may leave out performance obligations in contracts with an original expected duration of one year or less. An entity that is not a public business entity may elect to omit the remaining performance obligations disclosure and, for contract balances, to give only the opening and closing balances.
 
 On January 1, Year 1, Bear Co. signs a four-year contract to service a customer's equipment for \$400,000, a single performance obligation satisfied evenly over time, and collects \$150,000 at signing. At December 31, Year 1, Bear has recognized \$100,000 of revenue and reports a \$50,000 contract liability. Its remaining performance obligation is \$300,000 (\$400,000 - \$100,000), of which \$100,000 is expected to be recognized within one year. The \$300,000 includes the \$50,000 already collected.
+
+```drawing
+# What is still to be earned, and what is already paid
+text: Two bars of the $400,000 contract at the end of Year 1. By what is earned, $100,000 is Year 1's revenue and $300,000 is the remaining performance obligation. By what is paid, $100,000 is paid and earned, $50,000 is paid but not earned, which is the contract liability, and $250,000 is not paid yet.
+stack max=400000 The contract, by what is earned
+- gray 100000 $100,000 ;; Year 1's revenue
+- green 300000 $300,000 ;; __Remaining performance obligation__
+stack max=400000 The contract, by what is paid
+- gray 100000 $100,000 ;; Paid, and earned
+- dark 50000 $50,000 ;; Contract // liability
+- (hatch) 250000 $250,000 ;; Not paid yet
+```
 
 <MultipleChoice id="MCQ-FAR-00159">
 
@@ -494,6 +546,8 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 >
 > Approximately 35% of the Company's revenue for the year ended December 31 was derived from a single customer. As of December 31, the accounts receivable balance due from this customer was \$420,000. The loss of this customer would have a material adverse effect on the Company's operations.
 
+Mattel, the maker of Barbie and Hot Wheels, has a note like this one. In 2025, three customers, Walmart, Target, and Amazon, accounted for 42% of its worldwide net sales. The note names each one and its amount, about \$1.08 billion, \$0.63 billion, and \$0.52 billion, respectively ([Form 10-K for 2025](https://s21.q4cdn.com/605014885/files/doc_financials/2025/q4/1b590871-218d-4229-871d-1df3ea2858a6.pdf), Note 14). None of the three is a related party just because it buys so much.
+
 <MultipleChoice id="MCQ-FAR-00161">
 
 Kodiak Corp. is preparing the risks and uncertainties disclosures for its Year 2 financial statements. Which of the following situations most likely requires Kodiak to disclose a concentration?
@@ -519,6 +573,16 @@ ASC 275 also settles the likelihood test for two common situations. It is always
 
 Panda Industries has 2,000 employees. Union contracts cover 1,200 of them, and the contract covering 500 of those expires eight months after year-end. Panda discloses that 60% of its labor force (1,200 ÷ 2,000) is covered by collective bargaining agreements and that 25% (500 ÷ 2,000) is covered by an agreement expiring within one year.
 
+```drawing
+# The 25% is part of the 60%
+text: A bar of Panda Industries' 2,000 employees. For 500 of them, or 25%, a union contract ends within a year. For 700, or 35%, a union contract runs longer. The two together are the 60% covered by union contracts. The other 800, or 40%, have no union contract.
+slide: far/2.10/risk/4
+stack max=2000 Panda's 2,000 employees
+- green 500 500, or 25% ;; Union contract ends // within a year
+- dark 700 700, or 35% ;; Union contract // runs longer
+- gray 800 800, or 40% ;; No union contract
+```
+
 <MultipleChoice id="MCQ-FAR-00162">
 
 At December 31, Year 2, Grizzly Inc. has 2,500 employees, and the share of its workforce in unions makes it vulnerable to a severe near-term impact. Two collective bargaining agreements cover 1,500 of the employees. One, covering 400 employees with annual wages of \$24 million, expires on October 31, Year 3; the other, covering 1,100 employees, expires on December 31, Year 5. What percentage should Grizzly disclose as the share of its labor force covered by a collective bargaining agreement that will expire within one year?
@@ -539,6 +603,21 @@ Grizzly discloses two percentages for this concentration: 60.0% of its labor for
 ### Going Concern {/* #going-concern */}
 
 The most serious uncertainty is whether the entity can keep operating at all. Under ASC 205-40, management evaluates, for every annual and interim period, whether conditions and events, considered together, raise **substantial doubt** about the entity's ability to continue as a going concern **within one year after the date the financial statements are issued** (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The window runs from the issuance date, not the balance sheet date, and the evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.
+
+Say that a company issues its Year 1 statements on March 15, Year 2. It looks ahead to March 15, Year 3, not only to December 31, Year 2:
+
+```drawing
+# The year starts on the day of issue
+text: A timeline. The balance sheet date is December 31, Year 1. The statements are issued on March 15, Year 2, and the year that management evaluates runs from then to March 15, Year 3.
+timeline pad=0 6..30
+- year gray 6..12 Year 1
+- year gray 12..24 Year 2
+- year gray 24..30 Year 3
+- 11.9 ^ December 31 ;; Balance sheet date
+- 14.5 w=300 March 15 ;; Statements issued
+- 26.5 w=300 March 15 ;; The window closes
+- span green 14.5..26.5 The year to evaluate
+```
 
 If substantial doubt is raised, management considers its plans, such as selling assets, borrowing, or cutting costs. A plan counts only if it is probable that it will be effectively implemented within the year and probable that it will mitigate the conditions; generally, the plan must be approved before the statements are issued. The notes then take one of two forms:
 
@@ -634,6 +713,26 @@ Because the notes and the statements describe the same facts, they must agree, a
 - **Check classification language.** A note that describes debt as callable because of a covenant violation is inconsistent with a balance sheet that shows the debt as noncurrent, unless a qualifying waiver is also described.
 
 Bear Co.'s [selected notes](./sample-financial-statements.md#selected-notes), in the Sample Financial Statements chapter, sit beside a complete set of statements, so you can practice these ties on them.
+
+A gap between a note and a statement usually has a reason, and the reason says which one to correct. Suppose that Bruin Co.'s balance sheet shows inventories of \$400,000, but its inventory note adds up to \$380,000. The note shows why: finished goods were written down by \$20,000 to net realizable value, and nobody recorded the write-down.
+
+```drawing
+# The note has a write-down that the balance sheet missed
+text: Two documents side by side. The balance sheet shows inventories of $400,000. The note lists raw materials of $90,000, work in process of $110,000, and finished goods at cost of $200,000, less a write-down of $20,000, for a total of $380,000.
+slide: far/2.10/check/3
+[left 44]
+doc Balance sheet ;; Bruin Co.
+- Inventories | $400,000
+[right]
+doc Note 3 ;; Inventories
+- Raw materials | $90,000
+- Work in process | 110,000
+- Finished goods, at cost | 200,000
+- __=yellow Written down by__ | (20,000)
+- (total) Total | $380,000
+```
+
+Here the statements are wrong, so Bruin debits cost of goods sold and credits inventory for \$20,000. Describing the write-down in a note does not take the place of recording it.
 
 :::warning[Common exam traps]
 

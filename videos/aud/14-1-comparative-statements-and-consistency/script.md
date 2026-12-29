@@ -1,199 +1,345 @@
 ---
 number: 14.1
 title: Two years, one report: // comparatives and consistency
-subtitle: What to add when the two columns don't match
+subtitle: What the report says when two years don't match
 bear: books
-question: MCQ-AUD-01058
+voice: Rob
+spoken: shine
+links: Comparative Statements and Consistency: the chapter, practice questions, and a simulation
 ---
 
-## Did it really grow? (hook)
+## Two years, side by side (hook)
 
 ```screen
-# Did Polar grow, or did it change the ruler?
-[left 44]
-image height 4:3 ;; A father marking a boy's height in pencil on a door frame, while the boy stands on a thick book and grins
+# Readers __@ti1 compare the two years__
+statement  | Year 2 | Year 1
+- @two Sales | $2,000,000 | $1,850,000
+- @two Cost of sales | (900,000) | (870,000)
+- @two Expenses | (480,000) | (480,000)
+- @two (total) Income | $620,000 | $500,000
+text @bas They have to be __@bas+0.5* measured the same way__, or you __@cnt=yellow cannot really compare them__
+--- @trex
+# Trex changed how it measures its inventory
+logo trex
+[left 38]
+image deck 1:1 w=500
 [right]
-columns h=430 $
-- @y1 Year 1 | 500,000
-- @y2 Year 2 | 620,000
+big Decks and railings
+list plain
+- @dk Its boards are made from // __@rcy recycled wood and plastic__
+- @t24 For 2024, it reported // __@n1 $226 million__ of net income
+--- @chg
+# __@ti2 The same year__, with two answers
+logo trex
+[left 58]
+columns h=440 $
+- @chg First reported | ((@n2=black 226))
+- @t25 With the new method | ((@n3 238))
+[right]
+cap Net income for 2024, in millions
+list
+- (x@brd) @brd No __@brd+0.4=yellow extra sales__
+- (v@mth) @mth __@mth+0.3* A new method__
+[full]
+small Trex Company, earnings release for 2025, February 2026
 ```
 
-Polar Inc. makes winter coats. [y1] Last year it earned $500,000. [y2] This year, it earned $620,000. So a banker looks at the two columns, and sees 24% growth. But Polar changed something this year. It used to charge all of its warehouse costs to expense. Now it puts some of them into inventory. That one change added $100,000. So did Polar grow, or did it only change the ruler? [title] In this video, we'll look at two years side by side, and at the three things that can come between them. Something changed, something was wrong, or somebody else did the audit. By the end, you'll know what to add to the report for each.
+Most companies show two years of financial statements, [two] side by side, so that people can [ti1] compare them. But that only works if both years [bas] were measured the same way. If they weren't, [cnt] you can't really compare them. [trex] Here's a real one. [dk] Trex makes decking out of [rcy] recycled wood and plastic. [t24] For 2024, it reported [n1] $226 million of net income. [chg] Then in 2025, it changed how it measures its inventory. It went back over the earlier years, too, so 2024 went from [n2] 226 [t25] to [n3] $238 million. [ti2] It's the same year. [brd] Nobody sold another board. [mth] The only thing that changed was the method. [title] In this video, we'll see [kinds] which changes matter, [prefer para] what the auditor does and says about them, and [same other before] who answers for last year, whether that was us or another firm.
 
-## Use one ruler (ruler)
+## Did Polar Inc. really grow? (grow)
 
 ```screen
-# With one ruler, the growth almost disappears
-[left 66]
+# Meet __@ti1 Polar Inc.__
+[left 38]
+image coat-workshop 1:1 w=500
+[right]
+big Winter coats
+list plain
+- @priv It is __@pr2 a private company__
+- @us We are __@us2 its auditors__
+- @bank __@bk2 A bank__ will read its statements
+--- @y1
+# The bank sees __@ti2 24% growth__
+[left 60]
 columns h=460 $
+- @y1 Year 1 | ((@a1=black 500,000))
+- @y2 Year 2 | ((@a2 620,000))
+[right]
+image banker 1:1 w=400
+eq @g24 $120,000 ÷ $500,000 = 24%
+--- @wh
+# But __@ti3 one method changed__ in Year 2
+[left 38]
+image warehouse 1:1 w=460
+[right]
+table Warehouse costs | Where they go
+- @wh Before | __@w1 Straight to expense__
+- @inv Now | Some go __@w2 into inventory__, // until the coats are sold
+- @add (total) Income this year | ((@w3 $100,000 more))
+--- @old
+# With one method, it grew __@ti4 $20,000__
+columns h=420 $
 - (legend) gray Old method
 - (legend) green New method
-- @o1 Year 1 | 500,000 | 600,000
-- @n1 Year 2 | 520,000 | 620,000
-[right]
-note @retro Retrospective ;; Apply it to ==@retro+0.8 every year shown==
-note @pros Prospective ;; Only from now on
+- @old Year 1 | ((@o1=black 500,000)) | ((@m1 600,000))
+- @old Year 2 | ((@o2=black 520,000)) | ((@m2 620,000))
+text @re2 Use it for __@re3* every year shown__: that is __@ret* retrospective__
 ```
 
-Let's use the same ruler for both years. On the old method, Polar earned [o1] $500,000, [n1] and then $520,000. On the new one, it's $600,000, and then $620,000. Either way, it grew by $20,000, and that's all. That's why, for most changes in principle, GAAP says to go back and [retro] apply the new method to every year that's on the page. That's called retrospective. [pros] A change from now on is called prospective, and for a change in principle, it's the exception. So now the two columns agree. But Year 1 isn't the number that the banker saw last year. Somebody has to say so.
+Let's try it on a smaller company. [ti1] Polar Inc. makes winter coats. [priv] It's [pr2] a private company, [us] and we're [us2] its auditors. [bank] [bk2] A bank wants to see its statements. [y1] In Year 1, Polar earned [a1] $500,000, [y2] and in Year 2, [a2] $620,000. [g24] So the bank sees [ti2] 24% growth. But [ti3] something changed. [wh] Polar used to charge all of its warehouse costs [w1] straight to expense. [inv] Now some of them go [w2] into inventory, and they stay there until the coats are sold. [add] That adds [w3] $100,000 to this year's income. [old] So use one method for both years. On the old one, Polar earned [o1] 500, and then [o2] 520. On the new one, it's [m1] 600, and then [m2] 620. Either way, it grew by [ti4] $20,000. [re2] That's why GAAP usually says to go back, and use the new method for [re3] every year on the page. It's called [ret] retrospective.
 
-## Which changes count? (kinds)
+## Which changes matter? (kinds)
 
 ```screen
-# Two kinds of change need a paragraph
-table What changed | Example at Polar | In our report
-- @p A principle | Warehouse costs go into inventory | A paragraph
-- @e An error, corrected | Year 1 sales were too high | A paragraph
-- @s An estimate | Sewing machines last 8 years, not 5 | Nothing
-- @c Where a line goes | Shipping moves to cost of sales | Usually nothing
-note @trap! The depreciation method ;; Polar treats it as an estimate, but we report it as a principle
+# __@ti1 Two kinds of change__ go in the report
+cards h=300
+- @p ![warehouse] __@p2* A change in principle__ ;; One good method for another ;; @p3 Such as the warehouse costs
+- @e ![strike-line] __@e2* An error, corrected__ ;; Last year's numbers were wrong ;; @e3 Now they are fixed
+text @mat Both only if the effect is __@mt2 material__
+--- @s
+# And these two __@ti3=yellow usually do not__
+cards h=300
+- @s ![home] __@s2* A new estimate__ ;; The sewing machines will last // 8 years, not 5 ;; @s3 It is the same method
+- @c ![moved-accounts] __@c2* A line that moves__ ;; To another place on the page, // in both years ;; @c3 The years still match
+--- @tr
+# Watch __@ti2=yellow a new depreciation method__
+[left 38]
+image pen-change 1:1 w=460
+[right]
+table A new depreciation method | Treated as
+- @dp1 In Polar Inc.'s books | __@dp1a An estimate__ ;; From now on
+- @dp2 In our report | __@dp3* A change in principle__ ;; It needs a paragraph
+--- @wo
+# And watch a method that was __@ti4=yellow never allowed__
+[left 38]
+image covered-eyes 1:1 w=460
+[right]
+big Polar Inc.'s bad debts
+list
+- (x@wo1) @wo1 It __@wo1a waits until a customer does not pay__
+- (v@wo4) @wo4 Now it sets up __@wo4a an allowance__
+text @wo5 That is not a new choice. It is __@wo6* correcting an error__.
 ```
 
-That's our job, if the effect is material. But not every change needs it. [p] A change in principle does. That's one good method for another good method. [e] A corrected error does, too. And watch for this one. If the old method was never allowed under GAAP, that's an error, even if somebody calls it a change in method. [s] A change in estimate needs nothing. If the machines will last longer than we thought, nobody was measuring differently. [c] And if a line just moves, in both years, that usually needs nothing, either. [trap] The strange one is a new depreciation method. The company accounts for it from now on, like an estimate. But in our report, it counts as a change in principle.
+So which changes do we have to mention? If the effect is [mat] [mt2] material, there are [ti1] two kinds. [p] The first is [p2] a change in principle, from one good method to another, [p3] like those warehouse costs. [e] The second is [e2] an error that's been corrected. Last year's numbers were wrong, [e3] and now they're fixed. [s] These two [ti3] usually don't go in. [s2] One is a new estimate. If Polar decides that its sewing machines will last eight years, not five, [s3] it's still measuring the same way. [c] The other is [c2] a line that just moves to another place. If it moves in both years, [c3] they still match. [tr] Now for two changes that fool people. One is [ti2] a new depreciation method. [dp1] Polar accounts for it [dp1a] like an estimate, from now on. [dp2] But for our report, it counts as [dp3] a change in principle. [wo] The other is bad debts. Say that Polar has big losses on them, and no allowance. [wo1] It just [wo1a] waits until a customer doesn't pay. GAAP [ti4] never allowed that. [wo4] So when Polar sets up [wo4a] an allowance, [wo5] it isn't choosing between two good methods. It's [wo6] correcting an error.
 
-## Who says it's better? (prefer)
+## Who has to defend the change? (prefer)
 
 ```screen
-# Management has to say why the new method is better
-[left 50]
-note @vol Polar chose to change ;; Management justifies it as preferable
+# Who says that __@ti1 the new method is better__?
+cards h=250
+- @mg ![boss] __@mg2 Management__ ;; Justifies it as __@pre* preferable__
+- @au ![audit] __@au2 The auditor__ ;; Evaluates the reason
+- @std ![law-books] __@st2 A new standard__ ;; __@st3=yellow* No need to justify it__
+--- @lifo
+# Trex had __@ti2 to defend its choice__
+logo trex | @ey ey
+table  | Its inventory method
+- @lifo Until 2025 | LIFO ;; __@lf2 Last in, first out__
+- @fifo Now | FIFO ;; __@ff2 First in, first out__
+text @ltr "There are __@q1=line no authoritative criteria__ for determining a 'preferable' // inventory method __@q2=line based on the particular circumstances__"
+small @ltr EY's letter to Trex, February 25, 2026 (Exhibit 18.1 to the Form 10-K for 2025)
+--- @ck
+# Then we check __@ti3 four things__
+[left 38]
+image checklist 1:1 w=460
 [right]
-note @req A new standard made it change ;; The standard setter already decided
-[full]
 list numbers
-- @t1 Is the new method allowed under GAAP?
-- @t2 Did Polar account for the change correctly?
-- @t3 If it was a choice, did management justify it?
-- @t4 Do the notes explain it?
+- @c1 Is the new method __@d1 allowed under GAAP__?
+- @c2 Was the change __@d2 made correctly__?
+- @c3 If it was a choice, did management __@d3 justify it__?
+- @c4 Do __@d4 the notes__ explain it?
+note @bad If one answer is no, and it is material ;; The opinion is __@bd2=yellow* qualified or adverse__
 ```
 
-Nobody made Polar change. [vol] So management has to show that the new method is preferable, that it tells readers more than the old one did. That's their job, not ours. We don't have to like the new method better. We just decide if their reason holds up. [req] When a new standard forces the change, nobody has to justify it, since the standard setter already has. Then we check the change itself. [t1] Is the new method allowed? [t2] Was the change made correctly? [t3] Did they justify it? [t4] And do the notes explain it? If one of those is a no, and it's material, we need more than a paragraph. The opinion is qualified or adverse.
+When a company chooses a new method, who says that [ti1] it's better? [mg] [mg2] Management does. It has to justify that the new method is [pre] preferable. [au] The auditor [au2] evaluates that reason, and decides if it holds up. [std] And if [st2] a new standard makes the company change, [st3] nobody has to justify it. The people who set the standard already have. [lifo] Nobody made Trex change, so it had [ti2] to defend its choice. It went from LIFO, [lf2] last in, first out, [fifo] to FIFO, [ff2] first in, first out. [ey] Its auditor, {EY|E Y}, wrote a letter that calls the new method preferable in Trex's circumstances. [ltr] And {EY|E Y} admits that there's no list to check it against. It says there are, quote, [q1] "no authoritative criteria." [q2] It depends on the company. [ck] Then we check [ti3] four things. [c1] Is the new method [d1] allowed? [c2] Was the change [d2] made correctly? [c3] If it was a choice, did management [d3] justify it? [c4] And do [d4] the notes explain it? [bad] If one of those is a no, and it's material, the opinion is [bd2] qualified or adverse.
 
-## The paragraph (para)
-
-```screen
-# It is an emphasis of matter
-svg h=250
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="1680" height="236" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="em+0.4" data-fx="sweep" x="51.5" y="61.4" width="335" height="14.7" fill="var(--marker)" />
-<rect data-at="pt+0.2" data-fx="sweep" x="51.5" y="125.4" width="827.1" height="14.7" fill="var(--marker)" />
-<rect data-at="nm+0.4" data-fx="sweep" x="635.8" y="181.4" width="925.8" height="14.7" fill="var(--marker)" />
-<text x="56" y="74" font-weight="500" style="font-size:36px">Emphasis of Matter</text>
-<text x="56" y="138" style="font-size:36px">As discussed in Note 4 to the financial statements, in Year 2 the Company changed its method</text>
-<text x="56" y="194" style="font-size:36px">of accounting for warehouse costs. Our opinion is not modified with respect to this matter.</text>
-</g>
-table tight The change was applied to | The paragraph stays
-- @r1 Every year shown | Only in the year of the change
-- @r2 New years only | Until all the years shown use the new method
-```
-
-If they're all yes, we add this. [em] You've seen this one before. It's an emphasis of matter, since the change is in the notes. [pt] It points to the note, [nm] and it says that the opinion isn't modified. For a public company, it's called an explanatory paragraph. How long does it stay? [r1] If Polar went back and changed every year, it's there once, in the year of the change. [r2] If it didn't go back, as with the depreciation method, the columns don't match yet. So we keep the paragraph until every year on the page uses the new method.
-
-## The same auditor (same)
+## The paragraph in the report (para)
 
 ```screen
-# We audited both years, so we give both opinions
-table  | Year 1 | Year 2
-- @w Audited by | Us | Us
-- @o Our opinion | Clean, updated today | Clean
-- @x If Year 1 changed | It was qualified last year | 
-[full]
-note @om! Then we add an other-matter paragraph ;; The old opinion, its date, and why it is different now
-```
-
-Next, look at who did the audit. [w] If it was us, both times, then one report covers both years. [o] And we don't just repeat what we said last year. We update it. We ask if anything that we learned this year changes our mind about Year 1. Usually, nothing does. [x] But say that last year's opinion was qualified, and Polar has now fixed the problem in the Year 1 statements. Now Year 1 is clean. [om] That's a different opinion from the one that readers have. So on top of the emphasis of matter for the correction, we add an other-matter paragraph, with the date and type of the old opinion, and why it changed.
-
-## A different auditor (pred)
-
-```screen
-# Another firm audited Year 1
-[left 50]
-note @re Their report is issued again ;; Both reports are on the page
-list
-- @l1 Polar asks them, not us
-- @l2 They read and compare the statements
-- @l3 They get letters from Polar and from us
+# If the change is fine, __@ti1 we point to it__
+[left 60]
+doc Emphasis of Matter ;; From our report on Polar Inc.
+- @em As discussed in __@nt=line Note 4__ to the financial
+- @em statements, in Year 2 the Company
+- @em __@wt=line changed its method of accounting__ for
+- @em warehouse costs. Our opinion is
+- @em __@nm=line not modified__ with respect to
+- @em this matter.
 [right]
-note @no Their report is not issued again ;; We add an ==@no+1 other-matter== paragraph
-list
-- @m1 Another auditor did it ;; Usually without the name
-- @m2 The date and the opinion ;; And the reasons, if it was modified
+note @em For a nonissuer (AICPA) ;; __@em2* An emphasis of matter__
+note @iss For an issuer (PCAOB) ;; __@is2* An explanatory paragraph__
+--- @long
+# How long does __@ti2 the paragraph stay__?
+[left 38]
+image calendar 1:1 w=460
+[right]
+table The change | The paragraph is there
+- @r1 It went back to every year | __@r1a* Once__, in the year of the change
+- @r2 It started from now on | __@r2a* Until every year shown__ // uses the new method
+--- @three
+# Three years shown, and __@ti3 a new method in Year 3__
+svg h=600
+<text class="ax" x="0" y="34">Our report on</text><text class="ax" x="480" y="34">Years on the page</text><text class="ax" x="1330" y="34">Paragraph?</text>
+<text x="0" y="132" data-at="a">Year 3</text>
+<bar x="480" y="78" width="220" class="gray" data-at="a" /><bar x="730" y="78" width="220" class="gray" data-at="a" /><bar x="980" y="78" width="220" class="green" data-at="a2" />
+<text class="sm" x="480" y="204" data-at="a">Year 1, old</text><text class="sm" x="730" y="204" data-at="a">Year 2, old</text><text class="sm" x="980" y="204" data-at="a2">Year 3, new</text>
+<text x="1330" y="132" font-weight="500" data-at="a3" hl="a3*">Yes</text>
+<text x="0" y="322" data-at="b">Year 4</text>
+<bar x="480" y="268" width="220" class="gray" data-at="b" /><bar x="730" y="268" width="220" class="green" data-at="b" /><bar x="980" y="268" width="220" class="green" data-at="b" />
+<text class="sm" x="480" y="394" data-at="b" hl="b2">Year 2, old</text><text class="sm" x="730" y="394" data-at="b">Year 3, new</text><text class="sm" x="980" y="394" data-at="b">Year 4, new</text>
+<text x="1330" y="322" font-weight="500" data-at="b3" hl="b3*">Yes</text>
+<text x="0" y="512" data-at="c">Year 5</text>
+<bar x="480" y="458" width="220" class="green" data-at="c" /><bar x="730" y="458" width="220" class="green" data-at="c" /><bar x="980" y="458" width="220" class="green" data-at="c" />
+<text class="sm" x="480" y="584" data-at="c">Year 3, new</text><text class="sm" x="730" y="584" data-at="c">Year 4, new</text><text class="sm" x="980" y="584" data-at="c">Year 5, new</text>
+<text x="1330" y="512" font-weight="500" data-at="c2" hl="c2*">No</text>
 ```
 
-What if another firm audited Year 1? There are two ways to go. [re] The first is that they issue their report again, beside ours. [l1] Polar has to ask for that. We don't. [l2] Before they agree, they read this year's statements, and compare them with the ones that they audited. [l3] And they get a letter from Polar, and one from us, saying if we found anything that would change Year 1. [no] The second way is that they don't issue it again. Then we have to tell readers. [m1] We say that another auditor did Year 1, but we usually don't give the name. [m2] We give the date, the type of opinion, and if it wasn't clean, the reason.
+If the change is fine, the opinion is clean, and we add a paragraph that [ti1] points to it. [em] For a nonissuer like Polar, it's [em2] an emphasis of matter. It says [wt] what changed, it points to [nt] the note, and it says that our opinion is [nm] not modified. [iss] For a public company, it's called [is2] an explanatory paragraph, and the report on Trex has one. [long] So how long does it [ti2] stay? [r1] Polar went back and changed Year 1, so the paragraph is there [r1a] once, in the year of the change. [r2] A new depreciation method starts from now on, and nobody goes back. So the paragraph stays [r2a] until every year on the page uses the new method. [three] Say that a company shows three years, and [ti3] its depreciation method changes in Year 3. [a] That report has two old years [a2] next to a new one, so [a3] it needs the paragraph. [b] A year later, there's [b2] still one old year on the page. [b3] It stays. [c] In Year 5, all three are new, [c2] and it's gone.
 
-## Where the year begins (open)
+## When we audited both years (same)
 
 ```screen
-# You can't trust the end if you can't trust the start
-bridge h=400 $
-- @b0 (start) Opening inventory | 300,000
-- @b1 Purchases | +900,000
-- @b2 Closing inventory | -250,000
-- @b3 (total) Cost of sales | 950,000
-[left 50]
-note @inc Income and cash flows ;; Qualified, or a disclaimer
+# We __@ti1 update last year's opinion__
+[left 38]
+image two-books 1:1 w=480
 [right]
-note @bs The Year 2 balance sheet ;; It can still be clean
+table One report | Year 1 | Year 2
+- @us Who audited it | Us | Us
+- @op Our opinion | __@ti1+0.8 Updated__ | New
+text @ask Did we learn anything this year // that __@as2* changes our mind about Year 1__?
+--- @land
+# What if __@ti2 Year 1 gets fixed__?
+[left 38]
+image farmland 1:1 w=480
+[right]
+table Polar Inc.'s land | On the books | Year 1 opinion
+- @q1 Last year | $400,000 __@q2=yellow above cost__ | __@q3=yellow Qualified__
+- @fix Now | __@fx2 At cost__, in both years | __@cl* Unmodified__
+text @dif But the bank still has __@df2 our old report__
+--- @om
+# So we add __@ti3 two paragraphs__
+cards h=230
+- @om ![report] __@om2* An other matter__ ;; Our opinion on Year 1 is new ;; @om3 The old one's date and type, and __@om4 why it changed__
+- @em ![notes] __@em2* An emphasis of matter__ ;; Polar Inc. corrected its land ;; @em3 It is __@em4 in the notes__
 ```
 
-There's one more thing about a first audit. Year 2 starts where Year 1 ended. [b0] Polar's opening inventory is $300,000, and we weren't there to count it. [b1] Add the purchases, [b2] take away what's left at the end, [b3] and you have cost of sales. If the first number is wrong, so is the last one. So we need evidence for the opening balances, and the other firm's working papers are a good place to start. [inc] If we can't get it, we can't give a clean opinion on income and cash flows. [bs] But we did count the closing inventory. So the balance sheet can still be clean.
+Now, who audited last year? [us] If it was us, one report covers both years. [op] And we don't just repeat what we said about Year 1. We [ti1] update it. [ask] That means we ask if anything that we learned this year [as2] changes our mind. Usually, nothing does. [land] But say that [ti2] Year 1 gets fixed. [q1] Last year, Polar's land was on the books at $400,000 [q2] above cost, which GAAP doesn't allow, so our opinion was [q3] qualified. [fix] This year, Polar goes back, and puts the land [fx2] at cost, in both years. Now Year 1 gets [cl] an unmodified opinion. [dif] But the bank still has [df2] our old report. [om] So we add [ti3] two paragraphs. One is [om2] an other matter, which says that our opinion on Year 1 is different now. [om3] It gives the old opinion's date and its type, and the reason that [om4] it changed. [em] The other is [em2] an emphasis of matter for the correction itself, [em3] because that's [em4] in the notes.
 
-## What would you add? (try)
+## When another firm audited Year 1 (other)
 
 ```screen
-# What would you add to the report?
-[left 66]
-table tight  | At Polar, a nonissuer, and all of them material
-- @s1 1 | It adopts a new accounting standard
-- @s2 2 | It expects its trucks to last longer
-- @s3 3 | It corrects an error in Year 1
-- @s4 4 | Another firm audited Year 1, and won't issue its report again
+# Each firm answers only for __@ow2* its own years__
+logo t-mobile
+timeline 0..9 pad=0
+- @tm year gray 0..3 2021
+- @tm year gray 3..6 2022
+- @tm year gray 6..9 2023
+- @dl span green 3..9 Deloitte
+- @pw span gray 0..3 PwC
+table __@ti1 Two auditors' reports__ | It covers | Dated
+- @dl Deloitte's report | 2022 and 2023 | February 2, 2024
+- @pw PwC's report | 2021 | __@dt2 February 11, 2022__
+small T-Mobile US, Form 10-K for 2023, Item 8. It is an issuer, so PCAOB rules apply.
+--- @re
+# The old firm is __@prd the predecessor__
+[left 38]
+image pass-file 1:1 w=480
 [right]
-countdown
---- @back
-# Ask what came between the two years
-table  | What it is | What we add
-- @a1 New standard | @b1 New principle | @c1 Emphasis of matter
-- @a2 Longer life | @b2 New estimate | @c2 Nothing
-- @a3 Corrected error | @b3 Old statements were wrong | @c3 Emphasis of matter
-- @a4 Another firm | @b4 Not in the statements | @c4 Other matter
+list numbers
+- @l1 __@l1a* Management asks__ the predecessor ;; We do not
+- @l2 It __@l2a reads Year 2__, and compares Year 1 ;; With the numbers that it audited
+- @l3 It gets __@l3a* two letters__ ;; From __@l3b management__, and __@l3c from us__
+--- @no
+# If it does not, we add __@ti3 an other matter__
+[left 67]
+doc Other Matter
+- @no The financial statements of Polar Inc.
+- @no as of and for the year ended December 31,
+- @m1 Year 1, were __@m1a=line audited by other auditors__,
+- @m2 whose report dated __@m2a=line March 15, Year 2__,
+- @m3 expressed __@m3=line an unmodified opinion__ on
+- @no those statements.
+[right]
+note @m4 If it was modified ;; __@m4a Give the reasons__
+note @nam The firm's name ;; __@nm2=yellow* Leave it out__, // unless its practice // is ours now
 ```
 
-Now you try. These are all at Polar, and they're all material. [s1] It adopts a new accounting standard. [s2] It decides that its trucks will last longer. [s3] It corrects an error in Year 1. [s4] And another firm audited Year 1, and won't issue its report again. What would you add for each one? [stop] Stop the video here, and work it out. [pause 8] [back] [a1] A new standard [b1] is a new principle, [c1] so it's an emphasis of matter. [a2] The trucks [b2] are an estimate. [c2] Add nothing. [a3] The error [b3] means that the old statements were wrong. [c3] That's an emphasis of matter. [a4] And the other firm [b4] isn't in the statements at all, [c4] so it's an other matter.
+Sometimes, it was another firm. T-Mobile [tm] changed its auditors in 2022, so its annual report for 2023 has [ti1] two auditors' reports. [dl] Deloitte's covers 2022 and 2023. [pw] PwC's covers 2021, and it still has [dt2] its old date. Each firm answers only for [ow2] the years that it audited. [re] On the exam, the old firm is [prd] the predecessor. At a private company like Polar, it could issue its report again, too. [l1] [l1a] Management has to ask for that. [l2] The old firm [l2a] reads this year's statements, and compares Year 1 with the numbers that it audited. [l3] And it gets [l3a] two letters. One is [l3b] from management, and one is [l3c] from us, about anything we found that could change Year 1. [no] If the old firm doesn't issue its report again, we add [ti3] an other-matter paragraph. [m1] It says that [m1a] other auditors did Year 1. [m2] It gives [m2a] the date of their report, and [m3] the type of opinion. [m4] If that opinion was modified, we [m4a] give the reasons. [nam] And we [nm2] leave out the firm's name, unless its practice is part of ours now.
 
-## Both columns (recap)
+## When Year 1 has a problem (before)
+
+```screen
+# What if __@ti1 nobody audited Year 1__?
+table Our other matter says | If it was reviewed | If it was compiled
+- @rv Which service it was, and __@rv1 the date__ | Yes | Yes
+- @rv2 __@rv2a Any problem__ that the report noted | Yes | Yes
+- @rv3 What the reader got | __@rv4* Much less than an audit__ | __@cp=yellow* No assurance__
+text @op And our opinion covers __@op2* Year 2 only__
+--- @bad
+# What if __@ti2=yellow Year 1 is wrong__?
+fork
+- @s1 Will management __@s1a tell the old firm__? ;; We ask it to | @s4 No > __@s4a=yellow We think about leaving__
+- @s2 Can __@s2a the three of us__ settle it? ;; Management, the old firm, and us | @s4 No > We think about leaving
+- @s3 (end) Year 1 is __@s3a* restated__
+--- @s5
+# If the old firm issues __@ti3 no new report__
+cards h=230
+- @s5 ![stamp] The old firm's report ;; On __@s5a the first numbers__
+- @s6 ![pen-change] Year 1 is restated ;; Now there are __@s6a new numbers__
+- @s7 ![report] Our report ;; Theirs came __@s7a* before // the restatement__
+```
+
+What if [ti1] nobody audited Year 1? Say that it was only reviewed, or compiled. We add an other-matter paragraph there, too. [rv] It names the service, and [rv1] the date of that report, [rv2] and [rv2a] any problem that the report noted. [rv3] And it tells the reader that a review is [rv4] much less than an audit, or that a compilation gives [cp] no assurance. [op] Our opinion covers [op2] Year 2 only. [bad] Now say that another firm did audit it, and we find out that [ti2] Year 1 is wrong. [s1] We ask management to [s1a] tell the old firm. [s2] Then [s2a] the three of us talk about it, [s3] and if it's wrong, Year 1 is [s3a] restated. [s4] If management won't tell them, or we aren't satisfied with how it ends, [s4a] we think about leaving. [s5] What if the old firm issues [ti3] no new report? Readers need to know that it looked at [s5a] the first numbers, [s6] not the [s6a] restated ones. [s7] So our paragraph says that its report came [s7a] before the restatement.
+
+## Where Year 2 begins (begins)
+
+```screen
+# We __@ti1 were not there__ on January 1
+[left 38]
+image coat-count 1:1 w=480
+[right]
+bridge h=480 $
+- @b0 (start) Opening inventory | ((@b0a=black 300,000))
+- @b1 Coats made | +1,050,000
+- @b2 Closing inventory | -450,000
+- @b3 (total) Cost of sales | ((@b3a 900,000))
+--- @ev
+# We need evidence for __@ti2 the opening balances__
+[left 38]
+image filing-cabinet 1:1 w=460
+[right]
+big @o1 The old firm's __@o1a workpapers__
+text @o1 They are a good place to look
+note @o2 If there is __@o2a=yellow not enough evidence__ ;; Income and cash flows: __@o2b* qualified, or a disclaimer__
+note @o2c The Year 2 balance sheet ;; It __@o2d* can still be clean__
+--- @o3
+# What if the opening balance __@ti3=yellow is wrong__?
+[left 34]
+image old-folder 1:1 w=440
+[right]
+table What we find | Our opinion on Year 2
+- @o3 It is material this year, and __@o3a nobody corrects it__ | __@o3b* Qualified or adverse__
+- @ld The old firm's opinion was modified, and the problem is __@ld2 still there__ | __@ld3* Modified__, too
+```
+
+One more thing about taking over an audit. Year 2 starts where Year 1 ended, and [ti1] we weren't there. [b0] Polar's opening inventory is [b0a] $300,000. [b1] Add the coats that it made, [b2] take away what's left at the end, [b3] and cost of sales is [b3a] $900,000. If the first number is wrong, so is the last. [ev] So we need evidence for [ti2] the opening balances. [o1] The old firm's [o1a] workpapers are a good place to look. [o2] If there [o2a] isn't enough, our opinion on income and cash flows is [o2b] qualified, or we disclaim it. [o2c] But we were there for the closing count, so the balance sheet [o2d] can still be clean. [o3] What if the opening balance [ti3] is wrong? If it makes a material difference this year, and [o3a] nobody corrects it, our opinion is [o3b] qualified or adverse. [ld] And suppose that the old firm modified its own opinion. If that problem is [ld2] still there, and still material, [ld3] ours is modified, too.
+
+## Two years on one page (recap)
 
 ```screen
 # When two years are on the page
 recap
-- @k1 A new principle, or an error | Emphasis of matter
-- @k2 A new estimate | Nothing
-- @k3 A change by choice | Management justifies it
-- @k4 A different opinion on last year | Other matter
-- @k5 A different auditor last year | Other matter, or their own report
+- @r1 :ruler: A new principle, or a corrected error | __@z1* Emphasis of matter__
+- @r2 :hourglass: A new estimate | __@z2=yellow* Nothing to add__
+- @r3 :scale: A change by choice | __@z3* Management justifies it__
+- @r4 :refresh-cw: A new opinion on last year | __@z4* Other matter__
+- @r5 :users: Another firm did last year | __@z5* Its report again__, or an __@z6* other matter__
+- @r6 :flag: Our first year | Test __@z7 the opening balances__
 ```
 
-So here's what to do with two years. [k1] A new principle or a corrected error gets an emphasis of matter. [k2] A new estimate gets nothing. [k3] If the company chose to change, management has to justify it. [k4] If our opinion on last year is different now, that's an other matter. [k5] And if somebody else audited last year, it's an other matter, or their own report.
-
-## Your turn (question)
-
-Now one from the chapter. This time it's Bear Co., and it changes its inventory method. Ask yourself first if it had to change, or if it wanted to. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Bear chose to change
-answers
-- @ok Management has justified... ;; Bear chose it, so Bear explains it
-- @x1 A new FASB standard... ;; That is the other kind of change
-- @x2 The auditor itself... ;; We judge the reason, not the method
-- @x3 Bear applies... ;; Most changes go back to earlier years
-```
-
-The word that matters is "voluntarily." [x1] So no new standard is making Bear do this. If one were, Bear wouldn't have to justify anything. [ok] Since it's a choice, management has to show that the new method is preferable. That's the answer. [x2] We don't have to prefer it ourselves. We decide if their reason holds up. [x3] And doing it only from Year 2 on would leave two rulers on one page. Bear has to go back and change the earlier years. The question also says that net income goes down. Don't let that bother you. A method doesn't have to raise income to be preferable.
+So, when two years are on the page. [r1] A new principle, or a corrected error, gets [z1] an emphasis of matter. [r2] A new estimate gets [z2] nothing. [r3] If the company chose to change, [z3] management has to justify it. [r4] If our own opinion on last year is different now, that's [z4] an other matter. [r5] If another firm audited last year, we need [z5] its report again, or [z6] an other matter. [r6] And in our first year, we test [z7] the opening balances.
 
 ## Where to go next (outro)
 
-So find out what came between the two years, and you'll know what to add. [links] The full chapter is free on cpabear.com, along with practice questions on all of it. [next] In the next video, we'll turn the page. An annual report is mostly things that aren't financial statements, and you'll see what we have to do with each of them. [date] See you there.
+So when somebody compares two years, the report tells them what changed in between. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll turn to everything else in the annual report, all the pages that aren't financial statements. [date] See you there.

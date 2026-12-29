@@ -23,6 +23,19 @@ The portion of a subsidiary's equity not owned by the parent is the **noncontrol
 
 Majority ownership creates a presumption of control, not a certainty. A parent does not consolidate a majority-owned subsidiary when control does not rest with the majority owner: for example, when the subsidiary is in legal reorganization or bankruptcy, or operates under foreign exchange restrictions, controls, or other government-imposed uncertainties so severe that they cast significant doubt on the parent's ability to control it. A subsidiary whose business differs from the parent's, one with a large or negative NCI, and one the parent plans to sell are all still consolidated.
 
+```drawing
+# Most of the stock is not always control
+text: Four subsidiaries that a parent owns most of. One in a different business and one that the parent plans to sell are consolidated. One in reorganization or bankruptcy and one under severe government controls are not.
+slide: far/14.1/when/2
+cards h=200
+- ![coaster] A different // business ;; Consolidate
+- ![sale] A plan // to sell it ;; Consolidate
+- ![gavel] In reorganization // or bankruptcy ;; __=yellow Do not__ consolidate
+- ![government] Severe government // controls ;; __=yellow Do not__ consolidate
+```
+
+PepsiCo owned 100% of its businesses in Venezuela, and in 2015 it stopped consolidating them. Currency controls kept those businesses from turning bolivars into dollars, and government rules limited what they could import and how they could be run. PepsiCo concluded that it no longer met the accounting criteria for control, and it recorded charges of \$1.4 billion ([Form 10-K for 2015](https://www.sec.gov/Archives/edgar/data/77476/000007747616000066/R8.htm)).
+
 <MultipleChoice id="MCQ-FAR-00635">
 
 Bear Co. owns more than 50% of the voting stock of each of the following companies. Which of them should Bear leave out of its consolidated financial statements?
@@ -119,6 +132,19 @@ The method the parent uses in its own books does not change the consolidated sta
 
 Bear Co. owns 80% of Polar Co. Polar reports net income of \$100,000, and depreciation of the acquisition-date fair value adjustments is \$10,000, so Bear records equity in earnings of \$72,000 (80% × \$90,000). Bear's own operations earn \$400,000, so its separate net income is \$472,000. Consolidated net income is \$400,000 + \$100,000 - \$10,000 = \$490,000, of which \$18,000 (20% × \$90,000) is attributable to the noncontrolling interest and \$472,000 to Bear.
 
+```drawing
+# Bear's $472,000 is its own income and 80% of Polar's
+text: Two bars of the consolidated net income of $490,000. It was earned by Bear's own operations, $400,000, and by Polar, $90,000 after the extra depreciation. It belongs to Bear, $400,000 of its own and $72,000 from Polar, and to the noncontrolling interest, $18,000.
+slide: far/14.4/split/2
+stack max=490000 Who earned it: $490,000
+- gray 400000 $400,000 ;; Bear's own operations
+- dark 90000 $90,000 ;; Polar
+stack max=490000 Whose it is
+- gray 400000 $400,000 ;; Bear
+- green 72000 $72,000 ;; Bear's 80%
+- dark 18000 $18,000 ;; NCI
+```
+
 <MultipleChoice id="MCQ-FAR-00638">
 
 Bear Co. owns 90% of the voting stock of Polar Co. and accounts for its investment by the equity method in its own books. For Year 2, Polar reported net income of \$200,000 and paid dividends of \$80,000, and depreciation of the acquisition-date fair value adjustments was \$20,000. Bear's separate net income for Year 2 was \$612,000, including \$162,000 of equity in Polar's earnings. There were no intercompany sales. What amount should be reported as consolidated net income for Year 2?
@@ -144,6 +170,19 @@ When one affiliate sells inventory to another, consolidation eliminates the **in
 
 The direction of the sale matters for the NCI. In a **downstream** sale (parent to subsidiary), the profit was recorded by the parent, so the entire elimination reduces the parent's share of income. In an **upstream** sale (subsidiary to parent), the profit was recorded by the subsidiary, so the elimination is shared between the parent and the NCI in proportion to their ownership.
 
+```drawing
+# Whoever sold the goods waits for the profit
+text: Two pictures. In a downstream sale, the parent sells to the subsidiary, and the whole elimination comes out of the parent's share of income. In an upstream sale, the subsidiary sells to the parent, and the parent and the noncontrolling interest share the elimination.
+slide: far/14.2/who
+buckets h=230
+- ![big-to-small] Downstream
+  - The parent sells to the subsidiary
+  - __The parent__ bears the whole elimination
+- ![small-to-big] Upstream
+  - The subsidiary sells to the parent
+  - __The parent and the NCI__ share the elimination
+```
+
 ### Downstream Sale (Parent to Subsidiary) {/* #downstream-sale-parent-to-subsidiary */}
 
 Bear Co. sells inventory costing \$60,000 to Polar Co. for \$80,000. At year-end, Polar Co. still holds 25% of this inventory.
@@ -163,6 +202,26 @@ Dr. Cost of goods sold[x]       5,000
 ```
 
 Together, the two entries reduce consolidated sales by \$80,000 and consolidated cost of goods sold by \$75,000 (\$80,000 - \$5,000). Consolidated income keeps only the \$15,000 of Bear's profit on the 75% of the goods that Polar has sold to outside customers.
+
+```drawing
+# Only the goods that left the group have earned their profit
+text: Bear's goods cost it $60,000, and it sells them to Polar for $80,000. Polar has sold 75% of them to customers, so $15,000 of Bear's profit is earned. The other 25% is still at Polar, with $5,000 of Bear's profit that has to wait.
+slide: far/14.2/group/2
+svg h=440 w=1680
+<building x="0" y="20" width="420" height="230" /><building x="630" y="20" width="420" height="230" />
+<text x="210" y="184" text-anchor="middle">Cost: $60,000</text>
+<road y="194" from="445" to="605" /><text x="525" y="150" text-anchor="middle">$80,000</text>
+<many name="package" count="1" across="1" x="804" y="160" size="72" step="92" />
+<road y="194" from="1075" to="1255" /><text x="1165" y="150" text-anchor="middle">75% sold</text>
+<many name="package" count="3" across="3" x="1342" y="160" size="72" step="92" green="3" />
+<text x="210" y="316" text-anchor="middle" font-weight="500">Bear Co.</text>
+<text x="840" y="316" text-anchor="middle" font-weight="500">Polar Co.</text><text x="840" y="372" text-anchor="middle">25% left: $5,000 of profit</text><text x="840" y="420" text-anchor="middle">has to wait</text>
+<text x="1470" y="316" text-anchor="middle" font-weight="500">Customers</text><text x="1470" y="372" text-anchor="middle">$15,000 of Bear's</text><text x="1470" y="420" text-anchor="middle">profit is earned</text>
+[phone]
+stack max=20000 Bear's profit on the sale: $20,000
+- green 15000 $15,000 ;; Earned: 75% went // to customers
+- (hatch) 5000 $5,000 ;; Waits: 25% // is at Polar
+```
 
 <MultipleChoice id="MCQ-FAR-00639">
 
@@ -203,6 +262,27 @@ Because the sale was upstream, the \$6,000 reduction in consolidated income is s
 
 Unrealized profit carries over from one year to the next. The \$6,000 deferred at the end of this year is still in Bear's beginning inventory next year, and when Bear sells those goods to outside customers, the group earns it. Next year's worksheet therefore **reduces** cost of goods sold by the profit in beginning inventory, just as it **increases** cost of goods sold by any profit in ending inventory. For an upstream sale, the profit realized this way is shared with the NCI, in the same 80/20 split.
 
+```drawing
+# The $6,000 waits, and then it comes back
+text: A timeline of two years. In the first, the goods are on Bear's shelves at December 31, and the worksheet adds $6,000 to cost of goods sold. In the next, Bear sells the goods to customers, and the worksheet takes $6,000 off cost of goods sold.
+slide: far/14.2/next
+timeline 0..4 pad=0
+- year gray 0..2 This year
+- year gray 2..4 Next year
+- span gray 0..2 Cost of goods sold: up $6,000
+- span green 2..4 Cost of goods sold: down $6,000
+- 2 December 31 ;; Still on Bear's shelves
+- 3.2 Sold to customers
+[phone]
+timeline 0..4 pad=0
+- year gray 0..2 This year
+- year gray 2..4 Next year
+- span gray 0..2 Cost of goods sold: up $6,000
+- span green 2..4 Cost of goods sold: down $6,000
+- 1.9 December 31 ;; Still on Bear's shelves
+- 3.2 Sold to customers
+```
+
 <MultipleChoice id="MCQ-FAR-00640">
 
 Bear Co. owns 80% of Polar Co., which sells goods to Bear at a markup. Polar's sales to Bear in Year 2 were \$200,000. Bear's inventory held \$10,000 of unrealized profit on goods bought from Polar at January 1, Year 2, all of which Bear sold to outside customers during Year 2, and \$16,000 of unrealized profit on goods bought from Polar at December 31, Year 2. The companies' separate income statements for Year 2 report cost of goods sold of \$900,000 for Bear and \$600,000 for Polar. What amount should be reported as cost of goods sold in the consolidated income statement for Year 2?
@@ -229,6 +309,18 @@ $$
 $$
 
 Polar Co. sells goods to Bear Co. at a markup of 25% on cost, and Bear's ending inventory includes \$50,000 of these goods at Polar's selling price. The unrealized profit is \$50,000 × 25/125 = \$10,000, not \$12,500 (25% × \$50,000), and the goods cost the group \$40,000, the amount at which they appear in the consolidated balance sheet. Had Polar instead priced its goods to earn a gross margin of 25% on sales, the unrealized profit would be \$12,500. The direction of the sale still decides who bears the elimination: this sale is upstream, so it is shared with the noncontrolling interest.
+
+```drawing
+# The same 25%, and two different profits
+text: Two bars of the $50,000 of goods in Bear's inventory. With a markup of 25% on cost, they cost $40,000 and hold $10,000 of profit. With a gross margin of 25% on sales, they cost $37,500 and hold $12,500 of profit.
+slide: far/14.2/markup/2
+stack max=50000 A markup of 25% on cost
+- gray 40000 $40,000 ;; Cost
+- green 10000 $10,000 ;; Profit
+stack max=50000 A gross margin of 25% on sales
+- gray 37500 $37,500 ;; Cost
+- green 12500 $12,500 ;; Profit
+```
 
 <MultipleChoice id="MCQ-FAR-00641">
 
@@ -282,6 +374,21 @@ Dr. Accumulated depreciation[ca]    4,000
 ```
 
 At the end of Year 1, Cub carries the equipment at \$56,000 (\$70,000 - \$14,000). The consolidated carrying amount is \$40,000 (\$80,000 cost - \$40,000 accumulated depreciation). The \$16,000 difference is the part of the gain not yet realized (\$20,000 - \$4,000). Each year, another \$4,000 of the gain is realized through the lower consolidated depreciation.
+
+```drawing
+# The $20,000 gain comes back at $4,000 a year
+text: A line chart of the equipment's carrying amount over five years. In Cub's books it falls from $70,000 to zero, and for the group from $50,000 to zero. The gap is $20,000 at the sale and $16,000 at the end of Year 1, when the two amounts are $56,000 and $40,000, and it is gone at the end of Year 5.
+slide: far/14.3/back
+chart h=640 x=0..5 y=0..75000:25000 $ xt="0 Sold, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5"
+- line dark 0,70000 5,0 at=2.1,52000 ;; In Cub's books
+- line green 0,50000 5,0 at=0.7,17000 ;; For the group
+- span 1,55500 1,40500
+- note 0.92,47800 anchor=end ;; $16,000
+[phone]
+chart h=520 x=0..5 y=0..80000:20000 $ xt="0 Sold, 2 Year 2, 5 Year 5"
+- line dark 0,70000 5,0 at=2.4,62000 ;; In Cub's books
+- line green 0,50000 5,0 at=1,12000 ;; For the group
+```
 
 <MultipleChoice id="MCQ-FAR-00642">
 
@@ -355,6 +462,8 @@ Dr. Bonds payable (Grizzly)[l]         200,000
     Cr. Gain on constructive retirement[g]       3,000
 ```
 
+At the end of 2009, Ford held \$646 million of the debt of its own finance company, Ford Credit. Ford Credit had not retired or cancelled that debt. Even so, Ford's consolidated balance sheet took it out of both marketable securities and debt, because the group owed that money to itself ([Form 10-Q for the third quarter of 2010](https://www.sec.gov/Archives/edgar/data/37996/000115752310006707/a6499435.htm)).
+
 <MultipleChoice id="MCQ-FAR-00645">
 
 Polar Co., an 80%-owned subsidiary of Bear Co., has \$1,000,000 face amount of bonds outstanding. On December 31, Year 2, when the bonds' carrying amount was \$980,000, Bear bought \$400,000 face amount of them from outside investors for \$410,000. What amount should be reported in the Year 2 consolidated income statement for the constructive retirement of the bonds?
@@ -378,7 +487,7 @@ From the group's point of view, Bear's purchase retires 40% of Polar's bonds: th
 
 Consolidated net income belongs to two groups of owners, so the income statement divides it. The **NCI's share** is the NCI percentage times the subsidiary's net income, after adjusting that income for amortization or depreciation of the acquisition-date fair value adjustments and for unrealized profits on **upstream** sales.
 
-Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations](./business-combinations.md) chapter: Bear owns 80%, and Polar's equipment was stepped up by \$100,000 at acquisition. Assume the equipment has a remaining life of 10 years, Polar reports net income of \$100,000 for the year, and the \$6,000 of upstream unrealized profit computed above is still in Bear's inventory:
+Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations](./business-combinations.md) chapter: Bear owns 80%, and Polar's equipment was stepped up by \$100,000 at acquisition. Assume the equipment has a remaining life of 10 years, Polar reports net income of \$100,000 for the year, and the \$6,000 of upstream unrealized profit computed above is still in Bear's inventory. To keep the example short, it leaves out the amortization of Polar's customer relationships, which would lower Polar's adjusted net income in the same way as the depreciation:
 
 | Item | Amount |
 |---|--:|
@@ -399,6 +508,8 @@ If consolidated net income is \$500,000, the consolidated income statement ends:
 The NCI balance in equity grows by the NCI's share of income and shrinks by dividends paid to the noncontrolling shareholders. Starting from \$160,000 at acquisition, it would be \$176,800 at year-end if Polar paid no dividends. Losses are attributed the same way, even if they drive the NCI balance below zero.
 
 If Bear later buys or sells some Polar shares but keeps control, the change is a transaction between owners, not a sale of a business. No gain or loss is recognized: the NCI balance is adjusted for the change in ownership, and any difference between the price and that adjustment goes to Bear's additional paid-in capital. Losing control is different: the subsidiary is deconsolidated and a gain or loss is recognized, as the BAR chapter on [consolidated financial statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md#control-is-lost-deconsolidation) shows.
+
+Walmart's share of two companies changed in fiscal 2024, and it kept control of both. It bought more of Flipkart, its online store in India, which took it from about 75% to about 85%, and its additional paid-in capital went down by about \$1.1 billion. New investors put about \$0.7 billion into PhonePe, another of its companies in India, which took Walmart from about 89% to about 84%, and its additional paid-in capital went up by about \$0.6 billion. Neither deal put a gain or a loss in its income ([Form 10-K for fiscal 2024](https://stock.walmart.com/_assets/_0a9c01083bcefd96c2d04ff77202e4c1/walmart/db/950/9651/annual_report/Walmart_2024-AR-10K_Searchable.pdf), page 57 and note 3).
 
 <MultipleChoice id="MCQ-FAR-00646">
 
@@ -447,6 +558,8 @@ The noncontrolling interest's balance grows by its share of the subsidiary's adj
 A parent that reports earnings per share (EPS) computes it for its own common stockholders. The numerator starts from **net income attributable to the parent**, not consolidated net income, because the NCI's share of income belongs to the subsidiary's other owners. The parent's preferred dividends are then subtracted as usual. The denominator is the parent's own weighted-average common shares outstanding; the subsidiary's shares are not the parent's stock, so they are left out. If the income statement reports discontinued operations, each EPS amount is likewise based on the amount attributable to the parent.
 
 Continuing the example above, Bear Co. reports consolidated net income of \$500,000, of which \$483,200 is attributable to Bear. If Bear has 100,000 common shares outstanding all year and no preferred stock, its basic EPS is \$483,200 ÷ 100,000 = \$4.83, not \$5.00. Diluted EPS starts from the same amount.
+
+Disney's fiscal 2026 statements go from the whole group's income to the parent's EPS. At the end of that year, Disney had an effective 72% interest in ESPN, and its statements include all of ESPN. Its net income was \$10.6 billion, and \$0.7 billion of that went to the noncontrolling interests in businesses such as ESPN. The other \$9.9 billion belonged to Disney's shareholders, and that is the amount behind its diluted EPS of \$5.63 ([income statement](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R3.htm) and [ESPN note](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R12.htm) in its Form 10-K).
 
 <MultipleChoice id="MCQ-FAR-00648">
 
@@ -520,6 +633,18 @@ Two more rules for the consolidated statement of cash flows involve the NCI. Fir
 Second, cash flows between the group and the noncontrolling shareholders are **financing** activities, like those with the parent's own stockholders, because the NCI is part of consolidated equity. They include dividends paid to the noncontrolling shareholders, cash received when the parent sells some of its subsidiary shares and keeps control, and cash the parent pays to buy shares from the noncontrolling shareholders. Buying more shares of a subsidiary the parent already controls is a transaction between owners, so it is not an investing activity; paying cash to obtain control is.
 
 Bear Co. reports consolidated net income of \$500,000, of which \$16,800 is attributable to the NCI, depreciation of \$70,000, and an increase in receivables of \$20,000. Its operating cash flows are \$500,000 + \$70,000 - \$20,000 = \$550,000. If Bear also pays \$90,000 to buy another 10% of Polar from the noncontrolling shareholders, and Polar pays them \$5,000 of dividends, Bear reports \$95,000 of financing outflows for the two.
+
+```drawing
+# Paying for control is investing, and paying the NCI is financing
+text: A timeline. The cash that Bear pays to get control, $600,000 net of the cash that Polar holds, is an investing outflow. Once Bear has control, the $90,000 for another 10% of Polar and the $5,000 of dividends to the noncontrolling shareholders are financing outflows.
+slide: far/14.4/cash/3
+timeline 0..12 pad=0
+- span gray 0..4 Investing
+- span green 4..12 Financing
+- 2 w=440 Bear gets control ;; Pays $600,000, net // of Polar's cash
+- 7.4 w=420 Buys 10% more ;; Pays $90,000
+- 10.6 w=380 Polar's dividends // to the NCI ;; $5,000
+```
 
 <MultipleChoice id="MCQ-FAR-00651">
 

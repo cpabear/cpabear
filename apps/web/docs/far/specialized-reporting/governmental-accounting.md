@@ -35,6 +35,27 @@ Two terms describe how any set of governmental statements is prepared. The **mea
 
 The current financial resources focus answers a narrow question: what resources does the fund have available to spend in the near term, and what near-term claims are there against them? That is why a governmental fund reports no buildings and no bonds payable. The economic resources focus answers the business-style question: what does the government own and owe, and what did its services cost this year?
 
+Take one fire truck. On January 1, Year 1, Bear City pays \$200,000 for it from the General Fund. The truck should last ten years, with no residual value. The General Fund reports a \$200,000 expenditure in Year 1 and nothing after that, because a truck is not a resource the fund can spend. The government-wide statements report an asset that is used up over ten years, at \$20,000 of straight-line depreciation a year:
+
+```drawing
+# One large year in the fund, or ten small ones government-wide
+text: Columns for each year of the $200,000 fire truck. The General Fund reports a $200,000 expenditure in Year 1 and nothing in later years. The government-wide statements report $20,000 of depreciation expense in Year 1 and in each year through Year 10.
+slide: far/15.7/truck/5
+columns h=420 $
+- (legend) gray Expenditure, General Fund
+- (legend) green Depreciation, government-wide
+- Year 1 | 200000 | 20000
+- Year 2 | 0 | 20000
+- Year 3 | 0 | 20000
+- Years 4 to 10, // each year | 0 | 20000
+[phone]
+columns h=400 $
+- (legend) gray Expenditure, General Fund
+- (legend) green Depreciation, government-wide
+- Year 1 | 200000 | 20000
+- Years 2 to 10, // each year | 0 | 20000
+```
+
 <MultipleChoice id="MCQ-FAR-00778">
 
 Grizzly County's motor pool rents vehicles to the county's police, public works, and parks departments and charges each department enough to recover the pool's costs. The county reports the motor pool in an internal service fund. What measurement focus and basis of accounting should Grizzly County use for the motor pool in its fund financial statements, respectively?
@@ -82,6 +103,19 @@ Dr. Deferred inflows of resources[di]  150,000
 ```
 
 The government-wide statements use accrual accounting, which has no availability test. There, Bear City reports all \$4,950,000 of collectible taxes levied for the year (\$5,000,000 - \$50,000) as revenue of the current year.
+
+```drawing
+# In the fund, revenue stops 60 days after year-end
+text: A timeline of the current year and the start of the next. The $4,800,000 collected during the year or within 60 days after year-end is General Fund revenue of the current year. The $150,000 collected 61 to 120 days after year-end is a deferred inflow in the General Fund at year-end.
+slide: far/15.7/tax/3
+timeline 8..17.5 pad=0
+- year gray 8..12 The current year
+- year gray 12..17.5 The next year
+- span green 8..14 Revenue of the current year
+- span gray 14..16 Deferred inflow
+- 14 w=320 Day 60 ;; $4,800,000 collected
+- 16 w=300 Day 120 ;; $150,000 more
+```
 
 <MultipleChoice id="MCQ-FAR-00779">
 
@@ -159,6 +193,18 @@ The government-wide statements use the economic resources focus and the accrual 
 The when-due rule for bond principal and interest is one case of a broader principle (GASB Interpretation 6). A governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from the fund's current financial resources, and a government is normally expected to use those resources for liabilities that have **matured**, meaning they have come due for payment. The same rule therefore covers **claims and judgments**, **compensated absences** such as unused vacation, and similar long-term obligations. The fund reports what came due during the year, including any amount due but still unpaid at year-end, such as vacation pay owed to an employee who retired in December. The rest waits for the years it comes due. The government-wide statements, on the accrual basis, report the whole obligation as an expense and a liability when it is incurred.
 
 Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, in three yearly installments of \$300,000, the first due and paid in December, Year 1. The General Fund reports a \$300,000 expenditure for Year 1 and no liability. Governmental activities report a \$900,000 expense and a \$600,000 liability at year-end.
+
+```drawing
+# The fund reports only the installment that has come due
+text: Two bars of the $900,000 settlement at the end of Year 1. The General Fund reports a $300,000 expenditure, and the $600,000 due in Years 2 and 3 is left out. Government-wide, the $300,000 paid and the $600,000 still owed, a liability, are both part of the $900,000 expense.
+slide: far/15.7/due/2
+stack max=900000 The General Fund, Year 1
+- green 300000 $300,000 ;; Expenditure
+- (hatch) 600000 $600,000 ;; Not reported until it is due
+stack max=900000 Government-wide: a $900,000 expense in Year 1
+- green 300000 $300,000 ;; Paid
+- gray 600000 $600,000 ;; A liability
+```
 
 The rule has one exception, and it runs the other way. When a government has provided resources to a **debt service fund** during the year for principal and interest due early in the next year, a short period of no more than a month, it may report the expenditure and the liability in the year it provided the resources. The choice is optional, and it does not reach payments due later in the next year, even if their resources are already in the fund.
 
@@ -331,6 +377,19 @@ An internal service fund and an enterprise fund can do the same kind of work. Bo
 
 Grizzly County's printing office prints forms and reports for county departments. In Year 1 it began selling printing at cost to five towns and the local school district, which together bought 30% of its output. The county is still the predominant participant, so the internal service fund remains the right choice. If the outside governments came to buy most of the office's work, the county would report the office in an enterprise fund instead. The choice matters beyond the fund statements: an internal service fund is generally folded into governmental activities in the government-wide statements, while an enterprise fund is reported in business-type activities.
 
+```drawing
+# The county still buys most of the printing
+text: Ten blocks for the printing office's output. The county's own departments buy 70% of it, seven blocks, and the towns and the school district buy 30%, three blocks. The county is the predominant participant, so the office stays in an internal service fund.
+slide: far/15.8/customers/4
+[left 32]
+image print-shop 1:1 w=420
+[right]
+blocks 10 ;; County departments: 70% | Other governments: 30%
+- green 7
+- gray 3
+text Still __an internal service fund__
+```
+
 <MultipleChoice id="MCQ-FAR-00787">
 
 Bear City's information technology department provides computing services on a cost-reimbursement basis. In Year 1 it billed \$2,000,000: \$600,000 to the city's own departments and \$1,400,000 to four neighboring towns, which are separate governments. The department's equipment cost \$3,000,000. In which fund should Bear City report the department?
@@ -355,7 +414,7 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 | Fund | Purpose |
 |---|---|
 | **Custodial Fund** | Resources held for other parties that are not held in a qualifying trust (for example, taxes collected on behalf of other governments) |
-| **Investment Trust Fund** | The external portion of investment pools the government manages for other governments |
+| **Investment Trust Fund** | The external portion of investment pools the government manages, held in a qualifying trust for other governments |
 | **Private-Purpose Trust Fund** | Trust arrangements whose principal and income benefit individuals, private organizations, or other governments (for example, escheat property held in trust for its owners) |
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |
@@ -397,6 +456,33 @@ A government should use the **General Fund** unless a law, contract, GASB standa
 | Unclaimed (escheat) property the state holds in trust for its owners | Private-Purpose Trust Fund |
 
 Two contrasts trip up candidates. A **permanent fund** holds the government's own resources, such as a donor's gift, when only the earnings may be spent, while a **private-purpose trust fund** holds resources in trust for others. Older materials often give a scholarship trust as the classic private-purpose trust, but under GASB 84 gifts a government receives come from voluntary nonexchange transactions, which are never fiduciary activities. A donated scholarship fund therefore goes in a governmental fund: a permanent fund when only the earnings may be spent, or a special revenue fund when the gift itself may be. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
+
+For an activity that is not in the table, two questions narrow the choice to one of the three categories. After that, the fund's purpose decides:
+
+```drawing
+# Two questions find the category
+text: Two questions, in order. Does the money belong to others, held in trust or in custody? If so, it goes in a fiduciary fund. Is the activity financed mainly by user charges? If so, it goes in a proprietary fund. If neither, it goes in a governmental fund, and the purpose of the money decides which one.
+slide: far/15.8/kinds/3
+fork
+- Is the money held for others? ;; In trust, or in custody | Yes > Fiduciary fund
+- Do user charges mainly pay for it? | Yes > Proprietary fund
+- (end) A governmental fund
+```
+
+San Francisco's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf) for the year ended June 30, 2026, has nearly every kind of fund, and each goes with something you can point to in the city. The shop that maintains the city's vehicles bills the departments. State gas taxes are restricted to streets and highways, and \$41.2 billion is restricted for the pensions of the city's employees.
+
+```drawing
+# Four of San Francisco's funds
+text: Four activities of the City and County of San Francisco and the fund that reports each. The airport is an enterprise fund. The shop that maintains the city's vehicles is an internal service fund. State gas taxes for streets are in a special revenue fund. The employees' retirement system is a pension trust fund.
+slide: far/15.8/real
+cards h=230
+- ![plane] The airport ;; Enterprise
+- ![motor-pool] The vehicle shop ;; Internal service
+- ![paving] Gas taxes ;; Special revenue
+- ![retired] Employee pensions ;; Pension trust
+```
+
+A fee alone does not settle the question. San Francisco's six public golf courses charge players, and yet the city reports them in a special revenue fund. A government may use an enterprise fund for any activity that charges the public a fee, but it must use one only when the activity meets one of the three criteria above.
 
 <MultipleChoice id="MCQ-FAR-00789">
 
@@ -473,6 +559,32 @@ The **government-wide statements** (the statement of net position and the statem
 The **fund financial statements** report each fund category using its own measurement focus: governmental funds on the current financial resources focus and modified accrual basis, and proprietary and fiduciary funds on the economic resources focus and accrual basis.
 
 Because governmental funds and governmental activities are measured differently, the government must **reconcile** them. The reconciling items come straight from the measurement focus table above: capital assets (expenditures in the funds, depreciated assets government-wide), long-term debt (an other financing source in the funds, a liability government-wide), accrued interest, and revenues deferred in the funds because they were not available.
+
+San Francisco shows how far apart the two views can be. On June 30, 2026, its General Fund had \$1.1 billion that was not set aside for anything. On the same day, the government-wide statements showed a \$2.3 billion deficit in the unrestricted net position of governmental activities. Both are right: the second also counts what the city owes later, such as pensions and retirees' health care. Total net position of governmental activities was still a positive \$6.4 billion, and the city's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf) reconciles it to the \$7.1 billion of fund balances in all of the governmental funds:
+
+```drawing
+# From San Francisco's fund balances to its net position
+text: A running total in billions of dollars at June 30, 2026. Fund balances of all governmental funds are $7.1 billion. Capital assets add $8.3 billion. Long-term liabilities take off $6.5 billion, pensions $1.3 billion, and retirees' health care $2.0 billion. Other items add $0.8 billion. The net position of governmental activities is $6.4 billion.
+slide: far/15.7/gap/2
+bridge h=420 $
+- (start) Fund // balances | 7.1
+- Capital // assets | +8.3
+- Long-term // liabilities | -6.5
+- Pensions | -1.3
+- Retirees' // health care | -2.0
+- Other, // net | +0.8
+- (total) Net // position | 6.4
+small In billions, rounded, June 30, 2026. "Other, net" is our arithmetic.
+[phone]
+table June 30, 2026 | In billions
+- Fund balances | $7.1
+- Capital assets | 8.3
+- Long-term liabilities | (6.5)
+- Pensions | (1.3)
+- Retirees' health care | (2.0)
+- Other, net (our arithmetic) | 0.8
+- (total) Net position | $6.4
+```
 
 <MultipleChoice id="MCQ-FAR-00792">
 

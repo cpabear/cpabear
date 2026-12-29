@@ -3,220 +3,302 @@ number: 13.6
 title: Reporting on internal control: // one weakness is enough
 subtitle: Two opinions on one company, and why they can differ
 bear: isc
+voice: Rob
+spoken: shine
 links: Reporting on Internal Control: the chapter, practice questions, and a simulation
-question: MCQ-AUD-01015
 ---
 
-## The open vault (hook)
+## Two opinions on one company (hook)
 
 ```screen
-# The money is all there, so what is the problem?
-[left 50]
-image vault 4:3 ;; A bank vault at night with its huge round door standing wide open, every gold bar still stacked neatly inside, and nobody around
+# A large public company gets __@ti1 two opinions__
+cards h=300
+- @a1 ![report] The financial statements ;; __@a1b* Are the numbers right?__
+- @a2 ![locked-files] Internal control ;; __@a2b* Do the controls work?__
+--- @wk
+# WK Kellogg got __@ti2 a yes and a no__
+logo wk-kellogg
+table One report, from August 2025 | The auditor's opinion
+- @w1 The corrected 2024 statements | They "__@w1b=line present fairly__..."
+- @w2 Its internal control | It "__@w2b=line did not maintain__" effective control
+text @w3 It took __@w3b=yellow* one material weakness__
+small PwC's report in WK Kellogg Co's Form 10-K/A for 2024, dated August 7, 2025
+```
+
+Every year, a large public company gets [ti1] two opinions from its auditor. [a1] One is on the financial statements: [a1b] are the numbers right? [a2] The other is on the controls behind those numbers: [a2b] do they work? [wk] And the answers can be different. In August 2025, the auditor of {WK|W K} Kellogg, which makes cereal, gave it [ti2] a yes and a no: [w1] its corrected statements [w1b] were fair, [w2] but its internal control [w2b] wasn't effective. [w3] It took only [w3b] one material weakness. [title] In this video, we'll see [who] who gets that second opinion, [two] and what each one covers. We'll see [path] where to start, [weak] what counts as a material weakness, [opinions] and which opinion it leads to. Then we'll look at [fair] the statements, [mgmt] what management can say, [time] a weakness that gets fixed, [writing] and who has to hear about it.
+
+## Who gets the second opinion? (who)
+
+```screen
+# Which controls __@ti1 are we talking about__?
+[left 38]
+image locked-files 1:1 w=460
 [right]
-note @a Is all the money there? ;; Yes, to the dollar
-note @b Does the door lock? ;; No, and it hasn't all year
+note @ic Internal control over financial reporting ;; __@ic2* ICFR__, on the exam
+text @ic3 The controls that keep // __@ic4 the financial statements right__
+--- @tab
+# Management __@ti2 always reports__
+table Section 404 of the Sarbanes-Oxley Act | 404(a): management reports | 404(b): the auditor reports
+- @b1 Accelerated and large accelerated filers | Yes | __@b1b* Yes__
+- @b2 Smaller public companies, and emerging growth companies | __@b2b Yes__ | __@b2c=yellow* No__
+--- @sp
+# There are __@ti3 three special cases__
+cards h=240
+- @x1 ![shareholders] Newly public ;; It starts with its // __@x1b* second annual report__
+- @x2 ![banker] Some banks ;; Their auditors __@x2b* have to report__
+- @x3 ![bike-shop] A private company ;; It __@x3b* can choose to__, // under AICPA rules
 ```
 
-A bank leaves its vault open, all year long. On December 31, you count the money. [a] It's all there, to the dollar. [b] But the door still doesn't lock. So is the money right? Yes. Is the vault safe? No. Those are two questions, and they get two answers. [title] In this video, we'll answer both of them for a public company. We'll look for the open door, and then we'll write two opinions that seem to disagree. You'll see why one weakness is enough.
+So [ti1] which controls is the second opinion about? It's [ic] internal control over financial reporting. On the exam, that's [ic2] {ICFR|I C F R}. [ic3] It means the controls that [ic4] keep the statements right. [tab] So who gets one? Section 404 of the Sarbanes-Oxley Act has two parts. Management at every public company [ti2] has to report on its own controls, every year. [b1] At the larger ones, the accelerated filers, [b1b] the auditor reports on them, too. [b2] At a smaller public company, or a new one that's an emerging growth company, management [b2b] still reports, but its auditor [b2c] doesn't have to. [sp] There are [ti3] a few special cases. [x1] At a new public company, management starts with its [x1b] second annual report. [x2] Some banks [x2b] have to get an auditor's opinion, too. [x3] And a private company [x3b] can choose to get one, under the AICPA's rules.
 
-## Two opinions (two)
+## A whole year, and one day (two)
 
 ```screen
-# A large public company gets two opinions
-table  | Financial statements | Internal control (ICFR)
-- @q The question | Are they fairly presented? | Did the controls work?
-- @w The time | The whole year | One day, December 31
-- @r Who reports | Management and the auditor | Management and the auditor
-[full]
-note @small! Smaller and newer public companies ;; Management still reports on its controls, but the auditor doesn't
+# Panda Industries makes __@ti1 bamboo chairs__
+[left 38]
+image bamboo-chairs 1:1 w=480
+[right]
+text @pub It is __@pub2 a large public company__, // so we follow the PCAOB's rules
+note @int An integrated audit ;; We do __@int2* both audits together__
+--- @per
+# What does __@ti2 each opinion cover__?
+timeline 0..13 pad=0
+- @y1 year green 0..12 Year 2
+- @y2 12 ^ w=420 December 31 ;; __@y2b Internal control__
+note @y1 The statements ;; Do they present fairly? They cover __@y1b* the whole year__.
+note @y2 Internal control ;; Was it effective? The opinion is __@y2c* as of one day__.
 ```
 
-Our client is Panda Industries, a large public company. So we follow the PCAOB, and do both audits together. [q] One opinion asks if the statements are fairly presented. The other one asks if its internal control over financial reporting was effective. On the exam, that's {ICFR|I C F R}. [w] The first covers the whole year. The second is about a single day, the last day of the year. Remember that date, because questions are built on it. [r] Panda's management reports on both, and so do we. [small] A smaller public company, or a newly public one that qualifies as an emerging growth company, doesn't need our opinion on its controls. But management still has to report on them, starting with the company's second annual report.
+Our client is Panda Industries, which makes [ti1] bamboo chairs. [pub] It's [pub2] a large public company, so we follow the PCAOB, [int] and we do [int2] both audits together. That's called an integrated audit. [per] But the two opinions [ti2] don't cover the same thing. [y1] The statements are about [y1b] the whole year: the sales, the income, and the cash flows. [y2] The opinion on internal control is [y2b] as of [y2c] one day, the last day of the year. Keep that date in mind, because a lot depends on it.
 
 ## Start at the top (path)
 
 ```screen
-# Start at the top, and work down to a few controls
+# We __@ti1 do not test every control__
 svg h=360
-<trail y="150" stops="t1 150, t2 495, t3 840, t4 1185, t5 1530" />
+<trail y="150" stops="t1 150, t2 470, t3 790, t4 1110, t5 1430" />
 <g data-at="t1"><icon name="file-text" x="150" y="66" size="52" /><text class="sm" x="150" y="214" text-anchor="middle">The statements<tspan x="150" dy="42">as a whole</tspan></text></g>
-<g data-at="t2"><icon name="building" x="495" y="66" size="52" /><text class="sm" x="495" y="214" text-anchor="middle">Controls over the<tspan x="495" dy="42">whole company</tspan></text></g>
-<g data-at="t3"><icon name="list-checks" x="840" y="66" size="52" /><text class="sm" x="840" y="214" text-anchor="middle">Accounts that<tspan x="840" dy="42">matter most</tspan></text></g>
-<g data-at="t4"><icon name="footprints" x="1185" y="66" size="52" /><text class="sm" x="1185" y="214" text-anchor="middle">What could<tspan x="1185" dy="42">go wrong</tspan></text></g>
-<g data-at="t5"><icon name="flask-conical" x="1530" y="66" size="52" /><text class="sm" x="1530" y="214" text-anchor="middle">Controls<tspan x="1530" dy="42">to test</tspan></text></g>
-note @find! What we find at Panda ;; Anyone in shipping can change a ship date, and nobody reviews it
+<g data-at="t2"><icon name="building" x="470" y="66" size="52" /><text class="sm" x="470" y="214" text-anchor="middle">Controls over the<tspan x="470" dy="42">whole company</tspan></text></g>
+<g data-at="t3"><icon name="list-checks" x="790" y="66" size="52" /><text class="sm" x="790" y="214" text-anchor="middle">Accounts that<tspan x="790" dy="42">matter most</tspan></text></g>
+<g data-at="t4"><icon name="footprints" x="1110" y="66" size="52" /><text class="sm" x="1110" y="214" text-anchor="middle">A walkthrough<tspan x="1110" dy="42">of one sale</tspan></text></g>
+<g data-at="t5"><icon name="flask-conical" x="1430" y="66" size="52" /><text class="sm" x="1430" y="214" text-anchor="middle" font-weight="500" hl="t5b*">Controls to test</text></g>
+--- @sd
+# Anybody in shipping __@ti2=yellow can change a ship date__
+[left 38]
+image ship-date 1:1 w=480
+[right]
+note @s1 Who reviews the change? ;; __@s1b=yellow* Nobody__
+note @s2 What could go wrong? ;; A sale in __@s2b* the wrong year__
 ```
 
-Panda has hundreds of controls, and we don't test them all. We work from the top down. [t1] Start with the statements as a whole, and the big risks. [t2] Then look at the controls over the whole company, like the audit committee, and the way that the books get closed. [t3] Then pick the accounts that could have a material error. For Panda, sales is one. [t4] Follow a sale through the system, and ask what could go wrong. [t5] And only then, choose the controls to test. [find] That's how we find Panda's open door. Anyone in the shipping department can change a ship date, and nobody reviews the changes. So a sale from January could move into December.
+Panda has hundreds of controls, and we [ti1] don't test them all. We work from the top down. [t1] First come the statements as a whole. [t2] Then the controls over the whole company, like its audit committee, and the way that the books get closed. [t3] Then the accounts that could have a material mistake. At Panda, sales is one of them. [t4] Then we follow one sale through the system, and ask what could go wrong. That's a walkthrough. [t5] And that tells us [t5b] which controls to test. [sd] Here's what we find at Panda. Anybody in the shipping department [ti2] can change a ship date, [s1] and [s1b] nobody reviews the changes. [s2] The ship date decides when a sale counts, so a sale could end up in [s2b] the wrong year.
 
 ## Could, not did (weak)
 
 ```screen
-# The test is what could happen
-[left 50]
-note @a Did a sale move? ;; We'll find out for the other opinion
+# One wrong date __@ti1 moves a sale__
+timeline -2.6..5
+- @d1 3 w=340 January 3 ;; The chairs __@d1b really leave__
+- @d2 -1 w=380 December 30 ;; __@d2b=yellow The system says so__
+- @d0 span green -2.6..0 Year 2
+- @d0 span gray 0..5 Year 3
+text @d3 So a sale from Year 3 is __@d3b=yellow* in Year 2__
+--- @co
+# Did it happen, or __@ti2 could it happen__?
+[left 38]
+image open-workshop 1:1 w=480
 [right]
-note @b Could a material one move? ;; Yes, and more than a remote chance
-[full]
-text @mw So it is a ==@mw+0.6 material weakness==, even if nothing went wrong.
-```
-
-Now, did anybody move a sale? [a] We don't know yet. And for the opinion on controls, it isn't the question. [b] The question is if a material one could move, without anyone catching it in time. If there's a reasonable possibility of that, which only means more than remote, [mw] it's a material weakness. The vault is open. It doesn't matter if somebody has walked in.
-
-## One is enough (opinions)
-
-```screen
-# For controls, there is no qualified opinion
-table What we found | Opinion on the controls
-- @o1 No material weakness | Unqualified
-- @o2 Only significant deficiencies | Unqualified
-- @o3 One material weakness | Adverse
-- @o4 We weren't allowed to do the tests | Disclaimer, or we withdraw
-note @no! Never "effective, except for..." ;; The door locks, or it doesn't
-```
-
-So what's the opinion? [o1] With no material weakness, it's unqualified. That's the PCAOB's word for clean. [o2] With only significant deficiencies, it's still unqualified. We tell the audit committee about those in writing, but the public report doesn't mention them. [o3] And with one material weakness, it's adverse. Not two, not five. One. [o4] If somebody limits what we can test, we disclaim, or we withdraw. [no] Notice what's missing. There's no qualified opinion. With the statements, you can say that everything is fine except for one account. But the controls as a whole are effective, or they aren't.
-
-## Now the statements (more)
-
-```screen
-# We test more sales, since the control can't help us
-[left 56]
-columns h=430
-- @c1 Planned | 40
-- @c2 After the weakness | 220
+note @c1 The statements ;; __@c1b Did__ a sale move?
+note @c2 Internal control ;; __@c2b* Could__ a material mistake // get through?
+text @dr An open door __@dr2* is a weakness__, // even if nothing is gone
+--- @mw
+# So when is it __@ti3 a material weakness__?
+fork
+- @m1 Is there a __@m1b reasonable possibility__? ;; More than remote | No > Not a material weakness
+- @m2 Could the mistake __@m2b be material__? ;; And nobody catches it in time | No > Not a material weakness
+- @m3 (end) __@m3b* A material weakness__
+--- @comp
+# Could __@tc another control__ catch it?
+[left 38]
+image notes-check 1:1 w=460
 [right]
-note @res! What we found ;; Every sale is in the right year
-note @op! So the statements ;; ==@op+0.6 Unqualified==
-```
-
-Let's go back to the statements. We'd planned to rely on that control, [c1] and test 40 sales around the end of the year. But now the control can't help us. [c2] So we test 220, and we do it closer to year-end, and match each one to the shipping papers. [res] And they're all in the right year. Nobody had moved a thing. [op] So the statements are fairly presented, and that opinion is unqualified. If we'd found a material error, and Panda had fixed it, the statements would still be fine. What counts is whether the final numbers are right.
-
-## Side by side (both)
-
-```screen
-# Two opinions, and both are true
-svg h=560
-<g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="4" y="0" width="800" height="536" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="s1" data-fx="sweep" x="43.5" y="246.8" width="212.5" height="13.1" fill="var(--marker)" />
-<text x="404" y="52" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M48 72H760" />
-<text x="48" y="124" font-weight="500">Opinion on the</text>
-<text x="48" y="166" font-weight="500">Financial Statements</text>
-<text x="48" y="214" style="font-size:32px">In our opinion, the financial statements</text>
-<text x="48" y="258" style="font-size:32px">present fairly, in all material respects, the</text>
-<text x="48" y="302" style="font-size:32px">financial position of the Company...</text>
-<rect x="48" y="356" width="712" height="7" rx="3.5" fill="var(--line)" /><rect x="48" y="374" width="611" height="7" rx="3.5" fill="var(--line)" />
-<rect x="876" y="0" width="800" height="536" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="c1x" data-fx="sweep" x="915.5" y="290.8" width="427.5" height="13.1" fill="var(--marker)" />
-<rect data-at="c2x" data-fx="sweep" x="915.5" y="398.8" width="314.5" height="13.1" fill="var(--marker)" />
-<rect data-at="c2x+0.8" data-fx="sweep" x="1130" y="442.8" width="345.7" height="13.1" fill="var(--marker)" />
-<text x="1276" y="52" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M920 72H1632" />
-<text x="920" y="124" font-weight="500">Opinion on Internal Control</text>
-<text x="920" y="166" font-weight="500">over Financial Reporting</text>
-<text x="920" y="214" style="font-size:32px">...because of the effect of the material</text>
-<text x="920" y="258" style="font-size:32px">weakness described below..., the Company</text>
-<text x="920" y="302" style="font-size:32px">has not maintained effective internal control</text>
-<text x="920" y="346" style="font-size:32px">over financial reporting as of December 31...</text>
-<text x="920" y="410" style="font-size:32px">A material weakness is a deficiency...</text>
-<text x="920" y="454" style="font-size:32px">We identified: changes to ship dates...</text></g>
-text @date Both have the same date, in one report or in two.
-```
-
-Here they are, side by side. [s1] The statements present fairly, in all material respects. [c1x] And Panda did not maintain effective internal control as of December 31, because of a material weakness. [c2x] The report has to say what a material weakness is, and point to this one, as management describes it. Do they contradict each other? No. The money is all there, and the door doesn't lock. This is a pair that you'll see a lot. [date] We can put them in one report, or in two. If it's two, each one mentions the other. Either way, they have the same date, because the audits end together.
-
-## What management may say (mgmt)
-
-```screen
-# Management has a report of its own
-svg h=270
-<g style="font-family:'Source Serif 4',serif;font-size:32px">
-<rect x="0" y="0" width="1680" height="250" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="56" y="76" font-weight="500" style="font-size:36px">Management's Report on Internal Control over Financial Reporting</text>
-<text x="56" y="144" style="font-size:36px">Based on this assessment, management concluded that internal control over financial</text>
-<text x="56" y="200" style="font-size:36px">reporting was effective, except for controls over changes to ship dates, as of December 31.</text>
-<path data-at="bad+0.6" data-fx="sweep" d="M293.4 188.8H1239.7" stroke="var(--quiet)" stroke-width="4" />
-</g>
+note @cc1 A compensating control ;; Like comparing all sales with // __@cc1b shipping papers__, every month
+note @cc2 Is it precise enough? ;; It has to catch __@cc2b* a material mistake__
+text @cc4 Panda Industries has __@cc4b=yellow* nothing like it__
+--- @four
+# Four __@ti4 indicators__ of a material weakness
 list numbers
-- @m1 Who is responsible for the controls ;; Management
-- @m2 What it measured them against ;; Usually COSO
-- @m3 Whether they were effective ;; Yes or no, on December 31
-- @m4 That the auditor has reported, too ;; Only when it must
+- @f1 __@f1b* Fraud by senior management__, of any size
+- @f2 Statements __@f2b* corrected__ for a material mistake
+- @f3 A material mistake that __@f3b* we found__, and the controls would have missed
+- @f4 __@f4b* An audit committee__ that does not oversee the reporting well
 ```
 
-Our opinion sits beside a report that management writes. And Panda's draft says, effective, except for the ship dates. [bad] It can't say that. If there's a material weakness, the answer is, not effective, and the weakness has to be described. It's as strict for management as it is for us. The rest of that report is short. [m1] It says that management is responsible for the controls. [m2] It names the framework that it used, and that's nearly always COSO. [m3] It gives the conclusion. [m4] And for a company like Panda, it says that the auditor has reported on them, too. If management leaves the weakness out, our report says so, and describes it.
+[d0] Say that some chairs [d1] really [d1b] leave on January 3. [d2] Somebody types December 30, and that's what [d2b] the system says. [d3] Now a sale from Year 3 [ti1] is [d3b] in Year 2. [co] Did anybody really do that? We don't know yet. [c1] For the statements, we do have to find out [c1b] if it happened. [c2] But for internal control, the question is [ti2] if it [c2b] could happen. [dr] Think of a workshop that nobody locks at night. That's [dr2] a weakness, even if nothing is gone. [mw] So when is it [ti3] a material weakness? [m1] There has to be [m1b] a reasonable possibility, and that only means more than remote. [m2] And the mistake that gets through could [m2b] be material. [m3] At Panda, it's yes to both, so this is [m3b] a material weakness. [comp] Could [tc] another control make up for it? [cc1] Say that somebody compared all sales with [cc1b] the shipping papers, every month. That's a compensating control. [cc2] If it's precise enough to catch [cc2b] a material mistake, the problem is less severe. [cc4] But Panda has [cc4b] nothing like it. [four] And there are four [ti4] indicators, which are strong signs of one. [f1] There's [f1b] fraud by senior management, of any size. [f2] The company had to [f2b] correct statements that it already issued, for a material mistake. [f3] In this year's audit, [f3b] we found a material mistake that the controls would have missed. [f4] Or [f4b] the audit committee doesn't do its job.
 
-## Fixed in time? (time)
+## One weakness is enough (opinions)
 
 ```screen
-# It depends on which side of December 31 you fix it
-timeline 0..14
-- (start) 0 Jan
-- @t0 5 ^ w=300 June ;; We find it
-- @fx 7 w=330 August ;; Panda fixes it
-- @ts span green 9.2..11.6 We test it
-- @ye 12 ^ w=380 December 31 ;; The date that counts
-- @late 13 w=300 January ;; Too late
+# __@ti1 One__ is enough
+table What we have at year-end | Opinion on internal control
+- @o1 No material weakness | Unqualified
+- @o2 Only significant deficiencies | __@o2b Unqualified__
+- @o3 One material weakness, or more | __@o3b=yellow* Adverse__
+- @o4 We could not do the tests | Disclaimer, or we withdraw
+--- @noq
+# There is __@ti2=yellow no qualified opinion__ here
+cards h=230
+- @n1 ![one-chair-broken] The statements ;; "Except for" one account // __@n1b* is allowed__
+- @n2 ![open-workshop] Internal control ;; "Effective, except for..." // __@n2b=yellow* is never allowed__
+```
+
+So what does our opinion say? [o1] With no material weakness, it's unqualified, so it's clean. [o2] What if there are only significant deficiencies? They're less severe, so it's [o2b] still unqualified. [o3] And with a material weakness, it's [o3b] adverse. It doesn't take two, or five. [ti1] One is enough. [o4] If somebody won't let us do the tests, we disclaim an opinion, or we withdraw. [noq] Do you see what's missing? There's [ti2] no qualified opinion. [n1] On statements, we can say that they're fair, except for one account, [n1b] and a reader can still use the rest. [n2] But internal control is effective, or it isn't. So nobody can write [n2b] effective, except for.
+
+## Are the statements still fair? (fair)
+
+```screen
+# We __@ti1 test more sales__
+[left 52]
+columns h=470
+- @c1 The plan | 40
+- @c2 After the weakness | ((@c2b 220))
+[right]
+list
+- @p1 __@p1b Closer__ to year-end
+- @p2 Matched to __@p2b shipping papers__
+note @res Every sale is in __@res2* the right year__ ;; So the statements are fair
+--- @both
+# Two opinions, and __@ti2 both are true__
 [left 50]
-note @ok! Fixed in August ;; Unqualified
+doc Opinion on the // Financial Statements
+- @b1 ...the financial statements
+- @b1 __@b1b=line present fairly, in all__
+- @b1 __@b1b+0.4=line material respects__...
 [right]
-note @no! Fixed in January ;; Still adverse
+doc Opinion on Internal Control // over Financial Reporting
+- @b2 ...because of the effect of
+- @b2 the material weakness... the
+- @b2 Company __@b2b=line has not maintained__
+- @b2 __@b2b+0.4=line effective internal control__...
+[full]
+text @k The numbers are right, and __@k2* a ship date can still change__
+--- @rep
+# One report, or __@ti3 two reports__
+cards h=230
+- @r1 ![report] Combined ;; Both opinions __@r1b in one report__
+- @r2 ![signs-report] Separate ;; Each one __@r2b* mentions the other__
+text @r3 Either way, they have __@r3b* the same date__
 ```
 
-What if Panda fixes it? That depends on when. [t0] Say that we find the problem in June. [fx] In August, Panda takes away that access, and somebody starts reviewing every change. [ts] In the fall, we test the new control, and it works. [ye] So on December 31, the door locks. [ok] If there's nothing else, the opinion is unqualified. But we still can't rely on that control for the months before August, so we test more of those sales. [late] Now move the fix to January. It's a good fix. But on December 31, the door was still open. [no] So it's adverse. Management can say that it fixed the problem, and we'll add that we don't give an opinion on that part.
+Now, are Panda's statements wrong? We have to find out. We'd planned to rely on that control, [c1] and test only 40 sales. Now it can't help us, so we [ti1] test more. [c2] We test [c2b] 220 of them, [p1] we do it [p1b] closer to year-end, [p2] and we match each one to its [p2b] shipping papers. [res] And every sale is in [res2] the right year. [both] So here are our two opinions. [b1] The statements [b1b] are fair, in all material respects. [b2] And Panda has [b2b] not maintained effective internal control. Can [ti2] both be true? Yes. [k] The numbers are right, and [k2] somebody can still change a ship date. [rep] We can put them [r1] in [r1b] one report, or write [ti3] two reports. [r2] If there are two, each one [r2b] mentions the other, and the one on internal control says if the weakness changed our opinion on the statements. [r3] Either way, they have [r3b] the same date, because we finish both audits together.
 
-## Three companies (try)
+## What management can say (mgmt)
 
 ```screen
-# Which two opinions does each one get?
-[left 66]
-table tight  | What we have at the end
-- @p1 1 | One material weakness, and the statements are right
-- @p2 2 | Two significant deficiencies, and the statements are right
-- @p3 3 | A material weakness, and a material error in one account that the client won't fix
+# Management writes __@ti1 its own report__
+[left 60]
+doc Management's Report ;; Panda Industries, draft
+- @g1 ...internal control over
+- @g1 financial reporting was effective,
+- @g2 __@g2b=yellow* except for controls over__
+- @g2 __@g2b+0.4=yellow* changes to ship dates__...
 [right]
-countdown
---- @back
-# Answer each question by itself
-table  | On the controls | On the statements
-- @a1 One material weakness | @b1 Adverse | @c1 Unqualified
-- @a2 Two significant deficiencies | @b2 Unqualified | @c2 Unqualified
-- @a3 A weakness and an error | @b3 Adverse | @c3 Qualified
+note @g3 What it has to say ;; __@g3b* "Not effective"__
+note @g4 And then ;; __@g4b* Describe the weakness__
+note @lv If it leaves that out ;; __@lv2* Our report says so__
+--- @parts
+# That report has __@ti2 four parts__
+[left 34]
+image boss 1:1 w=430
+[right]
+list numbers
+- @q1 Management __@q1b is responsible__ for the controls
+- @q2 The framework that it used, __@q2b almost always COSO__
+- @q3 Effective or not, __@q3b as of year-end__
+- @q4 That the auditor has reported, too, __@q4b if it has to__
 ```
 
-Here are three other companies, and each one gets two opinions. [p1] The first has a material weakness, but its statements are right. [p2] The second has two significant deficiencies. We looked at them together, and they don't add up to a material weakness. [p3] And the third has a material weakness, and an error in one account that's material, and the client won't fix it. [stop] Stop the video here, and work it out. [pause 8] [back] [a1] The first is Panda again. [b1] Adverse on the controls, [c1] and unqualified on the statements. [a2] The second [b2] is unqualified on the controls, because neither one is a material weakness, [c2] and unqualified on the statements. [a3] The third one [b3] is adverse on the controls, and qualified on the statements. [c3] There, "except for" is allowed, because the rest of the statements are fine.
+There's one more report in the filing. Management writes [ti1] its own, and here's Panda's draft. [g1] It says that internal control was effective, [g2] [g2b] except for the ship dates. [g3] And management can't say that, either. It has to say [g3b] not effective, [g4] and [g4b] describe the weakness. [lv] What if management leaves the weakness out? Then [lv2] our report says so, and we describe it ourselves. [parts] The whole report has [ti2] four parts. [q1] Management [q1b] is responsible for the controls. [q2] It names the framework that it used, and that's [q2b] almost always COSO. [q3] It says if the controls were effective [q3b] as of year-end. [q4] And at a larger company like Panda, it says that [q4b] the auditor has reported on them, too.
 
-## Remember the vault (recap)
+## What if it gets fixed? (time)
 
 ```screen
-# Two questions, two answers
+# It has to work __@ti1 by December 31__
+timeline 0..14
+- @t1 5 ^ w=300 June ;; We find it
+- @t2 7.4 w=360 August ;; __@t2b The company fixes it__
+- @t3 span green 8.6..11.4 We test the fix
+- @t4 12 ^ w=380 December 31 ;; __@t4b It works__
+[left 50]
+note @ok Our opinion on internal control ;; __@ok2* Unqualified__, if there is nothing else
+[right]
+note @bef Sales before August ;; We still __@bef2* test more of them__
+--- @roll
+# What if we test __@tr1 before year-end__?
+timeline 9..13.4 pad=0
+- @ro1 span green 9..10 October: tested
+- @ro2 span gray 10..12 __@ro2b=yellow What changed?__
+- @ro3 12 w=560 December 31 ;; The opinion is as of this day
+list
+- @ro4 Is it __@ro4b still the same__ control?
+- @ro5 How much time __@ro5b is left__ in the year?
+- @ro6 How risky is it? More risk needs __@ro6b* more tests__
+--- @t5
+# And if the fix comes __@t5b=yellow in January__?
+[left 38]
+image calendar 1:1 w=460
+[right]
+note @dec On December 31 ;; The weakness __@dec2=yellow is still there__
+note @no Our opinion ;; __@no2=yellow* Still adverse__
+note @say Management may write that it is fixed ;; We __@say2* give no opinion__ on that part
+--- @mac
+# Macy's fixed its weakness __@ti2 in time__
+logo macys
+table Its last day of the year | The opinion on internal control
+- @y1 February 3, 2024 | "...__@y1b=line should no longer be relied upon__"
+- @y2 February 1, 2025 | __@y2b* Clean__: the new controls worked
+text @y3 In December 2024, it said that __@y3b* only about internal control__
+small Macy's, Form 10-K for fiscal 2024, Item 9A, and Form 8-K, December 11, 2024
+```
+
+What if Panda fixes the control? [t1] Say that we find the problem in June. [t2] In August, [t2b] Panda fixes it: now a second person reviews every change. [t3] It has to run long enough for us to test it, so we do that in the fall, [t4] and on [ti1] December 31, [t4b] it works. [ok] So our opinion is [ok2] unqualified, if there's nothing else. [bef] For the months before August, we still [bef2] test more sales, because the statements cover the whole year. [roll] And what if we test a control [tr1] before year-end? [ro1] Say that we test in October. [ro3] The opinion is as of December 31, [ro2] so we have to ask [ro2b] what changed after that. [ro4] Is it [ro4b] still the same control? [ro5] How much time [ro5b] is left in the year? [ro6] And how risky is it? More risk needs [ro6b] more tests. [t5] Now say that Panda's fix comes [t5b] in January. [dec] On December 31, the weakness [dec2] was still there. [no] So our opinion is [no2] still adverse, even if the fix is a good one. [say] Management can write that it's fixed, and we say that we [say2] give no opinion on that part. [mac] Macy's shows how much that one day matters. In the fall of 2024, it found a material weakness. [y1] So in December, it said that the opinion on its internal control for the year before [y1b] "should no longer be relied upon." [y2] But it put in new controls, and by the last day of the next year, [ti2] they worked. That opinion was [y2b] clean. [y3] And what it said in December was [y3b] only about internal control, not about its financial statements.
+
+## Who has to hear about it? (writing)
+
+```screen
+# We put it __@ti1 in writing__
+table What we found | Who hears about it
+- @h1 Material weaknesses | Management and the audit committee, // __@h1b* before our report on internal control__
+- @h2 Significant deficiencies | __@h2b* The audit committee__
+- @h3 Every deficiency, of any size | __@h3b* Management__
+text @h4 We never write that we found __@h4b=yellow no smaller problems__
+--- @lim
+# Our report __@ti2 has limits__, too
+[left 38]
+image review-talk 1:1 w=460
+[right]
+note @l1 It says what a material weakness is ;; And points to __@l1b Panda Industries' own // description of it__
+note @l2 It says what controls cannot do ;; They may __@l2b* not stop every mistake__
+note @l3 It is about year-end ;; Controls that work today // __@l3b* may not work later__
+```
+
+So who has to hear about all this? We put it [ti1] in writing. [h1] Material weaknesses go to management and the audit committee, [h1b] before we issue our report. [h2] Significant deficiencies go to [h2b] the audit committee. [h3] And every deficiency, of any size, goes to [h3b] management. We tell the audit committee that we did that. [h4] And we never write that we found [h4b] no smaller problems, because we didn't look for all of them. [lim] The report itself [ti2] has limits, too. [l1] It says what a material weakness is, and it points to [l1b] the one that management described. [l2] And it warns readers that even good controls may [l2b] not stop every mistake, [l3] and that controls that work today [l3b] may not work later.
+
+## Two questions, two answers (recap)
+
+```screen
+# __@ti1 Two questions__, and two answers
 recap
-- @k1 What does each opinion ask? | Are they right? Did they work?
-- @k2 How many weaknesses does it take? | One, and it's adverse
-- @k3 What can you never say? | Effective, except for
-- @k4 Which day counts? | The last day of the year
-- @k5 Can the opinions differ? | Yes, if we test more
+- @r1 :file-text: The statements | Are they fair, for __@z1* the whole year__?
+- @r2 :shield-check: Internal control | Was it effective, on __@z2* the last day__?
+- @r3 :circle-alert: A material weakness | What __@z3* could__ get through, not what did
+- @r4 :scale: One of them is enough | __@z4=yellow* Adverse__, and never "except for"
+- @r5 :search-check: The statements can still be fair | If __@z5* more tests__ show it
+- @r6 :calendar: Fixed after year-end | __@z6=yellow* Still adverse__
 ```
 
-So remember the vault. [k1] One opinion asks if the numbers are right, and the other asks if the controls worked. [k2] It takes one material weakness to make it adverse. [k3] Nobody can say, effective, except for. [k4] The last day of the year is the one that counts. [k5] And the two opinions can differ, as long as we did the extra testing.
-
-## Your turn (question)
-
-Now one from the chapter. The company is Bear Co., and this time the question is about what management can say. Think about the draft that Panda wrote. [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# The door was open on December 31
-answers
-- @ok ICFR is not effective... ;; The only choice left when a weakness exists
-- @x1 ICFR is effective except... ;; Management can't make an exception, either
-- @x2 ICFR is effective, because the financial... ;; That answers the other question
-- @x3 ICFR is effective, because the weakness... ;; January is after the date that counts
-```
-
-There's a material weakness on December 31, and both sides agree that it's there. So three of these are gone as soon as you see the word "effective." [x1] "Except for" doesn't work for management, just as it doesn't work for us. [x2] The statements are fairly presented, but that's only because the auditor did more testing. The money is there, and the door is still open. [x3] And they fixed it in January, but the report is about December 31. [ok] So management has to say that its internal control isn't effective, and describe the weakness.
+So an integrated audit asks [ti1] two questions. [r1] Are the statements fair, for [z1] the whole year? [r2] And was internal control effective, on [z2] the last day of it? [r3] A material weakness is about what [z3] could get through, not what did. [r4] One of them is enough for [z4] an adverse opinion, and nobody can write "except for." [r5] The statements can still be fair, if [z5] more tests show it. [r6] And a fix that comes after year-end is too late, so the opinion is [z6] still adverse.
 
 ## Where to go next (outro)
 
-So keep the two questions apart, and one weakness won't confuse you. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, there are two years of statements on the page, and one report has to cover them both, even if somebody else audited last year. [date] See you there.
+So Panda's sales are in the right year, and it still has a control to fix. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, there are two years of statements on the same page. What do we say about last year, and what if another firm audited it? [date] See you there.

@@ -670,14 +670,14 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 text: A line of prices in three zones. Below $60,000, what Priya paid, she has a loss of her own. Between $60,000 and $80,000, her father's basis, she has no gain or loss, as at $65,000. Above $80,000, she has a gain: at $90,000, a gain of $10,000.
 slide: reg/6.8/prices/4
 svg h=465
-<g><text x="900" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="900 62" to="900 128" class="gray" bend="0" />
-<g><text x="1510" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="1510 62" to="1510 128" class="green" bend="0" />
-<bar x="0" y="150" width="580" class="dark" /><bar x="634" y="150" width="532" class="hatch" /><bar x="1220" y="150" width="580" class="green" />
-<g><text x="607" y="282" text-anchor="middle" font-weight="500">$60,000</text><text class="ax" x="607" y="334" text-anchor="middle">Priya paid</text></g>
-<g><text x="1193" y="282" text-anchor="middle" font-weight="500">$80,000</text><text class="ax" x="1193" y="334" text-anchor="middle">Marcus's basis</text></g>
+<g><text x="840" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="840 62" to="840 128" class="gray" bend="0" />
+<g><text x="1410" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="1410 62" to="1410 128" class="green" bend="0" />
+<bar x="0" y="150" width="540" class="dark" /><bar x="594" y="150" width="492" class="hatch" /><bar x="1140" y="150" width="540" class="green" />
+<g><text x="567" y="282" text-anchor="middle" font-weight="500">$60,000</text><text class="ax" x="567" y="334" text-anchor="middle">Priya paid</text></g>
+<g><text x="1113" y="282" text-anchor="middle" font-weight="500">$80,000</text><text class="ax" x="1113" y="334" text-anchor="middle">Marcus's basis</text></g>
 <g><text x="0" y="450" font-weight="500">Only her own loss</text></g>
-<g><text x="634" y="450" font-weight="500">No gain, no loss</text></g>
-<g><text x="1220" y="450" font-weight="500">A $10,000 gain</text></g>
+<g><text x="594" y="450" font-weight="500">No gain, no loss</text></g>
+<g><text x="1140" y="450" font-weight="500">A $10,000 gain</text></g>
 [phone]
 svg w=820 h=460
 <g><text x="410" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="410 62" to="410 128" class="gray" bend="0" />

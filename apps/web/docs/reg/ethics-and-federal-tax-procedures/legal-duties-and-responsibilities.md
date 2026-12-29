@@ -335,7 +335,7 @@ The attorney-client privilege can reach an accountant's work in one setting, oft
 # A CPA who works for the attorney
 text: The client asks an attorney for legal advice, and the attorney engages a CPA to help give it. What the three say in confidence for that purpose is privileged, even in a criminal matter.
 slide: reg/2.9/kovel/2
-svg h=440
+svg w=1800 h=440
 <g><picture name="office" x="220" y="310" width="300" height="270" /><text x="220" y="376" text-anchor="middle" font-weight="500">The client</text><text class="ax" x="220" y="426" text-anchor="middle">Needs legal advice</text></g>
 <road y="190" from="410" to="710" class="green" />
 <g><picture name="lawyer" x="900" y="310" width="280" height="270" /><text x="900" y="376" text-anchor="middle" font-weight="500">The attorney</text><text class="ax" x="900" y="426" text-anchor="middle">Gives the advice</text></g>
