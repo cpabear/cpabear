@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01914",
+  "hash": "0d10c9dc3f68",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01914.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The warranty liability is a significant account.\" One relevant assertion is all it takes, and here that assertion is completeness.\n\n**The warranty liability is a significant account.** This is the answer. An account is significant when at least one of its assertions has a reasonable possibility of a material misstatement. The auditor concluded that completeness does, so the account qualifies, however safe its other assertions are.\n\n**The liability is not significant unless most of its assertions are relevant.** No rule counts assertions. This choice sounds cautious, but it would let an account with one serious risk drop out of the audit. A single false claim can misstate the whole balance.\n\n**Substantive procedures are required for all of the liability's assertions.** This goes too far. The requirement is for each **relevant** assertion of a significant account. Completeness is the only relevant one here, so that is where the required work is. The auditor may still learn something about the others along the way.\n\n**Effective controls over the liability make substantive procedures unnecessary.** Strong controls can reduce the nature, timing, or extent of substantive work. They can't remove it for a relevant assertion of a significant account. Any control can fail, and an assessment of its effectiveness can be wrong. In an integrated audit, the auditor also tests controls to give an opinion on them, but that opinion doesn't replace the evidence about the balance.",
+      "followups": [
+        "Why is completeness the main risk for warranties?",
+        "Which procedures would test a warranty liability?",
+        "How does an integrated audit use relevant assertions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01914.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the chain from a risk to the work it calls for.\n\nIt has three links:\n\n1. **A risk makes an assertion relevant.** There is a reasonable possibility that a misstatement would occur and be material.\n2. **A relevant assertion makes the account significant.** One is enough.\n3. **A significant account calls for substantive procedures** on each of its relevant assertions, whatever the tests of controls show.\n\nThe first link is decided on inherent risk, without regard to controls. That holds under AICPA standards and PCAOB standards alike, so the word \"issuer\" in the stem doesn't change the logic.\n\nThe chain runs through assertions rather than accounts because the work has to go where the risk is. Take the warranty liability. The recorded $1,200,000 may be a perfectly real estimate, calculated without an error, and still leave out a product that was sold with a longer warranty this year. If completeness is where the risk lies, recomputing the recorded figure a second time won't help. Comparing the products sold with the products covered will.\n\nIt also keeps the auditor from doing too much. An assertion with no identified risk doesn't require substantive procedures of its own.\n\nThe strict link is the third one. Good controls can shrink the substantive work, never to zero.\n\nSee [Relevant Assertions](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#relevant-assertions).",
+      "followups": [
+        "What if no assertion about an account is relevant?",
+        "Is a material account always a significant account?",
+        "What is a significant risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01914.mcq-explain-choices": 1,
+    "MCQ-AUD-01914.mcq-concept": 1
+  }
+}

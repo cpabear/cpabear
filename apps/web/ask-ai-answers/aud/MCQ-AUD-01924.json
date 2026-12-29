@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01924",
+  "hash": "fce6cc5ace7f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Completeness; occurrence.\" An owner who wants a small tax bill has a reason to leave revenue out and to put in expenses that don't belong.\n\n**Occurrence; occurrence.** The half about expenses is right: made-up or personal expenses lower taxable income. The half about revenue isn't. Inventing sales would raise income and the tax on it, which is the last thing this owner wants.\n\n**Occurrence; completeness.** This is the usual pair, and it is the reason the question is a trap. When managers want to impress a bank or investors, they invent revenue and leave out expenses. The owner of Ursa wants the opposite result, so both concerns turn around.\n\n**Completeness; completeness.** The half about revenue is right. But leaving expenses out makes income look higher, so it doesn't serve the owner's goal.\n\n**Completeness; occurrence.** This is the answer. Revenue may be understated, through cash sales that never reach the books, for example. Expenses may be overstated, through bills that aren't real or aren't the company's, such as the owner's vacation charged to Ursa. Those fail occurrence because they don't pertain to the entity.\n\nThe method is to work from the motive to the direction, and from the direction to the assertion. A motive isn't proof of anything. It tells the auditor where to look harder, and the evidence decides the rest.",
+      "followups": [
+        "Which procedures would test Ursa's revenue for completeness?",
+        "How would the auditor find personal expenses?",
+        "Can one company have pressures in both directions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to turn a motive into the assertions at risk.\n\nMany candidates learn a shortcut: worry about occurrence for revenue and completeness for expenses. It works when management wants income to look **high**, which is common. It isn't a rule about accounts. It is a conclusion from a motive, and a different motive gives a different conclusion.\n\nReason it out in three steps:\n\n1. **What result does management want?** Here, low taxable income.\n2. **Which way would each account be pushed?** Revenue down, expenses up.\n3. **Which assertion fails in that direction?** Something left out is a failure of **completeness**, and something added that isn't real, or isn't the entity's, is a failure of **occurrence**.\n\nSo revenue carries a completeness risk, and expenses an occurrence risk.\n\nThe change affects the direction of the tests. To find missing revenue, the auditor starts outside the books, with shipping documents, job records, or bank deposits, and traces them in. To find expenses that don't belong, the auditor starts from recorded expenses and vouches them to bills, reading what was bought and for whom.\n\nOwner-run companies often have this motive, because the owner cares more about cash and taxes than about reported profit. If the same owner is also asking a bank for a loan, the pressure may run the other way in the statements that the bank sees. The auditor asks rather than assumes.\n\nSee [Which Way the Error Runs](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#which-way-the-error-runs).",
+      "followups": [
+        "What is the presumed fraud risk in revenue?",
+        "How does the direction of testing follow the assertion?",
+        "What other motives might affect the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01924.mcq-explain-choices": 1,
+    "MCQ-AUD-01924.mcq-concept": 1
+  }
+}

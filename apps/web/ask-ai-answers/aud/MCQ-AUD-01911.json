@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01911",
+  "hash": "7a969695b129",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is valuation or allocation. Grizzly reports the shares at fair value, so the price on December 31 sets the amount, and the auditor is checking that price.\n\n**Valuation or allocation.** This is the answer. The balance is a number of shares times a price. The confirmation settled the 10,000 shares. The exchange's closing price settles the other half of the multiplication, and with it the amount on the balance sheet.\n\n**Existence or occurrence.** The broker's reply is the evidence for this one: 10,000 shares are there. The closing price would be the same if Grizzly owned a million shares or none. It is tempting because the two procedures are described together, so read which one the question asks about.\n\n**Rights and obligations.** The broker holds the shares in an account for Grizzly, so the same confirmation supports this assertion too. A price has nothing to say about who the owner is.\n\n**Presentation and disclosure.** This would cover whether the investment is shown in the right category, and whether the notes give the fair value disclosures that the rules require. Checking the price supports the figure that the notes use, but it doesn't test how it is described.\n\nFor a listed company's shares, the closing price is strong evidence, since it comes from an active market and not from Grizzly. If the shares had no quoted price, the auditor would have to test a valuation model and its assumptions, and valuation would become the hardest part of the work.",
+      "followups": [
+        "What evidence supports a value with no quoted price?",
+        "What does a broker's confirmation leave untested?",
+        "Which price is used if markets close early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why one balance usually needs more than one procedure.\n\nAn investment in listed shares is reported at fair value, which is **quantity × price**. Each part can be wrong on its own, and each has its own evidence:\n\n- **Quantity.** Are the 10,000 shares there, and are they Grizzly's? The broker who holds them is an outside party with direct knowledge, so a confirmation is good evidence. It addresses existence and rights.\n- **Price.** What was a share worth on December 31? The exchange's closing price answers that, and it addresses **valuation**.\n\nThe valuation assertion asks whether a balance is stated at the amount that the accounting rules call for. What that amount is depends on the item. For these shares it is fair value. For receivables it is the amount net of expected credit losses. For equipment it is cost less depreciation and any impairment. So before testing valuation, the auditor needs to know which measure applies.\n\nThe date matters as much as the price. The balance sheet is dated December 31, so a price from December 28 or January 4 is the wrong evidence, even if it is a real one.\n\nIf the auditor stopped after the confirmation, a mistake in the price would go straight through. At $5 a share too much, the 10,000 shares would be overstated by $50,000, and every share would still be there.\n\nSee [Accuracy, Valuation, and Allocation](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#accuracy-valuation-and-allocation).",
+      "followups": [
+        "How are unlisted investments valued?",
+        "Which assertions does a bank confirmation support?",
+        "Where do changes in fair value go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01911.mcq-explain-choices": 1,
+    "MCQ-AUD-01911.mcq-concept": 1
+  }
+}

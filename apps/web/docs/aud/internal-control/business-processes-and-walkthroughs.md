@@ -649,7 +649,7 @@ A system change needs controls over the conversion of data as well as over the n
 
 ## What Could Go Wrong {/* #what-could-go-wrong */}
 
-At each step, the auditor asks **what could go wrong** (WCGW) that would misstate the financial statements. The WCGW is the bridge between the process and the assertions ([Financial Statement Assertions](../audit-planning-and-risk-assessment/planning-the-audit.md#financial-statement-assertions)). A misstatement can arise only where data is created, changed, moved, or summarized, so those are the points to look for. In Grizzly's purchasing process:
+At each step, the auditor asks **what could go wrong** (WCGW) that would misstate the financial statements. The WCGW is the bridge between the process and the assertions ([Financial Statement Assertions](../audit-planning-and-risk-assessment/financial-statement-assertions.md)). A misstatement can arise only where data is created, changed, moved, or summarized, so those are the points to look for. In Grizzly's purchasing process:
 
 | Step | What could go wrong | Assertion |
 |---|---|---|

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01926",
+  "hash": "e558a3ca69ce",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01926.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reading the invoices behind the large entries in repairs expense.\" If equipment was charged to repairs, repairs expense is where it is sitting.\n\n**Picking machines from the equipment register and inspecting them.** This starts from equipment that was recorded properly. A machine charged to repairs was never put in the register, so it can't be picked. The test is a good one for existence.\n\n**Vouching the year's recorded additions to equipment to invoices.** This is the closest trap, because it involves invoices and the same two accounts. But it catches the **opposite** error: a repair recorded as equipment. The additions list contains what was capitalized, and the auditor is worried about what wasn't.\n\n**Reading the invoices behind the large entries in repairs expense.** This is the answer. A purchase of a machine usually stands out by its size, and the invoice says what was bought. An entry of $45,000 that turns out to be a new packing machine belongs in equipment.\n\n**Recomputing the year's depreciation on all recorded equipment.** This tests the arithmetic for assets on the register. Depreciation on the misplaced machine is missing too, but recomputing depreciation on the recorded ones won't show it.\n\nInspection could help if it ran the other way: picking machines on the factory floor and looking for them in the register. A machine with no entry would lead the auditor to ask how it was recorded.",
+      "followups": [
+        "Which error is more likely when profits are low?",
+        "What entry corrects equipment charged to repairs?",
+        "How does this error affect future depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01926.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to choose a procedure by asking where an error would leave its mark.\n\nWhen a cost is put in the wrong account, two accounts are wrong. One has something that doesn't belong, and the other lacks something that does. **It is far easier to find the thing that is there than the thing that isn't.** So the auditor searches the account where the item landed.\n\nFor repairs and equipment, that gives two errors and two searches:\n\n| Error | Where it landed | Where to look |\n|---|---|---|\n| Repair recorded as equipment | Equipment | Vouch additions to equipment |\n| Equipment recorded as a repair | Repairs expense | Read the entries in repairs expense |\n\nThe effects are opposites too. The first makes this year's income too high, and the second makes it too low. A company under pressure to show profits is more likely to make the first, and one that wants a lower tax bill the second.\n\nOne error, two assertions. In repairs expense, it is **classification**, because the item is in the wrong account. In equipment, it is **completeness**, because an asset was left out. A question may ask about either account, so read which one it names.\n\nThe auditor chooses which entries to read with judgment: large amounts, round amounts, vendors that sell machines, and descriptions such as \"purchase\" or \"installation.\"\n\nSee [From an Assertion to a Procedure](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#from-an-assertion-to-a-procedure).",
+      "followups": [
+        "What makes a cost a capital expenditure?",
+        "Which other accounts attract classification errors?",
+        "Could analytical procedures find this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01926.mcq-explain-choices": 1,
+    "MCQ-AUD-01926.mcq-concept": 1
+  }
+}

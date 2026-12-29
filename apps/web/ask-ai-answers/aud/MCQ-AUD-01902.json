@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01902",
+  "hash": "93665be24da8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01902.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness. Kodiak keeps within its loan agreement only if its liabilities stay low, so the auditor worries that some payables were left out.\n\n**Completeness.** This is the answer. By its own figures, liabilities are 1.95 times equity, and the limit is 2. One unrecorded bill could be the difference between keeping the agreement and breaking it. An unrecorded payable usually leaves out an expense too, which makes equity look higher and helps the ratio twice.\n\n**Existence.** Existence fails when a recorded payable isn't real. That would add to liabilities and push Kodiak closer to the limit, the last thing its managers want. Existence is the main concern for many assets, so it is easy to choose out of habit. For liabilities, the concern usually turns around.\n\n**Rights and obligations.** This would fail if Kodiak recorded somebody else's debts as its own. Again, the effect is to raise liabilities, which works against the motive in the question.\n\n**Classification.** Moving a payable from one liability account to another leaves total liabilities the same, and the limit is on the total. If the agreement limited only current liabilities, moving a payable to long-term debt would help, and classification would be a real worry. Read which figure the agreement uses.\n\nThe auditor's response is a stronger search for unrecorded liabilities: examining payments made and bills received after year-end, for example, and asking which year each belongs to.",
+      "followups": [
+        "How does leaving out a payable affect equity?",
+        "What does the search for unrecorded liabilities involve?",
+        "What happens to the loan if the covenant breaks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01902.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a motive tells the auditor which assertion to worry about.\n\nEach assertion fails in its own direction. Existence and rights and obligations fail when something is recorded that shouldn't be, so the balance is **overstated**. Completeness fails when something is left out, so the balance is **understated**. If the auditor knows which way management would want a number to go, that narrows the list.\n\nMost of the time, management wants to look better, which gives the usual rule:\n\n- **Assets and revenue:** worry about overstatement, so existence and occurrence.\n- **Liabilities and expenses:** worry about understatement, so completeness.\n\nA **debt covenant** makes the pressure sharper. The lender sets a limit, and breaking it can let the lender call the loan. A company just inside its limit has a strong reason to keep the ratio where it is. Kodiak's is 1.95 against a limit of 2, so even a modest unrecorded payable matters.\n\nThe rule depends on the motive, not on the account. A company whose owner wants a low tax bill has reasons to leave out revenue and to record too many expenses, and both worries turn around.\n\nA motive isn't evidence that anything is wrong. It raises the assessed risk, and the auditor responds with more persuasive work on that assertion. For payables, that means looking beyond the recorded list, at payments and bills after year-end.\n\nSee [Which Way the Error Runs](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#which-way-the-error-runs).",
+      "followups": [
+        "When would overstated liabilities be the concern?",
+        "Which procedures test completeness of payables?",
+        "How does this risk affect materiality or sampling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01902.mcq-explain-choices": 1,
+    "MCQ-AUD-01902.mcq-concept": 1
+  }
+}

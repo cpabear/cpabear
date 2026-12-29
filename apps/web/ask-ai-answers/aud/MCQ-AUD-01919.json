@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01919",
+  "hash": "093e2f676acb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01919.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The inventory is properly included, and the pledge is properly disclosed.\" Pledged goods still belong to the borrower, and readers need to know that a lender has a claim on them.\n\n**The inventory should be left out, because the bank now holds the rights to it.** A pledge gives the bank a right that depends on something: it can take the goods if Grizzly doesn't pay. Until then, Grizzly owns them, uses them, and sells them. A sale would move the goods off the balance sheet. A pledge doesn't.\n\n**The inventory should be shown net of the loan that it secures.** The inventory is an asset, and the loan is a liability. Tying them together as collateral doesn't combine them. Netting would hide $700,000 of assets and make Grizzly look as if it owed less than it does.\n\n**The inventory is properly included, and the note about the pledge was not needed.** The first half is right. But creditors decide partly on which assets are free. If Grizzly fails, the bank is paid from this inventory first, and other creditors would want to know. U.S. GAAP requires disclosure of assets pledged to secure loans.\n\n**The inventory is properly included, and the pledge is properly disclosed.** This is the answer. The rights and obligations assertion holds for the balance, and the completeness of the disclosures holds for the notes. The auditor learned of the pledge by reading the loan agreement, which is where such terms are found.",
+      "followups": [
+        "How does selling receivables differ from pledging them?",
+        "Which procedures reveal pledged assets?",
+        "What if the bank had taken possession of the goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01919.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a pledge does to the rights and obligations assertion.\n\nThe assertion is that the entity **holds or controls the rights** to its assets. A pledge puts a condition on those rights without taking them away. The borrower keeps the goods, sells them in the normal course of business, and bears the loss if they are damaged. The lender's right is a backup, used only if the borrower doesn't pay.\n\nSo a pledge has two effects, and neither is on the balance:\n\n- **On the balance sheet:** nothing changes. The asset stays at its usual amount, and the loan is shown in full as a liability.\n- **In the notes:** the pledge is disclosed, because it affects who gets paid first if things go badly.\n\nCompare that with a **sale**. When a company sells receivables without recourse, the buyer owns them, and they come off the books. Words that suggest a sale (sold, transferred, without recourse, title passed) lead to one answer, and words that suggest security (pledged, collateral, assigned as security, lien) lead to the other.\n\nFor the auditor, both need the same work: reading agreements. A pledged pallet looks like any other, and counting it shows only that it exists. Loan agreements, the minutes, and the bank's confirmation can all reveal a pledge. If one is found and the notes don't mention it, the disclosures aren't complete, even though the inventory is right.\n\nSee [Rights and Obligations](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#rights-and-obligations).",
+      "followups": [
+        "What does a bank confirmation say about collateral?",
+        "Does factoring with recourse count as a sale?",
+        "Which assertion fails if a pledge isn't disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01919.mcq-explain-choices": 1,
+    "MCQ-AUD-01919.mcq-concept": 1
+  }
+}

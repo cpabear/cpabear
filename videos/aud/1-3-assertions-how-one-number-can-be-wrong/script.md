@@ -5,7 +5,7 @@ subtitle: One balance, four claims, and a test for each
 bear: pie
 voice: Rob
 spoken: shine
-links: Planning the Audit: the chapter, practice questions, and a simulation
+links: Financial Statement Assertions: the chapter and its practice questions
 ---
 
 ## The claims inside a number (hook)

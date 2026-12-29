@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01922",
+  "hash": "b250e1fca889",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01922.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. All $24,000 of repairs should have been expensed in Year 1, and only $3,000 reached income, as depreciation.\n\n**$0.** Some classification errors leave income alone. Recording a gain in sales is one, because both are on the income statement. This one moved a cost from the income statement to the balance sheet, so it changes income.\n\n**$3,000.** This is the depreciation that Kodiak recorded: $24,000 ÷ 8 years. It is the part of the cost that did reach Year 1 income, not the part that didn't. It is an easy number to stop at, because it is the first one that the facts let you compute.\n\n**$21,000.** This is the answer. Correct expense of $24,000 less recorded expense of $3,000 leaves $21,000 of expense missing from Year 1, so income before taxes is that much too high.\n\n**$24,000.** This would be right if Kodiak had recorded no depreciation, for example if the repairs had been done on the last day of the year. Kodiak recorded a full year's, which offsets part of the error.\n\nThe error also runs into later years. The remaining $21,000 will be charged to income as depreciation over Years 2 through 8, so each of those years will show $3,000 too much expense. That is what makes this error attractive to a company that wants a better year now.",
+      "followups": [
+        "What entry corrects the error at year-end?",
+        "When should a repair be capitalized?",
+        "How does this error affect total assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01922.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a classification error that changes net income.\n\nSpending on equipment is one of two things. **Ordinary repairs** keep an asset working as it already does, and they are an expense of the year. **Capital expenditures** extend an asset's life, make it more productive, or add something new. They are recorded as an asset and depreciated. Putting one in the other's place is a classification error, because the event, the total, and the date are all right and the account isn't.\n\nWhat makes it more than a labeling problem is that the two accounts are on different statements. A repair recorded as equipment does this:\n\n- **This year:** expense is too low by the cost, less any depreciation already taken on it.\n- **Later years:** expense is too high, by the depreciation.\n- **Balance sheet:** equipment is too high until it is fully depreciated.\n\nFor Kodiak, Year 1 should have had $24,000 of repairs expense. It had $24,000 ÷ 8 = $3,000 of depreciation. Income before taxes is $24,000 - $3,000 = $21,000 too high, and so is equipment, net.\n\nThe motive usually points this way, so auditors vouch **additions to equipment** and ask of each whether it is really an asset. The opposite error, equipment charged to repairs, makes a profitable year look smaller, and the auditor finds it by reading the entries in repairs expense.\n\nSee [Classification](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#classification).",
+      "followups": [
+        "How does the auditor test additions to equipment?",
+        "What if a company sets a capitalization threshold?",
+        "Which ratios does this error improve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01922.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide what the cost should have been.** Ordinary repairs are an expense of the year, so Year 1 should have been charged the full $24,000.\n2. **Find what Kodiak did charge to Year 1.** It recorded equipment and took a full year of straight-line depreciation: $24,000 ÷ 8 = $3,000.\n3. **Compare the two.** Expense is too low by $24,000 - $3,000 = $21,000.\n4. **Turn that into income.** Expense that is too low makes income too high by the same amount, so income before taxes is overstated by **$21,000**.\n\nCheck it on the balance sheet. Kodiak shows equipment of $24,000 - $3,000 = $21,000 that shouldn't be there. Assets are too high by the same $21,000, so the two statements agree.\n\nThe slip to avoid is answering $24,000. That forgets the depreciation, which already moved $3,000 of the cost into Year 1's expense.",
+      "followups": [
+        "What if the repairs were done on July 1?",
+        "How large is the error at the end of Year 2?",
+        "What is the effect after a 25% tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01922.mcq-explain-choices": 1,
+    "MCQ-AUD-01922.mcq-concept": 1,
+    "MCQ-AUD-01922.mcq-steps": 1
+  }
+}

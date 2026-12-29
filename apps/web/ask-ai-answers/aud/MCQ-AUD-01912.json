@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01912",
+  "hash": "5bdba434af9d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01912.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Rights and obligations; overstated.\" The loan is the owner's personal debt, so it doesn't belong on Honey's balance sheet, and including it makes liabilities $150,000 too high.\n\n**Existence; overstated.** The effect is right. But the loan exists: there is a signed agreement, and the bank lent the money. What is wrong is who owes it. If the auditor asked the bank whether a $150,000 loan was outstanding, it would say yes.\n\n**Rights and obligations; overstated.** This is the answer. For a liability, the claim is that the debt is the **entity's** obligation. The agreement names only the owner, the money bought the owner a house, and Honey didn't guarantee it. A company and its owner are separate, even when one person controls both.\n\n**Rights and obligations; understated.** The assertion is right, and the direction is wrong. A debt was added that shouldn't be there, so liabilities are too high.\n\n**Completeness; understated.** Completeness would fail if Honey owed a debt that it had left out. It is the usual worry for liabilities, so it is easy to choose out of habit. Here the problem is the opposite: an extra debt.\n\nIf Honey has also been making the payments on this loan, there is a second problem. Those payments would be amounts paid for the owner, such as a loan to the owner or a distribution, and not Honey's interest expense. They would need to be disclosed as related party transactions.",
+      "followups": [
+        "What if Honey had guaranteed the owner's loan?",
+        "How should Honey record payments on this loan?",
+        "What disclosures do related party transactions need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01912.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second half of the rights and obligations assertion, the half about debts.\n\nMost examples of this assertion are about assets, such as goods held for a supplier or a van that is rented. The same claim is made about liabilities: each recorded debt is **the entity's own obligation**. The two halves mirror each other. An asset fails when somebody else owns it, and a liability fails when somebody else owes it.\n\nThis comes up most in companies run by their owners. The owner's money and the company's money can pass through the same hands, and a personal loan or a personal bill can end up in the books. The company is still a separate entity, and its statements show only what it owes.\n\nTo decide whose debt it is, look at **who is bound to pay**. The loan agreement names the borrower. In this question, that is the owner alone. Honey didn't sign and didn't guarantee the loan, so it has no obligation, and liabilities are $150,000 too high.\n\nA guarantee would change the answer. Honey would still not be the borrower, but it would have promised to pay if the owner didn't, which could call for a liability of its own and a disclosure.\n\nNotice what a bank confirmation would show if it asked only about the balance: the loan is real and $150,000 is owed. That supports existence. The auditor has to read the agreement to learn whose loan it is.\n\nSee [Rights and Obligations](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#rights-and-obligations).",
+      "followups": [
+        "Why is overstating a liability less common?",
+        "What evidence shows who the borrower is?",
+        "How does this differ from a debt that was repaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01912.mcq-explain-choices": 1,
+    "MCQ-AUD-01912.mcq-concept": 1
+  }
+}

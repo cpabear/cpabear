@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01906",
+  "hash": "0e8961e389f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01906.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Comparing the toys' costs with their selling prices after year-end.\" Toys that are out of fashion may sell for less than they cost, which is a valuation problem, and later prices show whether they do.\n\n**Tracing more test counts from the warehouse floor to the count sheets.** Going from the goods to the list tests completeness: was anything on the floor left off? The auditor is already satisfied with the count. More of the same evidence doesn't reach the remaining concern.\n\n**Confirming with a public warehouse the goods that it holds for Panda.** A warehouse can say how many toys it has and whose they are, which supports existence and rights. It has no idea what children want this year. The procedure is a good one for a different assertion.\n\n**Examining receiving reports for the last week of the year.** This tests whether purchases near year-end were recorded in the right period, which is cutoff. It involves inventory, which makes it look related, but not what the inventory is worth.\n\n**Comparing the toys' costs with their selling prices after year-end.** This is the answer. If Panda sells a toy in January for $9 that cost $12, inventory was stated too high in December. The auditor subtracts the costs to sell from the later prices to get net realizable value, and compares that with cost.\n\nWhen two or more choices name real audit procedures, as here, first name the assertion that the question worries about. Then only one choice will fit.",
+      "followups": [
+        "How is net realizable value calculated?",
+        "What if no toys were sold after year-end?",
+        "Which ratios point to slow-moving inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01906.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to get from a risk to a procedure, with the assertion as the link between them.\n\nThe auditor doesn't ask \"how do I audit inventory?\" That question has too many answers. The useful one is: **if this particular claim were false, where would it show?**\n\n- If goods **didn't exist**, it would show on the warehouse floor.\n- If they **weren't Panda's**, it would show in a consignment agreement.\n- If some were **left out**, it would show in goods with no line on the count sheet.\n- If they were **worth less than cost**, it would show in what customers pay for them.\n\nIn this question, the first two are settled: the auditor saw the count and is satisfied that the goods belong to Panda. What is left is that some toys are out of fashion, so the claim at risk is **valuation**. It shows in prices, so the auditor compares cost with the prices after year-end, less the costs to sell.\n\nThe trap is that evidence about one assertion can feel like evidence about the whole account. The auditor has done a lot of good work here, and none of it says what the toys are worth. More counting would add to a pile that is already high enough.\n\nFor valuation, the auditor can also look at how long each toy has been in stock, how many were sold lately compared with the number on hand, and how accurate last year's write-downs proved to be.\n\nSee [From an Assertion to a Procedure](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#from-an-assertion-to-a-procedure).",
+      "followups": [
+        "Which procedure would test ownership of the toys?",
+        "When does a write-down reach the income statement?",
+        "Can one procedure test more than one assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01906.mcq-explain-choices": 1,
+    "MCQ-AUD-01906.mcq-concept": 1
+  }
+}

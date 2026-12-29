@@ -5,7 +5,7 @@ description: "Audit planning: preliminary activities, the overall strategy, the 
 
 # Planning the Audit
 
-A well-planned audit finds the material misstatements, puts experienced people on the hard areas, and finishes on time. Planning is not a phase that ends when fieldwork begins. It is **iterative**: the plan is revised whenever new information changes the auditor's view of the risks. This chapter follows the planning process in order: the preliminary engagement activities, the overall audit strategy and the detailed audit plan, the working materials that support the plan, the engagement partner's responsibilities, the factors that shape planning, the basics of audit documentation, and the financial statement assertions that link every procedure to the statements. The AICPA standard is AU-C 300; the PCAOB standard is AS 2101.
+A well-planned audit finds the material misstatements, puts experienced people on the hard areas, and finishes on time. Planning is not a phase that ends when fieldwork begins. It is **iterative**: the plan is revised whenever new information changes the auditor's view of the risks. This chapter follows the planning process in order: the preliminary engagement activities, the overall audit strategy and the detailed audit plan, the working materials that support the plan, the engagement partner's responsibilities, the factors that shape planning, the basics of audit documentation, and the place of assertions in the plan. The AICPA standard is AU-C 300; the PCAOB standard is AS 2101.
 
 ---
 
@@ -436,165 +436,11 @@ The current file holds the documentation for this year's audit, such as the tria
 
 ---
 
-## Financial Statement Assertions {/* #financial-statement-assertions */}
+## Assertions in the Audit Plan {/* #assertions-in-the-audit-plan */}
 
-**Assertions** are the representations, explicit or implicit, that management makes when it presents financial statements. A balance sheet line reading "Accounts receivable, \$4 million" asserts that the receivables exist, that all of them are included, that the entity owns them, and that they are stated at the right amount. The auditor uses assertions to decide what could go wrong and to design procedures that address each risk.
+The audit plan sets out further audit procedures at the **assertion level**. An assertion is a claim that management makes, in words or by implication, when it presents a number: that the receivables on the balance sheet are real, that none are missing, that the company owns them, and that they are worth what it says. Each procedure in the plan tests one or more of these claims, so a line in the plan reads "confirm the 20 largest customer balances (existence)" rather than "check receivables."
 
-```drawing
-# One line on the balance sheet makes four claims
-text: Accounts receivable of $4 million makes four claims. The receivables are real, which is existence. They are all here, which is completeness. They belong to the entity, which is rights and obligations. The amount is right, which is accuracy, valuation, and allocation.
-slide: aud/1.3/who/2
-tree
-- Accounts receivable, $4 million
-  - They are real ;; Existence
-  - They are all here ;; Completeness
-  - They are ours ;; Rights and // obligations
-  - The amount is right ;; Accuracy, valuation, // and allocation
-[phone]
-table The claim | The assertion
-- They are real | Existence
-- They are all here | Completeness
-- They are ours | Rights and obligations
-- The amount is right | Accuracy, valuation, and allocation
-```
-
-Under AU-C 315, as revised by SAS 145, the assertions fall into two groups, each of which includes the related disclosures:
-
-| Assertion | Classes of Transactions and Events | Account Balances | Meaning |
-|---|---|---|---|
-| **Occurrence** | Yes | | Recorded transactions and events actually happened and pertain to the entity |
-| **Existence** | | Yes | Recorded assets, liabilities, and equity interests exist |
-| **Rights and obligations** | | Yes | The entity holds the rights to its assets, and its liabilities are its obligations |
-| **Completeness** | Yes | Yes | Everything that should be recorded or disclosed has been |
-| **Accuracy** (transactions) / **Accuracy, valuation, and allocation** (balances) | Yes | Yes | Amounts are recorded correctly and balances are stated at appropriate amounts |
-| **Cutoff** | Yes | | Transactions are recorded in the correct period |
-| **Classification** | Yes | Yes | Items are recorded in the proper accounts |
-| **Presentation** | Yes | Yes | Items are appropriately aggregated or disaggregated and clearly described, and disclosures are relevant and understandable |
-
-PCAOB standards (AS 1105) group the assertions into five: **existence or occurrence**, **completeness**, **valuation or allocation**, **rights and obligations**, and **presentation and disclosure**. The ideas are the same; only the grouping differs.
-
-**Example:** For Sloth Security's accounts receivable at year-end, the auditor asks:
-
-- **Existence:** Do the recorded receivables represent amounts real customers owe?
-- **Completeness:** Have all amounts customers owe been recorded?
-- **Accuracy, valuation, and allocation:** Are receivables stated at the amount expected to be collected, after the allowance for credit losses?
-- **Rights and obligations:** Does Sloth own the receivables, or were some sold or pledged?
-
-Suppose the books show \$400,000, and each question turns up a problem. A customer that owes \$30,000 does not exist. An alarm that Sloth put in on December 18, for \$25,000, was billed only in January and is not in the balance. Honey Entertainment is real, but it is closing, and \$55,000 of what it owes will never be collected. And \$40,000 was billed for another company, Kodiak Alarms, which owns the money. The balance should be \$300,000:
-
-```drawing
-# Four mistakes in one receivables balance
-text: From the $400,000 on Sloth Security's books to the $300,000 that is right. Take off $30,000 from a customer that does not exist, add $25,000 that was left out, take off $55,000 that will not be collected, and take off $40,000 that belongs to another company.
-slide: aud/1.3/val/3
-bridge h=440 $
-- (start) On the // books | 400000
-- Not real: // existence | -30000
-- Left out: // completeness | +25000
-- Uncollectible: // valuation | -55000
-- Not Sloth's: // rights | -40000
-- (total) Should be | 300000
-[phone]
-table Sloth's receivables | Amount
-- On the books | $400,000
-- Not real ;; Existence | (30,000)
-- Left out ;; Completeness | 25,000
-- Uncollectible ;; Valuation | (55,000)
-- Not Sloth's ;; Rights | (40,000)
-- (total) Should be | $300,000
-```
-
-The direction of a test often decides which assertion it addresses. **Vouching** starts with an item in the records and examines the documents that support it, so it tests existence or occurrence: a recorded sale with no shipping document behind it may never have happened. **Tracing** starts with source documents and follows them into the records, so it tests completeness: a shipping document with no matching sale in the sales journal points to a sale that was never recorded.
-
-```drawing
-# The direction of the test decides what it can find
-text: Source documents at the left, the accounting records at the right. Tracing goes from the documents to the records and tests completeness: is anything missing? Vouching goes from the records back to the documents and tests existence or occurrence: is it real?
-slide: aud/1.3/comp/3
-svg h=430
-<arrow x="180" y="0" width="1320" class="green" text="Tracing tests completeness: is anything missing?" />
-<g><icon name="files" x="250" y="136" size="80" /><text x="250" y="272" text-anchor="middle" font-weight="500">Source documents</text></g>
-<g><icon name="book-text" x="1430" y="136" size="80" /><text x="1430" y="272" text-anchor="middle" font-weight="500">The records</text></g>
-<arrow x="180" y="330" width="1320" class="gray" way="back" text="Vouching tests existence or occurrence: is it real?" />
-[phone]
-svg h=520
-<arrow x="0" y="0" width="760" class="green" text="Tracing tests completeness" />
-<g><icon name="files" x="160" y="180" size="80" /><text x="160" y="316" text-anchor="middle" font-weight="500">Source documents</text></g>
-<g><icon name="book-text" x="640" y="180" size="80" /><text x="640" y="316" text-anchor="middle" font-weight="500">The records</text></g>
-<arrow x="0" y="380" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
-```
-
-<Logos of="luckin-coffee, monsanto" />
-
-Two SEC cases show the two problems. In December 2020, the SEC said that Luckin Coffee had made up more than \$300 million of retail sales from at least April 2019 through January 2020 ([press release](https://www.sec.gov/newsroom/press-releases/2020-319)). A sale that is in the books and never happened is a problem of occurrence. In 2016, the SEC found that Monsanto had left \$44.5 million of rebates that it had promised to two distributors out of its books for fiscal 2009, which made its revenue too high ([order](https://www.sec.gov/files/litigation/admin/2016/33-10037.pdf)). A rebate that is owed and not in the books is a problem of completeness. Both companies settled without admitting or denying what the SEC said.
-
-:::tip[Exam Tip]
-
-Questions often ask you to match a procedure to the assertion it addresses. Confirming receivables mainly tests **existence**. Searching for unrecorded liabilities after year-end mainly tests **completeness** of payables. Reviewing the aging and subsequent collections tests **valuation**.
-
-:::
-
-<MultipleChoice id="MCQ-AUD-00189">
-
-The auditor of Grizzly Inc. selects a sample of entries recorded in the sales journal during the year and examines the customer order, shipping document, and sales invoice for each. Which assertion does this procedure primarily address?
-
-- Completeness
-  > Completeness is tested in the opposite direction: starting from shipping documents and tracing them into the sales journal to see whether every shipment was recorded.
-- Cutoff
-  > A cutoff test focuses on transactions near year-end to see whether they were recorded in the right period. This sample is drawn from the whole year, and the test asks whether the sales happened, not when.
-- [o] Occurrence
-  > Starting from recorded sales and vouching them to orders, shipping documents, and invoices tests whether the recorded sales actually took place.
-- Rights and obligations
-  > Rights and obligations is an assertion about account balances, such as whether Grizzly owns its receivables. It does not address whether recorded sales took place.
-
-The direction of the test decides the assertion. Vouching starts from an entry in the records and looks for the evidence behind it, so it addresses whether recorded transactions occurred and pertain to the entity. Tracing starts from source documents and follows them into the records, so it addresses completeness. A sales journal entry with no shipping document behind it would suggest a fictitious sale, an occurrence problem.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00190">
-
-During Year 2, Polar Inc. sold a group of its customer accounts to a finance company without recourse. At December 31, Year 2, the auditor reads the sale agreements and compares the accounts sold with Polar's year-end receivables listing to see whether any of them are still included. Which assertion does this procedure primarily address?
-
-- Completeness
-  > Completeness asks whether every receivable Polar is owed has been recorded. This procedure looks for items that should not be on the listing, the opposite concern.
-- Existence
-  > A sold account still exists, because the customer still owes the money. The question is to whom: once sold, it is the finance company's asset, not Polar's.
-- [o] Rights and obligations
-  > Comparing the accounts sold with the listing tests whether Polar holds the rights to the receivables it reports. Accounts sold without recourse belong to the buyer.
-- Accuracy, valuation, and allocation
-  > Valuation concerns whether receivables are stated at the amount expected to be collected, after the allowance for credit losses. Ownership is a separate question.
-
-The rights and obligations assertion is that the entity holds the rights to its recorded assets and that its recorded liabilities are its obligations. Receivables that were sold raise exactly this question: the customer still owes the amount, but the right to collect it belongs to the buyer. Reading the sale agreements and comparing them with the year-end listing tests whether Polar reports only receivables it owns.
-
-</MultipleChoice>
-
-### Assertions About Disclosures {/* #assertions-about-disclosures */}
-
-Disclosures carry assertions too, and a misstatement in a note can matter as much as one in a balance. Under SAS 145, each assertion in the table above covers the related disclosures, and the auditor can adapt the assertions for disclosures that do not tie to a recorded amount, such as the description of a pending lawsuit. Applied to disclosures, the main assertions mean:
-
-- **Occurrence** (and rights and obligations): the events and transactions disclosed actually happened and pertain to the entity.
-- **Completeness:** every disclosure the framework requires has been included.
-- **Accuracy:** the amounts and other information disclosed are appropriately measured and described.
-- **Presentation:** disclosures are relevant and understandable, with items suitably aggregated or disaggregated and clearly described.
-
-The completeness assertion deserves particular care, because an omitted disclosure leaves nothing in the records to vouch. The auditor looks for what should be there, by reading the minutes of board meetings, significant contracts, and the lawyers' responses to its inquiries.
-
-**Example:** Kodiak Corp.'s notes include a table of debt maturities for the next five years. The auditor recomputes the table from the loan agreements, which tests accuracy. Reading the board's minutes, it finds a large purchase commitment, signed in November, that the notes do not mention: a completeness problem. And the note on Kodiak's loan covenants is correct but so technical that a reader cannot tell whether Kodiak complies with them, a presentation problem.
-
-<MultipleChoice id="MCQ-AUD-00191">
-
-Near the end of the audit of Sloth Security, a nonissuer, the auditor reads the minutes of board meetings, the responses to its inquiries of Sloth's lawyers, and Sloth's significant contracts, looking for guarantees and commitments that the notes to the financial statements do not mention. Which assertion about disclosures does this procedure primarily address?
-
-- Occurrence
-  > Occurrence asks whether the events and transactions that are disclosed actually happened and pertain to Sloth. This procedure looks for items left out of the notes.
-- [o] Completeness
-  > Searching the minutes, the lawyers' responses, and contracts for guarantees and commitments the notes omit tests whether every required disclosure has been included.
-- Presentation
-  > Presentation concerns whether disclosures are relevant, understandable, and clearly described. It asks how disclosed items are shown, not whether some are missing.
-- Accuracy, valuation, and allocation
-  > This assertion concerns whether disclosed amounts are appropriately measured. A guarantee missing from the notes is not mismeasured; it is not disclosed at all.
-
-Under SAS 145, each assertion covers the related disclosures. Completeness means every disclosure the framework requires has been included. Because an omitted disclosure leaves nothing in the records to vouch, the auditor looks for what should be there, in board minutes, significant contracts, and the lawyers' responses. Occurrence, accuracy, and presentation concern disclosures that were made.
-
-</MultipleChoice>
+Writing the assertion beside each procedure also shows the gaps. A plan with four tests of whether Bear Co.'s payables are real and none of whether any are missing has left out the greater risk. The next chapter, [Financial Statement Assertions](./financial-statement-assertions.md), takes the assertions one at a time and shows how each is tested.
 
 ---
 
@@ -608,7 +454,7 @@ Under SAS 145, each assertion covers the related disclosures. Completeness means
 | **Planning materials** | Update the prior-year plan for changes; client assistance request list; time budget |
 | **Engagement partner** | Overall responsibility for managing and achieving quality (SAS 146; AS 1000) |
 | **Documentation completion** | 60 days (AICPA) or 14 days (PCAOB) after the report release date; retention 5 or 7 years |
-| **Assertions** | Transactions: occurrence, completeness, accuracy, cutoff, classification, presentation; balances: existence, rights and obligations, completeness, accuracy valuation and allocation, classification, presentation |
+| **Assertions** | Claims in the financial statements; each procedure in the plan tests one or more of them |
 
 ## Review Questions {/* #review-questions */}
 
@@ -679,22 +525,5 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, for the year ended 
   > PCAOB standards require audit documentation to be retained for 7 years from the report release date, February 27, Year 2.
 
 For an issuer, PCAOB standards require the auditor to retain audit documentation for 7 years from the report release date, the date the auditor grants permission to use its report: February 27, Year 2, plus 7 years is February 27, Year 9. The final file must be assembled within 14 days of the report release date, and after that nothing may be deleted or discarded before the retention period ends. For a nonissuer, the AICPA requires retention for at least 5 years.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00196">
-
-The auditor of Cub Entertainment, a nonissuer, selects the sales recorded in the last five days of Year 2 and the first five days of Year 3 and compares the date each was recorded with the date on its shipping document. Which assertion does this procedure primarily address?
-
-- Occurrence
-  > Vouching recorded sales from across the year to shipping documents tests whether the sales happened. This test is aimed at the days around year-end and asks when the sales happened.
-- Completeness
-  > Completeness is tested by tracing shipping documents into the sales journal to find sales that were never recorded. This test compares the dates of recorded sales with their shipments.
-- Classification
-  > Classification asks whether transactions were recorded in the proper accounts, such as sales rather than other income. This test concerns dates, not accounts.
-- [o] Cutoff
-  > Comparing the recording dates of sales near year-end with their shipping dates tests whether each sale was recorded in the correct period.
-
-The cutoff assertion is that transactions are recorded in the correct period. A cutoff test focuses on transactions just before and just after year-end and compares the date each was recorded with the date it took place, here the shipping date. A Year 3 shipment recorded as a Year 2 sale, for example, would overstate Year 2 revenue.
 
 </MultipleChoice>

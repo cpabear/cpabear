@@ -121,6 +121,7 @@ const sidebars: SidebarsConfig = {
       label: "Audit Planning and Risk Assessment",
       items: [
         "aud/audit-planning-and-risk-assessment/planning-the-audit",
+        "aud/audit-planning-and-risk-assessment/financial-statement-assertions",
         "aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment",
         "aud/audit-planning-and-risk-assessment/materiality",
         "aud/audit-planning-and-risk-assessment/risk-assessment-procedures",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01913",
+  "hash": "f03886ebd2e9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01913.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is accuracy. The table says that $400,000 is due in Year 4, the loan agreements say $4,000,000, and a disclosed amount that is wrong fails accuracy.\n\n**Occurrence.** For a disclosure, occurrence asks whether the events and transactions described happened and pertain to the entity. Grizzly did borrow the money, and the loans are its own. Nothing in the note was made up.\n\n**Completeness.** Completeness would fail if a required item had been left out, such as a table with no figure for Year 4 or no table at all. The stem says that every required item is there. It is tempting to say that $3,600,000 is \"missing,\" but a wrong figure is a different problem from an absent one.\n\n**Presentation.** Presentation asks whether a disclosure is relevant, understandable, and clearly described. The note is clearly written, as the stem says. A reader understands it perfectly and is misled, because what it says is untrue.\n\n**Accuracy.** This is the answer. The amounts and other information in a disclosure have to be appropriately measured and described. One digit is off, and the note tells lenders that Grizzly has far less to repay in Year 4 than it does.\n\nThe balance sheet is right, which is the reason for the detail in the stem. A note can be materially misstated while every number on the face of the statements is correct. The auditor finds this one by recomputing the table from the loan agreements.",
+      "followups": [
+        "How does the auditor test a table of maturities?",
+        "When is an error in a note material?",
+        "What would make this a presentation problem instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01913.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the assertions apply to the notes rather than to the balances.\n\nUnder SAS 145, each assertion covers the related disclosures. The auditor asks of a note the same questions as of a number:\n\n- **Occurrence:** did what the note describes happen, and is it about this company?\n- **Completeness:** is every required disclosure there?\n- **Accuracy:** are the amounts and facts right?\n- **Presentation:** can a reader follow it?\n\nWorking through them in that order usually gives the answer, because each failure looks different. An invented transaction fails the first. A missing commitment fails the second. A wrong figure fails the third. A correct but confusing paragraph fails the fourth.\n\nGrizzly's note passes three. The loans are real, nothing required is missing, and it is clearly written. The Year 4 figure is wrong, so it fails **accuracy**.\n\nWhy does this matter if the balance sheet is right? A table of maturities tells readers **when** cash will be needed. Total debt of $6,000,000 is the same in either version. But a company with $4,000,000 due in one year may have to refinance, and one with $400,000 due may not. A lender or an investor could decide differently because of that one line, which is what makes a misstatement material.\n\nThe evidence is outside the note: the loan agreements. The auditor rebuilds the table from them and compares.\n\nSee [Assertions About Disclosures](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#assertions-about-disclosures).",
+      "followups": [
+        "How does the auditor find an omitted disclosure?",
+        "Who is responsible for the notes?",
+        "Do PCAOB standards treat disclosures the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01913.mcq-explain-choices": 1,
+    "MCQ-AUD-01913.mcq-concept": 1
+  }
+}

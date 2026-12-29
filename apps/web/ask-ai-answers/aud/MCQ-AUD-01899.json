@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01899",
+  "hash": "27df4774f9a3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01899.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness. The auditor works out from outside the ledger how many bills there should be, 168, and looks for fewer.\n\n**Accuracy.** To test accuracy, the auditor would compare the amounts recorded with the amounts on the bills. This procedure counts bills and never looks at a dollar figure. All 168 could be there, and some could still be recorded at the wrong amount.\n\n**Completeness.** This is the answer. The number of theaters and months doesn't depend on what Cub recorded. A count of 165 would show that three bills never reached the books, though not which ones until the auditor lined them up by theater and month. Expense and accounts payable would probably both be too low.\n\n**Classification.** To test classification, the auditor would read what was charged to the account and ask whether it belongs there. A water bill recorded as electricity is that kind of error. Counting electric bills doesn't look for it.\n\n**Occurrence.** Occurrence asks whether what is recorded really happened. The auditor would start with recorded bills and look for the support behind them. It is tempting because the procedure does look at recorded bills, but their number is compared with an outside expectation, and the worry is that some are missing. A count above 168 would raise an occurrence question, such as a bill recorded twice, but that is not the main purpose.",
+      "followups": [
+        "What would a count of 170 bills suggest?",
+        "How else can the auditor find unrecorded expenses?",
+        "Why can't vouching find a missing bill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01899.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an auditor looks for something that isn't there.\n\nCompleteness is the claim that everything that should have been recorded has been. It is hard to test because the usual starting point, the records, is the one place where the missing item can't be found. If Cub never recorded the July bill for one theater, a sample of recorded bills will be perfect every time.\n\nSo the auditor needs a **starting point outside the records**. There are several kinds:\n\n- **Source documents,** such as receiving reports, which are traced into the books.\n- **A numbered series,** in which a gap shows that something was skipped.\n- **Later events,** such as payments made after year-end for bills that were not recorded.\n- **An expectation** built from facts that the ledger doesn't control, as in this question.\n\nThe expectation here is unusually exact. Each of the 14 theaters gets one bill a month, so a full year has 14 × 12 = 168. Most expectations are looser, such as rent worked out from a lease or payroll worked out from the number of employees, but the logic is the same.\n\nIts limits are worth knowing too. A count says nothing about whether each amount is right, which is accuracy. And if one bill is missing while another is recorded twice, the count comes out at 168 anyway. Listing the bills by theater and month would catch that.\n\nSee [Completeness](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#completeness).",
+      "followups": [
+        "How do prenumbered documents help test completeness?",
+        "Which accounts carry the most completeness risk?",
+        "What is the search for unrecorded liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01899.mcq-explain-choices": 1,
+    "MCQ-AUD-01899.mcq-concept": 1
+  }
+}

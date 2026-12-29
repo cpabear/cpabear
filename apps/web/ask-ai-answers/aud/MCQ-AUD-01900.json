@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01900",
+  "hash": "6bbab738362a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01900.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is valuation or allocation. Factory overhead has to be divided between the goods still on hand and the goods sold, and the auditor is testing that division.\n\n**Existence or occurrence.** Whether the units are in the warehouse is tested by observing the count. The auditor here takes the units on hand as given and works on what they cost. It tempts because existence is the assertion most often tied to inventory, but the procedure decides the assertion, not the account.\n\n**Rights and obligations.** Ownership is tested by reading purchase terms, consignment agreements, and the like. The overhead rate would be the same whether or not some of the units belonged to a supplier.\n\n**Presentation and disclosure.** This would cover, for example, whether raw materials and finished goods are shown separately or whether the notes describe the costing method. Recomputing a rate tests a number, not a description.\n\n**Valuation or allocation.** This is the answer. The assertion is that items are included at appropriate amounts, and \"allocation\" is there for costs like this one. If Grizzly leaves too much overhead in ending inventory, the asset is too high, cost of goods sold is too low, and net income is too high. Every unit can exist, belong to Grizzly, and be described correctly, and the balance is still wrong.\n\nGrizzly is an issuer, so the question uses the PCAOB's names. The AICPA calls the same assertion accuracy, valuation, and allocation.",
+      "followups": [
+        "How does misallocated overhead affect net income?",
+        "What other balances depend on an allocation?",
+        "How does the auditor test the overhead rate itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01900.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the part of the valuation assertion that is easiest to forget: allocation.\n\nA balance can be wrong in amount in three ways. The arithmetic can be off. The item can be worth less than what it is carried at. Or a cost can be divided wrongly, so that too much of it sits in one place and too little in another. The last is an allocation error, and nothing about the item itself gives it away.\n\nAccounting divides costs all the time:\n\n- **Factory overhead** is split between units on hand and units sold.\n- **Depreciation** spreads an asset's cost over its useful life.\n- **Prepaid insurance** splits a premium between this year and the next.\n\nEach split depends on a method and on estimates, which is why management has room to push the result one way.\n\nThe auditor tests an allocation by redoing it. That means checking the pool of costs, checking the base that divides it, such as machine hours, and recomputing the share that belongs to the balance. In this question, the auditor recomputes the overhead rate from the cost and production records and applies it to the units on hand.\n\nThe assertion has a different name in each set of standards. The PCAOB says **valuation or allocation**. The AICPA says **accuracy, valuation, and allocation** for balances, and simply accuracy for transactions. Since Grizzly is an issuer, the PCAOB's name fits.\n\nSee [Accuracy, Valuation, and Allocation](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#accuracy-valuation-and-allocation).",
+      "followups": [
+        "What is the difference between accuracy and valuation?",
+        "How would the auditor test a useful life?",
+        "When is inventory written down below cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01900.mcq-explain-choices": 1,
+    "MCQ-AUD-01900.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01910",
+  "hash": "0efdc3a17666",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01910.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cutoff. The AICPA's list names it separately for transactions, and the PCAOB's five assertions don't.\n\n**Rights and obligations.** This is on both lists, under the same name. The entity holds the rights to its assets, and its liabilities are its own obligations.\n\n**Completeness.** This is on both lists too, again under the same name. Everything that should be in the statements is there.\n\n**Cutoff.** This is the answer. Under the PCAOB's five, an error in timing goes to whichever assertion describes its effect. A January sale recorded in December did not occur in the year, so it is a matter of existence or occurrence. A December sale recorded in January is missing from the year, so it is a matter of completeness. Auditors of issuers still perform cutoff tests, because the risk is the same. Only the label is missing.\n\n**Existence.** Existence can look like the answer, because the PCAOB has no assertion called \"existence\" alone. But it is there as half of **existence or occurrence**: existence for assets and liabilities at a date, and occurrence for transactions during a period. The question asks what has no place among the five, and existence plainly has one.\n\nClassification would have been another right answer if it had been a choice. The AICPA lists it separately, while the PCAOB includes it in presentation and disclosure, where items must be properly classified, described, and disclosed.",
+      "followups": [
+        "What are the PCAOB's five assertions?",
+        "Where does classification go on the PCAOB's list?",
+        "Can an auditor use a different set of assertions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01910.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the AICPA's and the PCAOB's lists of assertions line up.\n\nThe two lists cover the same ground in different numbers of pieces. AU-C 315, for nonissuers, separates **transactions** from **balances** and gives each its own list. AS 1105, for issuers, has one list of five that serves for both.\n\n| PCAOB | AICPA |\n|---|---|\n| Existence or occurrence | Existence (balances); occurrence (transactions) |\n| Completeness | Completeness |\n| Valuation or allocation | Accuracy (transactions); accuracy, valuation, and allocation (balances) |\n| Rights and obligations | Rights and obligations (balances) |\n| Presentation and disclosure | Classification; presentation |\n\n**Cutoff** is the one left over. The AICPA names it for transactions. On the PCAOB's list, it is sorted by its effect on the year under audit: occurrence when something was recorded too early, and completeness when it was recorded too late.\n\nWhy would the standards differ at all? The labels are tools. Their job is to make sure that the auditor thinks of every way in which a number could be wrong. Both sets of standards let an auditor use other categories, as long as they cover the same possibilities.\n\nOn a question, look first for the word \"issuer\" or \"nonissuer,\" or for the name of the standards. It tells you which vocabulary the choices should use. Then check whether the assertion that you have in mind is on that list.\n\nSee [The PCAOB's Five Assertions](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-pcaobs-five-assertions).",
+      "followups": [
+        "Which standards apply to an audit of an issuer?",
+        "How is a late cutoff error classified by the PCAOB?",
+        "Do the two lists change the audit work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01910.mcq-explain-choices": 1,
+    "MCQ-AUD-01910.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01921",
+  "hash": "e54794166cc1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01921.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Understated; overstated.\" The payable was not on the books at year-end, and cost of goods sold was too low because the goods were counted but not recorded as purchases.\n\n**Understated; overstated.** This is the answer. Kodiak owned the goods when they arrived on December 30, so it owed $65,000 that day. Under a periodic system, cost of goods sold is beginning inventory plus purchases less ending inventory. Purchases are $65,000 too low, and ending inventory is right, so cost of goods sold is $65,000 too low and net income too high.\n\n**Understated; understated.** The payable is right. The slip is in the second step: leaving out a purchase feels as if it leaves out something good, but a purchase is a cost. A lower cost makes net income higher.\n\n**Overstated; overstated.** The effect on net income is right. But accounts payable would be overstated only if Kodiak had recorded a debt that it didn't owe yet. It left one out.\n\n**Understated; no effect.** This is the closest trap. If the goods had been left out of the count too, purchases and ending inventory would both be $65,000 too low, the two would cancel in cost of goods sold, and net income would be right. The stem says that the goods were **included** in the count, so only one side is wrong.\n\nWhen inventory is involved, always check both the count and the purchase records.",
+      "followups": [
+        "What if the goods had been left out of the count?",
+        "How does this error affect Year 2 net income?",
+        "Would a perpetual system change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01921.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests purchases cutoff, and why the count and the ledger have to agree about the same date.\n\nGoods that arrive near year-end enter the records by two routes. The **count** picks up whatever is in the building. The **purchase** is recorded when someone processes the bill. If the two use different dates, the statements hold half of a transaction.\n\nThe right date is when Kodiak became the owner. Under FOB destination, that is delivery, December 30, Year 1. So the inventory, the purchase, and the payable all belong in Year 1. Waiting for the bill is the usual cause of the error, and it isn't a valid reason.\n\nTo find the effect, use the periodic formula: beginning inventory + purchases - ending inventory = cost of goods sold.\n\n| | In the count | Not in the count |\n|---|---|---|\n| **Purchase recorded** | Right | Cost of goods sold too high |\n| **Purchase not recorded** | Cost of goods sold too low | Offsets: income right, balance sheet wrong |\n\nKodiak is in the lower left. Purchases are too low by $65,000, so cost of goods sold is too low and net income too high by the same amount, before taxes. Accounts payable is too low in both cells of the bottom row.\n\nThe error reverses in Year 2, when the purchase is recorded without the goods being new. Over two years the total is right, and each year alone is wrong.\n\nSee [Cutoff](/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#cutoff).",
+      "followups": [
+        "How does the auditor test purchases cutoff?",
+        "Who owns goods in transit under FOB shipping point?",
+        "Which assertion fails for accounts payable here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01921.mcq-explain-choices": 1,
+    "MCQ-AUD-01921.mcq-concept": 1
+  }
+}
