@@ -1,30 +1,7 @@
 {
-  "fancy-laptop": {
-    "shape": "square",
-    "shows": "One very large, very fancy laptop on a tiny wooden child's school desk that is almost too small for it. The laptop is shiny silver with a wide plain green screen and glowing green lights along its edges. Beside it on the desk stand a small cup of crayons and a small juice box, both plain. No words and no logo."
-  },
-  "holiday-party": {
-    "shape": "square",
-    "bears": [
-      "polar",
-      "brown",
-      "panda"
-    ],
-    "shows": "Three grown bears, a polar bear in a green sweater, a brown bear in a gray cardigan, and a giant panda in a white shirt, each in a small green paper party hat, stand around a round table with a big white cake, a plate of cookies, and three glasses of green punch, and laugh together. A string of green and white paper flags lies along the edge of the table. Nothing stands behind their heads. No words."
-  },
-  "own-approval": {
-    "shape": "square",
-    "bears": [
-      "brown"
-    ],
-    "shows": "A brown bear in a green cardigan sits alone at a small wooden desk. With its left paw it holds up a white form with plain gray lines, and with its right paw it presses a wooden rubber stamp down on that same form, looking pleased with itself. A second, empty chair stands across the desk. No words and no numbers."
-  },
-  "snack-tray": {
-    "shape": "square",
-    "shows": "A wooden tray on a tile with snacks for children: four small glasses of milk, a plate of orange slices, a green bowl of round crackers, and two bananas. No words."
-  },
-  "bad-crate": {
-    "shape": "square",
-    "shows": "Three open wooden crates of apples stand side by side on a tile of grass, well apart from each other. The two crates at the left and in the middle are full of shiny plain green apples, and in the crate at the right, some of the apples are brown and wrinkled. No bears and no words."
-  }
+  "fancy-laptop": {"shape": "square", "shows": "One very large, very fancy laptop on a tiny wooden child's school desk that is almost too small for it. The laptop is shiny silver with a wide plain green screen and glowing green lights along its edges. Beside it on the desk stand a small cup of crayons and a small juice box, both plain. No words and no logo."},
+  "holiday-party": {"shape": "square", "bears": ["polar", "brown", "panda"], "shows": "Three grown bears, a polar bear in a green sweater, a brown bear in a gray cardigan, and a giant panda in a white shirt, each in a small green paper party hat, stand around a round table with a big white cake, a plate of cookies, and three glasses of green punch, and laugh together. A string of green and white paper flags lies along the edge of the table. Nothing stands behind their heads. No words."},
+  "own-approval": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a green cardigan sits alone at a small wooden desk. With its left paw it holds up a white form with plain gray lines, and with its right paw it presses a wooden rubber stamp down on that same form, looking pleased with itself. A second, empty chair stands across the desk. No words and no numbers."},
+  "snack-tray": {"shape": "square", "shows": "A wooden tray on a tile with snacks for children: four small glasses of milk, a plate of orange slices, a green bowl of round crackers, and two bananas. No words."},
+  "bad-crate": {"shape": "square", "shows": "Three open wooden crates of apples stand side by side on a tile of grass, well apart from each other. The two crates at the left and in the middle are full of shiny plain green apples, and in the crate at the right, some of the apples are brown and wrinkled. No bears and no words."}
 }

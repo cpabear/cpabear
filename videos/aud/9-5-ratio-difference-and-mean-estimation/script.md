@@ -276,7 +276,7 @@ image chart-check 1:1 w=490
 [right]
 list plain
 - @h1 Medicare __@h12 pays Humana more__ // for a member who is sicker
-- @h2 In 2021, government auditors reported // on one contract: __@h22 about 256,000 members__
+- @h2 In 2021, government auditors reported // on __@h22 about 256,000 members__ of one contract
 - @h3 They tested __@h32* 200 members__
 --- @tab
 # They took it __@ti2 one group at a time__
@@ -309,7 +309,7 @@ text @dsp Humana __@dsp2=yellow* disagreed__ with the findings and questioned th
 text @nf It is an estimate, not __@nf2=yellow a finding of fraud__
 ```
 
-Here's a real one. It's a government audit of payments, not of financial statements, and [ti1] Humana disputed it. [h1] Medicare [h12] pays Humana more for a member who's sicker. [h2] In 2021, auditors reported on one of its contracts, with [h22] about 256,000 members. [h3] They looked at the medical records of [h32] 200 of them. [tab] And they went [ti2] one group at a time, by how sick the members were. [v3] Take the group with [v31] the highest risk scores. [v4] They tested 100 of those members, and Humana was overpaid by about $183,000. [v5] That's [v52] $1,827 a member. [v6] Times about 85,000 members, [v7] it's $155.6 million. [df] We'd call that [df2] the difference method. That's our name for it, and not the report's. [v8] Then they added the groups up. [v81] The lowest scores, [v82] the middle, [v83] and the highest. [v9] It comes to [v92] [ti4] $269 million. [rng] And there was [n1] a range, too. [n2] They asked for [ti3] the low end back, [n22] $197.7 million. [dsp] Humana [dsp2] disagreed with the findings, and with the way that they did the sample. [nf] And it's an estimate of overpayments, [nf2] not a finding of fraud.
+Here's a real one. It's a government audit of payments, not of financial statements, and [ti1] Humana disputed it. [h1] Medicare [h12] pays Humana more for a member who's sicker. [h2] In 2021, auditors reported on [h22] about 256,000 members in one of its contracts. [h3] They looked at the medical records of [h32] 200 of them. [tab] And they went [ti2] one group at a time, by how sick the members were. [v3] Take the group with [v31] the highest risk scores. [v4] They tested 100 of those members, and Humana was overpaid by about $183,000. [v5] That's [v52] $1,827 a member. [v6] Times about 85,000 members, [v7] it's $155.6 million. [df] We'd call that [df2] the difference method. That's our name for it, and not the report's. [v8] Then they added the groups up. [v81] The lowest scores, [v82] the middle, [v83] and the highest. [v9] It comes to [v92] [ti4] $269 million. [rng] And there was [n1] a range, too. [n2] They asked for [ti3] the low end back, [n22] $197.7 million. [dsp] Humana [dsp2] disagreed with the findings, and with the way that they did the sample. [nf] And it's an estimate of overpayments, [nf2] not a finding of fraud.
 
 ## The whole thing on one screen (recap)
 

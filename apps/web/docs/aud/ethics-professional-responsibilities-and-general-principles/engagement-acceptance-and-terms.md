@@ -25,6 +25,17 @@ Second, **management must acknowledge and understand its responsibilities**:
 
 Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline, unless law or regulation requires the audit.
 
+```drawing
+# One no is enough to decline, unless the law requires the audit
+text: Three questions before accepting an audit, in order. Is the framework acceptable? Does management accept all of its responsibilities? Will management allow enough work for an opinion? A no to any of them means that the firm declines, unless law or regulation requires the audit. With three yes answers, the firm goes on to judge the client.
+slide: aud/3.1/koala/2
+fork
+- Is the framework acceptable? | No > Decline
+- Does management accept all of its responsibilities? | No > Decline
+- Will management allow enough work for an opinion? | No > Decline
+- (end) Go on to judge the client
+```
+
 <MultipleChoice id="MCQ-AUD-00099">
 
 The owner-manager of Kodiak Partners, a nonissuer, asks Honeycomb & Hollow LLP to audit Kodiak's Year 1 financial statements, prepared under U.S. GAAP, which its bank has asked to see. He will sign an engagement letter but refuses to acknowledge responsibility for internal control, saying that controls are "what we pay the auditors for." No law or regulation requires Kodiak to be audited. What should the firm do?
@@ -67,6 +78,16 @@ AU-C 210 points the auditor to several factors: the **nature of the entity** (a 
 
 For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, AU-C 800 adds its own requirements, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
 
+```drawing
+# Each recognized framework has its own kind of entity
+text: Three kinds of entities and the frameworks presumed acceptable for their general purpose statements. For a business, U.S. GAAP from the FASB or IFRS from the IASB. For a state or a county, the GASB's standards. For a federal agency, the FASAB's standards.
+slide: aud/3.1/fit/2
+cards h=220
+- ![factory] A business ;; U.S. GAAP from the FASB, // or IFRS from the IASB
+- ![statehouse] A state or a county ;; The GASB's standards
+- ![government] A federal agency ;; The FASAB's standards
+```
+
 **Example:** Kodiak Partners prepares its financial statements on the basis it uses to file its federal income tax return. The statements go only to its partners and its bank, which accepts tax-basis statements. The tax basis is a special purpose framework that suits that purpose and those users, so the framework precondition can be met, and the audit follows AU-C 800 as well as the rest of GAAS.
 
 <MultipleChoice id="MCQ-AUD-00101">
@@ -96,6 +117,8 @@ Meeting the preconditions is necessary but not enough. The firm also considers:
 - **Competence and resources.** Whether the firm has the people, expertise, and time to do the work properly.
 - **Independence and ethics.** Whether the firm can meet all applicable independence requirements.
 
+Integrity comes first because an audit depends on what management tells the auditor, and the firm asks the same question about a client that it already has. In October 2024, EY resigned in the middle of its first audit of Super Micro Computer, which makes servers. Its letter said that new information "has led us to no longer be able to rely on management's and the Audit Committee's representations" ([Form 8-K, October 30, 2024](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000036/smci-20241024.htm)). Super Micro disagreed with the decision. In December 2024, it said that a special committee of its board had found ["no evidence of fraud or misconduct on the part of management or the Board of Directors"](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000044/pressrelease-specialcommit.htm). An auditor that cannot rely on management does not plan a larger audit. It leaves.
+
 ### Communicating With the Predecessor Auditor {/* #communicating-with-the-predecessor-auditor */}
 
 When an entity changes auditors, the **successor auditor** must communicate with the **predecessor auditor** before accepting the engagement. The successor first asks management to authorize the predecessor to respond fully, then asks the predecessor about matters that will help in the acceptance decision:
@@ -110,6 +133,19 @@ When an entity changes auditors, the **successor auditor** must communicate with
 The inquiries about fraud and noncompliance were made explicit by **SAS 147**, effective for periods beginning on or after June 30, 2023, which also requires the successor to document the inquiries and the predecessor's responses.
 
 The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement. Issuer audits follow the same sequence under AS 2610, which also requires the successor to make these inquiries before accepting the engagement.
+
+```drawing
+# The call comes before acceptance, and the workpapers after
+text: Four steps in order. First, the client allows the predecessor to answer. Second, the successor asks the predecessor. Third, the firm accepts or declines. Those three are required before acceptance. Fourth, after acceptance, the successor may review the predecessor's workpapers, which is optional.
+slide: aud/3.1/papers
+timeline 0..12 pad=0
+- 1.6 w=360 The client allows it ;; The predecessor may answer in full
+- 4.8 w=360 The successor asks ;; Integrity, fraud, disagreements, and why the change
+- 7.9 w=300 The firm decides ;; Accept or decline
+- 10.6 w=340 The successor may review the workpapers
+- span green 0..7.9 Before acceptance: required
+- span gray 7.9..12 After: optional
+```
 
 **Example:** Honeycomb & Hollow LLP, a CPA firm, is considering Honey Entertainment as a new audit client. With Honey Entertainment's permission, the engagement partner contacts the predecessor auditor, who reports that management refused to correct a material misstatement in the prior year and that the predecessor communicated a suspected fraud to the board. That information goes directly to management's integrity, and Honeycomb & Hollow decides not to accept the engagement.
 
@@ -216,6 +252,8 @@ AU-C 210 requires the letter to include:
 
 Letters commonly include other terms as well, such as fees and billing, the timing of fieldwork, the involvement of specialists or internal auditors, and arrangements with a predecessor auditor.
 
+Some cities publish these letters. When El Mirage, Arizona, engaged its auditor for the year ended June 30, 2025, the [engagement letter](https://public.destinyhosted.com/elmirdocs/2025/CC/20250617_330/2465_FY25_Audit_Engagement_Letter.pdf) went into the city council's papers. It lists 22 responsibilities of management, and it says that "an unavoidable risk that some material misstatements may not be detected exists, even though the audit is properly planned and performed in accordance with GAAS." Those are required terms. It also caps the fee for the financial audit at \$57,500, with an increase of at least 10% if the city's trial balance comes late or the audit needs more than 15 adjustments. A term like that is common, but optional.
+
 **Example:** Bear Co.'s engagement letter states that the firm will audit the financial statements in accordance with GAAS to express an opinion, that management is responsible for the financial statements and internal control under U.S. GAAP, and that an audit has inherent limitations. It also describes the expected report, sets out the fee schedule and fieldwork dates, and is signed by the engagement partner and Bear Co.'s CFO.
 
 <MultipleChoice id="MCQ-AUD-00106">
@@ -249,6 +287,28 @@ For a continuing client, the auditor does not have to issue a new engagement let
 **Example:** Grizzly Industries has used the same firm for five years. In year six, it acquires a business that doubles its size and adds a new segment. The auditor issues a revised engagement letter that reflects the larger scope.
 
 Issuer audits work differently. Under AS 1301, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**.
+
+```drawing
+# A private client's letter lasts until something changes
+text: Two rows for six years. Under the AICPA's standards, Grizzly Industries, a private company, gets an engagement letter in Year 1, a reminder of the terms in Years 2 to 5, and a revised letter in Year 6, when it doubles in size. Under the PCAOB's, an issuer's audit committee gets a letter in each of the six years.
+slide: aud/3.2/again
+svg h=420
+<g><text x="0" y="110" font-weight="500">Grizzly,</text><text x="0" y="154" font-weight="500">a private company</text><text x="0" y="332" font-weight="500">An issuer</text></g>
+<g><text class="ax" x="480" y="36" text-anchor="middle">Year 1</text><text class="ax" x="700" y="36" text-anchor="middle">Year 2</text><text class="ax" x="920" y="36" text-anchor="middle">Year 3</text><text class="ax" x="1140" y="36" text-anchor="middle">Year 4</text><text class="ax" x="1360" y="36" text-anchor="middle">Year 5</text><text class="ax" x="1580" y="36" text-anchor="middle">Year 6</text></g>
+<g><icon name="file-text" x="480" y="78" size="76" class="green" /><icon name="message-square" x="700" y="86" size="60" class="gray" /><icon name="message-square" x="920" y="86" size="60" class="gray" /><icon name="message-square" x="1140" y="86" size="60" class="gray" /><icon name="message-square" x="1360" y="86" size="60" class="gray" /><icon name="file-text" x="1580" y="78" size="76" class="green" /></g>
+<g><text x="480" y="210" text-anchor="middle">Letter</text><text x="1030" y="210" text-anchor="middle">A reminder, while nothing changes</text><text x="1580" y="210" text-anchor="middle">New letter</text></g>
+<g><icon name="file-text" x="480" y="282" size="76" class="green" /><icon name="file-text" x="700" y="282" size="76" class="green" /><icon name="file-text" x="920" y="282" size="76" class="green" /><icon name="file-text" x="1140" y="282" size="76" class="green" /><icon name="file-text" x="1360" y="282" size="76" class="green" /><icon name="file-text" x="1580" y="282" size="76" class="green" /></g>
+<g><text x="1030" y="412" text-anchor="middle">A letter to the audit committee every year</text></g>
+[phone]
+svg w=760 h=560
+<g><text x="0" y="36" font-weight="500">Grizzly, a private company</text></g>
+<g><icon name="file-text" x="50" y="62" size="72" class="green" /><icon name="message-square" x="182" y="71" size="54" class="gray" /><icon name="message-square" x="314" y="71" size="54" class="gray" /><icon name="message-square" x="446" y="71" size="54" class="gray" /><icon name="message-square" x="578" y="71" size="54" class="gray" /><icon name="file-text" x="710" y="62" size="72" class="green" /></g>
+<g><text x="0" y="190">Letter</text><text x="380" y="190" text-anchor="middle">A reminder</text><text x="760" y="190" text-anchor="end">New letter</text></g>
+<g><text class="ax" x="0" y="234">Year 1</text><text class="ax" x="380" y="234" text-anchor="middle">Years 2 to 5</text><text class="ax" x="760" y="234" text-anchor="end">Year 6</text></g>
+<g><text x="0" y="346" font-weight="500">An issuer</text></g>
+<g><icon name="file-text" x="50" y="372" size="72" class="green" /><icon name="file-text" x="182" y="372" size="72" class="green" /><icon name="file-text" x="314" y="372" size="72" class="green" /><icon name="file-text" x="446" y="372" size="72" class="green" /><icon name="file-text" x="578" y="372" size="72" class="green" /><icon name="file-text" x="710" y="372" size="72" class="green" /></g>
+<g><text x="380" y="502" text-anchor="middle">A letter to the audit committee</text><text x="380" y="546" text-anchor="middle">every year</text></g>
+```
 
 <MultipleChoice id="MCQ-AUD-00107">
 
@@ -297,6 +357,16 @@ A change is not justified when it is an attempt to avoid an unfavorable result, 
 
 If the auditor agrees to a justified change, the auditor and management agree on the new terms in writing. The report for the new engagement should **not mention** the original engagement, any procedures performed under it, or any scope limitation that led to the change. If the auditor does not agree and management will not let the original engagement continue, the auditor should withdraw where law or regulation permits, communicate the circumstances to those charged with governance, and consider whether there is any obligation to report them to others.
 
+```drawing
+# What happens after a client asks for less than an audit
+text: Two questions. Is there a reasonable justification for the change? If yes, both sides agree on new terms in writing. If not, will management let the audit go on? If yes, the auditor finishes the audit. If not, the auditor withdraws where the law permits, tells those charged with governance, and considers whether to report to others.
+slide: aud/3.2/deal/3
+flow
+- Is there a reasonable // justification? | Yes > New terms, in writing
+- Will management let // the audit go on? | Yes > Finish the audit
+- (end) Withdraw if the law permits, tell the board, and consider reporting it to others
+```
+
 **Example:** Partway through the audit of Polar Inc., the auditor finds significant problems with revenue recognition. Soon afterward, the CFO asks to convert the audit into a compilation. Because the request appears designed to keep the auditor from investigating further, there is no reasonable justification. The auditor refuses the change, discusses the matter with those charged with governance, and considers withdrawing from the engagement.
 
 <MultipleChoice id="MCQ-AUD-00109">
@@ -336,6 +406,19 @@ An auditor may change an audit to a lower level of service when there is reasona
 ### Changing to an Agreed-Upon Procedures Engagement {/* #changing-to-an-agreed-upon-procedures-engagement */}
 
 The rule that the new report does not mention procedures performed under the original engagement has one exception. When an audit is changed to an **agreed-upon procedures** engagement, the report lists the procedures performed and the findings, because that is what an agreed-upon procedures report is. So if work the auditor did before the change, such as confirming receivables, is among the procedures the engaging party agrees to, the report describes that procedure and its findings like any other. The report still does not refer to the original audit engagement or describe the work as audit procedures, and it expresses no opinion.
+
+```drawing
+# Only one of the two new reports lists the work already done
+text: Two reports after a change from an audit. A review report does not mention the audit, the procedures performed, or a scope limitation. An agreed-upon procedures report lists each agreed procedure and its findings, even one performed before the change, but it does not mention the audit and gives no opinion.
+slide: aud/3.2/deal/2
+buckets h=190
+- ![report] The audit becomes a review
+  - Says nothing about the work already done
+  - Does not mention the audit
+- ![magnifier] The audit becomes // agreed-upon procedures
+  - __Lists each agreed procedure__ and its findings
+  - Does not mention the audit
+```
 
 The change itself is judged the same way as any other: the auditor needs reasonable justification, such as a change in what the users of the report need. The new engagement then follows the attestation standard for agreed-upon procedures, AT-C 215, which calls for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose.
 

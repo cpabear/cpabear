@@ -43,6 +43,19 @@ Evidence from prior-year **substantive procedures** rarely helps with this year'
 
 **Example:** In the Year 1 audit of Grizzly Inc., the auditor confirmed a \$900,000 receivable from a major customer and obtained an attorney's opinion on the legal structure of Grizzly's receivables financing arrangement. By the end of Year 2 the customer has paid that balance and owes \$1,100,000 for new sales, so last year's confirmation says nothing about the Year 2 balance. The attorney's opinion may still be relevant if the arrangement has not changed, which the auditor checks by reading the current agreement.
 
+```drawing
+# Only one piece of last year's evidence can still help
+text: Two pieces of evidence from Grizzly's Year 1 audit. A customer confirmed that it owed $900,000, but it has paid that and owes $1,100,000 for new sales, so the confirmation says nothing about Year 2. An attorney's opinion on the financing arrangement may still help if the agreement has not changed.
+slide: aud/7.1/old
+buckets h=200
+- ![envelope] A confirmation of $900,000
+  - The customer has paid it, // and owes $1,100,000 for new sales
+  - __=yellow No evidence__ about Year 2
+- ![lawyer] An attorney's opinion
+  - Has the agreement changed?
+  - If not, it __may still help__
+```
+
 <MultipleChoice id="MCQ-AUD-00446">
 
 In the Year 2 audit of Grizzly Inc., the auditor wants to use items from its Year 1 audit documentation as evidence. Grizzly replaced its accounting system in March, Year 2, and the auditor has read Grizzly's current agreements. Which item is most likely to remain relevant audit evidence for Year 2?
@@ -189,7 +202,95 @@ Evidence is **reliable** when it can be trusted. SAS 142 directs the auditor to 
 | **Form** | Documentary (paper or electronic) | Oral |
 | **Original vs. copy** | Original documents | Copies, scans, or other transformed versions |
 
+The factors work together. Suppose Bear Co.'s books say that Panda Industries owes it \$240,000. The auditor could collect six pieces of evidence for that one balance, and each is generally more reliable than the one before it:
+
+```drawing
+# Six pieces of evidence, from the least to the most reliable
+text: Six pieces of evidence for Panda's $240,000 balance, from the least to the most reliable. The controller's word, which is oral. The controller's spreadsheet, which is written. Bear Co.'s ledger, kept under good controls. A scan of a letter that Panda signed, which comes from outside. The signed original of the letter. A reply that Panda sends directly to the auditor.
+slide: aud/7.1/order/2
+svg h=640
+<column x="40" y="438" width="200" height="40" class="gray" />
+<picture name="controller-says" x="140" y="432" width="150" height="150" />
+<text class="sm" x="140" y="528" text-anchor="middle" font-weight="500">Controller's<tspan x="140" dy="42">word</tspan></text>
+<text class="sm" x="140" y="626" text-anchor="middle">Oral</text>
+<column x="320" y="382" width="200" height="96" class="gray" />
+<picture name="typed-sheet" x="420" y="376" width="150" height="150" />
+<text class="sm" x="420" y="528" text-anchor="middle" font-weight="500">Controller's<tspan x="420" dy="42">spreadsheet</tspan></text>
+<text class="sm" x="420" y="626" text-anchor="middle">Written</text>
+<column x="600" y="326" width="200" height="152" class="gray" />
+<picture name="ledger" x="700" y="320" width="150" height="150" />
+<text class="sm" x="700" y="528" text-anchor="middle" font-weight="500">Bear Co.'s<tspan x="700" dy="42">ledger</tspan></text>
+<text class="sm" x="700" y="626" text-anchor="middle">Good controls</text>
+<column x="880" y="270" width="200" height="208" class="gray" />
+<picture name="big-copier" x="980" y="264" width="150" height="150" />
+<text class="sm" x="980" y="528" text-anchor="middle" font-weight="500">Scan of<tspan x="980" dy="42">Panda's letter</tspan></text>
+<text class="sm" x="980" y="626" text-anchor="middle">From outside</text>
+<column x="1160" y="214" width="200" height="264" class="gray" />
+<picture name="letter" x="1260" y="208" width="150" height="150" />
+<text class="sm" x="1260" y="528" text-anchor="middle" font-weight="500">The signed<tspan x="1260" dy="42">original</tspan></text>
+<text class="sm" x="1260" y="626" text-anchor="middle">Not a copy</text>
+<column x="1440" y="158" width="200" height="320" class="green" />
+<picture name="mailbox" x="1540" y="152" width="150" height="150" />
+<text class="sm" x="1540" y="528" text-anchor="middle" font-weight="500">Reply from<tspan x="1540" dy="42">Panda</tspan></text>
+<text class="sm" x="1540" y="626" text-anchor="middle">Sent directly</text>
+<path d="M20 479.5H1660" stroke="var(--text)" stroke-width="3" />
+[phone]
+svg h=720
+<picture name="controller-says" x="55" y="104" width="104" height="104" />
+<text x="140" y="42">The controller's word</text>
+<bar x="140" y="62" width="70" height="36" class="gray" />
+<picture name="typed-sheet" x="55" y="224" width="104" height="104" />
+<text x="140" y="162">The controller's spreadsheet</text>
+<bar x="140" y="182" width="176" height="36" class="gray" />
+<picture name="ledger" x="55" y="344" width="104" height="104" />
+<text x="140" y="282">Bear's ledger, with good controls</text>
+<bar x="140" y="302" width="282" height="36" class="gray" />
+<picture name="big-copier" x="55" y="464" width="104" height="104" />
+<text x="140" y="402">A scan of Panda's letter</text>
+<bar x="140" y="422" width="388" height="36" class="gray" />
+<picture name="letter" x="55" y="584" width="104" height="104" />
+<text x="140" y="522">The signed original</text>
+<bar x="140" y="542" width="494" height="36" class="gray" />
+<picture name="mailbox" x="55" y="704" width="104" height="104" />
+<text x="140" y="642">A reply sent to the auditor</text>
+<bar x="140" y="662" width="600" height="36" class="green" />
+```
+
 **Example:** A bank confirmation that Polar Inc.'s bank sends directly to the auditor is more reliable than a bank statement handed over by Polar's accounting staff. The confirmation comes from an independent source and reaches the auditor directly.
+
+Satyam, a large technology company in India, shows why the route matters. It reported more than \$1 billion in cash at six banks, and in January 2009 its chairman admitted that it had about \$70 million. Its auditor had asked the banks, but it gave the requests to Satyam to mail and took the replies back from Satyam, the PCAOB said in a [2011 order](https://pcaobus.org/Enforcement/Decisions/Documents/PW_India.pdf) that was settled without admitting or denying the findings. Some branches also wrote to the auditor directly. Those replies showed far less, and the team did not find out why. In 2008, two branches of the same bank seemed to disagree completely:
+
+```drawing
+# Two replies about Satyam's deposits at one bank in 2008
+text: Two replies about Satyam's deposits at one bank in 2008. The reply that came to the auditor through the company showed about $176 million. The reply that came straight from the bank showed none.
+slide: aud/7.1/hook/3
+svg h=480
+<picture name="bank" x="150" y="400" width="250" height="250" />
+<picture name="audit" x="1530" y="405" width="280" height="280" />
+<road y="130" from="320" to="1360" around="840" />
+<picture name="office" x="840" y="214" width="190" height="200" />
+<text x="840" y="272" text-anchor="middle">Through the company</text>
+<text x="1160" y="96" text-anchor="middle" font-weight="500">About $176 million</text>
+<road y="380" from="320" to="1360" class="green" />
+<text x="840" y="446" text-anchor="middle">Straight from the bank</text>
+<text x="1160" y="346" text-anchor="middle" font-weight="500">None</text>
+<text x="150" y="458" text-anchor="middle">The bank</text>
+<text x="1530" y="458" text-anchor="middle">The auditor</text>
+[phone]
+svg h=600
+<picture name="bank" x="90" y="330" width="170" height="170" />
+<picture name="audit" x="672" y="334" width="176" height="180" />
+<text x="90" y="384" text-anchor="middle">The bank</text>
+<text x="672" y="384" text-anchor="middle">The auditor</text>
+<picture name="office" x="380" y="142" width="130" height="140" />
+<road curve="110 150 130 80 220 70 296 70" />
+<road curve="464 70 540 70 640 80 660 144" />
+<text x="380" y="192" text-anchor="middle">Through the company</text>
+<text x="380" y="240" text-anchor="middle" font-weight="500">About $176 million</text>
+<road curve="110 416 150 480 600 480 650 416" class="green" />
+<text x="380" y="524" text-anchor="middle">Straight from the bank</text>
+<text x="380" y="572" text-anchor="middle" font-weight="500">None</text>
+```
 
 The auditor is not expected to be an expert in authenticating documents and is not required to authenticate them. But if conditions suggest a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further.
 
@@ -234,6 +335,21 @@ A single procedure often gives evidence about more than one assertion, but stron
 So the auditor plans its evidence assertion by assertion. For each relevant assertion of a material account, it asks which procedure gives relevant evidence, and it counts that evidence only toward the assertion it addresses. Gaps are easy to miss when one procedure has produced a lot of clean results.
 
 **Example:** Bear Co.'s auditor confirms 40 customer balances, and every customer agrees with Bear's records. That is strong evidence that the receivables **exist**. But a customer can confirm a balance it has no means of paying, so the confirmations say little about **valuation**. Because several of the confirmed balances are more than 120 days past due, the auditor still examines cash received after year-end and evaluates Bear's allowance for credit losses.
+
+```drawing
+# What do 40 confirmed balances tell Bear's auditor?
+text: Three questions about Bear's receivables. Do they exist? Yes, because all 40 customers agreed. Will the customers pay? The confirmations can't tell, so look at cash received after year-end and at the allowance. Is a balance missing? The confirmations can't tell, because a receivable that was never recorded is never confirmed.
+slide: aud/7.1/relevant/2
+buckets h=200
+- ![letter] Do they exist?
+  - __Yes__: all 40 agreed
+- ![unpaid-chairs] Will the customers pay?
+  - The replies can't tell
+  - Look at later cash receipts, // and at the allowance
+- ![ledger] Is a balance missing?
+  - The replies can't tell
+  - What was never recorded // is never confirmed
+```
 
 <MultipleChoice id="MCQ-AUD-00453">
 
@@ -312,7 +428,27 @@ The seven types of audit procedures are inspection, observation, external confir
 
 Inquiry is used throughout the audit, but inquiry alone rarely provides sufficient appropriate evidence; the auditor corroborates the answers with other procedures. Good inquiry is a skill. The auditor asks open questions, listens for answers that are vague, inconsistent, or rehearsed, and asks follow-up questions to understand the person's perspective and motives. Some of the most useful answers come from people **outside the accounting function**, such as sales staff, warehouse supervisors, or in-house lawyers, because they see the transactions before they become accounting entries.
 
+```drawing
+# Accounting is the last to see a sale
+text: Four steps of one sale and who sees each. The deal, which the sales staff make. The contract, which the in-house lawyers read. The shipment, which the warehouse sends. The entry, which accounting makes, last of all.
+slide: aud/7.3/who/2
+svg h=300
+<trail y="170" stops="210, 630, 1050, 1470" />
+<icon name="handshake" x="210" y="70" size="60" /><text x="210" y="238" text-anchor="middle" font-weight="500">The deal</text><text x="210" y="288" text-anchor="middle">Sales staff</text>
+<icon name="file-text" x="630" y="70" size="60" /><text x="630" y="238" text-anchor="middle" font-weight="500">The contract</text><text x="630" y="288" text-anchor="middle">In-house lawyers</text>
+<icon name="truck" x="1050" y="70" size="60" /><text x="1050" y="238" text-anchor="middle" font-weight="500">The shipment</text><text x="1050" y="288" text-anchor="middle">Warehouse supervisors</text>
+<icon name="notebook-pen" x="1470" y="70" size="60" /><text x="1470" y="238" text-anchor="middle" font-weight="500">The entry</text><text x="1470" y="288" text-anchor="middle">Accounting</text>
+[phone]
+list numbers
+- The deal ;; Sales staff
+- The contract ;; In-house lawyers
+- The shipment ;; Warehouse
+- The entry ;; Accounting
+```
+
 **Example:** In a casual conversation, a Grizzly Inc. sales manager mentions that two large customers "can send back anything they don't sell." The controller has said all sales are final. The auditor follows up by asking which customers have such terms, how often goods come back, and who approved the arrangement, then inspects the customer contracts and post-year-end returns. The answers bear directly on whether revenue was recognized too early.
+
+Asking a good question is only half of the work. Each year from 2007 to 2010, after its books were closed, the oil services company Weatherford made one more entry that cut its income taxes by \$100 million to \$154 million. Someone reviewing the first of those audits wrote, "I do not mean to sound like a broken record, but I am not following this." The auditors asked the company. In a [2016 order](https://www.sec.gov/litigation/admin/2016/34-79109.pdf), settled without admitting or denying the findings, the SEC found that they accepted what they were told "without any corroborating documents," and that nothing supported the entries.
 
 <MultipleChoice id="MCQ-AUD-00456">
 
@@ -342,6 +478,29 @@ Whatever procedure the auditor uses, it must decide which items to apply it to. 
 | **Audit sampling** | A large population about which the auditor wants a conclusion without testing every item | The population, by projecting the sample's results, with sampling risk |
 
 The distinction that matters most is between specific items and sampling. Confirming every receivable over \$100,000 is efficient and often wise, but it is not sampling: the results describe those balances and nothing else. If the remaining balances could hold a material misstatement, the auditor obtains evidence about them separately, for example by sampling them or by performing substantive analytical procedures. [Audit Sampling Concepts](../audit-sampling/audit-sampling-concepts.md) covers sampling itself.
+
+Suppose that a company has 40 receivables, and 4 of them are over \$100,000:
+
+```drawing
+# Three ways to choose from 40 receivables
+text: Three grids of the same 40 receivables. When the auditor selects all 40, the results describe all 40. When it selects the 4 over $100,000, the results describe only those 4. When it draws a sample of 8 and projects the results, they describe all 40.
+slide: aud/7.2/pick
+svg h=400
+<many name="receipt-text" count="40" across="8" x="0" y="6" size="40" step="56" green="1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40" />
+<text x="0" y="338" font-weight="500">All 40</text><text x="0" y="386" class="ax">The results describe all 40</text>
+<many name="receipt-text" count="40" across="8" x="590" y="6" size="40" step="56" green="4 11 22 37" />
+<text x="590" y="338" font-weight="500">The 4 over $100,000</text><text x="590" y="386" class="ax">The results describe those 4</text>
+<many name="receipt-text" count="40" across="8" x="1180" y="6" size="40" step="56" green="2 9 13 18 24 27 33 40" />
+<text x="1180" y="338" font-weight="500">A sample of 8</text><text x="1180" y="386" class="ax">The results project to all 40</text>
+[phone]
+svg h=590
+<many name="receipt-text" count="40" across="20" x="0" y="4" size="28" step="38.4" green="1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40" />
+<text x="0" y="124" font-weight="500">All 40</text><text x="0" y="168" class="ax">The results describe all 40</text>
+<many name="receipt-text" count="40" across="20" x="0" y="209" size="28" step="38.4" green="4 11 22 37" />
+<text x="0" y="329" font-weight="500">The 4 over $100,000</text><text x="0" y="373" class="ax">The results describe those 4</text>
+<many name="receipt-text" count="40" across="20" x="0" y="414" size="28" step="38.4" green="2 9 13 18 24 27 33 40" />
+<text x="0" y="534" font-weight="500">A sample of 8</text><text x="0" y="578" class="ax">The results project to all 40</text>
+```
 
 **Example:** Kodiak Partners recorded six additions to property and equipment during the year, totaling \$4.8 million. The auditor vouches all six to invoices and title documents. For Kodiak's 9,000 customer balances, the auditor confirms the 20 largest and draws a sample from the rest.
 
@@ -390,9 +549,69 @@ The direction in which the auditor tests determines which assertion the test add
 | **Vouching** | Recorded entries (ledgers, journals) | Supporting documents | Is this recorded item real? | Existence or occurrence |
 | **Tracing** | Source documents | Recorded entries | Was this real event recorded? | Completeness |
 
+A sale leaves a trail from the customer's order to the general ledger. What matters is the end that the auditor starts from:
+
+```drawing
+# One trail, and two directions to test it
+text: The trail of one sale, from the source documents (the customer's order, the shipping document, and the sales invoice) to the books (the sales journal and the general ledger). Tracing goes forward from the documents to the books and tests completeness. Vouching goes back from the books to the documents and tests occurrence, or existence for a balance.
+slide: aud/7.2/hook
+svg h=580
+<arrow x="112" y="0" width="1456" class="green" text="Tracing goes forward: was it recorded? ;; Completeness" />
+<trail y="224" stops="150, 495, 840, 1185, 1530" />
+<icon name="shopping-cart" x="150" y="132" size="56" /><text x="150" y="288" text-anchor="middle">Customer's<tspan x="150" dy="44">order</tspan></text>
+<icon name="truck" x="495" y="132" size="56" /><text x="495" y="288" text-anchor="middle">Shipping<tspan x="495" dy="44">document</tspan></text>
+<icon name="receipt-text" x="840" y="132" size="56" /><text x="840" y="288" text-anchor="middle">Sales<tspan x="840" dy="44">invoice</tspan></text>
+<icon name="notebook-pen" x="1185" y="132" size="56" /><text x="1185" y="288" text-anchor="middle">Sales<tspan x="1185" dy="44">journal</tspan></text>
+<icon name="book-text" x="1530" y="132" size="56" /><text x="1530" y="288" text-anchor="middle">General<tspan x="1530" dy="44">ledger</tspan></text>
+<path d="M50 372H940" stroke="var(--green)" stroke-width="4" stroke-linecap="round" />
+<text x="495" y="426" text-anchor="middle" font-weight="500">Source documents</text>
+<path d="M1085 372H1630" stroke="var(--quiet)" stroke-width="4" stroke-linecap="round" />
+<text x="1358" y="426" text-anchor="middle" font-weight="500">The books</text>
+<arrow x="112" y="480" width="1456" class="gray" way="back" text="Vouching goes back: is it real? ;; Occurrence, or existence" />
+[phone]
+svg h=520
+<arrow x="0" y="0" width="760" class="green" text="Tracing ;; Tests completeness" />
+<trail y="224" stops="110, 380, 650" />
+<icon name="truck" x="110" y="132" size="56" /><text x="110" y="288" text-anchor="middle">Shipping<tspan x="110" dy="44">document</tspan></text>
+<icon name="receipt-text" x="380" y="132" size="56" /><text x="380" y="288" text-anchor="middle">Sales<tspan x="380" dy="44">invoice</tspan></text>
+<icon name="notebook-pen" x="650" y="132" size="56" /><text x="650" y="288" text-anchor="middle">Sales<tspan x="650" dy="44">journal</tspan></text>
+<arrow x="0" y="400" width="760" class="gray" way="back" text="Vouching ;; Tests occurrence" />
+```
+
 **Vouching example:** The auditor selects 25 sales from Polar Inc.'s sales journal and examines the related shipping documents and customer orders. This tests whether recorded sales actually **occurred**.
 
+Vouching can go past the documents to the thing itself. Evergrande was one of China's largest property developers. In 2019 and 2020, according to the [Boston Globe](https://www.bostonglobe.com/2024/09/13/business/china-hands-pwc-6-month-ban-fine-over-audit-collapsed-developer-evergrande/), it reported almost \$80 billion too much revenue. Its auditor had records of visits to the building sites. In 2024, [China's securities regulator](https://www.csrc.gov.cn/csrc/c100028/c7506541/content.shtml) said that about 88% of those records did not match what had really been done, and that the auditor had let the company swap some sites and leave out others. Some projects that the auditor had passed as ready for buyers were still, in the Globe's translation of the regulator's words, "a piece of vacant land." A test like this works only when the auditor chooses the items and does the looking.
+
 **Tracing example:** The auditor selects 25 shipping documents from Grizzly Inc.'s shipping log and traces each one forward to the sales journal and general ledger. This tests whether all shipments were recorded, the **completeness** assertion.
+
+The books cannot show what was taken out of them. Livent put on Broadway musicals in the 1990s. In a [1999 order](https://www.sec.gov/litigation/admin/34-40937), to which the company agreed without admitting or denying the findings, the SEC found that at the end of each quarter it removed some of its bills from the general ledger, "literally erasing them from the company's books," and put them back in the next quarter as if they were new. By the SEC's count, that made its expenses for fiscal 1996 about \$18 million too low. Vouching every expense in that ledger could not have turned up a missing bill, because a missing bill is not there to be picked.
+
+So each direction finds one kind of mistake and misses the other. Suppose these are the last sales of Polar Inc.'s year:
+
+```drawing
+# Vouching finds the extra sale, and tracing the missing one
+text: Polar's shipping documents beside its sales journal. Sales to Cub Entertainment, Grizzly Inc., and Sloth Security are in both. A $9,600 sale to Kodiak Partners is in the journal with no shipping document, and vouching finds it. A shipment to Panda Industries on December 30 is not in the journal, and tracing finds it.
+slide: aud/7.2/trace/2
+svg h=500
+<text x="0" y="40" font-weight="500">Shipping documents</text><text x="1010" y="40" font-weight="500">Polar's sales journal</text>
+<path class="gr" d="M0 70H620M1010 70H1680" />
+<text x="0" y="130">Cub Entertainment</text><text x="620" y="130" text-anchor="end" class="ax">December 28</text><text x="1010" y="130">Cub Entertainment</text><text x="1680" y="130" text-anchor="end">$4,200</text><path d="M670 117H960" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="214">Grizzly Inc.</text><text x="620" y="214" text-anchor="end" class="ax">December 29</text><text x="1010" y="214">Grizzly Inc.</text><text x="1680" y="214" text-anchor="end">1,900</text><path d="M670 201H960" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="298" class="ax">No document</text><text x="1010" y="298">Kodiak Partners</text><text x="1680" y="298" text-anchor="end">9,600</text><text x="815" y="298" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Vouching finds it</text>
+<text x="0" y="382">Panda Industries</text><text x="620" y="382" text-anchor="end" class="ax">December 30</text><text x="1010" y="382" class="ax">Not recorded</text><text x="815" y="382" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Tracing finds it</text>
+<text x="0" y="466">Sloth Security</text><text x="620" y="466" text-anchor="end" class="ax">December 31</text><text x="1010" y="466">Sloth Security</text><text x="1680" y="466" text-anchor="end">2,700</text><path d="M670 453H960" stroke="var(--line)" stroke-width="4" />
+[phone]
+svg h=560
+<text x="0" y="40" font-weight="500">Shipments</text><text x="430" y="40" font-weight="500">Sales journal</text>
+<path class="gr" d="M0 66H330M430 66H760" />
+<text x="0" y="122">Cub</text><text x="330" y="122" text-anchor="end" class="ax">Dec. 28</text><text x="430" y="122">Cub</text><text x="760" y="122" text-anchor="end">$4,200</text>
+<text x="0" y="196">Grizzly</text><text x="330" y="196" text-anchor="end" class="ax">Dec. 29</text><text x="430" y="196">Grizzly</text><text x="760" y="196" text-anchor="end">1,900</text>
+<text x="0" y="270" class="ax">No document</text><text x="430" y="270">Kodiak</text><text x="760" y="270" text-anchor="end">9,600</text>
+<text x="380" y="324" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Vouching finds it</text>
+<text x="0" y="400">Panda</text><text x="330" y="400" text-anchor="end" class="ax">Dec. 30</text><text x="430" y="400" class="ax">Not recorded</text>
+<text x="380" y="454" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Tracing finds it</text>
+<text x="0" y="530">Sloth</text><text x="330" y="530" text-anchor="end" class="ax">Dec. 31</text><text x="430" y="530">Sloth</text><text x="760" y="530" text-anchor="end">2,700</text>
+```
 
 :::danger[Common Exam Trap]
 

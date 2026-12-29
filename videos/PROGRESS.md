@@ -2,7 +2,7 @@
 
 As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 98 AUD scripts are in it now,** each checked by a second reader, and 307 of them wait for Rob: the owner asked for no voice yet. In 43 AUD videos, some pictures are still being made, and a gray box stands in for each: 0.1, 1.1, 1.3, 1.4, 2.1, 2.2, 2.5, 2.6, 2.7, 3.3, 3.4, 3.6, 4.1, 4.2, 4.3, 4.5, 5.1, 5.2, 5.5, 6.3, 6.5, 6.6, 7.1, 7.2, 8.5, 8.6, 8.7, 9.2, 9.4, 10.2, 10.3, 10.5, 11.4, 11.5, 11.6, 12.6, 13.2, 13.4, 13.5, 14.1, 15.3, 15.5, 15.6. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 98 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 307 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
@@ -37,6 +37,7 @@ New words that the project's owner has asked for, to be recorded together, once 
 |---|---|---|---|---|---:|
 | FAR 2.3 | `qualify`, at `[six]` | There are six of those tests. In short, management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. | There are six of those tests, and all six must be met. Management has committed to a plan, the business is ready to sell and is being marketed at a fair price, and a sale within a year is probable. The company is already looking for a buyer, and the plan isn't likely to change. Cue the fifth card at "looking for a buyer" and the sixth at "the plan isn't likely", in place of `@more+0.7` and `@more+1.8`. | All six tests must be met, and the voice names only four. It adds about 8 seconds | $0.01 |
 | FAR 2.3 | `real`, at `[sli]` | Next to that, a $9 billion sale is a sliver, | Next to that, $9 billion is a very small amount, | "Sliver" is hard for a viewer who learned English later | $0.02 |
+| AUD 12.3 | `kodak`, at `[ko]` | In August 2025, Kodak, the film and camera company, had $155 million in cash, and a lot of debt to deal with. | In August 2025, Kodak, the film and camera company, reported $155 million in cash, and it had a lot of debt to deal with. | That was its cash on June 30, as it reported in August. The slide says so already | $0.02 |
 
 The three pilots also say some years as "two thousand twenty-three" rather than "twenty twenty-three" (`years: as recorded` in the README). That is right too, so it waits until those passages are recorded for another reason. REG 5.1's 1990 and 1997 were recorded again on December 28, 2026.
 
@@ -93,9 +94,9 @@ These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. Tha
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 8,900 |
 | 1. Foundations | 4 of 4 | 1.1, 1.2, 1.3, 1.4 | 34,700 |
-| 2. Ethics and independence | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 58,200 |
+| 2. Ethics and independence | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 58,300 |
 | 3. Accepting, documenting, and communicating | 7 of 7 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 | 58,600 |
-| 4. Planning and materiality | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 54,400 |
+| 4. Planning and materiality | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 54,500 |
 | 5. Risk, fraud, and the law | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 51,600 |
 | 6. Internal control | 10 of 10 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10 | 84,900 |
 | 7. Evidence and data | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 58,300 |

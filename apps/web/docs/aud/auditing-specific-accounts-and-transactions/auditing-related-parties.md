@@ -15,7 +15,40 @@ Under ASC 850, related parties include the entity's affiliates and equity method
 
 Importance alone does not make a party related. A customer that buys much of the entity's output, a bank that lends to it on ordinary terms, and a shareholder that owns 10% or less of the voting interests and has no other means of influence are not related parties unless they can significantly influence the entity's policies. Heavy dependence on one customer is a concentration that may call for disclosure under other guidance, not a related party relationship. A company that a member of management controls is different: that person's influence over both companies could keep them from dealing at arm's length, so the company is a related party.
 
+```drawing
+# Being important does not make a party related
+text: Four pictures. A customer that buys much of the output is not related, and neither is a bank that lends on ordinary terms. An owner with 12% of the votes is related, and so is the pension plan that management runs.
+slide: aud/11.6/who
+cards h=200
+- ![supermarket] A big customer ;; Not related
+- ![bank] The bank ;; Not related
+- ![shares] An owner with 12% ;; __Related__
+- ![retired] The pension plan ;; __Related__
+```
+
 The financial statements must disclose material related party transactions: the nature of the relationship, a description of the transactions, the dollar amounts, and the balances owed at year-end. A disclosure may say that a transaction was made on terms equivalent to an arm's-length transaction only if management can substantiate that claim.
+
+Suppose that Bear Co. buys \$2,000,000 of parts during the year from a supplier that its CEO owns, and still owes \$300,000 of it at year-end:
+
+```drawing
+# Bear's note gives four facts
+text: A page from Bear Co.'s notes, with four lines. The relationship: a supplier that Bear's CEO owns. The transactions: purchases of parts. The amount: $2,000,000. The balance owed at year-end: $300,000.
+slide: aud/11.6/note
+[left 62]
+doc Note 9: Related parties ;; Bear Co.
+- Relationship | A supplier that the CEO owns
+- Transactions | Purchases of parts
+- Amount | $2,000,000
+- Owed at year-end | $300,000
+[right]
+image notes 1:1 w=320
+[phone]
+doc Note 9: Related parties ;; Bear Co.
+- Relationship | A supplier that the CEO owns
+- Transactions | Purchases of parts
+- Amount | $2,000,000
+- Owed at year-end | $300,000
+```
 
 <MultipleChoice id="MCQ-AUD-00793">
 
@@ -39,6 +72,8 @@ ASC 850 defines related parties by control and influence: affiliates, equity met
 Two rules adjust the disclosure requirement at its edges, one in each direction.
 
 Some related party transactions need no disclosure. In consolidated financial statements, transactions between the parent and its subsidiaries are eliminated, so they are not disclosed there: a sale from Bear Co. to its wholly owned subsidiary never reaches the consolidated income statement. ASC 850 also excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business, such as officers' salaries and travel reimbursements, although PCAOB standards still require an issuer's auditor to understand the company's arrangements with its executive officers, as the next section explains. Transactions with an equity method investee are not eliminated this way, so material ones are disclosed.
+
+An issuer's proxy statement follows a rule of its own, and pay is not left out of it. The SEC requires a company to tell shareholders about dealings of more than \$120,000 with its executives and their families, and a relative's job can be one. In March 2024, the [SEC found](https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf) that Skechers, the shoe company, had not reported several family ties, including a relative who earned \$486,790 in 2021. The SEC did not say that the pay was too high, only that shareholders should have been told. Skechers paid \$1.25 million, without admitting or denying the findings.
 
 Other relationships need disclosure even without transactions. When the entity and another company are under common ownership or management control, and that control could make the entity's results or financial position significantly different from what they would be if the two were independent, the notes disclose the nature of the control relationship even if the two companies did no business with each other during the year. The owner could, for example, steer customers or opportunities from one company to the other at any time.
 
@@ -99,6 +134,61 @@ Inquiry alone is not enough, because the risk is precisely that management will 
 Two kinds of transactions deserve special attention. **Significant unusual transactions** are those outside the normal course of business or otherwise unusual because of their timing, size, or nature, such as a large sale in the last week of the year with extended payment terms. The auditor evaluates their business purpose, because a transaction with no sensible business rationale may involve an undisclosed related party or be designed to misstate the financial statements. Under PCAOB standards, the auditor must also obtain an understanding of the company's financial relationships and transactions with its **executive officers**, such as employment and bonus arrangements, loans, and special perquisites, by reading employment contracts and the proxy statement, for example.
 
 Other warning signs include prices or terms far from market (a loan to an officer at no interest, a purchase at twice the going rate), complex structures or entities with no apparent economic substance, and sales to or purchases from parties that share an address, owner, or officer with the entity.
+
+Suppose that Honey Entertainment, which runs movie theaters, sells 40 old projectors to a company called Juniper LLC for \$600,000. They were on its books at \$150,000, so the sale adds a gain of \$450,000. The auditor reads the agreement line by line and asks whether a stranger would have signed it:
+
+```drawing
+# Every line of Honey's sale raises a question
+text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. The CEO signed, and nobody else approved it.
+slide: aud/11.6/strange
+svg h=580
+<rect x="10" y="2" width="820" height="562" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="50" y="70" font-weight="500">Sale agreement</text><path d="M50 104H790" stroke="var(--line)" stroke-width="3" />
+<text x="50" y="178">Date</text><text x="790" y="178" text-anchor="end">December 29</text>
+<text x="50" y="262">Price</text><text x="790" y="262" text-anchor="end">$600,000</text>
+<text x="50" y="346">Payment</text><text x="790" y="346" text-anchor="end">In 18 months, no interest</text>
+<text x="50" y="430">Buyer</text><text x="790" y="430" text-anchor="end">Juniper LLC</text>
+<text x="50" y="514">Signed by</text><text x="790" y="514" text-anchor="end">The CEO</text>
+<text x="900" y="178">Two days before year-end</text>
+<text x="900" y="262">A dealer would pay about $200,000</text>
+<text x="900" y="346">Nobody has paid anything yet</text>
+<text x="900" y="430">Formed in November</text>
+<text x="900" y="514">Nobody else approved it</text>
+[phone]
+list
+- December 29 ;; Two days before year-end
+- A price of $600,000 ;; A dealer would pay about $200,000
+- Payment in 18 months, no interest ;; Nobody has paid anything yet
+- The buyer is Juniper LLC ;; Formed in November
+- Signed by the CEO ;; Nobody else approved it
+```
+
+Juniper is not on management's list of related parties, and the CEO describes it as just a buyer. But its address in the state's records is also the address that the CEO gave for a brother on last year's conflict-of-interest questionnaire. The brother owns all of Juniper, so Honey has sold to a related party that nobody told the auditor about:
+
+```drawing
+# The buyer looks like a stranger until you ask who owns it
+text: Honey Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Honey's CEO runs Honey, and the CEO's brother owns all of Juniper. The two are siblings, so the companies are related.
+slide: aud/11.6/behind
+svg h=560
+<picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Honey Entertainment</text>
+<picture name="mailbox" x="1350" y="500" width="230" height="190" /><text x="1350" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
+<path d="M480 420H1210" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="845" y="474" text-anchor="middle">40 projectors, $600,000</text>
+<icon name="user" x="330" y="66" size="72" /><text x="330" y="36" text-anchor="middle" font-weight="500">Honey's CEO</text>
+<path d="M330 154V296" stroke="var(--green)" stroke-width="6" /><text x="362" y="236">Runs it</text>
+<icon name="user" x="1350" y="66" size="72" /><text x="1350" y="36" text-anchor="middle" font-weight="500">The CEO's brother</text>
+<path d="M394 102H1286" stroke="var(--green)" stroke-width="6" /><text x="840" y="76" text-anchor="middle">Siblings</text>
+<path d="M1350 154V296" stroke="var(--green)" stroke-width="6" /><text x="1318" y="236" text-anchor="end">Owns all of it</text>
+[phone]
+svg h=600
+<picture name="theater" x="170" y="500" width="210" height="180" /><text x="170" y="550" text-anchor="middle" font-weight="500">Honey</text>
+<picture name="mailbox" x="650" y="500" width="210" height="174" /><text x="650" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
+<path d="M300 420H530" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="410" y="470" text-anchor="middle">$600,000</text>
+<icon name="user" x="170" y="66" size="72" /><text x="170" y="36" text-anchor="middle" font-weight="500">Honey's CEO</text>
+<path d="M170 154V300" stroke="var(--green)" stroke-width="6" /><text x="202" y="240">Runs it</text>
+<icon name="user" x="650" y="66" size="72" /><text x="650" y="36" text-anchor="middle" font-weight="500">The CEO's brother</text>
+<path d="M234 102H586" stroke="var(--green)" stroke-width="6" /><text x="410" y="84" text-anchor="middle">Siblings</text>
+<path d="M650 154V300" stroke="var(--green)" stroke-width="6" /><text x="618" y="240" text-anchor="end">Owns it</text>
+```
 
 **Example.** While auditing Grizzly Industries, the auditor learns from inquiry that the CEO's brother owns Panda Industries, which supplies promotional materials. The proxy statement shows that a director owns 15% of Cub Entertainment, a major customer. The prior-year file notes purchases from Kodiak Partners, a company co-owned by Grizzly's CFO. The auditor obtains a list of all transactions and year-end balances with all three companies and tests them as described below.
 
@@ -179,6 +269,24 @@ For each significant related party transaction identified, the auditor:
 
 A related party that management never disclosed is a serious finding. The auditor shares the information with the engagement team promptly, asks management to identify every transaction with that party, asks why the entity's controls failed to identify it, and performs substantive procedures on the transactions. The auditor also reconsiders whether other undisclosed related parties may exist. If the nondisclosure appears intentional, the auditor evaluates the implications for fraud and for the reliability of management's other representations.
 
+```drawing
+# What the auditor does about a related party that nobody disclosed
+text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
+slide: aud/11.6/hidden
+svg h=280
+<trail y="100" stops="180, 620, 1060, 1480" />
+<icon name="users" x="180" y="12" size="54" /><text x="180" y="166" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="214" text-anchor="middle">Promptly</text>
+<icon name="files" x="620" y="12" size="54" /><text x="620" y="166" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="214" text-anchor="middle">From management</text>
+<icon name="search" x="1060" y="12" size="54" /><text x="1060" y="166" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="214" text-anchor="middle">Why did controls miss it?</text>
+<icon name="clipboard-check" x="1480" y="12" size="54" /><text x="1480" y="166" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="214" text-anchor="middle">Substantively</text>
+[phone]
+list numbers
+- Tell the team ;; Promptly
+- Get every deal ;; From management
+- Ask what failed ;; Why did the controls miss it?
+- Test the deals ;; With substantive procedures
+```
+
 :::warning[Arm's-Length Claims]
 
 The auditor generally cannot confirm that a related party transaction was on the same terms as one with an unrelated party. If management's disclosure claims arm's-length terms, the auditor needs evidence to support that claim. If the evidence is not available and management will not remove or revise the statement, the auditor evaluates the effect on the opinion. Because ASC 850 allows the claim only when management can substantiate it, an unsupported claim is a departure from GAAP in the disclosures, so the auditor expresses a qualified or adverse opinion, depending on how material and pervasive the effect is.
@@ -227,7 +335,19 @@ If the relationships and transactions are properly accounted for and disclosed, 
 
 If the statements are misstated, for example because a material related party transaction is not disclosed or a note claims arm's-length terms that management cannot support, the problem is a departure from the framework. The opinion is qualified or adverse, depending on whether the effect is pervasive.
 
+Finding the related party is not enough if the note stays wrong. The founding family of Adelphia, a cable company, owned other companies that borrowed together with it, so Adelphia could have to repay what they owed. That was \$1.6 billion at the end of 2000, and the notes did not say so. The [SEC found](https://www.sec.gov/litigation/admin/34-51606.pdf) that its auditor, Deloitte, had copies of the loan agreements and put the amount "in at least six drafts" of the annual report, that management resisted, and that the amount was dropped. The opinion was unqualified. In 2005, Deloitte paid \$50 million to settle, without admitting or denying the findings.
+
 If the auditor cannot obtain sufficient appropriate evidence, the problem is a scope limitation. That happens, for example, when management will not provide the records of transactions with a company the CEO owns and the auditor cannot get the evidence another way. The opinion is qualified or disclaimed, depending on whether the possible effects are pervasive. Because the limitation is imposed by management, the auditor also tells those charged with governance and considers what the refusal says about management's integrity and its other representations; when the possible effects are pervasive, withdrawing from the engagement may be appropriate where practicable.
+
+```drawing
+# Two questions decide the opinion
+text: Two questions in order. Does the auditor have enough evidence about the related party transactions? If not, the opinion is qualified or a disclaimer. Are the accounting and the notes right? If not, the opinion is qualified or adverse. After two yes answers, it is unmodified.
+slide: aud/11.6/report
+stairs
+- Is there enough // evidence? | No > Qualified, or a disclaimer
+- Are the accounting // and the notes right? | No > Qualified, or adverse
+- (end) Unmodified // opinion
+```
 
 **Example.** Bear Co. made 40% of its purchases from a supplier owned by its CEO and disclosed the relationship, the purchases, and the year-end balance in full. The opinion is unmodified, and the auditor may add an emphasis-of-matter paragraph pointing to the note.
 

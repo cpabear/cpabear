@@ -21,7 +21,7 @@ list plain
 - @dow The CPA does them, // and tells you __@do2* what they found__
 --- @scl
 # On our scale, it goes __@ti2 all the way to the left__
-svg h=670
+svg h=604
 <text class="ax" x="0" y="262">Assurance</text>
 <path class="gr" d="M0 290H1580" />
 <text x="520" y="262" text-anchor="middle" font-weight="500" data-at="scl" hl="non">None</text>
@@ -42,6 +42,7 @@ svg h=670
 <text x="520" y="588" text-anchor="middle" data-at="aup" hl="aup+0.5*">procedures</text>
 <text x="960" y="534" text-anchor="middle" data-at="scl+0.2">Review</text>
 <text x="1400" y="534" text-anchor="middle" data-at="scl+0.4">Examination</text>
+small @aup The AICPA allows no review of forecasts, internal control, or compliance
 --- @lsu
 # LSU's football team __@ti3 is a big business__
 [left 38]
@@ -62,7 +63,7 @@ list
 - @k1 Tickets sold, given away, // and unsold, __@k1a against the ticket revenue__
 - @k3 Financial aid for __@k3a 60 student athletes__
 --- @say
-# And the same words come back __@ti5 25 times__
+# And the same words come back __@ti5 again and again__
 big "We found __@q1=line no exceptions__ as a result of these procedures."
 list plain
 - @q2 No __@q2a=yellow opinion__ on LSU's numbers
@@ -70,7 +71,7 @@ list plain
 small Louisiana Legislative Auditor, LSU Athletics Department, issued February 12, 2025
 ```
 
-Sometimes you don't want a CPA's opinion. You want a CPA to do [ti1] exactly what you ask. That's called agreed-upon procedures. [cli] You and [cpa] the CPA [ste] agree on [st2] a list of steps. [dow] The CPA does them, and tells you [do2] what they found. [scl] On our scale, it goes [ti2] all the way to the left, [non] with no assurance at all. A compilation gives none either, but that's for financial statements. [aup] Agreed-upon procedures work for almost anything, and you get facts, and nothing else. [lsu] Here's one about college sports. At {LSU|L S U}, football is [ti3] a big business. [f1] In one year, it brought in $108 million, [f2] and it cost about $55 million. [tic] [nca] The {NCAA|N C double A} [nc2] makes the rules for college sports. And because of those rules, every year, the state's auditor [ti4] goes through a list of steps that {LSU|L S U} agreed to. [k1] It compares the tickets that were sold, given away, and left over [k1a] with the ticket revenue. [k3] It checks the aid for [k3a] 60 student athletes. [say] And in the report, the same words come back [ti5] 25 times: [q1] "We found no exceptions." [q2] There's no [q2a] opinion on any of the numbers. [q3] There's only [q3a] what they did, and what they found. [title] In this video, a bank asks us for a job like that. We'll see [who] who's who, [steps] what makes a good step, and [found] what we find. Then we'll [draft] cross out three sentences that aren't allowed, and look at [limit] small differences, at [change] a late change, and at [rest] the rest of the report.
+Sometimes you don't want a CPA's opinion. You want a CPA to do [ti1] exactly what you ask. That's called agreed-upon procedures. [cli] You and [cpa] the CPA [ste] agree on [st2] a list of steps. [dow] The CPA does them, and tells you [do2] what they found. [scl] On our scale, it goes [ti2] all the way to the left, [non] with no assurance at all. A compilation gives none either, but that's for financial statements. [aup] Agreed-upon procedures work for almost anything, and you get facts, and nothing else. [lsu] Here's one about college sports. At {LSU|L S U}, football is [ti3] a big business. [f1] In one year, it brought in $108 million, [f2] and it cost about $55 million. [tic] [nca] The {NCAA|N C double A} [nc2] makes the rules for college sports. And because of those rules, every year, the state's auditor [ti4] goes through a list of steps that {LSU|L S U} agreed to. [k1] It compares the tickets that were sold, given away, and left over [k1a] with the ticket revenue. [k3] It checks the aid for [k3a] 60 student athletes. [say] And in the report, the same words come back [ti5] again and again: [q1] "We found no exceptions." [q2] There's no [q2a] opinion on any of the numbers. [q3] There's only [q3a] what they did, and what they found. [title] In this video, a bank asks us for a job like that. We'll see [who] who's who, [steps] what makes a good step, and [found] what we find. Then we'll [draft] cross out three sentences that aren't allowed, and look at [limit] small differences, at [change] a late change, and at [rest] the rest of the report.
 
 ## Who asks, and who answers (who)
 

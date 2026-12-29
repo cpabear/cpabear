@@ -76,6 +76,57 @@ Under PCAOB AS 3101, the report is titled **"Report of Independent Registered Pu
 3. **Critical Audit Matters**, discussed below.
 4. **The firm's signature**, a statement of **auditor tenure** (the year the firm began serving consecutively as the company's auditor), the city and state of the office issuing the report, and the date.
 
+```drawing
+# The same parts, in two reports
+text: Two unmodified reports side by side. The nonissuer's, under AICPA standards, has the opinion, the basis for opinion, other sections if they apply, a section for management's responsibilities, a section for the auditor's responsibilities, more sections if they apply, and the signature, city and state, and date. The issuer's, under PCAOB standards, puts both responsibilities inside the basis for opinion, and adds critical audit matters and the year since which the firm has been the auditor.
+slide: aud/13.2/sides/4
+svg h=920
+<text x="0" y="30" font-weight="500">Nonissuer <tspan class="ax" font-weight="400">AICPA</tspan></text>
+<rect x="0" y="56" width="790" height="860" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="395" y="118" text-anchor="middle" font-weight="500">Independent Auditor's Report</text><path class="gr" d="M40 144H750" />
+<text x="40" y="202">Opinion</text><rect x="40" y="224" width="710" height="8" rx="4" fill="var(--line)" /><rect x="40" y="242" width="582" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="304">Basis for Opinion</text><rect x="40" y="326" width="710" height="8" rx="4" fill="var(--line)" /><rect x="40" y="344" width="582" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="406" class="ax">Other sections, if they apply</text>
+<rect x="20" y="452" width="750" height="58" rx="8" fill="var(--track)" /><text x="40" y="493">Management's responsibilities</text><rect x="40" y="528" width="710" height="8" rx="4" fill="var(--line)" /><rect x="40" y="546" width="582" height="8" rx="4" fill="var(--line)" />
+<rect x="20" y="590" width="750" height="58" rx="8" fill="var(--track)" /><text x="40" y="631">Auditor's responsibilities</text><rect x="40" y="666" width="710" height="8" rx="4" fill="var(--line)" /><rect x="40" y="684" width="582" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="752" class="ax">More sections, if they apply</text><text x="40" y="818">Signature</text><text x="40" y="880">City and state, and date</text>
+<text x="890" y="30" font-weight="500">Issuer <tspan class="ax" font-weight="400">PCAOB</tspan></text>
+<rect x="890" y="56" width="790" height="860" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="1285" y="118" text-anchor="middle" font-weight="500">Report of Independent Registered</text><text x="1285" y="166" text-anchor="middle" font-weight="500">Public Accounting Firm</text><path class="gr" d="M930 192H1640" />
+<text x="930" y="250">Opinion on the Financial Statements</text><rect x="930" y="272" width="710" height="8" rx="4" fill="var(--line)" /><rect x="930" y="290" width="582" height="8" rx="4" fill="var(--line)" />
+<text x="930" y="352">Basis for Opinion</text>
+<rect x="950" y="376" width="710" height="58" rx="8" fill="var(--track)" /><text x="970" y="417">Management's responsibilities</text>
+<rect x="950" y="444" width="710" height="58" rx="8" fill="var(--track)" /><text x="970" y="485">Auditor's responsibilities</text>
+<rect x="910" y="538" width="750" height="58" rx="8" fill="var(--tint)" /><text x="930" y="579">Critical Audit Matters</text><rect x="930" y="614" width="710" height="8" rx="4" fill="var(--line)" /><rect x="930" y="632" width="582" height="8" rx="4" fill="var(--line)" />
+<text x="930" y="718">Signature</text>
+<rect x="910" y="758" width="750" height="58" rx="8" fill="var(--tint)" /><text x="930" y="799">Auditor since 20X0</text>
+<text x="930" y="880">City and state, and date</text>
+small Green: what the PCAOB adds
+[phone]
+svg w=760 h=1884
+<text x="0" y="30" font-weight="500">Nonissuer <tspan class="ax" font-weight="400">AICPA</tspan></text>
+<rect x="0" y="56" width="760" height="860" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="380" y="118" text-anchor="middle" font-weight="500">Independent Auditor's Report</text><path class="gr" d="M40 144H720" />
+<text x="40" y="202">Opinion</text><rect x="40" y="224" width="680" height="8" rx="4" fill="var(--line)" /><rect x="40" y="242" width="557" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="304">Basis for Opinion</text><rect x="40" y="326" width="680" height="8" rx="4" fill="var(--line)" /><rect x="40" y="344" width="557" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="406" class="ax">Other sections, if they apply</text>
+<rect x="20" y="452" width="720" height="58" rx="8" fill="var(--track)" /><text x="40" y="493">Management's responsibilities</text><rect x="40" y="528" width="680" height="8" rx="4" fill="var(--line)" /><rect x="40" y="546" width="557" height="8" rx="4" fill="var(--line)" />
+<rect x="20" y="590" width="720" height="58" rx="8" fill="var(--track)" /><text x="40" y="631">Auditor's responsibilities</text><rect x="40" y="666" width="680" height="8" rx="4" fill="var(--line)" /><rect x="40" y="684" width="557" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="752" class="ax">More sections, if they apply</text><text x="40" y="818">Signature</text><text x="40" y="880">City and state, and date</text>
+<text x="0" y="984" font-weight="500">Issuer <tspan class="ax" font-weight="400">PCAOB</tspan></text>
+<rect x="0" y="1010" width="760" height="860" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="380" y="1072" text-anchor="middle" font-weight="500">Report of Independent Registered</text><text x="380" y="1120" text-anchor="middle" font-weight="500">Public Accounting Firm</text><path class="gr" d="M40 1146H720" />
+<text x="40" y="1204">Opinion on the Financial Statements</text><rect x="40" y="1226" width="680" height="8" rx="4" fill="var(--line)" /><rect x="40" y="1244" width="557" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="1306">Basis for Opinion</text>
+<rect x="60" y="1330" width="680" height="58" rx="8" fill="var(--track)" /><text x="80" y="1371">Management's responsibilities</text>
+<rect x="60" y="1398" width="680" height="58" rx="8" fill="var(--track)" /><text x="80" y="1439">Auditor's responsibilities</text>
+<rect x="20" y="1492" width="720" height="58" rx="8" fill="var(--tint)" /><text x="40" y="1533">Critical Audit Matters</text><rect x="40" y="1568" width="680" height="8" rx="4" fill="var(--line)" /><rect x="40" y="1586" width="557" height="8" rx="4" fill="var(--line)" />
+<text x="40" y="1672">Signature</text>
+<rect x="20" y="1712" width="720" height="58" rx="8" fill="var(--tint)" /><text x="40" y="1753">Auditor since 20X0</text>
+<text x="40" y="1834">City and state, and date</text>
+small Green: what the PCAOB adds
+```
+
 | Element | Nonissuer (AICPA) | Issuer (PCAOB) |
 |---|---|---|
 | Title | Independent Auditor's Report | Report of Independent Registered Public Accounting Firm |
@@ -109,6 +160,21 @@ The two reports share most of their content and order: an opinion first, then a 
 The report is dated **no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence** to support the opinion. Under AICPA standards, that evidence includes evidence that the audit documentation has been reviewed, that all the statements (including disclosures) have been prepared, and that management has asserted that it takes responsibility for them. The report date is not the date the report is delivered.
 
 **Example.** Bear Co.'s auditor obtains sufficient appropriate evidence on March 5, 20X5, for the December 31, 20X4 financial statements. The report is dated March 5, 20X5, even though it is delivered to the board on March 15.
+
+```drawing
+# Bear Co.'s report has the date of the last evidence
+text: A timeline for Bear Co.'s 20X4 audit. The year ends on December 31, 20X4. The auditor has sufficient appropriate evidence on March 5, 20X5, which is the date of the report. The report is delivered to the board on March 15.
+slide: aud/13.1/date/2
+timeline -2.4..11.6 pad=0
+- year gray -2.4..0 20X4
+- year gray 0..11.6 20X5
+- -0.05 w=300 December 31 ;; Year-end
+- 5.6 w=460 March 5 ;; Enough evidence, // so the report has this date
+- 9.8 w=360 March 15 ;; The board gets the report
+- span green 0..5.6 The auditor looks for later events
+```
+
+An audit of the College of New Rochelle, in New York, shows what goes wrong when a deadline sets the date. On November 30, 2015, the college needed its audited statements for its bank that same day. The auditor still had open questions, but it issued a clean report that afternoon. [The SEC found](https://www.sec.gov/files/litigation/admin/2021/34-91185.pdf) that about a third of the workpapers showed no sign that they had been prepared or reviewed. The college's net assets were overstated by \$33.8 million, and a year later the auditor withdrew its opinion. Two of the auditors settled without admitting or denying the findings.
 
 The date matters because it marks the end of the auditor's responsibility for searching out subsequent events. If a subsequent event that requires disclosure comes to light after the report date but before the report is released, the auditor may **dual date** the report, keeping the original date for everything except the note describing the new event (see [Subsequent Events](./subsequent-events.md)).
 
@@ -177,6 +243,8 @@ If the auditor determines there are no CAMs, the report says so. Communicating a
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
+Tesla's warranties are a real one. At the end of 2025, the company had set aside \$8.6 billion for repairs that it had not made yet, most of it in its automotive business. In [its report for that year](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf), PwC names the warranty reserve as one of two CAMs. It says that the matter took "a high degree of auditor judgment, subjectivity, and effort." It says what it did: it tested the controls and the records of past claims, and its specialists made an estimate of their own to compare with management's. And it refers to Note 2. The opinion on the statements is clean.
+
 <MultipleChoice id="MCQ-AUD-00889">
 
 Polar Inc. is an issuer and not an emerging growth company. During the audit, the auditor communicated each of the following matters to Polar's audit committee. Which of them is a critical audit matter?
@@ -220,6 +288,17 @@ In the report, the CAM section opens with standard language. It defines critical
 In the audit file, every matter that was communicated or required to be communicated to the audit committee and that relates to accounts or disclosures material to the financial statements is a CAM candidate. For each of those matters, the auditor documents whether or not it determined the matter to be a CAM, that is, whether it involved especially challenging, subjective, or complex auditor judgment, and the basis for that determination. Matters that relate only to immaterial accounts cannot be CAMs, so they need no such documentation.
 
 **Example.** Polar Inc.'s auditor communicates six matters to the audit committee. Four relate to material accounts: revenue on long-term contracts, goodwill impairment, inventory existence, and the classification of debt. The auditor decides that the first two are CAMs and the last two are not, and it documents the reasons for all four decisions. The other two matters relate to immaterial accounts and need no CAM documentation.
+
+```drawing
+# Six matters, and two critical audit matters
+text: Three tests for a critical audit matter in Polar Inc.'s audit, in order. Six matters were communicated to the audit committee. Four of them relate to material accounts or disclosures: long-term contracts, goodwill, inventory, and debt. Two of the four, the contracts and goodwill, took especially challenging, subjective, or complex judgment, so they are critical audit matters.
+slide: aud/13.2/tests/4
+fork
+- Communicated to the audit committee? ;; Six matters | No > Not a CAM
+- A material account or disclosure? ;; Four: contracts, goodwill, inventory, debt | No > Not a CAM
+- Especially hard to judge? ;; Two: contracts and goodwill | No > Not a CAM, and the file says why
+- (end) Critical audit matters
+```
 
 <MultipleChoice id="MCQ-AUD-00891">
 
@@ -296,6 +375,123 @@ When the auditor cannot issue a clean opinion, the type of modification depends 
 
 An effect is **pervasive** if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements.
 
+```drawing
+# Three ways for a problem to be pervasive
+text: Three sets of financial statements with the problem marked. In the first, it is spread out over many accounts. In the second, it is in one place, but that place is a substantial portion of the statements. In the third, it is one disclosure that is fundamental to users' understanding.
+slide: aud/13.3/pervasive
+svg h=600
+<rect x="4" y="8" width="340" height="400" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="36" y="37" width="218" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="42" width="210" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="36" y="69" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="74" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="36" y="101" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="106" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="40" y="138" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="36" y="165" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="170" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="36" y="197" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="202" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="36" y="229" width="218" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="234" width="210" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="36" y="261" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="266" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="40" y="298" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="36" y="325" width="218" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="330" width="210" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="36" y="357" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="40" y="362" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<text x="0" y="478" font-weight="500">It is spread out</text><text x="0" y="530" class="ax">Many accounts are wrong</text>
+<rect x="604" y="8" width="340" height="400" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="640" y="42" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="640" y="74" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="636" y="101" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="640" y="106" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="636" y="133" width="218" height="20" rx="4" fill="#fffb7c" />
+<rect x="640" y="138" width="210" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="636" y="165" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="640" y="170" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="636" y="197" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="640" y="202" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="636" y="229" width="218" height="20" rx="4" fill="#fffb7c" />
+<rect x="640" y="234" width="210" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="636" y="261" width="276" height="20" rx="4" fill="#fffb7c" />
+<rect x="640" y="266" width="268" height="10" rx="5" fill="var(--quiet)" opacity="0.45" />
+<rect x="640" y="298" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="640" y="330" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="640" y="362" width="268" height="10" rx="5" fill="var(--line)" />
+<text x="600" y="478" font-weight="500">It is one large part</text><text x="600" y="530" class="ax">A substantial portion</text><text x="600" y="578" class="ax">of the statements</text>
+<rect x="1204" y="8" width="340" height="400" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="1240" y="42" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="74" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="106" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="138" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="170" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="202" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="234" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="330" width="210" height="10" rx="5" fill="var(--line)" />
+<rect x="1240" y="362" width="268" height="10" rx="5" fill="var(--line)" />
+<rect x="1234" y="262" width="152" height="56" rx="4" fill="#fffb7c" /><text x="1242" y="303" style="fill:var(--cpab-highlight-text);font-size:38px" font-weight="500">Note 1</text>
+<text x="1200" y="478" font-weight="500">It is a key disclosure</text><text x="1200" y="530" class="ax">Users need it to understand</text><text x="1200" y="578" class="ax">the statements</text>
+[phone]
+svg w=760 h=880
+<rect x="4" y="8" width="210" height="248" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="22" y="26" width="138" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="29" width="130" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="45" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="48" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="65" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="68" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="26" y="88" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="22" y="105" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="108" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="125" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="128" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="145" width="138" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="148" width="130" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="164" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="167" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="26" y="187" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="22" y="204" width="138" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="207" width="130" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="224" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="227" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<text x="270" y="100" font-weight="500">It is spread out</text><text x="270" y="152" class="ax">Many accounts are wrong</text>
+<rect x="4" y="308" width="210" height="248" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="26" y="329" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="348" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="22" y="365" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="368" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="385" width="138" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="388" width="130" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="405" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="408" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="425" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="428" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="445" width="138" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="448" width="130" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="22" y="464" width="174" height="12" rx="4" fill="#fffb7c" />
+<rect x="26" y="467" width="166" height="6" rx="3" fill="var(--quiet)" opacity="0.45" />
+<rect x="26" y="487" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="507" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="527" width="166" height="6" rx="3" fill="var(--line)" />
+<text x="270" y="380" font-weight="500">It is one large part</text><text x="270" y="432" class="ax">A substantial portion</text><text x="270" y="480" class="ax">of the statements</text>
+<rect x="4" y="608" width="210" height="248" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="26" y="629" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="648" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="668" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="688" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="708" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="728" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="748" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="807" width="130" height="6" rx="3" fill="var(--line)" />
+<rect x="26" y="827" width="166" height="6" rx="3" fill="var(--line)" />
+<rect x="20" y="757" width="126" height="44" rx="4" fill="#fffb7c" /><text x="28" y="790" style="fill:var(--cpab-highlight-text);font-size:34px" font-weight="500">Note 1</text>
+<text x="270" y="680" font-weight="500">It is a key disclosure</text><text x="270" y="732" class="ax">Users need it to understand</text><text x="270" y="780" class="ax">the statements</text>
+```
+
+The question has to be asked for each set of statements that gets an opinion. For the year ended June 30, 2024, California's unemployment agency could not support its records of the benefits it had paid. [The State Auditor](https://www.auditor.ca.gov/wp-content/uploads/2025/09/2024-001.1-Report_faea2a.pdf) disclaimed an opinion on the unemployment fund, where the problem, mostly missing evidence, was pervasive. On the larger group of statements that the fund is part of, the same problem was material but not pervasive, so that opinion was qualified. On everything else, the opinions were clean.
+
 <MultipleChoice id="MCQ-AUD-00894">
 
 Bear Co., a nonissuer, is a holding company with significant influence over an investee, and its investment in the investee makes up 70% of Bear's total assets. Bear carries the investment at cost instead of using the equity method, and it refuses to correct the error. The investee has retained most of its earnings for years, so the investment is understated by an amount equal to 40% of Bear's reported total assets. The misstatement affects only the investment account and the related line of the income statement. How should the auditor assess the effect of the misstatement?
@@ -340,9 +536,57 @@ The opinion turns on two questions. The problem is a misstatement, not a lack of
 
 Scope limitations come from two sources. Some arise from **circumstances**: records destroyed in a fire, or an auditor engaged after year-end who could not observe the inventory count. Others are **imposed by management**, such as refusing to let the auditor confirm receivables. When management imposes a limitation, the auditor asks management to remove it; if management refuses, the auditor tells those charged with governance and tries alternative procedures. If the possible effects are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws from the engagement.
 
+```drawing
+# When management limits the audit
+text: Four steps in order when management imposes a limitation. Ask management to remove it. Tell those charged with governance. Try alternative procedures. If the possible effects are material and pervasive, disclaim an opinion or, where practicable, withdraw.
+slide: aud/13.3/refuse/2
+svg h=350
+<trail y="110" stops="150, 600, 1050, 1470" />
+<icon name="message-circle" x="150" y="16" size="60" /><text x="150" y="186" text-anchor="middle" font-weight="500">Ask</text><text x="150" y="244" text-anchor="middle" class="ax">Management,<tspan x="150" dy="50">to remove the limit</tspan></text>
+<icon name="users" x="600" y="16" size="60" /><text x="600" y="186" text-anchor="middle" font-weight="500">Tell</text><text x="600" y="244" text-anchor="middle" class="ax">Those charged<tspan x="600" dy="50">with governance</tspan></text>
+<icon name="search" x="1050" y="16" size="60" /><text x="1050" y="186" text-anchor="middle" font-weight="500">Try</text><text x="1050" y="244" text-anchor="middle" class="ax">Alternative<tspan x="1050" dy="50">procedures</tspan></text>
+<icon name="file-x" x="1470" y="16" size="60" /><text x="1470" y="186" text-anchor="middle" font-weight="500">Disclaim or withdraw</text><text x="1470" y="244" text-anchor="middle" class="ax">If it could be<tspan x="1470" dy="50">pervasive</tspan></text>
+[phone]
+list numbers
+- **Ask** management to remove the limit
+- **Tell** those charged with governance
+- **Try** alternative procedures
+- **Disclaim or withdraw**, if it could be pervasive
+```
+
 A **qualified opinion** fits a limitation confined to specific areas. Grizzly Industries' auditor, engaged after the year-end count, could not observe inventory or verify it by other means, but completed all other procedures. Inventory is material but the limitation does not pervade the statements, so the opinion is qualified.
 
 A **disclaimer of opinion** states that the auditor **does not express an opinion**. When Panda Industries' management will not allow the auditor to confirm receivables, observe inventory, or access a key subsidiary's records, too much of the financial statements is unverifiable, and the auditor disclaims. A disclaimer does not say the statements are wrong; it says the auditor could not find out.
+
+The U.S. Department of Defense, which its reports now call the Department of War, is a very large example. For fiscal 2025, for the eighth year in a row, [its inspector general](https://www.oversight.gov/sites/default/files/documents/reports/2026-05/DOWIG2-2026-081%20SECURE.pdf) gave no opinion on the department's statements as a whole, because the department could not provide enough reliable evidence to support them. Some of its parts did better: 11 of the 21 that got an opinion of their own that year had a clean one. But parts with 47% of the assets got disclaimers, and "except for" cannot cover almost half of a balance sheet.
+
+The four companies of this section and the last one fill the four cells of the table:
+
+```drawing
+# Four problems, and the opinion for each
+text: The opinion on four sets of statements. Misstated: Kodiak Partners' leases are material but not pervasive, so qualified; Cub Entertainment's many errors are pervasive, so adverse. Not enough evidence: Grizzly Industries' inventory is material but not pervasive, so qualified; Panda Industries keeps back most of its records, which is pervasive, so a disclaimer.
+slide: aud/13.3/refuse/3
+svg h=690
+<text x="450" y="44" font-weight="500">Material, not pervasive</text><text x="1090" y="44" font-weight="500">Material and pervasive</text>
+<path d="M0 76H1680" stroke="var(--text)" stroke-width="2" /><path class="gr" d="M0 378H1680M410 76V680M1050 76V680" />
+<text x="0" y="214" font-weight="500">Misstated</text><text x="0" y="266" class="ax">The auditor knows</text>
+<text x="0" y="516" font-weight="500">Not enough evidence</text><text x="0" y="568" class="ax">The auditor can't tell</text>
+<picture name="contract" x="560" y="342" width="220" height="220" /><text x="700" y="214" font-weight="500">Qualified</text><text x="700" y="266" class="ax">Kodiak's leases</text>
+<picture name="torn-report" x="1200" y="342" width="220" height="220" /><text x="1340" y="214" font-weight="500">Adverse</text><text x="1340" y="266" class="ax">Cub, wrong<tspan x="1340" dy="50">in many places</tspan></text>
+<picture name="warehouse" x="560" y="644" width="220" height="220" /><text x="700" y="516" font-weight="500">Qualified</text><text x="700" y="568" class="ax">Grizzly's inventory</text>
+<picture name="cabinet-guard" x="1200" y="644" width="220" height="220" /><text x="1340" y="516" font-weight="500">Disclaimer</text><text x="1340" y="568" class="ax">Panda's records,<tspan x="1340" dy="50">kept back</tspan></text>
+[phone]
+svg w=760 h=1080
+<text x="0" y="40" class="ax">Not pervasive</text><text x="400" y="40" class="ax">Pervasive</text>
+<path d="M0 66H760" stroke="var(--text)" stroke-width="2" />
+<text x="0" y="126" font-weight="500">Misstated</text>
+<picture name="contract" x="120" y="386" width="230" height="230" /><text x="0" y="446" font-weight="500">Qualified</text><text x="0" y="498" class="ax">Kodiak's leases</text>
+<picture name="torn-report" x="520" y="386" width="230" height="230" /><text x="400" y="446" font-weight="500">Adverse</text><text x="400" y="498" class="ax">Cub, wrong<tspan x="400" dy="50">in many places</tspan></text>
+<path class="gr" d="M0 580H760" />
+<text x="0" y="640" font-weight="500">Not enough evidence</text>
+<picture name="warehouse" x="120" y="900" width="230" height="230" /><text x="0" y="960" font-weight="500">Qualified</text><text x="0" y="1012" class="ax">Grizzly's inventory</text>
+<picture name="cabinet-guard" x="520" y="900" width="230" height="230" /><text x="400" y="960" font-weight="500">Disclaimer</text><text x="400" y="1012" class="ax">Panda's records,<tspan x="400" dy="50">kept back</tspan></text>
+```
 
 <MultipleChoice id="MCQ-AUD-00896">
 
@@ -427,6 +671,16 @@ The basis for modification section does more than name the problem. Under AU-C 7
 Even when the auditor expresses an adverse opinion or disclaims an opinion, the basis section also describes any other matters the auditor knows of that would have required a modification, and their effects. One pervasive problem does not excuse the auditor from reporting the others.
 
 **Example.** Grizzly Industries carries inventory at cost, although its net realizable value is \$500,000 lower, and management will not write it down. The Basis for Qualified Opinion section states that inventory is overstated by \$500,000 and shows the effects: cost of sales would increase by \$500,000, and with a 25% tax rate, income tax expense would decrease by \$125,000 and net income and equity by \$375,000.
+
+```drawing
+# Where the $500,000 goes
+text: A bar for the $500,000 by which Grizzly Industries' inventory is too high, in two parts: $125,000 of income tax, at 25%, and $375,000 of net income and equity.
+slide: aud/13.4/asset/2
+stack max=500 Inventory is too high by $500,000
+- gray 125 $125,000 ;; Income tax expense // is too high, at 25%
+- green 375 $375,000 ;; Net income and equity // are too high
+eq $500,000 | - $125,000 | = $375,000
+```
 
 <MultipleChoice id="MCQ-AUD-00899">
 

@@ -143,7 +143,7 @@ note @own Toronto still owns the shares ;; No extra work can change that
 --- @fix
 # But we can help with __@ti3 experience__
 [left 38]
-image visits-store 1:1 w=500 | @fix+0.6 Us | @fix+1.2 Monterrey's auditor
+image visits-store 1:1 w=500 | @fix+0.6 Us | @fix+1.2 The other firm
 [right]
 list plain
 - @x1 __@x1b Clearer__ instructions

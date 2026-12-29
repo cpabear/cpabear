@@ -17,7 +17,7 @@ image stored-grills 1:1 w=490
 [right]
 logo sunbeam
 text @h9 It made grills, blankets, and mixers
-text @h0 In 1997, stores could:
+text @h0 The SEC found that, in 1997, stores could:
 list
 - @h1 __@h1b Buy now__
 - @h2 __@h2b Pay later__
@@ -33,7 +33,7 @@ text @st Sunbeam settled, __@st1 without admitting or denying it__
 small @sec SEC, order against Sunbeam Corporation, May 15, 2001
 ```
 
-Can you sell something that's [ti1] still in your warehouse? In 1997, a company called Sunbeam [h9] made grills, blankets, and mixers, and it needed a big year. [h0] So it told stores that they could [h1] [h1b] buy now, [h2] [h2b] pay later, [h3] and [h3b] leave the goods with Sunbeam until they wanted them. [sec] It put them in the books as sales. [g1] That was [g1b] $14 million in one quarter, [g2] and [g2b] $29 million in another. But [ti2] were they sales? [q] The SEC found that the first ones were little more than [q1] projected orders disguised as sales, and that the later ones were wrong for the same reasons. [st] Sunbeam settled [st1] without admitting or denying it. [title] In this video, we'll see why every audit [presume] starts by presuming that revenue could be fraud, and [rebut] when you can say that the risk isn't there. We'll take four sales, and see [cutoff] which year each one belongs to. We'll test them [both] in both directions. Then we'll look at goods that are [hold] sold but still here, and goods that are [shelf] shipped but not sold. And at the end, we'll [whole] step back and look at the whole year.
+Can you sell something that's [ti1] still in your warehouse? In 1997, a company called Sunbeam [h9] made grills, blankets, and mixers. [h0] The SEC found that it told stores that they could [h1] [h1b] buy now, [h2] [h2b] pay later, [h3] and [h3b] leave the goods with Sunbeam until they wanted them. [sec] It put them in the books as sales. [g1] That was [g1b] $14 million in one quarter, [g2] and [g2b] $29 million in another. But [ti2] were they sales? [q] The SEC said that the first ones were little more than [q1] projected orders disguised as sales, and that the later ones were wrong for the same reasons. [st] Sunbeam settled [st1] without admitting or denying it. [title] In this video, we'll see why every audit [presume] starts by presuming that revenue could be fraud, and [rebut] when you can say that the risk isn't there. We'll take four sales, and see [cutoff] which year each one belongs to. We'll test them [both] in both directions. Then we'll look at goods that are [hold] sold but still here, and goods that are [shelf] shipped but not sold. And at the end, we'll [whole] step back and look at the whole year.
 
 ## Start by presuming the risk (presume)
 
@@ -67,11 +67,15 @@ In most of an audit, you go looking for risks. With revenue, [ti1] you start wit
 
 ```screen
 # Can you __@ti1 rebut the presumption__?
-stairs
-- @s1 Is there only // one type of revenue? | No > Keep the risk
-- @s2 Is it simple, with // little to judge? | No > Keep the risk
-- @s3 (end) It can be rebutted
-- @s4 (note) Write down why
+[left 38]
+image law-books 1:1 w=470
+[right]
+big @exm The standards give one example
+list ticks
+- (v@s1) @s1 __@s1+0.7 One type__ of revenue
+- (v@s2) @s2 It is simple, with // __@s2+1.0 almost nothing to judge__
+text @s3 Then you may decide that the // presumption __@s3+1.2* doesn't fit__
+text @s4 And you __@s4+0.8* write down why__
 --- @two
 # One building, __@ti2 one rent__
 [left 30]
@@ -94,7 +98,7 @@ table | <Revenue recognition | <Management override
 - @n5 Can you rebut it? | <Yes, with a reason ;; that you write down | <__@n5b=yellow* Never__
 ```
 
-Can you ever say that the risk [ti1] isn't there? You can. That's called rebutting the presumption, and it doesn't happen often. [s1] First, does the company have only one type of revenue? [s2] And is it simple, so that there's almost nothing to judge? [s3] If the answer to both is yes, you may decide that the presumption doesn't fit. [s4] And then you have to write down why. [two] So take Kodiak Corp. [t1] All it has is [ti2] the rent from one building, [t2] and that's [t2b] the same every month. [t3] There, you could [t3b] rebut it. [t4] At Grizzly, there are three types of revenue, with discounts and returns, so [t4b] it stays. [not] And these are [ti3] not good reasons. [n1] "We've known [n1b] the managers for years." [n2] "There was [n2b] nothing wrong last year." [n4] The reason has to be [n4b] in the revenue itself. [never] And don't mix this up with [n3] management override, which means that managers go around the controls. That's a fraud risk [n3b] in every audit, and you [ti4] can't rebut it, [n5] [n5b] ever. The exam likes to swap those two.
+Can you ever say that the risk [ti1] isn't there? You can. That's called rebutting the presumption, and it doesn't happen often. [exm] The standards give one example. [s1] The company has only one type of revenue, [s2] and it's simple, so there's almost nothing to judge. [s3] Then you may decide that the presumption doesn't fit. [s4] And you have to write down why. [two] So take Kodiak Corp. [t1] All it has is [ti2] the rent from one building, [t2] and that's [t2b] the same every month. [t3] There, you could [t3b] rebut it. [t4] At Grizzly, there are three types of revenue, with discounts and returns, so [t4b] it stays. [not] And these are [ti3] not good reasons. [n1] "We've known [n1b] the managers for years." [n2] "There was [n2b] nothing wrong last year." [n4] The reason has to be [n4b] in the revenue itself. [never] And don't mix this up with [n3] management override, which means that managers go around the controls. That's a fraud risk [n3b] in every audit, and you [ti4] can't rebut it, [n5] [n5b] ever. The exam likes to swap those two.
 
 ## Which side of December 31? (cutoff)
 
@@ -246,7 +250,7 @@ text @i3 The SEC put __@i3b=yellow at least $62 million__ of the first one down 
 small @inc SEC, order against Sunbeam Corporation, May 15, 2001
 ```
 
-Now, what about goods that never leave? [k1] A chain of hardware stores buys 200 snow blowers, and asks Grizzly [k1b] to keep them, [k2] because its new store isn't open yet. Grizzly sends the bill. That's called [ti1] bill and hold, and it can be a real sale, but only if four things [k2b] are true. [four] You need [ti2] all of them. [j1] There's [j1b] a real reason for it, [j1c] like a letter from the chain that asks for it. [j2] The goods are [j2b] set apart for that customer, [j2c] so go and look at the tags. [j3] They're [j3b] finished and ready to go. [j3c] You can see that, too. [j4] And [j4b] nobody else can have them, [j4c] so read the contract. [j5] Then confirm it all [j5b] with the chain, and see that the goods are delivered and paid for later. [sun] Now compare that with Sunbeam. [v1] [ti6] The stores didn't ask. [v1b] Sunbeam offered it. [v2] [v2b] Sunbeam paid for the storage, the shipping, and the insurance. [v3] And the stores [v3b] could send it all back. [inc] [i1] Sunbeam first reported income of $189 million for that year. [i2] Later, it corrected that to $93 million, so about [ti4] half was gone. Bill and hold was only a part of it. [i3] The SEC put [i3b] at least $62 million of the first number down to fraud.
+Now, what about goods that never leave? [k1] A chain of hardware stores buys 200 snow blowers, and asks Grizzly [k1b] to keep them, [k2] because its new store isn't open yet. Grizzly sends the bill. That's called [ti1] bill and hold, and it can be a real sale, but only if four things [k2b] are true. [four] You need [ti2] all of them. [j1] There's [j1b] a real reason for it, [j1c] like a letter from the chain that asks for it. [j2] The goods are [j2b] set apart for that customer, [j2c] so go and look at the tags. [j3] They're [j3b] finished and ready to go. [j3c] You can see that, too. [j4] And [j4b] nobody else can have them, [j4c] so read the contract. [j5] Then confirm it all [j5b] with the chain, and see that the goods are delivered and paid for later. [sun] Now compare that with what the SEC found at Sunbeam. [v1] [ti6] The stores didn't ask. [v1b] Sunbeam offered it. [v2] [v2b] Sunbeam paid for the storage, the shipping, and the insurance. [v3] And the stores [v3b] could send it all back. [inc] [i1] Sunbeam first reported income of $189 million for that year. [i2] Later, it corrected that to $93 million, so about [ti4] half was gone. Bill and hold was only a part of it. [i3] The SEC put [i3b] at least $62 million of the first number down to fraud.
 
 ## Shipped, but not sold (shelf)
 

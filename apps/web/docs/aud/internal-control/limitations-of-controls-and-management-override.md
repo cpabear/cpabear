@@ -145,6 +145,20 @@ What separates the two is the purpose, and the way the departure is handled usua
 
 **Example:** A court orders Bear Co. to pay a \$250,000 settlement within two days, but the normal disbursement cycle takes a week. The CFO approves a manual wire transfer outside the usual process, documents the court order and the reason for the exception, and reports it to the audit committee. That is intervention. Had the CFO instead told the accounting staff to leave the settlement out of the year's records and to tell no one, it would be override.
 
+```drawing
+# The same court order, handled in two ways
+text: Two ways for Bear Co.'s CFO to handle a court order to pay $250,000 in two days. Intervention: pay by a manual wire, write down the reason, and tell the audit committee. Override: leave the settlement out of the year's records, and tell the staff to say nothing.
+slide: aud/5.5/line/2
+buckets h=200
+- ![explains-books] Intervention
+  - Pays by a manual wire
+  - Writes down the reason
+  - Tells the audit committee
+- ![covered-eyes] Override
+  - Leaves the settlement // out of the records
+  - Tells the staff to say nothing
+```
+
 <MultipleChoice id="MCQ-AUD-00320">
 
 Which of the following actions by Kodiak Corp.'s management is management intervention rather than management override?
@@ -168,11 +182,23 @@ COSO distinguishes management override, the overruling of prescribed policies or
 
 The standards identify three common methods, and each corresponds to one of the required procedures described in the next section.
 
+```drawing
+# Each method has its own required test
+text: Three methods of override and the test for each, the same for a nonissuer and an issuer. For inappropriate journal entries, test journal entries and other adjustments. For biased estimates, review estimates for bias. For significant unusual transactions, evaluate the business rationale.
+slide: aud/5.5/every/2
+cards h=220
+- ![ledger] Inappropriate journal entries ;; Test entries and other adjustments
+- ![tilted-scale] Biased estimates ;; Review the estimates for bias
+- ![handshake] Significant unusual transactions ;; Evaluate the business rationale
+```
+
 ### Inappropriate Journal Entries {/* #inappropriate-journal-entries */}
 
 Management may record fictitious or unsupported journal entries, often near the end of a reporting period, to inflate revenue, capitalize costs that should be expenses, or understate liabilities. Such entries are often made outside the normal process, by people who do not usually make entries, or with little explanation.
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
+
+Adjustments that start from a target also happen inside a company. Archer-Daniels-Midland (ADM) had told investors that its Nutrition business would grow fast, and some managers' bonuses depended on it. In January 2026, the [SEC found](https://www.sec.gov/files/litigation/admin/2026/33-11403.pdf) that when Nutrition was about to miss, executives had ADM's other businesses give it rebates and lower prices, some on sales already on the books, "to arrive at a pre-determined financial objective." ADM reported that Nutrition's operating profit grew 20% in 2021. Without the adjustment, it would have been 17%. The changes moved profit between ADM's own businesses and did not change its total. ADM settled without admitting or denying the findings.
 
 <MultipleChoice id="MCQ-AUD-00321">
 
@@ -214,6 +240,24 @@ Estimates require judgment, and judgment can be bent toward a desired result.
 Bias often shows up as a pattern rather than in a single estimate. Each estimate may fall within a reasonable range, yet together they all lean the same way.
 
 **Example:** For three years, Polar Inc.'s controller has chosen useful lives at the top of the acceptable range for every new asset class. Each choice is defensible on its own, but the consistent direction, always toward lower expense, suggests possible management bias.
+
+```drawing
+# Every choice is reasonable, and all of them lean one way
+text: Three rows, one for each year. Each shows the acceptable range of useful lives for that year's new assets, from short to long, with Polar's choice at the long end every time. A longer life means less depreciation each year.
+svg h=454 w=1600
+<text x="300" y="36">Shorter life</text><text class="ax" x="300" y="84">More expense each year</text><text x="1500" y="36" text-anchor="end">Longer life</text><text class="ax" x="1500" y="84" text-anchor="end">Less expense each year</text>
+<text x="0" y="172" font-weight="500">Year 1</text><rect x="300" y="138" width="1200" height="44" rx="22" fill="var(--track)" /><circle cx="1470" cy="160" r="22" fill="var(--green)" />
+<text x="0" y="272" font-weight="500">Year 2</text><rect x="300" y="238" width="1200" height="44" rx="22" fill="var(--track)" /><circle cx="1470" cy="260" r="22" fill="var(--green)" />
+<text x="0" y="372" font-weight="500">Year 3</text><rect x="300" y="338" width="1200" height="44" rx="22" fill="var(--track)" /><circle cx="1470" cy="360" r="22" fill="var(--green)" />
+<text class="ax" x="300" y="442">The range that is acceptable</text><text x="1500" y="442" text-anchor="end">What Polar chose</text>
+[phone]
+svg h=454
+<text x="150" y="36">Shorter life</text><text class="ax" x="150" y="84">More expense</text><text x="800" y="36" text-anchor="end">Longer life</text><text class="ax" x="800" y="84" text-anchor="end">Less expense</text>
+<text x="0" y="172" font-weight="500">Year 1</text><rect x="150" y="138" width="650" height="44" rx="22" fill="var(--track)" /><circle cx="770" cy="160" r="22" fill="var(--green)" />
+<text x="0" y="272" font-weight="500">Year 2</text><rect x="150" y="238" width="650" height="44" rx="22" fill="var(--track)" /><circle cx="770" cy="260" r="22" fill="var(--green)" />
+<text x="0" y="372" font-weight="500">Year 3</text><rect x="150" y="338" width="650" height="44" rx="22" fill="var(--track)" /><circle cx="770" cy="360" r="22" fill="var(--green)" />
+<text class="ax" x="150" y="442">Acceptable range</text><text x="800" y="442" text-anchor="end">Polar's choice</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00322">
 
@@ -316,11 +360,35 @@ The auditor looks for characteristics associated with fraudulent entries: entrie
 
 **Example:** Bear Co.'s auditor obtains the complete population of the year's journal entries and uses data analytics to flag entries posted on weekends, entries posted directly by the CFO, entries to revenue in the last week of December, and round-dollar entries over \$100,000. The team traces each flagged entry to supporting documentation and asks the people who made them to explain their purpose.
 
+One entry can trip every filter at once. Suppose that on Sunday, December 28, Year 2, Bear's CFO posts an entry for \$250,000 that debits accounts receivable and credits revenue, and leaves the explanation blank. An entry like that is the first one to ask about.
+
+```drawing
+# This entry trips all four of the auditor's filters
+text: One of Bear Co.'s journal entries, a debit to accounts receivable and a credit to revenue. It was posted on Sunday, December 28, so on a weekend and in the last week of December. The CFO posted it. The amount is $250,000, a round number over $100,000. The explanation is blank.
+slide: aud/5.5/clues
+[left 50]
+doc Journal entry ;; Bear Co., Year 2
+- Posted | Sunday, December 28
+- Posted by | The CFO
+- Debit | Accounts receivable
+- Credit | Revenue
+- Amount | $250,000
+- Explanation | Blank
+[right]
+list ticks
+- Posted on a weekend
+- Posted by the CFO
+- To revenue, in the last // week of December
+- Round, and over $100,000
+```
+
 :::tip[Exam Tip]
 
 Journal entry testing works best when management cannot predict it. Varying the selection criteria from year to year, or adding tests management would not expect, is part of incorporating **unpredictability** into the audit.
 
 :::
+
+HealthSouth, which ran surgery and rehabilitation centers, shows what a predictable test invites. In a [complaint filed in March 2003](https://www.sec.gov/litigation/complaints/comphealths.htm), the SEC alleged that the company had overstated its earnings by at least \$1.4 billion since 1999, with made-up journal entries. Many of them, it said, put fake property and equipment on the books of one center after another, in a different amount at each. The people who made the entries allegedly knew that the auditors asked only about additions above a certain dollar amount, and were "careful not to exceed the threshold." An auditor who also tests some small entries, and changes the selection from year to year, leaves no such safe place. The company has long been under other management and is now called Encompass Health.
 
 <MultipleChoice id="MCQ-AUD-00326">
 
@@ -346,6 +414,17 @@ Journal entry testing can find an inappropriate entry only if the entry is in th
 The population is also wider than the general ledger. AU-C 240 requires the auditor to test journal entries recorded in the general ledger **and other adjustments** made in preparing the financial statements, including entries posted directly to financial statement drafts. Consolidating entries, eliminations, reclassifications, and top-side adjustments often live in a spreadsheet or a consolidation system rather than in the ledger. They are made late, by senior people, with little review, which is the profile of the entries that override produces.
 
 **Example:** Polar Inc.'s auditor rolls the year's journal entry listing forward from the opening trial balance and finds that the activity in the revenue account falls \$410,000 short of the change in its balance. The IT department explains that one batch of manual entries was left out of the export. The auditor obtains the missing batch and adds it to the population before running its selection criteria.
+
+```drawing
+# The listing does not explain the whole change
+text: Two bars for Polar's revenue account. The first is how much the balance changed during the year. The second is what the entries on the list add up to, which is $410,000 less, because one batch of manual entries was left out.
+slide: aud/5.5/all/2
+stack max=4000000 How much the balance changed in the year
+- gray 4000000 All of the entries
+stack max=4000000 What the listing adds up to
+- green 3590000 The entries on the list
+- (hatch) 410000 $410,000 ;; A missing batch
+```
 
 <MultipleChoice id="MCQ-AUD-00327">
 
@@ -440,6 +519,28 @@ For significant transactions outside the normal course of business, the auditor 
 Evaluating the business rationale takes more than asking management for it. PCAOB AS 2401 spells out the procedures, and the same work supports the evaluation under AU-C 240. The auditor reads the underlying documentation, such as contracts and board minutes, and evaluates whether the terms are consistent with management's explanations and the other evidence. It determines whether the transaction was **authorized and approved** in accordance with the entity's established policies and procedures. And when the entity depends on the other party to pay a significant receivable, honor a guarantee, or perform under a loan commitment or supply arrangement, it evaluates that party's **financial capability**. A sale to a buyer that has no way to pay except with money from the seller, or by reselling the asset it bought, may have no economic substance at all.
 
 **Example:** In December, Panda Industries sells a warehouse with a carrying amount of \$2.5 million for \$4 million, receiving \$200,000 in cash and a \$3.8 million note. The buyer was formed in November and has no other assets. Panda's auditor reads the sale agreement and the board minutes and finds that the board never approved the sale, although Panda's policy requires board approval for any sale of property over \$1 million. The buyer's financial information shows that it could pay the note only by reselling the warehouse. The auditor questions whether the sale, and its \$1.5 million gain, has substance, and raises the matter with those charged with governance.
+
+```drawing
+# Panda's gain rests on a note that the buyer may not pay
+text: Two bars of the $4 million price. Panda gets $200,000 in cash and a $3.8 million note from a buyer with no other assets. In its books, the price covers the carrying amount of $2.5 million and leaves a gain of $1.5 million.
+slide: aud/5.5/deal/2
+svg h=560 w=1640
+<text x="0" y="36" font-weight="500">What Panda gets</text>
+<bar x="0" y="64" width="78" class="green" /><bar x="96" y="64" width="1544" class="hatch" />
+<text x="0" y="188">$200,000</text><text class="ax" x="0" y="236">Cash</text>
+<text x="1640" y="188" text-anchor="end">$3.8 million</text><text class="ax" x="1640" y="236" text-anchor="end">A note, from a buyer with no other assets</text>
+<text x="0" y="350" font-weight="500">What Panda records</text>
+<bar x="0" y="378" width="1014" class="gray" /><bar x="1032" y="378" width="608" class="green" />
+<text x="0" y="502">$2.5 million</text><text class="ax" x="0" y="550">The warehouse's carrying amount</text>
+<text x="1640" y="502" text-anchor="end">$1.5 million</text><text class="ax" x="1640" y="550" text-anchor="end">Gain</text>
+[phone]
+stack max=4000000 What Panda gets
+- green 200000 $200,000 ;; Cash
+- (hatch) 3800000 $3.8 million ;; A note, from a buyer with no other assets
+stack max=4000000 What Panda records
+- gray 2500000 $2.5 million ;; The warehouse's carrying amount
+- green 1500000 $1.5 million ;; Gain
+```
 
 <MultipleChoice id="MCQ-AUD-00331">
 

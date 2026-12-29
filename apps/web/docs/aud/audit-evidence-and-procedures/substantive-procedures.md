@@ -95,6 +95,17 @@ An **exception** in a test of details is a difference between what was recorded 
 
 **Example:** The auditor vouches recorded sales of \$500,000 at Polar Inc., drawn from a population of \$5,000,000, and finds two invoices billed above the contract price, overstating sales by \$4,000. The projected misstatement is \$4,000 ÷ \$500,000 = 0.8%, times \$5,000,000 = \$40,000. Investigating the cause, the auditor learns that a price reduction for one customer was never entered in the price file. Because the error is systematic, the auditor asks Polar to identify every sale to that customer after the price change, so the full amount can be measured rather than estimated, and evaluates the failure to update the price file as a possible control deficiency.
 
+```drawing
+# What $4,000 in the sample says about all of Polar's sales
+text: Polar's recorded sales are $5,000,000. The auditor tested $500,000 of them and found $4,000 of misstatement, which is 0.8%. Applied to all $5,000,000, the projected misstatement is $40,000.
+slide: aud/7.2/error/3
+stack max=5000000 Polar's recorded sales
+- gray 4500000 $4,500,000 ;; Not tested
+- green 500000 $500,000 ;; Tested
+eq $4,000 ÷ $500,000 | = 0.8%
+eq 0.8% × $5,000,000 | **= $40,000**
+```
+
 <MultipleChoice id="MCQ-AUD-00511">
 
 The auditor confirms a sample of Bear Co.'s accounts receivable with a recorded amount of \$400,000, drawn from a population of \$3,200,000 at December 31, Year 2. The replies reveal three differences: two pricing errors that overstate the sample by a total of \$4,000, and a \$6,000 payment that a customer mailed on December 30, Year 2, which Bear received and recorded on January 3, Year 3. Using the ratio approach, what is the projected misstatement of the population?
@@ -120,6 +131,17 @@ The cause still matters, because it shows where else to look. When misstatements
 
 **Example:** The auditor vouches \$600,000 of Bear Co.'s recorded sales, drawn from \$6,000,000 for the year, and finds two misstatements. One is a \$3,000 pricing error. The other is a \$9,000 duplicate invoice created on March 14, when a power failure interrupted the billing run and a clerk restarted it. The auditor examines every invoice from the March 14 run and finds no other duplicates. That work shows how far the cause reached, but it does not take the duplicate out of the projection. The projected misstatement is \$12,000 ÷ \$600,000 = 2%, times \$6,000,000 = \$120,000.
 
+```drawing
+# U.S. standards: the duplicate stays in the projection
+text: Bear's projected misstatement under U.S. standards is $120,000. Of that, $30,000 comes from the $3,000 pricing error and $90,000 from the $9,000 duplicate invoice. Leaving out the duplicate because it looks isolated would cut the projection to $30,000, and that is not allowed.
+slide: aud/7.2/error/2
+stack max=120000 Projected misstatement: $120,000
+- gray 30000 $30,000 ;; Pricing error
+- green 90000 $90,000 ;; The duplicate invoice
+stack max=120000 Without the duplicate: __=yellow not allowed__
+- gray 30000 $30,000
+```
+
 <MultipleChoice id="MCQ-AUD-01888">
 
 Using the ratio approach, the auditor of Polar Inc., a nonissuer, vouches a sample of recorded purchases totaling \$500,000, drawn from a population of \$4,000,000. Two misstatements turn up: a \$2,500 overstatement from a vendor's pricing error, and a \$6,000 overstatement from a duplicate posting caused by a one-day interface failure in May. The auditor reviews every posting from that day and finds no other errors. What is the projected misstatement of the population?
@@ -144,6 +166,15 @@ Substantive procedures test amounts, but their results also bear on the auditor'
 The reverse does not hold. Finding **no** misstatements in substantive testing is **not** evidence that the related controls are effective. The amounts may be right because no errors happened to occur, because someone caught them outside the control, or because the testing covered only part of the population. Evidence that a control works comes only from testing the control.
 
 **Example:** The auditor confirms Grizzly Inc.'s receivables and finds a \$70,000 sale recorded twice, an error Grizzly's monthly review of billing exceptions should have caught. The auditor proposes the adjustment and also concludes that the review did not operate effectively, assesses control risk for billing higher, and evaluates the deficiency. At Polar Inc., by contrast, the auditor's tests of details of payroll find no misstatements, but the auditor did not test payroll controls, so it draws no conclusion about them.
+
+```drawing
+# What a test of amounts can say about a control
+text: Two results of substantive tests. At Grizzly, the test found a sale recorded twice, which the monthly review should have caught, so the review did not work. At Polar, the test found no misstatements in payroll, which says nothing about the payroll controls.
+tree
+- The auditor tests the amounts
+  - Grizzly: one sale recorded twice ;; __=yellow The review did not work__
+  - Polar: no misstatements ;; Says nothing about its controls
+```
 
 <MultipleChoice id="MCQ-AUD-00513">
 
@@ -220,6 +251,21 @@ The auditor tailors substantive procedures to the **assessed risk of material mi
 
 **Extent** is the quantity of testing. More testing is needed when risk is higher or when each item of evidence is less persuasive. But testing more items with a weak procedure does not make it a strong one.
 
+Suppose the risk at Panda Industries is that some of its customers do not exist. Asking more and more of its employees adds very little:
+
+```drawing
+# Four weak answers, or one strong one?
+text: Two ways to test whether Panda's customers exist. Four of Panda's employees all say yes, but all four work for Panda, and asking more of them doesn't make the evidence strong. One reply from a customer comes from outside and goes directly to the auditor, so it is more reliable.
+slide: aud/5.3/nature/2
+buckets h=230
+- ![four-yes] Four employees say yes
+  - All four work for Panda
+  - Asking a fifth __=yellow adds little__
+- ![postbox] One customer writes back
+  - It comes from outside Panda
+  - It goes __directly to the auditor__
+```
+
 **Example:** Panda Industries has thousands of small customer accounts with erratic payment patterns. The auditor confirms a larger sample of receivables than it would for a client with a few long-standing customers who pay on time.
 
 **Timing** concerns when the work is done. Testing at the balance sheet date gives the most direct evidence about the year-end balance. Testing at an **interim date** is acceptable when risk is lower, but the auditor must then cover the **remaining period** to year-end, either with further substantive procedures alone or with substantive procedures combined with tests of controls, so that the interim conclusions can reasonably be extended to year-end.
@@ -271,6 +317,16 @@ Interim testing rests on a risk assessment that said the account could safely be
 The usual result is more persuasive work for the remaining period and less reliance on the interim results. The auditor might extend or repeat the interim procedures at year-end, test the transactions recorded after the interim date in detail, or replace an analytical rollforward with tests of details. It also considers what caused the misstatements, because a cause that persists into the remaining period will affect the year-end balance too.
 
 **Example:** The auditor confirms Bear Co.'s receivables at September 30 because the assessed risk is low, planning only analytical procedures for October through December. The confirmations reveal \$45,000 of credit memos for returned goods that were never recorded, a problem the auditor had not expected. The auditor raises its assessment of the risk for receivables, examines credit memos and returns for the remaining period, and confirms a further sample of balances at December 31.
+
+```drawing
+# A surprise in September changes the rest of Bear's audit
+text: Bear Co.'s audit from September 30 to December 31. The confirmations at September 30 find $45,000 of credit memos that were never recorded. For October through December, the auditor had planned only analytical procedures. Now it examines credit memos and returns, and confirms more balances at December 31.
+timeline 8..13
+- 9 w=380 September 30 ;; $45,000 of credit memos // were never recorded
+- 12 w=340 December 31 ;; Confirm more balances
+- span gray 9..12 Planned: only analytical procedures
+text Now: examine credit memos and returns from October to December
+```
 
 <MultipleChoice id="MCQ-AUD-00518">
 

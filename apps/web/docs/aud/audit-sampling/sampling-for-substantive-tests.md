@@ -56,6 +56,14 @@ Two details matter. First, the population recorded amount **excludes the items t
 
 **Example.** Bear Co.'s receivables total \$2,400,000. The auditor will confirm all 8 balances over \$100,000, which total \$900,000, and sample the rest. Tolerable misstatement is \$60,000, and the auditor's risk assessments call for an assurance factor of 2.3. The sample size is (\$2,400,000 - \$900,000) ÷ \$60,000 × 2.3 = 25 × 2.3 = 57.5, rounded up to 58 balances, in addition to the 8 balances tested in full.
 
+```drawing
+# Only part of the balance is sampled
+text: Bear Co.'s receivables of $2,400,000 in two parts. The 8 balances over $100,000 come to $900,000 and are all confirmed. The other $1,500,000 is the amount that goes into the formula, which gives a sample of 58 balances.
+stack max=2400000 Bear Co.'s receivables: $2,400,000
+- 900000 $900,000 ;; 8 balances, all tested
+- green 1500000 $1,500,000 ;; 58 balances sampled
+```
+
 <MultipleChoice id="MCQ-AUD-00639">
 
 The auditor of Grizzly Industries plans a nonstatistical sample to test the pricing of inventory recorded at \$3,600,000. It will test every item over \$50,000, which together total \$1,200,000, and sample the rest. Performance materiality is \$150,000, tolerable misstatement for inventory is \$120,000, and the auditor's risk assessments call for an assurance factor of 2.1. Using the formula in the AICPA's audit sampling guide, how many items should the sample contain, not counting the items tested in full?
@@ -150,6 +158,17 @@ The reliability factor is still the one for zero misstatements. The expansion fa
 
 **Example.** Cub Entertainment's receivables are recorded at \$2,000,000. Tolerable misstatement is \$100,000, the auditor expects \$10,000 of misstatement, and it wants 95% confidence. The denominator is \$100,000 - (\$10,000 × 1.6) = \$84,000, so the sample size is \$2,000,000 × 3.00 ÷ \$84,000 = 71.4, rounded up to 72, and the sampling interval is about \$28,000. Had no misstatement been expected, 60 items would have been enough. The expected misstatement shrinks the interval and enlarges the sample, which leaves room for the misstatements the auditor expects to find.
 
+```drawing
+# Expecting misstatement makes the sample larger
+text: Cub Entertainment's tolerable misstatement is $100,000. With no misstatement expected, all of it goes into the formula, and the sample is 60 balances. With $10,000 expected, $16,000 is set aside, only $84,000 goes into the formula, and the sample is 72 balances.
+slide: aud/9.4/decide/4
+stack max=100000 None expected: 60 balances
+- green 100000 $100,000 ;; In the formula
+stack max=100000 $10,000 expected: 72 balances
+- green 84000 $84,000 ;; In the formula
+- (hatch) 16000 $16,000 ;; Set aside
+```
+
 <MultipleChoice id="MCQ-AUD-00641">
 
 The auditor of Polar Inc. plans a PPS sample to test the pricing of inventory recorded at \$4,000,000. Tolerable misstatement is \$200,000, the auditor expects \$25,000 of misstatement, and it will accept a 5% risk of incorrect acceptance. The reliability factor for zero misstatements is 3.00 at 95% confidence and 2.31 at 90% confidence. The expansion factor is 1.6 at 95% confidence and 1.5 at 90% confidence. What sample size should the auditor use?
@@ -182,6 +201,38 @@ In practice the auditor applies the interval to a running (cumulative) total of 
 | 5 | 3,400 | 15,700 | None |
 
 Customer 2 covers dollars \$901 to \$3,000, so it contains the \$1,200th dollar. Customer 5 covers \$12,301 to \$15,700, and the next selected dollar, \$16,200, falls beyond it, so it is skipped. Customer 3 is larger than the interval, so it would have been selected whatever the random start.
+
+```drawing
+# Every 5,000th dollar picks a customer
+text: Bear Co.'s customers 1 to 5 laid end to end as a line of 15,700 dollars. Starting at $1,200, every 5,000th dollar is selected. The $1,200 falls in customer 2, the $6,200 in customer 3, and the $11,200 in customer 4. The $16,200 falls past the end, so customers 1 and 5 are not selected.
+slide: aud/9.4/picking/2
+svg h=286
+<column x="0" y="100" width="84" height="80" class="gray" /><text x="42" y="230" text-anchor="middle" font-weight="500">1</text><text x="42" y="276" text-anchor="middle" class="ax">$900</text>
+<column x="92" y="100" width="198" height="80" class="green" /><text x="191" y="230" text-anchor="middle" font-weight="500">2</text><text x="191" y="276" text-anchor="middle" class="ax">$2,100</text>
+<column x="298" y="100" width="729" height="80" class="green" /><text x="662" y="230" text-anchor="middle" font-weight="500">3</text><text x="662" y="276" text-anchor="middle" class="ax">$7,500</text>
+<column x="1035" y="100" width="168" height="80" class="green" /><text x="1119" y="230" text-anchor="middle" font-weight="500">4</text><text x="1119" y="276" text-anchor="middle" class="ax">$1,800</text>
+<column x="1211" y="100" width="326" height="80" class="gray" /><text x="1374" y="230" text-anchor="middle" font-weight="500">5</text><text x="1374" y="276" text-anchor="middle" class="ax">$3,400</text>
+<path d="M118 50V186" stroke="var(--text)" stroke-width="5" /><text x="118" y="34" text-anchor="middle" font-weight="500">$1,200</text>
+<path d="M609 50V186" stroke="var(--text)" stroke-width="5" /><text x="609" y="34" text-anchor="middle" font-weight="500">$6,200</text>
+<path d="M1099 50V186" stroke="var(--text)" stroke-width="5" /><text x="1099" y="34" text-anchor="middle" font-weight="500">$11,200</text>
+<path d="M1590 50V186" stroke="var(--text)" stroke-width="5" /><text x="1590" y="34" text-anchor="middle" font-weight="500">$16,200</text>
+<path d="M138 66H283M443 66H589" stroke="var(--quiet)" stroke-width="3" /><text x="363" y="78" text-anchor="middle" class="ax">$5,000</text>
+<path d="M629 66H774M934 66H1079" stroke="var(--quiet)" stroke-width="3" /><text x="854" y="78" text-anchor="middle" class="ax">$5,000</text>
+<path d="M1119 66H1264M1424 66H1570" stroke="var(--quiet)" stroke-width="3" /><text x="1344" y="78" text-anchor="middle" class="ax">$5,000</text>
+small Customers 1 to 5, each as wide as its balance. The selected ones are green
+[phone]
+svg h=240
+<column x="0" y="100" width="41" height="80" class="gray" /><text x="20" y="230" text-anchor="middle" font-weight="500">1</text>
+<column x="49" y="100" width="97" height="80" class="green" /><text x="98" y="230" text-anchor="middle" font-weight="500">2</text>
+<column x="154" y="100" width="367" height="80" class="green" /><text x="338" y="230" text-anchor="middle" font-weight="500">3</text>
+<column x="529" y="100" width="82" height="80" class="green" /><text x="570" y="230" text-anchor="middle" font-weight="500">4</text>
+<column x="619" y="100" width="162" height="80" class="gray" /><text x="700" y="230" text-anchor="middle" font-weight="500">5</text>
+<path d="M60 50V186" stroke="var(--text)" stroke-width="5" /><text x="60" y="34" text-anchor="middle" font-weight="500">$1,200</text>
+<path d="M310 50V186" stroke="var(--text)" stroke-width="5" /><text x="310" y="34" text-anchor="middle" font-weight="500">$6,200</text>
+<path d="M560 50V186" stroke="var(--text)" stroke-width="5" /><text x="560" y="34" text-anchor="middle" font-weight="500">$11,200</text>
+<path d="M810 50V186" stroke="var(--text)" stroke-width="5" /><text x="820" y="34" text-anchor="end" font-weight="500">$16,200</text>
+small Customers 1 to 5, each as wide as its balance. The selected ones are green
+```
 
 <MultipleChoice id="MCQ-AUD-00642">
 
@@ -228,6 +279,8 @@ For each misstatement found, the auditor computes a **projected misstatement**:
 | C | \$2,000 | \$1,500 | \$500 | 25% | 25% × \$50,000 = \$12,500 |
 | **Total** | | | **\$5,500** | | **\$21,500** |
 
+The smaller the item, the more its misstatement grows when it is projected: Customer B's is multiplied by 5, and Customer C's by 25, so the smallest misstatement found becomes the largest projected.
+
 The auditor found only \$5,500 of actual misstatement, but the best estimate of misstatement in the population is \$21,500. That projection is still only a point estimate, so the auditor adds an **allowance for sampling risk** to get the **upper misstatement limit**:
 
 $$
@@ -238,6 +291,17 @@ $$
 - The **incremental allowance** covers the extra uncertainty each misstatement adds. The auditor ranks the projected misstatements of items smaller than the interval from largest to smallest and multiplies each by the increase in the reliability factor for one more misstatement, minus 1. At 95% confidence the factors for zero, one, and two misstatements are 3.00, 4.75, and 6.30, so the multipliers are 0.75 (4.75 - 3.00 - 1) and 0.55 (6.30 - 4.75 - 1). Customer C's \$12,500 × 0.75 = \$9,375, and Customer B's \$5,000 × 0.55 = \$2,750, for a total of \$12,125. Customer A gets no allowance, because every dollar of it was tested.
 
 The upper misstatement limit is \$21,500 + \$150,000 + \$12,125 = \$183,625, which exceeds the \$150,000 tolerable misstatement. In fact, basic precision alone used up the entire tolerable misstatement, so any misstatement at all would have pushed the limit over. (Had the sample turned up no misstatements, the limit would have been exactly \$150,000, and the auditor could have accepted the balance.) The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
+
+```drawing
+# Basic precision uses up the whole tolerable amount
+text: Polar Inc.'s upper misstatement limit of $183,625, against tolerable misstatement of $150,000. Basic precision takes up the first $150,000, which is exactly the tolerable amount. The projected misstatement of $21,500 and the incremental allowance of $12,125 go past it.
+slide: aud/9.4/decide
+stack max=200000 Upper limit: $183,625
+- 150000 $150,000 ;; Basic precision
+- green 21500 $21,500 ;; Projected
+- (hatch) 12125 $12,125 ;; Incremental
+- (mark) 150000 $150,000 tolerable
+```
 
 <MultipleChoice id="MCQ-AUD-00643">
 
@@ -286,6 +350,16 @@ The balance of \$15,000 is smaller than the \$60,000 interval, so its misstateme
 PPS is popular because it is efficient when few misstatements are expected. It automatically emphasizes large items, so no separate stratification step is needed. Its sample size does not depend on the population's standard deviation, which the auditor would otherwise have to estimate. Sample selection can begin before the complete population is available, for example by applying the interval to transactions as they are processed.
 
 The weaknesses come from the same design. Items recorded at small amounts are unlikely to be selected, and items recorded at zero (or not recorded at all) cannot be selected, so PPS is poorly suited to finding **understatements**. Credit balances in a debit population need separate treatment. When many misstatements exist, the allowance for sampling risk grows quickly and the projection can be overly conservative.
+
+```drawing
+# What PPS can and cannot see
+text: A balance recorded too high has extra dollars, so it is more likely to be selected. A balance recorded too low has fewer dollars, so it is less likely to be selected. An amount that was never recorded has no dollars at all, so it can never be selected.
+slide: aud/9.4/blind/2
+buckets h=230
+- ![cash] Recorded too high ;; More dollars, so more chances
+- ![wallet] Recorded too low ;; Fewer dollars, so fewer chances
+- ![lost-bill] Never recorded ;; No dollars, so __=yellow no chance__
+```
 
 :::warning
 
@@ -382,6 +456,21 @@ If 80 of Polar Inc.'s fixed asset records show an average overstatement of \$45 
 
 Both ratio and difference estimation need the recorded value of each item, and both need a reasonable number of misstatements in the sample to produce a reliable estimate. When the sample contains few or no misstatements, PPS is usually the better choice.
 
+```drawing
+# Does the misstatement grow with the item?
+text: Two patterns of misstatement, by the recorded amount of the item. If it is about 2% of each item, it rises from $20 on a $1,000 item to $100 on a $5,000 item, which suits ratio estimation. If it is about $45 on every item, whatever its size, it suits difference estimation.
+slide: aud/9.5/choose
+chart h=480 x=0..5000 y=0..100:25 $ xt="0 Small items, 5000 Large items" right=20
+- line green 0,0 5000,100 at=2350,86 ;; 2% of each: ratio
+- line gray 0,45 5000,45 at=3300,20 ;; $45 each: difference
+small Misstatement of each item, for items of up to $5,000
+[phone]
+chart h=480 x=0..5000 y=0..100:25 $ xt="0 Small items, 5000 Large items" right=20
+- line green 0,0 5000,100 at=700,84 ;; 2% of each: ratio
+- line gray 0,45 5000,45 at=1900,25 ;; $45 each: difference
+small Misstatement of each item, for items of up to $5,000
+```
+
 | Feature | Mean-per-unit | Ratio estimation | Difference estimation |
 |---|---|---|---|
 | Needs recorded value of each item? | No | Yes | Yes |
@@ -409,6 +498,18 @@ The classical methods differ in what they assume about misstatements. Mean-per-u
 ### The Decision Rule {/* #the-decision-rule */}
 
 The auditor compares the client's recorded amount to the confidence interval around the estimate. The width of that interval, called **precision** (the allowance for sampling risk in classical sampling), depends on the confidence level, the variability of the sample, and the sample size: a larger sample or a less variable population gives a tighter interval. Suppose the auditor estimates Kodiak Partners' receivables at \$4,850,000 with a precision of ±\$200,000, giving an interval of \$4,650,000 to \$5,050,000. The recorded balance of \$4,920,000 falls inside the interval, so the auditor concludes the balance is not materially misstated. A recorded amount outside the interval would mean the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.
+
+```drawing
+# The recorded balance falls inside the range
+text: The auditor estimates Kodiak Partners' receivables at $4,850,000, with precision of $200,000 each way, so the interval runs from $4,650,000 to $5,050,000. The recorded balance of $4,920,000 is inside it.
+slide: aud/9.5/room
+timeline 4600..5100 pad=0 | phone: timeline 4600..5100 pad=0
+- 4650 w=300 $4,650,000
+- 4850 w=300 $4,850,000 ;; The estimate
+- 5050 w=300 $5,050,000
+- span green 4650..5050 $200,000 each way
+- 4920 ^ w=320 __$4,920,000__ ;; Recorded
+```
 
 <MultipleChoice id="MCQ-AUD-00649">
 
@@ -442,6 +543,22 @@ Sloth Security has 3,000 customer accounts ranging from \$100 to \$750,000. The 
 | 3 | Under \$10,000 | 2,700 | Select a smaller sample |
 
 Stratification matters most for classical variables sampling, where variability drives sample size. PPS stratifies automatically, because every dollar has an equal chance of selection and large items therefore dominate the sample.
+
+Government auditors stratify too. In 2021 the inspector general of the Department of Health and Human Services [reported on one Medicare contract of the insurer Humana](https://oig.hhs.gov/documents/audit/8733/A-07-16-01165-Complete%20Report.pdf). Medicare pays insurers more for sicker members, and the auditors checked its payments for 2015 against medical records. They split 255,518 of the contract's members into three groups by health risk score and drew 200 at random. In the group with the highest scores, the net overpayment averaged \$1,827 for each of the 100 members sampled, and \$1,827 × the group's 85,145 members is about \$155.6 million. The report prints only the total, so the amount for each group is our own arithmetic. It is the arithmetic of difference estimation, done one stratum at a time.
+
+```drawing
+# Each group is projected, and then they are added up
+text: Estimated overpayments for 2015 on the Humana contract, projected group by group: about $20.6 million for the members with the lowest risk scores, $92.8 million for those in the middle, and $155.6 million for those with the highest, or about $269 million in all.
+slide: aud/9.5/humana/3
+bridge h=360 $
+- (start) Lowest scores | 20.6
+- Middle scores | +92.8
+- Highest scores | +155.6
+- (total) All three | 269.0
+small Overpayments for 2015, in millions. We worked out each group's amount from the report's tables
+```
+
+The three groups together come to about \$269 million, the same as the report's own estimate. This was an audit of payments, not of financial statements, and its result is an estimate, not a finding of fraud. Humana disagreed with the findings and questioned the sampling method.
 
 <MultipleChoice id="MCQ-AUD-00650">
 
@@ -515,6 +632,15 @@ The rule is a deliberate difference from the international standard. ISA 530 let
 Knowing the cause is still useful. When several misstatements share a feature, such as a type of transaction, a location, or a period, the auditor may identify every item with that feature and extend its procedures to those items.
 
 **Example.** Honey Entertainment's inventory is recorded at \$2,400,000. A nonstatistical sample of items with recorded amounts of \$300,000 turns up \$3,000 of pricing errors and a \$5,000 overstatement from a pallet counted twice when a handheld scanner malfunctioned during the year-end count. The auditor examines every count recorded on that scanner and finds no other errors. The double count is projected all the same: \$8,000 ÷ \$300,000 × \$2,400,000 = \$64,000. Projecting the pricing errors alone would have given only \$24,000.
+
+```drawing
+# Setting the one-off aside would hide $40,000
+text: Honey Entertainment's projected misstatement of $64,000 in two parts: $24,000 from the pricing errors and $40,000 from the double count. The standards require both to be projected.
+slide: aud/9.5/oneoff/2
+stack max=64000 Projected misstatement: $64,000
+- 24000 $24,000 ;; Pricing errors
+- green 40000 $40,000 ;; The double count
+```
 
 <MultipleChoice id="MCQ-AUD-01889">
 

@@ -39,6 +39,17 @@ The Code cites its guidance by section number (ET sec.). In the current numberin
 
 The fee rules turn on the kind of client. The prohibitions on contingent fees and commissions reach clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure, during the engagement and the period its financial statements cover. For other clients, a contingent fee is allowed (except for tax returns and refund claims), and a commission is allowed if the member discloses it to the client. Referral fees for recommending a CPA's services are allowed for any client, attest clients included, if the member discloses them.
 
+```drawing
+# When does the AICPA allow a contingent fee?
+text: Under the AICPA's Code, a contingent fee is never allowed if the firm audits or reviews the client, or does an examination of prospective financial information or a compilation for third parties with no independence disclosure. It is never allowed for a tax return or a refund claim either. For any other client and any other work, it is allowed.
+slide: aud/2.3/share/5
+flow
+- Does the firm audit or review the client? | Yes > Never
+- Is it for a tax return or a refund claim? | Yes > Never
+- (end) Allowed
+small An examination of prospective financial information counts like an audit. // So does a compilation for third parties with no independence disclosure.
+```
+
 <MultipleChoice id="MCQ-AUD-00001">
 
 Honeycomb & Hollow LLP audits the financial statements of Bear Co. It also prepares the income tax returns of Polar Inc., for which it performs no audit, review, compilation, or examination services. Which of the following fee arrangements is permitted under the AICPA Code of Professional Conduct?
@@ -197,6 +208,17 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 
 The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules.
 
+```drawing
+# The AICPA's framework, one question at a time
+text: If a specific rule addresses the situation, follow it, and no safeguard changes that. If none does, go on if the threat is at an acceptable level, or if a safeguard can bring it down to one. If no safeguard can, decline or end the service.
+slide: aud/2.1/steps
+flow
+- Does a specific rule address it? | Yes > Follow the rule ;; No safeguard changes it
+- Is the threat at an acceptable level? | Yes > Go on
+- Can a safeguard bring it down? | Yes > Apply it, and go on
+- (end) Decline or end the service
+```
+
 **Example:** Bear Co. hires a new CFO, who turns out to be the brother of the engagement partner's spouse. A brother-in-law is neither immediate family nor a close relative as the Code defines those terms (both are explained below), so no specific rule addresses the relationship. The firm applies the framework. The relationship creates a familiarity threat, and because the two families are close and the CFO is responsible for the financial statements, the firm judges the threat significant. It applies a safeguard: a different partner takes over the engagement. With that safeguard, the threat is at an acceptable level and the firm can continue the audit.
 
 <MultipleChoice id="MCQ-AUD-00007">
@@ -251,6 +273,8 @@ The Code names seven categories of threats. Most exam questions in this area des
 
 The same threat can come from very different services. Advocacy, for example, arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims in a lawsuit, or representing it in court. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.
 
+Ernst & Young's group in Washington shows how a service can turn into advocacy. The SEC found that the group had lobbied for two of the firm's audit clients: it sent congressional staff letters that urged them to pass bills one client wanted, and it marked up a draft bill with words the other client had written. In 2014, the firm agreed to pay [\$4.07 million](https://www.sec.gov/newsroom/press-releases/2014-136), without admitting or denying the findings. The rule was the SEC's, not the AICPA's, but the threat is the same one.
+
 For expert witness work, a specific interpretation settles the question. Under the forensic accounting interpretation, the advocacy threat from serving as an expert witness for an attest client cannot be reduced to an acceptable level by any safeguard, so independence is impaired. The one exception is testimony for a large group of plaintiffs or defendants that includes attest clients, if at the outset the firm's attest clients make up less than 20% of the group's members, voting interests, and claim, none of them is the lead plaintiff or defendant, and none alone can select or approve the expert.
 
 <MultipleChoice id="MCQ-AUD-00009">
@@ -302,7 +326,55 @@ Independence rules apply to **covered members**. A covered member is:
 - the firm itself, including its employee benefit plans; and
 - an entity whose policies any of the above can control.
 
+```drawing
+# Who is covered under the AICPA's Code?
+text: In the lead partner's office, the team and every partner are covered, but staff who work only on other clients are not. In another office, a person who supervises the lead partner is covered, and so is a manager with 10 hours or more of nonattest services for the client, but a partner with no part in any of it is not. The firm itself is covered, with its employee benefit plans.
+slide: aud/2.2/who/5
+svg h=520
+<building x="0" y="0" width="900" height="430" />
+<g><icon name="user" x="115" y="140" size="96" class="green" /><text x="115" y="290" text-anchor="middle">Lead<tspan x="115" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="335" y="140" size="96" class="green" /><text x="335" y="290" text-anchor="middle">Team<tspan x="335" dy="46">member</tspan></text></g>
+<g><icon name="user" x="555" y="140" size="96" class="green" /><text x="555" y="290" text-anchor="middle">Any other<tspan x="555" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="780" y="140" size="96" class="gray" /><text class="ax" x="780" y="290" text-anchor="middle">Staff on<tspan x="780" dy="46">other clients</tspan></text></g>
+<text x="450" y="496" text-anchor="middle" font-weight="500">The lead partner's office</text>
+<building x="940" y="0" width="740" height="430" />
+<g><icon name="user" x="1065" y="140" size="96" class="green" /><text x="1065" y="290" text-anchor="middle">Supervises<tspan x="1065" dy="46">the lead</tspan><tspan x="1065" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="1310" y="140" size="96" class="green" /><text x="1310" y="290" text-anchor="middle">Manager, 10<tspan x="1310" dy="46">hours of other</tspan><tspan x="1310" dy="46">services</tspan></text></g>
+<g><icon name="user" x="1555" y="140" size="96" class="gray" /><text class="ax" x="1555" y="290" text-anchor="middle">Partner<tspan x="1555" dy="46">with no part</tspan><tspan x="1555" dy="46">in it</tspan></text></g>
+<text x="1310" y="496" text-anchor="middle" font-weight="500">Another office</text>
+text Green is covered. So is __the firm itself__, with its employee benefit plans.
+[phone]
+svg w=820 h=1080
+<building x="0" y="0" width="820" height="430" />
+<g><icon name="user" x="105" y="140" size="96" class="green" /><text x="105" y="290" text-anchor="middle">Lead<tspan x="105" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="300" y="140" size="96" class="green" /><text x="300" y="290" text-anchor="middle">Team<tspan x="300" dy="46">member</tspan></text></g>
+<g><icon name="user" x="500" y="140" size="96" class="green" /><text x="500" y="290" text-anchor="middle">Any other<tspan x="500" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="708" y="140" size="96" class="gray" /><text class="ax" x="708" y="290" text-anchor="middle">Staff on<tspan x="708" dy="46">other clients</tspan></text></g>
+<text x="410" y="490" text-anchor="middle" font-weight="500">The lead partner's office</text>
+<building x="0" y="560" width="820" height="440" />
+<g><icon name="user" x="135" y="700" size="96" class="green" /><text x="135" y="850" text-anchor="middle">Supervises<tspan x="135" dy="46">the lead</tspan><tspan x="135" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="410" y="700" size="96" class="green" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
+<g><icon name="user" x="685" y="700" size="96" class="gray" /><text class="ax" x="685" y="850" text-anchor="middle">Partner<tspan x="685" dy="46">with no part</tspan><tspan x="685" dy="46">in it</tspan></text></g>
+<text x="410" y="1060" text-anchor="middle" font-weight="500">Another office</text>
+text Green is covered. So is __the firm itself__, with its employee benefit plans.
+```
+
 A covered member's **immediate family** (spouse, spousal equivalent, and dependents) is generally subject to the same rules as the covered member. **Close relatives** (parents, siblings, and nondependent children) are treated more leniently, as described below.
+
+```drawing
+# Two circles of family in the AICPA's Code
+text: Immediate family is a spouse, a spousal equivalent, and dependents, and generally the same rules apply to them as to the covered member. Close relatives are parents, siblings, and children who are not dependents, and the rules for them are more lenient.
+slide: aud/2.2/family
+buckets h=210
+- ![couple] Immediate family
+  - Spouse or spousal equivalent
+  - Dependents
+  - __The same rules__, in general
+- ![vera-brother] Close relatives
+  - Parents and siblings
+  - Children who are not dependents
+  - More lenient rules
+```
 
 Independence can also reach beyond the firm. Many firms belong to a **network**, an association of firms that cooperate and share one or more characteristics, such as a common brand name, common control, shared profits or costs, a common business strategy, a significant part of their professional resources, or common quality policies and procedures. Each **network firm** must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted. For other attest clients, the firm considers any threats it knows or has reason to believe network firms' interests and relationships create.
 
@@ -350,6 +422,20 @@ The point candidates miss is what this means for a recurring client. The period 
 
 **Example:** Honeycomb & Hollow LLP has audited Polar Inc. for years. After issuing its report on Polar's Year 1 statements in March, Year 2, the firm signs the Year 2 engagement letter in October. The engagement partner's wife buys Polar stock in June and sells it in September. The relationship never ended, so she held the stock during the period of the professional engagement, and the firm's independence is impaired.
 
+```drawing
+# The AICPA's period does not stop between audits
+text: In Year 2, the firm issues its report on Year 1 in March and signs the Year 2 letter in October, and the partner's wife holds Polar stock from June to September, between the two. Polar is the firm's client all year, so under the AICPA's Code she held the stock during the period of the professional engagement.
+slide: aud/2.2/period
+timeline 0..12 pad=0
+- year gray 0..12 Year 2
+- 2.6 w=280 March ;; Year 1 report
+- 5.5 w=220 June ;; She buys
+- 8.1 w=220 September ;; She sells
+- 9.95 w=270 October ;; Year 2 letter
+- span gray row=2 0..12 Polar is the firm's client, with no break
+- span green 5.5..8.1 Her Polar stock
+```
+
 <MultipleChoice id="MCQ-AUD-00013">
 
 Honeycomb & Hollow LLP has audited Panda Industries, a nonissuer, every year since Year 1, and neither party has ended the relationship. The firm issued its report on Panda's Year 2 financial statements on March 10, Year 3, and signed the engagement letter for the Year 3 audit on September 1, Year 3. The engagement partner's husband bought Panda stock on May 15, Year 3, and sold it at a small gain on August 20, Year 3. The shares and the gain were immaterial to the couple. Is the firm's independence impaired?
@@ -371,7 +457,22 @@ The period of the professional engagement begins when the member signs an initia
 
 A **direct financial interest** in an attest client, such as stock, bonds, or a partnership interest held by a covered member or the member's immediate family, impairs independence no matter how small. An **indirect financial interest**, held through an intermediary like a diversified mutual fund, impairs independence only if it is material to the covered member.
 
+An accident is no excuse. The SEC found that in May 2000, KPMG put \$25 million of its own cash into a money market fund that it audited, and that the money stayed there until December. Nobody had checked the firm's list of banned investments. In 2002, the SEC [censured the firm](https://www.sec.gov/news/press/2002-4.txt), which settled without admitting or denying the findings. That was the SEC's rule, but the AICPA's Code reaches the same place, because the firm itself is a covered member.
+
 **Example:** An audit partner on the Grizzly Industries engagement inherits 10 shares of Grizzly Industries stock. A direct interest of any size would normally impair independence. Because the shares were unsolicited (an inheritance), independence is not impaired if the partner disposes of them as soon as practicable, and no later than 30 days after learning of the shares and gaining the right to sell them. If the partner instead holds a diversified mutual fund that owns some Grizzly Industries stock, that is an indirect interest, and independence is impaired only if the partner's interest is material to the partner.
+
+The 30 days need both halves: knowing about the shares and being able to sell them. Suppose the partner hears about the inheritance on March 12, but the estate cannot hand over the shares until April 1. The 30 days run from April 1, so May 1 is the last day, and a partner who can reasonably sell sooner must do so. If the shares were material to the partner, the partner would also have to stay off the engagement team until April 1.
+
+```drawing
+# When do the AICPA's 30 days start?
+text: The partner hears about the shares on March 12 and can sell them from April 1. The 30 days start on April 1, when both are true, and end on May 1.
+slide: aud/2.2/inherit/2
+timeline -6..56 pad=0
+- 0 w=320 March 12 ;; Hears about them
+- 20 w=300 April 1 ;; Can sell them
+- 50 w=300 May 1 ;; The last day
+- span green 20..50 __30 days__
+```
 
 **Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages, other secured loans, student loans, and unsecured loans that are not material to the member's net worth may be kept ("grandfathered") if they were obtained before the lender became an attest client, or before the borrower became a covered member, and stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and consumer loans, such as credit cards and home improvement loans, with a combined balance of \$10,000 or less by the payment due date.
 
@@ -474,6 +575,26 @@ Before performing the service, the firm should document in writing its understan
 
 **Example:** Kodiak Partners engages its audit firm to help with bookkeeping. Independence is maintained if Kodiak Partners' controller, who has the needed accounting knowledge, reviews and approves every proposed journal entry and accepts responsibility for the records. If the firm starts approving transactions on its own, it has taken over a management responsibility and independence is impaired.
 
+```drawing
+# Under the AICPA's rule, Kodiak makes the decisions
+text: The audit firm proposes a journal entry, Kodiak's controller approves it, the firm posts it, and Kodiak accepts responsibility for the records. The approval and the responsibility have to stay with the client.
+slide: aud/2.3/books/2
+svg h=310
+<trail y="150" stops="180, 620, 1060, 1500" />
+<g><icon name="pencil" x="180" y="52" size="56" /><text x="180" y="228" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="280" text-anchor="middle">The firm</text></g>
+<g><icon name="stamp" x="620" y="52" size="56" class="green" /><text x="620" y="228" text-anchor="middle">Approve it</text><text x="620" y="280" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
+<g><icon name="notebook-text" x="1060" y="52" size="56" /><text x="1060" y="228" text-anchor="middle">Post it</text><text class="ax" x="1060" y="280" text-anchor="middle">The firm</text></g>
+<g><icon name="signature" x="1500" y="52" size="56" class="green" /><text x="1500" y="228" text-anchor="middle">Take responsibility</text><text x="1500" y="280" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
+[phone]
+list numbers
+- Propose the entry ;; The firm
+- Approve it ;; __Kodiak's controller__
+- Post it ;; The firm
+- Take responsibility ;; __Kodiak__
+```
+
+What counts is the work done, not what the engagement letter calls it. The SEC found that PwC broke the agency's independence rules in 2014, when it managed, designed, and set up a risk and compliance software system for a technology company that it audited. The letter called the work assessments and recommendations, but the client let the firm "make those decisions for us". In 2019, the firm agreed to pay [about \$7.9 million](https://www.sec.gov/newsroom/press-releases/2019-184), without admitting or denying the findings. Those were SEC and PCAOB rules, but the AICPA's ban on management responsibilities is much the same.
+
 Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect January 15, 2027, with early implementation allowed, and under the AICPA's policy should become eligible for testing April 1, 2027.
 
 <MultipleChoice id="MCQ-AUD-00018">
@@ -527,6 +648,18 @@ Fees can create self-interest threats, and several rules address them.
 - **Fee dependency.** When fees from one attest client are significant to the firm, the firm evaluates the resulting self-interest and undue influence threats. If the dependency continues for five years, safeguards are required.
 
 **Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired.
+
+```drawing
+# Is Panda's unpaid bill too old for the AICPA?
+text: The report on Year 1 is dated March 15, Year 2, so the AICPA's one-year line falls on March 15, Year 1. The $85,000 of tax work was done in January, Year 1, before that line, so it is more than one year old.
+slide: aud/2.3/bill/2
+timeline 0..15.4 pad=0
+- 0.5 ^ w=420 January, Year 1 ;; $85,000 of tax work
+- 2.5 w=320 March 15, Year 1 ;; One year before
+- 14.5 w=320 March 15, Year 2 ;; The report
+- span green 0..2.5 Too old
+- span gray 2.5..14.5 One year or less
+```
 
 <MultipleChoice id="MCQ-AUD-00020">
 
@@ -705,6 +838,8 @@ A member in public practice may not disclose confidential client information wit
 - complying with a validly issued and enforceable subpoena or summons, or with applicable laws and regulations;
 - having the work reviewed in a peer review or similar quality review; or
 - responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy.
+
+A leak can cost the client, too. A senior partner at Herbalife's audit firm told a friend secret news about five audit clients, and was paid with cash and a Rolex. The friend made [more than \$1.2 million](https://www.sec.gov/newsroom/press-releases/2013-2013-58htm) by trading on it. In April 2013, the firm resigned from Herbalife and [said](https://www.sec.gov/Archives/edgar/data/0001180262/000129993313000642/htm_47441.htm) that it "had no option but to withdraw its audit reports" for 2010 through 2012. Another firm audited the three years again, with no material changes, and Herbalife spent [about \$20.4 million](https://www.sec.gov/Archives/edgar/data/0001180262/000119312514057107/d646721d10k.htm) in 2013 on the second audit and related costs.
 
 The blueprint specifically tests confidentiality when a member uses **automated or third-party tools, including artificial intelligence**. The Code's existing rules answer the question. Before using a third-party service provider that will have access to confidential client information, the member should inform the client. Before disclosing confidential information to the provider, the member should either have a contract requiring the provider to keep the information confidential (and be reasonably assured the provider has procedures to do so) or obtain the client's specific consent. A cloud-based or generative AI tool whose provider can retain, view, or train on the data entered into it is a third party for this purpose.
 

@@ -22,6 +22,21 @@ The 2027 blueprint task reads: perform procedures to validate the reliability (c
 
 Management bias is often the hardest attribute to evaluate because it can be subtle. Suppose management gives the auditor an extract of "active" customer accounts. The auditor cannot assume the filter did not also drop accounts with disputed balances. The question to ask is whether management had both the **opportunity and the incentive** to shape the data.
 
+A list can pass one of these tests and fail another. In 2021 JPMorgan Chase was about to buy Frank, a startup that helped students with financial aid forms and said that it had more than 4 million customers. An outside firm did what it was asked to do: it counted the rows of the customer list and checked that the fields were filled in, according to the [prosecutors' filing](https://business.cch.com/srd/20250915_US-v-Javice_sentencing_memo_US.pdf). The bank paid \$175 million. The real number of customers, [the SEC said](https://www.sec.gov/newsroom/press-releases/2023-74), was less than 300,000. The rest had been made up. In March 2025 a jury convicted the founder and another executive of fraud. Both appealed.
+
+```drawing
+# Frank's list in 2021: complete, but not authentic
+text: Frank's customers, in millions. The list that it handed over in 2021 had about 4.3 million names. The SEC said that fewer than 0.3 million were real.
+slide: aud/7.4/hook/4
+[left 38]
+image same-faces 1:1 w=420
+[right]
+columns h=300
+- gray Names on the list | 4.3
+- green Real customers, // at most | 0.3
+small In millions
+```
+
 <MultipleChoice id="MCQ-AUD-00465">
 
 To test the warranty liability of Kodiak Corp., the auditor asks for a list of open warranty claims. Kodiak's controller provides a list of "significant" claims, choosing which claims to include based on her own judgment. The controller's bonus depends on Kodiak meeting an earnings target. Which procedure best addresses the reliability concern this list raises?
@@ -55,6 +70,27 @@ The source of data strongly affects how much testing it needs.
 **Example:** To evaluate Bear Co.'s allowance for doubtful accounts, the auditor needs the receivables aging report. Management exports it from the ERP system. The auditor reconciles its total to the general ledger, agrees a sample of invoices to sales orders and shipping documents (including the aging buckets), and relies on tested IT general controls over the billing module. A credit report on Bear Co.'s largest customer, obtained by the auditor directly from a credit agency, needs much less testing because management did not produce it.
 
 External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.
+
+```drawing
+# PCAOB: two ways to test what came through the company
+text: Under the PCAOB's rule for issuers, bank data goes from the bank to Bear Co. and then to the auditor. The auditor either tests Bear's controls over the data or tests the data itself, for example by comparing it with a copy that comes straight from the bank.
+slide: aud/7.4/out/2
+svg h=440
+<trail y="140" stops="180, 840, 1500" />
+<icon name="landmark" x="180" y="36" size="64" /><text x="180" y="206" text-anchor="middle" font-weight="500">The bank</text>
+<icon name="building-2" x="840" y="36" size="64" /><text x="840" y="206" text-anchor="middle" font-weight="500">Bear Co.</text><text x="840" y="256" text-anchor="middle">Test its controls over the data</text>
+<icon name="search" x="1500" y="36" size="64" /><text x="1500" y="206" text-anchor="middle" font-weight="500">The auditor</text>
+<road curve="180 240 200 360 1480 360 1500 240" class="green" />
+<text x="840" y="400" text-anchor="middle">Or compare it with the bank's own copy</text>
+[phone]
+svg h=470
+<trail y="140" stops="90, 380, 670" />
+<icon name="landmark" x="90" y="40" size="60" /><text x="90" y="202" text-anchor="middle" font-weight="500">The bank</text>
+<icon name="building-2" x="380" y="40" size="60" /><text x="380" y="202" text-anchor="middle" font-weight="500">Bear Co.</text><text x="380" y="250" text-anchor="middle">Test its controls</text>
+<icon name="search" x="670" y="40" size="60" /><text x="670" y="202" text-anchor="middle" font-weight="500">The auditor</text>
+<road curve="90 236 110 370 650 370 670 236" class="green" />
+<text x="380" y="396" text-anchor="middle">Or compare it with<tspan x="380" dy="46">the bank's own copy</tspan></text>
+```
 
 <MultipleChoice id="MCQ-AUD-00466">
 
@@ -158,6 +194,18 @@ When data comes from a query, report, or filter, the auditor must make sure the 
 
 **Example:** For journal entry testing, the Bear Co. audit team requests all journal entries over \$50,000 posted during the year. Reviewing the query, the auditor finds it pulled entries only from the "Operating" ledger and skipped the "Adjusting" and "Closing" ledgers. The revised extract adds 23 entries totaling \$1.8 million. Those entries, made at period end and outside routine processing, are exactly the kind most at risk of management override.
 
+```drawing
+# Which entries did Bear's query leave out?
+text: Bear Co.'s journal entries over $50,000 are in three ledgers. The query read the Operating ledger. It skipped the Adjusting and Closing ledgers, which held 23 entries for $1.8 million, made at period end.
+slide: aud/7.4/query/2
+tree
+- Entries over $50,000
+  - Operating ledger ;; Read
+  - Adjusting ledger ;; __=yellow Skipped__
+  - Closing ledger ;; __=yellow Skipped__
+text The two skipped ledgers held 23 entries for $1.8 million
+```
+
 <MultipleChoice id="MCQ-AUD-00470">
 
 For journal entry testing at Grizzly Inc., the auditor receives a report, produced by Grizzly's IT staff, of all manual journal entries over \$25,000 posted during the year. The auditor learns that Grizzly's accountants also post some manual entries through a spreadsheet upload tool, which the system tags as "Interface" rather than "Manual." Which procedure would most likely reveal whether the report left out relevant entries?
@@ -201,6 +249,28 @@ Reconciling an extract to control totals in the source system shows whether the 
 #### Hash Totals {/* #hash-totals */}
 
 Dollar totals and record counts can both agree while individual records have been changed. If someone alters the vendor number on a payment, redirecting it to a different vendor, the extract still has the same number of records and the same dollar total. A **hash total** catches changes like this. It is the sum of a field that has no meaning as a total, such as vendor numbers, customer numbers, or invoice numbers, computed both on the source data and on the extract. The sum itself means nothing, but if any value in the field changes, is dropped, or is added, the two hash totals no longer agree, unless several changes happen to offset each other exactly.
+
+Three payments are enough to show it. Someone changes the vendor number on the first one from 218 to 281:
+
+```drawing
+# Only the hash total sees the changed vendor number
+text: Three payments in the payables system and in the extract. In the system they go to vendors 218, 305, and 142, for $640, $1,250, and $480. In the extract, vendor 218 has become 281. Both have 3 records and a dollar total of $2,370, but the hash total of the vendor numbers is 665 in the system and 728 in the extract.
+slide: aud/6.4/file
+[left 50]
+doc Payables system ;; 3 records
+- Vendor 218 | $640
+- Vendor 305 | 1,250
+- Vendor 142 | 480
+- (total) Dollar total | $2,370
+- Hash total | 665
+[right]
+doc Extract ;; 3 records
+- Vendor __=yellow 281__ | $640
+- Vendor 305 | 1,250
+- Vendor 142 | 480
+- (total) Dollar total | $2,370
+- Hash total | __=yellow 728__
+```
 
 Auditors use hash totals the same way the entity's own batch controls use them: as a quick check that a file arrived intact. A difference tells the auditor that the data changed somewhere between the system and the extract, and the auditor finds out why before relying on it.
 
@@ -265,6 +335,21 @@ Many schedules the auditor receives are built in spreadsheets: an allowance calc
 So the auditor does not rely on a spreadsheet's output just because its total agrees to the ledger, since the ledger entry may have been made from the spreadsheet. The auditor agrees the inputs to their sources, tests the key formulas or recomputes the result independently, and looks for typed-in values in cells that should hold formulas. Who prepared and reviewed the spreadsheet, and whether management controls changes to it, tell the auditor how much of this testing to do.
 
 **Example:** Kodiak Corp.'s bonus accrual spreadsheet shows a total of \$840,000, the amount recorded. The auditor finds that the total cell holds a typed-in number rather than a formula. Summing the individual bonuses gives \$910,000, so the accrual is understated by \$70,000.
+
+```drawing
+# The total does not add up its own column
+text: Kodiak's bonus spreadsheet lists $500,000 for managers, $260,000 for plant staff, and $150,000 for office staff, which add up to $910,000. The total cell says $840,000, because somebody typed the number in.
+slide: aud/7.4/query/3
+[left 52]
+doc Bonus accrual ;; Kodiak Corp.
+- Managers | $500,000
+- Plant staff | 260,000
+- Office staff | 150,000
+- (total) Total, typed in | __=yellow $840,000__
+[right]
+text The lines add up to $910,000
+text The accrual is $70,000 too low
+```
 
 <MultipleChoice id="MCQ-AUD-00474">
 
@@ -387,6 +472,26 @@ Information produced with technology is only as reliable as its inputs, its logi
 | **Authenticity** | Someone edits the schedule after the tool produces it, or the tool was fed drafts instead of signed contracts | Obtains the output directly from the tool or its run log and compares it with the schedule management provided; checks that the source documents are executed contracts |
 | **Susceptibility to management bias** | Management writes the prompts, chooses the settings, and decides which outputs to override | Reads the prompts and settings; reviews manual overrides, who approved them, and whether they consistently push the liability in one direction (for example, shorter lease terms) |
 | **Controls over the tool** | The model, prompts, or settings change during the year without testing, or no one checks the output | Evaluates access to the tool, change management over model versions and prompts, and how precisely management reviews the output against the contracts before it is recorded |
+
+The same risks can be placed along the route that the schedule takes from the signed contracts to the auditor:
+
+```drawing
+# Where can Polar's lease schedule go wrong?
+text: The route of the lease schedule. From the 240 signed contracts, some may never reach the tool, a completeness risk. The AI tool may misread or invent a term, an accuracy risk. Management may edit the output or steer it, a risk of authenticity and bias. The auditor gets the schedule at the end of the route.
+slide: aud/7.4/auth
+svg h=350
+<trail y="150" stops="200, 627, 1053, 1480" />
+<icon name="files" x="200" y="48" size="60" /><text x="200" y="216" text-anchor="middle" font-weight="500">240 contracts</text><text x="200" y="266" text-anchor="middle">Is one missing?</text><text x="200" y="316" text-anchor="middle" class="ax">Completeness</text>
+<icon name="bot" x="627" y="48" size="60" /><text x="627" y="216" text-anchor="middle" font-weight="500">AI tool</text><text x="627" y="266" text-anchor="middle">Is a term wrong?</text><text x="627" y="316" text-anchor="middle" class="ax">Accuracy</text>
+<icon name="user" x="1053" y="48" size="60" /><text x="1053" y="216" text-anchor="middle" font-weight="500">Management</text><text x="1053" y="266" text-anchor="middle">Was it changed?</text><text x="1053" y="316" text-anchor="middle" class="ax">Authenticity, bias</text>
+<icon name="search" x="1480" y="48" size="60" /><text x="1480" y="216" text-anchor="middle" font-weight="500">The auditor</text><text x="1480" y="266" text-anchor="middle">Gets the schedule</text>
+[phone]
+list numbers
+- 240 contracts: is one missing? ;; Completeness
+- AI tool: is a term wrong? ;; Accuracy
+- Management: was it changed? ;; Authenticity, bias
+- The auditor gets the schedule
+```
 
 If the auditor tests the controls over the tool and finds them effective, the auditor can test fewer contracts directly. If the auditor cannot get comfortable, for example because the tool's output cannot be explained or agreed to the contracts, the auditor does not rely on the schedule and instead obtains the evidence another way, such as testing the leases directly from the contracts.
 

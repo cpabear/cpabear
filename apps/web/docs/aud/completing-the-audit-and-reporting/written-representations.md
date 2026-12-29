@@ -19,6 +19,20 @@ They are **necessary but not sufficient** evidence. They never replace procedure
 
 **Example:** In auditing Bear Co.'s revenue, the auditor tests contracts, shipments, and cash receipts. The auditor also asks Bear Co.'s CEO and CFO to represent in writing that there are no side agreements with customers that change the terms of the recorded sales. The representation supports, but does not replace, the revenue testing.
 
+```drawing
+# The letter adds to the evidence, and replaces none of it
+text: A scale on which a stack of audit evidence outweighs a letter. When Bear Co. writes that it has no side agreements with customers, the auditor still tests contracts, shipments, and cash receipts. When a company writes that it will hold a bond to maturity, the auditor still looks at what it did with earlier bonds.
+slide: aud/12.4/worth/2
+[left 32]
+image letter-scale 1:1 w=430
+[right]
+table Management writes | The auditor still
+- No side agreements | Tests contracts, // shipments, and cash
+- We will hold this // bond to maturity | Looks at what it did // with earlier bonds
+```
+
+A signed letter can turn out to be wrong. In February 2003, Dell's letter to its auditor said that there were no material accounts "that have not been properly recorded in the accounting records underlying the consolidated financial statements." The [SEC's complaint](https://www.sec.gov/files/litigation/complaints/2010/comp21634-davis.pdf) of August 2010 called the letter's representations false, and said that Dell kept "cookie jar" reserves, extra liabilities that it could release to lift its profit in a bad quarter. In 2007, Dell had restated fiscal 2003 through 2006. It [settled](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21599) in 2010 and did not admit or deny the SEC's allegations.
+
 <MultipleChoice id="MCQ-AUD-00849">
 
 During the audit of Kodiak Partners, a nonissuer, Honeycomb & Hollow LLP considers which of Kodiak's assertions it will support with written representations from management. For which of the following would a written representation most likely be an important part of the audit evidence?
@@ -49,6 +63,25 @@ The CEO and CFO who sign the letter cannot know every detail of a large organiza
 Management also often states that its representations are made **"to the best of our knowledge and belief."** That wording is acceptable. The auditor may accept it if satisfied that the representations come from people with appropriate responsibilities for the financial statements and knowledge of the matters concerned. The qualifier does not let management leave out any required representation, and the CEO and CFO still sign the letter themselves: the people they consult support management's representations but do not replace them.
 
 **Example:** Bear Co.'s CFO cannot personally know whether any salesperson made side agreements with customers, so before signing the letter she asks the controllers of Bear's three divisions. The letter, signed by the CEO and CFO, states that the representations are made to the best of their knowledge and belief, after making the inquiries they considered necessary. The auditor accepts it, because the signers have the responsibility and knowledge the standard requires.
+
+```drawing
+# They may ask others, but they sign it themselves
+text: Three steps in a row. Bear Co.'s three division controllers tell the CFO what they know. The CEO and the CFO sign the representation letter. The letter goes to the auditor.
+slide: aud/12.4/who
+svg h=370
+<g><icon name="user" x="70" y="140" size="92" /><icon name="user" x="170" y="140" size="92" /><icon name="user" x="270" y="140" size="92" /><text x="170" y="320" text-anchor="middle" font-weight="500">Three controllers</text></g>
+<g><picture name="two-signers" x="860" y="260" width="380" height="260" /><text x="860" y="320" text-anchor="middle" font-weight="500">The CFO and the CEO</text></g>
+<g><picture name="audit" x="1530" y="260" width="260" height="250" /><text x="1530" y="320" text-anchor="middle" font-weight="500">The auditor</text></g>
+<road y="140" from="370" to="640" />
+<road y="140" from="1080" to="1370" class="green" />
+<text x="505" y="204" text-anchor="middle">What they know</text>
+<text x="1225" y="204" text-anchor="middle">A signed letter</text>
+[phone]
+svg w=760 h=740
+<g><icon name="user" x="46" y="50" size="80" /><icon name="user" x="130" y="50" size="80" /><icon name="user" x="214" y="50" size="80" /><text x="330" y="80" font-weight="500">Three controllers</text><text class="ax" x="330" y="126">Tell what they know</text></g>
+<g><picture name="two-signers" x="130" y="430" width="260" height="200" /><text x="330" y="320" font-weight="500">The CFO and the CEO</text><text class="ax" x="330" y="366">Sign the letter</text></g>
+<g><picture name="audit" x="130" y="720" width="210" height="210" /><text x="330" y="600" font-weight="500">The auditor</text><text class="ax" x="330" y="646">Receives it</text></g>
+```
 
 <MultipleChoice id="MCQ-AUD-00850">
 
@@ -100,6 +133,21 @@ The auditor requests additional representations when they are needed to support 
 
 **Materiality.** Many representations may be limited to matters that are material, individually or collectively, provided management and the auditor have reached an understanding of what material means for this purpose; representation letters often include a paragraph defining it. Materiality does not limit representations that are not tied to amounts in the financial statements, such as management's acknowledgment of its responsibilities or the availability of all records. Nor does it limit representations about fraud involving management or employees with significant roles in internal control, because any such fraud matters to the audit regardless of its size (AS 2805 states this explicitly).
 
+```drawing
+# Where the letter may say "material," and where it may not
+text: Two columns. Representations about amounts, such as lawsuits, estimates, and subsequent events, may be limited to material matters once both sides agree on what that means. Management's responsibilities, the availability of all records, and fraud by management or by people with key roles in internal control may not.
+slide: aud/12.4/lines/4
+buckets
+- It may, about amounts
+  - Lawsuits and claims
+  - Accounting estimates
+  - Subsequent events
+- It may not, about these
+  - Management's responsibilities
+  - All records made available
+  - Fraud by management, or by people with key roles in control
+```
+
 **Example:** During the audit of Kodiak Partners, the auditor learns that a significant customer filed for bankruptcy in January, after the December 31 year-end. After evaluating the customer's condition at year-end and the adjustment to the allowance, the auditor obtains the standard representation on subsequent events and confirms that the letter does not contradict what the auditor found.
 
 <MultipleChoice id="MCQ-AUD-00851">
@@ -126,6 +174,17 @@ The summary attached to the letter lists the misstatements the auditor accumulat
 Whether an item is a misstatement is the auditor's judgment, not management's. The auditor considers management's reasons, and unless they show that the item is not a misstatement after all, the auditor still includes it when it evaluates whether uncorrected misstatements are material, individually and in the aggregate. It also communicates the uncorrected misstatements to those charged with governance, as usual.
 
 **Example:** Kodiak Partners' summary lists four uncorrected misstatements totaling \$90,000, against materiality of \$200,000. Management agrees with three of them but argues that a \$40,000 understatement of its warranty liability is not a misstatement, because its own estimate is reasonable. The letter keeps the item on the summary and adds management's reasons for disagreeing. The auditor is not persuaded, evaluates all \$90,000, and concludes that the uncorrected misstatements are not material.
+
+```drawing
+# The disputed $40,000 still counts
+text: Two bars drawn to the same scale. Kodiak's uncorrected misstatements are $90,000: three items of $50,000 in all, which management accepts, and $40,000 for the warranty, which it disputes. The auditor evaluates all $90,000 against materiality of $200,000.
+slide: aud/12.4/marks/2
+stack max=200000 Uncorrected misstatements, $90,000
+- gray 50000 $50,000 ;; Three items that // management accepts
+- green 40000 $40,000 ;; The warranty, which // management disputes
+stack max=200000 Materiality
+- gray 200000 $200,000
+```
 
 <MultipleChoice id="MCQ-AUD-00852">
 
@@ -200,6 +259,19 @@ Failing to obtain the written representations AS 2201 requires, including manage
 
 The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor performs subsequent events procedures, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
 
+Suppose that Polar Inc.'s year ends on December 31 and its auditor's report is dated March 6. A letter dated December 31 would say nothing about the next nine weeks, when a lawsuit could be filed or a customer could fail.
+
+```drawing
+# The letter has to reach the date of the report
+text: A timeline from Polar's year-end on December 31 to its auditor's report on March 6. A letter dated December 31 stops at year-end and leaves a gap of nine weeks. A letter dated March 6 covers the whole time to the report.
+slide: aud/12.4/who/3
+timeline -45..80 pad=0
+- 0 w=300 December 31 ;; The year ends
+- 65 w=300 March 6 ;; The auditor's report
+- span gray -45..0 A letter dated December 31
+- span green row=2 -45..65 A letter dated March 6
+```
+
 The representations cover **all the financial statements and periods referred to in the auditor's report**. If the report covers two years, the letter covers both years, even if current management was not in place for the earlier one. When the auditor dual dates the report for a later event, the auditor may need an additional representation about that event as of the later date.
 
 <MultipleChoice id="MCQ-AUD-00855">
@@ -244,6 +316,21 @@ Under AU-C 580, the representation letter is dated as of the date of the auditor
 
 If the auditor has concerns about the competence, integrity, or ethical values of management, or if a written representation is **inconsistent with other evidence**, the auditor performs procedures to resolve the matter. If it remains unresolved, the auditor reconsiders the assessment of management's integrity and the effect on the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 
+Suppose that Panda Industries' letter says that every related party has been disclosed. Then the auditor learns from an invoice file that one of Panda's suppliers belongs to the CEO's sister, which nobody had mentioned. The immediate families of management are related parties, so the letter and the file disagree. The auditor cannot settle the matter by believing the letter. It asks management to identify every transaction with the supplier, tests those transactions, and considers whether the rest of the letter can be relied on.
+
+```drawing
+# The letter says one thing, and the file says another
+text: Two papers side by side. Panda's letter says that all related parties were disclosed. The invoice file shows that the CEO's sister owns one of Panda's suppliers, which management did not disclose.
+slide: aud/12.4/worth/3
+[left 48]
+doc Representation letter ;; Panda Industries
+- Related parties | All disclosed
+[right]
+doc Invoice file ;; One of Panda's suppliers
+- Its owner | The CEO's sister
+- Disclosed by management | No
+```
+
 <MultipleChoice id="MCQ-AUD-00857">
 
 Kodiak Partners, a nonissuer, gives Honeycomb & Hollow LLP a signed representation letter stating that no customer has a right to return goods beyond Kodiak's standard 30-day policy. While testing sales cutoff, the auditor finds an email from Kodiak's sales director granting a major customer a 180-day right of return on a large December shipment. The shipment is 4% of Kodiak's annual revenue. What should the auditor do first?
@@ -266,6 +353,17 @@ Written representations are necessary but not sufficient evidence, and one that 
 If management does not provide one or more requested representations, the auditor discusses the matter with management, reevaluates management's integrity and the effect on the reliability of other representations and evidence, and determines the effect on the opinion.
 
 The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, maintaining internal control, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. AS 2805 reaches a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate.
+
+```drawing
+# For a nonissuer, it matters which representation is missing
+text: Three questions under the AICPA's standards, in order. Did management give the representations about its responsibilities? Does the auditor believe them? A no to either means a disclaimer or withdrawal. Did management give the other representations? If not, the result may be a qualified opinion or a disclaimer.
+slide: aud/12.4/refuse/2
+fork
+- Did management confirm its responsibilities? | No > Disclaim or withdraw
+- Does the auditor believe it? | No > Disclaim or withdraw
+- Did it give the other representations? | No > Qualify or disclaim
+- (end) The letter is complete
+```
 
 **Example:** Honey Entertainment's CEO signs the representation letter, but the CFO, who is responsible for the financial statements, refuses, citing personal legal concerns. Without the CFO's representations about management's responsibilities, the auditor cannot obtain the required representations from management with appropriate responsibility. After discussing the matter with the audit committee and reevaluating management's integrity, the auditor disclaims an opinion.
 

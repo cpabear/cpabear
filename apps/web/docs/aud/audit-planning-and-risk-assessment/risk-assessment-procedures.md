@@ -76,6 +76,18 @@ Management prepares the financial statements, so its answers to the auditor's qu
 
 **Example:** Polar Inc.'s CFO tells the auditor that Polar's sales terms did not change during the year. Polar's sales director mentions that, to reach a year-end target, the sales team gave several large distributors the right to return unsold goods through March. Rights of return affect how much revenue Polar can recognize, so the auditor now has a revenue risk that management's answers did not reveal.
 
+```drawing
+# Two people at Polar give two answers
+text: Polar's CFO says that the sales terms did not change. Its sales director says that large distributors may return unsold goods through March, which gives the auditor a revenue risk to look into.
+slide: aud/5.2/stand/2
+buckets h=230
+- ![boss] The CFO
+  - The sales terms did not change
+- ![salesperson] The sales director
+  - Large distributors may return // unsold goods through March
+  - __A revenue risk__
+```
+
 <MultipleChoice id="MCQ-AUD-00238">
 
 In planning the audit of Panda Industries, the auditor wants to learn about pending lawsuits against Panda, Panda's compliance with its environmental permits, and the meaning of the terms of Panda's joint venture agreement with a supplier. Panda's CFO has already answered the auditor's general questions. Which inquiry is most likely to provide this information?
@@ -106,6 +118,23 @@ The **risk of material misstatement (RMM)** is the risk that the statements are 
 $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 
 **Detection risk** is the risk that the auditor's procedures will fail to detect a misstatement that exists and could be material. The auditor does not control inherent risk or control risk; it **assesses** them. Detection risk is the only component the auditor sets, by choosing the nature, timing, and extent of procedures.
+
+Picture a hundred audits with the same risks: inherent risk of 80%, control risk of 25%, and detection risk of 25%. A material misstatement gets into 80 of the 100 sets of statements. The controls miss 25% of those, or 20, and the auditor's procedures miss 25% of what is left, or 5. RMM is 20%, and audit risk is 5%. It is only a picture: in a real audit, each risk is a judgment about one set of statements, not a count of audits.
+
+```drawing
+# Out of 100, five get past everyone
+text: Three bars out of 100. Inherent risk of 80% means that 80 sets of statements have a material misstatement. Control risk of 25% means that the controls stop 60 of those and miss 20. Detection risk of 25% means that the auditor finds 15 of the 20 and misses 5, so audit risk is 5%.
+slide: aud/5.1/hundred
+stack max=100 Inherent risk: 80% have a misstatement
+- gray 20 20 do not
+- green 80 80 do
+stack max=100 Control risk: the controls miss 25% of the 80
+- gray 60 60 stopped, or found and fixed
+- green 20 20 missed
+stack max=100 Detection risk: the auditor misses 25% of the 20
+- gray 15 15 found
+- green 5 5 missed
+```
 
 <MultipleChoice id="MCQ-AUD-00239">
 
@@ -141,6 +170,31 @@ Audit risk equals the risk of material misstatement times detection risk, and th
 Inherent risk is assessed on a **spectrum**, from lower to higher, by considering the **likelihood** of a misstatement and its potential **magnitude** together. A risk that is both quite likely and potentially large sits near the top of the spectrum. Both do not have to be high, though: a misstatement that is fairly unlikely but would be very large if it occurred can also be assessed near the top.
 
 **Example:** Cub Entertainment produces feature films and must estimate the ultimate revenue from each film to amortize its capitalized costs. The estimate is highly subjective and uncertain, and management's bonuses depend on reported earnings. Three inherent risk factors point the same way, so inherent risk for the film cost asset is near the upper end of the spectrum.
+
+Compare the film costs with three other items at Cub. The premium for a year of insurance is one bill, spread evenly over twelve months. The merchandise in Cub's warehouse is easy to count and to price, but also easy to steal. And one license fee, six times as large as materiality, was recorded two days before year-end. A mistake about its date is not very likely, but it would be very large.
+
+```drawing
+# Four of Cub's numbers on the AICPA's spectrum
+text: A scale of inherent risk from lower to higher, with its upper end in green. The insurance premium is at the low end, the merchandise is in the middle, and the large license fee and the film costs are close to the upper end.
+slide: aud/5.2/sig
+svg h=440
+<bar x="0" y="236" width="1080" height="48" class="gray" /><bar x="1098" y="236" width="582" height="48" class="green" />
+<text class="ax" x="0" y="424">Lower</text><text class="ax" x="1680" y="424" text-anchor="end">Higher</text>
+<picture name="insurance" x="140" y="222" width="235" height="215" /><text x="140" y="346" text-anchor="middle">Insurance</text>
+<picture name="toys" x="700" y="222" width="235" height="215" /><text x="700" y="346" text-anchor="middle">Merchandise</text>
+<picture name="contract" x="1240" y="222" width="235" height="215" /><text x="1240" y="346" text-anchor="middle">Large license fee</text>
+<picture name="film-crew" x="1550" y="222" width="235" height="215" /><text x="1550" y="346" text-anchor="middle">Film costs</text>
+[phone]
+svg h=960
+<rect x="20" y="70" width="48" height="330" style="fill:var(--green)" fill-opacity="0.35" /><rect x="20" y="410" width="48" height="480" style="fill:var(--track)" />
+<text class="ax" x="20" y="40">Higher</text><text class="ax" x="20" y="940">Lower</text>
+<picture name="film-crew" x="210" y="230" width="190" height="175" /><text x="340" y="160">Film costs</text>
+<picture name="contract" x="210" y="420" width="190" height="175" /><text x="340" y="350">Large license fee</text>
+<picture name="toys" x="210" y="650" width="190" height="175" /><text x="340" y="580">Merchandise</text>
+<picture name="insurance" x="210" y="890" width="190" height="175" /><text x="340" y="820">Insurance</text>
+```
+
+NVIDIA's balance sheet at January 25, 2026, has two numbers to place on that scale. It had \$10.6 billion of cash and cash equivalents, and a bank can tell the auditor whether that is there. It also had \$21.4 billion of inventory, and what that is worth depends on how many of its chips people will still want. NVIDIA's auditor made the estimate the only critical audit matter in its report, because of the "significant auditor judgment, subjectivity, and effort" that it took ([Form 10-K for fiscal 2026](https://investor.nvidia.com/files/doc_financials/2026/q4/10K-NVDA.pdf)). The report does not use the words inherent risk, but uncertainty, subjectivity, and change are all there.
 
 <MultipleChoice id="MCQ-AUD-00240">
 
@@ -183,6 +237,16 @@ SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher
 **Control risk** is the risk that a material misstatement will **not be prevented, or detected and corrected, on a timely basis** by the entity's internal control. SAS 145 requires the auditor to assess control risk **separately** from inherent risk. Control risk can be assessed below the maximum only if the auditor plans to **test** the operating effectiveness of the related controls. If the auditor does not plan to test them, control risk is at the **maximum**, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.
 
 **Example:** Sloth Security separates its cash disbursement duties: one person prepares payments, another approves them, and a third reconciles the bank account. The auditor tests these controls, finds them operating effectively, and assesses control risk for the disbursement assertions as low.
+
+```drawing
+# When can control risk be below the maximum?
+text: Two questions in order. Does the auditor test the control? If not, control risk is at the maximum, and the risk of material misstatement equals inherent risk. Did it operate effectively? If not, control risk is often at the maximum. If both answers are yes, control risk is below the maximum.
+slide: aud/5.1/untested/3
+stairs
+- Does the auditor // test the control? | No > The maximum ;; RMM equals inherent risk
+- Did it operate // effectively? | No > Often the maximum
+- (end) Below // the maximum
+```
 
 <MultipleChoice id="MCQ-AUD-00242">
 
@@ -282,6 +346,16 @@ Some financial statement level risks raise doubts about whether the statements c
 
 A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override, covered in [Fraud Risk](./fraud-risk.md)) and significant related party transactions outside the normal course of business (covered in [Auditing Related Parties](../auditing-specific-accounts-and-transactions/auditing-related-parties.md)). PCAOB AS 2110 defines a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and also treats every fraud risk as significant.
 
+```drawing
+# Always significant under the AICPA's standards
+text: Three risks that the AICPA's standards always treat as significant, wherever they sit on the spectrum. Management override, the presumed fraud risk in revenue, and significant related party transactions outside the normal course of business.
+slide: aud/5.2/sig/3
+cards h=230
+- ![covered-eyes] Management override ;; In every audit
+- ![register] Revenue recognition ;; The presumed // fraud risk
+- ![handshake] Related parties ;; Significant deals outside // the normal course of business
+```
+
 Significant risks carry extra requirements:
 
 - The auditor evaluates the **design and implementation** of the controls that address them.
@@ -328,6 +402,16 @@ A significant risk is an identified risk of material misstatement whose assessed
 
 After identifying the significant classes of transactions, account balances, and disclosures, the auditor **stands back** and looks at the material items that were **not** identified as significant. For each one, the auditor evaluates whether that conclusion is still appropriate. This guards against an overlooked risk, and it matters for the work that follows: whatever the assessed risk, the auditor must perform substantive procedures for each relevant assertion of each **significant** class of transactions, account balance, and disclosure. A material item that is left off that list has no such requirement, so the auditor needs to be sure that it belongs off it.
 
+```drawing
+# Which items get a second look under the AICPA's standards?
+text: Two questions in order, under the AICPA's standards. Is the item material? If not, it needs no second look. Was it left off the list of significant items? If not, it already gets substantive procedures. If both answers are yes, the auditor stands back and asks whether it belongs off the list.
+slide: aud/5.2/stand/3
+stairs
+- Is the item // material? | No > No second look
+- Was it left off // the significant list? | No > Substantive procedures // are already required
+- (end) Stand back: does // it belong off?
+```
+
 ---
 
 ## Detection Risk and the Auditor's Response {/* #detection-risk-and-the-auditors-response */}
@@ -347,9 +431,13 @@ The auditor lowers detection risk by changing the **nature**, **timing**, and **
 | **Timing** | At or near the balance sheet date | Interim testing may be acceptable |
 | **Extent** | Larger samples, more items tested | Smaller samples |
 
+The procedure also has to fit what could go wrong. Disney turns much of the cost of its shows and movies into expense as people watch them, so it has to project how much each group of titles will be watched, and when. In fiscal 2026, that expense was about \$6.6 billion for content that it produced and that mostly earns money as a group. Its auditor compared the pattern of the expense with how people had watched similar titles, recalculated a sample, tested Disney's controls over the projections, and tested that the viewing data was complete and accurate ([Form 10-K for fiscal 2026](https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf)).
+
 Detection risk can never be zero. Sampling, the choice of procedures, and human error in performing or evaluating them all leave some risk.
 
 **Example:** Panda Industries licenses its products under contracts with variable consideration. Inherent risk for revenue is high (complexity and subjectivity), and the auditor does not plan to rely on controls, so control risk is at the maximum. With RMM high, the auditor sets detection risk low: it reads and recalculates revenue contract by contract (nature), concentrates the work at year-end (timing), and tests a larger sample of contracts (extent).
+
+An auditor's report can show the same reasoning. Compass Minerals sells the salt that goes on icy roads. For fiscal 2025, it reported that its internal control over financial reporting was not effective, and the weak controls touched almost every account. Its auditor still had to audit the financial statements, so it "increased the number of sample selections compared to what we would have otherwise made" if the controls had worked ([Form 10-K for fiscal 2025](https://s22.q4cdn.com/834578860/files/doc_financials/2025/ar/Fiscal-2025-Form-10-K.pdf)). Its opinion on the statements was clean, and its opinion on the controls was adverse. The report does not name the audit risk model, but the logic is the same: control risk went up, so detection risk had to come down.
 
 :::tip[Exam Tip]
 
@@ -383,6 +471,26 @@ The risk assessment made in planning is a starting point, not a final answer. AU
 Two findings most often force a revision. Tests of controls may show that a control the auditor planned to rely on did not operate effectively, which raises control risk, often to the maximum. Substantive procedures may turn up misstatements larger or more frequent than the assessment anticipated, which suggests that inherent risk or control risk was assessed too low, and possibly that a control is deficient.
 
 **Example:** The auditor of Bear Co. sets audit risk at 5% and assesses inherent risk for the existence of receivables at 80%. It plans to rely on the billing control that matches each invoice to a signed shipping document and assesses control risk at 25%, so planned detection risk is 5% ÷ (80% × 25%) = 25%. Tests of controls then show that the billing clerks stopped matching invoices in the third quarter. The auditor cannot rely on the control, raises control risk to 100%, and revises detection risk to 5% ÷ (80% × 100%) = 6.25%. It confirms more balances, moves the confirmations to year-end, and adds tests of cash received after year-end.
+
+```drawing
+# When the control fails, the auditor can miss far less
+text: Bear Co.'s risks as planned and after the tests of controls. Control risk goes from 25% to 100%, so the risk of material misstatement goes from 20% to 80%, and detection risk has to come down from 25% to 6.25%. Audit risk stays at 5%.
+slide: aud/5.1/moves
+columns h=420 max=100
+- (legend) gray Planned
+- (legend) green After the tests of controls
+- Control risk | 25% | 100%
+- RMM | 20% | 80%
+- Detection risk | 25% | 6.25%
+[phone]
+svg h=644
+<column x="0" y="4" width="34" height="34" class="gray" /><text class="ax" x="52" y="35">Planned</text>
+<column x="0" y="60" width="34" height="34" class="green" /><text class="ax" x="52" y="91">After the tests of controls</text>
+<column x="10" y="449" width="100" height="85" class="gray" /><text x="60" y="435" text-anchor="middle">25%</text><column x="130" y="194" width="100" height="340" class="green" /><text x="180" y="180" text-anchor="middle">100%</text><text class="ax" x="120" y="586" text-anchor="middle">Control</text><text class="ax" x="120" y="632" text-anchor="middle">risk</text>
+<column x="270" y="466" width="100" height="68" class="gray" /><text x="320" y="452" text-anchor="middle">20%</text><column x="390" y="262" width="100" height="272" class="green" /><text x="440" y="248" text-anchor="middle">80%</text><text class="ax" x="380" y="586" text-anchor="middle">RMM</text>
+<column x="530" y="449" width="100" height="85" class="gray" /><text x="580" y="435" text-anchor="middle">25%</text><column x="650" y="512.75" width="100" height="21.25" class="green" /><text x="700" y="498.75" text-anchor="middle">6.25%</text><text class="ax" x="640" y="586" text-anchor="middle">Detection</text><text class="ax" x="640" y="632" text-anchor="middle">risk</text>
+<path d="M0 534H760" fill="none" stroke="var(--text)" stroke-width="3" />
+```
 
 <MultipleChoice id="MCQ-AUD-00249">
 

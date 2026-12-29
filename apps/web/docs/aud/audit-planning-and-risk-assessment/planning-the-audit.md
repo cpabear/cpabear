@@ -69,6 +69,23 @@ Think of the strategy as the "what and why" and the plan as the "how." The strat
 
 **Example:** For Bear Co., the engagement partner sets the strategy: all five operating segments are in scope, interim fieldwork begins October 15 and year-end work finishes in February, and two staff members with industry experience are assigned because the revenue arrangements are complex. The audit plan then lists the specific procedures for each segment, such as revenue cutoff testing, receivable confirmations, and inventory observations.
 
+```drawing
+# Bear Co.'s strategy sets the direction, and the plan lists the steps
+text: Two papers side by side. Bear Co.'s audit strategy says that all five segments are in scope, that interim work begins October 15 and year-end work ends in February, that revenue is complex, and that two staff members know the industry. Its audit plan lists procedures: revenue cutoff tests, receivable confirmations, and inventory observations.
+slide: aud/4.1/two
+[left 50]
+doc Audit strategy ;; What, when, and who
+- Scope | All five segments
+- Timing | October 15 to February
+- Direction | Complex revenue
+- People | Two who know the industry
+[right]
+doc Audit plan ;; Step by step, for each segment
+- Revenue | Test the cutoff
+- Receivables | Send confirmations
+- Inventory | Observe the count
+```
+
 <MultipleChoice id="MCQ-AUD-00177">
 
 In planning the audit of Polar Inc., which of the following decisions would the auditor most likely document in the audit plan rather than in the overall audit strategy?
@@ -141,12 +158,33 @@ AU-C 300 requires the auditor to plan the nature, timing, and extent of the dire
 
 Most audits are recurring engagements, so the starting point is usually the **prior-year audit plan** or the firm's template. The danger is simply rolling last year's work forward. The auditor updates the plan for what has changed: new accounting standards, new systems, acquisitions or disposals, changes in key personnel, and the misstatements and control deficiencies found last year.
 
+```drawing
+# What has changed since last year's audit?
+text: Five things to ask about before using last year's audit plan again. New accounting standards, new systems, businesses bought or sold, new people in key jobs, and the misstatements and control deficiencies that the auditor found last year.
+slide: aud/4.1/changed/2
+svg h=330
+<g><picture name="law-books" x="150" y="190" width="220" height="190" /><text x="150" y="258" text-anchor="middle">New</text><text x="150" y="306" text-anchor="middle">standards</text></g>
+<g><picture name="servers" x="495" y="190" width="220" height="190" /><text x="495" y="258" text-anchor="middle">New</text><text x="495" y="306" text-anchor="middle">systems</text></g>
+<g><picture name="handover" x="840" y="190" width="220" height="190" /><text x="840" y="258" text-anchor="middle">Businesses</text><text x="840" y="306" text-anchor="middle">bought or sold</text></g>
+<g><picture name="leaving" x="1185" y="190" width="220" height="190" /><text x="1185" y="258" text-anchor="middle">New people</text><text x="1185" y="306" text-anchor="middle">in key jobs</text></g>
+<g><picture name="marked-return" x="1530" y="190" width="220" height="190" /><text x="1530" y="258" text-anchor="middle">What we found</text><text x="1530" y="306" text-anchor="middle">last year</text></g>
+[phone]
+svg h=960
+<g><picture name="law-books" x="100" y="170" width="180" height="165" /><text x="226" y="106">New standards</text></g>
+<g><picture name="servers" x="100" y="362" width="180" height="165" /><text x="226" y="298">New systems</text></g>
+<g><picture name="handover" x="100" y="554" width="180" height="165" /><text x="226" y="490">Businesses bought or sold</text></g>
+<g><picture name="leaving" x="100" y="746" width="180" height="165" /><text x="226" y="682">New people in key jobs</text></g>
+<g><picture name="marked-return" x="100" y="938" width="180" height="165" /><text x="226" y="874">What we found last year</text></g>
+```
+
 Two supporting documents keep the plan practical:
 
 - **Client assistance request list** (often called a PBC, or "prepared by client," list): the schedules, reconciliations, and documents the client will provide, with an owner and due date for each item
 - **Time budget**: the hours planned for each area and each staff level, built from last year's actual hours and adjusted for changes; actual hours are compared with the budget during the audit
 
 **Example:** Polar Inc. replaced its accounting system in the middle of the year. The auditor adds IT audit work on the new system and the data conversion, increases the budgeted hours for cash and revenue, and adds to the client assistance request list a reconciliation of balances converted from the old system to the new one.
+
+A change at the client can remake the whole audit. In April 2025, someone broke into the network of Marks & Spencer, a British retailer, and the company took systems offline, its main financial reporting systems among them. The year before, its auditor had relied on controls in a number of processes. For the year ended March 28, 2026, it relied on almost none, brought in more specialists, attended more inventory counts, and confirmed balances directly with suppliers. Its [auditor's report](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf), under the United Kingdom's auditing standards, says that the incident "necessitated a change in our audit strategy". In the United States too, the auditor updates the strategy and the plan when the client changes.
 
 The auditor also communicates an overview of the **planned scope and timing** of the audit, including the significant risks identified, to those charged with governance (see [Communication With Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md)). The overview stays general. Describing the nature and timing of detailed procedures, such as which locations will get surprise inventory counts or which journal entries will be tested, could make those procedures predictable and less effective, especially when some of those charged with governance also manage the entity.
 
@@ -308,6 +346,19 @@ Locations that, alone or combined with others, present no reasonable possibility
 
 **Example:** Grizzly Industries, an issuer, has 30 sales branches. Each records less than 2% of revenue, all of them use one centralized billing system, and Grizzly's internal auditors visit each branch every year. The auditor tests the central system and does not visit the branches. One branch, however, recorded an unusually large sale in the last week of the year, so the auditor performs procedures on that sale despite the branch's size.
 
+```drawing
+# One of Grizzly's 30 branches gets its own test
+text: Thirty small branches of Grizzly Industries, an issuer, each with less than 2% of revenue. One is green: it recorded an unusually large sale in the last week of the year, so the auditor tests that sale. For all 30, the auditor tests the central billing system.
+slide: aud/4.1/other/2
+[left 50]
+svg w=800 h=270
+<many name="store" count="30" across="10" x="10" y="40" size="56" step="80" green="17 17" />
+[right]
+list plain
+- All 30 branches: test their // one billing system
+- 1 branch: also test its // __unusually large sale__
+```
+
 <MultipleChoice id="MCQ-AUD-00186">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer, which operates 20 warehouses. No warehouse holds more than 2% of Polar's inventory, and all of them record transactions in one centralized system that Honeycomb tests at headquarters. Which warehouse should Honeycomb most likely select for additional procedures?
@@ -387,6 +438,24 @@ The current file holds the documentation for this year's audit, such as the tria
 
 **Assertions** are the representations, explicit or implicit, that management makes when it presents financial statements. A balance sheet line reading "Accounts receivable, \$4 million" asserts that the receivables exist, that all of them are included, that the entity owns them, and that they are stated at the right amount. The auditor uses assertions to decide what could go wrong and to design procedures that address each risk.
 
+```drawing
+# One line on the balance sheet makes four claims
+text: Accounts receivable of $4 million makes four claims. The receivables are real, which is existence. They are all here, which is completeness. They belong to the entity, which is rights and obligations. The amount is right, which is accuracy, valuation, and allocation.
+slide: aud/1.3/who/2
+tree
+- Accounts receivable, $4 million
+  - They are real ;; Existence
+  - They are all here ;; Completeness
+  - They are ours ;; Rights and // obligations
+  - The amount is right ;; Accuracy, valuation, // and allocation
+[phone]
+table The claim | The assertion
+- They are real | Existence
+- They are all here | Completeness
+- They are ours | Rights and obligations
+- The amount is right | Accuracy, valuation, and allocation
+```
+
 Under AU-C 315, as revised by SAS 145, the assertions fall into two groups, each of which includes the related disclosures:
 
 | Assertion | Classes of Transactions and Events | Account Balances | Meaning |
@@ -409,7 +478,49 @@ PCAOB standards (AS 1105) group the assertions into five: **existence or occurre
 - **Accuracy, valuation, and allocation:** Are receivables stated at the amount expected to be collected, after the allowance for credit losses?
 - **Rights and obligations:** Does Sloth own the receivables, or were some sold or pledged?
 
+Suppose the books show \$400,000, and each question turns up a problem. A customer that owes \$30,000 does not exist. An alarm that Sloth put in on December 18, for \$25,000, was billed only in January and is not in the balance. Honey Entertainment is real, but it is closing, and \$55,000 of what it owes will never be collected. And \$40,000 was billed for another company, Kodiak Alarms, which owns the money. The balance should be \$300,000:
+
+```drawing
+# Four mistakes in one receivables balance
+text: From the $400,000 on Sloth Security's books to the $300,000 that is right. Take off $30,000 from a customer that does not exist, add $25,000 that was left out, take off $55,000 that will not be collected, and take off $40,000 that belongs to another company.
+slide: aud/1.3/val/3
+bridge h=440 $
+- (start) On the // books | 400000
+- Not real: // existence | -30000
+- Left out: // completeness | +25000
+- Uncollectible: // valuation | -55000
+- Not Sloth's: // rights | -40000
+- (total) Should be | 300000
+[phone]
+table Sloth's receivables | Amount
+- On the books | $400,000
+- Not real ;; Existence | (30,000)
+- Left out ;; Completeness | 25,000
+- Uncollectible ;; Valuation | (55,000)
+- Not Sloth's ;; Rights | (40,000)
+- (total) Should be | $300,000
+```
+
 The direction of a test often decides which assertion it addresses. **Vouching** starts with an item in the records and examines the documents that support it, so it tests existence or occurrence: a recorded sale with no shipping document behind it may never have happened. **Tracing** starts with source documents and follows them into the records, so it tests completeness: a shipping document with no matching sale in the sales journal points to a sale that was never recorded.
+
+```drawing
+# The direction of the test decides what it can find
+text: Source documents at the left, the accounting records at the right. Tracing goes from the documents to the records and tests completeness: is anything missing? Vouching goes from the records back to the documents and tests existence or occurrence: is it real?
+slide: aud/1.3/comp/3
+svg h=430
+<arrow x="180" y="0" width="1320" class="green" text="Tracing tests completeness: is anything missing?" />
+<g><icon name="files" x="250" y="136" size="80" /><text x="250" y="272" text-anchor="middle" font-weight="500">Source documents</text></g>
+<g><icon name="book-text" x="1430" y="136" size="80" /><text x="1430" y="272" text-anchor="middle" font-weight="500">The records</text></g>
+<arrow x="180" y="330" width="1320" class="gray" way="back" text="Vouching tests existence or occurrence: is it real?" />
+[phone]
+svg h=520
+<arrow x="0" y="0" width="760" class="green" text="Tracing tests completeness" />
+<g><icon name="files" x="160" y="180" size="80" /><text x="160" y="316" text-anchor="middle" font-weight="500">Source documents</text></g>
+<g><icon name="book-text" x="640" y="180" size="80" /><text x="640" y="316" text-anchor="middle" font-weight="500">The records</text></g>
+<arrow x="0" y="380" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
+```
+
+Two SEC cases show the two problems. In December 2020, the SEC said that Luckin Coffee had made up more than \$300 million of retail sales from at least April 2019 through January 2020 ([press release](https://www.sec.gov/newsroom/press-releases/2020-319)). A sale that is in the books and never happened is a problem of occurrence. In 2016, the SEC found that Monsanto had left \$44.5 million of rebates that it had promised to two distributors out of its books for fiscal 2009, which made its revenue too high ([order](https://www.sec.gov/files/litigation/admin/2016/33-10037.pdf)). A rebate that is owed and not in the books is a problem of completeness. Both companies settled without admitting or denying what the SEC said.
 
 :::tip[Exam Tip]
 

@@ -120,7 +120,7 @@ cards h=230
 - @k2 ![phonecall] A phone call ;; To a number // __@k2+1.2 we found__
 - @k3 ![law-books] A business directory
 --- @perm
-# The client can say yes, __@ti2 and that is all__
+# The client may sign it, __@ti2 but it never sends it__
 [left 38]
 image signing 1:1 w=480
 [right]
@@ -136,7 +136,7 @@ cards h=220
 small @i1 SOC: System and Organization Controls, a report on a service company's controls
 ```
 
-Now, where do we send it? [gave] Ash gives us an address, and it looks fine. [chek] We look for the bank's own website anyway. [real] The bank writes its name as one word. [odd] The one from Kodiak has [ti1] a hyphen. It could be a typo, or it could belong to somebody at Kodiak. If we'd used it, [wh] who would have answered? [chk] So you check every address somewhere that [ti4] the client doesn't control. [k1] That could be the bank's website, [k2] or a call to a phone number that you found yourself, [k3] or a business directory. [perm] What can the client do? [s1] Banks often need their customer's permission, so Kodiak signs the request. [ti2] That's all. [s2] It doesn't send it. [onl] Today, most banks answer through an online service, so [ti3] you check that, too. [i1] You look at its controls, often in a SOC report. [i2] You ask how it knows who is answering. [i3] And you make sure that it has no connection to your client.
+Now, where do we send it? [gave] Ash gives us an address, and it looks fine. [chek] We look for the bank's own website anyway. [real] The bank writes its name as one word. [odd] The one from Kodiak has [ti1] a hyphen. It could be a typo, or it could belong to somebody at Kodiak. If we'd used it, [wh] who would have answered? [chk] So you check every address somewhere that [ti4] the client doesn't control. [k1] That could be the bank's website, [k2] or a call to a phone number that you found yourself, [k3] or a business directory. [perm] What can the client do? [s1] Banks often need their customer's permission, so Kodiak signs the request. [ti2] But [s2] it never sends it. [onl] Today, most banks answer through an online service, so [ti3] you check that, too. [i1] You look at its controls, often in a SOC report. [i2] You ask how it knows who is answering. [i3] And you make sure that it has no connection to your client.
 
 ## Three ways to ask (forms)
 
@@ -288,7 +288,7 @@ Sometimes, management says, please [ti1] don't write to that customer. [w1] Firs
 ## Recap (recap)
 
 ```screen
-# The client gives permission, __@ti1 and nothing else__
+# The client may give permission, __@ti1 but it never sends the request__
 recap
 - @r1 :list-checks: Pick | __@r1b* You choose__, not the client
 - @r2 :map-pin: Address | Check it __@r2b* outside the client__
@@ -298,7 +298,7 @@ recap
 - @r6 :hand: Management says no | __@r6b* Ask why__, and find another way
 ```
 
-So the client gives permission, [ti1] and nothing else. [r1] You [r1b] choose what to confirm. [r2] You check the address [r2b] outside the client. [r3] You send the request, [r3b] and the reply comes to you. [r4] A blank letter is [r4b] the best evidence, and a negative one is the weakest. [r5] For a public company, you confirm cash and receivables, [r5b] or you look directly. [r6] And if management says no, [r6b] ask why, and find another way to get the evidence.
+So the client may give permission, [ti1] but it never sends the request. [r1] You [r1b] choose what to confirm. [r2] You check the address [r2b] outside the client. [r3] You send the request, [r3b] and the reply comes to you. [r4] A blank letter is [r4b] the best evidence, and a negative one is the weakest. [r5] For a public company, you confirm cash and receivables, [r5b] or you look directly. [r6] And if management says no, [r6b] ask why, and find another way to get the evidence.
 
 ## Send-off (outro)
 

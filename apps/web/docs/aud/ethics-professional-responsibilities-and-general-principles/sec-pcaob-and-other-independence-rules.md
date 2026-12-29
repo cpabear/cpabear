@@ -21,6 +21,41 @@ The AICPA Code sets the baseline, but it is not the only independence rulebook. 
 
 The rules stack rather than replace each other. An AICPA member auditing an issuer must comply with the Code and with the SEC and PCAOB rules, so in practice the stricter requirement governs. For a nonissuer audit, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements.
 
+```drawing
+# The rulebooks stack on the AICPA Code
+text: The AICPA Code is the bottom layer for every client, and for an ordinary audit of a private company it is the only one of these. On top of it go the SEC and PCAOB rules for a public company, the GAO's for an audit under Government Auditing Standards, and the DOL's for a 401(k) plan under ERISA.
+slide: aud/2.7/clients/2
+svg h=350
+<text x="199" y="294" text-anchor="middle">Private<tspan x="199" dy="46">company</tspan></text>
+<rect x="428" y="0" width="398" height="104" style="fill:var(--tint)" />
+<text x="627" y="65" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">SEC and PCAOB</text>
+<text x="627" y="294" text-anchor="middle">Public<tspan x="627" dy="46">company</tspan></text>
+<rect x="855" y="0" width="398" height="104" style="fill:var(--tint)" />
+<text x="1054" y="65" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">GAO</text>
+<text x="1054" y="294" text-anchor="middle">Audit under<tspan x="1054" dy="46">GAGAS</tspan></text>
+<rect x="1282" y="0" width="398" height="104" style="fill:var(--tint)" />
+<text x="1481" y="65" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">DOL</text>
+<text x="1481" y="294" text-anchor="middle">401(k) plan<tspan x="1481" dy="46">under ERISA</tspan></text>
+<rect x="0" y="114" width="1680" height="110" style="fill:var(--building)" />
+<text x="840" y="182" text-anchor="middle" font-weight="500">AICPA Code, for every client</text>
+[phone]
+svg w=820 h=390
+<text x="97" y="330" text-anchor="middle">Private<tspan x="97" dy="46">company</tspan></text>
+<rect x="208" y="0" width="194" height="140" style="fill:var(--tint)" />
+<text x="305" y="60" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">SEC and<tspan x="305" dy="46">PCAOB</tspan></text>
+<text x="305" y="330" text-anchor="middle">Public<tspan x="305" dy="46">company</tspan></text>
+<rect x="417" y="0" width="194" height="140" style="fill:var(--tint)" />
+<text x="514" y="83" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">GAO</text>
+<text x="514" y="330" text-anchor="middle">GAGAS<tspan x="514" dy="46">audit</tspan></text>
+<rect x="626" y="0" width="194" height="140" style="fill:var(--tint)" />
+<text x="723" y="83" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">DOL</text>
+<text x="723" y="330" text-anchor="middle">ERISA<tspan x="723" dy="46">401(k)</tspan></text>
+<rect x="0" y="150" width="820" height="110" style="fill:var(--building)" />
+<text x="410" y="218" text-anchor="middle" font-weight="500">AICPA Code, for every client</text>
+```
+
+One client can bring more than one extra layer. Home Depot's workers save for retirement in a plan that held \$15.7 billion at the end of 2025. They can hold Home Depot shares in it, so the plan files a report with the SEC, and [its auditor's report](https://www.sec.gov/Archives/edgar/data/354950/000162828026045225/hd-20251231.htm) says that the auditor must be independent under the SEC and PCAOB rules. The plan is subject to ERISA as well, which brings in the DOL's rules. Most plans hold no employer shares, and the SEC's rules stay out of their audits.
+
 <MultipleChoice id="MCQ-AUD-00053">
 
 Honeycomb & Hollow LLP, whose partners are AICPA members, audits Bear City under Government Auditing Standards, as the terms of the city's federal awards require. Which independence requirements must the firm meet on the engagement?
@@ -92,6 +127,37 @@ The SEC's rules on investments do not reach everyone at a large firm. Most of th
 A covered person, or a covered person's **immediate family** (spouse, spousal equivalent, and dependents), may not hold any direct investment in the audit client, however small. A wider circle matters for employment. **Close family members** add parents, nondependent children, and siblings, and the firm is not independent if a close family member of a covered person holds an **accounting role** (more than minimal influence over the accounting records) or a **financial reporting oversight role** (influence over the financial statements, such as CFO or controller) at the audit client.
 
 **Example:** The lead partner on the Polar Inc. audit practices from the firm's Chicago office. A Chicago tax partner who has never served Polar may not own Polar stock, because she is a partner in the lead partner's office. A Chicago audit senior with no Polar work may, because the office category covers only partners, principals, and shareholders.
+
+```drawing
+# The SEC's covered persons on the Polar audit
+text: In the lead partner's office, in Chicago, the audit team and every other partner are covered, such as a tax partner with no Polar work, but an audit senior with no Polar work is not. In the firm's other offices, the chain of command is covered up to the chief executive, and so is a partner or manager with ten hours or more of nonaudit services for Polar. A partner with no part in any of it is not.
+slide: aud/2.5/circle
+svg h=520
+<building x="0" y="0" width="820" height="430" />
+<g><icon name="user" x="137" y="140" size="96" class="green" /><text x="137" y="290" text-anchor="middle">The audit<tspan x="137" dy="46">team</tspan></text></g>
+<g><icon name="user" x="410" y="140" size="96" class="green" /><text x="410" y="290" text-anchor="middle">Tax partner,<tspan x="410" dy="46">no Polar work</tspan></text></g>
+<g><icon name="user" x="683" y="140" size="96" class="gray" /><text class="ax" x="683" y="290" text-anchor="middle">Audit senior,<tspan x="683" dy="46">no Polar work</tspan></text></g>
+<text x="410" y="496" text-anchor="middle" font-weight="500">The lead partner's office, in Chicago</text>
+<building x="860" y="0" width="820" height="430" />
+<g><icon name="user" x="997" y="140" size="96" class="green" /><text x="997" y="290" text-anchor="middle">Chain of<tspan x="997" dy="46">command, up</tspan><tspan x="997" dy="46">to the CEO</tspan></text></g>
+<g><icon name="user" x="1270" y="140" size="96" class="green" /><text x="1270" y="290" text-anchor="middle">Manager, 10<tspan x="1270" dy="46">hours of other</tspan><tspan x="1270" dy="46">services</tspan></text></g>
+<g><icon name="user" x="1543" y="140" size="96" class="gray" /><text class="ax" x="1543" y="290" text-anchor="middle">Partner<tspan x="1543" dy="46">with no part</tspan><tspan x="1543" dy="46">in it</tspan></text></g>
+<text x="1270" y="496" text-anchor="middle" font-weight="500">The firm's other offices</text>
+text Green is covered: __no Polar stock__, for them or their immediate family.
+[phone]
+svg w=820 h=1070
+<building x="0" y="0" width="820" height="430" />
+<g><icon name="user" x="137" y="140" size="96" class="green" /><text x="137" y="290" text-anchor="middle">The audit<tspan x="137" dy="46">team</tspan></text></g>
+<g><icon name="user" x="410" y="140" size="96" class="green" /><text x="410" y="290" text-anchor="middle">Tax partner,<tspan x="410" dy="46">no Polar work</tspan></text></g>
+<g><icon name="user" x="683" y="140" size="96" class="gray" /><text class="ax" x="683" y="290" text-anchor="middle">Audit senior,<tspan x="683" dy="46">no Polar work</tspan></text></g>
+<text x="410" y="490" text-anchor="middle" font-weight="500">The lead partner's office, in Chicago</text>
+<building x="0" y="560" width="820" height="430" />
+<g><icon name="user" x="137" y="700" size="96" class="green" /><text x="137" y="850" text-anchor="middle">Chain of<tspan x="137" dy="46">command, up</tspan><tspan x="137" dy="46">to the CEO</tspan></text></g>
+<g><icon name="user" x="410" y="700" size="96" class="green" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
+<g><icon name="user" x="683" y="700" size="96" class="gray" /><text class="ax" x="683" y="850" text-anchor="middle">Partner<tspan x="683" dy="46">with no part</tspan><tspan x="683" dy="46">in it</tspan></text></g>
+<text x="410" y="1050" text-anchor="middle" font-weight="500">The firm's other offices</text>
+text Green is covered: __no Polar stock__, for them or their immediate family.
+```
 
 <MultipleChoice id="MCQ-AUD-00055">
 
@@ -189,6 +255,10 @@ SOX puts the audit committee, not management, in charge of the auditor relations
 
 The audit committee must **preapprove** every audit service and every permitted nonaudit service. It may do so engagement by engagement or through detailed preapproval policies, and it may delegate the authority to one or more of its own members (who report back to the full committee). It may never delegate preapproval to management. A narrow **de minimis exception** covers nonaudit services that were not recognized as nonaudit services when the engagement began, if their total is no more than 5% of the fees the client paid the auditor for the year and they are promptly brought to the committee and approved before the audit is completed.
 
+For example, suppose that Grizzly Industries pays its auditor \$1,000,000 in all for the year. The 5% limit is \$50,000. Say that one \$40,000 project was not recognized as a nonaudit service when the engagement began, and there were no others. It fits under the limit, if it is brought to the committee promptly and approved before the audit is completed.
+
+Companies report what their committees approved. In its [2026 proxy statement](https://stock.walmart.com/2026-proxy-statement), Walmart says that its audit committee approved all of its auditor's services for fiscal 2026 before the work began. The fees were about \$46.1 million in all, and \$44.7 million of that was audit fees. The auditor did no tax work, although a public company's auditor may, with the committee's approval.
+
 The PCAOB adds communication rules of its own. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). Rule 3525 requires the same written description, discussion, and documentation before the committee preapproves a nonaudit service related to internal control over financial reporting. And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and document the discussion. The annual communication also affirms in writing that the firm is independent (Rule 3526).
 
 **Example:** At the start of each year, Grizzly Industries' audit committee preapproves a list of permitted tax compliance services and estimated fees. In July, the audit firm proposes a new advisory project. Because it is not covered by the existing preapproval, the firm must obtain the committee's specific approval before starting the work.
@@ -241,6 +311,61 @@ To limit familiarity threats, the SEC's rules require audit partners on an issue
 | **Engagement quality review partner** (the rule calls this role the concurring partner) | 5 | 5 years |
 | **Other audit partners** with significant responsibility for the engagement | 7 | 2 years |
 
+The first year of service counts as year one. Take two partners who both join the audit of Grizzly Industries, an issuer, in Year 3. The lead partner may serve in Years 3 through 7, sits out Years 8 through 12, and may return in Year 13. The other audit partner may serve in Years 3 through 9, sits out Years 10 and 11, and may return in Year 12.
+
+```drawing
+# The SEC's rotation for two partners who start in Year 3
+text: The lead partner, or the quality reviewer, is on for five years, Years 3 to 7, off for five years, Years 8 to 12, and back in Year 13. Another audit partner is on for seven years, Years 3 to 9, off for two years, Years 10 and 11, and back in Year 12.
+slide: aud/2.6/years/3
+svg h=440
+<text class="ax" x="0" y="40">Year</text>
+<text x="420" y="40" text-anchor="middle">3</text>
+<text x="540" y="40" text-anchor="middle">4</text>
+<text x="660" y="40" text-anchor="middle">5</text>
+<text x="780" y="40" text-anchor="middle">6</text>
+<text x="900" y="40" text-anchor="middle">7</text>
+<text x="1020" y="40" text-anchor="middle">8</text>
+<text x="1140" y="40" text-anchor="middle">9</text>
+<text x="1260" y="40" text-anchor="middle">10</text>
+<text x="1380" y="40" text-anchor="middle">11</text>
+<text x="1500" y="40" text-anchor="middle">12</text>
+<text x="1620" y="40" text-anchor="middle">13</text>
+<path class="gr" d="M0 66H1680" />
+<text x="0" y="144" font-weight="500">Lead partner</text><text x="0" y="190">or quality reviewer</text>
+<bar x="364" y="110" width="590" class="green" /><text x="364" y="234" style="fill:var(--green-text)">5 years on</text>
+<bar x="964" y="110" width="590" class="gray" /><text class="ax" x="964" y="234">5 years off</text>
+<circle cx="1620" cy="148" r="15" fill="var(--green)" /><text x="1620" y="234" text-anchor="middle" style="fill:var(--green-text)">Back</text>
+<text x="0" y="334" font-weight="500">Another</text><text x="0" y="380">audit partner</text>
+<bar x="364" y="300" width="830" class="green" /><text x="364" y="424" style="fill:var(--green-text)">7 years on</text>
+<bar x="1204" y="300" width="230" class="gray" /><text class="ax" x="1204" y="424">2 years off</text>
+<circle cx="1500" cy="338" r="15" fill="var(--green)" /><text x="1500" y="424" text-anchor="middle" style="fill:var(--green-text)">Back</text>
+[phone]
+svg w=820 h=606
+<text class="ax" x="0" y="40">Year</text>
+<text x="37" y="92" text-anchor="middle">3</text>
+<text x="111" y="92" text-anchor="middle">4</text>
+<text x="185" y="92" text-anchor="middle">5</text>
+<text x="259" y="92" text-anchor="middle">6</text>
+<text x="333" y="92" text-anchor="middle">7</text>
+<text x="407" y="92" text-anchor="middle">8</text>
+<text x="481" y="92" text-anchor="middle">9</text>
+<text x="555" y="92" text-anchor="middle">10</text>
+<text x="629" y="92" text-anchor="middle">11</text>
+<text x="703" y="92" text-anchor="middle">12</text>
+<text x="777" y="92" text-anchor="middle">13</text>
+<path class="gr" d="M0 118H814" />
+<text x="0" y="200" font-weight="500">Lead partner or quality reviewer</text>
+<bar x="4" y="236" width="360" class="green" /><text x="4" y="360" style="fill:var(--green-text)">5 years on</text>
+<bar x="374" y="236" width="360" class="gray" /><text class="ax" x="374" y="360">5 years off</text>
+<circle cx="777" cy="274" r="15" fill="var(--green)" /><text x="777" y="360" text-anchor="middle" style="fill:var(--green-text)">Back</text>
+<text x="0" y="430" font-weight="500">Another audit partner</text>
+<bar x="4" y="466" width="508" class="green" /><text x="4" y="590" style="fill:var(--green-text)">7 years on</text>
+<bar x="522" y="466" width="138" class="gray" /><text class="ax" x="640" y="590" text-anchor="end">2 years off</text>
+<circle cx="703" cy="504" r="15" fill="var(--green)" /><text x="712" y="590" text-anchor="middle" style="fill:var(--green-text)">Back</text>
+```
+
+The lead partner's five years and the quality reviewer's are one count, not two. The PCAOB found that at a small firm, Blue & Co., one partner was the quality reviewer of three audits for 2013 and 2014, and then their lead partner for 2015 through 2019. That made 2018 and 2019 the sixth and seventh years in a row. The clients were employees' savings plans that file with the SEC, so its rotation rule applied. In 2023, the PCAOB [censured the firm and fined it \$75,000](https://assets.pcaobus.org/pcaob-dev/docs/default-source/enforcement/decisions/documents/105-2023-018-blues.pdf). The firm, which had reported itself, settled without admitting or denying the findings.
+
 :::tip[Exam Tip]
 
 Remember the pairs **5 and 5** for the lead and engagement quality review partners and **7 and 2** for other audit partners. The AICPA has no mandatory rotation requirement for nonissuer engagements, although a firm's system of quality management must address the familiarity threat that long association creates.
@@ -288,6 +413,31 @@ When a member of the audit engagement team leaves the firm to join an issuer aud
 A second condition reaches anyone who leaves the firm for an **accounting role** or a financial reporting oversight role at an audit client, whether or not he or she ever worked on the audit. The firm is not independent unless the former partner, principal, shareholder, or professional employee has no influence over the firm's operations or financial policies, no capital balance in the firm, and no financial arrangement with it other than regular payments of a fixed dollar amount, not dependent on the firm's revenues or profits, from a fully funded retirement plan or a rabbi trust. (A former professional employee who was never a partner, principal, or shareholder and left the firm more than five years ago may instead receive fixed payments that are immaterial to him or her.)
 
 **Example:** A senior manager on the Polar Inc. audit accepts a job as Polar Inc.'s controller. If she worked on the Polar Inc. audit during the year before the current audit began, the firm is not independent. Polar Inc. would have to engage a different firm or wait until the cooling-off period has passed. The AICPA, by contrast, has no fixed waiting period; it looks at the amounts owed to the former employee, her continuing ties to the firm, and the familiarity threat.
+
+The year is counted back from a filing, not from her first day at Polar. Suppose that her last work on the audit was in February, Year 2, and that Polar filed its Year 1 annual report on March 1, Year 2. If she starts in July, Year 2, the year that counts ends with that filing, and her work falls inside it. If she starts in July, Year 3, the year that counts ends when Polar files its Year 2 report, on March 1, Year 3. She did nothing on the audit in that year, so the firm passes this test.
+
+```drawing
+# The SEC's cooling-off year, for two starting dates
+text: The senior manager works on Polar's audit until February, Year 2. If she starts at Polar in July, Year 2, the one year is counted back from March 1, Year 2, and her work falls inside it, so the firm is not independent. If she starts in July, Year 3, it is counted back from March 1, Year 3, and has none of her work in it, so the firm passes.
+slide: aud/2.6/wait/2
+text **She starts in July, Year 2:** __=yellow not independent__
+timeline 0..32.4 pad=0
+- 0 w=320 January, Year 1
+- 14 w=280 March 1, Year 2 ;; Report filed
+- 18.5 w=220 July, Year 2 ;; She starts
+- span green 2..14 One year back
+- span gray row=2 0..13.5 She works on the audit
+text **She starts in July, Year 3:** the firm passes
+timeline 0..32.4 pad=0
+- 0 w=320 January, Year 1
+- 13.5 w=340 February, Year 2 ;; Her last work
+- 26 w=280 March 1, Year 3 ;; Report filed
+- 30.5 w=220 July, Year 3 ;; She starts
+- span green 14..26 One year back
+- span gray row=2 0..13.5 She works on the audit
+```
+
+The cost can fall on the client. In August 2004, a unit of CGI Holding, a small public company, hired a former partner of its audit firm as its CFO. The firm wrote that "due to this hiring" it had to stop being the auditor for ["the required cooling off period of one year"](https://www.sec.gov/Archives/edgar/data/0000829323/000082932304000048/cgi8k0831.txt). Nobody had broken a rule, but the company needed a new auditor.
 
 <MultipleChoice id="MCQ-AUD-00063">
 
@@ -364,6 +514,18 @@ The PCAOB treats an engagement as in process only if the engagement letter has b
 Rule 3523 has one more exception besides the one for directors: a person whose oversight role comes only from a relationship with an affiliate of the audit client, if the affiliate's financial statements are not material to the consolidated financial statements or are audited by another firm.
 
 **Example:** Honeycomb & Hollow LLP signed an engagement letter in January to prepare the personal return of Polar Inc.'s plant manager and began the work in February. On March 1, Polar promotes her to CFO. The firm may finish that return if it does so by August 28, 180 days after the promotion. It may not prepare her next year's return while she remains CFO.
+
+```drawing
+# The PCAOB's 180 days to finish a tax return
+text: The engagement letter is signed in January and the work begins in February, so the engagement is in process. On March 1, Polar promotes the plant manager to CFO. The firm has 180 days to finish, so the last day is August 28.
+slide: aud/2.5/people/2
+timeline 0..260 pad=0
+- 14 w=270 January ;; Letter signed
+- 40 ^ w=500 February ;; Work begins: in process
+- 59 w=270 March 1 ;; Now the CFO
+- 239 w=260 August 28 ;; The last day
+- span green 59..239 180 days to finish
+```
 
 <MultipleChoice id="MCQ-AUD-00066">
 
@@ -508,6 +670,35 @@ For partners, this is wider than the SEC's rule. A partner of an issuer's audito
 
 **Example:** Honeycomb & Hollow LLP's Chicago office audits the Panda Industries 401(k) plan. A tax partner in the firm's Miami office owns Panda shares. She has never worked on Panda, but as a partner she is a member of the firm, so her holding impairs the firm's independence of the plan. A Miami staff accountant with the same shares is not a member, because neither he nor his office takes part in the audit.
 
+```drawing
+# The DOL's members of the firm on the Panda plan's audit
+text: In Chicago, the office that audits the plan, every partner is a member of the firm, and so are the staff on the audit and the rest of the professional staff in the office. In Miami, every partner is a member too, but a staff member with no part in the audit is not.
+slide: aud/2.7/carl/3
+svg h=460
+<building x="0" y="0" width="900" height="370" />
+<g><icon name="user" x="150" y="140" size="96" class="green" /><text x="150" y="290" text-anchor="middle">Every<tspan x="150" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="450" y="140" size="96" class="green" /><text x="450" y="290" text-anchor="middle">Staff on<tspan x="450" dy="46">the audit</tspan></text></g>
+<g><icon name="user" x="750" y="140" size="96" class="green" /><text x="750" y="290" text-anchor="middle">The other<tspan x="750" dy="46">professionals</tspan></text></g>
+<text x="450" y="436" text-anchor="middle" font-weight="500">Chicago, which audits the plan</text>
+<building x="940" y="0" width="740" height="370" />
+<g><icon name="user" x="1125" y="140" size="96" class="green" /><text x="1125" y="290" text-anchor="middle">Every<tspan x="1125" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="1495" y="140" size="96" class="gray" /><text class="ax" x="1495" y="290" text-anchor="middle">Staff</text></g>
+<text x="1310" y="436" text-anchor="middle" font-weight="500">Miami, with no part in it</text>
+text Green is a member: __no Panda shares__, in Miami or in Chicago.
+[phone]
+svg w=820 h=950
+<building x="0" y="0" width="820" height="370" />
+<g><icon name="user" x="137" y="140" size="96" class="green" /><text x="137" y="290" text-anchor="middle">Every<tspan x="137" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="410" y="140" size="96" class="green" /><text x="410" y="290" text-anchor="middle">Staff on<tspan x="410" dy="46">the audit</tspan></text></g>
+<g><icon name="user" x="683" y="140" size="96" class="green" /><text x="683" y="290" text-anchor="middle">The other<tspan x="683" dy="46">professionals</tspan></text></g>
+<text x="410" y="430" text-anchor="middle" font-weight="500">Chicago, which audits the plan</text>
+<building x="0" y="500" width="820" height="370" />
+<g><icon name="user" x="205" y="640" size="96" class="green" /><text x="205" y="790" text-anchor="middle">Every<tspan x="205" dy="46">partner</tspan></text></g>
+<g><icon name="user" x="615" y="640" size="96" class="gray" /><text class="ax" x="615" y="790" text-anchor="middle">Staff</text></g>
+<text x="410" y="930" text-anchor="middle" font-weight="500">Miami, with no part in it</text>
+text Green is a member: __no Panda shares__, in Miami or in Chicago.
+```
+
 <MultipleChoice id="MCQ-AUD-00071">
 
 Honeycomb & Hollow LLP's Chicago office has audited the Cub Entertainment 401(k) plan, which is subject to ERISA, for several years. The firm's Denver office has no part in the audit. Each person below owned a small number of shares of Cub Entertainment, the plan sponsor, during the year covered by the plan's financial statements, and none of them works on the plan audit. Under the DOL's rules, whose holding impairs the firm's independence?
@@ -535,6 +726,19 @@ Because the DOL's rules look back over the whole period covered by the financial
 Publicly traded securities are those listed on a registered stock exchange with published daily quotations, regularly traded over the counter with published quotations, or traded on an officially recognized foreign exchange where the SEC deems the security to have a ready market. The exception covers only the look-back period. A holding during the engagement or at the opinion date still impairs independence, and the exception does not help a continuing auditor or cover stock that is not publicly traded.
 
 **Example:** Polar Inc., a listed company, engages Honeycomb & Hollow LLP for the first time to audit its 401(k) plan's Year 4 financial statements; another firm audited Year 3. A Honeycomb & Hollow partner owned Polar shares throughout Year 4. If she sells them before the firm signs the engagement letter or starts planning, whichever comes first, her Year 4 holding does not impair the firm's independence.
+
+```drawing
+# The DOL's exception for a new auditor: sell first
+text: The partner owns Polar shares throughout Year 4, the year in the financial statements. She sells them, and only then does the firm sign the engagement letter or start planning, whichever comes first. In that order, her Year 4 holding does not impair independence.
+slide: aud/2.7/back
+timeline 0..20 pad=0
+- year gray 0..12 Year 4, the year in the statements
+- year gray 12..20 Year 5
+- 14 w=280 She sells
+- 17.5 w=420 The firm signs ;; Or starts planning
+- span green 0..14 The partner owns Polar shares
+- span gray 17.5..20 The audit
+```
 
 <MultipleChoice id="MCQ-AUD-00072">
 

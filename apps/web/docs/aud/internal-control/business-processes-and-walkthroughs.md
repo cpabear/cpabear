@@ -22,6 +22,26 @@ This page follows the first half of the auditor's order of work: identifying sig
 
 A **business process** is the set of activities that turns an economic event into recorded information. Every process has the same skeleton. A transaction is **initiated** (a customer places an order), **authorized** (credit is approved), **recorded** (a sales order and an invoice are entered), **processed** (the system prices, posts, and summarizes it, and errors are corrected), and **reported** (it reaches the general ledger, the financial statements, and the disclosures). AU-C 315 (as revised by SAS 145) requires the auditor to understand that flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB AS 2110 asks the same of an issuer's auditor.
 
+```drawing
+# Every sale goes through five steps
+text: Five steps in a row. A sale is initiated when the customer places an order, authorized when credit is approved, recorded when an order and an invoice are entered, processed when the system prices and posts it, and reported when it reaches the financial statements.
+slide: aud/6.5/money/2
+svg h=412
+<trail y="236" stops="160, 500, 840, 1180, 1520" />
+<g><picture name="form" x="160" y="196" width="220" height="190" /><text x="160" y="306" text-anchor="middle" font-weight="500">Initiated</text><text x="160" y="354" text-anchor="middle" class="ax">The customer</text><text x="160" y="398" text-anchor="middle" class="ax">places an order</text></g>
+<g><picture name="contract" x="500" y="196" width="220" height="190" /><text x="500" y="306" text-anchor="middle" font-weight="500">Authorized</text><text x="500" y="354" text-anchor="middle" class="ax">Credit is</text><text x="500" y="398" text-anchor="middle" class="ax">approved</text></g>
+<g><picture name="typing" x="840" y="196" width="220" height="190" /><text x="840" y="306" text-anchor="middle" font-weight="500">Recorded</text><text x="840" y="354" text-anchor="middle" class="ax">An order and an</text><text x="840" y="398" text-anchor="middle" class="ax">invoice are entered</text></g>
+<g><picture name="servers" x="1180" y="196" width="220" height="190" /><text x="1180" y="306" text-anchor="middle" font-weight="500">Processed</text><text x="1180" y="354" text-anchor="middle" class="ax">The system prices</text><text x="1180" y="398" text-anchor="middle" class="ax">and posts it</text></g>
+<g><picture name="report" x="1520" y="196" width="220" height="190" /><text x="1520" y="306" text-anchor="middle" font-weight="500">Reported</text><text x="1520" y="354" text-anchor="middle" class="ax">It reaches the</text><text x="1520" y="398" text-anchor="middle" class="ax">statements</text></g>
+[phone]
+svg h=876 w=760
+<g><picture name="form" x="110" y="150" width="190" height="146" /><text x="270" y="62" font-weight="500">Initiated</text><text x="270" y="106" class="ax">The customer</text><text x="270" y="150" class="ax">places an order</text></g>
+<g><picture name="contract" x="110" y="326" width="190" height="146" /><text x="270" y="254" font-weight="500">Authorized</text><text x="270" y="298" class="ax">Credit is approved</text></g>
+<g><picture name="typing" x="110" y="502" width="190" height="146" /><text x="270" y="414" font-weight="500">Recorded</text><text x="270" y="458" class="ax">An order and an</text><text x="270" y="502" class="ax">invoice are entered</text></g>
+<g><picture name="servers" x="110" y="678" width="190" height="146" /><text x="270" y="590" font-weight="500">Processed</text><text x="270" y="634" class="ax">The system prices</text><text x="270" y="678" class="ax">and posts it</text></g>
+<g><picture name="report" x="110" y="854" width="190" height="146" /><text x="270" y="782" font-weight="500">Reported</text><text x="270" y="826" class="ax">It reaches the statements</text></g>
+```
+
 The controls inside these flows are what the blueprint calls **transaction-level controls**. SAS 145 calls them **information-processing controls**, also known as transaction controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls such as the tone at the top work differently, by making process controls more reliable (see [Understanding the Entity and Its Environment](../audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment.md#internal-control-and-the-it-environment)).
 
 <MultipleChoice id="MCQ-AUD-00361">
@@ -113,6 +133,49 @@ The auditor does not document every process the entity runs. The work starts fro
 ### Direct and Indirect Data Flows {/* #direct-and-indirect-data-flows */}
 
 The blueprint asks for the data flows that **directly or indirectly** affect the financial statements. A direct flow carries data that becomes an amount, such as an invoice posting to revenue. An indirect flow supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note. Indirect flows are easy to miss because no journal entry comes from them, yet a wrong credit limit or a stale price file can misstate thousands of transactions. The auditor also maps the **hand-offs**, where data moves between people or systems (a nightly interface, a file upload, a spreadsheet re-keyed into the ledger), because that is where transactions get lost, duplicated, or changed.
+
+```drawing
+# Every step relies on data from somewhere else
+text: Four steps of a sale carry data that becomes an amount: the order with its credit check, the invoice, the ledger with the allowance, and the statements and notes. Each one relies on other data, in the same order: the credit limits, the price master file, the receivables aging, and the sales-by-product report.
+slide: aud/6.5/money/3
+svg h=490
+<text x="0" y="34" font-weight="500">Indirect: data that other steps rely on</text>
+<g><path d="M0 86V174A180 16 0 0 0 360 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="180" cy="86" rx="180" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="180" y="154.2" text-anchor="middle">Credit limits</text></g>
+<path d="M180 198L180 292" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M188.9 277.5L180 292L171.1 277.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="0" y="300" width="360" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="180" y="351" text-anchor="middle">Order, with</text><text x="180" y="395" text-anchor="middle">a credit check</text></g>
+<g><path d="M440 86V174A180 16 0 0 0 800 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="620" cy="86" rx="180" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="620" y="154.2" text-anchor="middle">Price master file</text></g>
+<path d="M620 198L620 292" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M628.9 277.5L620 292L611.1 277.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="440" y="300" width="360" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="620" y="373" text-anchor="middle">Invoice</text></g>
+<g><path d="M880 86V174A180 16 0 0 0 1240 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1060" cy="86" rx="180" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1060" y="154.2" text-anchor="middle">Receivables aging</text></g>
+<path d="M1060 198L1060 292" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M1068.9 277.5L1060 292L1051.1 277.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="880" y="300" width="360" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="1060" y="351" text-anchor="middle">Ledger, with</text><text x="1060" y="395" text-anchor="middle">the allowance</text></g>
+<g><path d="M1320 86V174A180 16 0 0 0 1680 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1500" cy="86" rx="180" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="1500" y="154.2" text-anchor="middle">Sales by product</text></g>
+<path d="M1500 198L1500 292" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M1508.9 277.5L1500 292L1491.1 277.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="1320" y="300" width="360" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="1500" y="351" text-anchor="middle">Statements</text><text x="1500" y="395" text-anchor="middle">and notes</text></g>
+<path d="M364 360L436 360M421.5 351.1L436 360L421.5 368.9" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M804 360L876 360M861.5 351.1L876 360L861.5 368.9" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1244 360L1316 360M1301.5 351.1L1316 360L1301.5 368.9" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="0" y="480" font-weight="500">Direct: data that becomes an amount</text>
+[phone]
+svg h=766 w=760
+<text x="0" y="34" font-weight="500">Indirect</text>
+<text x="430" y="34" font-weight="500">Direct</text>
+<g><path d="M0 86V174A165 16 0 0 0 330 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="165" cy="86" rx="165" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="154.2" text-anchor="middle">Credit limits</text></g>
+<path d="M338 130L422 130" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M407.5 121.1L422 130L407.5 138.9" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="430" y="70" width="330" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="595" y="121" text-anchor="middle">Order, with</text><text x="595" y="165" text-anchor="middle">a credit check</text></g>
+<path d="M595 194L595 252M603.9 237.5L595 252L586.1 237.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><path d="M0 276V364A165 16 0 0 0 330 364V276" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="165" cy="276" rx="165" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="344.2" text-anchor="middle">Price master file</text></g>
+<path d="M338 320L422 320" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M407.5 311.1L422 320L407.5 328.9" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="430" y="260" width="330" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="595" y="333" text-anchor="middle">Invoice</text></g>
+<path d="M595 384L595 442M603.9 427.5L595 442L586.1 427.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><path d="M0 466V554A165 16 0 0 0 330 554V466" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="165" cy="466" rx="165" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="534.2" text-anchor="middle">Receivables aging</text></g>
+<path d="M338 510L422 510" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M407.5 501.1L422 510L407.5 518.9" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="430" y="450" width="330" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="595" y="501" text-anchor="middle">Ledger, with</text><text x="595" y="545" text-anchor="middle">the allowance</text></g>
+<path d="M595 574L595 632M603.9 617.5L595 632L586.1 617.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><path d="M0 656V744A165 16 0 0 0 330 744V656" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="165" cy="656" rx="165" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="165" y="724.2" text-anchor="middle">Sales by product</text></g>
+<path d="M338 700L422 700" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M407.5 691.1L422 700L407.5 708.9" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="430" y="640" width="330" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="595" y="691" text-anchor="middle">Statements</text><text x="595" y="735" text-anchor="middle">and notes</text></g>
+```
 
 <MultipleChoice id="MCQ-AUD-00365">
 
@@ -240,7 +303,28 @@ AU-C 540 has the auditor understand the methods, assumptions, and data managemen
 
 A narrative is easy to write but hard to scan; a gap can hide in its third paragraph. A flowchart makes gaps visible: a document that goes nowhere, a decision with no "no" branch, one person holding both the goods and the records of them. Whatever the form, the documentation should run from initiation to the statements and show the IT applications, the interfaces, and the points where controls operate. (The ISC section covers drawing and reading process models in more depth in [Business Process Models](../../isc/data-management/business-process-models.md).)
 
-Flowcharts use a few standard symbols: a rounded box for the start or end, a rectangle for a processing step, a diamond for a decision, a parallelogram for a document or other input or output, and a cylinder for a file or database. (Traditional audit flowcharts draw a document with a wavy bottom edge; the parallelogram does the same job here.) Grizzly Inc.'s purchasing process:
+Flowcharts use a few standard symbols: a rounded box for the start or end, a rectangle for a processing step, a diamond for a decision, a parallelogram for a document or other input or output, and a cylinder for a file or database. (Traditional audit flowcharts draw a document with a wavy bottom edge; the parallelogram does the same job here.)
+
+```drawing
+# Five shapes, and what each one means
+text: Five flowchart symbols. A rounded box is the start or the end. A rectangle is a step. A diamond is a decision. A parallelogram is a document or other input or output. A cylinder is a file or a database.
+slide: aud/6.5/draw/3
+svg h=306
+<g><rect x="2" y="18" width="230" height="110" rx="55" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="2" y="206" font-weight="500">Rounded box</text><text x="2" y="254" class="ax">The start</text><text x="2" y="298" class="ax">or the end</text></g>
+<g><rect x="340" y="18" width="230" height="110" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="340" y="206" font-weight="500">Rectangle</text><text x="340" y="254" class="ax">A step</text></g>
+<g><path d="M793 4L908 73L793 142L678 73Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="678" y="206" font-weight="500">Diamond</text><text x="678" y="254" class="ax">A decision</text></g>
+<g><path d="M1052 18H1246L1210 128H1016Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1016" y="206" font-weight="500">Parallelogram</text><text x="1016" y="254" class="ax">A document, or other</text><text x="1016" y="298" class="ax">input or output</text></g>
+<g><path d="M1416 22V118A115 16 0 0 0 1646 118V22" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="1531" cy="22" rx="115" ry="16" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1416" y="206" font-weight="500">Cylinder</text><text x="1416" y="254" class="ax">A file</text><text x="1416" y="298" class="ax">or a database</text></g>
+[phone]
+svg h=830 w=760
+<g><rect x="2" y="18" width="200" height="100" rx="50" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="270" y="40" font-weight="500">Rounded box</text><text x="270" y="86" class="ax">The start</text><text x="270" y="130" class="ax">or the end</text></g>
+<g><rect x="2" y="188" width="200" height="100" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="270" y="230" font-weight="500">Rectangle</text><text x="270" y="276" class="ax">A step</text></g>
+<g><path d="M102 344L202 408L102 472L2 408Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="270" y="400" font-weight="500">Diamond</text><text x="270" y="446" class="ax">A decision</text></g>
+<g><path d="M38 528H202L166 628H2Z" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="270" y="550" font-weight="500">Parallelogram</text><text x="270" y="596" class="ax">A document, or other</text><text x="270" y="640" class="ax">input or output</text></g>
+<g><path d="M2 702V788A100 16 0 0 0 202 788V702" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="102" cy="702" rx="100" ry="16" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="270" y="720" font-weight="500">Cylinder</text><text x="270" y="766" class="ax">A file</text><text x="270" y="810" class="ax">or a database</text></g>
+```
+
+Grizzly Inc.'s purchasing process uses all five:
 
 ```mermaid
 flowchart TD
@@ -258,6 +342,49 @@ flowchart TD
 ```
 
 Even this small chart raises the right questions. What happens to goods that arrive without a purchase order? Can the AP clerk who investigates an exception simply override the match? How are goods received but not yet invoiced accrued at month-end? A good flowchart is a list of questions for the walkthrough.
+
+A process diagram of the same purchase gives each department a lane of its own, so every arrow that crosses a line is a hand-off:
+
+```drawing
+# The purchase changes hands three times
+text: Four lanes, one for each department. The requester's requisition goes to purchasing, which issues the purchase order. Receiving counts the goods and writes the receiving report. Accounts payable makes the three-way match and posts the invoice. The three arrows that cross from one lane to the next are hand-offs.
+slide: aud/6.5/forms/2
+svg h=600
+<text x="0" y="88" font-weight="500">Requester</text>
+<text x="0" y="238" font-weight="500">Purchasing</text>
+<path class="gr" d="M0 150H1680" />
+<text x="0" y="388" font-weight="500">Receiving</text>
+<path class="gr" d="M0 300H1680" />
+<text x="0" y="538" font-weight="500">Accounts payable</text>
+<path class="gr" d="M0 450H1680" />
+<g><rect x="325" y="24" width="250" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="450" y="88" text-anchor="middle">Requisition</text></g>
+<g><rect x="585" y="174" width="310" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="740" y="238" text-anchor="middle">Purchase order</text></g>
+<g><rect x="895" y="324" width="330" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1060" y="388" text-anchor="middle">Receiving report</text></g>
+<g><rect x="1215" y="474" width="230" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1330" y="516" text-anchor="middle">Three-way</text><text x="1330" y="560" text-anchor="middle">match</text></g>
+<g><rect x="1485" y="474" width="190" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1580" y="538" text-anchor="middle">Post it</text></g>
+<path d="M579 75L740 75L740 168M748.9 153.5L740 168L731.1 153.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M899 225L1060 225L1060 318M1068.9 303.5L1060 318L1051.1 303.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1229 375L1330 375L1330 468M1338.9 453.5L1330 468L1321.1 453.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1449 525L1479 525M1464.5 516.1L1479 525L1464.5 533.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+[phone]
+svg h=814 w=760
+<text x="0" y="98" font-weight="500">Requester</text>
+<text x="0" y="268" font-weight="500">Purchasing</text>
+<path class="gr" d="M0 170H760" />
+<text x="0" y="438" font-weight="500">Receiving</text>
+<path class="gr" d="M0 340H760" />
+<text x="0" y="586" font-weight="500">Accounts</text><text x="0" y="630" font-weight="500">payable</text>
+<path class="gr" d="M0 510H760" />
+<g><rect x="330" y="34" width="430" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="545" y="98" text-anchor="middle">Requisition</text></g>
+<g><rect x="330" y="204" width="430" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="545" y="268" text-anchor="middle">Purchase order</text></g>
+<g><rect x="330" y="374" width="430" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="545" y="438" text-anchor="middle">Receiving report</text></g>
+<g><rect x="330" y="544" width="430" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="545" y="608" text-anchor="middle">Three-way match</text></g>
+<g><rect x="330" y="704" width="430" height="102" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="545" y="768" text-anchor="middle">Post it</text></g>
+<path d="M545 140L545 198M553.9 183.5L545 198L536.1 183.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M545 310L545 368M553.9 353.5L545 368L536.1 353.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M545 480L545 538M553.9 523.5L545 538L536.1 523.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M545 650L545 698M553.9 683.5L545 698L536.1 683.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+```
 
 <MultipleChoice id="MCQ-AUD-00371">
 
@@ -311,6 +438,18 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 
 :::
 
+```drawing
+# Ask, and then do one of the other three
+text: Four procedures of a walkthrough: inquiry, which asks the person who does the work; observation, which watches it done; inspection, which looks at the record it leaves; and reperformance, which does it again. Inquiry needs at least one of the other three beside it, under AICPA and PCAOB standards alike.
+slide: aud/6.6/why/3
+cards h=220
+- ![phonecall] Inquiry ;; Ask the person who does it
+- ![typing] Observation ;; Watch them do it
+- ![report] Inspection ;; Look at the record it leaves
+- ![calculator-tape] Reperformance ;; Do it again yourself
+text Inquiry needs __at least one of the other three__
+```
+
 <MultipleChoice id="MCQ-AUD-00373">
 
 Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's internal audit department has prepared detailed walkthroughs of each significant process. Under PCAOB auditing standards, how may the auditor meet the requirement to understand the flow of transactions and identify the points at which a material misstatement could arise?
@@ -356,6 +495,8 @@ Under AU-C 315, the auditor identifies the controls that address risks of materi
 
 At each point where important processing occurs, the standards direct the auditor to ask personnel what the prescribed procedures and controls require. These **probing questions** turn a walkthrough from a tour into an evaluation of design: "What do you do if the documents do not match?" "What happens when the nightly interface fails?" "Who does this review when you are on vacation?" "Can anyone change this field after approval?" "What other kinds of orders come through here?" The answers show where a necessary control is missing or poorly designed, and they reveal transaction types that one sample transaction cannot show.
 
+A good answer still needs a look at the latest example. The city of Baltimore sends the water bills for the county around it too. When the county saw an account with a problem, it sent the city a ticket: 11,747 of them in about three years. In December 2020, the inspectors general of the city and the county [reported](https://www.baltimorecity.gov/media/document/20-0040-iroifppdf) that 8,650 were still open, and that senior officials had been "unaware of the 8,650 open tickets." A list of exceptions is a control only if someone works through it. So after asking "What do you do when you find an error?", the auditor asks to see the last one.
+
 <MultipleChoice id="MCQ-AUD-00375">
 
 Kodiak Corp.'s ERP is set to hold any sales order that would take a customer's balance over its credit limit until the credit manager releases it. During the walkthrough, the credit manager describes this automated control. Which procedure would best corroborate her description?
@@ -392,7 +533,19 @@ A walkthrough follows a transaction from origination through the entity's proces
 
 ### What a Walkthrough Can and Cannot Show {/* #what-a-walkthrough-can-and-cannot-show */}
 
-A walkthrough can confirm the auditor's understanding of the flow, show what could go wrong and where, and support conclusions that controls are effectively designed and implemented. It cannot, on its own, show that a control operated effectively throughout the period: seeing a manual review performed on October 8 says nothing about March. The two sets of standards draw that line a little differently.
+A walkthrough can confirm the auditor's understanding of the flow, show what could go wrong and where, and support conclusions that controls are effectively designed and implemented. It cannot, on its own, show that a control operated effectively throughout the period: seeing a manual review performed on October 8 says nothing about March.
+
+```drawing
+# One day in October says nothing about March
+text: A timeline of the year under audit. The auditor sees the review performed on October 8. Nobody has seen whether it was performed in March.
+slide: aud/6.6/proves
+timeline 0..12
+- year gray 0..12 The year under audit
+- 2.5 w=340 March ;; Was it performed?
+- 9.25 w=340 October 8 ;; The auditor sees the review performed
+```
+
+The two sets of standards differ a little on what a walkthrough can show.
 
 | Point | AICPA (AU-C 315) | PCAOB (AS 2110, AS 2201) |
 |---|---|---|
@@ -440,7 +593,21 @@ A walkthrough of one current transaction shows the process as it runs today. If 
 
 The changeover is a step of its own. Data moved from the old system to the new one, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed in the move. Typical **conversion controls** reconcile record counts and control totals from the old system to the new one at cutover, compare account balances before and after, clear the exception reports from the data load, and have someone independent of the project approve the results before the old system is retired.
 
+A new system can also break a link in the process itself. In July 1999, Hershey switched on new software for its sales orders, warehouse messages, transportation, and billing. Orders came in, but in its peak season before Halloween the company had trouble filling them. Its [Form 10-K for 1999](https://www.sec.gov/Archives/edgar/data/0000047111/000004711100000070/0000047111-00-000070.txt) described problems with "customer service, warehousing and order fulfillment," and "lost sales, longer turnaround times." No fraud or misstatement was involved. But an auditor who had walked a sale through in the spring would have seen a process that was gone by the fall.
+
 **Example:** Polar Inc. moved its billing from an old system to a new ERP on July 1. The auditor walks a November sale through the new ERP, updates its understanding of the old system by inquiry and by inspecting a March sale and the evidence of its controls, and inspects the July 1 reconciliation showing that the 4,812 open invoices and \$9,630,000 of receivables in the old system agreed to the new one.
+
+```drawing
+# Polar ran on two systems this year
+text: A timeline of the year. The old system runs until July 1, and the auditor inspects a sale from March. On July 1, 4,812 open invoices for $9,630,000 agree between the two systems. The new ERP runs from then on, and the auditor walks a November sale through it.
+slide: aud/6.5/fix/3
+timeline 0..12
+- span gray 0..6 The old system
+- span green 6..12 The new ERP
+- 2.5 w=330 March ;; Inspect one sale
+- 6 w=420 July 1 ;; 4,812 open invoices and $9,630,000 agree
+- 10.5 w=330 November ;; Walk one sale through
+```
 
 <MultipleChoice id="MCQ-AUD-00379">
 

@@ -20,6 +20,16 @@ AU-C 930 applies only when the reviewer is also the annual auditor. Specifically
 
 For issuers, the SEC requires the interim financial statements in each Form 10-Q to be reviewed by an independent accountant under AS 4105 before they are filed.
 
+```drawing
+# Who the company is, and who reviews it, decide the standard
+text: Two questions. Is the company an issuer? If so, the review follows AS 4105 of the PCAOB. Does the reviewer audit its annual statements? If not, the review follows the SSARSs of the AICPA. If so, it follows AU-C 930 of the AICPA.
+slide: aud/1.2/rev/5
+flow
+- Is the company // an issuer? | Yes > AS 4105 (PCAOB)
+- Does the reviewer audit // its annual statements? | No > The SSARSs (AICPA)
+- (end) AU-C 930 (AICPA)
+```
+
 <MultipleChoice id="MCQ-AUD-01091">
 
 Kodiak Partners, a nonissuer, has its annual financial statements audited by another CPA firm. Kodiak's lender asks for a review of Kodiak's June 30, Year 2, interim financial statements, and Kodiak engages Honeycomb & Hollow LLP, which has never audited Kodiak, to perform it. Which standards should Honeycomb & Hollow follow?
@@ -111,6 +121,20 @@ The core procedures are:
 
 **Example:** While reviewing Bear Co.'s third-quarter information, the auditor notices that the gross margin fell from 42% in the third quarter of last year to 28%. That is far outside what the auditor expected, so the auditor asks management why. Management explains that Bear Co. wrote down a product line it discontinued in August. The auditor reads the board minutes approving the discontinuance and agrees the write-down to the accounting records, and the explanation holds up.
 
+Delta Air Lines gives a real quarter to compare. From July through September 2026, its revenue rose 21% over the same quarter of 2025, but its operating income fell 14% (we worked them out from its [Form 10-Q](https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm)). The biggest jump in its costs was fuel, from \$2.6 billion to \$4.4 billion, and a reviewer would ask about that. The filing includes the auditor's review report, dated nine days after the quarter ended. Its conclusion has the usual words: "we are not aware of any material modifications that should be made."
+
+```drawing
+# Delta sold more, and kept less of it
+text: Stacked columns of Delta's revenue for July through September, in billions of dollars. In 2025, revenue of 16.7 was 15.0 of operating expense and 1.7 of operating income. In 2026, revenue of 20.2 was 18.7 of operating expense and 1.5 of operating income.
+slide: aud/14.3/public
+columns h=420 $ stacked
+- (legend) green Operating income
+- (legend) gray Operating expense
+- July to September 2025 | $1.7 | $15.0
+- July to September 2026 | $1.5 | $18.7
+small Billions of dollars. Delta, Form 10-Q, third quarter of 2026
+```
+
 <MultipleChoice id="MCQ-AUD-01094">
 
 Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, and is engaged to review Polar's interim financial information for the quarter ended September 30, Year 2. Which of the following procedures would the auditor **least likely** perform in the review?
@@ -152,6 +176,20 @@ Inquiry is the heart of a review, but the auditor does not simply record what ma
 When the auditor becomes aware of information that leads it to believe the interim information may not conform with the applicable framework in all material respects, it makes **additional inquiries or performs other procedures** it considers appropriate, enough to give it a basis for reporting whether it is aware of any material modifications that should be made. These procedures may go beyond the usual inquiry and analysis, such as reading a contract or correspondence with lawyers, because the auditor cannot issue a review report over a problem it has seen and not resolved.
 
 **Example.** Panda Industries' accounts receivable grew 60% in the second quarter while sales rose 5%. The controller explains that customers are paying more slowly because of a regional slowdown. But the auditor knows from the annual audit that Panda's largest customers are national retailers who pay on time, and the aging shows that most of the growth is in balances less than 30 days old. The explanation does not fit, so the auditor makes further inquiries and reads the sales contracts signed in June. They contain bill-and-hold terms under which the goods remain in Panda's warehouse, and the auditor evaluates whether the related revenue was recognized too early.
+
+```drawing
+# The controller's answer does not fit
+text: Panda's sales rose 5% in the second quarter, and its receivables grew 60%. The controller says that customers are paying more slowly. But the auditor knows that the largest customers pay on time, and most of the growth is in balances less than 30 days old.
+slide: aud/1.2/rev/2
+[left 44]
+columns h=380
+- Growth in sales | 5%
+- green Growth in receivables | 60%
+[right]
+note The controller says ;; Customers are paying more slowly
+note The auditor knows ;; The largest customers pay on time
+note The aging shows ;; Most of the growth is __under 30 days old__
+```
 
 <MultipleChoice id="MCQ-AUD-01096">
 
@@ -286,6 +324,15 @@ The second point matters because a misstatement from an earlier quarter does not
 
 **Example.** In reviewing Bear Co.'s second quarter, the auditor finds that \$70,000 of June utilities were not accrued. It also learns that a \$90,000 invoice for legal work done in the first quarter was never recorded. Together they understate liabilities at June 30, and expenses for the six months, by \$160,000. Neither amount is material to the interim information alone, but together they are. If Bear will not record them, the auditor modifies the review report, as for any other material departure from the framework.
 
+```drawing
+# Two small errors add up to a material one
+text: A bar of the liabilities that Bear Co. left out at June 30, $160,000 in all. It is $70,000 of June utilities and a $90,000 legal invoice from the first quarter. Neither is material alone, but together they are.
+slide: aud/14.3/change/2
+stack max=160000 Liabilities left out at June 30: $160,000
+- gray 70000 $70,000 ;; June utilities
+- green 90000 $90,000 ;; Legal invoice from the first quarter
+```
+
 <MultipleChoice id="MCQ-AUD-01101">
 
 In reviewing the interim financial information of Kodiak Corp., a nonissuer, for the quarter ended June 30, Year 2, the auditor finds that \$40,000 of June payroll was not accrued. The auditor also learns that a \$65,000 invoice for repairs made in March was never recorded. Kodiak's revenue for the six months was \$9 million. Neither amount is material to the interim information by itself, but together they are. Kodiak declines to record either one. What should the auditor do?
@@ -306,6 +353,18 @@ The auditor evaluates uncorrected misstatements individually and in the aggregat
 ### An Incomplete Review {/* #an-incomplete-review */}
 
 A review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor **does not issue a review report**. The auditor communicates the reasons to management and those charged with governance.
+
+With the rule for a departure from the framework, that makes two questions about the report:
+
+```drawing
+# Two questions decide the review report
+text: Two questions. Can the auditor complete the review? If not, there is no review report. Is the interim information free of a material departure? If not, the conclusion has an exception for it. If both answers are yes, the conclusion is unmodified: the auditor is not aware of any material modifications.
+slide: aud/14.3/change/3
+stairs
+- Can the auditor // complete it? | No > __=yellow No report__
+- Is it free of a // material departure? | No > A conclusion // with an exception
+- (end) An unmodified // conclusion
+```
 
 <MultipleChoice id="MCQ-AUD-01102">
 
@@ -335,6 +394,17 @@ For a nonissuer, AU-C 930 requires a **separate section** with the heading "Subs
 
 The section states the doubt plainly, without conditional wording such as "if the company cannot refinance." When management's plans have alleviated the doubt, so the notes disclose the conditions but need not state that substantial doubt exists, the auditor may include a separate section but does not have to.
 
+```drawing
+# When does a nonissuer's review report need a going concern section?
+text: Three questions under AU-C 930, when there is doubt about a going concern. Do the notes disclose it adequately? If not, the conclusion has an exception. Did last year's report have the section, and does the doubt remain? If so, the section is required. Must the notes state the doubt, and do they? If so, the section is required. Otherwise, it is optional.
+slide: aud/14.3/doubt/2
+fork
+- Do the interim notes disclose the matter adequately? | No > An exception in the conclusion
+- Did last year's report have the section, and does the doubt remain? | Yes > The section is __required__
+- Must the notes state substantial doubt, and do they? | Yes > The section is __required__
+- (end) The section is optional
+```
+
 For an issuer, AS 4105 is less demanding. When the interim information discloses the matter adequately, no added paragraph is required, although the accountant may add one.
 
 Under either set of standards, the report may also emphasize another matter, such as a significant subsequent event. Under AU-C 930, that takes an **emphasis-of-matter** or other-matter paragraph.
@@ -348,6 +418,18 @@ Under either set of standards, the report may also emphasize another matter, suc
 The review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what the auditor learns in each quarterly review, such as misstatements found, control deficiencies, unusual transactions, or worsening going concern conditions, goes into the risk assessment for the year-end audit. The review is not a partial audit, though. Quarterly reviews do not reduce the evidence the auditor needs at year-end except to the extent the auditor uses what was learned to plan the audit.
 
 **Example:** During the second-quarter review of Honey Entertainment, the auditor learns that the company changed how it recognizes revenue on season-ticket packages and did not disclose the change. After discussing it with management, the auditor plans additional year-end procedures for revenue, including testing the new policy and evaluating whether it is an acceptable change in accounting principle.
+
+```drawing
+# What Honey's second quarter does to the audit
+text: A timeline of Honey Entertainment's year. The auditor reviews the first, second, and third quarters after each one ends, and audits the whole year after it ends. The second review finds a new revenue policy, so the audit has more procedures for revenue.
+slide: aud/14.3/year
+timeline 0..15
+- span gray 0..12 Honey's year
+- 3.9 w=280 Review ;; Quarter 1
+- 6.9 w=280 Review ;; Quarter 2: // new policy
+- 9.9 w=280 Review ;; Quarter 3
+- 13.4 w=300 __Audit__ ;; The whole year: // more tests
+```
 
 <MultipleChoice id="MCQ-AUD-01103">
 
@@ -371,6 +453,8 @@ The review and the annual audit feed each other. The auditor's knowledge from th
 ## Interim Reviews for Issuers {/* #interim-reviews-for-issuers */}
 
 For issuers, the review supports the quarterly report on **Form 10-Q**. The interim statements in a 10-Q are condensed and labeled **unaudited**, and they must be reviewed before filing. The review report itself does not have to be filed, unless the company states in the filing that the statements were reviewed by its independent accountant, in which case the report must be included.
+
+The SEC has enforced the rule that a review comes first. In September 2018, the SEC [charged five small public companies](https://www.sec.gov/news/press-release/2018-207) with filing quarterly reports whose statements no outside auditor had reviewed, its first such cases against companies. They settled without admitting or denying the SEC's findings and paid \$250,000 in penalties in all.
 
 | Feature | AICPA (AU-C 930) | PCAOB (AS 4105) |
 |---|---|---|

@@ -18,9 +18,36 @@ Good audits do not happen by accident. They depend on a firm that hires and trai
 
 Reasonable assurance is high but not absolute; no system can guarantee that every engagement is flawless.
 
+When a firm has no working system, the damage is not one bad audit. In May 2024, [the SEC found](https://www.sec.gov/news/press-release/2024-51) that failures at BF Borgers, which audited hundreds of small public companies, had reached more than 1,500 filings from January 2021 through June 2023. The SEC said that the staff copied the prior year's workpapers and changed only the dates, wrote up planning meetings that never took place, and left out required engagement quality reviews. These were audits under the PCAOB's standards, before QC 1000 took effect. The firm paid \$12 million and was permanently barred from auditing public companies. It settled without admitting or denying the findings.
+
 ### Eight Components {/* #eight-components */}
 
 The system has eight components. Two are **processes** that run through everything else: the firm's risk assessment process and its monitoring and remediation process. The other six cover the areas in which the firm sets quality objectives.
+
+```drawing
+# In SQMS 1, two processes run through the other six components
+text: Two of SQMS 1's eight components are processes that run the whole length of the system: risk assessment, and monitoring and remediation. Between them are the other six: governance and leadership, ethical requirements, accepting and keeping clients, engagement performance, resources, and information and communication.
+slide: aud/3.7/parts
+svg h=450
+<text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
+<g><icon name="crown" x="140" y="126" size="56" /><text x="140" y="230" text-anchor="middle">Governance<tspan x="140" dy="46">and leadership</tspan></text></g>
+<g><icon name="scale" x="420" y="126" size="56" /><text x="420" y="230" text-anchor="middle">Ethical<tspan x="420" dy="46">requirements</tspan></text></g>
+<g><icon name="handshake" x="700" y="126" size="56" /><text x="700" y="230" text-anchor="middle">Accepting and<tspan x="700" dy="46">keeping clients</tspan></text></g>
+<g><icon name="clipboard-check" x="980" y="126" size="56" /><text x="980" y="230" text-anchor="middle">Engagement<tspan x="980" dy="46">performance</tspan></text></g>
+<g><icon name="users" x="1260" y="126" size="56" /><text x="1260" y="230" text-anchor="middle">Resources</text></g>
+<g><icon name="megaphone" x="1540" y="126" size="56" /><text x="1540" y="230" text-anchor="middle">Information and<tspan x="1540" dy="46">communication</tspan></text></g>
+<path d="M4 350H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="0" y="416" font-weight="500">The monitoring and remediation process</text>
+[phone]
+svg w=820 h=890
+<text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H816" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
+<g><icon name="crown" x="205" y="126" size="56" /><text x="205" y="230" text-anchor="middle">Governance<tspan x="205" dy="46">and leadership</tspan></text></g>
+<g><icon name="scale" x="615" y="126" size="56" /><text x="615" y="230" text-anchor="middle">Ethical<tspan x="615" dy="46">requirements</tspan></text></g>
+<g><icon name="handshake" x="205" y="356" size="56" /><text x="205" y="460" text-anchor="middle">Accepting and<tspan x="205" dy="46">keeping clients</tspan></text></g>
+<g><icon name="clipboard-check" x="615" y="356" size="56" /><text x="615" y="460" text-anchor="middle">Engagement<tspan x="615" dy="46">performance</tspan></text></g>
+<g><icon name="users" x="205" y="586" size="56" /><text x="205" y="690" text-anchor="middle">Resources</text></g>
+<g><icon name="megaphone" x="615" y="586" size="56" /><text x="615" y="690" text-anchor="middle">Information and<tspan x="615" dy="46">communication</tspan></text></g>
+<path d="M4 790H816" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="0" y="856" font-weight="500">The monitoring and remediation process</text>
+```
 
 | Component | What it covers |
 |---|---|
@@ -59,6 +86,18 @@ Some responses are required of every firm regardless of its risk assessment. The
 Responsibility is assigned to people. The firm's managing partner (or equivalent) has **ultimate responsibility and accountability** for the system. Other individuals are assigned operational responsibility for the system as a whole, for independence, and for monitoring and remediation. At least annually, the individual with ultimate responsibility evaluates, on behalf of the firm, whether the system is providing reasonable assurance that its objectives are being achieved.
 
 **Example:** Bear Co.'s audit firm identifies a quality risk: teams assigned to clients with complex Level 3 fair value measurements may lack valuation expertise. Its response is a policy requiring each such engagement to include a team member with valuation training and to consult the firm's valuation specialists before concluding on significant estimates.
+
+Behind that risk is a quality objective: the people assigned to each engagement have the competence to perform it well.
+
+```drawing
+# From an objective to a response under SQMS 1
+text: The objective is that every team has the competence its engagement needs. The risk is that teams on clients with complex Level 3 fair values may lack valuation expertise. The response is to put a member with valuation training on each such team and to consult the firm's specialists.
+slide: aud/3.7/risk
+cards
+- :target: Quality objective ;; Every team has the skills its engagement needs
+- :triangle-alert: Quality risk ;; Teams on Level 3 fair values may lack valuation expertise
+- :shield-check: Response ;; A trained member on each team, and specialists to consult
+```
 
 <MultipleChoice id="MCQ-AUD-00155">
 
@@ -104,6 +143,17 @@ An **engagement quality review** is an objective evaluation of the significant j
 
 Under SQMS 1, a firm's policies must require an engagement quality review when law or regulation requires one, and for any other engagement for which the firm decides a review is an appropriate response to its quality risks. Common triggers include significant public interest (for example, an entity with many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Under AS 1220, every **audit of an issuer**, and every review of an issuer's interim financial information, requires an engagement quality review.
 
+```drawing
+# When does an engagement need a quality review?
+text: The audit of an issuer, or a review of its interim financial information, always needs one under the PCAOB's AS 1220. Any other engagement needs one under SQMS 1 if law or regulation requires it, or if the firm's own policies call for it. Otherwise none is required.
+slide: aud/3.7/which/2
+flow
+- Is it an issuer's audit or interim review? | Yes > Always ;; AS 1220 (PCAOB)
+- Does law or regulation require one? | Yes > It needs one ;; SQMS 1 (AICPA)
+- Do the firm's own policies call for one? | Yes > It needs one ;; SQMS 1 (AICPA)
+- (end) None is required
+```
+
 <MultipleChoice id="MCQ-AUD-00157">
 
 Which of the following engagements requires an engagement quality review even if the firm's own policies do not call for one?
@@ -124,6 +174,24 @@ For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its pol
 ### Who Can Serve {/* #who-can-serve */}
 
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Objectivity is hard to maintain when reviewing your own past decisions, and the two standards deal with a former engagement partner differently. AS 1220 sets a fixed **cooling-off period**: a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer, so the partner sits out **two years**. (The smallest firms, with fewer than five issuer audit clients and fewer than ten partners, can be exempt.) SQMS 2 sets no fixed period. It requires the firm's policies to **address the threat to objectivity** when a former engagement partner is appointed as the reviewer. A firm may do that with a cooling-off period of its own, and a suitable length depends on the facts and circumstances of the engagement, such as how much the significant judgments have changed since the individual led it.
+
+Suppose that a partner led the audits of Grizzly Industries, an issuer, for Years 1 and 2. For the Year 3 audit, the two audits before it are Years 1 and 2, and for the Year 4 audit, they are Years 2 and 3. The partner led at least one of each pair, so the partner can review neither. The two audits before Year 5 are Years 3 and 4, so the partner may review that one.
+
+```drawing
+# The PCAOB's two years before a former lead can review
+text: Five audit years of an issuer. The partner leads the audits of Years 1 and 2, sits out Years 3 and 4 under the PCAOB's AS 1220, and can be the quality reviewer from Year 5. For a nonissuer, SQMS 2 sets no number of years.
+slide: aud/3.7/can/2
+timeline 0..5 pad=0
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year gray 2..3 Year 3
+- year gray 3..4 Year 4
+- year gray 4..5 Year 5
+- span gray 0..2 Leads the audit
+- span dark 2..4 Sits out two years
+- span green 4..5 Can review
+small For a nonissuer, the AICPA's SQMS 2 sets no number of years.
+```
 
 <MultipleChoice id="MCQ-AUD-00158">
 
@@ -435,6 +503,16 @@ Monitoring and remediation feed the evaluation that SQMS 1 requires at least ann
 3. The system does **not** provide reasonable assurance that its objectives are being achieved.
 
 The three conclusions mirror the auditor's unmodified, qualified, and adverse opinions. A deficiency is pervasive when, for example, it affects several components of the system, several offices, or a substantial share of a type of engagement, or when the part of the firm it affects is fundamental to the firm as a whole. A severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of the first conclusion. After either of the other two, the firm must take prompt and appropriate action and communicate the conclusion to engagement teams and others whose responsibilities it affects, and to outside parties as its policies require.
+
+```drawing
+# The three conclusions of SQMS 1's annual evaluation
+text: If no severe deficiency is still open, the system provides reasonable assurance, like an unmodified opinion. If one is open but is not pervasive, the system provides it except for that matter, like a qualified opinion. If it is severe and pervasive, the system does not provide it, like an adverse opinion.
+slide: aud/3.7/yearly/2
+flow
+- Is a severe deficiency still open? | No > Reasonable assurance ;; Like an unmodified opinion
+- Is it pervasive too? | No > Reasonable assurance, except for it ;; Like a qualified opinion
+- (end) No reasonable assurance ;; Like an adverse opinion
+```
 
 **Example:** A firm's monitoring shows that one of its smaller regional offices ignored many firm policies because the office's leaders focused on revenue over quality. The deficiency is severe, because it goes to the office's culture and its compliance with firm policies, but not pervasive, because it is confined to a small office. If it has not been fixed by the evaluation date, the managing partner concludes that, except for matters related to that deficiency, the system provides reasonable assurance, and the firm acts promptly and informs the affected teams.
 

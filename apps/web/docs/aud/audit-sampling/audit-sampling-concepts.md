@@ -72,6 +72,25 @@ A sample can only tell the auditor about the population it was drawn from, so th
 
 **Does the population point in the right direction?** To test whether recorded items are real (existence or occurrence), the auditor samples from the recorded items, such as Bear Co.'s aged list of receivables, and looks for support. To test whether anything was left out (completeness), sampling the recorded items is useless, because an omitted item is not on the list. The auditor instead samples from a population that would contain the omitted items, such as receiving reports or cash disbursements made after year-end, and traces them into the records.
 
+```drawing
+# Which list answers the question?
+text: To test whether recorded receivables are real, the auditor starts from the recorded list and looks for the shipping record behind each one. To test whether any payable was left out, the auditor starts from receiving reports and looks for each one in the records.
+[left 50]
+svg h=360 w=760
+<text x="0" y="34" font-weight="500">Are the recorded receivables real?</text>
+<picture name="customer-cards" x="155" y="290" width="240" height="220" />
+<road y="190" from="300" to="450" />
+<picture name="shipping-log" x="605" y="290" width="270" height="220" />
+<text x="155" y="346" text-anchor="middle">The recorded list</text><text x="605" y="346" text-anchor="middle">Shipping records</text>
+[right]
+svg h=360 w=760
+<text x="0" y="34" font-weight="500">Was any payable left out?</text>
+<picture name="packages" x="155" y="290" width="240" height="220" />
+<road y="190" from="300" to="450" />
+<picture name="ledger" x="605" y="290" width="270" height="220" />
+<text x="155" y="346" text-anchor="middle">Receiving reports</text><text x="605" y="346" text-anchor="middle">The records</text>
+```
+
 **Is the population complete?** Before selecting the sample, the auditor obtains evidence that the listing to be sampled is complete, for example by footing Bear Co.'s receivables listing and agreeing its total to the general ledger. Auditing standards require this whenever the auditor samples from information the entity produced. A sample drawn from a listing that leaves out one branch office says nothing about that branch.
 
 The auditor also defines the **sampling unit**, the individual item selected (a customer balance, an invoice, one day's reconciliation, or, in probability-proportional-to-size sampling, a single dollar), and decides what counts as a deviation or a misstatement before testing begins.
@@ -96,6 +115,15 @@ To test completeness, the auditor samples from a population that would contain t
 ### What Counts as a Misstatement or Deviation {/* #what-counts-as-a-misstatement-or-deviation */}
 
 What counts as a misstatement (or, in a test of controls, a deviation) depends on the **objective** of the procedure, so the auditor defines it before testing begins. Suppose the auditor confirms Bear Co.'s receivables to test their **existence**. A payment that a customer mailed before year-end and that Bear received a few days after is not a misstatement: the receivable still existed at year-end. A payment posted to the wrong customer's account does not change total receivables, so it is not a misstatement for this test either, although it may matter elsewhere, for example in assessing fraud risk or the allowance for credit losses. A balance billed for goods that were never shipped is a misstatement.
+
+```drawing
+# Which one is a misstatement?
+text: In a test of whether Bear Co.'s receivables exist, a payment in the mail at year-end and a payment posted to the wrong customer are not misstatements. A balance billed for goods that were never shipped is one.
+buckets h=240
+- ![mailbox] Payment in the mail ;; Not a misstatement: the customer still owed it at year-end
+- ![moved-accounts] Posted to the wrong customer ;; Not a misstatement here: the total is the same
+- ![warehouse] Billed, never shipped ;; __A misstatement__: there is no receivable
+```
 
 Some selected items cannot be tested as planned. AU-C 530 gives two rules:
 
@@ -187,6 +215,33 @@ Statistical and nonstatistical sampling differ in how sampling risk is handled, 
 | **Haphazard selection** | The auditor picks items without a structured technique but avoids conscious bias | Nonstatistical only |
 | **Block selection** | A contiguous group, such as all December disbursements | Rarely appropriate on its own, because one block seldom represents a full year |
 
+Here are four of these methods at work on the same 40 documents, with four items chosen each time.
+
+```drawing
+# Four ways to pick from the same 40 documents
+text: Forty documents in a row, picked four ways. Random selection takes numbers 6, 13, 16, and 34. Systematic selection takes every tenth one after a random start at 4: numbers 4, 14, 24, and 34. Haphazard selection takes 9, 15, 27, and 38. Block selection takes the last four in a row, 37 to 40.
+slide: aud/9.1/pick/2
+svg h=572
+<text x="0" y="34"><tspan font-weight="500">Random</tspan><tspan dx="22" class="ax">Each has an equal chance</tspan></text>
+<many name="file-text" count="40" across="40" x="0" y="58" size="36" step="42" green="6 13 16 34" />
+<text x="0" y="188"><tspan font-weight="500">Systematic</tspan><tspan dx="22" class="ax">Every tenth one, after a random start</tspan></text>
+<many name="file-text" count="40" across="40" x="0" y="212" size="36" step="42" green="4 14 24 34" />
+<text x="0" y="342"><tspan font-weight="500">Haphazard</tspan><tspan dx="22" class="ax">No system, and no conscious bias</tspan></text>
+<many name="file-text" count="40" across="40" x="0" y="366" size="36" step="42" green="9 15 27 38" />
+<text x="0" y="496"><tspan font-weight="500">Block</tspan><tspan dx="22" class="ax">One run, such as all of December</tspan></text>
+<many name="file-text" count="40" across="40" x="0" y="520" size="36" step="42" green="37 38 39 40" />
+[phone]
+svg h=820
+<text x="0" y="34"><tspan font-weight="500">Random</tspan><tspan dx="22" class="ax">Each has an equal chance</tspan></text>
+<many name="file-text" count="40" across="20" x="0" y="58" size="34" step="41" green="6 13 16 34" />
+<text x="0" y="248"><tspan font-weight="500">Systematic</tspan><tspan dx="22" class="ax">Every tenth one, after a random start</tspan></text>
+<many name="file-text" count="40" across="20" x="0" y="272" size="34" step="41" green="4 14 24 34" />
+<text x="0" y="462"><tspan font-weight="500">Haphazard</tspan><tspan dx="22" class="ax">No system, and no conscious bias</tspan></text>
+<many name="file-text" count="40" across="20" x="0" y="486" size="34" step="41" green="9 15 27 38" />
+<text x="0" y="676"><tspan font-weight="500">Block</tspan><tspan dx="22" class="ax">One run, such as all of December</tspan></text>
+<many name="file-text" count="40" across="20" x="0" y="700" size="34" step="41" green="37 38 39 40" />
+```
+
 <MultipleChoice id="MCQ-AUD-00608">
 
 Sloth Security receives and deposits cash every day of the week. To test the daily review of cash receipts for Year 1, the auditor plans to select every 7th day of the year after a random start between 1 and 7. Sloth's largest and most error-prone receipts arrive on Mondays. What is the main weakness of this selection plan?
@@ -215,7 +270,18 @@ A sample that lacks either one is nonstatistical. An auditor who picks items wit
 
 Statistical sampling helps the auditor design an efficient sample, measure how much evidence the sample provides, and state the sampling risk in numbers, which helps when a conclusion has to be defended. Its costs are the training, software, and effort that random selection and formal evaluation require. Neither approach gives better evidence: properly applied, both are acceptable.
 
+The government's [yearly estimate of improper Medicare payments](https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf) shows what a statistical technique adds. The one for fiscal 2026 covers about \$464 billion of claims that traditional Medicare paid. Rather than check every claim, the government reviewed 37,551 claims drawn at random and estimated that 7.32% of the dollars, about \$34 billion, were paid improperly. Because the sample was statistical, the estimate comes with a measure of its own sampling risk: the government is 95% confident that the true rate is between 6.8% and 7.8%. (Improper does not mean fraudulent: about two thirds of that amount was missing or incomplete paperwork.)
+
 **Example:** The auditor of Polar Inc. selects 80 receivable balances with a random number generator and finds \$3,200 of overstatements. It projects them to the population and compares the projection with tolerable misstatement using its judgment, without computing an allowance for sampling risk. The selection was random, but the evaluation was not statistical, so the sample is nonstatistical. To make it statistical, the auditor would evaluate the results with a technique that measures sampling risk, such as PPS or classical variables sampling.
+
+```drawing
+# Does the sample have both features?
+text: A sample is statistical only if its items were chosen at random and its results are evaluated with a technique that measures sampling risk. Polar Inc.'s sample was chosen at random, but its results were judged without measuring sampling risk, so it is nonstatistical.
+fork
+- Were the items chosen at random? | No > Nonstatistical
+- (no) Is sampling risk measured? | No > Nonstatistical
+- (end) Statistical
+```
 
 <MultipleChoice id="MCQ-AUD-00609">
 
@@ -241,6 +307,41 @@ Under AU-C 530, statistical sampling has two characteristics: random selection o
 **Sampling risk** is the risk that the auditor's conclusion from a sample differs from the conclusion the auditor would reach if the entire population were tested. It exists only because the auditor looked at a sample. Larger samples reduce it, and testing 100% of the items eliminates it.
 
 **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem (vouching recorded payables will never find an unrecorded one), misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for nonsampling risk. Adequate planning, supervision, and the firm's quality management reduce it.
+
+**Example:** At Koala Inc., the credit manager must approve every credit sale. Of the year's 320 credit sales, 32, or 10%, were never approved, but the auditor does not know that. The auditor picks 20 sales at random, and all 20 turn out to be approved. The work is done well, and the control still looks better than it is. That is sampling risk.
+
+```drawing
+# The sample missed every unapproved sale
+text: Koala Inc.'s 320 credit sales, drawn one by one. The 32 that nobody approved are marked, and the 20 that the auditor picked at random are green. None of the 20 is one of the 32.
+slide: aud/9.1/luck/3
+svg h=334
+<many name="file-text" count="320" across="40" x="0" y="0" size="36" step="42" green="16 25 44 53 77 81 108 128 137 159 168 177 197 223 236 246 267 279 290 311" />
+<g><icon name="file-text" x="60" y="0" size="36" /><icon name="file-text" x="774" y="0" size="36" /><icon name="file-text" x="1068" y="0" size="36" /><icon name="file-text" x="1530" y="0" size="36" /><icon name="file-text" x="60" y="42" size="36" /><icon name="file-text" x="438" y="42" size="36" /><icon name="file-text" x="858" y="42" size="36" /><icon name="file-text" x="1614" y="42" size="36" /><icon name="file-text" x="144" y="84" size="36" /><icon name="file-text" x="480" y="84" size="36" /><icon name="file-text" x="1110" y="84" size="36" /><icon name="file-text" x="1572" y="84" size="36" /><icon name="file-text" x="60" y="126" size="36" /><icon name="file-text" x="522" y="126" size="36" /><icon name="file-text" x="1194" y="126" size="36" /><icon name="file-text" x="1488" y="126" size="36" /><icon name="file-text" x="396" y="168" size="36" /><icon name="file-text" x="774" y="168" size="36" /><icon name="file-text" x="942" y="168" size="36" /><icon name="file-text" x="1278" y="168" size="36" /><icon name="file-text" x="354" y="210" size="36" /><icon name="file-text" x="522" y="210" size="36" /><icon name="file-text" x="1194" y="210" size="36" /><icon name="file-text" x="1320" y="210" size="36" /><icon name="file-text" x="270" y="252" size="36" /><icon name="file-text" x="816" y="252" size="36" /><icon name="file-text" x="1236" y="252" size="36" /><icon name="file-text" x="1572" y="252" size="36" /><icon name="file-text" x="312" y="294" size="36" /><icon name="file-text" x="816" y="294" size="36" /><icon name="file-text" x="1110" y="294" size="36" /><icon name="file-text" x="1614" y="294" size="36" /></g>
+svg h=50
+<icon name="file-text" x="18" y="4" size="36" class="green" /><text x="52" y="35">20 picked, all approved</text><icon name="file-text" x="558" y="4" size="36" /><text x="592" y="35">32 never approved</text>
+[phone]
+svg h=652
+<many name="file-text" count="320" across="20" x="0" y="0" size="33" step="41" green="16 25 44 53 77 81 108 128 137 159 168 177 197 223 236 246 267 279 290 311" />
+<g><icon name="file-text" x="57.5" y="0" size="33" /><icon name="file-text" x="754.5" y="0" size="33" /><icon name="file-text" x="221.5" y="41" size="33" /><icon name="file-text" x="672.5" y="41" size="33" /><icon name="file-text" x="57.5" y="82" size="33" /><icon name="file-text" x="426.5" y="82" size="33" /><icon name="file-text" x="16.5" y="123" size="33" /><icon name="file-text" x="754.5" y="123" size="33" /><icon name="file-text" x="139.5" y="164" size="33" /><icon name="file-text" x="467.5" y="164" size="33" /><icon name="file-text" x="262.5" y="205" size="33" /><icon name="file-text" x="713.5" y="205" size="33" /><icon name="file-text" x="57.5" y="246" size="33" /><icon name="file-text" x="508.5" y="246" size="33" /><icon name="file-text" x="344.5" y="287" size="33" /><icon name="file-text" x="631.5" y="287" size="33" /><icon name="file-text" x="385.5" y="328" size="33" /><icon name="file-text" x="754.5" y="328" size="33" /><icon name="file-text" x="98.5" y="369" size="33" /><icon name="file-text" x="426.5" y="369" size="33" /><icon name="file-text" x="344.5" y="410" size="33" /><icon name="file-text" x="508.5" y="410" size="33" /><icon name="file-text" x="344.5" y="451" size="33" /><icon name="file-text" x="467.5" y="451" size="33" /><icon name="file-text" x="262.5" y="492" size="33" /><icon name="file-text" x="795.5" y="492" size="33" /><icon name="file-text" x="385.5" y="533" size="33" /><icon name="file-text" x="713.5" y="533" size="33" /><icon name="file-text" x="303.5" y="574" size="33" /><icon name="file-text" x="795.5" y="574" size="33" /><icon name="file-text" x="262.5" y="615" size="33" /><icon name="file-text" x="754.5" y="615" size="33" /></g>
+svg h=112
+<icon name="file-text" x="18" y="4" size="36" class="green" /><text x="52" y="35">20 picked, all approved</text><icon name="file-text" x="18" y="62" size="36" /><text x="52" y="93">32 never approved</text>
+```
+
+How unlucky was that? If the auditor could draw 20 sales again and again, about 11 of every 100 samples would find no missing approval at all. The other 89 would find at least one, and most of those would find one, two, or three.
+
+```drawing
+# What 100 samples of 20 would find
+text: Of 100 random samples of 20 from Koala Inc.'s 320 credit sales, about 11 would find no unapproved sale, 27 would find one, 29 two, 20 three, 9 four, and 4 five or more.
+slide: aud/9.1/luck/4
+small Samples out of 100, by how many unapproved sales they find
+columns h=340
+- green 0 | 11
+- 1 | 27
+- 2 | 29
+- 3 | 20
+- 4 | 9
+- 5 or more | 4
+```
 
 <MultipleChoice id="MCQ-AUD-00610">
 
@@ -269,6 +370,29 @@ Sampling risk can push the auditor in either direction, and the consequences are
 | **Test of details** | **Risk of incorrect acceptance**: the sample suggests the balance is fairly stated when it is materially misstated | **Risk of incorrect rejection**: the sample suggests the balance is misstated when it is fairly stated |
 
 The effectiveness risks are the dangerous ones. If the auditor relies on a control that does not work, or accepts a balance that is materially wrong, the audit can end in an inappropriate opinion. The efficiency risks are costly but self-correcting: the auditor does more testing than needed, and the extra work usually reveals that the population was fine.
+
+```drawing
+# Where each kind of mistake can lead
+text: When the sample looks better than the truth, the auditor relies on the control or accepts the balance, tests less, misses a misstatement, and may give the wrong opinion. When it looks worse, the auditor tests more, usually finds that the population was fine, and has only lost time.
+slide: aud/9.1/cost
+svg h=210
+<text x="0" y="34" font-weight="500">The sample looks better than the truth</text>
+<trail y="110" stops="190, 590, 990, 1390" />
+<text x="190" y="176" text-anchor="middle">Rely, or accept</text><text x="590" y="176" text-anchor="middle">Test less</text><text x="990" y="176" text-anchor="middle">Miss a misstatement</text><text x="1390" y="176" text-anchor="middle">Wrong opinion</text>
+svg h=190
+<text x="0" y="34" font-weight="500">The sample looks worse than the truth</text>
+<trail y="110" stops="190, 590, 990, 1390" />
+<text x="190" y="176" text-anchor="middle">Do not rely, or reject</text><text x="590" y="176" text-anchor="middle">Test more</text><text x="990" y="176" text-anchor="middle">It was fine</text><text x="1390" y="176" text-anchor="middle">Lost time</text>
+[phone]
+svg h=250
+<text x="0" y="34" font-weight="500">The sample looks better than the truth</text>
+<trail y="156" stops="190, 360, 530, 690" />
+<text x="190" y="118" text-anchor="middle">Rely, or accept</text><text x="360" y="216" text-anchor="middle">Test less</text><text x="530" y="118" text-anchor="middle">Miss a misstatement</text><text x="690" y="216" text-anchor="middle">Wrong opinion</text>
+svg h=230
+<text x="0" y="34" font-weight="500">The sample looks worse than the truth</text>
+<trail y="156" stops="190, 360, 530, 690" />
+<text x="190" y="118" text-anchor="middle">Do not rely, or reject</text><text x="360" y="216" text-anchor="middle">Test more</text><text x="530" y="118" text-anchor="middle">It was fine</text><text x="690" y="216" text-anchor="middle">Lost time</text>
+```
 
 :::tip[Memory Aid]
 

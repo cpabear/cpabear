@@ -23,6 +23,29 @@ The distinction matters in the evaluation. A factual misstatement is certain. A 
 
 For a judgmental misstatement in an estimate, the auditor often develops a **range** of reasonable amounts rather than a single figure. If management's estimate falls inside the range, the auditor does not treat it as misstated, although it still watches for a pattern of possible bias across estimates. If the estimate falls outside the range, the misstatement is the difference between management's estimate and the **nearest end** of the range, since any amount within the range would be reasonable. In the warranty example, if the evidence supported a range of \$350,000 to \$420,000, the judgmental misstatement would be \$350,000 - \$200,000 = \$150,000.
 
+```drawing
+# Bear's warranty is $150,000 below the nearest end of the range
+text: A line of amounts. Bear Co. recorded a warranty liability of $200,000. The auditor's range of reasonable amounts goes from $350,000 to $420,000. The misstatement is the distance from $200,000 to the nearest end, $350,000, which is $150,000.
+slide: aud/12.5/kinds/3
+svg h=400
+<path d="M0 250H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<rect x="1080" y="232" width="420" height="36" fill="var(--marker)" />
+<path d="M1080 226V274M1500 226V274M180 226V274" stroke="var(--text)" stroke-width="3" />
+<text x="1080" y="330" text-anchor="middle">$350,000</text><text x="1500" y="330" text-anchor="middle">$420,000</text><text class="ax" x="1290" y="380" text-anchor="middle">The auditor's range</text>
+<text x="180" y="330" text-anchor="middle">$200,000</text><text class="ax" x="180" y="380" text-anchor="middle">Bear recorded</text>
+<arrow x="190" y="130" width="880" class="green" />
+<text x="630" y="92" text-anchor="middle" font-weight="500">$150,000 misstatement</text>
+[phone]
+svg h=400
+<path d="M0 250H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<rect x="482" y="232" width="185" height="36" fill="var(--marker)" />
+<path d="M482 226V274M667 226V274M84 226V274" stroke="var(--text)" stroke-width="3" />
+<text x="482" y="330" text-anchor="middle">$350,000</text><text x="667" y="330" text-anchor="middle">$420,000</text><text class="ax" x="574" y="380" text-anchor="middle">The auditor's range</text>
+<text x="84" y="330" text-anchor="middle">$200,000</text><text class="ax" x="0" y="380">Bear recorded</text>
+<arrow x="90" y="130" width="386" class="green" />
+<text x="283" y="92" text-anchor="middle" font-weight="500">$150,000 misstatement</text>
+```
+
 <MultipleChoice id="MCQ-AUD-01037">
 
 Panda Industries recorded an allowance for credit losses of \$600,000 at December 31, Year 1. Based on Panda's collection history, an aging of its receivables, and forecast economic conditions, the auditor developed a range of reasonable amounts for the allowance of \$700,000 to \$800,000. Panda's allowance at the end of the prior year was \$550,000, and write-offs during Year 1 were \$480,000. What amount, if any, should the auditor accumulate as a misstatement of the allowance?
@@ -45,6 +68,16 @@ When the auditor's evidence supports a range of reasonable amounts and managemen
 ## Accumulating Misstatements {/* #accumulating-misstatements */}
 
 The auditor accumulates every misstatement identified during the audit except those that are **clearly trivial**: amounts so small that they would be inconsequential individually or in the aggregate, judged by size, nature, or circumstances. Firms commonly set the clearly trivial threshold at a small percentage of materiality, often 5% or less. "Clearly trivial" is a much lower bar than "not material." A misstatement that is not clearly trivial must be accumulated and evaluated even if it looks immaterial on its own.
+
+```drawing
+# "Clearly trivial" is a much lower bar than "not material"
+text: Two bars on one scale. Materiality is $500,000. A clearly trivial threshold of 5% of it is $25,000. The auditor leaves out only what is smaller than that.
+slide: aud/12.5/keep/2
+stack max=500000 Materiality
+- gray 500000 $500,000
+stack max=500000 Clearly trivial, at 5% of it
+- green 25000 $25,000 ;; Leave out only what is smaller
+```
 
 The auditor communicates all accumulated misstatements to the appropriate level of management on a timely basis and **asks management to correct all of them**, not only the material ones. Management's corrections reduce the misstatements left to evaluate, but the auditor keeps a record of both groups, the **corrected** and the **uncorrected** misstatements, for three reasons:
 
@@ -136,6 +169,19 @@ Materiality was set at the planning stage, often using estimated or interim resu
 
 The auditor considers whether the uncorrected misstatements are material **individually or in the aggregate**, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. The aggregate includes the effect of uncorrected misstatements from **prior periods** that carry into the current year.
 
+That effect can be measured in two ways. Suppose that Panda Industries' warranty liability is \$60,000 too low at the end of the year, and that \$45,000 of it was already missing a year ago. Only \$15,000 went wrong in this year's income, but the year-end balance sheet is wrong by all \$60,000. In Staff Accounting Bulletin 108, the SEC's staff tells public companies to look at it both ways, so that a small error cannot build up, year after year, into a large one that nobody corrects.
+
+```drawing
+# One prior-period error, measured two ways
+text: Two bars for Panda's warranty liability. This year's income is wrong by the $15,000 that is new. The year-end balance sheet is wrong by $60,000, which is $45,000 from last year and $15,000 from this year.
+slide: aud/12.5/last/2
+stack max=60000 This year's income: what went wrong this year
+- green 15000 $15,000
+stack max=60000 The year-end balance sheet: all that is still wrong
+- gray 45000 $45,000 ;; From last year
+- green 15000 $15,000 ;; From this year
+```
+
 Two rules of thumb help. First, a misstatement that is material on its own is unlikely to be offset by other misstatements. Second, misstatements affect different totals. A misclassification between two income statement line items changes those lines but not net income, so it is evaluated against the lines it affects rather than added to misstatements that change income.
 
 <MultipleChoice id="MCQ-AUD-01041">
@@ -210,6 +256,31 @@ A misstatement below materiality can still be material because of its nature or 
 | **Segments** | The amount is small for the entity but material to a reportable segment |
 | **Fraud** | The misstatement results from an intentional act, which raises questions about management's integrity |
 
+Fannie Mae shows the second factor in the table. According to an [SEC complaint](https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf), its own systems said at the end of 1998 that it needed \$439 million more of expense. It recorded \$240 million and left out \$199 million, or 4.3% of its earnings before taxes. With that left out, the SEC said, earnings per share were just high enough for the top bonus. Fannie Mae [settled in 2006](https://www.sec.gov/news/press/2006/2006-80.htm) without admitting or denying the allegations.
+
+```drawing
+# Fannie Mae's earnings just reached the top bonus
+text: A line of earnings per share for 1998. Any bonus needed $3.13, and the top bonus needed $3.23. Fannie Mae reported $3.2309. With the whole expense, the SEC said, it would have been $3.10, too low for any bonus.
+slide: aud/12.5/hook/4
+svg h=390
+<path d="M0 230H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M520 216V244M1420 216V244" stroke="var(--text)" stroke-width="3" />
+<text x="520" y="296" text-anchor="middle">$3.13</text><text class="ax" x="520" y="346" text-anchor="middle">Any bonus</text>
+<text x="1420" y="296" text-anchor="middle">$3.23</text><text class="ax" x="1420" y="346" text-anchor="middle">The top bonus</text>
+<circle cx="1428" cy="230" r="13" fill="var(--green)" /><text x="1428" y="128" text-anchor="middle" font-weight="500">$3.2309</text><text class="ax" x="1428" y="188" text-anchor="middle">Reported</text>
+<circle cx="250" cy="230" r="13" fill="var(--text)" /><text x="250" y="128" text-anchor="middle" font-weight="500">$3.10</text><text class="ax" x="0" y="188">With the whole expense, the SEC said</text>
+[phone]
+svg h=390
+<path d="M0 230H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M260 216V244M650 216V244" stroke="var(--text)" stroke-width="3" />
+<text x="260" y="296" text-anchor="middle">$3.13</text><text class="ax" x="260" y="346" text-anchor="middle">Any bonus</text>
+<text x="650" y="296" text-anchor="middle">$3.23</text><text class="ax" x="650" y="346" text-anchor="middle">Top bonus</text>
+<circle cx="654" cy="230" r="13" fill="var(--green)" /><text x="654" y="128" text-anchor="middle" font-weight="500">$3.2309</text><text class="ax" x="654" y="188" text-anchor="middle">Reported</text>
+<circle cx="143" cy="230" r="13" fill="var(--text)" /><text x="143" y="84" text-anchor="middle" font-weight="500">$3.10</text><text class="ax" x="0" y="140">With the whole expense,</text><text class="ax" x="0" y="188">the SEC said</text>
+```
+
+Intent counts too. In May 2019, Kraft Heinz said that several employees in its procurement area had recorded supplier rebates and costs at the wrong time, for years. In 2017, net income was off by about \$69 million out of \$11 billion, or about 0.6% (we worked it out). The company said that no single year was off by a "quantitatively material" amount, and it restated anyway, "due to the qualitative nature of the matters identified in the investigation, including the number of years over which the misconduct occurred" ([Form 8-K](https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm)).
+
 :::tip
 
 Exam questions often give a misstatement below materiality and then add one fact, such as a covenant ratio that is met only because of the misstatement. That fact makes it material.
@@ -261,6 +332,23 @@ A **classification misstatement** puts an amount on the wrong line: a current li
 That judgment can go either way. A classification misstatement may be immaterial even though it exceeds the materiality used for other misstatements, if it is small relative to the line items it affects and changes neither the income statement nor any key ratio. A smaller one can be material if it changes a subtotal or ratio that users rely on.
 
 **Example.** Materiality for Grizzly Industries is \$400,000. Grizzly reported a \$600,000 long-term note receivable in other noncurrent assets rather than in long-term investments, two lines of \$8 million and \$12 million. The amount exceeds materiality, but it is small relative to both lines and changes no subtotal, income, or key ratio, so the auditor can conclude it is immaterial. Grizzly also reported \$250,000 of debt due within a year as long-term. That amount is below materiality, but Grizzly's loan agreement requires a current ratio of at least 1.5. With current assets of \$3,800,000 and reported current liabilities of \$2,500,000, Grizzly shows a ratio of 1.52; with the debt classified correctly, current liabilities are \$2,750,000 and the ratio falls to 1.38, a covenant violation. That misstatement is material.
+
+```drawing
+# One debt on the wrong line hides a broken covenant
+text: A line of current ratios. Grizzly's loan agreement requires at least 1.5. The ratio as reported is 1.52. With the $250,000 of debt moved to current liabilities, it is 1.38, below the limit.
+slide: aud/12.6/ratio/2
+svg h=290
+<path d="M0 170H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M1300 70V200" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="1300" y="44" text-anchor="middle">The covenant</text><text x="1300" y="254" text-anchor="middle">1.5</text>
+<circle cx="1480" cy="170" r="15" fill="var(--quiet)" /><text x="1480" y="118" text-anchor="middle">Reported</text><text x="1480" y="254" text-anchor="middle">1.52</text>
+<circle cx="220" cy="170" r="15" fill="var(--green)" /><text x="220" y="118" text-anchor="middle">Corrected</text><text x="220" y="254" text-anchor="middle">1.38</text>
+[phone]
+svg h=290
+<path d="M0 170H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M570 70V200" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="570" y="44" text-anchor="middle">The covenant</text><text x="560" y="254" text-anchor="middle">1.5</text>
+<circle cx="650" cy="170" r="15" fill="var(--quiet)" /><text x="755" y="118" text-anchor="end">Reported</text><text x="670" y="254" text-anchor="middle">1.52</text>
+<circle cx="90" cy="170" r="15" fill="var(--green)" /><text x="90" y="118" text-anchor="middle">Corrected</text><text x="90" y="254" text-anchor="middle">1.38</text>
+```
 
 <MultipleChoice id="MCQ-AUD-01045">
 
@@ -316,6 +404,8 @@ AU-C 450 requires the auditor to communicate uncorrected misstatements to those 
 | **Significant deficiency** | A deficiency, or combination of deficiencies, that is less severe than a material weakness yet important enough to merit the attention of those charged with governance |
 | **Material weakness** | A deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a **material** misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis |
 
+The three are levels of one problem. Every significant deficiency and every material weakness starts as a deficiency, and what it could let through decides how high it goes.
+
 <MultipleChoice id="MCQ-AUD-01047">
 
 The auditor of Kodiak Partners, a nonissuer, identifies two control deficiencies. First, Kodiak has no procedure for approving credit memos before they are issued to customers. Second, Kodiak's policy requires a purchasing manager to approve purchase orders over \$10,000, but while the manager was on leave, a clerk with no authority to approve purchases signed them. How should the auditor classify the first and second deficiencies, respectively?
@@ -341,7 +431,54 @@ Certain findings are **indicators of a material weakness**: fraud of any size by
 
 **Example.** At Sloth Security, one employee authorizes, records, and reconciles all cash disbursements, and no one reviews the work. A material misstatement, or a material theft, could easily go undetected. This is a **material weakness**.
 
+The size that counts is what could get through, not what the auditor found. Suppose that the employee pays \$2,500,000 of bills in a year, that materiality is \$250,000, and that the auditor's sample turns up one error of \$2,000. The error is small, but every payment goes through the same person, so the amount exposed is ten times materiality:
+
+```drawing
+# The error is small, and what could get through is not
+text: A bar for the $2,500,000 of bills that one employee at Sloth Security pays in a year, all of it exposed. Materiality, $250,000, is a tenth of the way along the bar. Above it, the $2,000 error that the auditor found is almost too small to see.
+slide: aud/12.7/could
+svg h=370
+<rect x="0" y="6" width="5" height="56" fill="var(--text)" /><text x="32" y="48"><tspan font-weight="500">$2,000</tspan>: the error in the sample</text>
+<bar x="0" y="190" width="1680" height="72" class="green" />
+<path d="M168 160V282" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="168" y="138">Materiality: $250,000</text>
+<text x="0" y="330"><tspan font-weight="500">$2,500,000</tspan>: a year of bills, and one person pays them all</text>
+[phone]
+svg h=410
+<rect x="0" y="6" width="4" height="52" fill="var(--text)" /><text x="26" y="46"><tspan font-weight="500">$2,000</tspan>: the error in the sample</text>
+<bar x="0" y="180" width="760" height="64" class="green" />
+<path d="M76 154V262" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" /><text x="76" y="134">Materiality: $250,000</text>
+<text x="0" y="316" font-weight="500">$2,500,000</text><text class="ax" x="0" y="362">A year of bills, all paid by one person</text>
+```
+
 **Example.** Polar Inc. occasionally fails to get a second signature on purchase orders over \$10,000, but a supervisor reviews every purchase on a monthly report and would catch an unauthorized order. The compensating review makes a material misstatement unlikely, so this is a **deficiency**, and at most a significant deficiency.
+
+```drawing
+# A material weakness needs both: likely enough, and large enough
+text: A grid with how likely a misstatement is from left to right, and how large it could be from bottom to top. The upper right corner, more than remote and material, is a material weakness, and Sloth Security's one-person payments are in it. Polar's missing signatures are on the remote side, because a supervisor reviews every purchase.
+slide: aud/12.7/two/3
+svg h=500
+<rect x="900" y="10" width="780" height="215" fill="var(--marker)" fill-opacity="0.6" />
+<text x="1655" y="58" text-anchor="end" font-weight="500">Material weakness</text>
+<path d="M260 10V430H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M260 225H1680M900 10V430" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
+<text class="ax" x="235" y="44" text-anchor="end">Large</text><text x="235" y="238" text-anchor="end">Material</text><text class="ax" x="235" y="430" text-anchor="end">Small</text>
+<text class="ax" x="260" y="484">Remote</text><text x="900" y="484" text-anchor="middle">More than remote</text><text class="ax" x="1680" y="484" text-anchor="end">Likely</text>
+<circle cx="1480" cy="140" r="15" fill="var(--green)" /><text x="1452" y="153" text-anchor="end">Sloth: one person pays</text>
+<circle cx="330" cy="140" r="15" fill="var(--quiet)" /><text x="358" y="153">Polar: reviewed monthly</text>
+[phone]
+svg h=560
+<rect x="330" y="10" width="430" height="215" fill="var(--marker)" fill-opacity="0.6" />
+<text x="745" y="58" text-anchor="end" font-weight="500">Material weakness</text>
+<path d="M20 10V430H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M20 225H760M330 10V430" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
+<text class="ax" x="745" y="275" text-anchor="end">Not material</text>
+<text class="ax" x="20" y="484">Remote</text><text class="ax" x="330" y="484">More than remote</text>
+<text class="ax" x="20" y="546">Farther right is likelier, and higher is larger</text>
+<circle cx="700" cy="140" r="15" fill="var(--green)" /><text x="672" y="153" text-anchor="end">Sloth</text>
+<circle cx="80" cy="140" r="15" fill="var(--quiet)" /><text x="108" y="153">Polar</text>
+```
+
+Because severity is about what could happen, a misstatement that turns out to be immaterial can still point to a material weakness. In November 2024, Macy's found that one employee had used false entries to hide about \$151 million of delivery expenses over about three years. It decided that the errors were not material to any year, and it reported a material weakness all the same ([Form 8-K](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm)).
 
 <MultipleChoice id="MCQ-AUD-01048">
 
@@ -365,6 +502,16 @@ Severity rests on two questions: how likely it is that the deficiency could resu
 The definitions of a significant deficiency and a material weakness both speak of "a deficiency, or combination of deficiencies." After judging each deficiency on its own, the auditor considers whether deficiencies together are more severe than any one of them. Deficiencies that affect the same account balance or disclosure, the same relevant assertion, or the same component of internal control increase the likelihood of misstatement in that area, so together they may be a significant deficiency or a material weakness even though none of them alone is. The combination is judged by the same two questions as a single deficiency: how likely is it that the deficiencies, working together, let a misstatement through, and how large could it be?
 
 **Example.** In the audit of Panda Industries, the auditor finds two deficiencies over the allowance for credit losses, a material estimate. The aging report used to estimate the allowance is not reconciled to the receivables ledger, and the controller's review of the estimate does not compare the loss rates with Panda's recent write-offs. Each alone leaves only part of the estimate unchecked, and the auditor judges each to be a deficiency. Together they leave both the data and the assumptions behind the allowance unchecked, with nothing to catch an error in either. The auditor concludes that the combination creates a reasonable possibility of a material misstatement of the allowance, so it is a material weakness, communicated in writing to those charged with governance and to management.
+
+```drawing
+# Two deficiencies at Panda add up to a material weakness
+text: Two deficiencies over Panda's allowance for credit losses. The aging report is not reconciled to the ledger, and nobody compares the loss rates with recent write-offs. Each is a deficiency by itself. Together they are a material weakness, because nothing would catch an error in the data or in the assumptions.
+slide: aud/12.7/combine/2
+cards h=230
+- ![aging-piles] The data ;; The aging report is not // reconciled: a deficiency
+- ![no-review] The assumptions ;; Nobody checks the loss // rates: a deficiency
+note Together: a material weakness ;; Nothing would catch an error in either one
+```
 
 <MultipleChoice id="MCQ-AUD-01049">
 

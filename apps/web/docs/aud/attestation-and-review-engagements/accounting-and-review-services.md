@@ -21,7 +21,72 @@ SSARSs never apply to issuers. Reviews of quarterly information are a separate t
 
 A simple way to keep the three apart: each step up the ladder adds something. A compilation adds a report. A review adds independence, procedures, and limited assurance. All three engagements require a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance.
 
+```drawing
+# Each step up the ladder adds something
+text: Four services on a nonissuer's financial statements. Under the SSARSs, a preparation gives the statements alone, a compilation adds a report, and neither gives any assurance; a review adds independence and procedures, and gives limited assurance. An audit, under the SASs, adds an opinion and gives reasonable assurance (an issuer's audit follows PCAOB standards).
+slide: aud/15.1/hook/3
+svg h=590
+<text class="ax" x="0" y="262">Assurance</text>
+<path class="gr" d="M0 290H1680" />
+<text x="440" y="262" text-anchor="middle">None</text>
+<text x="800" y="262" text-anchor="middle">None</text>
+<column x="1045" y="180" width="230" height="110" class="green" />
+<text x="1160" y="152" text-anchor="middle">Limited</text>
+<column x="1405" y="60" width="230" height="230" class="gray" />
+<text x="1520" y="32" text-anchor="middle">Reasonable</text>
+<text x="440" y="360" text-anchor="middle" font-weight="500">Preparation</text>
+<text x="800" y="360" text-anchor="middle" font-weight="500">Compilation</text>
+<text x="1160" y="360" text-anchor="middle" font-weight="500">Review</text>
+<text x="1520" y="360" text-anchor="middle" font-weight="500">Audit</text>
+<text class="ax" x="0" y="430">What it adds</text>
+<text x="440" y="430" text-anchor="middle">The statements</text>
+<text x="800" y="430" text-anchor="middle">A report</text>
+<text x="1160" y="430" text-anchor="middle">Independence</text>
+<text x="1160" y="482" text-anchor="middle">and procedures</text>
+<text x="1520" y="430" text-anchor="middle">An opinion</text>
+<text class="ax" x="0" y="560">Standards</text>
+<text x="440" y="560" text-anchor="middle">SSARSs</text>
+<text x="800" y="560" text-anchor="middle">SSARSs</text>
+<text x="1160" y="560" text-anchor="middle">SSARSs</text>
+<text x="1520" y="560" text-anchor="middle">SASs</text>
+small For a nonissuer. An issuer's audit follows the PCAOB's standards.
+[phone]
+svg w=760 h=900
+<text x="0" y="40" font-weight="500">Preparation</text><text class="ax" x="760" y="40" text-anchor="end">SSARSs</text>
+<text x="0" y="92">The statements, with no report</text>
+<path class="gr" d="M0 130H760" />
+<text x="0" y="200" font-weight="500">Compilation</text><text class="ax" x="760" y="200" text-anchor="end">SSARSs</text>
+<text x="0" y="252">Adds a report, but no assurance</text>
+<path class="gr" d="M0 290H760" />
+<text x="0" y="360" font-weight="500">Review</text><text class="ax" x="760" y="360" text-anchor="end">SSARSs</text>
+<text x="0" y="412">Adds independence and procedures</text>
+<text x="0" y="464">Limited assurance</text>
+<bar x="0" y="490" width="350" class="green" />
+<path class="gr" d="M0 606H760" />
+<text x="0" y="676" font-weight="500">Audit</text><text class="ax" x="760" y="676" text-anchor="end">SASs</text>
+<text x="0" y="728">Adds an opinion</text>
+<text x="0" y="780">Reasonable assurance</text>
+<bar x="0" y="806" width="740" class="gray" />
+small For a nonissuer. An issuer's audit follows the PCAOB's standards.
+```
+
 All three also follow **AR-C 60**, the general principles section, which covers ethics, professional judgment, and quality management for every SSARS engagement. **SSARS 26** updated AR-C 60 and the engagement sections to match the AICPA's quality management standards, effective for engagements on financial statements for periods beginning on or after December 15, 2025. Under it, the engagement partner takes overall responsibility for managing and achieving quality on the engagement.
+
+Often it is the reader who picks the step. The Small Business Administration runs a program, called 8(a), for small disadvantaged companies, and [its rule](https://www.law.cornell.edu/cfr/text/13/124.602) asks for more assurance as a company grows. Under \$7.5 million of gross annual receipts, statements prepared in-house or compiled will do. From \$7.5 million to \$20 million, they have to be reviewed, and over \$20 million, audited. (The line for an audit was \$10 million until a rule published in December 2024.)
+
+```drawing
+# In the SBA's 8(a) program, a bigger company needs more assurance
+text: Three sizes of company in the SBA's 8(a) program, by gross annual receipts. Under $7.5 million, its own statements or a compilation are enough. From $7.5 million to $20 million, it needs a review. Over $20 million, it needs an audit.
+slide: aud/15.1/hook/5
+buckets h=190
+- ![shop] Under $7.5 million
+  - In-house statements, // or a compilation
+- ![factory] $7.5 to $20 million
+  - A review
+- ![warehouse] Over $20 million
+  - An audit
+small Gross annual receipts. 13 CFR 124.602, after a rule of December 17, 2024
+```
 
 <MultipleChoice id="MCQ-AUD-01152">
 
@@ -170,6 +235,19 @@ The compilation report is short. It states that management is responsible for th
 An accountant who is not independent may still perform a compilation but must add a statement to the report: "We are not independent with respect to Polar Inc." The accountant may, but need not, explain why. If the accountant chooses to give reasons, **all** of the reasons must be described.
 
 **Example:** Polar Inc. engages its CPA to compile its annual financial statements. The CPA's spouse owns 10% of Polar Inc., so the CPA is not independent. The CPA can still perform the compilation, with the independence statement in the report, but could not perform a review.
+
+```drawing
+# What Polar's CPA can do without independence
+text: Three services for Polar Inc. by a CPA whose spouse owns 10% of it. A preparation is possible, and nothing has to be said about independence. A compilation is possible, and the report says that the CPA is not independent. A review is not possible.
+slide: aud/15.1/change/3
+buckets
+- Preparation: yes
+  - No report, so // nothing to say
+- Compilation: yes
+  - The report __says so__
+- Review: no
+  - __=yellow Independence is required__
+```
 
 <MultipleChoice id="MCQ-AUD-01158">
 
@@ -385,6 +463,19 @@ If the accountant becomes aware during a compilation or review that the statemen
 - In either engagement, if modifying the report would not adequately communicate the problem, the accountant **withdraws**.
 
 A review has no disclaimer. If the accountant cannot complete the review procedures (for example, because management will not answer key inquiries or refuses to sign the representation letter), the review is incomplete and **no review report is issued**.
+
+```drawing
+# Three questions decide the review report
+text: Three questions about a review. Can the accountant complete it? If not, there is no report. Are the statements free of a material and pervasive departure? If not, the conclusion is adverse. Are they free of any other material departure? If not, it is qualified. With three yes answers, it is unmodified.
+slide: aud/15.2/tents/2
+fork
+- Can the accountant complete the review? | No > __=yellow No report__
+- Are the statements free of a pervasive departure? | No > An adverse conclusion
+- Are they free of any material departure? | No > A qualified conclusion
+- (end) An unmodified conclusion
+```
+
+A modified report may not be good enough for the reader who asked for it. As of December 2026, a company that wants to raise more than \$124,000, and up to \$618,000, on a crowdfunding website has to give investors statements that an independent accountant has reviewed under the SSARSs. The [SEC's rule](https://www.law.cornell.edu/cfr/text/17/227.201) adds that the company "will not be in compliance" with that requirement "if the review report includes modifications." So for this reader, even a qualified conclusion will not do. (The SEC adjusts the amounts every few years.)
 
 <MultipleChoice id="MCQ-AUD-01165">
 

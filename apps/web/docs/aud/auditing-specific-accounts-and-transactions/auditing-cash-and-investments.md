@@ -50,7 +50,36 @@ The key evidence for steps 3 and 4 is a **cutoff bank statement**: a statement c
 
 The cutoff bank statement also supports a test in the other direction. The auditor compares the checks dated on or before year-end that cleared on the cutoff statement with the list of outstanding checks. A check that cleared but is missing from the list means outstanding checks were understated, which inflates the adjusted bank balance. Leaving checks off the list is a classic way for an employee who prepares the reconciliation to hide a cash shortage, and tracing only the checks on the list will never find it.
 
+Say that a client's list of outstanding checks has only checks 5098 and 5105 on it. Both cleared in January, so the test from the list to the bank finds nothing wrong. Check 5102, for \$9,640, is dated December 27 and also cleared in January. Only the test from the bank to the list finds it.
+
+```drawing
+# Only the test that starts at the bank finds check 5102
+text: Two papers side by side. The client's list of outstanding checks has check 5098 for $6,830 and check 5105 for $11,920, and both are on the cutoff bank statement too. The bank statement also shows check 5102 for $9,640, a December check that is not on the client's list.
+slide: aud/10.2/checks/2
+svg h=430 w=1680
+<rect x="4" y="4" width="600" height="410" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect x="1076" y="4" width="600" height="410" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="44" y="70" font-weight="500">The client's list</text><path class="gr" d="M44 104H564" />
+<text x="1116" y="70" font-weight="500">Cutoff bank statement</text><path class="gr" d="M1116 104H1636" />
+<text x="44" y="180">5098</text><text x="564" y="180" text-anchor="end">$6,830</text>
+<text x="44" y="360">5105</text><text x="564" y="360" text-anchor="end">$11,920</text>
+<text x="1116" y="180">5098</text><text x="1636" y="180" text-anchor="end">$6,830</text>
+<text x="1116" y="270">5102</text><text x="1636" y="270" text-anchor="end">$9,640</text>
+<text x="1116" y="360">5105</text><text x="1636" y="360" text-anchor="end">$11,920</text>
+<pointer from="640 168" to="1040 168" class="dark" bend="0" />
+<pointer from="640 348" to="1040 348" class="dark" bend="0" />
+<pointer from="1040 258" to="640 258" class="green" bend="0" />
+<text x="564" y="270" text-anchor="end" style="fill:var(--quiet)">Not on the list</text>
+[phone]
+table Check | On the list | At the bank
+- 5098, $6,830 | Yes | Yes
+- 5102, $9,640 | __=No__ | Yes
+- 5105, $11,920 | Yes | Yes
+```
+
 **Example.** Kodiak Partners' December 31 bank reconciliation shows a balance per bank of \$425,000, outstanding checks of \$42,000, and a deposit in transit of \$15,000. The auditor agrees \$425,000 to the bank confirmation and recalculates: \$425,000 - \$42,000 + \$15,000 = \$398,000, which agrees with the general ledger. Using the cutoff bank statement through January 10, the auditor confirms that the outstanding checks cleared and that the bank recorded the \$15,000 deposit on January 2.
+
+Every reconciling item has to be followed up. Patisserie Valerie was a chain of cake shops in Britain. In 2016, one of its bank accounts held about £543,000 by the bank's own letter, next to £10.6 million of reconciling items. In another account, more than 300 of the deposits that it counted at year-end, September 30, were dated in October. The auditor did not follow them up. Britain's Financial Reporting Council, which [fined the audit firm £2.34 million](https://www.frc.org.uk/documents/1405/Grant_Thornton_Patisserie_Valerie_Final_Report.pdf) in 2021, wrote that "no reconciliation can be audited properly without checking the transaction date to see that it was before year end." The audit followed British standards, but the test is the same one.
 
 <MultipleChoice id="MCQ-AUD-00661">
 
@@ -102,7 +131,41 @@ In a proof of cash, checks paid per bank, less outstanding checks at the beginni
 
 **Lapping** hides the theft of customer payments by applying later payments to the accounts of earlier customers. An employee at Panda Industries pockets a \$1,000 check from Customer A. When Customer B pays \$1,200, the employee credits \$1,000 of it to Customer A's account. When Customer C pays, part of that payment goes to Customer B, and so on. The shortage never disappears; it just moves from account to account, usually growing over time.
 
+```drawing
+# The $1,000 shortage moves, and never goes away
+text: Three rows, one for each customer. Customer A's account is $1,000 short from the day its check is stolen until Customer B pays. Customer B's account is then short until Customer C pays, and Customer C's account until the next payment comes.
+slide: aud/10.1/hole/3
+svg h=460 w=1680
+<text class="ax" x="380" y="32">A pays</text><text class="ax" x="760" y="32">B pays</text><text class="ax" x="1140" y="32">C pays</text><text class="ax" x="1520" y="32" text-anchor="middle">Next payment</text>
+<path class="gr" d="M380 56V156M760 56V296M1140 56V436M1520 56V436" />
+<text x="0" y="128" font-weight="500">Customer A</text><bar x="380" y="80" width="380" class="hatch" /><text x="790" y="130">B's money covers it</text>
+<text x="0" y="268" font-weight="500">Customer B</text><bar x="760" y="220" width="380" class="hatch" /><text x="1170" y="270">C's covers it</text>
+<text x="0" y="408" font-weight="500">Customer C</text><bar x="1140" y="360" width="380" class="hatch" /><text x="1110" y="410" text-anchor="end">Now this account is short</text>
+[phone]
+svg h=560 w=760
+<text class="ax" x="0" y="32">A pays</text><text class="ax" x="230" y="32">B pays</text><text class="ax" x="460" y="32">C pays</text><text class="ax" x="760" y="32" text-anchor="end">Next</text>
+<path class="gr" d="M2 56V78M230 56V78M460 56V78M690 56V78" />
+<text x="0" y="136">Customer A's account is short</text><bar x="0" y="156" width="230" class="hatch" />
+<text x="230" y="296">Customer B's account is short</text><bar x="230" y="316" width="230" class="hatch" />
+<text x="760" y="456" text-anchor="end">Customer C's account is short</text><bar x="460" y="476" width="230" class="hatch" />
+```
+
 Lapping requires an employee who handles cash receipts and can also post to customer accounts, so the best prevention is segregating those duties. To detect it, the auditor compares the names, dates, and amounts on the **detailed deposit slips** (or the remittance list prepared when mail is opened) with the postings to individual customer accounts. Lapping shows up as payments posted to the wrong customers or posted days after the cash arrived. **Confirming receivables** can also expose it, because customers whose payments were diverted report balances lower than the client's records show.
+
+```drawing
+# The totals agree, and the names do not
+text: Two papers for the day Customer B's check is deposited. The deposit slip lists $1,200 from Customer B. The postings to customer accounts give $1,000 to Customer A and $200 to Customer B, also $1,200 in all.
+slide: aud/10.1/find
+[left 48]
+doc Detailed deposit slip ;; The day Customer B pays
+- Customer B | $1,200
+- (total) Total | $1,200
+[right]
+doc Postings to customer accounts ;; The same day
+- __=yellow Customer A__ | $1,000
+- Customer B | 200
+- (total) Total | $1,200
+```
 
 <MultipleChoice id="MCQ-AUD-00663">
 
@@ -142,6 +205,8 @@ Lapping requires an employee who handles cash receipts and can also post to cust
 
 **Kiting** exploits the float, the days between depositing a check in one bank and that check clearing the bank it was drawn on. Near year-end, an employee at Bear Co. writes a check on Bank A and deposits it in Bank B. If the deposit is recorded before year-end but the disbursement is recorded after year-end, the same cash appears in both accounts on the balance sheet, overstating cash. Kiting can also conceal a shortage in one account.
 
+A kite can also be a way to borrow from the banks without asking. A payroll company in Indiana wrote checks on its account at one bank and deposited them at KeyBank, covered those with checks from a third bank, and covered the third bank with wires from KeyBank. The scheme began in 2014. In July 2019 the checks came back unpaid, and KeyBank [said that it was out about \$122 million](https://www.bankingdive.com/news/KeyCorp-SEC-fraud-wire-transfer/558946/). The company's owner pleaded guilty and in 2023 was [sentenced to eight years in prison](https://www.wvpe.org/wvpe-news/2023-11-03/elkhart-business-owner-to-serve-eight-years-in-prison-for-fraud). An audit looks for the same trick in the days around year-end.
+
 The auditor's main tool is a **bank transfer schedule**, which lists every transfer between the client's accounts in the days around year-end, with the dates each side was recorded in the books and cleared each bank.
 
 | Transfer | Disbursement recorded in books | Cleared Bank A | Receipt recorded in books | Cleared Bank B | Problem? |
@@ -153,6 +218,26 @@ The auditor's main tool is a **bank transfer schedule**, which lists every trans
 Transfer #2 is the warning sign. Bear Co. recorded the deposit in Bank B on December 31 but did not record the matching disbursement from Bank A until January 3, so the transferred amount is counted twice in year-end cash.
 
 The opposite pattern, a disbursement recorded in December and the matching receipt in January, leaves the transferred cash out of both accounts at year-end and understates cash. That is a cutoff error the auditor would ask the client to correct, but it is not the double counting that kiting relies on.
+
+```drawing
+# Where is the money on December 31, by the books?
+text: Two timelines across year-end, by the dates in the books. In transfer 2, the receipt in Bank B is recorded on December 31 and the disbursement from Bank A on January 3, so at year-end the money is in both accounts and cash is overstated. In the opposite pattern, the disbursement is recorded on December 31 and the receipt on January 3, so the money is in neither account and cash is understated.
+slide: aud/10.1/kite
+cap Transfer 2: a kite
+timeline pad=0 0..8
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 3 w=420 December 31 ;; Into Bank B
+- 6.4 w=420 January 3 ;; Out of Bank A
+- span gray 3..6.4 __=yellow In both: cash too high__
+cap The opposite: a cutoff error
+timeline pad=0 0..8
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 3 w=420 December 31 ;; Out of Bank A
+- 6.4 w=420 January 3 ;; Into Bank B
+- span gray 3..6.4 In neither: cash too low
+```
 
 <MultipleChoice id="MCQ-AUD-00665">
 
@@ -186,7 +271,20 @@ Not every year-end cash scheme involves theft. A company that wants a better cur
 
 **Example.** At December 31, Grizzly Inc.'s books show current assets of \$900,000 and current liabilities of \$500,000, a current ratio of 1.8 to 1. Grizzly recorded \$100,000 of checks to vendors on December 30 but did not mail them until January 12. Correcting the error adds \$100,000 back to both cash and accounts payable, so the ratio is really \$1,000,000 ÷ \$600,000, or about 1.67 to 1.
 
-The cutoff bank statement exposes the scheme. Checks mailed promptly usually clear within a week or so, but held checks clear late, often after the cutoff period ends, so a large amount of late-December checks still unpaid at the end of the cutoff period deserves a question. The auditor finds when those checks cleared on the January bank statement and, when the delay is unusual, can ask the vendors when the payments arrived.
+The cutoff bank statement exposes the scheme. Checks mailed promptly usually clear within a week or so, but held checks clear late, often after the cutoff period ends, so a large amount of late-December checks still unpaid at the end of the cutoff period deserves a question. The auditor finds when those checks cleared on the January bank statement and, when the delay is unusual, can ask the vendors when the payments arrived. If the cutoff period ends on January 10, none of Grizzly's checks can have cleared by then, because they are still in the drawer.
+
+```drawing
+# Grizzly's checks are still unpaid when the cutoff period ends
+text: A timeline. Grizzly records the checks as paid on December 30, in Year 1. The cutoff bank statement ends on January 10, and none of the checks has cleared. They are mailed on January 12, so they clear after that.
+slide: aud/10.1/held/4
+timeline 0..26 pad=0
+- year gray 0..5 Year 1
+- year gray 5..26 Year 2
+- 3.5 w=400 December 30 ;; Recorded as paid
+- 14.5 ^ w=520 January 10 ;; The cutoff statement ends, // and none has cleared
+- 16.5 w=330 January 12 ;; Mailed
+- 23.5 w=300 Later ;; They clear
+```
 
 <MultipleChoice id="MCQ-AUD-00666">
 
@@ -229,6 +327,8 @@ Recording checks in December but holding them until January understates both cas
 ### Existence, Rights, and Classification {/* #existence-rights-and-classification */}
 
 Most securities are held by a broker, bank, or trustee, so the auditor **confirms** the holdings with the custodian: a description and quantity of each security, and whether any are pledged or restricted. Securities the client holds itself are **inspected**, and the inspection takes place at the same time as the cash count (or with all liquid assets under the auditor's control). Otherwise an employee could use cash to cover missing securities, or securities to cover missing cash, by moving them between counts.
+
+A confirmation has to come from whoever really holds the securities, not from whoever reports them. Bernard Madoff's firm listed shares on its customers' statements that it had never bought. One fund's statement showed about \$2.5 billion of them at January 31, 2005. That day, by a [report of the SEC's inspector general](https://www.sec.gov/files/oig-509-exec-summary.pdf), the depository that keeps nearly everyone's shares had less than \$18 million in the firm's account. The small accounting firm that audited Madoff's firm gave clean reports for 17 years. In 2009, the SEC [charged](https://www.sec.gov/litigation/litreleases/lr-20959) that the accounting firm had performed no procedures to confirm that the securities existed, and it agreed to a [partial judgment](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21274) without admitting or denying the charge.
 
 Classification drives the accounting, so the auditor gathers evidence about management's intent. A debt security can be carried at amortized cost as held-to-maturity only if the entity has the positive intent and ability to hold it to maturity. The auditor looks for support in investment committee minutes and the entity's history of holding (or selling) such securities, and obtains a written representation about intent. The auditor also evaluates management's assessment of credit losses on debt securities.
 
@@ -278,6 +378,25 @@ Fair value is an accounting estimate, so AU-C 540 (as revised by SAS 143) and, f
 - **Level 2 (observable inputs other than Level 1 quoted prices).** Many securities, such as corporate bonds, are priced by a **pricing service** or a broker. The auditor evaluates the source (as described below) and often compares a sample of prices to a second independent source.
 - **Level 3 (unobservable inputs).** The value comes from a model, such as discounted cash flows for a private company investment. The auditor tests management's method, significant assumptions (such as the discount rate and projected cash flows), and data, or develops an independent estimate. A valuation specialist is often involved. Because small changes in assumptions can move the value a great deal, the auditor pays close attention to sensitivity and to bias.
 
+Say that a stake in a private company is expected to pay \$200,000 a year for good, and that management values it at \$200,000 ÷ 10% = \$2,000,000. At a discount rate of 12.5%, the same cash flows are worth only \$1,600,000. When one assumption moves the value that much, it gets most of the auditor's attention.
+
+```drawing
+# The cash stays the same, and the rate moves the value
+text: A curve of the value of $200,000 a year at discount rates from 7% to 14%. The value is $2,500,000 at 8%, $2,000,000 at 10%, and $1,600,000 at 12.5%.
+slide: aud/10.3/rate
+chart h=520 x=7..14 y=0..3000000:1000000 $ xt="8 8%, 10 10%, 12.5 12.5%"
+- line gray 7,2857143 7.5,2666667 8,2500000 8.5,2352941 9,2222222 9.5,2105263 10,2000000 10.5,1904762 11,1818182 11.5,1739130 12,1666667 12.5,1600000 13,1538462 13.5,1481481 14,1428571
+- dot dark 8,2500000 at=8.2,2760000 ;; $2,500,000
+- dot green 10,2000000 at=10.2,2270000 ;; $2,000,000: management's rate
+- dot dark 12.5,1600000 at=11.3,1330000 ;; $1,600,000
+[phone]
+chart h=560 x=7..14 y=0..3000000:1000000 $ xt="8 8%, 10 10%, 12.5 12.5%"
+- line gray 7,2857143 7.5,2666667 8,2500000 8.5,2352941 9,2222222 9.5,2105263 10,2000000 10.5,1904762 11,1818182 11.5,1739130 12,1666667 12.5,1600000 13,1538462 13.5,1481481 14,1428571
+- dot dark 8,2500000 at=8.3,2760000 ;; $2,500,000
+- dot green 10,2000000 at=10.3,2270000 ;; $2,000,000
+- dot dark 12.5,1600000 at=9.9,1330000 ;; $1,600,000
+```
+
 The auditor's responsibility is to evaluate fair value **as of the measurement date**, using conditions that existed at that date. The auditor is not responsible for predicting future market moves. A market decline in February does not make a December 31 fair value wrong, although a significant decline may call for a subsequent events disclosure.
 
 Disclosure is part of the measurement, not an afterthought. The auditor checks that the notes present the level of the hierarchy for each class of securities, the valuation techniques and significant inputs for Level 2 and Level 3 measurements, and the changes in Level 3 measurements during the year: a reconciliation of the opening and closing balances for a public business entity, or the purchases, issues, and transfers into and out of Level 3 for other entities.
@@ -321,6 +440,8 @@ The fair value hierarchy is a good guide to the risk in a fair value measurement
 A price from an outside source is not automatically good evidence. AU-C 540 (in an appendix added by SAS 144) and PCAOB AS 2501 (in its Appendix A) ask the same questions about it.
 
 For a **pricing service**, a firm that sells uniform prices to subscribers, reliability depends on the service's experience with the type of security, whether its method is consistent with the fair value framework, and whether management has a relationship with the service that would let it influence the price. Relevance depends on what the price is based on. Trades of the identical security in an active market are the strongest evidence; trades of similar securities are weaker, and the auditor asks how the service chose them; when there have been no recent trades, the auditor evaluates how the price was developed and whether its inputs reflect what market participants would assume. When several pricing services price the same security, mostly from observable inputs, and their prices agree, the auditor needs less information about each service's methods.
+
+A good service can still return a bad price if somebody feeds it bad numbers. The Infinity Q Diversified Alpha Fund told investors, and its auditor, that a pricing service valued its swaps independently. The investment chief of the fund's manager was in fact putting wrong numbers into the service's model. In October 2020, the auditor gave the fund's August statements a clean report. Four months later the fund, overvalued by hundreds of millions of dollars, stopped paying investors out. In [a 2026 order](https://www.sec.gov/files/litigation/admin/2026/34-104936.pdf), the SEC found that the auditor had not agreed the terms of the swaps to their term sheets. The auditor settled without admitting or denying the findings.
 
 A **broker quote** is most persuasive when it is timely (as of the measurement date), binding on the broker, free of disclaimers, and from an unaffiliated market maker that trades that type of security. An indicative, nonbinding quote is weaker, and the auditor often looks for another pricing source.
 
@@ -395,6 +516,16 @@ When the fair value of an available-for-sale debt security falls below its amort
 So the auditor needs evidence on both points. For intent, it reads investment committee and board minutes, asks management, and obtains a written representation; for whether a sale may be forced, it looks at cash flow forecasts, debt maturities, and covenants. The expected cash flows are an accounting estimate, tested like any other against the issuer's financial condition, credit ratings, and payment history.
 
 **Example.** Panda Industries holds an available-for-sale bond with an amortized cost of \$1,000,000 and a fair value of \$880,000. The present value of the cash flows Panda expects to collect is \$940,000, and nothing suggests that Panda intends or will need to sell the bond. The credit loss of \$60,000 (\$1,000,000 - \$940,000) goes to earnings, and the remaining \$60,000 of the decline goes to other comprehensive income. If the minutes showed that the investment committee had voted in December to sell the bond, the entire \$120,000 would belong in earnings.
+
+```drawing
+# Where the $120,000 decline goes
+text: Two bars of the $120,000 by which the bond's amortized cost exceeds its fair value. If Panda does not intend to sell and will not have to, $60,000 is a credit loss in earnings and $60,000 goes to other comprehensive income. If it intends to sell, all $120,000 goes to earnings.
+stack max=120000 Panda is not selling
+- green 60000 $60,000 ;; Earnings: the credit loss
+- gray 60000 $60,000 ;; Other comprehensive income
+stack max=120000 Panda has decided to sell
+- green 120000 $120,000 ;; Earnings: all of it
+```
 
 <MultipleChoice id="MCQ-AUD-00675">
 

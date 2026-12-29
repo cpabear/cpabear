@@ -68,6 +68,26 @@ Most accounting data lives in **relational databases**, which organize data into
 
 **Example:** Grizzly Inc.'s sales orders, shipments, and invoices sit in three tables linked by the order number. The auditor writes a query that joins the shipping table to the invoice table and lists shipments with no matching invoice. Each one is a possible unbilled, unrecorded sale, so the query tests the **completeness** of revenue.
 
+Say that order 4102 shipped in December, and nobody billed the customer. The order number links the two tables, so the query finds it:
+
+```drawing
+# Order 4102 was shipped, and never billed
+text: Extracts of two of Grizzly's tables. In the shipments table, shipments 871, 872, and 873 are for orders 4101, 4102, and 4103. In the invoices table, invoices 5220 and 5221 are for orders 4101 and 4103. The shipment number and the invoice number are primary keys, and the order number is the foreign key that links the tables. Order 4102 has no invoice.
+slide: aud/7.5/keys/2
+[left 50]
+table Shipments table | <Order
+- Shipment 871 | <4101
+- Shipment 872 | <__4102__
+- Shipment 873 | <4103
+small Primary key: the shipment number
+[right]
+table Invoices table | <Order
+- Invoice 5220 | <4101
+- Invoice 5221 | <4103
+- __=yellow No invoice__ | <4102
+small Primary key: the invoice number
+```
+
 The ISC chapters [Relational Databases](../../isc/data-management/relational-databases.md) and [Normalization and Database Review](../../isc/data-management/normalization-and-database-review.md) cover keys, integrity rules, and normalization in more depth, with an example of examining a database's structure.
 
 <MultipleChoice id="MCQ-AUD-00541">
@@ -150,6 +170,39 @@ Raw data rarely arrive ready to analyze. Auditors often describe preparation as 
 
 Every transformation should be documented, and the auditor should confirm that the prepared data still reconcile to the source totals. Cleaning that silently drops records is a common way for an analysis to go wrong.
 
+**Example:** Koala Inc.'s payroll system reports 7 checks for the December 5 payday, totaling \$20,400. The file that the auditor receives holds 8 rows and \$23,000. The \$2,600 difference is check 704, which is in the file twice and in the system once, so the auditor removes the copy. The other two problems are fixed, not deleted: the auditor corrects the date of check 703, which an office abroad typed with the day first, and looks up the missing employee number in the payroll system. Dropping check 706 because its row is hard to use would leave the file \$2,700 short.
+
+```drawing
+# One payday in the file, before the cleaning
+text: The 8 rows in Koala's file for the December 5 payday. Check 704, for $2,600, is in the file twice. Check 703 has its day and month swapped, and check 706 has no employee number. The file's rows total $23,000, and the payroll system reports 7 checks and $20,400.
+slide: aud/7.5/totals
+table tight Check | <Employee | <Date | <What is wrong | Amount
+- 701 | <211 | <12/05 | < | $2,400
+- 702 | <212 | <12/05 | < | 3,100
+- 703 | <213 | <05/12 | <Day and month swapped | 2,800
+- 704 | <214 | <12/05 | < | 2,600
+- 704 | <214 | <12/05 | <__=yellow In the file twice__ | 2,600
+- 705 | <215 | <12/05 | < | 3,300
+- 706 | <Blank | <12/05 | <No employee number | 2,700
+- 707 | <219 | <12/05 | < | 3,500
+- (total) File | <8 rows | | | $23,000
+- System | <7 checks | | | $20,400
+[phone]
+table tight Check | <What is wrong | Amount
+- 701 | < | $2,400
+- 702 | < | 3,100
+- 703 | <Day and month swapped | 2,800
+- 704 | < | 2,600
+- 704 | <__=yellow In the file twice__ | 2,600
+- 705 | < | 3,300
+- 706 | <No employee number | 2,700
+- 707 | < | 3,500
+- (total) File | <8 rows | $23,000
+- System | <7 checks | $20,400
+```
+
+Loading can lose records, too. In eight days in the fall of 2020, [15,841 COVID-19 cases](https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases) were missing from England's daily count. The laboratories' files were loaded into a spreadsheet template in an old format, [the BBC reported](https://www.bbc.com/news/technology-54423988), which had room for about 1,400 cases: "When that total was reached, further cases were simply left off." Nothing was wrong with the files, or with the rows that got in. A count of the records before and after the load is what shows that some are missing.
+
 <MultipleChoice id="MCQ-AUD-00544">
 
 While preparing Bear Co.'s Year 2 vendor payment file for analysis, an audit staff member removes rows that look like duplicates, converts dates stored as text into date fields, and standardizes vendor names. The source system reported 18,400 payments totaling \$62.5 million; the cleaned file holds 18,150 payments totaling \$61.9 million. Tolerable misstatement for disbursements is \$900,000. What should the auditor do before running the analysis?
@@ -227,6 +280,43 @@ Descriptive analytics answer what happened, diagnostic analytics why it happened
 ADAs help identify where misstatements are most likely: unusual growth by product line or customer, journal entries posted at odd hours, by unusual users, or in round amounts, and digit patterns that depart from what **Benford's Law** predicts.
 
 **Example:** Planning the audit of Grizzly Inc., the team runs a Benford's Law analysis on all vendor payments over \$1,000. Payments beginning with the digit 8 occur far more often than expected. Investigation finds a procurement clerk who set up a fictitious vendor and billed between \$8,000 and \$8,999 each time, staying just under the \$10,000 level that requires a manager's approval.
+
+Say that an 8 begins 10% of the payments. Benford's Law predicts about 5%, so the eights stand far above the line while every other digit stays close to it:
+
+```drawing
+# Too many of Grizzly's payments begin with an 8
+text: Nine columns, one for each first digit, against what Benford's Law predicts, from about 30% for the digit 1 down to about 5% for the digit 9. Grizzly's payments stay close to the prediction for every digit but the 8, which begins 10% of them, about twice the predicted 5%.
+slide: aud/7.6/ben
+svg h=520
+<column x="10" y="69.6" width="104" height="360.4" class="gray" /><path d="M2 50.7h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="62" y="486" text-anchor="middle">1</text>
+<column x="192" y="219.6" width="104" height="210.4" class="gray" /><path d="M184 208.1h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="244" y="486" text-anchor="middle">2</text>
+<column x="374" y="281.3" width="104" height="148.7" class="gray" /><path d="M366 272.6h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="426" y="486" text-anchor="middle">3</text>
+<column x="556" y="314.1" width="104" height="115.9" class="gray" /><path d="M548 307.9h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="608" y="486" text-anchor="middle">4</text>
+<column x="738" y="335.5" width="104" height="94.5" class="gray" /><path d="M730 330.2h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="790" y="486" text-anchor="middle">5</text>
+<column x="920" y="350.6" width="104" height="79.4" class="gray" /><path d="M912 345.6h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="972" y="486" text-anchor="middle">6</text>
+<column x="1102" y="360.7" width="104" height="69.3" class="gray" /><path d="M1094 356.9h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="1154" y="486" text-anchor="middle">7</text>
+<column x="1284" y="305.3" width="104" height="124.7" class="green" /><path d="M1276 365.5h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="1336" y="486" text-anchor="middle">8</text>
+<column x="1466" y="373.3" width="104" height="56.7" class="gray" /><path d="M1458 372.3h120" stroke="var(--text)" stroke-width="6" fill="none" /><text x="1518" y="486" text-anchor="middle">9</text>
+<text x="1336" y="285.3" text-anchor="middle" font-weight="500">10%</text>
+<path d="M560 48h70" stroke="var(--text)" stroke-width="6" fill="none" /><text x="655" y="61">What Benford's Law predicts</text>
+<text x="560" y="122" class="ax">The columns: Grizzly's payments over $1,000,</text>
+<text x="560" y="168" class="ax">by their first digit</text>
+[phone]
+svg w=820 h=640
+<path d="M230 32h70" stroke="var(--text)" stroke-width="6" fill="none" /><text x="320" y="45">What Benford's Law predicts</text>
+<text x="230" y="100" class="ax">The columns: Grizzly's payments</text>
+<text x="230" y="146" class="ax">over $1,000, by their first digit</text>
+<column x="10" y="183.9" width="62" height="386.1" class="gray" /><path d="M2 163.6h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="41" y="626" text-anchor="middle">1</text>
+<column x="100" y="344.6" width="62" height="225.4" class="gray" /><path d="M92 332.3h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="131" y="626" text-anchor="middle">2</text>
+<column x="190" y="410.7" width="62" height="159.3" class="gray" /><path d="M182 401.3h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="221" y="626" text-anchor="middle">3</text>
+<column x="280" y="445.8" width="62" height="124.2" class="gray" /><path d="M272 439.2h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="311" y="626" text-anchor="middle">4</text>
+<column x="370" y="468.8" width="62" height="101.2" class="gray" /><path d="M362 463.1h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="401" y="626" text-anchor="middle">5</text>
+<column x="460" y="484.9" width="62" height="85" class="gray" /><path d="M452 479.6h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="491" y="626" text-anchor="middle">6</text>
+<column x="550" y="495.8" width="62" height="74.2" class="gray" /><path d="M542 491.7h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="581" y="626" text-anchor="middle">7</text>
+<column x="640" y="436.4" width="62" height="133.7" class="green" /><path d="M632 500.9h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="671" y="626" text-anchor="middle">8</text>
+<column x="730" y="509.2" width="62" height="60.8" class="gray" /><path d="M722 508.2h78" stroke="var(--text)" stroke-width="6" fill="none" /><text x="761" y="626" text-anchor="middle">9</text>
+<text x="671" y="416.4" text-anchor="middle" font-weight="500">10%</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00547">
 
@@ -314,7 +404,59 @@ In every audit, AU-C 240 requires the auditor to test the appropriateness of jou
 
 **Example:** Bear Co.'s cash account began the year at \$400,000. The journal entry file shows debits to cash of \$2,150,000 and credits of \$2,300,000, which roll forward to \$400,000 + \$2,150,000 - \$2,300,000 = \$250,000. The trial balance shows \$310,000, so the file does not account for \$60,000 of net debits to cash, and the auditor asks why before testing.
 
+```drawing
+# The file does not explain Bear's cash balance
+text: A T account of Bear Co.'s cash, from the journal entry file. The beginning balance of $400,000 plus debits of $2,150,000, less credits of $2,300,000, leaves $250,000. The trial balance shows $310,000, so the file leaves $60,000 unexplained.
+slide: aud/7.7/sales/3
+[left 56]
+tacct Cash, from the journal entry file
+- left Beginning | 400,000
+- left Debits | 2,150,000
+- right Credits | 2,300,000
+- left (total) Ending | 250,000
+[right]
+table Cash |
+- Trial balance | $310,000
+- From the file | 250,000
+- (total) Not explained | __=yellow $60,000__
+```
+
 **Second, use both dates.** Each entry carries an **effective date**, the period it affects, and a **posting date**, the day it was entered, often with the user and time. Entries posted after the books were closed but dated back into the year under audit change that year's results after the fact, and post-closing entries are among the fraud characteristics the auditor looks for. A filter on either date alone cannot find them; the auditor selects entries whose posting date falls after the close and whose effective date falls in the year under audit.
+
+Say that a company closes its Year 2 books on January 14, Year 3. Of the three entries below, only the sale was posted after the close and dated back into Year 2:
+
+```drawing
+# Only one entry changes Year 2 after the close
+text: Three entries, with the books closed on January 14, Year 3. A sale dated December 31 was posted on January 22, after the close, so it changes Year 2, and the auditor selects it. January's rent, dated January 6 and posted on January 20, belongs to Year 3. Depreciation dated December 31 was posted that same day, before the close. The filter leaves both of them out.
+slide: aud/7.7/dates/3
+svg h=580
+<text x="480" y="32" text-anchor="middle" class="ax">December 31</text><text x="816" y="32" text-anchor="middle" class="ax">Books closed</text>
+<text x="0" y="133" font-weight="500">A sale</text>
+<path d="M480 86V154M816 86V154" stroke="var(--line)" stroke-width="4" /><path d="M995 120H496" stroke="var(--quiet)" stroke-width="4" fill="none" /><circle cx="1008" cy="120" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><circle cx="480" cy="120" r="16" fill="var(--green)" />
+<text x="1180" y="112" font-weight="500">Select it</text><text x="1180" y="162" class="ax">It changes Year 2</text>
+<text x="0" y="283" font-weight="500">January rent</text>
+<path d="M480 236V304M816 236V304" stroke="var(--line)" stroke-width="4" /><path d="M947 270H640" stroke="var(--quiet)" stroke-width="4" fill="none" /><circle cx="960" cy="270" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><circle cx="624" cy="270" r="16" fill="var(--quiet)" />
+<text x="1180" y="262" font-weight="500">Leave it</text><text x="1180" y="312" class="ax">It belongs to Year 3</text>
+<text x="0" y="433" font-weight="500">Depreciation</text>
+<path d="M480 386V454M816 386V454" stroke="var(--line)" stroke-width="4" /><circle cx="480" cy="420" r="23" fill="none" stroke="var(--text)" stroke-width="6" /><circle cx="480" cy="420" r="16" fill="var(--quiet)" />
+<text x="1180" y="412" font-weight="500">Leave it</text><text x="1180" y="462" class="ax">Posted before the close</text>
+<circle cx="480" cy="550" r="16" fill="var(--quiet)" /><text x="514" y="563">Effective date</text><circle cx="870" cy="550" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><text x="902" y="563">Posting date</text>
+[phone]
+svg w=760 h=790
+<text x="0" y="32" class="ax">December 31</text><text x="488" y="32" text-anchor="middle" class="ax">Books closed</text>
+<text x="0" y="96" font-weight="500">A sale</text>
+<path d="M40 122V190M488 122V190" stroke="var(--line)" stroke-width="4" /><path d="M731 156H56" stroke="var(--quiet)" stroke-width="4" fill="none" /><circle cx="744" cy="156" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><circle cx="40" cy="156" r="16" fill="var(--green)" />
+<text x="0" y="238"><tspan font-weight="500">Select it.</tspan> <tspan class="ax">It changes Year 2</tspan></text>
+<text x="0" y="316" font-weight="500">January rent</text>
+<path d="M40 342V410M488 342V410" stroke="var(--line)" stroke-width="4" /><path d="M667 376H248" stroke="var(--quiet)" stroke-width="4" fill="none" /><circle cx="680" cy="376" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><circle cx="232" cy="376" r="16" fill="var(--quiet)" />
+<text x="0" y="458"><tspan font-weight="500">Leave it.</tspan> <tspan class="ax">It belongs to Year 3</tspan></text>
+<text x="0" y="536" font-weight="500">Depreciation</text>
+<path d="M40 562V630M488 562V630" stroke="var(--line)" stroke-width="4" /><circle cx="40" cy="596" r="23" fill="none" stroke="var(--text)" stroke-width="6" /><circle cx="40" cy="596" r="16" fill="var(--quiet)" />
+<text x="0" y="678"><tspan font-weight="500">Leave it.</tspan> <tspan class="ax">Posted before the close</tspan></text>
+<circle cx="16" cy="760" r="16" fill="var(--quiet)" /><text x="50" y="773">Effective date</text><circle cx="406" cy="760" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><text x="438" y="773">Posting date</text>
+```
+
+Dates are one clue. A late entry made by hand, with little behind it, is another. In October 2015, the first draft of a quarter at Interface, which makes carpet tiles, came to 2 cents a share less than the 31 cents that analysts expected. [The SEC found](https://www.sec.gov/files/litigation/admin/2020/33-10854.pdf) that a manager told the staff to find "a pick up of about 740k," that manual entries followed the same day, and that the last, worth a fifth of a cent, was just enough to round up to 31. Entries like these, it said, regularly had "nothing more than an email or oral directive" behind them. Interface settled in 2020 without admitting or denying the findings.
 
 <MultipleChoice id="MCQ-AUD-00550">
 
@@ -365,6 +507,25 @@ Each journal entry has an effective date, the period it affects, and a posting d
 | **Histogram** | Frequency distributions | Vendor payment amounts at Bear Co., including leading-digit patterns |
 
 A scatter plot is the natural choice for spotting outliers, and a line chart for trends over time.
+
+```drawing
+# Each chart is good at one thing
+text: Five small charts. A bar chart compares categories. A line chart shows a trend over time. A scatter plot shows a relationship and the dot that does not fit it. A histogram shows how many amounts are small and how many are large. A heat map shows where activity piles up.
+slide: aud/7.6/pick
+svg w=1680 h=400
+<g transform="translate(30 0)"><rect x="20" y="80" width="40" height="120" rx="3" fill="var(--quiet)" /><rect x="74" y="30" width="40" height="170" rx="3" fill="var(--quiet)" /><rect x="128" y="116" width="40" height="84" rx="3" fill="var(--quiet)" /><rect x="182" y="50" width="40" height="150" rx="3" fill="var(--quiet)" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="125" y="272" text-anchor="middle" font-weight="500">Bar</text><text x="125" y="322" text-anchor="middle" class="ax sm">Compares</text><text x="125" y="366" text-anchor="middle" class="ax sm">categories</text></g>
+<g transform="translate(376 0)"><path d="M10 170L58 140L106 152L154 96L202 108L240 44" fill="none" stroke="var(--quiet)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="125" y="272" text-anchor="middle" font-weight="500">Line</text><text x="125" y="322" text-anchor="middle" class="ax sm">Shows a trend</text><text x="125" y="366" text-anchor="middle" class="ax sm">over time</text></g>
+<g transform="translate(722 0)"><circle cx="19" cy="182" r="8" fill="var(--quiet)" /><circle cx="45" cy="158" r="8" fill="var(--quiet)" /><circle cx="67" cy="164" r="8" fill="var(--quiet)" /><circle cx="97" cy="130" r="8" fill="var(--quiet)" /><circle cx="121" cy="138" r="8" fill="var(--quiet)" /><circle cx="143" cy="104" r="8" fill="var(--quiet)" /><circle cx="175" cy="90" r="8" fill="var(--quiet)" /><circle cx="199" cy="76" r="8" fill="var(--quiet)" /><circle cx="229" cy="46" r="8" fill="var(--quiet)" /><circle cx="57" cy="62" r="9" fill="var(--text)" /><circle cx="57" cy="62" r="24" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="125" y="272" text-anchor="middle" font-weight="500">Scatter plot</text><text x="125" y="322" text-anchor="middle" class="ax sm">Shows a relationship,</text><text x="125" y="366" text-anchor="middle" class="ax sm">and what is odd</text></g>
+<g transform="translate(1068 0)"><rect x="13" y="172" width="28" height="28" rx="3" fill="var(--quiet)" /><rect x="45" y="122" width="28" height="78" rx="3" fill="var(--quiet)" /><rect x="77" y="50" width="28" height="150" rx="3" fill="var(--quiet)" /><rect x="109" y="16" width="28" height="184" rx="3" fill="var(--quiet)" /><rect x="141" y="72" width="28" height="128" rx="3" fill="var(--quiet)" /><rect x="173" y="138" width="28" height="62" rx="3" fill="var(--quiet)" /><rect x="205" y="178" width="28" height="22" rx="3" fill="var(--quiet)" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="125" y="272" text-anchor="middle" font-weight="500">Histogram</text><text x="125" y="322" text-anchor="middle" class="ax sm">How many small,</text><text x="125" y="366" text-anchor="middle" class="ax sm">how many large</text></g>
+<g transform="translate(1414 0)"><rect x="17" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.12" /><rect x="60" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="103" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="146" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.14" /><rect x="189" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.1" /><rect x="17" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="60" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.5" /><rect x="103" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.62" /><rect x="146" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.3" /><rect x="189" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.14" /><rect x="17" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.14" /><rect x="60" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.36" /><rect x="103" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.9" /><rect x="146" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.5" /><rect x="189" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.18" /><rect x="17" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.1" /><rect x="60" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.16" /><rect x="103" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.28" /><rect x="146" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="189" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.1" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="125" y="272" text-anchor="middle" font-weight="500">Heat map</text><text x="125" y="322" text-anchor="middle" class="ax sm">Where activity</text><text x="125" y="366" text-anchor="middle" class="ax sm">piles up</text></g>
+[phone]
+svg w=760 h=1260
+<g transform="translate(0 0)"><rect x="20" y="80" width="40" height="120" rx="3" fill="var(--quiet)" /><rect x="74" y="30" width="40" height="170" rx="3" fill="var(--quiet)" /><rect x="128" y="116" width="40" height="84" rx="3" fill="var(--quiet)" /><rect x="182" y="50" width="40" height="150" rx="3" fill="var(--quiet)" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="310" y="78" font-weight="500">Bar</text><text x="310" y="128" class="ax">Compares</text><text x="310" y="176" class="ax">categories</text></g>
+<g transform="translate(0 260)"><path d="M10 170L58 140L106 152L154 96L202 108L240 44" fill="none" stroke="var(--quiet)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="310" y="78" font-weight="500">Line</text><text x="310" y="128" class="ax">Shows a trend</text><text x="310" y="176" class="ax">over time</text></g>
+<g transform="translate(0 520)"><circle cx="19" cy="182" r="8" fill="var(--quiet)" /><circle cx="45" cy="158" r="8" fill="var(--quiet)" /><circle cx="67" cy="164" r="8" fill="var(--quiet)" /><circle cx="97" cy="130" r="8" fill="var(--quiet)" /><circle cx="121" cy="138" r="8" fill="var(--quiet)" /><circle cx="143" cy="104" r="8" fill="var(--quiet)" /><circle cx="175" cy="90" r="8" fill="var(--quiet)" /><circle cx="199" cy="76" r="8" fill="var(--quiet)" /><circle cx="229" cy="46" r="8" fill="var(--quiet)" /><circle cx="57" cy="62" r="9" fill="var(--text)" /><circle cx="57" cy="62" r="24" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="310" y="78" font-weight="500">Scatter plot</text><text x="310" y="128" class="ax">Shows a relationship,</text><text x="310" y="176" class="ax">and what is odd</text></g>
+<g transform="translate(0 780)"><rect x="13" y="172" width="28" height="28" rx="3" fill="var(--quiet)" /><rect x="45" y="122" width="28" height="78" rx="3" fill="var(--quiet)" /><rect x="77" y="50" width="28" height="150" rx="3" fill="var(--quiet)" /><rect x="109" y="16" width="28" height="184" rx="3" fill="var(--quiet)" /><rect x="141" y="72" width="28" height="128" rx="3" fill="var(--quiet)" /><rect x="173" y="138" width="28" height="62" rx="3" fill="var(--quiet)" /><rect x="205" y="178" width="28" height="22" rx="3" fill="var(--quiet)" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="310" y="78" font-weight="500">Histogram</text><text x="310" y="128" class="ax">How many small,</text><text x="310" y="176" class="ax">how many large</text></g>
+<g transform="translate(0 1040)"><rect x="17" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.12" /><rect x="60" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="103" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="146" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.14" /><rect x="189" y="26" width="38" height="38" rx="4" fill="var(--text)" opacity="0.1" /><rect x="17" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="60" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.5" /><rect x="103" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.62" /><rect x="146" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.3" /><rect x="189" y="69" width="38" height="38" rx="4" fill="var(--text)" opacity="0.14" /><rect x="17" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.14" /><rect x="60" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.36" /><rect x="103" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.9" /><rect x="146" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.5" /><rect x="189" y="112" width="38" height="38" rx="4" fill="var(--text)" opacity="0.18" /><rect x="17" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.1" /><rect x="60" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.16" /><rect x="103" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.28" /><rect x="146" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.2" /><rect x="189" y="155" width="38" height="38" rx="4" fill="var(--text)" opacity="0.1" /><path d="M0 201.5H250" stroke="var(--text)" stroke-width="3" /><text x="310" y="78" font-weight="500">Heat map</text><text x="310" y="128" class="ax">Where activity</text><text x="310" y="176" class="ax">piles up</text></g>
+```
 
 <MultipleChoice id="MCQ-AUD-00552">
 
@@ -420,6 +581,33 @@ A regression's prediction is only as good as the model behind it, so before rely
 
 To use the model, the auditor applies its intercept and coefficient to the period's actual drivers. **Example:** The auditor models Cub Entertainment's monthly ticket revenue on attendance, using three years of data from a turnstile system whose controls the auditor tested. The model is revenue = \$150,000 + (\$40 × attendance), with an $R^2$ of 0.94. For a month with 50,000 visitors, the expectation is \$150,000 + (\$40 × 50,000) = \$2,150,000, which the auditor compares with recorded ticket revenue.
 
+```drawing
+# The model turns visitors into expected revenue
+text: A scatter plot of Cub Entertainment's 36 months, with visitors along the bottom and ticket revenue up the side. The model's line starts at $150,000 and rises by $40 for each visitor, and the dots stay close to it. At 50,000 visitors, the line is at $2,150,000, which is the expectation.
+slide: aud/7.6/model/2
+svg h=630
+<path class="gr" d="M230 510H1040" /><text x="210" y="523" text-anchor="end" class="ax">$0</text><path class="gr" d="M230 372.9H1040" /><text x="210" y="385.9" text-anchor="end" class="ax">$1 million</text><path class="gr" d="M230 235.7H1040" /><text x="210" y="248.7" text-anchor="end" class="ax">$2 million</text><path class="gr" d="M230 98.6H1040" /><text x="210" y="111.6" text-anchor="end" class="ax">$3 million</text>
+<text x="230" y="562" text-anchor="middle" class="ax">0</text><text x="432.5" y="562" text-anchor="middle" class="ax">20,000</text><text x="635" y="562" text-anchor="middle" class="ax">40,000</text><text x="837.5" y="562" text-anchor="middle" class="ax">60,000</text><text x="1040" y="562" text-anchor="middle" class="ax">80,000</text>
+<g fill="var(--quiet)"><circle cx="420.7" cy="376.8" r="9" /><circle cx="423.2" cy="348" r="9" /><circle cx="433.1" cy="382.1" r="9" /><circle cx="445.6" cy="409.8" r="9" /><circle cx="456.8" cy="338.4" r="9" /><circle cx="492.9" cy="360.8" r="9" /><circle cx="500.4" cy="353.3" r="9" /><circle cx="501.7" cy="327.7" r="9" /><circle cx="544" cy="350.1" r="9" /><circle cx="555.2" cy="317.1" r="9" /><circle cx="564" cy="321.3" r="9" /><circle cx="578.9" cy="301.1" r="9" /><circle cx="606.3" cy="288.3" r="9" /><circle cx="646.2" cy="286.2" r="9" /><circle cx="657.4" cy="291.5" r="9" /><circle cx="666.2" cy="262.7" r="9" /><circle cx="671.1" cy="189.2" r="9" /><circle cx="681.1" cy="215.8" r="9" /><circle cx="693.6" cy="200.9" r="9" /><circle cx="698.6" cy="256.3" r="9" /><circle cx="748.4" cy="213.7" r="9" /><circle cx="773.3" cy="226.5" r="9" /><circle cx="780.8" cy="170" r="9" /><circle cx="802" cy="186" r="9" /><circle cx="815.7" cy="140.2" r="9" /><circle cx="828.2" cy="191.3" r="9" /><circle cx="848.1" cy="155.1" r="9" /><circle cx="850.6" cy="170" r="9" /><circle cx="861.8" cy="145.5" r="9" /><circle cx="876.8" cy="158.3" r="9" /><circle cx="907.9" cy="113.5" r="9" /><circle cx="909.2" cy="106" r="9" /><circle cx="915.4" cy="87.9" r="9" /><circle cx="937.8" cy="102.8" r="9" /><circle cx="945.3" cy="131.6" r="9" /><circle cx="952.8" cy="93.3" r="9" /></g>
+<path d="M230 489.4L1040 50.6" stroke="var(--green)" stroke-width="6" fill="none" />
+<path d="M736.2 510V241.1" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" fill="none" /><circle cx="736.2" cy="215.1" r="11" fill="var(--text)" /><circle cx="736.2" cy="215.1" r="25" fill="none" stroke="var(--text)" stroke-width="5" />
+<text x="635" y="614" text-anchor="middle" class="ax">Visitors in the month</text>
+<text x="1110" y="90" class="ax">Each dot is one month's</text><text x="1110" y="138" class="ax">ticket revenue</text>
+<text x="1110" y="250" font-weight="500">The model, in green</text><text x="1110" y="300">$150,000, plus $40 a visitor</text>
+<text x="1110" y="412" font-weight="500">At 50,000 visitors</text><text x="1110" y="462">It expects $2,150,000</text>
+[phone]
+svg w=800 h=860
+<path class="gr" d="M210 430H740" /><text x="190" y="443" text-anchor="end" class="ax">$0</text><path class="gr" d="M210 315.7H740" /><text x="190" y="328.7" text-anchor="end" class="ax">$1 million</text><path class="gr" d="M210 201.4H740" /><text x="190" y="214.4" text-anchor="end" class="ax">$2 million</text><path class="gr" d="M210 87.1H740" /><text x="190" y="100.1" text-anchor="end" class="ax">$3 million</text>
+<text x="210" y="482" text-anchor="middle" class="ax">0</text><text x="475" y="482" text-anchor="middle" class="ax">40,000</text><text x="740" y="482" text-anchor="middle" class="ax">80,000</text>
+<g fill="var(--quiet)"><circle cx="334.8" cy="319" r="9" /><circle cx="336.4" cy="295" r="9" /><circle cx="342.9" cy="323.4" r="9" /><circle cx="351.1" cy="346.5" r="9" /><circle cx="358.4" cy="287" r="9" /><circle cx="382" cy="305.7" r="9" /><circle cx="386.9" cy="299.4" r="9" /><circle cx="387.8" cy="278.1" r="9" /><circle cx="415.5" cy="296.8" r="9" /><circle cx="422.8" cy="269.2" r="9" /><circle cx="428.5" cy="272.8" r="9" /><circle cx="438.3" cy="255.9" r="9" /><circle cx="456.2" cy="245.3" r="9" /><circle cx="482.3" cy="243.5" r="9" /><circle cx="489.7" cy="247.9" r="9" /><circle cx="495.4" cy="223.9" r="9" /><circle cx="498.6" cy="162.6" r="9" /><circle cx="505.2" cy="184.9" r="9" /><circle cx="513.3" cy="172.4" r="9" /><circle cx="516.6" cy="218.6" r="9" /><circle cx="549.2" cy="183.1" r="9" /><circle cx="565.5" cy="193.7" r="9" /><circle cx="570.4" cy="146.7" r="9" /><circle cx="584.3" cy="160" r="9" /><circle cx="593.2" cy="121.8" r="9" /><circle cx="601.4" cy="164.4" r="9" /><circle cx="614.4" cy="134.2" r="9" /><circle cx="616.1" cy="146.7" r="9" /><circle cx="623.4" cy="126.2" r="9" /><circle cx="633.2" cy="136.9" r="9" /><circle cx="653.6" cy="99.6" r="9" /><circle cx="654.4" cy="93.4" r="9" /><circle cx="658.5" cy="78.3" r="9" /><circle cx="673.1" cy="90.7" r="9" /><circle cx="678" cy="114.7" r="9" /><circle cx="682.9" cy="82.7" r="9" /></g>
+<path d="M210 412.9L740 47.1" stroke="var(--green)" stroke-width="6" fill="none" />
+<path d="M541.2 430V210.3" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" fill="none" /><circle cx="541.2" cy="184.3" r="11" fill="var(--text)" /><circle cx="541.2" cy="184.3" r="25" fill="none" stroke="var(--text)" stroke-width="5" />
+<text x="475" y="574" text-anchor="middle" class="ax">Visitors in the month</text>
+<text x="0" y="660" class="ax">Each dot is one month's ticket revenue</text>
+<text x="0" y="726"><tspan font-weight="500">The model, in green:</tspan></text><text x="0" y="774">$150,000, plus $40 a visitor</text>
+<text x="0" y="840"><tspan font-weight="500">At 50,000 visitors,</tspan> it expects $2,150,000</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00554">
 
 The auditor of Polar Inc. models monthly freight-out expense by regression on units shipped, using 36 months of data from a shipping system whose controls the auditor tested. The model is freight-out expense = \$20,000 + (\$3.50 × units shipped). In December, Year 2, Polar shipped 60,000 units and received orders for 62,000 units; in December, Year 1, it shipped 50,000 units. Recorded freight-out expense for December, Year 2, is \$262,000. What is the auditor's expectation of freight-out expense for December, Year 2?
@@ -463,6 +651,23 @@ When an ADA flags items, the auditor:
 3. **Identifies the assertions** affected
 4. **Considers the population**: whether a systematic error implies a larger misstatement
 5. **Decides whether more procedures are needed** or the ADA provides sufficient evidence
+
+Every flagged item turns out to be one of three things, and only one of them is a misstatement:
+
+```drawing
+# What stands out is one of three things
+text: Three kinds of flagged items. A misstatement, such as a December sale that shipped in January. An unusual but legitimate transaction, such as a clearance sale at half the usual price. A data problem, such as a ship date left blank in the file.
+slide: aud/7.6/weigh
+buckets h=230
+- ![marked-return] __=yellow A misstatement__
+  - A December sale that shipped in January
+- ![cooler-sale] Unusual, but legitimate
+  - A clearance sale at half the usual price
+- ![lost-records] A data problem
+  - A ship date left blank in the file
+```
+
+Asking for the ordinary explanation first is the habit to learn. In 2023, bills to Medicare for one kind of catheter rose by more than 5,000% in a year, for another kind by 163%, and for a third by about 16%. Before the agency that runs Medicare called anything wrong, it looked for an ordinary reason, such as a new product. For the first two, [it wrote in 2024](https://www.govinfo.gov/content/pkg/FR-2024-09-27/html/2024-22054.htm), it "was unable to identify a clear justification for the increases," so it left them out of the figures it uses to measure other providers. It left the third alone.
 
 :::warning
 

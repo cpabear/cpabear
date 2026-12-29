@@ -49,6 +49,18 @@ A small misstatement can be material because of what it does. Examples include a
 
 **Example:** Bear Co. reports income before taxes of \$30,000 on revenue of \$50 million, and the auditor's overall materiality is \$250,000. An uncorrected \$50,000 overstatement of revenue is far below that amount. But correcting it would turn the reported profit into a \$20,000 pretax loss, so the misstatement is **qualitatively material**.
 
+```drawing
+# A $50,000 error hides Bear's loss
+text: Bear Co. reported income before taxes of $30,000. Take away the $50,000 of revenue that was overstated, and it is a loss of $20,000.
+slide: aud/4.5/small
+bridge h=380 $
+- (start) Reported profit | 30000
+- Overstated revenue | -50000
+- (total) green Corrected loss | -20000
+```
+
+One penny a share can be enough. The [SEC found](https://www.sec.gov/litigation/admin/2022/33-11052.pdf) in 2022 that Rollins, which owns the pest control company Orkin, was heading for earnings of \$0.14 a share in the first quarter of 2016, when analysts expected \$0.15. On the last day of closing its books, it cut its reserve for termite claims by \$1.3 million, and two other reserves too, without adequate support, and it reported \$0.15. By size, \$1.3 million was about 2.5% of the quarter's income before taxes (we worked it out from the [Form 10-Q](https://www.sec.gov/Archives/edgar/data/0000084839/000155278116001596/e00254_rol-10q.htm)). Rollins paid \$8 million to settle, without admitting or denying the findings.
+
 <MultipleChoice id="MCQ-AUD-00220">
 
 Cub Entertainment's loan agreement requires it to maintain a current ratio of at least 1.50. Its draft balance sheet reports current assets of \$3,000,000 and current liabilities of \$2,000,000. The auditor set overall materiality at \$120,000 and has found four uncorrected misstatements, which it evaluates one at a time. Which misstatement is most likely material?
@@ -84,6 +96,20 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
+Auditors' reports in the United States usually do not say what materiality was, but those on Britain's listed companies do. For the year ended February 28, 2026, the auditor of Tesco, a British supermarket chain, set it at £125 million. The benchmark was Tesco's adjusted profit before tax of £2,638 million, which leaves out unusual items, and the percentage was 4.74% ([annual report for 2026](https://reports.ticker.app/2138002P5RNKC5W2JZ46/2026-05-14/2138002P5RNKC5W2JZ46-2026-02-28-T01_html.md)). That audit followed International Standards on Auditing (UK), not the AICPA's or the PCAOB's, but the arithmetic is the same.
+
+```drawing
+# At Tesco, materiality was a thin slice of the year's profit
+text: A bar of Tesco's adjusted profit before tax for the year ended February 2026, £2,638 million. Materiality is £125 million of it, or 4.74%.
+slide: aud/4.5/hook/3
+[left 30]
+image supermarket 1:1 w=420
+[right]
+stack max=2638 Adjusted profit before tax, fiscal 2026: £2,638 million
+- green 125 £125 million ;; Materiality: 4.74% of it
+- gray 2513
+```
+
 <MultipleChoice id="MCQ-AUD-00221">
 
 Bruin Community Foundation is a nongovernmental, not-for-profit entity. Its donors and grantors focus mainly on how much it spends on its programs, and its change in net assets swings widely from year to year with investment returns. For the current year it reports the following:
@@ -116,6 +142,25 @@ Sometimes users care about certain amounts or disclosures at a level **below** o
 
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Its shareholders pay close attention to dealings with officers, so the auditor sets a materiality level of \$40,000 for related party transactions and their disclosure. An undisclosed \$60,000 purchase of supplies from a company owned by the CFO is only 12% of overall materiality, but it is material to that disclosure.
 
+```drawing
+# The $60,000 purchase is over one materiality level and far under the other
+text: The undisclosed purchase of $60,000 against two levels of materiality. It is over the $40,000 that the auditor set for related party transactions, and far under the $500,000 for the statements as a whole.
+slide: aud/4.5/item/2
+svg h=380
+<bar x="0" y="200" width="168" class="green" />
+<text x="0" y="326" font-weight="500">$60,000</text><text class="ax" x="0" y="372">The purchase from the CFO's company</text>
+<path d="M112 110V282M1400 110V282" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
+<text x="112" y="38" font-weight="500">$40,000 materiality</text><text class="ax" x="112" y="84">Related party transactions</text>
+<text x="1400" y="38" text-anchor="middle" font-weight="500">$500,000 materiality</text><text class="ax" x="1400" y="84" text-anchor="middle">The statements as a whole</text>
+[phone]
+svg h=380
+<bar x="0" y="200" width="84" class="green" />
+<text x="0" y="326" font-weight="500">$60,000</text><text class="ax" x="0" y="372">The purchase from the CFO's company</text>
+<path d="M56 110V282M700 110V282" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
+<text x="56" y="38" font-weight="500">$40,000</text><text class="ax" x="56" y="84">For related parties</text>
+<text x="750" y="38" text-anchor="end" font-weight="500">$500,000</text><text class="ax" x="750" y="84" text-anchor="end">For the statements</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00222">
 
 The auditor of Panda Industries, a nonissuer, has set overall materiality at \$600,000. In which of the following situations should the auditor also set a lower materiality level for a particular account or disclosure?
@@ -140,6 +185,17 @@ Choosing a benchmark is half the decision; the other half is choosing the figure
 Two adjustments come up often. When results are available for only part of the year, the auditor **annualizes** them, or uses the budget, so that materiality reflects a full year. And when the current year's earnings are exceptionally high or low because of an unusual event, the auditor may conclude that a **normalized** figure, such as pretax income excluding a one-time item or an average of recent years, better reflects what users focus on.
 
 **Example:** Planning the audit of Kodiak Corp. in October, the auditor has pretax income of \$2,700,000 for the nine months ended September 30. Kodiak's business is not seasonal, so annualized pretax income is \$2,700,000 ÷ 9 × 12 = \$3,600,000, and 5% gives planning materiality of \$180,000. Kodiak's pretax income in each of the past three years was between \$3,400,000 and \$3,800,000, so the annualized figure fits its history. Had a one-time loss wiped out most of this year's earnings, the auditor might instead have used a normalized figure, such as average pretax income for recent years.
+
+```drawing
+# Nine months of Kodiak's income, made into a full year
+text: Twelve blocks, one for each month. The nine months to September brought in $2,700,000. Divided by 9 and multiplied by 12, that is $3,600,000 for the year, and 5% of it is $180,000.
+slide: aud/4.5/pick/3
+blocks 12 ;; January to September | Still to come
+- gray 9
+- green 3
+eq $2,700,000 | ÷ 9 × 12 | = $3,600,000
+eq $3,600,000 | × 5% | = $180,000
+```
 
 <MultipleChoice id="MCQ-AUD-00223">
 
@@ -181,6 +237,19 @@ Materiality is based on relevant financial data, adjusted for significant change
 
 If every procedure were designed only to catch misstatements as large as overall materiality, several smaller misstatements, each just under that amount, could slip through and add up to a material total. **Performance materiality** prevents this. It is the amount (or amounts) set **below** overall materiality to reduce to an appropriately low level the probability that **uncorrected and undetected misstatements, in total,** exceed materiality.
 
+Suppose that overall materiality is \$500,000 and that every test is designed to find misstatements of that size. Three misstatements of \$200,000 each could then go unnoticed. None of them is material by itself, but together they overstate income by \$600,000:
+
+```drawing
+# Three small misstatements add up to a material one
+text: A bar of three misstatements of $200,000 each. The first two make $400,000, and the third takes the total to $600,000, past the $500,000 of overall materiality.
+slide: aud/4.6/cush/3
+stack max=700000 In all: $600,000
+- gray 200000 $200,000 ;; The first
+- gray 200000 $200,000 ;; The second
+- green 200000 $200,000 ;; The third
+- (mark) 500000 Materiality: $500,000
+```
+
 Performance materiality is a matter of judgment, often set at roughly 50% to 75% of overall materiality. It is set **lower** when:
 
 - Prior audits found many misstatements
@@ -189,7 +258,18 @@ Performance materiality is a matter of judgment, often set at roughly 50% to 75%
 
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Several misstatements were found in last year's audit, so the auditor sets performance materiality at \$350,000 (70%). Procedures are designed around \$350,000, which leaves a \$150,000 cushion for misstatements the audit does not detect.
 
+```drawing
+# Grizzly's auditor tests with $350,000 and keeps a cushion
+text: A bar of Grizzly Inc.'s overall materiality of $500,000. Performance materiality is $350,000, or 70% of it. The other $150,000 is a cushion for misstatements that the audit does not detect.
+slide: aud/4.6/cush/4
+stack max=500000 Overall materiality: $500,000
+- green 350000 $350,000 ;; Performance materiality: 70%
+- (hatch) 150000 $150,000 ;; The cushion
+```
+
 Performance materiality is used to **plan and perform** procedures. Overall materiality is used at the end to **evaluate** whether the uncorrected misstatements, taken together, are material.
+
+The two amounts can move for different reasons. Marks & Spencer, the British retailer whose systems went offline in April 2025 (see [Planning the Audit](./planning-the-audit.md)), shows both. For the year ended March 28, 2026, its auditor set materiality at £33.5 million, down from £37.0 million the year before, because profit was lower. It also lowered performance materiality from 65% to 55% of that, because more of the work was done by hand and errors were more likely ([annual report for 2026](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf)). These were British audits, and their standards use the term performance materiality too.
 
 <MultipleChoice id="MCQ-AUD-00225">
 
@@ -282,6 +362,20 @@ Materiality is set early, often from estimated or interim figures, so it may nee
 When materiality is lowered, the auditor also reconsiders performance materiality and whether the nature, timing, and extent of further procedures are still adequate.
 
 **Example:** Honeycomb & Hollow LLP, a CPA firm, sets planning materiality for Sloth Security at \$250,000, which is 5% of estimated pretax income of \$5 million. During fieldwork, an unexpected impairment charge drops expected pretax income to \$2 million. The firm lowers materiality to \$100,000 (5% of \$2 million), lowers performance materiality to \$70,000, and expands its substantive testing to match.
+
+Think of the audit as a net and of materiality as the size of its holes. To catch smaller misstatements, it needs smaller holes:
+
+```drawing
+# When materiality goes down, the work goes up
+text: Two nets. In planning, materiality for Sloth Security is $250,000, or 5% of $5 million, and the net has large holes. After the revision, it is $100,000, or 5% of $2 million, and the net has small holes, so the audit needs more testing.
+slide: aud/4.6/enough/2
+buckets h=300
+- ![net-wide] Planned: $250,000
+  - 5% of $5 million
+- ![net-fine] Revised: $100,000
+  - 5% of $2 million
+  - __More testing__
+```
 
 :::tip[Exam Tip]
 

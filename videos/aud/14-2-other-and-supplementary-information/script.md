@@ -71,7 +71,7 @@ table  | What we do | Assurance
 - @w3 Required supplementary | __@w3a Limited procedures__ | None
 ```
 
-You can sort them with [ti1] two questions. [f1] First, does an accounting standard setter [f1a] require it? That's the FASB, or for state and local governments, the GASB. [y1] If so, it's [y1a] required supplementary information. [f2] If not, were we [f2a] hired to report on it? [y2] Then it's [y2a] supplementary information, without the word "required." [f3] And if it's neither of those, and it's in the annual report, it's [f3a] other information. [nam] Those names [ti2] sound alike, but the work is different. [w1] We [w1a] read other information, and consider it. [w2] We [w2a] tie supplementary information to the records, and give an opinion. [w3] And we do [w3a] limited procedures on the required kind.
+You can sort them with [ti1] two questions. [f1] First, does an accounting standard setter [f1a] require it, like the FASB, or for state and local governments, the GASB? [y1] If so, it's [y1a] required supplementary information. [f2] If not, were we [f2a] hired to report on it? [y2] Then it's [y2a] supplementary information, without the word "required." [f3] And if it's neither of those, and it's in the annual report, it's [f3a] other information. [nam] Those names [ti2] sound alike, but the work is different. [w1] We [w1a] read other information, and consider it. [w2] We [w2a] tie supplementary information to the records, and give an opinion. [w3] And we do [w3a] limited procedures on the required kind.
 
 ## Where the job stops (annual)
 

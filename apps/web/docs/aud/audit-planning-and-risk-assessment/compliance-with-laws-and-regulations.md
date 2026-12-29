@@ -20,6 +20,19 @@ Every entity operates under laws: tax codes, pension rules, environmental and wo
 
 A practical test: if a law tells you **how much** to record or **what** to disclose, it has a direct effect. If it governs **how the business operates**, it belongs to the other category.
 
+```drawing
+# Bear Co. is under both kinds of law
+text: Two kinds of law at Bear Co. The federal cost accounting rules in its contracts decide how it allocates costs and recognizes revenue, so they have a direct effect. The OSHA workplace safety rules decide how it runs its business, so they are other laws.
+slide: aud/5.6/kinds
+buckets h=190
+- ![contract] A direct effect
+  - Federal cost accounting rules
+  - They decide the numbers
+- ![builder] Other laws
+  - OSHA workplace safety rules
+  - They decide how Bear operates
+```
+
 PCAOB AS 2405 draws the same distinction between illegal acts with a direct and material effect and those with an indirect effect. In 2023 the PCAOB proposed replacing AS 2405 with a new standard on noncompliance, but it has not adopted one, so AS 2405 remains the standard for issuer audits.
 
 <MultipleChoice id="MCQ-AUD-00276">
@@ -48,6 +61,15 @@ AU-C 250 defines **noncompliance** broadly: acts of omission or commission, inte
 Even a well-run audit may not detect material noncompliance, for reasons the standard spells out. Many laws relate to operations, do not affect the statements, and leave no trace in the information system that produces them. Noncompliance may be concealed through collusion, forgery, deliberate failure to record transactions, management override of controls, or misrepresentations to the auditor. And whether an act is noncompliance is ultimately a legal determination. The further an act is from the events and transactions reflected in the statements, the less likely the auditor is to become aware of it or to recognize it as noncompliance.
 
 **Example:** A plant manager at Kodiak Corp. dumps used solvent illegally to save disposal costs, and Kodiak's purchasing director is fined for evading income tax on his own rental properties. The dumping is noncompliance carried out on Kodiak's behalf, and it could bring fines against Kodiak. The director's tax evasion is personal misconduct unrelated to Kodiak's business, so it is not noncompliance by Kodiak.
+
+```drawing
+# Who was it for?
+text: Two acts by people at Kodiak Corp. The plant manager dumps used solvent to save the company money, which is noncompliance by Kodiak. The purchasing director evades tax on their own rental properties, which is personal misconduct.
+slide: aud/5.6/signs/3
+cards h=260
+- ![dump-drums] For Kodiak ;; The dumped solvent is // noncompliance by the company
+- ![wallet] For themselves ;; The director's own taxes // are personal misconduct
+```
 
 <MultipleChoice id="MCQ-AUD-00277">
 
@@ -136,6 +158,18 @@ An indicator is not proof. It is a reason to apply the steps in the next section
 
 **Example:** Testing Panda Industries' selling expenses, the auditor finds that Panda paid a consultant in a foreign country a "success fee" of 15% of a government contract, three times the 5% Panda usually pays its sales agents, and that the invoice does not describe any services. The size of the fee compared with Panda's normal rate and the missing description are indicators of possible bribery, so the auditor follows up.
 
+```drawing
+# This fee could be a bribe
+text: Two columns of what Panda Industries pays its sales agents, as a share of the contract. The usual rate is 5%. The foreign consultant received 15%, and the invoice does not describe any services.
+slide: aud/5.6/signs
+[left 38]
+image consultant 1:1 w=440
+[right]
+columns h=330 max=15
+- gray The usual rate | 5%
+- green This consultant | 15%
+```
+
 <MultipleChoice id="MCQ-AUD-00280">
 
 While testing the expenses of Grizzly Inc., a nonissuer, the auditor notes four payments. Which payment is most likely an indicator of possible noncompliance with laws and regulations?
@@ -198,6 +232,16 @@ NOCLAR also affects new engagements. Under **SAS 147**, before accepting an enga
 
 The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
+```drawing
+# Whom does the auditor tell inside the company?
+text: Two questions in order. Is the matter more than clearly inconsequential? If not, the auditor does not have to report it. Are managers and the board clear of it? If not, the auditor goes to the next higher level, such as the audit committee. If both answers are yes, the auditor tells those charged with governance.
+slide: aud/5.6/inside
+fork
+- Is it more than clearly inconsequential? | No > No need to report it
+- Are managers and the board clear of it? | No > Go to the next higher level
+- (end) Tell those charged with governance
+```
+
 <MultipleChoice id="MCQ-AUD-00282">
 
 During the audit of Bear Co., a nonissuer with an independent audit committee, the auditor finds evidence that Bear's CFO intentionally arranged payments to a purchasing agent at a government customer to win contracts. The payments and the possible penalties are material. Which action is most appropriate for the auditor?
@@ -253,6 +297,32 @@ Section 10A of the Securities Exchange Act of 1934 sets out a sequence for illeg
 4. If the auditor does not receive that copy within one business day, the auditor must furnish its report to the SEC itself (and may resign).
 
 **Example:** In the audit of Grizzly Inc., an SEC registrant, the auditor finds that management paid bribes to foreign officials in violation of the FCPA. The auditor informs management and the audit committee. The amounts are material, and the board takes no remedial action. The auditor reports its conclusions to the board, which then has one business day to notify the SEC. When the auditor receives no copy of a notice, the auditor sends its report to the SEC the next business day.
+
+Suppose that the auditor gives its report to Grizzly's board on a Monday:
+
+```drawing
+# Section 10A gives an issuer's board one business day
+text: Three days in the audit of Grizzly Inc., an issuer. On Monday, the auditor reports to the board. By the end of Tuesday, the board has to notify the SEC and give the auditor a copy. By Wednesday, with no copy, the auditor sends its own report to the SEC.
+slide: aud/5.6/clock/2
+svg h=560
+<picture name="audit" x="180" y="300" width="270" height="230" /><text x="180" y="350" text-anchor="middle">The auditor</text>
+<picture name="board" x="790" y="300" width="270" height="230" /><text x="790" y="350" text-anchor="middle">Grizzly's board</text>
+<picture name="government" x="1400" y="300" width="270" height="230" /><text x="1400" y="350" text-anchor="middle">The SEC</text>
+<text class="ax" x="485" y="92" text-anchor="middle">Monday</text>
+<arrow x="340" y="116" width="290" class="green" text="The report" />
+<text class="ax" x="1095" y="92" text-anchor="middle">By Tuesday</text>
+<arrow x="950" y="116" width="290" class="green" text="A notice" />
+<arrow x="340" y="216" width="290" class="gray" way="back" text="A copy" />
+<text class="ax" x="180" y="424">No copy by the end of Tuesday?</text>
+<arrow x="180" y="446" width="1220" class="green" text="By Wednesday, the auditor sends the report itself" />
+[phone]
+timeline 0..3 pad=0
+- 0.5 ^ Monday ;; The auditor reports to the board
+- 1.5 ^ By Tuesday ;; The board notifies the SEC and gives the auditor a copy
+- 2.5 ^ By Wednesday ;; No copy? The auditor sends the report to the SEC itself
+```
+
+Letters like this are rare. On February 2, 2004, KPMG, the auditor of Lancer, a small public company that sold drink equipment, [wrote to its board](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d1.htm) under Section 10A. It said that likely illegal acts had come to its attention, that their effect on the statements would be material, and that Lancer "has not taken timely and appropriate remedial actions." It resigned in the same letter and reminded Lancer that it had one business day to notify the SEC. Lancer's audit committee [said that it did so the next day](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d3.htm), and the company said that its accounting was appropriate. The letter was KPMG's conclusion, not a court's.
 
 <MultipleChoice id="MCQ-AUD-00284">
 
@@ -313,6 +383,17 @@ Before deciding on the opinion, the auditor has to know whether the statements r
 The difference between what management recorded or disclosed and what ASC 450 requires is a misstatement, and an omitted disclosure counts as much as a missing accrual. If management will not correct a material misstatement, the opinion is qualified or adverse, as the table above shows.
 
 **Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. ASC 450 requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
+
+```drawing
+# Bear records the low end and discloses the rest
+text: A bar of Bear Co.'s possible fine, up to $900,000. The first $300,000 is the minimum of the range, which Bear records as a liability. The other $600,000 is a possible further loss, which Bear discloses in the notes.
+slide: aud/5.6/fine/2
+stack max=900000
+- green 300000 $300,000 ;; Record it now
+- (hatch) 600000 Up to $600,000 more ;; Disclose it in the notes
+```
+
+This is how a law without a direct effect reaches the statements. Walmart was investigated for years over payments abroad and the U.S. law against bribing foreign officials. In November 2017, it said that it could now "[reasonably estimate a probable loss](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-17-000075/0000104169-17-000075.pdf)," and it recorded a liability of \$283 million. In June 2019, it settled for [a little more than \$282 million](https://www.sec.gov/news/press-release/2019-102).
 
 <MultipleChoice id="MCQ-AUD-00286">
 

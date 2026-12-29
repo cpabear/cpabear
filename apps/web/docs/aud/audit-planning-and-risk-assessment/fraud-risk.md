@@ -54,6 +54,19 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 
 Fraudulent financial reporting usually involves management and misstates the statements directly, typically by overstating revenue or assets or understating liabilities and expenses. Misappropriation is usually committed by employees and is often immaterial, though it can be material when amounts are large or the concealment distorts the records.
 
+```drawing
+# One misstates the books, and the other is theft
+text: Two frauds side by side. At Polar Inc., the CFO has fictitious sales recorded so that earnings meet expectations, which is fraudulent financial reporting. At Grizzly Inc., a warehouse supervisor takes finished goods and changes the inventory records, which is misappropriation of assets.
+slide: aud/5.4/kinds
+buckets h=270
+- ![pumps-profit] Fraudulent financial reporting
+  - Polar's CFO adds sales // that never happened
+  - Usually by management
+- ![forklift] Misappropriation of assets
+  - Grizzly's supervisor takes goods // and changes the inventory records
+  - By employees at any level
+```
+
 <MultipleChoice id="MCQ-AUD-00257">
 
 In planning the audit of Panda Industries, the auditor considers four ways a fraud could occur. Which of them is misappropriation of assets?
@@ -85,7 +98,42 @@ The **fraud triangle** describes three conditions that are generally present whe
 
 **Example:** An accounts payable clerk at Sloth Security sets up a fictitious vendor and pays its invoices. The **opportunity** exists because the same person can create vendors and approve payments. The **pressure** is mounting personal credit card debt. The **rationalization** is "I've been underpaid for years, so this is what the company owes me."
 
+```drawing
+# The three sides of the fraud triangle at Sloth Security
+text: A triangle with a side for each condition. Pressure: the clerk's credit card debt. Opportunity: the clerk can create vendors and approve payments. Rationalization: the clerk feels underpaid. The opportunity side is green, because it is the one that controls can change.
+slide: aud/5.4/chance
+svg h=600
+<path d="M840 50L580 460H1100" stroke="var(--text)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M840 50L1100 460" stroke="var(--green)" stroke-width="16" stroke-linecap="round" fill="none" />
+<text x="640" y="200" text-anchor="end" font-weight="500">Pressure</text><text class="ax" x="640" y="250" text-anchor="end">Mounting credit card debt</text>
+<text x="1040" y="200" font-weight="500">Opportunity</text><text class="ax" x="1040" y="250">The same clerk creates vendors</text><text class="ax" x="1040" y="296">and approves the payments</text>
+<text x="840" y="534" text-anchor="middle" font-weight="500">Rationalization</text><text class="ax" x="840" y="584" text-anchor="middle">"I've been underpaid for years"</text>
+[phone]
+svg h=760
+<path d="M380 30L180 340H580" stroke="var(--text)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M380 30L580 340" stroke="var(--green)" stroke-width="16" stroke-linecap="round" fill="none" />
+<text x="230" y="170" text-anchor="end" font-weight="500">Pressure</text><text x="530" y="170" font-weight="500">Opportunity</text><text x="380" y="400" text-anchor="middle" font-weight="500">Rationalization</text>
+<text class="ax" x="0" y="500">Pressure: mounting credit card debt</text>
+<text class="ax" x="0" y="570">Opportunity: the same clerk creates</text><text class="ax" x="0" y="616">vendors and approves the payments</text>
+<text class="ax" x="0" y="686">Rationalization: "I've been</text><text class="ax" x="0" y="732">underpaid for years"</text>
+```
+
 Internal controls act mainly on **opportunity**. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls. That is why management override is treated as a fraud risk in every audit.
+
+A control also has to cover every way out. Koss makes headphones in Milwaukee. From fiscal 2005 to December 2009, a senior accounting officer stole more than \$30 million from it, used the money to pay personal credit card bills, and had false entries put in the books to hide the theft. According to the [SEC](https://www.sec.gov/files/litigation/complaints/2011/comp22138.pdf), the CEO was supposed to approve every invoice of \$5,000 or more, but the officer paid with wire transfers and cashier's checks, which were not invoices, so the rule never saw them. The officer [pleaded guilty](https://www.sec.gov/litigation/litreleases/lr-22138) in 2010, and Koss restated two fiscal years and three quarters of a third. The theft grew until it was found, by the company's own count:
+
+```drawing
+# The theft at Koss kept growing
+text: Three columns of what was stolen from Koss, by the company's own count. $5.1 million in fiscal 2008, $8.5 million in fiscal 2009, and $10.3 million from July to December 2009.
+slide: aud/5.4/hook/3
+[left 34]
+image headphones 1:1 w=420
+[right]
+columns h=380 $
+- gray Fiscal 2008 | $5.1 million
+- gray Fiscal 2009 | $8.5 million
+- green July to // December 2009 | $10.3 million
+```
 
 <MultipleChoice id="MCQ-AUD-00258">
 
@@ -177,6 +225,22 @@ When the assessed fraud risk is misappropriation of assets, the responses aim at
 The response should fit the scheme the auditor is worried about. A risk that a clerk is diverting customer payments and covering the loss with false credit memos calls for confirming credits with customers, not for observing inventory.
 
 **Example:** The auditor of Sloth Security assesses a risk that someone in purchasing has set up a fictitious vendor. It matches the addresses and bank accounts in the vendor master file against the employee master file and finds a vendor whose remittance address is an accounts payable clerk's home.
+
+```drawing
+# The same address is on both of Sloth's lists
+text: Two of Sloth Security's lists. In the vendor list, Evergreen Supply is at 12 Elm Lane. In the employee list, so is an accounts payable clerk.
+slide: aud/5.4/match/2
+[left 48]
+doc Vendor master file ;; Who Sloth pays
+- Otter Freight | 4 Dock Road
+- (hl) Evergreen Supply | 12 Elm Lane
+- Lynx Paint | 9 Harbor Road
+[right]
+doc Employee master file ;; Who works at Sloth
+- Payroll manager | 7 Hill Street
+- Warehouse worker | 31 Oak Lane
+- (hl) Payables clerk | 12 Elm Lane
+```
 
 <MultipleChoice id="MCQ-AUD-00261">
 
@@ -282,6 +346,19 @@ The second is **weak control over those assets**: inadequate segregation of duti
 
 **Example:** Grizzly Inc. stores steel beams in an open yard at its main plant. At a remote plant that its manager seldom visits, it keeps boxes of programmable controllers, each worth \$2,000 and small enough to fit in a backpack, in an unlocked supply room. The auditor assesses a higher risk of misappropriation for the controllers than for the beams, because both the asset and the controls over it invite theft.
 
+```drawing
+# Which one would a thief take?
+text: Two of Grizzly's assets. Steel beams in the open yard are heavy and hard to carry off. Controllers in an unlocked room at a remote plant are worth $2,000 each and fit in a backpack, so their risk of theft is higher.
+slide: aud/5.4/chance/3
+buckets h=280
+- ![steel-beams] Steel beams at the main plant
+  - Heavy, and hard to carry off
+- ![small-controllers] Controllers at a remote plant
+  - $2,000 each, in a backpack
+  - Unlocked room, few visits
+  - __Higher risk of theft__
+```
+
 <MultipleChoice id="MCQ-AUD-00265">
 
 In planning the audit of Panda Industries, the auditor considers which of Panda's assets are most susceptible to misappropriation. Each of the four is material to Panda's balance sheet. Which is most susceptible?
@@ -357,6 +434,14 @@ Step 3 above requires the auditor to evaluate unusual or unexpected relationship
 Revenue and receivables move together in the same way. Fictitious or premature sales are usually recorded on account and never collected, so receivables grow faster than revenue and **days sales outstanding** (receivables ÷ revenue × 365) climbs.
 
 **Example:** Polar Inc.'s revenue rose 5%, from \$40,000,000 to \$42,000,000, while its year-end receivables rose from \$4,000,000 to \$7,000,000. Days sales outstanding rose from \$4,000,000 ÷ \$40,000,000 × 365 = 36.5 days to \$7,000,000 ÷ \$42,000,000 × 365 = 60.8 days, although Polar's credit terms and customers did not change. The auditor treats the change as a possible sign of fictitious or premature sales and responds, for example by confirming balances and terms with customers and testing sales recorded near year-end.
+
+```drawing
+# Polar's receivables grew 15 times as fast as its revenue
+text: Two columns. Polar's revenue grew 5%, from $40,000,000 to $42,000,000. Its receivables grew 75%, from $4,000,000 to $7,000,000.
+columns h=400 max=75
+- gray Revenue | 5%
+- green Receivables | 75%
+```
 
 <MultipleChoice id="MCQ-AUD-00268">
 

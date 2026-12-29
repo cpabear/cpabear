@@ -21,6 +21,17 @@ Testing controls is different from understanding them. During risk assessment, t
 
 Otherwise, testing controls is a choice. The auditor may decide that a **substantive approach** is more efficient, for example when there are few, large transactions. In that case, control risk is assessed at the **maximum**, so the risk of material misstatement equals inherent risk, and substantive procedures carry the full load.
 
+```drawing
+# Testing a control has to save more work than it adds
+text: Two ways to get the evidence for one assertion. In the first, the auditor tests the control, finds that it works, and assesses control risk below the maximum, so it tests fewer payments. In the second, the substantive approach, it leaves the control untested, assesses control risk at the maximum, and tests many more payments.
+slide: aud/8.1/why
+stack max=100 Rely on the control: control risk is below the maximum
+- green 28 Test the control
+- gray 40 Test fewer payments
+stack max=100 Substantive approach: control risk is at the maximum
+- gray 100 Test more payments
+```
+
 **Example:** Bear Co. requires two authorized signatures on every disbursement over \$10,000, a control that addresses the **occurrence** of recorded expenses (that only authorized, legitimate payments are made). To test it, the auditor selects a sample of disbursements over \$10,000 and inspects them for both signatures.
 
 <MultipleChoice id="MCQ-AUD-00488">
@@ -67,6 +78,38 @@ Under AU-C 330, tests of operating effectiveness are required in two situations:
 **Reperformance** means the auditor independently executes the control to see whether it produces the right result. It provides the **strongest evidence** of operating effectiveness.
 
 **Example:** Cub Entertainment's sales system is supposed to reject orders that exceed a customer's credit limit. The auditor enters test transactions over the limit and confirms that the system rejects them.
+
+For a manual control, such as the matching that Grizzly's clerk does, the auditor does the same work again. Suppose the clerk initialed the invoice for this purchase:
+
+```drawing
+# The initials are there, and the match still failed
+text: Three documents for one purchase at Grizzly. The purchase order and the receiving report show 100 units, and the vendor's invoice shows 120 units and carries the clerk's initials. Inspecting the invoice for initials finds nothing wrong. Matching the three documents again finds the 20 extra units.
+slide: aud/8.1/four/3
+svg h=300
+<rect x="2" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
+<icon name="file-text" x="64" y="36" size="52" /><text x="112" y="78" font-weight="500">Purchase order</text>
+<text x="38" y="164">100 units</text>
+<rect x="582" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
+<icon name="package-check" x="644" y="36" size="52" /><text x="692" y="78" font-weight="500">Receiving report</text>
+<text x="618" y="164">100 units</text>
+<rect x="1162" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
+<icon name="receipt-text" x="1224" y="36" size="52" /><text x="1272" y="78" font-weight="500">Vendor's invoice</text>
+<rect x="1186" y="118" width="166" height="62" rx="8" class="hl" fill="var(--tint)" /><text x="1198" y="164">120 units</text>
+<text x="1198" y="250" class="ax">Initialed by the clerk</text>
+list plain
+- Inspection: the initials are there
+- Reperformance: the invoice bills for __20 units too many__
+[phone]
+svg h=330
+<icon name="file-text" x="28" y="20" size="50" /><text x="80" y="58">Purchase order</text><text x="740" y="58" text-anchor="end">100 units</text>
+<path class="gr" d="M0 96H760" />
+<icon name="package-check" x="28" y="120" size="50" /><text x="80" y="158">Receiving report</text><text x="740" y="158" text-anchor="end">100 units</text>
+<path class="gr" d="M0 196H760" />
+<icon name="receipt-text" x="28" y="220" size="50" /><text x="80" y="258">Vendor's invoice</text><text x="740" y="258" text-anchor="end">120 units</text>
+list plain
+- Inspection: the initials are there
+- Reperformance: the invoice bills // for __20 units too many__
+```
 
 | Procedure | Strength of Evidence | Best Used For |
 |---|---|---|
@@ -118,6 +161,18 @@ Many important controls are reviews. A controller compares each month's expenses
 To test one, the auditor finds out what the reviewer looks for and what triggers follow-up, such as a dollar threshold, then selects items that met those criteria and inspects how the reviewer investigated and resolved them. The auditor also judges whether the review is **precise** enough to detect a misstatement that could be material. Precision is measured against materiality, not against the size of the account: a review that investigates only variances larger than materiality cannot address the risk, however carefully it is signed. And because most reviews work from system reports, the auditor determines whether it needs evidence that the report is complete and accurate. AU-C 330 calls controls that the tested control depends on, such as IT general controls over the report, **indirect controls**.
 
 **Example:** Grizzly Inc.'s controller investigates every expense variance from budget over \$50,000, and materiality is \$400,000. The auditor selects three months, identifies the variances over \$50,000 in each, and inspects the controller's notes and the corrections that followed. Had the threshold been \$1,000,000, the review could not address the risk of a material misstatement of expenses, however consistently it was performed.
+
+```drawing
+# Could the review catch a material misstatement?
+text: Dollar amounts for Grizzly's expense review. The controller investigates variances over $50,000, far below materiality of $400,000, so the review is precise enough. A threshold of $1,000,000 would be above materiality, and the review could not address the risk.
+slide: aud/8.1/review/4
+columns h=340 $ lines=2
+- green Grizzly's // threshold | 50000
+- dark Materiality | 400000
+- gray A threshold // too high | 1000000
+```
+
+Audit teams still get these tests wrong. About half of the comments that the PCAOB's staff made on audits of internal control in its 2025 inspections, by its [own estimate](https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/staff-update-2025-inspections-public-audits-spotlight.pdf), were about testing review controls, as in the two years before. That is a share of the comments, not of the audits.
 
 <MultipleChoice id="MCQ-AUD-00491">
 
@@ -214,6 +269,21 @@ The auditor may test controls at an **interim date**. Because the auditor usuall
 
 **Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
 
+```drawing
+# Rolling the September results forward to year-end
+text: Bear Co.'s year. The auditor tests the credit approval control on sales from January through September and finds no deviations. For the remaining period, October through December, it asks what changed, inspects the change log, and tests a small extra sample.
+slide: aud/8.1/rest
+timeline 0..12 pad=60
+- year gray 0..12 The year under audit
+- 9 September 30 ;; The interim date
+- 12 December 31
+- span green 0..9 Tested, no deviations
+- span gray 9..12 Remaining period
+text For the remaining period: ask what changed, inspect the change log, and test a few more sales
+```
+
+Asking is usually only the first part. In 2012, the PCAOB [reported on its inspections](https://pcaobus.org/Inspections/Documents/12102012_Release_2012_06.pdf) of how eight U.S. firms audited internal control. One audit team had tested controls six months before year-end, and to cover those six months it only asked questions, even about controls with higher risk. The PCAOB said that this was not enough. Elsewhere in the report, it gives the rule: "Inquiry alone does not provide sufficient evidence to support a conclusion about the effectiveness of a control."
+
 <MultipleChoice id="MCQ-AUD-00495">
 
 The auditor of Polar Inc., a nonissuer, tests the approval of purchase orders on a sample drawn from January through September, Year 1, and finds no deviations. The auditor plans to rely on the control for all of Year 1. What must the auditor do about the period from October through December?
@@ -238,6 +308,27 @@ The AICPA and PCAOB standards differ here, and the exam tests the difference.
 Under **AICPA standards (AU-C 330)**, the auditor may use evidence about operating effectiveness obtained in a prior audit, but only after confirming that the control has **not changed**. That confirmation requires inquiry combined with observation or inspection. If the control has changed, it must be tested in the current audit. If it has not changed, the auditor must still test it **at least once every third audit** and should test some controls in each audit. Controls that address a **significant risk** must be tested in the current period.
 
 Under **PCAOB standards**, there is no three-year rotation. The auditor obtains evidence each year about the controls it relies on, although knowledge from prior audits can reduce the amount of testing needed.
+
+```drawing
+# When does the auditor have to test a control again?
+text: Four years of audits after a control is tested in Year 1. Under AICPA standards, if nothing changes, the auditor checks for changes in Years 2 and 3 and tests again in Year 4. If the control changes in Year 2, it is tested in Year 2 and checked for changes in Years 3 and 4. If it covers a significant risk, it is tested every year. Under PCAOB standards, the auditor obtains evidence every year about any control it relies on.
+slide: aud/8.1/last/2
+svg h=500
+<text x="780" y="40" text-anchor="middle" class="ax">Year 1</text><text x="1035" y="40" text-anchor="middle" class="ax">Year 2</text><text x="1290" y="40" text-anchor="middle" class="ax">Year 3</text><text x="1545" y="40" text-anchor="middle" class="ax">Year 4</text>
+<path class="gr" d="M0 70H1680" /><text x="0" y="136">AICPA: nothing changes</text><text x="780" y="136" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="1035" y="136" text-anchor="middle">Check</text><text x="1290" y="136" text-anchor="middle">Check</text><text x="1545" y="136" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text>
+<path class="gr" d="M0 174H1680" /><text x="0" y="240">AICPA: it changes in Year 2</text><text x="780" y="240" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="1035" y="240" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="1290" y="240" text-anchor="middle">Check</text><text x="1545" y="240" text-anchor="middle">Check</text>
+<path class="gr" d="M0 278H1680" /><text x="0" y="344">AICPA: it covers a significant risk</text><text x="780" y="344" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="1035" y="344" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="1290" y="344" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="1545" y="344" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text>
+<path class="gr" d="M0 382H1680" /><text x="0" y="448">PCAOB: any control relied on</text><text x="780" y="448" text-anchor="middle">Evidence</text><text x="1035" y="448" text-anchor="middle">Evidence</text><text x="1290" y="448" text-anchor="middle">Evidence</text><text x="1545" y="448" text-anchor="middle">Evidence</text>
+small Check: ask, and observe or inspect, to confirm that the control has not changed
+[phone]
+svg h=700
+<text x="90" y="40" text-anchor="middle" class="ax">Year 1</text><text x="285" y="40" text-anchor="middle" class="ax">Year 2</text><text x="480" y="40" text-anchor="middle" class="ax">Year 3</text><text x="675" y="40" text-anchor="middle" class="ax">Year 4</text>
+<path class="gr" d="M0 70H760" /><text x="0" y="124" class="ax">AICPA: nothing changes</text><text x="90" y="182" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="285" y="182" text-anchor="middle">Check</text><text x="480" y="182" text-anchor="middle">Check</text><text x="675" y="182" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text>
+<path class="gr" d="M0 222H760" /><text x="0" y="276" class="ax">AICPA: it changes in Year 2</text><text x="90" y="334" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="285" y="334" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="480" y="334" text-anchor="middle">Check</text><text x="675" y="334" text-anchor="middle">Check</text>
+<path class="gr" d="M0 374H760" /><text x="0" y="428" class="ax">AICPA: it covers a significant risk</text><text x="90" y="486" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="285" y="486" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="480" y="486" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text><text x="675" y="486" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Test</text>
+<path class="gr" d="M0 526H760" /><text x="0" y="580" class="ax">PCAOB: any control relied on</text><text x="90" y="638" text-anchor="middle">Evidence</text><text x="285" y="638" text-anchor="middle">Evidence</text><text x="480" y="638" text-anchor="middle">Evidence</text><text x="675" y="638" text-anchor="middle">Evidence</text>
+small Check: ask, and observe or inspect, to confirm that the control has not changed
+```
 
 <MultipleChoice id="MCQ-AUD-00496">
 
@@ -303,6 +394,16 @@ Under PCAOB standards, the auditor obtains evidence each year about the controls
 How much of the year a test of controls must cover depends on when the control operates and how long the auditor relies on it. Some controls matter only at one point in time. Controls over a **year-end physical inventory count**, such as prenumbered count tags, counting in pairs, and recounts by supervisors, operate only while the count is taken, so evidence from the count itself can be enough, and there is no earlier operation to test. A control the auditor relies on **over a period**, as with most controls over the flow of transactions, must be tested at relevant times throughout that period.
 
 The same idea applies when a control **changes during the year**. The old and new versions are different controls, and each is tested for the time it operated. Suppose Cub Entertainment replaced a supervisor's manual approval of refunds with an automated refund limit on July 1. An auditor relying on refund controls for the whole year tests the manual approval for January through June and the automated limit, with its IT general controls, for July through December. Testing only the new control supports reliance for the second half of the year. For the first half, control risk stays at the maximum, and the substantive procedures for refunds recorded in those months are designed accordingly.
+
+```drawing
+# Cub changes a control on July 1, so there are two to test
+text: Cub Entertainment's year. A supervisor approves refunds from January through June, and an automated limit applies from July 1 through December. The auditor tests each control for the months when it operated.
+slide: aud/8.1/rest/4
+timeline 0..12 pad=60
+- 6 July 1 ;; The control changes
+- span gray 0..6 Test the supervisor's approval
+- span green 6..12 Test the automated limit
+```
 
 <MultipleChoice id="MCQ-AUD-00499">
 
@@ -383,6 +484,16 @@ A **dual-purpose test** uses the same sample of transactions for a test of contr
 - **Tests the details:** agrees the invoice amount, date, and customer to the shipping document and customer order
 
 Two rules apply. The sample must be large enough for **both** objectives. And the results must be **evaluated separately**: a missing credit approval is a control deviation, while a wrong price is a monetary misstatement. One can occur without the other, and they have different consequences. If the control test reveals deviations, the auditor also reconsiders whether the planned substantive testing is still enough.
+
+```drawing
+# One invoice, and two results to evaluate
+text: One of Panda's 50 invoices answers two questions. Did a supervisor approve the credit? If not, it is a control deviation. Do the amount, date, and customer agree with the documents? If not, it is a misstatement.
+slide: aud/8.1/both/2
+tree
+- One of Panda's 50 invoices
+  - Was the credit approved? ;; If not, a control deviation
+  - Does it agree with the documents? ;; If not, a misstatement
+```
 
 <MultipleChoice id="MCQ-AUD-00502">
 

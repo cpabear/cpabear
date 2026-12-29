@@ -88,6 +88,28 @@ GITCs are the foundation for application controls. An automated control can be t
 
 **Example:** Polar Inc.'s ERP system performs an automated three-way match of purchase orders, receiving reports, and vendor invoices before releasing payments. If Polar Inc. has no effective control over program changes, a programmer could alter the matching logic without anyone knowing, so the auditor could not rely on the three-way match even though it appears well designed.
 
+The match is not the only thing at stake. Suppose that the same system also refuses vendors that are not on the approved list, stops an invoice number that has been paid before, and prints the report of unpaid invoices. All four rest on the same general IT controls.
+
+```drawing
+# Everything in the system stands on general IT controls
+text: Four boxes stand on one wide base. The boxes are what Polar Inc.'s ERP system does: it matches three documents, refuses unknown vendors, stops a second payment, and prints the report of unpaid invoices. The base is general IT controls: who can get in, who can change the programs, and how the system runs.
+slide: aud/6.3/base/2
+svg h=510 w=1640
+<rect x="0" y="0" width="395" height="290" fill="var(--track)" /><icon name="files" x="197" y="34" size="70" /><text x="197" y="166" text-anchor="middle">Matches three</text><text x="197" y="212" text-anchor="middle">documents</text><text class="ax sm" x="197" y="264" text-anchor="middle">Application control</text>
+<rect x="415" y="0" width="395" height="290" fill="var(--track)" /><icon name="user-x" x="612" y="34" size="70" /><text x="612" y="166" text-anchor="middle">Refuses unknown</text><text x="612" y="212" text-anchor="middle">vendors</text><text class="ax sm" x="612" y="264" text-anchor="middle">Application control</text>
+<rect x="830" y="0" width="395" height="290" fill="var(--track)" /><icon name="copy-x" x="1027" y="34" size="70" /><text x="1027" y="166" text-anchor="middle">Stops a second</text><text x="1027" y="212" text-anchor="middle">payment</text><text class="ax sm" x="1027" y="264" text-anchor="middle">Application control</text>
+<rect x="1245" y="0" width="395" height="290" fill="var(--track)" /><icon name="printer" x="1442" y="34" size="70" /><text x="1442" y="166" text-anchor="middle">Lists the unpaid</text><text x="1442" y="212" text-anchor="middle">invoices</text><text class="ax sm" x="1442" y="264" text-anchor="middle">Report</text>
+<rect x="0" y="302" width="1640" height="190" fill="var(--tint)" /><text x="820" y="370" text-anchor="middle" font-weight="500">General IT controls</text>
+<text x="275" y="448" text-anchor="middle">Who can get in</text><text x="820" y="448" text-anchor="middle">Who can change the programs</text><text x="1365" y="448" text-anchor="middle">How the system runs</text>
+[phone]
+svg h=880
+<rect x="0" y="0" width="402" height="280" fill="var(--track)" /><icon name="files" x="201" y="30" size="66" /><text x="201" y="156" text-anchor="middle">Matches three</text><text x="201" y="202" text-anchor="middle">documents</text><text class="ax sm" x="201" y="254" text-anchor="middle">Application control</text>
+<rect x="418" y="0" width="402" height="280" fill="var(--track)" /><icon name="user-x" x="619" y="30" size="66" /><text x="619" y="156" text-anchor="middle">Refuses unknown</text><text x="619" y="202" text-anchor="middle">vendors</text><text class="ax sm" x="619" y="254" text-anchor="middle">Application control</text>
+<rect x="0" y="296" width="402" height="280" fill="var(--track)" /><icon name="copy-x" x="201" y="326" size="66" /><text x="201" y="452" text-anchor="middle">Stops a second</text><text x="201" y="498" text-anchor="middle">payment</text><text class="ax sm" x="201" y="550" text-anchor="middle">Application control</text>
+<rect x="418" y="296" width="402" height="280" fill="var(--track)" /><icon name="printer" x="619" y="326" size="66" /><text x="619" y="452" text-anchor="middle">Lists the unpaid</text><text x="619" y="498" text-anchor="middle">invoices</text><text class="ax sm" x="619" y="550" text-anchor="middle">Report</text>
+<rect x="0" y="592" width="820" height="270" fill="var(--tint)" /><text x="410" y="656" text-anchor="middle" font-weight="500">General IT controls</text><text x="410" y="720" text-anchor="middle">Who can get in</text><text x="410" y="772" text-anchor="middle">Who can change the programs</text><text x="410" y="824" text-anchor="middle">How the system runs</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00341">
 
 Kodiak Corp.'s auditor plans to rely on several automated controls in Kodiak's ERP system. Which of the following is a general IT control that the auditor would test to support that reliance?
@@ -165,6 +187,8 @@ Change management controls make sure that changes to applications, databases, an
 
 **Example:** Grizzly Industries requires every change to its revenue module to go through a written change request, testing in a separate environment, sign-off by the IT manager and the controller, and migration to production by a different IT staff member, with each step recorded in a change log.
 
+Knight Capital, which traded stocks by computer, shows what one unchecked step can cost. In late July 2012, it set out to put new code on eight servers, and one of them was missed. The [SEC found](https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf) that nobody else reviewed the work, and that Knight "had no written procedures that required such a review." On the morning of August 1, the eighth server ran old code. In 45 minutes, 212 customer orders became more than 4 million trades, and Knight lost more than \$460 million. It settled without admitting or denying the findings. That was a trading system, but the same control protects the programs that keep a company's books.
+
 <MultipleChoice id="MCQ-AUD-00344">
 
 Ursa Security's change process for its billing system requires a written change request, testing in a separate environment, and approval by the IT manager and the controller. After approval, the programmer who wrote each change moves it into the live system herself; apart from that step, programmers have no access to the live system. Which feature of this process should concern the auditor most?
@@ -190,6 +214,17 @@ A well-controlled emergency process keeps the shortcut temporary and visible. A 
 
 **Example:** On a Saturday night, Panda Records' payment program fails. The on-call programmer receives a temporary production account, fixes the code, and records the change, and the account is disabled when the fix is done. On Monday, the change is tested, and the IT manager and the controller approve it.
 
+```drawing
+# The access closes quickly, and the approval comes after
+text: A line from Saturday night to Monday. The payment program fails, the programmer gets a temporary account for production, the fix goes in and is recorded, and the account is disabled, all on Saturday night. On Monday, the change is tested and approved.
+slide: aud/6.3/log/3
+timeline 0..12 pad=0
+- 1.1 w=300 Saturday night ;; The program fails
+- 6.4 w=330 The fix goes in ;; It is recorded
+- 10.9 w=330 Monday ;; __Tested and approved__
+- span green 3.6..6.4 Temporary account
+```
+
 <MultipleChoice id="MCQ-AUD-00345">
 
 Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which additional control is most important for these changes?
@@ -214,6 +249,17 @@ When an entity replaces a system, it moves its balances and master data (open in
 For the auditor, a conversion during the year is a significant change that affects the risk assessment, and it also splits the year in two. The auditor tests controls for the period in which it intends to rely on them, and the old system's controls and the new system's are different controls: evidence about one says nothing about the other. To rely on controls for the whole year, the auditor needs evidence about each system for the months it was used, plus evidence that the balances were converted completely and accurately. Otherwise, it relies on controls only for part of the year and responds substantively for the rest.
 
 **Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9.6 million in the new system to the old system's closing report, and the controller signs off.
+
+```drawing
+# To rely on controls all year, the auditor needs three things
+text: Polar's year, split at July 1. From January to June, evidence about the old system's controls. On July 1, evidence that the 4,812 invoices and their total of $9.6 million were moved completely. From July to December, evidence about the new system's controls.
+timeline 0..12
+- span gray 0..6 The old system's controls
+- span green 6..12 The new system's controls
+- 0 w=300 January 1
+- 6 w=560 July 1: the conversion ;; 4,812 invoices, $9.6 million
+- 12 w=300 December 31
+```
 
 <MultipleChoice id="MCQ-AUD-00346">
 
@@ -290,11 +336,33 @@ Application controls operate at the transaction level and are usually grouped by
 
 The checks complement each other. A validity check accepts any value on the approved list, so it cannot catch a customer number keyed with two digits swapped if the result happens to be another customer's number. A check digit can: it is computed from the other digits and stored as part of each number, and a swap leaves digits that no longer fit the formula.
 
+Batch totals complement each other, too. Suppose that a clerk at Panda Records enters a batch of five invoices and types customer 246 in place of customer 264. The number of invoices still agrees, and so do the dollars. Only the **hash total**, a sum that means nothing in itself, such as the sum of the customer numbers, comes out wrong. U.S. banks use the idea every day: each batch of direct deposits carries an "[Entry Hash](https://achdevguide.nacha.org/ach-file-details)," made by adding up the banks' routing numbers.
+
+```drawing
+# Only the hash total notices the wrong customer
+text: The batch as it was typed, five invoices for customers 218, 305, 142, 391, and 246, with amounts of $640, $1,250, $480, $910, and $720. The last customer should be 264. The record count is 5 on paper and 5 typed. The dollar total is $4,000 both times. The hash total, the sum of the customer numbers, is 1,320 on paper and 1,302 as typed.
+slide: aud/6.4/three/4
+[left 48]
+doc What the clerk typed ;; Panda Records, five invoices
+- Customer 218 | $640
+- Customer 305 | $1,250
+- Customer 142 | $480
+- Customer 391 | $910
+- Customer __=yellow 246__ | $720
+[right]
+table tight | On paper | Typed
+- Record count | 5 | 5
+- Dollar total | $4,000 | $4,000
+- Hash total | 1,320 | __=yellow 1,302__
+```
+
 **Processing controls** make sure transactions are processed completely and accurately once entered, for example through run-to-run totals, sequence checks that flag missing or duplicate document numbers, and automated calculations of amounts such as sales tax or discounts.
 
 **Output controls** make sure results are complete and accurate and reach only authorized people, for example by reconciling output totals to input totals, restricting the distribution of sensitive reports, and having management review exception reports.
 
 **Example:** Honey Entertainment's billing system accepts an invoice only if it has a valid customer number (validity check), an amount between \$1 and \$1,000,000 (range check), and a due date (completeness check). Rejected invoices go to an exception report that the billing supervisor reviews and clears daily.
+
+A check can also be there and not be enough. On August 11, 2020, Citibank meant to send about \$7.8 million of interest to the lenders of Revlon, the cosmetics company. Its program would pay back the whole loan too, unless three boxes were filled in. The person who entered the payment filled in one, and a second and a third person approved it, all believing that one was enough. The program warned that money would leave the bank, but not how much. About \$894 million of the bank's own money went out by mistake ([federal appeals court, 2022](https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00487/pdf/USCOURTS-ca2-21-00487-0.pdf)). An automated limit on the amount does not depend on anyone reading a warning closely.
 
 <MultipleChoice id="MCQ-AUD-00349">
 
@@ -352,6 +420,17 @@ Batch totals compare record counts, dollar or quantity totals, and hash totals o
 
 Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if GITCs show that the program was not changed and the control was not bypassed. If GITCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
+```drawing
+# One test can stand for a year, if the program stays the same
+text: A year from January to December. The auditor tests an automated control once, in March, and it works. A band over the whole year shows the general IT controls, which give evidence that nobody changed the program or bypassed the control. Without that band, one test is not enough.
+slide: aud/6.4/person/2
+timeline 0..12
+- 0 w=300 January 1
+- 2.6 w=420 March ;; __Tested once__, and it works
+- 12 w=300 December 31
+- span green 0..12 General IT controls: no change to the program
+```
+
 Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, records them in a risk and control matrix, and concludes on their design and implementation.
 
 <MultipleChoice id="MCQ-AUD-00351">
@@ -378,6 +457,25 @@ Automated controls perform the same way every time, handle large volumes efficie
 **End-user computing** refers to spreadsheets, small databases, scripts, and similar tools that business users build and maintain outside the formal IT environment. They are common in exactly the places auditors care about, such as calculating reserves, allocations, and fair values. Because they usually sit outside IT's change management and access controls, they carry familiar risks: formulas changed without review, files on shared drives that anyone can edit, several versions in circulation, logic that was never tested, and no record of who changed what.
 
 **Example:** Honey Entertainment calculates its allowance for credit losses in a spreadsheet that one accountant maintains, using data exported from the ERP system. No one else reviews the formulas, and the file is not protected. The auditor treats the calculation as higher risk, tests the completeness of the exported data, and recalculates the allowance independently rather than relying on the spreadsheet.
+
+One wrong formula is enough. Suppose that Honey's accountant adds a customer in row 5, but the total still adds up only rows 2 to 4. Someone who reads only the total would not know.
+
+```drawing
+# This total leaves out the last customer
+text: Honey Entertainment's spreadsheet for its allowance for credit losses. Four customers have expected losses of $3,000, $1,000, $2,000, and $2,500. The formula in the total adds up only rows 2 to 4, so it shows $6,000 and is $2,500 too low. The right total is $8,500.
+slide: aud/6.4/sheet
+[left 50]
+svg h=560 w=780
+<path class="gr" d="M90 60H760M90 132H760M90 204H760M90 276H760M90 348H760M90 420H760M90 492H760M90 60V492M470 60V492M760 60V492" /><text class="ax" x="280" y="40" text-anchor="middle">A</text><text class="ax" x="615" y="40" text-anchor="middle">B</text><text class="ax" x="50" y="109" text-anchor="middle">1</text><text class="ax" x="50" y="181" text-anchor="middle">2</text><text class="ax" x="50" y="253" text-anchor="middle">3</text><text class="ax" x="50" y="325" text-anchor="middle">4</text><text class="ax" x="50" y="397" text-anchor="middle">5</text><text class="ax" x="50" y="469" text-anchor="middle">6</text>
+<text x="114" y="109" font-weight="500">Customer</text><text x="738" y="109" text-anchor="end" font-weight="500">Loss</text>
+<text x="114" y="181">Customer 1</text><text x="738" y="181" text-anchor="end">$3,000</text><text x="114" y="253">Customer 2</text><text x="738" y="253" text-anchor="end">1,000</text><text x="114" y="325">Customer 3</text><text x="738" y="325" text-anchor="end">2,000</text><text x="114" y="397">Customer 4</text><text x="738" y="397" text-anchor="end">2,500</text>
+<text x="114" y="469" font-weight="500">Total</text><text x="738" y="469" text-anchor="end" font-weight="500">$6,000</text><text class="ax" x="90" y="548">B6: =SUM(B2:B4)</text>
+[right]
+list plain
+- The formula stops at row 4
+- Row 5 is __=yellow left out__
+- The total should be $8,500 ;; It is $2,500 too low
+```
 
 <MultipleChoice id="MCQ-AUD-00352">
 
@@ -459,11 +557,23 @@ Cyber incidents can affect the financial statements directly: data can be lost o
 
 When IT controls are effective, the auditor can use a **combined approach**: tests of controls plus reduced substantive procedures. When they are not, the auditor generally moves toward a **substantive approach**. There is one important limit to that fallback. When an entity processes large volumes of transactions electronically with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence, and the auditor must test the controls over that processing.
 
+```drawing
+# Weak IT controls do not always leave a way around
+text: Two questions in order. Are the general IT controls effective? If yes, use a combined approach: test controls and reduce substantive work. If no, are substantive procedures enough on their own? If yes, use a substantive approach. If no, as when there is little or no paper trail, the auditor must test the controls over the processing.
+slide: aud/6.3/audit/3
+fork
+- Are general IT // controls effective? | Yes > Combined approach
+- Are substantive procedures // enough on their own? | Yes > Substantive approach
+- (end) Must test the controls
+```
+
 :::tip[Exam Tip]
 
 A weakness in a GITC is **pervasive** within the applications it covers. If program change controls over the ERP system are ineffective, every automated control and every system-generated report in that system is in question, not just one control.
 
 :::
+
+Costco's annual report for fiscal 2018 shows how far such a weakness reaches. In October 2018, the company [told investors](https://s201.q4cdn.com/287523651/files/doc_news/2018/10/costco-wholesale-corporation-reports-fourth-quarter-and-10.pdf) that some of its IT general controls had not worked, "in the areas of user access and program change-management," and that no misstatements had been identified. Its auditor gave the financial statements a clean opinion, but its opinion on internal control was [adverse](https://www.sec.gov/Archives/edgar/data/0000909832/000090983218000013/cost10k9218.htm). The controls in the business processes that depended on those systems, automated and manual alike, were ineffective, too.
 
 <MultipleChoice id="MCQ-AUD-00355">
 
