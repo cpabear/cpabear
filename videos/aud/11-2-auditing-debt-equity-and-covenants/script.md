@@ -3,180 +3,327 @@ number: 11.2
 title: Debt and equity: // read the contract, // then test the covenant
 subtitle: One line in a loan agreement can change the balance sheet
 bear: books
+voice: Rob
+spoken: shine
 links: Auditing Debt and Equity: the chapter, practice questions, and simulations
 ---
 
-## Never late (hook)
+## What one line can do (hook)
 
 ```screen
-# Panda has never missed a payment
-[left 50]
-image signing 4:3 ;; A company's owner at a bank manager's desk, signing the last page of a thick loan agreement without reading the rest of it
+# One line can __@ti1* change the balance sheet__
+[left 38]
+image reads-loan 1:1 w=500
 [right]
-doc Loan agreement ;; Panda Industries
-- @amt Borrowed | $2,400,000
-- @due Due in full | June 30, Year 5
-- @late Payments missed | None
-note @now! All of it is current ;; How did that happen?
+big Auditing debt
+list plain
+- @what It starts with __@wh2* the loan agreement__
+- @owe What the company owes, __@ow2 and when__
+--- @tup
+# One year later, __@ti2=yellow almost all of it__ was current
+logo tupperware
+[left 34]
+image food-tubs 1:1 w=400
+[right]
+columns h=380 $ stacked max=790
+- (legend) green Current debt, in millions
+- (legend) gray Noncurrent
+- @c21 End of 2021 | 9 | 703
+- @c22 End of 2022 | 710 | 3
+small @tup Tupperware Brands, Form 10-K for 2022, // filed October 13, 2023
+--- @lim
+# The limit was __@ti3 about to get tighter__
+logo tupperware
+chart h=520 x=0..3 y=3..6:1 xt="0.5 End of 2022, 1.5 Next quarter, 2.5 After that"
+- @lim (hl@li2) line gray 0,5.25 1,5.25 1,4.25 2,4.25 2,3.75 3,3.75 at=1.55,5.55 to=0.95 ;; The most debt it could have, next to earnings
+- @in dot green 0.5,4.73 at=0.1,4.4 ;; 4.73
+- @nxt hline dark 4.73 dash
+--- @quote
+# So the bank debt __@ti4 became current__
+big "...__@q1=line classified as a current obligation__ // __@q2=line as of December 31, 2022__..."
+table At year-end | {tupperware} | The usual case
+- @usual The limit was | __@us1 Not broken yet__ | __@us2* Already broken__
+- @us3 The debt moved because | The company __@us4 expected // to break it__ | The lender __@us5* can // demand it now__
+small @quote Tupperware Brands, Form 10-K for 2022, filed October 13, 2023
 ```
 
-Panda Industries borrowed [amt] $2,400,000 from its bank. [due] It doesn't have to pay that back until Year 5, [late] and it has never been late with the interest. So on the balance sheet at the end of Year 1, that's a long-term loan. You'd think so. [now] But before this audit is over, all of it is going to be a current liability, because of one line in the contract. [title] In this video, we'll read that contract the way an auditor does. We'll also find a loan that Panda didn't mention, and see what the two have to do with each other.
+To audit a company's debt, you start with [what] [wh2] the loan agreement, because it decides [owe] what the company owes, [ow2] and when. And [ti1] one line in it can change the balance sheet. Look at [tup] Tupperware, which sells plastic food containers. [c21] At the end of 2021, it owed about $700 million, and only $9 million of that was current. [c22] A year later, it owed about the same, and [ti2] almost all of it was current. Why? [lim] Its contract had [li2] a limit on how much debt it could have, next to its earnings. [in] At the end of 2022, Tupperware was still inside the limit. [nxt] But the limit was [ti3] about to get tighter, and the company expected that it wouldn't make it. [quote] So its bank debt [ti4] became current. Its report says that it was, quote, [q1] "classified as a current obligation [q2] as of December 31, 2022." [usual] That isn't the usual case. Tupperware hadn't [us1] broken the limit yet. [us3] It only [us4] expected to. On the exam, the company has usually [us2] broken it by year-end, so the lender [us5] can ask for its money now. [title] In this video, we'll [contract] read a furniture maker's loan agreement, [interest banks] find a loan that nobody told us about, and see [ratio moves] what it does to the big one. Then we'll see [waiver refi] what can keep a loan noncurrent, and [equity] how you audit equity.
 
-## Read every line (read)
+## Read every line (contract)
 
 ```screen
-# Every line of the contract is something to test
+# Only a few loans, but __@ti0* big ones__
+[left 38]
+image bamboo-chairs 1:1 w=500
+[right]
+table @pan Panda Industries | It owes
+- @pn1 Bank loan | $2,400,000
+- @pn2 Equipment loan | $800,000
+text @pn3 Each one has __@pn4* an agreement__ to read
+--- @agr
+# __@ti1 Every line__ is something to test
 svg h=580
 <rect x="0" y="0" width="860" height="562" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="hold" data-fx="sweep" x="35" y="501.4" width="228.7" height="14.8" fill="var(--marker)" />
-<rect data-at="hold" data-fx="sweep" x="568.1" y="501.4" width="256.9" height="14.8" fill="var(--marker)" />
-<g style="font-family:'Source Serif 4',serif">
-<text x="40" y="70" font-weight="500">Loan agreement</text><path class="gr" d="M40 104H820" />
-<g data-at="c1"><text x="40" y="178">Borrowed</text><text x="820" y="178" text-anchor="end">$2,400,000</text></g>
-<g data-at="c2"><text x="40" y="262">Interest</text><text x="820" y="262" text-anchor="end">5% a year</text></g>
-<g data-at="c3"><text x="40" y="346">Due in full</text><text x="820" y="346" text-anchor="end">June 30, Year 5</text></g>
-<g data-at="c4"><text x="40" y="430">Secured by</text><text x="820" y="430" text-anchor="end">The warehouse</text></g>
-<g data-at="c5"><text x="40" y="514">Current ratio</text><text x="820" y="514" text-anchor="end">At least 1.5 to 1</text></g>
-</g>
-<text x="960" y="70" font-weight="500">What we do</text>
-<text data-at="d1" x="960" y="178">Confirm it with the bank</text>
-<text data-at="d2" x="960" y="262">Work out the expense</text>
-<text data-at="d3" x="960" y="346">Current, or noncurrent?</text>
-<text data-at="d4" x="960" y="430">Look for it in the notes</text>
-<text data-at="hold" x="960" y="514">Test it ourselves</text>
-text @min The board minutes should show who approved the loan.
+<text x="40" y="70" font-weight="500">Panda Industries: loan agreement</text><path class="gr" d="M40 104H820" />
+<g data-at="k1"><text x="40" y="178">Borrowed</text><text x="820" y="178" text-anchor="end">$2,400,000</text></g>
+<g data-at="k2"><text x="40" y="262">Interest</text><text x="820" y="262" text-anchor="end">5% a year</text></g>
+<g data-at="k3"><text x="40" y="346">Due in full</text><text x="820" y="346" text-anchor="end">June 30, Year 5</text></g>
+<g data-at="k4"><text x="40" y="430">Secured by</text><text x="820" y="430" text-anchor="end">The warehouse</text></g>
+<g data-at="k5"><text x="40" y="514">Current ratio</text><text x="820" y="514" text-anchor="end" hl="k6*">At least 1.5 to 1</text></g>
+<text x="960" y="70" font-weight="500">What the auditor does</text>
+<text data-at="d1" x="960" y="178" hl="d1b">Confirm it with the bank</text>
+<text data-at="d2" x="960" y="262" hl="d2b">Work out the expense</text>
+<text data-at="d3" x="960" y="346" hl="d3b">Current, or noncurrent?</text>
+<text data-at="d4" x="960" y="430" hl="d4b">Look for it in the notes</text>
+<text data-at="d5" x="960" y="514" hl="d5b*">Test the covenant</text>
+--- @who
+# Did somebody __@ti2 approve the loan__?
+[left 38]
+image board 1:1 w=500
+[right]
+big @who The board's minutes
+list plain
+- @w1 New loans
+- @w2 Loans that were __@w2b replaced__
+- @w3 Loans __@w3b paid back early__
 ```
 
-A company has thousands of sales, but it only has a few loans. They're big, and each one comes with a contract. So we read it, and every line gives us something to do. [c1] This is what Panda borrowed. [d1] We don't take Panda's word for it. We ask the bank, and the bank answers us directly. [c2] With the interest rate, [d2] we can work out the expense ourselves. [c3] The due date [d3] tells us if the loan is current. It's due in Year 5, so for now, it isn't. [c4] The warehouse is collateral, [d4] and that belongs in the notes. [c5] And then there's this. Panda has to keep its current ratio at 1.5, or better. That's a covenant. It's a promise to the bank. [hold] Hold on to that one. We'll come back to it. [min] And somebody on the board had to approve this loan, so we look for that in the minutes.
+[pan] Panda Industries makes bamboo furniture, and we're its auditors. It has thousands of sales, but only two loans, and [ti0] they're big. [pn1] One is from its bank, [pn2] and one paid for equipment. [pn3] Each one has [pn4] an agreement. [agr] We read the big one, and [ti1] every line gives us something to do. [k1] This is what Panda borrowed. [d1] To check that, we [d1b] ask the bank. [k2] With the interest rate, [d2] we can [d2b] work out the expense. [k3] The due date tells us [d3] if the loan is [d3b] current. It's due in Year 5, so for now, it isn't. [k4] The warehouse is collateral, [d4] and that belongs [d4b] in the notes. [k5] And Panda has to keep [k6] its current ratio at 1.5, or better. That's a covenant, a promise to the bank, [d5] and we'll [d5b] test that one, too. [who] We also ask if somebody [ti2] approved the loan. The minutes of the board should show [w1] new loans, [w2] the ones that were [w2b] replaced, [w3] and the ones that were [w3b] paid back early.
 
 ## Too much interest (interest)
 
 ```screen
-# Panda paid more interest than its loans explain
-table tight On Panda's list | Months, at 5% | Interest
-- @l1 Bank loan, $2,400,000 | 12 | $120,000
-- @l2 Equipment loan, $800,000 | 6 | 20,000
-- (total) @exp What we expect | | $140,000
-stack max=165000 What Panda recorded: $165,000
-- @rec 140000 $140,000 ;; Expected
-- @gap! green 25000 $25,000 ;; 5% of $500,000
+# Work out __@ti1 what the interest should be__
+table On Panda Industries' list | Months, at 5% | Interest
+- @l1 Bank loan, $2,400,000 | @l1b 12 | @l1c __@m1 $120,000__
+- @l2 Equipment loan, $800,000 | @l2b __@m2 6__ | @l2c __@m3 20,000__
+- (total) @exp __@exp=arrow What we expect__ | | ((@ex2 $140,000))
+--- @rec
+# That is __@ti2=yellow too much__ for two loans
+stack max=165000 What Panda Industries recorded: $165,000
+- @old gray 140000 $140,000 ;; What we expected
+- @gap green 25000 __@ga2 $25,000__ ;; For what?
+eq @sm $25,000 ÷ __@sm2 5%__ | @sm3 = [g:**a $500,000 loan**]
+--- @way
+# __@ti3 Which way__ is the difference?
+cards h=230
+- @wh ![loan] Too much interest ;; __@wh1* A loan that is missing__
+- @wl ![calendar] Too little interest ;; __@wl1* Interest that was not accrued__
 ```
 
-Start with the interest, because it can tell you about a loan that nobody mentioned. Panda gives us a list with two loans on it. [l1] It owed the bank $2,400,000 all year, so at 5%, that's $120,000 of interest. [l2] There's also a loan for some equipment, $800,000, at the same rate. But Panda got that one on July 1, so it's only half a year, and that's $20,000. [exp] We'd expect $140,000. [rec] Panda recorded $165,000. So what's the other $25,000? [pause 1.5] [gap] At 5%, that's what you'd pay in a year on another $500,000. And there's no loan like that on the list. If it had gone the other way, and the interest was too low, we'd ask if Panda forgot to accrue some.
+Start with the interest, because it can tell you about a loan that nobody mentioned. We work out [ti1] what it should be. Panda's list has two loans. [l1] It owed the bank $2,400,000 [l1b] all year, so at 5%, [l1c] that's [m1] $120,000. [l2] The equipment loan is $800,000, at the same rate. But Panda got it on July 1, [l2b] so that's [m2] only half a year, [l2c] and [m3] $20,000. [exp] We'd expect [ex2] $140,000. [rec] Panda recorded $165,000. That's [ti2] too much for these two loans. [old] Our $140,000 explains most of it. [gap] What's the other [ga2] $25,000? [sm] At [sm2] 5%, that's a year's interest on [sm3] another $500,000. And there's no loan like that on the list. [way] So check [ti3] which way the difference goes. [wh] Too much interest can mean [wh1] a loan that's missing. [wl] Too little can mean that the company forgot [wl1] to accrue some.
 
 ## Ask every bank (banks)
 
 ```screen
-# Write to every bank, even one with no loan
-[left 52]
-table Banks Panda used | On the books
+# Write to __@ti1* every bank it used__
+[left 34]
+image postbox 1:1 w=420
+[right]
+table The bank | On the books
 - @b1 Brown Bear Bank | $2,400,000
 - @b2 Cub Finance | 800,000
-- @b3 First Arctic Bank | ==@zero $0==
-[right]
-doc First Arctic Bank ;; Reply to the auditor
+- @b3 First Arctic Bank | @b3 ((@zero=black $0))
+text @only Only __@on2 the payroll account__ is there
+--- @letter
+# First Arctic Bank __@ti2 writes back__
+[left 54]
+doc First Arctic Bank ;; To the auditor
 - @reply Payroll account | $38,000
-- @loan (hl@loan) Loan to Panda | $500,000
-- @rate Interest | 5%
-- @mar Due | March 31, Year 2
+- @loan Loan balance | __@lo2* $500,000__
+- @rate Interest | __@ra2 5%__
+- @mar Due | __@ma2 March 31, Year 2__
+[right]
+image truck-loan 1:1 w=400
+text @nev Some trucks, and a loan, // that were __@nev2=yellow* never recorded__
+text @gave But __@gave2* the interest was__
+--- @am
+# It happens to __@ti3 well-known companies__, too
+logo americanas
+[left 34]
+image supplier-paid 1:1 w=400
+[right]
+list plain
+- @am5 In 2023, it said that its books // had been __@am6=yellow falsified for years__
+- @am1 Banks paid its suppliers, // and it __@am2 owed the banks__, with interest
+- @am3 It had __@am4=yellow* not shown that as debt__
+small @am Supplier finance, in Brazil, // under international standards
+--- @adeb
+# The bank __@ti5* knows what it lent__
+logo americanas
+stack max=27.6 Debt at the end of 2021, in Brazilian reais
+- @r12 gray 12 12.0 billion ;; As first reported
+- @r27 green 15.6 15.6 billion ;; Added in 2023
+note @ask The books can leave a loan out ;; So __@ask2 ask the bank__
+small @adeb Americanas S.A., restated financial statements for 2021 and 2022, November 2023
 ```
 
-So we go looking. We check the payments for interest that went to some other bank, and we look in the minutes again. And we've already sent our letters. Now, who gets one? [b1] The bank that made the big loan, of course, [b2] and the company that lent the money for the equipment. [b3] But we also write to every other bank that Panda used this year, [zero] even if the books say that it doesn't owe that bank anything. Panda has its payroll account at First Arctic Bank. It told us that there's no loan there. [reply] Then the bank writes back. There's the payroll account. [loan] And there's a loan for $500,000, [rate] at 5%, [mar] due in March. Panda bought some trucks with it, and never put the trucks or the loan on its books. But it did record the interest, and that's what gave it away.
+So we look for interest that went to some other bank. And we've written to [ti1] every bank that Panda used this year. [b1] The one that made the big loan, [b2] the one that lent it money for the equipment, [b3] and First Arctic Bank, where the books say that Panda owes [zero] nothing. [only] It only has [on2] its payroll account there. [letter] And here's what First Arctic [ti2] writes back. [reply] There's the payroll account. [loan] And there's a loan, for [lo2] $500,000, [rate] at [ra2] 5%, [mar] due in [ma2] March. Panda bought trucks with it, and [nev] [nev2] never recorded the trucks or the loan. [gave] But it [gave2] did record the interest, and that's what led us here. [am] This happens to [ti3] well-known companies, too. Americanas is a chain of stores in Brazil. [am5] In 2023, the company said that its books had been [am6] falsified for years. [am1] Banks had paid its suppliers, and it [am2] owed the banks, with interest. [am3] But it [am4] hadn't shown that as debt. [adeb] [r12] For 2021, it had first reported 12 billion reais of debt. [r27] When it corrected that, it added almost 16 billion more. [ask] The books can leave a loan out. But [ti5] the bank knows what it lent, so [ask2] ask the bank.
 
 ## Do the math again (ratio)
 
 ```screen
-# Test the covenant with audited numbers
-table | Panda's numbers | Audited numbers
+# Test the covenant with __@ti1* audited numbers__
+table At December 31, Year 1 | Its own numbers | Audited
 - @ca Current assets | $3,300,000 | @ca2 $3,300,000
-- @cl Current liabilities | 2,000,000 | @cl2 2,500,000
-- (total) @r1 Current ratio | 1.65 | @r2! [g:1.32]
-note @min! The contract says at least 1.5 ;; A passing ratio turns into a violation.
+- @cl Current liabilities | 2,000,000 | @cl2 __@cl3 2,500,000__
+- (total) @r1 Current ratio | ((@r1b=black 1.65)) | @r2 ((@r2b 1.32))
+--- @line
+# The line is at __@ti2 1.5__
+svg h=360
+<path class="gr" d="M0 180H1580" /><path d="M790 90V270" stroke="var(--text)" stroke-width="4" />
+<text x="790" y="60" text-anchor="middle" hl="ln1">At least 1.5</text>
+<circle data-at="lp" cx="1264" cy="180" r="15" fill="var(--quiet)" /><text data-at="lp" x="1264" y="250" text-anchor="middle">1.65</text><text data-at="lp" x="1264" y="300" text-anchor="middle" class="ax">Its own numbers</text>
+<circle data-at="lf" cx="221" cy="180" r="15" fill="var(--text)" /><text data-at="lf" x="221" y="250" text-anchor="middle" hl="lf2=yellow*">1.32</text><text data-at="lf" x="221" y="300" text-anchor="middle" class="ax">Audited</text>
+text @did Panda Industries broke the covenant, // and __@did2 it did not know__
 ```
 
-Now, let's go back to that promise. Panda has already checked it for us. [ca] It has $3,300,000 of current assets, [cl] and $2,000,000 of current liabilities. [r1] That's a ratio of 1.65, so it passes. But we don't rely on the client's math. We do our own, with the audited numbers. [ca2] The current assets are fine. [cl2] But the loan we just found is due in March. It's a current liability, so there's really $2,500,000 of those. What does that do to the ratio? [pause 2] [r2] It's 1.32. [min] The contract says 1.5. So Panda broke its promise, and it didn't even know.
+Now back to that promise. Panda has already tested it for us. [ca] At December 31, it has $3,300,000 of current assets, [cl] and $2,000,000 of current liabilities. [r1] That's [r1b] 1.65, so it passes. But we don't use the client's numbers for this. We use [ti1] audited numbers. [ca2] The current assets are fine. [cl2] But the truck loan is due in March, so it's [cl3] another $500,000 of current liabilities. [r2] Now the ratio is [r2b] 1.32. [line] And the line in the contract is at [ti2] [ln1] 1.5. [lp] Panda thought that it was above, [lf] and it was [lf2] below. [did] So Panda broke its promise to the bank, and [did2] didn't even know.
 
 ## The whole loan moves (moves)
 
 ```screen
-# The bank can ask for all of it now
-columns h=360 $
-- @c1 On Panda's draft | 2,000,000
-- @c2 With the missing loan | 2,500,000
-- @c3 green With the big loan, too | 4,900,000
-note @gc What if the bank does ask? ;; Then going concern is a question, too.
-```
-
-Here's why it matters. Under this contract, once Panda breaks the covenant, the bank can demand its money back. All of it, right away. So look at current liabilities. [c1] Panda's draft had $2,000,000. [c2] With the missing loan, it's $2,500,000. [c3] And now the big loan moves over too, and it's $4,900,000. It doesn't matter that Panda never missed a payment, or that the loan isn't due until Year 5. If the lender can ask for the money now, it's current. [gc] And if the bank did ask, could Panda pay? That's a question about going concern, and we'd have to think about that, too.
-
-## What could save it (waiver)
-
-```screen
-# A waiver has to last more than a year
-timeline 0..15 pad=190
-- @ye 0 December 31, // Year 1
-- @yr 12 December 31, // Year 2
-- @short span row=1 gray 0..9 To September 30, Year 2: still current
-- @long span row=2 green 0..14 To the end of February, Year 3: noncurrent
-[left 50]
-note @g A grace period can work ;; If a cure within it is probable
+# Now the bank __@ti1=yellow can ask for all of it__
+[left 38]
+image call-loan 1:1 w=500
 [right]
-note @no A promise is not enough ;; Neither is a note about it
+big @ban The loan is __@th2* current__
+list
+- (x@n1) @n1 It __@n1b never missed a payment__
+- (x@n2) @n2 It is __@n2b not due until Year 5__
+text @nei Neither one __@ne2 matters now__
+--- @col
+# Current liabilities, __@ti2 three times__
+columns h=420 $
+- @c1 On its own books | 2,000,000
+- @c2 With the truck loan | 2,500,000
+- @c3 green With the big loan, too | 4,900,000
+text @one One small loan __@one2* moved the big one__
+--- @gc
+# If the bank asks, __@ti3=yellow can it pay__?
+[left 38]
+image coins-down 1:1 w=500
+[right]
+big @gc The $2,400,000 loan
+list plain
+- @gd1 Planned for __@gd2 Year 5__
+- @gd3 The bank may want it __@gd4=yellow this year__
+text @gg So look at __@gc2* going concern__, too
 ```
 
-Is there any way for Panda to keep that loan out of current? There are two. The first is a waiver. The bank gives up its right to demand the money. But look at how long it lasts. [ye] You count from the balance sheet date, [yr] and it has to be more than a year. [short] Say that the bank waives it until September 30. That sounds generous, but it's nine months, so the loan is still current. [long] If the bank waives it until the end of February, Year 3, that's fourteen months, and the loan can stay where it was. [g] The other way is a grace period. The contract has to have one, and it has to be probable that Panda will fix the problem before it runs out. [no] What doesn't work is Panda's plan to do better, or a careful explanation in the notes.
+Why does that matter so much? Once the covenant is broken, the bank can [ti1] ask for all of its money back. [ban] And if it can ask for it now, the loan is [th2] current. [n1] Panda [n1b] never missed a payment. [n2] And the loan isn't [n2b] due until Year 5. [nei] But [ne2] neither one matters now. [col] So look at the current liabilities, [ti2] three times. [c1] On Panda's own books, they were $2,000,000. [c2] With the truck loan, they're $2,500,000. [c3] And with the big loan, they're $4,900,000. [one] One small loan that Panda left out has [one2] moved one that's almost five times its size. [gc] And if the bank does ask for its money, [ti3] can Panda pay? [gd1] It was planning to pay in [gd2] Year 5, [gd3] and now the bank may want it [gd4] this year. [gg] So we have to think about [gc2] going concern, too.
 
-## And equity? (equity)
+## What can keep it noncurrent (waiver)
 
 ```screen
-# Panda sold new shares: follow the papers
-svg h=330
-<trail y="190" stops="e1 210, e2 630, e3 1050, e4 1470" />
-<g data-at="e1"><icon name="gavel" x="210" y="100" size="52" /><text class="sm" x="210" y="254" text-anchor="middle">Board minutes</text><text class="sm ax" x="210" y="302" text-anchor="middle">Approved?</text></g>
-<g data-at="e2"><icon name="scroll-text" x="630" y="100" size="52" /><text class="sm" x="630" y="254" text-anchor="middle">Articles</text><text class="sm ax" x="630" y="302" text-anchor="middle">Enough shares?</text></g>
-<g data-at="e3"><icon name="landmark" x="1050" y="100" size="52" /><text class="sm" x="1050" y="254" text-anchor="middle">Bank statement</text><text class="sm ax" x="1050" y="302" text-anchor="middle">Paid for?</text></g>
-<g data-at="e4"><icon name="mail" x="1470" y="100" size="52" /><text class="sm" x="1470" y="254" text-anchor="middle">Transfer agent</text><text class="sm ax" x="1470" y="302" text-anchor="middle">How many now?</text></g>
-note @agent Ask the transfer agent directly ;; It is independent, so its answer is strong evidence.
+# Two ways out, and __@ti0 the first is a waiver__
+[left 38]
+image waiver-letter 1:1 w=500
+[right]
+big @wai A waiver
+list plain
+- @wa1 The bank __@wa2* gives up its right__ // to ask for the money now
+- @wa3 In writing, and __@wa4* for how long__?
+--- @tim
+# A waiver has to last __@ti1* more than a year__
+timeline -1..15.4 pad=0
+- @ye year gray -1..0
+- @ye year gray 0..12 Year 2
+- @yr year gray 12..15.4 Year 3
+- @ye 0 w=300 __@ye2 December 31__ ;; Year-end
+- @yr 12 w=300 __@yr2 December 31__ ;; One year later
+- @wsh span gray 0..9 To September 30: __@sh2=yellow* still current__
+- @lng span green row=2 0..14 To the end of February: __@ln2* noncurrent__
+--- @ways
+# What works, and __@ti2=yellow what doesn't__
+cards h=230
+- @g1 ![letter] A waiver ;; For __@g1b* more than a year__
+- @g2 ![calendar] A grace period ;; If it is __@g2b* probably fixed__ in time
+- @g3 ![handshake] A promise to do better ;; __@g3b=yellow* Still current__
 ```
 
-Equity works the same way. There are only a few transactions, and each one leaves papers behind. Say that Panda sold some new shares this year. [e1] Did the board approve that? It's in the minutes. [e2] Was Panda allowed to issue that many? The articles of incorporation say how many shares are authorized. [e3] Did the money really come in? We trace it to the bank statement. [e4] And how many shares are outstanding now? If Panda uses a transfer agent, [agent] we ask the agent to tell us. It keeps the shareholder records, and it isn't part of Panda, so that's some of the best evidence we can get.
+Can Panda keep the big loan noncurrent? There are two ways, and [ti0] the first is a waiver. [wai] [wa1] The bank [wa2] gives up its right to ask for the money now. [wa3] So read the bank's letter, and see [wa4] how long it's good for. [tim] It has to last [ti1] more than a year, [ye] counted from [ye2] the balance sheet date, [yr] so past [yr2] the next December 31. [wsh] Say that the bank waives it until September 30. That's nine months, so the loan is [sh2] still current. [lng] And if it's the end of February, in Year 3? That's fourteen months, so it's [ln2] noncurrent. [ways] So [g1] a waiver works when it's for [g1b] more than a year. [g2] The second way is a grace period in the contract, when it's [g2b] probable that Panda will fix the problem before it runs out. [g3] And [ti2] what doesn't work is a promise to do better. With only that, the loan is [g3b] still current.
 
-## Before you answer (recap)
+## A short loan that becomes a long one (refi)
+
+```screen
+# Trading a short loan __@ti1 for a long one__
+[left 38]
+image note-swap 1:1 w=500
+[right]
+big @griz Grizzly Inc. owes $1,000,000
+list plain
+- @due1 Due __@due2 March 1, Year 2__: current
+- @int It has to __@int2* mean to__ refinance
+- @abl And __@abl2* show that it can__, before its // statements are issued
+--- @two
+# How does it __@ti2 show that it can__?
+buckets h=190
+- @t1 ![shares] It does it ;; After the balance sheet date
+  - @t1a It __@t1b* borrows long-term__, // or sells shares
+- @t2 ![contract] It signs an agreement
+  - @t2a The lender __@t2b* can pay__
+  - @t2c The lender __@t2d* cannot cancel__
+  - @t2e It lasts __@t2f* more than a year__
+--- @ex
+# It signs __@ti3 an $800,000 agreement__
+stack max=1000000 Grizzly Inc.'s note, at December 31, Year 1
+- @s8 green 800000 __@s8b $800,000__ ;; Noncurrent
+- @s2 gray 200000 __@s2b $200,000__ ;; Current
+note @own If it pays the note with its own cash first ;; And borrows later, __@own2=yellow* all of it stays current__
+```
+
+Sometimes it works the other way, and a loan that's due soon [ti1] isn't current. Grizzly Inc. [griz] owes $1,000,000, [due1] and it's due on [due2] March 1. But it wants to replace it with a long-term loan. [int] It has to really [int2] mean to, [abl] and it has to [abl2] show that it can, before its statements are issued. [two] And [ti2] how does it show that? [t1] One way is to do it. [t1a] After year-end, it [t1b] borrows the long-term money, or sells shares. [t2] The other way is to sign an agreement. [t2a] The lender has to be [t2b] able to pay, [t2c] it [t2d] can't be free to cancel, [t2e] and the agreement has to last [t2f] more than a year from the balance sheet date. [ex] In January, Grizzly signs one, for up to [ti3] $800,000. [s8] So [s8b] $800,000 is noncurrent, [s2] and the other [s2b] $200,000 stays current. [own] But if it pays the note from its own cash first, and borrows later, [own2] all of it stays current.
+
+## The papers behind equity (equity)
+
+```screen
+# Equity: __@ti1 follow the papers__
+svg h=330
+<trail y="190" stops="e1 190, e2 590, e3 990, e4 1390" />
+<g data-at="e1"><icon name="gavel" x="190" y="100" size="56" /><text x="190" y="256" text-anchor="middle" hl="e1b">Board minutes</text><text x="190" y="306" text-anchor="middle" class="ax">Approved?</text></g>
+<g data-at="e2"><icon name="scroll-text" x="590" y="100" size="56" /><text x="590" y="256" text-anchor="middle" hl="e2b">Articles</text><text x="590" y="306" text-anchor="middle" class="ax">Enough shares?</text></g>
+<g data-at="e3"><icon name="landmark" x="990" y="100" size="56" /><text x="990" y="256" text-anchor="middle" hl="e3b">Bank statement</text><text x="990" y="306" text-anchor="middle" class="ax">Paid for?</text></g>
+<g data-at="e4"><icon name="mail" x="1390" y="100" size="56" /><text x="1390" y="256" text-anchor="middle" hl="e4b*">Transfer agent</text><text x="1390" y="306" text-anchor="middle" class="ax">How many now?</text></g>
+note @inda Ask the transfer agent directly ;; It __@indb keeps the records__, and it is __@indc* not part of the company__
+--- @div
+# How much is __@ti2 the dividend__?
+[left 38]
+image shareholders 1:1 w=480
+[right]
+table Polar Inc. |
+- @q1 Shares issued | 600,000
+- @q2 Its own, in treasury | __@q2b=yellow (50,000)__
+- @q3 Shares outstanding | 550,000
+- (total) @q4 At $0.40 a share | ((@q4b $220,000))
+--- @liab
+# When does it __@ti3 become a liability__?
+timeline -2..3 pad=0
+- @liab year gray -2..0 Year 1
+- @liab year gray 0..3 Year 2
+- @t10 -0.7 w=360 __@t10b* December 10__ ;; The board declares it
+- @t15 0.5 w=360 __@t15b January 15__ ;; It is paid
+text @lb The day the board __@lb2* declares it__, so it is a liability at year-end
+text @re A loan agreement may __@re2* limit dividends__: check it, and check the note
+```
+
+Equity is audited the same way. Each change [ti1] leaves papers. Say that Panda sold some new shares. [e1] Did the board approve that? Read [e1b] the minutes. [e2] Was it allowed to sell that many? [e2b] The articles of incorporation say. [e3] Did the money come in? Look at [e3b] the bank statement. [e4] And how many shares are out there now? If there's [e4b] a transfer agent, ask the agent. [inda] It [indb] keeps the records, and it [indc] isn't part of the company. [div] With [ti2] dividends, you do the math. [q1] Polar Inc. has issued 600,000 shares, [q2] but [q2b] 50,000 are treasury shares, and those get no dividend. [q3] So 550,000 shares, [q4] at 40 cents each, is [q4b] $220,000. [liab] And [ti3] when does Polar owe it? [t10] The board declared it on [t10b] December 10, [t15] and it's paid in [t15b] January. [lb] It's a liability from the day that the board [lb2] declares it, so it's on the balance sheet at year-end. If the board had waited until January, it wouldn't be. [re] And look at the loan agreement again. Some of them [re2] limit dividends, and the notes should say so.
+
+## All of it on one screen (recap)
 
 ```screen
 # Read it, confirm it, and work it out
 recap
-- @r1 Read the contract | Every line is something to test
-- @r2 Compare the interest | Too much can mean a missing loan
-- @r3 Write to every bank it used | Even one with no loan
-- @r4 Recompute the covenant | With audited numbers
-- @r5 A broken covenant | Current, unless waived over a year
+- @x1 :file-text: The contract | Test __@z1* every line__
+- @x2 :percent: The interest | Too much can mean __@z2* a missing loan__
+- @x3 :mail: The letters | __@z3* Every bank it used__, even with no loan
+- @x4 :calculator: The covenant | Work it out from __@z4* audited numbers__
+- @x5 :triangle-alert: If it is broken | Current, unless __@z5* waived for more than a year__, // or __@z6* probably fixed__ in a grace period
+- @x6 :scroll-text: Equity | Minutes, articles, cash, and __@z7* the transfer agent__
 ```
 
-[r1] Read the contract, and test every line. [r2] Compare the interest with the loans that you know about. If there's too much, look for one that you don't. [r3] Write to every bank that the company used. [r4] Work out the covenant from the audited numbers. [r5] And if it's broken, the debt is current, unless the bank waives it for more than a year, or a grace period will probably cover it.
-
-## One from the book (question)
-
-Here's one from the book. Bear Co. used four banks this year, and two of them made it loans. The auditor wants to know if there's a loan that Bear left out. For each choice, ask where the auditor starts. Is it with something that Bear recorded, or somewhere outside of the books? [stop] Stop the video here, and work it out. [pause 8]
-
-## The answer (answer)
-
-```screen
-# Start outside the debt on the books
-[left 42]
-table If you start from | A missing loan
-- @a The recorded debt | Never comes up
-- @b Every bank it used | ==@b+0.6 Can come up==
-[right]
-answers
-- @ok Confirming loans with every... ;; It includes the two with no loan
-- @x1 Agreeing the schedule... ;; Both leave out the same loan
-- @x2 Vouching recorded loan... ;; It starts with a recorded loan
-- @x3 Recalculating discount... ;; It tests bonds we know about
-```
-
-If a loan isn't on the books, [a] then nothing that starts from the books will find it. [b] You have to ask somebody outside. [ok] So the auditor confirms loans with all four banks, and that includes the two that Bear says it doesn't owe. [x1] You can agree the list of loans to the ledger, and it'll agree perfectly, because the loan is missing from both. [x2] Vouching starts with a loan that's already recorded, so that only shows it was real. [x3] And working out the discount on Bear's bonds is worth doing, but it's a test of the bonds that we know about.
+So here's all of it. [x1] Read the contract, and test [z1] every line. [x2] Compare the interest with the loans you know about. Too much can mean [z2] a missing loan. [x3] Write to [z3] every bank that the company used. [x4] Work out the covenant from [z4] audited numbers. [x5] If it's broken, and the lender can ask for its money, the debt is current, unless it's [z5] waived for more than a year, or [z6] probably fixed in a grace period. [x6] And for equity, follow the minutes, the articles, and the cash, and ask [z7] the transfer agent.
 
 ## Where to go next (outro)
 
-So read the contract, and then do the math yourself. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you review a memo on a company's debt and equity. [next] In the next video, we'll audit a number that nobody can look up, because it hasn't happened yet. [date] See you there.
+So read the contract first, and then do the math yourself. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll audit a number that nobody can look up, because it hasn't happened yet. [date] See you there.
