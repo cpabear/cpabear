@@ -194,7 +194,7 @@ svg h=960
 <picture name="insurance" x="210" y="890" width="190" height="175" /><text x="340" y="820">Insurance</text>
 ```
 
-<Logos of="nvidia" />
+<RealExample logos="nvidia" title="Cash in the bank, and chips that have to sell" />
 
 NVIDIA's balance sheet at January 25, 2026, has two numbers to place on that scale. It had \$10.6 billion of cash and cash equivalents, and a bank can tell the auditor whether that is there. It also had \$21.4 billion of inventory, and what that is worth depends on how many of its chips people will still want. NVIDIA's auditor made the estimate the only critical audit matter in its report, because of the "significant auditor judgment, subjectivity, and effort" that it took ([Form 10-K for fiscal 2026](https://investor.nvidia.com/files/doc_financials/2026/q4/10K-NVDA.pdf)). The report does not use the words inherent risk, but uncertainty, subjectivity, and change are all there.
 
@@ -433,7 +433,7 @@ The auditor lowers detection risk by changing the **nature**, **timing**, and **
 | **Timing** | At or near the balance sheet date | Interim testing may be acceptable |
 | **Extent** | Larger samples, more items tested | Smaller samples |
 
-<Logos of="disney" />
+<RealExample logos="disney" title="How fast a show becomes an expense" />
 
 The procedure also has to fit what could go wrong. Disney turns much of the cost of its shows and movies into expense as people watch them, so it has to project how much each group of titles will be watched, and when. In fiscal 2026, that expense was about \$6.6 billion for content that it produced and that mostly earns money as a group. Its auditor compared the pattern of the expense with how people had watched similar titles, recalculated a sample, tested Disney's controls over the projections, and tested that the viewing data was complete and accurate ([Form 10-K for fiscal 2026](https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf)).
 
@@ -441,7 +441,7 @@ Detection risk can never be zero. Sampling, the choice of procedures, and human 
 
 **Example:** Panda Industries licenses its products under contracts with variable consideration. Inherent risk for revenue is high (complexity and subjectivity), and the auditor does not plan to rely on controls, so control risk is at the maximum. With RMM high, the auditor sets detection risk low: it reads and recalculates revenue contract by contract (nature), concentrates the work at year-end (timing), and tests a larger sample of contracts (extent).
 
-<Logos of="compass-minerals" />
+<RealExample logos="compass-minerals" title="Weak controls, so larger samples" />
 
 An auditor's report can show the same reasoning. Compass Minerals sells the salt that goes on icy roads. For fiscal 2025, it reported that its internal control over financial reporting was not effective, and the weak controls touched almost every account. Its auditor still had to audit the financial statements, so it "increased the number of sample selections compared to what we would have otherwise made" if the controls had worked ([Form 10-K for fiscal 2025](https://s22.q4cdn.com/834578860/files/doc_financials/2025/ar/Fiscal-2025-Form-10-K.pdf)). Its opinion on the statements was clean, and its opinion on the controls was adverse. The report does not name the audit risk model, but the logic is the same: control risk went up, so detection risk had to come down.
 

@@ -157,7 +157,7 @@ A loss contingency is **accrued** (recognized as a liability and an expense) whe
 
 If a loss is probable but cannot be reasonably estimated, or if it is only reasonably possible, the contingency is **disclosed** in the notes but not accrued. The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range of loss, or states that an estimate cannot be made.
 
-<Logos of="3m" />
+<RealExample logos="3m" title="Lost trials, and still no liability" />
 
 Being sued is not enough for an accrual, and neither is losing a trial. At the end of 2021, 3M faced claims that earplugs it had sold to the military were defective, and it had already lost some trials. It had recorded no liability, because it believed that any liability was "not probable and reasonably estimable at this time" ([Form 10-K for 2021](https://www.sec.gov/Archives/edgar/data/66740/000006674022000010/R26.htm)). In the second quarter of 2022, it recorded a charge of \$1.2 billion. In August 2023, it settled for \$6.0 billion, to be paid through 2029, and it recorded another \$4.2 billion that quarter ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/66740/000006674024000016/R28.htm)).
 
@@ -223,7 +223,7 @@ stack max=500000 Counsel names $350,000 as the most likely
 
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
 
-<Logos of="microsoft" />
+<RealExample logos="microsoft" title="One amount accrued, another disclosed" />
 
 Microsoft's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R24.htm) gives both kinds of number in two sentences. At June 30, 2026, it had accrued \$553 million for its legal matters, and it disclosed that losses of up to about \$400 million more than that were reasonably possible.
 
@@ -636,7 +636,7 @@ Dr. Cash[a] 27,000
 
 Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, credit guarantee fee income), and it discloses the \$900,000 maximum potential payment.
 
-<Logos of="ford" />
+<RealExample logos="ford" title="The most it could pay, and what is on the books" />
 
 The two numbers can be very far apart. At December 31, 2025, the most that Ford could have had to pay on its financial guarantees was \$5.4 billion, and the liability on its books for guarantees and limited indemnities was \$92 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R133.htm)).
 

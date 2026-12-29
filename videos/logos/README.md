@@ -1,6 +1,6 @@
 # Companies' logos
 
-The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, over the paragraph that tells the example (see Companies' logos in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
+The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, in the heading of the example (see Real examples in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
 
 ## Disclaimer
 
@@ -8,7 +8,7 @@ The logos of the real companies that the videos and the chapters talk about. A s
 - **Whose they are.** Names, logos, and trademarks belong to their owners. Neither of this repository's licenses covers them ([LICENSE](../../LICENSE), [LICENSE-CONTENT](../../LICENSE-CONTENT)). Before you reuse a file from here, look at its owner's own rules.
 - **What they do not mean.** CPA Bear is not affiliated with, sponsored by, or endorsed by any of these companies or organizations.
 
-The website says the same on its [license page](https://cpabear.com/license#other-companies-names-and-logos), and in the note beside each logo in the textbook. The words are in `apps/web/src/pages/license.md` and `apps/web/src/components/Logos`, so change them together.
+The website says the same on its [license page](https://cpabear.com/license#other-companies-names-and-logos), and in the note beside each logo in the textbook. The words are in `apps/web/src/pages/license.md` and `apps/web/src/components/RealExample`, so change them together.
 
 ## The files
 

@@ -573,7 +573,7 @@ A weakness in a GITC is **pervasive** within the applications it covers. If prog
 
 :::
 
-<Logos of="costco" />
+<RealExample logos="costco" title="Weak IT controls, and an adverse opinion" />
 
 Costco's annual report for fiscal 2018 shows how far such a weakness reaches. In October 2018, the company [told investors](https://s201.q4cdn.com/287523651/files/doc_news/2018/10/costco-wholesale-corporation-reports-fourth-quarter-and-10.pdf) that some of its IT general controls had not worked, "in the areas of user access and program change-management," and that no misstatements had been identified. Its auditor gave the financial statements a clean opinion, but its opinion on internal control was [adverse](https://www.sec.gov/Archives/edgar/data/0000909832/000090983218000013/cost10k9218.htm). The controls in the business processes that depended on those systems, automated and manual alike, were ineffective, too.
 

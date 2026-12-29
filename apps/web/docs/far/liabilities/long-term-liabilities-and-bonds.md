@@ -338,7 +338,7 @@ Dr. Debt issue costs[cl]       12,000
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
 
-<Logos of="apple" />
+<RealExample logos="apple" title="A bond discount, and the banks' fee" />
 
 Bond prices are quoted as a percentage of face value. On April 30, 2013, Apple sold \$3 billion of 30-year bonds [at 99.418% of face](https://www.sec.gov/Archives/edgar/data/320193/000119312513191849/d527270d424b2.htm), or about \$2,982.5 million, so the discount was about \$17.5 million. The banks that sold the bonds kept \$21 million more, which left Apple with about \$2,961.5 million. The banks' fee is called an "underwriting discount", but it is an issue cost, not part of the bond discount. Under current GAAP, both are deducted from the debt.
 
@@ -637,7 +637,7 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for more than one year from the balance sheet date.
 2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is probable that the borrower will cure it within that period.
 
-<Logos of="irobot" />
+<RealExample logos="irobot" title="A waiver that did not last long enough" />
 
 A waiver of a few weeks is not enough. In March 2025, the auditor's report on iRobot, which makes the Roomba, raised doubt about its ability to continue as a going concern, and that broke a covenant of its term loan. The lenders waived the breach, but only until May 6, 2025. In its next balance sheet, at March 29, 2025, iRobot [moved the whole loan to current liabilities](https://www.sec.gov/Archives/edgar/data/1159167/000115916725000051/irbt-20250329.htm), and the total of its current liabilities went from about \$218 million three months earlier to about \$428 million:
 
@@ -882,7 +882,7 @@ If the change is not a TDR, ASC 470-50 asks whether the new terms are **substant
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
 
-<Logos of="amc" />
+<RealExample logos="amc" title="A theater chain's debt exchange" />
 
 One exchange can have both answers. In 2020, the movie theater chain AMC exchanged old notes for new ones due in 2026 and [judged the change lender by lender](https://www.sec.gov/Archives/edgar/data/1411579/000155837022002577/R17.htm). For about \$1.8 billion of the old notes, AMC was in financial difficulty and the lenders granted a concession, so that part was a troubled debt restructuring. The other \$235 million or so was not, and its cash flows changed by less than 10% in present value, so that part was a modification. AMC recognized no gain on either. In the restructuring, about \$1.3 billion of new notes took the place of the \$1.8 billion, but a smaller principal is not a gain by itself.
 
@@ -1054,7 +1054,7 @@ A liability is extinguished only when the debtor pays the creditor and is reliev
 
 **Convertible bonds** let the holder exchange the bonds for a fixed number of the issuer's common shares. For most convertible debt, the issuer records the entire proceeds as a single liability, exactly like ordinary bonds. (The main exceptions are a conversion feature that must be separated as a derivative and debt issued at a substantial premium.) When holders convert under the original terms, the issuer moves the carrying amount of the debt, including any unamortized discount or premium, into equity. **No gain or loss** is recognized.
 
-<Logos of="gamestop" />
+<RealExample logos="gamestop" title="Convertible notes that pay no interest" />
 
 Investors accept a lower rate in return for the right to convert, sometimes no interest at all. In 2025, GameStop borrowed \$4.2 billion with convertible notes that [pay no regular interest](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R22.htm). Its [balance sheet](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R3.htm) at January 31, 2026, shows about \$4.16 billion of long-term debt: all of the money borrowed, less only the unamortized issue costs. None of it went to equity for the right to convert.
 

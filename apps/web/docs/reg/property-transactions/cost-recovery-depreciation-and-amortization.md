@@ -34,7 +34,7 @@ Land is never depreciable.
 
 > **Example:** Polar Co. buys office furniture for \$70,000 and a warehouse for \$500,000. The furniture is 7-year property, and the warehouse is 39-year property.
 
-<Logos of="amazon" />
+<RealExample logos="amazon" title="Useful lives in the books, not in the tax law" />
 
 The class comes from the law, not from how long the taxpayer expects an asset to last. Financial statements work the other way. On January 1, 2024, Amazon decided that its servers would last six years rather than five, which cut its depreciation for 2024 by \$3.2 billion. A year later, it went back to five years for some of them, because technology was moving faster, and that added \$1.4 billion to its depreciation for 2025. Those are the numbers in its financial statements, from its [2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) and [2025](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) annual reports. For tax, a computer is 5-year property whatever its owner expects.
 
@@ -366,7 +366,7 @@ Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA ad
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
 
-<Logos of="amazon" />
+<RealExample logos="amazon" title="The year the 100% rate came back" />
 
 With no limit, bonus depreciation matters most to the companies that buy the most. Amazon paid \$12.3 billion of income taxes worldwide, after refunds, in 2024 and \$8.3 billion in 2025, the year the 100% rate came back, and its [2025 annual report](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) says that the new law "significantly decreased our cash taxes in 2025." The law changed other rules too, so bonus depreciation is not the whole of the difference.
 

@@ -30,7 +30,7 @@ stack max=8000000 The class action: a probable loss of up to $8,000,000
 - (hatch) 5000000 $5,000,000 ;; In the notes, as a possible additional loss
 ```
 
-<Logos of="crowdstrike, delta" />
+<RealExample logos="crowdstrike, delta" title="A lawsuit whose loss could not be estimated" />
 
 A loss that is only reasonably possible looks different. In July 2024, a faulty update from CrowdStrike, a security software company, crashed computers around the world, and Delta Air Lines sued it that October. At October 31, 2026, the case was still open. CrowdStrike's [note on the lawsuits](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/R18.htm) over the incident said that a loss was reasonably possible and that "it is not possible to estimate the amount of any loss." An auditor does not have to know how such a case will end. The auditor checks that the note tells readers what is known, and that management has not described a probable loss as only a possible one.
 
@@ -357,7 +357,7 @@ The auditor can rely on a lawyer's evaluation that a loss is remote only when th
 
 The management representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the financial statements, and that they have been accounted for and disclosed in accordance with the framework. The representations **supplement** the lawyer's response; they do not replace it. Management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
 
-<Logos of="healthcare-services-group" />
+<RealExample logos="healthcare-services-group" title="Letters that did not match what management said" />
 
 When the two do not match, the mismatch is what the auditor follows up. The [SEC found](https://www.sec.gov/files/litigation/admin/2021/33-10967.pdf) that in June 2015, Healthcare Services Group agreed to the outline of a settlement, for up to \$8 million, with workers who had sued over their pay. Its lawyers' letters told the auditor of settlement talks, and the auditor's papers recorded management saying that nothing significant had changed. The company accrued nothing and reported \$0.23 a share for the quarter. With the settlement, it would have been \$0.17. In August 2021, it paid \$6 million to settle, without admitting or denying the findings.
 

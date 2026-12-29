@@ -187,7 +187,7 @@ $$\text{Income elasticity of demand} = \frac{\%\ \text{change in quantity demand
 
 It is positive for **normal goods**, which people buy more of as their income rises, and greater than 1 for luxuries, whose sales swing more than income does. It is negative for **inferior goods**, which people buy less of as their income rises, such as store-brand groceries.
 
-<Logos of="winnebago" />
+<RealExample logos="winnebago" title="Motor homes in a recession" />
 
 The recession of 2008 and 2009 shows how far apart two companies can be. Winnebago makes motor homes, which people buy when they have money to spare. Its revenue fell 76% from fiscal 2007 to fiscal 2009 ([Form 10-K for fiscal 2009](https://www.sec.gov/Archives/edgar/data/0000107687/000089710109002143/wgo094796_10k.htm)):
 
@@ -205,7 +205,7 @@ columns h=380 max=1000 lines=1
 - 2009 | 212
 ```
 
-<Logos of="dollar-tree" />
+<RealExample logos="dollar-tree" title="Household basics in the same recession" />
 
 Dollar Tree sells household basics at low prices. In its [fiscal 2009](https://corporate.dollartree.com/_assets/_f62ce33f0e49f98e68424b06444b5b94/dollartreeinfo/db/893/7741/annual_report/2dbd075a-ade5-4e06-9cfa-d66575cb083a.pdf), sales at its existing stores rose 7.2%, and it wrote of "increases in the demand for basic, consumable products". So one economy brought two companies different risks. At Winnebago, they were in unsold inventory and a plant being closed. At Dollar Tree, they were those of fast growth.
 
@@ -366,7 +366,7 @@ svg h=880
 
 **Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
 
-<Logos of="peloton" />
+<RealExample logos="peloton" title="From slow sales to an inventory reserve" />
 
 Peloton, which sells exercise bikes, shows a business risk on its way into the statements. In the year ended June 30, 2022, its revenue fell 11%, but its inventory rose 18%, to about \$1.1 billion. The company added \$222 million to its inventory reserves for "excess inventory we do not expect to sell above cost" ([Form 10-K](https://www.sec.gov/Archives/edgar/data/1639825/000163982522000117/pton-20220630.htm)). The business risk is that people stop buying bikes. The risk of material misstatement is that the bikes in the warehouse are carried at more than they will bring, which is a matter of valuation. An auditor who follows the business sees it before opening the ledger.
 

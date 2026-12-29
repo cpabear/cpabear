@@ -355,7 +355,7 @@ The income tax note explains the gap between the statutory rate and the company'
 - Income (or loss) from continuing operations before tax, split between **domestic and foreign**
 - Income tax expense from continuing operations, split among **federal, state, and foreign**
 
-<Logos of="cvs-health" />
+<RealExample logos="cvs-health" title="Income taxes paid, by who received them" />
 
 CVS Health adopted these rules for 2025. Its [Form 10-K](https://s206.q4cdn.com/752775519/files/doc_financials/2025/q4/2025-Form-10-K.pdf) shows \$2,166 million of income taxes paid as one line in the statement of cash flows. The income tax note splits the same \$2,166 million by who received it:
 
@@ -432,7 +432,7 @@ Public entities report information about their **operating segments** under ASC 
 
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
-<Logos of="under-armour" />
+<RealExample logos="under-armour" title="A plane leased from the chief executive's company" />
 
 For example, Under Armour's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/0001336917/000133691726000073/R27.htm) says that it leases an aircraft from an entity that its president and chief executive officer controls, that the lease payments were \$1.6 million in the year ended March 31, 2026, and that the company determined the payments were at fair market lease rates.
 
@@ -550,7 +550,7 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 >
 > Approximately 35% of the Company's revenue for the year ended December 31 was derived from a single customer. As of December 31, the accounts receivable balance due from this customer was \$420,000. The loss of this customer would have a material adverse effect on the Company's operations.
 
-<Logos of="mattel, walmart, target, amazon" />
+<RealExample logos="mattel, walmart, target, amazon" title="Three customers, 42% of sales" />
 
 Mattel, the maker of Barbie and Hot Wheels, has a note like this one. In 2025, three customers, Walmart, Target, and Amazon, accounted for 42% of its worldwide net sales. The note names each one and its amount, about \$1.08 billion, \$0.63 billion, and \$0.52 billion, respectively ([Form 10-K for 2025](https://s21.q4cdn.com/605014885/files/doc_financials/2025/q4/1b590871-218d-4229-871d-1df3ea2858a6.pdf), Note 14). None of the three is a related party just because it buys so much.
 

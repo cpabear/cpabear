@@ -322,7 +322,7 @@ timeline 0..3 pad=0
 - 2.5 ^ By Wednesday ;; No copy? The auditor sends the report to the SEC itself
 ```
 
-<Logos of="kpmg" />
+<RealExample logos="kpmg" title="An auditor's letter under Section 10A" />
 
 Letters like this are rare. On February 2, 2004, KPMG, the auditor of Lancer, a small public company that sold drink equipment, [wrote to its board](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d1.htm) under Section 10A. It said that likely illegal acts had come to its attention, that their effect on the statements would be material, and that Lancer "has not taken timely and appropriate remedial actions." It resigned in the same letter and reminded Lancer that it had one business day to notify the SEC. Lancer's audit committee [said that it did so the next day](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d3.htm), and the company said that its accounting was appropriate. The letter was KPMG's conclusion, not a court's.
 
@@ -395,7 +395,7 @@ stack max=900000
 - (hatch) 600000 Up to $600,000 more ;; Disclose it in the notes
 ```
 
-<Logos of="walmart" />
+<RealExample logos="walmart" title="From an investigation to a liability" />
 
 This is how a law without a direct effect reaches the statements. Walmart was investigated for years over payments abroad and the U.S. law against bribing foreign officials. In November 2017, it said that it could now "[reasonably estimate a probable loss](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-17-000075/0000104169-17-000075.pdf)," and it recorded a liability of \$283 million. In June 2019, it settled for [a little more than \$282 million](https://www.sec.gov/news/press-release/2019-102).
 

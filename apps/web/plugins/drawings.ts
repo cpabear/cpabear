@@ -11,7 +11,7 @@
 // The pictures: the videos' own, in videos/, so there is one copy of each. A
 // build takes along those that a chapter shows, to /img/drawings, and the dev
 // server serves them all. The companies' logos over the real examples
-// (remark-logos.ts) go the same way.
+// (remark-real-examples.ts) go the same way.
 
 import { copyFile, mkdir, readdir, readFile } from "node:fs/promises";
 import path from "node:path";
@@ -20,7 +20,7 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 import type { Root } from "postcss";
 
 import { bookValue } from "@cpabear/core/drawing/still";
-import { logosIn } from "./remark-logos";
+import { logosIn } from "./remark-real-examples";
 import { drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
 
 const SHARED = /[\\/]packages[\\/]core[\\/]src[\\/]drawing[\\/]drawing\.css$/;

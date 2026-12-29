@@ -117,7 +117,7 @@ Meeting the preconditions is necessary but not enough. The firm also considers:
 - **Competence and resources.** Whether the firm has the people, expertise, and time to do the work properly.
 - **Independence and ethics.** Whether the firm can meet all applicable independence requirements.
 
-<Logos of="supermicro, ey" />
+<RealExample logos="supermicro, ey" title="Why an auditor resigned in the middle of an audit" />
 
 Integrity comes first because an audit depends on what management tells the auditor, and the firm asks the same question about a client that it already has. In October 2024, EY resigned in the middle of its first audit of Super Micro Computer, which makes servers. Its letter said that new information "has led us to no longer be able to rely on management's and the Audit Committee's representations" ([Form 8-K, October 30, 2024](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000036/smci-20241024.htm)). Super Micro disagreed with the decision. In December 2024, it said that a special committee of its board had found ["no evidence of fraud or misconduct on the part of management or the Board of Directors"](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000044/pressrelease-specialcommit.htm). An auditor that cannot rely on management does not plan a larger audit. It leaves.
 

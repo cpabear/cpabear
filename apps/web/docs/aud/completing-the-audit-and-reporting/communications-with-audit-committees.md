@@ -227,7 +227,7 @@ In the annual communication, the firm also **affirms in writing** that it is ind
 
 The audit committee also pre-approves the audit and any permitted non-audit services the firm provides.
 
-<Logos of="costco" />
+<RealExample logos="costco" title="What an audit committee tells the shareholders" />
 
 Investors can read that this took place. In Costco's [proxy statement of December 2026](https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000176/cost-20261209.htm), the audit committee reports to the shareholders that it discussed with the auditor what the PCAOB and the SEC require, and that it "received the written disclosures and the letter from the independent auditors required by the PCAOB" about independence. It then recommended that the audited statements go into the Form 10-K. It had approved all of the auditor's services in advance.
 

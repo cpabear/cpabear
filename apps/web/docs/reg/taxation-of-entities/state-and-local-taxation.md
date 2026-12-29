@@ -42,7 +42,7 @@ fork
 - (end) No state income tax
 ```
 
-<Logos of="wrigley" />
+<RealExample logos="wrigley" title="Stale gum, and a state's income tax" />
 
 Even small extra jobs can cost a company this protection. Wrigley, in Chicago, sent sales representatives into Wisconsin, and their orders were filled from outside the state. But the representatives also swapped stale gum for fresh, sold some gum from their cars, and stored gum in the state. In 1992, the [Supreme Court](https://www.law.cornell.edu/supct/html/91-119.ZO.html) ruled that these three activities together went beyond asking for orders, so Wisconsin could tax Wrigley's income.
 
@@ -82,7 +82,7 @@ Two questions decide the answer: whether State W has nexus, and whether P.L. 86-
 
 ### Sales and use taxes {/* #sales-and-use-taxes */}
 
-<Logos of="wayfair" />
+<RealExample logos="wayfair" title="The end of the physical presence rule" />
 
 Nexus matters for sales taxes too, but the question is different: whether a state can make an out-of-state **seller** collect its sales tax. For decades the Supreme Court required the seller to have a physical presence in the state. In *South Dakota v. Wayfair* (2018), the Court dropped that requirement, so a state may now require a remote seller to collect its tax once the seller's sales into the state pass an economic threshold, such as \$100,000 a year. P.L. 86-272 does not help here, because it limits only net income taxes.
 
@@ -200,7 +200,7 @@ stack max=600000 Only an investment: allocated
 - green 600000 $600,000 ;; State C, where the building is
 ```
 
-<Logos of="jim-beam" />
+<RealExample logos="jim-beam" title="A mixer business sold at a gain" />
 
 A sale of a whole business can pass the functional test too. Jim Beam, the whiskey company, owned a business that made cocktail mixes, tomato juice, and margarita salt, and in 1987 it sold that business at a gain. It told California that the gain was nonbusiness income and belonged to Kentucky alone, the home state of the subsidiary that held the shares. In 2005, a [California appeals court](https://cases.justia.com/california/court-of-appeal/a107209.pdf) disagreed. The mixer company had been an integral part of Jim Beam's business, so the gain was business income, and California could tax its share.
 

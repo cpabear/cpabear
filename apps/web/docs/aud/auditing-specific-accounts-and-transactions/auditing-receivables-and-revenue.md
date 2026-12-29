@@ -104,7 +104,7 @@ Under ASC 606, the seller recognizes revenue on a bill-and-hold arrangement only
 
 The auditor tests each criterion with evidence from outside the sales records. It reads the customer's written request and the contract, inspects the goods to see that they are finished, set apart, and tagged with the customer's name, confirms the terms directly with the customer, and checks that the goods were later delivered and paid for. An arrangement proposed by the seller's sales staff to meet a target, or goods still mixed into general stock, means the revenue belongs in a later period.
 
-<Logos of="sunbeam" />
+<RealExample logos="sunbeam" title="Sales that stayed with the seller" />
 
 The SEC found that in 1997 Sunbeam, which made grills, blankets, and mixers, told stores that they could buy now, pay later, and leave the goods with it. Sunbeam paid for the storage, the shipping, and the insurance, the stores could send the goods back, and it recorded them all as sales, \$14 million of them in the second quarter. The SEC's [2001 order](https://www.sec.gov/litigation/admin/33-7976) said that the second quarter's transactions "were little more than projected orders disguised as sales." Sunbeam settled without admitting or denying the findings. The rules were older than ASC 606, but the test is much the same: by the SEC's account, the arrangement was the seller's idea, and the seller kept the risk.
 
@@ -216,7 +216,7 @@ timeline pad=0 0..8
 - 5.8 w=460 January 2 ;; __Control passes__ on delivery
 ```
 
-<Logos of="computer-associates" />
+<RealExample logos="computer-associates" title="The 35-day month" />
 
 The dates on the paper can be false as well. In 2004, the SEC [filed a complaint against Computer Associates](https://www.sec.gov/litigation/litreleases/lr-18891), then one of the world's largest software companies. It said that when sales were short at the end of a quarter, the company kept the quarter open. Contracts signed in the days after often carried its last day as their date, and some employees called it the "35-day month." The SEC said that this put more than \$3.3 billion of revenue in the wrong quarter from January 1998 to September 2000, and that staff took the fax machine's time stamps off contracts before the auditor saw them. The date typed on a contract does not show the day it was signed. The fax stamp did.
 

@@ -377,7 +377,7 @@ A report on general-use regulatory-basis statements carries two opinions, and AU
 
 The reason for the adverse opinion goes in a section headed "Matter Giving Rise to Adverse Opinion on U.S. Generally Accepted Accounting Principles." It explains that the statements are prepared on the regulatory basis described in a note, to meet the regulator's requirements, and that this basis is not GAAP. The auditor does not have to restate the statements under GAAP to support the opinion. When the effects of the differences cannot reasonably be determined, the illustrative report says that they, "although not reasonably determinable, are presumed to be material and pervasive," and that presumption supports the adverse opinion.
 
-<Logos of="new-york-life" />
+<RealExample logos="new-york-life" title="Two opinions in one report" />
 
 New York Life publishes statements like these. They follow New York's insurance rules, which, for example, expense the costs of selling a policy at once. The [auditor's report on its 2025 statements](https://www.newyorklife.com/assets/docs/pdfs/financial-info/2025/2025-NYLIC-Stat-Audited-Financial-Statements.pdf) has an "Unmodified Opinion on Statutory Basis of Accounting" and an "Adverse Opinion on U.S. Generally Accepted Accounting Principles." It says that the effects of the differences, "although not reasonably determinable, are presumed to be material," without the illustration's "and pervasive." The adverse opinion does not mean that the insurer did something wrong, only that its rules are not GAAP.
 

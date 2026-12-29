@@ -391,7 +391,7 @@ When management refuses to let the auditor confirm a balance, AU-C 505 requires 
 
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An **oral** response is not an external confirmation. Restrictive language or a disclaimer in a response may also limit how much the auditor can rely on it.
 
-<Logos of="parmalat, bank-of-america" />
+<RealExample logos="parmalat, bank-of-america" title="A bank confirmation that the SEC called forged" />
 
 A forged reply can look exactly like a real one. In 2003, [the SEC alleged](https://www.sec.gov/litigation/complaints/comp18527.htm) that Parmalat, an Italian dairy company, had reported 3.95 billion euros of cash and securities, about \$4.9 billion, in an account at Bank of America in New York. A subsidiary's auditors, it said, had relied on a confirmation that seemed to come from the bank. According to the complaint, "The accounts and assets did not exist and the purported confirmation had been forged."
 

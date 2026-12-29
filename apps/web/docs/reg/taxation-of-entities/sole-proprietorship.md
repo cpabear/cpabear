@@ -110,7 +110,7 @@ Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule
 
 The table above allows a home office used regularly and exclusively for the business. The space must also be one of three kinds of place: the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it; a place where the owner regularly meets clients; or a separate structure, such as a detached studio, used in connection with the business. The owner then chooses between two methods each year.
 
-<Logos of="etsy" />
+<RealExample logos="etsy" title="Home businesses on Etsy" />
 
 Running a business from home is not enough by itself. In an October 2024 survey of its sellers in six countries, [Etsy](https://investors.etsy.com/_assets/_00ce1b62c9dddcc346d8c8749d03c62f/etsy/db/1016/10068/pdf/ETSY+12.31.2025+10K.pdf) found that 97% ran their business from home, and 89% were a business of one. For any of them who file a Schedule C, the deduction still depends on the space:
 

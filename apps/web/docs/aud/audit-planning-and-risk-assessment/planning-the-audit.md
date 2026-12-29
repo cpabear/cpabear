@@ -184,7 +184,7 @@ Two supporting documents keep the plan practical:
 
 **Example:** Polar Inc. replaced its accounting system in the middle of the year. The auditor adds IT audit work on the new system and the data conversion, increases the budgeted hours for cash and revenue, and adds to the client assistance request list a reconciliation of balances converted from the old system to the new one.
 
-<Logos of="marks-and-spencer" />
+<RealExample logos="marks-and-spencer" title="A cyberattack that remade the audit" />
 
 A change at the client can remake the whole audit. In April 2025, someone broke into the network of Marks & Spencer, a British retailer, and the company took systems offline, its main financial reporting systems among them. The year before, its auditor had relied on controls in a number of processes. For the year ended March 28, 2026, it relied on almost none, brought in more specialists, attended more inventory counts, and confirmed balances directly with suppliers. Its [auditor's report](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf), under the United Kingdom's auditing standards, says that the incident "necessitated a change in our audit strategy". In the United States too, the auditor updates the strategy and the plan when the client changes.
 

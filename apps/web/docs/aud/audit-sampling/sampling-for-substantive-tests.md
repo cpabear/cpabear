@@ -544,7 +544,7 @@ Sloth Security has 3,000 customer accounts ranging from \$100 to \$750,000. The 
 
 Stratification matters most for classical variables sampling, where variability drives sample size. PPS stratifies automatically, because every dollar has an equal chance of selection and large items therefore dominate the sample.
 
-<Logos of="humana" />
+<RealExample logos="humana" title="Three groups of Medicare members" />
 
 Government auditors stratify too. In 2021 the inspector general of the Department of Health and Human Services [reported on one Medicare contract of the insurer Humana](https://oig.hhs.gov/documents/audit/8733/A-07-16-01165-Complete%20Report.pdf). Medicare pays insurers more for sicker members, and the auditors checked its payments for 2015 against medical records. They split 255,518 of the contract's members into three groups by health risk score and drew 200 at random. In the group with the highest scores, the net overpayment averaged \$1,827 for each of the 100 members sampled, and \$1,827 × the group's 85,145 members is about \$155.6 million. The report prints only the total, so the amount for each group is our own arithmetic. It is the arithmetic of difference estimation, done one stratum at a time.
 

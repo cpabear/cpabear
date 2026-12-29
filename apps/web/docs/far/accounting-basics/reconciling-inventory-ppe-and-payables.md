@@ -1239,7 +1239,7 @@ The second trap is fixing the wrong record. The record that matches the source d
 
 The third trap is forgetting that a reconciliation cannot find what is in neither record. Goods received with no invoice and services billed weeks later turn up only in receiving reports and post-year-end invoices. On the exam, a fact pattern that mentions shipping terms, receiving dates, or January invoices is pointing at cutoff.
 
-<Logos of="ppg" />
+<RealExample logos="ppg" title="Taxes and legal costs left for the next quarter" />
 
 Sometimes such costs are left out on purpose. When PPG, the paint company, closed its books for the first quarter of 2018, the SEC found, a senior accounting officer told subordinates to leave about \$312,000 of legal and property tax accruals for the next quarter. The costs were in neither record, so no comparison of the two would have shown them. Somebody reported it inside the company, and PPG corrected the quarter before it filed and later restated 2016 and 2017. It settled without admitting or denying the findings ([SEC order](https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf)).
 

@@ -16,7 +16,7 @@ The statement of financial position (ASC 958-210, as amended by ASU 2016-14) giv
 - **Net assets without donor restrictions**, including any amounts the governing board has designated for a purpose. A board designation is an internal decision the board can reverse, so it never moves resources into the restricted class. Designations may be shown on the face of the statement or in the notes.
 - **Net assets with donor restrictions**, including purpose restrictions, time restrictions (such as the implied time restriction on a pledge due in a later period), and perpetual endowments. The nature and amounts of the restrictions are disclosed on the face or in the notes.
 
-<Logos of="wikipedia, american-heart-association" />
+<RealExample logos="wikipedia, american-heart-association" title="With and without donor restrictions" />
 
 The mix depends on the donors. On June 30, 2026, the Wikimedia Foundation, the nonprofit behind Wikipedia, had [about \$329 million of net assets](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf), nearly all of it without donor restrictions. The American Heart Association had [about \$1.59 billion](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en), and more than half of it came with donor restrictions. The percentages are our own arithmetic:
 

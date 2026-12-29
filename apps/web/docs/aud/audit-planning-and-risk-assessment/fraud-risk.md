@@ -120,7 +120,7 @@ svg h=760
 
 Internal controls act mainly on **opportunity**. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls. That is why management override is treated as a fraud risk in every audit.
 
-<Logos of="koss" />
+<RealExample logos="koss" title="A limit on invoices that wire transfers got around" />
 
 A control also has to cover every way out. Koss makes headphones in Milwaukee. From fiscal 2005 to December 2009, a senior accounting officer stole more than \$30 million from it, used the money to pay personal credit card bills, and had false entries put in the books to hide the theft. According to the [SEC](https://www.sec.gov/files/litigation/complaints/2011/comp22138.pdf), the CEO was supposed to approve every invoice of \$5,000 or more, but the officer paid with wire transfers and cashier's checks, which were not invoices, so the rule never saw them. The officer [pleaded guilty](https://www.sec.gov/litigation/litreleases/lr-22138) in 2010, and Koss restated two fiscal years and three quarters of a third. The theft grew until it was found, by the company's own count:
 

@@ -48,7 +48,7 @@ stairs
 
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
 
-<Logos of="worldcom" />
+<RealExample logos="worldcom" title="Internal auditors who answered to the finance chief" />
 
 The people to whom a function reports matter so much because they can hold it back. WorldCom's own internal auditors found the company's fraud in June 2002, after its chief financial officer had asked them to put off their audit. A committee of its board [said in 2003](https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) that internal audit had "reported in most respects to" that same officer, and that "its duties generally did not include financial reporting matters." A function in that position cannot easily question the chief financial officer's own work.
 
@@ -173,7 +173,7 @@ A **specialist** is an individual or organization with expertise in a field **ot
 
 Common examples include valuation experts (complex financial instruments, real estate, business combinations), actuaries (pensions, insurance reserves), engineers (environmental remediation estimates), and geologists (oil, gas, and mineral reserves).
 
-<Logos of="exxonmobil" />
+<RealExample logos="exxonmobil" title="Oil reserves, estimated by the company's own experts" />
 
 An oil company's report shows management's specialists at work. ExxonMobil's own geologists and engineers estimate its reserves, and for 2025 that estimate drove \$21.4 billion of depreciation and depletion on \$228.2 billion of oil and gas property. [Its auditor's report](https://investor.exxonmobil.com/sec-filings/annual-reports/content/0000034088-26-000045/0000034088-26-000045.pdf), dated February 18, 2026, says that "the specialists' qualifications were understood and the Corporation's relationship with the specialists was assessed." The auditor then evaluated their methods and assumptions, tested the data they had used, and evaluated their findings.
 
@@ -375,7 +375,7 @@ svg w=760 h=880
 
 **Issuer audits** follow PCAOB standards. AS 1201 governs the lead auditor's supervision of other auditors who participate in the audit, and AS 1206 permits **dividing responsibility** by making reference to the audit of another accounting firm. Both apply to audits of fiscal years ending on or after December 15, 2024.
 
-<Logos of="booking" />
+<RealExample logos="booking" title="A second firm that the report does not mention" />
 
 Supervised auditors go unmentioned in an issuer's report, but not in the PCAOB's records. Deloitte's U.S. firm signed [Booking Holdings' report for 2025](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm), which mentions no other auditor. For an issuer, the firm that signs also files Form AP with the PCAOB, and [the form for that audit](https://pcaobus.org/resources/auditorsearch) says that Deloitte's Dutch firm did between 40% and 50% of the total audit hours. The Dutch auditors worked under the firm that signed, so it takes responsibility for all of the work.
 

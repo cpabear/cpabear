@@ -135,7 +135,7 @@ columns h=340 $
 - Year of the sale | 0
 ```
 
-<Logos of="enterprise-products" />
+<RealExample logos="enterprise-products" title="Losses that wait until the units are sold" />
 
 Enterprise Products, a pipeline partnership whose units trade on the New York Stock Exchange, tells its owners the same in a [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm). Losses that they could not use "may be deducted in full" once they sell their entire investment to somebody unrelated in a taxable sale. Until then, the rule for a partnership that trades on an exchange is stricter: its passive losses can offset only later income from that same partnership, and not passive income from anywhere else.
 

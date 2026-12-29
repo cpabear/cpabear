@@ -59,7 +59,7 @@ Compensation is deductible if it is **reasonable** in amount and paid for servic
 - **Accrued bonuses.** An accrual-method corporation may deduct a bonus accrued at year end only if it is paid within **2½ months** after the year ends. If Bear Co. accrues a \$50,000 bonus for a vice president on December 31, 2026, it must pay the bonus by **March 15, 2027** to deduct it for 2026.
 - **Related parties.** An accrual-method corporation cannot deduct an amount owed to a related cash-method person, such as a shareholder who owns more than 50% of the stock, until the year that person includes it in income.
 
-<Logos of="netflix" />
+<RealExample logos="netflix" title="Bonuses that became salary" />
 
 The \$1 million limit covers bonuses as well as salary. Bonuses tied to performance used to be exempt, and Netflix had built its cash bonus plan around that exemption. The tax reform of December 2017 ended it. The same month, Netflix [announced](https://www.sec.gov/Archives/edgar/data/1065280/000106528017000281/nflx2018.htm) that all cash pay for its top executives in 2018 would be salary. Calling part of the pay a bonus no longer saved the deduction.
 
@@ -330,7 +330,7 @@ A corporation that receives dividends from a domestic corporation may deduct par
 | 20% to less than 80% | **65%** |
 | 80% or more (affiliated group) | **100%** |
 
-<Logos of="berkshire-hathaway, coca-cola" />
+<RealExample logos="berkshire-hathaway, coca-cola" title="One owner, above and below 20%" />
 
 One owner can be on both sides of the 20% line. At the end of 2025, Berkshire Hathaway owned 9.3% of Coca-Cola and 22.1% of American Express, according to its [2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). By the table, dividends from Coca-Cola are in the 50% row, and dividends from American Express are in the 65% row. What Berkshire itself deducts can differ, because it holds the shares through subsidiaries, many of them insurance companies, which have extra rules.
 
@@ -525,7 +525,7 @@ A corporation's net capital loss cannot offset ordinary income, so taxable incom
 
 An NOL from a tax year beginning before 2018 can be carried forward for 20 years, so a corporation may still hold one alongside newer NOLs. The two kinds are used in a set order, under different limits. The older NOLs are deducted first, in full, up to taxable income. The newer NOLs are then limited to 80% of taxable income **after** the older NOLs are deducted, not 80% of the whole. The deduction for the year is the pre-2018 NOLs plus the lesser of the post-2017 NOLs and 80% of the taxable income that remains.
 
-<Logos of="uber" />
+<RealExample logos="uber" title="Losses that expire, and losses that do not" />
 
 At the end of 2025, Uber had both kinds: \$43 million of federal NOLs that begin to expire in 2031 and another \$4.1 billion that "have an unlimited carryover period," according to its [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/R19.htm). The year in which each loss arose decides which rules it follows.
 

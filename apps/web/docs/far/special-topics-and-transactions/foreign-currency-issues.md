@@ -385,7 +385,7 @@ timeline 0..60 pad=60
 - 52 w=440 December 31, at $1.16 ;; Owes $1,160,000 // and $17,400 of interest
 ```
 
-<Logos of="netflix" />
+<RealExample logos="netflix" title="Euro notes whose dollar amount moves" />
 
 Netflix borrowed like this too: €1.3 billion of notes due in May 2027. The euros never change, but the same notes were about \$1.39 billion at the end of 2022 and \$1.43 billion at the end of 2023. On all of its euro notes together, Netflix had a remeasurement [gain of \$353 million in 2022](https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/R14.htm), when the euro weakened, and a [loss of \$176 million in 2023](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/R15.htm), when it strengthened. Both went to net income years before the 2027 notes were due.
 

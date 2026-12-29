@@ -102,7 +102,7 @@ Circular 230 imposes a short list of affirmative duties:
 
 The duty on discovering an omission is to advise the **client**, not the IRS. Circular 230 does not require the practitioner to report the error, and the decision to amend belongs to the client. If the same error would carry into a return the practitioner is preparing now, the return-position rules below still apply to that new return.
 
-<Logos of="h-r-block" />
+<RealExample logos="h-r-block" title="600,000 returns held up by one form" />
 
 The preparer's side makes mistakes too, and the duty to tell the client is the same. In early 2013, some tax software, including some of H&R Block's, sent the IRS a form for education credits filled in the wrong way, because the IRS had changed how its yes-or-no questions had to be answered. [About 600,000 returns](https://abcnews.go.com/blogs/business/2013/03/hr-block-snafu-delays-600k-tax-returns/), across several software companies, were held up, and refunds could take up to six weeks longer. H&R Block's chief executive [wrote to its clients](https://www.taxgirl.com/2013/03/16/hr-block-ceo-offers-apology-for-education-credit-fiasco/), "This was our mistake."
 

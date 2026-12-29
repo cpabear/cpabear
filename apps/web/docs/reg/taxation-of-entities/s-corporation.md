@@ -246,7 +246,7 @@ A revocation requires the consent of shareholders holding more than 50% of the c
 
 If the corporation fails **any** eligibility requirement (for example, a nonresident alien or a partnership buys stock, or a 101st shareholder appears), the election ends on the **date of the disqualifying event**. The S corporation year ends the day before, and a C corporation year begins that day.
 
-<Logos of="dominos" />
+<RealExample logos="dominos" title="The deal that ended an S election" />
 
 Domino's Pizza was an S corporation for not quite two years. It made the election on December 30, 1996. On December 21, 1998, investors that included funds of Bain Capital bought about 93% of its parent company's common stock and also received preferred stock, and Domino's was a C corporation again that same day. Its [annual report for 1999](https://www.sec.gov/Archives/edgar/data/1079458/000106731200000145/0001067312-00-000145.txt) names the deal as the reason but not the rule. As we read it, the new owners and the preferred stock did not fit the rules: partnerships and corporations cannot own S corporation stock, and preferred stock is a second class.
 

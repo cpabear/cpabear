@@ -205,7 +205,7 @@ A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance
 
 The review report follows the examination report's structure, with two differences in wording. It states that the procedures in a review vary in nature and timing from an examination, and are substantially less in extent, and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
 
-<Logos of="google" />
+<RealExample logos="google" title="Assurance on emissions and on green bonds" />
 
 Alphabet, Google's parent, has hired the same CPA firm for both a review and an examination. Each year the firm reviews Alphabet's environmental numbers, such as its greenhouse gas emissions, and its [report on 2025](https://sustainability.google/files/6b09a7cbecbf228f4d30ad089301578eb599425e/alphabet-fy2025-environmental-indicators-assurance-letter.pdf) says that it is "not aware of any material modifications that should be made." In 2022, the firm examined management's assertion that Alphabet had spent about \$5.7 billion raised with bonds on projects that met its environmental and social promises. [That report](https://www.gstatic.com/gumdrop/sustainability/alphabet-2022-sustainability-bond-report-of-independent-accountants.pdf) gives an opinion: the assertion "is fairly stated, in all material respects." So one job ended in limited assurance, and the other in reasonable assurance.
 

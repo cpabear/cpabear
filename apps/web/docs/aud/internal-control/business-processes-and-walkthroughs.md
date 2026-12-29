@@ -593,7 +593,7 @@ A walkthrough of one current transaction shows the process as it runs today. If 
 
 The changeover is a step of its own. Data moved from the old system to the new one, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed in the move. Typical **conversion controls** reconcile record counts and control totals from the old system to the new one at cutover, compare account balances before and after, clear the exception reports from the data load, and have someone independent of the project approve the results before the old system is retired.
 
-<Logos of="hershey" />
+<RealExample logos="hershey" title="New software before the Halloween season" />
 
 A new system can also break a link in the process itself. In July 1999, Hershey switched on new software for its sales orders, warehouse messages, transportation, and billing. Orders came in, but in its peak season before Halloween the company had trouble filling them. Its [Form 10-K for 1999](https://www.sec.gov/Archives/edgar/data/0000047111/000004711100000070/0000047111-00-000070.txt) described problems with "customer service, warehousing and order fulfillment," and "lost sales, longer turnaround times." No fraud or misstatement was involved. But an auditor who had walked a sale through in the spring would have seen a process that was gone by the fall.
 

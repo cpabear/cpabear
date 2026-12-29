@@ -283,7 +283,7 @@ Starting in 2026, the §4968 tax applies to a private college with at least 3,00
 
 Unlike a §501(c)(3) charity, a §501(c)(4) organization may lobby without limit as long as its primary activity is promoting social welfare.
 
-<Logos of="aarp" />
+<RealExample logos="aarp" title="A social welfare organization that lobbies" />
 
 AARP, the large membership group for older Americans, [says that it is](https://www.aarp.org/about-aarp/irs-definition/) a social welfare organization under §501(c)(4). It lobbies Congress and the states, and it says that such an organization may do so when the lobbying fits its social mission.
 
@@ -308,7 +308,7 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 
 > **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
 
-<Logos of="nfl" />
+<RealExample logos="nfl" title="A tax-exempt office, and 32 teams that paid" />
 
 So exempt does not mean charitable. The National Football League's office was exempt from income tax from 1942 until 2015, when [it gave the exemption up](https://www.pbs.org/newshour/nation/national-football-league-surrenders-tax-exempt-status). [Section 501(c)(6)](https://www.law.cornell.edu/uscode/text/26/501) names "professional football leagues" beside business leagues and chambers of commerce, all of which serve their members. The exemption never covered the league's 32 teams, which paid tax on their income.
 

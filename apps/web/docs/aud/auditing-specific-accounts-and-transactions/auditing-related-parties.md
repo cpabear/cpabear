@@ -73,7 +73,7 @@ Two rules adjust the disclosure requirement at its edges, one in each direction.
 
 Some related party transactions need no disclosure. In consolidated financial statements, transactions between the parent and its subsidiaries are eliminated, so they are not disclosed there: a sale from Bear Co. to its wholly owned subsidiary never reaches the consolidated income statement. ASC 850 also excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business, such as officers' salaries and travel reimbursements, although PCAOB standards still require an issuer's auditor to understand the company's arrangements with its executive officers, as the next section explains. Transactions with an equity method investee are not eliminated this way, so material ones are disclosed.
 
-<Logos of="skechers" />
+<RealExample logos="skechers" title="Relatives on the payroll" />
 
 An issuer's proxy statement follows a rule of its own, and pay is not left out of it. The SEC requires a company to tell shareholders about dealings of more than \$120,000 with its executives and their families, and a relative's job can be one. In March 2024, the [SEC found](https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf) that Skechers, the shoe company, had not reported several family ties, including a relative who earned \$486,790 in 2021. The SEC did not say that the pay was too high, only that shareholders should have been told. Skechers paid \$1.25 million, without admitting or denying the findings.
 
@@ -337,7 +337,7 @@ If the relationships and transactions are properly accounted for and disclosed, 
 
 If the statements are misstated, for example because a material related party transaction is not disclosed or a note claims arm's-length terms that management cannot support, the problem is a departure from the framework. The opinion is qualified or adverse, depending on whether the effect is pervasive.
 
-<Logos of="adelphia, deloitte" />
+<RealExample logos="adelphia, deloitte" title="A debt that the related-party note left out" />
 
 Finding the related party is not enough if the note stays wrong. The founding family of Adelphia, a cable company, owned other companies that borrowed together with it, so Adelphia could have to repay what they owed. That was \$1.6 billion at the end of 2000, and the notes did not say so. The [SEC found](https://www.sec.gov/litigation/admin/34-51606.pdf) that its auditor, Deloitte, had copies of the loan agreements and put the amount "in at least six drafts" of the annual report, that management resisted, and that the amount was dropped. The opinion was unqualified. In 2005, Deloitte paid \$50 million to settle, without admitting or denying the findings.
 

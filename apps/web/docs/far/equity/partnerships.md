@@ -15,7 +15,7 @@ $$\text{Ending capital} = \text{Beginning capital} + \text{Contributions} + \tex
 
 Partnerships are **not separate taxable entities**. Income and losses pass through to the partners, who report them on their own tax returns. The partnership files an information return but pays no federal income tax, which is why partnership financial statements show no income tax expense.
 
-<Logos of="goldman-sachs" />
+<RealExample logos="goldman-sachs" title="One year, as a partnership and as a corporation" />
 
 So a partnership's net income is hard to compare with a corporation's. Goldman Sachs was a partnership until May 1999, and it reported net earnings of about \$2.4 billion for 1998. [Its prospectus](https://www.sec.gov/Archives/edgar/data/886982/0000950123-99-004070.txt) estimates the same year as if it had been a corporation, and there net earnings are about \$1.3 billion. Two of the reasons are what the partners were paid, which had been a share of income and not an expense, and income tax, little of which the partnership had paid itself.
 
@@ -599,7 +599,7 @@ Bear's capital becomes \$94,000 and Polar's \$46,000.
 
 When a partner withdraws and is paid from partnership assets, the payment rarely equals the partner's capital balance. The difference is handled with either the bonus or the goodwill method.
 
-<Logos of="apple" />
+<RealExample logos="apple" title="The partner who left after 11 days" />
 
 The amount is whatever the partners agree on. Apple began as a partnership of three people, with shares of 45%, 45%, and 10%, under an agreement signed on April 1, 1976. Eleven days later, the partner with 10% withdrew, and the other two [agreed to pay \$800](https://www.christies.com.cn/lot/lot-6570347) for that share.
 

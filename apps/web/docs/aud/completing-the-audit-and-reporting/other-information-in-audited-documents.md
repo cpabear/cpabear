@@ -349,7 +349,7 @@ PCAOB AS 2710 gives the auditor of an issuer the same duty to read the other inf
 
 AS 2710 applies to other information in annual reports to holders of securities or beneficial interests, in annual reports of charitable or philanthropic organizations distributed to the public, and in annual reports filed with regulators under the Securities Exchange Act of 1934, such as Form 10-K. It also applies to other documents to which the auditor devotes attention at the company's request. It does **not** apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933, such as one for a new stock offering. The auditor's responsibilities for those filings come from AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.
 
-<Logos of="lyft" />
+<RealExample logos="lyft" title="A forecast with one zero too many" />
 
 A press release that stands alone is not an annual report, so the auditor has no duty to read it. On February 13, 2024, Lyft announced its results in [a release](https://www.sec.gov/Archives/edgar/data/1759509/000175950924000011/lyft-2023x12x31pressreleas.htm) that expected a profit margin to grow by about 500 basis points, or 5 percentage points. The number it meant was 50, half a point, and it soon filed [a corrected release](https://www.sec.gov/Archives/edgar/data/1759509/000175950924000015/lyft-2023x12x31pressreleas.htm). Its Form 10-K came out a week later. The same forecast printed there would have been other information, which the auditor reads and considers.
 

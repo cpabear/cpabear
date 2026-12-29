@@ -269,7 +269,7 @@ At December 31, Year 4, the carrying amount is \$50,000 (\$90,000 less four year
 
 An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
 
-<Logos of="disney" />
+<RealExample logos="disney" title="Characters that are amortized, trademarks that are not" />
 
 Disney reports both kinds. At October 3, 2026, it had about \$9.7 billion of character and franchise intangibles, copyrights, and trademarks with finite lives, of which it had amortized about \$4.5 billion. It also had about \$1.8 billion of [intangibles with indefinite lives](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R116.htm), which it does not amortize: the ESPN, Pixar, and Marvel trademarks and its FCC television licenses. Disney bought Pixar and Marvel, so their names are on its balance sheet. Under the rule for internally developed intangibles, a name that a company creates itself, such as Mickey Mouse, is not.
 
@@ -453,7 +453,7 @@ timeline 0..48 pad=0
 - span green 8..48 40 months
 ```
 
-<Logos of="wd-40" />
+<RealExample logos="wd-40" title="Cloud software as an asset" />
 
 WD-40 Company's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/105132/000010513226000091/R15.htm) has such an asset. At August 31, 2026, the company had capitalized about \$18.4 million of implementation costs for its cloud software and had amortized about \$5.6 million of them. It reports the costs in other assets, not in intangible assets, and amortizes them over the noncancellable term of the arrangement plus any renewals that are reasonably certain.
 

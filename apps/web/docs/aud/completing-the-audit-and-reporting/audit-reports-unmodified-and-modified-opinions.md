@@ -243,7 +243,7 @@ If the auditor determines there are no CAMs, the report says so. Communicating a
 
 **Example.** Polar Inc. has long-term contracts with several performance obligations, and allocating the transaction price required especially subjective auditor judgment and significant effort. The CAM section identifies revenue recognition on these contracts, explains why it was challenging, describes the procedures (such as testing management's estimates of standalone selling prices), and refers to the revenue note.
 
-<Logos of="tesla" />
+<RealExample logos="tesla" title="Warranties as a critical audit matter" />
 
 Tesla's warranties are a real one. At the end of 2025, the company had set aside \$8.6 billion for repairs that it had not made yet, most of it in its automotive business. In [its report for that year](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf), PwC names the warranty reserve as one of two CAMs. It says that the matter took "a high degree of auditor judgment, subjectivity, and effort." It says what it did: it tested the controls and the records of past claims, and its specialists made an estimate of their own to compare with management's. And it refers to Note 2. The opinion on the statements is clean.
 

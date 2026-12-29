@@ -322,7 +322,7 @@ stack max=60 If it never filed
 - gray 45 $45,000 ;; The other creditors
 ```
 
-<Logos of="general-motors, jpmorgan-chase" />
+<RealExample logos="general-motors, jpmorgan-chase" title="The wrong filing, ended by mistake" />
 
 One wrong form can cost a lender its place. In 2006, JPMorgan and other lenders lent General Motors about \$1.5 billion, secured by many of its assets, including the equipment and fixtures at 42 sites. In 2008, GM paid off a smaller deal, and one of the forms filed to end the claims for it ended, by mistake, the main filing for the \$1.5 billion loan too. Nobody noticed. GM went bankrupt in 2009, and in [*In re Motors Liquidation Co.*](https://static.case.law/f3d/777/html/0100-01.html) (2015), a federal appeals court held that the filing was over: JPMorgan had approved the form, and it did not matter that nobody meant it.
 
@@ -397,7 +397,7 @@ Polar Bank's interest attached to the machine when Panda acquired it, because it
 
 When the debtor defaults, the secured party may take possession of the collateral, without going to court if it can do so **without a breach of the peace**. It may then sell or otherwise dispose of the collateral in a **commercially reasonable** manner after giving the debtor reasonable notice. The proceeds pay, in order, the costs of repossession and sale, the secured debt, and any junior secured party that sends a signed demand for payment before the proceeds are distributed. The debtor gets any **surplus** and owes any **deficiency**. Until the collateral is sold, the debtor may **redeem** it by paying the entire debt plus the secured party's expenses.
 
-<Logos of="ford" />
+<RealExample logos="ford" title="A repossession at 4:30 in the morning" />
 
 Whether there was a breach of the peace depends on the facts. In [*Williams v. Ford Motor Credit Co.*](https://static.case.law/f2d/674/html/0717-01.html) (1982), the payments on a car were late, and a tow truck came for it at about 4:30 in the morning. The owner woke up, went out, and called to the two men. They were polite, handed over the things that were in the car, and drove off with it. A federal appeals court held, two to one, that there was no breach of the peace, since nobody had been threatened and, as the majority saw it, the owner had not objected. If the debtor does object, the crew has to stop, and the creditor has to go to court.
 
@@ -484,7 +484,7 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
-<Logos of="delta" />
+<RealExample logos="delta" title="An airline's way through Chapter 11" />
 
 Delta Air Lines filed under Chapter 11 in September 2005 and kept flying while it worked out a plan. The court approved the plan in April 2007, and Delta came out of bankruptcy that month. As its [annual report for 2007](https://www.sec.gov/Archives/edgar/data/27904/000119312508032611/d10k.htm) shows, creditors received shares in the new Delta. The old shares were canceled, and the old shareholders got nothing.
 
@@ -594,7 +594,7 @@ stack max=200000 General claims: $200,000
 - (hatch) 150000 $150,000 ;; Not paid
 ```
 
-<Logos of="lehman-brothers" />
+<RealExample logos="lehman-brothers" title="Creditors who were still being paid years later" />
 
 The wait can be long, too. Lehman Brothers, the investment bank, filed for bankruptcy under Chapter 11 in September 2008 and has paid its creditors in rounds since its plan took effect in 2012. By June 30, 2025, according to [its report to the SEC](https://www.sec.gov/Archives/edgar/data/806085/000119312525191036/d11066dex991.htm), the parent company's general unsecured creditors had received about 44 cents for each dollar of their claims.
 

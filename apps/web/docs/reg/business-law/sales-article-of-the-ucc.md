@@ -469,7 +469,7 @@ A sale or return is a sale to a buyer who takes the goods mainly to resell them,
 
 Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
 
-<Logos of="apple" />
+<RealExample logos="apple" title="Title passes first, and risk passes later" />
 
 Title and risk do not have to pass together. As of 2026, [Apple's sales terms](https://www.apple.com/legal/sales-support/sales-policies/retail_us.html) in the United States say that title passes to the buyer when the carrier picks up the products from Apple's warehouse, but that the risk of loss passes only when the buyer, or a person the buyer names, has them in hand. While the package is on its way, the buyer owns it, and Apple bears the risk.
 
@@ -500,7 +500,7 @@ An **express warranty** arises from an **affirmation of fact or promise** about 
 
 > **Example:** Salmon Entertainment's sales brochure says a sound system "produces 500 watts of power." That is an express warranty, and fine print stating "no warranties, express or implied" does not remove it.
 
-<Logos of="ford, papa-johns" />
+<RealExample logos="ford, papa-johns" title="A promise in print, and a slogan" />
 
 A fact in print can bind the company that printed it, and an opinion does not. Ford once printed that its windshield was "so made that it will not fly or shatter under the hardest impact." In 1930, a pebble shattered one, and in 1932 the [Washington Supreme Court](https://static.case.law/wash/168/html/0456-01.html) said that the buyer could rely on Ford's printed words. Compare "Better Ingredients. Better Pizza." In 2000, a [federal appeals court](https://static.case.law/f3d/227/html/0489-01.html) called that slogan of Papa John's, on its own, puffery, because nobody can measure "better." That case was about false advertising rather than a warranty, but the line between a fact and an opinion is the same.
 

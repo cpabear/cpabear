@@ -109,7 +109,7 @@ cards h=200
 
 **2. Test how management made the estimate.** The auditor evaluates whether the **method** is appropriate for the framework and applied consistently, whether the **significant assumptions** are reasonable and supported, and whether the **data** are relevant, complete, and accurate. In practice this means recalculating the estimate, reperforming management's model with the same inputs, and tracing the data back to source records.
 
-<Logos of="ford" />
+<RealExample logos="ford" title="An estimate of repairs still to come" />
 
 Ford's auditor worked this way on a very large estimate. At the end of 2025, Ford expected to pay about \$17.2 billion for warranty repairs and recalls, after what its suppliers would pay back. Its auditor called the U.S. part, which is most of it, a critical audit matter, because testing it took "a high degree of auditor judgment, subjectivity, and effort." It tested the controls, compared how often vehicles come back and what each repair costs with Ford's own history, and used specialists on the model ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm)). That does not mean that the number was wrong, only that it was hard to test.
 
@@ -301,7 +301,7 @@ When the audit evidence supports a point estimate, the difference between the au
 
 The auditor evaluates all the evidence, not just the evidence that supports management. If Polar Inc.'s impairment model assumes 10% annual sales growth, but the board minutes discuss losing the company's largest customer, the minutes contradict a significant assumption. The auditor must resolve that conflict before accepting the estimate, often by asking management to revise the model and then testing the revision.
 
-<Logos of="kpmg" />
+<RealExample logos="kpmg" title="A bargain price that the auditor had to question" />
 
 Sometimes the evidence that disagrees is a price. Miller Energy bought oil and gas properties in Alaska for less than \$5 million, and then reported that they were worth about half a billion dollars. A bargain can happen, but an auditor needs an answer for a gap that wide. In 2017, the SEC said that the company had [reported "grossly overstated values for key oil and gas assets"](https://www.sec.gov/news/press-release/2017-142), and its auditor, KPMG, paid more than \$6.2 million to settle, without admitting or denying the findings.
 

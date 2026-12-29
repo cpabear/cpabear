@@ -256,7 +256,7 @@ A misstatement below materiality can still be material because of its nature or 
 | **Segments** | The amount is small for the entity but material to a reportable segment |
 | **Fraud** | The misstatement results from an intentional act, which raises questions about management's integrity |
 
-<Logos of="fannie-mae" />
+<RealExample logos="fannie-mae" title="Just enough earnings for the top bonus" />
 
 Fannie Mae shows the second factor in the table. According to an [SEC complaint](https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf), its own systems said at the end of 1998 that it needed \$439 million more of expense. It recorded \$240 million and left out \$199 million, or 4.3% of its earnings before taxes. With that left out, the SEC said, earnings per share were just high enough for the top bonus. Fannie Mae [settled in 2006](https://www.sec.gov/news/press/2006/2006-80.htm) without admitting or denying the allegations.
 
@@ -281,7 +281,7 @@ svg h=390
 <circle cx="143" cy="230" r="13" fill="var(--text)" /><text x="143" y="84" text-anchor="middle" font-weight="500">$3.10</text><text class="ax" x="0" y="140">With the whole expense,</text><text class="ax" x="0" y="188">the SEC said</text>
 ```
 
-<Logos of="kraft-heinz" />
+<RealExample logos="kraft-heinz" title="A small error that still called for a restatement" />
 
 Intent counts too. In May 2019, Kraft Heinz said that several employees in its procurement area had recorded supplier rebates and costs at the wrong time, for years. In 2017, net income was off by about \$69 million out of \$11 billion, or about 0.6% (we worked it out). The company said that no single year was off by a "quantitatively material" amount, and it restated anyway, "due to the qualitative nature of the matters identified in the investigation, including the number of years over which the misconduct occurred" ([Form 8-K](https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm)).
 
@@ -482,7 +482,7 @@ svg h=560
 <circle cx="80" cy="140" r="15" fill="var(--quiet)" /><text x="108" y="153">Polar</text>
 ```
 
-<Logos of="macys" />
+<RealExample logos="macys" title="Three years of hidden delivery expenses" />
 
 Because severity is about what could happen, a misstatement that turns out to be immaterial can still point to a material weakness. In November 2024, Macy's found that one employee had used false entries to hide about \$151 million of delivery expenses over about three years. It decided that the errors were not material to any year, and it reported a material weakness all the same ([Form 8-K](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm)).
 

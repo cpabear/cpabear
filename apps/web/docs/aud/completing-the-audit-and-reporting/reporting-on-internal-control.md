@@ -159,7 +159,7 @@ timeline 0..13.6 pad=0
 - span green 10..12 Control tests
 ```
 
-<Logos of="macys" />
+<RealExample logos="macys" title="A weakness fixed by the last day of the year" />
 
 Macy's shows how much one day decides. In the fall of 2024, it found a material weakness. In December, it said that its report on ICFR as of February 3, 2024, and its auditor's opinion on it, ["should no longer be relied upon."](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) The statements for that year were not withdrawn. Macy's put new controls in place and tested them, and management concluded that the weakness was fixed as of February 1, 2025, the last day of the next fiscal year. So [the auditor's next opinion on ICFR](https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/m-20250201.htm) was clean.
 
@@ -463,7 +463,7 @@ text An open door is a weakness, even if nothing is gone
 | Adverse | Unqualified | Yes, if expanded substantive procedures support it |
 | Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |
 
-<Logos of="wk-kellogg" />
+<RealExample logos="wk-kellogg" title="Fair statements, and controls that were not effective" />
 
 WK Kellogg's 2024 audit ended with the second line of the table. In February 2025, its auditor said that the statements were fairly presented and that ICFR was effective. Then the company found an error and corrected the statements. [The auditor's new report](https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm), in August 2025, says that the corrected statements "present fairly," but that the company "did not maintain" effective ICFR. One material weakness was enough, in the controls over an account related to inventory variances.
 

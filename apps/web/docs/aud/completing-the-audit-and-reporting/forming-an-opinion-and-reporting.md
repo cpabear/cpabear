@@ -396,7 +396,7 @@ Under SAS 149, the group auditor addresses aggregation risk, the risk that small
 
 For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility, names the referred-to auditor and refers to its report, and gives the magnitude of the portion that firm audited.
 
-<Logos of="newmont" />
+<RealExample logos="newmont" title="Two audit firms, and a report that divides the work" />
 
 Newmont's report for 2025 divides responsibility in this way. EY audits the gold company, and another firm audits the Nevada mines, of which Newmont owns 38.5%. [EY's report](https://s24.q4cdn.com/382246808/files/doc_earnings/2025/q4/filing/Q4-2025-10-K.pdf), dated February 19, 2026, says, "We did not audit the financial statements of Nevada Gold Mines LLC," gives the size of that part (13% of Newmont's assets and 16% of its sales), and states that its opinion on it "is based solely on the report of PricewaterhouseCoopers LLP." The opinion is still unqualified. Under the AICPA's rules, the other firm would be named only if it agreed and its report was presented too.
 

@@ -456,7 +456,7 @@ svg w=760 h=790
 <circle cx="16" cy="760" r="16" fill="var(--quiet)" /><text x="50" y="773">Effective date</text><circle cx="406" cy="760" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><text x="438" y="773">Posting date</text>
 ```
 
-<Logos of="interface" />
+<RealExample logos="interface" title="A late entry, just enough to round up" />
 
 Dates are one clue. A late entry made by hand, with little behind it, is another. In October 2015, the first draft of a quarter at Interface, which makes carpet tiles, came to 2 cents a share less than the 31 cents that analysts expected. [The SEC found](https://www.sec.gov/files/litigation/admin/2020/33-10854.pdf) that a manager told the staff to find "a pick up of about 740k," that manual entries followed the same day, and that the last, worth a fifth of a cent, was just enough to round up to 31. Entries like these, it said, regularly had "nothing more than an email or oral directive" behind them. Interface settled in 2020 without admitting or denying the findings.
 

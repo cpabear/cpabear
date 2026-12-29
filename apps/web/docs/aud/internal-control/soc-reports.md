@@ -15,7 +15,7 @@ Some vocabulary first. The entity being audited is the **user entity**, and its 
 
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls. Visiting every service organization would be impractical for both sides, so service organizations engage a service auditor once and provide the resulting report to all their customers and their auditors.
 
-<Logos of="adp" />
+<RealExample logos="adp" title="One payroll company, more than a million clients" />
 
 ADP, which runs payroll for other companies, shows the size of the problem. In the year ended June 30, 2026, it had more than 1.1 million clients, paid one in six workers in the United States, and moved \$3.5 trillion ([Form 10-K](https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf)). If the auditor of every client came to test the controls of a company like that, it would have time for nothing else.
 
@@ -262,7 +262,7 @@ Service organizations rarely time their reports to each customer's year-end. A S
 
 A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.
 
-<Logos of="aws" />
+<RealExample logos="aws" title="A SOC 1 report with a three-month gap" />
 
 Amazon Web Services, which runs other companies' systems, shows how the pieces fit together. As of late 2026, it puts out a SOC 1 report every quarter, each covering 12 months, and [describes its readers](https://aws.amazon.com/compliance/soc-faqs/) as "Customer management and their auditors." A report comes out about nine or ten weeks after its period ends. The [one from fall 2026](https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/) covers October 1, 2025, to September 30, 2026, so it leaves a gap of three months for a customer whose year ends in December. For the time since then, AWS writes a bridge letter of its own.
 

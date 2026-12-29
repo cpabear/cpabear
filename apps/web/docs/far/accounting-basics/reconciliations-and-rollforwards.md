@@ -270,7 +270,7 @@ buckets h=190
   - Look for two // switched digits
 ```
 
-<Logos of="goodyear" />
+<RealExample logos="goodyear" title="Two accounting systems that did not match" />
 
 A difference that nobody looks for can stay for years. From 1999, Goodyear moved to a new accounting system, parts of which did not work with its old ones, so sales and accounts receivable in its general ledger came out too high, while its bills to customers and the cash it collected were right. In 2003, it set out to reconcile its accounts, found the problem, and took \$25 million off the receivables of its North American tire business. The excess dated from April 1999 to November 2000 ([Form 10-K for 2003, Note 2](https://corporate.goodyear.com/content/dam/goodyear-corp/documents/annualreports/2003annual.pdf)).
 

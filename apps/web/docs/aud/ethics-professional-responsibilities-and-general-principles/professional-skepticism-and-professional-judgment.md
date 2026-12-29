@@ -37,7 +37,7 @@ In practice, skepticism means probing explanations instead of accepting them at 
 
 **Example:** Bear Co.'s fourth-quarter sales are 35% higher than in any prior quarter. Management says a new product launch drove the increase. A skeptical auditor does not stop at the explanation. The auditor examines shipping records and customer contracts for late-December sales and reviews January returns and credit memos, looking for signs of channel stuffing or revenue recorded before the goods shipped.
 
-<Logos of="bdo" />
+<RealExample logos="bdo" title="A bank deposit that never existed" />
 
 Noticing a problem is only half of skepticism. The other half is not settling for a weak answer. In 2009, General Employment Enterprises, a staffing company, said that \$2.3 million, about half of its assets, was in a bank certificate of deposit. A bank employee said that the bank had "no record of a CD", yet the company's auditor, BDO USA, held a confirmation signed by the bank's own president. Management's explanations did not agree, and BDO signed a clean opinion anyway. The deposit had never existed. In [a 2015 SEC order](https://www.sec.gov/files/litigation/admin/2015/34-75862.pdf), BDO admitted the facts and the violation and agreed to pay a \$1.5 million penalty and about \$600,000 of fees and interest.
 

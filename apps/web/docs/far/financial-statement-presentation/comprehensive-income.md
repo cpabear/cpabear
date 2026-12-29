@@ -36,7 +36,7 @@ OCI includes gains and losses that U.S. generally accepted accounting principles
 
 **Foreign currency translation adjustments.** When a foreign subsidiary's statements are **translated** from its functional currency into the parent's reporting currency, the resulting translation adjustment goes to OCI. Do not confuse translation with **remeasurement**, which is used when the subsidiary's functional currency is the parent's currency, or with foreign currency **transaction** gains and losses on receivables and payables. Both of those go to net income.
 
-<Logos of="coca-cola" />
+<RealExample logos="coca-cola" title="Currency swings that stay out of net income" />
 
 Translation can swing a long way in both directions. Coca-Cola does business around the world and reports in dollars. In 2024, translation adjustments took away \$2.9 billion, and in 2025 they gave back \$2.9 billion, both net of tax. Neither amount is in its consolidated net income, which was \$10.6 billion in 2024 and \$13.1 billion in 2025. Both are in OCI ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R4.htm)).
 
@@ -340,7 +340,7 @@ GAAP allows two formats. Under either one, OCI must appear in a **statement of c
 
 **Two separate but consecutive statements** consist of a traditional income statement that ends with net income, followed immediately by a statement of comprehensive income that begins with net income and adds the OCI items. For Cub, the second statement would start at net income of \$250,000 and end at the same \$253,000. Bear Co.'s [statements of comprehensive income](./sample-financial-statements.md#statements-of-comprehensive-income) in the Sample Financial Statements chapter use this format, with a reclassification adjustment, and so do Apple's.
 
-<Logos of="lululemon" />
+<RealExample logos="lululemon" title="One statement, from revenue to comprehensive income" />
 
 lululemon uses the single statement. For fiscal 2025, it runs from net revenue to net income of \$1.58 billion, and then goes on to comprehensive income of \$1.77 billion ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
 
@@ -480,7 +480,7 @@ stack max=20000 The year of the sale
 eq Both years together: **$10,000**
 ```
 
-<Logos of="procter-gamble" />
+<RealExample logos="procter-gamble" title="Losses that moved from AOCI to net income" />
 
 Securities are not the only items that leave AOCI. Over the years, Procter & Gamble's currency losses in Argentina built up there. In fiscal 2025, the company substantially liquidated its operations in Argentina, which released the losses into net income as a charge of \$752 million, with no cash paid for it ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/R21.htm)). Taxes aside, OCI rose by the same amount, so the charge left comprehensive income unchanged.
 

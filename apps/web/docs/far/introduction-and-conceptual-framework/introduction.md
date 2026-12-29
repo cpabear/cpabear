@@ -191,7 +191,7 @@ svg w=760 h=1610
 <text x="50" y="1434" font-weight="500">Balance sheet</text><line x1="50" y1="1452" x2="686" y2="1452" style="stroke:var(--text);stroke-width:3" /><text x="50" y="1500">Cash</text><text x="686" y="1500" text-anchor="end">25,000</text><text x="50" y="1548">Retained earnings</text><text x="686" y="1548" text-anchor="end">40,000</text><text x="50" y="1596">AOCI</text><text x="686" y="1596" text-anchor="end">3,000</text>
 ```
 
-<Logos of="mattel" />
+<RealExample logos="mattel" title="The same numbers in more than one statement" />
 
 You can check the same links in any company's report. Mattel, the maker of Barbie and Hot Wheels, earned about \$398 million in 2025. That net income is also the first line of its statement of cash flows. And because Mattel declared no dividends, it is the whole change in retained earnings, which went from about \$3.6 billion to \$4.0 billion. The cash at the end of its statement of cash flows, about \$1,243 million, is the cash on its balance sheet ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/R3.htm)).
 

@@ -34,7 +34,7 @@ cards h=200
 - ![government] Severe government // controls ;; __=yellow Do not__ consolidate
 ```
 
-<Logos of="pepsi" />
+<RealExample logos="pepsi" title="Owning 100% without control" />
 
 PepsiCo owned 100% of its businesses in Venezuela, and in 2015 it stopped consolidating them. Currency controls kept those businesses from turning bolivars into dollars, and government rules limited what they could import and how they could be run. PepsiCo concluded that it no longer met the accounting criteria for control, and it recorded charges of \$1.4 billion ([Form 10-K for 2015](https://www.sec.gov/Archives/edgar/data/77476/000007747616000066/R8.htm)).
 
@@ -464,7 +464,7 @@ Dr. Bonds payable (Grizzly)[l]         200,000
     Cr. Gain on constructive retirement[g]       3,000
 ```
 
-<Logos of="ford" />
+<RealExample logos="ford" title="Debt that a group owes to itself" />
 
 At the end of 2009, Ford held \$646 million of the debt of its own finance company, Ford Credit. Ford Credit had not retired or cancelled that debt. Even so, Ford's consolidated balance sheet took it out of both marketable securities and debt, because the group owed that money to itself ([Form 10-Q for the third quarter of 2010](https://www.sec.gov/Archives/edgar/data/37996/000115752310006707/a6499435.htm)).
 
@@ -513,7 +513,7 @@ The NCI balance in equity grows by the NCI's share of income and shrinks by divi
 
 If Bear later buys or sells some Polar shares but keeps control, the change is a transaction between owners, not a sale of a business. No gain or loss is recognized: the NCI balance is adjusted for the change in ownership, and any difference between the price and that adjustment goes to Bear's additional paid-in capital. Losing control is different: the subsidiary is deconsolidated and a gain or loss is recognized, as the BAR chapter on [consolidated financial statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md#control-is-lost-deconsolidation) shows.
 
-<Logos of="walmart" />
+<RealExample logos="walmart" title="Two stakes that changed, with no gain or loss" />
 
 Walmart's share of two companies changed in fiscal 2024, and it kept control of both. It bought more of Flipkart, its online store in India, which took it from about 75% to about 85%, and its additional paid-in capital went down by about \$1.1 billion. New investors put about \$0.7 billion into PhonePe, another of its companies in India, which took Walmart from about 89% to about 84%, and its additional paid-in capital went up by about \$0.6 billion. Neither deal put a gain or a loss in its income ([Form 10-K for fiscal 2024](https://stock.walmart.com/_assets/_0a9c01083bcefd96c2d04ff77202e4c1/walmart/db/950/9651/annual_report/Walmart_2024-AR-10K_Searchable.pdf), page 57 and note 3).
 
@@ -565,7 +565,7 @@ A parent that reports earnings per share (EPS) computes it for its own common st
 
 Continuing the example above, Bear Co. reports consolidated net income of \$500,000, of which \$483,200 is attributable to Bear. If Bear has 100,000 common shares outstanding all year and no preferred stock, its basic EPS is \$483,200 ÷ 100,000 = \$4.83, not \$5.00. Diluted EPS starts from the same amount.
 
-<Logos of="disney" />
+<RealExample logos="disney" title="ESPN's other owners, and Disney's EPS" />
 
 Disney's fiscal 2026 statements go from the whole group's income to the parent's EPS. At the end of that year, Disney had an effective 72% interest in ESPN, and its statements include all of ESPN. Its net income was \$10.6 billion, and \$0.7 billion of that went to the noncontrolling interests in businesses such as ESPN. The other \$9.9 billion belonged to Disney's shareholders, and that is the amount behind its diluted EPS of \$5.63 ([income statement](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R3.htm) and [ESPN note](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R12.htm) in its Form 10-K).
 

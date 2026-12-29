@@ -59,7 +59,7 @@ bridge h=380 $
 - (total) green Corrected loss | -20000
 ```
 
-<Logos of="rollins" />
+<RealExample logos="rollins" title="Earnings that came up one penny short" />
 
 One penny a share can be enough. The [SEC found](https://www.sec.gov/litigation/admin/2022/33-11052.pdf) in 2022 that Rollins, which owns the pest control company Orkin, was heading for earnings of \$0.14 a share in the first quarter of 2016, when analysts expected \$0.15. On the last day of closing its books, it cut its reserve for termite claims by \$1.3 million, and two other reserves too, without adequate support, and it reported \$0.15. By size, \$1.3 million was about 2.5% of the quarter's income before taxes (we worked it out from the [Form 10-Q](https://www.sec.gov/Archives/edgar/data/0000084839/000155278116001596/e00254_rol-10q.htm)). Rollins paid \$8 million to settle, without admitting or denying the findings.
 
@@ -98,7 +98,7 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
-<Logos of="tesco" />
+<RealExample logos="tesco" title="Materiality at a British supermarket chain" />
 
 Auditors' reports in the United States usually do not say what materiality was, but those on Britain's listed companies do. For the year ended February 28, 2026, the auditor of Tesco, a British supermarket chain, set it at £125 million. The benchmark was Tesco's adjusted profit before tax of £2,638 million, which leaves out unusual items, and the percentage was 4.74% ([annual report for 2026](https://reports.ticker.app/2138002P5RNKC5W2JZ46/2026-05-14/2138002P5RNKC5W2JZ46-2026-02-28-T01_html.md)). That audit followed International Standards on Auditing (UK), not the AICPA's or the PCAOB's, but the arithmetic is the same.
 
@@ -273,7 +273,7 @@ stack max=500000 Overall materiality: $500,000
 
 Performance materiality is used to **plan and perform** procedures. Overall materiality is used at the end to **evaluate** whether the uncorrected misstatements, taken together, are material.
 
-<Logos of="marks-and-spencer" />
+<RealExample logos="marks-and-spencer" title="Lower profit, and more work done by hand" />
 
 The two amounts can move for different reasons. Marks & Spencer, the British retailer whose systems went offline in April 2025 (see [Planning the Audit](./planning-the-audit.md)), shows both. For the year ended March 28, 2026, its auditor set materiality at £33.5 million, down from £37.0 million the year before, because profit was lower. It also lowered performance materiality from 65% to 55% of that, because more of the work was done by hand and errors were more likely ([annual report for 2026](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf)). These were British audits, and their standards use the term performance materiality too.
 

@@ -60,7 +60,7 @@ Ratio analysis pays off when the auditor knows which way a misstatement would pu
 
 Customers are taking half again as long to pay, or some of the receivables are not real. The auditor plans more work on the existence of receivables, such as confirmations, on the allowance for credit losses, and on the cutoff and occurrence of revenue.
 
-<Logos of="sunbeam" />
+<RealExample logos="sunbeam" title="Receivables that grew faster than sales" />
 
 Sunbeam, which made blenders, toasters, and grills, reported net earnings of \$109 million for 1997, after a loss the year before. Anyone who read its [annual report](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-000413.txt) could have worked out these growth rates, which are our arithmetic:
 
@@ -386,7 +386,7 @@ svg h=580
 small The green band is the expectation, give or take $40,000
 ```
 
-<Logos of="dominos" />
+<RealExample logos="dominos" title="Advertising fees that an auditor can predict" />
 
 You could run the same procedure on a real company. Domino's [annual report for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm) says that each U.S. store owes 6% of its sales to an advertising fund. Take the sales of all U.S. stores, subtract those of the stores that Domino's owns, and franchisees sold about \$9.6 billion. That subtraction is ours, and so is the expectation: 6% of those sales, or about \$575 million. Domino's recorded about \$559 million of advertising fees from them, less than 3% lower. The report has an explanation: some stores pay less because of "certain incentives and waivers." An auditor would ask for the list of waivers and see whether it adds up to the difference.
 
