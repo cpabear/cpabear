@@ -39,11 +39,7 @@ The series is about 76 hours of lessons, and the project's owner wants more: 27 
 - **[The plan](reports/CPA%20Bear%20video%20plan.md)** says how long each section would be, how the time is shared, what not to add, and the order to work in.
 - **[The video list](research_notes/CPA%20Bear%20video%20plan/video_list.md)** has all 246 lessons to add: a working title, the contents, the parts of the book each rests on, the video it goes on from, and a Yes beside the 61 to make first. The lessons that are written have their number after the title.
 
-Left from the first 20 lessons, on December 29, 2026:
-
-- **5 pictures** for AUD 2.8 were sent to OpenAI and have not come back. The video's `pictures.json` describes them. If they are lost, send them again (`videos/tools/pictures.py send`), pick them, and look at the slides that show them, since the places of the names over people's heads are guesses until then.
-
-Then, for the next step:
+For the next step:
 
 1. **Ask the owner before the next step.** The plan recommends the first 22 lessons in FAR and 19 in REG, then BAR, TCP, and ISC again in the longer format, and then the other 185.
 2. **Write the textbook's part first.** The owner wants the textbook to be the more complete of the two, so what a new lesson teaches or shows goes into its chapter too, with its questions and flashcards (see The textbook and the videos in `AGENTS.md`).
