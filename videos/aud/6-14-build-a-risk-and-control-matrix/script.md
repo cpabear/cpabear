@@ -95,7 +95,7 @@ list plain
 - @e2 The number of __@e2+0.6* the tag__ that it // gets when it comes
 text @e3 __@e3+0.5* Automated__, and __@e4* preventive__
 --- @stp
-# A step in the process __@ti2=yellow isn't a control__
+# A step in the process __@ti2=yellow isn't always a control__
 buckets h=190
 - @f1 ![typing] "A clerk types in // each purchase"
   - @f1+1.2 (x) It __@f2=yellow stops nothing__
@@ -105,7 +105,7 @@ buckets h=190
 # Row two: __@ti3 it's gone__
 [left 52]
 doc A machine is leaving ;; Kodiak Corp.
-- @g1 Tag | L-114
+- @g1 Tag number | 114
 - @g2 Why | __@g2+0.6 Sold__
 - @g3 Signed by | __@g3+0.3* The yard manager__
 [right]
@@ -174,14 +174,14 @@ table tight Say this | For the count
 image notes 1:1 w=460
 [right]
 table Month | Count sheet
+- @q2 Last December | __@q2 Signed__
 - @q3 March | __@q3=yellow None__
 - @q1 June | __@q1 Signed__
 - @q3 September | __@q3+0.9=yellow None__
-- @q2 December | __@q2 Signed__
 text @q4 Write __@q4+0.6* what happens__: twice a year
 ```
 
-Now, how do you write that in the box? [n0] "Equipment is counted regularly." Could you [ti1] test that? You couldn't. So say [n1] who does it, [n2] what they do, [n3] and how often. [n4] Say what happens when something's wrong, [n5] and what they leave behind. [man] And one more thing. Kodiak's policy manual says that they count [ti2] every three months. But when we ask for the sheets, there's one for [q1] June and one for [q2] December. [q3] There's nothing for March or September. [q4] So don't copy the manual. Write what really happens: twice a year.
+Now, how do you write that in the box? [n0] "Equipment is counted regularly." Could you [ti1] test that? You couldn't. So say [n1] who does it, [n2] what they do, [n3] and how often. [n4] Say what happens when something's wrong, [n5] and what they leave behind. [man] And one more thing. Kodiak's policy manual says that they count [ti2] every three months. But when we ask for the sheets, there's one from [q2] last December and one from [q1] June. [q3] There's nothing for March or September. [q4] So don't copy the manual. Write what really happens: twice a year.
 
 ## Three more rows (rest)
 
@@ -223,11 +223,11 @@ Row four is a repair recorded as a machine. [s1] Every month, the system makes a
 
 ```screen
 # Which row does __@ti1 this control__ go in?
-doc The list and the ledger ;; Kodiak Corp., December 31, Year 2
+doc The list and the ledger, every month ;; Kodiak Corp.
 - @v1 The list of machines | $9,600,000
 - @v2 The general ledger | $9,600,000
 - @v3 Difference | __@v3+0.4 $0__
-- @v4 Signed by the controller | __@v4+0.3* January 6__
+- @v4 Reviewed and signed by | __@v4+0.3* The controller__
 --- @stl
 # What if __@ti2 somebody steals a digger__?
 [left 38]
@@ -276,16 +276,16 @@ cards h=220
 - @bb9 ![invoice] The system's check, // and the list over $5,000 ;; There are few big ones, so we // __@bb10 check them ourselves__
 --- @hw
 # How do we __@ti3 test the count__?
-[left 38]
-image watched-count 1:1 w=500
+[left 44]
+image rental-yard 16:9 w=640
 [right]
 list plain
-- @cc1 __@cc1+0.2* Watch__ the one in December
+- @cc1 __@cc1+0.2* Watch__ the next one, in December
 - @cc2 __@cc2+0.2* Look again__ for some of the machines
 - @cc3 See that June's two mistakes // __@cc3+1.2* were corrected__
 ```
 
-So here's the matrix, with all [ti1] seven rows. [aa1] A machine that never came, [aa2] one that's gone, [aa3] and one that nobody recorded. [aa4] The wrong account, [aa5] the wrong life, [aa6] and a value that nothing checks. [aa7] And a list that has to agree with the ledger. [cn1] The count is in three of the seven. [pk] So which controls do we test? Kodiak is a private company, so we test [ti2] the ones that we plan to rely on. [bb1] The count, yes. It's direct, and [bb2] it covers three rows. Finding 160 machines ourselves would take us much longer. [bb3] Then we need the comparison, too, [bb4] because the count stops at the list. [bb5] The table of lives is automated. If the general {IT|I T} controls work, [bb6] one test may be enough. [no] And we [ti4] leave three out. [bb7] The count covers the same risk as the form, [bb8] so the form is redundant. [bb9] And there aren't many big purchases or repairs, [bb10] so we can check those ourselves. [hw] So [ti3] how do you test a count? [cc1] Watch the one in December. [cc2] Look for some of the machines again yourself. [cc3] And read June's sheets, to see that both mistakes were corrected.
+So here's the matrix, with all [ti1] seven rows. [aa1] A machine that never came, [aa2] one that's gone, [aa3] and one that nobody recorded. [aa4] The wrong account, [aa5] the wrong life, [aa6] and a value that nothing checks. [aa7] And a list that has to agree with the ledger. [cn1] The count is in three of the seven. [pk] So which controls do we test? Kodiak is a private company, so we test [ti2] the ones that we plan to rely on. [bb1] The count, yes. It's direct, and [bb2] it covers three rows. Finding 160 machines ourselves would take us much longer. [bb3] Then we need the comparison, too, [bb4] because the count stops at the list. [bb5] The table of lives is automated. If the general {IT|I T} controls work, [bb6] one test may be enough. [no] And we [ti4] leave three out. [bb7] The count covers the same risk as the form, [bb8] so the form is redundant. [bb9] And there aren't many big purchases or repairs, [bb10] so we can check those ourselves. [hw] So [ti3] how do you test a count? [cc1] Watch the next one, in December. [cc2] Look for some of the machines again yourself. [cc3] And read June's sheets, to see that both mistakes were corrected.
 
 ## If it were a public company (public)
 

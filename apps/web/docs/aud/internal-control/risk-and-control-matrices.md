@@ -95,7 +95,7 @@ When several controls are mapped to the same assertion, the auditor selects the 
 
 ### Worked Example: Building a Matrix Row by Row {/* #worked-example-building-a-matrix */}
 
-**Kodiak Corp.**, a nonissuer, rents out diggers, loaders, and other building machines. At December 31, Year 2, it has 160 of them with a carrying amount of \$9,600,000, or \$60,000 each on average. Materiality is \$200,000, so four missing machines (\$240,000) would be a material misstatement. About 100 of the machines are at customers' building sites on any day, and the rest are in Kodiak's yard. The process runs from buying a machine to getting rid of it, and the audit team builds its matrix one column at a time.
+**Kodiak Corp.**, a nonissuer with a December 31 year-end, rents out diggers, loaders, and other building machines. It has 160 of them with a carrying amount of \$9,600,000, or \$60,000 each on average. Materiality is \$200,000, so four missing machines (\$240,000) would be a material misstatement. About 100 of the machines are at customers' building sites on any day, and the rest are in Kodiak's yard. The process runs from buying a machine to getting rid of it, and the audit team builds its matrix one column at a time.
 
 #### Turn Each Assertion Around {/* #turn-each-assertion-around */}
 
@@ -114,7 +114,7 @@ A complete matrix would have more rows. The cost of each purchase needs one, and
 
 Two mistakes are common here. The first is to write a missing control as if it were the risk. "Nobody approves disposals" says that a control is missing. What could go wrong is that a machine leaves and stays on the books. Written the first way, the row can have only one answer, an approval, and a better control is easy to overlook.
 
-The second is to write a step of the process as if it were a control. "A clerk enters each purchase in the register" is how the work gets done, and the clerk can enter it wrong. The SEC's guidance for the management of public companies puts the difference well: a control is "a specific set of policies, procedures, and activities designed to meet an objective" ([Release No. 33-8810](https://www.sec.gov/rules/interp/2007/33-8810.pdf), 2007). Ask what the step would stop or find. If the answer is nothing, it is not a control.
+The second is to write a step of the process as if it were a control. "A clerk enters each purchase in the register" is how the work gets done, and the clerk can enter it wrong. The SEC wrote its guidance on internal control for the management of public companies, so it does not apply to Kodiak, but its definition fits any company: a control is "a specific set of policies, procedures, and activities designed to meet an objective" ([Release No. 33-8810](https://www.sec.gov/rules/interp/2007/33-8810.pdf), 2007). Ask what the step would stop or find. If the answer is nothing, it is not a control.
 
 #### Give Each Risk Its Controls {/* #give-each-risk-its-controls */}
 
@@ -176,7 +176,7 @@ The manual's version would have been wrong, so the matrix says twice a year. The
 
 Nothing addresses row 6. The team writes "none" and does not fill the box with a control that is only near it. The count shows that a digger exists. It says nothing about what the digger can still earn.
 
-A missing necessary control is a deficiency in design. Control risk for that risk is at the maximum, and the team does its own work: it asks which machines have been idle, looks at how often each type was rented, and considers whether management should have [tested them for impairment](../auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment.md#impairment-cutoff-and-disclosure). It also evaluates how severe the deficiency is, like any other.
+A missing necessary control is a deficiency in design. Control risk there is at the maximum, and the team does its own work: it asks which machines have been idle, looks at how often each type was rented, and considers whether management should have [tested them for impairment](../auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment.md#impairment-cutoff-and-disclosure). It also evaluates how severe the deficiency is, like any other.
 
 #### The Control That Only Seems to Fit {/* #the-control-that-only-seems-to-fit */}
 
@@ -205,13 +205,13 @@ svg h=390 w=760
 
 #### Choose the Rows to Test {/* #choose-the-rows-to-test */}
 
-Because Kodiak is a nonissuer, the team tests only controls that it plans to rely on. For each, it asks what the test would save.
+Kodiak is a nonissuer, nobody has asked for an opinion on its internal control, and substantive procedures alone could give enough evidence here. So the team tests only the controls that it plans to rely on. For each, it asks what the test would save.
 
 | Control | Test it? | Why |
 |---|---|---|
 | P1, purchases | No | The count answers the same risk, and the team can examine the papers for the year's 20 purchases itself |
 | P2, disposal form | No | It is redundant to the count, which does not depend on anyone's memory |
-| P3, the count | **Yes** | It is direct, it covers three rows, and finding 160 machines at building sites would take the team far longer |
+| P3, the count | **Yes** | It is direct, it covers three rows, and finding all 160 machines, most of them at building sites, would take the team far longer |
 | P4, repairs list | No | The team can read the large items in the repair account itself |
 | P5, table of lives | **Yes** | With effective general IT controls, one test may be enough |
 | P6, reconciliation | **Yes** | The count reaches only as far as the register |
@@ -222,7 +222,7 @@ A control that is not tested stays on the matrix. The team doesn't rely on it, s
 
 **If Kodiak were an issuer** in an integrated audit, the choice would be narrower. The auditor must test the controls that are important to its conclusion for each relevant assertion, so P4 would be tested too, as the control over classification. P1 and P2 would still be redundant to the count. And the empty row could decide the opinion: a missing control is a deficiency, and if there is a reasonable possibility that it lets a material misstatement through, it is a material weakness.
 
-The controls would not all need the same evidence, either. Under AS 2201, the evidence depends on the **risk associated with the control**: the risk that it might not be effective and, if it isn't, that a material weakness would result. The factors include the size and nature of the misstatements it addresses, past errors in the account, how much the control depends on other controls, how complex it is and how much judgment it takes, the competence of the person who performs it, and whether a person or the system does ([AS 2201.46-.47](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)). The count covers a \$9,600,000 balance, depends on people, and found two errors in June, so it needs more evidence than the table of lives.
+The controls would not all need the same evidence, either. Under AS 2201, the evidence depends on the **risk associated with the control**: the risk that it might not be effective and, if it isn't, that a material weakness would result. The factors include the size and nature of the misstatements it addresses, past errors in the account, how much the control depends on other controls, how complex it is and how much judgment it takes, the competence of the person who performs it, and whether a person or the system does ([AS 2201.46-.47](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)). The count covers a \$9,600,000 balance, depends on people, and found two errors in June, so it would need more evidence than the table of lives.
 
 ---
 
@@ -549,7 +549,7 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 
 ### Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
 
-On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer since 2019 in the "Established" credit class.
+On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer for seven years, in the "Established" credit class.
 
 ```drawing
 # Sun Bear ordered 200 bags, and was billed for the 190 that shipped
@@ -786,19 +786,19 @@ Four of Bear Co.'s seven controls are effectively designed and in place, which s
 | Occurrence of sales (and so existence of the receivables) | C4, C7 | None | Below the maximum, if tests show that C4 and C7 operated effectively | Vouch a smaller sample of invoices to shipping documents |
 | Accuracy of sales | C1, C4, C6, C7 | None | Below the maximum, on the same condition | Check prices and quantities on fewer invoices |
 | Completeness of sales | C6, which cannot see an unbilled shipment | C5 | Maximum | Match every shipment of the year to an invoice |
-| Cutoff of sales | C4 and C7, which date only what gets recorded | C5 | Maximum | Examine more shipments just before and just after December 31 |
+| Cutoff of sales | C4 and C7, which cover only what gets recorded | C5 | Maximum | Examine more shipments just before and just after December 31 |
 | Valuation of receivables | None | C2, C3 | Maximum | Compare balances with limits, look at cash received after year-end, and do more work on the allowance |
 | Occurrence and accuracy of credit memos | None | C3 | Maximum | Analyze every credit memo, and vouch a sample |
 
 The table shows three things that a control-by-control list hides:
 
 - **A good control does not cancel a gap beside it.** C6 is well designed and addresses completeness, and completeness is still at the maximum, because C6 works only on sales that were recorded.
-- **"Effective in design" is only permission to test.** The team can assess control risk below the maximum for occurrence and accuracy only after it tests whether C1, C4, C6, and C7 operated effectively. Occurrence of revenue is a presumed fraud risk, so the tests of those controls belong to this year's audit ([Tests of Controls](../audit-evidence-and-procedures/tests-of-controls.md)), and the team still performs substantive procedures that respond to that risk.
+- **"Effective in design" is only permission to test.** The team can assess control risk below the maximum for occurrence and accuracy only after it tests whether C1, C4, C6, and C7 operated effectively. Occurrence of revenue is a presumed fraud risk, so the tests of C4 and C7, which address it, belong to this year's audit ([Tests of Controls](../audit-evidence-and-procedures/tests-of-controls.md)), and the team still performs substantive procedures that respond to that risk.
 - **The gaps push in different directions.** C2 can leave receivables too high, because the allowance may be too small. C5 leaves sales and receivables too low, because shipments are not billed. C3 can do either: a credit that nobody earned makes net sales too low, and one that is held back until January makes them too high. The team can't assume that the errors cancel out, so it plans for each.
 
 ### Reading the Small Credit Memos {/* #reading-the-small-credit-memos */}
 
-The response to C3 is to analyze all of the credit memos that nobody approved. The first cut is by size:
+The response to C3 is to analyze the credit memos, and the team starts with the 1,052 that nobody approved. The first cut is by size:
 
 | Size of the credit memo | Number | Amount |
 |---|---:|---:|
@@ -836,7 +836,7 @@ stack max=480 $2,001 to $2,500
 small Number of credits with no approval, January through October
 ```
 
-That is a pattern, not proof. A clerk may be stealing with a customer's help, or may be splitting a \$4,800 credit in two so that a customer doesn't have to wait for the sales manager. Either way, someone is steering around the approval. So the team looks closer at the 120:
+That is a pattern, not proof. A clerk may be stealing with a customer's help, or may be splitting a \$4,800 credit in two so that a customer doesn't have to wait for the sales manager. Either way, someone would be steering around the approval. Or there may be an ordinary reason, such as a product that sells for about that much. So the team looks closer at the 120:
 
 1. **Who?** Sort them by the clerk who entered them, and by customer.
 2. **When?** Look for two credits to the same customer on the same day, and for credits entered just after year-end.
@@ -859,7 +859,7 @@ stack max=608000 If two nights fail late in December
 - dark 608000 $608,000
 ```
 
-Then the team looks at the gaps together. C2 and C3 both affect the valuation of receivables, so they are evaluated as a combination: most customers' balances are never compared with their limits, and the clerks can change the limits. If somebody raised Sun Bear's limit to \$200,000, its October balance of \$163,400 would look fine. That is why the team agrees the limits to the credit manager's approvals before it compares anything with them.
+Then the team looks at the gaps together. C2 and C3 both affect the valuation of receivables, so they are evaluated as a combination: most customers' balances are never compared with their limits, and the clerks can change the limits. If somebody raised Sun Bear's limit to \$200,000, the \$163,400 that it owes with its October order would look fine. That is why the team agrees the limits to the credit manager's approvals before it compares anything with them.
 
 ### Writing Up a Control That Fails {/* #writing-up-a-control-that-fails */}
 
