@@ -1,5 +1,3 @@
 {
-  "three-trucks": {"shape": "square", "bears": ["polar"], "shows": "Three identical white delivery trucks with green cabs stand side by side on a gray yard, seen from the front and a little from above. In front of them, a polar bear in a gray work jacket scratches its chin and holds up three silver truck keys, choosing which one to give away. No words and no numbers."},
-  "truck-repair": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in gray overalls kneels and tightens a front wheel of a white delivery truck with a green cab, seen from the side, with a small open green toolbox and one spare tire on the ground beside it. The whole truck fits inside the picture with empty space around it. No words and no numbers."},
   "chair-truck": {"shape": "square", "shows": "A funny delivery truck with a green cab, whose whole cargo box is built in the shape of one giant light bamboo armchair, with a seat, a back, and two armrests, standing on four gray wheels on a short piece of gray road. The whole truck fits inside the picture with empty space around it. No bears, no words, and no numbers."}
 }

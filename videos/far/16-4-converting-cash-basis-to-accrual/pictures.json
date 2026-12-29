@@ -1,5 +1,4 @@
 {
   "cash-box": {"shape": "square", "bears": ["panda"], "shows": "A giant panda in a green apron, the owner of a small business, sits at a small wooden table, drops a green banknote into an open plain cardboard shoebox with one paw, and holds up one silver coin in the other. The shoebox is half full of green banknotes and coins. No calculator, no papers, and no words."},
-  "alarm-watch": {"shape": "square", "bears": ["brown"], "shows": "At night, a brown bear in a charcoal guard's jacket and a flat charcoal cap sits at a small white desk and watches two gray monitors. Each monitor shows only one simple small white building with a green roof on a dark gray background. A small desk lamp and a white mug stand on the desk. No words and no numbers."},
   "late-envelope": {"shape": "square", "bears": ["polar"], "shows": "A polar bear in a gray scarf, a customer who is late, hurries in and holds out a thick white envelope with a few green banknotes sticking out of it. A round white wall clock with a green rim and no numbers stands on a post behind it, and two brown autumn leaves lie on the ground. No words."}
 }
