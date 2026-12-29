@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02166",
+  "hash": "7ebbf2f385da",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to sort the 190 largest by clerk and customer, and agree them to support. The number of refunds falls from 640 to 60 and then jumps to 190, just under the $500 limit, and that jump needs an explanation.\n\n**Accept the refunds, because none of them was large enough to need approval.** This is exactly what a person who avoids the limit would hope for. The policy explains why no manager saw these refunds. It doesn't show that they were owed to a customer.\n\n**Sort the 190 largest by clerk and customer, and agree them to support.** This is the answer. If one clerk entered most of them, or one customer received several on the same day, the auditor knows where to look next. The support shows whether goods came back or a customer complained.\n\n**Report the 190 largest to the board as fraud by the clerks who entered them.** The pattern raises a question about fraud, and the auditor should take it seriously. But an accusation needs evidence. Perhaps Kodiak Partners sells a popular item for $450.\n\n**Concentrate on the 640 smallest, because they are the largest group.** Size of a group is not what makes it unusual. Lots of small refunds are normal in most businesses, and at $100 or less each, all 640 together come to $64,000 at most. The 190 come to at least $76,000.",
+      "followups": [
+        "What would splitting a refund look like in the data?",
+        "When should the auditor tell management about a suspicion?",
+        "How could Kodiak Partners improve the approval control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read a pattern in amounts that a control does not reach.\n\nAn approval limit divides transactions in two. Above it, a manager looks. Below it, nobody does. Employees know where the line is. Someone who wants to avoid the manager, for a bad reason or only to save time, will keep the amount just under it. So a crowd of amounts right below a limit is a sign worth following.\n\nTo see a crowd, the auditor needs an idea of what is normal. For refunds, small ones are common and large ones are rare, so each step up in size should hold fewer than the one before. Here the counts are 640, 350, 140, and 60. The next group might be expected to hold fewer than 60, and it holds 190.\n\nA pattern is not proof. Three stories fit it:\n\n- false refunds, sized to escape review;\n- real refunds, split so that a customer doesn't have to wait; and\n- a product whose price is a little under $500.\n\nOnly detail can tell them apart: who entered each refund, for whom, on what day, and with what support. The second story matters too. Even when every refund was owed, employees are getting around the approval, and the control does less than Kodiak Partners believes.\n\nSee [Reading the Small Credit Memos](/textbook/aud/internal-control/risk-and-control-matrices#reading-the-small-credit-memos).",
+      "followups": [
+        "How is this different from a Benford's Law analysis?",
+        "Does a limit like this one count as a design deficiency?",
+        "What support should each refund have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02166.mcq-explain-choices": 1,
+    "MCQ-AUD-02166.mcq-concept": 1
+  }
+}

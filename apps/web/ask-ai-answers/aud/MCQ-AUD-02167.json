@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02167",
+  "hash": "546794c872b1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the sales that several unnoticed failures could leave out of the ledger. Severity looks at what the deficiency could let through, and with nobody reading the log, one failure can follow another.\n\n**The $60,000 that the failure in March left out of the ledger.** This is the most tempting choice, because it is a fact and the rest is an estimate. But it measures one night. It would make the severity depend on luck: the same deficiency would look worse if the transfer had failed on a busier day.\n\n**The $60,000 averaged over all of the nightly transfers in the year.** This spreads the loss until nothing is left to worry about. A failed transfer drops a night's sales, so an average describes something that never happens.\n\n**The sales that several unnoticed failures could leave out of the ledger.** This is the answer. At $150,000 a night, three failures would leave out 3 × $150,000 = $450,000, against materiality of $350,000. Since the ledger gives no sign of what is missing, three failures could happen before anyone asked.\n\n**Nothing, because the error in March was found and has since been corrected.** The correction fixed the ledger. The log is still unread, so the deficiency is the same as it was in February.\n\nThe March failure does tell the auditor something about the other half of severity. It shows that a failure is more than a remote possibility.",
+      "followups": [
+        "Would this deficiency be a material weakness?",
+        "What compensating control could lower the severity?",
+        "How should the auditor test for other missing sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the severity of a control deficiency is measured.\n\nA control is there to protect against errors that haven't happened yet. So its weakness is judged by the errors that it would let through, not by the ones that somebody has found. Two questions decide it:\n\n1. **How likely** is it that a misstatement gets past the control? The line that matters is a reasonable possibility, which means more than remote.\n2. **How large** could the misstatement be? The line that matters is materiality.\n\nIf both answers are over their lines, the deficiency is a material weakness, even if no misstatement was ever found. If not, it may still be important enough to be a significant deficiency.\n\nFor Cub, the first answer comes from the facts: a transfer has already failed, and nobody reads the record of failures. The second takes a small computation: $350,000 ÷ $150,000 is about 2.3, so three lost nights are enough. Before concluding, the auditor asks whether another control would notice, such as a daily comparison of ticket sales with the ledger. A compensating control can lower the severity if it is precise enough to catch a material amount.\n\nThe $60,000 has its own place in the audit, among the misstatements. Whether the statements are right and whether the controls are sound are two separate conclusions.\n\nSee [How Large Could It Get?](/textbook/aud/internal-control/risk-and-control-matrices#how-large-could-it-get).",
+      "followups": [
+        "Who has to be told about a significant deficiency?",
+        "What makes a compensating control precise enough?",
+        "Can an immaterial error point to a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02167.mcq-explain-choices": 1,
+    "MCQ-AUD-02167.mcq-concept": 1
+  }
+}

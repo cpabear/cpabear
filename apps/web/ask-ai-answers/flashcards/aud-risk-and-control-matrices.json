@@ -194,6 +194,335 @@
       }
     },
     {
+      "question": "aud-risk-and-control-matrices.what-could-go-wrong",
+      "hash": "a7d300e7bbed",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.what-could-go-wrong.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each assertion is a claim about an amount, and a claim can be false in only so many ways. Saying its opposite gives the misstatement directly, so nobody has to invent risks from nothing.\n\nHere is the method for five common assertions:\n\n| The claim | Its opposite |\n|---|---|\n| Existence or occurrence: it is real | Recorded, and not real |\n| Completeness: nothing is left out | Real, and not recorded |\n| Accuracy: the amount is right | Recorded at a wrong amount |\n| Cutoff: it is in the right period | Recorded too early or too late |\n| Valuation: it is carried at the proper amount | Carried at more, or less, than it should be |\n\n**The company's own terms** matter because a control acts on something concrete. \"Occurrence of revenue may be misstated\" could sit in any audit file. \"An event is billed twice\" tells the auditor what to look for and suggests what would stop it.\n\n**A row for each way of failing** matters because the ways need different controls. An asset can be missing because it was sold, stolen, or never delivered. A purchase approval might prevent the last and does nothing about the first two.\n\nTwo things are easy to confuse with this. A missing control, such as \"no one checks the bills,\" is not a misstatement. Neither is a consequence, such as \"the bank may call the loan.\" The test is whether the sentence names an amount in the statements that would be wrong.",
+          "followups": [
+            "How detailed should each risk be?",
+            "Which risks can be left off the matrix?",
+            "How do I turn cutoff around for purchases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.what-could-go-wrong.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment rents out its theater for private events. The auditor wants the risks for event revenue.\n\n1. **Occurrence.** The claim is that every recorded event took place. The opposite: \"Revenue is recorded for an event that was canceled.\"\n2. **Completeness.** The claim is that every event is recorded. The opposite: \"An event takes place and is never billed.\"\n3. **Accuracy.** The claim is that each amount is right. The opposite: \"An event is billed at last year's rate.\"\n\nEach line now points to its own control. A comparison of bills with the theater's event log would find the first. The same comparison, started from the log, would find the second. A locked rate table would address the third.\n\n**Change one fact.** Customers pay a deposit months ahead. Now cutoff needs a row too: \"A deposit for a March event is recorded as December revenue.\" The assertion is the same one that every company has. The wording comes from how Honey does business, which is why the auditor learns the process before writing the matrix.",
+          "followups": [
+            "Which control would address the deposit risk?",
+            "Can one log address two of these rows?",
+            "What would valuation look like for Honey's receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.what-could-go-wrong.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A risk that nobody wrote down gets no control and no audit test. The wording at the start decides what the rest of the audit looks at.\n\nSuppose the auditor of Panda Industries writes one row for warranty costs: \"Warranty liability may be misstated.\" The company's control is a monthly comparison of claims paid with the invoices from repair shops. It looks like a match, and the row is marked as covered.\n\nBut that control checks only claims that were paid. The larger risk is for products sold in December that will come back in spring, which should be in the liability at year-end and are not. Turning completeness around would have said it: \"Expected claims on goods already sold are not recorded.\" Set beside that sentence, the comparison is plainly no answer.\n\nAt year-end, the liability is $600,000 and should be $1,100,000. Expenses are $500,000 too low and income is $500,000 too high. The company's lender relies on both. The auditor has a complete-looking matrix with nothing in it about the error.\n\nA few specific words would have cost a minute. They would have shown an empty control column, and the auditor would have tested the estimate instead of the payments.",
+          "followups": [
+            "What control would address the unrecorded claims?",
+            "What happens when a row has no control?",
+            "How do walkthroughs help in writing the risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.what-could-go-wrong.card-detail": 1,
+        "aud-risk-and-control-matrices.what-could-go-wrong.card-example": 1,
+        "aud-risk-and-control-matrices.what-could-go-wrong.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.risk-or-missing-control",
+      "hash": "5ffc73791c7b",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.risk-or-missing-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two statements answer different questions. A risk says how the financial statements could be wrong. A missing control says what the company doesn't do about it.\n\nYou can tell them apart by asking, \"Is an amount wrong if this is true?\" If nobody approves refunds, every refund may still be proper, so no amount has to be wrong. If a refund is recorded that no customer was owed, net revenue is wrong for certain.\n\nThe mix-up does harm because of how a matrix is used. The auditor reads the risk and then asks which control addresses it. \"Nobody approves refunds\" answers itself: somebody should approve them. But several controls could stop or find a false refund:\n\n- The system refuses a refund that has no original sale behind it.\n- The warehouse must scan the returned goods first.\n- Someone outside sales compares refunds with returns each week.\n\nAny of these may be better than an approval, which can turn into a habit of clicking \"yes.\" The company may even have one of them already, and the auditor who is searching only for approvals will report a deficiency that doesn't exist.\n\nThe missing control still has a place. If nothing addresses the risk, the auditor writes \"none\" in the control column and evaluates that as a deficiency in design. So the same fact is recorded, one column to the right.",
+          "followups": [
+            "How do I word the risk for unapproved purchases?",
+            "When is a missing control a material weakness?",
+            "What if two controls address the same risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.risk-or-missing-control.card-example.v1",
+          "preset": "card-example",
+          "text": "A staff auditor at Polar Inc. drafts three rows for the payables matrix:\n\n1. \"Invoices are not matched to receiving reports.\"\n2. \"An invoice is paid for goods that never arrived.\"\n3. \"The clerk's work is not reviewed.\"\n\nOnly the second is a risk. The first and third describe things that Polar does not do.\n\nThe senior rewrites them. The first becomes the same risk as the second, so the two rows merge. For the third, the senior asks what the clerk could get wrong, and the row becomes \"An invoice is entered at the wrong amount.\"\n\nNow the control column can be filled in fairly. For goods that never arrived, Polar has a system rule: no payment without a receiving record. The first draft would have reported a deficiency there, only because nobody matches the papers by hand.\n\n**Change one fact.** Polar has no such rule and nothing else that looks at receipts. The risk stays worded exactly as it was, and the control column says \"none.\" That is the finding, and now it is in the right column.",
+          "followups": [
+            "What evidence would show the system rule at work?",
+            "Which assertion does the second row affect?",
+            "Who evaluates how serious the empty row is?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.risk-or-missing-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors report deficiencies to the people who run a company, and those people act on what they are told. If the risk was worded as a missing control, the advice comes out wrong.\n\nSuppose the matrix for Koala Co. says, \"No one approves price discounts.\" The auditor reports a deficiency and recommends that the sales manager approve each one. Koala agrees. The manager now gets 200 requests a day and approves them in a batch before lunch.\n\nThe real risk was that customers are billed below the prices they agreed to. Koala's losses came from clerks picking an old price list, and the discounts were never the problem. During the next year, 1,500 orders are billed an average of $40 too low, which is 1,500 × $40 = $60,000 of revenue that Koala never asks for. The manager approved every discount, so everyone thinks that pricing is under control.\n\nHad the row said, \"An order is billed at a price below the agreed one,\" the question would have been what stops that. Taking the old list out of the system would have done it, with no approvals at all.\n\nSo the wording protects the company's money and time as well as the audit. It keeps both sides talking about the error that they want to prevent.",
+          "followups": [
+            "Why do approvals in large numbers lose their value?",
+            "Is removing the old price list a control?",
+            "Which assertion do Koala's low prices affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.risk-or-missing-control.card-detail": 1,
+        "aud-risk-and-control-matrices.risk-or-missing-control.card-example": 1,
+        "aud-risk-and-control-matrices.risk-or-missing-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.step-or-control",
+      "hash": "d9fcb2ef15c9",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.step-or-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A process moves a transaction from start to finish. Controls stand beside it and keep it honest. Both show up in a walkthrough as things that people do, which is why they get mixed up.\n\n**A step** is something the company must do for the transaction to exist in its records: take the order, ship the goods, prepare the bill. If the step goes wrong, an error is born there.\n\n**A control** has an objective, such as \"each shipment is billed once.\" It meets that objective in one of two ways. It stops the error before it is recorded, or it finds the error later so that someone can correct it.\n\nSome activities look like one and are the other:\n\n- **Filing the signed reports** is a step. Reading them and following up on differences is a control.\n- **Printing an exception list** is a step. The control begins when a person investigates what is on it.\n- **A system limit on who can change a price** is a control, though nobody seems to do anything.\n\nWhether something is a control doesn't depend on who does it or how important it is. A controller who posts entries is performing a step. A new clerk who compares two totals and reports a difference is performing a control.\n\nThe common mistake is to accept effort as a control. \"Our team is very careful when it enters invoices\" may be true, and it names nothing that would catch the entry made on a bad day.",
+          "followups": [
+            "Is a bank reconciliation a step or a control?",
+            "Can an approval be only a step?",
+            "How do automated controls leave evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.step-or-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment's manager describes how hourly pay is handled:\n\n1. Employees clock in and out on a tablet.\n2. A supervisor compares the hours with the week's schedule and corrects differences.\n3. A payroll clerk loads the hours into the payroll system.\n4. The system refuses any employee number that HR has not set up.\n\nAsk what each would stop or find.\n\n- Clocking in records the hours. It stops nothing, so it is a **step**.\n- The comparison finds hours that nobody was scheduled to work. It is a **control**.\n- Loading the hours moves data. It is a **step**, and one where hours could be lost.\n- The refusal stops pay to someone HR doesn't know. It is a **control**.\n\n**Change one fact.** After loading the hours, the clerk compares the total with the tablet's total and looks into any difference. The loading is still a step, and there is now a control right after it. It addresses the risk that hours are lost or doubled on the way, which no other line in the list covered.",
+          "followups": [
+            "Which of these controls are detective?",
+            "What if the supervisor approves without comparing?",
+            "Which risk in this process is still uncovered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.step-or-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A step that is listed as a control fills a space that should be empty. The matrix then says that a risk is covered when nothing stands in its way.\n\nSuppose Sloth Security's matrix has the risk \"a contract is billed at the wrong monthly rate.\" Beside it stands \"the billing clerk enters the rate from the contract.\" The entry is done every time, and the auditor even sees it happen in the walkthrough. The control is marked as implemented.\n\nIn February, the clerk types $1,900 for a contract that says $9,100. The customer notices and stays quiet. Sloth bills $7,200 a month too little for 11 months, or 11 × $7,200 = $79,200. No comparison of rates with contracts exists, and nobody misses it, because the matrix has something in that box.\n\nThe auditor is misled too. Believing that rates are controlled, it tests fewer bills, and this contract is not among them. Revenue is understated in the audited statements.\n\nOne question would have opened the gap: what would this entry stop or find? The honest answer is nothing. The row would then have said \"none,\" Sloth might have added a second person's check of new rates, and the auditor would have agreed more bills to contracts.",
+          "followups": [
+            "What control would have caught the wrong rate?",
+            "How does an empty box change the audit plan?",
+            "Would analytical procedures have found the error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.step-or-control.card-detail": 1,
+        "aud-risk-and-control-matrices.step-or-control.card-example": 1,
+        "aud-risk-and-control-matrices.step-or-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.where-controls-depend",
+      "hash": "3a865fe32530",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.where-controls-depend.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every control leans on something. If that thing gives way, the control stops working, often without anyone noticing. Three common kinds lean on three different things.\n\n**A system setting** does the same thing every time, as long as nobody changes it. So it depends on general IT controls: who can change the program or its settings, whether changes are tested and approved, and who has access to the data. If a programmer can switch off a check on a Friday and switch it on again on Monday, the check proves little.\n\n**A form that a person fills out** depends on that person twice. They must remember it on a busy day, and they must be willing. An honest mistake is reported late or not at all. Someone who took an asset will never send in the form that says so.\n\n**A review of a list** depends on the list. The reviewer can question each line and still know nothing about a line that isn't there. So the auditor asks how the report is made and whether it leaves anything out.\n\nThe point isn't that one kind is good and another bad. It is that each needs its own follow-up question. Before relying on a control, name what it leans on, and then ask what shows that this is sound. For the first kind, that means testing general IT controls. For the third, it means testing the completeness and accuracy of the report.",
+          "followups": [
+            "What does a physical count depend on?",
+            "How does the auditor test a report's completeness?",
+            "Which kind of control is easiest to override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.where-controls-depend.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has three controls over company laptops:\n\n1. The asset system blocks a second laptop for the same employee.\n2. A manager sends IT a form when an employee leaves with a laptop to be collected.\n3. The finance team reviews a monthly list of laptops not used for 60 days.\n\nThe auditor asks what each leans on.\n\n1. The block leans on access to the system's settings. The auditor checks who can change them.\n2. The form leans on the manager. The auditor compares HR's list of leavers with the forms, and finds that 5 of 20 are missing.\n3. The review leans on the list. The auditor learns that laptops never connected to the network don't appear on it.\n\n**Change one fact.** HR's system now tells IT about every leaver automatically. The second control no longer leans on a manager's memory. It leans on the link between two systems, so the auditor's question moves to whether every leaver gets across.",
+          "followups": [
+            "How would the auditor test the link between systems?",
+            "Are 5 missing forms a design or an operating problem?",
+            "What would make the list of unused laptops complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.where-controls-depend.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A control can look perfect in a walkthrough and rest on something that nobody has examined.\n\nSuppose the auditor of Honey Entertainment relies on the controller's monthly review of vendor credits not yet received. The controller is careful. Every line on the report has a note, a phone call, or an explanation beside it. The auditor inspects the reviews, finds no exceptions, and reduces its other work on payables and cost of sales.\n\nThe report, though, shows only credits that the purchasing staff have entered. In a busy season, returns worth $240,000 went back to vendors and were never entered. No line appeared, so the controller had nothing to question. Honey paid the vendors in full, and its costs are $240,000 too high.\n\nThe control's performer did nothing wrong, and the test of the control was done properly too. Both looked at the wrong end. The question that was missing is short: how would a return get onto this list?\n\nAsking it would have led the auditor to the warehouse's shipping records, and to a comparison of goods sent back with credits on the report. The gap would have shown up in an hour, while there was still time to collect the money.",
+          "followups": [
+            "Which control would catch a return that was not entered?",
+            "Is the controller's review badly designed, then?",
+            "What does the auditor test in a system report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.where-controls-depend.card-detail": 1,
+        "aud-risk-and-control-matrices.where-controls-depend.card-example": 1,
+        "aud-risk-and-control-matrices.where-controls-depend.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.describing-a-control",
+      "hash": "ff5762550ba2",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.describing-a-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A description of a control has a use: someone will have to judge its design and perhaps test it. The five answers are what that person needs.\n\n1. **Who** lets you judge competence and independence. \"The warehouse manager\" may be the wrong person to check the warehouse.\n2. **What** tells you what is compared with what. \"Reviews the report\" could mean reading it closely or glancing at the total.\n3. **When, or how often,** decides whether an error is found in time, and how many performances there are to sample from.\n4. **If something differs** is the part that is left out most often. A comparison that ends with a shrug isn't a control. Somebody must find the reason and correct the records.\n5. **The evidence it leaves** decides how it can be tested: a signed list, a note, a log in the system.\n\nThe description should also be of what people do now. A policy manual says what someone once intended. The auditor writes from the walkthrough, and when the two differ, notes the difference, because it may be a deficiency.\n\nA good check is to hand the description to a colleague who has never seen the company. Could that person design a test from it, without a phone call? \"Inventory is controlled through regular checks\" fails at once. It names no person, no comparison, no date, and no result.",
+          "followups": [
+            "How long should a control's description be?",
+            "What if the control leaves no evidence?",
+            "Who should confirm that the description is right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.describing-a-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s manual says, \"Payroll is reviewed for reasonableness.\" The auditor asks to see last month's review and learns more.\n\n1. **Who:** the plant manager, who doesn't enter payroll.\n2. **What:** compares each employee's hours with the shift schedule.\n3. **When:** every two weeks, before the pay goes out.\n4. **If something differs:** asks the shift leader, and sends payroll a correction for any difference over 2 hours.\n5. **Evidence:** the schedule with the manager's marks, and the emails with corrections.\n\nThe matrix now says, \"Every two weeks, before payment, the plant manager compares each employee's hours with the shift schedule, follows up on differences over 2 hours, and keeps the marked schedule and corrections.\" A colleague could pick five pay periods and test it.\n\n**Change one fact.** The manager looks at the hours after the pay has gone out. The other four answers stay the same, but the control is now detective, and a wrong payment has to be recovered instead of stopped. One word in the description, \"before\" or \"after,\" changes what the control can do.",
+          "followups": [
+            "Is the 2-hour threshold precise enough?",
+            "Which assertion does this comparison address?",
+            "What would reperforming this control look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.describing-a-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A vague description hides a weak control, and it hides it from everyone who reads the file.\n\nSuppose a workpaper for Grizzly Inc. says, \"The purchasing manager reviews vendor prices.\" The team marks the control as effectively designed. A new staff member is asked to test it, finds initials on every monthly price report, and writes \"no exceptions.\" Next year's team copies the line forward.\n\nWhat the manager does is look at the ten largest price increases and initial the page. Nothing says what happens next, and nothing does happen. One vendor has been charging $18 for a part that the contract prices at $15. Grizzly bought 40,000 of them, so it overpaid 40,000 × $3 = $120,000. The increase was on the report each month, and the initials are beside it.\n\nIf someone had asked the fourth question, what happens when a price differs, the answer would have been \"I make a mental note.\" That isn't an effective design, and the auditor would have looked for another control or agreed more prices to contracts.\n\nClear descriptions also save effort later. The next team can see at a glance whether the control has changed since last year, instead of guessing what \"reviews\" once meant.",
+          "followups": [
+            "What evidence would show real follow-up?",
+            "Can the auditor rely on last year's description?",
+            "Which control would stop the overpayment before it happens?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.describing-a-control.card-detail": 1,
+        "aud-risk-and-control-matrices.describing-a-control.card-example": 1,
+        "aud-risk-and-control-matrices.describing-a-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.error-found-by-a-count",
+      "hash": "3c70921cbf21",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.error-found-by-a-count.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A count compares the books with the things themselves. When it finds a van on the books that isn't in the lot, two separate facts come to light.\n\nThe first is about the **count**. It was made, it was careful enough to notice, and the books were corrected. That is some evidence that this detective control works.\n\nThe second is about whatever was supposed to happen **on the day of the sale**. Perhaps the branch should have sent a disposal form, or the cash receipt should have led someone to remove the van. It didn't happen. The count would have found nothing if that earlier control had worked.\n\nPeople tend to see only one of the two. \"The control found the error, so controls are fine\" forgets the failure. \"There was an error, so controls are bad\" forgets the success.\n\nThe auditor uses both facts. The disposal form now has a known failure, so relying on it would take a good deal of explaining. The count becomes the better candidate for testing. And since a sale went unrecorded, there may be a gain or loss, and a receipt recorded in the wrong account, so the auditor looks at those too.\n\nOne caution: a count with no differences doesn't prove that the forms work. There may simply have been no sales that year.",
+          "followups": [
+            "Which entry removes the sold van from the books?",
+            "How often should the company make the count?",
+            "Can the auditor rely on the count at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.error-found-by-a-count.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has 60 delivery vans. Drivers' managers must file a form when a van is sold. Each July, an accountant looks for every van on the books.\n\n1. In July, the accountant finds 58 of the 60.\n2. She asks about the other two. One was sold in May, with no form. The other was sold in June, and its form is in a manager's desk.\n3. She removes both and records the losses.\n\nWhat does the auditor write down? For the count: performed, two differences found, both followed up and corrected. For the forms: two sales, and neither form reached accounting. Out of all the sales so far, the form failed each time.\n\n**Change one fact.** Seven vans were sold during the year, and five forms arrived within a week. The form works most of the time, and it still failed for two of seven. That is far too often to rely on for the existence of vans, so the conclusion hardly changes: the count is the control to test.",
+          "followups": [
+            "Would two failures out of 200 sales change the conclusion?",
+            "Why does the loss on the sale need attention?",
+            "Who should make the count at Bear Co.?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.error-found-by-a-count.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Differences found by a count often end up in a file as \"resolved.\" The lesson in them is then lost, and the money may be too.\n\nSuppose Panda Industries counts its tablets every December. This year, 30 are missing from the shelves. The accountant removes them from the books at their carrying amount of $9,000, and the auditor notes that the count is effective. Everyone is satisfied, because the books are right.\n\nNobody asks why no one reported 30 tablets as gone. The answer is that a supervisor has been selling them, and the supervisor is also the person who files the loss reports. The count can only say that things are missing, eleven months after the fact. The next year, 80 are missing, with a carrying amount of $24,000.\n\nThe first count was already evidence that the reporting control had failed 30 times. Had the auditor put that beside the reporting control in the matrix, the next question would have come by itself: who files these reports, and why were they silent? That is a question about theft, and it would have come a year sooner.\n\nSo a detective control is worth more than its corrections. Each difference is a message about the control that came before it.",
+          "followups": [
+            "How should the duties over the tablets be separated?",
+            "Would more frequent counts solve the problem?",
+            "When does a missing asset raise a fraud risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.error-found-by-a-count.card-detail": 1,
+        "aud-risk-and-control-matrices.error-found-by-a-count.card-example": 1,
+        "aud-risk-and-control-matrices.error-found-by-a-count.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.risk-associated-with-a-control",
+      "hash": "418a4c0320b6",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.risk-associated-with-a-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an integrated audit, the auditor must have evidence for each control that it selects, but not the same amount for each. The guide is the risk associated with the control, which has two parts: that the control **might not be effective**, and that, if it isn't, **a material weakness would result**.\n\nThe first part is about the control. A person can forget, hurry, or misjudge, so a manual control has more risk than a system check. Complex work and hard judgments add to it. So do a new or less experienced performer, a recent change, and dependence on other controls that may be weak.\n\nThe second part is about what the control protects. A review of a large estimate stands between the company and a large misstatement. If the account has been wrong before, the danger is no longer a theory.\n\nMore risk leads to more persuasive evidence, in several ways: more performances tested, stronger procedures such as reperformance, tests closer to the date of the report, and less use of others' work.\n\nIt also works the other way. A simple automated control that hasn't changed, with effective general IT controls around it, may need only a single test.\n\nDon't confuse this with the risk of material misstatement. That one asks how likely an assertion is to be wrong. This one asks how much proof a particular control needs, although a risky assertion pushes it up.",
+          "followups": [
+            "Does a nonissuer's auditor use the same idea?",
+            "How does earlier years' testing affect this risk?",
+            "What makes an automated control risky?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.risk-associated-with-a-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa Security is an issuer. Its auditor has chosen two controls over revenue.\n\n1. **The system's price check.** It compares each bill with the contract rate. It is automated and has not changed for three years, and general IT controls are effective.\n2. **The revenue manager's quarterly review of contract changes.** She decides how each change affects revenue. The amounts are large, last year's audit found an error here, and she started in August.\n\nFor the first, nearly every factor is low. The auditor tests one bill of each type and moves on. For the second, nearly every factor is high. The auditor examines every quarter's review, reperforms her decisions on the largest changes, and doesn't leave the work to Ursa's internal auditors.\n\n**Change one fact.** In June, Ursa rewrote its billing program. The price check still takes no judgment, but it has changed, and errors come in with changes. The auditor now looks at how the new version was tested and approved, and tests the check both before and after June. The review's risk stays as it was.",
+          "followups": [
+            "Why does a new manager raise the risk?",
+            "Is examining four quarterly reviews enough evidence?",
+            "When could internal auditors' work be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.risk-associated-with-a-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit hours are limited. Spreading them evenly over all controls gives too much to the safe ones and too little to the dangerous ones.\n\nSuppose the auditor of Cub Entertainment, an issuer, tests 30 controls with the same modest effort. One is the CFO's annual review of whether the company's film rights are worth their $40 million carrying amount. The auditor inspects the signed memo, just as it inspects a signed bank reconciliation, and concludes that the review is effective.\n\nThe CFO had accepted the studio's own sales forecast without a question. Two films had already failed. The rights are worth $29 million, so assets are $11 million too high, and the opinion on internal control says that everything is effective.\n\nInvestors learn both facts together the next spring. The restatement is bad. The clean opinion on controls makes it worse, because that opinion existed to warn them.\n\nThe factors would have pointed straight at this review: a huge amount, a difficult judgment, and a single person. With those in mind, the auditor would have asked how the CFO challenged the forecast and what evidence was behind the answer. The hours could have come from the 15 simple system checks that were tested more than they needed.",
+          "followups": [
+            "What would strong evidence about the CFO's review be?",
+            "Does a restatement prove a material weakness?",
+            "Which controls can be tested the least?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.risk-associated-with-a-control.card-detail": 1,
+        "aud-risk-and-control-matrices.risk-associated-with-a-control.card-example": 1,
+        "aud-risk-and-control-matrices.risk-associated-with-a-control.card-matters": 1
+      }
+    },
+    {
       "question": "aud-risk-and-control-matrices.control-risk-after-design-work",
       "hash": "e595f731425f",
       "answers": [
@@ -911,6 +1240,241 @@
         "aud-risk-and-control-matrices.unbilled-shipments.card-example": 2,
         "aud-risk-and-control-matrices.unbilled-shipments.card-matters": 2,
         "aud-risk-and-control-matrices.unbilled-shipments.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.opposite-effects",
+      "hash": "ded15ccd29cc",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.opposite-effects.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Take the two gaps one at a time, and ask what the records should have shown on December 31.\n\n**Jobs never billed.** The work is done, so the company has earned revenue and has a right to be paid. The entry would have been a debit to accounts receivable and a credit to revenue. Without it, receivables are missing an amount: understated. The assertion is completeness.\n\n**December credits recorded in January.** The customer was promised a reduction in December, so the customer owes less at year-end. The entry reduces revenue and credits accounts receivable. Since it wasn't made until January, the December balance is still too high: overstated. The assertion is cutoff, and revenue for the old year is too high as well.\n\nWhy not let one offset the other? The two amounts come from unrelated failures, so nothing makes them equal. Even if they happened to match in total, the detail would be wrong: some customers would be shown as owing too much, and others as owing nothing.\n\n\"The plan answers each\" means two different tests. Start from completed jobs and look for the invoice. Then read the credits recorded after year-end and look for the ones that belong to December. A single test can't do both, because one looks for something absent and the other for something late.",
+          "followups": [
+            "Would confirmations reveal the late credits?",
+            "What happens to revenue in each case?",
+            "What if credits are recorded early instead of late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.opposite-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Security shows accounts receivable of $500,000 at December 31. The auditor finds two problems.\n\n1. **Installations never billed:** two jobs finished in December, $18,000 in all. Receivables should be $18,000 higher.\n2. **Credits recorded in January:** three credits promised to customers in December, $11,000 in all. Receivables should be $11,000 lower.\n3. **Corrected balance:** $500,000 + $18,000 - $11,000 = $507,000.\n\nThe net difference is only $7,000. The auditor still reports both amounts to Sloth, because they come from different failures and concern different customers.\n\n**Change one fact.** The credits come to $18,000 as well. The corrected total is $500,000, exactly what the records showed. Nothing about the total would have warned anyone. Yet $18,000 of completed work would never be billed, and three customers would get statements for amounts that they don't owe.",
+          "followups": [
+            "What entries correct the two misstatements?",
+            "How does the auditor evaluate misstatements that offset?",
+            "Which of the two would the customers report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.opposite-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that sees only the net effect of its errors may think that it has none.\n\nSuppose the controller of Honey Entertainment compares receivables with a forecast every quarter. The difference is always small, so she looks no further. In fact, about $90,000 of private events a year go unbilled, and about $85,000 of year-end credits are recorded late. The two hide each other.\n\nThe next year, Honey improves how it records credits, and they now go in on time. Receivables suddenly look low. Management blames slow sales and cuts the events staff. The sales were there. Nobody had asked for the money, and by now some of the customers have forgotten or closed.\n\nAn auditor who had thought in terms of direction would have written down two rows and two effects: one gap makes receivables too low, and the other makes them too high. That note leads to two questions, and either answer would have been useful to Honey years earlier.\n\nIt also protects the audit. A comparison of totals would have shown nothing unusual, and the auditor could have taken that as comfort. Knowing that two known gaps pull against each other is the reason not to.",
+          "followups": [
+            "Which control would find the unbilled events?",
+            "Why did the controller's comparison fail?",
+            "Can analytical procedures detect offsetting errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.opposite-effects.card-detail": 1,
+        "aud-risk-and-control-matrices.opposite-effects.card-example": 1,
+        "aud-risk-and-control-matrices.opposite-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.just-under-the-limit",
+      "hash": "fa8aa280d41f",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.just-under-the-limit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An approval limit tells employees two things: when they need a manager, and when they don't. A crowd of credits right below the limit suggests that somebody is using the second piece of information.\n\n**Theft.** A credit memo reduces what a customer owes. An employee can take a customer's payment and issue a credit to hide the shortage. Or the employee and a customer can agree on false credits and share the benefit. Keeping each one below the limit keeps the manager out of it.\n\n**Splitting.** The credit is owed, but it is for more than the limit. Entering it as two smaller ones saves waiting for a manager. Nobody steals anything, and still the approval no longer covers what the company thinks it covers.\n\n**An ordinary reason.** If a popular product sells for a little less than the limit, returns of that product will gather at that amount, year after year.\n\nHow does the auditor see a crowd at all? By sorting the credits into bands of equal width and comparing them. In most businesses, the bands get smaller as the amounts get larger. A band that is much larger than the one before it stands out.\n\nNone of the three can be ruled out from the amounts alone. The pattern decides where to look, and the support behind the credits decides what is true.",
+          "followups": [
+            "Why would a thief not simply use one large credit?",
+            "How would the approval rule stop splitting?",
+            "What if the crowd is just over the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.just-under-the-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., credits over $1,000 need a manager's approval. The auditor sorts the year's credits:\n\n| Amount | Number |\n|---|---|\n| $600.01 to $700 | 44 |\n| $700.01 to $800 | 31 |\n| $800.01 to $900 | 22 |\n| $900.01 to $1,000 | 96 |\n\n1. The first three bands shrink. The last one jumps to 96.\n2. The auditor lists the 96. For 70 of them, the same clerk entered two credits for one customer on one day.\n3. Each pair adds up to one return, such as $980 and $940 for goods returned at $1,920.\n\nThe returns were real. The clerk was splitting them to avoid the wait, so the second explanation fits. The approval control is being bypassed, and the auditor reports that.\n\n**Change one fact.** The 96 credits are spread over all clerks and customers, and nearly all are for a heater that sells for $950. Now the third explanation fits, and the crowd is harmless.",
+          "followups": [
+            "Is splitting by an honest clerk still a deficiency?",
+            "What system rule would detect split credits?",
+            "How many of the credits should the auditor examine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.just-under-the-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The credits below the limit are the ones that nobody in the company looks at. If the auditor doesn't look either, no one does.\n\nSuppose Polar Inc. requires approval for credits over $2,000. The auditor tests the approvals, finds every large credit properly signed, and is satisfied. In the untested part of the file, a clerk has entered 65 credits of about $1,900 for a cousin's company. That comes to 65 × $1,900 = $123,500 of goods that will never be paid for.\n\nThe approval control worked perfectly the whole time. That is the trap: a perfect record above the line says nothing about what happens below it. Revenue and receivables are right only after someone removes the false credits and asks the customer for the money, and by then the cousin's company may be gone.\n\nSorting the credits by size would have taken minutes. A tall band just under $2,000, nearly all for one customer, would have been hard to miss.\n\nIt matters in the other direction too. If the auditor had gone straight from the pattern to an accusation, and the cause had been a product's price, an innocent clerk would have paid for it. The three explanations keep the auditor both alert and fair.",
+          "followups": [
+            "How could Polar redesign its approval of credits?",
+            "Which records would show the link to the cousin?",
+            "What does the auditor do when fraud seems likely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.just-under-the-limit.card-detail": 1,
+        "aud-risk-and-control-matrices.just-under-the-limit.card-example": 1,
+        "aud-risk-and-control-matrices.just-under-the-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.following-up-a-cluster",
+      "hash": "ef856a8cd921",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.following-up-a-cluster.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A cluster is a question, and these four turn it into something that can be answered from the records.\n\n**Who?** Sort by the employee who entered the credits and by the customer who got them. Honest work spreads out. A scheme needs particular people, so it usually gathers around one clerk, one customer, or one pair.\n\n**When?** Two credits for the same customer on the same day suggest one that was split. A run of credits just after year-end suggests something else: sales recorded in December to reach a target and quietly reversed in January.\n\n**What for?** Every proper credit has a story outside the credit file: a receiving record for returned goods, a letter about a damaged shipment, a price agreement. Agree the credit to that record, and not only to the reason that the clerk typed in.\n\n**What else changed?** Schemes leave other marks. A customer's address may have been changed shortly before, or a credit limit raised, by the same user. The system's change log often shows it.\n\nThe first two questions use only the credit file, so they are quick. They narrow the group for the third, which takes real work.\n\nWhat the auditor finds decides what comes next. Good support ends the matter. Missing support raises the assessed fraud risk, and the auditor takes it to a level of management above the people involved.",
+          "followups": [
+            "What if the supporting documents look altered?",
+            "Should the clerk be interviewed first?",
+            "Which data analytics help with the first two questions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.following-up-a-cluster.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' file shows 48 credits just under its $750 approval limit. The auditor works through the questions.\n\n1. **Who?** Clerk R entered 39 of the 48, and 33 of those were for one customer, Trailhead Shop.\n2. **When?** Most were entered on Fridays, one a week. None were in pairs, so splitting is unlikely.\n3. **What for?** The reason typed in is \"damaged goods.\" The warehouse has no record of any return from Trailhead, and no complaint is on file.\n4. **What else changed?** In March, Clerk R changed Trailhead's mailing address to an apartment.\n\nEach answer made the group smaller and the concern larger. The auditor stops short of saying that Clerk R stole. It brings the facts to Panda's controller, who has no part in the credits, and plans more work on that customer's account.\n\n**Change one fact.** The warehouse has a return record for every credit, with photographs. The address change turns out to be a store that moved. The cluster has an ordinary reason, and the auditor writes down how it reached that conclusion.",
+          "followups": [
+            "Who else at Panda should be told?",
+            "Would confirming Trailhead's balance help?",
+            "How does this finding change control risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.following-up-a-cluster.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the four questions, an auditor who notices something odd tends to ask one person for an explanation, and the explanation tends to sound fine.\n\nSuppose the auditor of Grizzly Inc. sees 110 credits just below the approval limit and asks the billing supervisor about them. \"We had a bad batch of motors,\" says the supervisor. The auditor writes that down and closes the point. It is a reasonable story, and it comes from the person who entered 85 of the credits.\n\nThe credits total $209,000. No motors came back. The supervisor's partner owns two of the customers, and both had their credit limits raised in the spring. All of this was sitting in Grizzly's own records, in three files that nobody opened.\n\nThe scheme runs for two more years, because the supervisor has now learned that an explanation is enough. When it comes out, the workpaper is the hardest thing to defend: the auditor saw the pattern and accepted an answer without support.\n\nInquiry has its place. It works best after the first two questions, when the auditor knows whom not to rely on, and together with the third, when there is a record to compare the answer with.",
+          "followups": [
+            "How should the auditor document the follow-up?",
+            "What does professional skepticism ask for here?",
+            "Could the auditor have relied on another manager's answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.following-up-a-cluster.card-detail": 1,
+        "aud-risk-and-control-matrices.following-up-a-cluster.card-example": 1,
+        "aud-risk-and-control-matrices.following-up-a-cluster.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.exposure-in-days",
+      "hash": "0c2f42e62856",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.exposure-in-days.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The severity of a deficiency depends on two things: how likely a misstatement is to get through, and how large it could be. This computation handles the second.\n\nThe card gives a rate, $80,000 of sales a day, and a limit, materiality of $200,000. Dividing one by the other turns the limit into something easy to picture: how many days of sales would have to vanish before the statements are materially wrong. The answer of 2.5 is rounded up, because a transfer carries a whole day, and two days are only $160,000.\n\nThree lost days in a whole year isn't many. Since failures go unnoticed, nothing would stop a third after the first and second. So a material misstatement looks possible, and the deficiency could be a material weakness unless another control would catch it.\n\n**What about the $30,000?** It is what someone happened to find. It gets corrected, and it proves that transfers do fail. It doesn't set an upper limit on the damage. A smaller amount found, or none at all, would leave the 3 days unchanged.\n\nThe usual mistake is to compare $30,000 with $200,000, see that it is only 15%, and call the deficiency minor. That measures one accident, and the auditor has to judge the gap that let it happen.",
+          "followups": [
+            "How does the auditor judge the likelihood part?",
+            "What compensating control could catch a lost day?",
+            "What if sales are much higher on some days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.exposure-in-days.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the exposure of one failure.** A failed transfer leaves out a day of sales: $80,000.\n2. **Set the limit.** Materiality is $200,000.\n3. **Divide.** $200,000 ÷ $80,000 = 2.5 days.\n4. **Round up to whole days.** Two days are 2 × $80,000 = $160,000, which is below materiality. Three days are 3 × $80,000 = $240,000, which is above it. So **3 days** would be material.\n5. **Leave out the $30,000.** It is the error that was found. It belongs with the misstatements to correct and has no part in this computation.\n\n**Check.** 3 days × $80,000 = $240,000, and $240,000 is $40,000 more than materiality. One day less falls $40,000 short.\n\n**The common wrong turn** is $200,000 ÷ $30,000 = 6.7, or 7 failures. That takes the amount found as the size of every failure. The average day is a better measure of what the next one could cost.\n\n**If a fact changed.** Suppose someone reads the transfer log every morning. A lost day would be found within a day, so the exposure is about $80,000, below materiality. The transfers fail as often as before, and the deficiency is much less severe.",
+          "followups": [
+            "Why is an average day better than the amount found?",
+            "What if materiality were $240,000?",
+            "Does a daily log review count as a control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.exposure-in-days.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How severe a deficiency is decides who hears about it. If it is judged by the amount found, the people who could repair it may never be told how serious it is.\n\nSuppose the auditor of Kodiak Partners learns that nightly sales transfers sometimes fail and that nobody checks. An error of $12,000 has turned up. Sales are $90,000 a day, and materiality is $250,000. The auditor writes, \"Immaterial, corrected,\" and mentions it to a bookkeeper.\n\nThe board of directors never hears of it. In the next year, a system update makes the transfer fail on four nights in a row. $360,000 of sales doesn't reach the ledger. Kodiak reports lower income than it earned and shows its bank a ratio that breaks the loan agreement. The bank raises the interest rate.\n\nA short division at the start, $250,000 ÷ $90,000, or about 3 days, would have changed the tone of the message. \"Three quiet failures could make your statements materially wrong\" is something a board acts on. A daily comparison of store sales with the ledger costs almost nothing.\n\nThe computation also guides the auditor's own work. It shows that missing sales could be large, so the auditor compares sales records with the ledger for the whole year and doesn't stop at the night that was found.",
+          "followups": [
+            "Which deficiencies must be communicated in writing?",
+            "Who are those charged with governance?",
+            "How would the auditor test for missing days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.exposure-in-days.card-detail": 1,
+        "aud-risk-and-control-matrices.exposure-in-days.card-steps": 1,
+        "aud-risk-and-control-matrices.exposure-in-days.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-risk-and-control-matrices.write-up-of-a-failure",
+      "hash": "c7b93f247c27",
+      "answers": [
+        {
+          "id": "aud-risk-and-control-matrices.write-up-of-a-failure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a control works, the conclusion is short. When it fails, the reader needs three more things, because each leads to a different decision.\n\n**Which question failed.** \"Not effective\" could mean two things. A control that couldn't catch the error even if it were done perfectly has a design problem, and the company must change the control. A control that is well designed and that nobody performs has an implementation problem, and the company must start doing it. The recommendation, and the way the deficiency is described, depend on which it is.\n\n**Whether another control covers the risk.** The auditor can't stop at the first failure. Another control over the same risk may be sound, and then the auditor evaluates that one and may rely on it. If there is none, the write-up says so in plain words. Leaving it out makes a reader wonder whether anyone looked.\n\n**What changes in the audit.** With no control to rely on, control risk for that assertion is at the maximum. The write-up names the substantive procedures that will answer the risk, or refers to them. Without this part, the finding sits in one file and the audit program in another.\n\nAll of this comes on top of the usual contents: the control, its risk and assertion, the procedures performed, and the documents examined, in enough detail that an experienced auditor new to the job could follow it.",
+          "followups": [
+            "Where does the severity of the deficiency go?",
+            "What if both design and implementation fail?",
+            "Does every failed control need a letter to the client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.write-up-of-a-failure.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment's policy says that the finance manager compares ticket refunds with canceled bookings each month. The auditor finds that the last comparison was in February. Here is the write-up:\n\n1. **Which question failed:** \"The comparison is effectively designed. It is not implemented: we inspected the refund file and found no comparison after February, and the finance manager confirmed this.\"\n2. **Another control:** \"We looked for other controls over false refunds. The system limits refunds to the price of the ticket but doesn't check whether the booking was canceled. No other control addresses the risk.\"\n3. **What changes:** \"Control risk for the occurrence of refunds is at the maximum. We will agree a sample of refunds from the whole year to canceled bookings.\"\n\nSomeone who has never seen Cub could now carry on.\n\n**Change one fact.** The system refuses any refund without a canceled booking. The second part becomes, \"The system check addresses the same risk; we evaluated its design and implementation at the next workpaper.\" The third part may then say that the auditor will test that check and rely on it.",
+          "followups": [
+            "How should the auditor's sample of refunds be chosen?",
+            "Should the auditor report the missing comparisons to Cub?",
+            "Why name the documents that were inspected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-risk-and-control-matrices.write-up-of-a-failure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A finding that isn't tied to the audit plan changes nothing, and it leaves proof that the auditor knew.\n\nSuppose a staff member at Panda Industries' audit writes, \"Monthly review of consigned goods: not performed since April. Control not effective.\" The note is right. It is filed among the control workpapers in October, and the staff member moves to another client.\n\nIn January, a different team tests inventory. Their program was written in the summer, when the review was thought to be working, and it calls for a small sample of consignees. Nobody has told them otherwise. They confirm 5 of 60 locations and find nothing wrong.\n\nGoods at three of the other locations had been sold in the fall and were never removed. Inventory is $340,000 too high, and so is income. When the error is found, the October note is found with it. It shows that the firm had learned of the risk and hadn't responded.\n\nOne more sentence would have crossed the gap: \"Control risk for existence at consignees is at the maximum; confirm all locations over $20,000.\" The January team would have followed it as a matter of routine.\n\nThe same sentence helps a reviewer, who can check the response against the finding without having to ask anyone.",
+          "followups": [
+            "Who is responsible for updating the audit program?",
+            "When must a risk assessment be revised?",
+            "What does a reviewer look for in this workpaper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-risk-and-control-matrices.write-up-of-a-failure.card-detail": 1,
+        "aud-risk-and-control-matrices.write-up-of-a-failure.card-example": 1,
+        "aud-risk-and-control-matrices.write-up-of-a-failure.card-matters": 1
       }
     }
   ]

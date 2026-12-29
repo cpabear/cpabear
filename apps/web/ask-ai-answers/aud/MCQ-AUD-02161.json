@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02161",
+  "hash": "9c6114f958aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the quarterly review of unit costs against current selling prices. It is the only control that compares what the goods are carried at with what they could bring in.\n\n**A count of the goods in every warehouse at the end of each quarter.** The count proves that the goods are there. Goods that nobody wants are there too, neatly stacked. It could give a hint, if the counters note damage or dust, but its purpose is quantity.\n\n**The system's match of each vendor invoice with its order and receipt.** This makes sure that Grizzly recorded the right cost for goods that it ordered and received. The risk is about what happened to the value afterward, so a correct cost is where the problem starts, not where it ends.\n\n**A quarterly review of unit costs against current selling prices.** This is the answer. If an item costs $40 and now sells for $35, the review shows it, and the item can be written down.\n\n**A monthly reconciliation of the inventory records to the general ledger.** Both records carry the item at the same cost of $40. They agree perfectly, and both are too high.\n\nAll four are good controls over inventory, which is why the wrong ones are hard to turn down. Read the risk again before you pick, and ask of each control: would it notice that this item can't be sold for its cost?",
+      "followups": [
+        "What if Grizzly had only the first three controls?",
+        "What else does net realizable value take into account?",
+        "Which assertion does the invoice match address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether a control fits its row, or is only near it.\n\nA risk and control matrix sets each risk beside the control that addresses it. \"Addresses\" has a strict meaning: if the thing in the risk column happened, the control would stop it or find it. A control over the same account is not enough, because one account has several assertions, and most controls serve one or two of them.\n\nFor Grizzly's inventory:\n\n| Control | What it supports |\n|---|---|\n| Count | The goods exist, in these quantities |\n| Invoice match | The purchase was real, and its cost is right |\n| Reconciliation | The two records agree |\n| Review of costs against prices | The goods are not carried above what they will bring in |\n\nInventory under most cost methods is carried at the lower of cost and net realizable value, which is the expected selling price less the cost to finish, sell, and ship the goods. So valuation needs a control that looks outward, at prices. The first three all look at Grizzly's own goods and papers.\n\nPutting the count in this row would be worse than leaving it empty. The matrix would look complete, control risk might be set too low, and nobody would plan a test of obsolete goods. An honest \"none\" leads to a finding and to more substantive work.\n\nSee [An Empty Box Is a Finding](/textbook/aud/internal-control/risk-and-control-matrices#an-empty-box-is-a-finding).",
+      "followups": [
+        "What substantive tests address obsolete inventory?",
+        "How precise must the price review be?",
+        "Can a control address more than one assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02161.mcq-explain-choices": 1,
+    "MCQ-AUD-02161.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02157",
+  "hash": "eb1185c5ec86",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that wages are recorded for people who do not work for Ursa. Occurrence claims that the recorded wages are real, and this is the opposite of that claim.\n\n**No one approves the names of new employees before they are first paid.** This is tempting because it sounds like something going wrong. But it describes a control that Ursa lacks, and a missing control leaves the wages correct if every name happens to be real. The matrix has a column for controls, and this fact belongs there. In the risk column it does harm: the only answer to \"no one approves\" is an approval, so nobody would think of a comparison of the payroll with HR's records.\n\n**Wages are recorded for people who do not work for Ursa.** This is the answer. It names a misstatement, in Ursa's own terms, that makes the occurrence of wages expense false. Any control can now be judged by asking whether it would stop or find such a payment.\n\n**Wages earned in the last week of the year are never recorded.** Here the wages are real and the records leave them out. That is the opposite of completeness, and it makes the expense too low instead of too high.\n\n**The auditor's tests do not find an error in the recorded wages.** This risk belongs to the audit. The matrix describes what could go wrong in the company's process, before the auditor does anything.",
+      "followups": [
+        "Which control would address wages paid to outsiders?",
+        "What else could make the occurrence of wages false?",
+        "How would I word the risk for accuracy of wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to turn an assertion into a statement of what could go wrong.\n\nAn assertion is a claim that management makes about an amount. Occurrence says that the recorded transactions happened and belong to the company. Completeness says that nothing was left out. If the claim is false, the statements are wrong in one particular way. So the quickest way to find the risk is to say the opposite of the claim, using the company's own words for its own transactions.\n\nThree checks keep the wording right:\n\n- **It names a misstatement.** Ask, \"If this happened, would an amount be wrong?\" If the answer is only \"perhaps,\" the sentence may describe a missing control.\n- **It fits the assertion.** Pay recorded for outsiders makes wages too high. Pay left out makes them too low. Those are two risks, in two rows, because different controls catch them.\n- **It is about the company.** What the auditor might overlook is a separate matter.\n\nOne assertion can fail in several ways. For Ursa, occurrence also fails if real employees are paid for hours that they never worked. A supervisor's approval of hours would catch that and might never notice an invented name, so each way of failing needs a row of its own.\n\nSee [Turn Each Assertion Around](/textbook/aud/internal-control/risk-and-control-matrices#turn-each-assertion-around).",
+      "followups": [
+        "What is the opposite of the valuation assertion?",
+        "Where in the matrix do I record a missing control?",
+        "Can one control answer several of these rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02157.mcq-explain-choices": 1,
+    "MCQ-AUD-02157.mcq-concept": 1
+  }
+}

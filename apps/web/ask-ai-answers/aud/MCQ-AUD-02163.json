@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02163",
+  "hash": "a9ed75afdd91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep the approval on the matrix and get the evidence from the purchases. Not testing the control means not relying on it, so the substantive work has to carry the whole risk.\n\n**Take the approval off the matrix, which lists only the controls to be tested.** The matrix comes first, and the choice of controls to test is made from it. Removing the approval would make the risk look as if Honey had no control over it, and the work already done on design and implementation would have no place.\n\n**Examine only some of the purchases, because the approval is effectively designed.** This takes credit for something the auditor hasn't shown. A good design tells what the approval could do. To examine less because of it, the auditor would need evidence that it was done all year.\n\n**Report a deficiency, because the approval has not been shown to operate.** Nobody has shown that it failed, either. A deficiency is a flaw in the control. Here there is only a decision about the cheapest way to get evidence.\n\n**Keep the approval on the matrix, and get the evidence from the purchases.** This is the answer. Examining all 14 purchases gives direct evidence about each one, and the matrix still shows the control with its conclusion: effectively designed and implemented, operation not tested.\n\nThe choice would be different for a process with 14,000 purchases. Then a test of the approval could save a great deal of work.",
+      "followups": [
+        "What is control risk when a control is not tested?",
+        "When must a nonissuer's auditor test a control?",
+        "Would the choice differ in an integrated audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor chooses between testing a control and testing the transactions.\n\nIn an audit of financial statements, a test of controls is a way to get evidence. It pays when it saves more work than it costs. An approval that covers thousands of purchases may be worth testing, because a sample of approvals could reduce a large amount of substantive work. With 14 purchases, the auditor can look at every one, so a test of the approval would save nothing.\n\nThe auditor must test a control's operation when:\n\n- it plans to rely on the control to reduce substantive work;\n- substantive procedures alone can't give enough evidence, as with sales that leave no trace outside the system; or\n- it is performing an integrated audit, which needs evidence about controls for every relevant assertion.\n\nNone of these applies at Honey. Two things follow from the choice. Control risk for the assertions that the approval addresses stays at the maximum, since there is no evidence of its operation. And the substantive procedures must be enough by themselves.\n\nThe work on design and implementation still counts. It is required for the controls that the auditor identifies, and it helps the auditor see where errors are likely. So the approval keeps its row, and the file shows why it was not tested.\n\nSee [Choose the Rows to Test](/textbook/aud/internal-control/risk-and-control-matrices#choose-the-rows-to-test).",
+      "followups": [
+        "What would examining each purchase involve?",
+        "Can substantive procedures be skipped if controls work?",
+        "Which kinds of controls are cheapest to test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02163.mcq-explain-choices": 1,
+    "MCQ-AUD-02163.mcq-concept": 1
+  }
+}

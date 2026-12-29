@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02159",
+  "hash": "fb0bab94d9f7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a prop that is in the warehouse and was never recorded. The accountant works from the list, so a prop that isn't on the list is never looked for.\n\n**A prop was sold, and it is still recorded.** The accountant reads this prop on the list, goes to find it, and comes back without it. The count was made for this. The company learns that something it shows as an asset is gone.\n\n**A prop was recorded when it was ordered, and it was never delivered.** The history is different, and the result in the warehouse is the same: the list has a prop that the shelf does not. It may look like a purchasing problem that a count can't reach, but the count doesn't care why an item is missing.\n\n**A prop was stolen, and it is still recorded.** Again the list has the prop and the warehouse does not. The count can't say who took it. It does find the difference, and the record is corrected.\n\n**A prop is in the warehouse, and it was never recorded.** This is the answer. The accountant may even walk past it. Nothing in the procedure asks whether the things on the shelves are on the list. The risk is about completeness, and its row in the matrix is still empty.\n\nThe first three choices all have the same shape: recorded, and not there. Only the last one is there, and not recorded.",
+      "followups": [
+        "What control would fill the empty row?",
+        "Why does one count answer three rows?",
+        "How would props be left out of the records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the direction of a control decides which risks it answers.\n\nA count compares two things: a list and a warehouse. It can start from either one, and the starting point sets what it can find.\n\n| The count goes | It asks | It addresses |\n|---|---|---|\n| From the list to the props | Is each recorded prop there? | Existence |\n| From the props to the list | Is each prop recorded? | Completeness |\n\nCub's accountant goes only the first way. That covers every reason for which a recorded prop might be missing: a sale, a theft, or a delivery that never came. It covers none of the reasons for which a prop might be unrecorded, such as a purchase charged to supplies expense or a prop that the staff built.\n\nThis is why a matrix is built from risks and not from controls. \"Count, twice a year\" sounds like full coverage of the props. Setting it beside each risk, and asking whether it would find that one, shows the gap.\n\nThe repair is cheap here. While in the warehouse, the accountant could note each prop on the shelves and look it up on the list. Then one count would answer all four rows. Until that happens, the auditor writes that no control addresses unrecorded props, and treats the gap as a finding.\n\nSee [Give Each Risk Its Controls](/textbook/aud/internal-control/risk-and-control-matrices#give-each-risk-its-controls).",
+      "followups": [
+        "Which misstatement does an unrecorded prop cause?",
+        "Would a register-to-ledger reconciliation find it?",
+        "Does the count say anything about the props' value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02159.mcq-explain-choices": 1,
+    "MCQ-AUD-02159.mcq-concept": 1
+  }
+}

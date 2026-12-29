@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02172",
+  "hash": "a10e8f02e421",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the price match is not effectively designed, because the prices it uses are not protected. A buyer who wants a high invoice to be paid can raise the price on the order, and the match will let it pass.\n\n**Effectively designed, because it checks every invoice from every vendor.** Full coverage is a real strength, and many controls don't have it. But comparing every invoice with a price that a buyer can change is not much of a check.\n\n**Effectively designed, because access to the orders is a separate deficiency.** The access problem may well be listed by itself. It can't be left out of the judgment on the match, though, because the match does nothing except compare an invoice with an order.\n\n**Not implemented, because buyers are able to get wrong prices past the match.** Implementation asks whether the control exists and is used. This one is switched on, and it refuses an invoice that differs from the order. It does what it was set up to do, so the weakness is in the setup.\n\n**Not effectively designed, because the prices it uses are not protected.** This is the answer. The price that decides whether an invoice is paid can be changed by the people who deal with the vendor, and nobody looks at the changes.\n\nFor any automated check, ask two things: what does it compare, and who can change either side of the comparison?",
+      "followups": [
+        "What change would repair the match's design?",
+        "How would the auditor test prices without this control?",
+        "Why might a buyer raise the price on an order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one weakness can undo another control that looks sound.\n\nAn automated check compares a transaction with a standard: an invoice with an order, a bill with a price list. Its value rests on two things. The program must work, and the standard must be right. If the people who are supposed to be checked can change the standard, the check is under their control.\n\nAt Koala, two weaknesses meet:\n\n- **Segregation of duties.** The price on a purchase order decides how much Koala agrees to pay. A buyer who can change it afterward, unseen, can approve an overcharge alone.\n- **Information.** The match reads prices that may not be the ones agreed with the vendor when the order was placed.\n\nThe match by itself looks strong, and the open access might look like a small matter for the IT department. Together, they leave nothing that would keep Koala from paying too much. That is why the auditor evaluates deficiencies in combination when they affect the same assertion, here the accuracy of purchases.\n\nIt also affects the auditor's own work. Comparing invoices with purchase orders would repeat the match and share its weakness. The auditor needs prices from a source that the buyers can't change, such as the vendor's signed quote or contract.\n\nSee [Is the Control Effectively Designed?](/textbook/aud/internal-control/risk-and-control-matrices#is-the-control-effectively-designed).",
+      "followups": [
+        "Could a review of the price changes be enough?",
+        "Which design questions does the match pass?",
+        "Is this a fraud risk as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02172.mcq-explain-choices": 1,
+    "MCQ-AUD-02172.mcq-concept": 1
+  }
+}

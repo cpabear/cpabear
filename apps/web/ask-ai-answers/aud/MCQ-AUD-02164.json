@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02164",
+  "hash": "d25c7fb265fb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the controller's quarterly review of a large loss allowance misstated last year. Size, a past error, and one person's judgment all point to a control that might fail, with serious results if it does.\n\n**The system's calculation of straight-line depreciation on office equipment.** The formula is simple, the amounts are modest, and the system repeats it without getting tired. As long as general IT controls keep the program from being changed, one test can speak for the year.\n\n**The controller's quarterly review of a large loss allowance misstated last year.** This is the answer. The allowance is an estimate, so the controller has to judge whether the loss rates make sense. The error last year shows that this account can go wrong. And because the allowance is large, a poor review could let a material misstatement through.\n\n**The system's rejection of sales orders that have no valid customer number.** Sales are important, but the control does one plain thing: it checks a number against a list. It takes no judgment, and it works the same on the first order and the last.\n\n**A clerk's weekly agreement of hours paid to the time sheets that supervisors approved.** A person does this, so it can be skipped or done carelessly, and the auditor would sample several weeks. Still, it is a simple comparison, with no history of errors given. Doing it more often than the controller's review doesn't make it riskier in the same way as judgment over a large estimate does.",
+      "followups": [
+        "What evidence would a test of the review need?",
+        "Why do past errors raise a control's risk?",
+        "Could internal auditors' work be used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the idea of risk associated with a control.\n\nAn integrated audit tests many controls, and they do not all deserve the same effort. PCAOB standards tie the evidence to the risk that the control might not be effective and, if it is not, that a material weakness would result. That is two questions in one: how easily could this fail, and how much would it matter?\n\nSeveral factors help to answer them:\n\n- the nature and size of the misstatements that the control is meant to prevent or detect;\n- whether the account has had errors before;\n- how much judgment the control takes, and how complex it is;\n- how often it operates, and whether its volume or nature has changed;\n- the competence of the person who performs it, and whether that person has changed;\n- how far it depends on other controls, such as general IT controls; and\n- whether a person or the system performs it.\n\nMore risk calls for more evidence. The auditor may test more occurrences, use stronger procedures, such as reperforming the review instead of only inspecting a signature, test closer to year-end, and leave less of the work to others.\n\nAt Bear, two of the controls are automated and simple, and one is manual and simple. Only the review of the allowance combines a large amount, an earlier misstatement, and real judgment.\n\nSee [Choose the Rows to Test](/textbook/aud/internal-control/risk-and-control-matrices#choose-the-rows-to-test).",
+      "followups": [
+        "How is this different from inherent risk?",
+        "Does an effective control last year reduce testing now?",
+        "What makes a management review precise enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02164.mcq-explain-choices": 1,
+    "MCQ-AUD-02164.mcq-concept": 1
+  }
+}

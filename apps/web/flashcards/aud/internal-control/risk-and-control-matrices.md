@@ -49,6 +49,94 @@ Key control over overtime: shift approval or quarterly budget comparison?
 
 The budget comparison touches the risk only broadly and would catch only a large, sustained problem.
 
+## what-could-go-wrong
+title: Wording what could go wrong
+section: turn-each-assertion-around
+
+From an assertion to what could go wrong
+
+???
+
+Say the **opposite of what the assertion claims**, in the company's own terms.
+
+Occurrence of wages becomes "wages are recorded for people who do not work here." Each way that an assertion can fail gets its own row.
+
+## risk-or-missing-control
+title: Risk or missing control
+section: turn-each-assertion-around
+
+"Nobody approves refunds": risk or missing control?
+
+???
+
+**Missing control.** The risk is the misstatement: a refund is recorded that no customer was owed.
+
+Worded as a missing control, the row has room for only one answer, an approval, and a better control is easy to overlook.
+
+## step-or-control
+title: Process step or control
+section: turn-each-assertion-around
+
+Process step vs. control
+
+???
+
+- **Step:** gets the work done, such as entering an invoice.
+- **Control:** is designed to meet an objective.
+
+Ask what it would **stop or find**. If the answer is nothing, it is only a step.
+
+## where-controls-depend
+title: Weak point of each kind of control
+section: give-each-risk-its-controls
+
+System setting, form a person fills out, review of a list: what each depends on
+
+???
+
+- **System setting:** effective general IT controls
+- **Form:** a person who remembers, and has no reason to hide the event
+- **Review of a list:** a complete list, since a missing item is never read
+
+## describing-a-control
+title: Questions a description answers
+section: describe-the-control-as-it-works
+
+Describing a control in the matrix: five questions
+
+???
+
+1. **Who** performs it?
+2. **What** do they do?
+3. **When**, or how often?
+4. What happens **if something differs**?
+5. What **evidence** does it leave?
+
+## error-found-by-a-count
+title: What a difference says
+section: describe-the-control-as-it-works
+
+Count finds a sold van still on the books: evidence about which controls?
+
+???
+
+**Both.**
+
+- The **count** worked: it found the error.
+- The control that should have **reported the sale** did not work. A detective control's findings are evidence about the preventive one.
+
+## risk-associated-with-a-control
+title: Risk associated with a control
+section: choose-the-rows-to-test
+
+PCAOB: which controls need the most evidence?
+
+???
+
+Those with the highest **risk associated with the control**: that it might not be effective and, if it isn't, that a material weakness would result.
+
+It is higher with large amounts, past errors, judgment, complexity, a less competent performer, or a person instead of the system.
+
 ## control-risk-after-design-work
 title: Control risk after design work alone
 section: design-and-implementation-versus-operating-effectiveness
@@ -237,3 +325,69 @@ Does reconciling receivables to the ledger find unbilled shipments?
 **No.** An unbilled sale is in neither the subledger nor the ledger, so the two agree. The **completeness** (and cutoff) of revenue and receivables is affected.
 
 The control that addresses it compares shipping records with invoices.
+
+## opposite-effects
+title: Gaps that push in opposite directions
+section: from-seven-controls-to-five-assertions
+
+Effect on year-end receivables: jobs never billed; December credits recorded in January
+
+???
+
+- Jobs never billed: **understated**
+- Credits recorded late: **overstated**
+
+The auditor can't assume that the two cancel out, so the plan answers each.
+
+## just-under-the-limit
+title: A cluster below the approval limit
+section: reading-the-small-credit-memos
+
+Many credits just under the approval limit: three explanations
+
+???
+
+1. An employee is **stealing**, perhaps with a customer's help.
+2. Someone **splits** larger credits so that nobody has to approve them.
+3. There is an **ordinary reason**, such as a product that sells for about that much.
+
+It is a pattern, not proof.
+
+## following-up-a-cluster
+title: Looking closer at suspicious credits
+section: reading-the-small-credit-memos
+
+Suspicious cluster of credits: four questions to ask
+
+???
+
+1. **Who** entered them, and for which customers?
+2. **When?** Two on one day, or just after year-end?
+3. **What for?** Agree each to a return or a dispute.
+4. **What else changed?** Look for a new address or credit limit.
+
+## exposure-in-days
+title: Days of lost sales that matter
+section: how-large-could-it-get
+
+Failed transfers go unnoticed. Sales are \$80,000 a day; materiality is \$200,000; \$30,000 was found missing.
+
+Days of lost sales that would be material?
+
+???
+
+**3 days.** \$200,000 ÷ \$80,000 = 2.5, and 3 × \$80,000 = \$240,000.
+
+Severity depends on what **could** get past the control, not on the \$30,000 that did.
+
+## write-up-of-a-failure
+title: Writing up a failed control
+section: writing-up-a-control-that-fails
+
+Control that fails: three things its write-up must say
+
+???
+
+1. Which question failed, **design or implementation**
+2. Whether **another control** covers the risk
+3. What **changes in the audit**

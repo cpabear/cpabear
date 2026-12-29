@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02170",
+  "hash": "27da2d4b72e9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to conclude that the design is deficient and look for another control. A review that passes over differences of up to $900,000 can't protect statements for which $300,000 is material.\n\n**Inspect several months of reviews, and consider the threshold afterward.** The auditor often does look at a review that was performed, so this sounds like the natural next step. But the threshold is already known. Whatever the inspection showed, the conclusion on the design would be the same.\n\n**Test the review across the year, and rely on it if no month was missed.** Twelve reviews out of twelve would prove that the CFO is reliable. They would not have caught a $500,000 error, because nobody was asked to look into one.\n\n**Conclude that the design is deficient, and look for another control.** This is the answer. $900,000 is 3 times $300,000. The auditor knows enough to conclude, and its time is better spent on finding out whether some other control covers the same risk.\n\n**Ask the CFO to confirm in writing that every month was reviewed.** A statement from the person who performs the control is only inquiry. It also answers the wrong question, since the weakness is in the threshold and not in the attendance.\n\nNotice what the question leaves unknown: whether the review was performed. It is tempting to want that fact before deciding. Ask whether either answer would change the conclusion. Here, neither would.",
+      "followups": [
+        "What threshold would make the review precise enough?",
+        "What if several smaller differences add up?",
+        "What happens to control risk if no other control exists?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of the auditor's two questions about a control, and how precision decides the first.\n\n**Design comes first.** Would the control prevent or detect a material misstatement if it were performed exactly as intended? **Implementation comes second.** Does the control exist, and is the company using it? A control has to pass both. But if the first answer is no, the second hardly matters: a control that can't do its job isn't improved by being performed. That is why there is little point in assessing implementation after the design has failed, and no benefit in testing operation.\n\nFor a review, the design often turns on precision, which is the size of the difference that sets off an investigation. The measure is materiality. At Sloth, an overstatement of $500,000 in one month's expenses would be material and would never be questioned.\n\nA threshold below materiality isn't automatically safe, either. The reviewer's expectation must be reasonable, the information must be reliable, and small differences that repeat every month can add up to a material amount.\n\nThe review may still help the CFO to run the company. It just can't be the auditor's evidence for this risk. So the auditor looks for another control. If there is none, control risk is at the maximum, and substantive procedures have to answer the risk.\n\nSee [Is the Control Effectively Designed?](/textbook/aud/internal-control/risk-and-control-matrices#is-the-control-effectively-designed).",
+      "followups": [
+        "What are the other design questions?",
+        "Is this a deficiency in design or in operation?",
+        "How does the auditor judge a review's expectation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02170.mcq-explain-choices": 1,
+    "MCQ-AUD-02170.mcq-concept": 1
+  }
+}
