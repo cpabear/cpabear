@@ -30,6 +30,7 @@ A flashcard gets three suggested questions, whichever side is up: "Explain this 
 }
 ```
 
+- **Complete on its own.** Readers meet questions and cards in random sessions, and may never have opened the chapter. So an answer does not mention the chapter, its examples, tables, or exercises, or a company or person who is not in the question. It states the rule itself. It may link to a section for more reading ("See [Title](/textbook/...)."), as long as nothing in the answer depends on the link.
 - **Detailed and plain.** An answer explains the point, not only states it: the reason behind the rule, each condition or part, the exception that matters, what it is confused with, and what would change the result. A reader should still understand it on the first reading. Its first sentence answers what they asked; sentences are short, in plain words, with one idea to each. It says each thing once: no table or closing paragraph that repeats the text, and no restating the question or the card. Detail means more reasoning, never padding. In words of text:
 
   | Suggested question | Aim for | At most |
