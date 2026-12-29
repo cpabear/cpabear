@@ -278,7 +278,7 @@ The auditor reconciles the vendor statement to Bear's records and asks which sid
 | Review expense accounts for items that belong elsewhere (for example, capital expenditures charged to repairs) | Classification |
 | Review notes for purchase commitments and other obligations | Presentation |
 
-Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not.
+Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not, unless they were shipped FOB shipping point before year-end. The buyer owns those goods while they are still in transit, so it records the purchase and the payable.
 
 <MultipleChoice id="MCQ-AUD-00735">
 
