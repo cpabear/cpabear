@@ -966,7 +966,7 @@ A **stock split** increases the number of shares outstanding and reduces the par
 
 In March 2021, the paint maker Sherwin-Williams split its stock 3 for 1 and [cut the par value](https://www.sec.gov/Archives/edgar/data/89800/000119312521067572/d133201d8k.htm) of each share from \$1.00 to 33 1/3 cents. Three times the shares at a third of the par is the same total, so common stock on its [balance sheet](https://www.sec.gov/Archives/edgar/data/89800/000008980021000016/R5.htm) was about \$90 million both before and after the split.
 
-If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to Common Stock, as for a large stock dividend.
+If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to Common Stock, from Retained Earnings, as for a large stock dividend, or from Additional Paid-in Capital. Walmart did the second when it [split its stock 3 for 1](https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/R9.htm) in February 2024 and kept the par value at \$0.10 a share. Total stockholders' equity does not change either way.
 
 | Type                                 | Assets Leave? | Retained Earnings Impact           | Shares Change? | Par Value Change? |
 | ------------------------------------ | ------------- | ---------------------------------- | -------------- | ----------------- |

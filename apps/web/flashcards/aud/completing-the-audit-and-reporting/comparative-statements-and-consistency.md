@@ -109,7 +109,7 @@ An **other-matter paragraph** that gives:
 
 1. The date of the earlier opinion.
 2. Its type.
-3. The substantive reasons for it.
+3. The substantive reasons for the different opinion.
 4. The fact that the updated opinion differs.
 
 ## predecessor-steps-before-reissuing

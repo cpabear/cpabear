@@ -220,11 +220,11 @@ text @dif But the bank still has __@df2 our old report__
 --- @om
 # So we add __@ti3 two paragraphs__
 cards h=230
-- @om ![report] __@om2* An other matter__ ;; Our opinion on Year 1 is new ;; @om3 The old one's __@om4 date, type, and reason__
+- @om ![report] __@om2* An other matter__ ;; Our opinion on Year 1 is new ;; @om3 The old one's date and type, and __@om4 why it changed__
 - @em ![notes] __@em2* An emphasis of matter__ ;; Polar Inc. corrected its land ;; @em3 It is __@em4 in the notes__
 ```
 
-Now, who audited last year? [us] If it was us, one report covers both years. [op] And we don't just repeat what we said about Year 1. We [ti1] update it. [ask] That means we ask if anything that we learned this year [as2] changes our mind. Usually, nothing does. [land] But say that [ti2] Year 1 gets fixed. [q1] Last year, Polar's land was on the books at $400,000 [q2] above cost, which GAAP doesn't allow, so our opinion was [q3] qualified. [fix] This year, Polar goes back, and puts the land [fx2] at cost, in both years. Now Year 1 gets [cl] an unmodified opinion. [dif] But the bank still has [df2] our old report. [om] So we add [ti3] two paragraphs. One is [om2] an other matter, which says that our opinion on Year 1 is different now. [om3] It gives the old opinion's [om4] date, its type, and the reason for it. [em] The other is [em2] an emphasis of matter for the correction itself, [em3] because that's [em4] in the notes.
+Now, who audited last year? [us] If it was us, one report covers both years. [op] And we don't just repeat what we said about Year 1. We [ti1] update it. [ask] That means we ask if anything that we learned this year [as2] changes our mind. Usually, nothing does. [land] But say that [ti2] Year 1 gets fixed. [q1] Last year, Polar's land was on the books at $400,000 [q2] above cost, which GAAP doesn't allow, so our opinion was [q3] qualified. [fix] This year, Polar goes back, and puts the land [fx2] at cost, in both years. Now Year 1 gets [cl] an unmodified opinion. [dif] But the bank still has [df2] our old report. [om] So we add [ti3] two paragraphs. One is [om2] an other matter, which says that our opinion on Year 1 is different now. [om3] It gives the old opinion's date and its type, and the reason that [om4] it changed. [em] The other is [em2] an emphasis of matter for the correction itself, [em3] because that's [em4] in the notes.
 
 ## When another firm audited Year 1 (other)
 

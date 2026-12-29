@@ -184,7 +184,7 @@ Grizzly records equity in earnings of 25% × \$400,000 = \$100,000 in net income
 
 ## Accumulated Other Comprehensive Income {/* #accumulated-other-comprehensive-income */}
 
-Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, a separate component of stockholders' equity, in the same way that net income flows into retained earnings. AOCI decreases when items are reclassified into net income.
+Each period's OCI flows into **accumulated other comprehensive income (AOCI)**, a separate component of stockholders' equity, in the same way that net income flows into retained earnings. When an item is reclassified into net income, it leaves AOCI: reclassifying a gain lowers AOCI, and reclassifying a loss raises it.
 
 ```drawing
 # There are two paths into equity

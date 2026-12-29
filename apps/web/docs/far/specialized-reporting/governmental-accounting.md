@@ -414,7 +414,7 @@ Fiduciary funds account for resources the government holds **in a trust or custo
 | Fund | Purpose |
 |---|---|
 | **Custodial Fund** | Resources held for other parties that are not held in a qualifying trust (for example, taxes collected on behalf of other governments) |
-| **Investment Trust Fund** | The external portion of investment pools the government manages for other governments |
+| **Investment Trust Fund** | The external portion of investment pools the government manages, held in a qualifying trust for other governments |
 | **Private-Purpose Trust Fund** | Trust arrangements whose principal and income benefit individuals, private organizations, or other governments (for example, escheat property held in trust for its owners) |
 | **Pension Trust Fund** | Resources held in trust for employee pension plans |
 | **Other Employee Benefit Trust Fund** | Resources held in trust for other postemployment benefit (OPEB) plans and similar plans |

@@ -1251,7 +1251,7 @@ export const simulations: TbsQuestion[] = [
           cell("Brightwater Mills"),
           comparative(
             "Opinions on both years; other-matter paragraph explaining that the opinion on Year 1 differs from the one originally issued",
-            "A continuing auditor updates its opinion on the prior period. When the updated opinion differs from the one originally issued, here unmodified instead of qualified, an other-matter paragraph gives the date and type of the earlier opinion, its reasons, and that the updated opinion differs. Nothing was restated, so no emphasis-of-matter paragraph is needed.",
+            "A continuing auditor updates its opinion on the prior period. When the updated opinion differs from the one originally issued, here unmodified instead of qualified, an other-matter paragraph gives the date and type of the earlier opinion, the substantive reasons for the different opinion, and that the updated opinion differs. Nothing was restated, so no emphasis-of-matter paragraph is needed.",
           ),
         ],
         [

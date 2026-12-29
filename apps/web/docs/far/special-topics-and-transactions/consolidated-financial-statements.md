@@ -487,7 +487,7 @@ From the group's point of view, Bear's purchase retires 40% of Polar's bonds: th
 
 Consolidated net income belongs to two groups of owners, so the income statement divides it. The **NCI's share** is the NCI percentage times the subsidiary's net income, after adjusting that income for amortization or depreciation of the acquisition-date fair value adjustments and for unrealized profits on **upstream** sales.
 
-Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations](./business-combinations.md) chapter: Bear owns 80%, and Polar's equipment was stepped up by \$100,000 at acquisition. Assume the equipment has a remaining life of 10 years, Polar reports net income of \$100,000 for the year, and the \$6,000 of upstream unrealized profit computed above is still in Bear's inventory:
+Continue the Bear Co. and Polar Co. acquisition from the [Business Combinations](./business-combinations.md) chapter: Bear owns 80%, and Polar's equipment was stepped up by \$100,000 at acquisition. Assume the equipment has a remaining life of 10 years, Polar reports net income of \$100,000 for the year, and the \$6,000 of upstream unrealized profit computed above is still in Bear's inventory. To keep the example short, it leaves out the amortization of Polar's customer relationships, which would lower Polar's adjusted net income in the same way as the depreciation:
 
 | Item | Amount |
 |---|--:|

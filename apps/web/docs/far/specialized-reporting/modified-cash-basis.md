@@ -51,7 +51,7 @@ Special purpose framework statements must not look like GAAP statements. Their t
 
 ## Cash Basis and Modified Cash Basis {/* #cash-basis-and-modified-cash-basis */}
 
-Under the **pure cash basis**, revenue is recorded when cash is received and expenses when cash is paid. The statements are simple and objective, but they can badly distort performance. A company that buys a \$50,000 truck reports a \$50,000 expense that year and none in the four years it uses the truck.
+Under the **pure cash basis**, revenue is recorded when cash is received and expenses when cash is paid. The statements are simple and objective, but they can badly distort performance. A company that buys a \$50,000 truck reports a \$50,000 expense that year and none in the later years it uses the truck.
 
 The **modified cash basis** fixes the worst of those distortions. It starts with cash-basis accounting and adds selected accrual-basis treatments. Each modification must have **substantial support**, which generally means it applies the GAAP treatment to that item. The most common modifications are:
 

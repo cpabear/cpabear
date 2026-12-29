@@ -40,7 +40,7 @@ A typical excerpt:
 >
 > _Inventory:_ Bear Co. values inventory at the lower of cost and net realizable value. Cost is determined using the first-in, first-out (FIFO) method.
 >
-> _Property, Plant, and Equipment:_ PP&E is recorded at historical cost and depreciated using the straight-line method over estimated useful lives of 5 to 40 years. Land is not depreciated.
+> _Property, Plant, and Equipment:_ PP&E is recorded at historical cost and depreciated using the straight-line method over estimated useful lives of 5 to 30 years. Land is not depreciated.
 >
 > _Revenue Recognition:_ Revenue is recognized when control of goods or services transfers to the customer, in an amount that reflects the consideration the Company expects to be entitled to in exchange for those goods or services.
 
@@ -48,12 +48,12 @@ The amounts behind these policies go in later notes, such as the inventory and p
 
 ```drawing
 # Note 1 says how, and a later note says how much
-text: Two groups. Note 1 gives the methods: inventory by FIFO, at the lower of cost and net realizable value, and property by the straight-line method over 5 to 40 years. Notes 3 and 4 give the amounts: finished goods of $195,000 and depreciation expense of $155,000.
+text: Two groups. Note 1 gives the methods: inventory by FIFO, at the lower of cost and net realizable value, and property by the straight-line method over 5 to 30 years. Notes 3 and 4 give the amounts: finished goods of $195,000 and depreciation expense of $155,000.
 slide: far/2.12/inventory/3
 buckets h=190
 - ![signpost] Note 1: the methods
   - Inventory: FIFO, at the lower of cost // and net realizable value
-  - Property: straight-line, // over 5 to 40 years
+  - Property: straight-line, // over 5 to 30 years
 - ![ledger] Notes 3 and 4: the amounts
   - Finished goods: $195,000
   - Depreciation expense: $155,000

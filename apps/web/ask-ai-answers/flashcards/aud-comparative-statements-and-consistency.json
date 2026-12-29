@@ -387,34 +387,34 @@
     },
     {
       "question": "aud-comparative-statements-and-consistency.updated-opinion-differs",
-      "hash": "904fad224aca",
+      "hash": "d99bb46a9405",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-detail.v1",
+          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-detail.v2",
           "preset": "card-detail",
-          "text": "A continuing auditor's report covers both years, and its view of last year may have changed since it first reported. The other-matter paragraph keeps the old report and the new one from contradicting each other without explanation.\n\n**Why the opinion can change.** Each year the auditor *updates* its opinion on the prior year in light of what it learned in the current audit. Usually nothing has changed, and it gives the same opinion. Sometimes the cause of an earlier qualification has been removed, for example because the statements were revised.\n\n**What each fact does.** The *date* and the *type* let a reader find the earlier report and match it. The *reasons* say what was wrong. The *statement that the opinion differs* makes clear that the auditor changed its opinion on purpose.\n\n**Why it is an other-matter paragraph.** The earlier opinion belongs to the auditor's reporting. It is not something presented in the financial statements. An emphasis-of-matter paragraph is for matters that the statements do present or disclose.\n\nThat difference can put two paragraphs in one report. If the prior year was restated to correct a material misstatement, an emphasis-of-matter paragraph covers the restatement, and an other-matter paragraph covers the change of opinion.\n\nOn the exam, check whether the auditor is the same firm. If another firm audited the prior year, the successor does not update that firm's opinion. It has its own other-matter paragraph to write.",
+          "text": "A continuing auditor's report covers both years, and its view of last year may have changed since it first reported. The other-matter paragraph keeps the old report and the new one from contradicting each other without explanation.\n\n**Why the opinion can change.** Each year the auditor *updates* its opinion on the prior year in light of what it learned in the current audit. Usually nothing has changed, and it gives the same opinion. Sometimes the cause of an earlier qualification has been removed, for example because the statements were revised.\n\n**What each fact does.** The *date* and the *type* let a reader find the earlier report and match it. The *reasons* say what changed, such as evidence that was missing and has come in, or an error that has been corrected. The *statement that the opinion differs* makes clear that the auditor changed its opinion on purpose.\n\n**Why it is an other-matter paragraph.** The earlier opinion belongs to the auditor's reporting. It is not something presented in the financial statements. An emphasis-of-matter paragraph is for matters that the statements do present or disclose.\n\nThat difference can put two paragraphs in one report. If the prior year was restated to correct a material misstatement, an emphasis-of-matter paragraph covers the restatement, and an other-matter paragraph covers the change of opinion.\n\nOn the exam, check whether the auditor is the same firm. If another firm audited the prior year, the successor does not update that firm's opinion. It has its own other-matter paragraph to write.",
           "followups": [
             "How long does the paragraph about a restatement stay?",
             "What must a successor say about a predecessor's report?",
             "What if management will not correct last year's statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-29"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example.v2",
+          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example.v3",
           "preset": "card-example",
-          "text": "In a report dated March 8, the auditor of Panda Industries, a private company, qualified its opinion on the Year 1 statements. Panda had carried equipment at an appraised value $400,000 above its depreciated cost. During Year 2, Panda restates Year 1 to depreciated cost.\n\nThe Year 2 report gives an unmodified opinion on both years. Its other-matter paragraph has the four facts:\n\n1. **Date:** our report dated March 8.\n2. **Type:** it expressed a qualified opinion on the Year 1 statements.\n3. **Reasons:** equipment was carried at appraised value, which departs from GAAP.\n4. **Difference:** Panda has restated Year 1, and our present opinion on it differs from the one we expressed before.\n\nA separate emphasis-of-matter paragraph refers to the note on the restatement.\n\n**Change one fact.** Panda leaves the equipment at appraised value. The auditor's opinion on Year 1 is still qualified, the same as before, so no paragraph about a changed opinion is needed. Year 2 has the same problem, and that opinion is qualified as well.",
+          "text": "In a report dated March 8, the auditor of Panda Industries, a private company, qualified its opinion on the Year 1 statements. Panda had carried equipment at an appraised value $400,000 above its depreciated cost. During Year 2, Panda restates Year 1 to depreciated cost.\n\nThe Year 2 report gives an unmodified opinion on both years. Its other-matter paragraph has the four facts:\n\n1. **Date:** our report dated March 8.\n2. **Type:** it expressed a qualified opinion on the Year 1 statements.\n3. **Reasons for the different opinion:** equipment was carried at appraised value, which departs from GAAP, and Panda has now restated Year 1 to depreciated cost.\n4. **Difference:** our present opinion on Year 1 is not the one we expressed before.\n\nA separate emphasis-of-matter paragraph refers to the note on the restatement.\n\n**Change one fact.** Panda leaves the equipment at appraised value. The auditor's opinion on Year 1 is still qualified, the same as before, so no paragraph about a changed opinion is needed. Year 2 has the same problem, and that opinion is qualified as well.",
           "followups": [
             "What if a new firm had audited Year 2?",
             "Can an updated opinion be worse than the original?",
             "For how long does the restatement paragraph appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-29"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters.v2",
+          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters.v3",
           "preset": "card-matters",
           "text": "Two different opinions on the same year, from the same firm, look like a mistake or a favor unless someone explains them.\n\nSuppose the auditor of Kodiak Co. qualified its opinion on Year 1, because Kodiak left $900,000 of lease liabilities off its balance sheet. Kodiak's bank raised its interest rate as a result. In Year 2 Kodiak records the leases and restates Year 1. The auditor now gives a clean opinion on both years and says nothing about the earlier one.\n\nThe bank's officer has both reports on the desk. One says that the Year 1 statements were materially misstated. The other says that they are fairly presented. The officer cannot tell whether the statements changed or whether the auditor simply gave in. The bank keeps the higher rate while it asks questions, and Kodiak pays for months, although it did what was needed to put things right.\n\nFour facts in one paragraph would have answered every question. The paragraph also protects the auditor, since it shows that the opinion changed because the statements did, and not because the client asked.",
           "followups": [
@@ -423,14 +423,14 @@
             "When must an auditor prevent reliance on an old report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-29"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.updated-opinion-differs.card-plain": 1,
-        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example": 2,
-        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters": 2,
-        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-detail": 1
+        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example": 3,
+        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters": 3,
+        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-detail": 2
       }
     },
     {
