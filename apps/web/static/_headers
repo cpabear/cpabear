@@ -7,6 +7,11 @@
 /ask-ai-context/*
   X-Robots-Tag: noindex
 
+# The search window's indexes (scripts/write-search-index.ts), which hold the
+# book's words again.
+/search/*
+  X-Robots-Tag: noindex
+
 # The cards and questions that the mobile apps download
 # (scripts/write-app-content.ts). A file's name holds a hash of what is in it,
 # so a phone or Cloudflare may keep it for good; the catalog names the current

@@ -67,18 +67,18 @@ An assertion is relevant when it has an identified risk of material misstatement
 
 ## The Two Groups of Assertions {/* #the-two-groups-of-assertions */}
 
-Under AU-C 315, as revised by SAS 145, the assertions fall into two groups, each of which includes the related disclosures:
+Under AU-C 315, as revised by SAS 145, the assertions fall into two groups: those about classes of transactions and events, and those about account balances. Each group includes the related disclosures. The parentheses say which group an assertion is in:
 
-| Assertion | Classes of Transactions and Events | Account Balances | Meaning |
-|---|---|---|---|
-| **Occurrence** | Yes | | Recorded transactions and events actually happened and pertain to the entity |
-| **Existence** | | Yes | Recorded assets, liabilities, and equity interests exist |
-| **Rights and obligations** | | Yes | The entity holds the rights to its assets, and its liabilities are its obligations |
-| **Completeness** | Yes | Yes | Everything that should be recorded or disclosed has been |
-| **Accuracy** (transactions) / **Accuracy, valuation, and allocation** (balances) | Yes | Yes | Amounts are recorded correctly and balances are stated at appropriate amounts |
-| **Cutoff** | Yes | | Transactions are recorded in the correct period |
-| **Classification** | Yes | Yes | Items are recorded in the proper accounts |
-| **Presentation** | Yes | Yes | Items are appropriately aggregated or disaggregated and clearly described, and disclosures are relevant and understandable |
+| Assertion | Meaning |
+|---|---|
+| **Occurrence** (transactions) | Recorded transactions and events actually happened and pertain to the entity |
+| **Existence** (balances) | Recorded assets, liabilities, and equity interests exist |
+| **Rights and obligations** (balances) | The entity holds the rights to its assets, and its liabilities are its obligations |
+| **Completeness** (both) | Everything that should be recorded or disclosed has been |
+| **Accuracy** (transactions); **accuracy, valuation, and allocation** (balances) | Amounts are recorded correctly and balances are stated at appropriate amounts |
+| **Cutoff** (transactions) | Transactions are recorded in the correct period |
+| **Classification** (both) | Items are recorded in the proper accounts |
+| **Presentation** (both) | Items are appropriately aggregated or disaggregated and clearly described, and disclosures are relevant and understandable |
 
 The split follows the statements. Revenue and expenses build up over a year, so the questions are whether each transaction **happened** and whether it fell in **that year**: occurrence and cutoff. A balance is what is there on one date, so the questions are whether the item **exists** on that date and whether it **belongs** to the entity: existence, and rights and obligations. Completeness, accuracy, classification, and presentation apply to both.
 
@@ -366,9 +366,9 @@ Some assertions can fail in only one direction, and that tells the auditor where
 
 | Assertion that fails | What happened | Effect on the amount |
 |---|---|---|
-| **Occurrence or existence** | Something recorded isn't real | Overstated |
-| **Rights and obligations** | Something recorded isn't the entity's | Overstated |
-| **Completeness** | Something real isn't recorded | Understated |
+| **Occurrence or existence** | A recorded item isn't real | Overstated |
+| **Rights and obligations** | A recorded item isn't the entity's | Overstated |
+| **Completeness** | A real item isn't recorded | Understated |
 | **Accuracy, valuation, and allocation** | The amount is wrong | Either way |
 | **Cutoff** | The period is wrong | Overstated in one period, understated in the other |
 | **Classification** | The account is wrong | One account overstated, another understated |
@@ -446,12 +446,10 @@ Completeness isn't among the five, because they start from an item that is recor
 
 These are the pairs that are easiest to confuse:
 
-| Pair | Ask | For example |
-|---|---|---|
-| **Existence or rights** | Is it missing, or there but somebody else's? | Stolen goods fail existence. Consigned goods fail rights. |
-| **Existence or valuation** | Is the debt made up, or real but unlikely to be paid? | An invented customer fails existence. A bankrupt one fails valuation. |
-| **Completeness or cutoff** | Was it never recorded, or recorded in the wrong period? | A shipment nobody billed fails completeness. A December shipment recorded in January fails cutoff. |
-| **Accuracy or classification** | Is the number wrong, or the account? | A \$2,500 sale recorded at \$5,200 fails accuracy. A \$2,500 repair recorded as equipment fails classification. |
+- **Existence or rights:** Is it missing, or there but somebody else's? Stolen goods fail existence. Consigned goods fail rights.
+- **Existence or valuation:** Is the debt made up, or real but unlikely to be paid? An invented customer fails existence. A bankrupt one fails valuation.
+- **Completeness or cutoff:** Was it never recorded, or recorded in the wrong period? A shipment nobody billed fails completeness. A December shipment recorded in January fails cutoff.
+- **Accuracy or classification:** Is the number wrong, or the account? A \$2,500 sale recorded at \$5,200 fails accuracy. A \$2,500 repair recorded as equipment fails classification.
 
 <MultipleChoice id="MCQ-AUD-01903">
 
@@ -652,16 +650,16 @@ Three findings change revenue. The duplicate fails occurrence (minus \$50,000), 
 
 ## Summary {/* #summary */}
 
-| Assertion | The question | Applies to | Where the auditor looks |
-|---|---|---|---|
-| **Occurrence** | Did it happen, and to us? | Transactions | From the records to the documents |
-| **Existence** | Is it there? | Balances | Counts, inspection, confirmations |
-| **Completeness** | Is anything missing? | Both | From documents and later payments to the records |
-| **Rights and obligations** | Is it ours? | Balances | Titles, deeds, and agreements |
-| **Accuracy, valuation, and allocation** | Is the amount right? | Both (accuracy alone for transactions) | Prices, recalculation, estimates |
-| **Cutoff** | Is it in the right period? | Transactions | Documents on both sides of year-end |
-| **Classification** | Is it in the right account? | Both | Invoices behind large or unusual entries |
-| **Presentation** | Can a reader understand it? | Both | The statements and notes themselves |
+| Assertion | The question | Where the auditor looks |
+|---|---|---|
+| **Occurrence** | Did it happen, and to us? | From the records to the documents |
+| **Existence** | Is it there? | Counts, inspection, replies from customers |
+| **Completeness** | Is anything missing? | From documents and later payments to the records |
+| **Rights and obligations** | Is it ours? | Titles, deeds, and agreements |
+| **Accuracy, valuation, and allocation** | Is the amount right? | Prices, estimates, and the arithmetic |
+| **Cutoff** | Is it in the right period? | Documents on both sides of year-end |
+| **Classification** | Is it in the right account? | Invoices behind large or unusual entries |
+| **Presentation** | Is it clear to a reader? | The statements and notes themselves |
 
 - An assertion is **relevant** when it has an identified risk of material misstatement, before considering controls.
 - The PCAOB's list has five: existence or occurrence, completeness, valuation or allocation, rights and obligations, and presentation and disclosure.
