@@ -601,7 +601,7 @@ Grizzly's allocable share is 25% × \$1,200,000 = \$300,000. The insolvent party
 
 <MultipleChoice id="MCQ-FAR-00373">
 
-At December 31, Year 1, Panda Industries has the four obligations below. Which of them should Panda account for as an environmental remediation liability rather than as an asset retirement obligation?
+Which of the following obligations should Panda Industries account for as an environmental remediation liability rather than as an asset retirement obligation?
 
 - Capping a landfill when it stops accepting waste, as its permit requires
   > The permit creates a legal duty that comes from operating the landfill normally. That is an asset retirement obligation, measured at fair value and added to the landfill's cost.
@@ -644,7 +644,7 @@ The two numbers can be very far apart. At December 31, 2025, the most that Ford 
 
 <MultipleChoice id="MCQ-FAR-00374">
 
-On January 1, Year 1, Panda Industries issued each of the following guarantees. In every case, the chance that Panda will have to pay is remote. For which guarantee must Panda recognize a liability at inception for the fair value of its obligation to stand ready to perform?
+On January 1, Year 1, Panda Industries issued four guarantees. In every case, the chance that Panda will have to pay is remote. For which of the following must Panda recognize a liability at inception for the fair value of its obligation to stand ready to perform?
 
 - A guarantee of a bank loan made to Panda's wholly owned subsidiary
   > A parent's guarantee of its subsidiary's debt is excepted from the recognition rule. Panda discloses it, with the maximum potential payments, but records no liability.
@@ -876,7 +876,7 @@ graph TD
 
 <MultipleChoice id="MCQ-FAR-00382">
 
-At December 31, Year 1, Bear Co.'s counsel and management judge the chance of loss on each of the following matters to be remote. Which matter must Bear disclose in the notes to its Year 1 financial statements?
+At December 31, Year 1, Bear Co.'s counsel and management judge the chance of loss on four matters to be remote. Which of the following must Bear disclose in the notes to its Year 1 financial statements?
 
 - A pending suit by a former employee seeking \$400,000 in back pay and damages
   > A remote loss contingency is generally neither accrued nor disclosed. The size of the plaintiff's demand does not change that.

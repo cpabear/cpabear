@@ -249,7 +249,7 @@ fork
 
 <MultipleChoice id="MCQ-FAR-00716">
 
-Polar University, a nongovernmental, not-for-profit entity, received the following cash in Year 1. Which receipt should Polar report as a financing inflow in its statement of cash flows?
+Which of the following Year 1 cash receipts should Polar University, a nongovernmental, not-for-profit entity, report as a financing inflow in its statement of cash flows?
 
 - Dividends earned on investments that no donor has restricted
   > Investment income without donor restrictions is an operating cash inflow, like the interest and dividends a business receives.

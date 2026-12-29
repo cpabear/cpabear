@@ -227,7 +227,7 @@ Level 3 measurements carry the most extra disclosure. For recurring Level 3 meas
 
 <MultipleChoice id="MCQ-FAR-00151">
 
-Polar Co. measures each of the following at fair value on a recurring basis. Which measurement should Polar classify as Level 2 in its fair value disclosures?
+Which of the following recurring fair value measurements should Polar Co. classify as Level 2 in its fair value disclosures?
 
 - [o] Corporate bonds, valued using quoted prices for similar bonds
   > Quoted prices for similar, not identical, assets are observable inputs other than Level 1 prices, which makes the measurement Level 2.

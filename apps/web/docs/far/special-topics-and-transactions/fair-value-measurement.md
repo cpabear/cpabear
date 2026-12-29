@@ -503,7 +503,7 @@ Within its scope, ASC 820 offers one practical expedient. For investments in cer
 
 <MultipleChoice id="MCQ-FAR-00702">
 
-Kodiak Corp. measures the following investments at fair value at December 31, Year 1. Which measurement should Kodiak classify within Level 2 of the fair value hierarchy?
+Which of the following fair value measurements at December 31, Year 1, should Kodiak Corp. classify within Level 2 of the fair value hierarchy?
 
 - [o] A corporate bond that rarely trades, priced from yields on similar bonds
   > The bond has no active market of its own, so it is priced from observable inputs other than a quoted price for the identical item: the yields of similar bonds that do trade. Those inputs are Level 2.

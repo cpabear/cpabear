@@ -248,7 +248,7 @@ Bear must buy the goods back, so Polar does not obtain control, and because the 
 
 <MultipleChoice id="MCQ-FAR-00210">
 
-At December 31, Year 2, Panda Industries' warehouse held each of the following groups of goods. Which group should Panda include in its inventory?
+Which of the following groups of goods, all in Panda Industries' warehouse at December 31, Year 2, should Panda include in its inventory?
 
 - Goods billed to a customer at its request, set aside in its name, and ready to ship
   > This bill-and-hold arrangement meets all four criteria: a substantive reason, goods identified as the customer's, ready for transfer, and set aside so that Panda cannot use them. The customer controls the goods, so they are not Panda's inventory.

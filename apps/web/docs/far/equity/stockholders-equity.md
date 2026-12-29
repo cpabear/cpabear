@@ -340,7 +340,7 @@ Dr. Cash[a]                     216,000
 
 <MultipleChoice id="MCQ-FAR-00456">
 
-At December 31, Year 2, Panda Industries has each of the following outstanding. Which should Panda report as a liability in its balance sheet?
+Which of the following should Panda Industries report as a liability in its December 31, Year 2, balance sheet?
 
 - [o] Preferred stock that Panda must redeem for cash on June 30, Year 6
   > Mandatorily redeemable preferred stock is an unconditional obligation to pay cash on a fixed date, so it is a liability, and its dividends are reported as interest expense.
@@ -1123,7 +1123,7 @@ The change from weighted-average to FIFO is a change in accounting principle, ap
 
 <MultipleChoice id="MCQ-FAR-00473">
 
-During Year 3, Bear Co. made each of the following changes. Which should Bear report as an adjustment to its beginning retained earnings?
+Which of the following changes, all made during Year 3, should Bear Co. report as an adjustment to its beginning retained earnings?
 
 - A change in the estimated useful lives of its delivery trucks
   > A change in useful life is a change in estimate. The remaining book value is depreciated over the new remaining life, and earlier years are not adjusted.

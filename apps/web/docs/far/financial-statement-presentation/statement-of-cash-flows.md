@@ -662,7 +662,7 @@ Polar Co. borrows from its bank in 60-day notes, drawing \$900,000 and repaying 
 
 <MultipleChoice id="MCQ-FAR-00121">
 
-Grizzly Inc. had each of the following groups of cash receipts and payments during Year 2. Which group may Grizzly report net, as a single line, in its statement of cash flows?
+Which of the following groups of cash receipts and payments may Grizzly Inc. report net, as a single line, in its Year 2 statement of cash flows?
 
 - [o] Borrowings and repayments under 60-day notes payable
   > Debt with an original maturity of three months or less turns over quickly, so its borrowings and repayments may be reported as one net amount.

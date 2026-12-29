@@ -892,7 +892,7 @@ Under ASC 270, each quarter is an integral part of the year. A cost that benefit
 
 <MultipleChoice id="MCQ-FAR-00841">
 
-Kodiak Corp., an SEC registrant, filed a Form 8-K for each of the following events in Year 2. For which event must Kodiak also provide another entity's financial statements and pro forma financial information, in the 8-K or in a later amendment to it?
+Kodiak Corp., an SEC registrant, filed a Form 8-K for each of four events in Year 2. For which of the following must Kodiak also provide another entity's financial statements and pro forma financial information, in the 8-K or in a later amendment to it?
 
 - The dismissal of its independent auditor
   > A change in the certifying accountant is reported on Form 8-K, but the report describes the change; it includes no financial statements.

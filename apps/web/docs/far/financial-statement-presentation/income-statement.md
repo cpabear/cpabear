@@ -414,7 +414,7 @@ big __Discontinued operations__ ;; It leaves a whole line of business
 
 <MultipleChoice id="MCQ-FAR-00051">
 
-Polar Co. sells household products through 300 stores in North America and through a separate European business. During Year 2, Polar's board approved each of the following actions, and each was either completed or met the held-for-sale criteria by year-end. Which should Polar report as a discontinued operation?
+Polar Co. sells household products through 300 stores in North America and through a separate European business. During Year 2, its board approved four actions, each of which was either completed or met the held-for-sale criteria by year-end. Which of the following should Polar report as a discontinued operation?
 
 - Selling its headquarters building and leasing it back
   > A single building is an asset, not a component with operations and cash flows of its own, and selling it is not a strategic shift.

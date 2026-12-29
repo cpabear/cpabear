@@ -169,7 +169,7 @@ Dr. Litigation liability[l] 500,000
 
 <MultipleChoice id="MCQ-FAR-00600">
 
-Kodiak Corp. made each of the following revisions in Year 2. Which should Kodiak correct by restating its Year 1 financial statements?
+Which of the following revisions, all made in Year 2, should Kodiak Corp. correct by restating its Year 1 financial statements?
 
 - Increasing the warranty liability because claims ran above past experience
   > Claims experience is new information, so revising the warranty estimate is a change in estimate, applied in Year 2 and later.
@@ -246,7 +246,7 @@ A change **to** LIFO from another method is not applied retrospectively, because
 
 <MultipleChoice id="MCQ-FAR-00601">
 
-During Year 2, Panda Industries made each of the following changes. Which should Panda apply retrospectively?
+Which of the following changes, all made during Year 2, should Panda Industries apply retrospectively?
 
 - A change from double-declining-balance to straight-line depreciation
   > A change in depreciation method is a change in estimate effected by a change in principle, so it is applied prospectively to the remaining book value.
