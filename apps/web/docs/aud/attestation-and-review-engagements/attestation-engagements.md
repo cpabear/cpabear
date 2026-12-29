@@ -26,6 +26,16 @@ The **responsible party** is the party responsible for the subject matter, usual
 
 **Example:** Bear Co. engages a CPA to examine its cybersecurity risk management program. The subject matter is management's description of the program and the effectiveness of its controls. The criteria are the description criteria and trust services criteria the AICPA publishes for cybersecurity examinations. Because those criteria are suitable and publicly available, the engagement can proceed.
 
+```drawing
+# The three parts of Bear's cybersecurity examination
+text: Three parts. The subject matter is Bear's program, its description and its controls. The criteria are the AICPA's published criteria. The responsible party is Bear's management.
+slide: aud/15.3/parts
+cards h=230
+- ![servers] Subject matter ;; Bear's program: its // description and controls
+- ![checklist] Criteria ;; What the AICPA // publishes for this
+- ![boss] Responsible party ;; Bear's management
+```
+
 <MultipleChoice id="MCQ-AUD-01131">
 
 Bear Co. pays royalties to Grizzly Inc. under a license agreement. Bear engages a CPA to examine its schedule of royalties payable to Grizzly for Year 2, measured against the royalty terms of the agreement, and Bear's management provides a written assertion about the schedule. The agreement is confidential, so its terms are available only to Bear and Grizzly. The CPA concludes that the terms are relevant, objective, measurable, and complete. How does the limited availability of the criteria affect the engagement?
@@ -71,6 +81,55 @@ Suitable criteria are relevant, objective, measurable, and complete. These crite
 | **Agreed-upon procedures (AUP)** | None | Specific procedures the engaging party agrees to | Procedures and findings only, with no opinion or conclusion |
 
 The assurance ladder mirrors the one for financial statements: an examination is like an audit, a review is like a review of financial statements, and an AUP engagement gives only findings.
+
+```drawing
+# The same ladder, for statements and for almost anything else
+text: A ladder with three levels of assurance: none, limited, and reasonable. On a nonissuer's financial statements, a preparation and a compilation give none and a review gives limited assurance, all under the SSARSs, and an audit gives reasonable assurance under the SASs. (An issuer's audit follows PCAOB standards.) On other subject matter, under the SSAEs, agreed-upon procedures give none, a review gives limited assurance, and an examination gives reasonable assurance. The SSAEs allow no review of prospective information, internal control, or compliance.
+slide: aud/15.4/hook/2
+svg h=708
+<text class="ax" x="0" y="262">Assurance</text>
+<path class="gr" d="M0 290H1580" />
+<text x="520" y="262" text-anchor="middle" font-weight="500">None</text>
+<column x="835" y="180" width="250" height="110" class="green" />
+<text x="960" y="152" text-anchor="middle" font-weight="500">Limited</text>
+<column x="1275" y="60" width="250" height="230" class="green" />
+<text x="1400" y="32" text-anchor="middle" font-weight="500">Reasonable</text>
+<text class="ax" x="0" y="356">On financial</text>
+<text class="ax" x="0" y="408">statements</text>
+<text x="520" y="356" text-anchor="middle">Preparation</text>
+<text x="520" y="408" text-anchor="middle">Compilation</text>
+<text class="ax" x="520" y="460" text-anchor="middle">SSARSs</text>
+<text x="960" y="356" text-anchor="middle">Review</text>
+<text class="ax" x="960" y="460" text-anchor="middle">SSARSs</text>
+<text x="1400" y="356" text-anchor="middle">Audit</text>
+<text class="ax" x="1400" y="460" text-anchor="middle">SASs</text>
+<path class="gr" d="M0 502H1580" stroke-dasharray="6 10" />
+<text class="ax" x="0" y="568">On almost</text>
+<text class="ax" x="0" y="620">anything else</text>
+<text x="520" y="568" text-anchor="middle">Agreed-upon</text>
+<text x="520" y="620" text-anchor="middle">procedures</text>
+<text class="ax" x="520" y="672" text-anchor="middle">SSAEs</text>
+<text x="960" y="568" text-anchor="middle">Review</text>
+<text class="ax" x="960" y="672" text-anchor="middle">SSAEs</text>
+<text x="1400" y="568" text-anchor="middle">Examination</text>
+<text class="ax" x="1400" y="672" text-anchor="middle">SSAEs</text>
+small AICPA standards. An issuer's audit follows the PCAOB's. The SSAEs allow no review of prospective information, internal control, or compliance.
+[phone]
+svg w=760 h=790
+<text x="0" y="40" font-weight="500">No assurance</text>
+<path class="gr" d="M0 70H760" />
+<text x="0" y="126">Preparation, compilation</text><text class="ax" x="760" y="126" text-anchor="end">SSARSs</text>
+<text x="0" y="178">Agreed-upon procedures</text><text class="ax" x="760" y="178" text-anchor="end">SSAEs</text>
+<text x="0" y="280" font-weight="500">Limited assurance</text>
+<bar x="0" y="304" width="350" class="green" />
+<text x="0" y="426">Review of statements</text><text class="ax" x="760" y="426" text-anchor="end">SSARSs</text>
+<text x="0" y="478">Review of other subjects</text><text class="ax" x="760" y="478" text-anchor="end">SSAEs</text>
+<text x="0" y="580" font-weight="500">Reasonable assurance</text>
+<bar x="0" y="604" width="740" class="green" />
+<text x="0" y="726">Audit of statements</text><text class="ax" x="760" y="726" text-anchor="end">SASs</text>
+<text x="0" y="778">Examination</text><text class="ax" x="760" y="778" text-anchor="end">SSAEs</text>
+small AICPA standards. An issuer's audit follows the PCAOB's. The SSAEs allow no review of prospective information, internal control, or compliance.
+```
 
 <MultipleChoice id="MCQ-AUD-01133">
 
@@ -146,6 +205,8 @@ A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance
 
 The review report follows the examination report's structure, with two differences in wording. It states that the procedures in a review vary in nature and timing from an examination, and are substantially less in extent, and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
 
+Alphabet, Google's parent, has hired the same CPA firm for both a review and an examination. Each year the firm reviews Alphabet's environmental numbers, such as its greenhouse gas emissions, and its [report on 2025](https://sustainability.google/files/6b09a7cbecbf228f4d30ad089301578eb599425e/alphabet-fy2025-environmental-indicators-assurance-letter.pdf) says that it is "not aware of any material modifications that should be made." In 2022, the firm examined management's assertion that Alphabet had spent about \$5.7 billion raised with bonds on projects that met its environmental and social promises. [That report](https://www.gstatic.com/gumdrop/sustainability/alphabet-2022-sustainability-bond-report-of-independent-accountants.pdf) gives an opinion: the assertion "is fairly stated, in all material respects." So one job ended in limited assurance, and the other in reasonable assurance.
+
 :::caution
 
 The SSAEs do **not** permit a review of **prospective financial information**, **internal control**, or **compliance** with specified requirements. For those subject matters, the choices are an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). The exam tests this restriction often.
@@ -177,6 +238,16 @@ In an **agreed-upon procedures (AUP) engagement** under AT-C 215, the practition
 
 **SSAE 19** made AUP engagements more flexible. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges that they are appropriate before the report is issued. The responsible party no longer has to provide a written assertion. Independence is still required, but the AICPA Code applies a modified version of the independence rules: the practitioner needs to be independent only of the responsible party (the borrower, say, and not the lender that engages the CPA to perform procedures on the borrower's records).
 
+```drawing
+# Three parties, when a lender hires the CPA
+text: Three parties in an agreed-upon procedures engagement. The lender is the engaging party and agrees to the procedures. The borrower is the responsible party, and the CPA has to be independent of it. The CPA performs the procedures and reports the findings.
+slide: aud/15.4/who/2
+cards h=230
+- ![bank] The lender ;; Engaging party: agrees // to the procedures
+- ![bamboo-chairs] The borrower ;; Responsible party: the CPA // is __independent of it__
+- ![preparer] The CPA ;; Performs the procedures, // reports the findings
+```
+
 The AUP report includes:
 
 - A title with the word "independent"
@@ -190,6 +261,8 @@ The AUP report includes:
 - The signature, city and state, and date
 
 **Example:** Panda Industries is applying for a loan. The bank wants to know whether Panda's receivables aging schedule foots and whether selected customer balances agree to invoices. Panda engages a CPA to perform exactly those procedures. The CPA reports the procedures and the findings (for example, "The schedule footed without exception; two of 25 balances differed from the invoices by a total of \$3,400"). The CPA does not say whether the receivables are fairly stated.
+
+Big college sports programs get reports like this one for the National Collegiate Athletic Association (NCAA). For the year that ended June 30, 2024, Louisiana's state auditor went through a list of steps at Louisiana State University. It compared the tickets for football, baseball, and men's basketball with the revenue in the books, and compared the financial aid of 60 athletes with what the university had told the NCAA. After almost every step, [its report](https://lla.la.gov/publicreports.nsf/0/44d088a82b87970086258c2e005e30a3/%24file/00006d31.pdf) says the same thing: "We found no exceptions as a result of these procedures." It never says that the university's numbers are right, which would be a conclusion.
 
 <MultipleChoice id="MCQ-AUD-01137">
 
@@ -231,6 +304,23 @@ Because users draw their own conclusions in an AUP engagement, the practitioner 
 
 **Example:** Kodiak Bank engages a CPA to compare 30 of Panda Industries' customer balances with the related invoices and agrees that differences under \$100 need not be reported. The CPA finds five differences: \$40, \$60, \$95, \$180, and \$2,300. The report describes the \$100 limit and lists the two differences above it, \$180 and \$2,300. Without the agreed limit, the report would list all five, including the \$195 of small differences.
 
+```drawing
+# Kodiak Bank's $100 limit leaves out three differences
+text: The five differences, sorted by the agreed limit of $100. Under it are $40, $60, and $95, which the report leaves out. Over it are $180 and $2,300, which the report lists, and it describes the limit, too.
+slide: aud/15.4/limit/2
+buckets
+- Under $100: left out
+  - $40
+  - $60
+  - $95
+- Over $100: in the report
+  - $180
+  - $2,300
+  - And the __$100 limit__ itself
+```
+
+A real finding with an exception is just as plain. In [a report on Louisiana Tech University's athletics](https://lla.la.gov/publicreports.nsf/0/aa7b60d0986f417b86258d9b005a994f/%24file/00009b30a.pdf) for the year that ended June 30, 2025, the state's auditor wrote: "We noted the University reported \$298,954 as direct overhead and administrative expenses when the transaction should have been capitalized." The university corrected it. Because the engagement had a \$5,000 threshold, a \$7,065 fee waiver on the wrong line is in the report, too.
+
 <MultipleChoice id="MCQ-AUD-01139">
 
 Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a \$4,000,000 loan. One procedure compares 40 customer balances with the related invoices. Kodiak Bank and the CPA agree in the engagement letter that differences of less than \$250 will not be reported. The CPA finds seven differences: four under \$250 that total \$410, and three of \$900, \$1,600, and \$5,200. Which of the following should the CPA's report include?
@@ -262,6 +352,23 @@ In an agreed-upon procedures engagement, the practitioner reports all findings, 
 A practitioner may **examine**, **compile**, or perform **agreed-upon procedures** on prospective financial statements, but may **not review** them. An examination of prospective financial information follows **AT-C 305**. In an examination, the practitioner reports on whether the statements are presented in conformity with AICPA presentation guidelines and whether the assumptions provide a reasonable basis for the forecast (or, for a projection, given the hypothetical assumptions).
 
 **Example:** Grizzly Inc. prepares a three-year forecast assuming 8% annual revenue growth under current market conditions and asks its CPA to examine it. The CPA evaluates whether the assumptions are reasonable and the presentation follows AICPA guidelines, then issues an examination opinion. The report also warns that actual results will usually differ from the forecast.
+
+Suppose Grizzly's revenue is \$10 million this year. At 8% a year, the forecast reaches about \$12.6 million in the third year. If Grizzly also showed revenue of \$16 million by then, supposing that it started selling abroad, that second set would be a projection, because it rests on a "what if" and not on what Grizzly expects:
+
+```drawing
+# Grizzly's forecast, and a "what if"
+text: Two lines of Grizzly's revenue from $10 million this year. The forecast, what Grizzly expects, grows 8% a year to about $12.6 million in Year 3. The projection, if it starts selling abroad, reaches $16 million in Year 3.
+slide: aud/15.3/ahead
+chart h=460 x=0..3 y=0..18:6 $ xt="0 This year, 1 Year 1, 2 Year 2, 3 Year 3"
+- line dark 0,10 1,10.8 2,11.66 3,12.6 at=1.9,8 ;; Forecast: what it expects
+- line green 0,10 1,10.8 2,13.2 3,16 dash=1 at=1.3,15.4 ;; Projection: if it sells abroad
+small Revenue, in millions of dollars
+[phone]
+chart h=520 x=0..3 y=0..18:6 $ xt="0 Now, 1 Year 1, 2 Year 2, 3 Year 3"
+- line dark 0,10 1,10.8 2,11.66 3,12.6 at=1.6,8 ;; Forecast
+- line green 0,10 1,10.8 2,13.2 3,16 dash=1 at=0.9,15 ;; Projection
+small Revenue, in millions of dollars
+```
 
 <MultipleChoice id="MCQ-AUD-01140">
 
@@ -329,6 +436,16 @@ A compilation of prospective financial information is an SSARS engagement under 
 **Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under AT-C 310, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. For a business combination, the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit: if the acquirer's statements were audited but a significant acquired company's were only reviewed, the pro forma information can be reviewed but not examined. An accountant can also compile pro forma information, but that is an SSARS engagement (AR-C 120), not an attestation engagement.
 
 **Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
+
+```drawing
+# The weakest historical statements set the limit
+text: Two questions about the historical statements of every significant part of the combined company. Were all of them audited? If so, the CPA can examine or review the pro forma information. Were all of them at least reviewed? If so, the CPA can only review it. If not, the CPA can do neither.
+slide: aud/15.3/asif/3
+flow
+- Were they all // audited? | Yes > Examine or review
+- Were they all // at least reviewed? | Yes > __Review only__ ;; Cub's case
+- (end) Neither one
+```
 
 <MultipleChoice id="MCQ-AUD-01143">
 

@@ -35,7 +35,20 @@ Under AU-C 610, the external auditor can use the function's work only after eval
 
 If objectivity is not adequately supported, competence is lacking, or the function does not work in a systematic and disciplined way, the external auditor cannot use its work at all.
 
+```drawing
+# Three questions before using internal audit's work (AICPA)
+text: Under AU-C 610, the external auditor asks three questions about the internal audit function, in any order. Is it objective? Is it competent? Is its approach systematic and disciplined? If the answer to any of them is no, the auditor cannot use its work. If all three are yes, the auditor can.
+slide: aud/8.6/three/3
+stairs
+- Is it // objective? | No > Cannot use its work
+- Is it // competent? | No > Cannot use its work
+- Is it systematic // and disciplined? | No > Cannot use its work
+- (end) Its work // can be used
+```
+
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
+
+The people to whom a function reports matter so much because they can hold it back. WorldCom's own internal auditors found the company's fraud in June 2002, after its chief financial officer had asked them to put off their audit. A committee of its board [said in 2003](https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) that internal audit had "reported in most respects to" that same officer, and that "its duties generally did not include financial reporting matters." A function in that position cannot easily question the chief financial officer's own work.
 
 <MultipleChoice id="MCQ-AUD-00583">
 
@@ -111,6 +124,22 @@ Two qualities decide how much of that work the auditor can use: the **competence
 
 **Example:** In the integrated audit of Kodiak Corp., an issuer, the auditor plans to use tests of the controls over routine cash disbursements performed by a consulting firm that Kodiak's audit committee hired. It will not use the tests that Kodiak's inventory supervisor performed on the count controls she runs herself, and it performs most of the testing of the controls over Kodiak's warranty reserve, a judgmental estimate, itself.
 
+```drawing
+# How much of others' testing Kodiak's auditor uses (PCAOB)
+text: Controls at Kodiak, an issuer, in three groups under AS 2201. For routine cash disbursements, the auditor uses the tests of the consulting firm that the audit committee hired. For the warranty reserve, a judgmental estimate, it does most of the testing itself. For the inventory counts, it uses none of the tests, because the supervisor who did them also runs the controls.
+slide: aud/8.6/much
+buckets
+- Uses others' tests
+  - Routine cash disbursements
+  - Tested by a consulting firm that the audit committee hired
+- Does most of the testing itself
+  - Warranty reserve
+  - A judgmental estimate, so the risk is higher
+- Uses none of others' tests
+  - Inventory counts
+  - Tested by the supervisor who runs the controls
+```
+
 <MultipleChoice id="MCQ-AUD-00586">
 
 Honeycomb & Hollow LLP is performing an integrated audit of Grizzly Industries, an issuer. Grizzly's personnel performed four sets of tests of controls during the year, and Honeycomb is considering using each of them. Grizzly's payroll processing is routine, while its revenue estimates are complex and require significant judgment. Which work can Honeycomb use most extensively to reduce its own testing?
@@ -141,6 +170,8 @@ A **specialist** is an individual or organization with expertise in a field **ot
 | **Auditor evaluates** | Competence, capabilities, and objectivity; the specialist's work; whether the work is appropriate evidence for the assertion | Competence, capabilities, and objectivity; agrees on the scope of work; evaluates whether the findings, assumptions, methods, and source data are adequate |
 
 Common examples include valuation experts (complex financial instruments, real estate, business combinations), actuaries (pensions, insurance reserves), engineers (environmental remediation estimates), and geologists (oil, gas, and mineral reserves).
+
+An oil company's report shows management's specialists at work. ExxonMobil's own geologists and engineers estimate its reserves, and for 2025 that estimate drove \$21.4 billion of depreciation and depletion on \$228.2 billion of oil and gas property. [Its auditor's report](https://investor.exxonmobil.com/sec-filings/annual-reports/content/0000034088-26-000045/0000034088-26-000045.pdf), dated February 18, 2026, says that "the specialists' qualifications were understood and the Corporation's relationship with the specialists was assessed." The auditor then evaluated their methods and assumptions, tested the data they had used, and evaluated their findings.
 
 **Example:** Honeycomb & Hollow LLP, a CPA firm, is auditing Grizzly Inc., which holds significant commercial real estate. The engagement team lacks valuation expertise, so the firm engages an independent appraiser to develop its own estimate of the properties' fair value. The team evaluates the appraiser's credentials and any financial relationship with Grizzly, agrees on the scope of the work, and then evaluates the appraiser's methods, assumptions, and source data before comparing the estimate with management's.
 
@@ -177,6 +208,16 @@ The auditor then agrees with the specialist, in writing when appropriate, on fou
 When the work arrives, the auditor evaluates whether it is adequate for the audit: whether the findings are relevant, reasonable, and consistent with other evidence; whether significant assumptions and methods are relevant and reasonable; and whether significant source data is relevant, complete, and accurate. If the work falls short, the auditor either agrees with the specialist on further work or performs additional procedures itself. Only if the matter still cannot be resolved does the auditor face a scope limitation, which may call for a modified opinion.
 
 **Example:** The appraiser that Honeycomb & Hollow LLP engaged for its audit of Grizzly Inc. values one office building using occupancy figures from two years ago, although a major tenant has since left. The findings are inconsistent with the vacancy reports the team examined, so Honeycomb asks the appraiser to update the analysis with current occupancy before it evaluates the result.
+
+```drawing
+# When the appraiser's work falls short
+text: Two questions about a specialist's work that is not adequate, under AU-C 620, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
+slide: aud/8.6/check/6
+flow
+- Can further work by // the appraiser fix it? | Yes > Agree on further work ;; What Honeycomb does
+- Can the auditor's own // procedures settle it? | Yes > Perform them
+- (end) A scope limitation ;; It may call for a modified opinion
+```
 
 <MultipleChoice id="MCQ-AUD-00588">
 
@@ -254,6 +295,19 @@ A **group audit** is an audit of financial statements that include the financial
 - **Aggregation risk and component performance materiality.** Misstatements that are small in each component can add up to a material amount for the group. To address that **aggregation risk**, component performance materiality is set **lower than group performance materiality**.
 - **Two-way communication.** The group auditor tells component auditors what work is required and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud.
 
+**Example:** Koala Inc. is a nonissuer with three subsidiaries. Materiality for the group is \$1,000,000, and group performance materiality is \$750,000. Each subsidiary overstates its income by \$350,000. None of the three misstatements is material to the group, but together they come to \$1,050,000, which is. If the group auditor sets component performance materiality at \$300,000, the work in each subsidiary is planned closely enough to pick up a misstatement of that size.
+
+```drawing
+# Three small misstatements add up to a material one (SAS 149)
+text: A bar in three equal parts, for the $350,000 misstatement at each of Koala's three subsidiaries. Each part alone is far below group materiality of $1,000,000. Together they reach $1,050,000, just past it. That is the aggregation risk that component performance materiality addresses under SAS 149.
+slide: aud/8.7/small
+stack max=1200000 Total: $1,050,000 | phone: stack max=1350000 Total: $1,050,000
+- gray 350000 $350,000 ;; First subsidiary
+- gray 350000 $350,000 ;; Second subsidiary
+- green 350000 $350,000 ;; Third subsidiary
+- (mark) 1000000 $1,000,000 is material
+```
+
 <MultipleChoice id="MCQ-AUD-00591">
 
 Cub Entertainment, a nonissuer, has group pretax income of \$18,000,000. Its group engagement partner sets group materiality at \$900,000 and group performance materiality at \$675,000. A component auditor will audit Cub's largest subsidiary, which has pretax income of \$15,000,000, for the group audit. If the subsidiary were audited on its own, the component auditor would use 5% of its pretax income, \$750,000, as materiality. Which amount could the group auditor set as component performance materiality for the subsidiary?
@@ -282,7 +336,42 @@ When the group engagement partner is involved in a component auditor's work, the
 
 **Example:** Cub Entertainment's group audit includes a foreign subsidiary, Polar Studios. The group engagement partner uses a component auditor in that country, who becomes part of the engagement team. The partner evaluates the firm's competence and independence, sets component performance materiality below group performance materiality, sends written instructions, and reviews the component auditor's key workpapers. Cub's domestic distribution subsidiary is audited by a different firm, which issues its own audit report on the subsidiary. The partner confirms that the conditions for making reference are met and decides to make reference. That firm is a referred-to auditor: it is not on the engagement team, and the group report refers to its audit.
 
+```drawing
+# Two auditors of Cub's subsidiaries, under SAS 149
+text: Cub Entertainment's group audit under the AICPA's SAS 149. Polar Studios, the foreign subsidiary, is audited by a component auditor, which is on the engagement team, and the group report does not mention it. The domestic distribution subsidiary is audited by a referred-to auditor, which is not on the team, and the group report refers to its audit.
+slide: aud/8.7/group
+svg h=700
+<picture name="cinema" x="840" y="215" width="250" height="215" />
+<text x="1000" y="100" font-weight="500">Cub Entertainment</text>
+<text x="1000" y="150" class="ax">The group auditor signs the report</text>
+<path d="M840 236V282H400V322M840 282H1280V322" fill="none" stroke="var(--text)" stroke-width="3" />
+<picture name="film-crew" x="400" y="530" width="230" height="195" />
+<text x="400" y="584" text-anchor="middle" font-weight="500">Polar Studios</text>
+<text x="400" y="634" text-anchor="middle">A component auditor, on the team</text>
+<text x="400" y="684" text-anchor="middle" class="ax">The report does not mention it</text>
+<picture name="delivery-truck" x="1280" y="530" width="230" height="195" />
+<text x="1280" y="584" text-anchor="middle" font-weight="500">The distribution subsidiary</text>
+<text x="1280" y="634" text-anchor="middle">A referred-to auditor, not on the team</text>
+<text x="1280" y="684" text-anchor="middle" class="ax">The report refers to its audit</text>
+[phone]
+svg w=760 h=880
+<picture name="cinema" x="110" y="195" width="215" height="190" />
+<text x="250" y="80" font-weight="500">Cub Entertainment</text>
+<text x="250" y="130" class="ax">The group auditor</text><text x="250" y="176" class="ax">signs the report</text>
+<path d="M30 215V750M30 400H70M30 750H70" fill="none" stroke="var(--text)" stroke-width="3" />
+<picture name="film-crew" x="185" y="490" width="190" height="180" />
+<text x="310" y="360" font-weight="500">Polar Studios</text>
+<text x="310" y="410">A component auditor,</text><text x="310" y="456">on the team</text>
+<text x="310" y="506" class="ax">Not in the report</text>
+<picture name="delivery-truck" x="185" y="840" width="190" height="180" />
+<text x="310" y="690" font-weight="500">The distribution</text><text x="310" y="736" font-weight="500">subsidiary</text>
+<text x="310" y="786">A referred-to auditor,</text><text x="310" y="832">not on the team</text>
+<text x="310" y="878" class="ax">The report refers to it</text>
+```
+
 **Issuer audits** follow PCAOB standards. AS 1201 governs the lead auditor's supervision of other auditors who participate in the audit, and AS 1206 permits **dividing responsibility** by making reference to the audit of another accounting firm. Both apply to audits of fiscal years ending on or after December 15, 2024.
+
+Supervised auditors go unmentioned in an issuer's report, but not in the PCAOB's records. Deloitte's U.S. firm signed [Booking Holdings' report for 2025](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm), which mentions no other auditor. For an issuer, the firm that signs also files Form AP with the PCAOB, and [the form for that audit](https://pcaobus.org/resources/auditorsearch) says that Deloitte's Dutch firm did between 40% and 50% of the total audit hours. The Dutch auditors worked under the firm that signed, so it takes responsibility for all of the work.
 
 <MultipleChoice id="MCQ-AUD-00592">
 
@@ -327,6 +416,16 @@ A lack of independence cannot be cured. If a component auditor is not independen
 Concerns about competence depend on how serious they are. Serious concerns also rule out using the component auditor's work. Less serious concerns, such as a firm with little experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits to the component auditor, and review of more of its working papers.
 
 **Example:** Cub Entertainment's group audit also includes theater chains in Brazil and Mexico. The group engagement partner learns that the Brazilian component auditor holds shares of Cub, which impairs its independence for the group audit, so the group team plans to perform the work on that subsidiary itself. The Mexican firm is independent and capable but has never audited a cinema business, so the partner sends it more detailed instructions and plans to review more of its working papers.
+
+```drawing
+# Which component auditors can be used (SAS 149)
+text: Two questions about a component auditor under SAS 149. If it is not independent, the group auditor cannot use its work or refer to its audit, as with the firm in Brazil that holds shares of Cub. If it is independent but there are serious concerns about its competence, the group auditor cannot use its work either. Less serious concerns, such as those about the firm in Mexico, which has never audited a cinema business, call for more involvement.
+slide: aud/8.7/check
+flow
+- Is it independent? | No > Cannot use its work // or refer to its audit ;; The firm in Brazil
+- Are there serious concerns // about its competence? | Yes > Cannot use its work
+- (end) Use its work, with more involvement if needed ;; The firm in Mexico
+```
 
 <MultipleChoice id="MCQ-AUD-00594">
 

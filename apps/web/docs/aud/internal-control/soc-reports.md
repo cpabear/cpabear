@@ -15,7 +15,35 @@ Some vocabulary first. The entity being audited is the **user entity**, and its 
 
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls. Visiting every service organization would be impractical for both sides, so service organizations engage a service auditor once and provide the resulting report to all their customers and their auditors.
 
+ADP, which runs payroll for other companies, shows the size of the problem. In the year ended June 30, 2026, it had more than 1.1 million clients, paid one in six workers in the United States, and moved \$3.5 trillion ([Form 10-K](https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf)). If the auditor of every client came to test the controls of a company like that, it would have time for nothing else.
+
 **Example:** Bear Co. outsources payroll to a payroll processor that maintains employee data, calculates pay and withholdings, issues payments, and files payroll tax returns. Payroll is a significant class of transactions for Bear Co., so its auditor needs to understand the processor's controls. The auditor obtains the processor's SOC 1 report.
+
+```drawing
+# Two companies, each with an auditor of its own
+text: Four parties. On the left, Bear Co. is the user entity, and below it is its auditor, the user auditor, who audits Bear's financial statements. On the right, the payroll processor is the service organization, and below it is the CPA it hires, the service auditor, who examines the processor's controls. Bear outsources its payroll to the processor. The service auditor's SOC 1 report goes, by way of the processor, to the user auditor.
+slide: aud/6.10/who/2
+svg h=750 w=1660
+<picture name="office" x="250" y="200" width="230" height="200" /><text x="250" y="250" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="250" y="298" text-anchor="middle">User entity</text>
+<picture name="pay-stubs" x="1410" y="200" width="230" height="200" /><text x="1410" y="250" text-anchor="middle" font-weight="500">Payroll processor</text><text class="ax" x="1410" y="298" text-anchor="middle">Service organization</text>
+<text x="830" y="96" text-anchor="middle">Bear outsources its payroll</text><pointer from="480 126" to="1180 126" class="gray" bend="0" />
+<picture name="audit" x="250" y="640" width="230" height="200" /><text x="250" y="690" text-anchor="middle" font-weight="500">Bear's auditor</text><text class="ax" x="250" y="738" text-anchor="middle">User auditor</text>
+<picture name="consultant" x="1410" y="640" width="230" height="200" /><text x="1410" y="690" text-anchor="middle" font-weight="500">The processor's CPA</text><text class="ax" x="1410" y="738" text-anchor="middle">Service auditor</text>
+<pointer from="250 428" to="250 320" class="gray" bend="0" /><text class="ax" x="284" y="388">Audits the financial statements</text>
+<pointer from="1410 428" to="1410 320" class="gray" bend="0" /><text class="ax" x="1376" y="388" text-anchor="end">Examines the controls</text>
+<text x="830" y="536" text-anchor="middle" font-weight="500">SOC 1 report</text><pointer from="1180 566" to="480 566" class="green" bend="0" /><text class="ax" x="830" y="624" text-anchor="middle">The processor passes it on</text>
+[phone]
+svg h=900
+<text x="410" y="36" text-anchor="middle">Bear outsources its payroll</text><pointer from="310 150" to="510 150" class="gray" bend="0" />
+<picture name="office" x="170" y="230" width="230" height="170" /><text x="170" y="282" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="170" y="330" text-anchor="middle">User entity</text>
+<picture name="pay-stubs" x="645" y="230" width="230" height="170" /><text x="645" y="282" text-anchor="middle" font-weight="500">Payroll processor</text><text class="ax" x="645" y="330" text-anchor="middle">Service organization</text>
+<pointer from="170 440" to="170 352" class="gray" bend="0" /><text class="ax" x="200" y="410">Audits Bear</text>
+<pointer from="645 440" to="645 352" class="gray" bend="0" /><text class="ax" x="615" y="410" text-anchor="end">Examines</text>
+<picture name="audit" x="170" y="640" width="230" height="170" /><text x="170" y="692" text-anchor="middle" font-weight="500">Bear's auditor</text><text class="ax" x="170" y="740" text-anchor="middle">User auditor</text>
+<picture name="consultant" x="645" y="640" width="230" height="170" /><text x="645" y="692" text-anchor="middle" font-weight="500">The processor's CPA</text><text class="ax" x="645" y="740" text-anchor="middle">Service auditor</text>
+<text x="420" y="546" text-anchor="middle" font-weight="500">SOC 1 report</text><pointer from="545 574" to="295 574" class="green" bend="0" />
+<text class="ax" x="410" y="830" text-anchor="middle">The report goes to the processor,</text><text class="ax" x="410" y="876" text-anchor="middle">which passes it on</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00424">
 
@@ -41,6 +69,15 @@ How much the user auditor depends on a service organization's controls turns on 
 At the far end of high interaction, AU-C 402 does not apply at all. Services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution (a bank clearing the entity's checks, or a broker executing the trades the entity orders), do not make the institution a service organization for the audit. The entity keeps its own records of those transactions, and the auditor uses its usual procedures, such as bank confirmations and a review of the reconciliations.
 
 **Example:** Bear Co. holds a portfolio of bonds managed by an investment manager with full discretion to buy and sell, and the manager's monthly statements are Bear's only record of the trades. Bear's operating cash is in a checking account at its bank, and Bear records and reconciles every transaction itself. The investment manager's controls are central to the audit of the investments, so the auditor obtains its SOC 1 report. The bank's processing of Bear's checks is outside AU-C 402.
+
+```drawing
+# The less Bear can check, the more the provider's controls matter
+text: Three services in order. The bank only processes what Bear authorizes, and Bear keeps its own records, so AU-C 402 does not apply. The payroll processor has a high degree of interaction: Bear approves the changes and reviews the payroll register. The investment manager has a low degree of interaction: it decides on the trades, and its statements are the only record.
+cards h=200
+- ![bank] The bank ;; Outside AU-C 402: Bear // keeps its own records
+- ![pay-stubs] The payroll processor ;; High interaction: Bear can // check what comes back
+- ![shares] The investment manager ;; Low interaction: Bear has // only its statements
+```
 
 <MultipleChoice id="MCQ-AUD-00425">
 
@@ -223,7 +260,28 @@ Service organizations rarely time their reports to each customer's year-end. A S
 
 A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.
 
+Amazon Web Services, which runs other companies' systems, shows how the pieces fit together. As of late 2026, it puts out a SOC 1 report every quarter, each covering 12 months, and [describes its readers](https://aws.amazon.com/compliance/soc-faqs/) as "Customer management and their auditors." A report comes out about nine or ten weeks after its period ends. The [one from fall 2026](https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/) covers October 1, 2025, to September 30, 2026, so it leaves a gap of three months for a customer whose year ends in December. For the time since then, AWS writes a bridge letter of its own.
+
 **Example:** Panda Industries' payroll processor issues a SOC 1 Type 2 report for October 1, Year 1, through September 30, Year 2, and a bridge letter for October through December, Year 2. Panda's auditor, relying on the processor's controls for Year 2, also tests Panda's monthly review of the payroll register for October through December.
+
+```drawing
+# The report ends three months before Panda's year does
+text: Two bars. Panda's year runs from January 1 to December 31, Year 2. The processor's SOC 1 Type 2 report covers October 1, Year 1, to September 30, Year 2. The last three months of Panda's year are the gap, with a bridge letter and the auditor's own test of Panda's monthly review.
+slide: aud/6.10/gap
+svg h=480 w=1640
+<text x="328" y="36" font-weight="500">Panda's year</text><bar x="328" y="60" width="1312" class="gray" /><text class="ax" x="328" y="184">January 1, Year 2</text><text class="ax" x="1640" y="184" text-anchor="end">December 31, Year 2</text>
+<text x="0" y="276" font-weight="500">The SOC 1 Type 2 report</text><bar x="0" y="300" width="1304" class="green" /><text class="ax" x="0" y="424">October 1, Year 1</text><text class="ax" x="1304" y="424" text-anchor="end">September 30, Year 2</text>
+<text x="1320" y="276" font-weight="500">The gap</text><bar x="1320" y="300" width="320" class="hatch" /><text class="ax" x="1640" y="424" text-anchor="end">Bridge letter,</text><text class="ax" x="1640" y="470" text-anchor="end">Panda's review</text>
+[phone]
+timeline 0..15
+- 0 October 1, Year 1
+- 3 January 1, Year 2
+- 12 September 30, Year 2
+- 15 December 31, Year 2
+- span row=1 green 0..12 The SOC 1 Type 2 report
+- span row=2 gray 3..15 Panda's year
+- span row=1 dark 12..15 The gap ;; Bridge letter, Panda's review
+```
 
 <MultipleChoice id="MCQ-AUD-00432">
 
@@ -267,6 +325,24 @@ The user auditor cannot stop at the opinion. Its question is narrower than the s
 
 **Example:** Kodiak Partners' investment custodian receives an unmodified opinion. The report shows that, in a sample of 40 trades, the review of trade confirmations was not performed for 3, all in the same month, when the reviewer was on leave. Kodiak's auditor, who planned to rely on that review, considers the cause and extends its testing of Kodiak's own reconciliations of its holdings to cover that month.
 
+```drawing
+# The opinion is clean, and one month is still a problem
+text: The custodian's SOC 1 Type 2 report has an unmodified opinion. Of 40 trades sampled, 3 had no review of the trade confirmation, all in the same month. The service auditor asks whether the control objective was achieved, and the answer is yes. Kodiak's auditor asks whether it can rely on this review, and the answer is not for that month.
+slide: aud/6.10/tests
+[left 46]
+doc SOC 1 Type 2 report ;; Review of trade confirmations
+- Opinion | Unmodified
+- Trades sampled | 40
+- Not reviewed | __=yellow 3__
+- When | All in one month
+[right]
+list plain
+- The service auditor asks: ;; Was the control objective achieved?
+- Yes
+- Kodiak's auditor asks: ;; Can we rely on this review?
+- __=yellow Not for that month__
+```
+
 <MultipleChoice id="MCQ-AUD-00434">
 
 Panda Industries' auditor plans to rely on a control at Panda's payroll processor that requires a second employee to approve each new employee added to the payroll file. The processor's SOC 1 Type 2 report contains an unmodified opinion, but the description of tests shows that 3 of the 40 additions tested lacked the second approval. What should Panda's auditor do?
@@ -297,6 +373,23 @@ Service organizations design their systems assuming that each customer will perf
 - reviews and approves trade confirmations within two business days.
 
 If Kodiak Partners does not perform these controls, the control objectives in the report may not be achieved for Kodiak Partners, whatever the custodian does. The auditor cannot rely on those controls without more testing.
+
+```drawing
+# The objective rests on both sides
+text: One control objective stands on two supports. On the left are the custodian's controls, which the service auditor tests. On the right are Kodiak's own controls, the CUECs, which are not tested in the report. Kodiak's auditor tests them if it plans to rely on them.
+slide: aud/6.10/half
+svg h=480 w=1640
+<rect x="0" y="0" width="1640" height="110" fill="var(--tint)" /><text x="820" y="68" text-anchor="middle" font-weight="500">The control objective is achieved</text>
+<rect x="0" y="122" width="810" height="340" fill="var(--track)" /><rect x="830" y="122" width="810" height="340" fill="var(--track)" />
+<text x="50" y="196" font-weight="500">The custodian's controls</text><text x="50" y="256">Over trade processing</text><text x="50" y="304">and securities pricing</text><text class="ax" x="50" y="424">Tested by the service auditor</text>
+<text x="880" y="196" font-weight="500">Kodiak's controls (CUECs)</text><text x="880" y="256">Reconcile, restrict access,</text><text x="880" y="304">and approve confirmations</text><text class="ax" x="880" y="424">Tested by Kodiak's auditor, to rely on them</text>
+[phone]
+svg h=690
+<rect x="0" y="0" width="820" height="104" fill="var(--tint)" /><text x="410" y="65" text-anchor="middle" font-weight="500">The control objective is achieved</text>
+<rect x="0" y="114" width="404" height="572" fill="var(--track)" /><rect x="416" y="114" width="404" height="572" fill="var(--track)" />
+<text x="30" y="184" font-weight="500">The custodian's</text><text x="30" y="230" font-weight="500">controls</text><text x="30" y="306">Trade processing</text><text x="30" y="362">Securities pricing</text><text class="ax" x="30" y="560">Tested by the</text><text class="ax" x="30" y="606">service auditor</text>
+<text x="446" y="184" font-weight="500">Kodiak's controls</text><text x="446" y="230" font-weight="500">(CUECs)</text><text x="446" y="306">Reconcile</text><text x="446" y="362">Restrict access</text><text x="446" y="418">Approve trade</text><text x="446" y="464">confirmations</text><text class="ax" x="446" y="560">Tested by Kodiak's</text><text class="ax" x="446" y="606">auditor, to rely</text><text class="ax" x="446" y="652">on them</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00435">
 
@@ -329,6 +422,29 @@ A service organization may itself outsource part of its work to a **subservice o
 Under the carve-out method, the description also identifies **complementary subservice organization controls**: the controls the service organization assumes the subservice organization performs.
 
 **Example:** Honey Entertainment uses a benefits administrator that relies on a subservice organization to process health claims. The administrator's SOC 1 report uses the carve-out method. If the claims processing is significant to Honey Entertainment's financial statements, its auditor obtains the subservice organization's SOC 1 report or performs other procedures to address those controls.
+
+```drawing
+# What the administrator's report covers
+text: The same two companies twice, with a dashed line around what the benefits administrator's SOC 1 report covers. The administrator is the service organization, and the claims processor is the subservice organization. Under the inclusive method, the line goes around both. Under the carve-out method, which Honey's administrator uses, it goes around the administrator alone, so Honey's auditor may need evidence about the claims processor from somewhere else.
+slide: aud/6.10/half/3
+svg h=510 w=1660
+<text x="0" y="36" font-weight="500">Inclusive method</text><text x="880" y="36" font-weight="500">Carve-out method</text>
+<rect x="4" y="66" width="772" height="300" rx="14" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" />
+<rect x="34" y="96" width="346" height="240" fill="var(--tint)" /><text x="207" y="158" text-anchor="middle">Benefits</text><text x="207" y="204" text-anchor="middle">administrator</text><text class="ax sm" x="207" y="258" text-anchor="middle">Service</text><text class="ax sm" x="207" y="300" text-anchor="middle">organization</text><rect x="400" y="96" width="346" height="240" fill="var(--tint)" /><text x="573" y="158" text-anchor="middle">Claims</text><text x="573" y="204" text-anchor="middle">processor</text><text class="ax sm" x="573" y="258" text-anchor="middle">Subservice</text><text class="ax sm" x="573" y="300" text-anchor="middle">organization</text>
+<rect x="884" y="66" width="406" height="300" rx="14" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" />
+<rect x="914" y="96" width="346" height="240" fill="var(--tint)" /><text x="1087" y="158" text-anchor="middle">Benefits</text><text x="1087" y="204" text-anchor="middle">administrator</text><text class="ax sm" x="1087" y="258" text-anchor="middle">Service</text><text class="ax sm" x="1087" y="300" text-anchor="middle">organization</text><rect x="1310" y="96" width="346" height="240" fill="var(--track)" /><text x="1483" y="158" text-anchor="middle">Claims</text><text x="1483" y="204" text-anchor="middle">processor</text><text class="ax sm" x="1483" y="258" text-anchor="middle">Subservice</text><text class="ax sm" x="1483" y="300" text-anchor="middle">organization</text>
+<text class="ax" x="0" y="432">The report covers both</text><text class="ax" x="880" y="432">Honey's auditor may need other evidence</text><text class="ax" x="880" y="480">about the claims processor</text>
+[phone]
+svg h=976
+<text x="0" y="36" font-weight="500">Inclusive method</text>
+<rect x="4" y="62" width="812" height="296" rx="14" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" />
+<rect x="34" y="92" width="366" height="236" fill="var(--tint)" /><text x="217" y="154" text-anchor="middle">Benefits</text><text x="217" y="200" text-anchor="middle">administrator</text><text class="ax sm" x="217" y="254" text-anchor="middle">Service</text><text class="ax sm" x="217" y="296" text-anchor="middle">organization</text><rect x="420" y="92" width="366" height="236" fill="var(--tint)" /><text x="603" y="154" text-anchor="middle">Claims</text><text x="603" y="200" text-anchor="middle">processor</text><text class="ax sm" x="603" y="254" text-anchor="middle">Subservice</text><text class="ax sm" x="603" y="296" text-anchor="middle">organization</text>
+<text class="ax" x="0" y="418">The report covers both</text>
+<text x="0" y="532" font-weight="500">Carve-out method</text>
+<rect x="4" y="558" width="426" height="296" rx="14" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" />
+<rect x="34" y="588" width="366" height="236" fill="var(--tint)" /><text x="217" y="650" text-anchor="middle">Benefits</text><text x="217" y="696" text-anchor="middle">administrator</text><text class="ax sm" x="217" y="750" text-anchor="middle">Service</text><text class="ax sm" x="217" y="792" text-anchor="middle">organization</text><rect x="450" y="588" width="366" height="236" fill="var(--track)" /><text x="633" y="650" text-anchor="middle">Claims</text><text x="633" y="696" text-anchor="middle">processor</text><text class="ax sm" x="633" y="750" text-anchor="middle">Subservice</text><text class="ax sm" x="633" y="792" text-anchor="middle">organization</text>
+<text class="ax" x="0" y="914">Honey's auditor may need other evidence</text><text class="ax" x="0" y="960">about the claims processor</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00436">
 
@@ -384,6 +500,17 @@ If the user auditor cannot obtain sufficient appropriate evidence about services
 The user auditor should **not refer** to the work of the service auditor in a report containing an unmodified opinion, unless law or regulation requires it. A reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modification of the opinion, the report should state that the reference does not diminish the user auditor's responsibility for the opinion.
 
 **Example:** Panda Industries, a private company, uses a service organization to process most of its sales. The service organization refuses to provide a SOC 1 report or allow the auditor to perform procedures, and Panda Industries' own records are not detailed enough to test sales substantively. The auditor concludes that the possible effects are material but not pervasive and issues a qualified opinion because of the scope limitation.
+
+```drawing
+# Three answers lead Panda's auditor to a qualified opinion
+text: Three questions in order. Is there a suitable SOC 1 report? If yes, use it. For Panda, no. Is there enough evidence from another source? If yes, use that. For Panda, no, which is a scope limitation. Are the possible effects pervasive as well as material? For Panda, no, so the opinion is qualified. If they were pervasive, it would be a disclaimer of opinion.
+slide: aud/6.10/none/2
+fork
+- Is there a suitable // SOC 1 report? | Yes > Use the report
+- Is there enough evidence // from another source? | Yes > Use that evidence
+- (no) Are the possible material // effects also pervasive? | No > Qualified opinion
+- (end) Disclaimer of opinion
+```
 
 :::tip[Exam Tip]
 

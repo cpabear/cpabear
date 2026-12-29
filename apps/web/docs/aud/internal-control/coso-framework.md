@@ -100,6 +100,34 @@ The five components, in the order COSO presents them, are the control environmen
 
 COSO often draws the framework as a cube. One face shows the three objective categories, another the five components, and the third the entity's organizational structure (entity, division, operating unit, function). The picture makes a simple point: every component applies to every objective at every level of the organization.
 
+```drawing
+# Every component meets every objective at every level
+text: A cube. On top are the three kinds of objectives: operations, reporting, and compliance. In front are the five components: control environment, risk assessment, control activities, information and communication, and monitoring activities. On the side are the levels of the organization: entity, division, operating unit, and function. Reporting is in green, because it is the objective that matters most to an auditor of financial statements.
+svg h=690
+<path d="M0 230L300 40H1140L840 230Z" fill="var(--track)" />
+<path d="M280 230L580 40H860L560 230Z" fill="var(--tint)" />
+<path d="M840 230L1140 40V500L840 690Z" fill="var(--building)" />
+<path d="M0 230H840V690H0Z" fill="var(--track)" />
+<path d="M0 230L300 40H1140V500L840 690H0ZM0 230H840M840 230V690M840 230L1140 40M280 230L580 40M560 230L860 40M0 322H840M0 414H840M0 506H840M0 598H840M915 182.5V642.5M990 135V595M1065 87.5V547.5" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-linejoin="round" />
+<text x="290" y="148" text-anchor="middle">Operations</text><text x="570" y="148" text-anchor="middle">Reporting</text><text x="850" y="148" text-anchor="middle">Compliance</text>
+<text x="420" y="289" text-anchor="middle">Control environment</text><text x="420" y="381" text-anchor="middle">Risk assessment</text><text x="420" y="473" text-anchor="middle">Control activities</text><text x="420" y="565" text-anchor="middle">Information and communication</text><text x="420" y="657" text-anchor="middle">Monitoring activities</text>
+<text x="1200" y="80" font-weight="500">On top</text><text class="ax" x="1200" y="128">Three objectives, with the</text><text class="ax" x="1200" y="176">auditor's main one in green</text>
+<text x="1200" y="270" font-weight="500">On the side</text><text class="ax" x="1200" y="318">Entity, division,</text><text class="ax" x="1200" y="366">operating unit, and function</text>
+<text x="1200" y="508" font-weight="500">In front</text><text class="ax" x="1200" y="556">Five components</text>
+[phone]
+svg h=928
+<path d="M0 150L180 4H820L640 150Z" fill="var(--track)" />
+<path d="M213 150L393 4H607L427 150Z" fill="var(--tint)" />
+<path d="M640 150L820 4V464L640 610Z" fill="var(--building)" />
+<path d="M0 150H640V610H0Z" fill="var(--track)" />
+<path d="M0 150L180 4H820V464L640 610H0ZM0 150H640M640 150V610M640 150L820 4M213 150L393 4M427 150L607 4M0 242H640M0 334H640M0 426H640M0 518H640M685 113.5V573.5M730 77V537M775 40.5V500.5" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-linejoin="round" />
+<text class="sm" x="197" y="88" text-anchor="middle">Operations</text><text class="sm" x="410" y="88" text-anchor="middle">Reporting</text><text class="sm" x="623" y="88" text-anchor="middle">Compliance</text>
+<text x="320" y="209" text-anchor="middle">Control environment</text><text x="320" y="301" text-anchor="middle">Risk assessment</text><text x="320" y="393" text-anchor="middle">Control activities</text><text x="320" y="485" text-anchor="middle">Information and communication</text><text x="320" y="577" text-anchor="middle">Monitoring activities</text>
+<text x="0" y="690" font-weight="500">On top</text><text class="ax" x="230" y="690">Three objectives, with the</text><text class="ax" x="230" y="738">auditor's main one in green</text>
+<text x="0" y="798" font-weight="500">In front</text><text class="ax" x="230" y="798">Five components</text>
+<text x="0" y="858" font-weight="500">On the side</text><text class="ax" x="230" y="858">Entity, division, operating</text><text class="ax" x="230" y="906">unit, and function</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00296">
 
 In assessing internal control over financial reporting under the COSO framework, Grizzly Industries' management concludes that all five components and all relevant principles are present and functioning and that the components operate together. Management also finds that two of the points of focus listed under one principle do not fit Grizzly's business, and it has no practices that match them. Which of the following is correct?
@@ -150,6 +178,35 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
 
+New York Community Bancorp, a large regional bank, shows what a weak foundation does to the rest. In its [Form 10-K for 2023](https://s203.q4cdn.com/110803960/files/doc_financials/2023/q4/12-31-2023-10-K.pdf), it reported material weaknesses in four of the five components. The bank said that its board "did not exercise sufficient oversight responsibilities," and that this led to weak risk assessment and monitoring. The review of its loans, a control activity, was the last link in the chain. The bank said that its financial statements were still fairly presented. Its auditor gave them a clean opinion, with an adverse opinion on the controls. The bank is now called Flagstar.
+
+```drawing
+# For 2023, one bank reported weaknesses on four of the five floors
+text: The five components as the floors of a building, from the ground up, with what New York Community Bancorp reported in its Form 10-K for 2023. Control environment: the board's oversight was not sufficient. Risk assessment: it lacked effective periodic risk assessment. Control activities: its internal loan review was weak. Information and communication: no weakness reported. Monitoring activities: they were not operating effectively.
+slide: aud/6.1/bank
+svg h=700
+<building x="0" y="0" width="520" height="700" />
+<rect x="0" y="194" width="520" height="126" fill="var(--tint)" />
+<path d="M0 68H520M0 194H520M0 320H520M0 446H520M0 572H520" stroke="var(--page)" stroke-width="6" fill="none" />
+<picture name="boss" x="260" y="694" width="210" height="112" /><picture name="clear" x="260" y="568" width="210" height="112" /><picture name="stamp" x="260" y="442" width="210" height="112" /><picture name="megaphone" x="260" y="316" width="210" height="112" /><picture name="magnifier" x="260" y="190" width="210" height="112" />
+<text x="600" y="626">Control environment</text><text class="ax" x="600" y="674">The board "did not exercise sufficient oversight"</text>
+<text x="600" y="500">Risk assessment</text><text class="ax" x="600" y="548">"lacked effective periodic risk assessment"</text>
+<text x="600" y="374">Control activities</text><text class="ax" x="600" y="422">Weak "internal loan review"</text>
+<text x="600" y="248">Information and communication</text><text class="ax" x="600" y="296">No weakness reported</text>
+<text x="600" y="122">Monitoring activities</text><text class="ax" x="600" y="170">"not operating effectively"</text>
+[phone]
+svg h=860
+<building x="0" y="0" width="270" height="860" />
+<rect x="0" y="212" width="270" height="162" fill="var(--tint)" />
+<path d="M0 50H270M0 212H270M0 374H270M0 536H270M0 698H270" stroke="var(--page)" stroke-width="6" fill="none" />
+<picture name="boss" x="135" y="848" width="200" height="130" /><picture name="clear" x="135" y="686" width="200" height="130" /><picture name="stamp" x="135" y="524" width="200" height="130" /><picture name="megaphone" x="135" y="362" width="200" height="130" /><picture name="magnifier" x="135" y="200" width="200" height="130" />
+<text x="310" y="746">Control environment</text><text class="ax" x="310" y="794">The board "did not exercise</text><text class="ax" x="310" y="838">sufficient oversight"</text>
+<text x="310" y="584">Risk assessment</text><text class="ax" x="310" y="632">"lacked effective periodic</text><text class="ax" x="310" y="676">risk assessment"</text>
+<text x="310" y="446">Control activities</text><text class="ax" x="310" y="494">Weak "internal loan review"</text>
+<text x="310" y="262">Information and</text><text x="310" y="308">communication</text><text class="ax" x="310" y="356">No weakness reported</text>
+<text x="310" y="122">Monitoring activities</text><text class="ax" x="310" y="170">"not operating effectively"</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00298">
 
 Which of the following at Bear Co. is part of the control environment component of internal control?
@@ -199,6 +256,34 @@ The control environment has five principles: commitment to integrity and ethical
 
 **Example:** Polar Inc. is replacing its billing system. Management identifies the risk that invoices could be lost or duplicated during the conversion (Principle 7), considers whether employees with new system access could create fictitious credit memos (Principle 8), and evaluates how the change affects existing reconciliation controls (Principle 9).
 
+Change has a principle of its own because it can take a control away without anyone deciding to. Suppose that Koala Inc. requires two signatures on every check, and then begins to pay its bills online. The signatures were part of the paper, so nobody signs the online payments, and one person can now send money alone.
+
+```drawing
+# The second person was part of the paper
+text: Two paths for the same bill. Paid by check, the bill comes in, one person writes the check, two people sign it, and the bank pays. Paid online, the bill comes in, one person types it in, nobody signs, and the bank pays.
+slide: aud/6.1/risk
+svg h=640 w=1620
+<text x="0" y="36" font-weight="500">A bill paid by check</text>
+<trail y="192" stops="170, 600, 1030, 1460" />
+<icon name="receipt-text" x="170" y="88" size="66" /><text x="170" y="256" text-anchor="middle">Bill comes in</text>
+<icon name="pen-line" x="600" y="88" size="66" /><text x="600" y="256" text-anchor="middle">One person writes it</text>
+<icon name="signature" x="1030" y="88" size="66" /><text x="1030" y="256" text-anchor="middle">Two people sign</text>
+<icon name="landmark" x="1460" y="88" size="66" /><text x="1460" y="256" text-anchor="middle">Bank pays</text>
+<wave y="318" />
+<text x="0" y="406" font-weight="500">The same bill, paid online</text>
+<trail y="562" stops="170, 600, 1460" />
+<icon name="receipt-text" x="170" y="458" size="66" /><text x="170" y="626" text-anchor="middle">Bill comes in</text>
+<icon name="keyboard" x="600" y="458" size="66" /><text x="600" y="626" text-anchor="middle">One person types it in</text>
+<icon name="user-x" x="1030" y="458" size="66" class="ax" /><text x="1030" y="626" text-anchor="middle" font-weight="500">Nobody signs</text>
+<icon name="landmark" x="1460" y="458" size="66" /><text x="1460" y="626" text-anchor="middle">Bank pays</text>
+[phone]
+table tight A bill | By check | Online
+- Comes in | Yes | Yes
+- One person enters it | Yes | Yes
+- Two people sign | Yes | __=yellow Nobody__
+- The bank pays | Yes | Yes
+```
+
 <MultipleChoice id="MCQ-AUD-00300">
 
 Panda Records plans to start selling music subscriptions through a new mobile app next year. Before the launch, management meets to analyze how the app's billing could cause revenue to be misstated and whether the company's existing revenue controls will still work once the app is live. Which component of internal control does this activity represent?
@@ -232,6 +317,30 @@ Management then decides how to **respond**. COSO groups the responses into four 
 The choice links risk assessment to the next component. When management decides to reduce a risk, control activities are the way it carries out that decision.
 
 **Example:** Polar Inc. identifies the risk that a fire at its only warehouse could destroy its inventory. A fire is unlikely, but its impact would be severe. Polar installs sprinklers and alarms (reduce) and buys property insurance for the loss that remains (share). For minor theft of office supplies, it decides that any control would cost more than it would save (accept).
+
+On a map of likelihood against impact, Polar's two risks sit far apart. The fire is unlikely but severe. Petty theft is likelier, but the harm is minor.
+
+```drawing
+# Likelihood and impact decide how much to do
+text: A map with four fields. Unlikely and minor risks may need no action. Theft of office supplies is likelier but minor, so Polar accepts it. A fire at Polar's only warehouse is unlikely but severe, so Polar reduces it and shares the rest. A risk that is both likely and severe calls for a strong response.
+svg h=620
+<rect x="220" y="0" width="700" height="250" fill="var(--track)" /><rect x="930" y="0" width="700" height="250" fill="var(--ahead)" /><rect x="220" y="260" width="700" height="250" fill="var(--track)" /><rect x="930" y="260" width="700" height="250" fill="var(--track)" />
+<text x="0" y="136" font-weight="500">Severe</text><text x="0" y="396" font-weight="500">Minor</text>
+<text x="570" y="572" text-anchor="middle" font-weight="500">Unlikely</text><text x="1280" y="572" text-anchor="middle" font-weight="500">Likely</text>
+<icon name="flame" x="570" y="30" size="66" /><text x="570" y="150" text-anchor="middle">A fire at the only warehouse</text><text class="ax" x="570" y="200" text-anchor="middle">Reduce it, and share the rest</text>
+<text x="1280" y="136" text-anchor="middle">Calls for a strong response</text>
+<text x="570" y="396" text-anchor="middle">May need no action</text>
+<icon name="paperclip" x="1280" y="290" size="66" /><text x="1280" y="410" text-anchor="middle">Theft of office supplies</text><text class="ax" x="1280" y="460" text-anchor="middle">Accept it</text>
+[phone]
+svg h=760
+<rect x="130" y="0" width="340" height="320" fill="var(--track)" /><rect x="480" y="0" width="340" height="320" fill="var(--ahead)" /><rect x="130" y="330" width="340" height="320" fill="var(--track)" /><rect x="480" y="330" width="340" height="320" fill="var(--track)" />
+<text x="0" y="172" font-weight="500">Severe</text><text x="0" y="502" font-weight="500">Minor</text>
+<text x="300" y="710" text-anchor="middle" font-weight="500">Unlikely</text><text x="650" y="710" text-anchor="middle" font-weight="500">Likely</text>
+<icon name="flame" x="300" y="26" size="60" /><text x="300" y="142" text-anchor="middle">A fire at the</text><text x="300" y="188" text-anchor="middle">only warehouse</text><text class="ax" x="300" y="242" text-anchor="middle">Reduce it, and</text><text class="ax" x="300" y="286" text-anchor="middle">share the rest</text>
+<text x="650" y="150" text-anchor="middle">Calls for a</text><text x="650" y="196" text-anchor="middle">strong response</text>
+<text x="300" y="480" text-anchor="middle">May need</text><text x="300" y="526" text-anchor="middle">no action</text>
+<icon name="paperclip" x="650" y="372" size="60" /><text x="650" y="488" text-anchor="middle">Theft of</text><text x="650" y="534" text-anchor="middle">office supplies</text><text class="ax" x="650" y="588" text-anchor="middle">Accept it</text>
+```
 
 <MultipleChoice id="MCQ-AUD-00301">
 
@@ -299,6 +408,18 @@ Physical controls protect tangible assets and locations: locks, badge readers, c
 
 **Example:** At Grizzly Industries, the purchasing manager approves purchase orders (authorization), the accounts payable clerk records vendor invoices (recordkeeping), and the warehouse supervisor receives and holds the goods (custody). No single person can order goods, record the purchase, and take the inventory, so a fictitious purchase or a theft would require collusion.
 
+```drawing
+# Three jobs, held by three people
+text: The three functions at Grizzly Industries. Authorization: the purchasing manager approves the order. Recordkeeping: the accounts payable clerk records the invoice. Custody: the warehouse supervisor holds the goods.
+slide: aud/6.2/arc
+cards h=220
+- ![stamp] Authorization ;; The purchasing manager approves the order
+- ![ledger] Recordkeeping ;; The accounts payable clerk records the invoice
+- ![warehouse] Custody ;; The warehouse supervisor holds the goods
+```
+
+In Dixon, a small city in Illinois, one person held all three. Between 1990 and 2012, its comptroller stole about \$53 million from the city. The comptroller had the authority to move the city's money, made up the invoices that explained the transfers, and alone controlled the bank account that the money went into. The money paid for a lavish life and more than 400 horses ([federal appeals court, 2013](https://www.govinfo.gov/content/pkg/USCOURTS-ca7-13-01407/pdf/USCOURTS-ca7-13-01407-0.pdf)). The comptroller, who pleaded guilty in 2012, was found out during a long vacation, when another employee took over the job and came across the account's records ([news report, 2012](https://www.cbsnews.com/chicago/news/crundwell-admits-embezzling-53m-from-dixon-since-1990/)). That is why many companies make people in such jobs take time off.
+
 When an entity is too small to separate these duties fully, it relies on **compensating controls**, such as an owner who reviews every bank statement and approves every disbursement.
 
 <MultipleChoice id="MCQ-AUD-00303">
@@ -343,6 +464,24 @@ Neither kind is enough alone. Preventive controls keep many errors out of the re
 
 **Example:** Bear Co.'s system will not release a payment to a vendor that is not in the approved vendor master file, a preventive control. Each month, the controller also reviews a report of every change made to the vendor master file and follows up on any change she did not expect, a detective control.
 
+```drawing
+# One control acts before the payment, and one after
+text: A line with a payment in the middle. Before it, the system refuses a vendor that is not on Bear's approved list, a preventive control. After it, the controller reviews each month's changes to the vendor file, a detective control.
+slide: aud/6.2/timing
+svg h=396 w=1640
+<path d="M0 270H1640" stroke="var(--text)" stroke-width="4" fill="none" /><circle cx="820" cy="270" r="13" fill="var(--text)" /><picture name="cash" x="820" y="240" width="210" height="190" /><text x="820" y="336" text-anchor="middle" font-weight="500">Bear pays a vendor</text>
+<text x="320" y="120" text-anchor="middle" font-weight="500">Preventive</text><text class="ax" x="320" y="168" text-anchor="middle">Stops an error or a fraud</text>
+<text x="1360" y="120" text-anchor="middle" font-weight="500">Detective</text><text class="ax" x="1360" y="168" text-anchor="middle">Finds one that got through</text>
+<circle cx="320" cy="270" r="12" fill="var(--green)" /><text x="320" y="336" text-anchor="middle">The system refuses a vendor</text><text x="320" y="384" text-anchor="middle">that is not on the approved list</text>
+<circle cx="1360" cy="270" r="12" fill="var(--green)" /><text x="1360" y="336" text-anchor="middle">Each month, the controller</text><text x="1360" y="384" text-anchor="middle">reviews every change to the list</text>
+[phone]
+svg h=800
+<path d="M24 0V800" stroke="var(--text)" stroke-width="4" fill="none" /><circle cx="24" cy="400" r="13" fill="var(--text)" />
+<circle cx="24" cy="78" r="12" fill="var(--green)" /><text x="80" y="90" font-weight="500">Preventive</text><text x="80" y="142">The system refuses a vendor</text><text x="80" y="188">that is not on the approved list</text>
+<text x="80" y="412" font-weight="500">Bear pays a vendor</text><picture name="cash" x="650" y="486" width="190" height="170" />
+<circle cx="24" cy="638" r="12" fill="var(--green)" /><text x="80" y="650" font-weight="500">Detective</text><text x="80" y="702">Each month, the controller</text><text x="80" y="748">reviews every change to the list</text>
+```
+
 <MultipleChoice id="MCQ-AUD-00305">
 
 Panda Industries uses several controls over cash disbursements. Which of the following is a detective control?
@@ -375,6 +514,16 @@ Preventive controls are designed to stop an error or fraud before it occurs or i
 What places an activity in this component is that it produces or moves information. A review that uses the information to find and correct errors is a control activity, and one that uses it to judge whether controls are working is monitoring.
 
 **Example:** Honey Entertainment's ERP system captures every ticket sale and produces an accurate daily revenue report for each manager who needs it (Principle 13). Accounting policies are posted on the company intranet and new staff are trained on them, and employees can report concerns through an anonymous hotline (Principle 14). The company also has procedures for responding to inquiries from regulators and for communicating with its external auditors (Principle 15).
+
+```drawing
+# What someone does with a report decides the component
+text: Three things done with one daily revenue report. Producing it and sending it to managers is information and communication. Using it to find and correct errors is a control activity. Using it to judge whether controls are working is monitoring.
+slide: aud/6.1/mon/3
+cards h=210
+- ![pay-stubs] Information and communication ;; The system sends managers a daily revenue report
+- ![explains-books] Control activity ;; A manager uses it to find and correct errors
+- ![magnifier] Monitoring ;; Internal audit uses it to judge whether controls work
+```
 
 <MultipleChoice id="MCQ-AUD-00306">
 
@@ -428,6 +577,8 @@ Monitoring activities determine whether each component of internal control, and 
 COSO leaves the mix of ongoing and separate evaluations to management's judgment, but it says what should drive the choice. Ongoing evaluations, built into routine operations, give timely information and catch problems as they arise. Separate evaluations, performed periodically by people outside the process, give a fresh and objective look. The more effective an entity's ongoing evaluations are, the less often it needs separate ones, and management varies the **scope and frequency** of separate evaluations with the **risk** involved and the **rate of change** in the business. A process that is stable and well monitored day to day may need an outside look only occasionally. A new system, a reorganization, new people in key roles, or a history of problems calls for separate evaluations that come sooner and go deeper. Evaluations also need a starting point: management first establishes a baseline understanding of how the system is designed, against which later evaluations measure it.
 
 Monitoring does not end with a report. Under Principle 17, management tracks whether the deficiencies it has communicated are corrected on a timely basis, because a deficiency that is reported but never fixed leaves the risk in place.
+
+Barings, an old British bank, never got that far. In August 1994, its internal auditors said that one manager in Singapore should not run both the trading and the office that recorded and settled the trades. The [official report on its collapse](https://assets.publishing.service.gov.uk/media/5a7ca783ed915d6969f46688/0673.pdf) says of their advice: "These recommendations were never implemented." By February 27, 1995, the losses came to about £830 million, and the bank had failed.
 
 **Example:** Panda Records' internal audit department tests the controls over its stable royalty process every three years. In the year Panda moves its payroll to a new system, internal audit tests the payroll controls twice, once just after the conversion and again at year-end, and reports to the audit committee on whether the fixes it recommended were made.
 

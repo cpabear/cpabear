@@ -86,6 +86,48 @@ Each step answers a what-could-go-wrong. Listing and endorsing checks on arrival
 
 **Example:** At Honey Entertainment, the receptionist opens the mail, lists and endorses each check, and sends the checks to the cashier and the remittance advices to the receivables clerk. Each afternoon the assistant controller compares the list with the bank's deposit record and the day's postings. No one person could take a check and hide it.
 
+```drawing
+# The checks and the paper go different ways
+text: Three things leave the receptionist, who opens Honey Entertainment's mail. The checks go to the cashier, who deposits them. The remittance advices go to the receivables clerk, who posts from them. The list goes to the assistant controller, who compares it with the bank's deposit record and the day's postings.
+svg h=540
+<g><rect x="2" y="15" width="300" height="520" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="152" y="266" text-anchor="middle">Receptionist</text><text x="152" y="310" text-anchor="middle" class="ax">opens the mail</text></g>
+<text x="318" y="57">Checks</text>
+<text x="318" y="257">Remittance list</text>
+<text x="318" y="457">Remittance advices</text>
+<path d="M306 75L674 75M659.5 66.1L674 75L659.5 83.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M306 275L1202 275M1187.5 266.1L1202 275L1187.5 283.9" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M306 475L674 475M659.5 466.1L674 475L659.5 483.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="682" y="15" width="328" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="846" y="66" text-anchor="middle">Cashier</text><text x="846" y="110" text-anchor="middle" class="ax">deposits them</text></g>
+<g><rect x="682" y="415" width="328" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="846" y="466" text-anchor="middle">Receivables clerk</text><text x="846" y="510" text-anchor="middle" class="ax">posts from them</text></g>
+<path d="M1014 75L1202 75M1187.5 66.1L1202 75L1187.5 83.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1014 475L1202 475M1187.5 466.1L1202 475L1187.5 483.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="1210" y="15" width="468" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1444" y="88" text-anchor="middle">Bank's deposit record</text></g>
+<g><rect x="1210" y="415" width="468" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1444" y="488" text-anchor="middle">The day's postings</text></g>
+<g><rect x="1210" y="215" width="468" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="1444" y="266" text-anchor="middle">Assistant controller</text><text x="1444" y="310" text-anchor="middle" class="ax">compares all three</text></g>
+<path d="M1444 139L1444 209M1452.9 194.5L1444 209L1435.1 194.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1444 411L1444 341M1435.1 355.5L1444 341L1452.9 355.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+[phone]
+svg h=768 w=760
+<g><rect x="2" y="2" width="756" height="110" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="48" text-anchor="middle">Receptionist</text><text x="380" y="92" text-anchor="middle" class="ax">opens the mail</text></g>
+<text x="125" y="216" text-anchor="middle">Checks</text>
+<text x="380" y="172" text-anchor="middle">Remittance</text>
+<text x="380" y="216" text-anchor="middle">list</text>
+<text x="635" y="172" text-anchor="middle">Remittance</text>
+<text x="635" y="216" text-anchor="middle">advices</text>
+<path d="M125 234L125 288M133.9 273.5L125 288L116.1 273.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M380 234L380 636M388.9 621.5L380 636L371.1 621.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M635 234L635 288M643.9 273.5L635 288L626.1 273.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="2" y="294" width="246" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="125" y="345" text-anchor="middle">Cashier</text><text x="125" y="389" text-anchor="middle" class="ax">deposits</text></g>
+<g><rect x="512" y="294" width="246" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="635" y="345" text-anchor="middle">Receivables</text><text x="635" y="389" text-anchor="middle" class="ax">clerk posts</text></g>
+<path d="M125 418L125 464M133.9 449.5L125 464L116.1 449.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M635 418L635 464M643.9 449.5L635 464L626.1 449.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="2" y="470" width="246" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="125" y="521" text-anchor="middle">The bank's</text><text x="125" y="565" text-anchor="middle">record</text></g>
+<g><rect x="512" y="470" width="246" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="635" y="521" text-anchor="middle">The day's</text><text x="635" y="565" text-anchor="middle">postings</text></g>
+<path d="M125 594L125 636M133.9 621.5L125 636L116.1 621.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M635 594L635 636M643.9 621.5L635 636L626.1 621.5" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="2" y="644" width="756" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="695" text-anchor="middle">Assistant controller</text><text x="380" y="739" text-anchor="middle" class="ax">compares all three</text></g>
+```
+
 <MultipleChoice id="MCQ-AUD-00389">
 
 At Kodiak Corp., a mailroom employee lists each customer check received and restrictively endorses it. The checks go to the cashier for deposit, and the list goes to the receivables clerk for posting. Each day, the assistant controller, who handles neither cash nor receivables, compares the list with the validated deposit slip. Which misstatement is this comparison most likely to detect?
@@ -133,7 +175,36 @@ Payroll divides into four functions, and a sound design keeps them apart:
 
 The **payroll bank account** is reconciled by someone outside all of this, such as an accountant in the controller's office. Whoever releases the pay should not also be the one who checks that the bank paid the right amounts.
 
+```drawing
+# Payroll works out the pay, and decides none of it
+text: Human resources gives payroll the names and the pay rates, and supervisors give it the approved hours. Payroll works out the pay, and treasury sends it. An accountant outside all of this reconciles the payroll bank account.
+slide: aud/6.9/plan
+svg h=442
+<g><rect x="2" y="2" width="420" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="212" y="53" text-anchor="middle">Human resources</text><text x="212" y="97" text-anchor="middle" class="ax">Names and pay rates</text></g>
+<g><rect x="2" y="218" width="420" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="212" y="269" text-anchor="middle">Supervisors</text><text x="212" y="313" text-anchor="middle" class="ax">Approved hours</text></g>
+<g><rect x="640" y="110" width="400" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="840" y="161" text-anchor="middle">Payroll</text><text x="840" y="205" text-anchor="middle" class="ax">Works out the pay</text></g>
+<g><rect x="1228" y="110" width="450" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1453" y="161" text-anchor="middle">Treasury</text><text x="1453" y="205" text-anchor="middle" class="ax">Sends the pay</text></g>
+<path d="M426 62L530 62L530 150L632 150M617.5 141.1L632 150L617.5 158.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M426 278L530 278L530 190L632 190M617.5 181.1L632 190L617.5 198.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1044 170L1220 170M1205.5 161.1L1220 170L1205.5 178.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="1228" y="318" width="450" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="1453" y="369" text-anchor="middle">An accountant</text><text x="1453" y="413" text-anchor="middle" class="ax">Reconciles the account</text></g>
+<path d="M1453 312L1453 236" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M1444.1 250.5L1453 236L1461.9 250.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+[phone]
+svg h=724 w=760
+<g><rect x="2" y="2" width="366" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="185" y="53" text-anchor="middle">Human resources</text><text x="185" y="97" text-anchor="middle" class="ax">Names and rates</text></g>
+<g><rect x="392" y="2" width="366" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="575" y="53" text-anchor="middle">Supervisors</text><text x="575" y="97" text-anchor="middle" class="ax">Approved hours</text></g>
+<path d="M185 126L185 170L320 170L320 216M328.9 201.5L320 216L311.1 201.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M575 126L575 170L440 170L440 216M448.9 201.5L440 216L431.1 201.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="160" y="224" width="440" height="120" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="275" text-anchor="middle">Payroll</text><text x="380" y="319" text-anchor="middle" class="ax">Works out the pay</text></g>
+<path d="M380 348L380 404M388.9 389.5L380 404L371.1 389.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="160" y="412" width="440" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="463" text-anchor="middle">Treasury</text><text x="380" y="507" text-anchor="middle" class="ax">Sends the pay</text></g>
+<path d="M380 594L380 538" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 10" /><path d="M371.1 552.5L380 538L388.9 552.5" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g><rect x="160" y="600" width="440" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="651" text-anchor="middle">An accountant</text><text x="380" y="695" text-anchor="middle" class="ax">Reconciles the account</text></g>
+```
+
 Two risks drive most of the design. Pay can go to **people who do not work for the entity**: a fictitious employee added to the file, or a terminated employee never removed, which misstates the occurrence of payroll expense. HR's exclusive control of the master file, prompt processing of terminations, and a periodic comparison of the payroll register with HR's list of active employees address that risk. Pay can also be **wrong in amount**, through unapproved hours or unauthorized rate changes. Supervisors' approval of hours, and review of the master file's change log by someone outside payroll, address that one. A department manager's review of each pay run's register for her own staff catches both after the fact, because she knows who works for her and roughly what each person earns.
+
+In June 2026, Atlanta's city auditor [reported](https://www.atlaudit.org/uploads/3/9/5/8/39584481/26.03_ghost_employees_final_06.04.2026_1__2_.pdf) on its search for ghost employees, people who are paid and do not work there, in a payroll of more than 8,000. It found none. But 13 people in human resources could manage pay in the system, and 8 of those 13 could also create an employee. The auditor said that these rights "could be incompatible." Someone who holds both could add a name and then pay it, so the design can be weak even when nothing has gone wrong yet.
 
 **Example:** Cub Entertainment's HR system sends hires, rate changes, and terminations to payroll electronically, and payroll staff have read-only access to the master file. Each quarter, an HR analyst compares the payroll register with HR's list of active employees and investigates every name that appears on one but not the other.
 
@@ -174,6 +245,37 @@ Payroll divides into personnel, timekeeping, payroll preparation, and payment, w
 ### Controls in the Inventory and Production Process {/* #controls-in-the-inventory-and-production-process */}
 
 For a manufacturer, the inventory process follows goods as they move: received into the storeroom, issued to production, completed as finished goods, and shipped. Each move should leave a record, and each record is only as good as the authority behind the move.
+
+```drawing
+# Every move leaves a record
+text: Goods pass through five places, and each move has its own record. From the vendor to the storeroom it is a receiving report, from the storeroom to production a materials requisition, from production to finished goods a move ticket, and from finished goods to the customer a shipping document.
+svg h=262
+<trail y="150" stops="100, 470, 840, 1210, 1580" />
+<g><icon name="truck" x="100" y="0" size="72" /><text x="100" y="118" text-anchor="middle" font-weight="500">Vendor</text></g>
+<g><icon name="warehouse" x="470" y="0" size="72" /><text x="470" y="118" text-anchor="middle" font-weight="500">Storeroom</text></g>
+<g><icon name="factory" x="840" y="0" size="72" /><text x="840" y="118" text-anchor="middle" font-weight="500">Production</text></g>
+<g><icon name="package" x="1210" y="0" size="72" /><text x="1210" y="118" text-anchor="middle" font-weight="500">Finished goods</text></g>
+<g><icon name="store" x="1580" y="0" size="72" /><text x="1580" y="118" text-anchor="middle" font-weight="500">Customer</text></g>
+<text x="285" y="206" text-anchor="middle" class="ax">Receiving</text><text x="285" y="250" text-anchor="middle" class="ax">report</text>
+<text x="655" y="206" text-anchor="middle" class="ax">Materials</text><text x="655" y="250" text-anchor="middle" class="ax">requisition</text>
+<text x="1025" y="206" text-anchor="middle" class="ax">Move</text><text x="1025" y="250" text-anchor="middle" class="ax">ticket</text>
+<text x="1395" y="206" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="250" text-anchor="middle" class="ax">document</text>
+[phone]
+svg h=846 w=760
+<g><icon name="truck" x="156" y="6" size="72" /><text x="230" y="55" font-weight="500">Vendor</text></g>
+<path d="M156 92L156 184M164.9 169.5L156 184L147.1 169.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="151" class="ax">Receiving report</text>
+<g><icon name="warehouse" x="156" y="196" size="72" /><text x="230" y="245" font-weight="500">Storeroom</text></g>
+<path d="M156 282L156 374M164.9 359.5L156 374L147.1 359.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="341" class="ax">Materials requisition</text>
+<g><icon name="factory" x="156" y="386" size="72" /><text x="230" y="435" font-weight="500">Production</text></g>
+<path d="M156 472L156 564M164.9 549.5L156 564L147.1 549.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="531" class="ax">Move ticket</text>
+<g><icon name="package" x="156" y="576" size="72" /><text x="230" y="625" font-weight="500">Finished goods</text></g>
+<path d="M156 662L156 754M164.9 739.5L156 754L147.1 739.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="721" class="ax">Shipping document</text>
+<g><icon name="store" x="156" y="766" size="72" /><text x="230" y="815" font-weight="500">Customer</text></g>
+```
 
 - **Materials requisitions.** The storeroom releases materials only against an approved, prenumbered requisition tied to a production order, so nothing leaves without being charged to a job.
 - **Move tickets and production reports.** Completed units go to the finished goods warehouse on prenumbered move tickets or system scans, the warehouse acknowledges receipt, and accounting accounts for the numerical sequence, so no completed units go unrecorded.
@@ -330,6 +432,16 @@ When several controls are mapped to the same assertion, the auditor selects the 
 
 Design and implementation come first. As AU-C 315 puts it, there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
 
+```drawing
+# Ask about the design first
+text: Two questions in order. Would the control work if everybody followed it? If not, it is a design deficiency. Is somebody really using it? If not, it is not implemented. A yes to both means that it is effectively designed and implemented, and only then can a test of its operation help.
+slide: aud/6.7/first
+fork
+- Would it work, if everybody followed it? | No > Design deficiency
+- Is somebody really using it? | No > Not implemented
+- (end) Effectively designed and implemented
+```
+
 <MultipleChoice id="MCQ-AUD-00399">
 
 In September, the auditor of Panda Industries, a nonissuer, observes the controller review one month's bank reconciliation and concludes that the review is effectively designed and implemented. The auditor performs no other procedures on the review. How may the auditor use this conclusion?
@@ -382,6 +494,8 @@ A control is effectively designed if, operated as prescribed by people with the 
 
 A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
 
+In 2024, Macy's found that one employee, who no longer works there, had made false accounting entries for almost three years and had hidden about \$151 million of delivery expenses. The company [reported a material weakness](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) and said that "the design of the controls did not consider the potential for employee circumvention of these controls." With a design like that, everyone else can do their part perfectly and the false entry still gets through.
+
 <MultipleChoice id="MCQ-AUD-00401">
 
 Kodiak Corp.'s ERP blocks payment of any invoice that does not agree with a purchase order and a receiving report. Purchases of services, about 35% of Kodiak's purchases, have no receiving report, so the ERP is set to skip the match for them and pay them as soon as the AP clerk enters them. In the walkthrough, the auditor saw the match block a mismatched inventory invoice. What should the auditor conclude about the match?
@@ -419,6 +533,8 @@ A control is effectively designed if, operated as prescribed, it can prevent, or
 ### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
+
+A case about security rather than financial reporting shows how far apart the two can be. In February 2024, criminals used a stolen login to get into a remote access system at Change Healthcare, which handles medical claims, and nine days later they locked its systems with ransomware. Its parent, UnitedHealth, told the Senate that year that its [policy called for](https://www.finance.senate.gov/imo/media/doc/responses_for_questions_for_the_record_to_andrew_witty.pdf) multi-factor authentication, a second step at sign-in, but that "[the portal did not have](https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf) multi-factor authentication." Reading the policy would not have shown that. Watching someone sign in would have.
 
 <MultipleChoice id="MCQ-AUD-00403">
 
@@ -496,7 +612,18 @@ AU-C 315 requires the auditor to identify controls over significant risks, contr
 
 ### When the Answer Is No {/* #when-the-answer-is-no */}
 
-A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively (AU-C 265). Either way, the auditor:
+A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively (AU-C 265).
+
+```drawing
+# One gate is badly designed, and the other is not used
+text: Two gates. The first is locked, and there is a hole in the wall beside it: a deficiency in design, which stays however well people use the gate. The second is a good gate that nobody closes: a deficiency in operation.
+slide: aud/6.7/hook/2
+cards h=250
+- ![gate-gap] Deficiency in design ;; A locked gate, with a hole in the wall beside it
+- ![open-gate] Deficiency in operation ;; A good gate, and nobody closes it
+```
+
+Either way, the auditor:
 
 1. **Does not rely on or test the control.** Control risk for the affected assertions is at the maximum (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md#control-risk)).
 2. **Looks for other controls** that address the same risk, and evaluates their design and implementation.
@@ -612,6 +739,26 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 ### Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
 
 On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer since 2019 in the "Established" credit class.
+
+```drawing
+# Sun Bear ordered 200 bags, and was billed for the 190 that shipped
+text: Four papers for one order. The order of October 5 is for 120 tents and 200 sleeping bags, $35,000. The shipment of October 8 has 120 tents and 190 bags. The invoice of October 8 bills those for $34,360, and the payment of November 6 is for $34,360.
+slide: aud/6.6/cash/3
+svg h=310
+<g><rect x="4" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Order</text><text x="32" y="108" class="ax">October 5</text><text x="32" y="176">120 tents</text><rect x="20" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="32" y="226">200 sleeping bags</text><text x="32" y="276" font-weight="500">$35,000</text></g>
+<g><rect x="434" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="462" y="62" font-weight="500">Shipment</text><text x="462" y="108" class="ax">October 8</text><text x="462" y="176">120 tents</text><rect x="450" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="462" y="226">190 sleeping bags</text></g>
+<g><rect x="864" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="892" y="62" font-weight="500">Invoice</text><text x="892" y="108" class="ax">October 8</text><text x="892" y="176">120 tents</text><rect x="880" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="892" y="226">190 sleeping bags</text><text x="892" y="276" font-weight="500">$34,360</text></g>
+<g><rect x="1294" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="1322" y="62" font-weight="500">Payment</text><text x="1322" y="108" class="ax">November 6</text><text x="1322" y="176" font-weight="500">$34,360</text></g>
+<path d="M390 154L428 154M413.5 145.1L428 154L413.5 162.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M820 154L858 154M843.5 145.1L858 154L843.5 162.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1250 154L1288 154M1273.5 145.1L1288 154L1273.5 162.9" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+[phone]
+svg h=636 w=760
+<g><rect x="4" y="4" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Order</text><text x="32" y="108" class="ax">October 5</text><text x="32" y="176">120 tents</text><rect x="20" y="189" width="332" height="50" rx="4" fill="var(--tint)" /><text x="32" y="226">200 sleeping bags</text><text x="32" y="276" font-weight="500">$35,000</text></g>
+<g><rect x="392" y="4" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="420" y="62" font-weight="500">Shipment</text><text x="420" y="108" class="ax">October 8</text><text x="420" y="176">120 tents</text><rect x="408" y="189" width="332" height="50" rx="4" fill="var(--tint)" /><text x="420" y="226">190 sleeping bags</text></g>
+<g><rect x="4" y="330" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="388" font-weight="500">Invoice</text><text x="32" y="434" class="ax">October 8</text><text x="32" y="502">120 tents</text><rect x="20" y="515" width="332" height="50" rx="4" fill="var(--tint)" /><text x="32" y="552">190 sleeping bags</text><text x="32" y="602" font-weight="500">$34,360</text></g>
+<g><rect x="392" y="330" width="364" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="420" y="388" font-weight="500">Payment</text><text x="420" y="434" class="ax">November 6</text><text x="420" y="502" font-weight="500">$34,360</text></g>
+```
 
 1. **Order.** Inspected purchase order SB-7731 (October 5) for 120 tents at \$185 (\$22,200) and 200 sleeping bags at \$64 (\$12,800), a total of \$35,000, and agreed it to sales order SO-48213 (October 6) and the prices to the price master. Asked a clerk to change the price on a new order before saving it; the field was locked. Inspected the ERP roles: only the pricing manager can change the price master.
 2. **Credit.** Sun Bear's limit is \$150,000. Its open balance on October 6 was \$128,400, so the order raised its exposure to \$163,400, \$13,400 over the limit, yet the order was not held. Asked the credit manager what stops an established customer from exceeding its limit: nothing in the system, she said; she looks at the aging monthly and resets limits yearly. Inspected the ERP setting: the credit check is active for the "New" class only. Established customers made up \$61,750,000 of the \$66,000,000 of sales (93.6%).
@@ -744,9 +891,42 @@ A subledger-to-ledger reconciliation compares two records of the same balance, s
 
 **C2: credit check, a design gap.** The check works as configured, so it is implemented, but implementing a deficient design does not help. It covers only New-class customers, 6.4% of sales; even operating perfectly, it leaves 93.6% of sales unchecked, as the walkthrough order showed by going \$13,400 over its limit without a hold. The monthly look at the aging is no substitute: it comes after the goods ship and does not compare balances with limits. Sales to customers who cannot pay affect the **valuation** of receivables and the allowance (and, since ASC 606 requires collection to be probable for a contract to exist, can raise occurrence questions). For the data, the credit limits in the master file go unused for most customers, so no one knows who is over the limit. Response: control risk at the maximum for valuation; at year-end, compare every customer's balance with its limit using data analytics (after agreeing the limits to the credit manager's approvals, because of C3), examine cash received after year-end from over-limit and past-due customers, and expand the work on the [allowance](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#the-allowance-for-credit-losses).
 
+```drawing
+# The credit check sees 6.4% of sales
+text: Sales for January through October were $66,000,000. Only the $4,250,000 to new customers went through the credit check. The other $61,750,000, to established customers, did not.
+slide: aud/6.6/credit/2
+stack max=66 New customers
+- green 4.25 $4,250,000 ;; Checked
+stack max=66 Established customers
+- (hatch) 61.75 $61,750,000 ;; __=yellow Not checked__
+```
+
 **C3: customer records and credit memos, a design gap.** The clerks' role combines recording transactions (orders and credits) with control over the data that authorizes them (credit limits) and over where each customer's statement goes (billing addresses), and no one reviews the change log. That breaks the separation of authorization and recordkeeping ([Segregation of Duties](./coso-framework.md#segregation-of-duties)). Small credits are approved by no one: 92.3% of credit memos by count and 68.1% by amount, \$842,300 so far, more than twice materiality. A clerk could raise a limit to push through an order the credit manager would refuse, or give a cooperating customer a stream of small credits and change its billing address so its statements never show them. The role works as designed, so it is implemented; the design is the problem. It affects the occurrence and accuracy of credit memos (and so of net revenue) and the valuation of receivables, with a fraud risk on top, and it makes the customer master file (which feeds the credit check, customer statements, and the auditor's own confirmations) unreliable as a record of what was authorized. Response: control risk at the maximum; analyze all credit memos by clerk, customer, and amount, looking for clusters just under \$2,500 and credits after year-end; vouch a sample to return receipts and dispute files; review the change log for address or limit changes followed by credits; and verify [confirmation](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#confirming-receivables) addresses independently of the master file.
 
+```drawing
+# The credits that nobody approved are more than twice materiality
+text: Credit memos from January through October came to $1,236,000. The sales manager approved 88 of them, for $393,700. Nobody approved the other 1,052, for $842,300. Overall materiality is $400,000.
+slide: aud/6.7/bad/2
+stack max=1236000 Credit memos, January through October
+- gray 393700 $393,700 ;; Approved: 88 memos
+- dark 842300 $842,300 ;; Nobody approved: 1,052 memos
+stack max=1236000 Overall materiality
+- green 400000 $400,000
+```
+
 **C5: unbilled shipments review, an implementation failure.** The design is sound: a daily comparison of every WMS shipment with the ERP's invoices, reviewed by someone outside the warehouse, with every item cleared, would catch shipments lost in the interface (provided the report itself is complete and accurate, which the team would test before relying on it). But it has not been placed in operation since August 21, and 46 shipments totaling \$212,450, 53.1% of materiality, are unbilled, 31 of them (\$148,900) for more than 30 days. This deficiency in operation affects the **completeness** and **cutoff** of revenue and receivables, and the monthly reconciliation (C6) cannot catch it, because an unbilled sale is in neither the subledger nor the ledger. The potential misstatement is larger than what was found: Bear Co. ships about \$304,000 on an average weekday (76% of materiality), so an interface failure in late December could understate revenue materially. Response: ask management to bill the 46 shipments and assign the review; at year-end, match the full year's WMS shipments to ERP invoices with data analytics (after testing the completeness of the WMS data), expand [cutoff](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#cutoff) testing, and accumulate any shipments still unbilled as misstatements. Even if the review resumes in November, it cannot be relied on for the year.
+
+```drawing
+# Nobody has read the report since August 21
+text: A timeline of the report on shipments with no invoice. It was last initialed on August 21, the day the old billing supervisor left, and it still goes to an address that nobody reads. The new supervisor, who started on September 14, did not know about it. By the walkthrough on November 12, 46 shipments for $212,450 were not billed.
+slide: aud/6.6/report/3
+timeline -24..104
+- span green -24..20 Reviewed each morning
+- span gray 20..103 Sent to an address that nobody reads
+- 20 w=260 August 21 ;; The last initials
+- 44 w=260 September 14 ;; A new supervisor starts
+- 103 w=360 November 12 ;; 46 shipments for $212,450 not billed
+```
 
 **C6 and C7: reconciliation and journal entry approval.** Both are effectively designed and were seen operating on October items; C7 is one of the journal entry controls AU-C 315 requires the auditor to evaluate in every audit. Because both are manual and the team saw one month, reliance would require testing a sample of months and entries.
 

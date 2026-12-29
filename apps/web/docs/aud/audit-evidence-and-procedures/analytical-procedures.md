@@ -22,6 +22,25 @@ The AICPA standards are AU-C 315 (risk assessment) and AU-C 520 (substantive and
 
 Precision is how close the expectation is likely to be to the correct amount. A more precise expectation can detect smaller misstatements, so it provides more assurance.
 
+```drawing
+# How close is each expectation likely to be?
+text: Four bars around the right amount. A trend, such as last year's amount, has the widest bar and is the least precise. Then come a ratio, a reasonableness test such as units times price, and a regression, whose narrow bar makes it the most precise.
+slide: aud/8.2/number/3
+svg h=530
+<text x="0" y="44">Trend</text><text x="0" y="86" class="ax">Last year's amount</text><bar x="640" y="16" width="1000" class="gray" />
+<text x="0" y="162">Ratio</text><text x="0" y="204" class="ax">Such as gross margin</text><bar x="780" y="134" width="720" class="gray" />
+<text x="0" y="280">Reasonableness test</text><text x="0" y="322" class="ax">Units times price</text><bar x="960" y="252" width="360" class="gray" />
+<text x="0" y="398">Regression</text><text x="0" y="440" class="ax">A statistical model</text><bar x="1050" y="370" width="180" class="green" />
+<path d="M1140 0V466" stroke="var(--text)" stroke-width="4" /><text x="1140" y="516" text-anchor="middle">The right amount</text>
+[phone]
+svg h=470
+<text x="0" y="46">Trend</text><bar x="360" y="16" width="400" class="gray" />
+<text x="0" y="146">Ratio</text><bar x="416" y="116" width="288" class="gray" />
+<text x="0" y="246">Reasonableness test</text><bar x="488" y="216" width="144" class="gray" />
+<text x="0" y="346">Regression</text><bar x="524" y="316" width="72" class="green" />
+<path d="M560 0V400" stroke="var(--text)" stroke-width="4" /><text x="560" y="448" text-anchor="middle">The right amount</text>
+```
+
 ### Ratios That Point to Misstatements {/* #ratios-that-point-to-misstatements */}
 
 Ratio analysis pays off when the auditor knows which way a misstatement would push a ratio. Two ratios do much of the work for receivables and inventory.
@@ -40,6 +59,20 @@ Ratio analysis pays off when the auditor knows which way a misstatement would pu
 | Days' sales in receivables | 30 days | 45 days |
 
 Customers are taking half again as long to pay, or some of the receivables are not real. The auditor plans more work on the existence of receivables, such as confirmations, on the allowance for credit losses, and on the cutoff and occurrence of revenue.
+
+Sunbeam, which made blenders, toasters, and grills, reported net earnings of \$109 million for 1997, after a loss the year before. Anyone who read its [annual report](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-000413.txt) could have worked out these growth rates, which are our arithmetic:
+
+```drawing
+# What grew faster than Sunbeam's sales in 1997?
+text: Growth at Sunbeam in 1997, worked out from its annual report. Sales grew 19%, receivables grew 38%, and inventories grew 58%.
+slide: aud/8.3/hook/2
+columns h=320 % lines=1
+- gray Sales | 19%
+- green Receivables | 38%
+- green Inventories | 58%
+```
+
+Receivables grew about twice as fast as sales, and inventories about three times as fast. The company put the higher receivables down to "increased sales in 1997." In November 1998 it [restated the year](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-002145.txt), and net earnings fell to \$38 million. The ratios did not prove that anything was wrong. They showed where to look.
 
 <MultipleChoice id="MCQ-AUD-00524">
 
@@ -123,6 +156,17 @@ Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 re
 - **Sales returns by month** just before and after year-end: heavy returns in January after a strong December can point to side agreements that let customers return goods, so the December sales may not be revenue at all
 
 **Example:** Panda Industries' plant can make 100,000 units a year. Panda buys no finished goods, and its inventory was about the same at both year-ends, yet recorded revenue at Panda's average selling price implies 115,000 units sold. The auditor treats the occurrence of revenue as a fraud risk and plans procedures that respond to it, such as examining shipping records for sales near year-end.
+
+```drawing
+# Panda recorded more sales than its plant could make
+text: Units at Panda Industries. The plant can make 100,000 units a year. The recorded revenue implies 115,000 units sold, which is 15,000 more than the plant could have made.
+slide: aud/8.3/months/3
+stack max=115000 The plant can make
+- gray 100000 100,000 units
+stack max=115000 Recorded revenue implies sales of 115,000 units
+- green 100000 100,000 units
+- (hatch) 15000 15,000 more
+```
 
 <MultipleChoice id="MCQ-AUD-00527">
 
@@ -232,6 +276,23 @@ How large a difference the auditor can accept depends on how much the procedure 
 
 **Example:** The auditor of Polar Inc. sets performance materiality at \$100,000 and plans substantive analytical procedures for two expenses. Rent expense comes from a few long-term leases and has a low assessed risk, so the auditor accepts differences up to \$60,000. Sales commissions changed this year under a new bonus plan, and the auditor found deficiencies in the controls over them, so their assessed risk is higher and the auditor sets a threshold of \$20,000. A \$35,000 difference between the expectation and the recorded amount needs no further work for rent, but the auditor investigates it for commissions.
 
+```drawing
+# One difference at Polar, between two thresholds
+text: Three amounts at Polar Inc. The difference is $35,000. It is below the $60,000 threshold for rent, which has a low risk, so the auditor accepts it there. It is above the $20,000 threshold for commissions, which have a higher risk, so the auditor investigates it there.
+slide: aud/8.2/limit/2
+columns h=320 $ lines=2
+- gray Threshold // for rent | 60000
+- green The // difference | 35000
+- gray Threshold for // commissions | 20000
+[phone]
+stack max=60000 Threshold for rent
+- gray 60000 $60,000
+stack max=60000 The difference
+- green 35000 $35,000
+stack max=60000 Threshold for commissions
+- gray 20000 $20,000
+```
+
 <MultipleChoice id="MCQ-AUD-00531">
 
 The auditor of Kodiak Corp., a nonissuer, plans a substantive analytical procedure for payroll expense, which is about \$12,000,000. The auditor has set a threshold of \$50,000 for differences that can be accepted without further investigation. Which of the following would most likely lead the auditor to lower the threshold?
@@ -289,6 +350,41 @@ Sloth Security sells alarm monitoring under monthly contracts. The auditor plans
 5. **Investigation:** Management explains that the monthly fee rose to \$275 on October 1. The auditor inspects the price-change notice sent to customers and a sample of October to December invoices, which confirm the new price. The refined expectation is (400 × \$250 × 9) + (400 × \$275 × 3) = \$900,000 + \$330,000 = **\$1,230,000**. The remaining difference of \$35,000 is within the threshold, so the auditor accepts recorded revenue for this procedure.
 
 Notice that management's explanation did not end the work. The auditor corroborated it and then refined the expectation.
+
+```drawing
+# Is Sloth's revenue within $40,000 of the expectation?
+text: Sloth's recorded revenue of $1,265,000 against two expectations, each with a threshold of $40,000 either way. The first expectation is $1,200,000, and recorded revenue is $65,000 away, outside the threshold. After the price rise is confirmed and included, the expectation is $1,230,000, and recorded revenue is $35,000 away, inside the threshold.
+slide: aud/8.2/limit
+svg h=505
+<text x="1680" y="40" text-anchor="end" font-weight="500">Recorded: $1,265,000</text>
+<text x="0" y="136">First expectation</text>
+<rect x="515" y="80" width="763" height="84" fill="var(--tint)" /><rect x="515" y="80" width="4" height="84" fill="var(--green)" /><rect x="1274" y="80" width="4" height="84" fill="var(--green)" />
+<path d="M897 80V164" stroke="var(--green)" stroke-width="5" /><text x="897" y="210" text-anchor="middle">$1,200,000</text>
+<circle cx="1517" cy="122" r="14" fill="var(--text)" />
+<text x="1680" y="258" text-anchor="end" font-weight="500">$65,000 apart: investigate</text>
+<text x="0" y="376">After the price rise</text>
+<rect x="802" y="320" width="763" height="84" fill="var(--tint)" /><rect x="802" y="320" width="4" height="84" fill="var(--green)" /><rect x="1561" y="320" width="4" height="84" fill="var(--green)" />
+<path d="M1183 320V404" stroke="var(--green)" stroke-width="5" /><text x="1183" y="450" text-anchor="middle">$1,230,000</text>
+<circle cx="1517" cy="362" r="14" fill="var(--text)" />
+<text x="1680" y="498" text-anchor="end" font-weight="500">$35,000 apart: accept</text>
+small The green band is the expectation, give or take $40,000
+[phone]
+svg h=580
+<text x="760" y="40" text-anchor="end" font-weight="500">Recorded: $1,265,000</text>
+<text x="0" y="106">First expectation</text>
+<rect x="50" y="120" width="480" height="84" fill="var(--tint)" /><rect x="50" y="120" width="4" height="84" fill="var(--green)" /><rect x="526" y="120" width="4" height="84" fill="var(--green)" />
+<path d="M290 120V204" stroke="var(--green)" stroke-width="5" /><text x="290" y="250" text-anchor="middle">$1,200,000</text>
+<circle cx="680" cy="162" r="14" fill="var(--text)" />
+<text x="760" y="300" text-anchor="end" font-weight="500">$65,000 apart: investigate</text>
+<text x="0" y="376">After the price rise</text>
+<rect x="230" y="390" width="480" height="84" fill="var(--tint)" /><rect x="230" y="390" width="4" height="84" fill="var(--green)" /><rect x="706" y="390" width="4" height="84" fill="var(--green)" />
+<path d="M470 390V474" stroke="var(--green)" stroke-width="5" /><text x="470" y="520" text-anchor="middle">$1,230,000</text>
+<circle cx="680" cy="432" r="14" fill="var(--text)" />
+<text x="760" y="570" text-anchor="end" font-weight="500">$35,000 apart: accept</text>
+small The green band is the expectation, give or take $40,000
+```
+
+You could run the same procedure on a real company. Domino's [annual report for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm) says that each U.S. store owes 6% of its sales to an advertising fund. Take the sales of all U.S. stores, subtract those of the stores that Domino's owns, and franchisees sold about \$9.6 billion. That subtraction is ours, and so is the expectation: 6% of those sales, or about \$575 million. Domino's recorded about \$559 million of advertising fees from them, less than 3% lower. The report has an explanation: some stores pay less because of "certain incentives and waivers." An auditor would ask for the list of waivers and see whether it adds up to the difference.
 
 <MultipleChoice id="MCQ-AUD-00533">
 
