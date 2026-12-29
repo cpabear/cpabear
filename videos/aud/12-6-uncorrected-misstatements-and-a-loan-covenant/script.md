@@ -76,10 +76,10 @@ This is the simulation, in our practice exam view. It's linked below the video. 
 
 ```screen
 # For each error, write down __@ti1 three things__
-cards h=120
-- @c1 :banknote: __@c1+0.4* Income__ ;; Part 1 asks for it
-- @c2 :package: __@c2+0.4* Current assets__ ;; You need it // for part 2
-- @c3 :receipt: __@c3+0.4* Current liabilities__ ;; You need it // for part 2
+cards h=230
+- @c1 ![coins] __@c1+0.4* Income__ ;; Part 1 asks for it
+- @c2 ![warehouse] __@c2+0.4* Current assets__ ;; You need it // for part 2
+- @c3 ![bills] __@c3+0.4* Current liabilities__ ;; You need it // for part 2
 text @onc Then you go through the list __@onc+0.6 only once__
 --- @memo
 # The memo has __@ti2 two sets of numbers__

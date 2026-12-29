@@ -22,9 +22,9 @@ list plain
 --- @toc
 # First, the auditor __@ti0* tests the control__
 cards h=220
-- @how :wrench: __@how+0.2 How__ ;; do we test it?
-- @whn :calendar: __@whn+0.2 When__ ;; in the year?
-- @oft :repeat: __@oft+0.3 How often__ ;; do we do it again?
+- @how ![magnifier] __@how+0.2 How__ ;; do we test it?
+- @whn ![calendar] __@whn+0.2 When__ ;; in the year?
+- @oft ![hourglass] __@oft+0.3 How often__ ;; do we do it again?
 --- @old
 # Inspectors __@ti2 open the auditors' files__
 [left 42]
@@ -87,9 +87,9 @@ text @s1 Not tested, so control risk is __@s1b* at the maximum__
 --- @must
 # Three times when you __@ti4* have to test__
 cards h=250
-- @m1 :handshake: You plan // __@m1+0.6 to rely on it__ ;; and do less other work
-- @m2 :server: Other tests // __@m2+0.4 cannot do it alone__ ;; highly automated, // with little on paper
-- @m3 :landmark: An __@m3+0.4 integrated audit__ // of a public company ;; AS 2201, // the PCAOB's rule
+- @m1 ![handshake] You plan // __@m1+0.6 to rely on it__ ;; and do less other work
+- @m2 ![servers] Other tests // __@m2+0.4 cannot do it alone__ ;; highly automated, // with little on paper
+- @m3 ![shareholders] An __@m3+0.4 integrated audit__ // of a public company ;; AS 2201, // the PCAOB's rule
 text @we We want to rely on Robin, so __@we2 we test__
 ```
 
@@ -154,9 +154,9 @@ small @w3 ITGCs: information technology (IT) general controls, over access and p
 --- @ben
 # Next year, that test __@ti3 can still count__
 cards h=230
-- @be1 :flask-conical: Year 1 ;; We test the program: // __@be1+0.6 the baseline__
-- @be2 :shield-check: Year 2 ;; We test the ITGCs __@be2+0.5 again__
-- @be3 :file-code: Year 2 ;; The program // has __@be3+0.6 not changed__
+- @be1 ![laptop] Year 1 ;; We test the program: // __@be1+0.6 the baseline__
+- @be2 ![system-setup] Year 2 ;; We test the ITGCs __@be2+0.5 again__
+- @be3 ![locked-files] Year 2 ;; The program // has __@be3+0.6 not changed__
 text @be4 __@be4+0.2* Benchmarking__, in the PCAOB's integrated audit
 small @be5 Automated controls only, and not forever
 ```
@@ -215,9 +215,9 @@ list plain
 --- @whd
 # First, find out __@ti2 why it happened__
 cards h=230
-- @r1 :calendar-clock: One busy // __@r1+0.5 afternoon__?
-- @r2 :circle-question-mark: A rule that somebody // __@r2+0.5 misunderstood__?
-- @r3 :venetian-mask: Something done // __@r3+0.5=yellow on purpose__?
+- @r1 ![waiting-line] One busy // __@r1+0.5 afternoon__?
+- @r2 ![shrug] A rule that somebody // __@r2+0.5 misunderstood__?
+- @r3 ![kept-money] Something done // __@r3+0.5=yellow on purpose__?
 --- @rat
 # Then compare it with __@ti3 what we can accept__
 stack max=10 In our sample, 3 of 40
@@ -261,9 +261,9 @@ text @lef In October, Robin left Koala Inc.
 --- @mor
 # We test more when __@ti3 more is at stake__
 cards h=230
-- @h1 :calendar-range: A lot of the year // is __@h1+0.4 still left__
-- @h2 :triangle-alert: The risk // is __@h2+0.4 higher__
-- @h3 :scissors: We plan to // __@h3+0.4 cut other work__ a lot
+- @h1 ![longday] A lot of the year // is __@h1+0.4 still left__
+- @h2 ![broken-bridge] The risk // is __@h2+0.4 higher__
+- @h3 ![scissors] We plan to // __@h3+0.4 cut other work__ a lot
 --- @mid
 # A new control in July is __@ti4* a second control__
 timeline 0..12 pad=60

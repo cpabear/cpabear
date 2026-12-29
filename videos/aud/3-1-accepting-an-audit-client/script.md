@@ -152,9 +152,9 @@ doc What management is responsible for ;; Koala Inc.
 --- @acc
 # What does __@ti3 access__ mean?
 cards h=220
-- @ac1 :files: All __@ac1+0.3 the information__ ;; that matters to the statements
-- @ac2 :message-circle-question-mark: __@ac2+0.3 Anything more__ ;; that we ask for
-- @ac3 :users: __@ac3+0.3 Anyone__ ;; that we need to talk to
+- @ac1 ![filing-cabinet] All __@ac1+0.3 the information__ ;; that matters to the statements
+- @ac2 ![phonecall] __@ac2+0.3 Anything more__ ;; that we ask for
+- @ac3 ![team] __@ac3+0.3 Anyone__ ;; that we need to talk to
 text @ac4 Not only what __@ac4+0.6=yellow management thinks__ we need
 --- @cr
 # She crosses out __@ti2=yellow the second one__

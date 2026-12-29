@@ -35,9 +35,9 @@ list
 - (x@db2) @db2 The report did not say // that it __@db2+0.8=yellow made the audit fail__
 --- @two
 # So an auditor needs __@ti3 two things__
-cards h=130
-- @mind :brain: __@mind+0.5* Independence of mind__ ;; You really are fair
-- @app :eye: __@app+0.5* Independence in appearance__ ;; A reasonable person, with the facts, // __@bel would believe it__
+cards h=230
+- @mind ![scale] __@mind+0.5* Independence of mind__ ;; You really are fair
+- @app ![jury] __@app+0.5* Independence in appearance__ ;; A reasonable person, with the facts, // __@bel would believe it__
 --- @stk
 # Fair, but you own __@stk+0.7 the client's stock__?
 [left 38]
@@ -222,10 +222,10 @@ svg h=560
 <text data-at="rea" x="1580" y="416" text-anchor="end" class="ax">likely say that it is fine</text>
 --- @sg
 # A safeguard can come from __@ti2 three places__
-cards h=130
-- @g1 :scroll-text: The profession, // or __@g1+0.6 the law__
-- @g2 :building-2: __@g2+0.2 The client__
-- @g3 :users: __@g3+0.2 The firm__ ;; Another partner // __@g3b reviews the work__
+cards h=230
+- @g1 ![law-books] The profession, // or __@g1+0.6 the law__
+- @g2 ![office] __@g2+0.2 The client__
+- @g3 ![review-talk] __@g3+0.2 The firm__ ;; Another partner // __@g3b reviews the work__
 --- @new
 # Maya __@ti3 hands over__ the audit
 [left 38]

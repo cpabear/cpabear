@@ -185,16 +185,16 @@ list plain
 - @h2 Nobody __@h2+0.8 checks the prices__ // after the count
 --- @both
 # Put them __@ti2 together__
-cards h=130 join=+
-- @both :tag: Old prices stay in ;; __@dd1 A deficiency__
-- @both+0.6 :clipboard-list: Nobody checks them ;; __@dd1+0.6 A deficiency__
+cards h=220
+- @both ![price-list] Old prices stay in ;; __@dd1 A deficiency__
+- @both+0.6 ![covered-eyes] Nobody checks them ;; __@dd1+0.6 A deficiency__
 note @lrg Together: __@cmw* a material weakness__ ;; __@thr=yellow Nothing is left__ to catch a wrong price, // and the inventory is far over materiality
 --- @when2
 # Judge them together when __@ti3 they share something__
-cards h=110
-- @sh1 :wallet: The same account ;; Like __@sh1+0.6 inventory__
-- @sh2 :badge-check: The same assertion ;; Like __@sh2+0.6 valuation__
-- @sh3 :blocks: The same component ;; Of internal control, // like __@sh3+0.8 monitoring__
+cards h=230
+- @sh1 ![warehouse] The same account ;; Like __@sh1+0.6 inventory__
+- @sh2 ![scale] The same assertion ;; Like __@sh2+0.6 valuation__
+- @sh3 ![cabinet-guard] The same component ;; Of internal control, // like __@sh3+0.8 monitoring__
 ```
 
 And what makes it bigger? Look at Grizzly's inventory. [h1] When a price changes, the old one can stay in the system. By itself, that's a deficiency, because somebody could still catch it. [h2] And after the inventory is counted, nobody checks the prices. By itself, that's a deficiency, too. But they're two holes [ti1] in the same place. [both] So put them [ti2] together. [dd1] Neither one is serious alone. [lrg] But now a wrong price goes in, and [thr] nothing's left to catch it. And Grizzly has a lot of inventory, so the mistake could be large. Together, they're [cmw] a material weakness. [when2] So judge problems together when [ti3] they share something. [sh1] That's the same account, like inventory, [sh2] the same assertion, like valuation, [sh3] or the same component of internal control, like monitoring.
@@ -290,9 +290,9 @@ list plain
 - @s4 __@s4* Stronger__ evidence
 --- @op1
 # And __@ti2 the opinion__?
-cards h=130
-- @op1 :file-text: The financial statements ;; If they are right, // the opinion can be __@op1b* clean__
-- @op2 :shield-alert: A public company's controls ;; With one material weakness, // the opinion is __@op2b=yellow* adverse__
+cards h=230
+- @op1 ![report] The financial statements ;; If they are right, // the opinion can be __@op1b* clean__
+- @op2 ![locked-files] A public company's controls ;; With one material weakness, // the opinion is __@op2b=yellow* adverse__
 ```
 
 What does it do to our own audit? If nobody checks the warranty estimate, we can't [lean] rely on a control there. Control risk [crk] goes up, so [ti1] we do more. [s2] We take bigger samples, [s3] we do more of the work near year-end, [s4] and we get stronger evidence. [op1] And [ti2] the opinion? If the financial statements are right in the end, it can still be [op1b] a clean one. [op2] But sometimes we audit a public company's controls, too. Then one material weakness is enough for [op2b] an adverse opinion on the controls, even when the statements are fine.

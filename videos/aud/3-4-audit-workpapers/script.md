@@ -79,9 +79,9 @@ list
 --- @un
 # They have to understand __@ti4 three things__
 cards h=220
-- @c1 :clipboard-list: What you did ;; __@c1b Nature, timing, extent__
-- @c2 :search: What you found ;; __@c2b Results, evidence__
-- @c3 :scale: What you decided ;; __@c3b Findings, judgments__
+- @c1 ![checklist] What you did ;; __@c1b Nature, timing, extent__
+- @c2 ![magnifier] What you found ;; __@c2b Results, evidence__
+- @c3 ![scale] What you decided ;; __@c3b Findings, judgments__
 ```
 
 Our client is Grizzly Inc., a private company that makes canoes. Two years after its audit, somebody [who] from outside the firm opens the file, and finds this page. [t1] [ti1] "Looked at the big ones." [t2] "All good." [t3] And two initials. Which ones were [t1b] the big ones? What does [t2b] good mean? [t0] It may have been careful work, but [t0b] nobody can say. [st] So who should you write for? For [ti2] an experienced stranger. [s1] The standards describe an auditor who [s1b] knows auditing, and knows the client's kind of business, [s2] but who [s2b] never worked on this audit. [s3] That person has to understand your work [s3b] from the file alone. [wo] And who else [ti5] opens the file? [w1] The people who review your work, [w1b] before the report goes out. [w2] The team that comes back next year, [w2b] and needs a place to start. [w3] And inspectors, sometimes [w3b] years later, when you've forgotten the job. [s4] Can't you just [ti3] explain it when they ask? [s5] Yes, you can [s5b] explain what's in the file. [s6] But talk can't [s6b] replace what's missing. [un] So the file has to show [ti4] three things. [c1] What you did. The standards say its [c1b] nature, timing, and extent: what kind of test, when, and how much. [c2] What you found, with [c2b] the results and the evidence. [c3] And what you decided, on [c3b] the findings and judgments that matter.

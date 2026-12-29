@@ -58,9 +58,9 @@ cards h=240
 --- @ln
 # A bank can tell us __@ti3 more than the balance__
 cards h=230
-- @l1 :hand-coins: Loans
-- @l2 :credit-card: Lines of credit
-- @l3 :lock: Collateral ;; What it __@l3+0.8 pledged__ // for a loan
+- @l1 ![loan] Loans
+- @l2 ![card] Lines of credit
+- @l3 ![deed] Collateral ;; What it __@l3+0.8 pledged__ // for a loan
 ```
 
 [cli] Our client is Kodiak Partners. It sells tents, and it keeps its cash at Black Bear Bank. How much is there? [stmt] We could look at the bank statement. The bank wrote that, so it's not bad. [hand] But it went to Kodiak first, and [ti1] Kodiak gave it to us. Somebody there could have changed it. [conf] A confirmation goes straight from the bank to us. [both] So it needs [ti2] two things. [out] It comes from outside, [str] and it comes directly to the auditor. If it stops at Kodiak on the way, we've lost the best part. [ln] And a bank can tell us [ti3] more than the balance. [l1] Does Kodiak have a loan there, [l2] or a line of credit? [l3] And what did it pledge as collateral? Those may not be on the books at all.
@@ -116,9 +116,9 @@ text @wh Who would have __@wh+0.5=yellow* answered us__?
 --- @chk
 # Look where the client __@ti4 has no control__
 cards h=230
-- @k1 :globe: The bank's website
-- @k2 :phone: A phone call ;; To a number // __@k2+1.2 we found__
-- @k3 :book-user: A business directory
+- @k1 ![laptop] The bank's website
+- @k2 ![phonecall] A phone call ;; To a number // __@k2+1.2 we found__
+- @k3 ![law-books] A business directory
 --- @perm
 # The client can say yes, __@ti2 and that is all__
 [left 38]
@@ -130,9 +130,9 @@ list
 --- @onl
 # Is it an online service? __@ti3 Check that, too__.
 cards h=220
-- @i1 :shield-check: Its controls ;; Often in its // SOC report
-- @i2 :id-card: Who answers? ;; How does it // __@i2+1.0 know them__?
-- @i3 :link: Any connection? ;; To the client // we are auditing
+- @i1 ![servers] Its controls ;; Often in its // SOC report
+- @i2 ![business-card] Who answers? ;; How does it // __@i2+1.0 know them__?
+- @i3 ![two-partners] Any connection? ;; To the client // we are auditing
 small @i1 SOC: System and Organization Controls, a report on a service company's controls
 ```
 
@@ -213,8 +213,8 @@ A letter only works if the other side can answer it. [inv] Grizzly County tracks
 ```screen
 # Silence could mean __@ti1=yellow two things__
 cards h=230
-- @q1 :circle-check: They checked it ;; And they agree
-- @q2 :trash-2: They never opened it ;; And they know nothing
+- @q1 ![checklist] They checked it ;; And they agree
+- @q2 ![unread] They never opened it ;; And they know nothing
 text @q3 We __@q3+0.4=yellow* cannot tell__ which one it was
 --- @four
 # AICPA: negative ones alone, __@ti2 if all four are true__
@@ -240,9 +240,9 @@ small @ca3 AICPA: required for periods ending on or after December 15, 2028 (SAS
 --- @exc
 # AICPA: when you can __@ti2 skip receivables__
 cards h=220
-- @e1 :scale: Too small ;; The total is // immaterial
-- @e2 :message-square-off: It would not work ;; These customers // __@e2+1.4 never reply__
-- @e3 :shield-check: Low risk ;; And other tests // cover it
+- @e1 ![small-pay] Too small ;; The total is // immaterial
+- @e2 ![shrug] It would not work ;; These customers // __@e2+1.4 never reply__
+- @e3 ![audit] Low risk ;; And other tests // cover it
 text @e4 Write down __@e4+0.5* which one, and why__
 --- @dir
 # PCAOB: what is __@ti3 direct access__?

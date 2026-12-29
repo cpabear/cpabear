@@ -128,8 +128,8 @@ svg h=400
 --- @oth
 # Two more numbers __@ti3 to be careful with__
 cards h=230
-- @avg :building-2: The industry's average ;; __@avg+1.2=yellow May not fit__ this client
-- @bud :target: Management's budget ;; __@bud+0.8=yellow May be a goal__, // not a forecast
+- @avg ![office] The industry's average ;; __@avg+1.2=yellow May not fit__ this client
+- @bud ![plan] Management's budget ;; __@bud+0.8=yellow May be a goal__, // not a forecast
 ```
 
 Step two: can you trust the data? Your number is only as good as what goes into it, so ask where [ti1] each part came from. [d1] Panda says that it has 400 apartments. [d1b] So do the county's records, and those come from outside the company. [d2] The $1,500 is from Panda's rent list, [d2b] and we agreed some of it to signed leases. [d3] The 95% is from the leasing office, [d3b] and we tested the controls over its reports. [trap] But what if one person [sm1] writes that report, [sm2] and also records the rent? [sm3] Then a mistake could be in both, and you'd be comparing the books [ti2] with themselves. [oth] Be careful with [ti3] two more. [avg] An industry average may not fit your client. [bud] And a budget may be a goal, not a forecast.

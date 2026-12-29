@@ -158,9 +158,9 @@ big @r0 "Circumstances may arise // in which our report __@r1=line may differ__ 
 --- @if
 # What could __@ti2 change the report__?
 cards h=210
-- @f1 :pencil: A changed opinion ;; The statements are __@f1b=yellow wrong__, or evidence is missing
-- @f2 :text-cursor-input: An added paragraph ;; Readers need to __@f2b notice something__
-- @f3 :log-out: No report ;; We may have to __@f3b=yellow withdraw__
+- @f1 ![torn-report] A changed opinion ;; The statements are __@f1b=yellow wrong__, or evidence is missing
+- @f2 ![report] An added paragraph ;; Readers need to __@f2b notice something__
+- @f3 ![leaving] No report ;; We may have to __@f3b=yellow withdraw__
 text @prm So a letter never __@prm+0.6=yellow* promises the opinion__
 ```
 
