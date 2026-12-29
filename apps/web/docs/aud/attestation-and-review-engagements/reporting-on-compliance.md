@@ -19,6 +19,35 @@ Lenders, regulators, and grantors often care less about whether the financial st
 
 The key distinction is whether compliance is **incidental** or **principal**. In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
 
+```drawing
+# A by-product of the audit, or the purpose of the work
+text: Two kinds of work and what comes of them. For an AU-C 806 report, compliance is incidental: the audit of the financial statements leads to the opinion on the statements, which is its purpose, and, as a by-product, to negative assurance on compliance. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective: procedures aimed directly at compliance lead to a report on compliance, which is an opinion, or findings in agreed-upon procedures.
+slide: aud/15.5/callers/2
+[left 48]
+cap AU-C 806: compliance is __incidental__
+tree
+- Audit of the financial statements
+  - Opinion on the statements ;; The purpose
+  - Negative assurance on compliance ;; A by-product
+[right]
+cap AT-C 315 or AU-C 935: __a principal objective__
+tree
+- Procedures aimed at compliance
+  - Report on compliance ;; An opinion, or findings
+```
+
+Two questions usually settle which setting it is. The first is whether a governmental audit requirement calls for a compliance audit. The second is whether the CPA audits the entity's financial statements and is asked only about terms that relate to accounting matters.
+
+```drawing
+# Two questions usually settle it
+text: Two questions, in order. Does a governmental audit requirement call for a compliance audit? If so, it falls under AU-C 935, with an opinion on each major program. Is it only about accounting terms, for a CPA who audits the statements? If so, it is an AU-C 806 report, with negative assurance. If both answers are no, it is an attestation engagement under AT-C 315, either an examination or agreed-upon procedures.
+slide: aud/15.5/pick
+flow
+- Does a governmental audit requirement call for a compliance audit? | Yes > AU-C 935 ;; An opinion on each major program | No
+- Is it only about accounting terms, and does the CPA audit the statements? | Yes > AU-C 806 ;; Negative assurance | No
+- (end) AT-C 315 ;; An examination, or agreed-upon procedures
+```
+
 <MultipleChoice id="MCQ-AUD-01238">
 
 Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Which engagement should the CPA perform?
@@ -51,6 +80,8 @@ The report states that nothing came to the auditor's attention that caused the a
 
 **Example:** Bear Co.'s loan agreement requires a minimum net worth of \$5 million. The audited financial statements show net worth of \$6.2 million. After issuing an unmodified opinion, the auditor issues a separate report stating that nothing came to its attention indicating that Bear Co. failed to comply with the net worth covenant. The report's use is restricted to Bear Co. and its lender.
 
+Hollywood Burbank Airport, near Los Angeles, borrowed by selling bonds and promised its bondholders to charge enough to cover the debt. Every year its auditor writes a short report on that promise. The one [for the year ended June 30, 2025](https://www.hollywoodburbankairport.com/pages/reports-meeting-documents) says that "nothing came to our attention" to suggest that the airport broke the rule on rates and charges, and then, "However, our audit was not directed primarily toward obtaining knowledge of such noncompliance." Only the airport's commissioners and management and the bank that acts as trustee for the bondholders may use it.
+
 <MultipleChoice id="MCQ-AUD-01239">
 
 Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial statements of Polar Inc., a nonissuer. Polar's bank asks the auditor for a report, in connection with the audit, on Polar's compliance with the covenants in its loan agreement. On which of the following covenants may the auditor give negative assurance?
@@ -76,6 +107,17 @@ The violation also matters to the audit itself, because it can change what the f
 
 **Example:** Kodiak Corp.'s \$3,000,000 term loan requires net worth of at least \$5 million, and \$300,000 of principal is due within the next year. At December 31, Year 2, Kodiak's net worth is \$4.6 million, which makes the whole loan callable. If the bank has not waived the violation, Kodiak reports all \$3,000,000 as current. If, before the statements are issued, the bank waives its right to call the loan through March 31, Year 4, more than a year after the balance sheet date, only the \$300,000 due within the year is current. Either way, the compliance report describes the net worth violation.
 
+```drawing
+# The waiver decides how much of Kodiak's loan is current
+text: Two bars of Kodiak Corp.'s $3,000,000 loan at December 31, Year 2, after it broke the net worth covenant. With no waiver, all $3,000,000 is current. With a waiver through March 31, Year 4, 15 months after the balance sheet date, only the $300,000 due within the year is current, and the other $2,700,000 is noncurrent.
+slide: aud/15.5/broken/2
+stack max=3000000 With no waiver
+- green 3000000 $3,000,000 ;; Current
+stack max=3000000 With a 15-month waiver, to March 31, Year 4
+- gray 2700000 $2,700,000 ;; Noncurrent
+- green 300000 $300,000 ;; Current
+```
+
 <MultipleChoice id="MCQ-AUD-01240">
 
 Honeycomb & Hollow LLP is completing its audit of the Year 2 financial statements of Polar Inc., a nonissuer, and Polar's bank has asked for a report, in connection with the audit, on Polar's compliance with the accounting covenants in its \$2,000,000 term loan agreement. At December 31, Year 2, Polar's current ratio was 1.3, below the 1.5 the agreement requires, and the violation makes the entire loan callable at the bank's option. The bank has not waived its right to call the loan, although its loan officer says the bank has no plans to do so. Polar met every other covenant and will reflect whatever GAAP requires in its statements. How should Polar classify the loan in its December 31, Year 2, balance sheet, and what should the compliance report do about the current ratio covenant, respectively?
@@ -98,6 +140,16 @@ A covenant violation affects both the financial statements and the compliance re
 ## Compliance Attestation (AT-C 315) {/* #compliance-attestation-at-c-315 */}
 
 When compliance is the principal objective, the engagement falls under **AT-C 315**. The practitioner may **examine** compliance with specified requirements, or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not permitted. A practitioner can also be engaged to examine the effectiveness of internal control over compliance, but that engagement follows the general examination standard, AT-C 205, rather than AT-C 315.
+
+```drawing
+# Two ways to report on compliance, and one that is not allowed
+text: Three kinds of engagement on compliance with specified requirements under the AICPA's attestation standards. An examination ends in an opinion. Agreed-upon procedures end in a list of findings, with no opinion. A review is not permitted.
+slide: aud/15.5/agency/2
+cards h=220
+- ![stamp] An examination ;; It ends in an opinion
+- ![checklist] Agreed-upon procedures ;; They end in findings, with no opinion
+- ![vague] A review ;; __=yellow Not permitted__
+```
 
 Before accepting a compliance engagement, the practitioner needs the responsible party to accept responsibility for the entity's compliance and for its internal control over compliance, and to evaluate whether the entity complied.
 
@@ -158,6 +210,8 @@ Compliance opinions follow the same logic as audit opinions:
 
 When material noncompliance exists, the practitioner reports directly on compliance (the subject matter), not on management's assertion.
 
+One mistake was enough for a qualified opinion on compliance at Ford's finance company, which collects payments on loans and passes the money to investors. SEC rules make it have an accountant examine whether it follows a list of servicing rules. In July 2006, some investors were paid too little interest because of a mistake with an interest rate, and the company [paid them the rest, \$281,110.30](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex33_1.htm), a week later. PwC's [report for 2006](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex34_1.htm) said that the company complied "except for the material noncompliance referenced in the preceding paragraph." It followed the PCAOB's attestation standards, not the AICPA's AT-C 315, because the investors' notes were registered with the SEC. The idea is the same under both: the noncompliance was material but not pervasive, and the opinion was on compliance itself.
+
 **Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of the four quarterly reports required for the year, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.
 
 <MultipleChoice id="MCQ-AUD-01243">
@@ -189,6 +243,17 @@ Noncompliance or fraud that is **less than material but warrants the attention o
 GAGAS adds much less to an agreed-upon procedures engagement on compliance. The report states that the engagement was conducted in accordance with GAGAS but otherwise keeps to the elements AT-C 215 requires, with findings and no opinion or conclusion.
 
 **Example:** Sloth Security's contract requires a GAGAS examination of its compliance with data security requirements. Sloth complied in all material respects, but the auditor finds a significant deficiency in how Sloth controls access to contract data, and two instances in which employees emailed unencrypted contract files, which are not material but warrant the board's attention. The examination report includes the significant deficiency; the two emails go to Sloth's officials in a separate written communication.
+
+```drawing
+# Where Sloth Security's two problems go
+text: Two places for what the auditor found at Sloth Security. The significant deficiency in how it controls access to contract data goes in the examination report. The two unencrypted emails, which are not material but warrant the board's attention, go to Sloth's officials in a separate written communication.
+slide: aud/15.6/extra/3
+buckets h=190
+- ![report] In the examination report
+  - A significant deficiency: weak controls over access to contract data
+- ![letter] In writing, to Sloth's officials
+  - Two unencrypted emails: not material, but the board should know
+```
 
 <MultipleChoice id="MCQ-AUD-01244">
 
@@ -240,6 +305,18 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 | **Single audit report on compliance for each major program** | Requirements that could have a direct and material effect on each major program | Yes, one opinion per major program |
 
 **Example:** Grizzly Foundation, a nonprofit, spends \$3 million of federal awards and has a single audit with two major programs. For a workforce training grant, the auditor issues an unmodified compliance opinion. For a research grant, Grizzly did not meet the cost-sharing (matching) requirement, producing \$180,000 of questioned costs that are material to that program. The auditor issues a **qualified opinion** on compliance for the research grant only. Each major program is evaluated on its own.
+
+```drawing
+# Each major program gets its own opinion
+text: Grizzly Foundation's single audit has two major programs. The workforce training grant has no material noncompliance and gets an unmodified opinion on compliance. The research grant has $180,000 of questioned costs, which are material to it, and gets a qualified opinion.
+slide: aud/15.5/grants/4
+tree
+- Grizzly Foundation ;; $3 million of federal awards
+  - Workforce training ;; No material noncompliance
+    - __Unmodified__
+  - Research ;; $180,000 of questioned costs
+    - __=yellow Qualified__
+```
 
 <MultipleChoice id="MCQ-AUD-01246">
 

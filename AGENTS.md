@@ -640,7 +640,7 @@ Give each display formula its own `$$` block, with a blank line between blocks, 
 
 ### Drawings
 
-A `drawing` fence draws a chart, a diagram, or rows of pictures in the look of the videos' slides, with the same code (`packages/core/src/drawing`), so a chapter and its video show the same figure. REG's chapters have them, and the Discontinued Operations section of FAR's Income Statement chapter. The other sections get them as their videos are written again, when the project's owner asks.
+A `drawing` fence draws a chart, a diagram, or rows of pictures in the look of the videos' slides, with the same code (`packages/core/src/drawing`), so a chapter and its video show the same figure. REG's, FAR's, and AUD's chapters have them. The other sections get them as their videos are written again, when the project's owner asks.
 
 ````
 ```drawing

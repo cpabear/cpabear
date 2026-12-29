@@ -25,7 +25,17 @@ An **issuer** is, broadly, an entity whose securities are registered with the SE
 
 **Example:** Grizzly Industries is publicly traded, so its audit follows PCAOB standards. Bear Co. is privately held, so its audit follows GAAS. If Bear Co. decides it needs only a review or a compilation, the engagement follows the SSARSs instead.
 
-One review is an exception to that last point. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AU-C 930**, a SAS, not the SSARSs. The SSARSs' review standard, AR-C 90, covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, the PCAOB's AS 4105 governs interim reviews.
+```drawing
+# Whose standards cover the financial statements?
+text: Two questions in order. Is the client a nonissuer? If not, like Grizzly Industries, the audit follows PCAOB standards. Does it want an audit? If not, its engagement, such as a review, follows the SSARSs. With two yes answers, as for Bear Co.'s audit, the audit follows GAAS.
+slide: aud/1.1/rules/2
+fork
+- Is the client a nonissuer? | No > PCAOB standards ;; Grizzly Industries
+- Does it want an audit? | No > SSARSs ;; For example, a review
+- (end) GAAS, as for Bear Co.'s audit
+```
+
+One review of a nonissuer does not follow the SSARSs. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AU-C 930**, a SAS, not the SSARSs. The SSARSs' review standard, AR-C 90, covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, the PCAOB's AS 4105 governs interim reviews.
 
 <MultipleChoice id="MCQ-AUD-00079">
 
@@ -115,6 +125,23 @@ The opinion rests on **reasonable assurance**: a high, but not absolute, level o
 
 **Example:** Polar Inc.'s auditor assesses risks, tests controls over revenue and cash, performs substantive procedures on significant accounts, and concludes that the financial statements are presented fairly. The opinion gives Polar Inc.'s lenders good reason to rely on the statements. It does not certify that every number is exactly right.
 
+```drawing
+# The auditor is the outsider between management and the readers
+text: Three parties in a row. Polar Inc.'s management prepares the financial statements. The auditor, who is independent of Polar, gathers evidence and gives an opinion. Polar's lenders have good reason to rely on the statements.
+slide: aud/1.1/who/2
+svg h=430
+<road y="130" from="370" to="660" />
+<road y="130" from="1010" to="1300" class="green" />
+<g><picture name="signs-report" x="210" y="260" width="300" height="250" /><text x="210" y="330" text-anchor="middle" font-weight="500">Polar's management</text><text class="ax" x="210" y="382" text-anchor="middle">Prepares the statements</text></g>
+<g><picture name="audit" x="835" y="260" width="300" height="250" /><text x="835" y="330" text-anchor="middle" font-weight="500">The auditor</text><text class="ax" x="835" y="382" text-anchor="middle">Gathers evidence, and gives an opinion</text></g>
+<g><picture name="banker" x="1470" y="260" width="300" height="250" /><text x="1470" y="330" text-anchor="middle" font-weight="500">Polar's lenders</text><text class="ax" x="1470" y="382" text-anchor="middle">Rely on the statements</text></g>
+[phone]
+cards h=170
+- ![signs-report] Polar's management ;; Prepares the statements
+- ![audit] The auditor ;; Gathers evidence, and gives an opinion
+- ![banker] Polar's lenders ;; Rely on the statements
+```
+
 <MultipleChoice id="MCQ-AUD-00083">
 
 Honeycomb & Hollow LLP issues an unmodified opinion on the Year 1 financial statements of Polar Inc., a nonissuer. The firm was not engaged to report on Polar's internal control. One of Polar's lenders asks what level of assurance the opinion provides. Which of the following best describes it?
@@ -136,7 +163,20 @@ The purpose of an audit is to enhance the degree of confidence that intended use
 
 Several **inherent limitations** keep an audit from providing absolute assurance. Financial reporting involves judgment, and many amounts are estimates that cannot be known precisely. Audit procedures have limits: the auditor tests samples rather than every transaction, management may withhold information, and fraud can be concealed through collusion, forgery, or management override of controls. Finally, an audit must be completed in a reasonable time and at a reasonable cost. That last point is not an excuse to skip a necessary procedure, but it explains why the auditor focuses on the areas where misstatement is most likely.
 
-The practical consequence is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
+```drawing
+# Four reasons why an audit can't be a guarantee
+text: Four inherent limitations of an audit. Many amounts are estimates that nobody can know exactly. The auditor tests samples, not every transaction. People can hide a fraud together. The audit has to end in a reasonable time, at a reasonable cost.
+slide: aud/1.1/sure/2
+cards h=200
+- ![calculator-tape] Estimates ;; Nobody can know them exactly
+- ![packages] Samples ;; Not every transaction is tested
+- ![two-hide] Concealed fraud ;; People can hide it together
+- ![calendar] Time and cost ;; The audit has to end
+```
+
+Even the largest audits work against a calendar and a budget. Walmart's fiscal 2026 ended on January 31, 2026, and its auditor, EY, signed the report on March 13, 41 days later ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm)). Walmart paid EY about \$44.7 million in audit fees for that year, which also covered the audit of internal control and the reviews of each quarter ([2026 proxy statement](https://stock.walmart.com/2026-proxy-statement)).
+
+The practical consequence of these limits is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
 
 <MultipleChoice id="MCQ-AUD-00084">
 
@@ -214,6 +254,23 @@ Sometimes an objective cannot be achieved, for example because records the audit
 How far the modification goes depends on how much the shortfall matters. When the auditor cannot obtain reasonable assurance and a qualified opinion would not be enough to inform the users of the financial statements, GAAS require the auditor to **disclaim an opinion or withdraw** from the engagement, where withdrawal is possible under applicable law or regulation.
 
 **Example:** A flood destroys Bear Co.'s detailed customer records, and the auditor cannot obtain sufficient appropriate evidence about receivables, which are 15% of total assets, in any other way. The possible effects are material but confined to receivables, so a qualified opinion is enough, and the failure is documented as a significant finding. Had the flood destroyed the records behind most of the accounts, a qualified opinion would not be enough, and the auditor would disclaim an opinion or withdraw.
+
+```drawing
+# How far the flood reaches decides the opinion
+text: Two cases. If the flood destroys only Bear Co.'s receivable records, 15% of total assets, the possible effects are material but confined, and a qualified opinion is enough. If it destroys the records behind most of the accounts, the auditor disclaims an opinion or withdraws.
+slide: aud/1.1/stuck/2
+[left 34]
+image flooded-office 1:1 w=430
+[right]
+buckets
+- Only the receivables
+  - 15% of total assets
+  - Material, but confined
+  - __A qualified opinion__
+- Most of the accounts
+  - A qualified opinion // is not enough
+  - __Disclaim, or withdraw__
+```
 
 <MultipleChoice id="MCQ-AUD-00087">
 
@@ -312,11 +369,85 @@ Not every engagement is an audit. The table below compares the main alternatives
 | **Attestation review** | SSAEs (AT-C 210) | Limited | A conclusion on the subject matter or an assertion | Yes |
 | **Agreed-upon procedures** | SSAEs (AT-C 215) | None | The procedures performed and the findings; users draw their own conclusions | Yes |
 
+The eight engagements come down to three levels of assurance:
+
+```drawing
+# How sure can the reader be?
+text: Three levels of assurance. Preparations, compilations, and agreed-upon procedures give none. Reviews give limited assurance, stated as a conclusion. Audits and examinations give reasonable assurance, which is high, stated as an opinion. No engagement gives absolute assurance.
+slide: aud/1.2/hook/2
+svg h=620
+<path d="M0 60H1680" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 12" />
+<text class="ax" x="0" y="38">Absolute: no engagement gives it</text>
+<path class="gr" d="M0 420H1680" />
+<text x="280" y="396" text-anchor="middle" font-weight="500">None</text>
+<column x="690" y="290" width="300" height="130" class="gray" />
+<text x="840" y="264" text-anchor="middle" font-weight="500">Limited</text>
+<column x="1250" y="150" width="300" height="270" class="green" />
+<text x="1400" y="124" text-anchor="middle" font-weight="500">Reasonable</text>
+<text x="280" y="486" text-anchor="middle">Preparation</text>
+<text x="280" y="540" text-anchor="middle">Compilation</text>
+<text x="280" y="594" text-anchor="middle">Agreed-upon procedures</text>
+<text x="840" y="486" text-anchor="middle">Review</text>
+<text class="ax" x="840" y="540" text-anchor="middle">A conclusion</text>
+<text x="1400" y="486" text-anchor="middle">Audit</text>
+<text x="1400" y="540" text-anchor="middle">Examination</text>
+<text class="ax" x="1400" y="594" text-anchor="middle">An opinion</text>
+[phone]
+svg h=710
+<path d="M0 60H760" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 12" />
+<text class="ax" x="0" y="38">Absolute: no engagement gives it</text>
+<path class="gr" d="M0 460H760" />
+<text x="120" y="436" text-anchor="middle" font-weight="500">None</text>
+<column x="310" y="320" width="150" height="140" class="gray" />
+<text x="385" y="294" text-anchor="middle" font-weight="500">Limited</text>
+<column x="565" y="160" width="150" height="300" class="green" />
+<text x="640" y="134" text-anchor="middle" font-weight="500">Reasonable</text>
+<text x="120" y="526" text-anchor="middle">Preparation</text>
+<text x="120" y="580" text-anchor="middle">Compilation</text>
+<text x="120" y="634" text-anchor="middle">Agreed-upon</text>
+<text x="120" y="680" text-anchor="middle">procedures</text>
+<text x="385" y="526" text-anchor="middle">Review</text>
+<text class="ax" x="385" y="580" text-anchor="middle">A conclusion</text>
+<text x="640" y="526" text-anchor="middle">Audit</text>
+<text x="640" y="580" text-anchor="middle">Examination</text>
+<text class="ax" x="640" y="634" text-anchor="middle">An opinion</text>
+```
+
 A **review** of financial statements consists mainly of **inquiry** and **analytical procedures**. The accountant obtains written representations from management but is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records. The result is limited assurance, expressed as a conclusion that the accountant is not aware of any material modifications needed.
+
+One company can receive both kinds of report within months. On July 29, 2026, Deloitte signed its [audit report on Microsoft's fiscal 2026](https://www.microsoft.com/investor/reports/ar26/index.html), which gives an opinion. On October 28, it signed a [review report on the next quarter](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), which gives none and says that a review "is substantially less in scope than an audit". Both followed PCAOB standards, since Microsoft is an issuer, but the review's main sentence is the one that the SSARSs use too:
+
+```drawing
+# The year gets an opinion, and the quarter a conclusion
+text: The key words of two reports on Microsoft in 2026. The audit report of July 29, on the full year, says that in the auditor's opinion, the financial statements present fairly. The review report of October 28, on one quarter, says that the auditor is not aware of any material modifications that should be made.
+slide: aud/1.2/hook/3
+[left 50]
+doc Audit report ;; July 29, 2026, on the full year
+- "In our opinion,
+- the financial statements
+- __=line present fairly__..."
+[right]
+doc Review report ;; October 28, 2026, on one quarter
+- "...we are __=line not aware__ of
+- any material modifications
+- that should be made..."
+```
 
 A **compilation** goes one step down. The accountant helps management present financial information in the form of financial statements, then reads them to consider whether they are appropriate in form and free from obvious material misstatements. The accountant does not verify the information, and the report says so.
 
 A **preparation** engagement is the most basic service. The accountant prepares the financial statements, issues no report, and places a legend such as "No assurance is provided" on each page. SSARS 27 clarifies that the preparation standard does not apply when financial statements are prepared as part of a consulting engagement whose primary objective is something other than preparing them, a situation common in client advisory services. SSARS 27 becomes eligible for testing January 1, 2027.
+
+Which service a client needs usually depends on who will read the statements, and sometimes a law decides. In New York, a charity that has to register before it asks for gifts files a yearly report with the attorney general. Under [section 172-b of the Executive Law](https://www.nysenate.gov/legislation/laws/EXC/172-B), as of December 2026, what goes with that report depends on the charity's revenue and support:
+
+```drawing
+# The larger the charity, the more assurance New York asks for
+text: A bar of a charity's yearly revenue and support in New York. Up to $250,000, its own unaudited report is enough. From there to $1 million, it needs a CPA's review report. Over $1 million, it needs an audit.
+slide: aud/1.2/ny/2
+stack max=1500000 A charity's revenue and support in one year
+- gray 250000 $250,000 // or less ;; Its own report
+- gray 750000 Up to $1 million ;; A CPA's review
+- green 500000 Over $1 million ;; An audit
+```
 
 **Attestation engagements** apply the same three levels of service to subject matter other than historical financial statements, such as compliance with a contract, the effectiveness of controls, or greenhouse gas emissions. In an **examination**, the practitioner gathers enough evidence to give an opinion. In a **review**, the practitioner gives limited assurance. In an **agreed-upon procedures** engagement, the practitioner performs the specific procedures that the engaging party agreed are appropriate and reports the findings without any opinion or conclusion.
 

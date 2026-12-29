@@ -11,6 +11,16 @@ The governing standards are **AU-C 260** (communication with those charged with 
 
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and accountability, including the financial reporting process. In a public company that is usually the audit committee. In a small private company it may be the full board, or the owner-manager.
 
+```drawing
+# Who is charged with governance depends on the entity
+text: Three kinds of entities. At a public company, those charged with governance are usually the audit committee. At a private company, they may be the full board. At a small business, it may be the owner-manager alone.
+slide: aud/3.6/who/2
+cards h=220
+- ![board] A public company ;; Usually the audit committee
+- ![three-signers] A private company ;; It may be the full board
+- ![shopkeeper] A small business ;; It may be the owner-manager
+```
+
 ---
 
 ## Planned Scope and Timing {/* #planned-scope-and-timing */}
@@ -32,6 +42,23 @@ Communication runs both ways. The auditor asks those charged with governance abo
 The auditor also coordinates practical matters with **management**: the fieldwork schedule, a **client assistance request list** (often called a PBC, or "prepared by client," list) of the schedules and documents the team will need, access to people, facilities, and systems, and the timing of management's draft financial statements.
 
 **Example:** Before the audit of Bear Co. begins, the engagement partner meets with the audit committee. She explains that revenue recognition and inventory valuation are significant risks, that the firm will use a valuation specialist for the goodwill impairment test, and that inventory counts will be observed at three warehouses in late December. She asks the committee whether it is aware of any fraud or concerns about management. Separately, the audit senior sends Bear Co.'s controller a PBC list and schedules interim fieldwork for October.
+
+```drawing
+# The committee gets the plan, and the controller gets a list
+text: Three columns for the start of Bear Co.'s audit. The audit committee hears about the significant risks, the valuation specialist, and the timing of the counts. The controller gets a list of the schedules to prepare and the dates of interim fieldwork. The auditor usually does not share the dollar amount of materiality or the detailed sample sizes.
+slide: aud/3.6/plan/2
+buckets h=190
+- ![board] Tell the audit committee
+  - Two significant risks
+  - A valuation specialist
+  - Counts in late December
+- ![client-visit] Ask the controller
+  - Schedules to prepare
+  - Interim work in October
+- ![locked-files] Usually not shared
+  - The amount of materiality
+  - The sample sizes
+```
 
 <MultipleChoice id="MCQ-AUD-00134">
 
@@ -131,6 +158,16 @@ Two factors drive the classification: the **likelihood** that the deficiency cou
 
 **Example:** Polar Inc. has no effective controls over its financial close. Journal entries are posted without review, account reconciliations are not prepared, and nobody reviews the trial balance before the statements are drafted. A material misstatement could easily go undetected, so the auditor concludes there is a **material weakness**.
 
+```drawing
+# Two questions sort the three levels
+text: Two questions, in order. Is a material misstatement reasonably possible? If yes, it is a material weakness, such as Polar's financial close that nobody reviews. If not, is it important enough for those charged with governance? If yes, it is a significant deficiency, such as Bear's clerk who enters and pays invoices. If not, it is only a deficiency.
+slide: aud/12.7/levels
+flow
+- Is a material misstatement // reasonably possible? | Yes > Material weakness ;; Polar: nobody reviews the close
+- Is it important enough // for the board to know? | Yes > Significant deficiency ;; Bear: one clerk enters and pays bills
+- (end) A deficiency, and no more
+```
+
 <MultipleChoice id="MCQ-AUD-00138">
 
 During the audit of Grizzly Industries, a nonissuer, the auditor identifies two deficiencies in controls over cash disbursements: the accounts payable clerk can add new vendors to the vendor master file, and checks are signed without a review of the supporting invoices. The auditor concludes that neither deficiency alone creates a reasonable possibility of a material misstatement, but that together they do. The auditor's substantive tests found no misstatement of cash disbursements. How should the auditor classify and report the deficiencies?
@@ -174,6 +211,18 @@ Classifying a deficiency comes down to the two questions above, how likely and h
 **Magnitude** is about how large that misstatement could be. It depends on the financial statement amounts or the total of the transactions **exposed** to the deficiency, and on the volume of activity in the account or class of transactions, in the current period or expected in future periods. The misstatements the auditor happened to find are not the measure: a sample that turned up a \$3,000 error says little about how much could be misstated in a \$4,000,000 class of transactions that the deficient control is supposed to protect.
 
 **Example:** At Polar Inc., materiality is \$200,000. The clerk who records payments to freight carriers also approves them, and no one reviews the payments. Freight payments for the year total \$2,400,000, and the auditor's sample of 40 payments found one \$1,500 overpayment. For magnitude, the auditor looks to the \$2,400,000 exposed to the deficiency, not to the \$1,500 it found. For likelihood, it considers that cash disbursements are susceptible to fraud, and whether any other control, such as a monthly comparison of freight expense with the budget, would catch an improper payment.
+
+```drawing
+# Compare materiality with what could go wrong, not with what did
+text: Three bars drawn to the same scale. The auditor's sample found an error of $1,500, which is almost too small to see. Materiality is $200,000. The deficiency exposes all freight payments for the year, $2,400,000, which is 12 times materiality.
+slide: aud/12.7/could
+stack max=2400000 What the sample found
+- gray 1500 $1,500
+stack max=2400000 Materiality
+- gray 200000 $200,000
+stack max=2400000 What could go wrong: all freight payments for the year
+- green 2400000 $2,400,000
+```
 
 <MultipleChoice id="MCQ-AUD-00140">
 
@@ -257,6 +306,20 @@ The written communication to those charged with governance should include:
 
 One thing the auditor may **not** do is issue a written communication stating that no significant deficiencies were identified. Because the audit was not designed to find them, such a statement could be misunderstood as assurance on internal control.
 
+```drawing
+# The two serious levels always go in writing
+text: Two columns. Significant deficiencies and material weaknesses go in writing to those charged with governance and to management, even if they are already fixed or were reported last year. Under the AICPA's standards, other deficiencies that merit attention go to management alone, in writing or in a conversation.
+slide: aud/12.7/tell
+buckets
+- Material weaknesses and // significant deficiencies
+  - To the board and to management
+  - __Always in writing__
+  - Even if fixed, or reported last year
+- Other deficiencies // worth attention
+  - To management
+  - AICPA: in writing or in a conversation
+```
+
 **Example:** After the audit of Honey Entertainment, the engagement partner sends a letter to the audit committee describing two significant deficiencies: inadequate review of complex revenue contracts and weak IT access controls over the general ledger. The letter defines the terms, describes the potential effects, explains the limits of the audit, and restricts its use. In a separate meeting with the controller, the partner discusses less serious deficiencies, such as inconsistent documentation of inventory count procedures.
 
 <MultipleChoice id="MCQ-AUD-00143">
@@ -335,6 +398,19 @@ AU-C 265 does not require the auditor's communication to include management's re
 | **Significant deficiencies and material weaknesses (PCAOB)** | In writing, **before the auditor's report is issued** |
 
 The 60-day outer limit under AU-C 265 matches the 60-day documentation completion date for nonissuers, which makes both easy to remember. The deadline is a ceiling, not a target. If the auditor finds a serious problem during interim work, especially one that exposes the entity to loss, the auditor should communicate it right away.
+
+Suppose that an auditor's report is released on March 15. If the client is a nonissuer, the letter on control deficiencies should ideally be there by the same day, and it may not come later than May 14. If the client is an issuer, the letter has to come before the report.
+
+```drawing
+# An issuer's letter comes before the report
+text: A timeline around a report released on March 15. Under the PCAOB's standards, the letter on significant deficiencies and material weaknesses comes before the report is issued. Under the AICPA's, it may come up to 60 days after the report release date, which is May 14.
+slide: aud/12.7/tell/3
+timeline -32..70 pad=0
+- 0 w=300 March 15 ;; The report is released
+- 60 w=300 May 14 ;; A nonissuer's last day
+- span gray -32..0 PCAOB: before the report
+- span green 0..60 AICPA: up to 60 days after the release
+```
 
 **Example:** During October interim testing at Kodiak Partners, the team finds that wire transfers of any size can be released by a single employee without a second approval. Given the risk of loss, the engagement partner tells the audit committee immediately instead of waiting for the year-end letter.
 

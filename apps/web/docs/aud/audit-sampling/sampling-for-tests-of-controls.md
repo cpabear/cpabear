@@ -100,6 +100,15 @@ The **sampling unit** is the individual item the auditor selects and examines. I
 
 A few practical rules follow from the definition of a deviation. If a selected document has been properly voided, the auditor replaces it with another item, because a voided purchase order was never subject to the control. If a selected document cannot be found, the auditor treats it as a **deviation**, because there is no evidence the control was performed.
 
+```drawing
+# A document that cannot be tested as planned
+text: If a selected document was properly voided, the auditor replaces it with another item, because the control never applied to it. If a selected document cannot be found, it counts as a deviation, because nothing shows that the control was performed.
+slide: aud/9.3/count/2
+cards h=250
+- ![strike-line] Properly voided ;; Replace it: the control // never applied to it
+- ![lost-records] Cannot be found ;; __=yellow Count it as a deviation__: // nothing shows the control worked
+```
+
 <MultipleChoice id="MCQ-AUD-00622">
 
 The auditor of Kodiak Partners tests the approval of disbursement vouchers using a random sample of 60 voucher numbers. Two of the selected vouchers were properly voided before they were used, and one selected voucher cannot be located. How should the auditor treat the two voided vouchers and the missing voucher, respectively?
@@ -141,6 +150,21 @@ The population is defined by the control, not just by the transactions it covers
 The method can differ too. A manual control is tested with an attribute sample drawn from the items it covered. An automated control that replaced it can usually be tested with one or a few instances, supported by effective IT general controls for the months it ran.
 
 **Example.** Through April, Bear Co.'s purchasing manager approved each purchase order by signing it. On May 1, Bear moved approvals into its purchasing system, which blocks any order that a manager has not approved electronically. To rely on approval for the whole year, the auditor samples the signed purchase orders from January through April and separately tests the system's approval workflow, together with Bear's IT general controls, for May through December.
+
+```drawing
+# One year, two controls, two tests
+text: From January through April, a manager signed each of Bear Co.'s purchase orders, so the auditor samples the signed orders. From May 1 through December, the system blocked any order without electronic approval, so the auditor tests the approval workflow with one or a few instances, together with IT general controls.
+slide: aud/9.2/pile/2
+timeline 0..12 pad=60
+- 0 Jan. 1
+- 4 May 1
+- 12 Dec. 31
+- span gray 0..4 A manager signs
+- span green 4..12 The system blocks unapproved orders
+table tight Control | How it is tested
+- The signature | A sample of the signed orders
+- The system | One or a few instances, plus IT general controls
+```
 
 <MultipleChoice id="MCQ-AUD-00624">
 
@@ -196,6 +220,50 @@ The tolerable deviation rate is the highest rate of deviation the auditor can ac
 Confidence level and the expected deviation rate move in the **same direction** as sample size. The tolerable deviation rate moves in the **opposite direction**. If the auditor expects the deviation rate to be at or above the tolerable rate, the test cannot support reliance, so the auditor assesses control risk at the maximum and does not perform it.
 
 To see the size of the effect, consider a sample planned at 95% confidence with no deviations expected. A tolerable rate of 5% requires 59 items. Doubling the tolerable rate to 10% cuts the sample to 29 items. The expected rate pushes the other way: keeping the 5% tolerable rate, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181. These sizes come from published sampling tables, so you do not need to memorize them; what you need to know is which way each factor moves the sample size.
+
+```drawing
+# Two rates that move the sample size
+text: At 95% confidence with no deviations expected, a tolerable rate of 10% takes 29 items and a tolerable rate of 5% takes 59. With the tolerable rate held at 5%, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181.
+slide: aud/9.2/dials/2
+[left 40]
+text Tolerable rate, with none expected
+columns h=340 max=181
+- 10% | 29
+- green 5% | 59
+[right]
+text Expected rate, with 5% tolerable
+columns h=340 max=181
+- green 0% | 59
+- 1% | 93
+- 2% | 181
+[phone]
+text Tolerable rate, with none expected
+columns h=150 max=61.6
+- 10% | 29
+- green 5% | 59
+text Expected rate, with 5% tolerable
+columns h=340 max=181
+- green 0% | 59
+- 1% | 93
+- 2% | 181
+```
+
+Population size matters less than most people expect. In 2008 the Government Accountability Office (GAO) [reported on purchases that federal employees made with government credit cards](https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-08-333/html/GAOREPORTS-GAO-08-333.htm). It tested 96 purchases drawn at random from over 16 million, and another 96 drawn from over 600,000 larger ones. The first group was more than 25 times the size of the second, yet both estimates were about equally precise: within 10 percentage points, at 95% confidence. (The GAO was estimating a rate rather than testing a control against a tolerable rate, so its 96 does not come from the tables behind the sizes above.)
+
+```drawing
+# Two very different groups, the same sample
+text: The GAO drew one sample of 96 from over 16 million purchases of more than $50, and another sample of 96 from over 600,000 purchases of more than $2,500. Bars drawn to scale show how much larger the first group was.
+slide: aud/9.2/hook/3
+svg h=360
+<text x="0" y="36">Purchases over $50<tspan dx="24" class="ax">Over 16 million</tspan></text><bar x="0" y="62" width="1400" class="gray" /><text x="1480" y="113" font-weight="500">96 tested</text>
+<text x="0" y="246">Purchases over $2,500<tspan dx="24" class="ax">Over 600,000</tspan></text><bar x="0" y="272" width="52" class="green" lines="4" /><text x="1480" y="323" font-weight="500">96 tested</text>
+small Government credit card purchases, July 2005 to June 2006
+[phone]
+svg h=390
+<text x="0" y="36">Purchases over $50</text><text x="800" y="36" text-anchor="end" font-weight="500">96 tested</text><bar x="0" y="62" width="800" class="gray" /><text x="0" y="180" class="ax">Over 16 million</text>
+<text x="0" y="266">Purchases over $2,500</text><text x="800" y="266" text-anchor="end" font-weight="500">96 tested</text><bar x="0" y="292" width="30" class="green" lines="3" /><text x="60" y="342" class="ax">Over 600,000</text>
+small Government credit card purchases, July 2005 to June 2006
+```
 
 <MultipleChoice id="MCQ-AUD-00626">
 
@@ -254,6 +322,41 @@ Honey Entertainment requires two approvals on every vendor invoice over \$1,000.
 
 The allowance for sampling risk is the gap between the two rates: 3.7 percentage points in the first row (4.7% - 1%) and 4.2 points in the second (6.2% - 2%). The second row is the classic exam trap. A 2% sample rate looks comfortably below the 6% tolerable rate, but once the allowance for sampling risk is added, the auditor cannot be 95% confident that the true rate is 6% or less. The decision always turns on the **upper** deviation rate, never the sample rate alone.
 
+```drawing
+# With one more deviation, the upper rate passes 6%
+text: Honey Entertainment's sample of 100 invoices, against a tolerable rate of 6%. With one deviation, the 1% sample rate and an allowance of 3.7 points give an upper deviation rate of 4.7%, below the limit. With two, the 2% sample rate and an allowance of 4.2 points give 6.2%, above it.
+slide: aud/9.3/compare
+stack max=8 One deviation: 4.7%
+- green 1 1% ;; Found
+- 3.7 3.7% ;; Allowance
+- (mark) 6 6% tolerable
+stack max=8 Two deviations: __=yellow 6.2%__
+- green 2 2% ;; Found
+- 4.2 4.2% ;; Allowance
+- (mark) 6 6% tolerable
+```
+
+The GAO's 2008 credit card report, mentioned earlier, also looked past the sample rate. It checked each of its 96 purchases of more than \$50 for two controls: was it approved, and did someone other than the buyer receive the goods? It estimated that 41% of all such purchases failed at least one, and it was 95% confident that the true rate was between 31% and 51%. The GAO set no tolerable rate, but even the low end of that range is far over the 6% that Honey Entertainment's auditor would tolerate. The GAO concluded that "both controls were ineffective." (This range runs both ways from the estimate. The upper deviation rate is a limit on the high side only.)
+
+```drawing
+# How often the two controls failed
+text: The GAO's estimates for purchases over $50, each with its 95% confidence range. Not approved: 15%, with a range of 8% to 23%. Not received by someone else: 34%, with a range of 25% to 44%. Failed at least one of the two: 41%, with a range of 31% to 51%.
+slide: aud/9.3/cards/3
+svg h=476
+<text x="0" y="53">Not approved</text><path d="M560 40H1500" stroke="var(--line)" stroke-width="5" stroke-linecap="round" /><path d="M685 40H920" stroke="var(--marker)" stroke-width="34" /><circle cx="795" cy="40" r="15" fill="var(--green)" /><text x="795" y="102" text-anchor="middle" font-weight="500">15%</text><text x="685" y="102" text-anchor="middle" class="ax">8%</text><text x="920" y="102" text-anchor="middle" class="ax">23%</text>
+<text x="0" y="193">Not received by someone else</text><path d="M560 180H1500" stroke="var(--line)" stroke-width="5" stroke-linecap="round" /><path d="M952 180H1249" stroke="var(--marker)" stroke-width="34" /><circle cx="1093" cy="180" r="15" fill="var(--green)" /><text x="1093" y="242" text-anchor="middle" font-weight="500">34%</text><text x="952" y="242" text-anchor="middle" class="ax">25%</text><text x="1249" y="242" text-anchor="middle" class="ax">44%</text>
+<text x="0" y="333">Failed at least one</text><path d="M560 320H1500" stroke="var(--line)" stroke-width="5" stroke-linecap="round" /><path d="M1046 320H1359" stroke="var(--marker)" stroke-width="34" /><circle cx="1202" cy="320" r="15" fill="var(--green)" /><text x="1202" y="382" text-anchor="middle" font-weight="500">41%</text><text x="1046" y="382" text-anchor="middle" class="ax">31%</text><text x="1359" y="382" text-anchor="middle" class="ax">51%</text>
+<text x="560" y="450" text-anchor="middle" class="ax">0%</text><text x="1500" y="450" text-anchor="middle" class="ax">60%</text>
+small The GAO's estimates in 2008, with 95% confidence ranges. Some purchases failed both controls
+[phone]
+svg h=640
+<text x="0" y="40">Not approved</text><path d="M30 90H780" stroke="var(--line)" stroke-width="5" stroke-linecap="round" /><path d="M130 90H318" stroke="var(--marker)" stroke-width="34" /><circle cx="218" cy="90" r="15" fill="var(--green)" /><text x="218" y="152" text-anchor="middle" font-weight="500">15%</text><text x="130" y="152" text-anchor="middle" class="ax">8%</text><text x="318" y="152" text-anchor="middle" class="ax">23%</text>
+<text x="0" y="238">Not received by someone else</text><path d="M30 288H780" stroke="var(--line)" stroke-width="5" stroke-linecap="round" /><path d="M342 288H580" stroke="var(--marker)" stroke-width="34" /><circle cx="455" cy="288" r="15" fill="var(--green)" /><text x="455" y="350" text-anchor="middle" font-weight="500">34%</text><text x="342" y="350" text-anchor="middle" class="ax">25%</text><text x="580" y="350" text-anchor="middle" class="ax">44%</text>
+<text x="0" y="436">Failed at least one</text><path d="M30 486H780" stroke="var(--line)" stroke-width="5" stroke-linecap="round" /><path d="M418 486H668" stroke="var(--marker)" stroke-width="34" /><circle cx="542" cy="486" r="15" fill="var(--green)" /><text x="542" y="548" text-anchor="middle" font-weight="500">41%</text><text x="418" y="548" text-anchor="middle" class="ax">31%</text><text x="668" y="548" text-anchor="middle" class="ax">51%</text>
+<text x="30" y="624" text-anchor="middle" class="ax">0%</text><text x="780" y="624" text-anchor="middle" class="ax">60%</text>
+small The GAO's estimates in 2008, with 95% confidence ranges. Some purchases failed both controls
+```
+
 <MultipleChoice id="MCQ-AUD-00627">
 
 The auditor of Bear Co. tests the required approval of credit memos using attribute sampling at 95% confidence, with a tolerable deviation rate of 7% and an expected deviation rate of 1%. The auditor examines 80 credit memos and finds 2 without the required approval. For these results, the statistical table gives an upper deviation rate of 7.7%. What should the auditor conclude?
@@ -299,6 +402,17 @@ Steps 2 and 3 rely on statistical tables or software to turn the sample results 
 The logic mirrors statistical sampling, where sample sizes are planned so that finding no more deviations than expected leaves room under the tolerable rate for sampling risk. A sample rate below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.
 
 **Example.** The auditor of Sloth Security plans a nonstatistical sample of 60 shipping documents, with an expected deviation rate of 1% and a tolerable rate of 7%. It finds 2 deviations, a sample rate of 3.3%. That is well below 7%, but it exceeds the 1% expected rate, so the auditor does not rely on the control as planned.
+
+```drawing
+# Below the tolerable rate, and still too high
+text: Sloth Security's auditor expected a deviation rate of 1% and could tolerate 7%. The sample's rate was 3.3%, less than the tolerable rate but more than the expected rate, so the auditor does not rely on the control as planned.
+slide: aud/9.3/kinds/2
+timeline 0..8 pad=40 | phone: timeline 0..8 pad=40
+- 0 0%
+- 1 1% ;; Expected
+- 3.3 __=yellow 3.3%__ ;; Found
+- 7 7% ;; Tolerable
+```
 
 <MultipleChoice id="MCQ-AUD-00629">
 
@@ -391,6 +505,16 @@ A discovery sample is sized from two judgments: the confidence level and the **c
 The lower the critical rate and the higher the confidence, the larger the sample. As with other attribute samples, the size of a large population has little effect.
 
 **Example.** To test whether any of Grizzly Industries' wire transfers lacked authorization, the auditor chooses 95% confidence and a critical rate of 2%, so it examines 149 randomly selected transfers. If unauthorized transfers made up 2% or more of the population, a sample of 149 would contain at least one of them with 95% probability. If the sample contains none, the auditor concludes, with 95% confidence, that the rate is below 2%.
+
+```drawing
+# The chance of catching at least one
+text: If 2% of the wire transfers are unauthorized, the chance that a sample holds at least one of them rises quickly at first and then levels off. It reaches 90% at 114 transfers and 95% at 149.
+chart h=520 x=0..200 y=0..100:25 % left=130 xt="0 0, 50 50, 100 100, 150 150, 200 200"
+- line green 0,0.0 6,11.4 12,21.5 18,30.5 24,38.4 30,45.5 36,51.7 42,57.2 48,62.1 54,66.4 60,70.2 70,75.7 80,80.1 90,83.8 100,86.7 110,89.2 120,91.1 130,92.8 140,94.1 150,95.2 160,96.1 170,96.8 180,97.4 190,97.8 200,98.2
+- dot dark 114,90.0 at=92,68 ;; 114 for 90%
+- dot dark 149,95.1 at=142,84 ;; 149 for 95%
+small Transfers tested, if 2% of all of them are unauthorized
+```
 
 <MultipleChoice id="MCQ-AUD-00632">
 

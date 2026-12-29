@@ -9,6 +9,25 @@ The auditor works for the shareholders, but day to day the auditor deals with ma
 
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and its accountability, including the financial reporting process. In a public company this is usually the **audit committee** of the board. In a small private company it may be the full board, or even the owner who also runs the business.
 
+```drawing
+# The auditor reports to the people who oversee management
+text: Three parties in a row. The auditor tells the audit committee what the audit found, and the audit committee oversees management, which prepares the financial statements.
+slide: aud/3.6/hook
+svg h=360
+<g><picture name="audit" x="170" y="270" width="280" height="260" /><text x="170" y="330" text-anchor="middle" font-weight="500">The auditor</text></g>
+<g><picture name="board" x="840" y="270" width="320" height="260" /><text x="840" y="330" text-anchor="middle" font-weight="500">The audit committee</text></g>
+<g><picture name="boss" x="1510" y="270" width="260" height="260" /><text x="1510" y="330" text-anchor="middle" font-weight="500">Management</text></g>
+<road y="140" from="340" to="650" class="green" />
+<road y="140" from="1030" to="1350" />
+<text x="495" y="204" text-anchor="middle">What the audit</text><text x="495" y="248" text-anchor="middle">found</text>
+<text x="1190" y="204" text-anchor="middle">Oversees</text>
+[phone]
+svg w=760 h=760
+<g><picture name="audit" x="130" y="210" width="230" height="210" /><text x="330" y="100" font-weight="500">The auditor</text><text class="ax" x="330" y="146">Tells the committee</text><text class="ax" x="330" y="190">what the audit found</text></g>
+<g><picture name="board" x="130" y="470" width="250" height="210" /><text x="330" y="370" font-weight="500">The audit committee</text><text class="ax" x="330" y="416">Oversees management</text></g>
+<g><picture name="boss" x="130" y="740" width="210" height="210" /><text x="330" y="630" font-weight="500">Management</text><text class="ax" x="330" y="676">Prepares the statements</text></g>
+```
+
 ---
 
 ## What the Auditor Communicates {/* #what-the-auditor-communicates */}
@@ -39,6 +58,8 @@ This is the heart of the communication. The auditor discusses:
 
 AU-C 260 requires four of these communications only when someone charged with governance does not also manage the entity: material corrected misstatements (discussed below), significant findings discussed with management, management's consultations with other accountants, and the written representations requested.
 
+A real letter shows what this sounds like. On December 22, 2025, the auditor of Flagstaff, Arizona, [wrote to the mayor and the city council](https://public.destinyhosted.com/flagsdocs/2026/CCMTG/20260421_4656/9952_3._City_of_Flagstaff_Communication_to_Governance.pdf) about its audit for the year ended June 30, 2025. For a city, a nonissuer, the council is the group charged with governance. The letter names the most sensitive estimates, such as the useful lives of capital assets and the actuaries' assumptions for pensions. It also says what did not happen: "We encountered no significant difficulties in dealing with management in performing and completing our audit." There were no disagreements with management either, and no uncorrected misstatements to report. "None" is worth saying too.
+
 Fraud and internal control deficiencies have their own communication requirements. Fraud involving management or employees with significant roles in internal control, and any other fraud that causes a material misstatement, is communicated to those charged with governance. Significant deficiencies and material weaknesses must be communicated **in writing** (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md)).
 
 <MultipleChoice id="MCQ-AUD-01023">
@@ -65,6 +86,20 @@ The auditor's views on the qualitative aspects of accounting practices go beyond
 This is a communication, not a misstatement. An acceptable practice, correctly applied, does not misstate the financial statements, so the auditor does not propose an adjustment or modify the opinion because of it. The point is to give the committee the auditor's candid view of the quality of the entity's reporting, not only its acceptability, so that the committee can take the matter up with management.
 
 **Example.** Kodiak Partners estimates its warranty liability using an industry-average claims rate. The result falls within the auditor's range of reasonable amounts, so the liability is not misstated. But Kodiak now has five years of its own claims history, and its products fail less often than the industry's. The auditor tells the audit committee that the method is acceptable but, in the auditor's view, not the most appropriate for Kodiak, and explains that Kodiak's own history would better reflect its products.
+
+```drawing
+# An acceptable method may not be the best fit
+text: Two ways to estimate Kodiak's warranty liability. Kodiak uses the industry's average claims rate, which is acceptable and falls within the auditor's range. Its own five years of claims would fit better, because its products fail less often. The auditor tells the audit committee why, and nothing has to be corrected.
+slide: aud/3.6/accept/2
+buckets
+- What Kodiak uses
+  - The industry's average claims rate
+  - Acceptable, and within the range
+- What would fit better
+  - Its own five years of claims
+  - Its products fail less often
+text The auditor tells the committee why. There is nothing to correct.
+```
 
 <MultipleChoice id="MCQ-AUD-01024">
 
@@ -143,6 +178,18 @@ The auditor accumulates every misstatement found during the audit other than tho
 
 Some **corrected** misstatements are communicated too, because they say something about the entity's own financial reporting process. Under AU-C 260, unless everyone charged with governance also manages the entity, the auditor communicates the material corrected misstatements that its audit procedures brought to management's attention. For issuers, AS 1301 goes further on two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and it communicates every corrected misstatement, other than clearly trivial ones, that might not have been detected except through the audit procedures, material or not.
 
+```drawing
+# Which misstatements does the committee hear about?
+text: Two questions. Is the misstatement more than clearly trivial? If not, it is left out. Did management correct it? If not, the auditor tells the committee and asks for a correction. A corrected one depends on the rules. Under the AICPA's, the committee hears about it if it is material. Under the PCAOB's, the committee hears about it if it might have been missed without the audit, material or not.
+fork
+- Is it more than clearly trivial? | No > Leave it out
+- Did management correct it? | No > Tell the committee, and ask for a correction
+- (end) Corrected: it depends on the rules
+list plain
+- AICPA: tell the committee if it is material
+- PCAOB: tell the committee if it might have been missed without the audit
+```
+
 :::tip[Exam Tip]
 
 The auditor communicates uncorrected misstatements whether or not they are material. The cutoff is **clearly trivial**, not materiality.
@@ -179,6 +226,8 @@ For **issuers**, PCAOB Rule 3526 requires the auditor, before accepting an initi
 In the annual communication, the firm also **affirms in writing** that it is independent under PCAOB rules.
 
 The audit committee also pre-approves the audit and any permitted non-audit services the firm provides.
+
+Investors can read that this took place. In Costco's [proxy statement of December 2026](https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000176/cost-20261209.htm), the audit committee reports to the shareholders that it discussed with the auditor what the PCAOB and the SEC require, and that it "received the written disclosures and the letter from the independent auditors required by the PCAOB" about independence. It then recommended that the audited statements go into the Form 10-K. It had approved all of the auditor's services in advance.
 
 For **nonissuers**, AU-C 260 contains no comparable requirement for a written independence communication. Auditors of nonissuers may still discuss independence matters with those charged with governance, for example when nonattest services raise threats that the auditor has addressed with safeguards.
 
@@ -233,6 +282,20 @@ When the auditor communicates with a **subgroup** of those charged with governan
 At the other extreme, **everyone charged with governance may also manage the entity**, as when a single owner runs a small business and no one else has a governance role. Then a matter communicated to that person as a manager need not be communicated again to the same person in a governance capacity. The auditor must still be satisfied that the communication with management adequately informs everyone it would otherwise communicate with in their governance role.
 
 Finally, the auditor often discusses a matter with **management first**, to clarify the facts and give management a chance to provide information. That is usually sensible, but not when the matter concerns management's own competence or integrity. Evidence that the CFO may have manipulated an estimate, for example, goes to those charged with governance without a preview for the CFO.
+
+```drawing
+# Who hears about it first?
+text: Three columns. Most matters go to management first, which can clear up the facts. A matter about management's own competence or integrity goes to the audit committee first. A serious fraud by a senior executive should reach the whole board, not only the committee.
+slide: aud/3.6/first
+buckets
+- Management first
+  - Most matters
+  - It can clear up the facts
+- The committee first
+  - Doubts about management's competence or integrity
+- The whole board, too
+  - Serious fraud by a senior executive
+```
 
 **Example.** Sloth Security's sole shareholder is also its president, and the company has no board. The auditor's significant findings, discussed with her in her role as president, need not be repeated to her as the person charged with governance.
 

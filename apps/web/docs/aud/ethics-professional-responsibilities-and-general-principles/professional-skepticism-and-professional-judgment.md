@@ -15,9 +15,29 @@ Both sets of standards require them. For nonissuers, AU-C 200 requires the audit
 
 **Professional skepticism** is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. A skeptical auditor does not assume management is dishonest, but also does not assume management is unquestionably honest. The auditor lets the evidence decide.
 
+```drawing
+# A skeptical auditor stands in the middle
+text: A line with three points. At one end, the auditor assumes that management is honest and stops asking. At the other end, the auditor assumes that management is dishonest and believes nothing. Professional skepticism is in the middle: the evidence decides.
+slide: aud/1.4/mid
+svg h=270
+<path d="M276 100H1404" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" />
+<text x="840" y="42" text-anchor="middle" font-weight="500" fill="var(--green-text)">Professional skepticism</text>
+<g><circle cx="276" cy="100" r="14" fill="var(--text)" /><text x="276" y="186" text-anchor="middle" font-weight="500">Assume management is honest</text><text x="276" y="240" text-anchor="middle" class="ax">"They were fine last year"</text></g>
+<g><circle cx="840" cy="100" r="20" fill="var(--green)" /><text x="840" y="186" text-anchor="middle" font-weight="500">Let the evidence decide</text><text x="840" y="240" text-anchor="middle" class="ax">"We don't know yet"</text></g>
+<g><circle cx="1404" cy="100" r="14" fill="var(--text)" /><text x="1404" y="186" text-anchor="middle" font-weight="500">Assume management is lying</text><text x="1404" y="240" text-anchor="middle" class="ax">"Every paper is a fake"</text></g>
+[phone]
+svg h=530
+<path d="M30 40V440" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" />
+<g><circle cx="30" cy="40" r="14" fill="var(--text)" /><text x="84" y="52" font-weight="500">Assume management is honest</text><text x="84" y="102" class="ax">"They were fine last year"</text></g>
+<g><circle cx="30" cy="248" r="20" fill="var(--green)" /><text x="84" y="208" font-weight="500" fill="var(--green-text)">Professional skepticism</text><text x="84" y="260" font-weight="500">Let the evidence decide</text><text x="84" y="310" class="ax">"We don't know yet"</text></g>
+<g><circle cx="30" cy="440" r="14" fill="var(--text)" /><text x="84" y="452" font-weight="500">Assume management is lying</text><text x="84" y="502" class="ax">"Every paper is a fake"</text></g>
+```
+
 In practice, skepticism means probing explanations instead of accepting them at face value, actively looking for evidence that contradicts management's assertions (not only evidence that supports them), questioning whether documents are authentic and information is reliable, and holding off on a conclusion until the evidence is sufficient. It applies from planning, when the team asks how the financial statements could be misstated, through the final review, when the auditor asks whether the evidence really supports the opinion.
 
 **Example:** Bear Co.'s fourth-quarter sales are 35% higher than in any prior quarter. Management says a new product launch drove the increase. A skeptical auditor does not stop at the explanation. The auditor examines shipping records and customer contracts for late-December sales and reviews January returns and credit memos, looking for signs of channel stuffing or revenue recorded before the goods shipped.
+
+Noticing a problem is only half of skepticism. The other half is not settling for a weak answer. In 2009, General Employment Enterprises, a staffing company, said that \$2.3 million, about half of its assets, was in a bank certificate of deposit. A bank employee said that the bank had "no record of a CD", yet the company's auditor, BDO USA, held a confirmation signed by the bank's own president. Management's explanations did not agree, and BDO signed a clean opinion anyway. The deposit had never existed. In [a 2015 SEC order](https://www.sec.gov/files/litigation/admin/2015/34-75862.pdf), BDO admitted the facts and the violation and agreed to pay a \$1.5 million penalty and about \$600,000 of fees and interest.
 
 Skepticism matters just as much when the evidence comes from a system rather than a person. Reports from the client's ERP system, schedules produced by data analytics, and analyses generated using artificial intelligence can look precise and still be incomplete, built on the wrong data, or (for some AI tools) simply wrong. The 2027 blueprint asks candidates to consider the relevance, reliability, and authenticity of information used as evidence, including information generated using technologies such as artificial intelligence. The skeptical question is the same either way: how do I know this is complete and accurate?
 
@@ -132,6 +152,18 @@ That test rules out hindsight. An estimate can turn out wrong because of events 
 
 **Example:** Honeycomb & Hollow LLP dated its report on Bear Co.'s Year 1 financial statements February 15, Year 2. The team concluded that Bear's warranty reserve was reasonable, based on Bear's claims history and its engineers' reports. In July, Year 2, a design flaw that no one had detected causes a surge of claims. The firm's inspectors evaluate the team's judgment against the accounting and auditing principles and the facts known up to February 15, not against the July claims.
 
+```drawing
+# Only what was known by the report date counts
+text: A timeline of Year 2. The auditor's report on Bear Co.'s Year 1 statements is dated February 15. The facts known up to that date are the test of the auditor's judgment. The design flaw that comes to light in July does not count.
+slide: aud/1.4/judge/3
+timeline 0..12 pad=0
+- year gray 0..12 Year 2
+- 1.5 w=420 February 15 ;; The report on // Year 1 is dated
+- 6.5 w=420 July ;; A hidden design flaw // brings a surge of claims
+- span green 0..1.5 Counts
+- span gray 1.5..12 Does not count: not known by then
+```
+
 <MultipleChoice id="MCQ-AUD-00040">
 
 Honeycomb & Hollow LLP's report on the Year 1 financial statements of Panda Industries, a nonissuer, is dated March 3, Year 2. The team concluded that Panda's allowance for credit losses was reasonable, based on customers' payment histories and current credit reports. In September, Year 2, Panda's largest customer unexpectedly files for bankruptcy after a fire destroys its main plant. The firm's inspectors review the engagement in October. On what basis should they evaluate the team's judgment about the allowance?
@@ -196,6 +228,27 @@ Biases are systematic errors in thinking that the auditor usually does not notic
 | **Availability bias** | Overweighting information that is recent or vivid | After reading about a fraud at a hospital, the auditor overestimates fraud risk at an unrelated manufacturer |
 | **Overconfidence bias** | Overestimating one's own knowledge or accuracy | A senior who has audited Bear Co. for five years assumes nothing important has changed and skips a planned walkthrough |
 | **Automation bias** | Over-relying on output from systems, analytics, or AI tools | The auditor accepts an AI-generated reconciliation without checking that it used the complete population |
+
+On the exam, as on an audit, a bias shows up as something that sounds reasonable:
+
+```drawing
+# What each bias sounds like
+text: Five things an auditor might say, one for each bias. Confirmation bias: most of the evidence agrees with me. Anchoring bias: it is close to last year's number. Availability bias: I just read about a fraud like this. Overconfidence bias: I know them, so nothing changed. Automation bias: the software matched it.
+slide: aud/1.4/bias/3
+svg h=370
+<g><picture name="one-odd-paper" x="170" y="200" width="230" height="200" /><text x="170" y="260" text-anchor="middle" font-weight="500">Confirmation</text><text class="ax" x="170" y="312" text-anchor="middle">"Most of it</text><text class="ax" x="170" y="358" text-anchor="middle">agrees with me"</text></g>
+<g><picture name="calculator-tape" x="505" y="200" width="230" height="200" /><text x="505" y="260" text-anchor="middle" font-weight="500">Anchoring</text><text class="ax" x="505" y="312" text-anchor="middle">"It's close to</text><text class="ax" x="505" y="358" text-anchor="middle">last year's"</text></g>
+<g><picture name="newspaper" x="840" y="200" width="230" height="200" /><text x="840" y="260" text-anchor="middle" font-weight="500">Availability</text><text class="ax" x="840" y="312" text-anchor="middle">"I just read about</text><text class="ax" x="840" y="358" text-anchor="middle">a fraud like this"</text></g>
+<g><picture name="careless" x="1175" y="200" width="230" height="200" /><text x="1175" y="260" text-anchor="middle" font-weight="500">Overconfidence</text><text class="ax" x="1175" y="312" text-anchor="middle">"I know them, so</text><text class="ax" x="1175" y="358" text-anchor="middle">nothing changed"</text></g>
+<g><picture name="exhibits" x="1510" y="200" width="230" height="200" /><text x="1510" y="260" text-anchor="middle" font-weight="500">Automation</text><text class="ax" x="1510" y="312" text-anchor="middle">"The software</text><text class="ax" x="1510" y="358" text-anchor="middle">matched it"</text></g>
+[phone]
+svg h=960
+<g><picture name="one-odd-paper" x="100" y="170" width="180" height="165" /><text x="226" y="88" font-weight="500">Confirmation</text><text class="ax" x="226" y="136">"Most of it agrees with me"</text></g>
+<g><picture name="calculator-tape" x="100" y="362" width="180" height="165" /><text x="226" y="280" font-weight="500">Anchoring</text><text class="ax" x="226" y="328">"It's close to last year's"</text></g>
+<g><picture name="newspaper" x="100" y="554" width="180" height="165" /><text x="226" y="472" font-weight="500">Availability</text><text class="ax" x="226" y="520">"I just read about a fraud like this"</text></g>
+<g><picture name="careless" x="100" y="746" width="180" height="165" /><text x="226" y="664" font-weight="500">Overconfidence</text><text class="ax" x="226" y="712">"I know them, so nothing changed"</text></g>
+<g><picture name="exhibits" x="100" y="938" width="180" height="165" /><text x="226" y="856" font-weight="500">Automation</text><text class="ax" x="226" y="904">"The software matched it"</text></g>
+```
 
 Because these biases are unconscious, telling auditors to "be less biased" does not work. Structure does: brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
 
@@ -305,6 +358,21 @@ SQMS No. 1 includes a quality objective that personnel demonstrate a commitment 
 ### Judgment-Making Shortcuts {/* #judgment-making-shortcuts */}
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming this engagement is "just like" another one. The standards push back in a specific way: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. That requirement forces the auditor to confront contrary evidence instead of setting it aside.
+
+**Example:** Polar Inc. records an \$84,000 sale to Kodiak Partners in Year 2. Its invoice and shipping record show 120 heaters, at 40 pounds each, leaving the warehouse on December 30. The trucking company's bill shows 1,600 pounds, picked up on January 4. The sales manager says that the trucker always gets it wrong. That explanation is quick, and it would let the auditor count two papers against one. But Polar wrote both of those papers, and only the trucker's came from outside. The buyer's receiving record agrees with the trucker: 40 heaters arrived, in January.
+
+```drawing
+# Two papers against one, but who wrote them?
+text: Two bars of the weight of one shipment. Polar's own invoice and shipping record say 4,800 pounds, which is 120 heaters, on December 30. The trucking company's bill says 1,600 pounds, which is 40 heaters, on January 4. The other 3,200 pounds, or 80 heaters, were not on the truck.
+slide: aud/1.4/papers/3
+stack max=4800 Polar's own invoice and shipping record: December 30
+- gray 4800 4,800 pounds ;; 120 heaters
+stack max=4800 The trucking company's bill: January 4
+- green 1600 1,600 pounds ;; 40 heaters
+- (hatch) 3200 3,200 pounds missing ;; 80 heaters that were not on the truck
+```
+
+So none of the \$84,000 belongs in Year 2. The workpapers show the trucker's bill and how the team resolved it, not only the conclusion.
 
 <MultipleChoice id="MCQ-AUD-00047">
 

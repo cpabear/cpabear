@@ -30,6 +30,27 @@ Federal awards include awards received directly from a federal agency and awards
 
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
+```drawing
+# Only what the clinic spends counts
+text: Two bars for Panda Community Clinic, with a line at the $1,000,000 threshold. This year, it spends $820,000 of its $2,000,000 grant, which is below the line, so no single audit is required. Next year, it spends $1,100,000 of federal awards, which is over the line, so a single audit is required.
+slide: aud/15.7/trigger/2
+stack max=2000000 This year: no single audit
+- green 820000 $820,000 ;; Spent
+- (hatch) 1180000 $1,180,000 ;; Awarded, and not spent yet
+- (mark) 1000000 The threshold: $1,000,000
+stack max=2000000 Next year: a single audit
+- green 1100000 $1,100,000 ;; Spent
+- (mark) 1000000 The threshold: $1,000,000
+[phone]
+stack max=2000000 This year
+- green 820000 $820,000 ;; Spent: no single audit
+- (hatch) 1180000 $1,180,000 ;; Awarded, and not spent yet
+- (mark) 1000000 Threshold: $1,000,000
+stack max=2000000 Next year
+- green 1100000 $1,100,000 ;; Spent: a single audit
+- (mark) 1000000 Threshold: $1,000,000
+```
+
 <MultipleChoice id="MCQ-AUD-01211">
 
 Under the current Uniform Guidance, which of the following entities must have a single audit for the current fiscal year?
@@ -90,6 +111,20 @@ When a non-federal entity passes part of a federal award to another organization
 The classification matters on both sides. A subrecipient counts what it spends from the subaward as federal awards expended, toward its own \$1,000,000 threshold; a contractor counts nothing, because what it earns is payment for goods or services. The pass-through entity counts **both** kinds of payment as its own federal awards expended: disbursing funds to a subrecipient is an expenditure of the award, just as paying a contractor is. One organization can be a subrecipient under one agreement and a contractor under another.
 
 **Example:** Bear County, a county, spends a federal job training grant. It pays \$400,000 to Bruin Community Foundation, which selects the trainees, designs the courses, and must follow the program's rules, and \$90,000 to Polar Inc., which sells the same scheduling software to many governments. Bruin is a subrecipient and counts the \$400,000 toward its own threshold; Polar is a contractor and counts nothing. Bear County counts both payments, along with what it spends directly.
+
+```drawing
+# The same grant pays a subrecipient and a contractor
+text: Bear County makes two payments from its job training grant. Bruin Community Foundation gets $400,000 to select the trainees and design the courses, so it is a subrecipient, and it counts the money toward its own $1,000,000 threshold. Polar Inc. gets $90,000 for software that it sells to many governments, so it is a contractor and has no federal award to count. Bear County counts both payments.
+slide: aud/15.7/trigger/4
+buckets h=200
+- ![workshop] $400,000 to Bruin Community Foundation
+  - It selects the trainees and designs the courses
+  - __A subrecipient__: this counts toward its own threshold
+- ![software-box] $90,000 to Polar Inc.
+  - It sells the same software to many governments
+  - __A contractor__: no federal award to count
+text Bear County counts both payments
+```
 
 <MultipleChoice id="MCQ-AUD-01213">
 
@@ -170,6 +205,21 @@ A single audit stacks three sets of requirements:
 
 All three apply at the same time. GAAS is the foundation, the Yellow Book sits on top of it, and the Uniform Guidance adds the federal program layer.
 
+```drawing
+# A single audit rests on three layers of rules
+text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements, and AU-C 935 for the compliance audit. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
+slide: aud/15.6/layers/3
+svg h=440
+<g><rect x="300" y="2" width="1080" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance, from the OMB</text><text class="ax" x="840" y="106" text-anchor="middle">Major programs, the SEFA, and the schedule of findings</text></g>
+<g><rect x="150" y="150" width="1380" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="206" text-anchor="middle" font-weight="500">The Yellow Book, from the GAO</text><text class="ax" x="840" y="254" text-anchor="middle">Ethics, competence, quality management, and the GAGAS reports</text></g>
+<g><rect x="2" y="298" width="1676" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="354" text-anchor="middle" font-weight="500">GAAS, from the AICPA</text><text class="ax" x="840" y="402" text-anchor="middle">The opinion on the statements, and AU-C 935 for the compliance audit</text></g>
+[phone]
+svg h=574
+<g><rect x="80" y="2" width="600" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance (OMB)</text><text class="ax" x="380" y="106" text-anchor="middle">Major programs, the SEFA, and</text><text class="ax" x="380" y="152" text-anchor="middle">the schedule of findings</text></g>
+<g><rect x="41" y="196" width="678" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="252" text-anchor="middle" font-weight="500">The Yellow Book (GAO)</text><text class="ax" x="380" y="300" text-anchor="middle">Ethics, competence, quality</text><text class="ax" x="380" y="346" text-anchor="middle">management, and the GAGAS reports</text></g>
+<g><rect x="2" y="390" width="756" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="446" text-anchor="middle" font-weight="500">GAAS (AICPA)</text><text class="ax" x="380" y="494" text-anchor="middle">The opinion on the statements, and</text><text class="ax" x="380" y="540" text-anchor="middle">AU-C 935 for the compliance audit</text></g>
+```
+
 <MultipleChoice id="MCQ-AUD-01216">
 
 Honeycomb & Hollow LLP performs a single audit of Grizzly County, a county. Which of the following requirements comes from the Uniform Guidance, rather than from GAAS or Government Auditing Standards?
@@ -242,6 +292,29 @@ The auditor does not test compliance for every program. Instead, the Uniform Gui
 
 The 2024 revision raised the first tier. Before it, the minimum Type A threshold was \$750,000 and the 3% rate began above \$25 million, so older study materials show those figures.
 
+Over the first three tiers, the threshold stays flat, climbs with the total, and goes flat again. An auditee that expends \$80 million, for example, is on the way up, and its threshold is 3% × \$80,000,000 = \$2,400,000.
+
+```drawing
+# The Type A threshold in the first three tiers
+text: A line chart. Across is the total of federal awards expended, and up is the Type A threshold. The threshold is $1 million up to a total of $34 million, then 3% of the total up to $100 million, and then $3 million. At a total of $80 million, it is $2.4 million.
+slide: aud/15.7/line/2
+chart h=520 x=0..140 y=0..4:1 $ xt="34 $34, 80 $80, 100 $100"
+- line green 1,1 34,1 at=5,1.5 ;; $1 million
+- line green 34,1.02 100,3 at=36,2.6 ;; 3% of the total
+- line green 100,3 140,3 at=108,3.5 ;; $3 million
+- dot dark 80,2.4 at=84,1.8 ;; $80 million in all: $2.4 million
+small Across: federal awards expended in the year. Up: the threshold. Both are in millions.
+[phone]
+chart h=560 x=0..140 y=0..4:1 $ xt="34 $34, 100 $100"
+- line green 1,1 34,1 34,1.02 100,3 140,3
+- arrow 34,2.45 58,1.8 over=1 ;; 3% of the total
+- note 1,1.3 ;; $1 million
+- note 96,3.2 ;; $3 million
+- note 76,1.75 ;; At $80 million:
+- dot dark 80,2.4 at=76,1.48 ;; $2.4 million
+small Across: federal awards expended in the year. Up: the threshold. Both are in millions.
+```
+
 <MultipleChoice id="MCQ-AUD-01218">
 
 Polar University, a state university, expends \$60 million of federal awards across 30 programs in the current fiscal year, to which the current Uniform Guidance applies. Its largest program expends \$12 million, and it qualifies as a low-risk auditee. What is the Type A threshold for its single audit?
@@ -266,6 +339,8 @@ Some federal programs are so closely related that they share common compliance r
 A cluster counts as **one program** when the auditor determines major programs. The auditor adds up the expenditures of all the programs in the cluster to classify it as Type A or Type B, and a cluster selected as a major program is audited as one major program. R&D awards form a single cluster even when they come from several federal agencies.
 
 **Example:** Polar University, a state university, expends \$9,000,000 of federal awards, so its Type A threshold is \$1,000,000. Its three student aid programs expend \$600,000, \$500,000, and \$300,000. Taken one at a time, each would be Type B; as the SFA cluster, they total \$1,400,000, and the cluster is a single Type A program.
+
+MIT shows how far one cluster can reach. In the year ended June 30, 2025, it spent about \$2.1 billion of federal money, so its Type A threshold was about \$6.4 million, or 0.3% of the total. About 98% of the money, by our arithmetic, went to research, in hundreds of grants, and all of them together counted as one program. Its auditor's [single audit report](https://vpf.mit.edu/sites/default/files/downloads/AuditReport/2025_mit_uniform_guidance_report.pdf) names that one major program and no other, and it covered far more than the 20% that Step 4, below, asks of a low-risk auditee such as MIT.
 
 <MultipleChoice id="MCQ-AUD-01219">
 
@@ -360,6 +435,54 @@ Grizzly Foundation expends \$20 million of federal awards across 10 programs, an
 4. The two high-risk Type A programs and the high-risk Type B program total \$6.5 million, or 32.5% of \$20 million. That falls short of the 40% coverage required for an auditee that is not low risk (\$8 million). The auditor adds one low-risk Type A program of \$2 million, bringing coverage to \$8.5 million, or 42.5%.
 
 The auditor therefore audits four major programs.
+
+```drawing
+# From ten programs to four major programs
+text: Grizzly Foundation's 10 programs, $20 million in all, split in two. Of the 6 Type A programs, $18 million, 2 are not low risk, so both are tested, and 4 are low risk, of which 1 is added for coverage. Of the 4 Type B programs, $2 million, 1 is high risk, so it is tested, and the other 3 are not.
+slide: aud/15.7/cover/3
+tree
+- 10 programs ;; $20 million
+  - 6 Type A ;; $18 million
+    - 2 not low risk ;; Both tested
+    - 4 low risk ;; __1 added__ for coverage
+  - 4 Type B ;; $2 million
+    - 1 high risk ;; Tested
+    - 3 others ;; Not tested
+[phone]
+tree
+- 10 programs ;; $20 million
+  - 6 Type A ;; $18 million
+    - 2 not low risk ;; Both tested
+    - 4 low risk ;; __1 added__
+  - 4 Type B ;; $2 million
+    - 1 high risk ;; Tested
+    - 3 others ;; Not tested
+```
+
+The fourth one is there for its size alone. A low-risk program would not have to be tested, but the first three stop short of 40%.
+
+```drawing
+# One more program gets the coverage past 40%
+text: Two bars of the $20 million of federal awards, with a line at 40%, or $8 million. The three major programs from Steps 2 and 3 cover $6.5 million, or 32.5%, short of the line. With a low-risk Type A program of $2 million, the four cover $8.5 million, or 42.5%, past the line.
+slide: aud/15.7/cover
+stack max=20 Three major programs
+- green 6.5 $6.5 million ;; 32.5% covered
+- gray 13.5 The other seven
+- (mark) 8 40%, or $8 million
+stack max=20 Four major programs
+- green 8.5 $8.5 million ;; 42.5% covered
+- gray 11.5 The other six
+- (mark) 8 40%, or $8 million
+[phone]
+stack max=20 Three tested
+- green 6.5 $6.5 million ;; 32.5% covered
+- gray 13.5 The other seven
+- (mark) 8 40%
+stack max=20 Four tested
+- green 8.5 $8.5 million ;; 42.5% covered
+- gray 11.5 The other six
+- (mark) 8 40%
+```
 
 <MultipleChoice id="MCQ-AUD-01222">
 
@@ -496,6 +619,8 @@ A single audit produces these auditor's reports:
 | **Report on compliance for each major program** | An opinion for each major program: unmodified, qualified, adverse, or disclaimer |
 | **Report on internal control over compliance** (usually combined with the major program report) | Scope of testing and any significant deficiencies or material weaknesses; no opinion |
 
+Two of the four are about the financial statements, and two are about the major programs. In each pair, one report gives an opinion, and the other does not.
+
 <MultipleChoice id="MCQ-AUD-01226">
 
 Bear County, a county, has a single audit. The auditor issues an unmodified opinion on the financial statements, with an in-relation-to opinion on the SEFA, and finds one significant deficiency in internal control over compliance for a major program. Which of the following also expresses an opinion?
@@ -525,6 +650,25 @@ When the opinion on a program is modified, the type follows the same logic as an
 | Inability to obtain sufficient appropriate evidence | Qualified opinion | Disclaimer of opinion |
 
 **Example:** Grizzly County expends \$30,000,000 of federal awards, and materiality for its financial statements is \$2,500,000. In a \$600,000 major program, the auditor finds \$75,000 of costs charged after the period of performance ended, noncompliance that is material to that program but not pervasive. That program receives a qualified opinion, the county's other major programs keep their unmodified opinions, and the opinion on the financial statements is unaffected. The noncompliance is also reported as a federal award finding, with the \$75,000 as questioned costs.
+
+```drawing
+# $75,000 is small for the county and large for the program
+text: The same $75,000 of questioned costs against two amounts. Next to the $2,500,000 of materiality for Grizzly County's financial statements, it is 3%. Next to the $600,000 that the major program expended, it is 12.5%, and the auditor judges it material to that program.
+slide: aud/15.8/material
+svg h=338
+<g><text x="0" y="36">Materiality for the statements: $2,500,000</text><text x="1680" y="36" text-anchor="end" font-weight="500">$75,000 is 3%</text></g>
+<g><bar x="0" y="66" width="44" class="green" /><bar x="56" y="66" width="1624" class="gray" /></g>
+<g><text x="0" y="232">The major program: $600,000</text><text x="1680" y="232" text-anchor="end" font-weight="500">$75,000 is 12.5%</text></g>
+<g><bar x="0" y="262" width="204" class="green" /><bar x="216" y="262" width="1464" class="gray" /></g>
+[phone]
+svg h=434
+<g><text x="0" y="36">Materiality for the statements: $2,500,000</text><text x="0" y="84" font-weight="500">$75,000 is 3%</text></g>
+<g><bar x="0" y="114" width="17" class="green" /><bar x="29" y="114" width="731" class="gray" /></g>
+<g><text x="0" y="280">The major program: $600,000</text><text x="0" y="328" font-weight="500">$75,000 is 12.5%</text></g>
+<g><bar x="0" y="358" width="89" class="green" /><bar x="101" y="358" width="659" class="gray" /></g>
+```
+
+Mississippi's [single audit for fiscal year 2019](https://www.osa.ms.gov/sites/default/files/2024-08/19sar.pdf) shows how far apart the two halves can be. The state auditor [questioned about \$94 million](https://www.osa.ms.gov/sites/default/files/2024-08/19sHuman%2520Services%2C%2520Department%2520of.pdf) of federal money for poor families that the state's Department of Human Services had passed to two nonprofit groups, over several years. Some of it was tied to particular payments, and the rest was questioned because the groups' records could not be relied on. The opinion on compliance for the welfare program was adverse, and the opinion on the state's financial statements was unmodified.
 
 <MultipleChoice id="MCQ-AUD-01227">
 
@@ -570,7 +714,32 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 
 **Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. The federal award findings must include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance related to a major program, known questioned costs whenever known or likely questioned costs exceed **\$25,000** for a type of compliance requirement in a major program, and known or likely fraud affecting a federal award. Each finding presents the federal program and award, the **criteria**, the **condition**, the **cause**, the **effect**, any **questioned costs**, whether it repeats a prior finding, a **recommendation**, and the views of responsible officials.
 
+The \$25,000 test looks at likely questioned costs as well as known ones. Suppose that Bruin Community Foundation's after-school program expends \$600,000 and is a major program. The auditor tests \$150,000 of that, one-fourth, and finds \$9,000 of costs that break the allowable costs requirement. If the rest is like the part tested, the likely questioned costs for the whole program are \$9,000 × 4 = \$36,000. That is over \$25,000, so the auditor reports a finding with the known questioned costs, \$9,000.
+
+```drawing
+# The likely amount is what gets past $25,000
+text: Two bars. The auditor tested $150,000 of the after-school program's $600,000, or one-fourth. That fourth had $9,000 of known questioned costs. The other three-fourths would have $27,000 at the same rate, for likely questioned costs of $36,000, which is over the $25,000 line.
+slide: aud/15.8/likely/2
+stack max=600000 The program expended $600,000
+- green 150000 $150,000 ;; Tested
+- gray 450000 $450,000 ;; Not tested
+stack max=36000 Likely questioned costs are $36,000
+- green 9000 $9,000 ;; Known
+- (hatch) 27000 $27,000 ;; Estimated for the rest
+- (mark) 25000 The test: $25,000
+[phone]
+stack max=600000 The program expended $600,000
+- green 150000 $150,000 ;; Tested
+- gray 450000 $450,000 ;; Not tested
+stack max=36000 Likely: $36,000
+- green 9000 $9,000 ;; Known
+- (hatch) 27000 $27,000 ;; Estimated for the rest
+- (mark) 25000 The test: $25,000
+```
+
 **Example:** Sloth County, a local government, receives a qualified compliance opinion on its federal transit grant because \$85,000 of travel costs were not allowable. The finding gives the program and Assistance Listing Number, the condition (unallowable travel charged to the grant), the criteria (the grant agreement and the federal cost principles), the cause and effect, the \$85,000 of questioned costs, and a recommendation.
+
+A finding does not need a dollar amount. For the year ended August 31, 2024, Stanford's auditor picked 25 students with federal grants. For 4 of them, the university had not reported a code to the government that says whether the student's application had been checked. The [report](https://doresearch.stanford.edu/sites/default/files/2025-05/Stanford%20Uniform%20Guidance%20Report_FY2024_2025-05-29-FINAL.pdf) gives the criteria, condition, cause, and effect, and next to "Questioned Costs" it says "None noted." The opinion on compliance was still unmodified. Stanford wrote a plan to fix the problem, and the [next year's report](https://doresearch.stanford.edu/sites/default/files/2026-05/Stanford%20University%20FY25%20Uniform%20Guidance%20Report_FINAL_2026-MAY-15.pdf) lists the finding as closed.
 
 <MultipleChoice id="MCQ-AUD-01229">
 
@@ -618,6 +787,17 @@ The submission is due by the **earlier of**:
 - **Nine months** after the end of the audit period
 
 **Example:** Sloth County's fiscal year ends June 30, and it receives the auditor's reports on October 15. The package is due November 14 (30 days after receipt), which is earlier than the nine-month deadline of March 31.
+
+```drawing
+# Sloth County's package is due on the earlier date
+text: A timeline. Sloth County's fiscal year ends on June 30, and it receives the auditor's reports on October 15. Thirty days later is November 14, and nine months after year-end is March 31. The earlier date counts, so the package is due on November 14.
+slide: aud/15.8/filing/2
+timeline 0..9.5 pad=60
+- 0.2 w=300 June 30 ;; The fiscal year ends
+- 3.7 w=460 October 15 ;; The county gets the reports
+- 4.7 ^ w=320 __November 14__ ;; 30 days later
+- 9.2 w=320 March 31 ;; Nine months after year-end
+```
 
 Late submission keeps an auditee from qualifying as low risk and can lead federal agencies to impose sanctions, such as withholding payments. The auditor, for its part, keeps the audit documentation for at least **three years** after the date of the auditor's reports, longer if a federal agency or pass-through entity asks in writing.
 

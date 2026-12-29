@@ -33,7 +33,22 @@ The AICPA blueprint divides AUD's content into four areas:
 | III. Performing Further Procedures and Obtaining Evidence | 30-40% |
 | IV. Forming Conclusions and Reporting | 10-20% |
 
+Taken at the middle of each range, assessing risk and gathering evidence are about two thirds of the exam:
+
+```drawing
+# Risk and evidence are about two thirds of AUD
+text: A bar of the four areas of AUD, each at the middle of its range in the 2027 blueprint. Ethics is 20%, risk 30%, evidence 35%, and reporting 15%, so risk and evidence together are 65%.
+slide: aud/0.1/areas/3
+stack max=100 The middle of each range in the 2027 blueprint
+- gray 20 20% ;; Ethics and // general principles
+- green 30 30% ;; Assessing risk
+- green 35 35% ;; Gathering evidence
+- gray 15 15% ;; Reporting
+```
+
 The blueprint also sets how much of the exam tests each skill level: Remembering and Understanding 30-40%, Application 30-40%, Analysis 15-25%, and Evaluation 5-15%. In practice, that means you need to know the rules, but most of your points come from applying them to a fact pattern. Questions tell you whether the entity is an issuer or a nonissuer and which kind of engagement is involved ("an audit of an issuer," "a review engagement," "a compilation engagement"), so read those words first.
+
+About half of all attempts at AUD succeed. In 2025, 48% of the AUD exams taken were passed, compared with 42% for FAR and 63% for REG, according to the [AICPA's pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates). Those are shares of exams, retakes included, not of people, and they come from before the 2027 blueprint. A passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
 
 ### What the 2027 Blueprint Changes {/* #what-the-2027-blueprint-changes */}
 
@@ -61,6 +76,26 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 ## How This Section Is Organized {/* #how-this-section-is-organized */}
 
 The pages follow the order of an actual engagement, which is also the order of the blueprint.
+
+```drawing
+# The chapters follow one audit, from start to finish
+text: Five stops in order. Ethics asks whether the auditor may take the client. Risk asks where the statements could be wrong. Evidence finds out whether they are. The report tells the readers. Reviews, attestation, and government audits come last.
+slide: aud/0.1/order
+svg h=410
+<trail y="230" stops="p1 170, p2 505, p3 840, p4 1175, p5 1510" />
+<g><picture name="shield" x="170" y="190" width="200" height="190" /><text x="170" y="306" text-anchor="middle" font-weight="500">Ethics</text><text class="ax" x="170" y="356" text-anchor="middle">May we take</text><text class="ax" x="170" y="400" text-anchor="middle">this client?</text></g>
+<g><picture name="search" x="505" y="190" width="200" height="190" /><text x="505" y="306" text-anchor="middle" font-weight="500">Risk</text><text class="ax" x="505" y="356" text-anchor="middle">Where could the</text><text class="ax" x="505" y="400" text-anchor="middle">numbers be wrong?</text></g>
+<g><picture name="tent-count" x="840" y="190" width="210" height="190" /><text x="840" y="306" text-anchor="middle" font-weight="500">Evidence</text><text class="ax" x="840" y="356" text-anchor="middle">Are they</text><text class="ax" x="840" y="400" text-anchor="middle">wrong?</text></g>
+<g><picture name="report" x="1175" y="190" width="200" height="190" /><text x="1175" y="306" text-anchor="middle" font-weight="500">The report</text><text class="ax" x="1175" y="356" text-anchor="middle">What do we</text><text class="ax" x="1175" y="400" text-anchor="middle">tell the readers?</text></g>
+<g><picture name="three-folders" x="1510" y="190" width="200" height="190" /><text x="1510" y="306" text-anchor="middle" font-weight="500">Other engagements</text><text class="ax" x="1510" y="356" text-anchor="middle">Reviews, attestation,</text><text class="ax" x="1510" y="400" text-anchor="middle">government audits</text></g>
+[phone]
+svg h=960
+<g><picture name="shield" x="100" y="170" width="180" height="165" /><text x="226" y="88" font-weight="500">Ethics</text><text class="ax" x="226" y="136">May we take this client?</text></g>
+<g><picture name="search" x="100" y="362" width="180" height="165" /><text x="226" y="280" font-weight="500">Risk</text><text class="ax" x="226" y="328">What could be wrong?</text></g>
+<g><picture name="tent-count" x="100" y="554" width="180" height="165" /><text x="226" y="472" font-weight="500">Evidence</text><text class="ax" x="226" y="520">Is it wrong?</text></g>
+<g><picture name="report" x="100" y="746" width="180" height="165" /><text x="226" y="664" font-weight="500">The report</text><text class="ax" x="226" y="712">What do we tell the readers?</text></g>
+<g><picture name="three-folders" x="100" y="938" width="180" height="165" /><text x="226" y="856" font-weight="500">Other engagements</text><text class="ax" x="226" y="904">Reviews, attestation, government</text></g>
+```
 
 **Ethics, Professional Responsibilities, and General Principles** (Area I) starts with the AICPA Code of Professional Conduct and its independence rules, then the stricter SEC, PCAOB, GAO, and Department of Labor rules. It continues with professional skepticism, the types of engagements, engagement acceptance and terms, documentation, communications with management and those charged with governance, and quality management at the firm and engagement level.
 

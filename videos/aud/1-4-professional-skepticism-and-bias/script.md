@@ -188,8 +188,8 @@ buckets h=190
 --- @ov
 # And two that __@ti3=yellow make you stop__
 buckets h=190
-- @ov1 ![customer-lunch] __@ov1b* Overconfidence__
-  - @ov2 "I have known this client // for five years"
+- @ov1 ![careless] __@ov1b* Overconfidence__
+  - @ov2 "I know this client, // so nothing has changed"
   - @ov3 You are __@ov3b=yellow too sure__ of yourself
 - @au1 ![exhibits] __@au1b* Automation__
   - @au2 "The software matched it"
@@ -205,7 +205,7 @@ list
 big @ai3 How do I know that this is // __@ai4 complete and accurate__?
 ```
 
-So why would a smart person stop asking? Because the easy answer always sounds like a good reason. [b1] "Two of the three papers [ti1] agree." That's called confirmation bias. [b2] You see what agrees [b2b] with what you already think, [b3] and you [b3b] explain away the rest. [an] Two more [ti2] sound good, too. [an1] "Sales are close to last year's, [an2] so they're fine." That's [an1b] anchoring. [an3] You started from [an3b] last year's number, and you never got far from it. [av1] "The big fraud in the news [av2] was about cash, so let's look at cash." That's [av1b] availability. [av3] You look for [av3b] what you just heard about. [ov] Now two that [ti3] make you stop looking. [ov1] "I've known this client [ov2] for five years." That's [ov1b] overconfidence. [ov3] You're [ov3b] too sure that you already know the answer. [au1] And, "the software [au2] matched it." That's [au1b] automation bias. [au3] You [au3b] trust the screen. [ai] But what did the software really do? [ai1] It compared the invoice with the shipping record, [ai1b] and Polar wrote both of them. [ai2] It never saw [ai2b] [ai2c] the trucker's bill. [ti4] So for a report from any system, or from an AI tool, ask the same question. [ai3] How do I know that this is [ai4] complete and accurate?
+So why would a smart person stop asking? Because the easy answer always sounds like a good reason. [b1] "Two of the three papers [ti1] agree." That's called confirmation bias. [b2] You see what agrees [b2b] with what you already think, [b3] and you [b3b] explain away the rest. [an] Two more [ti2] sound good, too. [an1] "Sales are close to last year's, [an2] so they're fine." That's [an1b] anchoring. [an3] You started from [an3b] last year's number, and you never got far from it. [av1] "The big fraud in the news [av2] was about cash, so let's look at cash." That's [av1b] availability. [av3] You look for [av3b] what you just heard about. [ov] Now two that [ti3] make you stop looking. [ov1] "I know this client, [ov2] so nothing has changed." That's [ov1b] overconfidence. [ov3] You're [ov3b] too sure that you already know the answer. [au1] And, "the software [au2] matched it." That's [au1b] automation bias. [au3] You [au3b] trust the screen. [ai] But what did the software really do? [ai1] It compared the invoice with the shipping record, [ai1b] and Polar wrote both of them. [ai2] It never saw [ai2b] [ai2c] the trucker's bill. [ti4] So for a report from any system, or from an AI tool, ask the same question. [ai3] How do I know that this is [ai4] complete and accurate?
 
 ## Don't just try harder (help)
 

@@ -80,11 +80,54 @@ The blueprint expects candidates to understand a few basic economic ideas and to
 
 **Supply and demand.** The market price of a product settles where the quantity buyers want equals the quantity sellers offer. When demand falls (the demand curve shifts left), prices and quantities fall. For the auditor, falling demand raises questions about inventory obsolescence and write-downs to net realizable value, and about whether long-lived assets are impaired.
 
+Suppose that campers buy 10,000 tents a year at \$200 each, and then fewer people go camping:
+
+```drawing
+# Demand falls, and so do the price and the quantity
+text: A supply line rises and a demand line falls, and they cross at $200 and 10,000 tents. When demand falls, the demand line shifts left, and the new crossing is at $190 and 9,000 tents.
+slide: aud/4.2/shift
+chart h=560 x=5..13 y=160..240:20 $ xt="6 6, 8 8, 10 10, 12.3 Thousands of tents"
+- line gray 7,170 13,230 ;; Supply
+- line dark 6,240 13,170 ;; Demand
+- dot dark 10,200 at=10.5,200 ;; $200, 10,000 tents
+- line green 5,230 12,160 ;; Lower demand
+- dot green 9,190 at=6.6,190 ;; $190, 9,000 tents
+[phone]
+svg h=620
+<path class="gr" d="M0 554H800" /><text class="ax" x="0" y="40">Price</text><text class="ax" x="800" y="606" text-anchor="end">Tents</text>
+<path d="M150 470L620 90" fill="none" stroke="var(--quiet)" stroke-width="7" stroke-linecap="round" /><text x="800" y="86" text-anchor="end">Supply</text>
+<path d="M150 90L620 470" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" /><text x="800" y="484" text-anchor="end">Demand</text>
+<path d="M10 100L470 472" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" />
+<circle cx="385" cy="280" r="13" fill="var(--text)" /><text x="430" y="292">$200, 10,000 tents</text>
+<circle cx="309" cy="342" r="13" fill="var(--green)" />
+<text x="0" y="334">$190,</text><text x="0" y="384">9,000 tents</text>
+<text x="470" y="524" text-anchor="middle" fill="var(--green-text)" font-weight="500">Lower demand</text>
+```
+
 **Elasticity.** The **price elasticity of demand** measures how strongly the quantity demanded responds to a price change:
 
 $$\text{Price elasticity of demand} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}$$
 
 Demand is **elastic** when the absolute value is greater than 1 (buyers respond strongly) and **inelastic** when it is less than 1. If a 10% price increase causes a 20% drop in units sold, elasticity is 2, and revenue falls by 12% (1.10 × 0.80 = 0.88). An auditor evaluating a forecast that assumes higher prices with no loss of volume should ask whether that is plausible for an elastic product.
+
+Suppose that demand for tents has an elasticity of 2, and that Bear Co. sold 10,000 of them at \$200 last year. Its management forecasts the same number at \$220:
+
+```drawing
+# The forecast assumes that no buyer leaves
+text: Three columns of tent sales. Last year, 10,000 tents at $200 brought in $2,000,000. Management forecasts 10,000 tents at $220, or $2,200,000. With an elasticity of 2, the auditor expects 8,000 tents at $220, or $1,760,000, which is 12% less than last year.
+slide: aud/4.2/forecast/2
+columns h=420 $ lines=2
+- gray Last year // 10,000 at $200 | 2000000
+- gray The forecast // 10,000 at $220 | 2200000
+- green The auditor // 8,000 at $220 | 1760000
+[phone]
+columns h=420 $ lines=3
+- gray Last year // 10,000 // at $200 | 2000000
+- gray Forecast // 10,000 // at $220 | 2200000
+- green Auditor // 8,000 // at $220 | 1760000
+```
+
+Real products sit far apart on this scale. In 2014, when the price of gasoline fell 28% in less than six months, the [U.S. Energy Information Administration](https://www.eia.gov/todayinenergy/detail.php?id=19191) told readers not to expect much more driving. It put the short-term elasticity of gasoline at only 0.02 to 0.04, in absolute value. At that rate, it takes a 25% to 50% fall in the price to raise driving by 1%. Air travel for vacations is elastic, according to the same article: a price that is 10% higher cuts it by more than 10%.
 
 **Profit maximization.** A firm maximizes profit by producing up to the point where **marginal revenue** (the revenue from one more unit) equals **marginal cost** (the cost of one more unit). Production beyond that point adds more cost than revenue.
 
@@ -143,6 +186,24 @@ The blueprint refers to elasticity measures in the plural. Besides price elastic
 $$\text{Income elasticity of demand} = \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in income}}$$
 
 It is positive for **normal goods**, which people buy more of as their income rises, and greater than 1 for luxuries, whose sales swing more than income does. It is negative for **inferior goods**, which people buy less of as their income rises, such as store-brand groceries.
+
+The recession of 2008 and 2009 shows how far apart two companies can be. Winnebago makes motor homes, which people buy when they have money to spare. Its revenue fell 76% from fiscal 2007 to fiscal 2009 ([Form 10-K for fiscal 2009](https://www.sec.gov/Archives/edgar/data/0000107687/000089710109002143/wgo094796_10k.htm)):
+
+```drawing
+# Winnebago's revenue fell 76% in two years
+text: Three columns of Winnebago's revenue by fiscal year: $870 million in 2007, $604 million in 2008, and $212 million in 2009.
+slide: aud/4.2/hook/3
+[left 34]
+image motor-home 1:1 w=400
+[right]
+columns h=380 max=1000 lines=1
+- (legend) green Millions of dollars, by fiscal year
+- 2007 | 870
+- 2008 | 604
+- 2009 | 212
+```
+
+Dollar Tree sells household basics at low prices. In its [fiscal 2009](https://corporate.dollartree.com/_assets/_f62ce33f0e49f98e68424b06444b5b94/dollartreeinfo/db/893/7741/annual_report/2dbd075a-ade5-4e06-9cfa-d66575cb083a.pdf), sales at its existing stores rose 7.2%, and it wrote of "increases in the demand for basic, consumable products". So one economy brought two companies different risks. At Winnebago, they were in unsold inventory and a plant being closed. At Dollar Tree, they were those of fast growth.
 
 **Cross-price elasticity of demand** measures how the quantity demanded of one product responds to a change in the price of another:
 
@@ -230,6 +291,8 @@ For issuers, part of the understanding is the entity's responsibilities under th
 | **406** | The company discloses whether it has a code of ethics for its senior financial officers, and if not, why not |
 | **407** | The company discloses whether its audit committee includes at least one financial expert, and if not, why not |
 
+An honest report on weak controls is not enough: the company has to fix them. In January 2019, the SEC [charged four companies](https://www.sec.gov/news/press-release/2019-6) for reporting material weaknesses in their internal control year after year without fixing them. Grupo Simec had done so for 10 years in a row, and Lifeway Foods for 9. An SEC official said, "Disclosure of material weaknesses is not enough without meaningful remediation." All four settled without admitting or denying the SEC's findings.
+
 The provisions that govern auditors themselves, such as the prohibited nonaudit services, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
 
 <MultipleChoice id="MCQ-AUD-00204">
@@ -272,7 +335,34 @@ An entity's objectives and strategies bring **business risks**: conditions, even
 
 Some have an immediate effect on the statements. A shrinking customer base, for example, raises the risk that receivables will not be collected, so the allowance for credit losses may be understated. Others have a longer-term effect: the same shrinking customer base, combined with a weak economy, may eventually raise substantial doubt about the entity's ability to continue as a going concern. Still others, such as the chance that a key engineer will retire in a few years, may matter a great deal to the business without creating any risk of misstatement in this year's statements.
 
+```drawing
+# Only some business risks reach the statements
+text: A large circle of business risks with a smaller circle inside it, the risks of material misstatement. A shrinking customer base is in the smaller circle, because it affects the allowance for credit losses. A key engineer who will retire in a few years is in the large circle only.
+slide: aud/4.3/kinds/2
+svg h=574
+<circle cx="300" cy="280" r="272" fill="var(--track)" />
+<circle cx="350" cy="345" r="128" fill="var(--tint)" stroke="var(--green)" stroke-width="5" />
+<path d="M530 130H690" stroke="var(--quiet)" stroke-width="3" /><circle cx="530" cy="130" r="7" fill="var(--quiet)" />
+<text x="720" y="126" font-weight="500">Business risks</text><text class="ax" x="720" y="176">They could keep the entity from its goals</text>
+<path d="M440 300H690" stroke="var(--quiet)" stroke-width="3" /><circle cx="440" cy="300" r="7" fill="var(--quiet)" />
+<text x="720" y="296" font-weight="500">Risks of material misstatement</text><text class="ax" x="720" y="346">They could make the statements wrong</text>
+<g><path d="M350 390L400 420H690" fill="none" stroke="var(--quiet)" stroke-width="3" /><circle cx="350" cy="390" r="12" fill="var(--green)" /><text x="720" y="433">Inside: a shrinking customer base</text></g>
+<g><path d="M250 510H690" fill="none" stroke="var(--quiet)" stroke-width="3" /><circle cx="250" cy="510" r="12" fill="var(--text)" /><text x="720" y="523">Outside: a key engineer who will retire</text></g>
+[phone]
+svg h=880
+<circle cx="380" cy="280" r="272" fill="var(--track)" />
+<circle cx="380" cy="355" r="178" fill="var(--tint)" stroke="var(--green)" stroke-width="5" />
+<text x="380" y="130" text-anchor="middle" font-weight="500">Business risks</text>
+<text x="380" y="330" text-anchor="middle" font-weight="500">Risks of material</text><text x="380" y="378" text-anchor="middle" font-weight="500">misstatement</text>
+<circle cx="380" cy="430" r="12" fill="var(--green)" />
+<circle cx="172" cy="220" r="12" fill="var(--text)" />
+<g><circle cx="20" cy="630" r="12" fill="var(--green)" /><text x="60" y="643">Inside: a shrinking customer base</text><text class="ax" x="60" y="693">The allowance may be too low</text></g>
+<g><circle cx="20" cy="780" r="12" fill="var(--text)" /><text x="60" y="793">Outside: a key engineer will retire</text><text class="ax" x="60" y="843">No effect on this year's statements</text></g>
+```
+
 **Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
+
+Peloton, which sells exercise bikes, shows a business risk on its way into the statements. In the year ended June 30, 2022, its revenue fell 11%, but its inventory rose 18%, to about \$1.1 billion. The company added \$222 million to its inventory reserves for "excess inventory we do not expect to sell above cost" ([Form 10-K](https://www.sec.gov/Archives/edgar/data/1639825/000163982522000117/pton-20220630.htm)). The business risk is that people stop buying bikes. The risk of material misstatement is that the bikes in the warehouse are carried at more than they will bring, which is a matter of valuation. An auditor who follows the business sees it before opening the ledger.
 
 <MultipleChoice id="MCQ-AUD-00206">
 
@@ -298,6 +388,21 @@ AU-C 315 also requires the auditor to understand the **measures used, internally
 The purpose is not to judge how well management runs the business but to see the **pressure** the measures create. People manage what they are measured on, and a target that is hard to reach may push management to improve the business or to misstate the financial statements. A measure can also show unexpected results or trends that the auditor should ask about, such as a division that lands exactly on budget every quarter. Understanding the measures therefore helps the auditor identify risks of material misstatement, including risks due to fraud.
 
 **Example:** Polar Inc.'s loan agreement requires it to keep its ratio of debt to EBITDA below 3.0, and its regional managers earn bonuses for beating quarterly sales budgets. Both measures put pressure on the same numbers: revenue and earnings. The auditor plans more work on revenue cutoff at the end of each quarter and on year-end expense accruals that may be understated.
+
+Suppose that Polar owes \$5,800,000 and reports EBITDA of \$2,000,000. One unrecorded expense of \$100,000 is all that keeps it within the limit:
+
+```drawing
+# One missing expense keeps Polar under the limit
+text: Polar's ratio of debt to EBITDA has to stay below 3.0. With a $100,000 expense left out, $5,800,000 of debt divided by $2,000,000 of EBITDA is 2.9. With the expense recorded, $5,800,000 divided by $1,900,000 is 3.05, which breaks the agreement.
+slide: aud/4.3/loan/2
+[left 30]
+image hidden-bill 1:1 w=400
+[right]
+table If a $100,000 bill is | Left out | Recorded
+- Debt | $5,800,000 | $5,800,000
+- EBITDA | $2,000,000 | $1,900,000
+- (total) Debt ÷ EBITDA | 2.9 | __=yellow 3.05__
+```
 
 <MultipleChoice id="MCQ-AUD-00207">
 
