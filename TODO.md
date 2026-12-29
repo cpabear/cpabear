@@ -42,7 +42,7 @@ The series is about 76 hours of lessons, and the project's owner wants more: 27 
 Left from the first 20 lessons, on December 29, 2026:
 
 - **AUD 6.14 and 6.15** (the risk and control matrix) still need their second read, and 6.15 needs the fixes that `videos/tools/check.py` names. Then `risk-and-control-matrices.md` needs questions and flashcards for whatever the two videos added to it.
-- **28 pictures** for AUD 2.8, 8.10, 8.12, 12.8, 15.2, and 15.4 were sent to OpenAI and have not come back. Each video's `pictures.json` describes them. If they are lost, send them again (`videos/tools/pictures.py send`), pick them, and look at the slides that show them, since the places of the names over people's heads are guesses until then.
+- **16 pictures** for AUD 2.8, 8.10, 8.12, and 12.8 were sent to OpenAI and have not come back. Each video's `pictures.json` describes them. If they are lost, send them again (`videos/tools/pictures.py send`), pick them, and look at the slides that show them, since the places of the names over people's heads are guesses until then.
 
 Then, for the next step:
 
