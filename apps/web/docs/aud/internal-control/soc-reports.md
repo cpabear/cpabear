@@ -24,7 +24,7 @@ ADP, which runs payroll for other companies, shows the size of the problem. In t
 ```drawing
 # Two companies, each with an auditor of its own
 text: Four parties. On the left, Bear Co. is the user entity, and below it is its auditor, the user auditor, who audits Bear's financial statements. On the right, the payroll processor is the service organization, and below it is the CPA it hires, the service auditor, who examines the processor's controls. Bear outsources its payroll to the processor. The service auditor's SOC 1 report goes, by way of the processor, to the user auditor.
-slide: aud/6.10/who/2
+slide: aud/6.13/who/2
 svg h=750 w=1660
 <picture name="office" x="250" y="200" width="230" height="200" /><text x="250" y="250" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="250" y="298" text-anchor="middle">User entity</text>
 <picture name="pay-stubs" x="1410" y="200" width="230" height="200" /><text x="1410" y="250" text-anchor="middle" font-weight="500">Payroll processor</text><text class="ax" x="1410" y="298" text-anchor="middle">Service organization</text>
@@ -271,7 +271,7 @@ Amazon Web Services, which runs other companies' systems, shows how the pieces f
 ```drawing
 # The report ends three months before Panda's year does
 text: Two bars. Panda's year runs from January 1 to December 31, Year 2. The processor's SOC 1 Type 2 report covers October 1, Year 1, to September 30, Year 2. The last three months of Panda's year are the gap, with a bridge letter and the auditor's own test of Panda's monthly review.
-slide: aud/6.10/gap
+slide: aud/6.13/gap
 svg h=480 w=1640
 <text x="328" y="36" font-weight="500">Panda's year</text><bar x="328" y="60" width="1312" class="gray" /><text class="ax" x="328" y="184">January 1, Year 2</text><text class="ax" x="1640" y="184" text-anchor="end">December 31, Year 2</text>
 <text x="0" y="276" font-weight="500">The SOC 1 Type 2 report</text><bar x="0" y="300" width="1304" class="green" /><text class="ax" x="0" y="424">October 1, Year 1</text><text class="ax" x="1304" y="424" text-anchor="end">September 30, Year 2</text>
@@ -332,7 +332,7 @@ The user auditor cannot stop at the opinion. Its question is narrower than the s
 ```drawing
 # The opinion is clean, and one month is still a problem
 text: The custodian's SOC 1 Type 2 report has an unmodified opinion. Of 40 trades sampled, 3 had no review of the trade confirmation, all in the same month. The service auditor asks whether the control objective was achieved, and the answer is yes. Kodiak's auditor asks whether it can rely on this review, and the answer is not for that month.
-slide: aud/6.10/tests
+slide: aud/6.13/tests
 [left 46]
 doc SOC 1 Type 2 report ;; Review of trade confirmations
 - Opinion | Unmodified
@@ -381,7 +381,7 @@ If Kodiak Partners does not perform these controls, the control objectives in th
 ```drawing
 # The objective rests on both sides
 text: One control objective stands on two supports. On the left are the custodian's controls, which the service auditor tests. On the right are Kodiak's own controls, the CUECs, which are not tested in the report. Kodiak's auditor tests them if it plans to rely on them.
-slide: aud/6.10/half
+slide: aud/6.13/half
 svg h=480 w=1640
 <rect x="0" y="0" width="1640" height="110" fill="var(--tint)" /><text x="820" y="68" text-anchor="middle" font-weight="500">The control objective is achieved</text>
 <rect x="0" y="122" width="810" height="340" fill="var(--track)" /><rect x="830" y="122" width="810" height="340" fill="var(--track)" />
@@ -430,7 +430,7 @@ Under the carve-out method, the description also identifies **complementary subs
 ```drawing
 # What the administrator's report covers
 text: The same two companies twice, with a dashed line around what the benefits administrator's SOC 1 report covers. The administrator is the service organization, and the claims processor is the subservice organization. Under the inclusive method, the line goes around both. Under the carve-out method, which Honey's administrator uses, it goes around the administrator alone, so Honey's auditor may need evidence about the claims processor from somewhere else.
-slide: aud/6.10/half/3
+slide: aud/6.13/half/3
 svg h=510 w=1660
 <text x="0" y="36" font-weight="500">Inclusive method</text><text x="880" y="36" font-weight="500">Carve-out method</text>
 <rect x="4" y="66" width="772" height="300" rx="14" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" />
@@ -508,7 +508,7 @@ The user auditor should **not refer** to the work of the service auditor in a re
 ```drawing
 # Three answers lead Panda's auditor to a qualified opinion
 text: Three questions in order. Is there a suitable SOC 1 report? If yes, use it. For Panda, no. Is there enough evidence from another source? If yes, use that. For Panda, no, which is a scope limitation. Are the possible effects pervasive as well as material? For Panda, no, so the opinion is qualified. If they were pervasive, it would be a disclaimer of opinion.
-slide: aud/6.10/none/2
+slide: aud/6.13/none/2
 fork
 - Is there a suitable // SOC 1 report? | Yes > Use the report
 - Is there enough evidence // from another source? | Yes > Use that evidence

@@ -25,7 +25,7 @@ Precision is how close the expectation is likely to be to the correct amount. A 
 ```drawing
 # How close is each expectation likely to be?
 text: Four bars around the right amount. A trend, such as last year's amount, has the widest bar and is the least precise. Then come a ratio, a reasonableness test such as units times price, and a regression, whose narrow bar makes it the most precise.
-slide: aud/8.2/number/3
+slide: aud/8.4/number/3
 svg h=530
 <text x="0" y="44">Trend</text><text x="0" y="86" class="ax">Last year's amount</text><bar x="640" y="16" width="1000" class="gray" />
 <text x="0" y="162">Ratio</text><text x="0" y="204" class="ax">Such as gross margin</text><bar x="780" y="134" width="720" class="gray" />
@@ -67,7 +67,7 @@ Sunbeam, which made blenders, toasters, and grills, reported net earnings of \$1
 ```drawing
 # What grew faster than Sunbeam's sales in 1997?
 text: Growth at Sunbeam in 1997, worked out from its annual report. Sales grew 19%, receivables grew 38%, and inventories grew 58%.
-slide: aud/8.3/hook/2
+slide: aud/8.6/hook/2
 columns h=320 % lines=1
 - gray Sales | 19%
 - green Receivables | 38%
@@ -162,7 +162,7 @@ Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 re
 ```drawing
 # Panda recorded more sales than its plant could make
 text: Units at Panda Industries. The plant can make 100,000 units a year. The recorded revenue implies 115,000 units sold, which is 15,000 more than the plant could have made.
-slide: aud/8.3/months/3
+slide: aud/8.6/months/3
 stack max=115000 The plant can make
 - gray 100000 100,000 units
 stack max=115000 Recorded revenue implies sales of 115,000 units
@@ -281,7 +281,7 @@ How large a difference the auditor can accept depends on how much the procedure 
 ```drawing
 # One difference at Polar, between two thresholds
 text: Three amounts at Polar Inc. The difference is $35,000. It is below the $60,000 threshold for rent, which has a low risk, so the auditor accepts it there. It is above the $20,000 threshold for commissions, which have a higher risk, so the auditor investigates it there.
-slide: aud/8.2/limit/2
+slide: aud/8.4/limit/2
 columns h=320 $ lines=2
 - gray Threshold // for rent | 60000
 - green The // difference | 35000
@@ -356,7 +356,7 @@ Notice that management's explanation did not end the work. The auditor corrobora
 ```drawing
 # Is Sloth's revenue within $40,000 of the expectation?
 text: Sloth's recorded revenue of $1,265,000 against two expectations, each with a threshold of $40,000 either way. The first expectation is $1,200,000, and recorded revenue is $65,000 away, outside the threshold. After the price rise is confirmed and included, the expectation is $1,230,000, and recorded revenue is $35,000 away, inside the threshold.
-slide: aud/8.2/limit
+slide: aud/8.4/limit
 svg h=505
 <text x="1680" y="40" text-anchor="end" font-weight="500">Recorded: $1,265,000</text>
 <text x="0" y="136">First expectation</text>

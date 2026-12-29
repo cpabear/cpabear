@@ -27,7 +27,7 @@ The system has eight components. Two are **processes** that run through everythi
 ```drawing
 # In SQMS 1, two processes run through the other six components
 text: Two of SQMS 1's eight components are processes that run the whole length of the system: risk assessment, and monitoring and remediation. Between them are the other six: governance and leadership, ethical requirements, accepting and keeping clients, engagement performance, resources, and information and communication.
-slide: aud/3.7/parts
+slide: aud/3.8/parts
 svg h=450
 <text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
 <g><icon name="crown" x="140" y="126" size="56" /><text x="140" y="230" text-anchor="middle">Governance<tspan x="140" dy="46">and leadership</tspan></text></g>
@@ -92,7 +92,7 @@ Behind that risk is a quality objective: the people assigned to each engagement 
 ```drawing
 # From an objective to a response under SQMS 1
 text: The objective is that every team has the competence its engagement needs. The risk is that teams on clients with complex Level 3 fair values may lack valuation expertise. The response is to put a member with valuation training on each such team and to consult the firm's specialists.
-slide: aud/3.7/risk
+slide: aud/3.8/risk
 cards
 - :target: Quality objective ;; Every team has the skills its engagement needs
 - :triangle-alert: Quality risk ;; Teams on Level 3 fair values may lack valuation expertise
@@ -146,7 +146,7 @@ Under SQMS 1, a firm's policies must require an engagement quality review when l
 ```drawing
 # When does an engagement need a quality review?
 text: The audit of an issuer, or a review of its interim financial information, always needs one under the PCAOB's AS 1220. Any other engagement needs one under SQMS 1 if law or regulation requires it, or if the firm's own policies call for it. Otherwise none is required.
-slide: aud/3.7/which/2
+slide: aud/3.8/which/2
 flow
 - Is it an issuer's audit or interim review? | Yes > Always ;; AS 1220 (PCAOB)
 - Does law or regulation require one? | Yes > It needs one ;; SQMS 1 (AICPA)
@@ -180,7 +180,7 @@ Suppose that a partner led the audits of Grizzly Industries, an issuer, for Year
 ```drawing
 # The PCAOB's two years before a former lead can review
 text: Five audit years of an issuer. The partner leads the audits of Years 1 and 2, sits out Years 3 and 4 under the PCAOB's AS 1220, and can be the quality reviewer from Year 5. For a nonissuer, SQMS 2 sets no number of years.
-slide: aud/3.7/can/2
+slide: aud/3.8/can/2
 timeline 0..5 pad=0
 - year gray 0..1 Year 1
 - year gray 1..2 Year 2
@@ -507,7 +507,7 @@ The three conclusions mirror the auditor's unmodified, qualified, and adverse op
 ```drawing
 # The three conclusions of SQMS 1's annual evaluation
 text: If no severe deficiency is still open, the system provides reasonable assurance, like an unmodified opinion. If one is open but is not pervasive, the system provides it except for that matter, like a qualified opinion. If it is severe and pervasive, the system does not provide it, like an adverse opinion.
-slide: aud/3.7/yearly/2
+slide: aud/3.8/yearly/2
 flow
 - Is a severe deficiency still open? | No > Reasonable assurance ;; Like an unmodified opinion
 - Is it pervasive too? | No > Reasonable assurance, except for it ;; Like a qualified opinion

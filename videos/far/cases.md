@@ -379,7 +379,7 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - Careful: These are the Bureau's allegations. The judgment of September 2025 says that the trustee and Synapse "neither admit nor deny" them, so say "according to the Consumer Financial Protection Bureau". It was customers' money, not Synapse's own cash, so it is not a bank reconciliation in the chapter's narrow sense. Synapse and a bank blamed each other: take no side. The complaint also tells of hardship to customers: leave that out. The quotation begins in the middle of a sentence.
 - Source: https://files.consumerfinance.gov/f/documents/cfpb_synapse-financial-technologies_complaint_2025-08.pdf and https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf (opened, yes, both)
 
-Parmalat was left out: AUD 8.4 tells that story, and it was not checked again here.
+Parmalat was left out: AUD 8.7 tells that story, and it was not checked again here.
 
 ## 3.3 The allowance for credit losses (CECL)
 

@@ -29,7 +29,7 @@ The **responsible party** is the party responsible for the subject matter, usual
 ```drawing
 # The three parts of Bear's cybersecurity examination
 text: Three parts. The subject matter is Bear's program, its description and its controls. The criteria are the AICPA's published criteria. The responsible party is Bear's management.
-slide: aud/15.3/parts
+slide: aud/15.5/parts
 cards h=230
 - ![servers] Subject matter ;; Bear's program: its // description and controls
 - ![checklist] Criteria ;; What the AICPA // publishes for this
@@ -85,7 +85,7 @@ The assurance ladder mirrors the one for financial statements: an examination is
 ```drawing
 # The same ladder, for statements and for almost anything else
 text: A ladder with three levels of assurance: none, limited, and reasonable. On a nonissuer's financial statements, a preparation and a compilation give none and a review gives limited assurance, all under the SSARSs, and an audit gives reasonable assurance under the SASs. (An issuer's audit follows PCAOB standards.) On other subject matter, under the SSAEs, agreed-upon procedures give none, a review gives limited assurance, and an examination gives reasonable assurance. The SSAEs allow no review of prospective information, internal control, or compliance.
-slide: aud/15.4/hook/2
+slide: aud/15.6/hook/2
 svg h=708
 <text class="ax" x="0" y="262">Assurance</text>
 <path class="gr" d="M0 290H1580" />
@@ -243,7 +243,7 @@ In an **agreed-upon procedures (AUP) engagement** under AT-C 215, the practition
 ```drawing
 # Three parties, when a lender hires the CPA
 text: Three parties in an agreed-upon procedures engagement. The lender is the engaging party and agrees to the procedures. The borrower is the responsible party, and the CPA has to be independent of it. The CPA performs the procedures and reports the findings.
-slide: aud/15.4/who/2
+slide: aud/15.6/who/2
 cards h=230
 - ![bank] The lender ;; Engaging party: agrees // to the procedures
 - ![bamboo-chairs] The borrower ;; Responsible party: the CPA // is __independent of it__
@@ -309,7 +309,7 @@ Because users draw their own conclusions in an AUP engagement, the practitioner 
 ```drawing
 # Kodiak Bank's $100 limit leaves out three differences
 text: The five differences, sorted by the agreed limit of $100. Under it are $40, $60, and $95, which the report leaves out. Over it are $180 and $2,300, which the report lists, and it describes the limit, too.
-slide: aud/15.4/limit/2
+slide: aud/15.6/limit/2
 buckets
 - Under $100: left out
   - $40
@@ -360,7 +360,7 @@ Suppose Grizzly's revenue is \$10 million this year. At 8% a year, the forecast 
 ```drawing
 # Grizzly's forecast, and a "what if"
 text: Two lines of Grizzly's revenue from $10 million this year. The forecast, what Grizzly expects, grows 8% a year to about $12.6 million in Year 3. The projection, if it starts selling abroad, reaches $16 million in Year 3.
-slide: aud/15.3/ahead
+slide: aud/15.5/ahead
 chart h=460 x=0..3 y=0..18:6 $ xt="0 This year, 1 Year 1, 2 Year 2, 3 Year 3"
 - line dark 0,10 1,10.8 2,11.66 3,12.6 at=1.9,8 ;; Forecast: what it expects
 - line green 0,10 1,10.8 2,13.2 3,16 dash=1 at=1.3,15.4 ;; Projection: if it sells abroad
@@ -442,7 +442,7 @@ A compilation of prospective financial information is an SSARS engagement under 
 ```drawing
 # The weakest historical statements set the limit
 text: Two questions about the historical statements of every significant part of the combined company. Were all of them audited? If so, the CPA can examine or review the pro forma information. Were all of them at least reviewed? If so, the CPA can only review it. If not, the CPA can do neither.
-slide: aud/15.3/asif/3
+slide: aud/15.5/asif/3
 flow
 - Were they all // audited? | Yes > Examine or review
 - Were they all // at least reviewed? | Yes > __Review only__ ;; Cub's case

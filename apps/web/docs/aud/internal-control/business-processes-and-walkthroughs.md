@@ -25,7 +25,7 @@ A **business process** is the set of activities that turns an economic event int
 ```drawing
 # Every sale goes through five steps
 text: Five steps in a row. A sale is initiated when the customer places an order, authorized when credit is approved, recorded when an order and an invoice are entered, processed when the system prices and posts it, and reported when it reaches the financial statements.
-slide: aud/6.5/money/2
+slide: aud/6.6/money/2
 svg h=412
 <trail y="236" stops="160, 500, 840, 1180, 1520" />
 <g><picture name="form" x="160" y="196" width="220" height="190" /><text x="160" y="306" text-anchor="middle" font-weight="500">Initiated</text><text x="160" y="354" text-anchor="middle" class="ax">The customer</text><text x="160" y="398" text-anchor="middle" class="ax">places an order</text></g>
@@ -137,7 +137,7 @@ The blueprint asks for the data flows that **directly or indirectly** affect the
 ```drawing
 # Every step relies on data from somewhere else
 text: Four steps of a sale carry data that becomes an amount: the order with its credit check, the invoice, the ledger with the allowance, and the statements and notes. Each one relies on other data, in the same order: the credit limits, the price master file, the receivables aging, and the sales-by-product report.
-slide: aud/6.5/money/3
+slide: aud/6.6/money/3
 svg h=490
 <text x="0" y="34" font-weight="500">Indirect: data that other steps rely on</text>
 <g><path d="M0 86V174A180 16 0 0 0 360 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="180" cy="86" rx="180" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="180" y="154.2" text-anchor="middle">Credit limits</text></g>
@@ -308,7 +308,7 @@ Flowcharts use a few standard symbols: a rounded box for the start or end, a rec
 ```drawing
 # Five shapes, and what each one means
 text: Five flowchart symbols. A rounded box is the start or the end. A rectangle is a step. A diamond is a decision. A parallelogram is a document or other input or output. A cylinder is a file or a database.
-slide: aud/6.5/draw/3
+slide: aud/6.6/draw/3
 svg h=306
 <g><rect x="2" y="18" width="230" height="110" rx="55" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="2" y="206" font-weight="500">Rounded box</text><text x="2" y="254" class="ax">The start</text><text x="2" y="298" class="ax">or the end</text></g>
 <g><rect x="340" y="18" width="230" height="110" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="340" y="206" font-weight="500">Rectangle</text><text x="340" y="254" class="ax">A step</text></g>
@@ -348,7 +348,7 @@ A process diagram of the same purchase gives each department a lane of its own, 
 ```drawing
 # The purchase changes hands three times
 text: Four lanes, one for each department. The requester's requisition goes to purchasing, which issues the purchase order. Receiving counts the goods and writes the receiving report. Accounts payable makes the three-way match and posts the invoice. The three arrows that cross from one lane to the next are hand-offs.
-slide: aud/6.5/forms/2
+slide: aud/6.6/forms/2
 svg h=600
 <text x="0" y="88" font-weight="500">Requester</text>
 <text x="0" y="238" font-weight="500">Purchasing</text>
@@ -441,7 +441,7 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 ```drawing
 # Ask, and then do one of the other three
 text: Four procedures of a walkthrough: inquiry, which asks the person who does the work; observation, which watches it done; inspection, which looks at the record it leaves; and reperformance, which does it again. Inquiry needs at least one of the other three beside it, under AICPA and PCAOB standards alike.
-slide: aud/6.6/why/3
+slide: aud/6.7/why/3
 cards h=220
 - ![phonecall] Inquiry ;; Ask the person who does it
 - ![typing] Observation ;; Watch them do it
@@ -538,7 +538,7 @@ A walkthrough can confirm the auditor's understanding of the flow, show what cou
 ```drawing
 # One day in October says nothing about March
 text: A timeline of the year under audit. The auditor sees the review performed on October 8. Nobody has seen whether it was performed in March.
-slide: aud/6.6/proves
+slide: aud/6.7/proves
 timeline 0..12
 - year gray 0..12 The year under audit
 - 2.5 w=340 March ;; Was it performed?
@@ -602,7 +602,7 @@ A new system can also break a link in the process itself. In July 1999, Hershey 
 ```drawing
 # Polar ran on two systems this year
 text: A timeline of the year. The old system runs until July 1, and the auditor inspects a sale from March. On July 1, 4,812 open invoices for $9,630,000 agree between the two systems. The new ERP runs from then on, and the auditor walks a November sale through it.
-slide: aud/6.5/fix/3
+slide: aud/6.6/fix/3
 timeline 0..12
 - span gray 0..6 The old system
 - span green 6..12 The new ERP

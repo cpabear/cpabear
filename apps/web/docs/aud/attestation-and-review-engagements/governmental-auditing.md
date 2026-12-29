@@ -120,7 +120,7 @@ Not everyone who works on a GAGAS engagement needs the full 80 hours. The audit 
 ```drawing
 # What each exemption can take away
 text: Three bars of the 80 hours of CPE for two years. The full requirement is 24 government-related hours and 56 other hours. An auditor who charges less than 20% of the time to GAGAS engagements and only performs procedures may be exempted from the 56 hours, but the 24 are still required. A nonsupervisory auditor who charges less than 40 hours a year may be exempted from all 80.
-slide: aud/15.6/us/2
+slide: aud/15.8/us/2
 stack max=80 The full requirement for two years
 - green 24 24 hours ;; Government-related
 - gray 56 56 hours ;; Other professional subjects
@@ -138,7 +138,7 @@ An auditor who is hired or assigned to GAGAS work after a two-year CPE period ha
 ```drawing
 # Three of the four half years are still ahead
 text: A timeline of the two-year CPE period, in half years. The auditor is assigned in May, Year 1. The rest of that half year does not count, and three full half years are left, so the auditor needs three-fourths of 80 hours, or 60, and three-fourths of 24 government-related hours, or 18.
-slide: aud/15.6/us/3
+slide: aud/15.8/us/3
 timeline 0..24 pad=0
 - year gray 0..6 Year 1, January
 - year gray 6..12 July
@@ -226,7 +226,7 @@ Suppose that Bear City's own rules require two signatures on every payment over 
 ```drawing
 # The four elements of Bear City's finding
 text: The four elements in Bear City's finding. The criteria are what should be: two signatures on each payment over $5,000. The condition is what is: 7 of 50 payments have one signature. The cause is why it happened: a signer left, and nobody took over. The effect is the consequence: $62,000 was paid with no second look.
-slide: aud/15.6/finding/2
+slide: aud/15.8/finding/2
 cards
 - :scale: Criteria ;; What should be: two signatures on each payment over $5,000
 - :search-check: Condition ;; What is: 7 of the 50 payments have only one
@@ -239,7 +239,7 @@ cards
 ```drawing
 # Polar Foundation's audit ends in two reports
 text: Two reports from one GAGAS audit of Polar Foundation. The first is the opinion on the financial statements, which is unmodified. The second is the report on internal control and compliance. It describes the scope of the testing, reports one significant deficiency over grant expenditures, says that no noncompliance has to be reported, and gives no opinion.
-slide: aud/15.6/extra
+slide: aud/15.8/extra
 [left 48]
 doc The auditor's report ;; Polar Foundation
 - Financial statements | Fairly presented
@@ -299,7 +299,7 @@ These duties outlast the engagement: they apply even if the auditor resigns or i
 ```drawing
 # The city gets two chances before the auditor goes to the agency
 text: Two questions, in order, about Bear City's fictitious grant costs. Does management take timely and appropriate steps? If so, the auditor makes no direct report to the agency. Does the city act once the auditor has told its council? If so, there is no direct report either. If both answers are no, the auditor reports the failure directly to the federal agency that funded the grant.
-slide: aud/15.6/outside/2
+slide: aud/15.8/outside/2
 flow
 - Does management take timely and appropriate steps? | Yes > No direct report | No
 - Does the city act once the auditor has told its council? | Yes > No direct report | No
@@ -359,7 +359,7 @@ A single audit is a GAGAS financial audit plus a **compliance audit** of the ent
 ```drawing
 # Each kind of audit adds reports to the one before
 text: The auditor's reports in three audits. An audit under GAAS ends in one report, the opinion on the financial statements. A GAGAS audit adds a report on internal control over financial reporting and on compliance, with no opinion. A single audit adds two more: an opinion on compliance for each major program, and a report on internal control over compliance, with no opinion. Its opinion on the financial statements comes with one on the schedule of expenditures of federal awards.
-slide: aud/15.6/layers/3
+slide: aud/15.8/layers/3
 svg h=590
 <g><text x="400" y="36" text-anchor="middle" font-weight="500">Financial</text><text x="400" y="82" text-anchor="middle" font-weight="500">statements</text><text class="ax" x="400" y="128" text-anchor="middle">Opinion</text></g>
 <g><text x="720" y="36" text-anchor="middle" font-weight="500">Internal control</text><text x="720" y="82" text-anchor="middle" font-weight="500">and compliance</text><text class="ax" x="720" y="128" text-anchor="middle">No opinion</text></g>

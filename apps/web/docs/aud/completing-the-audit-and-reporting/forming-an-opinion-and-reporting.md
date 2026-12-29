@@ -346,7 +346,7 @@ Say that Sloth is 10% of consolidated total assets and 12% of consolidated reven
 ```drawing
 # What Bear's report says about Sloth's auditors (SAS 149)
 text: Bear's group report in two versions, under SAS 149. When the group auditor is involved in the work of Sloth's auditors, the report covers Bear and its subsidiaries and says nothing about them, and the group engagement partner takes responsibility for all of the work. When it makes reference, the report says that the group auditor did not audit Sloth, which is 10 percent of consolidated total assets and 12 percent of consolidated revenues, and that as far as the opinion relates to Sloth, it is based solely on the report of the other auditors. The opinion is not modified in either one.
-slide: aud/8.7/reports/2
+slide: aud/8.11/reports/2
 [left 50]
 doc Involved in their work ;; Independent Auditor's Report
 - We have audited the consolidated financial statements of Bear Co. and its subsidiaries... |
@@ -409,7 +409,7 @@ Before relying on other firms, the engagement partner on an issuer audit has to 
 ```drawing
 # Is Honeycomb's share of Panda large enough to lead? (PCAOB)
 text: A bar for Panda Industries' assets under the first plan. Honeycomb & Hollow would audit the headquarters, 15% of the assets. Three other firms would audit the foreign subsidiaries, which hold 85% of the assets and carry the significant risks. Under the PCAOB's AS 2101, the engagement partner has to decide whether the firm's participation is sufficient to serve as lead auditor.
-slide: aud/8.7/public/4
+slide: aud/8.11/public/4
 stack max=100 Panda's assets
 - green 15 15% ;; Honeycomb
 - gray 85 85% ;; Three other firms, with the significant risks

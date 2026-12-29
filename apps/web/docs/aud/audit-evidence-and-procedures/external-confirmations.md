@@ -84,7 +84,7 @@ Say that Koala Stores owes Bear Co. \$42,000 according to Bear's records. The tw
 ```drawing
 # The same balance, asked in two ways
 text: Two confirmation requests from Bear Co. to its customer, Koala Stores. The blank form leaves the amount empty for Koala to fill in, so Koala has to look it up. The formatted form states the $42,000 in Bear's records and asks whether Koala agrees, which it could sign without checking.
-slide: aud/8.4/forms
+slide: aud/8.7/forms
 [left 50]
 doc Blank form ;; To Koala Stores
 - Amount you owed Bear Co. on December 31 | $______
@@ -277,7 +277,7 @@ A client who insists on mailing the requests, or a response that arrives at the 
 ```drawing
 # The request and the reply never pass through the client
 text: The auditor picks the balances, checks the addresses, and sends the request straight to the bank or customer, which answers from its own records and sends the reply straight back to the auditor. The client may authorize the request, which banks often require, but never sends it.
-slide: aud/8.4/direct
+slide: aud/8.7/direct
 svg h=560
 <g><icon name="briefcase-business" x="210" y="70" size="84" /><text x="210" y="212" text-anchor="middle" font-weight="500">The auditor</text><text x="210" y="262" text-anchor="middle" class="ax">Picks the balances and</text><text x="210" y="308" text-anchor="middle" class="ax">checks the addresses</text></g>
 <g><icon name="landmark" x="1430" y="70" size="84" /><text x="1430" y="212" text-anchor="middle" font-weight="500">The bank or customer</text><text x="1430" y="262" text-anchor="middle" class="ax">Answers from its</text><text x="1430" y="308" text-anchor="middle" class="ax">own records</text></g>
@@ -356,7 +356,7 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 ```drawing
 # After a refusal, the other evidence decides
 text: Two outcomes after management refuses to allow a confirmation. If alternative procedures give enough evidence, the refusal does not by itself limit the scope of the audit, but an unreasonable one still goes to those charged with governance. If they do not, as at Grizzly, the auditor tells those charged with governance, and the usual result is a scope limitation, with a qualified opinion or a disclaimer.
-slide: aud/8.4/refuse/2
+slide: aud/8.7/refuse/2
 buckets
 - Alternative procedures give enough evidence
   - No scope limitation from the refusal alone
@@ -425,7 +425,7 @@ When restrictive language raises doubt, the auditor may ask the respondent to cl
 ```drawing
 # One bank protects itself, and the other doubts its answer
 text: Two bank replies about Polar. The first confirms a $2,000,000 loan and says that the information is provided as a courtesy and without liability, which only protects the bank, so the auditor can rely on it. The second confirms a deposit and says that the response may not include all accounts or obligations, which casts doubt on the answer, so the auditor asks the bank to clarify.
-slide: aud/8.5/bank
+slide: aud/8.8/bank
 [left 50]
 doc The first bank ;; Reply to Polar's auditor
 - Loan balance | $2,000,000
@@ -471,7 +471,7 @@ An **exception** is a response that differs from the entity's records. Not every
 ```drawing
 # Five replies do not match, and two of them are misstatements
 text: The replies of Bear's 30 customers, one dot for each. 25 agree. 3 paid before year-end and the money came in January, a timing difference that the auditor checks in the January cash receipts. 1 returned $12,000 of goods in November, which nobody recorded, so receivables are reduced by $12,000. 1 owes nothing on a $45,000 balance, a fictitious sale, so the auditor expands the fraud procedures.
-slide: aud/8.5/five/4
+slide: aud/8.8/five/4
 svg h=430
 <circle cx="12" cy="25" r="10" fill="var(--ahead)" /><circle cx="40" cy="25" r="10" fill="var(--ahead)" /><circle cx="68" cy="25" r="10" fill="var(--ahead)" /><circle cx="96" cy="25" r="10" fill="var(--ahead)" /><circle cx="124" cy="25" r="10" fill="var(--ahead)" /><circle cx="152" cy="25" r="10" fill="var(--ahead)" /><circle cx="180" cy="25" r="10" fill="var(--ahead)" /><circle cx="208" cy="25" r="10" fill="var(--ahead)" /><circle cx="236" cy="25" r="10" fill="var(--ahead)" /><circle cx="264" cy="25" r="10" fill="var(--ahead)" /><circle cx="292" cy="25" r="10" fill="var(--ahead)" /><circle cx="320" cy="25" r="10" fill="var(--ahead)" /><circle cx="348" cy="25" r="10" fill="var(--ahead)" /><circle cx="12" cy="55" r="10" fill="var(--ahead)" /><circle cx="40" cy="55" r="10" fill="var(--ahead)" /><circle cx="68" cy="55" r="10" fill="var(--ahead)" /><circle cx="96" cy="55" r="10" fill="var(--ahead)" /><circle cx="124" cy="55" r="10" fill="var(--ahead)" /><circle cx="152" cy="55" r="10" fill="var(--ahead)" /><circle cx="180" cy="55" r="10" fill="var(--ahead)" /><circle cx="208" cy="55" r="10" fill="var(--ahead)" /><circle cx="236" cy="55" r="10" fill="var(--ahead)" /><circle cx="264" cy="55" r="10" fill="var(--ahead)" /><circle cx="292" cy="55" r="10" fill="var(--ahead)" /><circle cx="320" cy="55" r="10" fill="var(--ahead)" />
 <text x="430" y="53" font-weight="500" text-anchor="end">25</text><text x="470" y="30">They agree</text><text x="470" y="78" class="ax">No exception</text>
@@ -532,7 +532,7 @@ One exception matters. If the auditor has decided that a response to a positive 
 ```drawing
 # When a positive request gets no reply
 text: Two questions after a positive request goes unanswered. If a second request brings a reply, the auditor evaluates it. If not, and the auditor had decided that a reply is necessary, nothing else will do, and the auditor considers the effect on the audit and the opinion. Otherwise, the auditor performs alternative procedures, of which cash received after year-end is the strongest.
-slide: aud/8.5/koala/2
+slide: aud/8.8/koala/2
 flow
 - Does a second request // bring a reply? | Yes > Evaluate the reply
 - Had the auditor decided that // a reply is necessary? | Yes > Consider the effect on the audit and the opinion

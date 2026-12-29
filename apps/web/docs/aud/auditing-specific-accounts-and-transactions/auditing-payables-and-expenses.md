@@ -26,7 +26,7 @@ The central control is the **three-way match**. Before an invoice is approved fo
 ```drawing
 # Three papers, from three places, meet in accounts payable
 text: Purchasing sends accounts payable the purchase order, receiving sends the receiving report, and the vendor sends its invoice. Accounts payable matches all three and prepares a voucher. The treasurer pays it and cancels the papers.
-slide: aud/6.8/people/2
+slide: aud/6.9/people/2
 svg h=454
 <g><rect x="2" y="2" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="53" text-anchor="middle">Purchasing</text><text x="202" y="97" text-anchor="middle" class="ax">Purchase order</text></g>
 <g><rect x="2" y="167" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="218" text-anchor="middle">Receiving</text><text x="202" y="262" text-anchor="middle" class="ax">Receiving report</text></g>
@@ -57,7 +57,7 @@ svg h=524 w=760
 ```drawing
 # Bear pays for the 480 units that came
 text: Three papers side by side. The purchase order is for 500 units at $10 each, the receiving report shows 480 units, and the vendor invoice bills 500. Bear Co. pays for 480 units at $10, which is $4,800.
-slide: aud/6.8/three/2
+slide: aud/6.9/three/2
 svg h=262
 <g><rect x="4" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Purchase order</text><text x="32" y="108" class="ax">What was ordered</text><text x="32" y="176">500 units</text><text x="32" y="226">$10 each</text></g>
 <g><rect x="590" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="618" y="62" font-weight="500">Receiving report</text><text x="618" y="108" class="ax">What came</text><rect x="606" y="139" width="468" height="50" rx="4" fill="var(--tint)" /><text x="618" y="176">480 units</text></g>

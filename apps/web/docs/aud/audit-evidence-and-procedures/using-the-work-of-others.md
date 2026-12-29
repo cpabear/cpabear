@@ -38,7 +38,7 @@ If objectivity is not adequately supported, competence is lacking, or the functi
 ```drawing
 # Three questions before using internal audit's work (AICPA)
 text: Under AU-C 610, the external auditor asks three questions about the internal audit function, in any order. Is it objective? Is it competent? Is its approach systematic and disciplined? If the answer to any of them is no, the auditor cannot use its work. If all three are yes, the auditor can.
-slide: aud/8.6/three/3
+slide: aud/8.9/three/3
 stairs
 - Is it // objective? | No > Cannot use its work
 - Is it // competent? | No > Cannot use its work
@@ -129,7 +129,7 @@ Two qualities decide how much of that work the auditor can use: the **competence
 ```drawing
 # How much of others' testing Kodiak's auditor uses (PCAOB)
 text: Controls at Kodiak, an issuer, in three groups under AS 2201. For routine cash disbursements, the auditor uses the tests of the consulting firm that the audit committee hired. For the warranty reserve, a judgmental estimate, it does most of the testing itself. For the inventory counts, it uses none of the tests, because the supervisor who did them also runs the controls.
-slide: aud/8.6/much
+slide: aud/8.9/much
 buckets
 - Uses others' tests
   - Routine cash disbursements
@@ -216,7 +216,7 @@ When the work arrives, the auditor evaluates whether it is adequate for the audi
 ```drawing
 # When the appraiser's work falls short
 text: Two questions about a specialist's work that is not adequate, under AU-C 620, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
-slide: aud/8.6/check/6
+slide: aud/8.9/check/6
 flow
 - Can further work by // the appraiser fix it? | Yes > Agree on further work ;; What Honeycomb does
 - Can the auditor's own // procedures settle it? | Yes > Perform them
@@ -304,7 +304,7 @@ A **group audit** is an audit of financial statements that include the financial
 ```drawing
 # Three small misstatements add up to a material one (SAS 149)
 text: A bar in three equal parts, for the $350,000 misstatement at each of Koala's three subsidiaries. Each part alone is far below group materiality of $1,000,000. Together they reach $1,050,000, just past it. That is the aggregation risk that component performance materiality addresses under SAS 149.
-slide: aud/8.7/small
+slide: aud/8.11/small
 stack max=1200000 Total: $1,050,000 | phone: stack max=1350000 Total: $1,050,000
 - gray 350000 $350,000 ;; First subsidiary
 - gray 350000 $350,000 ;; Second subsidiary
@@ -343,7 +343,7 @@ When the group engagement partner is involved in a component auditor's work, the
 ```drawing
 # Two auditors of Cub's subsidiaries, under SAS 149
 text: Cub Entertainment's group audit under the AICPA's SAS 149. Polar Studios, the foreign subsidiary, is audited by a component auditor, which is on the engagement team, and the group report does not mention it. The domestic distribution subsidiary is audited by a referred-to auditor, which is not on the team, and the group report refers to its audit.
-slide: aud/8.7/group
+slide: aud/8.11/group
 svg h=700
 <picture name="cinema" x="840" y="215" width="250" height="215" />
 <text x="1000" y="100" font-weight="500">Cub Entertainment</text>
@@ -426,7 +426,7 @@ Concerns about competence depend on how serious they are. Serious concerns also 
 ```drawing
 # Which component auditors can be used (SAS 149)
 text: Two questions about a component auditor under SAS 149. If it is not independent, the group auditor cannot use its work or refer to its audit, as with the firm in Brazil that holds shares of Cub. If it is independent but there are serious concerns about its competence, the group auditor cannot use its work either. Less serious concerns, such as those about the firm in Mexico, which has never audited a cinema business, call for more involvement.
-slide: aud/8.7/check
+slide: aud/8.11/check
 flow
 - Is it independent? | No > Cannot use its work // or refer to its audit ;; The firm in Brazil
 - Are there serious concerns // about its competence? | Yes > Cannot use its work

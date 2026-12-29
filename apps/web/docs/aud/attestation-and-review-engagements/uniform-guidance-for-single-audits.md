@@ -33,7 +33,7 @@ Federal awards include awards received directly from a federal agency and awards
 ```drawing
 # Only what the clinic spends counts
 text: Two bars for Panda Community Clinic, with a line at the $1,000,000 threshold. This year, it spends $820,000 of its $2,000,000 grant, which is below the line, so no single audit is required. Next year, it spends $1,100,000 of federal awards, which is over the line, so a single audit is required.
-slide: aud/15.7/trigger/2
+slide: aud/15.9/trigger/2
 stack max=2000000 This year: no single audit
 - green 820000 $820,000 ;; Spent
 - (hatch) 1180000 $1,180,000 ;; Awarded, and not spent yet
@@ -115,7 +115,7 @@ The classification matters on both sides. A subrecipient counts what it spends f
 ```drawing
 # The same grant pays a subrecipient and a contractor
 text: Bear County makes two payments from its job training grant. Bruin Community Foundation gets $400,000 to select the trainees and design the courses, so it is a subrecipient, and it counts the money toward its own $1,000,000 threshold. Polar Inc. gets $90,000 for software that it sells to many governments, so it is a contractor and has no federal award to count. Bear County counts both payments.
-slide: aud/15.7/trigger/4
+slide: aud/15.9/trigger/4
 buckets h=200
 - ![workshop] $400,000 to Bruin Community Foundation
   - It selects the trainees and designs the courses
@@ -208,7 +208,7 @@ All three apply at the same time. GAAS is the foundation, the Yellow Book sits o
 ```drawing
 # A single audit rests on three layers of rules
 text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements, and AU-C 935 for the compliance audit. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
-slide: aud/15.6/layers/3
+slide: aud/15.8/layers/3
 svg h=440
 <g><rect x="300" y="2" width="1080" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance, from the OMB</text><text class="ax" x="840" y="106" text-anchor="middle">Major programs, the SEFA, and the schedule of findings</text></g>
 <g><rect x="150" y="150" width="1380" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="206" text-anchor="middle" font-weight="500">The Yellow Book, from the GAO</text><text class="ax" x="840" y="254" text-anchor="middle">Ethics, competence, quality management, and the GAGAS reports</text></g>
@@ -297,7 +297,7 @@ Over the first three tiers, the threshold stays flat, climbs with the total, and
 ```drawing
 # The Type A threshold in the first three tiers
 text: A line chart. Across is the total of federal awards expended, and up is the Type A threshold. The threshold is $1 million up to a total of $34 million, then 3% of the total up to $100 million, and then $3 million. At a total of $80 million, it is $2.4 million.
-slide: aud/15.7/line/2
+slide: aud/15.9/line/2
 chart h=520 x=0..140 y=0..4:1 $ xt="34 $34, 80 $80, 100 $100"
 - line green 1,1 34,1 at=5,1.5 ;; $1 million
 - line green 34,1.02 100,3 at=36,2.6 ;; 3% of the total
@@ -439,7 +439,7 @@ The auditor therefore audits four major programs.
 ```drawing
 # From ten programs to four major programs
 text: Grizzly Foundation's 10 programs, $20 million in all, split in two. Of the 6 Type A programs, $18 million, 2 are not low risk, so both are tested, and 4 are low risk, of which 1 is added for coverage. Of the 4 Type B programs, $2 million, 1 is high risk, so it is tested, and the other 3 are not.
-slide: aud/15.7/cover/3
+slide: aud/15.9/cover/3
 tree
 - 10 programs ;; $20 million
   - 6 Type A ;; $18 million
@@ -464,7 +464,7 @@ The fourth one is there for its size alone. A low-risk program would not have to
 ```drawing
 # One more program gets the coverage past 40%
 text: Two bars of the $20 million of federal awards, with a line at 40%, or $8 million. The three major programs from Steps 2 and 3 cover $6.5 million, or 32.5%, short of the line. With a low-risk Type A program of $2 million, the four cover $8.5 million, or 42.5%, past the line.
-slide: aud/15.7/cover
+slide: aud/15.9/cover
 stack max=20 Three major programs
 - green 6.5 $6.5 million ;; 32.5% covered
 - gray 13.5 The other seven
@@ -654,7 +654,7 @@ When the opinion on a program is modified, the type follows the same logic as an
 ```drawing
 # $75,000 is small for the county and large for the program
 text: The same $75,000 of questioned costs against two amounts. Next to the $2,500,000 of materiality for Grizzly County's financial statements, it is 3%. Next to the $600,000 that the major program expended, it is 12.5%, and the auditor judges it material to that program.
-slide: aud/15.8/material
+slide: aud/15.10/material
 svg h=338
 <g><text x="0" y="36">Materiality for the statements: $2,500,000</text><text x="1680" y="36" text-anchor="end" font-weight="500">$75,000 is 3%</text></g>
 <g><bar x="0" y="66" width="44" class="green" /><bar x="56" y="66" width="1624" class="gray" /></g>
@@ -719,7 +719,7 @@ The \$25,000 test looks at likely questioned costs as well as known ones. Suppos
 ```drawing
 # The likely amount is what gets past $25,000
 text: Two bars. The auditor tested $150,000 of the after-school program's $600,000, or one-fourth. That fourth had $9,000 of known questioned costs. The other three-fourths would have $27,000 at the same rate, for likely questioned costs of $36,000, which is over the $25,000 line.
-slide: aud/15.8/likely/2
+slide: aud/15.10/likely/2
 stack max=600000 The program expended $600,000
 - green 150000 $150,000 ;; Tested
 - gray 450000 $450,000 ;; Not tested
@@ -791,7 +791,7 @@ The submission is due by the **earlier of**:
 ```drawing
 # Sloth County's package is due on the earlier date
 text: A timeline. Sloth County's fiscal year ends on June 30, and it receives the auditor's reports on October 15. Thirty days later is November 14, and nine months after year-end is March 31. The earlier date counts, so the package is due on November 14.
-slide: aud/15.8/filing/2
+slide: aud/15.10/filing/2
 timeline 0..9.5 pad=60
 - 0.2 w=300 June 30 ;; The fiscal year ends
 - 3.7 w=460 October 15 ;; The county gets the reports

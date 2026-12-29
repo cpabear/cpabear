@@ -18,7 +18,7 @@ Importance alone does not make a party related. A customer that buys much of the
 ```drawing
 # Being important does not make a party related
 text: Four pictures. A customer that buys much of the output is not related, and neither is a bank that lends on ordinary terms. An owner with 12% of the votes is related, and so is the pension plan that management runs.
-slide: aud/11.6/who
+slide: aud/11.7/who
 cards h=200
 - ![supermarket] A big customer ;; Not related
 - ![bank] The bank ;; Not related
@@ -33,7 +33,7 @@ Suppose that Bear Co. buys \$2,000,000 of parts during the year from a supplier 
 ```drawing
 # Bear's note gives four facts
 text: A page from Bear Co.'s notes, with four lines. The relationship: a supplier that Bear's CEO owns. The transactions: purchases of parts. The amount: $2,000,000. The balance owed at year-end: $300,000.
-slide: aud/11.6/note
+slide: aud/11.7/note
 [left 62]
 doc Note 9: Related parties ;; Bear Co.
 - Relationship | A supplier that the CEO owns
@@ -142,7 +142,7 @@ Suppose that Honey Entertainment, which runs movie theaters, sells 40 old projec
 ```drawing
 # Every line of Honey's sale raises a question
 text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. The CEO signed, and nobody else approved it.
-slide: aud/11.6/strange
+slide: aud/11.7/strange
 svg h=580
 <rect x="10" y="2" width="820" height="562" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="50" y="70" font-weight="500">Sale agreement</text><path d="M50 104H790" stroke="var(--line)" stroke-width="3" />
@@ -170,7 +170,7 @@ Juniper is not on management's list of related parties, and the CEO describes it
 ```drawing
 # The buyer looks like a stranger until you ask who owns it
 text: Honey Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Honey's CEO runs Honey, and the CEO's brother owns all of Juniper. The two are siblings, so the companies are related.
-slide: aud/11.6/behind
+slide: aud/11.7/behind
 svg h=560
 <picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Honey Entertainment</text>
 <picture name="mailbox" x="1350" y="500" width="230" height="190" /><text x="1350" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
@@ -274,7 +274,7 @@ A related party that management never disclosed is a serious finding. The audito
 ```drawing
 # What the auditor does about a related party that nobody disclosed
 text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
-slide: aud/11.6/hidden
+slide: aud/11.7/hidden
 svg h=280
 <trail y="100" stops="180, 620, 1060, 1480" />
 <icon name="users" x="180" y="12" size="54" /><text x="180" y="166" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="214" text-anchor="middle">Promptly</text>
@@ -346,7 +346,7 @@ If the auditor cannot obtain sufficient appropriate evidence, the problem is a s
 ```drawing
 # Two questions decide the opinion
 text: Two questions in order. Does the auditor have enough evidence about the related party transactions? If not, the opinion is qualified or a disclaimer. Are the accounting and the notes right? If not, the opinion is qualified or adverse. After two yes answers, it is unmodified.
-slide: aud/11.6/report
+slide: aud/11.7/report
 stairs
 - Is there enough // evidence? | No > Qualified, or a disclaimer
 - Are the accounting // and the notes right? | No > Qualified, or adverse

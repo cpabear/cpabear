@@ -467,7 +467,7 @@ A review has no disclaimer. If the accountant cannot complete the review procedu
 ```drawing
 # Three questions decide the review report
 text: Three questions about a review. Can the accountant complete it? If not, there is no report. Are the statements free of a material and pervasive departure? If not, the conclusion is adverse. Are they free of any other material departure? If not, it is qualified. With three yes answers, it is unmodified.
-slide: aud/15.2/tents/2
+slide: aud/15.3/tents/2
 fork
 - Can the accountant complete the review? | No > __=yellow No report__
 - Are the statements free of a pervasive departure? | No > An adverse conclusion

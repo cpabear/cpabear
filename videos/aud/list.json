@@ -311,9 +311,9 @@
     ]
   },
   {
-    "number": "3.7",
+    "number": "3.8",
     "title": "Who checks the auditors? Quality management",
-    "folder": "3-7-quality-management",
+    "folder": "3-8-quality-management",
     "type": "lesson",
     "minutes": 9,
     "visual": "Org chart of a firm, with the quality system above it and the second reviewer beside the partner",
@@ -583,9 +583,9 @@
     ]
   },
   {
-    "number": "6.5",
+    "number": "6.6",
     "title": "Draw the flowchart: from order to cash",
-    "folder": "6-5-flowchart-from-order-to-cash",
+    "folder": "6-6-flowchart-from-order-to-cash",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Flowchart built one shape at a time from a client's narrative, with the points where it could go wrong",
@@ -600,9 +600,9 @@
     ]
   },
   {
-    "number": "6.6",
+    "number": "6.7",
     "title": "Walk one sale through the system",
-    "folder": "6-6-walk-one-sale-through-the-system",
+    "folder": "6-7-walk-one-sale-through-the-system",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Sales order SO-48213 followed from document to document, with the spot where the credit limit was passed marked",
@@ -616,9 +616,9 @@
     ]
   },
   {
-    "number": "6.7",
+    "number": "6.8",
     "title": "Good design, bad design, or not in use?",
-    "folder": "6-7-control-design-and-implementation",
+    "folder": "6-8-control-design-and-implementation",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Risk and control matrix for the same case, with the conclusion on each control filled in",
@@ -632,9 +632,9 @@
     ]
   },
   {
-    "number": "6.8",
+    "number": "6.9",
     "title": "Buying and paying: the three-way match",
-    "folder": "6-8-the-three-way-match",
+    "folder": "6-9-the-three-way-match",
     "type": "lesson",
     "minutes": 9,
     "visual": "Purchase order, receiving report, and invoice laid side by side and matched line by line",
@@ -647,9 +647,9 @@
     ]
   },
   {
-    "number": "6.9",
+    "number": "6.12",
     "title": "Simulation: walk through a payroll process",
-    "folder": "6-9-walk-through-a-payroll-process",
+    "folder": "6-12-walk-through-a-payroll-process",
     "type": "simulation",
     "minutes": 12,
     "visual": "The exam view, exhibits first",
@@ -661,9 +661,9 @@
     ]
   },
   {
-    "number": "6.10",
+    "number": "6.13",
     "title": "SOC 1 reports: relying on someone else's controls",
-    "folder": "6-10-soc-1-reports",
+    "folder": "6-13-soc-1-reports",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Timeline of the report's period against the client's year, with the gap shaded",
@@ -802,9 +802,9 @@
     ]
   },
   {
-    "number": "8.2",
+    "number": "8.4",
     "title": "Substantive analytical procedures: expect a number first",
-    "folder": "8-2-substantive-analytical-procedures",
+    "folder": "8-4-substantive-analytical-procedures",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Rent from 400 apartments, expected against recorded, with the threshold as a band around the expectation",
@@ -818,9 +818,9 @@
     ]
   },
   {
-    "number": "8.3",
+    "number": "8.6",
     "title": "Ratios that point to trouble, at the start and at the end",
-    "folder": "8-3-ratios-that-point-to-trouble",
+    "folder": "8-6-ratios-that-point-to-trouble",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Two years in columns, with days in receivables and gross margin computed and read",
@@ -834,9 +834,9 @@
     ]
   },
   {
-    "number": "8.4",
+    "number": "8.7",
     "title": "Confirmations 1: keep control of the request",
-    "folder": "8-4-confirmations-control-the-request",
+    "folder": "8-7-confirmations-control-the-request",
     "type": "lesson",
     "minutes": 9,
     "visual": "Path of one request from the auditor to the bank and back, with the places a client could step in",
@@ -850,9 +850,9 @@
     ]
   },
   {
-    "number": "8.5",
+    "number": "8.8",
     "title": "Confirmations 2: what the replies tell you",
-    "folder": "8-5-confirmations-read-the-replies",
+    "folder": "8-8-confirmations-read-the-replies",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Five replies as marked-up slips, each sorted into timing, misstatement, or follow up",
@@ -867,9 +867,9 @@
     ]
   },
   {
-    "number": "8.6",
+    "number": "8.9",
     "title": "Internal auditors and specialists: how much can you lean on them?",
-    "folder": "8-6-internal-auditors-and-specialists",
+    "folder": "8-9-internal-auditors-and-specialists",
     "type": "lesson",
     "minutes": 9,
     "visual": "Scale that tips as competence, objectivity, and the risk of the area change",
@@ -884,9 +884,9 @@
     ]
   },
   {
-    "number": "8.7",
+    "number": "8.11",
     "title": "Group audits: who does the work, and who signs",
-    "folder": "8-7-group-audits",
+    "folder": "8-11-group-audits",
     "type": "lesson",
     "minutes": 9,
     "visual": "Parent and three subsidiaries, each with its auditor, and the two forms the report can take",
@@ -1158,9 +1158,9 @@
     ]
   },
   {
-    "number": "11.5",
+    "number": "11.6",
     "title": "What the lawyer's letter really says",
-    "folder": "11-5-the-lawyers-letter",
+    "folder": "11-6-the-lawyers-letter",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Lawyer's reply marked up phrase by phrase, with the accounting beside each",
@@ -1175,9 +1175,9 @@
     ]
   },
   {
-    "number": "11.6",
+    "number": "11.7",
     "title": "Related parties: find the deal behind the deal",
-    "folder": "11-6-auditing-related-parties",
+    "folder": "11-7-auditing-related-parties",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Map of a company, its owner, and the owner's family, with an undisclosed line that appears",
@@ -1491,9 +1491,9 @@
     ]
   },
   {
-    "number": "15.2",
+    "number": "15.3",
     "title": "The review report: not aware of any changes",
-    "folder": "15-2-the-review-report",
+    "folder": "15-3-the-review-report",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Review report marked up beside the audit report, with the words that differ",
@@ -1509,9 +1509,9 @@
     ]
   },
   {
-    "number": "15.3",
+    "number": "15.5",
     "title": "Attestation: examine it or review it",
-    "folder": "15-3-attestation-examinations-and-reviews",
+    "folder": "15-5-attestation-examinations-and-reviews",
     "type": "lesson",
     "minutes": 8,
     "visual": "Three building blocks, subject matter, criteria, and assertion, that become a report",
@@ -1527,9 +1527,9 @@
     ]
   },
   {
-    "number": "15.4",
+    "number": "15.6",
     "title": "Agreed-upon procedures: findings, no conclusion",
-    "folder": "15-4-agreed-upon-procedures",
+    "folder": "15-6-agreed-upon-procedures",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Report with bad findings struck out and rewritten as facts",
@@ -1543,9 +1543,9 @@
     ]
   },
   {
-    "number": "15.5",
+    "number": "15.7",
     "title": "Reporting on compliance: three settings",
-    "folder": "15-5-reporting-on-compliance",
+    "folder": "15-7-reporting-on-compliance",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Decision tree from who is asking to the report they get",
@@ -1558,9 +1558,9 @@
     ]
   },
   {
-    "number": "15.6",
+    "number": "15.8",
     "title": "The Yellow Book: what government audits add",
-    "folder": "15-6-the-yellow-book",
+    "folder": "15-8-the-yellow-book",
     "type": "lesson",
     "minutes": 9,
     "visual": "Stack of three layers, GAAS, the Yellow Book, and the single audit, each adding a report",
@@ -1574,9 +1574,9 @@
     ]
   },
   {
-    "number": "15.7",
+    "number": "15.9",
     "title": "Single audits 1: pick the major programs",
-    "folder": "15-7-single-audits-major-programs",
+    "folder": "15-9-single-audits-major-programs",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Table of federal programs worked through four steps, with the coverage percentage at the foot",
@@ -1591,9 +1591,9 @@
     ]
   },
   {
-    "number": "15.8",
+    "number": "15.10",
     "title": "Single audits 2: questioned costs and the schedule of findings",
-    "folder": "15-8-single-audits-questioned-costs",
+    "folder": "15-10-single-audits-questioned-costs",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Grant spending tested item by item, with the questioned costs carried to a schedule",

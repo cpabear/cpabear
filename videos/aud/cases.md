@@ -61,7 +61,7 @@ What the videos may say about real companies, governments, and charities. Each e
 - Figures: over $1,000,000, audit; at least $250,000 and not more than $1,000,000, review; not over $250,000, unaudited.
 - Quote, exact: the review follows "statements on standards for accounting and review services", which is SSARS, by its full name.
 - For the slide's source line: New York Executive Law, section 172-b
-- Careful: Only charities that must register to ask for gifts in New York, not every charity there. After a review, the attorney general may still ask for an audit. The law's own two lines meet at $250,000 exactly, so don't put a charity on the line in an example. Unit 15.2 has this law as its second choice, so use it in one place only. California has a law of this kind too, but its page refused to open, so don't cite it.
+- Careful: Only charities that must register to ask for gifts in New York, not every charity there. After a review, the attorney general may still ask for an audit. The law's own two lines meet at $250,000 exactly, so don't put a charity on the line in an example. Unit 15.3 has this law as its second choice, so use it in one place only. California has a law of this kind too, but its page refused to open, so don't cite it.
 - Source: https://www.nysenate.gov/legislation/laws/EXC/172-B (opened, yes)
 
 ## 1.3 Assertions: how one number can be wrong
@@ -296,12 +296,12 @@ No case for client records or for referral fees. The one lead for fees, the FTC'
 - Source, 10-K (the dates of EY's resignation and BDO's appointment): https://www.sec.gov/Archives/edgar/data/1375365/000137536525000004/smci-20240630.htm (opened, yes; the tool cut the page off before BDO's report)
 - Source, BDO's two opinions: news only, quoting the report: https://www.cfodive.com/news/super-micro-meets-deadline-delayed-10-k-filing-internal-controls/741061/ (opened, yes) and a Barron's report (opened, yes). If a slide gives BDO's opinions, credit "BDO's report in the 10-K, as quoted by CFO Dive".
 
-### Marcum takes 600 clients in a year (no logo) - spare, also fits 3.7
+### Marcum takes 600 clients in a year (no logo) - spare, also fits 3.8
 - What happened: Marcum was the auditor of hundreds of SPACs, shell companies that raise money to buy a business. Over three years it more than tripled its number of public company clients. In one year it took on more than 600 new SPAC clients. In June 2023 the SEC found failures across the firm, client acceptance among them, and Marcum paid a $10 million penalty.
 - What it shows: acceptance asks about the firm as well as the client: does it have the people and the time to do the work?
 - Figures: more than 600 new SPAC clients in one year; violations in 25 to 50 percent of the audits reviewed, depending on the standard; $10 million.
 - For the slide's source line: SEC press release 2023-114, June 21, 2023
-- Careful: settled "without admitting or denying". Say "the SEC found". The firm's quality control was judged by the older PCAOB standards, before QC 1000. Use it in 3.1 or 3.7, not both.
+- Careful: settled "without admitting or denying". Say "the SEC found". The firm's quality control was judged by the older PCAOB standards, before QC 1000. Use it in 3.1 or 3.8, not both.
 - Source: https://www.sec.gov/newsroom/press-releases/2023-114 (opened, yes)
 
 ## 3.2 The engagement letter, clause by clause
@@ -389,7 +389,7 @@ No case for client records or for referral fees. The one lead for fees, the FTC'
 ### Super Micro again (logo: supermicro) - only if 3.1 does not tell it, or as a one-line callback
 - In late July 2024, three months before it resigned (ours), EY took its concerns to the audit committee, not to management alone. The 8-K: EY "communicated to the Audit Committee concerns about several matters". See 3.1 for the source.
 
-## 3.7 Who checks the auditors? Quality management
+## 3.8 Who checks the auditors? Quality management
 
 ### BF Borgers and 1,500 filings (no logo)
 - What happened: BF Borgers audited hundreds of small public companies. In May 2024 the SEC said that its failures reached more than 1,500 filings, from January 2021 through June 2023. The staff copied workpapers from the prior year and changed only the dates. They wrote up planning meetings that never took place. The required engagement quality reviews were missing. The firm paid $12 million and was barred for good from auditing public companies.
@@ -724,7 +724,7 @@ Koss, from 5.4, is a third one if a script wants to look back. The SEC said that
   - Careful: It can be a digit or the letter X. The regulation says how it's computed (multiply, add, divide by 11); "most typing mistakes" is ours.
   - Source: https://www.law.cornell.edu/cfr/text/49/565.15 (opened, yes)
 
-## 6.5 Draw the flowchart: from order to cash
+## 6.6 Draw the flowchart: from order to cash
 
 ### Hershey can't ship its candy (logo: hershey)
 - What happened: in July 1999, Hershey switched on a new computer system for the second half of its order-to-cash process: sales orders, billing, transportation, messages to its warehouses, finished goods, and accounts receivable. Orders came in, but the company had problems with customer service, warehousing, and filling the orders, right in its peak season before Halloween. It lost sales, and shipping took longer. The company said so in its annual report.
@@ -738,7 +738,7 @@ Koss, from 5.4, is a third one if a script wants to look back. The SEC said that
 - Source, the systems in the second phase and the sales figures: https://www.sec.gov/Archives/edgar/data/47111/000004711101500079/ex13_annualreport.htm (opened, yes)
 - Source, the magazine: https://www.cio.com/article/270245/ (opened, yes)
 
-## 6.6 Walk one sale through the system
+## 6.7 Walk one sale through the system
 
 ### Baltimore's 8,650 open tickets (no logo)
 - What happened: the city of Baltimore bills homes and businesses for water, in the city and in the county around it. When the county saw an account with a problem, it sent the city a ticket. Most of the tickets were about meters that read zero. In three years it sent 11,747 of them. In November 2020, 8,650 were still open. The two inspectors general who looked into it reported that senior officials in the department did not know about the open tickets until they were told.
@@ -751,7 +751,7 @@ Koss, from 5.4, is a third one if a script wants to look back. The SEC said that
 - Source: https://www.baltimorecity.gov/media/document/20-0040-iroifppdf (opened, yes)
 - Source, the press release: https://www.baltimorecity.gov/media/document/pressrelease12212020pdf (opened, yes)
 
-## 6.7 Good design, bad design, or not in use?
+## 6.8 Good design, bad design, or not in use?
 
 Three short cases, one for each answer in the title. Each takes one slide.
 
@@ -787,7 +787,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 - Source: https://www.gao.gov/assets/gao-18-559.pdf (opened, yes)
 - Source, the FTC's settlement of July 22, 2019: https://www.ftc.gov/news-events/news/press-releases/2019/07/equifax-pay-575-million-part-settlement-ftc-cfpb-states-related-2017-data-breach (opened, yes)
 
-## 6.8 Buying and paying: the three-way match
+## 6.9 Buying and paying: the three-way match
 
 ### Google and Facebook pay the wrong company (logos: google, facebook)
 - What happened: Google and Facebook both bought from a hardware maker in Taiwan. A man in Lithuania set up a company in Latvia with the same name. From 2013 to 2015, his side sent the two companies fake bills, with forged contracts, letters, and company stamps, and they paid more than $100 million into his accounts. He pleaded guilty in 2019. Both companies said that they got back all or most of the money.
@@ -806,7 +806,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 - Careful: these are an indictment's figures: say "prosecutors said" every time. One of the four pleaded guilty in October 2023, and we found no good source for how the rest ended, so do not say "convicted". Other reports give the number of cans ordered (12, at that price), but we did not open one that we can cite, so leave it out. Name nobody. The source is news, since the Justice Department's page refused automated requests. This is the better of the two for the match itself.
 - Source: https://www.theregister.com/2020/08/20/amazon_fraud_bust/ (opened, yes)
 
-## 6.9 Simulation: walk through a payroll process
+## 6.12 Simulation: walk through a payroll process
 
 ### Atlanta looks for ghosts (no logo), one short case
 - What happened: in 2026, Atlanta's city auditor went looking for ghost employees, people who are paid and do not work there, in a payroll of more than 8,000. The auditor found none. But 13 people in human resources could manage pay in the system, and 8 of those 13 could also create an employee.
@@ -817,7 +817,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 - Careful: the auditor said that these rights "could be incompatible", and that some of the access "might be appropriately limited" some other way. So say that one person could do both jobs, never that anybody did. It is a performance audit by the city's own auditor, not a financial statement audit. Always say that it found no ghosts. Other approvals still stood behind the 1,200. This is a simulation: one of the two figures, in one or two sentences.
 - Source: https://www.atlaudit.org/uploads/3/9/5/8/39584481/26.03_ghost_employees_final_06.04.2026_1__2_.pdf (opened, yes)
 
-## 6.10 SOC 1 reports: relying on someone else's controls
+## 6.13 SOC 1 reports: relying on someone else's controls
 
 ### ADP pays one in six (logo: adp)
 - What happened: ADP runs payroll for other companies. In the year ended June 30, 2026, it had more than 1.1 million clients. In the United States, it paid one worker in six, and it moved $3.5 trillion.
@@ -847,7 +847,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 - Figures: over $1 billion claimed, about half of all its reported assets, and $70 million real; replies through the company covered about 93 percent of the cash.
 - Quote, exact: "The engagement team took no steps to investigate further this potentially conflicting audit evidence."
 - For the slide's source line: PCAOB Release No. 105-2011-002, April 5, 2011
-- Careful: settled "without admitting or denying": say "the PCAOB said". The auditors were Indian firms in the PwC network: say "its auditor", or "PwC's affiliates in India", never "PwC" alone. The two replies came from two branches of the same bank. PCAOB standards of the time (AU 330); today's rule on confirmations is AS 2310, which has the auditor keep control of the process. The firms paid $1.5 million to the PCAOB and $6 million to the SEC. Name nobody. If 8.5 (confirmations) tells it as well, tell it at length in one of the two.
+- Careful: settled "without admitting or denying": say "the PCAOB said". The auditors were Indian firms in the PwC network: say "its auditor", or "PwC's affiliates in India", never "PwC" alone. The two replies came from two branches of the same bank. PCAOB standards of the time (AU 330); today's rule on confirmations is AS 2310, which has the auditor keep control of the process. The firms paid $1.5 million to the PCAOB and $6 million to the SEC. Name nobody. If 8.8 (confirmations) tells it as well, tell it at length in one of the two.
 - Source: https://pcaobus.org/Enforcement/Decisions/Documents/PW_India.pdf (opened, yes)
 
 ## 7.2 Vouching and tracing: which way are you going?
@@ -977,7 +977,7 @@ A pair: one case for each direction.
 - Source: https://pcaobus.org/Inspections/Documents/12102012_Release_2012_06.pdf (opened, yes)
 - Source, March 2025: https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/staff-update-2024-inspection-activities-spotlight.pdf (opened, yes)
 
-## 8.2 Substantive analytical procedures: expect a number first
+## 8.4 Substantive analytical procedures: expect a number first
 
 ### Domino's advertising money, worked out from pizza sales (logo: dominos)
 - What happened: Every Domino's store in the United States has to pay 6% of its sales into an advertising fund. Domino's also reports how much its stores sold. So anyone can work out about what the advertising fees from franchisees should be, before looking at the income statement. In fiscal 2025, U.S. stores sold $9,952.9 million. The stores that Domino's owns itself sold $375.2 million of that. Domino's recorded $559.5 million of advertising fees from franchisees.
@@ -1001,7 +1001,7 @@ A pair: one case for each direction.
 - Careful: this is our expectation, not the one that Domino's auditor used: say "you could". The sales of all stores are a statistic that Domino's publishes, not its own revenue. Use the captions as printed: "U.S. franchise advertising", "U.S. Company-owned stores". The income statement is in thousands (559,494; 375,153; 677,114) and the table of store sales is in millions. Don't use fiscal 2024 for the same test: the gap is wider then (546.4 expected, 509.9 recorded, ours). DNAF is the not-for-profit fund that spends the money: don't put the letters on a slide.
 - Source: https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm (opened, yes; filed February 23, 2026). Income statement: https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/R4.htm and revenue note: https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/R13.htm (both opened, yes)
 
-### WorldCom: no surprise was the warning (logo: worldcom) - only if 8.6 does not use WorldCom
+### WorldCom: no surprise was the warning (logo: worldcom) - only if 8.9 does not use WorldCom
 - What happened: In 2000 and 2001 the telephone business was in trouble, but WorldCom's largest cost stayed at about 42% of its revenue. Its auditor looked for changes from one period to the next and found almost none, so it did no more work. In 2003 a committee of WorldCom's board said that it should have asked how that could be.
 - What it shows: an expectation has to come from what is going on outside the company. If all you ask is whether the number moved, books that somebody has smoothed will always pass.
 - Figures: 42%.
@@ -1010,7 +1010,7 @@ A pair: one case for each direction.
 - Careful: these are the committee's words, not a court's, so say "a committee of its own board said". Old, before the PCAOB. Leave how the costs were moved to unit 10. Name no executive.
 - Source: https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm (opened, yes; pages 236 and 237 of the report)
 
-## 8.3 Ratios that point to trouble, at the start and at the end
+## 8.6 Ratios that point to trouble, at the start and at the end
 
 ### Sunbeam's best year (logo: sunbeam)
 - What happened: Sunbeam made blenders, toasters, and grills. For 1997 it reported sales up 19% and earnings of $109 million, after a loss of $228 million the year before. But its receivables were up 38%, and its inventory was up 58%. With all that profit, its operations still used up $8 million of cash. In 1998 it restated the year, and the earnings fell to $38 million.
@@ -1034,7 +1034,7 @@ A pair: one case for each direction.
 - Source, restated: https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-002145.txt (opened, yes; Form 10-K/A filed November 12, 1998)
 - Source, the order: https://www.sec.gov/litigation/admin/33-7976 (opened, yes)
 
-## 8.4 Confirmations 1: keep control of the request
+## 8.7 Confirmations 1: keep control of the request
 
 ### The auditor mailed it to the client's own mailbox (no logo)
 - What happened: Peregrine Financial Group was an American futures broker that held its customers' money. In the audit for 2011, its auditor asked the bank to confirm the balance. But the auditor let Peregrine's own accounting staff prepare the request and say where to send it. It went to a post office box that Peregrine's chief executive secretly controlled. The chief executive forged a bank employee's signature on the form, and confirmed the false balance. In July 2012 it came out. The company said that it held more than $220 million of its customers' money, and it held about $5.1 million.
@@ -1056,7 +1056,7 @@ A pair: one case for each direction.
 - Careful: this is a complaint, so "the SEC said" or "the SEC alleged". The complaint adds that Parmalat acknowledged, in a press release of December 19, 2003, that its assets had been overstated by at least that much. The complaint does not say how the confirmation reached the auditors, so don't claim that the auditors let the client mail it: that is Peregrine's case. This was not an audit under U.S. standards: use it for the idea, not for a rule. Bank of America did nothing wrong here, and its name should be said plainly as the bank whose confirmation was forged. The company still exists, under other owners: say "in 2003". Name no auditor.
 - Source: https://www.sec.gov/litigation/complaints/comp18527.htm (opened, yes; paragraphs 12 and 16)
 
-## 8.5 Confirmations 2: what the replies tell you
+## 8.8 Confirmations 2: what the replies tell you
 
 ### Longtop: the replies were back, and the auditor went to the bank anyway (no logo)
 - What happened: Longtop Financial Technologies was a Chinese software company, listed in New York. In 2011 its auditor, Deloitte's firm in China, already had the banks' written replies. It decided to visit some of the banks to follow up. There it learned that a bank had no record of certain transactions, and that replies it had received earlier were said to be false. It started a second round of confirmations on May 17, 2011. Within hours, company officials stepped in, and it was stopped. The company even called banks to say that the firm was not its auditor. Five days later, the auditor resigned.
@@ -1069,7 +1069,7 @@ A pair: one case for each direction.
 - Careful: this is the auditor's letter, not a court's finding, so "the auditor wrote". The letter also reports undisclosed loans and says that the auditor's earlier reports should no longer be relied on. Say "its auditor" on a slide: the firm is Deloitte Touche Tohmatsu CPA Ltd. in China, not the U.S. firm, and other units have Deloitte. Name no officer. PCAOB standards, since it was listed in New York, but the older ones: AS 2310 was rewritten, for fiscal years ending on or after June 15, 2025.
 - Source: https://www.sec.gov/Archives/edgar/data/1412494/000095012311052882/d82501exv99w2.htm (opened, yes)
 
-## 8.6 Internal auditors and specialists: how much can you lean on them?
+## 8.9 Internal auditors and specialists: how much can you lean on them?
 
 ### ExxonMobil's oil, and the experts who count it (logo: exxonmobil)
 - What happened: Nobody can see how much oil is under the ground. ExxonMobil's own geologists and engineers estimate it, and the estimate decides how fast the company writes off its wells. For 2025 that was $21.4 billion of depreciation and depletion, on $228.2 billion of property. Its auditor's report says how it used those experts' work. It looked at their qualifications and at their relationship with the company. Then it evaluated their methods and assumptions, tested the data that they had used, and evaluated their findings.
@@ -1080,7 +1080,7 @@ A pair: one case for each direction.
 - Careful: these are the company's own experts, so they are management's specialists, not the auditor's. Say so, since the exam asks which is which. The passage is in a critical audit matter, in a PCAOB report on an issuer. That is why a specialist is mentioned in a clean report at all: under the AICPA's rules an unmodified report does not refer to the auditor's specialist, and under the PCAOB's it may, when that helps to explain a critical audit matter. Unit 12 teaches critical audit matters: give the name and move on. FAR's videos use ExxonMobil for its income statement, a different fact. The auditor is PwC: no need to say it.
 - Source: https://investor.exxonmobil.com/sec-filings/annual-reports/content/0000034088-26-000045/0000034088-26-000045.pdf (opened, yes)
 
-### WorldCom: who the internal auditors worked for (logo: worldcom) - only if 8.2 does not use WorldCom
+### WorldCom: who the internal auditors worked for (logo: worldcom) - only if 8.4 does not use WorldCom
 - What happened: WorldCom's fraud was found by its own internal auditors, in June 2002. The chief financial officer had asked them to put off their audit. They went ahead anyway. But it had taken a long time, and a committee of the board later said why it was hard: internal audit reported mostly to that same chief financial officer, and until 2002 its work generally left out financial reporting.
 - What it shows: the first thing you ask about an internal audit function, objectivity. Whom does it report to? One that answers to the chief financial officer can't easily look into the chief financial officer's work, so you can lean on it less. One that reports to the audit committee is in a better place.
 - Figures: June 2002.
@@ -1090,7 +1090,7 @@ A pair: one case for each direction.
 - Careful: say "a committee of its board said". Keep to who found it and whom they reported to: what they found in the property accounts is unit 10's. Name no one, the internal auditors included. The competence of these internal auditors was not the problem, so don't suggest it.
 - Source: https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm (opened, yes; pages 13, 23, 31, 124, and 125 of the report)
 
-## 8.7 Group audits: who does the work, and who signs
+## 8.11 Group audits: who does the work, and who signs
 
 Use the two together: the same question, two answers. Both are public companies, so both are under the PCAOB's rules, and the video teaches the AICPA's. The idea is the same. The words differ (lead auditor for group auditor), and so does one rule: for an issuer, the report names the other firm.
 
@@ -1419,7 +1419,7 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 - Careful: settled for $8 million, without admitting or denying. The notes for 4.5 have the 2016 quarter: use this only as a callback, or not at all. Name nobody.
 - Source: https://www.sec.gov/files/litigation/admin/2022/33-11052.pdf (opened, yes)
 
-## 11.5 What the lawyer's letter really says
+## 11.6 What the lawyer's letter really says
 
 ### Healthcare Services Group: the letter said one thing, and the books another (logo: healthcare-services-group, new)
 - What happened: Healthcare Services Group cleans and cooks for health care facilities. Its workers sued it over their pay. Every quarter, its lawyers wrote to its auditor. In June 2015, the company agreed to the outline of a deal to pay up to $8 million. The lawyers' letters told the auditor that there were settlement talks. The company told the auditor that nothing much had changed. It recorded nothing, and reported 23 cents a share, a record, just what analysts expected. With the settlement in, it would've been 17.
@@ -1445,7 +1445,7 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 - Careful: settled without admitting or denying. Say "its own lawyer", with no name and no title. The link to letters from outside lawyers is ours.
 - Source: https://www.sec.gov/litigation/litreleases/lr-24994 (opened, yes)
 
-## 11.6 Related parties: find the deal behind the deal
+## 11.7 Related parties: find the deal behind the deal
 
 ### Adelphia: the family's debt that the company had to pay (logo: adelphia, new)
 - What happened: Adelphia was one of the largest cable companies in America, and one family ran it. The family had other companies of its own, and some of them borrowed money together with Adelphia. If they didn't pay, Adelphia had to. At the end of 2000, that was $1.6 billion, and the notes didn't say so. Deloitte was the auditor. The company had given it copies of the loan agreements. It put the amount of the family's debt in at least six drafts of the annual report, management resisted, and Deloitte dropped it. In March 2002 the company told everybody. The debt was $2.3 billion by then.
@@ -1652,7 +1652,7 @@ One short case at most.
 - Source: https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm (opened, yes)
 
 ### Macy's: one day decides (logo: macys)
-- What happened: In the fall of 2024, Macy's found a material weakness (see 6.7). In December, it said that its report on internal control for the year before, and KPMG's opinion on it, "should no longer be relied upon". It put in new controls and tested them. On February 1, 2025, the last day of the year, they worked. So KPMG's next opinion on internal control was clean.
+- What happened: In the fall of 2024, Macy's found a material weakness (see 6.8). In December, it said that its report on internal control for the year before, and KPMG's opinion on it, "should no longer be relied upon". It put in new controls and tested them. On February 1, 2025, the last day of the year, they worked. So KPMG's next opinion on internal control was clean.
 - What it shows: The opinion is as of one day, the last day of the fiscal year. A weakness that is fixed, tested, and working by then doesn't lead to an adverse opinion.
 - Quote, exact, from the annual report: "Management assessed the effectiveness of these control changes as of February 1, 2025, and has concluded the material weakness in its internal control over financial reporting has been remediated."
 - For the slide's source line: Macy's, Form 10-K for fiscal 2024, Item 9A
@@ -1766,7 +1766,7 @@ One short case at most.
 - Figures: gross annual receipts over $20,000,000: audited, due within 120 days after year-end; $7,500,000 to $20,000,000: reviewed, within 90 days; under $7,500,000: "prepared in-house" or a compilation, within 90 days, verified as accurate by an owner or an officer.
 - Quote, exact: "verified as to accuracy by an authorized officer, partner, limited liability member, or sole proprietor"
 - For the slide's source line: Small Business Administration, 13 CFR 124.602
-- Careful: the line for an audit went up from $10 million to $20 million with a rule published December 17, 2024, so older pages show $10 million. The rule says "prepared in-house", not "preparation engagement": don't say that it asks a CPA to prepare them. The district director can waive the audit or the review. The case also fits 15.2: give it to one of the two.
+- Careful: the line for an audit went up from $10 million to $20 million with a rule published December 17, 2024, so older pages show $10 million. The rule says "prepared in-house", not "preparation engagement": don't say that it asks a CPA to prepare them. The district director can waive the audit or the review. The case also fits 15.3: give it to one of the two.
 - Source: https://www.law.cornell.edu/cfr/text/13/124.602 (opened, yes)
 
 ### Nevada's contractors (no logo; a second choice)
@@ -1778,7 +1778,7 @@ One short case at most.
 - Careful: a state's rule, and other states differ. The amounts date from April 19, 2024. "With full disclosures" is a good real use of the chapter's point that compiled statements may leave the notes out. The rule wants an independent CPA, while the AICPA's standards let a CPA who is not independent compile and say so: don't mix the two.
 - Source: https://www.law.cornell.edu/regulations/nevada/NAC-624-593 (opened, yes); the regulation: https://nvcontractorsboard.com/wp-content/uploads/2025/01/R048-23.pdf (opened, yes)
 
-## 15.2 The review report: not aware of any changes
+## 15.3 The review report: not aware of any changes
 
 ### Raising money online (no logo)
 - What happened: a startup in the United States can sell shares to the public through a crowdfunding website. The SEC decides who has to look at its numbers, by how much it wants to raise. Up to $124,000, its own top officer certifies them. Over that and up to $618,000, an independent accountant reviews them. Over $618,000, they have to be audited, but a company doing this for the first time can go up to $1,235,000 with a review.
@@ -1798,7 +1798,7 @@ One short case at most.
 - Careful: New York only. The line for an audit was lower before July 2021. The state's attorney general can ask for an audit anyway. Use this or the crowdfunding case, not both.
 - Source: https://www.nysenate.gov/legislation/laws/EXC/172-B (opened, yes; the page's latest revision is dated August 5, 2022)
 
-## 15.3 Attestation: examine it or review it
+## 15.5 Attestation: examine it or review it
 
 ### Google's parent: one job reviewed, one job examined (logo: google)
 - What happened: Alphabet, Google's parent, has hired EY for both kinds of work. Each year EY reviews its environmental numbers, such as its greenhouse gas emissions. The report for 2025, dated June 22, 2026, says that EY is "not aware of any material modifications that should be made". In 2022, EY examined something else: Alphabet's claim that it had spent $5.688 billion, raised by selling bonds, on projects that met its environmental and social promises. That report gives an opinion: the claim is fairly stated.
@@ -1810,7 +1810,7 @@ One short case at most.
 - Careful: AICPA attestation standards for both. The numbers are Alphabet's, not EY's. The bond job was an examination of management's assertion, so the opinion is about the assertion. Do not say that the review found the emissions to be right. Say "Alphabet, Google's parent". The three building blocks are all here: the subject matter (emissions), the criteria (the Protocol), and the responsible party (Alphabet).
 - Source: https://sustainability.google/files/6b09a7cbecbf228f4d30ad089301578eb599425e/alphabet-fy2025-environmental-indicators-assurance-letter.pdf (opened, yes); https://www.gstatic.com/gumdrop/sustainability/alphabet-2022-sustainability-bond-report-of-independent-accountants.pdf (opened, yes)
 
-## 15.4 Agreed-upon procedures: findings, no conclusion
+## 15.6 Agreed-upon procedures: findings, no conclusion
 
 ### Counting tickets at LSU (no logo)
 - What happened: every year, big college sports programs have their income and spending checked for the NCAA. At Louisiana State University, for the year ended June 30, 2024, the state's auditor compared the football, baseball, and men's basketball tickets with the money in the books and with attendance. It picked 60 athletes and compared their aid with what the school had told the NCAA. After each step, the report says the same thing: "We found no exceptions as a result of these procedures."
@@ -1831,7 +1831,7 @@ One short case at most.
 - Careful: an error in classification that was corrected, not a scandal. Together with LSU it makes a pair: one step with no exceptions and one with an exception. $7,065 against $5,000 is a good real case for "How small is too small?".
 - Source: https://lla.la.gov/publicreports.nsf/0/aa7b60d0986f417b86258d9b005a994f/$file/00009b30a.pdf (opened, yes)
 
-## 15.5 Reporting on compliance: three settings
+## 15.7 Reporting on compliance: three settings
 
 ### An airport's promise to its bondholders (no logo)
 - What happened: Hollywood Burbank Airport, near Los Angeles, borrowed by selling bonds, and it promised to charge enough to cover its debt. Every year its auditor writes a short report on that promise. For the year ended June 30, 2025, it says that "nothing came to our attention" to suggest that the airport broke the rule on rates and charges.
@@ -1851,9 +1851,9 @@ One short case at most.
 - Careful: this report followed the PCAOB's attestation standards, since the notes were registered with the SEC; the idea is the same as in the AICPA's AT-C 315. It is an old case, fixed within a week. A clean one to compare: PwC's report for 2025, dated March 17, 2026, says that management's assertion "is fairly stated, in all material respects" and "Our examination does not provide a legal determination on the Company's compliance with the servicing criteria." FAR may use Ford for other facts.
 - Source: https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex34_1.htm (opened, yes: the opinion); https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex33_1.htm (opened, yes: the mistake and the amount); 2025: https://www.sec.gov/Archives/edgar/data/1944485/000194448526000012/ex341retail2022-c2025.htm (opened, yes)
 
-(The third setting, a single audit's opinion on each major program, has MIT, Mississippi, and Stanford, under 15.7 and 15.8.)
+(The third setting, a single audit's opinion on each major program, has MIT, Mississippi, and Stanford, under 15.9 and 15.10.)
 
-## 15.6 The Yellow Book: what government audits add
+## 15.8 The Yellow Book: what government audits add
 
 ### Who audits the IRS? (no logo)
 - What happened: the Government Accountability Office, which writes the Yellow Book, audits the IRS's financial statements every year. For fiscal year 2026, the IRS collected about $5.6 trillion. GAO's report, issued November 12, 2026, says more than whether the statements are fair. It also reports on the IRS's internal control, where it still found a significant deficiency over unpaid taxes, and on whether the IRS complied with the laws it tested.
@@ -1870,10 +1870,10 @@ One short case at most.
 - Quote, exact: "Accordingly, we do not express an opinion on the effectiveness of the Institute's internal control."
 - Quote, exact: "The results of our tests disclosed no instances of noncompliance or other matters that are required to be reported under Government Auditing Standards."
 - For the slide's source line: MIT, Uniform Guidance report, year ended June 30, 2025
-- Careful: the same document is the case in 15.7, so here use only the extra report. It is dated October 10, 2025. A clean report: don't hint at problems.
+- Careful: the same document is the case in 15.9, so here use only the extra report. It is dated October 10, 2025. A clean report: don't hint at problems.
 - Source: https://vpf.mit.edu/sites/default/files/downloads/AuditReport/2025_mit_uniform_guidance_report.pdf (opened, yes)
 
-## 15.7 Single audits 1: pick the major programs
+## 15.9 Single audits 1: pick the major programs
 
 ### MIT: $2.1 billion and one major program (no logo)
 - What happened: in the year ended June 30, 2025, MIT spent $2,122,398,743 of federal money. Most of it, $2,085,984,542, was for research, in hundreds of grants, and all of them together count as one program. The auditor tested one major program, that one, and it covered 98 percent of the money.
@@ -1886,7 +1886,7 @@ One short case at most.
 
 (Harvard's report was not used: its site refuses automated requests.)
 
-## 15.8 Single audits 2: questioned costs and the schedule of findings
+## 15.10 Single audits 2: questioned costs and the schedule of findings
 
 ### Mississippi's welfare money (no logo)
 - What happened: Mississippi's single audit for the year ended June 30, 2019 looked at how the state's Department of Human Services had spent federal money meant for poor families. The state auditor questioned $94,164,608 that had gone to two nonprofit groups. Part of it was tied to particular payments. The auditor questioned the rest too, because the two groups' records could not be relied on. The auditor gave an adverse opinion on compliance for the welfare program, and for several others.

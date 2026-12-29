@@ -178,7 +178,7 @@ The **payroll bank account** is reconciled by someone outside all of this, such 
 ```drawing
 # Payroll works out the pay, and decides none of it
 text: Human resources gives payroll the names and the pay rates, and supervisors give it the approved hours. Payroll works out the pay, and treasury sends it. An accountant outside all of this reconciles the payroll bank account.
-slide: aud/6.9/plan
+slide: aud/6.12/plan
 svg h=442
 <g><rect x="2" y="2" width="420" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="212" y="53" text-anchor="middle">Human resources</text><text x="212" y="97" text-anchor="middle" class="ax">Names and pay rates</text></g>
 <g><rect x="2" y="218" width="420" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="212" y="269" text-anchor="middle">Supervisors</text><text x="212" y="313" text-anchor="middle" class="ax">Approved hours</text></g>
@@ -435,7 +435,7 @@ Design and implementation come first. As AU-C 315 puts it, there is little point
 ```drawing
 # Ask about the design first
 text: Two questions in order. Would the control work if everybody followed it? If not, it is a design deficiency. Is somebody really using it? If not, it is not implemented. A yes to both means that it is effectively designed and implemented, and only then can a test of its operation help.
-slide: aud/6.7/first
+slide: aud/6.8/first
 fork
 - Would it work, if everybody followed it? | No > Design deficiency
 - Is somebody really using it? | No > Not implemented
@@ -621,7 +621,7 @@ A design gap is a **deficiency in design**. A **deficiency in operation** is a p
 ```drawing
 # One gate is badly designed, and the other is not used
 text: Two gates. The first is locked, and there is a hole in the wall beside it: a deficiency in design, which stays however well people use the gate. The second is a good gate that nobody closes: a deficiency in operation.
-slide: aud/6.7/hook/2
+slide: aud/6.8/hook/2
 cards h=250
 - ![gate-gap] Deficiency in design ;; A locked gate, with a hole in the wall beside it
 - ![open-gate] Deficiency in operation ;; A good gate, and nobody closes it
@@ -747,7 +747,7 @@ On November 12, 2026, a senior on the engagement team walked one October sale th
 ```drawing
 # Sun Bear ordered 200 bags, and was billed for the 190 that shipped
 text: Four papers for one order. The order of October 5 is for 120 tents and 200 sleeping bags, $35,000. The shipment of October 8 has 120 tents and 190 bags. The invoice of October 8 bills those for $34,360, and the payment of November 6 is for $34,360.
-slide: aud/6.6/cash/3
+slide: aud/6.7/cash/3
 svg h=310
 <g><rect x="4" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Order</text><text x="32" y="108" class="ax">October 5</text><text x="32" y="176">120 tents</text><rect x="20" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="32" y="226">200 sleeping bags</text><text x="32" y="276" font-weight="500">$35,000</text></g>
 <g><rect x="434" y="4" width="382" height="300" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="462" y="62" font-weight="500">Shipment</text><text x="462" y="108" class="ax">October 8</text><text x="462" y="176">120 tents</text><rect x="450" y="189" width="350" height="50" rx="4" fill="var(--tint)" /><text x="462" y="226">190 sleeping bags</text></g>
@@ -898,7 +898,7 @@ A subledger-to-ledger reconciliation compares two records of the same balance, s
 ```drawing
 # The credit check sees 6.4% of sales
 text: Sales for January through October were $66,000,000. Only the $4,250,000 to new customers went through the credit check. The other $61,750,000, to established customers, did not.
-slide: aud/6.6/credit/2
+slide: aud/6.7/credit/2
 stack max=66 New customers
 - green 4.25 $4,250,000 ;; Checked
 stack max=66 Established customers
@@ -910,7 +910,7 @@ stack max=66 Established customers
 ```drawing
 # The credits that nobody approved are more than twice materiality
 text: Credit memos from January through October came to $1,236,000. The sales manager approved 88 of them, for $393,700. Nobody approved the other 1,052, for $842,300. Overall materiality is $400,000.
-slide: aud/6.7/bad/2
+slide: aud/6.8/bad/2
 stack max=1236000 Credit memos, January through October
 - gray 393700 $393,700 ;; Approved: 88 memos
 - dark 842300 $842,300 ;; Nobody approved: 1,052 memos
@@ -923,7 +923,7 @@ stack max=1236000 Overall materiality
 ```drawing
 # Nobody has read the report since August 21
 text: A timeline of the report on shipments with no invoice. It was last initialed on August 21, the day the old billing supervisor left, and it still goes to an address that nobody reads. The new supervisor, who started on September 14, did not know about it. By the walkthrough on November 12, 46 shipments for $212,450 were not billed.
-slide: aud/6.6/report/3
+slide: aud/6.7/report/3
 timeline -24..104
 - span green -24..20 Reviewed each morning
 - span gray 20..103 Sent to an address that nobody reads

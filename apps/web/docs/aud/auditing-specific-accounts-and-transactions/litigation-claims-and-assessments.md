@@ -24,7 +24,7 @@ When a probable loss is estimated as a range and no amount in the range is a bet
 ```drawing
 # Bear accrues the low end and discloses the rest
 text: A bar of $8,000,000, the high end of Bear Co.'s range. The first $3,000,000 is accrued. The other $5,000,000 is a possible additional loss, which goes in the notes.
-slide: aud/11.5/back/2
+slide: aud/11.6/back/2
 stack max=8000000 The class action: a probable loss of up to $8,000,000
 - green 3000000 $3,000,000 ;; Accrued
 - (hatch) 5000000 $5,000,000 ;; In the notes, as a possible additional loss
@@ -67,7 +67,7 @@ So an unasserted claim is disclosed only when assertion is probable and an unfav
 ```drawing
 # Polar's defect goes in the notes after two yes answers
 text: Two questions in order. Will buyers probably make a claim? If not, say nothing. Is a loss at least reasonably possible? If not, say nothing. Polar Inc. answers yes to both, so it discloses the range of $200,000 to $500,000.
-slide: aud/11.5/claims/2
+slide: aud/11.6/claims/2
 stairs
 - Will buyers // probably claim? | No > Say nothing
 - Is a loss at least // reasonably possible? | No > Say nothing
@@ -108,7 +108,7 @@ When a lawsuit that was pending at year-end **settles** before the statements ar
 ```drawing
 # February's settlement changes December's liability
 text: A timeline. Bear Co. accrued $300,000 at December 31 for a suit that was pending. It settled for $420,000 in February, before the statements were issued, so the balance sheet at December 31 shows $420,000.
-slide: aud/11.5/moves
+slide: aud/11.6/moves
 timeline 0..12 pad=0 down=132
 - year gray 0..5.6 Year 1
 - year gray 5.6..12 Year 2
@@ -169,7 +169,7 @@ Because management may not volunteer unfavorable legal matters, the auditor comb
 ```drawing
 # Three places where a matter that nobody mentioned can turn up
 text: Three pictures. Minutes of the board and its committees: reports from counsel and settlements. Contracts and letters from regulators: guarantees, penalties, and disputes. Legal bills: a law firm that nobody named.
-slide: aud/11.5/find/2
+slide: aud/11.6/find/2
 cards h=210
 - ![board] Minutes ;; Reports from counsel, settlements
 - ![contract] Contracts and letters ;; Guarantees, penalties, disputes
@@ -202,7 +202,7 @@ The **letter of audit inquiry** (often called the attorney letter or legal lette
 ```drawing
 # The client writes the letter, and the lawyer answers the auditor
 text: Four steps on a line. The client prepares the letter. Under the AICPA's AU-C 501 the auditor sends it, and under the PCAOB's AS 2505 the client does. The lawyer writes the reply, and it goes straight to the auditor.
-slide: aud/11.5/send
+slide: aud/11.6/send
 svg h=280
 <trail y="100" stops="170, 600, 1060, 1490" />
 <icon name="pen-line" x="170" y="16" size="54" /><text x="170" y="166" text-anchor="middle" font-weight="500">Prepared</text><text x="170" y="214" text-anchor="middle">By the client</text>
@@ -324,7 +324,7 @@ Other common phrases sound reassuring but say much less. A statement that the co
 ```drawing
 # Only one of these supports a remote loss
 text: Four phrases from lawyers' letters. That the plaintiff's case is without merit supports a remote loss. Meritorious defenses, a substantial chance of prevailing, and that the action can be settled for less than the damages claimed do not.
-slide: aud/11.5/careful/3
+slide: aud/11.6/careful/3
 table What the lawyer writes | Remote?
 - "...the plaintiff's case against the company is without merit" | __Yes__
 - "...will be able to assert meritorious defenses" | No

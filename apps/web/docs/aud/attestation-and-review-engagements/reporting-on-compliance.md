@@ -22,7 +22,7 @@ The key distinction is whether compliance is **incidental** or **principal**. In
 ```drawing
 # A by-product of the audit, or the purpose of the work
 text: Two kinds of work and what comes of them. For an AU-C 806 report, compliance is incidental: the audit of the financial statements leads to the opinion on the statements, which is its purpose, and, as a by-product, to negative assurance on compliance. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective: procedures aimed directly at compliance lead to a report on compliance, which is an opinion, or findings in agreed-upon procedures.
-slide: aud/15.5/callers/2
+slide: aud/15.7/callers/2
 [left 48]
 cap AU-C 806: compliance is __incidental__
 tree
@@ -41,7 +41,7 @@ Two questions usually settle which setting it is. The first is whether a governm
 ```drawing
 # Two questions usually settle it
 text: Two questions, in order. Does a governmental audit requirement call for a compliance audit? If so, it falls under AU-C 935, with an opinion on each major program. Is it only about accounting terms, for a CPA who audits the statements? If so, it is an AU-C 806 report, with negative assurance. If both answers are no, it is an attestation engagement under AT-C 315, either an examination or agreed-upon procedures.
-slide: aud/15.5/pick
+slide: aud/15.7/pick
 flow
 - Does a governmental audit requirement call for a compliance audit? | Yes > AU-C 935 ;; An opinion on each major program | No
 - Is it only about accounting terms, and does the CPA audit the statements? | Yes > AU-C 806 ;; Negative assurance | No
@@ -110,7 +110,7 @@ The violation also matters to the audit itself, because it can change what the f
 ```drawing
 # The waiver decides how much of Kodiak's loan is current
 text: Two bars of Kodiak Corp.'s $3,000,000 loan at December 31, Year 2, after it broke the net worth covenant. With no waiver, all $3,000,000 is current. With a waiver through March 31, Year 4, 15 months after the balance sheet date, only the $300,000 due within the year is current, and the other $2,700,000 is noncurrent.
-slide: aud/15.5/broken/2
+slide: aud/15.7/broken/2
 stack max=3000000 With no waiver
 - green 3000000 $3,000,000 ;; Current
 stack max=3000000 With a 15-month waiver, to March 31, Year 4
@@ -144,7 +144,7 @@ When compliance is the principal objective, the engagement falls under **AT-C 31
 ```drawing
 # Two ways to report on compliance, and one that is not allowed
 text: Three kinds of engagement on compliance with specified requirements under the AICPA's attestation standards. An examination ends in an opinion. Agreed-upon procedures end in a list of findings, with no opinion. A review is not permitted.
-slide: aud/15.5/agency/2
+slide: aud/15.7/agency/2
 cards h=220
 - ![stamp] An examination ;; It ends in an opinion
 - ![checklist] Agreed-upon procedures ;; They end in findings, with no opinion
@@ -249,7 +249,7 @@ GAGAS adds much less to an agreed-upon procedures engagement on compliance. The 
 ```drawing
 # Where Sloth Security's two problems go
 text: Two places for what the auditor found at Sloth Security. The significant deficiency in how it controls access to contract data goes in the examination report. The two unencrypted emails, which are not material but warrant the board's attention, go to Sloth's officials in a separate written communication.
-slide: aud/15.6/extra/3
+slide: aud/15.8/extra/3
 buckets h=190
 - ![report] In the examination report
   - A significant deficiency: weak controls over access to contract data
@@ -311,7 +311,7 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 ```drawing
 # Each major program gets its own opinion
 text: Grizzly Foundation's single audit has two major programs. The workforce training grant has no material noncompliance and gets an unmodified opinion on compliance. The research grant has $180,000 of questioned costs, which are material to it, and gets a qualified opinion.
-slide: aud/15.5/grants/4
+slide: aud/15.7/grants/4
 tree
 - Grizzly Foundation ;; $3 million of federal awards
   - Workforce training ;; No material noncompliance
