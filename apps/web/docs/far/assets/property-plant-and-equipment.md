@@ -181,7 +181,7 @@ The rule comes from Accounting Standards Codification (ASC) 958-605, which cover
 
 <MultipleChoice id="MCQ-FAR-00235">
 
-On March 1, Year 2, a private foundation gave Grizzly Inc. an office building, with no conditions attached, and Grizzly began using it in its operations. On that date, the building had a carrying amount of \$300,000 on the foundation's books, an assessed value for property taxes of \$420,000, and a fair value of \$500,000. How should Grizzly measure the building when it receives it, and how should it report the donation, respectively?
+On March 1, Year 2, a private foundation gave Grizzly Inc. an office building with no conditions attached. The building had a carrying amount to the foundation of \$300,000, an assessed value for property taxes of \$420,000, and a fair value of \$500,000. How should Grizzly measure the building and report the donation, respectively?
 
 - Foundation's carrying amount; contribution revenue
   > This carries over the donor's book value. A donated asset is recorded at its fair value on the date of donation; what the foundation paid for it does not measure what Grizzly received.
@@ -253,7 +253,7 @@ Dr. Interest expense[x]            70,000
 
 <MultipleChoice id="MCQ-FAR-00236">
 
-On January 1, Year 2, Grizzly Inc. began building a plant for its own use and completed it on December 31, Year 2. Construction expenditures were \$600,000 on January 1, \$900,000 on May 1, and \$480,000 on September 1. On January 1, Grizzly borrowed \$500,000 at 9% specifically to finance the plant. Its only other debt, outstanding throughout Year 2, was a \$2,000,000, 7% note payable and a \$1,000,000, 10% bond payable. What amount of interest should Grizzly capitalize for Year 2?
+Grizzly Inc. built a plant for its own use from January 1 to December 31, Year 2, spending \$600,000 on January 1, \$900,000 on May 1, and \$480,000 on September 1. On January 1, it borrowed \$500,000 at 9% specifically for the plant. Its only other debt, outstanding all year, was a \$2,000,000, 7% note and a \$1,000,000, 10% bond. What amount of interest should Grizzly capitalize for Year 2?
 
 - [o] \$113,800
   > Weighted-average accumulated expenditures are \$1,360,000. The specific loan covers \$500,000 at 9% (\$45,000), and the \$860,000 excess bears the 8% weighted-average rate on other debt (\$68,800).
@@ -309,7 +309,7 @@ Two more limits catch candidates. First, a company often invests the unspent pro
 
 <MultipleChoice id="MCQ-FAR-00238">
 
-On January 1, Year 2, Polar Co. borrowed \$3,000,000 at 8% specifically to build an office building for its own use, and construction began that day. Until it needed the cash, Polar invested the unspent loan proceeds and earned \$45,000 of interest on them during Year 2. The building was completed on December 31, Year 2, and weighted-average accumulated expenditures for Year 2 were \$1,500,000. Polar had no other debt. What amount of interest should Polar capitalize for Year 2?
+On January 1, Year 2, Polar Co. borrowed \$3,000,000 at 8%, its only debt, specifically to build an office building for its own use. Construction lasted from that day to December 31, Year 2, with weighted-average accumulated expenditures of \$1,500,000, and Polar earned \$45,000 of interest on the unspent loan proceeds. What amount of interest should Polar capitalize for Year 2?
 
 - \$75,000
   > This subtracts the \$45,000 earned on the unspent proceeds. Under U.S. GAAP, interest earned is generally not offset against the interest capitalized; it is investment income.
@@ -326,7 +326,7 @@ Avoidable interest is \$1,500,000 × 8% = \$120,000. It is less than the \$240,0
 
 <MultipleChoice id="MCQ-FAR-00239">
 
-On January 1, Year 2, Bear Co. borrowed \$1,200,000 at 10% to build a warehouse for its own use and paid the full \$1,200,000 to its builder that day, when construction began. Work stopped for two weeks in July while a supplier's drivers were on strike. The warehouse was substantially complete and ready for use on September 30, Year 2, but Bear did not move in until December 1, Year 2. The loan was Bear's only debt. What amount should Bear report as interest expense for Year 2?
+On January 1, Year 2, Bear Co. borrowed \$1,200,000 at 10%, its only debt, and paid it all to a builder, which began building a warehouse for Bear that day. A strike at a supplier stopped work for two weeks in July. The warehouse was ready for use on September 30, and Bear moved in on December 1. What amount should Bear report as interest expense for Year 2?
 
 - \$0
   > This capitalizes all the interest because the loan financed the warehouse. Capitalization ends when the asset is substantially complete and ready for use, so interest after September 30 is expensed.
@@ -374,7 +374,7 @@ eq $20,000 + $85,734 | = $105,734, the equipment's cost
 
 <MultipleChoice id="MCQ-FAR-00240">
 
-On January 1, Year 2, Grizzly Inc. bought a machine from Kodiak Corp., which had built it at a cost of \$120,000. Grizzly paid \$50,000 in cash and signed a noninterest-bearing note requiring three payments of \$50,000 each, due every December 31, starting December 31, Year 2. The machine has no established cash price, and the market rate for a similar loan to Grizzly is 10%. Present value factors at 10% for three periods are 2.486852 for an ordinary annuity and 2.735537 for an annuity due. What amount should Grizzly record as the cost of the machine?
+On January 1, Year 2, Grizzly Inc. bought a machine with no established cash price for \$50,000 in cash and a noninterest-bearing note payable in installments of \$50,000 each December 31 for three years. The market rate for a similar loan is 10%. Present value factors at 10% for three periods are 2.486852 for an ordinary annuity and 2.735537 for an annuity due. What amount should Grizzly record as the machine's cost?
 
 - \$124,343
   > This is the present value of the note alone. The \$50,000 paid in cash on January 1 is also part of the cost.
@@ -385,7 +385,7 @@ On January 1, Year 2, Grizzly Inc. bought a machine from Kodiak Corp., which had
 - \$200,000
   > This adds up the payments without discounting them. Part of the \$150,000 due on the note is interest, which is expensed over the note's term.
 
-A machine bought with a noninterest-bearing note is recorded at the present value of the payments when no cash price is available: \$50,000 + (\$50,000 × 2.486852) = \$50,000 + \$124,343 = \$174,343. The \$25,657 discount on the note (\$150,000 - \$124,343) becomes interest expense over the three years. Kodiak's \$120,000 cost to build the machine does not measure what Grizzly paid.
+A machine bought with a noninterest-bearing note is recorded at the present value of the payments when no cash price is available: \$50,000 + (\$50,000 × 2.486852) = \$50,000 + \$124,343 = \$174,343. The \$25,657 discount on the note (\$150,000 - \$124,343) becomes interest expense over the three years.
 
 </MultipleChoice>
 
@@ -602,7 +602,7 @@ Dr. Inventory (ore)[a]           725,000
 
 <MultipleChoice id="MCQ-FAR-00245">
 
-In Year 1, Kodiak Corp. paid \$4,800,000 for the rights to a mine and spent \$600,000 to develop it. Kodiak must restore the site when mining ends, and it recorded an asset retirement obligation at the restoration costs' present value of \$400,000 (undiscounted, \$1,000,000). After restoration, the land will be worth \$300,000. Kodiak estimates that the mine holds 2,500,000 tons of ore. In Year 1, Kodiak extracted 300,000 tons and sold 240,000 tons. What amount of depletion should Kodiak include in its Year 1 cost of goods sold?
+In Year 1, Kodiak Corp. paid \$4,800,000 for a mine, spent \$600,000 to develop it, and recorded a \$400,000 asset retirement obligation, the present value of \$1,000,000 of restoration costs. The restored land will be worth \$300,000. Of an estimated 2,500,000 tons of ore, Kodiak extracted 300,000 tons and sold 240,000 tons in Year 1. What amount of depletion should Kodiak include in its Year 1 cost of goods sold?
 
 - \$489,600
   > This leaves out the asset retirement obligation. The present value of the required restoration costs is part of the cost of the mine, so it is depleted with the rest.
@@ -699,7 +699,7 @@ Panda Industries tests a production line as an asset group. Its carrying amount 
 
 <MultipleChoice id="MCQ-FAR-00247">
 
-Kodiak Corp. tests one of its plants for impairment as an asset group at December 31, Year 2. The carrying amounts of the group's assets are accounts receivable, \$50,000; inventory, \$150,000; equipment, \$600,000; and building, \$1,200,000. The receivables and inventory are already measured under their own standards. The group's expected undiscounted future cash flows are \$1,700,000, and its fair value is \$1,550,000. The fair values of the equipment and the building cannot be determined without undue cost and effort. What amount of the impairment loss should Kodiak allocate to the equipment?
+Kodiak Corp. tests for impairment an asset group with carrying amounts of \$50,000 for accounts receivable, \$150,000 for inventory, \$600,000 for equipment, and \$1,200,000 for a building. The group's undiscounted future cash flows are \$1,700,000, and its fair value is \$1,550,000. The equipment's and the building's fair values cannot be determined without undue cost and effort. What amount of the impairment loss should Kodiak allocate to the equipment?
 
 - \$100,000
   > This allocates the \$300,000 shortfall of undiscounted cash flows below the carrying amount. That shortfall only shows that the group is impaired; the loss is measured with fair value.
@@ -716,7 +716,7 @@ The group's \$2,000,000 carrying amount is not recoverable from \$1,700,000 of u
 
 <MultipleChoice id="MCQ-FAR-00248">
 
-At December 31, Year 2, Bear Co. tests an asset group made up of a building with a carrying amount of \$800,000 and equipment with a carrying amount of \$400,000. The group's expected undiscounted future cash flows are \$1,000,000, and its fair value is \$900,000. An appraisal readily shows that the equipment's fair value is \$350,000; the building's fair value cannot be determined without undue cost and effort. What amount of the impairment loss should Bear allocate to the building?
+Bear Co. tests for impairment an asset group made up of a building carried at \$800,000 and equipment carried at \$400,000. The group's undiscounted future cash flows are \$1,000,000, and its fair value is \$900,000. The equipment's fair value is \$350,000, and the building's cannot be determined without undue cost and effort. What amount of the impairment loss should Bear allocate to the building?
 
 - \$150,000
   > This splits the loss equally between the two assets. The loss is allocated in proportion to the assets' carrying amounts, subject to the fair value limit.
@@ -803,14 +803,14 @@ The loss does not wait for the sale. In December 2023, Hertz decided to sell [ab
 
 <MultipleChoice id="MCQ-FAR-00249">
 
-On September 30, Year 2, Polar Co. committed to a plan to sell a warehouse, and the warehouse met all the criteria for classification as held for sale that day. The warehouse cost \$900,000, had accumulated depreciation of \$380,000 at January 1, Year 2, and was depreciated at \$40,000 a year. Its fair values and estimated costs to sell were:
+On September 30, Year 2, Polar Co. classified a warehouse as held for sale. It cost \$900,000, had accumulated depreciation of \$380,000 at January 1, Year 2, and was depreciated at \$40,000 a year. Its fair values and estimated costs to sell were:
 
 | Date | Fair value | Costs to sell |
 |---|---:|---:|
 | September 30, Year 2 | \$470,000 | \$20,000 |
 | December 31, Year 2 | 525,000 | 25,000 |
 
-The warehouse was still unsold at December 31, Year 2. What amount should Polar report for the warehouse held for sale in its December 31, Year 2, balance sheet?
+The warehouse was still unsold at year-end. What amount should Polar report for the warehouse in its December 31, Year 2, balance sheet?
 
 - \$450,000
   > This keeps the September 30 write-down in place. An asset held for sale is remeasured at each reporting date, and an increase in fair value less costs to sell is recognized up to the losses previously recognized.
@@ -855,7 +855,7 @@ Return to Sloth's office building, which had a carrying amount of \$410,000 when
 
 <MultipleChoice id="MCQ-FAR-00251">
 
-On March 31, Year 2, Grizzly Inc. classified a warehouse as held for sale. The warehouse had cost \$1,000,000, had accumulated depreciation of \$400,000 on that date, and had been depreciated at \$48,000 a year. Its fair value less costs to sell was \$560,000, so Grizzly wrote it down by \$40,000. On December 31, Year 2, after the expected buyer withdrew, Grizzly decided to keep the warehouse and use it. On that date, the warehouse's fair value was \$550,000. What amount should Grizzly report for the warehouse in its December 31, Year 2, balance sheet?
+On March 31, Year 2, Grizzly Inc. classified a warehouse as held for sale and wrote it down to its \$560,000 fair value less costs to sell. It had cost \$1,000,000, had accumulated depreciation of \$400,000, and was depreciated at \$48,000 a year. On December 31, Year 2, when its fair value was \$550,000, Grizzly decided to keep using it. What amount should Grizzly report for the warehouse in its December 31, Year 2, balance sheet?
 
 - [o] \$550,000
   > The warehouse returns to held for use at the lower of \$564,000 (its \$600,000 carrying amount less nine months of depreciation) and its \$550,000 fair value.
@@ -908,7 +908,7 @@ Dr. Accumulated depreciation[ca]   35,000
 
 <MultipleChoice id="MCQ-FAR-00252">
 
-Panda Industries bought a machine on January 1, Year 1, for \$150,000. It depreciates the machine by the straight-line method over 10 years with a \$10,000 salvage value and computes depreciation for partial years to the nearest month. On September 30, Year 4, a fire destroyed the machine. In October, Year 4, Panda's insurer paid \$120,000, and Panda used the proceeds and other cash to buy a replacement machine for \$135,000. What amount, if any, should Panda report as a gain on the involuntary conversion in its Year 4 income statement?
+On January 1, Year 1, Panda Industries bought a machine for \$150,000, which it depreciates straight-line, to the nearest month, over 10 years with a \$10,000 salvage value. On September 30, Year 4, a fire destroyed the machine, and Panda put the \$120,000 insurance proceeds toward a \$135,000 replacement. What amount of gain, if any, should Panda report in its Year 4 income statement?
 
 - \$0
   > This defers the gain because the proceeds were reinvested, which the tax law allows. Under U.S. GAAP, an involuntary conversion is a disposal, and its gain is recognized even if the proceeds buy replacement property.
@@ -942,7 +942,7 @@ Bear Co. has a machine with a carrying amount of \$90,000 and five years of its 
 
 <MultipleChoice id="MCQ-FAR-00253">
 
-On January 1, Year 1, Panda Industries bought a machine for \$240,000 and began depreciating it by the straight-line method over 10 years, with no salvage value. On January 1, Year 4, Panda committed to a plan to stop using the machine on December 31, Year 5, when a new production line will replace it, and then to abandon it; the machine will have no salvage value and cannot be sold. Panda's expected undiscounted cash flows from using the machine through Year 5 exceed its carrying amount. What amount, if any, should Panda report as depreciation expense on the machine for Year 4?
+On January 1, Year 1, Panda Industries bought a machine for \$240,000, to be depreciated straight-line over 10 years with no salvage value. On January 1, Year 4, it committed to a plan to use the machine through December 31, Year 5, and then abandon it. The machine's undiscounted cash flows exceed its carrying amount. What amount, if any, should Panda report as depreciation expense on the machine for Year 4?
 
 - \$0
   > This stops depreciation as if the machine were held for sale. A machine to be abandoned is held for use until it stops being used, so it is depreciated until then.
@@ -1040,7 +1040,7 @@ PP&E consists of tangible assets used in operations with a useful life longer th
 
 <MultipleChoice id="MCQ-FAR-00256">
 
-On July 1, Year 2, Polar Co. paid \$1,500,000 for land and a building it will use as its headquarters. On that date, independent appraisals valued the land at \$400,000 and the building at \$1,200,000, and the seller's carrying amount for the building was \$700,000. Polar depreciates the building by the straight-line method over 30 years with no salvage value and computes depreciation for partial years to the nearest month. What amount should Polar report as depreciation expense on the building for Year 2?
+On July 1, Year 2, Polar Co. bought its headquarters for \$1,500,000: land appraised at \$400,000 and a building appraised at \$1,200,000, which the seller carried at \$700,000. Polar depreciates the building by the straight-line method, to the nearest month, over 30 years with no salvage value. What amount should Polar report as depreciation expense on the building for Year 2?
 
 - [o] \$18,750
   > The building's share of the price is \$1,125,000 (1,200/1,600 of \$1,500,000), and six months of depreciation over 30 years is \$1,125,000 ÷ 30 × 6/12.
@@ -1091,7 +1091,7 @@ Component depreciation depreciates each significant part of an asset separately.
 
 <MultipleChoice id="MCQ-FAR-00259">
 
-On January 1, Year 1, Polar Co. bought equipment for \$900,000 and began depreciating it by the straight-line method over six years, with no salvage value. At December 31, Year 2, after losing a major customer, Polar tested the equipment for impairment. Its expected undiscounted future cash flows were \$520,000, its fair value was \$480,000, and the costs to sell it would have been \$40,000. Polar plans to keep using the equipment over the four remaining years of its useful life. During Year 3, its fair value recovered to \$500,000. What amount should Polar report as depreciation expense on the equipment for Year 3?
+On January 1, Year 1, Polar Co. bought equipment for \$900,000, to be depreciated straight-line over six years with no salvage value. At December 31, Year 2, its undiscounted future cash flows were \$520,000, its fair value was \$480,000, and its costs to sell were \$40,000. Polar keeps using it, and its fair value rises to \$500,000 in Year 3. What amount should Polar report as depreciation expense on the equipment for Year 3?
 
 - \$80,000
   > This spreads the new \$480,000 cost basis over the original six-year life. After an impairment, the new basis is depreciated over the remaining useful life, four years.
@@ -1108,7 +1108,7 @@ At December 31, Year 2, the carrying amount was \$900,000 - \$300,000 = \$600,00
 
 <MultipleChoice id="MCQ-FAR-00260">
 
-On September 30, Year 2, Grizzly Inc. classified a machine as held for sale, meeting all the criteria that day. After depreciation through September 30, the machine's carrying amount was \$250,000; it had been depreciated at \$40,000 a year. On September 30, its fair value was \$270,000 and the costs to sell it were estimated at \$10,000. The machine was still unsold at December 31, Year 2, when its fair value was \$245,000 and the costs to sell it were estimated at \$25,000. What amount should Grizzly report as a loss on the machine held for sale for Year 2?
+On September 30, Year 2, Grizzly Inc. classified as held for sale a machine depreciated at \$40,000 a year. Its carrying amount was \$250,000, its fair value \$270,000, and its costs to sell \$10,000. At December 31, Year 2, the machine was still unsold, its fair value was \$245,000, and its costs to sell were \$25,000. What amount should Grizzly report as a loss on the machine for Year 2?
 
 - \$5,000
   > This compares the carrying amount with fair value alone. An asset held for sale is measured at fair value less costs to sell, \$220,000 at year-end.

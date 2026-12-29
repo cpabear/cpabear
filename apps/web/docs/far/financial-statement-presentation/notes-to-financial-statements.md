@@ -288,7 +288,7 @@ Polar Co., a public business entity, holds held-to-maturity bonds with an amorti
 
 <MultipleChoice id="MCQ-FAR-00153">
 
-At December 31, Year 2, Kodiak Corp., a public business entity, holds corporate bonds that it classifies as held to maturity. The bonds have a face amount of \$500,000, an amortized cost of \$480,000, and a fair value of \$465,000 based on quoted prices for similar bonds. The decline in fair value is due to a rise in market interest rates, and Kodiak expects no credit losses on the bonds. What amounts should Kodiak report for the bonds in its December 31, Year 2, balance sheet and disclose as their fair value in its notes, respectively?
+Kodiak Corp., a public business entity, holds bonds classified as held to maturity. The bonds have a face amount of \$500,000, an amortized cost of \$480,000, and a fair value of \$465,000 based on quoted prices for similar bonds. No credit losses are expected. What amounts should Kodiak report for the bonds in its December 31, Year 2, balance sheet and disclose as their fair value, respectively?
 
 - \$465,000; \$465,000
   > This measures the bonds at fair value, as for trading or available-for-sale securities. Held-to-maturity bonds stay at amortized cost, and their fair value appears only in the notes.
@@ -330,7 +330,7 @@ Dr. Loss from litigation[lo]     350,000
 
 <MultipleChoice id="MCQ-FAR-00154">
 
-At December 31, Year 2, Panda Industries is a defendant in two lawsuits. In the first, counsel believes a loss is probable and estimates it at \$200,000 to \$500,000, with no amount in the range a better estimate than any other. In the second, counsel believes a \$250,000 loss is reasonably possible but not probable. Panda is also the plaintiff in a suit against a supplier, and counsel believes it is probable that Panda will be awarded \$150,000. What amount should Panda accrue as a liability for loss contingencies at December 31, Year 2?
+At December 31, Year 2, Panda Industries is a defendant in two lawsuits. In the first, a loss of \$200,000 to \$500,000 is probable, with no better estimate within the range. In the second, a \$250,000 loss is reasonably possible. Panda is the plaintiff in a third suit and will probably be awarded \$150,000. What amount should Panda accrue as a liability for loss contingencies?
 
 - \$50,000
   > This offsets the expected award against the loss: \$200,000 - \$150,000. A gain contingency is not recognized until it is realized, and it never reduces an accrued loss.
@@ -461,7 +461,7 @@ The rule also reaches past transactions. When the entity and another entity are 
 
 <MultipleChoice id="MCQ-FAR-00158">
 
-Kodiak Corp. prepares consolidated financial statements that include its wholly owned subsidiary. The investor that controls Kodiak also controls a company that competes with Kodiak, and the investor could shift customers between the two. Kodiak had no transactions with the competitor in Year 2. Which of the following should Kodiak disclose as a related party matter in its Year 2 consolidated financial statements?
+The investor that controls Kodiak Corp. also controls a competitor and could shift customers between the two. Kodiak had no transactions with the competitor in Year 2. Which of the following should Kodiak disclose as a related party matter in its Year 2 consolidated financial statements?
 
 - Salaries and bonuses paid to its officers under their employment agreements
   > Compensation arrangements, expense allowances, and similar items in the ordinary course of business are excluded from related party disclosure.
@@ -500,7 +500,7 @@ stack max=400000 The contract, by what is paid
 
 <MultipleChoice id="MCQ-FAR-00159">
 
-On July 1, Year 1, Panda Industries, a public business entity, signed a three-year contract to maintain a customer's equipment for \$540,000. The maintenance is a single performance obligation satisfied evenly over time. The customer paid \$180,000 at signing and will pay \$180,000 on each of July 1, Year 2, and July 1, Year 3. Panda also has 12-month cleaning contracts with \$60,000 of transaction price still unsatisfied at December 31, Year 1, and it elects the practical expedient for contracts with an original expected duration of one year or less. What amount should Panda disclose as the transaction price allocated to its remaining performance obligations at December 31, Year 1?
+On July 1, Year 1, Panda Industries, a public business entity, signed a \$540,000 contract to maintain equipment evenly over three years, with \$180,000 payable on July 1 of Year 1, Year 2, and Year 3. It also has \$60,000 of unsatisfied 12-month cleaning contracts and elects the practical expedient for contracts with an original expected duration of one year or less. What amount should Panda disclose as the transaction price allocated to remaining performance obligations at December 31, Year 1?
 
 - \$360,000
   > This subtracts the \$180,000 collected at signing rather than the revenue recognized: \$540,000 - \$180,000. Remaining performance obligations include service the customer has paid for but Panda has not yet performed.
@@ -517,7 +517,7 @@ Panda recognized \$540,000 × 6/36 = \$90,000 of revenue in Year 1, leaving \$45
 
 <MultipleChoice id="MCQ-FAR-00160">
 
-Polar Co., a public business entity, sells one-year support plans that customers pay for in advance. Its contract liability for the plans was \$120,000 at January 1, Year 2, all for coverage that ends during Year 2. During Year 2, Polar collected \$300,000 for new and renewed plans, and its contract liability was \$140,000 at December 31, Year 2. No plans were canceled or refunded. What amount should Polar disclose as revenue recognized in Year 2 that was included in the contract liability balance at the beginning of the year?
+Polar Co., a public business entity, sells one-year support plans paid for in advance. Its contract liability was \$120,000 at January 1, Year 2, and \$140,000 at December 31, Year 2. In Year 2, it collected \$300,000 for plans, and none were canceled or refunded. What amount should Polar disclose as revenue recognized in Year 2 that was included in the contract liability at the beginning of the year?
 
 - [o] \$120,000
   > All of the opening contract liability was for coverage provided during Year 2, so all of it became Year 2 revenue.
@@ -591,7 +591,7 @@ stack max=2000 Panda's 2,000 employees
 
 <MultipleChoice id="MCQ-FAR-00162">
 
-At December 31, Year 2, Grizzly Inc. has 2,500 employees, and the share of its workforce in unions makes it vulnerable to a severe near-term impact. Two collective bargaining agreements cover 1,500 of the employees. One, covering 400 employees with annual wages of \$24 million, expires on October 31, Year 3; the other, covering 1,100 employees, expires on December 31, Year 5. What percentage should Grizzly disclose as the share of its labor force covered by a collective bargaining agreement that will expire within one year?
+At December 31, Year 2, collective bargaining agreements cover 1,500 of Grizzly Inc.'s 2,500 employees. One, covering 400 employees with annual wages of \$24 million, expires on October 31, Year 3, and the other, covering 1,100, expires on December 31, Year 5. What percentage of its labor force should Grizzly disclose as covered by a collective bargaining agreement that will expire within one year?
 
 - [o] 16.0%
   > The 400 employees covered by the agreement expiring within one year, divided by the 2,500 employees in Grizzly's labor force.
@@ -636,7 +636,7 @@ Either way, the statements are still prepared on the going concern basis. The li
 
 <MultipleChoice id="MCQ-FAR-00163">
 
-Polar Co.'s financial statements for the year ended December 31, Year 1, will be issued on April 10, Year 2. Polar has a \$3,000,000 note payable due on February 28, Year 3, and its forecasts show that it will not have the cash to repay the note. Polar has no other debt due before Year 4. Through what date must Polar's management evaluate whether there is substantial doubt about Polar's ability to continue as a going concern?
+Polar Co. will issue its December 31, Year 1, financial statements on April 10, Year 2. It forecasts that it cannot repay a \$3,000,000 note due on February 28, Year 3. Through what date must management evaluate Polar's ability to continue as a going concern?
 
 - April 10, Year 2
   > This is the issuance date, which ends the subsequent events period. The going concern evaluation looks one year past that date.
@@ -653,7 +653,7 @@ The going concern evaluation covers one year after the date the financial statem
 
 <MultipleChoice id="MCQ-FAR-00164">
 
-At December 31, Year 2, Grizzly Inc. cannot repay a \$4,000,000 bank loan due on September 30, Year 3, and its lender has refused to extend it. These conditions raise substantial doubt about Grizzly's ability to continue as a going concern. Grizzly's statements will be issued on March 15, Year 3. Management intends to sell a warehouse to raise the cash, but the board has not approved the sale, and no buyer has been found. What should Grizzly's notes to its Year 2 financial statements include?
+When Grizzly Inc. issues its Year 2 financial statements on March 15, Year 3, it cannot repay a \$4,000,000 bank loan due on September 30, Year 3, which raises substantial doubt about its ability to continue as a going concern. Management intends to sell a warehouse, but the board has not approved the sale, and no buyer has been found. What should Grizzly's notes include?
 
 - The conditions and management's plans, without a statement of substantial doubt
   > That is the disclosure when management's plans alleviate the doubt. A sale the board has not approved, with no buyer, is not probable of being effectively implemented, so it cannot alleviate the doubt.
@@ -799,9 +799,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
 
 <MultipleChoice id="MCQ-FAR-00167">
 
-Kodiak Corp.'s financial statements for the year ended December 31, Year 2, will be issued on March 15, Year 3. An unfavorable outcome is probable in a lawsuit filed against Kodiak in Year 2, and counsel estimates the loss at \$100,000 to \$400,000, with \$300,000 the best estimate. On January 20, Year 3, a customer declared bankruptcy because of financial difficulties that began before year-end; its \$60,000 balance was outstanding at December 31, Year 2, and Kodiak had provided no allowance for it.
-
-On February 1, Year 3, Kodiak acquired a competitor for \$4,000,000. One customer accounts for 40% of Kodiak's revenue. What total amount of losses should Kodiak recognize in its Year 2 financial statements because of these situations?
+Kodiak Corp. will issue its Year 2 financial statements on March 15, Year 3. Counsel considers a loss of \$100,000 to \$400,000 probable in a Year 2 lawsuit, with a best estimate of \$300,000. On January 20, Year 3, a customer in financial difficulty since before year-end declared bankruptcy, owing \$60,000 at December 31, Year 2, with no allowance. On February 1, Year 3, Kodiak acquired a competitor for \$4,000,000. One customer provides 40% of Kodiak's revenue. What total amount of losses should Kodiak recognize for Year 2?
 
 - \$160,000
   > This accrues the minimum of the range: \$100,000 + \$60,000. The minimum is used only when no amount in the range is a better estimate than any other; here counsel's best estimate is \$300,000.
@@ -841,7 +839,7 @@ The maturity analysis shows the undiscounted payments for each of the next five 
 
 <MultipleChoice id="MCQ-FAR-00169">
 
-At December 31, Year 2, Bear Co.'s long-term debt consists of a \$600,000 note payable in five equal annual installments of \$120,000, the first due on December 31, Year 3, and a \$400,000 bank loan due in full on June 30, Year 8. At year-end, Bear violated a covenant in the bank loan agreement, which makes the loan callable by the bank on demand. The bank has not waived its right to demand repayment, and the violation does not affect the installment note. What amount of this debt should Bear report as a current liability in its December 31, Year 2, balance sheet?
+At December 31, Year 2, Bear Co. owes \$600,000 on a note payable in five annual installments of \$120,000, beginning December 31, Year 3, and \$400,000 on a bank loan due on June 30, Year 8. Bear has violated a covenant, which makes only the bank loan callable on demand, and the bank has not waived its rights. What amount of this debt should Bear report as a current liability?
 
 - \$120,000
   > This follows the original maturity schedule only. Because the bank can demand repayment now, the whole \$400,000 loan is current unless the bank waives that right for more than a year.
@@ -942,7 +940,7 @@ ASC 275 requires disclosure of an estimate when it is at least reasonably possib
 
 <MultipleChoice id="MCQ-FAR-00174">
 
-Panda Industries' financial statements for the year ended December 31, Year 1, will be issued on March 31, Year 2. Panda was in sound financial condition at year-end. On February 15, Year 2, an uninsured fire destroyed Panda's only plant, which had a carrying amount of \$6,000,000. Without the plant, Panda cannot repay \$5,000,000 of bank loans due in December, Year 2, and management has no approved plan to obtain other financing. How should Panda report these matters in its Year 1 financial statements?
+On February 15, Year 2, an uninsured fire destroyed Panda Industries' only plant, carried at \$6,000,000. Panda cannot repay \$5,000,000 of bank loans due in December, Year 2, and has no approved plan for other financing. How should Panda report these matters in its December 31, Year 1, financial statements, to be issued on March 31, Year 2?
 
 - Record the fire loss, and state that substantial doubt exists
   > The plant was undamaged at December 31, Year 1, so the fire is a nonrecognized subsequent event. Its loss is disclosed, not recorded, in the Year 1 statements.

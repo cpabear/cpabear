@@ -80,7 +80,7 @@ The subscriptions bring in 2,000 × \$360 = \$720,000, earned at \$240,000 a yea
 
 <MultipleChoice id="MCQ-FAR-00315">
 
-Kodiak Corp. distributes beverages in kegs and charges customers a refundable deposit of \$30 a keg, which it returns when the keg comes back. A customer who keeps a keg for more than a year forfeits the deposit, and Kodiak accounts for a forfeited deposit as the price of the keg. Customer deposits payable were \$120,000 at January 1, Year 1. During Year 1, Kodiak received deposits of \$450,000, refunded \$400,000, and recorded \$25,000 of deposits as forfeited. What amount should Kodiak report as customer deposits payable in its December 31, Year 1, balance sheet?
+Kodiak Corp. charges customers a refundable deposit of \$30 a keg, which they forfeit, as the price of the keg, if they do not return it within a year. Customer deposits payable were \$120,000 at January 1, Year 1. During Year 1, Kodiak received deposits of \$450,000, refunded \$400,000, and recorded \$25,000 as forfeited. What amount should Kodiak report as customer deposits payable in its December 31, Year 1, balance sheet?
 
 - \$25,000
   > This uses only the Year 1 activity and leaves out the \$120,000 of deposits held at the start of the year, which are still owed unless refunded or forfeited.
@@ -129,7 +129,7 @@ Bear Co.'s liabilities at December 31, Year 2, included the following:
 | Commercial paper, due February 15, Year 3 | 100,000 |
 | Term loan, payable in four annual installments of \$50,000 beginning June 30, Year 3 | 200,000 |
 
-On January 20, Year 3, Bear issued \$250,000 of 10-year bonds to refinance the bank note, and it used the proceeds, with other cash, to repay the note at maturity. Bear repaid the commercial paper from its operating cash on February 15, Year 3, and on February 20, Year 3, it borrowed \$100,000 under a five-year loan to replenish its cash. Bear issued its Year 2 financial statements on February 28, Year 3. What amount should Bear report as total current liabilities in its December 31, Year 2, balance sheet?
+On January 20, Year 3, Bear issued \$250,000 of 10-year bonds and used the proceeds, with other cash, to repay the bank note at maturity. It repaid the commercial paper from operating cash on February 15 and, on February 20, borrowed \$100,000 under a five-year loan to replenish its cash. What amount should Bear report as total current liabilities in its December 31, Year 2, balance sheet, issued on February 28, Year 3?
 
 - \$220,000
   > This also excludes the commercial paper. Bear repaid it with current assets before obtaining the five-year loan, so it was not refinanced on a long-term basis and stays current.
@@ -158,7 +158,7 @@ Panda Industries owes a \$400,000 note due March 1, Year 3. Before issuing its Y
 
 <MultipleChoice id="MCQ-FAR-00317">
 
-Grizzly Inc. owes a \$600,000 note payable due April 1, Year 3, and intends to refinance it on a long-term basis. On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly signed a three-year financing agreement with a bank that meets all of the conditions for demonstrating the ability to refinance. The agreement lets Grizzly borrow up to 75% of its inventory. Grizzly's inventory was \$720,000 at December 31, Year 2, and Grizzly reasonably expects it to range from \$600,000 to \$900,000 between April 1 and December 31, Year 3. What amount of the note should Grizzly exclude from current liabilities in its December 31, Year 2, balance sheet?
+On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly Inc. signed a three-year agreement that meets all of the conditions for refinancing its \$600,000 note, due April 1, Year 3, on a long-term basis. It may borrow up to 75% of its inventory, which was \$720,000 at December 31, Year 2, and is expected to range from \$600,000 to \$900,000 between April 1 and December 31, Year 3. What amount of the note should Grizzly exclude from current liabilities in its December 31, Year 2, balance sheet?
 
 - \$0
   > This excludes nothing because Grizzly has not yet borrowed. A qualifying financing agreement signed before the statements are issued also demonstrates the ability to refinance.
@@ -175,7 +175,7 @@ Grizzly's agreement qualifies, so the note can be excluded from current liabilit
 
 <MultipleChoice id="MCQ-FAR-00318">
 
-Bear Co. owes a \$400,000 note due April 1, Year 3, and intends to refinance it on a long-term basis. Bear has met every provision of its loan agreements, and it will issue its Year 2 financial statements on March 1, Year 3. On February 1, Year 3, Bear signs one of the following financing agreements. Which agreement allows Bear to classify the note as noncurrent in its December 31, Year 2, balance sheet?
+Bear Co. intends to refinance a \$400,000 note, due April 1, Year 3, on a long-term basis and has violated no loan provisions. Which of the following financing agreements, signed on February 1, Year 3, allows Bear to classify the note as noncurrent in its December 31, Year 2, balance sheet, issued on March 1, Year 3?
 
 - A two-year agreement the lender may cancel whenever it judges that Bear's outlook has worsened
   > The lender can cancel on its own judgment, which is not objectively determinable or measurable. An agreement the lender can walk away from at will does not demonstrate the ability to refinance.
@@ -354,7 +354,7 @@ Polar Co.'s subledger shows credit balances of \$180,000 and a \$4,000 debit bal
 
 <MultipleChoice id="MCQ-FAR-00322">
 
-At December 31, Year 1, Kodiak Corp.'s accounts payable control account shows \$290,000, which agrees with its subledger. The subledger is made up of credit balances totaling \$300,000 and debit balances totaling \$10,000 for vendors that Kodiak overpaid and that have agreed to refund the overpayments. Kodiak has not recorded two purchases of inventory: \$20,000 of goods shipped FOB shipping point on December 28, Year 1, and received on January 3, Year 2, and \$15,000 of goods shipped FOB destination on December 30, Year 1, and received on January 4, Year 2. What amount should Kodiak report as accounts payable in its December 31, Year 1, balance sheet?
+At December 31, Year 1, Kodiak Corp.'s accounts payable subledger totals \$290,000: credit balances of \$300,000, less \$10,000 of debit balances for vendors that will refund overpayments. Not recorded are \$20,000 of goods shipped FOB shipping point on December 28 and \$15,000 of goods shipped FOB destination on December 30, which arrived on January 3 and January 4, Year 2, respectively. What amount should Kodiak report as accounts payable in its December 31, Year 1, balance sheet?
 
 - \$300,000
   > This leaves out the goods shipped FOB shipping point. Title passed to Kodiak when the seller shipped them on December 28, so Kodiak owes for them at year-end.
@@ -797,7 +797,7 @@ Most payroll taxes stop for the year once an employee's wages pass a **wage base
 
 <MultipleChoice id="MCQ-FAR-00331">
 
-Kodiak Corp.'s gross payroll for December, Year 1, was \$200,000. Kodiak withheld \$28,000 of federal income tax and employee FICA at 7.65%, and it owes matching employer FICA at 7.65%. Every employee had already earned more than the FUTA and SUTA wage bases for Year 1, but no employee had reached the Social Security wage base. The FUTA rate is 0.6%, and the SUTA rate is 2.0%. Kodiak paid the net wages on December 31 and will remit all taxes and withholdings in January, Year 2. What total amount should Kodiak report as payroll-related liabilities for December in its December 31, Year 1, balance sheet?
+On December 31, Year 1, Kodiak Corp. paid the net wages on its gross December payroll of \$200,000. It withheld \$28,000 of federal income tax and employee FICA at 7.65%, which it must match. All employees had passed the wage bases for FUTA (0.6%) and SUTA (2.0%), but none had reached the Social Security wage base. Kodiak will remit all taxes and withholdings in January, Year 2. What total amount should Kodiak report as payroll-related liabilities in its December 31, Year 1, balance sheet?
 
 - \$30,600
   > This counts only the employee and employer FICA. The \$28,000 of income tax withheld is also owed to the government until Kodiak remits it.
@@ -856,7 +856,7 @@ Dr. Vacation expense[x] 120,000
 
 <MultipleChoice id="MCQ-FAR-00333">
 
-Grizzly Inc. began operations on January 1, Year 2. Each of its 40 employees earns 12 vacation days and 6 sick days a year. Unused vacation days vest. Unused sick days accumulate but do not vest, and Grizzly's policy is not to accrue sick pay that does not vest. During Year 2, employees took 300 vacation days and 150 sick days. Each employee is paid \$250 a day. What amount should Grizzly report as a liability for compensated absences in its December 31, Year 2, balance sheet?
+Grizzly Inc. began operations on January 1, Year 2, with 40 employees. Each is paid \$250 a day and earns 12 vacation days, which vest, and 6 sick days a year. Unused sick days accumulate but do not vest, and Grizzly's policy is not to accrue them. In Year 2, employees took 300 vacation days and 150 sick days. What amount should Grizzly report as a liability for compensated absences in its December 31, Year 2, balance sheet?
 
 - [o] \$45,000
   > Employees earned 480 vacation days (40 × 12) and took 300, so 180 vested days remain: 180 × \$250.
@@ -898,7 +898,7 @@ Sloth Security grants each manager a three-month sabbatical at full pay after se
 
 <MultipleChoice id="MCQ-FAR-00335">
 
-Bear Co. grants its managers a four-month sabbatical at full pay after five years of service. Managers have no duties during the leave, and the benefit does not increase with longer service. Bear also grants its research engineers a four-month paid leave after five years of service, granted only to conduct research at a university laboratory for Bear's product development. On January 1, Year 1, Bear hired a manager at a salary of \$90,000 a year and a research engineer at \$112,500 a year, and it expects both to complete five years of service. Payment is probable and can be reasonably estimated. What amount should Bear report as a sabbatical liability in its December 31, Year 3, balance sheet?
+After five years of service, Bear Co. gives managers a four-month sabbatical at full pay with no duties, and research engineers a four-month paid leave only to conduct research for its product development. On January 1, Year 1, it hired a manager at \$90,000 a year and a research engineer at \$112,500 a year, both expected to complete five years. What amount should Bear report as a sabbatical liability in its December 31, Year 3, balance sheet?
 
 - \$0
   > This waits until the manager completes five years of service. A sabbatical for past service accumulates, so its cost is accrued over the required service period.
@@ -952,7 +952,7 @@ Self-insurance creates **no** liability for losses that have not happened yet. A
 
 <MultipleChoice id="MCQ-FAR-00336">
 
-Sloth Security self-insures its workers' compensation. At December 31, Year 1, employees have filed \$60,000 of claims for Year 1 injuries that Sloth has not yet paid. Based on its experience, Sloth estimates that another \$25,000 of claims will be filed for injuries that occurred in Year 1, and that injuries in Year 2 will cost about \$90,000. Commercial insurance for Year 1 would have cost \$70,000. What amount should Sloth report as a self-insurance liability in its December 31, Year 1, balance sheet?
+Sloth Security self-insures its workers' compensation. At December 31, Year 1, it has \$60,000 of filed but unpaid claims for Year 1 injuries. It estimates that another \$25,000 of claims will be filed for Year 1 injuries and that Year 2 injuries will cost \$90,000. Commercial insurance for Year 1 would have cost \$70,000. What amount should Sloth report as a self-insurance liability in its December 31, Year 1, balance sheet?
 
 - \$60,000
   > This includes only the claims already filed. Claims for Year 1 injuries that have not yet been reported (IBNR) are also accrued when they are probable and can be estimated.
@@ -1021,7 +1021,7 @@ Meta's restructuring charges for 2022, about \$4.6 billion, were three different
 
 <MultipleChoice id="MCQ-FAR-00337">
 
-On November 1, Year 1, Bear Co. communicated to employees a plan to close a plant on April 30, Year 2. Employees who stay until the plant closes will receive one-time termination benefits totaling \$600,000; the minimum retention period is 60 days. On December 20, Year 1, Bear gave written notice terminating a supply contract for the plant, agreeing to pay a \$40,000 cancellation penalty on January 15, Year 2. Bear expects to spend \$50,000 in May, Year 2, to relocate the plant's equipment. The effect of discounting is immaterial. What amount should Bear report as a liability for these exit costs at December 31, Year 1?
+On November 1, Year 1, Bear Co. told employees that it will close a plant on April 30, Year 2, and pay one-time termination benefits of \$600,000 to those who stay until then; the minimum retention period is 60 days. On December 20, it gave notice terminating a supply contract, with a \$40,000 penalty due on January 15, Year 2. It will spend \$50,000 in May, Year 2, to relocate equipment. Ignore discounting. What amount should Bear report as a liability for these exit costs at December 31, Year 1?
 
 - \$200,000
   > This leaves out the cancellation penalty. A contract termination cost is recognized when the entity terminates the contract under its terms, which Bear did in December.
@@ -1038,7 +1038,7 @@ Because employees must stay six months, longer than the minimum retention period
 
 <MultipleChoice id="MCQ-FAR-00338">
 
-For many years, Grizzly Inc. has paid employees who lose their jobs in a plant closing two weeks' pay for each year of service, an established practice its employees know of. On November 1, Year 1, management decided to close a plant on March 31, Year 2. Under the practice, severance for the plant's employees will total \$180,000; payment is probable and the amount can be reasonably estimated, but the employees have not yet been told. Grizzly also plans a one-time bonus of \$90,000 for employees who stay until the plant closes, which it will communicate to them in January, Year 2. What amount should Grizzly report as a liability for termination benefits at December 31, Year 1?
+Under an established practice known to employees, Grizzly Inc. pays two weeks' severance for each year of service when it closes a plant. On November 1, Year 1, it decided to close a plant on March 31, Year 2. Severance of \$180,000 is probable, but the employees have not been told. In January, it will announce a one-time bonus of \$90,000 for employees who stay until the closing. What amount should Grizzly report as a liability for termination benefits at December 31, Year 1?
 
 - \$0
   > This waits until employees are notified. That rule applies to one-time benefits under ASC 420; severance under an established practice is accrued when it is probable and reasonably estimable.
@@ -1063,7 +1063,7 @@ Panda Industries ceased using a warehouse on December 31, Year 1, and recognized
 
 <MultipleChoice id="MCQ-FAR-00339">
 
-On December 31, Year 1, Grizzly Inc. ceased using a plant and recognized a liability for a non-cancelable maintenance contract that provides no further benefit. Three payments remained, due each December 31 from Year 2 through Year 4, and Grizzly discounted them at its credit-adjusted risk-free rate of 5%. On January 1, Year 3, after making the Year 2 payment, Grizzly learned that the contract's cost escalation clause will raise each of the two remaining payments by \$10,000. Grizzly's credit-adjusted risk-free rate is now 8%.
+On closing a plant on December 31, Year 1, Grizzly Inc. recognized a liability for a non-cancelable contract that provides no further benefit. It discounted the three remaining payments, due each December 31 through Year 4, at its credit-adjusted risk-free rate of 5%. On January 1, Year 3, after the Year 2 payment, when the rate is 8%, Grizzly learns that an escalation clause will raise each of the two payments left by \$10,000.
 
 | Present value of an ordinary annuity of \$1 | 5% | 8% |
 |---|---:|---:|
@@ -1196,7 +1196,7 @@ table In billions | Amount
 
 <MultipleChoice id="MCQ-FAR-00340">
 
-On January 1, Year 1, Kodiak Corp. placed in service a facility that cost \$4,000,000. Kodiak is legally required to dismantle the facility at the end of its 10-year useful life and estimates that dismantling will then cost \$800,000. Kodiak's credit-adjusted risk-free rate is 8%, and the present value of \$1 at 8% for 10 periods is 0.463193. Kodiak uses straight-line depreciation with no salvage value. What total amount should Kodiak report for Year 1 as accretion expense and depreciation of the asset retirement cost?
+On January 1, Year 1, Kodiak Corp. placed in service a \$4,000,000 facility that it is legally required to dismantle at the end of its 10-year useful life, at an estimated cost of \$800,000. Kodiak's credit-adjusted risk-free rate is 8%, and the present value of \$1 at 8% for 10 periods is 0.463193. Kodiak uses straight-line depreciation with no salvage value. What total amount should Kodiak report for Year 1 as accretion expense and depreciation of the asset retirement cost?
 
 - \$29,644
   > This is accretion alone (\$370,554 × 8%). The asset retirement cost added to the facility is also depreciated, \$37,055 a year.
@@ -1221,7 +1221,7 @@ In Year 1, accretion is \$370,554 × 8% = \$29,644 and depreciation of the asset
 
 <MultipleChoice id="MCQ-FAR-00341">
 
-On January 1, Year 1, Panda Industries recognized an asset retirement obligation for a storage facility with a 10-year life, discounting the estimated removal cost at its credit-adjusted risk-free rate of 6%. At the beginning of Year 5, new technology leads Panda to lower its estimate of the removal cost, due at the end of Year 10, by \$200,000. Panda's credit-adjusted risk-free rate is now 8%.
+On January 1, Year 1, Panda Industries recognized an asset retirement obligation for a storage facility with a 10-year life, using its credit-adjusted risk-free rate of 6%. At the beginning of Year 5, when the rate is 8%, Panda lowers its estimate of the removal cost, due at the end of Year 10, by \$200,000.
 
 | Present value of \$1 for 6 periods | Factor |
 |---|---:|
@@ -1265,7 +1265,7 @@ Grizzly Inc. owns a warehouse whose asbestos will cost \$100,000 to remove. It e
 
 <MultipleChoice id="MCQ-FAR-00342">
 
-On January 1, Year 1, Kodiak Corp. bought a factory building for \$3,000,000. The building contains asbestos, and the law requires Kodiak to remove it using special procedures if the building is ever demolished. Removal will cost an estimated \$200,000. Kodiak estimates a 40% probability that it will demolish the building in 10 years and a 60% probability that it will do so in 20 years. Kodiak's credit-adjusted risk-free rate is 7%, and the present value of \$1 at 7% is 0.508349 for 10 periods and 0.258419 for 20 periods. What amount should Kodiak recognize as an asset retirement obligation on January 1, Year 1?
+On January 1, Year 1, Kodiak Corp. bought a building for \$3,000,000. If the building is demolished, the law requires removal of its asbestos, at an estimated cost of \$200,000. Kodiak estimates a 40% probability of demolition in 10 years and 60% in 20 years. At its credit-adjusted risk-free rate of 7%, the present value of \$1 is 0.508349 for 10 periods and 0.258419 for 20 periods. What amount should Kodiak recognize as an asset retirement obligation on January 1, Year 1?
 
 - \$0
   > This waits until the demolition date is known. The legal duty to remove the asbestos already exists; uncertainty about when Kodiak will settle it is built into the measurement.
@@ -1282,7 +1282,7 @@ The obligation is a conditional asset retirement obligation: Kodiak must remove 
 
 <MultipleChoice id="MCQ-FAR-00343">
 
-Polar Co. owns a historic museum building that contains asbestos. The law requires Polar to remove the asbestos using special procedures if the building is ever demolished or renovated. Polar intends to preserve the building indefinitely through maintenance, and it has no basis for estimating when, if ever, it will demolish or renovate it, so the fair value of the obligation cannot be reasonably estimated. How should Polar account for the removal obligation in its Year 1 financial statements?
+The law requires Polar Co. to remove the asbestos in its museum building if the building is ever demolished or renovated. Polar intends to preserve the building indefinitely and has no basis for estimating when, if ever, that will happen. How should Polar account for the removal obligation in its Year 1 financial statements?
 
 - [o] Disclose it and why its fair value cannot be estimated
   > A conditional obligation whose fair value cannot be reasonably estimated is not recognized yet, but the entity discloses the obligation and the reasons. It is recognized once an estimate can be made.
@@ -1335,7 +1335,7 @@ Issuing equity securities after year-end, but before the statements are issued, 
 
 <MultipleChoice id="MCQ-FAR-00345">
 
-Polar Co. began operations on December 1, Year 1, and records purchases using the gross method. During December, Polar bought merchandise with an invoice price of \$200,000 on terms 2/10, n/30. It returned \$10,000 of the merchandise for credit before paying for it, and it paid invoices totaling \$120,000 within the discount period, sending its suppliers \$117,600. Polar expects to pay the remaining invoices within the discount period. On December 31, Polar also received a \$5,000 invoice for merchandise shipped FOB destination on December 30, which arrived on January 3, Year 2, and which Polar has not recorded. What amount should Polar report as accounts payable in its December 31, Year 1, balance sheet?
+Polar Co., which uses the gross method, began operations on December 1, Year 1. In December, it bought merchandise for \$200,000, terms 2/10, n/30, returned \$10,000 of it before paying for it, and paid \$120,000 of invoices within the discount period for \$117,600. It expects to take the discount on the rest. Merchandise of \$5,000, shipped FOB destination on December 30 and unrecorded, arrived on January 3, Year 2. What amount should Polar report as accounts payable in its December 31, Year 1, balance sheet?
 
 - [o] \$70,000
   > The \$200,000 of invoices less the \$10,000 return and the \$120,000 of invoices paid. Under the gross method, the payable stays at invoice price until it is paid.
@@ -1352,7 +1352,7 @@ Under the gross method, Polar recorded the purchases at \$200,000, and the payab
 
 <MultipleChoice id="MCQ-FAR-00346">
 
-On October 1, Year 1, Kodiak Corp. signed a \$50,000, nine-month note payable to its bank at 8%, with principal and interest due at maturity. On December 15, Year 1, Kodiak's board declared a cash dividend of \$30,000, payable on January 15, Year 2, and a 5% stock dividend with a fair value of \$25,000, distributable on January 20, Year 2. Undeclared dividends in arrears on Kodiak's cumulative preferred stock totaled \$40,000 at December 31, Year 1. What total amount should Kodiak report as current liabilities for these items in its December 31, Year 1, balance sheet?
+On October 1, Year 1, Kodiak Corp. signed a \$50,000, nine-month, 8% note with principal and interest due at maturity. On December 15, it declared a \$30,000 cash dividend, payable January 15, Year 2, and a 5% stock dividend with a fair value of \$25,000. Undeclared dividends in arrears on its cumulative preferred stock totaled \$40,000. What total amount should Kodiak report as current liabilities for these items in its December 31, Year 1, balance sheet?
 
 - [o] \$81,000
   > The \$50,000 note, three months of accrued interest (\$50,000 × 8% × 3/12 = \$1,000), and the \$30,000 cash dividend.
@@ -1395,7 +1395,7 @@ Accrued liabilities are costs incurred but not yet paid. Polar received \$8,000 
 
 <MultipleChoice id="MCQ-FAR-00348">
 
-Sloth Security's December, Year 1, cash receipts from sales were \$318,000, including 6% state sales tax, which Sloth remits on the 15th of the following month. Gross wages for December were \$100,000. Sloth withheld \$15,000 of federal income tax and employee FICA at 7.65%, and it owes matching employer FICA at 7.65%. Sloth owes no unemployment taxes on December wages. It paid the net wages on December 31 and will remit all taxes and withholdings in January, Year 2. What total amount should Sloth report as liabilities for sales taxes and payroll in its December 31, Year 1, balance sheet?
+Sloth Security's December, Year 1, receipts of \$318,000 from sales included 6% sales tax. Gross wages for December were \$100,000, from which Sloth withheld \$15,000 of federal income tax and employee FICA at 7.65%, which it must match. It owes no unemployment taxes. It paid the net wages on December 31 and will remit all taxes and withholdings in January, Year 2. What total amount should Sloth report as liabilities for sales taxes and payroll in its December 31, Year 1, balance sheet?
 
 - \$30,300
   > This leaves out the sales tax. Sloth collects the tax for the state, so it is a liability until remitted, never revenue.
@@ -1412,7 +1412,7 @@ Sales were \$318,000 ÷ 1.06 = \$300,000, so Sloth owes \$18,000 of sales tax. P
 
 <MultipleChoice id="MCQ-FAR-00349">
 
-Kodiak Corp. paid nine employees \$6,000 each for December, Year 1. Eight had worked all year and earned \$66,000 each before December. The ninth was hired on November 1, Year 1, and earned \$5,000 in November. Kodiak pays employer FICA at 7.65%, and no employee has reached the Social Security wage base. It also pays FUTA at 0.6% of the first \$7,000 of each employee's annual wages and SUTA at 2.0% of the first \$10,000. What amount should Kodiak report as payroll tax expense for December, Year 1?
+Kodiak Corp. paid nine employees \$6,000 each for December, Year 1. Before December, eight had each earned \$66,000 that year, and the ninth, hired in November, had earned \$5,000. Kodiak pays employer FICA at 7.65%, FUTA at 0.6% of the first \$7,000 of each employee's annual wages, and SUTA at 2.0% of the first \$10,000. No employee has reached the Social Security wage base. What amount should Kodiak report as payroll tax expense for December, Year 1?
 
 - \$112
   > This counts only the unemployment taxes, as if FICA were only withheld from employees. Kodiak's matching FICA is its own tax and part of payroll tax expense.
@@ -1456,7 +1456,7 @@ Vested vacation and vested sick pay meet all four conditions for accrual, so bot
 
 <MultipleChoice id="MCQ-FAR-00351">
 
-On December 31, Year 1, Panda Industries closed a regional office and stopped using a non-cancelable data service contract for it, which now provides no economic benefit. Three annual payments of \$40,000 remain, due each December 31 from Year 2 through Year 4. Panda also expects to pay \$30,000 in March, Year 2, to move the office's equipment to another site. Panda's credit-adjusted risk-free rate is 7%.
+On December 31, Year 1, Panda Industries closed an office and stopped using a non-cancelable contract that now provides no benefit. Three payments of \$40,000 remain, due each December 31 from Year 2 through Year 4. Panda also expects to pay \$30,000 in March, Year 2, to move the office's equipment. Its credit-adjusted risk-free rate is 7%.
 
 | Present value of an annuity of \$1, 3 periods at 7% | Factor |
 |---|---:|
@@ -1480,7 +1480,7 @@ Contract costs that continue after the cease-use date with no economic benefit a
 
 <MultipleChoice id="MCQ-FAR-00352">
 
-On January 1, Year 1, Bear Co. recognized an asset retirement obligation for a mine with a 10-year life, discounting the estimated reclamation cost at its credit-adjusted risk-free rate of 8%. At the beginning of Year 4, new regulations lead Bear to increase its estimate of the reclamation cost, due at the end of Year 10, by \$120,000. Bear's credit-adjusted risk-free rate is now 6%.
+On January 1, Year 1, Bear Co. recognized an asset retirement obligation for a mine with a 10-year life, using its credit-adjusted risk-free rate of 8%. At the beginning of Year 4, when the rate is 6%, new regulations raise Bear's estimate of the reclamation cost, due at the end of Year 10, by \$120,000.
 
 | Present value of \$1 | At 6% | At 8% |
 |---|---:|---:|

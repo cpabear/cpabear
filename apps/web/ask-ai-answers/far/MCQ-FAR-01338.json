@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01338",
-  "hash": "3c3ae756b77d",
+  "hash": "69c656ed0d2e",
   "answers": [
     {
       "id": "MCQ-FAR-01338.mcq-explain-choices.v3",
@@ -8,7 +8,7 @@
       "text": "The answer is a $20,000 loss. A foreign currency purchase is recorded on its transaction date, when title and control pass to the buyer. Under FOB destination, that is when the machine arrives, December 1.\n\n**$5,000 gain.** This starts from the order date, October 20, recording the payable at €500,000 × $1.12 = $560,000 and remeasuring it to $555,000. But an order creates only an unrecognized firm commitment. Nothing is recorded, so there is no payable to remeasure until the transaction date.\n\n**$5,000 loss.** This starts from the shipment date, November 10: €500,000 × $1.10 = $550,000, rising to $555,000. Shipment is usually the transaction date for goods shipped FOB shipping point. This machine was shipped FOB destination, so Grizzly records it on arrival.\n\n**$20,000 gain.** The amount is right, but the direction is not. The euro rose from $1.07 to $1.11, so Grizzly needs more dollars to settle the same euro debt. A stronger foreign currency is a loss on a payable.\n\n**$20,000 loss.** This is the answer. The payable is recorded at €500,000 × $1.07 = $535,000 on December 1 and remeasured to €500,000 × $1.11 = $555,000 at December 31, a $20,000 loss in Year 1 net income.\n\nThe machine itself stays at $535,000. It is nonmonetary, so later rate changes do not affect its cost or its depreciation; only the payable moves.",
       "followups": [
         "What if the machine had been shipped FOB shipping point?",
-        "How does Grizzly compute Year 1 depreciation on the machine?",
+        "Which exchange rate does the machine's depreciation use?",
         "How could Grizzly have locked in the rate when it ordered?"
       ],
       "model": "claude-code",
@@ -31,7 +31,7 @@
       "preset": "mcq-steps",
       "text": "1. **Transaction date.** Exposure to the euro starts when the purchase is recorded. Under FOB destination, control passes when the machine arrives, December 1. The October order is only a commitment, and in November the goods in transit still belonged to the seller.\n2. **Payable at December 1.** €500,000 × $1.07 = $535,000.\n3. **Payable at December 31.** It is owed in euros, so restate it at the year-end spot rate: €500,000 × $1.11 = $555,000.\n4. **Gain or loss.** $555,000 - $535,000 = $20,000. Grizzly needs more dollars to pay the same debt, so this is a **$20,000 loss**.\n5. **Machine.** It is nonmonetary, so it stays at $535,000, and its depreciation does not enter the transaction loss.\n\nThe most common slip is to pick the wrong date. Starting from the shipment date gives a $5,000 loss, and starting from the order date gives a $5,000 gain. Reading a larger payable as good news gives a $20,000 gain.",
       "followups": [
-        "How much depreciation does Grizzly record for Year 1?",
+        "When does Grizzly start to depreciate the machine?",
         "What if the euro is worth $1.15 on February 1?",
         "What if the euro had weakened after December 1?"
       ],

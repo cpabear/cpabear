@@ -513,7 +513,7 @@ Income tax basis statements use the methods of the tax return, so depreciation i
 
 <MultipleChoice id="MCQ-FAR-00810">
 
-Grizzly Inc., a C corporation, files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its Year 2 return shows income tax of \$63,000, and Grizzly made estimated tax payments of \$55,000 during Year 2. Under GAAP, Grizzly would also report \$9,000 of deferred tax expense, because its tax depreciation exceeds its book depreciation. What amount should Grizzly report as income tax expense in its Year 2 statement of revenues and expenses (income tax basis)?
+Grizzly Inc., a C corporation and accrual-method taxpayer, prepares its financial statements on the income tax basis. Its Year 2 federal return shows income tax of \$63,000, of which it paid \$55,000 during Year 2. Under GAAP, Grizzly would also report \$9,000 of deferred tax expense. What amount should Grizzly report as income tax expense in its Year 2 statement of revenues and expenses (income tax basis)?
 
 - \$0
   > This drops income taxes altogether. The income tax basis has no deferred taxes, but a corporation still owes tax on the income its return reports, and it reports that tax as an expense.
@@ -554,7 +554,7 @@ stack max=486000 Income tax basis, Year 2: $486,000
 
 <MultipleChoice id="MCQ-FAR-00811">
 
-Panda Industries files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. Its GAAP pretax income for Year 2 would be \$300,000. That amount includes \$15,000 of rent revenue from a tenant who paid \$60,000 on October 1, Year 2, for one year's rent of warehouse space beginning that day. It also includes \$20,000 of interest on municipal bonds, which is exempt from tax. What amount should Panda report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
+Panda Industries, an accrual-method taxpayer, prepares its financial statements on the income tax basis. Its Year 2 GAAP pretax income would be \$300,000, including \$20,000 of tax-exempt municipal bond interest and \$15,000 of rent from a tenant who paid \$60,000 on October 1 for one year's rent beginning that day. What amount should Panda report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
 
 - \$300,000
   > This keeps the GAAP deferral of \$45,000 of rent. Advance rent is taxable when received, so the income tax basis reports all \$60,000 as revenue in Year 2.
@@ -571,7 +571,7 @@ Income tax basis statements use the methods of the tax return, and advance rent 
 
 <MultipleChoice id="MCQ-FAR-00812">
 
-Grizzly Inc. files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. In December, Year 2, it concluded that it would probably lose a lawsuit filed by a former customer and estimated the loss at \$80,000. It settled the claim and paid \$75,000 in March, Year 3, and issued its Year 2 financial statements on April 15, Year 3. What amounts should Grizzly report as a loss from the lawsuit in its Year 2 and Year 3 statements of revenues and expenses (income tax basis), respectively?
+Grizzly Inc., an accrual-method taxpayer, prepares its financial statements on the income tax basis. In December, Year 2, it estimated a probable loss of \$80,000 on a customer's lawsuit. In March, Year 3, it settled and paid \$75,000, and on April 15 it issued its Year 2 financial statements. What amounts should Grizzly report as a loss from the lawsuit in its Year 2 and Year 3 statements of revenues and expenses (income tax basis), respectively?
 
 - [o] \$0; \$75,000
   > Tax law deducts a lawsuit loss when it is paid, so the income tax basis reports the \$75,000 settlement in Year 3 and nothing in Year 2.
@@ -592,7 +592,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00813">
 
-Polar Co. prepares its financial statements on the cash basis. Which title is appropriate for the statement that takes the place of its income statement?
+Polar Co. prepares its financial statements on the cash basis. Which of the following titles is appropriate for the statement that takes the place of its income statement?
 
 - Income statement
   > An unmodified title such as "income statement" suggests a GAAP statement, which special purpose framework statements must avoid. Cash basis titles describe what the statement shows: receipts and disbursements.
@@ -664,7 +664,7 @@ Sales are \$900,000 + \$95,000 - \$70,000 = \$925,000. Purchases are \$560,000 +
 
 <MultipleChoice id="MCQ-FAR-00816">
 
-Panda Industries files its federal income tax return on the accrual method and prepares its financial statements on the income tax basis. During Year 2 it wrote off \$25,000 of customer accounts as uncollectible. Under GAAP, its allowance for credit losses would have risen from \$10,000 to \$16,000 during the year, and its credit loss expense would have been \$31,000. What amount should Panda report as credit loss expense in its Year 2 statement of revenues and expenses (income tax basis)?
+Panda Industries, an accrual-method taxpayer, prepares its financial statements on the income tax basis. During Year 2, it wrote off \$25,000 of customer accounts. Under GAAP, its allowance for credit losses would have risen from \$10,000 to \$16,000, and its credit loss expense would have been \$31,000. What amount should Panda report as credit loss expense in its Year 2 statement of revenues and expenses (income tax basis)?
 
 - \$6,000
   > This is the increase in the GAAP allowance. The income tax basis keeps no allowance at all, so its change has no effect.
@@ -681,7 +681,7 @@ Income tax basis statements use the methods of the tax return. Tax law uses the 
 
 <MultipleChoice id="MCQ-FAR-00817">
 
-Kodiak Corp., a consulting firm, files its federal income tax return on the cash method and prepares its financial statements on the income tax basis. In Year 2 it collected \$400,000 from clients, including \$30,000 for work done in Year 1, and at year-end clients owed it \$45,000 for work done in Year 2. It paid \$250,000 for salaries and rent. On January 2, it bought a computer system for \$60,000; its tax depreciation on the system for Year 2 is \$12,000, and GAAP depreciation would be \$10,000. What amount should Kodiak report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
+Kodiak Corp., a cash-method taxpayer, prepares its financial statements on the income tax basis. In Year 2, it collected \$400,000 from clients, including \$30,000 for Year 1 work but not \$45,000 still owed for Year 2 work. It paid \$250,000 for salaries and rent and \$60,000 for a computer system, on which depreciation is \$12,000 for tax and \$10,000 under GAAP. What amount should Kodiak report as the excess of revenues over expenses before income taxes in its Year 2 statement of revenues and expenses (income tax basis)?
 
 - \$90,000
   > This deducts the whole \$60,000 cost of the computer system. Even on the tax cash method, equipment is capitalized and recovered through tax depreciation.

@@ -29,7 +29,7 @@ Two SEC proposals from May 2026 would change this picture. One would collapse th
 
 <MultipleChoice id="MCQ-FAR-00818">
 
-Kodiak Corp. has filed annual reports with the SEC for several years. On the last business day of its second fiscal quarter of Year 2, the market value of its common stock held by nonaffiliates was \$500 million, and its officers and directors held shares worth another \$300 million. Kodiak's annual revenue for Year 1 was \$80 million. What is Kodiak's filer category for its Year 2 Form 10-K, and must that 10-K include an auditor's attestation report on internal control over financial reporting, respectively?
+Kodiak Corp., an SEC filer for several years, had Year 1 revenue of \$80 million. On the last business day of its second fiscal quarter of Year 2, nonaffiliates held \$500 million of its common stock, and officers and directors held \$300 million. What is Kodiak's filer category for its Year 2 Form 10-K, and must that 10-K include an auditor's attestation report on internal control, respectively?
 
 - [o] Non-accelerated filer; no
   > Revenue below \$100 million and public float below \$700 million make Kodiak a smaller reporting company under the revenue test, and therefore a non-accelerated filer. Non-accelerated filers need no auditor's attestation on internal control.
@@ -244,7 +244,7 @@ Kodiak Corp. writes inventory down \$40,000 at March 31 for a decline it does no
 
 <MultipleChoice id="MCQ-FAR-00824">
 
-Bear Co. reports quarterly on Form 10-Q and has a December 31 fiscal year-end. At March 31, Year 2, the net realizable value of one line of its inventory had fallen \$60,000 below cost, and Bear did not expect the decline to reverse by year-end. By June 30, Year 2, prices had improved, and the net realizable value of the same inventory, all still on hand, had risen \$75,000, to \$15,000 above its original cost. What loss should Bear report on this inventory in its first-quarter income statement, and what gain in its second-quarter income statement, respectively?
+At March 31, Year 2, the net realizable value of one line of Bear Co.'s inventory was \$60,000 below cost, and Bear did not expect the decline to reverse by its December 31 year-end. By June 30, Year 2, the value of the inventory, all still on hand, had risen \$75,000, to \$15,000 above cost. What loss should Bear report in the first quarter and what gain in the second quarter, respectively?
 
 - \$0; \$0
   > This defers the decline to year-end. Only a decline expected to reverse within the fiscal year may go unrecognized, and Bear did not expect this one to reverse.
@@ -598,7 +598,7 @@ Bear Co. has \$1,000,000 of 5% convertible bonds, issued at a discount and conve
 
 <MultipleChoice id="MCQ-FAR-00834">
 
-Polar Co. reported net income of \$900,000 for Year 2 and had 250,000 weighted average common shares outstanding. All year it also had \$2,000,000 of 4% convertible bonds outstanding, convertible into a total of 50,000 shares of common stock. The bonds were issued at a premium in an earlier year; in Year 2, Polar paid \$80,000 of interest and amortized \$8,000 of the premium. The bonds' market value at December 31, Year 2, was \$2,100,000. Polar's income tax rate is 25%. What amount should Polar report as diluted EPS for Year 2?
+Polar Co. reported net income of \$900,000 for Year 2 and had 250,000 weighted average common shares outstanding. All year, it also had \$2,000,000 of 4% bonds, convertible into 50,000 common shares, on which it paid \$80,000 of interest and amortized \$8,000 of premium. Polar's income tax rate is 25%. What amount should Polar report as diluted EPS for Year 2?
 
 - [o] \$3.18
   > Interest expense was \$72,000 (\$80,000 less \$8,000 of premium amortization), or \$54,000 after tax: (\$900,000 + \$54,000) ÷ (250,000 + 50,000) = \$3.18.
@@ -609,7 +609,7 @@ Polar Co. reported net income of \$900,000 for Year 2 and had 250,000 weighted a
 - \$3.24
   > This adds back the \$72,000 of interest expense before tax. Without that deduction Polar would have paid more tax, so only \$54,000 is added back.
 
-The if-converted method adds back the after-tax interest expense on the bonds, \$72,000 × (1 - 0.25) = \$54,000, and adds the 50,000 conversion shares. The incremental effect is \$1.08 per share, below basic EPS of \$3.60, so the bonds are dilutive: \$954,000 ÷ 300,000 = \$3.18. The bonds' market value plays no part.
+The if-converted method adds back the after-tax interest expense on the bonds, \$72,000 × (1 - 0.25) = \$54,000, and adds the 50,000 conversion shares. The incremental effect is \$1.08 per share, below basic EPS of \$3.60, so the bonds are dilutive: \$954,000 ÷ 300,000 = \$3.18.
 
 </MultipleChoice>
 
@@ -764,7 +764,7 @@ svg h=470 w=760
 
 <MultipleChoice id="MCQ-FAR-00836">
 
-Kodiak Corp. had 300,000 shares of common stock outstanding on January 1, Year 2. On July 1, Year 2, the holders of its \$2,000,000 of 5% convertible bonds, issued at face in an earlier year, converted all of them into 60,000 shares of common stock. There were no other changes in common stock. Kodiak reported net income of \$1,060,000 for Year 2, and its income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 2?
+Kodiak Corp. had 300,000 common shares outstanding on January 1, Year 2. On July 1, Year 2, holders converted all of its \$2,000,000 of 5% convertible bonds, issued at face, into 60,000 common shares. There were no other changes in common stock. Net income for Year 2 was \$1,060,000, and the income tax rate is 25%. What amount should Kodiak report as diluted EPS for Year 2?
 
 - \$2.81
   > This adds all 60,000 conversion shares on top of the 30,000 weighted shares already in basic EPS, counting the last six months twice. Diluted EPS adds the shares only for the period before conversion.
@@ -781,7 +781,7 @@ Basic EPS uses 300,000 + 60,000 × 6/12 = 330,000 weighted shares: \$1,060,000 �
 
 <MultipleChoice id="MCQ-FAR-00837">
 
-Bear Co. had 200,000 shares of common stock outstanding on January 1, Year 2, and 20,000 stock options with an exercise price of \$30. On April 1, Year 2, all the options were exercised. The average market price of Bear's common stock was \$40 from January 1 through March 31, and the price was \$50 at December 31. There were no other changes in common stock, and Bear reported net income of \$860,000 for Year 2. What number of shares should Bear use as the denominator of diluted EPS for Year 2?
+On January 1, Year 2, Bear Co. had 200,000 common shares and 20,000 stock options with an exercise price of \$30 outstanding. All of the options were exercised on April 1, Year 2, the only change in common stock. The stock's market price averaged \$40 from January 1 through March 31 and was \$50 at December 31. What number of shares should Bear use as the denominator of diluted EPS for Year 2?
 
 - 215,000
   > This is the basic EPS denominator, which counts the exercised shares only from April 1. Diluted EPS also includes the options for the three months before exercise.
@@ -833,7 +833,7 @@ Options (treasury stock method): 15,000 - (15,000 × \$25 ÷ \$50) = 15,000 - 7,
 
 <MultipleChoice id="MCQ-FAR-00838">
 
-Bear Co. reported net income of \$750,000 for Year 1 and had 300,000 weighted average common shares outstanding. It declared and paid \$30,000 of dividends on nonconvertible preferred stock. All year, Bear also had 20,000 stock options outstanding with an exercise price of \$30 and \$1,000,000 of 5% bonds, issued at face in an earlier year and convertible into 40,000 shares of common stock. Bear's common stock had an average market price of \$40 for Year 1 and closed the year at \$48. Bear's income tax rate is 25%. What amount should Bear report as diluted EPS for Year 1?
+Bear Co. reported Year 1 net income of \$750,000, paid \$30,000 of dividends on nonconvertible preferred stock, and had 300,000 weighted average common shares. All year, it also had 20,000 stock options with an exercise price of \$30 and \$1,000,000 of 5% bonds, issued at face and convertible into 40,000 common shares. The common stock's price averaged \$40 and ended the year at \$48. The income tax rate is 25%. What amount should Bear report as diluted EPS for Year 1?
 
 - \$2.09
   > This adds the 40,000 conversion shares but not the \$37,500 of after-tax interest that conversion would have saved. The if-converted method adjusts both the numerator and the denominator.
@@ -875,7 +875,7 @@ Form 10-Q is filed for each of the first three fiscal quarters, and Form 10-K co
 
 <MultipleChoice id="MCQ-FAR-00840">
 
-Polar Co. reports quarterly on Form 10-Q and has a December 31 fiscal year-end. Its income for the first quarter of Year 2, before property tax and income tax, was \$530,000. In January, Year 2, it paid its \$120,000 property tax bill for calendar Year 2. Polar's statutory federal income tax rate is 21%, and it estimates its effective income tax rate for Year 2, including state taxes and permanent differences, at 25%. What amount should Polar report as income tax expense in its income statement for the first quarter of Year 2?
+Polar Co. is preparing its Form 10-Q for the first quarter of Year 2. First-quarter income before property tax and income tax was \$530,000. In January, Polar paid its \$120,000 property tax bill for all of Year 2. Its statutory federal income tax rate is 21%, and its estimated effective rate for Year 2 is 25%. What amount should Polar report as income tax expense for the quarter?
 
 - \$102,500
   > This charges the whole \$120,000 property tax bill to the first quarter, when it was paid. The tax benefits the whole year, so the quarter bears \$30,000, and its pretax income is \$500,000.
@@ -909,7 +909,7 @@ Because the 8-K is event-driven, it usually contains no financial statements. Th
 
 <MultipleChoice id="MCQ-FAR-00842">
 
-Grizzly Inc. had 80,000 shares of common stock outstanding on January 1, Year 2, and issued 20,000 shares for cash on July 1, Year 2. Its Year 2 net income was \$520,000. It also had nonconvertible cumulative preferred stock with an annual dividend of \$40,000, which the board did not declare in Year 2. On February 10, Year 3, before issuing its Year 2 financial statements, Grizzly carried out a 2-for-1 stock split. What amount should Grizzly report as basic EPS for Year 2?
+Grizzly Inc. had 80,000 common shares outstanding on January 1, Year 2, and issued 20,000 for cash on July 1. Year 2 net income was \$520,000. Grizzly did not declare the \$40,000 annual dividend on its nonconvertible cumulative preferred stock. On February 10, Year 3, before issuing its Year 2 statements, it carried out a 2-for-1 stock split. What amount should Grizzly report as basic EPS for Year 2?
 
 - \$2.40
   > This divides by the 200,000 shares outstanding at year-end after the split. Basic EPS uses a weighted average, so the July shares count for six months.
@@ -926,7 +926,7 @@ The weighted average before the split is 80,000 + 20,000 × 6/12 = 90,000 shares
 
 <MultipleChoice id="MCQ-FAR-00843">
 
-Panda Industries reported net income of \$600,000 for Year 1 and had 150,000 weighted average common shares outstanding. Throughout Year 1, it had 12,000 shares of convertible preferred stock outstanding, each convertible into 2 shares of common stock, and it declared and paid the \$90,000 preferred dividend. It also had 30,000 stock options outstanding all year with an exercise price of \$20, and the average market price of its common stock was \$25. Panda's income tax rate is 25%. What amount should Panda report as diluted EPS for Year 1?
+Panda Industries reported Year 1 net income of \$600,000 and had 150,000 weighted average common shares. All year, it also had 12,000 shares of preferred stock, each convertible into 2 common shares, on which it paid \$90,000 of dividends, and 30,000 stock options with an exercise price of \$20. The common stock's average market price was \$25, and the income tax rate is 25%. What amount should Panda report as diluted EPS for Year 1?
 
 - \$3.21
   > This adds back the preferred dividends net of tax, which makes the preferred look dilutive. Preferred dividends are not tax-deductible, so the full \$90,000 is the add-back, and at \$3.75 per share the preferred is antidilutive.

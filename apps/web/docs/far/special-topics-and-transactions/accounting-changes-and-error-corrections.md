@@ -263,7 +263,7 @@ Changes in accounting principle are applied retrospectively, as if the new princ
 
 <MultipleChoice id="MCQ-FAR-00602">
 
-On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weighted-average. Its Year 3 financial statements present Year 2 and Year 3 for comparison. Inventory under weighted-average would have been \$18,000 lower than under FIFO at December 31, Year 1, and \$25,000 lower at December 31, Year 2. Retained earnings at January 1, Year 2, as previously reported was \$600,000, and the tax rate is 20%. What amount should Polar report as the cumulative effect of the change on retained earnings at the beginning of the earliest period presented?
+On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weighted-average, under which inventory would have been \$18,000 lower at December 31, Year 1, and \$25,000 lower at December 31, Year 2. Polar presents comparative statements for Year 2 and Year 3, and its tax rate is 20%. What amount should Polar report as the cumulative effect of the change on retained earnings at the beginning of the earliest period presented?
 
 - \$5,600
   > This is the after-tax effect on Year 2 income alone (\$7,000 × 80%). That effect is shown by restating the Year 2 statements; the adjustment to opening retained earnings covers the years before Year 2.
@@ -274,7 +274,7 @@ On January 1, Year 3, Polar Co. changed its inventory method from FIFO to weight
 - \$20,000
   > This uses the difference at December 31, Year 2, which is the cumulative effect at the beginning of Year 3. Because Year 2 is presented, the adjustment is made at the beginning of Year 2.
 
-A change in principle is applied retrospectively: the Year 2 statements are restated as if weighted-average had always been used, and the beginning retained earnings of the earliest period presented, January 1, Year 2, absorbs the effect on all earlier years. That effect is the \$18,000 inventory difference at December 31, Year 1, net of tax: \$18,000 × (1 - 0.20) = \$14,400. Restated retained earnings at January 1, Year 2, is \$600,000 - \$14,400 = \$585,600. The further \$7,000 difference that arose in Year 2 appears in restated Year 2 cost of goods sold.
+A change in principle is applied retrospectively: the Year 2 statements are restated as if weighted-average had always been used, and the beginning retained earnings of the earliest period presented, January 1, Year 2, absorbs the effect on all earlier years. That effect is the \$18,000 inventory difference at December 31, Year 1, net of tax: \$18,000 × (1 - 0.20) = \$14,400. The further \$7,000 difference that arose in Year 2 appears in restated Year 2 cost of goods sold.
 
 </MultipleChoice>
 
@@ -393,7 +393,7 @@ The statement of retained earnings shows the correction as an adjustment to the 
 
 <MultipleChoice id="MCQ-FAR-00605">
 
-In Year 3, Kodiak Corp. discovers that \$80,000 it paid for land in Year 2 was charged to repairs expense in its Year 2 books and deducted on its Year 2 tax return, which it will amend. Kodiak's retained earnings at January 1, Year 3, as previously reported was \$700,000. For Year 3, Kodiak reports net income of \$150,000 and declares dividends of \$40,000. The tax rate is 25%, and Kodiak presents single-year financial statements. What amount should Kodiak report as restated retained earnings at January 1, Year 3?
+In Year 3, Kodiak Corp. discovers that \$80,000 it paid for land in Year 2 was charged to repairs expense and deducted on its Year 2 tax return, which it will amend. Its retained earnings at January 1, Year 3, was reported as \$700,000. The tax rate is 25%, and Kodiak presents single-year financial statements. What amount should Kodiak report as restated retained earnings at January 1, Year 3?
 
 - \$640,000
   > This subtracts the after-tax correction. Charging the land to expense understated Year 2 income, so the correction increases retained earnings.
@@ -412,8 +412,6 @@ Dr. Land[a] 80,000
     Cr. Income taxes payable[l] 20,000
     Cr. Retained earnings[e] 60,000
 ```
-
-Year 3 net income and dividends then carry the restated balance forward, to \$760,000 + \$150,000 - \$40,000 = \$870,000 at December 31, Year 3.
 
 </MultipleChoice>
 
@@ -452,7 +450,7 @@ timeline 0..3 pad=0
 
 <MultipleChoice id="MCQ-FAR-00606">
 
-In Year 3, before closing its books for the year, Polar Co. discovers two errors. It did not record \$50,000 of depreciation expense on equipment in Year 1, although its Year 1 tax return deducted the depreciation correctly. It also overstated its ending inventory at December 31, Year 2, by \$20,000, in both its books and its tax return. The tax rate is 25% in all years, and Polar presents single-year financial statements. By what amount should Polar reduce its retained earnings at January 1, Year 3, to correct the errors?
+In Year 3, before closing its books, Polar Co. discovers that it did not record \$50,000 of Year 1 depreciation, although its tax return deducted it correctly, and that it overstated December 31, Year 2, inventory by \$20,000 in both its books and its tax return. The tax rate is 25% in all years. By what amount should Polar reduce its retained earnings at January 1, Year 3, to correct the errors?
 
 - \$22,500
   > This treats the inventory error as an understatement and adds its \$15,000 after-tax effect back. Overstated ending inventory understates cost of goods sold, so it overstated Year 2 income.
@@ -480,7 +478,7 @@ The \$12,500 corrects the deferred tax liability that the missing book depreciat
 
 <MultipleChoice id="MCQ-FAR-00607">
 
-Bear Co. did not accrue \$8,000 of interest owed on a note at December 31, Year 1. It paid the interest in January, Year 2, and charged the payment to Year 2 interest expense. In March, Year 3, after its Year 2 books were closed, Bear discovered the error. Bear presents comparative financial statements for Year 2 and Year 3, and its Year 3 interest expense to date is \$6,000. Ignore income taxes. What entry, if any, should Bear record in its books in Year 3 to correct the error?
+Bear Co. did not accrue \$8,000 of interest owed at December 31, Year 1, but charged it to expense when it paid it in January, Year 2. It discovered the error in March, Year 3, after closing its Year 2 books, and it presents comparative financial statements for Year 2 and Year 3. Ignoring income taxes, what entry, if any, should Bear record in its books to correct the error?
 
 - Debit interest expense and credit interest payable for \$8,000
   > This records the missed accrual now, as if the interest were still owed. Bear paid it in January, Year 2, and Year 3 interest expense has nothing to do with the error.
@@ -566,7 +564,7 @@ small In thousands of dollars
 
 <MultipleChoice id="MCQ-FAR-00609">
 
-On January 1, Year 1, Kodiak Corp. bought equipment for \$90,000, with a six-year useful life and no salvage value. Kodiak charged the cost to repairs expense in its books, but its tax returns deducted depreciation of \$15,000 a year, the amount its books should have recorded. Kodiak discovered the error in Year 3, before closing its books. The tax rate is 25%, and Kodiak presents single-year financial statements. By what amount should Kodiak increase its retained earnings at January 1, Year 3, to correct the error?
+On January 1, Year 1, Kodiak Corp. bought equipment for \$90,000, with a six-year life and no salvage value, and charged it to repairs expense. Its tax returns deducted depreciation of \$15,000 a year, the amount its books should have recorded. Kodiak discovered the error in Year 3, before closing its books. The tax rate is 25%. By what amount should Kodiak increase its retained earnings at January 1, Year 3, to correct the error?
 
 - [o] \$45,000
   > The books are short the equipment's \$60,000 carrying amount (\$90,000 less two years of depreciation), and the after-tax effect is \$60,000 × 75%.
@@ -591,7 +589,7 @@ Dr. Equipment[a] 90,000
 
 <MultipleChoice id="MCQ-FAR-00610">
 
-On January 1, Year 1, Polar Co. bought a delivery truck for \$40,000, with a five-year useful life and no salvage value, and charged the cost to Year 1 expense. Polar discovered the error during Year 3 and presents comparative financial statements for Year 2 and Year 3. Polar's Year 2 net income as previously reported was \$300,000, and its Year 3 depreciation on its other assets is \$50,000. Ignore income taxes. What amount should Polar report as net income for Year 2 in its comparative statements?
+On January 1, Year 1, Polar Co. bought a truck for \$40,000, with a five-year useful life and no salvage value, and charged the cost to Year 1 expense. Polar discovered the error in Year 3. It had reported Year 2 net income of \$300,000. Ignore income taxes. What amount should Polar report as net income for Year 2 in its comparative financial statements for Year 2 and Year 3?
 
 - \$284,000
   > This charges Year 2 with two years of missed depreciation. Year 1's depreciation belongs to Year 1, whose effect reaches the comparative statements only through retained earnings at January 1, Year 2.
@@ -602,7 +600,7 @@ On January 1, Year 1, Polar Co. bought a delivery truck for \$40,000, with a fiv
 - \$332,000
   > This adds the \$40,000 cost back to Year 2 income and deducts Year 2's \$8,000 of depreciation (\$300,000 + \$40,000 - \$8,000). Polar charged the truck to Year 1 expense, so that correction belongs to Year 1 and reaches the comparative statements through opening retained earnings.
 
-Restatement presents each period as if the truck had been capitalized from the start. Year 2 should have recorded \$40,000 ÷ 5 = \$8,000 of depreciation, so restated Year 2 net income is \$300,000 - \$8,000 = \$292,000. Year 1 is not presented, so its effect (\$40,000 of expense removed, less \$8,000 of depreciation) increases retained earnings at January 1, Year 2, by \$32,000. The depreciation on other assets does not change.
+Restatement presents each period as if the truck had been capitalized from the start. Year 2 should have recorded \$40,000 ÷ 5 = \$8,000 of depreciation, so restated Year 2 net income is \$300,000 - \$8,000 = \$292,000. Year 1 is not presented, so its effect (\$40,000 of expense removed, less \$8,000 of depreciation) increases retained earnings at January 1, Year 2, by \$32,000.
 
 </MultipleChoice>
 
@@ -662,7 +660,7 @@ The change in method is a change in estimate effected by a change in principle, 
 
 <MultipleChoice id="MCQ-FAR-00613">
 
-On January 1, Year 3, Grizzly Inc. changed from the weighted-average method to FIFO, which better reflects how its inventory flows, and it presents comparative financial statements for Year 2 and Year 3. FIFO inventory would have been \$40,000 higher than weighted-average inventory at December 31, Year 1, and \$55,000 higher at December 31, Year 2. Grizzly's Year 2 net income as previously reported was \$500,000, and its tax rate is 25%. Its profit-sharing plan pays employees 5% of reported pretax income, and the plan was not changed. What amount should Grizzly report as net income for Year 2 in its comparative statements?
+On January 1, Year 3, Grizzly Inc. changed from weighted-average to FIFO, under which inventory would have been \$40,000 higher at December 31, Year 1, and \$55,000 higher at December 31, Year 2. It had reported Year 2 net income of \$500,000. Its tax rate is 25%, and its profit-sharing plan pays employees 5% of reported pretax income. What amount should Grizzly report as Year 2 net income in its Year 2 and Year 3 comparative statements?
 
 - [o] \$511,250
   > Year 2 income rises by the after-tax growth in the inventory difference during Year 2: (\$55,000 - \$40,000) × 75% = \$11,250.
@@ -696,7 +694,7 @@ Changes in principle, changes in reporting entity, and error corrections all rea
 
 <MultipleChoice id="MCQ-FAR-00615">
 
-Panda Industries kept its books on the cash basis through Year 2. In Year 3, needing financial statements prepared under GAAP for its bank, it adopted the accrual basis. At December 31, Year 2, Panda had \$60,000 of accounts receivable, \$25,000 of accrued wages, and \$5,000 of prepaid insurance, none of which its cash-basis books recorded, and \$45,000 of cash. Panda presents single-year financial statements. Ignore income taxes. By what amount should Panda increase its retained earnings at January 1, Year 3?
+Panda Industries kept its books on the cash basis through Year 2 and adopted the accrual basis in Year 3 to comply with GAAP. At December 31, Year 2, it had \$45,000 of cash and, not recorded in its books, \$60,000 of accounts receivable, \$25,000 of accrued wages, and \$5,000 of prepaid insurance. Ignore income taxes. By what amount should Panda increase its retained earnings at January 1, Year 3?
 
 - \$0
   > This applies the accrual basis prospectively, as if it were a change in estimate. A change from a basis that is not GAAP to GAAP is an error correction, which adjusts opening retained earnings.
@@ -721,7 +719,7 @@ Dr. Prepaid insurance[a] 5,000
 
 <MultipleChoice id="MCQ-FAR-00616">
 
-On December 1, Year 1, Bear Co. paid \$24,000 for one year of warehouse rent, from December 1, Year 1, through November 30, Year 2, and charged the whole payment to Year 1 rent expense. Bear made no adjustment at year-end, and the error was never corrected. Ignore income taxes. What is the effect of the error on Bear's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
+On December 1, Year 1, Bear Co. paid \$24,000 for a year of warehouse rent beginning that day, charged it all to Year 1 rent expense, and never corrected the error. Ignoring income taxes, what is the effect on Bear's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
 
 - Understated; understated
   > This describes Year 1, when expense was \$22,000 too high and retained earnings too low. The question asks about Year 2, when the error reverses.

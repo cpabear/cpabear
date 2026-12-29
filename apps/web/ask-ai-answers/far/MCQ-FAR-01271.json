@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01271",
-  "hash": "ada86d849ee5",
+  "hash": "e714b16021ff",
   "answers": [
     {
       "id": "MCQ-FAR-01271.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-01271.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Check whether the amount is due.** The contract is noncancellable, and the $80,000 was payable on December 20, so Panda's right became unconditional then.\n2. **Record the receivable and the liability.** Accounts receivable $80,000; contract liability $80,000.\n3. **Apply the cash.** $80,000 - $30,000 collected = $50,000 receivable.\n4. **Check for revenue.** The machine is delivered in Year 2, so there is no revenue in Year 1, and the contract liability stays at $80,000.\n5. **Set aside the cost.** The $55,000 machine stays in inventory until delivery.\n\nThe answer is $50,000; $80,000. On the exam, ask whether the amount was due under a noncancellable contract before recording anything.",
+      "text": "1. **Check whether the amount is due.** The contract is noncancellable, and the $80,000 was payable on December 20, so Panda's right became unconditional then.\n2. **Record the receivable and the liability.** Accounts receivable $80,000; contract liability $80,000.\n3. **Apply the cash.** $80,000 - $30,000 collected = $50,000 receivable.\n4. **Check for revenue.** The machine is delivered in Year 2, so there is no revenue in Year 1, and the contract liability stays at $80,000.\n5. **Set aside the cost.** The machine stays in inventory until delivery.\n\nThe answer is $50,000; $80,000. On the exam, ask whether the amount was due under a noncancellable contract before recording anything.",
       "followups": [
         "What if the customer had paid all $80,000?",
         "What changes when the machine is delivered in February?",

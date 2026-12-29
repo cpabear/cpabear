@@ -215,7 +215,7 @@ When the subscriber pays the remaining \$22,000, Panda records the cash, then is
 
 <MultipleChoice id="MCQ-FAR-00453">
 
-On November 1, Year 2, Panda Industries received subscriptions for 5,000 shares of its \$10 par common stock at \$32 per share and collected a down payment of 40% of the subscription price. The rest is due on June 30, Year 4, and the shares will be issued when they are fully paid. Panda has no evidence that the subscribers will pay sooner. By what amount, if any, did the subscriptions increase Panda's total stockholders' equity at December 31, Year 2?
+On November 1, Year 2, Panda Industries received subscriptions for 5,000 shares of its \$10 par common stock at \$32 per share and collected 40% of the subscription price. The rest is due on June 30, Year 4, with no evidence of earlier payment, and the shares will be issued when fully paid. By what amount, if any, did the subscriptions increase Panda's total stockholders' equity at December 31, Year 2?
 
 - \$0
   > This waits for the shares to be issued. A subscription is recorded when it is received, with credits to common stock subscribed and APIC, even though the shares are issued only when fully paid.
@@ -528,7 +528,7 @@ Polar Co., an SEC registrant, issues \$500,000 of preferred stock that holders m
 
 <MultipleChoice id="MCQ-FAR-00460">
 
-Grizzly Inc., an SEC registrant, has outstanding 10,000 shares of \$100 par, 7% cumulative preferred stock. Beginning in Year 6, each holder may require Grizzly to redeem the holder's shares for \$105 per share in cash; otherwise the shares have no redemption date. Grizzly's common stock trades at \$40 per share. How should Grizzly present the preferred stock in its December 31, Year 2, balance sheet, and how should it report the dividends on the stock, respectively?
+Grizzly Inc., an SEC registrant, has outstanding 7% cumulative preferred stock with no fixed redemption date. Beginning in Year 6, each holder may require Grizzly to redeem the holder's shares for cash. How should Grizzly present the stock in its December 31, Year 2, balance sheet and report the dividends on it, respectively?
 
 - [o] Temporary equity; reduction of retained earnings
   > Redemption depends on the holders, not on Grizzly, so an SEC registrant presents the stock between liabilities and stockholders' equity. It is still equity, so its dividends are distributions charged to retained earnings.
@@ -648,7 +648,7 @@ Shares bought back and retired at once, without passing through treasury, take t
 
 <MultipleChoice id="MCQ-FAR-00462">
 
-Panda Industries originally issued all of its \$5 par common stock at \$22 per share. On January 1, Year 2, Panda had 20,000 shares issued and outstanding, additional paid-in capital of \$340,000, and retained earnings of \$500,000. During Year 2, Panda reacquired 4,000 of its shares at \$18 per share under the cost method and later retired them. Panda reported net income of \$90,000 for Year 2. What amount should Panda report as additional paid-in capital in its December 31, Year 2, balance sheet?
+At January 1, Year 2, Panda Industries had 20,000 shares of \$5 par common stock outstanding, all originally issued at \$22 per share, and additional paid-in capital of \$340,000. During Year 2, Panda reacquired 4,000 shares at \$18 per share under the cost method and later retired them. What amount should Panda report as additional paid-in capital in its December 31, Year 2, balance sheet?
 
 - \$256,000
   > This debits APIC for the \$16,000 difference, as if the shares had cost more than their original issue price: \$340,000 - \$68,000 - \$16,000 = \$256,000. They cost less, so the difference is credited to APIC.
@@ -773,7 +773,7 @@ timeline 0..45 pad=170
 
 <MultipleChoice id="MCQ-FAR-00464">
 
-On December 15, Year 2, Bear Co.'s board declared a cash dividend of \$1.50 per share on its \$1 par common stock, payable on January 20, Year 3, to stockholders of record on January 5, Year 3. The same day, the board declared a 10% stock dividend, to be distributed on February 10, Year 3, to stockholders of record on January 25, Year 3. Bear has issued 90,000 shares of common stock, of which 10,000 are held in treasury. What amount should Bear report as dividends payable in its December 31, Year 2, balance sheet?
+On December 15, Year 2, Bear Co. declared a cash dividend of \$1.50 per share on its \$1 par common stock, payable on January 20, Year 3, to stockholders of record on January 5, Year 3, and a 10% stock dividend, distributable on February 10, Year 3. Bear has issued 90,000 shares, of which 10,000 are in treasury. What amount should Bear report as dividends payable in its December 31, Year 2, balance sheet?
 
 - \$0
   > This waits for the record date or the payment date. The liability arises on the declaration date, December 15, Year 2; the record date only identifies who will be paid.
@@ -1064,7 +1064,7 @@ The board of directors may **appropriate** (restrict) part of retained earnings 
 
 <MultipleChoice id="MCQ-FAR-00471">
 
-Kodiak Corp.'s retained earnings at December 31, Year 2, were \$500,000 as originally reported. During Year 3, Kodiak discovered that it had recorded Year 2 depreciation on one machine twice, overstating Year 2 depreciation expense by \$20,000. Kodiak made the same error on its Year 2 income tax return, and its income tax rate is 25%. Kodiak's Year 3 net income, correctly computed, was \$120,000. During Year 3, Kodiak declared cash dividends of \$30,000, and its board appropriated \$50,000 of retained earnings for a plant expansion. What amount should Kodiak report as total retained earnings at December 31, Year 3?
+Kodiak Corp. reported retained earnings of \$500,000 at December 31, Year 2. In Year 3, it discovered that it had recorded \$20,000 of Year 2 depreciation twice, an error also made on its tax return. The tax rate is 25%. Correct Year 3 net income was \$120,000, cash dividends declared were \$30,000, and \$50,000 of retained earnings was appropriated for a plant expansion. What amount should Kodiak report as total retained earnings at December 31, Year 3?
 
 - \$555,000
   > This subtracts the \$50,000 appropriation: \$605,000 - \$50,000 = \$555,000. An appropriation restricts part of retained earnings but leaves the total unchanged.
@@ -1106,7 +1106,7 @@ Net income, dividends, and any charges from treasury stock transactions then fol
 
 <MultipleChoice id="MCQ-FAR-00472">
 
-Kodiak Corp. presents single-year financial statements. Its retained earnings at January 1, Year 3, as previously reported, were \$600,000. At the start of Year 3, Kodiak changed its inventory method from weighted-average to FIFO, and inventory at December 31, Year 2, would have been \$24,000 higher under FIFO. Kodiak also lengthened the estimated useful life of its equipment; had the new life been used from the start, depreciation for the years before Year 3 would have been \$16,000 lower. Kodiak's income tax rate is 25%, and its Year 3 net income was \$150,000. What amount should Kodiak report as adjusted beginning retained earnings for Year 3?
+Kodiak Corp., which presents single-year financial statements, reported retained earnings of \$600,000 at January 1, Year 3. That day, it changed from weighted-average to FIFO, under which December 31, Year 2, inventory would have been \$24,000 higher. It also lengthened the useful life of its equipment, which would have lowered prior years' depreciation by \$16,000. The tax rate is 25%. What amount should Kodiak report as adjusted beginning retained earnings for Year 3?
 
 - [o] \$618,000
   > The change to FIFO is applied retrospectively, so its \$24,000 cumulative effect, net of \$6,000 of tax, adjusts the beginning balance. The change in useful life is applied prospectively.
@@ -1235,7 +1235,7 @@ The reacquisition itself does not affect APIC under the cost method; the 3,000 s
 
 <MultipleChoice id="MCQ-FAR-00476">
 
-On March 1, Year 2, Bear Co., which had 400,000 shares of \$1 par common stock outstanding, issued its common stockholders one stock right for each share they held. Ten rights entitle the holder to buy one share for \$24. The stock traded at \$30 per share on March 1. By June 30, Year 2, when the rights expired, holders had exercised 300,000 rights, and the rest expired unexercised. What amount should Bear credit to additional paid-in capital as a result of the rights?
+On March 1, Year 2, Bear Co., which had 400,000 shares of \$1 par common stock outstanding, issued its stockholders one stock right per share. Ten rights entitle the holder to buy one share for \$24. The stock traded at \$30 that day. Holders exercised 300,000 rights, and the rest expired on June 30, Year 2. What amount should Bear credit to additional paid-in capital as a result of the rights?
 
 - [o] \$690,000
   > The 300,000 rights exercised bought 30,000 shares at \$24. Their \$30,000 of par goes to common stock, and the remaining \$690,000 is APIC.
@@ -1294,7 +1294,7 @@ When a stockholder donates shares, the corporation gives up nothing, so it makes
 
 <MultipleChoice id="MCQ-FAR-00479">
 
-On January 1, Year 2, Grizzly Inc. had 100,000 shares of \$10 par common stock issued and outstanding, and its common stock account had a balance of \$1,000,000. On March 1, when the stock traded at \$50 per share, Grizzly declared and distributed a 10% stock dividend. On September 1, it carried out a 2-for-1 stock split that reduced the par value to \$5 per share. What amount should Grizzly report as common stock in its December 31, Year 2, balance sheet?
+At January 1, Year 2, Grizzly Inc. had 100,000 shares of \$10 par common stock outstanding. On March 1, when the stock traded at \$50 per share, it declared and distributed a 10% stock dividend. On September 1, it carried out a 2-for-1 stock split that reduced the par value to \$5 per share. What amount should Grizzly report as common stock in its December 31, Year 2, balance sheet?
 
 - \$1,000,000
   > This treats the stock dividend like the split, with no transfer to common stock. A stock dividend issues new shares, and their par value is credited to common stock.
@@ -1311,7 +1311,7 @@ The 10% stock dividend is small, so Grizzly debits retained earnings for the \$5
 
 <MultipleChoice id="MCQ-FAR-00480">
 
-Panda Industries had retained earnings of \$900,000 at January 1, Year 2. During Year 2, Panda declared a property dividend of land with a carrying amount of \$70,000 and a fair value of \$100,000, and it declared cash dividends of \$60,000. It reissued treasury shares that had cost \$50,000 for \$42,000, at a time when its APIC from treasury stock transactions was \$3,000. Its board also appropriated \$100,000 of retained earnings for a plant expansion. Panda's Year 2 net income, which includes the gain on remeasuring the land, was \$250,000. What amount should Panda report as total retained earnings at December 31, Year 2?
+Panda Industries had retained earnings of \$900,000 at January 1, Year 2. During Year 2, it declared a property dividend of land with a carrying amount of \$70,000 and a fair value of \$100,000, declared cash dividends of \$60,000, and appropriated \$100,000 of retained earnings. It also reissued for \$42,000 treasury shares that cost \$50,000, when APIC from treasury stock was \$3,000. Net income, including the gain on remeasuring the land, was \$250,000. What amount should Panda report as total retained earnings at December 31, Year 2?
 
 - \$982,000
   > This charges the whole \$8,000 shortfall on the treasury shares (\$50,000 - \$42,000) to retained earnings, \$3,000 more than the correct charge. The \$3,000 of APIC from treasury stock transactions absorbs it first.

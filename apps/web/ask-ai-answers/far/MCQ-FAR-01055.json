@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01055",
-  "hash": "5357fe4f939c",
+  "hash": "28dae48c01b3",
   "answers": [
     {
       "id": "MCQ-FAR-01055.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-01055.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **The test.** A distribution is operating as long as it comes out of earnings Kodiak has recognized since it bought the investment. Anything beyond that gives Kodiak part of its own investment back, which is investing.\n2. **Cumulative distributions.** $20,000 + $50,000 + $45,000 = $115,000.\n3. **Earlier return of investment.** $10,000 of the Year 2 distribution was already reported as investing. Take it out, or it would count twice: $115,000 - $10,000 = $105,000.\n4. **Cumulative earnings.** $50,000 + $10,000 + $30,000 = $90,000.\n5. **Split.** The excess, $105,000 - $90,000 = $15,000, is investing. The rest, $45,000 - $15,000 = $30,000, is operating.\n6. **Cub's net income.** The $120,000 stays out, because Kodiak's 25% of it is the $30,000 already in the table.\n\nKodiak reports **$30,000; $15,000**.\n\nThe most common slip is to skip step 3, which gives $20,000; $25,000. Another is to call the whole distribution investing because it is larger than the Year 3 earnings, which gives $0; $45,000.",
+      "text": "1. **The test.** A distribution is operating as long as it comes out of earnings Kodiak has recognized since it bought the investment. Anything beyond that gives Kodiak part of its own investment back, which is investing.\n2. **Cumulative distributions.** $20,000 + $50,000 + $45,000 = $115,000.\n3. **Earlier return of investment.** $10,000 of the Year 2 distribution was already reported as investing. Take it out, or it would count twice: $115,000 - $10,000 = $105,000.\n4. **Cumulative earnings.** $50,000 + $10,000 + $30,000 = $90,000.\n5. **Split.** The excess, $105,000 - $90,000 = $15,000, is investing. The rest, $45,000 - $15,000 = $30,000, is operating.\n\nKodiak reports **$30,000; $15,000**.\n\nThe most common slip is to skip step 3, which gives $20,000; $25,000. Another is to call the whole distribution investing because it is larger than the Year 3 earnings, which gives $0; $45,000.",
       "followups": [
         "How would the answer change if Year 3 earnings were $40,000?",
         "How does the nature of the distribution approach differ?",

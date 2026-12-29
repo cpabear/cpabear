@@ -55,7 +55,7 @@ The fixed overhead rate is \$200,000 ÷ 10,000 = \$20 a unit, so \$160,000 is al
 
 <MultipleChoice id="MCQ-FAR-00206">
 
-On June 1, Year 2, Kodiak Partners bought merchandise at an invoice price of \$80,000, terms 2/10, n/30, shipped FOB shipping point, and paid within the discount period. Kodiak also paid \$3,000 of freight and \$1,200 of insurance on the goods while they were in transit to its warehouse. When it later sold the goods, Kodiak paid \$4,500 of freight to deliver them to customers and \$2,000 of sales commissions. What amount should Kodiak record as the cost of the merchandise in inventory?
+Kodiak Partners bought merchandise invoiced at \$80,000, terms 2/10, n/30, FOB shipping point, and paid within the discount period. It also paid \$3,000 of freight and \$1,200 of insurance on the goods in transit to its warehouse. On selling the goods, it paid \$4,500 of freight to customers and \$2,000 of sales commissions. What amount should Kodiak record as the cost of the merchandise in inventory?
 
 - [o] \$82,600
   > The invoice price net of the 2% discount (\$78,400), plus the \$3,000 of freight and \$1,200 of insurance that brought the goods to Kodiak's warehouse.
@@ -86,7 +86,7 @@ The materials stay at \$49,000. Under the gross method, they would have been rec
 
 <MultipleChoice id="MCQ-FAR-00207">
 
-On November 10, Year 2, Grizzly Inc. bought merchandise at an invoice price of \$60,000, terms 2/10, n/30, shipped FOB shipping point, and paid \$900 of freight to bring the goods to its store. Grizzly records purchases using the net method, and it paid the invoice on December 5, Year 2. It also spent \$700 advertising the goods, none of which had been sold by December 31, Year 2. What amount should Grizzly report as the cost of the merchandise in its December 31, Year 2, inventory?
+On November 10, Year 2, Grizzly Inc., which uses the net method, bought merchandise invoiced at \$60,000, terms 2/10, n/30, FOB shipping point, and paid \$900 of freight to its store. It paid the invoice on December 5 and spent \$700 advertising the goods, all unsold at year-end. What amount should Grizzly report as the cost of the merchandise in its December 31, Year 2, inventory?
 
 - \$58,800
   > This leaves out the \$900 of freight. Under FOB shipping point terms, Grizzly owned the goods in transit, and the freight to bring them to its store is part of their cost.
@@ -231,7 +231,7 @@ cards h=200
 
 <MultipleChoice id="MCQ-FAR-00209">
 
-On November 1, Year 2, Bear Co. transferred inventory that cost it \$120,000 to Polar Co., a finance company, for \$150,000 in cash, and agreed to buy the goods back on April 30, Year 3, for \$159,000. The goods were moved to Polar's warehouse. Bear's count of the goods in its own warehouse at December 31, Year 2, was \$500,000. Bear accrues interest on a straight-line basis. What amounts should Bear report as inventory and as its liability to Polar in its December 31, Year 2, balance sheet, respectively?
+On November 1, Year 2, Bear Co. shipped inventory that cost \$120,000 to Polar Co., a finance company, for \$150,000 in cash, agreeing to buy it back on April 30, Year 3, for \$159,000. Bear's year-end count of its own warehouse was \$500,000. Bear accrues interest straight-line. What amounts should Bear report as inventory and as its liability to Polar in its December 31, Year 2, balance sheet, respectively?
 
 - \$500,000; \$0
   > This treats the transfer as a sale. Because Bear must buy the goods back, Polar never obtains control, and because the repurchase price exceeds the cash received, the arrangement is a financing. The goods stay in Bear's inventory.
@@ -637,7 +637,7 @@ One charge can hold both an inventory write-down and a loss on commitments. In A
 
 <MultipleChoice id="MCQ-FAR-00219">
 
-On October 1, Year 2, Polar Co. signed a noncancelable contract to buy 20,000 pounds of resin at \$6.00 a pound, for delivery on March 1, Year 3. At December 31, Year 2, the market price of resin had fallen to \$5.10 a pound. By February 15, Year 3, when Polar issued its Year 2 financial statements, the price had fallen further, to \$4.80 a pound. What amount should Polar report as a liability for the purchase commitment in its December 31, Year 2, balance sheet?
+At December 31, Year 2, when the market price of resin was \$5.10 a pound, Polar Co. had a noncancelable contract to buy 20,000 pounds at \$6.00 a pound on March 1, Year 3. The market price fell to \$4.80 by February 15, Year 3, when Polar issued its Year 2 financial statements. What amount should Polar report as a liability for the purchase commitment in its December 31, Year 2, balance sheet?
 
 - \$0
   > This waits until the resin is delivered. Polar cannot escape the contract, so it recognizes the loss, and a liability for it, in the period the price declines.
@@ -675,7 +675,7 @@ At December 31, Year 2, Kodiak Partners had two noncancelable contracts to buy m
 | Copper | \$200,000 | \$170,000 | \$165,000 |
 | Aluminum | 120,000 | 105,000 | 100,000 |
 
-Before prices fell, Kodiak signed a firm, noncancelable contract to sell the products it will make from the copper at a price that covers the copper's contract price and all other costs. The aluminum is not covered by any sales contract. Kodiak issued its Year 2 financial statements on February 10, Year 3. What amount should Kodiak report as a loss on purchase commitments in its Year 2 income statement?
+A firm contract to sell the products made from the copper covers the copper's contract price and all other costs. No sales contract covers the aluminum. What amount should Kodiak report as a loss on purchase commitments in its Year 2 income statement, issued on February 10, Year 3?
 
 - \$0
   > This treats the aluminum commitment as protected too. Only the copper is covered by a firm sales contract, so the aluminum's \$15,000 decline is a Year 2 loss.
@@ -913,7 +913,7 @@ For reference, the basic perpetual entries are a purchase (debit Inventory, cred
 
 <MultipleChoice id="MCQ-FAR-00225">
 
-Bear Co. uses a periodic inventory system. Its December 31, Year 1, physical count left out goods costing \$15,000 that were stored in a separate room, and the error was never discovered. The December 31, Year 2, count was correct. Ignore income taxes. What was the effect of the error on Bear's net income for Year 1 and for Year 2, respectively?
+Bear Co. uses a periodic inventory system. Its December 31, Year 1, physical count left out goods costing \$15,000, and the error was never discovered. Its December 31, Year 2, count was correct. Ignoring income taxes, what was the effect on net income for Year 1 and Year 2, respectively?
 
 - Overstated; understated
   > This runs both effects the wrong way, as if goods had been counted twice. Leaving goods out of the count understates ending inventory, which overstates cost of goods sold.
@@ -1008,7 +1008,7 @@ Polar Co. uses a periodic inventory system and FIFO for its only product. Its re
 | Apr. 8 | Purchase | 300 | 22 |
 | Sep. 15 | Purchase | 500 | 25 |
 
-Polar sold 700 units in Year 2. At December 31, Year 2, the product's estimated selling price was \$26 a unit, its costs to sell were \$3 a unit, its replacement cost was \$21 a unit, and Polar's normal profit margin on it was \$4 a unit. What amount should Polar report as inventory in its December 31, Year 2, balance sheet?
+Polar sold 700 units in Year 2. At December 31, Year 2, each unit had an estimated selling price of \$26, costs to sell of \$3, a replacement cost of \$21, and a normal profit margin of \$4. What amount should Polar report as inventory in its December 31, Year 2, balance sheet?
 
 - \$5,700
   > This subtracts the normal profit margin from NRV (\$23 - \$4 = \$19 a unit, times 300). That is the floor in the lower of cost or market rule; lower of cost and NRV has no floor.
@@ -1050,7 +1050,7 @@ Goods available for sale are \$50,000 + \$210,000 = \$260,000. With a 25% gross 
 
 <MultipleChoice id="MCQ-FAR-00231">
 
-Kodiak Partners uses a perpetual inventory system. At December 31, Year 2, its perpetual records showed inventory of \$84,000, but its physical count that day found goods costing \$80,500. The count included goods costing \$1,500 that Kodiak received on December 30 and had not yet recorded in its perpetual records or its accounts payable. Kodiak concluded that the rest of the difference was shrinkage. What amounts should Kodiak report as inventory in its December 31, Year 2, balance sheet and record as inventory shrinkage, respectively?
+At December 31, Year 2, Kodiak Partners' perpetual records showed inventory of \$84,000, but its physical count found goods costing \$80,500. The count included goods costing \$1,500 received on December 30 but not yet recorded; the rest of the difference was shrinkage. What amounts should Kodiak report as inventory in its December 31, Year 2, balance sheet and record as inventory shrinkage, respectively?
 
 - [o] \$80,500; \$5,000
   > The count, which already includes the \$1,500 receipt, is the correct inventory. Once the receipt is recorded, the records show \$85,500 (\$84,000 + \$1,500), so goods costing \$5,000 (\$85,500 - \$80,500) are missing.

@@ -92,7 +92,7 @@ A few conventions are worth noticing. A dollar sign appears on the first amount 
 
 <MultipleChoice id="MCQ-FAR-00977">
 
-At December 31, Year 2, Bear Co. owes \$800,000 on a 6% term loan, payable in installments of \$100,000 each December 31. It also owes \$200,000 on a 6% note it gave an equipment supplier on July 1, Year 2, payable in ten annual installments of \$20,000 each July 1, beginning in Year 3. Interest on both has been paid through December 31, Year 2. What amount should Bear report as the current portion of long-term debt in its December 31, Year 2, balance sheet?
+At December 31, Year 2, Bear Co. owes \$800,000 on a term loan, payable in installments of \$100,000 each December 31, and \$200,000 on a note given to a supplier in Year 2, payable in ten annual installments of \$20,000 each July 1, beginning in Year 3. What amount should Bear report as the current portion of long-term debt in its December 31, Year 2, balance sheet?
 
 - \$20,000
   > This counts only the note's first installment. The term loan's \$100,000 installment due December 31, Year 3, is also due within one year.
@@ -260,7 +260,7 @@ stack max=2212000 Where it went
 
 <MultipleChoice id="MCQ-FAR-00980">
 
-At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,000 shares of common stock issued and outstanding. In Year 2, Bear reported net income of \$591,000 and other comprehensive income of \$1,500, issued 10,000 new shares, and bought back 5,000 shares, which it holds as treasury stock at a cost of \$225,000. In December, Year 2, after these share transactions, Bear declared and paid a cash dividend of \$1.20 per share. What amount should Bear report as retained earnings in its December 31, Year 2, balance sheet?
+At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,000 shares of common stock outstanding. In Year 2, it reported net income of \$591,000 and other comprehensive income of \$1,500, issued 10,000 shares, bought 5,000 treasury shares for \$225,000, and then paid a cash dividend of \$1.20 per share. What amount should Bear report as retained earnings in its December 31, Year 2, balance sheet?
 
 - \$1,741,000
   > This also subtracts the \$225,000 cost of the treasury stock. Under the cost method, treasury stock is a separate deduction from equity, not a reduction of retained earnings.
@@ -369,7 +369,7 @@ Investing activities report the cash paid and received for long-term assets and 
 
 <MultipleChoice id="MCQ-FAR-00983">
 
-Bear Co. reported Year 2 net income of \$591,000, which included depreciation of \$180,000, patent amortization of \$20,000, a \$15,000 gain on the sale of equipment, a \$10,000 gain on the sale of available-for-sale securities, and deferred income tax expense of \$20,000. During Year 2, Bear's receivables, inventories, and prepaid expenses increased by a total of \$169,000, and its accounts payable, accrued liabilities, and income taxes payable increased by a total of \$85,000. What amount should Bear report as net cash provided by operating activities?
+Bear Co.'s Year 2 net income was \$591,000 after depreciation of \$180,000, patent amortization of \$20,000, deferred income tax expense of \$20,000, and gains of \$15,000 on the sale of equipment and \$10,000 on the sale of available-for-sale securities. Its receivables, inventories, and prepaid expenses increased by \$169,000, and its accounts payable and accrued liabilities by \$85,000. What amount should Bear report as net cash provided by operating activities?
 
 - [o] \$702,000
   > \$591,000 + \$180,000 + \$20,000 - \$15,000 - \$10,000 + \$20,000 - \$169,000 + \$85,000.

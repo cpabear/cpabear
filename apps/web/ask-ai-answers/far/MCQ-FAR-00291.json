@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00291",
-  "hash": "e83d2ee11b98",
+  "hash": "00e6fa32b541",
   "answers": [
     {
       "id": "MCQ-FAR-00291.mcq-explain-choices.v1",
@@ -8,7 +8,7 @@
       "text": "The answer is $39,000. Bear adds the successful defense costs to the patent and amortizes the new carrying amount over the 6 years of useful life that remain.\n\n**$25,400.** This amortizes over the 12-year legal life: $240,000 ÷ 12 = $20,000 a year leaves $200,000 at January 1, Year 3, and ($200,000 + $54,000) ÷ 10 = $25,400. A patent is amortized over the shorter of its legal life and its useful life, which is 8 years.\n\n**$30,000.** This expenses the $54,000 of defense costs and keeps amortizing only the original cost: $240,000 ÷ 8 = $30,000. The legal costs of a successful patent defense are capitalized, because they protect a right that still has value.\n\n**$36,750.** This capitalizes the defense costs but amortizes them over a full 8 years: $30,000 + $54,000 ÷ 8 = $30,000 + $6,750 = $36,750. By January 1, Year 3, two years of the 8-year life have passed, so only 6 remain.\n\n**$39,000.** This is the answer. Amortization for Years 1 and 2 is $30,000 a year, leaving $240,000 - $60,000 = $180,000. Adding the $54,000 gives $234,000, and $234,000 ÷ 6 = $39,000.\n\nHad the defense failed, Bear would have expensed the $54,000 and written off the patent.",
       "followups": [
         "Why is the 12-year legal life ignored?",
-        "What if Bear had lost the infringement case?",
+        "What if Bear had lost the case?",
         "How would a revised useful life change Year 3 amortization?"
       ],
       "model": "claude-code",

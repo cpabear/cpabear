@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00686",
-  "hash": "5fb1e782263c",
+  "hash": "cec0439c5081",
   "answers": [
     {
       "id": "MCQ-FAR-00686.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00686.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Classify the bankruptcy.** The customer's difficulties began in the third quarter of Year 1, so the condition existed at year-end. The February 5 bankruptcy, before the March 1 issuance, is a recognized event.\n2. **Find the expected collection.** $80,000 × 25% = $20,000.\n3. **Find the expected loss.** $80,000 - $20,000 = $60,000.\n4. **Compare with what is already provided.** The allowance included nothing for this customer, so the full $60,000 is added.\n5. **Leave the rest alone.** The $30,000 allowance on the other $600,000 is adequate.\n\nThe increase is $60,000, recorded as credit loss expense in Year 1.\n\nOn the exam, a recovery percentage is what the creditor gets back. Provide for the rest.",
+      "text": "1. **Classify the bankruptcy.** The customer's difficulties began in the third quarter of Year 1, so the condition existed at year-end. The February 5 bankruptcy, before the statements were issued, is a recognized event.\n2. **Find the expected collection.** $80,000 × 25% = $20,000.\n3. **Find the expected loss.** $80,000 - $20,000 = $60,000.\n4. **Compare with what is already provided.** The allowance included nothing for this customer, so the full $60,000 is added.\n5. **Leave the rest alone.** The $30,000 allowance on the other $600,000 is adequate.\n\nThe increase is $60,000, recorded as credit loss expense in Year 1.\n\nOn the exam, a recovery percentage is what the creditor gets back. Provide for the rest.",
       "followups": [
         "What if the trustee expected a 40% recovery?",
         "How does the adjustment affect Year 1 pretax income?",

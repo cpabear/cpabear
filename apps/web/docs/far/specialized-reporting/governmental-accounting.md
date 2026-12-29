@@ -143,7 +143,7 @@ Dr. Property taxes receivable[a] 8,000,000
 
 <MultipleChoice id="MCQ-FAR-00780">
 
-Bear City pays the principal and interest on its general obligation bonds from its General Fund, and its fiscal year ends December 31. On January 1, Year 1, \$4,000,000 of the bonds were outstanding. They bear interest at 6%, payable each April 1 and October 1, and \$200,000 of principal is due each October 1. The city paid every amount due in Year 1 on time. What amount should Bear City report in its General Fund as expenditures for the bonds for Year 1?
+Bear City pays its general obligation bonds from its General Fund. On January 1, Year 1, \$4,000,000 of the bonds were outstanding. They bear 6% interest, payable each April 1 and October 1, and \$200,000 of principal is due each October 1. The city paid all amounts due in Year 1 on time. What amount should Bear City report in its General Fund as expenditures for the bonds for its year ended December 31, Year 1?
 
 - \$237,000
   > This is the interest expense the government-wide statements report on the accrual basis, nine months on \$4,000,000 and three months on \$3,800,000. The General Fund uses modified accrual, which reports interest when due and repayments of principal as expenditures.
@@ -173,7 +173,7 @@ In Year 2, the year for which the taxes were levied, Bear City reclassifies the 
 
 <MultipleChoice id="MCQ-FAR-00781">
 
-Grizzly County levied \$6,000,000 of property taxes for its fiscal year ended December 31, Year 1, and expects \$100,000 of them to be uncollectible. By year-end it had collected \$5,500,000 of the levy. It expects to collect \$250,000 more in the first 60 days of Year 2 and \$150,000 later in Year 2. In December, Year 1, owners also paid \$120,000 of the taxes levied for Year 2. What amount should Grizzly County report as property tax revenue in its government-wide statement of activities for Year 1?
+Grizzly County levied \$6,000,000 of property taxes for its fiscal year ended December 31, Year 1, and expects \$100,000 of them to be uncollectible. It collected \$5,500,000 by year-end and expects to collect \$250,000 in the first 60 days of Year 2 and \$150,000 later in Year 2. In December, Year 1, owners also paid \$120,000 of Year 2 taxes. What amount should Grizzly County report as property tax revenue in its government-wide statement of activities for Year 1?
 
 - \$5,750,000
   > This applies the 60-day availability test, which belongs to the General Fund's modified accrual basis. The government-wide statements use the accrual basis, which has no availability test.
@@ -210,7 +210,7 @@ The rule has one exception, and it runs the other way. When a government has pro
 
 <MultipleChoice id="MCQ-FAR-00782">
 
-In Year 1, a court ordered Grizzly County to pay \$1,200,000 to settle a claim against its road department, in four yearly installments of \$300,000 without interest. The first installment was due and paid from the General Fund on December 15, Year 1, and the others are due each December 15 from Year 2 through Year 4. Ignore the time value of money. What amounts should Grizzly County report for the judgment as expenditures in its General Fund and as expenses of governmental activities in its government-wide statement of activities for Year 1, respectively?
+In Year 1, a court ordered Grizzly County to pay \$1,200,000 to settle a claim in four yearly installments of \$300,000. The first was due and paid from the General Fund on December 15, Year 1, and the others are due each December 15 from Year 2 through Year 4. Ignore the time value of money. What amounts should Grizzly County report for the judgment as General Fund expenditures and as expenses of governmental activities in its government-wide statement of activities for Year 1, respectively?
 
 - \$300,000; \$300,000
   > This applies the when-due rule in the government-wide statements too. They use the accrual basis, so the whole judgment is an expense of the year the loss is incurred.
@@ -227,7 +227,7 @@ Under modified accrual, claims and judgments become fund liabilities and expendi
 
 <MultipleChoice id="MCQ-FAR-00783">
 
-Bear City pays its general obligation bonds from a debt service fund, and its fiscal year ends December 31. In December, Year 1, the General Fund transferred \$750,000 to the debt service fund for two payments due in Year 2: \$500,000 of principal and interest on one issue, due January 10, and \$250,000 of principal and interest on another, due April 1. Of the April 1 payment, \$37,500 is interest that accrued from April 1 to December 31, Year 1. Bear City recognizes debt service expenditures early whenever GASB standards allow it. What amount should the debt service fund report as liabilities for the bonds at December 31, Year 1?
+Bear City recognizes debt service expenditures early whenever GASB standards allow it. In December, Year 1, its General Fund transferred \$750,000 to its debt service fund for two payments of bond principal and interest: \$500,000 due January 10, Year 2, and \$250,000 due April 1, Year 2, including \$37,500 of interest that accrued in Year 1. What amount should the debt service fund report as liabilities for the bonds at its fiscal year-end, December 31, Year 1?
 
 - \$0
   > This applies the when-due rule without the exception. The fund already held the resources for the payment due January 10, only 10 days after year-end, so Bear City may recognize it in Year 1, and its policy is to do so.
@@ -328,7 +328,7 @@ Governmental funds account for the government's general activities, which are fi
 
 <MultipleChoice id="MCQ-FAR-00785">
 
-The state awards Bear City a \$2,000,000 grant that may be spent only to build a new branch library for the city. In which fund should Bear City report the grant?
+The state awards Bear City a \$2,000,000 grant that may be spent only to build a new branch library for the city. In which of the following funds should Bear City report the grant?
 
 - [o] Capital projects fund
   > Resources restricted to acquiring or constructing a capital facility, such as a library branch, are reported in a capital projects fund.
@@ -356,7 +356,7 @@ An activity **must** be reported as an enterprise fund if any one of three crite
 
 <MultipleChoice id="MCQ-FAR-00786">
 
-Bear City charges fees for four activities. Which activity must Bear City report in an enterprise fund?
+Bear City charges fees for four activities. Which of the following activities must Bear City report in an enterprise fund?
 
 - A golf course whose fees are set to cover only its operating costs
   > Fees set to recover operating costs alone do not trigger the requirement; the pricing policy must aim to recover capital costs too. Bear City may still choose an enterprise fund, because the golf course charges the public.
@@ -392,7 +392,7 @@ text Still __an internal service fund__
 
 <MultipleChoice id="MCQ-FAR-00787">
 
-Bear City's information technology department provides computing services on a cost-reimbursement basis. In Year 1 it billed \$2,000,000: \$600,000 to the city's own departments and \$1,400,000 to four neighboring towns, which are separate governments. The department's equipment cost \$3,000,000. In which fund should Bear City report the department?
+Bear City's information technology department provides computing services on a cost-reimbursement basis. In Year 1 it billed \$2,000,000: \$600,000 to the city's own departments and \$1,400,000 to four neighboring towns, which are separate governments. The department's equipment cost \$3,000,000. In which of the following funds should Bear City report the department?
 
 - [o] Enterprise fund
   > The towns buy 70% of the department's services, so Bear City is not the predominant participant, and the activity is reported in an enterprise fund.
@@ -486,7 +486,7 @@ A fee alone does not settle the question. San Francisco's six public golf course
 
 <MultipleChoice id="MCQ-FAR-00789">
 
-A resident gives Bear City \$1,500,000 of investments. The gift agreement requires the city to keep the principal intact and to spend the investment earnings only on books for the city's public library. In which fund should Bear City report the gift?
+A resident gives Bear City \$1,500,000 of investments. The gift agreement requires the city to keep the principal intact and to spend the investment earnings only on books for the city's public library. In which of the following funds should Bear City report the gift?
 
 - General fund
   > The general fund reports resources that are not required to be reported in another fund. Resources legally restricted so that only their earnings may be spent belong in a permanent fund.
@@ -503,7 +503,7 @@ Two questions sort out the fund: whose resources are they, and may the principal
 
 <MultipleChoice id="MCQ-FAR-00790">
 
-Grizzly County collects property taxes for the Grizzly School District, a separate government, along with its own taxes. It holds the school district's share until it remits it each month, and no trust agreement covers the money. In which fund should Grizzly County report the taxes it collects for the school district?
+Grizzly County collects property taxes for the Grizzly School District, a separate government, along with its own taxes. It holds the school district's share until it remits it each month, and no trust agreement covers the money. In which of the following funds should Grizzly County report the taxes it collects for the school district?
 
 - General fund
   > The general fund reports the county's own resources that are not required to be reported elsewhere. These taxes belong to the school district; the county only holds them.
@@ -533,7 +533,7 @@ The construction is reported like any other capital improvement, usually in a ca
 
 <MultipleChoice id="MCQ-FAR-00791">
 
-Grizzly County built sidewalks in the Kodiak Hills neighborhood for \$1,000,000, financed by special assessment bonds that the owners of the benefiting properties repay through assessments over ten years. State law bars the county from paying the bonds, and it is not obligated in any manner for them. In which fund should Grizzly County report the collection of the assessments and the payments to the bondholders?
+Grizzly County built sidewalks financed by special assessment bonds that the owners of the benefiting properties repay through assessments. State law bars the county from paying the bonds, and it is not obligated in any manner for them. In which fund should Grizzly County report the collection of the assessments and the payments to the bondholders?
 
 - Capital projects fund
   > This fund reports the construction of the sidewalks. Collecting the assessments and paying the bondholders is the debt service phase, which is reported elsewhere.
@@ -664,7 +664,7 @@ The measurement focus decides which resources a statement reports. The General F
 
 <MultipleChoice id="MCQ-FAR-00795">
 
-The state shares a motor fuel tax with Bear City, and state law requires the city to spend its share on road maintenance. During its fiscal year ended December 31, Year 1, the city received \$1,100,000 for fuel sold from January through November. On January 20, Year 2, it received \$100,000 for fuel sold in December, Year 1. Bear City treats revenues other than property taxes as available if they are collected within 60 days after year-end. In which fund and in what amount should Bear City report motor fuel tax revenue for Year 1, respectively?
+State law requires Bear City to spend its share of a state motor fuel tax on road maintenance. During its fiscal year ended December 31, Year 1, it received \$1,100,000 for fuel sold from January through November, and on January 20, Year 2, it received \$100,000 for December. The city treats the tax as available if collected within 60 days after year-end. In which fund and in what amount should Bear City report motor fuel tax revenue for Year 1, respectively?
 
 - Capital projects fund; \$1,200,000
   > A capital projects fund reports resources for acquiring or building capital assets. Maintaining existing roads is an operating purpose.

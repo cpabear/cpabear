@@ -75,7 +75,7 @@ The note gives the nature and term of the obligation, the **fixed and determinab
 
 <MultipleChoice id="MCQ-FAR-00392">
 
-On January 1, Year 1, Kodiak Corp. signed a noncancelable take-or-pay contract with Polar Co., which used the contract to obtain financing for a plant built to supply Kodiak. Kodiak must buy at least 10,000 units a year for six years, Year 1 through Year 6, at \$50 a unit, or pay for any shortfall. Kodiak bought 12,000 units at the contract price in each of Year 1 and Year 2 and expects to keep buying 12,000 units a year. The market price of the units is \$56. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
+Under a noncancelable take-or-pay contract that Polar Co. used to finance its plant, Kodiak Corp. must buy at least 10,000 units a year from Polar for six years, Year 1 through Year 6, at \$50 a unit. Kodiak bought 12,000 units in each of Year 1 and Year 2 and expects to keep doing so. The market price is \$56. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
 
 - [o] \$2,000,000
   > Four years remain, Year 3 through Year 6, each with a minimum of 10,000 units at \$50: 4 × \$500,000.
@@ -92,7 +92,7 @@ The contract is noncancelable, was negotiated as part of the supplier's financin
 
 <MultipleChoice id="MCQ-FAR-00393">
 
-At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts with suppliers. Which of them must Grizzly disclose as an unconditional purchase obligation?
+At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts with suppliers. Which of the following must Grizzly disclose as an unconditional purchase obligation?
 
 - A noncancelable contract with 8 months left, negotiated so the supplier could finance its plant
   > The remaining term must be more than one year. With 8 months left, the contract falls outside the disclosure requirement for unconditional purchase obligations.
@@ -126,7 +126,7 @@ stairs
 
 <MultipleChoice id="MCQ-FAR-00394">
 
-In October, Year 1, Panda Industries signed a noncancelable contract to buy 10,000 units of a raw material at \$20 a unit, for delivery in March, Year 2. At December 31, Year 1, the market price of the material had fallen to \$16 a unit. Panda has a firm, noncancelable contract to sell finished goods that will use 4,000 of the units, at a price that recovers the full \$20 contract cost of the material plus a normal profit. The other 6,000 units are not covered by any sales contract. What amount of loss should Panda recognize on the purchase commitment in its Year 1 income statement?
+At December 31, Year 1, Panda Industries had a noncancelable contract to buy 10,000 units of a material at \$20 a unit in March, Year 2; the market price was \$16. A firm contract to sell goods made with 4,000 of the units recovers their full contract cost plus a normal profit. No sales contract covers the other 6,000. What amount of loss should Panda recognize on the purchase commitment in its Year 1 income statement?
 
 - \$0
   > Unexecuted commitments are usually not recorded, but a loss on a firm purchase commitment is the exception. The 6,000 unprotected units have lost value.
@@ -194,7 +194,7 @@ timeline pad=0 -1..6
 
 <MultipleChoice id="MCQ-FAR-00396">
 
-On November 15, Year 1, Bear Co. signed a noncancelable seven-year lease for retail space that the landlord is still finishing. The landlord will make the space available on April 1, Year 2, when the lease term and Bear's \$80,000 annual payments begin. The lease creates significant rights and obligations for Bear. How should Bear report the lease in its December 31, Year 1, financial statements?
+On November 15, Year 1, Bear Co. signed a noncancelable seven-year lease for retail space that the landlord is finishing and will make available on April 1, Year 2. The lease creates significant rights and obligations for Bear. How should Bear report the lease in its December 31, Year 1, financial statements?
 
 - Recognize a right-of-use asset and a lease liability at present value
   > Signing is not commencement. The asset and the liability are recognized when the landlord makes the space available on April 1, Year 2.
@@ -211,14 +211,14 @@ A lessee recognizes a right-of-use asset and a lease liability at the commenceme
 
 <MultipleChoice id="MCQ-FAR-00397">
 
-On October 1, Year 1, Kodiak Corp. signed a five-year lease of equipment that the lessor will deliver and make available for use on January 1, Year 2, the commencement date. Kodiak will pay \$100,000 each January 1, beginning January 1, Year 2, and will pay \$4,000 of initial direct costs at commencement. The rate implicit in the lease is not readily determinable. Kodiak's incremental borrowing rate was 6% on October 1, Year 1, and 7% on January 1, Year 2. Present value factors for five periods are:
+On October 1, Year 1, Kodiak Corp. signed a five-year equipment lease that commences on January 1, Year 2, when the lessor makes the equipment available. Kodiak will pay \$100,000 each January 1, beginning at commencement, and \$4,000 of initial direct costs. The implicit rate is not readily determinable, and Kodiak's incremental borrowing rate was 6% at signing and 7% at commencement. Present value factors for five periods are:
 
 | Factor | 6% | 7% |
 |---|---:|---:|
 | Present value of an ordinary annuity of \$1 | 4.212364 | 4.100197 |
 | Present value of an annuity due of \$1 | 4.465106 | 4.387211 |
 
-What amount should Kodiak recognize as its lease liability at the commencement date, before making the first payment?
+What amount should Kodiak recognize as its lease liability at commencement, before the first payment?
 
 - \$410,020
   > This uses the ordinary annuity factor, as if payments came at year-end. Kodiak pays at the start of each year, so the annuity due factor applies.
@@ -408,7 +408,7 @@ table In billions | Amount
 
 <MultipleChoice id="MCQ-FAR-00400">
 
-Polar Co. sells space heaters with a two-year assurance-type warranty. Its warranty liability at January 1, Year 2, was \$60,000, all for Year 1 sales. Polar sold 10,000 heaters for \$150 each in Year 2 and expects 3% of them to need repairs at an average cost of \$100 per claim. During Year 2, Polar paid \$50,000 of claims: \$35,000 on Year 1 sales and \$15,000 on Year 2 sales. At December 31, Year 2, claims data shows that the remaining claims on Year 1 sales will cost \$40,000. What amount should Polar report as warranty expense for Year 2?
+Polar Co. sells \$150 heaters with a two-year assurance-type warranty. Its warranty liability at January 1, Year 2, was \$60,000, all for Year 1 sales. In Year 2, Polar sold 10,000 heaters, expecting 3% to need repairs at an average cost of \$100, and paid claims of \$35,000 on Year 1 sales and \$15,000 on Year 2 sales. At December 31, Year 2, it expects \$40,000 of further claims on Year 1 sales. What amount should Polar report as warranty expense for Year 2?
 
 - \$30,000
   > This is only the accrual for Year 2 sales. The \$15,000 shortfall on Year 1 sales is a change in estimate, recognized in Year 2 rather than by restating Year 1.
@@ -425,7 +425,7 @@ The accrual for Year 2 sales is 10,000 × 3% × \$100 = \$30,000. After paying \
 
 <MultipleChoice id="MCQ-FAR-00401">
 
-Kodiak Corp.'s warranty liability at January 1, Year 2, was \$90,000. During Year 2, Kodiak sold 5,000 e-bikes with assurance-type warranties and accrued \$30,000 of expected claims for them, and it paid \$70,000 of claims. At December 31, Year 2, Kodiak increased its estimate of claims still to come on e-bikes sold before Year 2 by \$12,000. In the tabular reconciliation of its warranty liability for Year 2, what amounts should Kodiak present as accruals for warranties issued during the period and as changes in estimates for preexisting warranties, respectively?
+During Year 2, Kodiak Corp. accrued \$30,000 of expected claims on 5,000 e-bikes sold that year with assurance-type warranties, paid \$70,000 of claims, and raised its estimate of claims on earlier sales by \$12,000. Its warranty liability was \$90,000 at January 1. In its reconciliation of the liability at December 31, Year 2, what amounts should Kodiak present as accruals for warranties issued during the period and as changes in estimates for preexisting warranties, respectively?
 
 - \$12,000; \$30,000
   > This swaps the two lines. The \$30,000 accrued for Year 2 sales is for warranties issued during the period, and the \$12,000 revision is for warranties issued earlier.
@@ -576,7 +576,7 @@ Premium expense for Year 1 is the full expected net cost, 15,000 × \$3 = \$45,0
 
 <MultipleChoice id="MCQ-FAR-00405">
 
-During Year 1, Panda Industries sold 240,000 cans of soup and offered a mug, which costs Panda \$3, for every 4 labels returned. Panda estimates that 50% of the labels will be redeemed, and it accrues the expected cost of premiums in the period of sale. During Year 1, Panda bought 20,000 mugs and sent 18,000 of them to customers, who returned 72,000 labels. What amounts should Panda report as premiums inventory and as estimated premium liability, respectively, in its December 31, Year 1, balance sheet?
+During Year 1, Panda Industries sold 240,000 cans of soup and offered a mug, which costs it \$3, for every 4 labels returned. It expects 50% of the labels to be redeemed and accrues the cost in the period of sale. Panda bought 20,000 mugs and sent out 18,000 of them for 72,000 labels. What amounts should Panda report as premiums inventory and as estimated premium liability in its December 31, Year 1, balance sheet, respectively?
 
 - \$6,000; \$30,000
   > This accrues only for the 10,000 expected mugs Panda has not yet bought. The liability covers all 12,000 mugs still to be claimed; the 2,000 on hand are a separate asset.
@@ -854,7 +854,7 @@ Dr. Gain on litigation[g] 500,000
 
 <MultipleChoice id="MCQ-FAR-00410">
 
-At December 31, Year 1, Polar Co.'s counsel advised that a loss on a product liability suit was probable and estimated it at \$300,000 to \$700,000, with no amount in that range a better estimate than any other. Before year-end, Polar's insurer accepted coverage of the claim in writing above a \$100,000 deductible. Polar's draft financial statements record a litigation loss and a litigation liability of \$100,000, and nothing else, for the suit. Compared with correct accounting, what is the effect of the draft's treatment on Polar's total liabilities and pretax income, respectively?
+At December 31, Year 1, Polar Co.'s counsel judged a loss on a suit probable, at \$300,000 to \$700,000, with no amount in the range a better estimate than any other. Polar's insurer had accepted coverage in writing above a \$100,000 deductible. Polar's draft financial statements record only a \$100,000 loss and liability. Compared with correct accounting, what is the effect of the draft on Polar's total liabilities and pretax income, respectively?
 
 - No effect; no effect
   > This accepts the netting. The liability is measured on its own and the recovery is a separate asset, so netting them leaves the balance sheet short on both sides.
@@ -1017,7 +1017,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00413">
 
-On January 1, Year 2, Kodiak Corp. signed a noncancelable contract with Polar Co., which used the contract to obtain financing for a plant built to supply Kodiak. Kodiak must buy at least 5,000 units a year for eight years, Year 2 through Year 9, at a fixed price of \$20 a unit plus an energy surcharge that changes each year with a published index; the surcharge is \$3 a unit in Year 2. Kodiak bought 6,000 units in Year 2. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
+Under a noncancelable contract that Polar Co. used to finance its plant, Kodiak Corp. must buy at least 5,000 units a year from Polar for eight years, Year 2 through Year 9. It pays a fixed \$20 a unit plus a surcharge that changes each year with an energy index and is \$3 a unit in Year 2. Kodiak bought 6,000 units in Year 2. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
 
 - \$500,000
   > This covers only the next five years. The note gives the amount for each of those years and also the total, which includes all seven remaining years.
@@ -1086,7 +1086,7 @@ The assurance-type warranty and the premiums are accrued as costs at the sale an
 
 <MultipleChoice id="MCQ-FAR-00416">
 
-During Year 1, Panda Industries sold 100,000 boxes of cereal for \$4 each. Each box carries a \$1 mail-in cash rebate, and Panda expects 20% of buyers to claim it; Panda paid 12,000 rebates during Year 1. Panda also offers a bowl, which costs it \$2, for every 5 box tops returned, expects 50% of box tops to be returned, and accrues the expected cost of premiums in the period of sale. What amounts should Panda report as net sales revenue and as premium expense for Year 1, respectively?
+During Year 1, Panda Industries sold 100,000 boxes of cereal at \$4 each, with a \$1 mail-in cash rebate that it expects 20% of buyers to claim, and paid 12,000 rebates. It also offers a bowl, which costs it \$2, for every 5 box tops returned, expects 50% of box tops to be returned, and accrues the cost in the period of sale. What amounts should Panda report as net sales revenue and as premium expense for Year 1, respectively?
 
 - [o] \$380,000; \$20,000
   > The expected rebates, 20,000 at \$1, reduce revenue, and the expected 10,000 bowls cost \$2 each.

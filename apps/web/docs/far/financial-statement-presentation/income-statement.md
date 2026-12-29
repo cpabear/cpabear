@@ -460,7 +460,7 @@ buckets
 
 <MultipleChoice id="MCQ-FAR-00052">
 
-Polar Co.'s fiscal year ends on December 31, and its Year 2 financial statements were issued on March 15, Year 3. On January 20, Year 3, Polar's board committed to a plan to sell its frozen foods division, a component whose sale will be a strategic shift with a major effect on Polar's operations, and the division met all of the held-for-sale criteria that day. The division had a pretax operating loss of \$200,000 for Year 2. How should Polar report the division's results in its Year 2 financial statements?
+On January 20, Year 3, Polar Co.'s board approved a plan to sell its frozen foods division, which then met the held-for-sale criteria. The sale will be a strategic shift with a major effect on operations. How should Polar report the division's \$200,000 pretax operating loss for Year 2 in its December 31, Year 2, financial statements, issued on March 15, Year 3?
 
 - In continuing operations, with no disclosure of the planned sale
   > The planned sale must be disclosed. When the criteria are met after the balance sheet date but before the statements are issued, the notes describe the planned disposal.
@@ -529,7 +529,7 @@ chart h=560 x=0..13 y=500..900:100 $ right=20 xt="2 Before, 8.5 Held for sale"
 
 <MultipleChoice id="MCQ-FAR-00053">
 
-On October 1, Year 2, Bear Co.'s board approved a plan to sell its restaurant division, and the division met the held-for-sale criteria that day. The division is a component of Bear, and its sale is a strategic shift that will have a major effect on Bear's operations. For Year 2, the division had a pretax operating loss of \$160,000. At December 31, Year 2, the division's net assets had a carrying amount of \$1,500,000 and a fair value of \$1,350,000, and Bear expected to incur \$50,000 of costs to sell the division. Bear's pretax income from continuing operations was \$900,000, and its income tax rate is 25%. What amount should Bear report as loss from discontinued operations, net of tax, in its Year 2 income statement?
+On October 1, Year 2, Bear Co.'s restaurant division met the held-for-sale criteria and qualified as a discontinued operation. It had a pretax operating loss of \$160,000 for Year 2. At December 31, Year 2, its net assets had a carrying amount of \$1,500,000, a fair value of \$1,350,000, and expected costs to sell of \$50,000. Bear's income tax rate is 25%. What amount should Bear report as loss from discontinued operations, net of tax, for Year 2?
 
 - \$120,000
   > This reports only the operating loss (\$160,000 × 75%). A component held for sale is also written down to fair value less costs to sell, and that impairment loss is part of discontinued operations.
@@ -540,13 +540,13 @@ On October 1, Year 2, Bear Co.'s board approved a plan to sell its restaurant di
 - \$360,000
   > This is the pretax total. Discontinued operations are reported net of their income tax effect.
 
-The division's net assets are written down from \$1,500,000 to fair value less costs to sell of \$1,300,000 (\$1,350,000 - \$50,000), an impairment loss of \$200,000. Adding the \$160,000 operating loss gives a pretax loss of \$360,000, and the 25% tax benefit of \$90,000 leaves \$270,000, reported below income from continuing operations. The \$900,000 of income from continuing operations is not part of the calculation.
+The division's net assets are written down from \$1,500,000 to fair value less costs to sell of \$1,300,000 (\$1,350,000 - \$50,000), an impairment loss of \$200,000. Adding the \$160,000 operating loss gives a pretax loss of \$360,000, and the 25% tax benefit of \$90,000 leaves \$270,000, reported below income from continuing operations.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00054">
 
-Grizzly Inc. issues quarterly financial statements. On September 30, Year 2, its outdoor gear division met the held-for-sale criteria and qualified as a discontinued operation. The division's net assets had a carrying amount of \$900,000 and a fair value less costs to sell of \$780,000, so Grizzly recognized a \$120,000 impairment loss in the third quarter. The division was still unsold at December 31, Year 2, when its fair value less costs to sell was \$940,000. Apart from the remeasurement, the carrying amount of the division's net assets did not change during the fourth quarter. What amount of gain should Grizzly recognize in discontinued operations in the fourth quarter of Year 2?
+On September 30, Year 2, Grizzly Inc.'s outdoor gear division qualified as a discontinued operation held for sale, and Grizzly wrote its net assets down from \$900,000 to their fair value less costs to sell of \$780,000. At December 31, Year 2, the division was unsold, its fair value less costs to sell was \$940,000, and its carrying amount had not otherwise changed. What amount of gain should Grizzly recognize in discontinued operations in the fourth quarter of Year 2?
 
 - \$0
   > This applies the rule for assets held for use, whose impairment losses may not be reversed. For assets held for sale, increases in fair value less costs to sell are recognized as gains, up to the losses previously recognized.
@@ -593,7 +593,7 @@ The \$60,000 of head office costs stays in continuing operations. When Bear pres
 
 <MultipleChoice id="MCQ-FAR-00055">
 
-On July 1, Year 2, Kodiak Corp.'s software division met the held-for-sale criteria and qualified as a discontinued operation. It was still unsold at December 31, Year 2. For Year 2, the division had revenues of \$1,800,000 and operating expenses, other than depreciation, of \$1,500,000. Depreciation on the division's assets is \$240,000 a year, recognized evenly over the year. The division's fair value less costs to sell exceeded its carrying amount throughout the time it was held for sale. Kodiak's income tax rate is 25%. What amount should Kodiak report as income from operations of the discontinued division, net of tax, for Year 2?
+On July 1, Year 2, Kodiak Corp.'s software division qualified as a discontinued operation held for sale; it was still unsold at year-end. For Year 2, it had revenues of \$1,800,000 and operating expenses, other than depreciation, of \$1,500,000. Depreciation is \$240,000 a year, recognized evenly. The division's fair value less costs to sell always exceeded its carrying amount. Kodiak's income tax rate is 25%. What amount should Kodiak report as the division's income from operations, net of tax, for Year 2?
 
 - \$45,000
   > This deducts a full year's depreciation: (\$1,800,000 - \$1,500,000 - \$240,000) × 75%. Depreciation stops when the division is classified as held for sale, so only the \$120,000 for January through June is recorded.
@@ -972,7 +972,7 @@ Total expenses and losses are \$520,000 + \$90,000 + \$70,000 + \$25,000 + \$10,
 
 <MultipleChoice id="MCQ-FAR-00063">
 
-Panda Industries' pretax income for Year 2 was \$800,000. That amount includes its toy division's pretax operating loss of \$90,000 for Year 2 and a pretax gain of \$150,000 on the division's sale in December, Year 2. The toy division was a component of Panda, and its sale was a strategic shift with a major effect on Panda's operations. Panda declared dividends of \$100,000 in Year 2, and its income tax rate is 25%. What amount should Panda report as income from continuing operations for Year 2?
+Panda Industries' Year 2 pretax income of \$800,000 includes a \$90,000 operating loss of its toy division and a \$150,000 gain on the division's sale in December, Year 2. The sale was a strategic shift with a major effect on Panda's operations. Panda declared dividends of \$100,000, and its income tax rate is 25%. What amount should Panda report as income from continuing operations for Year 2?
 
 - [o] \$555,000
   > Pretax income without the division's loss and gain is \$740,000 (\$800,000 + \$90,000 - \$150,000), and 75% of it, \$555,000, remains after tax.
@@ -989,7 +989,7 @@ Pretax income from continuing operations is \$800,000 + \$90,000 - \$150,000 = \
 
 <MultipleChoice id="MCQ-FAR-00064">
 
-Kodiak Corp. presents comparative income statements for Year 3 and Year 2. In Year 3, Kodiak sold its marine division, a component whose sale was a strategic shift with a major effect on its operations. In Kodiak's Year 2 income statement as originally issued, the division's results were in income from continuing operations. How should Kodiak present the division's Year 2 results in the comparative income statements it issues for Year 3?
+In Year 3, Kodiak Corp. sold its marine division, a strategic shift with a major effect on its operations. Its Year 2 income statement, as originally issued, included the division's results in continuing operations. How should Kodiak present those results in the comparative income statements it issues for Year 3?
 
 - As originally issued, within income from continuing operations
   > Comparative statements are not left as issued. When a component is reported in discontinued operations, its results for every period presented are reclassified so the periods can be compared.

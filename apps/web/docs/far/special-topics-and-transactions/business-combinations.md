@@ -85,7 +85,7 @@ Goodwill is (\$560,000 + \$240,000) - \$650,000 = \$150,000. It is recorded in t
 
 <MultipleChoice id="MCQ-FAR-00620">
 
-On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Security for \$340,000 in cash. The fair value of the noncontrolling interest was \$85,000. Grizzly first measured Sloth's identifiable net assets at a fair value of \$540,000. Because the price looked like a bargain, Grizzly reassessed its measurements and found a \$40,000 warranty obligation for Sloth's past sales that Sloth had not recorded. The carrying amount of Sloth's net assets was \$380,000. What amount should Grizzly recognize as a gain on bargain purchase?
+On January 1, Year 1, Grizzly Inc. acquired 80% of the voting stock of Sloth Security for \$340,000 in cash, when the fair value of the noncontrolling interest was \$85,000. Grizzly first measured Sloth's identifiable net assets, which had a carrying amount of \$380,000, at a fair value of \$540,000. On reassessment, it found a \$40,000 warranty obligation that Sloth had not recorded. What amount should Grizzly recognize as a gain on bargain purchase?
 
 - [o] \$75,000
   > After the reassessment, the identifiable net assets are worth \$500,000, which exceeds the \$425,000 of consideration and noncontrolling interest by \$75,000.
@@ -319,7 +319,7 @@ stack max=2360000 Liabilities and equity: $2,360,000
 
 <MultipleChoice id="MCQ-FAR-00625">
 
-On January 1, Year 1, Bear Co. acquired 90% of the voting stock of Polar Co. for \$540,000 in cash. The fair value of the noncontrolling interest was \$60,000. After recording the payment and its investment, Bear's own balance sheet showed total assets of \$1,800,000, including the investment in Polar, and total liabilities of \$600,000. Polar's assets had a carrying amount of \$520,000 and a fair value of \$620,000, and its liabilities had a carrying amount and fair value of \$150,000. What amount should Bear report as total assets in its consolidated balance sheet immediately after the acquisition?
+After it paid \$540,000 in cash for 90% of Polar Co.'s voting stock, Bear Co. had total assets of \$1,800,000, including the investment in Polar, and total liabilities of \$600,000. The fair value of the noncontrolling interest was \$60,000. Polar's assets had a carrying amount of \$520,000 and a fair value of \$620,000, and its liabilities had a fair value of \$150,000. What amount should Bear report as total assets in its consolidated balance sheet immediately after the acquisition?
 
 - \$1,860,000
   > This adds Polar's \$470,000 of net assets at fair value instead of its \$620,000 of assets. The consolidated balance sheet reports all of the subsidiary's assets and all of its liabilities, each in full.
@@ -383,7 +383,7 @@ stack max=250000 December 31, Year 2: $130,000
 
 <MultipleChoice id="MCQ-FAR-00626">
 
-On January 1, Year 1, Grizzly Inc., a public business entity, acquired 100% of the voting stock of Kodiak Corp. On that date, the fair values of Kodiak's assets exceeded their carrying amounts as follows: inventory, \$40,000; land, \$70,000; and building, \$180,000. The building had a remaining useful life of 20 years with no residual value, and both companies use the straight-line method. Three-quarters of the acquired inventory was sold in Year 1 and the rest in Year 2. Goodwill of \$120,000 was recognized and was not impaired in Year 1. What total amount of expense from these fair value adjustments should be included in Grizzly's Year 1 consolidated income statement?
+On January 1, Year 1, Grizzly Inc., a public business entity, acquired all of Kodiak Corp.'s voting stock and recognized \$120,000 of goodwill, which was not impaired. The fair values of Kodiak's assets exceeded their carrying amounts by \$40,000 for inventory, \$70,000 for land, and \$180,000 for a building with a 20-year remaining life and no residual value, depreciated straight-line. Three-quarters of the inventory was sold in Year 1 and the rest in Year 2. What total expense from these fair value adjustments should be included in Grizzly's Year 1 consolidated income statement?
 
 - \$9,000
   > This records depreciation on the building step-up but leaves out the inventory step-up. The \$30,000 of it on the goods sold in Year 1 becomes cost of goods sold.
@@ -400,7 +400,7 @@ The step-ups exist only in the consolidation worksheet, which expenses each one 
 
 <MultipleChoice id="MCQ-FAR-00627">
 
-On January 1, Year 1, Bear Co. acquired 80% of the voting stock of Polar Co. On that date, Polar's equipment had a carrying amount of \$400,000 and a fair value of \$500,000, with a remaining useful life of 10 years and no residual value, and both companies use the straight-line method. Polar did not elect pushdown accounting. At December 31, Year 2, Bear's own equipment has a carrying amount of \$1,000,000, and Polar's books show its equipment at \$320,000. Neither company bought or sold equipment after the acquisition. What amount should be reported as equipment, net of accumulated depreciation, in the December 31, Year 2, consolidated balance sheet?
+On January 1, Year 1, Bear Co. acquired 80% of Polar Co.'s voting stock. Polar's equipment had a carrying amount of \$400,000, a fair value of \$500,000, and a 10-year remaining life with no residual value. Both companies use the straight-line method, neither has bought or sold equipment since, and Polar did not elect pushdown accounting. At December 31, Year 2, equipment, net, is \$1,000,000 in Bear's books and \$320,000 in Polar's. What amount should be reported as equipment, net, in the consolidated balance sheet at that date?
 
 - [o] \$1,400,000
   > Bear's \$1,000,000, plus Polar's \$320,000 carrying amount, plus the \$100,000 step-up less the \$20,000 of depreciation on it for two years.
@@ -522,7 +522,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00630">
 
-On January 1, Year 1, Bear Co. acquired 100% of the voting stock of Polar Co. for \$1,000,000 in cash and paid \$30,000 of legal and advisory fees for the acquisition. On that date, Polar's identifiable assets had a carrying amount of \$900,000 and a fair value of \$1,050,000, and its liabilities had a carrying amount and fair value of \$250,000. Polar's balance sheet also showed \$70,000 of goodwill from its own acquisition of a supplier several years earlier. What amount should Bear report as goodwill in its consolidated balance sheet immediately after the acquisition?
+On January 1, Year 1, Bear Co. acquired 100% of Polar Co.'s voting stock for \$1,000,000 in cash and paid \$30,000 of legal and advisory fees. Polar's identifiable assets had a carrying amount of \$900,000 and a fair value of \$1,050,000, and its liabilities had a carrying amount and fair value of \$250,000. Its balance sheet also showed \$70,000 of goodwill from its earlier acquisition of a supplier. What amount should Bear report as goodwill in its consolidated balance sheet immediately after the acquisition?
 
 - [o] \$200,000
   > The \$1,000,000 price less the \$800,000 fair value of Polar's identifiable net assets. Polar's old goodwill is not an identifiable asset, and the fees are expensed.
@@ -539,7 +539,7 @@ Goodwill is measured as a residual against the fair value of the identifiable ne
 
 <MultipleChoice id="MCQ-FAR-00631">
 
-On January 1, Year 1, Bear Co. acquired 75% of the voting stock of Polar Co. for \$660,000 in cash. The fair value of the noncontrolling interest was \$210,000. Immediately after the acquisition, Bear's own liabilities totaled \$1,100,000. Polar's liabilities consisted of accounts payable of \$150,000 and bonds payable with a carrying amount of \$400,000. Because market interest rates had risen since Polar issued the bonds, their fair value was \$380,000. What amount should Bear report as total liabilities in its consolidated balance sheet immediately after the acquisition?
+Bear Co. acquired 75% of Polar Co.'s voting stock for \$660,000 in cash, when the fair value of the noncontrolling interest was \$210,000. Bear's own liabilities then totaled \$1,100,000. Polar's liabilities were accounts payable of \$150,000 and bonds payable with a carrying amount of \$400,000 and, because market interest rates had risen, a fair value of \$380,000. What amount should Bear report as total liabilities in its consolidated balance sheet immediately after the acquisition?
 
 - \$1,497,500
   > This includes only 75% of Polar's liabilities. Consolidation brings in all of a subsidiary's liabilities, whatever the parent's ownership share.
@@ -556,7 +556,7 @@ Consolidation includes all of the subsidiary's liabilities at their acquisition-
 
 <MultipleChoice id="MCQ-FAR-00632">
 
-On January 1, Year 1, Panda Industries acquired all of the voting stock of Sloth Security. Sloth had a research and development project in process with a fair value of \$300,000 at the acquisition date. Sloth had spent \$150,000 on the project before the acquisition, all of which it had expensed. During Year 1, Sloth spent another \$120,000 on the project, which was still in process at December 31, Year 1. Panda expects the resulting product, once completed, to have a useful life of 5 years. What amount should Panda report as in-process research and development in its December 31, Year 1, consolidated balance sheet?
+On January 1, Year 1, Panda Industries acquired all of the voting stock of Sloth Security, whose research and development project in process had a fair value of \$300,000. Sloth had spent and expensed \$150,000 on the project before the acquisition and spent another \$120,000 on it during Year 1. It is still in process at year-end, and the product is expected to have a 5-year life. What amount should Panda report as in-process research and development in its December 31, Year 1, consolidated balance sheet?
 
 - \$0
   > This expenses the project as research and development, the rule for an entity's own research. In-process research and development acquired in a business combination is recognized at fair value as an intangible asset.

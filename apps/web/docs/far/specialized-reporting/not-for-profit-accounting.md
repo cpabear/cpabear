@@ -200,7 +200,7 @@ stack max=200000 It fails any one of the three
 
 <MultipleChoice id="MCQ-FAR-00715">
 
-Bruin Community Foundation, a nongovernmental, not-for-profit entity, mailed 50,000 brochures that explain the benefits of reading aloud to young children, urge parents to read to their children for 20 minutes a day, and include a reply card asking for donations. The mailing cost \$90,000, and Bruin estimates that 40% of the content is educational. Bruin chose the recipients only because they had given to similar charities in the past, not because they have young children. What amount, if any, of the mailing's cost should Bruin report as program services expense?
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, spent \$90,000 to mail a brochure that urges parents to read to their children for 20 minutes a day and includes a reply card asking for donations. The content is, by Bruin's estimate, 40% educational. Bruin chose the recipients only because they had given to similar charities in the past. What amount, if any, of the mailing's cost should Bruin report as program services expense?
 
 - [o] \$0
   > The audience was chosen for its likelihood to give, not for its need for the reading message, so the audience criterion fails. All \$90,000 is fundraising expense.
@@ -367,7 +367,7 @@ No contributions were restricted by donors to long-term purposes. What amount sh
 
 <MultipleChoice id="MCQ-FAR-00719">
 
-On March 1, Year 1, a donor gave Polar University, a nongovernmental, not-for-profit entity, shares of stock with a fair value of \$80,000 and no restrictions. Polar's investment committee added the shares to its investment portfolio, and Polar sold them on November 15, Year 1, for \$86,000. How should Polar classify the \$86,000 received in its Year 1 statement of cash flows?
+On March 1, Year 1, Polar University, a nongovernmental, not-for-profit entity, received an unrestricted gift of shares of stock with a fair value of \$80,000. Its investment committee added the shares to its investment portfolio, and Polar sold them on November 15, Year 1, for \$86,000. How should Polar classify the \$86,000 in its Year 1 statement of cash flows?
 
 - An operating inflow, as for a gift of cash
   > Proceeds from donated securities are classified like a gift of cash only when the NFP converts them to cash nearly immediately after receiving them. Polar held these shares as an investment for more than eight months.
@@ -431,7 +431,7 @@ Grants to NFPs from governments are judged by these same rules. A benefit to the
 
 <MultipleChoice id="MCQ-FAR-00720">
 
-On July 1, Year 1, a state agency awarded Bruin Community Foundation, a nongovernmental, not-for-profit entity, a \$300,000 grant to run a job-training program for local residents. The state reimburses allowable costs as Bruin incurs them, and it owes Bruin nothing for any part of the grant that Bruin does not spend on allowable costs. In Year 1, Bruin incurred \$120,000 of allowable costs. The state paid \$90,000 of them by December 31, Year 1, and the rest in January, Year 2. What amount should Bruin report as grant revenue for Year 1?
+On July 1, Year 1, a state agency awarded Bruin Community Foundation, a nongovernmental, not-for-profit entity, a \$300,000 grant for a job-training program for local residents. The state reimburses allowable costs as Bruin incurs them and owes nothing for amounts not spent on them. In Year 1, Bruin incurred \$120,000 of allowable costs, of which the state paid \$90,000 by December 31 and the rest in January, Year 2. What amount should Bruin report as grant revenue for Year 1?
 
 - \$0
   > This waits until the whole program is finished. Each allowable cost Bruin incurs overcomes part of the barrier, so revenue is recognized as the costs are incurred.
@@ -575,7 +575,7 @@ Meeting a condition and satisfying a restriction are different events. If Panda 
 
 <MultipleChoice id="MCQ-FAR-00723">
 
-In October, Year 1, Kodiak Corp. promised Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$200,000 for its literacy program, payable only if Bruin enrolls 500 children in the program by June 30, Year 2. If Bruin falls short, Kodiak owes nothing more and Bruin must return any amount advanced. Kodiak paid \$80,000 in advance in November, Year 1, and Bruin had enrolled 320 children by December 31, Year 1. What amounts should Bruin report as contribution revenue for Year 1 and as a refundable advance at December 31, Year 1, respectively?
+In October, Year 1, Kodiak Corp. promised Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$200,000 only if it enrolls 500 children in its literacy program by June 30, Year 2. If Bruin falls short, it must return any amount advanced. Kodiak advanced \$80,000 in November, Year 1, and Bruin had enrolled 320 children by year-end. What amounts should Bruin report as contribution revenue for Year 1 and as a refundable advance at December 31, Year 1, respectively?
 
 - [o] \$0; \$80,000
   > The barrier (500 children) has not been overcome, so nothing is revenue yet. The cash Bruin holds is a refundable advance, a liability.
@@ -694,7 +694,7 @@ Bruin reports \$36,000 of the rent in program services and \$12,000 in managemen
 
 <MultipleChoice id="MCQ-FAR-00726">
 
-Panda Industries let Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, use one of its warehouses rent-free from April 1 through December 31, Year 1. Comparable warehouse space rents for \$3,000 a month, and Panda's depreciation on the warehouse is \$20,000 a year. Also in Year 1, Grizzly received veterinary supplies with a fair value of \$10,000, all used during the year, and volunteers with no special skills spent 1,500 hours feeding animals, time Grizzly values at \$8 an hour. What amount should Grizzly report as contribution revenue from these gifts for Year 1?
+From April 1 through December 31, Year 1, Panda Industries let Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, use a warehouse rent-free. Comparable space rents for \$3,000 a month, and Panda's depreciation on the warehouse is \$20,000 a year. Grizzly also received and used donated veterinary supplies with a fair value of \$10,000, and volunteers with no special skills spent 1,500 hours feeding animals, time it values at \$8 an hour. What amount should Grizzly report as contribution revenue for Year 1?
 
 - \$25,000
   > This measures the use of the warehouse at Panda's depreciation for nine months (\$15,000). A contribution is measured at the fair value of what the NFP receives, here the rent it would otherwise pay.
@@ -738,7 +738,7 @@ In Year 1, a donor gives Bear Haven \$90,000 restricted to buying an animal tran
 
 <MultipleChoice id="MCQ-FAR-00728">
 
-In November, Year 1, a donor gave Bear Valley Hospital, a nongovernmental, not-for-profit entity, \$400,000 in cash restricted to buying an MRI unit, without saying how long the unit must be used. The hospital bought the unit for \$500,000, paying the other \$100,000 from its own unrestricted cash, and placed it in service on July 1, Year 2. It depreciates the unit by the straight-line method over 10 years with no salvage value. What amount, if any, should Bear Valley report as net assets released from restrictions for this gift in Year 2?
+In November, Year 1, a donor gave Bear Valley Hospital, a nongovernmental, not-for-profit entity, \$400,000 restricted to buying an MRI unit, without saying how long it must be used. The hospital bought the unit for \$500,000, using \$100,000 of its own unrestricted cash, and placed it in service on July 1, Year 2. The unit is depreciated straight-line over 10 years with no salvage value. What amount, if any, should Bear Valley report as net assets released from restrictions for this gift in Year 2?
 
 - \$0
   > This keeps the gift restricted while the unit is in use, as if the donor had required the hospital to keep it for a set period. With no such stipulation, the restriction expires when the unit is placed in service.
@@ -915,7 +915,7 @@ A recipient that receives assets for a specified beneficiary reports a contribut
 
 <MultipleChoice id="MCQ-FAR-00732">
 
-Bruin Community Foundation, a nongovernmental, not-for-profit entity, exists to raise money for Polar University, also a nongovernmental, not-for-profit entity. The university appoints the foundation's board and has an ongoing economic interest in the foundation's net assets. Kodiak Corp. gives the foundation \$150,000 in cash for the university's scholarships, without giving the foundation the power to redirect it. How should Polar University report the gift before the foundation transfers the cash?
+Bruin Community Foundation raises money for Polar University, and both are nongovernmental, not-for-profit entities. The university appoints the foundation's board and has an ongoing economic interest in its net assets. Kodiak Corp. gives the foundation \$150,000 for the university's scholarships, without the power to redirect the gift. How should Polar University report the gift before the foundation transfers the cash?
 
 - As a receivable from the foundation and contribution revenue
   > A beneficiary reports a receivable and contribution revenue when it is not financially interrelated with the recipient. Polar and the foundation are interrelated, so Polar reports its interest in the foundation's net assets instead.
@@ -945,7 +945,7 @@ The last case is common at community foundations. Bear Haven, an animal shelter,
 
 <MultipleChoice id="MCQ-FAR-00733">
 
-Grizzly Health Foundation, a nongovernmental, not-for-profit entity, raises money only for Bear Valley Hospital, also a nongovernmental, not-for-profit entity. The hospital appoints the foundation's board and has an ongoing economic interest in its net assets. In Year 1, Panda Industries gave the foundation \$200,000 in cash for the hospital's new cancer center but reserved the right to direct the foundation, at any time before the money is paid out, to give it to another hospital instead. How should the foundation and the hospital report the \$200,000 at December 31, Year 1, respectively?
+Grizzly Health Foundation raises money for Bear Valley Hospital, and both are nongovernmental, not-for-profit entities. The hospital appoints the foundation's board and has an ongoing economic interest in its net assets. In Year 1, Panda Industries gave the foundation \$200,000 for the hospital but reserved the right, until the money is paid out, to redirect it to another hospital. How should the foundation and the hospital report the \$200,000 at December 31, Year 1, respectively?
 
 - As contribution revenue; not at all
   > This treats Panda's right to redirect the gift as if it were variance power. Variance power is granted by the donor to the recipient and makes the gift the recipient's; a right the donor keeps means no gift has been made yet.
@@ -1326,7 +1326,7 @@ Unconditional gifts and pledges are recognized when received or made, whatever t
 
 <MultipleChoice id="MCQ-FAR-00745">
 
-Panda Industries gave \$250,000 to Bruin Community Foundation, a nongovernmental, not-for-profit entity, naming Polar University, also a nongovernmental, not-for-profit entity, as the intended beneficiary. Panda's gift agreement explicitly gives Bruin the unilateral power to redirect the gift to another beneficiary. Bruin and Polar are not financially interrelated, and at year-end Bruin had not distributed or promised anything to Polar. How should Polar report the gift in its financial statements for the year?
+Panda Industries gave \$250,000 to Bruin Community Foundation for the benefit of Polar University, explicitly giving Bruin the unilateral power to redirect the gift. Bruin and Polar are nongovernmental, not-for-profit entities that are not financially interrelated. Bruin has not yet distributed or promised anything to Polar. How should Polar report the gift in its financial statements for the year?
 
 - As a receivable and contribution revenue
   > A specified beneficiary recognizes its right to assets held by a recipient only if the donor did not grant the recipient variance power. Panda did.

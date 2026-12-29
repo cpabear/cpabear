@@ -1,11 +1,11 @@
 {
   "question": "MCQ-FAR-00683",
-  "hash": "cfbb1093a185",
+  "hash": "564ac8ea923d",
   "answers": [
     {
       "id": "MCQ-FAR-00683.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Held and used; $600,000.\" The held-for-sale criteria were first met after year-end, so the plant stays held and used at its carrying amount in the Year 1 statements.\n\n**Held for sale; $520,000.** This treats the board's February decision as evidence about year-end and measures the plant at fair value less costs to sell, $560,000 - $40,000 = $520,000. The decision is a new development: the criteria were first met on February 10, Year 2, so the plant stays held and used in the Year 1 statements.\n\n**Held and used; $520,000.** The classification is right, but this uses fair value less costs to sell, the measurement for an asset held for sale. A plant held and used stays at its carrying amount unless it is impaired.\n\n**Held and used; $560,000.** This writes the plant down to fair value. A plant held and used is written down only if it fails the impairment test, and this plant passed.\n\n**Held and used; $600,000.** This is the answer. The plant stays in property, plant, and equipment at its $600,000 carrying amount, and Polar discloses the planned sale.\n\nThe $60,000 of Year 1 depreciation is there to distract: it is already reflected in the $600,000.",
+      "text": "The answer is \"Held and used; $600,000.\" The held-for-sale criteria were first met after year-end, so the plant stays held and used at its carrying amount in the Year 1 statements.\n\n**Held for sale; $520,000.** This treats the board's February decision as evidence about year-end and measures the plant at fair value less costs to sell, $560,000 - $40,000 = $520,000. The decision is a new development: the criteria were first met on February 10, Year 2, so the plant stays held and used in the Year 1 statements.\n\n**Held and used; $520,000.** The classification is right, but this uses fair value less costs to sell, the measurement for an asset held for sale. A plant held and used stays at its carrying amount unless it is impaired.\n\n**Held and used; $560,000.** This writes the plant down to fair value. A plant held and used is written down only if it fails the impairment test, and this plant passed.\n\n**Held and used; $600,000.** This is the answer. The plant stays in property, plant, and equipment at its $600,000 carrying amount, and Polar discloses the planned sale.",
       "followups": [
         "What does Polar disclose about the planned sale?",
         "What happens to the plant in Year 2?",

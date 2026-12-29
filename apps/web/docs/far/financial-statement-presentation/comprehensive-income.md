@@ -125,7 +125,7 @@ stack max=15000 Bear's $15,000 unrealized gain
 
 <MultipleChoice id="MCQ-FAR-00070">
 
-During Year 2, Grizzly Inc. bought available-for-sale debt securities at their par amount of \$300,000. Their fair value at December 31, Year 2, was \$340,000, and they have no credit losses. The unrealized gain is taxable only when the securities are sold, and Grizzly's income tax rate is 25%. Which entry should Grizzly make for the income tax effect of the unrealized gain at December 31, Year 2?
+At December 31, Year 2, available-for-sale debt securities that Grizzly Inc. bought at par during the year for \$300,000 had a fair value of \$340,000. The unrealized gain is taxable only on sale, at 25%. Which of the following entries should Grizzly make for the income tax effect of the gain?
 
 - Debit income tax expense; credit deferred tax liability
   > The tax effect follows the item it relates to. The gain is in OCI, not net income, so its tax effect is charged to OCI rather than to income tax expense.
@@ -167,7 +167,7 @@ Bear's net income includes \$60,000 (30% × \$200,000), its OCI includes \$15,00
 
 <MultipleChoice id="MCQ-FAR-00071">
 
-Grizzly Inc. owns 25% of Kodiak Corp. and accounts for the investment by the equity method. For Year 2, Kodiak reported net income of \$400,000 and a foreign currency translation gain of \$80,000 in its other comprehensive income, and it paid cash dividends of \$100,000. The fair value of Grizzly's investment in Kodiak was \$1,500,000 at December 31, Year 2. Ignore income taxes. What amounts from its investment in Kodiak should Grizzly include in its Year 2 net income and other comprehensive income, respectively?
+Grizzly Inc.'s 25% investment in Kodiak Corp., accounted for by the equity method, had a fair value of \$1,500,000 at December 31, Year 2. For Year 2, Kodiak reported net income of \$400,000 and a foreign currency translation gain of \$80,000 in other comprehensive income, and it paid dividends of \$100,000. Ignore income taxes. What amounts from the investment should Grizzly include in its Year 2 net income and other comprehensive income, respectively?
 
 - \$75,000; \$20,000
   > This reduces equity in earnings by Grizzly's \$25,000 share of the dividends (25% × \$100,000): \$100,000 - \$25,000. Dividends from an equity method investee reduce the investment account, not income.
@@ -295,7 +295,7 @@ If Polar's net income was \$210,000, its OCI was \$20,000. A stock dividend or s
 
 <MultipleChoice id="MCQ-FAR-00073">
 
-Kodiak Corp.'s total stockholders' equity was \$2,400,000 at January 1, Year 2, and \$2,650,000 at December 31, Year 2. During Year 2, Kodiak issued common stock for \$300,000, bought treasury stock for \$120,000, declared and paid cash dividends of \$80,000, and distributed a 10% stock dividend, transferring \$90,000 from retained earnings to common stock and additional paid-in capital. Kodiak had no prior period adjustments or changes in accounting principle. What amount should Kodiak report as comprehensive income for Year 2?
+Kodiak Corp.'s total stockholders' equity was \$2,400,000 at January 1, Year 2, and \$2,650,000 at December 31, Year 2. During Year 2, Kodiak issued common stock for \$300,000, bought treasury stock for \$120,000, declared and paid cash dividends of \$80,000, and distributed a 10% stock dividend, transferring \$90,000 from retained earnings to paid-in capital. It had no prior period adjustments or accounting changes. What amount should Kodiak report as comprehensive income for Year 2?
 
 - \$30,000
   > This treats the treasury stock purchase as a loss: \$250,000 - \$300,000 + \$80,000. Buying back shares is a distribution to owners, so it is added back to the change in equity, like dividends.
@@ -424,7 +424,7 @@ The NCI's \$23,000 is 20% × (\$100,000 + \$15,000), and Bear's \$517,000 is the
 
 <MultipleChoice id="MCQ-FAR-00076">
 
-Grizzly Inc. owns 70% of Panda Industries. Grizzly's consolidated net income for Year 2 was \$900,000, which includes Panda's net income of \$200,000; there were no intra-entity transactions or fair value adjustments to consider. Consolidated other comprehensive income for Year 2 was \$50,000, made up of a \$30,000 unrealized gain on Panda's available-for-sale debt securities and a \$20,000 net actuarial gain on Grizzly's own defined benefit pension plan. Grizzly declared cash dividends of \$100,000 during Year 2. What amount should Grizzly report as comprehensive income attributable to the noncontrolling interest for Year 2?
+Grizzly Inc. owns 70% of Panda Industries. Its Year 2 consolidated net income of \$900,000 includes Panda's net income of \$200,000, with no intra-entity transactions or fair value adjustments. Consolidated other comprehensive income was \$50,000: a \$30,000 unrealized gain on Panda's available-for-sale debt securities and a \$20,000 net actuarial gain on Grizzly's own pension plan. Grizzly declared dividends of \$100,000. What amount should Grizzly report as comprehensive income attributable to the noncontrolling interest for Year 2?
 
 - \$60,000
   > This is the NCI's share of net income only: 30% × \$200,000. Comprehensive income attributable to the NCI also includes its 30% share of Panda's OCI.
@@ -501,7 +501,7 @@ Fair value changes on **equity securities** go to net income, not OCI. Foreign c
 
 <MultipleChoice id="MCQ-FAR-00077">
 
-At December 31, Year 1, Grizzly Inc. held one available-for-sale (AFS) debt security, bought at its par amount of \$80,000 and carried at its fair value of \$90,000. On June 30, Year 2, Grizzly sold it for \$93,000. During Year 2, Grizzly also bought another AFS debt security at its par amount of \$50,000; its fair value at December 31, Year 2, was \$70,000. Neither security had a credit loss. Ignore income taxes. What amount should Grizzly report as other comprehensive income for Year 2?
+At December 31, Year 1, Grizzly Inc.'s only available-for-sale (AFS) debt security, bought at par for \$80,000, was carried at its fair value of \$90,000. During Year 2, Grizzly sold it for \$93,000 and bought another at par for \$50,000, whose fair value was \$70,000 at December 31, Year 2. Neither security had a credit loss. Ignore income taxes. What amount should Grizzly report as other comprehensive income for Year 2?
 
 - \$7,000
   > This reclassifies the \$13,000 realized gain but leaves out the \$3,000 rise in the sold security's fair value during Year 2, before the sale. That rise is Year 2 OCI before the whole gain is reclassified.
@@ -565,7 +565,7 @@ columns h=340 max=60 $
 
 <MultipleChoice id="MCQ-FAR-00078">
 
-At January 1, Year 2, Bear Co.'s accumulated other comprehensive income included \$90,000 of unamortized prior service cost from a pension plan amendment. During Year 2, Bear amortized \$15,000 of the prior service cost into pension expense and had a net actuarial gain of \$20,000 on its plan, not yet recognized in pension expense. Bear also had an unrealized holding gain of \$5,000 on available-for-sale debt securities. Ignore income taxes. What amount should Bear report as other comprehensive income for Year 2?
+At January 1, Year 2, Bear Co.'s accumulated other comprehensive income included \$90,000 of unamortized prior service cost, of which it amortized \$15,000 into pension expense during Year 2. Bear also had a net actuarial gain of \$20,000, not yet recognized in pension expense, and an unrealized holding gain of \$5,000 on available-for-sale debt securities. Ignore income taxes. What amount should Bear report as other comprehensive income for Year 2?
 
 - \$10,000
   > This subtracts the amortized prior service cost: -\$15,000 + \$20,000 + \$5,000. Amortization moves the cost out of AOCI and into pension expense, so the reclassification adjustment increases OCI.
@@ -589,7 +589,7 @@ The \$90,000 beginning balance is not part of Year 2 OCI. After Year 2, the pens
 
 <MultipleChoice id="MCQ-FAR-00079">
 
-In Year 2, Polar Co. amortized \$18,000 of prior service cost from accumulated other comprehensive income into pension expense. Polar had no other pension amounts in OCI for Year 2, and its pension plan was underfunded by \$300,000 at December 31, Year 2. Ignore income taxes. What effect did the amortization have on Polar's Year 2 net income and comprehensive income, respectively?
+In Year 2, Polar Co. amortized \$18,000 of prior service cost from accumulated other comprehensive income into pension expense. Polar had no other pension amounts in OCI for Year 2. Ignoring income taxes, what effect did the amortization have on Polar's Year 2 net income and comprehensive income, respectively?
 
 - [o] Decrease; no effect
   > The amortization increases pension expense, and the matching reclassification adjustment increases OCI by the same amount, so comprehensive income does not change.
@@ -600,7 +600,7 @@ In Year 2, Polar Co. amortized \$18,000 of prior service cost from accumulated o
 - No effect; increase
   > This records only the OCI side. Amortization moves the cost into pension expense, which reduces net income by the same amount that OCI rises.
 
-Pension expense rises by \$18,000, so net income falls by \$18,000. The reclassification adjustment adds \$18,000 to OCI, so comprehensive income, net income plus OCI, is unchanged. The prior service cost was part of comprehensive income in the year of the plan amendment, and counting it again would count it twice. The plan's funded status does not affect the answer.
+Pension expense rises by \$18,000, so net income falls by \$18,000. The reclassification adjustment adds \$18,000 to OCI, so comprehensive income, net income plus OCI, is unchanged. The prior service cost was part of comprehensive income in the year of the plan amendment, and counting it again would count it twice.
 
 </MultipleChoice>
 
@@ -682,7 +682,7 @@ Under the fair value option, changes in fair value go to net income, with one ex
 
 <MultipleChoice id="MCQ-FAR-00082">
 
-In Year 2, Panda Industries bought available-for-sale debt securities at their par amount of \$500,000. At December 31, Year 2, their fair value was \$470,000, and Panda estimated that \$10,000 of the decline was due to credit losses. Panda does not intend to sell the securities, and it is not more likely than not that it will be required to sell them before their value recovers. The securities pay interest at 5%, which Panda collected on schedule. Panda's income tax rate is 25%. What amount should Panda report as accumulated other comprehensive loss for these securities in its December 31, Year 2, balance sheet?
+In Year 2, Panda Industries bought 5% available-for-sale debt securities at par for \$500,000. Their fair value was \$470,000 at December 31, Year 2, and \$10,000 of the decline was due to credit losses. Panda does not intend to sell them and will not be required to before they recover. Its income tax rate is 25%. What amount should Panda report as accumulated other comprehensive loss for the securities in its December 31, Year 2, balance sheet?
 
 - \$7,500
   > This swaps the two parts of the decline, putting the \$10,000 credit loss in OCI: \$10,000 × 75%. The credit loss goes to net income through an allowance, and the rest of the decline goes to OCI.
@@ -733,7 +733,7 @@ GAAP lets an entity present each OCI component net of tax, or before tax with on
 
 <MultipleChoice id="MCQ-FAR-00085">
 
-Polar Co. presents each component of other comprehensive income net of tax. At December 31, Year 1, Polar held available-for-sale debt securities that it had bought at their par amount of \$100,000 and carried at their fair value of \$120,000; the \$20,000 unrealized gain was in accumulated other comprehensive income, net of tax at 25%. On March 1, Year 2, Polar sold the securities for \$120,000. Polar's net income for Year 2 was \$400,000. What amount should Polar report as the reclassification adjustment for the sale in its Year 2 other comprehensive income?
+Polar Co. presents each component of other comprehensive income net of tax, at 25%. At December 31, Year 1, Polar held available-for-sale debt securities bought at par for \$100,000 and carried at their fair value of \$120,000. On March 1, Year 2, Polar sold the securities for \$120,000. What amount should Polar report as the reclassification adjustment for the sale in its Year 2 other comprehensive income?
 
 - \$0
   > This treats the sale as having no effect on OCI because the price equaled the carrying amount. The sale realizes a \$20,000 gain in net income, so the gain held in AOCI must come out.
@@ -744,6 +744,6 @@ Polar Co. presents each component of other comprehensive income net of tax. At D
 - \$20,000
   > This is the adjustment before tax. Polar presents OCI components net of tax, so the adjustment is shown net of its \$5,000 tax effect.
 
-The sale produces a realized gain of \$120,000 - \$100,000 = \$20,000 in net income. The same gain was in OCI in Year 1, so a reclassification adjustment removes it: \$20,000 × (1 - 25%) = \$15,000, a reduction of Year 2 OCI. AOCI for the securities returns to zero, and comprehensive income is not affected by the sale. Polar's net income is not needed.
+The sale produces a realized gain of \$120,000 - \$100,000 = \$20,000 in net income. The same gain was in OCI in Year 1, so a reclassification adjustment removes it: \$20,000 × (1 - 25%) = \$15,000, a reduction of Year 2 OCI. AOCI for the securities returns to zero, and comprehensive income is not affected by the sale.
 
 </MultipleChoice>

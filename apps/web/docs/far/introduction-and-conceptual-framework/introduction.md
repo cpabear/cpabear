@@ -395,12 +395,12 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00009">
 
-Panda Industries bought available-for-sale (AFS) debt securities in Year 1. Because market interest rates rose, their fair value at December 31, Year 2, is \$20,000 below their amortized cost, net of tax. Of that decline, \$8,000, net of tax, occurred during Year 2. Panda has no other items of other comprehensive income. In which of Panda's Year 2 financial statements will a reader find the \$20,000 cumulative decline?
+Panda Industries bought available-for-sale (AFS) debt securities in Year 1. At December 31, Year 2, their fair value is \$20,000 below amortized cost, net of tax, because market interest rates rose. Of that decline, \$8,000 occurred during Year 2. In which of Panda's Year 2 financial statements will a reader find the \$20,000 cumulative decline?
 
 - Income statement, as a loss in net income
   > Unrealized gains and losses on AFS debt securities like these bypass net income. They are other comprehensive income (OCI).
 - [o] Balance sheet, within accumulated other comprehensive income
-  > AOCI is the running total of OCI, and it sits in stockholders' equity on the balance sheet. The \$20,000 cumulative decline makes up Panda's AOCI.
+  > AOCI is the running total of OCI, and it sits in stockholders' equity on the balance sheet. The \$20,000 cumulative decline is part of Panda's AOCI.
 - Statement of comprehensive income, as other comprehensive income
   > This statement shows only the period's OCI, the \$8,000 decline during Year 2, not the running total since the securities were bought.
 - Statement of cash flows, as an operating activity
@@ -429,7 +429,7 @@ A dividend is a distribution to owners, not an expense, so it does not affect ne
 
 <MultipleChoice id="MCQ-FAR-00011">
 
-Polar Co. sells 70% of its products to a single retailer under a contract the retailer can cancel on 90 days' notice. Polar's sales and receivables are recorded correctly, and the retailer has always paid on time. Polar's management believes it is reasonably possible that the retailer will cancel within the next year, and that losing it would have a severe effect on Polar's business. How should Polar's financial statements inform readers of this dependence?
+Polar Co. sells 70% of its products to one retailer, which always pays on time but can cancel its contract on 90 days' notice. Management believes it is reasonably possible that the retailer will cancel within a year, with a severe effect on Polar. How should Polar's financial statements inform readers of this dependence?
 
 - Accrue a liability for the sales it would lose if the contract ended
   > Losing the customer is a future possibility, not a present obligation. No liability exists, and sales that might be lost are not accrued.

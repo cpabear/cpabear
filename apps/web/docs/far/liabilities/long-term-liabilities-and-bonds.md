@@ -196,7 +196,7 @@ The equipment's useful life affects its depreciation, not the interest on the lo
 
 <MultipleChoice id="MCQ-FAR-00420">
 
-On January 1, Year 1, Grizzly Inc. signed a \$464,100 note payable to its bank at 10% interest. The note is repaid in four equal installments of \$146,410, due each December 31 from Year 1 through Year 4, and Grizzly made the Year 1 payment on time. By December 31, Year 1, the market rate for similar loans had fallen to 8%. What amount of the note should Grizzly report as a current liability in its December 31, Year 1, balance sheet?
+On January 1, Year 1, Grizzly Inc. signed a \$464,100, 10% note payable, due in four equal installments of \$146,410 each December 31 from Year 1 through Year 4. Grizzly made the Year 1 payment on time. What amount of the note should Grizzly report as a current liability in its December 31, Year 1, balance sheet, when the market rate for similar loans is 8%?
 
 - [o] \$110,000
   > Year 2 interest will be \$36,410 (10% of the \$364,100 balance), so the Year 2 installment repays \$110,000 of principal, the amount due within the next year.
@@ -655,7 +655,7 @@ timeline 0..18 pad=100
 
 <MultipleChoice id="MCQ-FAR-00429">
 
-At December 31, Year 1, Bear Co. violated a covenant in its loan agreement, which made its \$2,000,000 long-term note payable callable by the lender on demand. Bear will issue its Year 1 financial statements on March 15, Year 2. Which of the following would allow Bear to continue to report the note as a noncurrent liability at December 31, Year 1?
+At December 31, Year 1, a covenant violation made Bear Co.'s \$2,000,000 long-term note payable callable by the lender. Bear will issue its Year 1 statements on March 15, Year 2. Which of the following would allow Bear to report the note as a noncurrent liability at December 31, Year 1?
 
 - A waiver, signed February 20, Year 2, of the lender's right to demand repayment until December 1, Year 2
   > The waiver must cover more than one year from the balance sheet date. Through December 1, Year 2, is only 11 months, so the note is still a current liability.
@@ -843,7 +843,7 @@ Had the future payments exceeded \$440,000, Bear would have recognized no gain o
 
 <MultipleChoice id="MCQ-FAR-00434">
 
-At December 31, Year 2, Kodiak Corp. owes its bank a \$900,000 note plus \$90,000 of accrued interest. Because Kodiak is in financial difficulty, the bank agrees on that date to accept 20,000 shares of Kodiak's \$1 par common stock, with a fair value of \$15 per share, to forgive the accrued interest, and to reduce the remaining principal to \$500,000, due in three years with interest at 4% payable each December 31. The current market rate for similar loans is 9%. What amount should Kodiak report as a gain on restructuring for Year 2?
+At December 31, Year 2, Kodiak Corp., which is in financial difficulty, owes its bank a \$900,000 note plus \$90,000 of accrued interest. The bank agrees to accept 20,000 shares of Kodiak's \$1 par common stock, worth \$15 each, forgive the interest, and reduce the remaining principal to \$500,000, due in three years with 4% annual interest. The market rate is 9%. What amount should Kodiak report as a gain on restructuring for Year 2?
 
 - [o] \$130,000
   > The shares' \$300,000 fair value leaves \$690,000 of the \$990,000 carrying amount, which exceeds the \$560,000 of future payments (\$500,000 plus three \$20,000 interest payments) by \$130,000.
@@ -888,7 +888,7 @@ One exchange can have both answers. In 2020, the movie theater chain AMC exchang
 
 <MultipleChoice id="MCQ-FAR-00435">
 
-Grizzly Inc. has a \$1,000,000, 9% note payable that it issued at par and that has four years remaining. Grizzly is not in financial difficulty. On January 1, Year 3, the lender agrees to lower the interest rate to 6.5% for the rest of the term, and no fees are paid. Discounted at the note's original 9% effective rate, the cash flows under the new terms have a present value of \$919,000. At the 7% current market rate, the fair value of the modified note is \$983,000. What amount, if any, should Grizzly recognize as a gain on the change in terms?
+On January 1, Year 3, Grizzly Inc., which is not in financial difficulty, and its lender agree to lower the rate on a \$1,000,000, 9% note, issued at par, to 6.5% for its remaining four years, with no fees. The new cash flows have a present value of \$919,000 at 9% and a fair value of \$983,000 at the 7% market rate. What amount, if any, should Grizzly recognize as a gain on the change in terms?
 
 - [o] \$0
   > The present value of the new cash flows at the original rate is 8.1% below the \$1,000,000 present value of the old ones, short of 10%, so the change is a modification: no gain, and a new effective rate applies from now on.
@@ -982,7 +982,7 @@ Dr. Loss on extinguishment[lo] 3,200
 
 <MultipleChoice id="MCQ-FAR-00437">
 
-Bear Co. has \$400,000 of 6% bonds outstanding that pay interest each June 30 and December 31. Bear amortizes the discount on the bonds by the effective interest method at the 8% yield at issuance (4% per half-year), and the carrying amount of the bonds at December 31, Year 2, after the interest payment, was \$380,000. On April 1, Year 3, Bear called all of the bonds at 102 plus accrued interest. What amount should Bear report as a loss on extinguishment of debt for Year 3?
+Bear Co.'s \$400,000 of 6% bonds pay interest each June 30 and December 31 and yield 8% (4% per half-year) under the effective interest method. The bonds' carrying amount at December 31, Year 2, was \$380,000. On April 1, Year 3, Bear called all of the bonds at 102 plus accrued interest. What amount should Bear report as a loss on extinguishment of debt for Year 3?
 
 - \$8,000
   > This compares the call price with face value. The loss is measured against the carrying amount, which is still below face by the unamortized discount.
@@ -1103,7 +1103,7 @@ Dr. Bonds payable[l] 500,000
 
 <MultipleChoice id="MCQ-FAR-00441">
 
-Kodiak Corp. had \$2,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,950,000. Each \$1,000 bond converts into 40 shares of Kodiak's \$1 par common stock. On March 1, Year 2, when the stock traded at \$25 per share, Kodiak offered holders 45 shares per bond for a limited time. On April 1, Year 2, when the stock traded at \$30 per share, all holders accepted the offer. What amount should Kodiak recognize as induced conversion expense?
+Kodiak Corp. has \$2,000,000 of convertible bonds with a carrying amount of \$1,950,000. Each \$1,000 bond converts into 40 shares of its \$1 par common stock. On March 1, Year 2, when the stock traded at \$25, Kodiak offered 45 shares per bond for a limited time. All holders accepted on April 1, Year 2, when the stock traded at \$30. What amount should Kodiak recognize as induced conversion expense?
 
 - \$250,000
   > This values the 10,000 extra shares at the \$25 price on the date of the offer. The expense is measured at fair value on the date the holders accept, when the stock was \$30.
@@ -1135,7 +1135,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00442">
 
-On January 1, Year 1, Bear Co. bought a specialized machine from Grizzly Inc. by giving Grizzly a \$200,000 note due December 31, Year 3, with interest at 2% payable each December 31. The machine has no established cash price, and the note has no market value. Bear's incremental borrowing rate, the rate an independent lender would charge it, is 10%. Present value factors at 10% for three periods are 0.751315 for \$1 and 2.486852 for an ordinary annuity of \$1. What amount should Bear report as interest expense on the note for Year 1?
+On January 1, Year 1, Bear Co. bought a machine with a \$200,000 note due December 31, Year 3, with 2% interest payable each December 31. Neither the machine nor the note has an established market price. Present value factors for three periods at 10%, Bear's incremental borrowing rate, are 0.751315 for \$1 and 2.486852 for an ordinary annuity of \$1. What amount should Bear report as interest expense on the note for Year 1?
 
 - \$4,000
   > This is only the 2% interest paid in cash, as if the note were recorded at face value. A note with an unreasonably low rate is recorded at its present value, and interest expense is the market rate times that amount.
@@ -1200,7 +1200,7 @@ Dr. Interest expense[x] 11,185
 
 <MultipleChoice id="MCQ-FAR-00445">
 
-Polar Co.'s loan agreement requires a debt-to-equity ratio of no more than 1.5, with debt defined as total liabilities as reported in Polar's balance sheet. At December 31, Year 2, Polar had current liabilities of \$300,000, a deferred tax liability of \$80,000, and \$1,000,000 face amount of bonds payable with an unamortized discount of \$40,000 and unamortized debt issue costs of \$20,000. Its total equity was \$900,000, and its net income for Year 2 was \$150,000. What is Polar's debt-to-equity ratio under the agreement, rounded to two decimal places?
+Polar Co.'s loan agreement limits its debt-to-equity ratio to 1.5, with debt defined as total liabilities in its balance sheet. At December 31, Year 2, Polar has current liabilities of \$300,000, a deferred tax liability of \$80,000, \$1,000,000 face amount of bonds with an unamortized discount of \$40,000 and debt issue costs of \$20,000, and total equity of \$900,000. Its Year 2 net income was \$150,000. What is Polar's debt-to-equity ratio, rounded to two decimal places?
 
 - [o] 1.47
   > Total liabilities are \$1,320,000, with the bonds at their \$940,000 net carrying amount, and \$1,320,000 ÷ \$900,000 = 1.47.
@@ -1242,7 +1242,7 @@ Dr. Interest payable[l] 50,000
 
 <MultipleChoice id="MCQ-FAR-00447">
 
-Bear Co. has a \$2,000,000, 8% note payable that it issued at par and that has five years remaining. Bear is not in financial difficulty. On January 1, Year 4, Bear and the lender agree to new terms, and Bear pays the lender a \$30,000 fee. Bear also pays its attorneys \$10,000 for their work on the new terms. Discounted at the original 8% effective rate, the cash flows under the new terms, including the fee, have a present value of \$1,750,000. The new note's fair value is \$1,820,000. What amount should Bear recognize as a gain on the change in terms?
+On January 1, Year 4, Bear Co., which is not in financial difficulty, and its lender agree to new terms for a \$2,000,000, 8% note issued at par. Bear pays a \$30,000 fee to the lender and \$10,000 to its attorneys. At 8%, the new cash flows, including the fee, have a present value of \$1,750,000. The new note's fair value is \$1,820,000. What amount should Bear recognize as a gain on the change in terms?
 
 - \$0
   > This treats the change as a modification. The present value of the new cash flows is 12.5% below that of the old ones, so the terms are substantially different and the old note is extinguished.
@@ -1259,7 +1259,7 @@ Because Bear is not in financial difficulty, the 10% test decides between modifi
 
 <MultipleChoice id="MCQ-FAR-00448">
 
-Kodiak Corp. had \$1,000,000 face amount of convertible bonds outstanding with a carrying amount of \$1,020,000. Each \$1,000 bond converts into 25 shares of Kodiak's \$2 par common stock. To induce early conversion, Kodiak offered to pay \$50 in cash for each bond converted within 30 days. Holders of 800 bonds accepted the offer on a day when Kodiak's stock traded at \$45 per share, and the other holders kept their bonds. What amount should Kodiak recognize as induced conversion expense?
+Kodiak Corp. has \$1,000,000 of convertible bonds with a carrying amount of \$1,020,000. Each \$1,000 bond converts into 25 shares of its \$2 par common stock. To induce early conversion, Kodiak offered \$50 in cash for each bond converted within 30 days, and holders of 800 bonds accepted when the stock traded at \$45 per share. What amount should Kodiak recognize as induced conversion expense?
 
 - \$0
   > This treats the cash as part of an ordinary conversion. Consideration beyond what the original conversion terms provide is an inducement, expensed when the holders accept.

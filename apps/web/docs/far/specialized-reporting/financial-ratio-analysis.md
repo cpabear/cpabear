@@ -1123,7 +1123,7 @@ stack max=1200 After: debt-to-assets of 0.67
 
 <MultipleChoice id="MCQ-FAR-00867">
 
-Before recording a new lease, Cub Entertainment had total assets of \$3,000,000, total liabilities of \$1,800,000, and current liabilities of \$600,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease, with payments due at the end of each year, and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
+Before recording a new lease, Cub Entertainment had total assets of \$3,000,000 and total liabilities of \$1,800,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
 
 - 0.60
   > This leaves the operating lease off the balance sheet. Under ASC 842, a lessee records a right-of-use asset and a lease liability for an operating lease longer than 12 months.
@@ -1140,7 +1140,7 @@ An operating lease longer than 12 months is recorded on the balance sheet, so to
 
 <MultipleChoice id="MCQ-FAR-00868">
 
-On January 1, Year 1, Grizzly Inc. leased equipment for five years, with payments of \$100,000 due at the end of each year. The right-of-use asset and lease liability were \$400,000 at commencement. If the lease is a finance lease, Grizzly will record Year 1 amortization of \$80,000 and interest of \$32,000. If it is an operating lease, Grizzly will record a Year 1 lease cost of \$100,000. Grizzly's EBITDA before any lease costs is \$1,000,000. By how much would Grizzly's Year 1 EBITDA be higher if the lease were classified as a finance lease rather than an operating lease?
+On January 1, Year 1, Grizzly Inc. leased equipment for five years at \$100,000 a year. As a finance lease, it would result in Year 1 amortization of \$80,000 and interest of \$32,000; as an operating lease, in a lease cost of \$100,000. Grizzly's EBITDA before any lease costs is \$1,000,000. By how much would Grizzly's Year 1 EBITDA be higher if the lease were classified as a finance lease rather than an operating lease?
 
 - \$0
   > This assumes the classification does not matter because both kinds of lease are on the balance sheet. They differ in the income statement: only the operating lease cost reduces EBITDA.
@@ -1383,7 +1383,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00872">
 
-Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day credit. Most of Cub's current assets are inventory that has been selling slowly. Which ratio would best show whether Cub can pay Kodiak within 30 days?
+Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day credit. Most of Cub's current assets are inventory that has been selling slowly. Which of the following ratios would best show whether Cub can pay Kodiak within 30 days?
 
 - Current ratio
   > The current ratio counts all current assets, including the slow-moving inventory, so it would overstate how much Cub could pay soon.

@@ -1,14 +1,14 @@
 {
   "question": "MCQ-FAR-00270",
-  "hash": "d52a4f8e1bc7",
+  "hash": "bcea76dd799f",
   "answers": [
     {
       "id": "MCQ-FAR-00270.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a $5,000 loss. When a security moves into trading, any unrealized loss not yet recognized in earnings goes to net income at once. None of the decline from $250,000 had reached net income while the bonds were available-for-sale, so all of it does in Year 2.\n\n**$4,000 gain.** This counts only the rise after the transfer, $245,000 - $241,000, and leaves the $9,000 unrealized loss at June 30 in AOCI. On a transfer into trading, that loss goes to net income at once.\n\n**$5,000 loss.** This is the answer. At June 30, the $241,000 fair value is $250,000 - $241,000 = $9,000 below amortized cost, and that $9,000 loss goes to net income on the transfer. From June 30 to December 31, the bonds rise to $245,000, a $4,000 trading gain. Net: $9,000 - $4,000 = $5,000 loss, the whole decline from $250,000 to $245,000.\n\n**$7,000 gain.** This takes the whole Year 2 rise, $245,000 - $238,000, into net income but never reclassifies the $12,000 Year 1 loss held in AOCI.\n\n**$8,000 loss.** This reclassifies the $12,000 Year 1 loss and nets the $4,000 gain after the transfer, $12,000 - $4,000, but misses the $3,000 recovery from $238,000 to $241,000 between January and June. That recovery had already shrunk the unrealized loss to $9,000 by the transfer date.\n\nThe $12,500 of interest is there to distract. It is interest income, not a change in fair value.",
+      "text": "The answer is a $5,000 loss. When a security moves into trading, any unrealized loss not yet recognized in earnings goes to net income at once. None of the decline from $250,000 had reached net income while the bonds were available-for-sale, so all of it does in Year 2.\n\n**$4,000 gain.** This counts only the rise after the transfer, $245,000 - $241,000, and leaves the $9,000 unrealized loss at June 30 in AOCI. On a transfer into trading, that loss goes to net income at once.\n\n**$5,000 loss.** This is the answer. At June 30, the $241,000 fair value is $250,000 - $241,000 = $9,000 below amortized cost, and that $9,000 loss goes to net income on the transfer. From June 30 to December 31, the bonds rise to $245,000, a $4,000 trading gain. Net: $9,000 - $4,000 = $5,000 loss, the whole decline from $250,000 to $245,000.\n\n**$7,000 gain.** This takes the whole Year 2 rise, $245,000 - $238,000, into net income but never reclassifies the $12,000 Year 1 loss held in AOCI.\n\n**$8,000 loss.** This reclassifies the $12,000 Year 1 loss and nets the $4,000 gain after the transfer, $12,000 - $4,000, but misses the $3,000 recovery from $238,000 to $241,000 between January and June. That recovery had already shrunk the unrealized loss to $9,000 by the transfer date.",
       "followups": [
         "Why does the January to June recovery matter?",
-        "How is the $12,500 of interest reported?",
+        "How is interest on the bonds reported?",
         "What happens to AOCI on a transfer into trading?"
       ],
       "model": "claude-code",

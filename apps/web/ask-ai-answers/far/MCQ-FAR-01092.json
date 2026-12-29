@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01092",
-  "hash": "1063a85d8a95",
+  "hash": "768bb043d4fc",
   "answers": [
     {
       "id": "MCQ-FAR-01092.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-01092.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **All additions.** The statements do not give the year's purchases, so solve for them from the equipment account. The sale took $250,000 of cost out, so additions had to cover that as well as the increase in the balance: $2,100,000 - $1,800,000 + $250,000 = $550,000.\n2. **Additions paid in cash.** The seller took a $150,000 note for part of the equipment. No cash moved, so that part is only disclosed as a noncash activity: $550,000 - $150,000 = **$400,000**.\n3. **What stays out.** The $180,000 of accumulated depreciation and the $210,000 of depreciation expense belong to a different account. The $90,000 is cash received from the sale, and it is not netted against purchases.\n\nThe most common slip is to use the net change in the account, $300,000, and forget that the sale hid part of the additions. Taking the note off that figure gives $150,000. Another is to leave the note in, which gives $550,000.",
+      "text": "1. **All additions.** The statements do not give the year's purchases, so solve for them from the equipment account. The sale took $250,000 of cost out, so additions had to cover that as well as the increase in the balance: $2,100,000 - $1,800,000 + $250,000 = $550,000.\n2. **Additions paid in cash.** The seller took a $150,000 note for part of the equipment. No cash moved, so that part is only disclosed as a noncash activity: $550,000 - $150,000 = **$400,000**.\n3. **What stays out.** The $180,000 of accumulated depreciation belongs to a different account. The $90,000 is cash received from the sale, and it is not netted against purchases.\n\nThe most common slip is to use the net change in the account, $300,000, and forget that the sale hid part of the additions. Taking the note off that figure gives $150,000. Another is to leave the note in, which gives $550,000.",
       "followups": [
         "What gain does Kodiak report on the sale?",
         "Where does the $90,000 of proceeds go?",

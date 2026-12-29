@@ -111,7 +111,7 @@ Dividends the subsidiary pays to the parent are intercompany too: the group is o
 
 <MultipleChoice id="MCQ-FAR-00637">
 
-Bear Co. owns 75% of the voting stock of Polar Co. and accounts for its investment by the cost method in its own books. For Year 2, Polar reported net income of \$100,000 and paid dividends of \$60,000. Bear's separate net income for Year 2 was \$400,000, including \$45,000 of dividend income from Polar. There were no other intercompany transactions and no acquisition-date fair value adjustments to amortize. What amount should be reported as consolidated net income for Year 2?
+Bear Co. owns 75% of Polar Co. and uses the cost method in its own books. For Year 2, Polar reported net income of \$100,000 and paid dividends of \$60,000. Bear's separate net income was \$400,000, including \$45,000 of dividend income from Polar. There were no other intercompany transactions or fair value adjustments. What amount should be reported as consolidated net income for Year 2?
 
 - \$355,000
   > This eliminates the dividend income but leaves out Polar's net income. Consolidation adds all of the subsidiary's revenues and expenses, so Polar's \$100,000 is part of consolidated net income.
@@ -149,7 +149,7 @@ stack max=490000 Whose it is
 
 <MultipleChoice id="MCQ-FAR-00638">
 
-Bear Co. owns 90% of the voting stock of Polar Co. and accounts for its investment by the equity method in its own books. For Year 2, Polar reported net income of \$200,000 and paid dividends of \$80,000, and depreciation of the acquisition-date fair value adjustments was \$20,000. Bear's separate net income for Year 2 was \$612,000, including \$162,000 of equity in Polar's earnings. There were no intercompany sales. What amount should be reported as consolidated net income for Year 2?
+Bear Co. owns 90% of Polar Co. and uses the equity method in its own books. For Year 2, Polar reported net income of \$200,000, and depreciation of the acquisition-date fair value adjustments was \$20,000. Bear's separate net income was \$612,000, including \$162,000 of equity in Polar's earnings. There were no intercompany sales. What amount should be reported as consolidated net income for Year 2?
 
 - \$612,000
   > This is Bear's separate net income, which under the equity method equals the net income attributable to Bear. Consolidated net income also includes the noncontrolling interest's \$18,000 share of Polar's adjusted income.
@@ -160,7 +160,7 @@ Bear Co. owns 90% of the voting stock of Polar Co. and accounts for its investme
 - \$792,000
   > This adds Polar's income without eliminating Bear's \$162,000 of equity in Polar's earnings, so 90% of Polar's adjusted income is counted twice.
 
-Bear's equity in Polar's earnings is 90% × (\$200,000 - \$20,000) = \$162,000, so its own operations earned \$612,000 - \$162,000 = \$450,000. The worksheet eliminates the equity in earnings and adds Polar's revenues and expenses and the depreciation on the fair value adjustments: \$450,000 + \$200,000 - \$20,000 = \$630,000. Of that, \$18,000 (10% × \$180,000) is attributable to the noncontrolling interest and \$612,000 to Bear, equal to Bear's separate net income. Polar's dividends reduced Bear's investment account, not its income, so they need no adjustment.
+Bear's equity in Polar's earnings is 90% × (\$200,000 - \$20,000) = \$162,000, so its own operations earned \$612,000 - \$162,000 = \$450,000. The worksheet eliminates the equity in earnings and adds Polar's revenues and expenses and the depreciation on the fair value adjustments: \$450,000 + \$200,000 - \$20,000 = \$630,000. Of that, \$18,000 (10% × \$180,000) is attributable to the noncontrolling interest and \$612,000 to Bear, equal to Bear's separate net income.
 
 </MultipleChoice>
 
@@ -227,7 +227,7 @@ stack max=20000 Bear's profit on the sale: $20,000
 
 <MultipleChoice id="MCQ-FAR-00639">
 
-Bear Co. owns 80% of Polar Co. During Year 2, Bear sold goods that cost it \$100,000 to Polar for \$150,000. At December 31, Year 2, Polar still held 30% of these goods; no intercompany goods were on hand at the start of the year. The companies' separate income statements for Year 2 report cost of goods sold of \$600,000 for Bear and \$400,000 for Polar. What amount should be reported as cost of goods sold in the consolidated income statement for Year 2?
+Bear Co. owns 80% of Polar Co. In Year 2, Bear sold goods that cost \$100,000 to Polar for \$150,000, and Polar still held 30% of them at year-end. No intercompany goods were on hand at the start of the year. The companies' separate cost of goods sold for Year 2 was \$600,000 for Bear and \$400,000 for Polar. What amount should be reported as consolidated cost of goods sold for Year 2?
 
 - [o] \$865,000
   > Combined cost of goods sold of \$1,000,000, less the \$150,000 intercompany sale, plus the \$15,000 of profit still in Polar's ending inventory (30% × \$50,000).
@@ -287,7 +287,7 @@ timeline 0..4 pad=0
 
 <MultipleChoice id="MCQ-FAR-00640">
 
-Bear Co. owns 80% of Polar Co., which sells goods to Bear at a markup. Polar's sales to Bear in Year 2 were \$200,000. Bear's inventory held \$10,000 of unrealized profit on goods bought from Polar at January 1, Year 2, all of which Bear sold to outside customers during Year 2, and \$16,000 of unrealized profit on goods bought from Polar at December 31, Year 2. The companies' separate income statements for Year 2 report cost of goods sold of \$900,000 for Bear and \$600,000 for Polar. What amount should be reported as cost of goods sold in the consolidated income statement for Year 2?
+Polar Co., 80% owned by Bear Co., sold goods to Bear for \$200,000 in Year 2. Unrealized profit on Polar's goods in Bear's inventory was \$10,000 at January 1, Year 2, all realized during Year 2, and \$16,000 at December 31, Year 2. The companies' separate cost of goods sold for Year 2 was \$900,000 for Bear and \$600,000 for Polar. What amount should be reported as consolidated cost of goods sold for Year 2?
 
 - \$1,294,000
   > This reverses the two adjustments. Profit in ending inventory is deferred by increasing cost of goods sold, and profit in beginning inventory is realized by decreasing it.
@@ -326,7 +326,7 @@ stack max=50000 A gross margin of 25% on sales
 
 <MultipleChoice id="MCQ-FAR-00641">
 
-Bear Co. owns 80% of Polar Co. and sells goods to Polar at a markup of 30% on Bear's cost. At December 31, Year 2, Polar's inventory of \$260,000 includes \$91,000 of goods bought from Bear, stated at the price Polar paid. Bear's own inventory is \$400,000, and none of it came from Polar. Bear earns a gross margin of 40% on its sales to outside customers. What amount should be reported as inventory in the consolidated balance sheet at December 31, Year 2?
+Bear Co. sells goods to Polar Co., its 80%-owned subsidiary, at a markup of 30% on cost and to outside customers at a gross margin of 40%. At December 31, Year 2, Polar's inventory of \$260,000 includes goods that it bought from Bear for \$91,000. Bear's inventory is \$400,000, none of it from Polar. What amount should be reported as inventory in the consolidated balance sheet at that date?
 
 - \$623,600
   > This applies Bear's 40% gross margin on outside sales. The intercompany goods were priced at a 30% markup on cost, so their profit is 30/130 of the price Polar paid.
@@ -411,7 +411,7 @@ The Year 1 gain was eliminated in consolidation, and the land stayed at its \$10
 
 <MultipleChoice id="MCQ-FAR-00643">
 
-On January 1, Year 1, Bear Co. sold equipment to Polar Co., its 80%-owned subsidiary, for \$120,000. The equipment had cost Bear \$150,000, and its accumulated depreciation was \$60,000. Polar depreciates it by the straight-line method over its remaining life of 5 years, with no salvage value. For Year 2, Bear reported depreciation expense of \$200,000 and Polar reported \$90,000, including \$24,000 on this equipment. Polar's net income for Year 2 was \$150,000. What amount should be reported as depreciation expense in the consolidated income statement for Year 2?
+On January 1, Year 1, Bear Co. sold equipment with a cost of \$150,000 and accumulated depreciation of \$60,000 to Polar Co., its 80%-owned subsidiary, for \$120,000. Polar depreciates it straight-line over 5 years with no salvage value. For Year 2, Bear reported depreciation expense of \$200,000, and Polar reported \$90,000, including \$24,000 on this equipment. What amount should be reported as consolidated depreciation expense for Year 2?
 
 - \$266,000
   > This removes all \$24,000 of Polar's depreciation on the equipment. The group still uses the asset and depreciates its \$90,000 original book value, \$18,000 a year; only the \$6,000 of excess depreciation is eliminated.
@@ -434,7 +434,7 @@ Polar Co., 80% owned by Bear Co., sells equipment to Bear on January 1, Year 1, 
 
 <MultipleChoice id="MCQ-FAR-00644">
 
-Bear Co. owns 75% of Polar Co. On January 1, Year 2, Polar sold equipment to Bear for \$90,000. The equipment had cost Polar \$100,000, and its accumulated depreciation was \$40,000. Bear depreciates it by the straight-line method over its remaining life of 6 years, with no salvage value. For Year 2, Polar reported net income of \$300,000, including the gain on the sale, and paid dividends of \$100,000. There were no other intercompany transactions and no acquisition-date fair value adjustments. What amount should be reported as net income attributable to the noncontrolling interest for Year 2?
+On January 1, Year 2, Polar Co., 75% owned by Bear Co., sold Bear equipment with a cost of \$100,000 and accumulated depreciation of \$40,000 for \$90,000. Bear depreciates it straight-line over 6 years with no salvage value. Polar's Year 2 net income, including the gain, was \$300,000. There were no other intercompany transactions or fair value adjustments. What amount should be reported as net income attributable to the noncontrolling interest for Year 2?
 
 - \$66,250
   > This subtracts the \$5,000 of excess depreciation instead of adding it. Eliminating Bear's extra depreciation raises the group's income, and the \$5,000 is the part of Polar's gain realized in Year 2.
@@ -445,7 +445,7 @@ Bear Co. owns 75% of Polar Co. On January 1, Year 2, Polar sold equipment to Bea
 - \$75,000
   > This is 25% of Polar's reported net income, as if the sale were downstream. Polar recorded the gain, so the noncontrolling interest shares in eliminating it.
 
-Polar's gain was \$90,000 - (\$100,000 - \$40,000) = \$30,000. Bear depreciates its \$90,000 cost at \$15,000 a year, but the group's \$60,000 book value supports only \$10,000, so \$5,000 of the gain is realized each year through the lower consolidated depreciation. Polar's adjusted net income is \$300,000 - \$30,000 + \$5,000 = \$275,000, and the noncontrolling interest's 25% share is \$68,750. Dividends reduce the noncontrolling interest's balance, not its share of net income.
+Polar's gain was \$90,000 - (\$100,000 - \$40,000) = \$30,000. Bear depreciates its \$90,000 cost at \$15,000 a year, but the group's \$60,000 book value supports only \$10,000, so \$5,000 of the gain is realized each year through the lower consolidated depreciation. Polar's adjusted net income is \$300,000 - \$30,000 + \$5,000 = \$275,000, and the noncontrolling interest's 25% share is \$68,750.
 
 </MultipleChoice>
 
@@ -519,7 +519,7 @@ Walmart's share of two companies changed in fiscal 2024, and it kept control of 
 
 <MultipleChoice id="MCQ-FAR-00646">
 
-Bear Co. acquired 80% of Polar Co. several years ago. At the acquisition date, Polar's building was written up by \$120,000 to fair value; it had a remaining life of 10 years. For Year 2, Polar reports net income of \$200,000 and pays dividends of \$50,000. At December 31, Year 2, Bear's inventory includes \$10,000 of unrealized profit on goods bought from Polar, and Polar's inventory includes \$15,000 of unrealized profit on goods bought from Bear. Neither company held intercompany goods at the start of the year. What amount should be reported as net income attributable to the noncontrolling interest for Year 2?
+Bear Co. owns 80% of Polar Co., whose building was written up by \$120,000 at acquisition, with 10 years of life remaining. Polar's Year 2 net income is \$200,000. At December 31, Year 2, Bear's inventory includes \$10,000 of unrealized profit on goods from Polar, and Polar's includes \$15,000 on goods from Bear; beginning inventories included none. What amount should be reported as net income attributable to the noncontrolling interest for Year 2?
 
 - \$32,600
   > This also deducts the \$15,000 of profit on Bear's downstream sales. Bear recorded that profit, so its elimination falls entirely on Bear's share of income.
@@ -538,7 +538,7 @@ Bear Co. acquired 80% of Polar Co. several years ago. At the acquisition date, P
 | Polar's adjusted net income | \$178,000 |
 | Noncontrolling interest's share (20%) | \$35,600 |
 
-The downstream profit was recorded by Bear and does not affect the noncontrolling interest. Dividends reduce the noncontrolling interest's balance in equity, not its share of net income.
+The downstream profit was recorded by Bear and does not affect the noncontrolling interest.
 
 </MultipleChoice>
 
@@ -656,7 +656,7 @@ timeline 0..12 pad=0
 
 <MultipleChoice id="MCQ-FAR-00651">
 
-Bear Co. owns 70% of Polar Co. Bear's Year 2 consolidated income statement reports consolidated net income of \$800,000, of which \$45,000 is attributable to the noncontrolling interest. Consolidated depreciation expense was \$120,000, and consolidated accounts receivable increased by \$35,000 during Year 2. Polar paid \$30,000 of dividends to its noncontrolling shareholders. There were no other noncash items or changes in operating assets and liabilities. What amount should Bear report as net cash provided by operating activities in its Year 2 consolidated statement of cash flows, prepared by the indirect method?
+Bear Co. owns 70% of Polar Co. For Year 2, consolidated net income was \$800,000, including \$45,000 attributable to the noncontrolling interest, depreciation was \$120,000, and accounts receivable increased by \$35,000. Polar paid \$30,000 of dividends to its noncontrolling shareholders. There were no other noncash items or changes in operating assets and liabilities. What amount should Bear report as consolidated net cash provided by operating activities under the indirect method?
 
 - \$840,000
   > This starts from the \$755,000 of net income attributable to Bear. The reconciliation starts from consolidated net income, because all of Polar's operating cash flows are part of the group's.
@@ -673,7 +673,7 @@ The indirect method reconciles consolidated net income, including the noncontrol
 
 <MultipleChoice id="MCQ-FAR-00652">
 
-During Year 2, Bear Co., which owned 70% of Polar Co., paid \$150,000 in cash to buy another 10% of Polar's voting stock from Polar's noncontrolling shareholders. Polar paid \$50,000 of dividends during Year 2, of which \$15,000 went to its noncontrolling shareholders, and Bear paid \$200,000 of dividends to its own stockholders. Bear also received \$24,000 of dividends from Kodiak Corp., a 30%-owned investee it accounts for by the equity method. What amount should Bear report as net cash used in financing activities in its Year 2 consolidated statement of cash flows?
+During Year 2, Bear Co., which owned 70% of Polar Co., paid \$150,000 to buy another 10% from Polar's noncontrolling shareholders and paid \$200,000 of dividends. Polar paid \$50,000 of dividends, including \$15,000 to its noncontrolling shareholders. Bear also received \$24,000 of dividends from Kodiak Corp., a 30%-owned equity method investee. What amount should Bear report as net cash used in financing activities in its Year 2 consolidated statement of cash flows?
 
 - \$215,000
   > This leaves out the \$150,000 paid for Polar's shares, as if it were an investing outflow. Bear already controlled Polar, so buying shares from the noncontrolling shareholders is a transaction between owners, a financing activity.
@@ -704,7 +704,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00653">
 
-At December 31, Year 2, Bear Co. owns 60% of the voting stock of Polar Co. and 35% of the voting stock of Kodiak Corp., over which it has significant influence but not control. The three companies' separate balance sheets report inventory of \$500,000 for Bear, \$200,000 for Polar, and \$150,000 for Kodiak. None of the companies holds goods bought from the others. What amount should be reported as inventory in Bear's consolidated balance sheet at December 31, Year 2?
+At December 31, Year 2, Bear Co. owns 60% of the voting stock of Polar Co. and 35% of that of Kodiak Corp., over which it has significant influence but not control. Inventory is \$500,000 for Bear, \$200,000 for Polar, and \$150,000 for Kodiak, none of it bought from one another. What amount should be reported as inventory in Bear's consolidated balance sheet at that date?
 
 - \$620,000
   > This includes only 60% of Polar's inventory. A consolidated balance sheet includes all of a controlled subsidiary's assets; the noncontrolling interest's 40% appears in equity.
@@ -755,7 +755,7 @@ Consolidation restores the equipment to Bear's original cost of \$100,000 and ac
 
 <MultipleChoice id="MCQ-FAR-00656">
 
-On December 31, Year 2, Bear Co., which owned 90% of Polar Co., sold 15% of Polar's outstanding voting stock to outside investors for \$270,000 in cash, keeping a 75% interest and control. Immediately before the sale, Polar's net assets, including goodwill, were carried at \$1,600,000 in Bear's consolidated balance sheet, and the noncontrolling interest was \$160,000. In its own books, Bear carried its 90% investment at its \$900,000 cost. What amounts should Bear report in its Year 2 consolidated financial statements as a gain on the sale and as the increase in additional paid-in capital, respectively?
+On December 31, Year 2, Bear Co. sold 15% of Polar Co.'s voting stock to outside investors for \$270,000, reducing its interest from 90% to 75%. Just before the sale, Polar's net assets were carried at \$1,600,000 in consolidation, and Bear carried its investment at its \$900,000 cost in its own books. What amounts should Bear report in its consolidated statements as a gain on the sale and as the increase in additional paid-in capital, respectively?
 
 - [o] \$0; \$30,000
   > Bear keeps control, so the sale is a transaction between owners: the noncontrolling interest increases by 15% of \$1,600,000, or \$240,000, and the other \$30,000 of the price goes to additional paid-in capital.
@@ -772,7 +772,7 @@ A change in ownership that does not cost the parent control is an equity transac
 
 <MultipleChoice id="MCQ-FAR-00657">
 
-Bear Co. owns 80% of Polar Co. For Year 2, Polar reported net income of \$250,000 and other comprehensive income of \$40,000 from unrealized gains on available-for-sale debt securities. Depreciation of the acquisition-date fair value adjustments was \$30,000. At December 31, Year 2, Bear's inventory includes \$20,000 of unrealized profit on goods bought from Polar, and Polar's inventory includes \$10,000 of unrealized profit on goods bought from Bear; neither company held intercompany goods at the start of the year. Bear's own other comprehensive income was \$60,000. What amount should be reported as comprehensive income attributable to the noncontrolling interest for Year 2?
+Bear Co. owns 80% of Polar Co. For Year 2, Polar's net income was \$250,000, other comprehensive income was \$60,000 for Bear and \$40,000 for Polar, and depreciation of the acquisition-date fair value adjustments was \$30,000. Ending inventories include unrealized profit of \$20,000 on Polar's sales to Bear and \$10,000 on Bear's sales to Polar; beginning inventories included none. What amount should be reported as comprehensive income attributable to the noncontrolling interest for Year 2?
 
 - \$40,000
   > This is the noncontrolling interest's share of net income only. Comprehensive income also includes its 20% share of Polar's \$40,000 of other comprehensive income.

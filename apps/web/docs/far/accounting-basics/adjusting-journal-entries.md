@@ -212,7 +212,7 @@ An airline has most of these at once. At the end of 2025, the balance sheet of A
 
 <MultipleChoice id="MCQ-FAR-00894">
 
-Kodiak Partners reports unadjusted pretax income of \$150,000 for Year 1 and has made no adjusting entries. At December 31, Year 1, interest of \$2,000 has accrued on a note receivable, and employees have earned \$7,000 of wages that Kodiak will pay on January 6, Year 2. On October 1, Year 1, Kodiak paid \$18,000 for one year of insurance and debited prepaid insurance. On December 1, Year 1, a client paid \$12,000 in advance for four months of services beginning that day, and Kodiak credited unearned revenue. What amount should Kodiak report as pretax income for Year 1?
+Kodiak Partners has unadjusted Year 1 pretax income of \$150,000. At December 31, Year 1, it has not recorded \$2,000 of interest earned on a note receivable or \$7,000 of wages earned by employees and payable in January. Prepaid insurance includes \$18,000 paid on October 1 for one year of coverage, and unearned revenue includes \$12,000 received on December 1 for four months of services beginning that day. What amount should Kodiak report as Year 1 pretax income?
 
 - [o] \$143,500
   > \$150,000 + \$2,000 of interest - \$7,000 of wages - \$4,500 of expired insurance + \$3,000 of earned revenue.
@@ -254,7 +254,7 @@ tacct Insurance expense
 
 <MultipleChoice id="MCQ-FAR-00895">
 
-On November 1, Year 1, Polar Co. collected \$18,000 in advance for six months of maintenance services, which it performs evenly from November 1, Year 1, through April 30, Year 2. Polar credited the full \$18,000 to service revenue and made no adjusting entry for the advance at December 31, Year 1. Ignore income taxes. What is the effect of the omission on Polar's total liabilities at December 31, Year 1, and on its Year 1 net income, respectively?
+On November 1, Year 1, Polar Co. collected \$18,000 for maintenance services to be performed evenly from that day through April 30, Year 2, credited it to service revenue, and made no adjusting entry at year-end. Ignore income taxes. What is the effect of the omission on Polar's December 31, Year 1, liabilities and Year 1 net income, respectively?
 
 - No effect; overstated
   > This sees that revenue is too high but misses the other side of the entry. The \$12,000 for services not yet performed is an obligation to the customer, so it belongs in unearned revenue, a liability.
@@ -315,7 +315,7 @@ A missed deferral works the same way. If Bear Co. never moves the expired \$12,0
 
 <MultipleChoice id="MCQ-FAR-00896">
 
-Grizzly Inc. failed to accrue \$9,000 of interest owed on a bank loan at December 31, Year 1. It paid the interest on January 15, Year 2, debiting interest expense, and it accrued all interest correctly at December 31, Year 2. The error was never discovered. Ignore income taxes. What is the effect of the error on Grizzly's Year 2 net income and on its retained earnings at December 31, Year 2, respectively?
+At December 31, Year 1, Grizzly Inc. failed to accrue \$9,000 of loan interest, which it expensed when paid in January. The error was never discovered, and interest was accrued correctly at December 31, Year 2. Ignore income taxes. What is the effect on Grizzly's Year 2 net income and year-end Year 2 retained earnings, respectively?
 
 - No effect; overstated
   > This treats the error as Year 1's alone. Year 1 income and retained earnings were overstated by \$9,000, but the January payment charged that interest to Year 2, which reverses the error.
@@ -378,7 +378,7 @@ Revenue is the cash collected, adjusted for the two accounts that separate earni
 
 <MultipleChoice id="MCQ-FAR-00899">
 
-Panda Industries debits all purchases of office supplies to supplies on hand and adjusts the account at year-end. The account had a balance of \$3,200 at January 1, Year 2. During Year 2, Panda received and recorded \$18,500 of supplies, of which \$1,500 was still unpaid at December 31. On December 28, it also ordered \$2,000 of supplies that had not arrived by year-end and were not recorded. A count at December 31, Year 2, found \$2,700 of supplies on hand. What amount should Panda report as supplies expense for Year 2?
+Panda Industries debits purchases of office supplies to supplies on hand, which had a balance of \$3,200 at January 1, Year 2. During Year 2, it received and recorded \$18,500 of supplies, of which \$1,500 was unpaid at year-end. Another \$2,000 of supplies was on order. A count at December 31, Year 2, found \$2,700 of supplies on hand. What amount should Panda report as supplies expense for Year 2?
 
 - \$17,500
   > This counts only the supplies Panda has paid for. The \$1,500 still owed is a payable, but those supplies were received and were available for use like the rest.
@@ -401,7 +401,7 @@ Dr. Supplies expense[x] 19,000
 
 <MultipleChoice id="MCQ-FAR-00900">
 
-On April 1, Year 1, Grizzly Inc. paid \$36,000 for 12 months of warehouse rent, beginning that day, and debited the payment to rent expense. The lease can be renewed for another 12 months at \$39,000. Which adjusting entry should Grizzly record at December 31, Year 1?
+On April 1, Year 1, Grizzly Inc. paid \$36,000 for 12 months of warehouse rent, beginning that day, and debited the payment to rent expense. The lease can be renewed for another 12 months at \$39,000. Which of the following adjusting entries should Grizzly record at December 31, Year 1?
 
 - [o] Debit prepaid rent \$9,000; credit rent expense \$9,000
   > Three months of the rent, January through March of Year 2, are still unused at December 31 (\$36,000 × 3/12). Because Grizzly charged the whole payment to expense, the adjustment moves that part back to an asset.
@@ -418,7 +418,7 @@ Ask how the cash was first recorded. Grizzly debited \$36,000 to rent expense, b
 
 <MultipleChoice id="MCQ-FAR-00901">
 
-On July 1, Year 1, Bear Co. paid \$20,000 for a machine, placed it in service that day, and debited the payment to repairs expense. Bear depreciates machinery by the straight-line method over five years with a \$4,000 salvage value, starting in the month an asset is placed in service. Bear found the error on December 31, Year 1, while preparing its adjusting entries, before the books were closed. Ignore income taxes. By what amount will the correcting entry and the related depreciation adjustment together increase Bear's Year 1 pretax income?
+On July 1, Year 1, Bear Co. debited repairs expense for the \$20,000 cost of a machine placed in service that day. Bear depreciates machinery by the straight-line method over five years with a \$4,000 salvage value. It found the error on December 31, Year 1, before the books were closed. By what amount will the correcting entry and the related depreciation adjustment together increase Bear's Year 1 pretax income?
 
 - \$16,800
   > This takes a full year of depreciation, \$3,200. The machine was placed in service on July 1, so Year 1 bears six months.

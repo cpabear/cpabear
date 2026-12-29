@@ -272,7 +272,7 @@ stack max=75000 Its distributions so far: $75,000
 
 <MultipleChoice id="MCQ-FAR-00114">
 
-Grizzly Inc. owns 30% of Polar Co. and accounts for the investment using the equity method. For Year 2, Polar reported net income of \$400,000 and paid dividends of \$100,000. Grizzly's net income for Year 2 was \$900,000, including its equity in Polar's earnings, and Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received. Grizzly uses the indirect method. What net adjustment to net income should Grizzly make in operating activities for its investment in Polar? (Amounts in parentheses are subtracted.)
+Grizzly Inc. accounts for its 30% interest in Polar Co. by the equity method. For Year 2, Polar reported net income of \$400,000 and paid dividends of \$100,000. Grizzly's cumulative equity in Polar's earnings exceeds the distributions it has received. Under the indirect method, what net adjustment to net income should Grizzly make in operating activities for its investment in Polar? (Amounts in parentheses are subtracted.)
 
 - (\$300,000)
   > This uses all of Polar's net income and dividends: -\$400,000 + \$100,000. Grizzly's net income includes only its 30% share of Polar's earnings, and it received only 30% of the dividends.
@@ -289,7 +289,7 @@ Grizzly's equity in Polar's earnings is \$120,000 (\$400,000 × 30%), and the di
 
 <MultipleChoice id="MCQ-FAR-00115">
 
-On January 1, Year 1, Kodiak Corp. bought 40% of Cub Entertainment and began accounting for the investment using the equity method. Kodiak classifies distributions from investees using the cumulative earnings approach. Its equity in Cub's earnings was \$50,000 for Year 1 and \$10,000 for Year 2, and Cub paid Kodiak distributions of \$35,000 in Year 1 and \$40,000 in Year 2. What amounts of the Year 2 distribution should Kodiak report in operating activities and in investing activities, respectively?
+Since January 1, Year 1, Kodiak Corp. has held 40% of Cub Entertainment, an equity method investment. Its equity in Cub's earnings was \$50,000 for Year 1 and \$10,000 for Year 2, and it received distributions of \$35,000 in Year 1 and \$40,000 in Year 2. Under the cumulative earnings approach, what amounts of the Year 2 distribution should Kodiak report in operating and in investing activities, respectively?
 
 - \$0; \$40,000
   > This treats the whole Year 2 distribution as a return of investment because it exceeds Year 2 earnings. Under the cumulative earnings approach, only the excess of cumulative distributions over cumulative earnings is investing.
@@ -445,7 +445,7 @@ Tesla shows what that looks like in practice. At the foot of its [2025 statement
 
 <MultipleChoice id="MCQ-FAR-00117">
 
-Kodiak Corp. reported net income of \$250,000 for Year 2, including depreciation expense of \$40,000. Its accounts payable increased from \$80,000 at January 1, Year 2, to \$135,000 at December 31, Year 2. The December 31 balance includes \$35,000 owed for a delivery truck bought on December 20, Year 2, which Kodiak paid for on January 12, Year 3; none of the January 1 balance was owed for equipment. Kodiak's inventory decreased by \$10,000 during Year 2. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
+Kodiak Corp. reported net income of \$250,000 for Year 2, after depreciation of \$40,000. Inventory decreased by \$10,000. Accounts payable increased from \$80,000 at January 1, none of it for equipment, to \$135,000 at December 31, including \$35,000 for a truck bought on December 20 and paid for on January 12, Year 3. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
 
 - \$285,000
   > This also subtracts the \$35,000 cost of the truck, as if it were paid in Year 2 from operations: \$320,000 - \$35,000. The truck was not paid for in Year 2, and when it is paid, the payment is an investing outflow.
@@ -703,7 +703,7 @@ Dividends paid are financing, and interest paid is operating. Gains on sales of 
 
 <MultipleChoice id="MCQ-FAR-00122">
 
-Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense of \$50,000, after capitalizing \$5,000 of interest on a warehouse it was building, all of which it paid in cash during the year. The \$50,000 includes \$4,000 of amortization of the discount on its bonds payable. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
+Grizzly Inc. reported interest expense of \$50,000 for Year 2, including \$4,000 of bond discount amortization and after capitalizing \$5,000 of interest that it paid on a warehouse under construction. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
 
 - [o] \$43,000
   > Interest expense of \$50,000, less the \$4,000 of discount amortization that used no cash, less the \$3,000 increase in interest payable, which is expense not yet paid.

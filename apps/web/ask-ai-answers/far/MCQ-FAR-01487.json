@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01487",
-  "hash": "75b7adf8100f",
+  "hash": "3e7117574026",
   "answers": [
     {
       "id": "MCQ-FAR-01487.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01487.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests a trap the chapter names: fixing the wrong record. When two records disagree, the one that matches the source document is right, whichever it is, and only the wrong one is corrected.\n\nA vendor statement reconciliation compares Grizzly's subledger account with the vendor's records, and each difference is classified. A timing difference is an item one side has recorded and the other has not yet, such as a payment in the mail or a debit memo the vendor has not yet credited. It needs no entry by Grizzly and clears when the vendor catches up. An error in Grizzly's records needs an entry. An error in the vendor's records is the vendor's to fix.\n\nGrizzly returned $3,600 of cartons on December 20, Sun Bear received them on December 23, and Grizzly recorded the debit memo. Its records match what happened; Sun Bear has not issued its credit yet. Reversing the memo makes the subledger agree with the statement by making Grizzly's records wrong: the debit to inventory brings back cartons Grizzly does not have, and the credit to payables restores a debt Grizzly does not owe. Both are overstated by $3,600.\n\nSee [Review Findings](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4) for Exercise 5.",
+      "text": "The question tests a trap the chapter names: fixing the wrong record. When two records disagree, the one that matches the source document is right, whichever it is, and only the wrong one is corrected.\n\nA vendor statement reconciliation compares Grizzly's subledger account with the vendor's records, and each difference is classified. A timing difference is an item one side has recorded and the other has not yet, such as a payment in the mail or a debit memo the vendor has not yet credited. It needs no entry by Grizzly and clears when the vendor catches up. An error in Grizzly's records needs an entry. An error in the vendor's records is the vendor's to fix.\n\nGrizzly returned $3,600 of cartons on December 20 and recorded the debit memo. Its records match what happened; Sun Bear has not issued its credit yet. Reversing the memo makes the subledger agree with the statement by making Grizzly's records wrong: the debit to inventory brings back cartons Grizzly does not have, and the credit to payables restores a debt Grizzly does not owe. Both are overstated by $3,600.\n\nSee [Review Findings](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4) for Exercise 5.",
       "followups": [
         "How should Grizzly follow up on the missing credit memo?",
         "How does the corrected Sun Bear reconciliation show the memo?",
