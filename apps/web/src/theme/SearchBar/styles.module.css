@@ -133,42 +133,254 @@
   font-family: inherit;
 }
 
+/* Where to search: the three places as tabs, and Advanced at the end of the
+   row, which opens the exam sections to tick. */
+.where {
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  font-size: 0.875rem;
+}
+
+.whereRow {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.places {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.place {
+  position: relative;
+  cursor: pointer;
+}
+
+.place input,
+.section input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.place span {
+  display: flex;
+  align-items: center;
+  height: 2.75rem;
+  border-bottom: 2px solid transparent;
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 500;
+  transition:
+    border-color 120ms,
+    color 120ms;
+}
+
+@media (hover: hover) {
+  .place:hover span {
+    color: var(--ifm-font-color-base);
+  }
+}
+
+.place input:checked + span {
+  border-bottom-color: currentcolor;
+  color: var(--cpab-link-accent);
+}
+
+.place input:focus-visible + span {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.advanced {
+  display: flex;
+  flex: none;
+  gap: 0.4rem;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-color-emphasis-700);
+  font: inherit;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 120ms;
+}
+
+.advanced:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.advancedOn,
+.advancedOn:hover {
+  color: var(--ifm-link-color);
+}
+
+.chevron {
+  transition: transform 150ms;
+}
+
+.advanced[aria-expanded="true"] .chevron {
+  transform: rotate(180deg);
+}
+
+/* The core sections beside the disciplines. */
+.sections:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.25rem;
+  padding: 0.25rem 16px 0.75rem;
+}
+
+.group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.group legend {
+  padding: 0 0 0.25rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.section {
+  position: relative;
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.35rem 0;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.sectionName {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.box {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: 1.5px solid var(--ifm-color-emphasis-400);
+  border-radius: 0.3rem;
+  color: transparent;
+  transition:
+    background 120ms,
+    border-color 120ms;
+}
+
+.section:hover .box {
+  border-color: var(--cpab-link-accent);
+}
+
+.section input:checked + .box {
+  border-color: var(--cpab-link-accent);
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+}
+
+.section input:focus-visible + .box {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 2px;
+}
+
+.hint {
+  grid-column: 1 / -1;
+  min-height: 1.5rem;
+  margin: 0.35rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.textButton {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
 /* Results area */
 .results {
-  max-height: 440px;
+  max-height: min(440px, 52vh);
   overflow-y: auto;
   padding: 8px 0;
 }
 
-.statusMessage {
+.status {
+  margin: 0;
   padding: 24px 20px;
-  text-align: center;
-  color: var(--ifm-color-emphasis-500);
+  color: var(--ifm-color-emphasis-700);
   font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Over the results, how many there are. */
+.status[data-quiet] {
+  padding: 4px 16px;
+  font-size: 0.8125rem;
+  text-align: left;
 }
 
 /* Individual result */
 .result {
   display: block;
-  width: 100%;
-  text-align: left;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 12px 16px;
-  border-radius: 0;
+  padding: 10px 16px;
+  color: var(--ifm-font-color-base);
   transition: background 0.1s;
 }
 
-.result:hover {
+.result:hover,
+.result:focus-visible {
   background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.result:focus-visible {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: -2px;
+}
+
+.resultHead {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  margin-bottom: 4px;
+  font-size: 0.8125rem;
 }
 
 .resultTitle {
+  min-width: 0;
   font-weight: 600;
   font-size: 0.95rem;
-  color: var(--ifm-font-color-base);
-  margin-bottom: 4px;
+}
+
+.resultNote,
+.resultSection {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.resultNote {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.resultSection {
+  flex: none;
+  margin-left: auto;
 }
 
 /* Excerpts are chapter text, so they are set in the body serif like the
@@ -190,4 +402,96 @@
   color: var(--cpab-highlight-text);
   border-radius: 2px;
   padding: 0 1px;
+}
+
+.more {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.more:hover,
+.more:focus-visible {
+  background: var(--ifm-color-emphasis-100);
+}
+
+/* Phones: the codes alone, in rows a finger can hit, and the window near the
+   top, so the keyboard leaves room for the results. */
+@media (max-width: 576px) {
+  .overlay {
+    padding-top: 1rem;
+  }
+
+  .modal {
+    margin: 0 0.75rem;
+  }
+
+  .whereRow {
+    gap: 0.5rem;
+  }
+
+  .places {
+    gap: 0.8rem;
+  }
+
+  .advanced {
+    gap: 0.3rem;
+    font-size: 0.8125rem;
+  }
+
+  .chevron {
+    display: none;
+  }
+
+  .sectionName {
+    display: none;
+  }
+
+  /* The note goes under the title. */
+  .resultHead {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 0.6rem;
+  }
+
+  .resultNote {
+    grid-row: 2;
+  }
+
+  .section {
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0;
+  }
+
+  /* 16px, so that a phone does not zoom in on the box. */
+  .input {
+    font-size: 1rem;
+  }
+}
+
+/* The narrowest phones have room for the button's icon alone, which takes the
+   link color once sections are ticked. */
+@media (max-width: 374px) {
+  .advancedName {
+    display: none;
+  }
+
+  .advanced {
+    justify-content: flex-end;
+    min-width: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    transition: none;
+  }
 }
