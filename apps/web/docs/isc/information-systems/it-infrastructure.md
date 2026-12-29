@@ -25,7 +25,7 @@ The operating system matters to an auditor because so many controls live there. 
 
 <MultipleChoice id="MCQ-ISC-00001">
 
-Polar Inc.'s general ledger application requires 14-character passwords, limits each user to the screens his or her job needs, and logs every journal entry posted through those screens. The auditor finds that the Windows server the application runs on still has the vendor's default administrator password and that audit logging at the operating system level is turned off. Why does the server finding matter to the integrity of the general ledger?
+Polar Inc.'s general ledger application requires 14-character passwords, limits each user's screens by job, and logs every journal entry posted. The Windows server it runs on still has the vendor's default administrator password, and operating system audit logging is off. Why does the server finding matter to the integrity of the general ledger?
 
 - The operating system performs the application's posting calculations
   > The application, not the operating system, posts journal entries and computes balances. The operating system manages the hardware and the files the application uses.
@@ -56,7 +56,7 @@ Virtualization saves hardware and makes new servers quick to create, but it conc
 
 <MultipleChoice id="MCQ-ISC-00002">
 
-Bear Co. moves its database server, which holds the general ledger, and its public web server from two physical machines onto one physical host in its own data center. Each now runs as a virtual machine under a hypervisor, and Bear's IT staff run the host, the hypervisor, and both virtual machines. Which statement about the new arrangement is correct?
+Bear Co. moves its general ledger database server and its public web server onto one physical host in its data center. Each is now a virtual machine, and Bear's IT staff run the host, the hypervisor, and both virtual machines. Which of the following statements is correct?
 
 - The virtual servers no longer need operating system patches of their own
   > Each virtual machine runs its own operating system, which must still be patched and hardened like a physical server's.
@@ -81,7 +81,7 @@ The control trade-off follows from the design. All the containers on a host shar
 
 <MultipleChoice id="MCQ-ISC-00003">
 
-Grizzly Inc. is deciding whether to run 30 small internal applications as virtual machines or as containers on one physical host. Its IT director favors containers because they start faster and use less memory. Which control consideration applies to the container approach rather than to virtual machines?
+Grizzly Inc. is deciding whether to run 30 small internal applications as virtual machines or as containers on one physical host. Its IT director favors containers because they start faster and use less memory. Which of the following control considerations applies to the container approach rather than to virtual machines?
 
 - Each application would run its own operating system, patched separately
   > That describes virtual machines. Containers share the host's operating system instead of each running a copy of their own.
@@ -110,7 +110,7 @@ You will not be asked to configure any of these, but you should know what each o
 
 <MultipleChoice id="MCQ-ISC-00004">
 
-Bear Co.'s customer ordering portal runs on a single web server, which slows to a crawl every holiday season. Bear adds two identical web servers and wants incoming customer requests shared among all three, so that no one server is overwhelmed. Which network component should Bear add?
+Bear Co.'s customer ordering portal runs on a single web server, which slows to a crawl every holiday season. Bear adds two identical web servers and wants incoming customer requests shared among all three, so that no one server is overwhelmed. Which of the following network components should Bear add?
 
 - Firewall
   > A firewall allows or blocks traffic according to predefined rules. It decides whether a request may pass, not which server should handle it.
@@ -131,7 +131,7 @@ Each piece of network infrastructure has one main job: routers move traffic betw
 
 <MultipleChoice id="MCQ-ISC-00005">
 
-A Kodiak Corp. sales manager's laptop, which holds spreadsheets of customer names and credit limits, is stolen from her car. Kodiak is reviewing which control would best keep a thief from reading the files on a stolen laptop, whether or not the thief ever connects it to a network. Which control should Kodiak rely on most?
+A Kodiak Corp. sales manager's laptop, which holds spreadsheets of customer names and credit limits, is stolen from her car. Kodiak is reviewing which control would best keep a thief from reading the files on a stolen laptop, whether or not the thief ever connects it to a network. Which of the following controls should Kodiak rely on most?
 
 - [o] Encrypting the laptop's entire drive
   > Full-disk encryption leaves the files unreadable without the key, even if the thief keeps the laptop offline or removes the drive and reads it on another computer.
@@ -200,7 +200,7 @@ For a CPA, the key consequence is that some controls move from the organization 
 
 <MultipleChoice id="MCQ-ISC-00007">
 
-Polar Inc.'s online ordering system runs on a public cloud. Polar's IT staff set it up through the provider's web portal without contacting anyone at the provider. During the holiday season, the provider's platform adds virtual servers automatically as order traffic rises and removes them when traffic falls in January, and Polar's monthly invoice charges only for the server hours it actually used. Which NIST essential characteristics do the automatic adding and removing of servers and the billing for hours used show, respectively?
+Polar Inc.'s staff set up an ordering system through a public cloud provider's web portal. The provider automatically adds servers as holiday traffic rises, removes them in January, and bills only for the server hours used. Which NIST essential characteristics do the adding and removing of servers and the billing show, respectively?
 
 - On-demand self-service; measured service
   > On-demand self-service describes Polar's staff setting up the system through the portal without the provider's help. Capacity that grows and shrinks with demand is rapid elasticity.
@@ -233,7 +233,7 @@ Scenario questions often ask which model is being used. Ask **who manages what**
 
 <MultipleChoice id="MCQ-ISC-00008">
 
-Kodiak Corp. is building a custom inventory application on a cloud provider's development platform. The provider supplies the servers, storage, operating systems, database software, and development tools. Kodiak's developers write and deploy the application's code and load Kodiak's inventory data into it, and Kodiak's customers will check stock levels through the application from their phones. Under this service model, which of the following is Kodiak's responsibility?
+Kodiak Corp.'s developers are building a custom inventory application, and loading Kodiak's data into it, on a cloud provider's development platform. The provider supplies the servers, storage, operating systems, database software, and development tools. Under this service model, which of the following is Kodiak's responsibility?
 
 - [o] Managing the application's code and the data it holds
   > Kodiak is using platform as a service (PaaS), where the customer manages the applications it builds and its data.
@@ -244,7 +244,7 @@ Kodiak Corp. is building a custom inventory application on a cloud provider's de
 - Securing the data centers that house the servers
   > Physical security of the data centers belongs to the provider under every cloud service model.
 
-Ask who manages what. Kodiak builds its own application on a ready-made platform that includes the operating systems, database software, and development tools, so the model is PaaS. The provider runs everything up to and including the platform; Kodiak manages the application it builds and its data. Under IaaS, Kodiak would also manage the operating systems and middleware, and under SaaS, the provider would run the application as well. The customers' phone access is a feature of the service, not a factor in who manages what.
+Ask who manages what. Kodiak builds its own application on a ready-made platform that includes the operating systems, database software, and development tools, so the model is PaaS. The provider runs everything up to and including the platform; Kodiak manages the application it builds and its data. Under IaaS, Kodiak would also manage the operating systems and middleware, and under SaaS, the provider would run the application as well.
 
 </MultipleChoice>
 
@@ -260,7 +260,7 @@ Choosing a model shifts operating work, not accountability. Every model leaves t
 
 <MultipleChoice id="MCQ-ISC-00009">
 
-Grizzly Inc. must move its inventory system out of its own data center and does not want to buy or maintain hardware. The system runs on a commercial database product that Grizzly already licenses. A major customer's contract requires Grizzly to apply a specific hardened configuration to the operating system of every server that processes the customer's orders. Which service model best fits Grizzly's needs?
+Grizzly Inc. wants to move its inventory system out of its data center and stop maintaining hardware. The system runs on a commercial database that Grizzly licenses, and a customer's contract requires a specific hardened configuration of each server's operating system. Which service model best fits Grizzly's needs?
 
 - SaaS, because the provider would then run every layer of the system
   > Under SaaS the provider runs its own application and everything beneath it, so Grizzly could neither install its database nor configure the operating system.
@@ -290,7 +290,7 @@ The **deployment model** describes who shares the cloud environment:
 
 <MultipleChoice id="MCQ-ISC-00010">
 
-Grizzly County and three neighboring counties must all protect their criminal justice records under the same state security policy. Together they contract with a provider to run a cloud environment that only local governments subject to that policy may use, and they share its cost. None of the counties moves any of its other systems to the cloud. Which deployment model is this?
+Grizzly County and three neighboring counties contract with a provider to run a cloud environment that only local governments subject to the same state security policy may use. The counties move none of their other systems to the cloud. Which of the following deployment models is this?
 
 - Public cloud
   > A public cloud is shared by many unrelated customers. This environment is open only to governments subject to one security policy.
@@ -334,7 +334,7 @@ Hybrid and multi-cloud answer different questions. Hybrid describes a mix of dep
 
 <MultipleChoice id="MCQ-ISC-00012">
 
-Polar Inc. moves from one public cloud provider to two, putting its ERP system on the first and its data warehouse on the second, to use each provider's strongest services. Which effect on Polar's oversight of its cloud environment should management expect?
+Polar Inc. moves from one public cloud provider to two, putting its ERP system on the first and its data warehouse on the second, to use each provider's strongest services. Which of the following effects on Polar's oversight of its cloud environment should management expect?
 
 - Polar can rely on the first provider's SOC report to cover both providers
   > A SOC report covers only the provider whose system it describes. The second provider needs its own report.
@@ -383,7 +383,7 @@ Ask who manages what. Grizzly rents only infrastructure (virtual servers, storag
 
 <MultipleChoice id="MCQ-ISC-00014">
 
-Panda Industries stores customer files in cloud storage that it rents from a provider as part of an infrastructure as a service arrangement. A Panda administrator changed the storage's sharing setting from private to public while testing a new report, and outsiders downloaded the files before anyone noticed. The provider's data centers, hardware, and virtualization layer were never breached, and its latest SOC 2® report has no exceptions. Under the shared responsibility model, who was responsible for preventing this exposure?
+A Panda Industries administrator changed cloud storage rented under infrastructure as a service from private to public, and outsiders downloaded customer files. The provider's data centers, hardware, and virtualization layer were never breached, and its SOC 2® report has no exceptions. Under the shared responsibility model, who was responsible for preventing this exposure?
 
 - The provider, because it runs the storage hardware
   > The provider is responsible for security of the cloud: facilities, hardware, and the virtualization layer. None of those failed. The setting that exposed the files was Panda's.
@@ -410,7 +410,7 @@ The second is **timing**. A Type 2 report covers a stated period, often 12 month
 
 <MultipleChoice id="MCQ-ISC-00015">
 
-Kingfisher Industries uses a SaaS general ledger application. The SaaS provider's SOC 1® Type 2 report, which carries an unmodified opinion, covers the application and the provider's own controls. It uses the carve-out method for the IaaS provider that hosts the application and lists the complementary subservice organization controls it assumes that IaaS provider performs. What else does Kingfisher need for assurance over the controls at the data center and hardware layers?
+Kingfisher Industries uses a SaaS general ledger application. The SaaS provider's SOC 1® Type 2 report carries an unmodified opinion and uses the carve-out method for the IaaS provider that hosts the application. What else does Kingfisher need for assurance over the controls at the data center and hardware layers?
 
 - Nothing further, because the SaaS report's opinion is unmodified
   > Under the carve-out method, the opinion does not extend to the IaaS provider's controls, so an unmodified opinion says nothing about them.
@@ -427,7 +427,7 @@ A SOC report that uses the carve-out method describes and tests only the service
 
 <MultipleChoice id="MCQ-ISC-00016">
 
-Panda Industries' fiscal year ends December 31, Year 2. Its cloud provider's SOC 2® Type 2 report covers July 1, Year 1, through June 30, Year 2, and reports no exceptions. Panda's controller wants evidence about the provider's controls for the rest of Year 2. Which item should Panda request from the provider?
+Panda Industries' fiscal year ends December 31, Year 2. Its cloud provider's SOC 2® Type 2 report covers July 1, Year 1, through June 30, Year 2, and reports no exceptions. Panda's controller wants evidence about the provider's controls for the rest of Year 2. Which of the following items should Panda request from the provider?
 
 - A Type 1 report on the provider's controls as of June 30, Year 2
   > A Type 1 report addresses design at a single date, and that date is already covered by the Type 2 report. It says nothing about July through December.
@@ -505,7 +505,7 @@ COSO's *Enterprise Risk Management for Cloud Computing* applies the ERM framewor
 
 <MultipleChoice id="MCQ-ISC-00019">
 
-Bear Co. built its order system on its cloud provider's proprietary database and messaging services. The provider has announced a 40% price increase at the next renewal. Bear's IT director estimates that moving to another provider would take 18 months, because the system would have to be rewritten for another provider's services. Bear's data is stored in the provider's U.S. data centers, and the provider's latest SOC 2® report has no exceptions. Which cloud governance question does this situation most directly raise?
+Bear Co.'s order system uses its cloud provider's proprietary database and messaging services, and Bear's IT director estimates that rewriting it for another provider would take 18 months. The provider, which has U.S. data centers and a SOC 2® report with no exceptions, has announced a 40% price increase. Which cloud governance question does this most directly raise?
 
 - Data location and compliance with laws such as the GDPR
   > Data location matters when a law restricts where data may be stored or processed. Nothing in the facts suggests the U.S. data centers break any such rule.
@@ -593,7 +593,7 @@ End-user devices are a frequent entry point for attacks and exit point for data,
 
 <MultipleChoice id="MCQ-ISC-00022">
 
-Kodiak Corp.'s cloud provider runs the virtual servers of thousands of customers on the same physical machines in its data centers and moves capacity among customers as their demand changes. Kodiak does not know, and cannot choose, which physical machine runs its servers on a given day. Kodiak's staff set up new servers through the provider's portal whenever they need them. Which NIST essential characteristic does the sharing of physical machines among customers illustrate?
+Kodiak Corp.'s cloud provider runs thousands of customers' virtual servers on the same physical machines and moves capacity among them as demand changes. Kodiak's staff set up servers through a portal and do not know which machine runs them. Which NIST essential characteristic does the sharing of machines illustrate?
 
 - On-demand self-service
   > On-demand self-service describes Kodiak's staff setting up servers through the portal without the provider's help, a fact the question does not ask about.
@@ -610,7 +610,7 @@ NIST's five essential characteristics are on-demand self-service, broad network 
 
 <MultipleChoice id="MCQ-ISC-00023">
 
-Grizzly Inc. has run its payroll application on virtual servers rented from a cloud provider under infrastructure as a service, installing and maintaining the operating system and the application itself. It now plans to switch to a SaaS payroll product from another provider. Which responsibility will move from Grizzly to the provider?
+Grizzly Inc. has run its payroll application on virtual servers rented from a cloud provider under infrastructure as a service, installing and maintaining the operating system and the application itself. It now plans to switch to a SaaS payroll product from another provider. Which of the following responsibilities will move from Grizzly to the provider?
 
 - Physical security of the data centers that house the servers
   > The provider already secures its data centers under IaaS. That duty does not move, because it was never Grizzly's in the cloud.
@@ -627,7 +627,7 @@ The service models differ in how far up the stack the provider's responsibility 
 
 <MultipleChoice id="MCQ-ISC-00024">
 
-Bear Co. contracts with a hosting company to run a cloud environment in the hosting company's data center. The environment's servers and storage are dedicated to Bear and used by no other customer, and Bear's staff create and remove virtual servers in it through a self-service portal. All of Bear's systems run in this environment. Which deployment model is Bear using?
+A hosting company runs a cloud environment for Bear Co. in the hosting company's data center. Its servers and storage are dedicated to Bear, and all of Bear's systems run in it. Which of the following deployment models is Bear using?
 
 - [o] Private cloud
   > A private cloud is dedicated to one organization, whether it sits on the organization's premises or is hosted by a third party.
@@ -661,7 +661,7 @@ A cloud provider's responsibilities include handling customer data only where an
 
 <MultipleChoice id="MCQ-ISC-00026">
 
-Panda Industries' risk team estimates how likely an outage at its cloud provider is and what it would cost, concludes that the risk exceeds Panda's risk appetite, and responds by running its order system in a second region of the provider's network. COSO's *Enterprise Risk Management for Cloud Computing* organizes cloud governance by the five components of the ERM framework. Under which component does this work fall?
+Panda Industries' risk team estimates the likelihood and cost of an outage at its cloud provider, finds that the risk exceeds Panda's risk appetite, and responds by running the order system in a second region. Under which ERM component does COSO's *Enterprise Risk Management for Cloud Computing* place this work?
 
 - Governance and culture
   > This component covers board oversight of cloud use and the culture behind it, not the assessment of and response to a particular risk.

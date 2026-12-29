@@ -14,7 +14,7 @@ These questions test [Data Extraction Methods and Techniques](/textbook/isc/data
 
 <MultipleChoice id="MCQ-ISC-00875">
 
-Panda Industries' IT staff extract all Year 2 sales invoices for the company's auditor, who did not see the extraction run. The auditor compares three figures for the extract with the same figures produced independently from the billing system. The record count, 18,240, and the total invoice amount, \$46,815,000, agree. A hash total of the invoice numbers differs by 27. Which conclusion should the auditor draw?
+An auditor compares an extract of Panda Industries' Year 2 sales invoices with independent figures from the billing system. The record count and the total invoice amount agree, but a hash total of the invoice numbers differs by 27. Which of the following conclusions should the auditor draw?
 
 - The extract is reliable, since count and amount agree
   > A hash total means nothing as a number, but a difference in it still shows that the extract's invoices are not exactly the source's. Agreement of the other two totals does not settle that.
@@ -31,7 +31,7 @@ Before relying on extracted data, the auditor compares its record count and cont
 
 <MultipleChoice id="MCQ-ISC-00876">
 
-Grizzly Inc.'s nightly ETL job loads sales from its ERP system into its data warehouse. Last night the extract step pulled 250,000 rows, which agrees with the ERP system's own count. The transform step removed 1,800 duplicate rows and sent 700 rows with invalid product codes to an error file for correction. The load step reports 246,900 rows written to the warehouse, with a total sales amount of \$31,240,000. How many rows are unaccounted for?
+Grizzly Inc.'s nightly ETL job extracted 250,000 sales rows from its ERP system, which agrees with that system's own count. The transform step removed 1,800 duplicate rows and sent 700 with invalid product codes to an error file. The load step wrote 246,900 rows, with sales of \$31,240,000, to the data warehouse. How many rows are unaccounted for?
 
 - [o] 600 rows
   > Of the 250,000 rows extracted, 250,000 - 1,800 - 700 = 247,500 should have reached the warehouse. Only 246,900 did, so 600 rows are missing with no explanation.
@@ -52,7 +52,7 @@ These questions test [ETL and ELT](/textbook/isc/data-management#etl-and-elt).
 
 <MultipleChoice id="MCQ-ISC-00877">
 
-Kodiak Corp. loads its traditional data warehouse each night by ETL: data is extracted from the ERP system, transformed in a staging area, and only the transformed data is loaded. The transform step has always dropped the ERP system's sales channel field. The controller now wants three years of revenue by sales channel, and the ERP system still holds three years of detail. What must Kodiak do to produce the analysis?
+The transform step of Kodiak Corp.'s nightly ETL process has always dropped the sales channel field before loading the data warehouse. The ERP system still holds three years of detail. Which of the following must Kodiak do to analyze three years of revenue by sales channel?
 
 - Rerun a revised transformation on the raw data in the warehouse
   > That is how ELT works. Under ETL, the warehouse holds only transformed data, so it has no raw data to transform again.
@@ -61,7 +61,7 @@ Kodiak Corp. loads its traditional data warehouse each night by ETL: data is ext
 - Group the warehouse's existing revenue rows by sales channel
   > The transform step dropped the field before loading, so the warehouse's rows have no sales channel to group by.
 - Add sales channel to the nightly load from tomorrow onward
-  > This captures the field only for data loaded from now on. The three years the controller wants would still lack it.
+  > This captures the field only for data loaded from now on. The three years Kodiak wants to analyze would still lack it.
 
 ETL transforms data in a staging area before loading, so the target holds only transformed data. ELT loads raw data into the target and transforms it there, so the raw data stays available. That difference decides what happens when a transformation changes. Kodiak's warehouse never received the sales channel field, because the transform step dropped it, and it holds no raw data to transform again. Kodiak must revise the transform step to keep the field and extract the three years again from the ERP system, then agree the reloaded data's record counts and control totals to the source. Under ELT, the analysts could have rerun a new transformation on the raw data already in the warehouse.
 
@@ -73,7 +73,7 @@ These questions test [Data Storage Types](/textbook/isc/data-management#data-sto
 
 <MultipleChoice id="MCQ-ISC-00878">
 
-Grizzly Inc. wants a single repository that combines ten years of data from its ERP, CRM, and payroll systems. The data is to be cleaned and made consistent before it is loaded, so that the finance, sales, and HR departments all report the same figures for revenue, headcount, and margin. The CRM system also produces web chat transcripts, which Grizzly does not plan to analyze. Which storage type fits this need?
+Grizzly Inc. wants a single repository of ten years of data from its ERP, CRM, and payroll systems, cleaned and made consistent before loading so that the finance, sales, and HR departments all report the same figures. Which of the following storage types fits this need?
 
 - A data lake
   > A lake holds raw data in its native format and applies structure only when the data is read. Grizzly wants its data cleaned and made consistent before loading.
@@ -84,7 +84,7 @@ Grizzly Inc. wants a single repository that combines ten years of data from its 
 - [o] A data warehouse
   > A warehouse is a central repository of structured, integrated data from many sources, cleaned before loading and organized for enterprise-wide reporting on historical data.
 
-Organizations choose storage by what they need to do with the data. A data warehouse is a central repository of structured, integrated data from many sources, with structure applied before the data is loaded, organized for enterprise-wide reporting on historical data, which is exactly Grizzly's need. A data lake stores raw data in its native format and applies structure only when the data is read, which suits exploration rather than consistent reporting. A data mart is a subset of a warehouse for one function, so it serves one department and is loaded from the warehouse rather than replacing it. An operational database records the business's current transactions. The chat transcripts Grizzly does not plan to analyze do not change the answer.
+Organizations choose storage by what they need to do with the data. A data warehouse is a central repository of structured, integrated data from many sources, with structure applied before the data is loaded, organized for enterprise-wide reporting on historical data, which is exactly Grizzly's need. A data lake stores raw data in its native format and applies structure only when the data is read, which suits exploration rather than consistent reporting. A data mart is a subset of a warehouse for one function, so it serves one department and is loaded from the warehouse rather than replacing it. An operational database records the business's current transactions.
 
 </MultipleChoice>
 
@@ -115,7 +115,7 @@ These questions test [Database Schemas](/textbook/isc/data-management#database-s
 
 <MultipleChoice id="MCQ-ISC-00880">
 
-Polar Inc. is choosing between a star schema and a snowflake schema for its sales data warehouse. The product dimension will hold 4,000 products in 25 categories, and the sales fact table about 30 million sales lines. The Camping category, which has 160 products, is to be renamed Outdoor. How many rows must be changed to rename the category in the star schema and in the snowflake schema, respectively?
+Polar Inc.'s sales data warehouse will have a product dimension of 4,000 products in 25 categories. The Camping category, which has 160 products, is to be renamed Outdoor. How many rows must be changed in a star schema and in a snowflake schema, respectively?
 
 - 1; 1
   > This treats the star schema as if it kept categories in a table of their own. A star schema's product dimension is one table that repeats the category name on every product row.
@@ -136,7 +136,7 @@ These questions test [The Grain of a Fact Table](/textbook/isc/data-management#t
 
 <MultipleChoice id="MCQ-ISC-00881">
 
-Kodiak Corp.'s controller asks for Year 2 sales by customer for each week, to study how quickly customers reorder. Kodiak's data warehouse and data marts hold sales fact tables at four different grains, each joined to the date, product, customer, and store dimensions through whichever of those keys its rows carry. Which fact table can answer the question?
+Kodiak Corp.'s controller asks for Year 2 sales by customer for each week, to study how quickly customers reorder. Kodiak's data warehouse and data marts hold sales fact tables at four different grains, each joined to the date, product, customer, and store dimensions through whichever of those keys its rows carry. Which of the following fact tables can answer the question?
 
 - One row per store per day
   > Daily store totals can be summed to weeks, but customers were summed away before loading, and the rows carry no customer key.
@@ -178,7 +178,7 @@ These questions test [Archives, Backups, and Legal Holds](/textbook/isc/data-man
 
 <MultipleChoice id="MCQ-ISC-00883">
 
-Bear Co.'s retention schedule calls for purchasing records to be destroyed seven years after the contract they relate to ends. Bear's contract with Polar Inc. ended on December 31, Year 1. In Year 3, Polar sued Bear over the contract, and Bear's general counsel placed the contract's records on legal hold. The suit was settled in Year 5, and the general counsel released the hold. No other litigation involving the contract is pending or anticipated. When should Bear destroy the records?
+Bear Co.'s retention schedule destroys contract records seven years after the contract ends. Its contract with Polar Inc. ended on December 31, Year 1. Polar's lawsuit kept the records on legal hold from Year 3 until it was settled in Year 5, and no other litigation is pending or anticipated. When should Bear destroy the records?
 
 - In Year 5, as soon as the hold is released
   > Releasing a hold does not call for destruction. It ends the suspension, and the records go back to the normal schedule, which keeps them to the end of Year 8.
@@ -199,7 +199,7 @@ These questions test [Relational Database Structure](/textbook/isc/data-manageme
 
 <MultipleChoice id="MCQ-ISC-00884">
 
-An auditor examining Polar Inc.'s payroll database profiles the Employees table. EmployeeID, the primary key, is unique and never NULL, and every DeptID matches a row in the Departments table. The data dictionary says that PayType may hold only 'H' for hourly or 'S' for salaried and that HourlyRate must be greater than zero, but 23 rows hold a PayType of 'X' or 'Z', and 4 rows show a negative HourlyRate. Which data integrity rule is the database not applying?
+In Polar Inc.'s Employees table, EmployeeID, the primary key, is unique and never NULL, and every DeptID matches a row in the Departments table. The data dictionary allows only 'H' or 'S' in PayType and positive amounts in HourlyRate, but 23 rows hold 'X' or 'Z' and 4 a negative rate. Which data integrity rule is not being applied?
 
 - Entity integrity
   > Entity integrity requires a primary key that is unique and never NULL. EmployeeID meets both tests.
@@ -220,7 +220,7 @@ These questions test [Structured Query Language (SQL)](/textbook/isc/data-manage
 
 <MultipleChoice id="MCQ-ISC-00885">
 
-Grizzly Inc.'s auditor wants a list of the open invoices at December 31, Year 2, with each customer's name. The Invoices table holds 420 open invoices totaling \$3,150,000. Six of them, totaling \$48,000, carry a CustomerID that has no row in the Customers table, and 35 customers in the Customers table have no open invoices. The auditor's query selects the open invoices and joins them to the Customers table with an `INNER JOIN` on CustomerID. How many rows will the query return?
+Grizzly Inc.'s Invoices table holds 420 open invoices totaling \$3,150,000. Six of them, totaling \$48,000, carry a CustomerID with no row in the Customers table, and 35 customers in that table have no open invoices. How many rows will an `INNER JOIN` of the open invoices to the Customers table on CustomerID return?
 
 - [o] 414 rows
   > An inner join keeps only rows with a match in both tables. The six invoices whose customer is missing drop out without warning, leaving 420 - 6 = 414.
@@ -241,7 +241,7 @@ These questions test [Data Integration](/textbook/isc/data-management#data-integ
 
 <MultipleChoice id="MCQ-ISC-00886">
 
-Panda Industries' controller wants one dashboard showing current inventory from its three regional inventory systems. IT proposes to leave the data in each system, with no copy in a central repository, and to use a software layer that reads all three systems each time the dashboard is opened and presents their data as one combined view. Which integration method has IT proposed?
+To show current inventory from three regional systems in one dashboard, Panda Industries' IT staff propose a software layer that reads all three systems each time the dashboard is opened and copies no data to a central repository. Which of the following integration methods is this?
 
 - ETL into a central repository
   > ETL copies the data into a central repository, such as a data warehouse. IT's proposal leaves the data where it is.
@@ -262,7 +262,7 @@ These questions test [Data Quality Dimensions](/textbook/isc/data-management#dat
 
 <MultipleChoice id="MCQ-ISC-00887">
 
-Bear Co.'s buyers decide each morning which items to reorder, using an on-hand inventory report from Bear's inventory system. The system's quantities are updated once a week, from a count taken each Monday, and test counts show they are correct as of each Monday. Every item and location appears in the report, and each quantity is a whole number of the item's unit. By Thursday, the report regularly shows stock that has already been shipped, and stockouts follow. Which data quality dimension has failed, and what should Bear do, respectively?
+Bear Co.'s buyers reorder each morning from an inventory report updated weekly from a Monday count, which test counts show is correct. Every item and location appears, in whole units, but by Thursday the report shows stock that has already shipped. Which data quality dimension has failed, and what should Bear do, respectively?
 
 - Accuracy; recount stock more carefully each Monday
   > Test counts show the quantities are correct as of each Monday, so the Monday count is not the problem. The data goes stale during the week.
@@ -283,7 +283,7 @@ These questions test [Business Process Models](/textbook/isc/data-management#bus
 
 <MultipleChoice id="MCQ-ISC-00888">
 
-Polar Inc.'s BPMN diagram of purchasing has lanes for the requesting departments, purchasing, receiving, accounts payable, and the controller. The accounts payable clerk's lane holds two activities: "Add new vendors to the vendor master file" and "Record vendor invoices and schedule payments." The controller's lane holds "Approve the weekly payment run." Invoices are paid on time, and no step is keyed twice. Which improvement best addresses the risk the diagram shows?
+In Polar Inc.'s BPMN diagram of purchasing, the accounts payable clerk's lane holds "Add new vendors to the vendor master file" and "Record vendor invoices and schedule payments." The controller's holds "Approve the weekly payment run." Invoices are paid on time, and no step is keyed twice. Which improvement best addresses the risk shown?
 
 - [o] Move vendor setup out of the clerk's lane
   > A clerk who can add a vendor and record its invoices could set up a fictitious vendor and bill Polar through it. Giving vendor setup to another role separates the duties.

@@ -60,7 +60,7 @@ These questions test [Data Types](/textbook/isc/data-management/relational-datab
 
 <MultipleChoice id="MCQ-ISC-00890">
 
-Grizzly Inc.'s Invoices table declares DueDate with the `DATE` data type. No other constraint applies to the field, and the program that enters invoices performs no checks of its own. Which due date would the database refuse?
+Grizzly Inc.'s Invoices table declares DueDate with the `DATE` data type. No other constraint applies to the field, and the program that enters invoices performs no checks of its own. Which of the following due dates would the database refuse?
 
 - A due date that falls on a Sunday
   > Every Sunday is a valid date, so the type accepts it. Whether a due date may fall on a weekend is a business rule that a data type cannot express.
@@ -123,7 +123,7 @@ These questions test [Primary and Candidate Keys](/textbook/isc/data-management/
 
 <MultipleChoice id="MCQ-ISC-00893">
 
-Bear Co.'s Products table has three fields: ProductID, a number the system assigns, declared as the primary key; ProductName, which every product has and which Bear's policy requires to differ from every other product's; and ListPrice. In the table's current rows, no two products have the same list price. Which of the following is a candidate key other than ProductID?
+Bear Co.'s Products table has a system-assigned primary key, ProductID; a ProductName, which every product has and which Bear's policy requires to differ from every other product's; and a ListPrice, which no two products currently share. Which of the following is a candidate key other than ProductID?
 
 - ListPrice, since no current products share a price
   > Being unique in today's rows does not make a field a key. Nothing stops Bear from pricing two products the same, so ListPrice cannot identify each product.
@@ -144,7 +144,7 @@ These questions test [Composite Keys](/textbook/isc/data-management/relational-d
 
 <MultipleChoice id="MCQ-ISC-00894">
 
-Kodiak Corp.'s TimeCharges table has the fields EmployeeID, ProjectID, WorkDate, and Hours. An employee may charge several projects on the same day and the same project on many days, but Kodiak's rule allows only one row for each employee on each project on each day. Which primary key enforces the rule?
+Kodiak Corp.'s TimeCharges table has the fields EmployeeID, ProjectID, WorkDate, and Hours. An employee may charge several projects on the same day and the same project on many days, but Kodiak's rule allows only one row for each employee on each project on each day. Which of the following primary keys enforces the rule?
 
 - EmployeeID and WorkDate
   > This allows one row per employee per day, so a second project charged on the same day would be refused, though the rule allows it.
@@ -165,7 +165,7 @@ These questions test [Natural and Surrogate Keys](/textbook/isc/data-management/
 
 <MultipleChoice id="MCQ-ISC-00895">
 
-Grizzly Inc.'s Vendors table uses VendorID, a number the system assigns, as its primary key. It also stores each vendor's name, address, and taxpayer identification number (TIN), with no other key constraint. An auditor wants to know whether any vendor has been set up more than once. Which test is most likely to find duplicate vendors?
+Grizzly Inc.'s Vendors table uses VendorID, a number the system assigns, as its primary key. It also stores each vendor's name, address, and taxpayer identification number (TIN), with no other key constraint. An auditor wants to know whether any vendor has been set up more than once. Which of the following tests is most likely to find duplicate vendors?
 
 - [o] Listing each TIN that appears on more than one vendor record
   > The TIN is a natural key that identifies the vendor itself, so two records that share one describe the same vendor set up twice.
@@ -186,7 +186,7 @@ These questions test [Gaps in System-Assigned Numbers](/textbook/isc/data-manage
 
 <MultipleChoice id="MCQ-ISC-00896">
 
-Panda Industries' policy requires every invoice number to be accounted for, and its auditors test the invoice sequence for completeness. Panda is deciding how its new billing system will number invoices and handle voided ones. Which design best applies the policy?
+Panda Industries' policy requires every invoice number to be accounted for, and its auditors test the invoice sequence for completeness. Panda is deciding how its new billing system will number invoices and handle voided ones. Which of the following designs best applies the policy?
 
 - An identity column assigns numbers; voided invoices stay, marked Void
   > Voids are handled properly, but in most databases an identity column uses up a number on any insert that fails or is rolled back, leaving gaps with nothing behind them.
@@ -207,7 +207,7 @@ These questions test [Relationships and Cardinality](/textbook/isc/data-manageme
 
 <MultipleChoice id="MCQ-ISC-00897">
 
-Bear Co.'s sales database has Customers, Invoices, Products, and InvoiceLines tables, and InvoiceLines has one row for each product on each invoice. Bear now wants to record the discount percentage it grants, which can differ from product to product within one invoice and for the same product from one invoice to the next. Which table should hold the discount?
+Bear Co.'s sales database has Customers, Invoices, Products, and InvoiceLines tables, and InvoiceLines has one row for each product on each invoice. Bear now wants to record the discount percentage it grants, which can differ from product to product within one invoice and for the same product from one invoice to the next. Which of the following tables should hold the discount?
 
 - [o] InvoiceLines, beside the quantity and price
   > Each row is one product on one invoice, so a discount that depends on both has exactly one place to go, beside the other facts about the pairing.
@@ -260,7 +260,7 @@ These questions test [Entity Integrity](/textbook/isc/data-management/relational
 
 <MultipleChoice id="MCQ-ISC-00899">
 
-Kodiak Corp.'s Invoices table is meant to use InvoiceID as its primary key, but the key was never declared. An auditor's queries of the table return four findings. Which finding is an entity integrity violation?
+Kodiak Corp.'s Invoices table is meant to use InvoiceID as its primary key, but the key was never declared. An auditor's queries of the table return four findings. Which of the following findings is an entity integrity violation?
 
 - An invoice whose CustomerID matches no customer record
   > This is an orphan, which breaks referential integrity, the rule that every foreign key value match a record in the parent table.
@@ -281,7 +281,7 @@ These questions test [Referential Integrity](/textbook/isc/data-management/relat
 
 <MultipleChoice id="MCQ-ISC-00900">
 
-Bear Co. is moving its sales data into a new database with four tables: Customers; Products; Invoices, whose CustomerID refers to Customers; and InvoiceLines, whose InvoiceID and ProductID refer to Invoices and Products. Foreign key enforcement is on, and each table will be loaded in full before the next one starts. In which order can the tables be loaded without any row being refused?
+Bear Co.'s new database has four tables: Customers; Products; Invoices, whose CustomerID refers to Customers; and InvoiceLines, whose InvoiceID and ProductID refer to Invoices and Products. With foreign keys enforced, in which order can the tables be loaded in full, one after another, without any row being refused?
 
 - [o] Customers, Products, Invoices, InvoiceLines
   > Each parent is loaded before any child that refers to it: customers before invoices, and invoices and products before invoice lines.
@@ -302,7 +302,7 @@ These questions test [Links Between Databases](/textbook/isc/data-management/rel
 
 <MultipleChoice id="MCQ-ISC-00901">
 
-Grizzly Inc.'s credit department approves new customers, and removes former ones, in Grizzly's CRM system. Each night an interface copies the CRM's customer list into a Customers table in Grizzly's separate order system, and Orders.CustomerID is a foreign key to that copy. Each morning, a reconciliation confirms that the copy and the CRM hold the same number of customers. One morning, both hold 2,480. Which error could the reconciliation miss?
+Each night, an interface copies the credit department's list of approved customers from Grizzly Inc.'s CRM system to a Customers table in its order system, where Orders.CustomerID is a foreign key to the copy. A daily reconciliation compares the number of customers in each, and today both hold 2,480. Which of the following errors could it miss?
 
 - The interface failed and copied no customers at all
   > The copy would hold no customers against the CRM's 2,480, so the count comparison would catch the failure at once.
@@ -377,7 +377,7 @@ These questions test [Deactivating Instead of Deleting](/textbook/isc/data-manag
 
 <MultipleChoice id="MCQ-ISC-00904">
 
-Kodiak Corp. retires vendors it no longer uses by filling in each vendor's InactiveDate, leaving the vendor's row in the Vendors table. Payments.VendorID is a foreign key to Vendors, and foreign key enforcement is on. Kodiak wants the database itself to refuse any new payment to a deactivated vendor, whichever program or person enters it. Which design does this?
+Kodiak Corp. retires vendors it no longer uses by filling in each vendor's InactiveDate, leaving the vendor's row in the Vendors table. Payments.VendorID is a foreign key to Vendors, and foreign key enforcement is on. Kodiak wants the database itself to refuse any new payment to a deactivated vendor, whichever program or person enters it. Which of the following designs does this?
 
 - [o] A trigger that looks up the vendor's InactiveDate and rejects the row
   > A trigger runs automatically whenever a payment is inserted, so it can read the vendor's row in Vendors and refuse the payment, whatever program saves it.
@@ -398,7 +398,7 @@ These questions test [Domain Integrity](/textbook/isc/data-management/relational
 
 <MultipleChoice id="MCQ-ISC-00905">
 
-Polar Inc.'s data dictionary states four rules for its purchasing database. Which of them is a domain integrity rule?
+Polar Inc.'s data dictionary states four rules for its purchasing database. Which of the following is a domain integrity rule?
 
 - Every purchase order's PONumber, its primary key, is unique and not NULL
   > A primary key that is unique and never NULL in every record is entity integrity, applied with `PRIMARY KEY`.
@@ -419,7 +419,7 @@ These questions test [Default Values](/textbook/isc/data-management/relational-d
 
 <MultipleChoice id="MCQ-ISC-00906">
 
-An examiner comparing Panda Industries' schema with its data dictionary finds the four defaults below. In the JournalEntries table, Posted is Y once an entry has been approved and posted to the ledger, and N until then. Which default states a true business rule rather than filling in a fact that someone should supply?
+An examiner compares Panda Industries' schema with its data dictionary. In the JournalEntries table, Posted is Y once an entry has been approved and posted to the ledger, and N until then. Which of the following defaults states a true business rule rather than filling in a fact that someone should supply?
 
 - `UnitPrice DECIMAL(12, 2) NOT NULL DEFAULT 0` on invoice lines
   > The price charged is a fact about each sale. A line keyed without a price would bill the goods at zero, and the zero looks exactly like a price someone entered.
@@ -440,7 +440,7 @@ These questions test [Blank Is Not NULL](/textbook/isc/data-management/relationa
 
 <MultipleChoice id="MCQ-ISC-00907">
 
-Grizzly Inc.'s Vendors table declares TaxID as `VARCHAR(20)` with no constraint, and Grizzly's database stores an empty string as a value, as most databases do. An auditor wants every vendor with no TIN on file, whether its TaxID is NULL, empty, or all spaces. Which condition should complete the query `SELECT VendorID, VendorName FROM Vendors WHERE ...`?
+Grizzly Inc.'s Vendors table declares TaxID as `VARCHAR(20)` with no constraint, and Grizzly's database stores an empty string as a value, as most databases do. An auditor wants every vendor with no TIN on file, whether its TaxID is NULL, empty, or all spaces. Which of the following conditions should complete the query `SELECT VendorID, VendorName FROM Vendors WHERE ...`?
 
 - `TaxID IS NULL`
   > This finds only NULLs. An empty or all-space TaxID is a value, so those vendors pass the test though no TIN was entered.
@@ -461,7 +461,7 @@ These questions test [Lookup Tables](/textbook/isc/data-management/relational-da
 
 <MultipleChoice id="MCQ-ISC-00908">
 
-Kodiak Corp.'s JournalLines.AccountCode is declared `NOT NULL REFERENCES ChartOfAccounts (AccountCode)`, and foreign key enforcement is on. Only the controller's staff can add accounts to ChartOfAccounts. A clerk records a \$2,400 repair to a delivery van by posting it to account 1520, Vehicles, an asset account in the chart, rather than to Repairs Expense. What does the database do with the line?
+Kodiak Corp.'s JournalLines.AccountCode is declared `NOT NULL REFERENCES ChartOfAccounts (AccountCode)`, with foreign key enforcement on. A clerk posts a \$2,400 repair of a delivery van to account 1520, Vehicles, an asset account in the chart, rather than to Repairs Expense. What does the database do with the line?
 
 - [o] Accepts it, because account 1520 is in ChartOfAccounts
   > The foreign key tests only that the code is on the list of approved accounts. Whether it is the right account for the transaction is outside what the constraint can see.
@@ -530,7 +530,7 @@ Kodiak Corp.'s data dictionary says no two vendors may share a TIN. Its Vendors 
 CREATE UNIQUE INDEX ux_vendor_tin ON Vendors (TaxID);
 ```
 
-Kodiak's database treats NULLs in a unique index as most databases do. Which conclusion about the dictionary's rule is correct?
+Kodiak's database treats NULLs in a unique index as most databases do. Which of the following conclusions about the dictionary's rule is correct?
 
 - It is not applied, because TaxID has no `UNIQUE` constraint
   > A unique index refuses duplicates just as a `UNIQUE` constraint does. Databases usually enforce the constraint by building such an index.

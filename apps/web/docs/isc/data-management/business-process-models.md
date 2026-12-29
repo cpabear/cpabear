@@ -110,7 +110,7 @@ Each flowchart symbol has one meaning: a document has a wavy bottom, a manual in
 
 <MultipleChoice id="MCQ-ISC-00285">
 
-Kodiak Corp.'s receiving clerk counts each delivery by hand and then types the quantities into the receiving screen of the ERP system, which updates the purchase order. In a flowchart of the receiving process, which symbol should represent the clerk's typing of the quantities?
+Kodiak Corp.'s receiving clerk counts each delivery by hand and then types the quantities into the receiving screen of the ERP system, which updates the purchase order. In a flowchart of the receiving process, which of the following symbols should represent the clerk's typing of the quantities?
 
 - A rectangle, for a process performed by the computer
   > A rectangle is a step the computer performs, such as the ERP updating the purchase order. Typing is done by a person.
@@ -161,7 +161,7 @@ Every data flow starts or ends at a process, so data never moves directly betwee
 
 <MultipleChoice id="MCQ-ISC-00286">
 
-Grizzly Inc.'s context diagram for payroll shows one process, numbered 0, receiving time data from employees and sending paychecks to employees and a quarterly tax return to the IRS. Its level 0 diagram opens that process into four processes and two data stores, but no data flow to the IRS appears anywhere on it. Which rule does the level 0 diagram break?
+Grizzly Inc.'s context diagram for payroll shows a quarterly tax return going out to the IRS. Its level 0 diagram, with four processes and two data stores, shows no data flow to the IRS. Which of the following rules does the level 0 diagram break?
 
 - Every process must produce at least one data flow as output
   > A process with inputs and no output is a black hole. The facts show a flow missing from the diagram as a whole, not a particular process without output.
@@ -220,7 +220,7 @@ A logical DFD shows what a process does; a physical DFD shows how, and by whom, 
 
 <MultipleChoice id="MCQ-ISC-00289">
 
-Kodiak Corp. plans to replace its billing system. The project team wants a model of what billing must accomplish, free of the current clerks, paper forms, and software, so that the new design is not limited by today's way of working. Which model should the team start from?
+Kodiak Corp. plans to replace its billing system. The project team wants a model of what billing must accomplish, free of the current clerks, paper forms, and software, so that the new design is not limited by today's way of working. Which of the following models should the team start from?
 
 - A physical DFD of the current billing process
   > A physical DFD records today's people, forms, and programs, which is what the team wants to look past. It is the model to compare with a walkthrough.
@@ -328,7 +328,7 @@ The difference matters when reading a model. Activities after a parallel split r
 
 <MultipleChoice id="MCQ-ISC-00292">
 
-Panda Industries' BPMN diagram of vendor setup shows, after "Receive vendor request," a gateway marked O with three outgoing paths: "Foreign vendor" leads to "Review tax forms," "Bank account supplied" leads to "Call back to verify bank account," and "Expected annual spend over \$100,000" leads to "Obtain credit report." A second gateway marked O merges the paths before "Activate vendor." A domestic vendor supplies its bank account and expects annual spend of \$250,000. Which activities does Panda perform, and when can it activate the vendor?
+In Panda Industries' BPMN diagram, a gateway marked O has three outgoing paths: "Foreign vendor" to "Review tax forms," "Bank account supplied" to "Call back to verify bank account," and "Expected annual spend over \$100,000" to "Obtain credit report." A second gateway marked O merges them before "Activate vendor." For a domestic vendor that supplies its bank account and expects annual spend of \$250,000, which activities occur, and when is the vendor activated?
 
 - All three activities, activating after all three are done
   > This reads the O as a parallel gateway, which takes every path whatever its condition. The vendor is domestic, so the tax forms review is never started.
@@ -345,7 +345,7 @@ An inclusive gateway, marked O, takes every outgoing path whose condition is tru
 
 <MultipleChoice id="MCQ-ISC-00293">
 
-Grizzly Inc.'s BPMN diagram of order handling shows "Enter order" (1 hour), then a parallel gateway that splits into "Check credit" (5 hours) and "Check inventory" (2 hours), a second parallel gateway that merges the two paths, and then "Pick and release order" (3 hours). Each time is the average elapsed time of the activity. Grizzly receives about 400 orders a week. Ignoring any other waits, how long does one order take from the start of "Enter order" to the end of "Pick and release order"?
+In Grizzly Inc.'s BPMN diagram, "Enter order" (1 hour) leads to a parallel gateway that splits into "Check credit" (5 hours) and "Check inventory" (2 hours). A second parallel gateway merges the paths before "Pick and release order" (3 hours). Ignoring any other waits, how long does one order take?
 
 - 5 hours
   > This is only the longer of the two checks. The order also spends 1 hour being entered and 3 hours being picked and released.
@@ -356,7 +356,7 @@ Grizzly Inc.'s BPMN diagram of order handling shows "Enter order" (1 hour), then
 - 11 hours
   > This adds both checks as if they ran one after the other. A parallel gateway starts them at the same time.
 
-A parallel gateway starts every outgoing path at once, and the matching parallel merge waits until all of them arrive. So the time between the two gateways is that of the longest path, the 5-hour credit check, not the sum of both checks: 1 hour + 5 hours + 3 hours = 9 hours. Drawn in sequence, the same activities would take 11 hours, which is why running independent checks in parallel is a common way to shorten a process. The weekly order volume does not affect the time one order takes.
+A parallel gateway starts every outgoing path at once, and the matching parallel merge waits until all of them arrive. So the time between the two gateways is that of the longest path, the 5-hour credit check, not the sum of both checks: 1 hour + 5 hours + 3 hours = 9 hours. Drawn in sequence, the same activities would take 11 hours, which is why running independent checks in parallel is a common way to shorten a process.
 
 </MultipleChoice>
 
@@ -416,7 +416,7 @@ A data flow diagram shows what data each process reads and writes and where that
 
 <MultipleChoice id="MCQ-ISC-00296">
 
-Bear Co.'s auditor wants to see what happens to each copy of the three-part receiving report: who prepares it, which departments receive a copy, and where each copy is filed and in what order. Which model shows this best?
+Bear Co.'s auditor wants to see what happens to each copy of the three-part receiving report: who prepares it, which departments receive a copy, and where each copy is filed and in what order. Which of the following models shows this best?
 
 - A system flowchart of the receiving system
   > A system flowchart shows inputs, computer processing, files, and outputs. It follows data through the computer, not copies of a form between departments.
@@ -454,7 +454,7 @@ The checklist already raises two questions about the diagrams above. The flowcha
 
 <MultipleChoice id="MCQ-ISC-00297">
 
-Kodiak Corp.'s flowchart of its billing process shows the warehouse system recording each shipment and printing a packing slip. A billing clerk then keys the customer, items, and quantities from the packing slip into the ERP system to create the invoice, and a supervisor reviews a sample of the invoices each week for keying errors. Which change addresses the root cause of the keying errors?
+In Kodiak Corp.'s billing flowchart, a clerk keys packing slips printed by the warehouse system into the ERP system to create invoices, and a supervisor reviews a sample of the invoices for keying errors. Which of the following changes addresses the root cause of the errors?
 
 - Have the supervisor review every invoice instead of a sample
   > A full review would catch more errors, but it adds cost and leaves the cause in place: data that already exists electronically is still keyed by hand.
@@ -471,7 +471,7 @@ On a flowchart, manual re-keying shows as a manual input of data that already ex
 
 <MultipleChoice id="MCQ-ISC-00298">
 
-Grizzly Inc.'s flowchart of its weekly vendor payment run shows every approved invoice flowing to one treasury analyst, who builds the payment file and uploads it to the bank portal, where the treasurer approves the batch. No other person or path appears. When the analyst was out sick for a week, vendors were paid late and Grizzly lost early-payment discounts. Which improvement does the model point to?
+In Grizzly Inc.'s flowchart, every approved vendor invoice goes to one treasury analyst, who builds the payment file and uploads it to the bank portal for the treasurer's approval. When the analyst was out for a week, vendors were paid late and discounts were lost. Which improvement does the model point to?
 
 - Add an approval of each invoice before it reaches the analyst
   > The invoices are already approved, and the treasurer approves the batch. The problem is not a missing control but a path that depends on one person.
@@ -659,7 +659,7 @@ In BPMN, a pool is a participant and a lane is a role or system within it. Grizz
 
 <MultipleChoice id="MCQ-ISC-00306">
 
-Bear Co.'s auditor wants a one-page model that shows every flow of data between Bear's payroll process and the parties outside it (employees, Bear's bank, and the tax authorities), without any of the internal steps. Which model fits best?
+Bear Co.'s auditor wants a one-page model that shows every flow of data between Bear's payroll process and the parties outside it (employees, Bear's bank, and the tax authorities), without any of the internal steps. Which of the following models fits best?
 
 - [o] A context diagram of payroll
   > A context diagram shows the whole process as one process with every external entity around it, so it shows what crosses the boundary and nothing else.

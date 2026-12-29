@@ -230,7 +230,7 @@ WHERE i.Status = 'Open'
 GROUP BY c.CustomerName
 ```
 
-The result has four rows and leaves out Sun Bear Sporting. Which change produces the list the analyst wanted?
+The result has four rows and leaves out Sun Bear Sporting. Which of the following changes produces the list the analyst wanted?
 
 - Change `COUNT(i.InvoiceID)` to `COUNT(*)`
   > The count is computed after `WHERE` has already discarded Sun Bear Sporting's row, so changing it cannot bring the row back. (With the row restored, `COUNT(*)` would show Sun Bear with 1 instead of 0.)
@@ -1372,7 +1372,7 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 <MultipleChoice id="MCQ-ISC-00278">
 
-Bear Co. rebuilds its Invoices table with the `CREATE TABLE` statement shown in this chapter, which declares InvoiceID the primary key, makes CustomerID a foreign key to Customers, requires an amount greater than zero, and allows only the statuses Open, Paid, and Disputed. It loads the seven sample invoices that pass these rules, then tries to add four more, each with a date. Which new invoice does the database accept?
+Bear Co. rebuilds its Invoices table with the `CREATE TABLE` statement shown in this chapter, which declares InvoiceID the primary key, makes CustomerID a foreign key to Customers, requires an amount greater than zero, and allows only the statuses Open, Paid, and Disputed. It loads the seven sample invoices that pass these rules, then tries to add four more, each with a date. Which of the following new invoices does the database accept?
 
 - Invoice 5008 for Kodiak Partners, \$3,000, Disputed
   > Invoice 5008 already exists (Panda's January invoice), and the primary key requires each InvoiceID to be unique, so the row is refused under entity integrity.
@@ -1389,7 +1389,7 @@ The constraints enforce the three integrity rules in the database itself. `PRIMA
 
 <MultipleChoice id="MCQ-ISC-00279">
 
-Bear Co.'s internal auditors need to run the queries in this chapter against the Invoices table but must not be able to change any invoice. Which statement gives them that access?
+Bear Co.'s internal auditors need to run the queries in this chapter against the Invoices table but must not be able to change any invoice. Which of the following statements gives them that access?
 
 - `GRANT UPDATE ON Invoices TO internal_audit`
   > `UPDATE` is the right to change existing rows, the one right the auditors must not have, and on its own it does not let them read the table.
@@ -1432,7 +1432,7 @@ Start from the objective: every Illinois invoice, of any status. Polar Inc. and 
 
 <MultipleChoice id="MCQ-ISC-00281">
 
-An analyst converts a query written for one database so that it will run on another. Which change alters the rows the query returns, not just its dialect?
+An analyst converts a query written for one database so that it will run on another. Which of the following changes alters the rows the query returns, not just its dialect?
 
 - [o] Writing `'P_'` for `'P%'` in `LIKE`
   > The wildcards mean different things: `%` matches any number of characters and `_` exactly one, so `'P_'` keeps only two-character values beginning with P.

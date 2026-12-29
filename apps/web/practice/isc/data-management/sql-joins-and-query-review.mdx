@@ -14,7 +14,7 @@ These questions test [Inner Joins](/textbook/isc/data-management/sql-joins-and-q
 
 <MultipleChoice id="MCQ-ISC-00940">
 
-Bear Co. adds a RepID column to its sample Customers table, and a SalesReps table, so that it can pay sales commissions. Kodiak Partners has not been assigned a rep yet.
+Bear Co. uses these sample tables to pay sales commissions.
 
 **Customers**
 
@@ -34,7 +34,7 @@ Bear Co. adds a RepID column to its sample Customers table, and a SalesReps tabl
 | R2 | Ben Okafor |
 | R3 | Cal Ward |
 
-The sample Invoices table holds eight invoices totaling \$131,500. Kodiak Partners has one, invoice 5006 for \$7,000. Invoice 5007, for \$4,000, is billed to customer 199, who has no row in Customers, and the other six belong to Polar, Grizzly, and Panda. An analyst totals the invoices that carry a commission:
+The sample Invoices table holds eight invoices totaling \$131,500. Invoice 5006, for \$7,000, is billed to Kodiak Partners, and invoice 5007, for \$4,000, to customer 199, who has no row in Customers. The other six belong to Polar, Grizzly, and Panda. An analyst totals the invoices that carry a commission:
 
 ```sql
 SELECT SUM(i.Amount) AS CommissionBase
@@ -210,7 +210,7 @@ These questions test [Subqueries That Return One Value](/textbook/isc/data-manag
 
 <MultipleChoice id="MCQ-ISC-00945">
 
-An auditor at Bear Co. compares invoices with a benchmark in a query of the form `SELECT InvoiceID FROM Invoices WHERE Amount > (subquery)`, trying several benchmarks against the sample tables. In the sample Customers table, Polar Inc. and Kodiak Partners are in Illinois and Grizzly Inc. is in New York. Which subquery lets the query run without an error?
+An auditor writes the query `SELECT InvoiceID FROM Invoices WHERE Amount > (subquery)`. Bear Co.'s Invoices table has six open invoices and covers five customer IDs. In its Customers table, whose primary key is CustomerID, Polar Inc. and Kodiak Partners are in Illinois and Grizzly Inc. is in New York. Which of the following subqueries lets the query run without an error?
 
 - `(SELECT Amount FROM Invoices WHERE Status = 'Open')`
   > Six invoices are open, so this returns six values. A comparison such as `>` needs exactly one value; a list calls for `IN`.
@@ -460,7 +460,7 @@ These questions test [Examining a Query for Relevance and Completeness](/textboo
 
 <MultipleChoice id="MCQ-ISC-00952">
 
-An auditor will send confirmations for every invoice in Bear Co.'s sample Invoices table whose status is Open, and needs each one with its customer's name and state. The sample table holds six open invoices (5002, 5003, 5005, 5006, 5007, and 5008), one disputed invoice (5004), and one paid invoice (5001). Invoice 5007 is billed to customer 199, who has no row in Customers. The analyst, who believes every invoice is either open or paid, writes:
+An auditor needs every invoice in Bear Co.'s sample Invoices table whose status is Open, with its customer's name and state, to send confirmations. The table holds six open invoices (5002, 5003, 5005, 5006, 5007, and 5008), one disputed invoice (5004), and one paid invoice (5001). Invoice 5007 is billed to customer 199, who has no row in Customers. An analyst writes:
 
 ```sql
 SELECT i.InvoiceID, c.CustomerName, c.State, i.Amount
@@ -530,7 +530,7 @@ These questions test [Example: Duplicate Payments](/textbook/isc/data-management
 
 <MultipleChoice id="MCQ-ISC-00954">
 
-Bear Co.'s internal auditor runs the improved duplicate payments query, which groups payments by VendorID, `UPPER(TRIM(InvoiceNumber))`, and Amount and keeps the groups paid more than once. Honey Supply LLC is vendor 301 and also, through a second vendor record set up by mistake, vendor 306. Which pair of payments does the query report?
+Bear Co.'s internal auditor runs the improved duplicate payments query, which groups payments by VendorID, `UPPER(TRIM(InvoiceNumber))`, and Amount and keeps the groups paid more than once. Honey Supply LLC is vendor 301 and also, through a second vendor record set up by mistake, vendor 306. Which of the following pairs of payments does the query report?
 
 - Vendor 301 and vendor 306, the same supplier's two records, each paid \$8,200 for invoice H-2210
   > The vendor is one of the grouping columns, so payments to two vendor records for the same supplier fall into different groups. Finding them takes a test across vendor records, such as matching tax IDs.

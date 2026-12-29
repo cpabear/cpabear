@@ -47,7 +47,7 @@ CustomerID is the **primary key** of Customers: it identifies each customer. In 
 
 <MultipleChoice id="MCQ-ISC-00223">
 
-In Bear Co.'s sample tables, invoice 5007 carries CustomerID 199, but the Customers table has no customer 199. Which data integrity rule does this show the database is not enforcing?
+In Bear Co.'s sample tables, invoice 5007 carries CustomerID 199, but the Customers table has no customer 199. Which of the following data integrity rules does this show the database is not enforcing?
 
 - [o] Referential integrity, which requires foreign keys to match
   > CustomerID in Invoices is a foreign key to Customers. Referential integrity requires every foreign key value to match a primary key in the parent table, and 199 matches none.
@@ -329,7 +329,7 @@ What total does the query return?
 
 <MultipleChoice id="MCQ-ISC-00230">
 
-In Bear Co.'s sample Invoices table, which `WHERE` clause returns the same rows as `WHERE CustomerID IN (102, 104)`?
+In Bear Co.'s sample Invoices table, which of the following `WHERE` clauses returns the same rows as `WHERE CustomerID IN (102, 104)`?
 
 - `WHERE CustomerID = 102 AND CustomerID = 104`
   > No row can hold two customer IDs at once, so this returns nothing. `IN` stands for equality tests joined by `OR`, not `AND`.

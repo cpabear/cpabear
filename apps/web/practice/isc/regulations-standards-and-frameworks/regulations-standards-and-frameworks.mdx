@@ -14,7 +14,7 @@ These questions test [Who HIPAA Covers](/textbook/isc/regulations-standards-and-
 
 <MultipleChoice id="MCQ-ISC-00986">
 
-Polar Inc., a furniture manufacturer with 900 employees, sponsors a group health plan that pays the cost of its employees' medical care. Claims from the employees' doctors pass through Bruin Repricing, a company that converts the doctors' nonstandard claim data into the standard format the plan's claims system accepts. Bruin treats no patients and sells nothing to the public. Under HIPAA, how should the group health plan and Bruin Repricing be classified, respectively?
+Polar Inc., a furniture manufacturer, sponsors a group health plan that pays for its employees' medical care. Bruin Repricing, which treats no patients, converts doctors' nonstandard claim data into the standard format the plan accepts. Under HIPAA, how should the plan and Bruin be classified, respectively?
 
 - [o] Health plan; health care clearinghouse
   > The plan pays the cost of medical care, which makes it a health plan, and Bruin converts nonstandard health information into a standard format, which is what a health care clearinghouse does. Both are covered entities.
@@ -35,7 +35,7 @@ These questions test [Who Is Not a Business Associate](/textbook/isc/regulations
 
 <MultipleChoice id="MCQ-ISC-00987">
 
-Grizzly Health, a hospital that bills insurers electronically, uses two vendors that handle its patients' electronic PHI. Kermode Broadband, its internet service provider, carries Grizzly Health's electronic claims to insurers and holds the data no longer than the transmission requires. Moon Bear Mail hosts Grizzly Health's email, including messages that contain PHI, and keeps a copy of every message for seven years. The copies are encrypted, and Moon Bear Mail holds no key to read them. Both vendors work under three-year contracts with monthly fees. Under HIPAA, must Grizzly Health have a business associate agreement with Kermode Broadband and with Moon Bear Mail, respectively?
+Kermode Broadband, an internet service provider, carries electronic claims to insurers for Grizzly Health, a hospital, holding them only in transit. Moon Bear Mail hosts the hospital's email, which contains PHI, and keeps encrypted copies for seven years without a key. Under HIPAA, must the hospital have a business associate agreement with Kermode Broadband and with Moon Bear Mail, respectively?
 
 - No; no
   > Kermode Broadband is a mere conduit, but Moon Bear Mail is not. A company that maintains ePHI is a business associate even when the data is encrypted and it holds no key.
@@ -46,7 +46,7 @@ Grizzly Health, a hospital that bills insurers electronically, uses two vendors 
 - Yes; yes
   > Moon Bear Mail needs an agreement, but Kermode Broadband does not. HHS treats an internet service provider that only carries data, storing it no longer than the transmission requires, as a conduit rather than a business associate.
 
-A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity. HHS treats a mere conduit, such as the Postal Service or an internet service provider that only carries data and stores it no longer than the transmission requires, as outside that definition, so Grizzly Health needs no agreement with Kermode Broadband. The conduit idea is narrow, and storage does not fit it. Moon Bear Mail maintains ePHI for seven years, so it is a business associate even though the copies are encrypted and it cannot read them: encryption protects the messages' confidentiality, but Moon Bear Mail still controls their integrity and availability. The length and terms of the contracts do not change either answer.
+A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity. HHS treats a mere conduit, such as the Postal Service or an internet service provider that only carries data and stores it no longer than the transmission requires, as outside that definition, so Grizzly Health needs no agreement with Kermode Broadband. The conduit idea is narrow, and storage does not fit it. Moon Bear Mail maintains ePHI for seven years, so it is a business associate even though the copies are encrypted and it cannot read them: encryption protects the messages' confidentiality, but Moon Bear Mail still controls their integrity and availability.
 
 </MultipleChoice>
 
@@ -56,7 +56,7 @@ These questions test [Permitted Uses and Disclosures](/textbook/isc/regulations-
 
 <MultipleChoice id="MCQ-ISC-00988">
 
-Bear Co., a health insurer, has an internal audit department that tests the accuracy of its claims processing. For this year's test of 200 sampled claims, the auditors ask the claims department for each sampled member's entire claim file, including diagnoses and treatment notes, although the test needs only each claim's amount, dates of service, and billing codes. None of the members has signed an authorization. Under the HIPAA Privacy Rule, which of the following is correct?
+Testing claims processing at Bear Co., a health insurer, internal auditors ask for members' entire claim files, including diagnoses and treatment notes, though they need only amounts, dates of service, and billing codes. No member has signed an authorization. Under the HIPAA Privacy Rule, which of the following is correct?
 
 - Bear must obtain each member's written authorization before the auditors see any PHI
   > Auditing is a health care operation, one of the everyday uses (treatment, payment, and health care operations) that need no authorization.
@@ -67,7 +67,7 @@ Bear Co., a health insurer, has an internal audit department that tests the accu
 - Bear may give the auditors the data only as a limited data set under a data use agreement
   > A limited data set is one way to share PHI for health care operations, not a requirement. Bear may use identifiable PHI for its own audit, limited to the minimum necessary.
 
-The Privacy Rule permits a covered entity to use and disclose PHI without authorization for treatment, payment, and health care operations, and health care operations include quality review, training, and auditing. Bear's internal audit of its claims processing is a health care operation, so the members' authorization is not needed. But the minimum necessary standard applies to uses for payment and health care operations. Its exceptions cover disclosures to a provider for treatment, disclosures to the individual, authorized uses, disclosures to HHS, and uses required by law, and none of them fits an internal audit. Bear should therefore limit what the auditors see to each claim's amount, dates of service, and billing codes. The size of the sample does not affect the answer.
+The Privacy Rule permits a covered entity to use and disclose PHI without authorization for treatment, payment, and health care operations, and health care operations include quality review, training, and auditing. Bear's internal audit of its claims processing is a health care operation, so the members' authorization is not needed. But the minimum necessary standard applies to uses for payment and health care operations. Its exceptions cover disclosures to a provider for treatment, disclosures to the individual, authorized uses, disclosures to HHS, and uses required by law, and none of them fits an internal audit. Bear should therefore limit what the auditors see to each claim's amount, dates of service, and billing codes.
 
 </MultipleChoice>
 
@@ -77,7 +77,7 @@ These questions test [De-identified Information](/textbook/isc/regulations-stand
 
 <MultipleChoice id="MCQ-ISC-00989">
 
-Bear Co., a health insurer, wants to give Polar University's researchers a file of 40,000 members' claims that the HIPAA Privacy Rule will no longer restrict. Bear will use the safe harbor method: it will remove the specified identifiers, and it has no actual knowledge that what remains could identify anyone. Every member in the file is between 18 and 64 years old, and no expert will review the file. Which of the following may the file keep?
+Bear Co., a health insurer, will use the HIPAA Privacy Rule's safe harbor method to de-identify a claims file for researchers. Every member in the file is between 18 and 64 years old. Which of the following may the file keep?
 
 - Each member's city of residence
   > The safe harbor method removes geographic units smaller than a state, and a city is one. Only the first three digits of a ZIP code may stay, and only for a populous area.
@@ -98,7 +98,7 @@ These questions test [The Three HIPAA Rules](/textbook/isc/regulations-standards
 
 <MultipleChoice id="MCQ-ISC-00990">
 
-On August 4, Year 2, Bear Co., a health insurer with 85,000 members, discovers a breach of unsecured protected health information that affects 1,200 of them: 460 who live in Ohio, 430 in Indiana, and 310 in Kentucky. Bear will notify all 1,200 members within 60 days of discovery. Under the HIPAA Breach Notification Rule, when must Bear notify HHS, and must it notify prominent media outlets, respectively?
+Bear Co., a health insurer, discovers a breach of unsecured PHI that affects 1,200 members: 460 in Ohio, 430 in Indiana, and 310 in Kentucky. Under the HIPAA Breach Notification Rule, when must Bear notify HHS, and must it notify prominent media outlets, respectively?
 
 - Within 60 days after the end of the calendar year; no
   > The annual log is for breaches affecting fewer than 500 people in total. This breach affects 1,200, so HHS must hear at the same time as the members, even though no single state reaches 500.
@@ -109,7 +109,7 @@ On August 4, Year 2, Bear Co., a health insurer with 85,000 members, discovers a
 - Within 72 hours of discovery; no
   > The 72-hour deadline comes from the GDPR, for a controller's notice to the supervisory authority. HIPAA ties notice to HHS to the notices to individuals or to the annual log.
 
-Every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and within 60 days of discovery. The other notices depend on size, counted two ways. For HHS, the count is everyone affected: a breach affecting 500 or more individuals is reported to HHS at the same time as the individual notices, while a smaller one goes in a log reported within 60 days after the end of the calendar year. For the media, the count is by state or jurisdiction: notice to prominent media outlets is required only where more than 500 residents are affected. Bear's breach affects 1,200 members, so HHS hears at the same time, but no state has more than 500 (460, 430, and 310), so no media notice is required. Bear's total membership of 85,000 does not matter.
+Every breach of unsecured PHI requires notice to the affected individuals without unreasonable delay and within 60 days of discovery. The other notices depend on size, counted two ways. For HHS, the count is everyone affected: a breach affecting 500 or more individuals is reported to HHS at the same time as the individual notices, while a smaller one goes in a log reported within 60 days after the end of the calendar year. For the media, the count is by state or jurisdiction: notice to prominent media outlets is required only where more than 500 residents are affected. Bear's breach affects 1,200 members, so HHS hears at the same time, but no state has more than 500 (460, 430, and 310), so no media notice is required.
 
 </MultipleChoice>
 
@@ -151,7 +151,7 @@ These questions test [What Counts as a Breach](/textbook/isc/regulations-standar
 
 <MultipleChoice id="MCQ-ISC-00992">
 
-Bear Co., a health insurer with 60,000 members, mails a member's explanation of benefits, showing her name, a diagnosis code, and the amount paid for her surgery, to an address she moved away from two years ago. Nine days later, the post office returns the envelope to Bear, unopened and marked undeliverable. Under the HIPAA Breach Notification Rule, how should Bear treat this event?
+Bear Co., a health insurer, mails a member's explanation of benefits, which shows her diagnosis code, to her old address. Nine days later, the post office returns the envelope unopened and marked undeliverable. Under the HIPAA Breach Notification Rule, how should Bear treat this event?
 
 - A breach, because the PHI left Bear's control
   > An impermissible disclosure is generally presumed to be a breach, but the rule excludes a disclosure the organization believes in good faith the recipient could not reasonably have retained.
@@ -162,7 +162,7 @@ Bear Co., a health insurer with 60,000 members, mails a member's explanation of 
 - Not a breach, because the mailing was an honest mistake
   > The exception for unintentional acts covers a workforce member who acquires, accesses, or uses PHI in good faith within the scope of his or her authority. A mistaken mailing to an outside address is a disclosure, and good intentions alone do not exempt it.
 
-The Breach Notification Rule presumes that an impermissible use or disclosure of PHI is a breach unless a risk assessment shows a low probability that the PHI has been compromised, but three situations are excluded from the definition altogether. One is a disclosure where the organization believes in good faith that the unauthorized recipient could not reasonably have retained the information, as when a letter mailed to the wrong address comes back from the post office unopened. Bear's letter came back unopened, so no breach occurred and no notice is due. The sensitivity of the diagnosis code and the size of Bear's membership do not change that.
+The Breach Notification Rule presumes that an impermissible use or disclosure of PHI is a breach unless a risk assessment shows a low probability that the PHI has been compromised, but three situations are excluded from the definition altogether. One is a disclosure where the organization believes in good faith that the unauthorized recipient could not reasonably have retained the information, as when a letter mailed to the wrong address comes back from the post office unopened. Bear's letter came back unopened, so no breach occurred and no notice is due. The sensitivity of the diagnosis code does not change that.
 
 </MultipleChoice>
 
@@ -193,7 +193,7 @@ These questions test [Representatives of Organizations Outside the EU](/textbook
 
 <MultipleChoice id="MCQ-ISC-00994">
 
-Cub Entertainment, a U.S. streaming service with no establishment in the EU, sells subscriptions priced in euros to people living in Spain. As Article 27 requires, it has designated in writing a representative established in Madrid. A subscriber in Seville believes Cub has used her viewing history without a lawful basis, and she wants to pursue the matter. Under the GDPR, which of the following is correct?
+Cub Entertainment, a U.S. streaming service with no establishment in the EU, sells euro-priced subscriptions in Spain and, as Article 27 requires, has designated a representative in Madrid. A subscriber in Seville believes that Cub used her viewing history without a lawful basis. Under the GDPR, which of the following is correct?
 
 - She must act against the representative, which answers for Cub in the EU
   > Designating a representative does not shield Cub. Legal action can still be brought against the controller directly.
@@ -214,7 +214,7 @@ These questions test [Principles of Processing](/textbook/isc/regulations-standa
 
 <MultipleChoice id="MCQ-ISC-00995">
 
-Sun Bear Analytics, based in Dublin, asked its customers for their mobile phone numbers so that it could text them one-time login codes, and it told them that was the reason. A year later, without telling them, it began using the numbers to show the same customers targeted ads. The numbers are stored encrypted, are kept up to date, and are deleted when an account closes. Which GDPR principle does the new use most directly violate?
+Sun Bear Analytics, based in Dublin, asked customers for their phone numbers so that it could text them login codes, then also used the numbers to target ads without telling them. The numbers are encrypted, kept up to date, and deleted when an account closes. Which of the following GDPR principles does the new use most directly violate?
 
 - Data minimization
   > Sun Bear collected only the phone number, which the login codes need. The problem is a new use of data it was entitled to collect.
@@ -231,7 +231,7 @@ Purpose limitation, one of the six principles in Article 5(1), requires personal
 
 <MultipleChoice id="MCQ-ISC-00996">
 
-Sun Bear Analytics, based in Dublin, collects only the customer data its services need, keeps it accurate and secure, deletes it on a set schedule, and tells customers clearly how it uses their data. But it keeps no written policies, records of its processing, or other evidence of these practices. When Ireland's Data Protection Commission asks Sun Bear to show how it complies with the principles of processing, it cannot. Which GDPR requirement has Sun Bear failed to meet?
+Sun Bear Analytics, based in Dublin, collects only the customer data it needs, keeps it accurate and secure, deletes it on schedule, and tells customers how it is used. But it has no policies, records, or other evidence to show Ireland's Data Protection Commission. Which of the following GDPR requirements has it failed to meet?
 
 - [o] Accountability
   > Article 5(2) makes the controller responsible for complying with the principles and requires it to be able to demonstrate that it does. Sun Bear complies but cannot show it.
@@ -252,7 +252,7 @@ These questions test [Key Concepts](/textbook/isc/regulations-standards-and-fram
 
 <MultipleChoice id="MCQ-ISC-00997">
 
-Sun Bear Analytics, based in Dublin, replaces each customer's name and email address in its sales database with a random code before its analysts study the customers' buying patterns. The table that links each code to a customer is kept in a separate, encrypted system that the analysts cannot reach. The database holds the purchase histories of about 40,000 customers. Sun Bear's head of analytics says the coded database is now outside the GDPR. Under the GDPR, which of the following is correct?
+Sun Bear Analytics, based in Dublin, replaces each customer's name and email address in its sales database with a random code. The table that links codes to customers is in a separate, encrypted system that its analysts cannot reach. Under the GDPR, which of the following is correct?
 
 - The GDPR no longer applies, because the coded data is now anonymous
   > Anonymous data can no longer be linked to anyone. Sun Bear keeps the table that links each code to a customer, so its data is pseudonymized, not anonymized.
@@ -263,13 +263,13 @@ Sun Bear Analytics, based in Dublin, replaces each customer's name and email add
 - The GDPR applies only to the key table, not to the coded sales data
   > The key table is personal data, but so is the coded database, because together they identify each customer. Keeping the two apart protects the data; it does not take either outside the GDPR.
 
-Pseudonymization is processing personal data so that it can no longer be linked to a particular person without additional information that is kept separately, and pseudonymized data is still personal data. Sun Bear's coded database fits that description: the codes replace the names, and the linking table sits in a separate system. Because Sun Bear can use the table to link every record back to a customer, the database still relates to identifiable people, and the GDPR's principles, lawful bases, and data subject rights still apply to it. Pseudonymization is a safeguard that lowers the risk to customers, not a way out of the regulation. The number of customers does not change the answer.
+Pseudonymization is processing personal data so that it can no longer be linked to a particular person without additional information that is kept separately, and pseudonymized data is still personal data. Sun Bear's coded database fits that description: the codes replace the names, and the linking table sits in a separate system. Because Sun Bear can use the table to link every record back to a customer, the database still relates to identifiable people, and the GDPR's principles, lawful bases, and data subject rights still apply to it. Pseudonymization is a safeguard that lowers the risk to customers, not a way out of the regulation.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00998">
 
-An employee of Sun Bear Analytics, based in Dublin, emails a file listing 400 customers' names, email addresses, and recent purchases to the wrong business client. Sun Bear learns of the error the same afternoon. After assessing it, Sun Bear concludes that the breach is likely to result in a risk to the customers' rights and freedoms, but not a high risk. The file holds no special categories of personal data. Under the GDPR, which notices must Sun Bear give?
+An employee of Sun Bear Analytics, based in Dublin, emails 400 customers' names and purchases to the wrong client. Sun Bear concludes that the breach is likely to result in a risk, but not a high risk, to the customers. Under the GDPR, which notices must it give?
 
 - No notice, because the risk to the customers is not high
   > High risk is the test for telling the customers. The supervisory authority must be told of every breach except one unlikely to result in a risk, and this breach is likely to result in one.
@@ -290,7 +290,7 @@ These questions test [When a Processor Hires Another Processor](/textbook/isc/re
 
 <MultipleChoice id="MCQ-ISC-00999">
 
-Ursa Cloud hosts customer data for Sun Bear Analytics, a Dublin company, under a contract that meets the GDPR's requirements for processors and gives Ursa general written authorization to use other processors. Ursa told Sun Bear that it would move Sun Bear's backups to Den Backup Services, and Sun Bear did not object. Ursa's contract with Den binds Den to the same data protection obligations as Ursa's own. A year later, Den fails to apply the security measures its contract requires, and an attacker copies the backups. Under the GDPR, which of the following is correct?
+Sun Bear Analytics, a Dublin company, gave its processor, Ursa Cloud, general written authorization to use other processors. When Ursa proposed moving the backups to Den Backup Services, Sun Bear did not object. Den, bound by contract to Ursa's data protection obligations, failed to secure the backups, and an attacker copied them. Under the GDPR, which of the following is correct?
 
 - Ursa is not liable, because Sun Bear did not object to Den
   > Sun Bear's chance to object decides whether Ursa may use Den. It does not move responsibility for Den's performance away from Ursa.
@@ -311,7 +311,7 @@ These questions test [Responding to Data Subject Requests](/textbook/isc/regulat
 
 <MultipleChoice id="MCQ-ISC-01000">
 
-In January, a customer of Sun Bear Analytics, based in Dublin, asked for a copy of all the personal data Sun Bear holds about him, and Sun Bear sent it within two weeks, free of charge. Since then he has sent the same request every week for three months, although his data has not changed. Sun Bear's processor, Ursa Cloud, hosts the data. Under the GDPR, which of the following is correct?
+Within two weeks of a customer's request, Sun Bear Analytics, based in Dublin, gave him a free copy of his personal data, which Ursa Cloud, its processor, hosts. He has repeated the request weekly for three months, though his data has not changed. Under the GDPR, which of the following is correct?
 
 - [o] Sun Bear may charge a reasonable fee or refuse to act on the requests
   > When requests are manifestly unfounded or excessive, for example because they are repetitive, the controller may charge a reasonable fee or refuse to act, as long as it can show that they are.
@@ -332,7 +332,7 @@ These questions test [Scope](/textbook/isc/regulations-standards-and-frameworks#
 
 <MultipleChoice id="MCQ-ISC-01001">
 
-Kodiak Outfitters has placed its payment terminals and point-of-sale server on a network segment of their own, separated from the rest of its network by a firewall. A directory server on the corporate segment, beside the office computers, controls which employees may log in to the point-of-sale server. The directory server never stores, processes, or transmits card data, and it also manages logins for Kodiak's payroll system. Under PCI DSS v4.0.1, is the directory server within the scope of the standard?
+A firewall separates Kodiak Outfitters' payment terminals and point-of-sale server from its corporate network. The corporate directory server controls who may log in to the point-of-sale server but never stores, processes, or transmits card data. Under PCI DSS v4.0.1, is the directory server within the scope of the standard?
 
 - No, because it never stores, processes, or transmits card data
   > Storing, processing, or transmitting card data defines the cardholder data environment, but scope also reaches systems connected to it and systems that could affect the security of the data.
@@ -343,7 +343,7 @@ Kodiak Outfitters has placed its payment terminals and point-of-sale server on a
 - Yes, because PCI DSS requires every system on the network to be in scope
   > Every system is in scope only on a flat, unsegmented network. Segmentation can take systems that are truly isolated from the cardholder data environment out of scope.
 
-PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit account data, and to any system connected to it or that could affect the security of that data. Segmentation is not required, but it is how an entity shrinks its scope, by isolating the cardholder data environment from systems that have no path to it. The directory server sits outside the payment segment and never touches card data, yet it decides who can log in to the point-of-sale server. An attacker who took it over could grant access to the payment systems, so it is in scope. That it also serves the payroll system does not change the answer.
+PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit account data, and to any system connected to it or that could affect the security of that data. Segmentation is not required, but it is how an entity shrinks its scope, by isolating the cardholder data environment from systems that have no path to it. The directory server sits outside the payment segment and never touches card data, yet it decides who can log in to the point-of-sale server. An attacker who took it over could grant access to the payment systems, so it is in scope.
 
 </MultipleChoice>
 
@@ -353,7 +353,7 @@ These questions test [The 12 Requirements, Grouped by Six Goals](/textbook/isc/r
 
 <MultipleChoice id="MCQ-ISC-01002">
 
-At each Kodiak Outfitters store, every cashier logs in to the point-of-sale system with one shared account named "cashier" and the same password, which Kodiak changes every 90 days. The system logs each refund with the account that issued it. When a string of false refunds appears at one store, Kodiak cannot tell which of the store's 12 cashiers issued them. Every cashier needs the point-of-sale system to do the job. Which PCI DSS requirement does the shared account fail?
+The 12 cashiers at a Kodiak Outfitters store, who all need the point-of-sale system for their jobs, share one account. The system logs refunds by account, so Kodiak cannot tell who issued several false ones. Which of the following PCI DSS requirements does the shared account fail?
 
 - Requirement 2, apply secure configurations to all system components
   > Requirement 2 covers how system components are set up, such as removing vendor defaults. The problem here is not how the system is configured but that its users share one identity.
@@ -364,13 +364,13 @@ At each Kodiak Outfitters store, every cashier logs in to the point-of-sale syst
 - Requirement 10, log and monitor all access
   > The system does log each refund, but a log can record only the account that acted. Until each cashier has an ID of their own under Requirement 8, no log can show who issued a refund.
 
-PCI DSS groups Requirements 7, 8, and 9 under the goal of implementing strong access control measures. Requirement 7 limits access to the people whose jobs need it, and Requirement 8 requires that users be identified and authenticated, so that each action can be traced to one person. Kodiak's cashiers do need the point-of-sale system, so Requirement 7 is met, and the system does log refunds, but because all 12 cashiers share one account, the logs cannot show who issued the false refunds. The shared account fails Requirement 8. Changing the shared password every 90 days does not help, because the password still identifies no one.
+PCI DSS groups Requirements 7, 8, and 9 under the goal of implementing strong access control measures. Requirement 7 limits access to the people whose jobs need it, and Requirement 8 requires that users be identified and authenticated, so that each action can be traced to one person. Kodiak's cashiers do need the point-of-sale system, so Requirement 7 is met, and the system does log refunds, but because all 12 cashiers share one account, the logs cannot show who issued the false refunds. The shared account fails Requirement 8.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-01003">
 
-Kodiak Outfitters installs badge readers on the door of the room that holds its point-of-sale server, keeps a log of visitors to the room, and locks paper forms that show card numbers in a safe. These steps carry out Requirement 9, restrict physical access to cardholder data. Kodiak's security manager is sorting its controls by the six goals of PCI DSS v4.0.1. Under which goal does Requirement 9 fall?
+Under Requirement 9 of PCI DSS v4.0.1, restrict physical access to cardholder data, Kodiak Outfitters installs badge readers on its server room, keeps a visitor log, and locks paper forms in a safe. Which of the following goals of the standard does Requirement 9 support?
 
 - Protect account data
   > This goal holds Requirements 3 and 4, which protect stored account data and cardholder data sent over open, public networks. Restricting physical access is not among them.
@@ -391,7 +391,7 @@ These questions test [Defined and Customized Approaches](/textbook/isc/regulatio
 
 <MultipleChoice id="MCQ-ISC-01004">
 
-Panda Industries, an online retailer with a mature risk management program, validates its PCI DSS compliance each year with a Report on Compliance prepared by a Qualified Security Assessor. It meets almost every requirement under the defined approach. For one requirement, its security team has designed its own control that meets the requirement's customized approach objective, documented the control, and performed a targeted risk analysis. Under PCI DSS v4.0.1, which of the following is correct?
+Panda Industries, which has a mature risk management program, met one PCI DSS requirement by the customized approach, with its own documented control and a targeted risk analysis, and the rest by the defined approach. A Qualified Security Assessor prepares its Report on Compliance. Under PCI DSS v4.0.1, which of the following is correct?
 
 - [o] Panda may use different approaches for different requirements
   > An entity may meet some requirements under the defined approach and others under the customized approach, which is what Panda does.
@@ -412,7 +412,7 @@ These questions test [Managing Third-Party Service Providers](/textbook/isc/regu
 
 <MultipleChoice id="MCQ-ISC-01005">
 
-After performing due diligence, Kodiak Outfitters moved its online checkout page to Ursa Cloud, which runs the page on its own servers. Kodiak lists Ursa among its service providers, has a written agreement in which Ursa acknowledges its responsibility for the security of the account data it handles, and reviews Ursa's Attestation of Compliance every year. In its next assessment, Kodiak learns that no one has reviewed the security logs of the checkout servers for months, because Kodiak and Ursa each believed the other was doing it. Which part of Requirement 12.8 did Kodiak fail to carry out?
+After due diligence, Kodiak Outfitters moved its online checkout page to Ursa Cloud, which it lists as a service provider. Ursa accepted responsibility for account data in writing, and Kodiak reviews its Attestation of Compliance every year. For months, no one reviewed the checkout servers' security logs, because each company believed the other did. Which part of Requirement 12.8 did Kodiak fail to carry out?
 
 - Performing due diligence on Ursa before engaging it
   > Kodiak performed due diligence before moving the page. Due diligence checks a provider before it is engaged; it does not divide the work that follows.
@@ -433,7 +433,7 @@ These questions test [One Organization Under All Three](/textbook/isc/regulation
 
 <MultipleChoice id="MCQ-ISC-01006">
 
-Grizzly Health, a U.S. hospital system that bills insurers electronically, markets telehealth consultations to patients in Ireland and has no establishment in the EU. At 3:00 p.m. on April 6, Year 1, it discovers and confirms that an attacker read the unencrypted records of 900 patients, 70 of them telehealth patients in Ireland. The exposure puts the patients at high risk. No card data was exposed. What are the latest times by which Grizzly Health must notify Ireland's Data Protection Commission under the GDPR and the affected patients under HIPAA, respectively?
+At 3:00 p.m. on April 6, Year 1, Grizzly Health, a U.S. hospital that bills insurers electronically, discovers that an attacker read 900 patients' unencrypted records, 70 of them for telehealth patients in Ireland. The risk is high, but no card data was exposed. By when must it notify Ireland's Data Protection Commission under the GDPR and the patients under HIPAA, respectively?
 
 - April 9, Year 1, at 3:00 p.m.; April 9, Year 1, at 3:00 p.m.
   > The first part is right, but 72 hours is the GDPR's deadline. HIPAA requires notice to affected individuals without unreasonable delay and no later than 60 days after discovery.

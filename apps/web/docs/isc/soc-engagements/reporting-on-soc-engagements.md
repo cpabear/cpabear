@@ -42,7 +42,7 @@ CUECs appear in three places: the description lists them, the service auditor's 
 
 <MultipleChoice id="MCQ-ISC-00787">
 
-Grizzly Inc.'s auditor plans to rely on Bear Co.'s SOC 1® Type 2 report, which contains an unmodified opinion, to reduce control risk for Grizzly's payroll expense. The report lists a CUEC: user entities reconcile payroll registers to their general ledger each pay period. The auditor learns that Grizzly stopped performing the reconciliation in March. What should the auditor conclude?
+Bear Co.'s SOC 1® Type 2 report, which contains an unmodified opinion, lists a CUEC: user entities reconcile payroll registers to their general ledger. Grizzly Inc., a user entity, stopped doing so in March. Grizzly's auditor plans to rely on the report to reduce control risk for payroll expense. What should the auditor conclude?
 
 - Grizzly's auditor can rely on the report, since its opinion is unmodified
   > The opinion is conditioned on user entities applying the CUECs. An unmodified opinion says nothing about whether Grizzly performs them.
@@ -93,7 +93,7 @@ Under the inclusive method, the subservice organization's relevant services, com
 
 <MultipleChoice id="MCQ-ISC-00789">
 
-Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the carve-out method in its SOC 2® Type 2 report. The description lists complementary subservice organization controls (CSOCs) for Kingfisher's physical access and environmental protections, and complementary user entity controls (CUECs) for Bear Co.'s customers. Honeycomb & Hollow LLP's opinion is unmodified. On which complementary controls is the opinion conditioned?
+Bear Co.'s SOC 2® Type 2 report presents Kingfisher Industries, its hosting provider, by the carve-out method. The description lists complementary subservice organization controls (CSOCs) for Kingfisher's physical access and environmental protections and complementary user entity controls (CUECs) for Bear Co.'s customers. On which complementary controls is Honeycomb & Hollow LLP's unmodified opinion conditioned?
 
 - Only the CUECs that Bear Co.'s user entities perform
   > Under the carve-out method, the opinion is also conditioned on the CSOCs, because Kingfisher's controls were excluded from the examination but are needed to meet the criteria.
@@ -138,7 +138,7 @@ When the opinion is modified, a paragraph before the opinion describes all the r
 
 <MultipleChoice id="MCQ-ISC-00790">
 
-In Polar Inc.'s SOC 2® Type 2 examination covering security, the service auditor finds that controls over logical access, change management, and security monitoring all failed to operate effectively for most of the period. The failures leave most of the criteria in scope unmet, and the service auditor concludes that their effects are both material and pervasive. The service auditor obtained all the evidence it needed. What opinion on operating effectiveness should it express?
+In Polar Inc.'s SOC 2® Type 2 examination, the service auditor obtained all the evidence it needed. Controls over logical access, change management, and security monitoring failed for most of the period, leaving most of the criteria unmet, with material and pervasive effects. What opinion on operating effectiveness should the service auditor express?
 
 - An unmodified opinion, with every exception listed in the results
   > Exceptions alone do not modify an opinion, but these deviations leave criteria unmet. Listing them under an unmodified opinion would mislead users.
@@ -155,7 +155,7 @@ The type of modified opinion depends on the cause and on pervasiveness. Controls
 
 <MultipleChoice id="MCQ-ISC-00791">
 
-In Polar Inc.'s SOC 2® Type 2 examination for Year 1, a database failure destroyed Polar's records of change approvals for March through May, and no other evidence shows whether the changes made in those months were approved. The service auditor concludes that the possible effects on criterion CC8.1 are material but confined to that criterion. Every other test is complete, with no exceptions. What opinion on operating effectiveness should the service auditor express?
+In Polar Inc.'s SOC 2® Type 2 examination, a database failure destroyed the only evidence of change approvals for March through May. The possible effects on criterion CC8.1 are material but confined to that criterion, and every other test found no exceptions. What opinion on operating effectiveness should the service auditor express?
 
 - An unmodified opinion, with the missing records described in the results
   > The service auditor could not obtain sufficient evidence for CC8.1 for three months, and the possible effects are material. That calls for a modified opinion, not just a note in the results.
@@ -180,7 +180,7 @@ The limit lies in the condition. Emphasis can only point to something that is pr
 
 <MultipleChoice id="MCQ-ISC-00792">
 
-Polar Inc. replaced the identity management system for Polar Ledger in July, Year 2. Its description for the SOC 2® Type 2 examination for Year 2 discloses the replacement and describes the access controls before and after it. The service auditor concludes that the description is presented in accordance with the description criteria and that the controls were suitably designed and operated effectively, but it judges the replacement fundamental to users' understanding of the report. What may the service auditor do?
+Polar Inc. replaced its identity management system in July. Its description for its Year 2 SOC 2® Type 2 examination discloses this, describes the controls before and after, and meets the description criteria. The controls were effective, but the service auditor judges the replacement fundamental to users' understanding of the report. What may the service auditor do?
 
 - [o] Add an emphasis paragraph and leave the opinion unmodified
   > An emphasis-of-matter paragraph may draw attention to a matter that is appropriately presented or disclosed and fundamental to users' understanding. It does not modify the opinion.
@@ -197,7 +197,7 @@ An emphasis-of-matter paragraph draws users' attention to a matter that is appro
 
 <MultipleChoice id="MCQ-ISC-00793">
 
-In June, Year 2, Kodiak Corp. replaced its change advisory board with an automated approval pipeline. Kodiak's description for its SOC 2® Type 2 examination for Year 2 describes only the pipeline, as if it had been in place all year, and management declines to add the earlier process or the change. The service auditor concludes that the omission is material but confined to change management. Management suggests that the service auditor mention the change in an emphasis-of-matter paragraph instead. What should the service auditor do?
+Kodiak Corp.'s description for its Year 2 SOC 2® Type 2 examination presents an automated change pipeline as in place all year, although it replaced the change advisory board in June. The omission is material but confined to change management. Management will not revise the description and suggests an emphasis-of-matter paragraph. What should the service auditor do?
 
 - Agree, and add an emphasis paragraph on the change
   > An emphasis paragraph may point only to a matter that is appropriately presented or disclosed. The change is missing from the description, so there is nothing appropriate to emphasize.
@@ -257,7 +257,7 @@ Each entry in the description of tests gives the criterion, the control, the tes
 
 <MultipleChoice id="MCQ-ISC-00795">
 
-Polar Inc.'s control: each week, the identity team compares HR's list of terminated employees with the active accounts in Polar's identity system and disables any account that remains. For a sample of 5 weeks, the service auditor obtained both lists as of the date of the team's comparison and carried out the comparison itself, independently of the team's work, to see whether any terminated employee's account had been missed. Which kind of test did the service auditor perform?
+Each week, Polar Inc.'s identity team compares HR's list of terminated employees with the active accounts and disables any that remain. For a sample of 5 weeks, the service auditor obtained both lists and made the comparison itself, independently of the team. Which of the following tests did the service auditor perform?
 
 - [o] Reperformance of the comparison
   > The service auditor performed the control itself, independently of the identity team, which is reperformance.
@@ -288,7 +288,7 @@ When an exception is found, the results should state **how many items were teste
 
 <MultipleChoice id="MCQ-ISC-00796">
 
-Polar Inc.'s operations team must review backup job results every business day. In Polar's SOC 2® Type 2 examination, the service auditor first inspected evidence of review for 30 days and found 1 day with none: the reviewer was on leave and no backup reviewer had been assigned. It then inspected 20 more days, found no further deviations, and concluded that the criterion was met. Which entry should appear in the results column?
+The service auditor inspected 30 days of Polar Inc.'s daily backup job reviews and found no evidence for 1 day, when the reviewer was on leave with no backup assigned. It inspected 20 more days, found no further deviations, and concluded that the criterion was met. Which entry belongs in the results column of Polar's SOC 2® Type 2 report?
 
 - [o] Exception noted. For 1 of the 50 days sampled, there was no evidence of review.
   > The entry states the extent of testing, every day inspected including the extension, and the number and nature of the deviation, in factual terms.
@@ -340,7 +340,7 @@ A SOC 1® report is a restricted-use report. The service auditor's report closes
 
 <MultipleChoice id="MCQ-ISC-00798">
 
-Grizzly Inc.'s auditor obtains Bear Co.'s SOC 1® Type 2 report on its payroll system, organized in the usual five sections. Before relying on Bear Co.'s controls, the auditor wants the list of complementary user entity controls that Grizzly itself must perform. In which section of the report should the auditor look?
+Grizzly Inc.'s auditor obtains Bear Co.'s SOC 1® Type 2 report on its payroll system, organized in the usual five sections. Before relying on Bear Co.'s controls, the auditor wants the list of complementary user entity controls that Grizzly itself must perform. In which of the following sections of the report should the auditor look?
 
 - Section I, Independent Service Auditor's Report
   > The service auditor's report explains that the description includes CUECs, that they were not evaluated, and that the opinion is conditioned on them, but it does not list them.
@@ -369,7 +369,7 @@ Section V is where management may put information that is not part of the descri
 
 <MultipleChoice id="MCQ-ISC-00799">
 
-After the service auditor found late removals of access in Polar Inc.'s SOC 2® Type 2 examination for Year 1, Polar installed automated termination triggers in February, Year 2. Management wants the report to explain that fix and to describe a move to a new data center it plans for Year 3. Where in the report should this information appear?
+After late removals of access were found in its SOC 2® Type 2 examination for Year 1, Polar Inc. installed automated termination triggers in February, Year 2. Management wants the report to explain that fix and to describe a data center move planned for Year 3. Where in the report should this information appear?
 
 - In the description of the system, covered by the opinion on the description
   > The description presents the system during Year 1. A Year 2 fix and Year 3 plans are not part of that system, and placing them there would invite users to read them as covered by the opinion.
@@ -392,7 +392,7 @@ Reading the other information is not a formality. If the service auditor finds t
 
 <MultipleChoice id="MCQ-ISC-00800">
 
-Bear Co.'s SOC 2® Type 2 report includes a Section V of other information in which management states that Bear Co. "experienced no security incidents during the period." The description in Section III discloses a security incident in April that exposed one employer's payroll data. The service auditor asks management to correct the statement, and management refuses. Which action may the service auditor take?
+In Section V, other information, of Bear Co.'s SOC 2® Type 2 report, management states that Bear Co. "experienced no security incidents during the period." The description in Section III discloses an April incident that exposed one employer's payroll data. Management refuses to correct the statement. Which action may the service auditor take?
 
 - [o] Describe the inconsistency in its own report
   > When management will not correct a material inconsistency in the other information, the service auditor can describe it in its report. Withholding the report or withdrawing, usually after legal advice, are the other options.
@@ -417,7 +417,7 @@ The expansion runs through the whole report. Management's description covers the
 
 <MultipleChoice id="MCQ-ISC-00801">
 
-Panda Industries hosts business applications for its customers, several of whom ask for assurance about Panda's controls measured against the Cloud Security Alliance's Cloud Controls Matrix, in addition to the Trust Services Criteria for security. Panda's management would prefer to give customers a single report. Panda already receives a SOC 1® report each year. What can Honeycomb & Hollow LLP provide?
+Panda Industries' customers want assurance about its controls measured against the Cloud Security Alliance's Cloud Controls Matrix in addition to the Trust Services Criteria for security, and Panda prefers to give them a single report. Which of the following can Honeycomb & Hollow LLP provide?
 
 - A SOC 1® report with control objectives taken from the matrix
   > A SOC 1® report addresses controls relevant to user entities' financial reporting. The customers want assurance about security, measured against the matrix and the Trust Services Criteria.
@@ -500,7 +500,7 @@ These parties must have sufficient knowledge and understanding to use the report
 
 <MultipleChoice id="MCQ-ISC-00804">
 
-Bear Co. has received an unmodified SOC 2® Type 2 report on its payroll system from Honeycomb & Hollow LLP. Several parties ask Bear Co. for a copy. Which of them may receive the report as a specified party?
+Bear Co. has received an unmodified SOC 2® Type 2 report on its payroll system from Honeycomb & Hollow LLP. Several parties ask Bear Co. for a copy. Which of the following may receive the report as a specified party?
 
 - A bank deciding whether to lend money to Bear Co.
   > A lender's interest is in Bear Co.'s finances. It is not a user entity, a business partner exposed to risks from interactions with the system, or one of the other specified parties.
@@ -525,7 +525,7 @@ Two other dates are easy to confuse with the report date. The end of the period 
 
 <MultipleChoice id="MCQ-ISC-00805">
 
-Honeycomb & Hollow LLP is completing Kodiak Corp.'s SOC 2® Type 2 examination for the year ended March 31, Year 2. The engagement team finished its tests of controls on May 6, Year 2, and the engagement partner finished reviewing the engagement documentation on May 12. Kodiak's management delivered its final description and signed written assertion on May 16. Kodiak would like the report by May 31. What is the earliest date the service auditor's report can bear?
+In Kodiak Corp.'s SOC 2® Type 2 examination for the year ended March 31, Year 2, the service auditor finished its tests on May 6 and its review of the documentation on May 12. Kodiak delivered its final description and signed written assertion on May 16 and wants the report by May 31. What is the earliest date the report can bear?
 
 - March 31, Year 2
   > The end of the period sets what the report covers, not when it can be dated. Most of the evidence did not exist yet.
@@ -550,7 +550,7 @@ That statement matters to readers. A Type 1 report shows that controls were suit
 
 <MultipleChoice id="MCQ-ISC-00806">
 
-Sun Bear Co.'s first SOC 1® report on its benefits administration system is a Type 1 report as of September 30, Year 2, with an unmodified opinion. The auditor of Grizzly Inc., a Sun Bear client with a December 31 year-end, plans to rely on Sun Bear's controls to reduce control risk in the Year 2 audit. Which statement in the service auditor's report bears most directly on that plan?
+Sun Bear Co.'s SOC 1® Type 1 report as of September 30, Year 2, has an unmodified opinion. The auditor of Grizzly Inc., a client with a December 31 year-end, plans to rely on Sun Bear's controls to reduce control risk in the Year 2 audit. Which statement in the report bears most directly on that plan?
 
 - That the controls were suitably designed as of September 30, Year 2
   > Suitable design is necessary for reliance but not enough. Reducing control risk requires evidence that the controls operated effectively during the year.
@@ -596,7 +596,7 @@ The two kinds of examination differ first in their criteria. A SOC 1® engagemen
 
 <MultipleChoice id="MCQ-ISC-00808">
 
-Polar Inc. engages Honeycomb & Hollow LLP to perform a SOC 2® Type 2 examination of its cloud accounting platform, covering security and availability. Polar also receives a SOC 1® report on the same platform each year. Under which professional standards does Honeycomb & Hollow perform the SOC 2® examination?
+Polar Inc. engages Honeycomb & Hollow LLP to perform a SOC 2® Type 2 examination of its cloud accounting platform, covering security and availability. Polar also receives a SOC 1® report on the same platform each year. Under which of the following professional standards does Honeycomb & Hollow perform the SOC 2® examination?
 
 - [o] The attestation standards for examinations, with the SOC 2® guide
   > SOC 2® examinations are attestation engagements under the general requirements of AT-C section 105 and the examination requirements of AT-C section 205, applied through the AICPA's SOC 2® guide.
@@ -665,7 +665,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00809">
 
-Grizzly Inc. uses Polar Ledger for its accounting. Polar Inc.'s SOC 2® Type 2 report, which contains an unmodified opinion, presents Polar's cloud host by the carve-out method and lists complementary user entity controls, including that customers remove access for their own employees who leave. Grizzly wants to rely on the report in assessing the risks of using Polar. What should Grizzly do?
+Grizzly Inc. wants to rely on Polar Inc.'s SOC 2® Type 2 report, which contains an unmodified opinion, in assessing the risks of using Polar Ledger for its accounting. The report presents Polar's cloud host by the carve-out method and lists complementary user entity controls (CUECs), such as removing departed employees' access. What should Grizzly do?
 
 - Rely on the unmodified opinion for both the CUECs and the host
   > The opinion is conditioned on the CUECs and the CSOCs; it does not cover them. Neither the CUECs nor the host's controls were evaluated.
@@ -682,7 +682,7 @@ Two parts of the chapter apply. The opinion in Polar's report is conditioned on 
 
 <MultipleChoice id="MCQ-ISC-00810">
 
-Bear Co. presents Kingfisher Industries by the carve-out method in its SOC 2® Type 2 report, so Honeycomb & Hollow LLP does not evaluate Kingfisher's controls. All of Bear Co.'s own controls, including its monitoring of Kingfisher, were tested and met the criteria. A Bear Co. director asks how leaving Kingfisher's controls untested affects the opinion. What is the effect?
+Bear Co.'s SOC 2® Type 2 report presents Kingfisher Industries by the carve-out method, so Honeycomb & Hollow LLP does not evaluate Kingfisher's controls. All of Bear Co.'s own controls, including its monitoring of Kingfisher, met the criteria. What is the effect on the opinion of leaving Kingfisher's controls untested?
 
 - Qualified, for a scope limitation over Kingfisher's controls
   > A scope limitation is an inability to obtain evidence about the subject matter. Under the carve-out method, Kingfisher's controls are not part of the subject matter, so there is no limitation.
@@ -716,7 +716,7 @@ In a SOC 2® Type 2 report, the opinion on operating effectiveness, like managem
 
 <MultipleChoice id="MCQ-ISC-00812">
 
-During Bear Co.'s SOC 2® Type 2 examination for Year 2, a failed migration of Bear Co.'s document management system destroys the evidence of performance for nearly all of Bear Co.'s manual controls for the first nine months of the year. No other evidence of those controls exists. The service auditor concludes that the possible effects on the criteria in scope are material and pervasive. What opinion on operating effectiveness should it express?
+In Bear Co.'s SOC 2® Type 2 examination for Year 2, a failed migration destroyed the only evidence of performance for nearly all of Bear Co.'s manual controls for the first nine months. The possible effects on the criteria are material and pervasive. What opinion on operating effectiveness should the service auditor express?
 
 - An unmodified opinion, with the lost records described in the results
   > Without evidence for most controls over most of the period, the service auditor has no basis for concluding that they operated effectively.
@@ -767,7 +767,7 @@ When a scope limitation's possible effects are pervasive, the service auditor di
 
 <MultipleChoice id="MCQ-ISC-00815">
 
-Bear Co.'s description states that a security guard checks the badge of every person entering the payroll processing room and turns away anyone without one. The checks leave no record. Bear Co.'s SOC 2® Type 2 examination covers a full year. Which test would provide the best evidence that this control operated?
+Bear Co.'s description states that a security guard checks the badge of every person entering the payroll processing room and turns away anyone without one. The checks leave no record. Bear Co.'s SOC 2® Type 2 examination covers a full year. Which of the following tests would provide the best evidence that this control operated?
 
 - Inspected the badge access policy for the payroll processing room
   > A policy shows how the control is meant to work, which supports design. It is no evidence that the guard actually checked badges.
@@ -784,7 +784,7 @@ The four tests of controls are inquiry, observation, inspection, and reperforman
 
 <MultipleChoice id="MCQ-ISC-00816">
 
-In Polar Inc.'s SOC 2® Type 2 examination, the service auditor finds that 2 of 40 sampled production changes were deployed without the required second approval. A separate weekly review of all deployments, which the service auditor also tested without exceptions, detected both changes and confirmed that they were authorized. The service auditor concludes that criterion CC8.1 was met. How should the report reflect these findings?
+In Polar Inc.'s SOC 2® Type 2 examination, 2 of 40 sampled production changes were deployed without the required second approval. A separate weekly review of all deployments, tested without exceptions, detected both changes and confirmed that they were authorized. The service auditor concludes that criterion CC8.1 was met. How should the report reflect these findings?
 
 - Omit the exceptions, since the criterion was met
   > Every deviation is reported in the results, with the number of items tested and the number and nature of the deviations, even when the criterion is met.
@@ -818,7 +818,7 @@ A SOC 1® description covers the services provided, classes of transactions, pro
 
 <MultipleChoice id="MCQ-ISC-00818">
 
-Honeycomb & Hollow LLP is drafting its report on Polar Inc.'s SOC 2® Type 2 examination. Which statement belongs in the section of the report describing the service auditor's responsibilities?
+Honeycomb & Hollow LLP is drafting its report on Polar Inc.'s SOC 2® Type 2 examination. Which of the following statements belongs in the section of the report describing the service auditor's responsibilities?
 
 - That the service auditor tested the CUECs at a sample of user entities
   > CUECs operate at user entities and are not evaluated, as the scope section of the report explains.

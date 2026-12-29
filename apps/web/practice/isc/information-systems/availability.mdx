@@ -14,7 +14,7 @@ These questions test [Business Resiliency, Continuity, and Disaster Recovery](/t
 
 <MultipleChoice id="MCQ-ISC-00847">
 
-After a storm closed its main office for two days last year, Bear Co.'s board asked management to strengthen the company's business resiliency. Which description fits that term?
+After a storm closed its main office for two days last year, Bear Co.'s board asked management to strengthen the company's business resiliency. Which of the following descriptions fits that term?
 
 - A plan that restores IT systems and data after a disruption occurs
   > This describes the disaster recovery plan, which restores servers, networks, databases, and applications. It is one of the plans that put resiliency into practice, not the goal itself.
@@ -35,7 +35,7 @@ These questions test [Alternate Processing Sites](/textbook/isc/information-syst
 
 <MultipleChoice id="MCQ-ISC-00848">
 
-Panda Industries' business impact analysis sets a recovery time objective of 30 days and a maximum tolerable downtime of 45 days for its fixed asset system, which runs on two servers in Panda's data center and is used mainly at month-end. Management wants the lowest-cost recovery arrangement that still meets the objective. Which arrangement best fits?
+Panda Industries' business impact analysis sets a recovery time objective of 30 days and a maximum tolerable downtime of 45 days for its fixed asset system, which runs on two servers in Panda's data center and is used mainly at month-end. Management wants the lowest-cost recovery arrangement that still meets the objective. Which of the following arrangements best fits?
 
 - A second data center that mirrors the system in real time
   > Mirroring gives near-instant failover, but Panda would pay for a second facility and continuous copying to protect a system that can wait 30 days.
@@ -56,7 +56,7 @@ These questions test [Protecting the Primary Site](/textbook/isc/information-sys
 
 <MultipleChoice id="MCQ-ISC-00849">
 
-Grizzly Inc.'s server room has a UPS that can carry its load for 20 minutes and a generator that starts within 30 seconds of a utility outage, and both are tested under load each month. Each server has a single power supply. Last week the power supply inside the ERP server failed, and the server was down for three hours, though utility power never went off. Which protection would have prevented that outage?
+The single power supply inside Grizzly Inc.'s ERP server failed, and the server was down for three hours, though utility power never went off. The server room has a UPS that lasts 20 minutes and a generator, both tested each month. Which of the following protections would have prevented the outage?
 
 - A UPS whose batteries last two hours
   > A UPS takes over when utility power fails. Power kept reaching the ERP server; the failure was in the server's own power supply, which a longer-lasting battery does not replace.
@@ -119,7 +119,7 @@ These questions test [Business Impact Analysis (BIA)](/textbook/isc/information-
 
 <MultipleChoice id="MCQ-ISC-00852">
 
-During Polar Inc.'s business impact analysis, the sales manager explains that all orders arrive by phone and are also written on paper forms, so the team could re-enter up to 6 hours of lost orders. Customers will accept a delay of up to 12 hours in processing their orders, but after 4 days many would move to competitors for good. IT says it can currently restore the order system from backup in about 8 hours. What recovery point objective and recovery time objective should the analysis set for the order system, respectively?
+Polar Inc. could re-enter up to 6 hours of lost orders from paper forms. Customers will accept a delay of up to 12 hours, but after 4 days many would leave for good. IT can now restore the order system in about 8 hours. What recovery point objective and recovery time objective should Polar set, respectively?
 
 - 6 hours; 8 hours
   > The 8 hours is what IT can do now, not what the business needs. Objectives come from the impact of a disruption, and the recovery design is then measured against them.
@@ -136,7 +136,7 @@ A business impact analysis sets objectives from what a disruption would do to th
 
 <MultipleChoice id="MCQ-ISC-00853">
 
-Grizzly Inc.'s business impact analysis finds that an outage of its online store would lose about \$8,000 of sales an hour from the moment it starts. An outage of its payroll system would cause no harm until the next payday, five days away, but a missed payday would bring legal penalties and lasting damage to employee relations. Which system should have the shorter recovery time objective?
+An outage of Grizzly Inc.'s online store would lose about \$8,000 of sales an hour from the start. An outage of payroll would cause no harm until payday, five days away, but a missed payday would bring legal penalties and lasting damage to employee relations. Which system should have the shorter recovery time objective?
 
 - [o] The online store, because its losses begin at once
   > The recovery time objective reflects how soon the damage starts and how fast it grows. The store loses sales from the first hour, so it must come back within hours.
@@ -157,7 +157,7 @@ These questions test [Measures of System Availability](/textbook/isc/information
 
 <MultipleChoice id="MCQ-ISC-00854">
 
-Kingfisher Industries' service level agreement with its cloud ERP provider promises 99.5% availability during an agreed service time of 7 a.m. to 7 p.m., Monday through Friday. The provider's scheduled maintenance runs for 6 hours each Saturday night. In a 30-day month with 22 business days, what is the most downtime during the agreed service time that the provider can have and still meet the agreement?
+Kingfisher Industries' cloud ERP provider promises 99.5% availability during an agreed service time of 7 a.m. to 7 p.m., Monday through Friday. Scheduled maintenance runs for 6 hours each Saturday night. In a 30-day month with 22 business days, what is the most downtime the provider can have and still meet the agreement?
 
 - [o] 1.32 hours
   > The agreed service time is 12 hours × 22 business days = 264 hours, and 0.5% of 264 hours is 1.32 hours, about 79 minutes.
@@ -178,7 +178,7 @@ These questions test [Availability from MTBF and MTTR](/textbook/isc/information
 
 <MultipleChoice id="MCQ-ISC-00855">
 
-Panda Industries' warehouse system runs an average of 594 hours between failures and takes an average of 6 hours to repair, for availability of 99%. Management is weighing four projects. Which project would raise availability by lowering the mean time to repair (MTTR) rather than by raising the mean time between failures (MTBF)?
+Panda Industries' warehouse system runs an average of 594 hours between failures and takes an average of 6 hours to repair, for availability of 99%. Management is weighing four projects. Which of the following projects would raise availability by lowering the mean time to repair (MTTR) rather than by raising the mean time between failures (MTBF)?
 
 - Buying servers with a better record of reliability
   > More reliable hardware fails less often. That raises the MTBF; it does not change how long each repair takes.
@@ -199,7 +199,7 @@ These questions test [Data Backup Types](/textbook/isc/information-systems/avail
 
 <MultipleChoice id="MCQ-ISC-00856">
 
-Panda Industries takes a full backup of its 300 GB inventory database every Saturday night and a partial backup every other night of the week. The database fails on Thursday morning, before any backup that day. To recover the data as of Wednesday night, how many backup sets must Panda restore if its partial backups are differential, and if they are incremental, respectively?
+Panda Industries takes a full backup of a database every Saturday night and a partial backup every other night. The database fails on Thursday morning. To recover the data as of Wednesday night, how many backup sets must Panda restore if its partial backups are differential, and if they are incremental, respectively?
 
 - 1; 4
   > This counts only the partial backups. Differential and incremental backups hold only changes, so either way Saturday's full backup must be restored first.
@@ -210,7 +210,7 @@ Panda Industries takes a full backup of its 300 GB inventory database every Satu
 - 5; 2
   > This reverses the two. Each differential holds every change since the full backup, so only the latest is needed, while every incremental must be restored.
 
-A differential backup copies everything changed since the last full backup, so a restore needs the full backup and the latest differential: Saturday's full backup and Wednesday night's differential, 2 sets. An incremental backup copies only what changed since the last backup of any type, so a restore needs the full backup and every incremental since, in order: Saturday's full backup and the Sunday, Monday, Tuesday, and Wednesday incrementals, 5 sets. That is the trade-off: incrementals are the quickest to take and use the least storage, but they are the slowest to restore. The size of the database does not change either count.
+A differential backup copies everything changed since the last full backup, so a restore needs the full backup and the latest differential: Saturday's full backup and Wednesday night's differential, 2 sets. An incremental backup copies only what changed since the last backup of any type, so a restore needs the full backup and every incremental since, in order: Saturday's full backup and the Sunday, Monday, Tuesday, and Wednesday incrementals, 5 sets. That is the trade-off: incrementals are the quickest to take and use the least storage, but they are the slowest to restore.
 
 </MultipleChoice>
 
@@ -220,7 +220,7 @@ These questions test [Recovery Considerations](/textbook/isc/information-systems
 
 <MultipleChoice id="MCQ-ISC-00857">
 
-Polar Inc.'s billing system has a recovery point objective of 4 hours and a recovery time objective of 24 hours. IT backs up the database every 3 hours, encrypts each backup, and writes it to a second disk inside the production server. The restore procedure is documented, and a test restore last month took 20 hours. Which finding is a weakness in the backup strategy?
+Polar Inc.'s billing system has a recovery point objective of 4 hours and a recovery time objective of 24 hours. IT writes an encrypted backup to a second disk in the production server every 3 hours, and a test of the documented restore procedure took 20 hours. Which finding is a weakness in the backup strategy?
 
 - Backups are taken every 3 hours.
   > Backups every 3 hours mean at most 3 hours of data could be lost, within the 4-hour recovery point objective.
@@ -241,7 +241,7 @@ These questions test [Backup Retention and the 3-2-1 Rule](/textbook/isc/informa
 
 <MultipleChoice id="MCQ-ISC-00858">
 
-Kodiak Corp. keeps four copies of its accounting data: the production database at headquarters, a replica at a second data center kept current by asynchronous replication, a nightly backup on a disk appliance connected to the headquarters network, and a weekly backup on tape stored offline in an off-site vault. Ransomware spreads across Kodiak's network and encrypts every file it can reach. Which copy can Kodiak restore clean data from?
+Kodiak Corp. keeps its accounting data in a production database, a replica at a second data center updated by asynchronous replication, a nightly backup on a networked disk appliance, and a weekly backup on tape stored offline in an off-site vault. Ransomware encrypts every file it can reach on the network. From which copy can Kodiak restore clean data?
 
 - The replica at the second data center
   > Replication copies each change to the replica shortly after it occurs, including the encrypted files, so the replica is encrypted too.

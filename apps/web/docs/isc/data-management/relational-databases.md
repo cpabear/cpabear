@@ -119,7 +119,7 @@ The data type is the first integrity rule. Text is compared one character at a t
 
 <MultipleChoice id="MCQ-ISC-00146">
 
-Panda Industries is designing a Payments table. Each payment's Amount is in dollars and cents, no payment will reach \$50 million, and the field will be totaled, sorted, and compared with invoice amounts in reconciliations. Which data type should Amount use?
+Panda Industries is designing a Payments table. Each payment's Amount is in dollars and cents, no payment will reach \$50 million, and the field will be totaled, sorted, and compared with invoice amounts in reconciliations. Which of the following data types should Amount use?
 
 - `INTEGER`, a whole number that is stored exactly
   > A whole-number type has no place for cents, so \$1,250.75 cannot be stored as it is. It would suit only amounts recorded in cents, which this design does not do.
@@ -264,7 +264,7 @@ Kodiak Corp. is choosing a primary key for its FixedAssets table. These sample r
 | FA-1003 | SN-90117 | Forklift | Warehouse |
 | FA-1004 | SN-77230 | Delivery van | Garage |
 
-Kodiak gives every asset its own tag when the asset is received, but some assets, such as furniture, have no manufacturer's serial number. Which field should be the primary key?
+Kodiak gives every asset its own tag when the asset is received, but some assets, such as furniture, have no manufacturer's serial number. Which of the following fields should be the primary key?
 
 - [o] AssetTag
   > Every asset gets a tag on receipt, and no two assets share one, so AssetTag is unique and never NULL, the two requirements of a primary key.
@@ -302,7 +302,7 @@ A foreign key need not be unique, and in Invoices it must not be: one customer h
 
 <MultipleChoice id="MCQ-ISC-00153">
 
-Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductID). Which statement about the InvoiceID field in InvoiceLines is correct?
+Bear Co.'s InvoiceLines table has the composite primary key (InvoiceID, ProductID). Which of the following statements about the InvoiceID field in InvoiceLines is correct?
 
 - It cannot be a foreign key, because it is part of the primary key
   > A field can be part of a key and a foreign key at once. In a one-to-one design, a foreign key can even be a table's whole primary key.
@@ -340,7 +340,7 @@ A composite key identifies a record only by all of its fields together. (Invoice
 
 <MultipleChoice id="MCQ-ISC-00155">
 
-Polar Inc.'s ExchangeRates table holds the fields CurrencyCode, RateDate, and Rate. Polar's rule is that each currency has exactly one rate on each business day, and every currency has a rate every business day. Which primary key enforces the rule?
+Polar Inc.'s ExchangeRates table holds the fields CurrencyCode, RateDate, and Rate. Polar's rule is that each currency has exactly one rate on each business day, and every currency has a rate every business day. Which of the following primary keys enforces the rule?
 
 - CurrencyCode alone
   > Each currency has a rate every business day, so CurrencyCode repeats. As the key, it would allow only one rate per currency, ever.
@@ -373,7 +373,7 @@ Surrogate keys have one weakness an auditor should know: they do not stop duplic
 
 <MultipleChoice id="MCQ-ISC-00156">
 
-Grizzly Inc.'s Vendors table uses VendorID, a number the system assigns, as its primary key, and also stores each vendor's name, address, and taxpayer identification number (TIN). An internal auditor finds that one supplier was set up twice, as VendorIDs 4410 and 4527, and that one of its invoices was paid once under each record. Which constraint would have prevented the duplicate record?
+Grizzly Inc.'s Vendors table has a system-assigned primary key, VendorID, and stores each vendor's name, address, and taxpayer identification number (TIN). One supplier was set up twice, as VendorIDs 4410 and 4527, and an invoice was paid under each. Which of the following constraints would have prevented the duplicate record?
 
 - A `NOT NULL` constraint on the vendor name field
   > `NOT NULL` requires a name, and both records had one. It does nothing to stop the same supplier from being entered twice.
@@ -390,7 +390,7 @@ A surrogate key identifies a record, not the supplier behind it: enter the suppl
 
 <MultipleChoice id="MCQ-ISC-00157">
 
-Grizzly Inc.'s Employees table uses each employee's Social Security number (SSN) as its primary key, and its Payroll, Benefits, and TimeCards tables store the SSN as a foreign key. HR finds that one employee's SSN was keyed with two digits reversed when she was hired, so correcting it means changing her key in Employees and in thousands of rows in the other three tables. Which design would have confined the correction to one field in one row?
+Social Security number (SSN) is the primary key of Grizzly Inc.'s Employees table and a foreign key in its Payroll, Benefits, and TimeCards tables. Correcting two reversed digits in one employee's SSN means changing thousands of rows. Which design would have confined the correction to one field in one row?
 
 - A composite primary key of SSN and the employee's name
   > SSN would still be part of the key, and the whole key would still be copied into every table that refers to an employee, so the correction would still touch every row.
@@ -503,7 +503,7 @@ The usual rules apply. Every ManagerID must match an existing employee, so an ap
 
 <MultipleChoice id="MCQ-ISC-00161">
 
-Grizzly Inc.'s ChartOfAccounts table has AccountCode as its primary key and a ParentAccount field that holds the code of the account each account rolls up to in the financial statements. Top-level accounts, such as Total Assets, roll up to no other account, and every other account must roll up to an account in the table. How should ParentAccount be declared?
+In Grizzly Inc.'s ChartOfAccounts table, ParentAccount holds the AccountCode, the primary key, of the account each account rolls up to. Top-level accounts, such as Total Assets, roll up to no other account, and every other account must roll up to one in the table. How should ParentAccount be declared?
 
 - [o] As a foreign key to ChartOfAccounts that allows NULL
   > Each parent must be an account in the same table, so the field refers to ChartOfAccounts itself, and top-level accounts need NULL because they have no parent.
@@ -520,7 +520,7 @@ ParentAccount is a self-referencing foreign key: it holds the primary key of ano
 
 <MultipleChoice id="MCQ-ISC-00162">
 
-Panda Industries' Employees table declares ManagerID as a foreign key to Employees.EmployeeID, with `CHECK (ManagerID <> EmployeeID)`, and foreign key enforcement is on. The expense system routes each expense report to the employee's manager for approval. Which change to the table would the database refuse?
+Panda Industries' Employees table declares ManagerID as a foreign key to Employees.EmployeeID, with `CHECK (ManagerID <> EmployeeID)`, and foreign key enforcement is on. The expense system routes each expense report to the employee's manager for approval. Which of the following changes to the table would the database refuse?
 
 - Setting the chief executive's ManagerID to NULL
   > A foreign key may be NULL, and for a NULL the `CHECK` condition is unknown, so the row passes. The chief executive has no manager.
@@ -552,7 +552,7 @@ INSERT INTO Invoices VALUES (5003, 102, '2026-12-05', 5000, 'Open');
 
 <MultipleChoice id="MCQ-ISC-00163">
 
-Polar Inc.'s Receipts table should hold one row per receiving report, identified by ReceiptNo, but the schema declares no primary key. To test entity integrity in the data, an auditor wants a list of every receipt number that appears on more than one row. Which query produces it?
+Polar Inc.'s Receipts table should hold one row per receiving report, identified by ReceiptNo, but the schema declares no primary key. To test entity integrity in the data, an auditor wants a list of every receipt number that appears on more than one row. Which of the following queries produces it?
 
 - `SELECT DISTINCT ReceiptNo FROM Receipts ORDER BY ReceiptNo`
   > `DISTINCT` lists each receipt number once, so a duplicated number looks exactly like any other. It hides the problem it was meant to find.
@@ -603,7 +603,7 @@ When an examiner finds a relationship that crosses systems, the question is the 
 
 <MultipleChoice id="MCQ-ISC-00165">
 
-Kodiak Corp. records sales orders in its order system and maintains its customers in a separate CRM system, where the credit department approves each new customer. Each night an interface copies the CRM's customer list into a Customers table in the order system. Which control best ensures that every order refers to a customer the credit department approved?
+Kodiak Corp. records sales orders in its order system and maintains its customers in a separate CRM system, where the credit department approves each new customer. Each night an interface copies the CRM's customer list into a Customers table in the order system. Which of the following controls best ensures that every order refers to a customer the credit department approved?
 
 - A foreign key from Orders to the CRM's own customer table
   > A foreign key can refer only to a table in the same database, and the CRM's table is in another system.
@@ -633,7 +633,7 @@ For financial records, `RESTRICT` is the safe rule: customers, vendors, and acco
 
 <MultipleChoice id="MCQ-ISC-00166">
 
-Bear Co.'s developers propose `ON DELETE CASCADE` for several foreign keys in its sales and purchasing database. For which foreign key are cascading deletes appropriate?
+Bear Co.'s developers propose `ON DELETE CASCADE` for several foreign keys in its sales and purchasing database. For which of the following foreign keys are cascading deletes appropriate?
 
 - Invoices.CustomerID, which refers to Customers
   > Cascading from Customers would let one delete erase a customer's invoices, including unpaid receivables, and their audit trail. Customers with history should be deactivated, with `RESTRICT` on the key.
@@ -732,7 +732,7 @@ A `CHECK` rejects a value only when its condition is false. For a NULL the condi
 
 <MultipleChoice id="MCQ-ISC-00170">
 
-Polar Inc.'s data dictionary says every vendor must have a payment term, stated as a number of days from 0 to 90. The Vendors table declares the field as `PaymentDays INTEGER CHECK (PaymentDays BETWEEN 0 AND 90)`, with no other constraint on it. Which new vendor record would the database accept even though it breaks the dictionary's rule?
+Polar Inc.'s data dictionary says every vendor must have a payment term, stated as a number of days from 0 to 90. The Vendors table declares the field as `PaymentDays INTEGER CHECK (PaymentDays BETWEEN 0 AND 90)`, with no other constraint on it. Which of the following new vendor records would the database accept even though it breaks the dictionary's rule?
 
 - A vendor with payment terms of 120 days
   > 120 is outside the range, so the `CHECK` condition is false and the database rejects the record.
@@ -749,7 +749,7 @@ A `CHECK` constraint applies domain integrity by rejecting a value only when its
 
 <MultipleChoice id="MCQ-ISC-00171">
 
-Grizzly Inc.'s Invoices table declares Status as `VARCHAR(10) NOT NULL` with no other constraint, although its data dictionary allows only Open, Paid, and Disputed. When a customer pays invoice 3318 in full, a clerk changes its status from Open to Pd. The paid-invoices report selects rows whose Status is 'Paid', and the receivables aging selects rows whose Status is 'Open' or 'Disputed'. In which report does invoice 3318 now appear?
+Grizzly Inc.'s Invoices table declares Status as `VARCHAR(10) NOT NULL` with no other constraint. A clerk changes the status of invoice 3318, paid in full, from Open to Pd. The paid-invoices report selects rows whose Status is 'Paid', and the receivables aging selects 'Open' and 'Disputed' rows. In which report does the invoice now appear?
 
 - In the paid-invoices report only
   > The report selects the exact value 'Paid'. 'Pd' is a different value, so the condition is false.
@@ -774,7 +774,7 @@ So an examiner reads each default against the dictionary and asks whether it sta
 
 <MultipleChoice id="MCQ-ISC-00172">
 
-Grizzly Inc.'s data dictionary defines Invoices.InvoiceDate as the date the goods shipped and marks it required. The schema declares `InvoiceDate DATE NOT NULL DEFAULT CURRENT_DATE`, and Grizzly reports sales by InvoiceDate. Its year ends December 31. On January 4, Year 2, a clerk keys an invoice for goods shipped on December 29, Year 1, and leaves the date out. What does the database do?
+Grizzly Inc., whose year ends December 31, reports sales by InvoiceDate, which its data dictionary defines as the date the goods shipped and its schema declares as `InvoiceDate DATE NOT NULL DEFAULT CURRENT_DATE`. On January 4, Year 2, a clerk keys an invoice for goods shipped on December 29, Year 1, and leaves the date out. What does the database do?
 
 - It refuses the invoice, because InvoiceDate is required
   > `NOT NULL` refuses a missing value, but here nothing is missing: the default fills the omitted field before the constraint is checked.
@@ -836,7 +836,7 @@ The design has three advantages. Adding a value becomes a change to data rather 
 
 <MultipleChoice id="MCQ-ISC-00174">
 
-Kodiak Corp.'s general ledger database should accept a journal line only for an account code that the controller has approved, and the controller adds new accounts several times a year. Which design best applies this rule in the database?
+Kodiak Corp.'s general ledger database should accept a journal line only for an account code that the controller has approved, and the controller adds new accounts several times a year. Which of the following designs best applies this rule in the database?
 
 - A `NOT NULL` constraint on AccountCode
   > `NOT NULL` requires a code but accepts any code, approved or not.
@@ -1053,7 +1053,7 @@ A left join from Invoices to Customers, keeping the rows where the customer side
 
 <MultipleChoice id="MCQ-ISC-00180">
 
-Polar Inc.'s order entry screen refuses an order for a customer number that is not in the Customers table, but the database itself declares no foreign key from Orders to Customers. Orders also arrive through a nightly import from Polar's web store, and the database administrator occasionally inserts orders directly to correct errors. Which control would best ensure that every order, whatever its source, refers to an existing customer?
+Polar Inc.'s order entry screen refuses unknown customer numbers, but its database has no foreign key from Orders to Customers. Orders also arrive through a nightly web store import and the database administrator's direct inserts. Which of the following controls would best ensure that every order refers to an existing customer?
 
 - Add the same customer check to the web store's import program
   > This closes one path but not the administrator's direct inserts, or the next interface someone builds. Every program would have to repeat the check.
@@ -1092,7 +1092,7 @@ The technical half of this (names, types, keys, and constraints) is kept by the 
 
 <MultipleChoice id="MCQ-ISC-00181">
 
-Kodiak Corp. documents the meaning, source, and owner of each database field in a spreadsheet that the IT department updates by hand. A developer adds a DiscountCode field to the Invoices table, and six months later the spreadsheet still does not mention it. Which statement best describes the situation?
+Kodiak Corp. documents the meaning, source, and owner of each database field in a spreadsheet that the IT department updates by hand. A developer adds a DiscountCode field to the Invoices table, and six months later the spreadsheet still does not mention it. Which of the following statements best describes the situation?
 
 - [o] The spreadsheet is a passive dictionary, so updating it should be part of change management
   > A dictionary kept apart from the database does not change when the schema does, so it drifts unless every structural change includes updating it.
@@ -1149,7 +1149,7 @@ Kodiak Corp. sells on FOB shipping point terms, so control of the goods passes t
 | InvoiceDate | Date the invoice was printed, usually the business day after shipment |
 | PostDate | Date the sale was posted to the general ledger |
 
-An auditor testing revenue cutoff selects sales recorded shortly before and after year-end. Which field should the auditor compare with the year-end date to decide the period each sale belongs in?
+An auditor testing revenue cutoff selects sales recorded shortly before and after year-end. Which of the following fields should the auditor compare with the year-end date to decide the period each sale belongs in?
 
 - OrderDate
   > Accepting an order does not transfer control of the goods, so the order date says nothing about when the revenue is earned.
@@ -1178,7 +1178,7 @@ The dictionary is also the auditor's guide before any query: which date drives c
 
 <MultipleChoice id="MCQ-ISC-00184">
 
-Panda Industries' data dictionary says Invoices.Status may be Open, Paid, or Disputed, and the schema declares `CHECK (Status IN ('Open', 'Paid', 'Disputed'))` on the field. Yet `SELECT DISTINCT Status FROM Invoices` returns Open, Paid, Disputed, and Void. Which conclusion is best supported?
+Panda Industries' data dictionary says Invoices.Status may be Open, Paid, or Disputed, and the schema declares `CHECK (Status IN ('Open', 'Paid', 'Disputed'))` on the field. Yet `SELECT DISTINCT Status FROM Invoices` returns Open, Paid, Disputed, and Void. Which of the following conclusions is best supported?
 
 - The dictionary is passive and has drifted from the schema.
   > The dictionary and the schema agree: both allow the same three values. The disagreement is between the schema and the data.
@@ -1195,7 +1195,7 @@ The examiner compares three things. Dictionary against schema: here they agree. 
 
 <MultipleChoice id="MCQ-ISC-00185">
 
-Bear Co.'s data dictionary entry for Invoices.CustomerID reads: integer; foreign key to Customers; required; must exist in Customers. Which declaration in the Invoices table implements the whole entry, and nothing more?
+Bear Co.'s data dictionary entry for Invoices.CustomerID reads: integer; foreign key to Customers; required; must exist in Customers. Which of the following declarations in the Invoices table implements the whole entry, and nothing more?
 
 - `CustomerID INTEGER REFERENCES Customers (CustomerID)`
   > This links each invoice to an existing customer but allows a NULL CustomerID, so an invoice could be saved with no customer. The entry says the field is required.
@@ -1314,7 +1314,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00187">
 
-Kodiak Corp. stores each shipment's ShipDate in a `VARCHAR(10)` field, as text in month/day/year form. An auditor plans a revenue cutoff test that selects shipments by comparing ShipDate with the year-end date. Which problem does the data type create?
+Kodiak Corp. stores each shipment's ShipDate in a `VARCHAR(10)` field, as text in month/day/year form. An auditor plans a revenue cutoff test that selects shipments by comparing ShipDate with the year-end date. Which of the following problems does the data type create?
 
 - [o] Dates compare character by character, so they sort by month first
   > Compared as text, a date in January of the next year sorts before one in December, because "0" comes before "1", so January shipments land on the wrong side of year-end.
@@ -1331,7 +1331,7 @@ The data type is the first integrity rule. A `DATE` field compares dates in time
 
 <MultipleChoice id="MCQ-ISC-00188">
 
-Polar Inc.'s Vendors table has four fields: VendorID, a number the system assigns, declared as the primary key; TaxID, which every vendor has and no two vendors share; DUNSNumber, a credit agency's identifier, which every vendor also has and no two vendors share; and VendorName, which two unrelated vendors could share. How many candidate keys and how many alternate keys does the table have, respectively?
+Each row of Polar Inc.'s Vendors table has a VendorID, the system-assigned primary key; a TaxID and a DUNSNumber, neither of which any two vendors share; and a VendorName, which two unrelated vendors could share. How many candidate keys and how many alternate keys does the table have, respectively?
 
 - 1; 2
   > This treats "candidate key" as another name for the primary key. Every field that could identify each record is a candidate key, the primary key included.
@@ -1365,7 +1365,7 @@ A natural key such as a TIN makes a poor primary key partly because it can be mi
 
 <MultipleChoice id="MCQ-ISC-00190">
 
-Panda Industries keeps each employee's direct deposit bank details in an EmployeeBank table, apart from Employees, so that only payroll staff can read them. Each employee may have at most one EmployeeBank row, and every row must belong to an existing employee. Which declaration of EmployeeBank.EmployeeID applies both rules?
+Panda Industries keeps each employee's direct deposit bank details in an EmployeeBank table, apart from Employees, so that only payroll staff can read them. Each employee may have at most one EmployeeBank row, and every row must belong to an existing employee. Which of the following declarations of EmployeeBank.EmployeeID applies both rules?
 
 - `EmployeeID INTEGER PRIMARY KEY`
   > The key allows each employee only one row, but with no `REFERENCES` clause a row could name an employee who does not exist.
@@ -1443,7 +1443,7 @@ A foreign key's referential actions cover updates as well as deletes. With `ON U
 
 <MultipleChoice id="MCQ-ISC-00194">
 
-Grizzly Inc. is deciding how to apply domain integrity to four coded fields. For which field is a `CHECK` that lists the allowed values a better fit than a lookup table?
+Grizzly Inc. is deciding how to apply domain integrity to four coded fields. For which of the following fields is a `CHECK` that lists the allowed values a better fit than a lookup table?
 
 - Invoices.SalesRegion, whose regions are reorganized every year
   > A list that changes yearly would need a database administrator to change the table definition each time. A lookup table lets the data's owner add regions as data.
@@ -1494,7 +1494,7 @@ Read each proposed row against the constraints. ProductName is `UNIQUE`, Quantit
 
 <MultipleChoice id="MCQ-ISC-00197">
 
-An auditor comparing Bear Co.'s invoice totals with its sales tax returns needs to know whether Invoices.Amount includes sales tax. Which element of the field's data dictionary entry answers the question?
+An auditor comparing Bear Co.'s invoice totals with its sales tax returns needs to know whether Invoices.Amount includes sales tax. Which of the following elements of the field's data dictionary entry answers the question?
 
 - Type and size
   > The type and size (decimal, 12 digits, 2 after the point) say how the amount is stored, not what it includes.

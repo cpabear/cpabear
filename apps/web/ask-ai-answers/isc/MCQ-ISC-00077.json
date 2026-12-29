@@ -1,11 +1,11 @@
 {
   "question": "MCQ-ISC-00077",
-  "hash": "0d102451bbd9",
+  "hash": "61de63aa6e94",
   "answers": [
     {
       "id": "MCQ-ISC-00077.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the plan is not updated when systems change. Polar's plan still restores servers from tape that Polar no longer runs, because it was last revised before the move to the cloud.\n\n**The plan is not updated when systems change.** This is the answer. A plan must be revised when systems or personnel change. Polar moved its ERP system to a cloud provider, but the plan still describes recovering the old servers, so it would fail the first time it was used.\n\n**The plan does not assign specific recovery tasks.** The plan names its recovery team, and its restore steps are specific tasks. The problem is that those tasks restore the wrong systems.\n\n**The plan has no communication protocol.** The plan says how employees and customers will be told of an outage, so communication is covered.\n\n**The plan does not cover all critical systems.** The ERP system is in the plan. What is wrong is how the plan would restore it, not whether it is there.\n\nThe stem lists what the plan does well in order to rule those weaknesses out. A test of the plan would have exposed the outdated steps at once, one more reason to test a plan after every major change.",
+      "text": "The answer is the plan is not updated when systems change. Polar's plan still restores servers from tape that Polar no longer runs, because it was not updated after the move to the cloud.\n\n**The plan is not updated when systems change.** This is the answer. A plan must be revised when systems or personnel change. Polar moved its ERP system to a cloud provider, but the plan still describes recovering the old servers, so it would fail the first time it was used.\n\n**The plan does not assign specific recovery tasks.** The plan names its recovery team, and its restore steps are specific tasks. The problem is that those tasks restore the wrong systems.\n\n**The plan has no communication protocol.** The plan says how employees and customers will be told of an outage, so communication is covered.\n\n**The plan does not cover all critical systems.** The ERP system is in the plan. What is wrong is how the plan would restore it, not whether it is there.\n\nThe stem lists what the plan does well in order to rule those weaknesses out. A test of the plan would have exposed the outdated steps at once, one more reason to test a plan after every major change.",
       "followups": [
         "What should Polar's revised plan say about the cloud provider?",
         "Which kind of test would catch outdated steps?",

@@ -14,7 +14,7 @@ These questions test [Case 1: Processing Integrity](/textbook/isc/soc-engagement
 
 <MultipleChoice id="MCQ-ISC-01199">
 
-Grizzly Inc. commits to its 900 merchant customers that card transactions appear in their ledgers by 6:00 a.m. the day after the card processor sends them (PI1.2). Its import job compares each file's record count and dollar total with the file's trailer, and the service auditor's tests of the job found no exceptions. In Grizzly's SOC 2® Type 2 examination for the year ended December 31, Year 2, the service auditor learns that nothing detected a processor file that never arrived until Grizzly added a missing-file alert on October 1. Two files went missing in April, and customers found the gaps 5 days later. The alert, tested from October 1 through December 31, operated effectively, and no other control addresses missing files. How should the service auditor classify the lack of a missing-file control before October 1, and was PI1.2 met for the period, respectively?
+Grizzly Inc. commits to post card transactions by 6:00 a.m. the next day (PI1.2). Its import job, tested without exception, compares each file with its trailer. Nothing detected a file that never arrived, as happened twice in April, until an effective alert was added on October 1. For the SOC 2® Type 2 examination for Year 2, how should the earlier gap be classified, and was PI1.2 met, respectively?
 
 - Design deficiency; met
   > The classification is right, but the alert covered only the last three months. A Type 2 opinion covers the whole period, and for the nine months before October nothing addressed missing files.
@@ -35,7 +35,7 @@ These questions test [Sequence Checks for Missing and Duplicate Files](/textbook
 
 <MultipleChoice id="MCQ-ISC-01200">
 
-Panda Industries imports order files from 20 customers' purchasing systems each night and commits to posting each order by 7:00 a.m. the next day (PI1.2). Each customer numbers its files consecutively. Panda's import job holds any file that follows a gap in a customer's numbering and rejects any number already received, and Panda keeps no schedule of expected files. The service auditor tested one gap and one duplicate, and the general IT controls over the job operated effectively all period. Panda's incident log shows that one customer's files stopped arriving for 6 days after it changed its transfer address, and the gap came to light only when that customer's next file arrived. No other control addresses missing files. How should the service auditor classify the matter?
+Panda Industries commits to post customers' order files by 7:00 a.m. the next day (PI1.2). Its import job holds any file that follows a gap in a customer's numbering and rejects any repeat, and tests of both conditions found no exceptions. No control tracks expected files. One customer's files stopped for 6 days, and Panda learned of the gap only when the next one arrived. How should the service auditor classify the matter?
 
 - As an operating deviation in the sequence check
   > The check did what it was designed to do: it noticed the gap when the next file arrived. Nothing in it failed to operate.
@@ -56,7 +56,7 @@ These questions test [Case 2: Availability](/textbook/isc/soc-engagements/soc-2-
 
 <MultipleChoice id="MCQ-ISC-01201">
 
-Panda Industries' control (A1.3): each quarter, the operations team restores a production database from backup and compares row counts with the source, and the operations director signs the test record. The service auditor inspected the records for all 4 quarters of the period and found no restore test for July 1 to September 30. Inquiry of the operations director indicated that the engineer responsible was on leave and no one was assigned in his place. Panda's annual disaster recovery exercise, which is in its description, restored all production databases in August, and the service auditor tested it and found that it operated effectively, so it concludes that A1.3 was met. Panda has since named a backup engineer. Which results entry should appear in the report for the quarterly restore test?
+Testing Panda Industries' quarterly restore of a database from backup (A1.3) for all 4 quarters, the service auditor finds no restore test for the third and learns by inquiry that the engineer was on leave. It concludes that A1.3 was met because the annual disaster recovery exercise restored every database in August. Panda has since named a backup engineer. Which results entry should appear in the report for the quarterly test?
 
 - [o] Exception noted. For 1 of the 4 quarters tested, no restore test was performed. Inquiry indicated the engineer was on leave.
   > It states the number of quarters tested, the number and nature of the deviation, and its cause as learned through inquiry, all as facts in the service auditor's voice.
@@ -77,7 +77,7 @@ These questions test [Testing Capacity Monitoring](/textbook/isc/soc-engagements
 
 <MultipleChoice id="MCQ-ISC-01202">
 
-Kodiak Corp.'s control (A1.1) sends an alert when database storage reaches 80% of capacity. The control gives the on-call engineer up to 1 day to begin adding storage, and adding it then takes 6 days. Storage use grows 2.5 percentage points a day on average and 4 percentage points a day at peak. The service auditor tested 25 of the period's 48 alerts and found each acted on within 1 day. To evaluate the design, the service auditor compares the alert's warning period with the time Kodiak needs to add storage. What are the warning period and the time needed, respectively?
+Kodiak Corp.'s control sends an alert when database storage reaches 80% of capacity (A1.1). An engineer must begin adding storage, which takes 6 days, within 1 day. Storage use grows 2.5 percentage points a day on average and 4 at peak. All 25 alerts tested were answered on time. In evaluating the design, what are the alert's warning period and the time Kodiak needs, respectively?
 
 - 5 days; 6 days
   > The warning period is right, but this leaves out the 1 day the control allows before work begins. The time needed counts it: 1 + 6 = 7 days.
@@ -98,7 +98,7 @@ These questions test [Case 3: Security](/textbook/isc/soc-engagements/soc-2-cont
 
 <MultipleChoice id="MCQ-ISC-01203">
 
-Grizzly Inc.'s identity system disables a departing employee's accounts within 24 hours after HR records the termination, and the identity team reviews a daily alert of any failure (CC6.2). After an HR system upgrade, the interface rejected every termination for 3 weeks, and the failure alerts went to a mailbox no one monitored. The service auditor found 5 late removals in a sample of 25, then examined all 22 terminations recorded in the 3 weeks: each was disabled 2 to 21 days after termination, and 2 had privileged access. Sign-in logs show that none of the accounts was used. No other control in the description would have removed access in time, and Grizzly's description discloses the failure. How should the service auditor classify the late removals, and which of the opinions on design and operating effectiveness, if any, should be modified, respectively?
+Grizzly Inc.'s identity system disables departing employees' accounts within 24 hours, and a daily alert reports any failure (CC6.2). For 3 weeks after an HR system upgrade, the interface rejected every termination, and the alerts went to an unmonitored mailbox. The service auditor found 5 late removals in a sample of 25, then examined all 22 terminations in the 3 weeks: 2 involved privileged access, and no account was used. No other control removed access in time. How should the late removals be classified, and which of the opinions on design and operating effectiveness, if any, should be modified, respectively?
 
 - Design deficiency; design and operating effectiveness
   > Automatic disabling backed by a daily failure alert would meet the 24-hour requirement if it worked. A systematic cause does not make a sound design deficient.
@@ -119,7 +119,7 @@ These questions test [Following Up an Access Review](/textbook/isc/soc-engagemen
 
 <MultipleChoice id="MCQ-ISC-01204">
 
-Panda Industries' control: each quarter, application owners review a system-generated list of every user of its order system and mark access that is no longer needed, and the identity team must remove marked access in the order system within 5 business days and close a ticket for each account. For the 2 quarters selected, the service auditor confirmed that the right owners reviewed complete lists on time. The owners marked 9 accounts in those quarters, and every ticket is closed. Which procedure gives the best evidence that the control's removal step operated?
+Each quarter, application owners at Panda Industries mark order system access that is no longer needed. The identity team must remove it within 5 business days. For 2 quarters tested, the right owners reviewed complete lists on time and marked 9 accounts, and each has a closed ticket. Which of the following procedures gives the best evidence that the removal step operated?
 
 - Inspecting the closed ticket for each of the 9 accounts
   > A closed ticket is the identity team's record that it acted, not proof that the access is gone. The service auditor checks the system itself.
@@ -140,7 +140,7 @@ These questions test [Case 4: Confidentiality and Privacy](/textbook/isc/soc-eng
 
 <MultipleChoice id="MCQ-ISC-01205">
 
-Bear Co.'s control deletes a client's data within 90 days after the client's contract ends unless the general counsel has placed the data on legal hold (C1.2 and P4.3). Of the 220 contracts whose deletion date fell in the period, the service auditor sampled 25 and found data still present for 4 clients. For 3 of them, it inspected hold notices approved by the general counsel, dated before the deletion due dates, and recorded in the legal hold register. For the fourth, an engineer had closed the ticket without running the deletion script, an isolated cause. The service auditor then tested 15 more contracts and found no exceptions. What deviation rate should the service auditor evaluate against its tolerable rate?
+Bear Co.'s control deletes a client's data within 90 days after the contract ends unless it is on legal hold (C1.2 and P4.3). In a sample of 25 of 220 contracts, data remains for 4 clients. For 3, the general counsel approved holds and recorded them in the register before the deletion due dates. For the fourth, an engineer skipped the deletion script, an isolated cause. Tests of 15 more contracts find no exceptions. What deviation rate should be compared with the tolerable rate?
 
 - [o] 2.5%
   > The 3 items under valid legal holds were handled as the control provides, so the only deviation is the skipped script: 1 in the 40 contracts sampled.
@@ -161,7 +161,7 @@ These questions test [Deletion and Backup Copies](/textbook/isc/soc-engagements/
 
 <MultipleChoice id="MCQ-ISC-01206">
 
-Grizzly Inc. commits in its contracts to delete a customer's data from all systems, backups included, within 75 days after the contract ends (C1.2 and P4.3). Its database replicas are deleted along with production. Its nightly backups, each a full copy of all 1,400 customers' data under a single encryption key, are kept for 30 days and then destroyed. How many days after a contract ends, at the latest, can the deletion script run against production for the control to meet the commitment?
+Grizzly Inc. commits to delete a customer's data from all systems, backups included, within 75 days after the contract ends (C1.2 and P4.3). Replicas are deleted with production, but nightly backups, each a full copy of all 1,400 customers' data under one encryption key, are kept for 30 days. How many days after a contract ends, at the latest, can the deletion script run against production to meet the commitment?
 
 - 30 days
   > This uses the backup retention period as the deadline. What matters is that the last backup taken before deletion expires 30 days after the script runs.

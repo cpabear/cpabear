@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00338",
-  "hash": "dea447f0c4ee",
+  "hash": "4940c77bbf09",
   "answers": [
     {
       "id": "MCQ-ISC-00338.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-ISC-00338.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to protect data as it moves between systems, using a control total that ties the output back to its source.\n\nIn plain English, whenever data leaves one system and enters another by hand, through an export, a shared folder, and an upload, there is a gap where it can be changed. An approval at the far end does not help if the approver cannot tell what changed. What closes the gap is a comparison: the receiving end is agreed back to the sending end, so any change shows as a difference.\n\nThe rule, as the case applies it to Polar's ACH payments: agree the batch's count and total to the ERP's payment proposal before the treasurer approves, or send the file from the ERP to the bank over a secured connection, and restrict the folder.\n\n| Change to the file | Caught by count and total? |\n|---|---|\n| A payment added | Yes, the count and total rise |\n| An amount changed | Yes, the total moves |\n| A bank account number changed, same amount | No, a stronger measure is needed |\n\nApplied to Polar Inc., the weakness was spotted in the walkthrough notes: no one compares the portal's batch total with the ERP payment proposal. The treasurer's approval and the bank's second-user rule are real controls, but they would approve an altered batch. Agreeing count and total fills that hole for added payments and changed amounts. Invoice approvals come too early, a second uploader checks nothing, and the subledger reconciliation compares two records of the same proposal. See [Solution: The Reconciliation](/textbook/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "text": "This question tests how to protect data as it moves between systems, using a control total that ties the output back to its source.\n\nIn plain English, whenever data leaves one system and enters another by hand, through an export, a shared folder, and an upload, there is a gap where it can be changed. An approval at the far end does not help if the approver cannot tell what changed. What closes the gap is a comparison: the receiving end is agreed back to the sending end, so any change shows as a difference.\n\nThe rule, as the case applies it to Polar's ACH payments: agree the batch's count and total to the ERP's payment proposal before the treasurer approves, or send the file from the ERP to the bank over a secured connection, and restrict the folder.\n\n| Change to the file | Caught by count and total? |\n|---|---|\n| A payment added | Yes, the count and total rise |\n| An amount changed | Yes, the total moves |\n| A bank account number changed, same amount | No, a stronger measure is needed |\n\nApplied to Polar Inc., the weakness is that no one compares the portal's batch total with the ERP payment proposal. The treasurer's approval and the bank's second-user rule are real controls, but they would approve an altered batch. Agreeing count and total fills that hole for added payments and changed amounts. Invoice approvals come too early, a second uploader checks nothing, and the subledger reconciliation compares two records of the same proposal. See [Solution: The Reconciliation](/textbook/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
       "followups": [
         "Why was the ACH change still a documentation update?",
-        "What other weaknesses did the walkthrough find in payments?",
+        "What other weaknesses can a walkthrough find in payments?",
         "What would restricting the shared folder involve?"
       ],
       "model": "claude-code",

@@ -30,7 +30,7 @@ However data is extracted, check it before relying on it. Compare the extract's 
 
 <MultipleChoice id="MCQ-ISC-00115">
 
-Panda Industries loads its data warehouse each night from a 300-million-row sales table in its ERP system. A full extraction now takes 9 hours, but the nightly window is 3 hours. Most changes to the table update its LastModified timestamp, but a monthly pricing script changes rows directly in the database without updating it. Which extraction approach best meets the window without missing changed rows?
+A full extraction of Panda Industries' 300-million-row sales table takes 9 hours, but the nightly window to load its data warehouse is 3 hours. All changes update the LastModified timestamp except those made by a monthly pricing script. Which of the following extraction approaches best meets the window without missing changed rows?
 
 - A full extraction of the whole table every night
   > A full extraction is complete, but at 9 hours it cannot fit the 3-hour window.
@@ -47,7 +47,7 @@ A full extraction copies everything, which is simple and complete but too slow f
 
 <MultipleChoice id="MCQ-ISC-00116">
 
-Bear Co.'s IT staff send the external auditor a spreadsheet of all Year 2 journal entries, produced by a query the auditor did not see run. The file holds 48,210 lines, and every line has an entry number, date, account, and amount. Which procedure gives the auditor the best evidence that the file is complete?
+Bear Co.'s IT staff send the external auditor a spreadsheet of all Year 2 journal entries, produced by a query the auditor did not see run. The file holds 48,210 lines, and every line has an entry number, date, account, and amount. Which of the following procedures gives the auditor the best evidence that the file is complete?
 
 - Confirm that no entry number in the file is blank or repeated
   > This tests the file's internal consistency. A file missing a whole batch of entries could still have no blank or repeated numbers.
@@ -79,7 +79,7 @@ ELT suits large, varied data and analysts who want to try new transformations wi
 
 <MultipleChoice id="MCQ-ISC-00117">
 
-Bear Co.'s data team extracts raw sales, inventory, and web traffic data each night and loads it unchanged into the company's cloud data warehouse. The team then uses the warehouse's own processing to clean, standardize, and combine the data into reporting tables, and keeps the raw tables so that it can apply new transformations later without extracting again. Which approach is the team using, and which control does it most need, respectively?
+Each night, Bear Co. loads raw data unchanged into a cloud data warehouse, then cleans and combines it there into reporting tables. It keeps the raw tables for later use. Which approach is Bear using, and which control does it most need, respectively?
 
 - ETL; validation of the data in a staging area before loading
   > The data is loaded unchanged and transformed afterward, inside the warehouse, which is ELT. Validating in a staging area before loading is how ETL works.
@@ -138,7 +138,7 @@ The key contrast is when structure is imposed. A warehouse, and the marts built 
 
 <MultipleChoice id="MCQ-ISC-00119">
 
-Polar Inc.'s finance team runs its monthly reports against the company's data warehouse, which holds integrated data from the ERP system, the CRM system, and external market feeds. The reports use only general ledger, budget, and cost center data, and they run slowly against the whole warehouse. Which storage option best meets the finance team's need?
+Polar Inc.'s finance team runs its monthly reports against the company's data warehouse, which holds integrated data from the ERP system, the CRM system, and external market feeds. The reports use only general ledger, budget, and cost center data, and they run slowly against the whole warehouse. Which of the following storage options best meets the finance team's need?
 
 - [o] A finance data mart loaded from the warehouse
   > A data mart is a subset of the warehouse focused on one function. It holds only the data finance needs, so its reports run faster and are simpler to write.
@@ -171,7 +171,7 @@ That is why analysis is moved off the operational database. A query that scans f
 
 <MultipleChoice id="MCQ-ISC-00120">
 
-Grizzly Inc.'s analysts want to study five years of sales by product and region each month, a query that reads about 40 million rows. The ERP system's operational database holds all five years of detail, and the analysts propose to run the query against it during business hours, when 200 clerks are entering orders. What is the main reason to run the query against a data warehouse instead?
+Each month, Grizzly Inc.'s analysts want to query all five years of sales in the ERP system's operational database, about 40 million rows, while 200 clerks are entering orders. Which of the following is the main reason to query a data warehouse instead?
 
 - The operational database cannot hold more than a year of data
   > Operational databases can hold years of data, and this one holds all five. Retention is not the problem.
@@ -255,7 +255,7 @@ So when a data set comes from a warehouse, check its grain against the question.
 
 <MultipleChoice id="MCQ-ISC-00123">
 
-Panda Industries' finance data mart has a sales fact table with one row for each product for each month, holding the quantity sold and the sales amount. The fact table is joined to a product dimension, which includes each product's category and brand, and to a date dimension. Which analysis can the mart support?
+Panda Industries' finance data mart has a sales fact table with one row for each product for each month, holding the quantity sold and the sales amount. The fact table is joined to a product dimension, which includes each product's category and brand, and to a date dimension. Which of the following analyses can the mart support?
 
 - Monthly sales by customer and product
   > The rows hold no customer, because sales were summed by product and month before loading. Customer detail would need a finer grain.
@@ -307,7 +307,7 @@ Data governance sets the policies, roles, and standards for how data is defined,
 
 <MultipleChoice id="MCQ-ISC-00125">
 
-Bear Co. must keep its sales invoices for seven years to meet tax and legal requirements. Invoices more than two years old are no longer used in day-to-day work, so Bear moves them from its production database to lower-cost long-term storage. Which control matters most for these invoices at this stage of the data life cycle?
+Bear Co. must keep its sales invoices for seven years to meet tax and legal requirements. Invoices more than two years old are no longer used in day-to-day work, so Bear moves them from its production database to lower-cost long-term storage. Which of the following controls matters most for these invoices at this stage of the data life cycle?
 
 - [o] Retention rules and tested procedures to retrieve the invoices
   > Archived data must be kept as long as required and be retrievable when an auditor or tax authority asks for it, so retention rules and tested retrieval are the key controls.
@@ -332,7 +332,7 @@ The second is the **legal hold**. A retention schedule says when each class of d
 
 <MultipleChoice id="MCQ-ISC-00126">
 
-Grizzly Inc. must keep its general ledger detail for seven years. To keep its ledger database fast, Grizzly purges each year's journal entry detail from the database two years after the year ends, and it relies on its nightly backups of the database, which are kept for 90 days and then overwritten, to preserve the older detail. In Year 6, Grizzly's auditor asks for the journal entry detail for Year 2. Which statement best describes Grizzly's position?
+Grizzly Inc. must keep journal entry detail for seven years but purges it from its ledger database two years after each year ends. Its only other copies, in nightly backups, are overwritten after 90 days. In Year 6, its auditor requests the Year 2 detail. Which of the following best describes Grizzly's position?
 
 - The Year 2 detail can still be restored from the latest backup
   > The latest backup copies the database as it is now, after the Year 2 detail was purged. Every backup that held it was overwritten long ago.
@@ -349,7 +349,7 @@ A backup is a copy of current data for restoring systems after a loss, kept on a
 
 <MultipleChoice id="MCQ-ISC-00127">
 
-Polar Inc.'s retention schedule calls for customer contracts to be destroyed seven years after they expire, and a monthly job deletes each contract that has reached that point. In March, a former customer sues Polar over a contract that expired six years and eleven months earlier, and the general counsel issues a legal hold covering that customer's records. In April, the contract reaches its destruction date. What should happen to the contract?
+Under Polar Inc.'s retention schedule, a monthly job destroys contracts seven years after they expire. In March, a former customer sues over a contract that expired six years and eleven months earlier, and the general counsel puts it on legal hold. What should happen to the contract in April?
 
 - [o] It is kept until the legal hold is released
   > A legal hold suspends scheduled destruction of the data it covers. The monthly job must skip the contract until the general counsel releases the hold.
@@ -397,7 +397,7 @@ The blueprint asks you to examine a standard query and decide whether the data i
 
 <MultipleChoice id="MCQ-ISC-00129">
 
-An auditor wants a list of the vendors that Kodiak Corp. paid more than \$100,000 in total during Year 2. Kodiak's Payments table has one row per payment, with VendorID, PaymentDate, and Amount. The auditor's query keeps the Year 2 payments, groups them by VendorID, and totals Amount for each vendor. In which clause should the condition that a vendor's total exceed \$100,000 appear?
+Kodiak Corp.'s Payments table has one row per payment, with VendorID, PaymentDate, and Amount. An auditor's query keeps the Year 2 payments, groups them by VendorID, and totals Amount. In which of the following clauses should the condition that a vendor's total exceed \$100,000 appear?
 
 - `WHERE`
   > `WHERE` filters individual rows before they are grouped, so it can test only single payments. `WHERE Amount > 100000` would keep payments over \$100,000, not vendors whose payments total that much.
@@ -449,7 +449,7 @@ Integration can be done by **ETL** into a central repository (the most common ap
 
 <MultipleChoice id="MCQ-ISC-00131">
 
-Bear Co. combines sales from its online store system and its ERP system to analyze margin by customer. Both extracts were taken after the books for Year 2 were closed, and the general ledger shows Year 2 sales of \$8,000,000. The analyst converts the store's dates to the ERP format, links each store customer ID to an ERP customer number through a mapping table, and combines the data with inner joins. The combined data set totals \$7,850,000. Which is the most likely cause of the difference?
+After closing Year 2, Bear Co. combines online store and ERP sales using inner joins and a table that maps a store customer ID to an ERP customer number. The result totals \$7,850,000, but the general ledger shows \$8,000,000. Which of the following is the most likely cause of the difference?
 
 - Customer names are spelled differently in the two systems
   > The data is linked through customer IDs and the mapping table, not through names. Spelling differences can create duplicate customer records, but they do not remove sales from the total.
@@ -466,7 +466,7 @@ Integrating data means resolving differences in format, duplicates, quality, tim
 
 <MultipleChoice id="MCQ-ISC-00132">
 
-Panda Industries combines order data from its online store system with sales from its ERP system to analyze Year 2 revenue by product. Both extracts were taken after Year 2 was closed. The general ledger shows Year 2 revenue of \$5,000,000: \$4,000,000 from online orders and \$1,000,000 from wholesale. In the store system, each order's total is the amount the customer paid, including the 6% sales tax Panda collects on online orders; the ERP records sales net of tax. The combined data set totals \$5,240,000. Which integration challenge most likely explains the difference?
+After closing Year 2, Panda Industries combines online store orders, which include 6% sales tax, with ERP sales, which are net of tax. The combined data totals \$5,240,000, but ledger revenue is \$5,000,000: \$4,000,000 online and \$1,000,000 wholesale. Which integration challenge most likely explains the difference?
 
 - Duplicate records, from customers who buy in both channels
   > Customers in both systems can appear twice under different IDs, but that duplicates customer records, not sales amounts. Each sale is recorded once.
@@ -517,7 +517,7 @@ Validity asks whether a value fits its required format, type, and range; accurac
 
 <MultipleChoice id="MCQ-ISC-00134">
 
-While combining Panda Industries' CRM and ERP data for a customer profitability analysis, the analyst profiles both sources. She finds that 85 customers marked "active" in the CRM system are marked "closed" in the ERP system. Each of the 85 has a valid customer number and a status in both systems, and none appears more than once in either. Which data quality dimension does this finding concern, and what should the analyst do, respectively?
+An analyst finds that 85 customers marked "active" in Panda Industries' CRM system are marked "closed" in its ERP system. Each has a valid customer number and appears only once in each system. Which data quality dimension does this concern, and what should the analyst do, respectively?
 
 - Completeness; fill in the missing statuses from the ERP
   > Every one of the 85 customers has a status in both systems, so nothing is missing. The statuses disagree.
@@ -540,7 +540,7 @@ A **business process model** is a diagram of the steps, decisions, documents, da
 
 <MultipleChoice id="MCQ-ISC-00135">
 
-Panda Industries' flowchart of purchasing shows requisitions from all 12 departments flowing to one purchasing manager, who approves each one before a buyer may issue a purchase order. Requisitions now wait an average of six days for approval, and urgent orders are often placed by phone outside the system. Which improvement best addresses the problem the model shows?
+Panda Industries' flowchart of purchasing shows requisitions from all 12 departments flowing to one purchasing manager, who approves each one before a buyer may issue a purchase order. Requisitions now wait an average of six days for approval, and urgent orders are often placed by phone outside the system. Which of the following improvements best addresses the problem the model shows?
 
 - Add a controller's approval of every requisition as well
   > A second approval adds a second queue. The model shows too much waiting at one step, not too little control.
@@ -598,7 +598,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00136">
 
-Polar Inc. uses a cloud expense management application run by its vendor. The vendor does not let customers reach the application's database directly, but it publishes an interface through which a customer's programs can request records. Polar wants each day's expense transactions loaded into its data warehouse automatically every night, with no one logging in. Which extraction method fits?
+Polar Inc. uses a cloud expense management application run by its vendor. The vendor does not let customers reach the application's database directly, but it publishes an interface through which a customer's programs can request records. Polar wants each day's expense transactions loaded into its data warehouse automatically every night, with no one logging in. Which of the following extraction methods fits?
 
 - Query-based extraction, with SQL run against the database
   > A query needs direct access to the database, which the vendor does not allow.
@@ -632,7 +632,7 @@ A data lake stores raw data in its native format and applies structure only when
 
 <MultipleChoice id="MCQ-ISC-00138">
 
-Polar Inc.'s data warehouse uses a snowflake schema. The sales fact table holds a product_id, a date_id, a customer_id, and a store_id for each sales line, along with its amount. The product dimension holds each product's category_id, which links to a separate category table that holds the category name. An analyst writes a SQL query to total the sales amount by category name. How many joins does the query need?
+In Polar Inc.'s snowflake schema, each row of the sales fact table holds an amount and a product_id, date_id, customer_id, and store_id. The product dimension's category_id links to a separate table of category names. How many joins does a query need to total sales by category name?
 
 - 1 join
   > One join, from the fact table to the product table, is what a star schema would need, with the category name repeated on each product row. In this snowflake schema the name is one table further away.
@@ -649,7 +649,7 @@ A snowflake schema normalizes dimensions into sub-tables, so the category name i
 
 <MultipleChoice id="MCQ-ISC-00139">
 
-Bear Co.'s retention schedule calls for customer files to be destroyed after seven years. When files reach that age, an administrator selects them on the file server and deletes them, and a log records each deletion and its date. Six months later, a consultant recovers several of the deleted files from the server's disk with a free utility. Which disposition control was missing?
+When customer files reach seven years in Bear Co.'s retention schedule, an administrator deletes them from the file server, and a log records each deletion. A consultant later recovers several from the server's disk with a free utility. Which of the following disposition controls was missing?
 
 - A documented retention schedule for each class of file
   > Bear has a schedule, and the files were deleted when it said. The failure is in how they were deleted.
@@ -666,7 +666,7 @@ Disposition, the last stage of the data life cycle, needs secure deletion or des
 
 <MultipleChoice id="MCQ-ISC-00140">
 
-Kodiak Corp.'s ERP database links each row of its Invoices table to a customer through CustomerID, a foreign key to the Customers table. An auditor finds that a user deleted a customer record while 14 open invoices for that customer remained, leaving those invoices pointing to a customer that no longer exists. Which integrity rule did the database fail to enforce?
+In Kodiak Corp.'s ERP database, CustomerID in the Invoices table is a foreign key to the Customers table. A user deleted a customer record while 14 open invoices for that customer remained. Which of the following integrity rules did the database fail to enforce?
 
 - Domain integrity
   > Domain integrity keeps each value within its field's type, format, and allowed range. The orphaned CustomerID values are well formed; the customer they point to is gone.
@@ -700,7 +700,7 @@ String functions clean text so that values can be compared. `TRIM` removes leadi
 
 <MultipleChoice id="MCQ-ISC-00142">
 
-Grizzly Inc. combines each day's orders from its CRM system with shipments from its ERP system to report orders not yet shipped. The CRM extract runs at 6 p.m. and the ERP extract at midnight. Each day, orders entered between 6 p.m. and midnight that ship the same evening appear as shipments with no matching order. Which integration challenge is this, and how should Grizzly fix it, respectively?
+Each day, Grizzly Inc. matches orders extracted from its CRM system at 6 p.m. to shipments extracted from its ERP system at midnight. Orders entered later that ship the same evening appear as shipments with no order. Which integration challenge is this, and how should Grizzly fix it, respectively?
 
 - Duplicate records; merge the customers recorded in both systems
   > Duplicate customer records make customers appear twice, not shipments appear without orders, and they would not be limited to evening orders.
@@ -717,7 +717,7 @@ Sources updated or extracted at different times do not agree at a given moment. 
 
 <MultipleChoice id="MCQ-ISC-00143">
 
-Panda Industries' flowchart of order entry shows a sales clerk keying each customer order into the CRM system and then keying the same order into the ERP system, which handles shipping and billing. About 3% of orders differ between the two systems. Which improvement best addresses the problem the model shows?
+Panda Industries' flowchart of order entry shows a sales clerk keying each customer order into the CRM system and then keying the same order into the ERP system, which handles shipping and billing. About 3% of orders differ between the two systems. Which of the following improvements best addresses the problem the model shows?
 
 - Have a supervisor compare a sample of orders in both systems weekly
   > A sample review catches some differences after they happen but leaves both entries, and the errors they cause, in place.

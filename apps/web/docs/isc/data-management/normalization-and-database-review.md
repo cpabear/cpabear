@@ -45,7 +45,7 @@ Storing everything in one table invites three kinds of **anomaly**:
 
 <MultipleChoice id="MCQ-ISC-00198">
 
-Before moving to a relational database, Grizzly Inc. kept its consulting billings in a single table with one row per billing, and each row repeated the client's name, address, and payment terms. A new client's only billing was canceled, and when a clerk deleted the row, Grizzly also lost the client's address and payment terms. Which problem does this illustrate?
+Grizzly Inc. kept consulting billings in a single table with one row per billing, which repeated the client's name, address, and payment terms. When a clerk deleted a new client's only billing, the client's address and payment terms were lost too. Which of the following problems does this illustrate?
 
 - An update anomaly
   > An update anomaly arises when a fact stored on several rows is changed on some of them but not all. Here a fact was lost through a deletion.
@@ -62,7 +62,7 @@ Storing facts about different things in one table invites three anomalies: updat
 
 <MultipleChoice id="MCQ-ISC-00199">
 
-Polar Inc. tracks its consulting work in a single table with one row per engagement, and each row repeats the client's name, contact person, and billing address. Polar signs a new client whose first engagement will not start for two months, and the office manager finds there is nowhere to record the client's billing address until then. Which kind of problem does this illustrate?
+Polar Inc. tracks consulting work in a single table with one row per engagement, which repeats the client's name, contact person, and billing address. Until a new client's first engagement starts, there is nowhere to record its billing address. Which of the following problems does this illustrate?
 
 - An update anomaly
   > An update anomaly arises when a fact stored on several rows is changed on some of them but not all. Nothing has been changed here.
@@ -96,7 +96,7 @@ The table can now be queried, but the redundancy is worse: Polar Inc.'s name and
 
 <MultipleChoice id="MCQ-ISC-00200">
 
-Kodiak Corp.'s Vendors table has the fields VendorID (the primary key), VendorName, Phone1, Phone2, and Phone3. Some vendors have four or more phone numbers, and clerks have started typing two numbers, separated by a comma, into Phone3. Which change brings the design into first normal form?
+Kodiak Corp.'s Vendors table has the fields VendorID (the primary key), VendorName, Phone1, Phone2, and Phone3. Some vendors have four or more phone numbers, and clerks have started typing two numbers, separated by a comma, into Phone3. Which of the following changes brings the design into first normal form?
 
 - Adding Phone4 and Phone5 fields to Vendors
   > More numbered columns enlarge the repeating group rather than remove it. The sixth number still has nowhere to go, and every search must read five columns.
@@ -113,7 +113,7 @@ First normal form requires each field to hold one atomic value and the table to 
 
 <MultipleChoice id="MCQ-ISC-00201">
 
-An analyst reviews four tables in Panda Industries' HR database. Which table violates first normal form?
+An analyst reviews four tables in Panda Industries' HR database. Which of the following tables violates first normal form?
 
 - A Departments table keyed by DepartmentID, with DepartmentName and ManagerID
   > Every field describes the department and holds one value, so the table breaks none of the first three normal forms.
@@ -151,7 +151,7 @@ Products now stores each name once, and it can hold a product before the product
 
 <MultipleChoice id="MCQ-ISC-00202">
 
-Polar Inc.'s Budget table has the composite primary key (DepartmentID, AccountCode) and two other fields, BudgetAmount and AccountDescription. Polar has 40 departments, and each account's description is repeated on the row of every department that budgets for that account. Which change brings the table into second normal form?
+Polar Inc.'s Budget table has the composite primary key (DepartmentID, AccountCode) and two other fields, BudgetAmount and AccountDescription. Polar has 40 departments, and each account's description is repeated on the row of every department that budgets for that account. Which of the following changes brings the table into second normal form?
 
 - [o] Move AccountDescription to an Accounts table
   > AccountDescription depends on AccountCode alone, part of the key. Moving it to a table keyed by AccountCode stores each description once.
@@ -251,7 +251,7 @@ The cure for both is to calculate when reading: a query can work out `Quantity *
 
 <MultipleChoice id="MCQ-ISC-00206">
 
-Panda Industries' InvoiceLines table is keyed by (InvoiceID, LineNumber) and holds ProductID, Quantity, UnitPrice, and LineTotal. The billing program sets LineTotal to Quantity times UnitPrice when a line is saved, and clerks can later edit any field. Which field is stored redundantly?
+Panda Industries' InvoiceLines table is keyed by (InvoiceID, LineNumber) and holds ProductID, Quantity, UnitPrice, and LineTotal. The billing program sets LineTotal to Quantity times UnitPrice when a line is saved, and clerks can later edit any field. Which of the following fields is stored redundantly?
 
 - [o] LineTotal, because Quantity and UnitPrice determine it
   > LineTotal depends on two non-key fields, so it is a second copy of a fact the row already holds, and an edit to the quantity or price can leave it wrong.
@@ -268,7 +268,7 @@ A calculated field repeats a fact the table already holds. LineTotal is determin
 
 <MultipleChoice id="MCQ-ISC-00207">
 
-Kodiak Corp.'s Invoices table stores DaysOutstanding, which the billing program recalculates only when an invoice is edited. The receivables aging, prepared at December 31, Year 1, reads the field and lists invoices more than 45 days old as past due. Invoice 812, for \$9,000, is dated November 6, Year 1, and was last edited on November 21, Year 1, to correct the customer's address. What age does the aging show for invoice 812, and what is its actual age at December 31, Year 1, respectively?
+Kodiak Corp.'s receivables aging lists invoices more than 45 days old as past due, using a stored DaysOutstanding field that is recalculated only when an invoice is edited. Invoice 812, for \$9,000, is dated November 6, Year 1, and was last edited on November 21, Year 1. What age does the aging show at December 31, Year 1, and what is the actual age, respectively?
 
 - 15 days; 40 days
   > 15 days is what the aging shows, but 40 days measures the actual age from the last edit. The age runs from the invoice date, November 6.
@@ -344,7 +344,7 @@ The query joins each invoice to its lines, totals the lines, and keeps the invoi
 
 <MultipleChoice id="MCQ-ISC-00209">
 
-Panda Industries stores each invoice's total in Invoices.Amount, although the lines in InvoiceLines already determine it, so that statements and agings do not have to add up lines. Clerks can edit both tables. Which control best makes this deliberate redundancy acceptable?
+Panda Industries stores each invoice's total in Invoices.Amount, although the lines in InvoiceLines already determine it, so that statements and agings do not have to add up lines. Clerks can edit both tables. Which of the following controls best makes this deliberate redundancy acceptable?
 
 - `CHECK (Amount > 0)` on Invoices.Amount
   > The check keeps each total positive, but a positive total can still differ from the sum of its lines.
@@ -456,7 +456,7 @@ A `CHECK` tests a condition on the row being saved. It can compare that row's fi
 
 <MultipleChoice id="MCQ-ISC-00213">
 
-Kodiak Corp. applies its credit rule, that a customer's open invoices may not exceed its credit limit, with a trigger on the Invoices table. During a data migration, the database administrator disabled the trigger for two days and then enabled it again. Which response by the auditor best addresses the risk?
+Kodiak Corp. applies its credit rule, that a customer's open invoices may not exceed its credit limit, with a trigger on the Invoices table. During a data migration, the database administrator disabled the trigger for two days and then enabled it again. Which of the following responses by the auditor best addresses the risk?
 
 - [o] Query the data for customers whose open invoices exceed their limits
   > A disabled trigger refuses nothing, so invoices saved during the migration may break the rule. Only a test of the data shows whether any do.
@@ -668,7 +668,7 @@ The schema and the dictionary show what the database allows; only the data shows
 
 <MultipleChoice id="MCQ-ISC-00215">
 
-Kodiak Corp.'s purchasing database declares no primary key on PurchaseOrders, and foreign key enforcement is off. Its POLines table totals \$50,000. PO 9002, whose lines total \$2,500, appears twice in PurchaseOrders, once for each of two vendors that both exist in Vendors. PO 9004, whose lines total \$6,000, points to a vendor that does not exist. Every other PO appears once in PurchaseOrders, for a vendor that exists. A report of orders by vendor joins POLines to PurchaseOrders, and PurchaseOrders to Vendors, with inner joins. What total does the report show?
+In Kodiak Corp.'s purchasing database, which enforces no keys, the POLines table totals \$50,000. PO 9002, whose lines total \$2,500, appears twice in PurchaseOrders, once for each of two existing vendors. PO 9004, whose lines total \$6,000, points to a vendor that does not exist. Every other PO appears once, for an existing vendor. A report joins POLines to PurchaseOrders, and PurchaseOrders to Vendors, with inner joins. What total does the report show?
 
 - \$41,500
   > This drops PO 9002's lines along with PO 9004's. A duplicated PO number does not remove lines from an inner join; it matches each line twice.
@@ -729,7 +729,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00216">
 
-Kodiak Corp.'s Orders table has the primary key OrderID and the fields OrderDate, CustomerID, CustomerName, and CustomerPhone. Every field holds a single value. When a customer changes its telephone number, a clerk updates its three most recent orders but not its 40 older ones, so the table now shows two numbers for the customer. Which problem has occurred, and which normal form does the table break, respectively?
+Kodiak Corp.'s Orders table has the primary key OrderID and the fields OrderDate, CustomerID, CustomerName, and CustomerPhone, each holding a single value. A clerk enters a customer's new telephone number on three recent orders but not on 40 older ones. Which problem has occurred, and which normal form does the table break, respectively?
 
 - [o] An update anomaly; third normal form
   > The number is stored on many rows and was changed on only some, and it depends on CustomerID, a non-key field: a transitive dependency.
@@ -831,7 +831,7 @@ A declared constraint protects the data only while it is enforced, and enforceme
 
 <MultipleChoice id="MCQ-ISC-00222">
 
-In Polar Inc.'s purchasing database, POLines is keyed by (PONumber, LineNumber), and PO 7005 has two lines for the same item code, BOXES: line 1 for 4,000 boxes and line 2 for -300. Which primary key would have refused line 2 while still letting a PO list several different items?
+In Polar Inc.'s purchasing database, POLines is keyed by (PONumber, LineNumber), and PO 7005 has two lines for the same item code, BOXES: line 1 for 4,000 boxes and line 2 for -300. Which of the following primary keys would have refused line 2 while still letting a PO list several different items?
 
 - [o] PONumber and ItemCode
   > The pair (7005, BOXES) already exists from line 1, so line 2 is refused, while different items on one PO still form different pairs.

@@ -35,7 +35,7 @@ These questions test [Servers](/textbook/isc/information-systems/it-infrastructu
 
 <MultipleChoice id="MCQ-ISC-00820">
 
-Polar Inc.'s ERP system runs its accounting module on one computer, which processes journal entries as users post them. The general ledger balances that the module reads and updates are stored and managed on a second computer, and Polar's auditor wants to know who can change those balances directly. Customers place orders through a portal delivered from a third computer. Which type of server is the second computer?
+Polar Inc.'s ERP accounting module runs on one computer. The general ledger balances that it reads and updates are stored and managed on a second, and customers place orders through a portal delivered from a third. Which of the following types of server is the second computer?
 
 - [o] A database server
   > A database server stores and manages the data that applications use, such as the general ledger balances the accounting module reads and updates.
@@ -56,7 +56,7 @@ These questions test [Containers](/textbook/isc/information-systems/it-infrastru
 
 <MultipleChoice id="MCQ-ISC-00821">
 
-Grizzly Inc. runs its expense reporting application in 25 containers spread across 3 hosts, managed by orchestration software. A vulnerability is announced in a software library that the application's container image includes. Grizzly's hosts are fully patched, and the vulnerability does not affect the host operating system's kernel. Which response follows the usual practice for patching containers?
+Grizzly Inc. runs its expense reporting application in 25 containers spread across 3 hosts, managed by orchestration software. A vulnerability is announced in a software library that the application's container image includes. Grizzly's hosts are fully patched, and the vulnerability does not affect the host operating system's kernel. Which of the following responses follows the usual practice for patching containers?
 
 - Sign in to each running container and update the library in place
   > This patches containers the way an administrator patches a server. A running container is normally not patched in place but replaced with a new one built from an updated image.
@@ -77,7 +77,7 @@ These questions test [Network Infrastructure](/textbook/isc/information-systems/
 
 <MultipleChoice id="MCQ-ISC-00822">
 
-During a review of Bear Co.'s network, Bear's IT auditor finds a rule that lets any computer on the internet connect directly to the server holding Bear's general ledger database. Traffic between Bear's internal network and the internet passes through a router, and switches connect the devices inside Bear's office. Which network component's configuration is at fault?
+During a review of Bear Co.'s network, Bear's IT auditor finds a rule that lets any computer on the internet connect directly to the server holding Bear's general ledger database. Traffic between Bear's internal network and the internet passes through a router, and switches connect the devices inside Bear's office. The configuration of which of the following network components is at fault?
 
 - The router that connects Bear's network to the internet
   > A router directs traffic between networks. Deciding which traffic may pass according to predefined rules is a firewall's job.
@@ -98,7 +98,7 @@ These questions test [End-User Devices](/textbook/isc/information-systems/it-inf
 
 <MultipleChoice id="MCQ-ISC-00823">
 
-A Panda Industries accounts payable clerk opens a phishing email on her company laptop, and a malicious program begins copying vendor bank files and sending them to an outside server. The laptop's drive is encrypted, the laptop locks its screen after 5 minutes idle, and Panda's acceptable use policy forbids opening unexpected attachments. Which control is designed to detect this activity on the laptop and respond to it?
+The malicious program in a phishing email opened by a Panda Industries clerk begins copying vendor bank files from her laptop to an outside server. Which of the following controls is designed to detect and respond to this activity?
 
 - Full-disk encryption of the laptop's drive
   > Encryption protects the data when someone has the device but not the key, such as after a theft. Malware running in the clerk's signed-in session reads the files just as she can.
@@ -107,7 +107,7 @@ A Panda Industries accounts payable clerk opens a phishing email on her company 
 - Automatic screen locking after 5 minutes idle
   > A screen lock protects an unattended session from someone at the keyboard. It does nothing about a program that is already running.
 - An acceptable use policy on email attachments
-  > A policy tells employees what is allowed but does not detect or respond to anything. The clerk opened the email anyway.
+  > A policy tells employees what is allowed but does not detect or respond to anything.
 
 End-user devices are a frequent entry point for attacks, such as a phishing email opened on a laptop, and a frequent exit point for data. Each control covers a different risk: encryption protects the data on a lost or stolen device, screen locking protects an unattended session, mobile device management can wipe a device remotely, and an acceptable use policy tells employees what is allowed. Only endpoint detection and response is designed to spot malicious activity on a running device and respond to it, which is Panda's problem here.
 
@@ -119,7 +119,7 @@ These questions test [Middleware and the Technology Stack](/textbook/isc/informa
 
 <MultipleChoice id="MCQ-ISC-00824">
 
-Bear Co.'s general ledger application requires a manager's approval of every journal entry over \$10,000 and logs each entry posted through its screens. Bear's database administrator holds full rights in the database management system (DBMS) where the ledger's tables are stored and can update those tables directly. Bear's auditor is looking for a control over the risk that the administrator changes ledger balances. Which control best addresses that risk?
+Bear Co.'s general ledger application requires a manager's approval of journal entries over \$10,000 and logs every entry posted through its screens. The database administrator can update the ledger's tables directly in the database management system (DBMS). Which of the following controls best addresses this risk?
 
 - Lowering the application's approval threshold to \$5,000
   > Changes made directly in the database management system never pass through the application, so its approval rule does not apply to them at any threshold.
@@ -140,7 +140,7 @@ These questions test [Cloud Computing](/textbook/isc/information-systems/it-infr
 
 <MultipleChoice id="MCQ-ISC-00825">
 
-Kodiak Corp. subscribes to a cloud-based expense application. Its employees submit expense reports from company laptops at the office, from tablets on sales calls, and from their phones while traveling, all through a browser or the provider's app over the internet. Kodiak's monthly invoice is based on the number of reports processed. Which NIST essential characteristic does the employees' access from many kinds of devices illustrate?
+Kodiak Corp.'s employees submit expense reports to a cloud-based application over the internet from company laptops, tablets, and phones. Kodiak's monthly invoice is based on the number of reports processed. Which of the following NIST essential characteristics does the access from many kinds of devices illustrate?
 
 - [o] Broad network access
   > Broad network access means the service is reached over the network from many kinds of devices, such as laptops, tablets, and phones.
@@ -161,7 +161,7 @@ These questions test [Choosing a Service Model](/textbook/isc/information-system
 
 <MultipleChoice id="MCQ-ISC-00826">
 
-Bear Co. runs its general ledger on virtual servers it rents under infrastructure as a service (IaaS), and Bear's IT staff install, patch, and configure the operating system and the database software. Bear is considering a move to a software as a service (SaaS) general ledger product that meets its needs without changes. Which effect of the move should Bear's controller expect?
+Bear Co. runs its general ledger on virtual servers rented under infrastructure as a service (IaaS), and its IT staff install, patch, and configure the operating system and database software. Which of the following should Bear expect if it moves to a software as a service (SaaS) general ledger product?
 
 - Responsibility for protecting the ledger data passes to the provider
   > Choosing a model shifts operating work, not accountability. Bear stays responsible for its data, its users' access, and its configuration under every model.
@@ -182,7 +182,7 @@ These questions test [Cloud Deployment Models](/textbook/isc/information-systems
 
 <MultipleChoice id="MCQ-ISC-00827">
 
-Grizzly Inc. keeps its customer payment data and its general ledger in a cloud environment that is dedicated to Grizzly and runs in its own data center, because a regulator requires strict controls over that data. It runs its marketing website and its email in a provider's cloud environment shared with many unrelated customers. Each night, orders taken on the website move into the dedicated environment for billing. Which deployment model describes Grizzly's overall arrangement?
+Grizzly Inc. keeps its regulated customer payment data and general ledger in a cloud environment dedicated to Grizzly. Its website and email run in a provider's cloud shared with many unrelated customers, and website orders move nightly into the dedicated environment. Which of the following deployment models describes this arrangement?
 
 - Public cloud
   > A public cloud is shared by many unrelated customers. Only Grizzly's website and email run there; its payment data and ledger are in a dedicated environment.
@@ -203,7 +203,7 @@ These questions test [The Shared Responsibility Model](/textbook/isc/information
 
 <MultipleChoice id="MCQ-ISC-00828">
 
-Panda Industries records its revenue through a SaaS billing application that bills about 4,000 customers each month, and the application's controls over pricing and invoice calculations are relevant to Panda's financial statements. Panda's controller wants assurance from the provider that those controls operated effectively throughout the year. Which report should Panda request from the provider?
+Panda Industries records its revenue through a SaaS billing application that bills about 4,000 customers each month, and the application's controls over pricing and invoice calculations are relevant to Panda's financial statements. Panda's controller wants assurance from the provider that those controls operated effectively throughout the year. Which of the following reports should Panda request from the provider?
 
 - [o] A SOC 1® report on the provider's controls
   > A SOC 1® report covers a service organization's controls relevant to its customers' financial reporting, such as the billing application's pricing and invoice controls.
@@ -224,7 +224,7 @@ These questions test [Reading a Provider's SOC Report](/textbook/isc/information
 
 <MultipleChoice id="MCQ-ISC-00829">
 
-Kodiak Corp. uses a SaaS payroll application that runs on a separate IaaS provider's data centers and hardware. The SaaS provider's SOC 1® Type 2 report covers January 1 through December 31, Year 2, which matches Kodiak's fiscal year, and uses the inclusive method for the IaaS provider. Which statement about the report is correct?
+Kodiak Corp. uses a SaaS payroll application that runs on a separate IaaS provider's data centers and hardware. The SaaS provider's SOC 1® Type 2 report covers January 1 through December 31, Year 2, which matches Kodiak's fiscal year, and uses the inclusive method for the IaaS provider. Which of the following statements about the report is correct?
 
 - It lists the IaaS provider's controls as assumed, without testing them
   > That describes the carve-out method, under which the report lists complementary subservice organization controls instead of describing and testing them.
@@ -245,7 +245,7 @@ These questions test [Role and Responsibilities of the Cloud Service Provider](/
 
 <MultipleChoice id="MCQ-ISC-00830">
 
-Polar Inc.'s contract with its SaaS provider requires that Polar's customer data be stored and processed only in data centers in the European Union, a term Polar negotiated as part of its GDPR compliance. To free up storage space, the provider copies Polar's backups to one of its U.S. data centers. The service met every availability target in its service level agreement (SLA), and no outsider reached the data. Which responsibility did the provider fail to meet?
+Polar Inc.'s contract requires its SaaS provider to store and process customer data only in the European Union. The provider copies Polar's backups to a U.S. data center. It meets every availability target in its service level agreement (SLA), and no outsider reaches the data. Which responsibility did the provider fail to meet?
 
 - Keeping the service available as its SLA promises
   > The service met every availability target. Backups support availability, but where the provider keeps them is a different duty.
@@ -266,7 +266,7 @@ These questions test [COSO Guidance on Cloud Computing Governance](/textbook/isc
 
 <MultipleChoice id="MCQ-ISC-00831">
 
-Bear Co.'s marketing department signs up for a cloud analytics service with a manager's company credit card and uploads Bear's customer list to it. Bear's IT department, legal counsel, and finance staff learn of the service only when an expense review turns it up three months later. The service stores its data in the United States, where Bear operates. Which cloud governance question does this situation most directly raise?
+Bear Co.'s marketing department signs up for a cloud analytics service with a company credit card and uploads Bear's customer list. IT, legal, and finance learn of it three months later. The service stores its data in the United States, where Bear operates. Which cloud governance question does this most directly raise?
 
 - Data location and compliance with privacy laws
   > Data location matters when a law restricts where data may be stored or processed. Nothing in the facts suggests the U.S. storage breaks such a rule.

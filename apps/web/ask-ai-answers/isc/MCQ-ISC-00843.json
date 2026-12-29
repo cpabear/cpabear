@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00843",
-  "hash": "8036931b4a02",
+  "hash": "62735232895e",
   "answers": [
     {
       "id": "MCQ-ISC-00843.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-ISC-00843.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Numbers issued.** A sequence check expects one invoice for every shipping document in the series. Both end numbers count, so add 1: 8600 - 8401 + 1 = 200.\n2. **Numbers billed.** A gap is a number that appears on no invoice, so count different numbers, not invoices. Document 8455 appears on two of the 197 invoices, and the second adds nothing new: 197 - 1 = 196.\n3. **Gaps.** 200 - 196 = **4**. Each may be a shipment that was never billed.\n4. **The duplicate.** The check reports 8455 too, but as a duplicate, since that shipment may have been billed twice.\n5. **What stays out.** The average of 40 documents a day plays no part, because the range already gives the count.\n\nThe most common slip is to subtract the invoices themselves, 200 - 197 = 3, which lets the second invoice for 8455 hide one missing number. Another is to add the duplicate to the gaps, which gives 5.",
+      "text": "1. **Numbers issued.** A sequence check expects one invoice for every shipping document in the series. Both end numbers count, so add 1: 8600 - 8401 + 1 = 200.\n2. **Numbers billed.** A gap is a number that appears on no invoice, so count different numbers, not invoices. Document 8455 appears on two of the 197 invoices, and the second adds nothing new: 197 - 1 = 196.\n3. **Gaps.** 200 - 196 = **4**. Each may be a shipment that was never billed.\n4. **The duplicate.** The check reports 8455 too, but as a duplicate, since that shipment may have been billed twice.\n\nThe most common slip is to subtract the invoices themselves, 200 - 197 = 3, which lets the second invoice for 8455 hide one missing number. Another is to add the duplicate to the gaps, which gives 5.",
       "followups": [
         "What if 8455 appeared on three invoices?",
         "How many exceptions should Panda investigate in total?",

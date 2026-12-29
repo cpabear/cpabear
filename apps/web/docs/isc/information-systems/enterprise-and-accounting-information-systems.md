@@ -41,7 +41,7 @@ Integration cuts both ways, though. If the sales module lets a clerk override pr
 
 <MultipleChoice id="MCQ-ISC-00027">
 
-Bear Co. used to run separate sales, inventory, and general ledger programs, and each night a clerk rekeyed the day's sales totals from the sales program into the general ledger. Bear has replaced them with an ERP system whose modules share one database and post entries as transactions are entered. A sales clerk now overrides a product's price without approval and enters a sales order at 40% below the approved list price. What is the most likely effect of the error under the ERP system?
+Bear Co. has replaced separate programs with an ERP system whose modules share one database and post entries as transactions are entered. A sales clerk overrides a price without approval and enters an order at 40% below the list price. Which of the following is the most likely effect of the error?
 
 - A general ledger clerk will catch it while rekeying the day's sales
   > The ERP system removed the rekeying step. No one reenters the sale, so no one sees it a second time.
@@ -83,7 +83,7 @@ Master data is used by every transaction that draws on it, so the people who mai
 
 <MultipleChoice id="MCQ-ISC-00029">
 
-Polar Inc.'s accounts payable department receives an email on what appears to be Panda Industries' letterhead. Panda is one of Polar's regular suppliers. The email asks Polar to send all future payments to a new bank account and gives a phone number to call with questions. Polar's master data clerk has authority to change vendor records. Which control best prevents a fraudulent change to Panda's bank account?
+An email on what appears to be the letterhead of Panda Industries, a regular supplier, asks Polar Inc. to send future payments to a new bank account and gives a phone number for questions. Which of the following controls best prevents a fraudulent change to Panda's bank account?
 
 - Calling the phone number in the email to confirm the request
   > The number came with the request, so it may reach the fraudster. Verification has to use contact details Polar already has.
@@ -118,7 +118,7 @@ An **accounting information system (AIS)** is the part of an organization's info
 
 <MultipleChoice id="MCQ-ISC-00030">
 
-At Kodiak Corp., a buyer issues a purchase order after a department's requisition is approved, and the receiving dock prepares a receiving report when the goods arrive. When the vendor's invoice comes in, an accounts payable clerk compares it with the purchase order and the receiving report, and the system schedules payment only for invoices that agree. In which AIS business process does the clerk's comparison take place?
+At Kodiak Corp., an accounts payable clerk compares each vendor's invoice with the purchase order a buyer issued and the receiving report the dock prepared. The system schedules payment only for invoices that agree. In which of the following AIS business processes does the clerk's comparison take place?
 
 - Purchasing
   > Purchasing covers requisitioning, selecting vendors, issuing purchase orders, and receiving. It produces the purchase order and the receiving report, but the match against the invoice comes later.
@@ -135,7 +135,7 @@ The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when
 
 <MultipleChoice id="MCQ-ISC-00031">
 
-At Panda Industries, the warehouse releases raw materials to the factory floor only against a material requisition that cites an open work order, and the hours of factory workers are charged to the same work order. A separate buying department issues purchase orders to vendors when stock runs low. In which AIS business process does the release of materials to the factory floor take place?
+At Panda Industries, the warehouse releases raw materials to the factory floor only against a material requisition that cites an open work order. A separate buying department issues purchase orders to vendors. In which of the following AIS business processes does the release of materials take place?
 
 - Purchasing
   > Purchasing covers buying from vendors: purchase requisitions, purchase orders, and receiving. A material requisition asks the warehouse for goods Panda already owns, not a vendor.
@@ -144,7 +144,7 @@ At Panda Industries, the warehouse releases raw materials to the factory floor o
 - Sales
   > Sales covers order entry, credit approval, shipping, and billing to customers. The materials leave the warehouse for Panda's own factory, not for a customer.
 - Human resources and payroll
-  > Payroll covers timesheets and paying employees. The labor hours charged to the work order are a cost-tracking fact, and the question asks about the release of materials.
+  > Payroll covers timesheets and paying employees. The question asks about the release of materials.
 
 Each AIS business process has its own activities and documents. A material requisition is an internal request that moves materials from the warehouse into work in process against a work order, so it belongs to production, along with labor tracking and cost allocation. Buying from vendors, with its purchase requisitions and purchase orders, is purchasing, and shipping to customers is sales. The buying department in the facts is part of purchasing, but it plays no part in releasing materials to the factory.
 
@@ -162,7 +162,7 @@ Many systems mix the two: orders are entered and edited online, while posting to
 
 <MultipleChoice id="MCQ-ISC-00032">
 
-Grizzly Inc.'s cashier keys customer checks into its cash receipts application as they arrive during the day, and the application posts the payments to customer accounts in one run each night. At 3 p.m., a credit clerk looks up a customer's balance to decide whether to release a large order. The customer's check for \$40,000 was keyed that morning, and the bank will not clear it for two days. Which statement about the balance the clerk sees is correct?
+Grizzly Inc.'s cashier keys customer checks as they arrive, and the payments post to customer accounts in one nightly run. At 3 p.m., a credit clerk looks up a customer whose \$40,000 check was keyed that morning but has not cleared the bank. Which of the following statements about the customer's balance is correct?
 
 - It reflects the payment, since each check updates the account when keyed
   > Updating the account as each check is keyed is real-time processing. Grizzly's application posts payments in a nightly batch.
@@ -187,7 +187,7 @@ The design choice that most often breaks the trail is letting users change or de
 
 <MultipleChoice id="MCQ-ISC-00033">
 
-Kodiak Corp. is choosing settings for the general ledger module of its new ERP system. The module will post about 40,000 entries a month, and Kodiak closes its books within five days after month-end. Which setting best preserves the audit trail?
+Kodiak Corp. is choosing settings for the general ledger module of its new ERP system. The module will post about 40,000 entries a month, and Kodiak closes its books within five days after month-end. Which of the following settings best preserves the audit trail?
 
 - Letting accountants edit posted entries while the period is open
   > Editing a posted entry in place overwrites the original, so no one can later see what was first recorded or who changed it.
@@ -212,7 +212,7 @@ Every one of these connections is an **interface**, and interfaces are control p
 
 <MultipleChoice id="MCQ-ISC-00034">
 
-Bear Co.'s e-commerce site sends each web order to its ERP system through an interface. Orders that fail the ERP system's edit checks, such as an order with an unknown product code or a missing shipping address, are held in an error queue for a clerk to correct and resubmit. The interface encrypts each order in transit. The clerk who worked the queue left, and for three weeks nobody reviewed it, while 140 orders built up there. What is the most likely effect?
+Bear Co.'s website sends orders to its ERP system through an encrypted interface. Orders that fail edit checks wait in an error queue for a clerk to correct and resubmit, but nobody has reviewed the queue for three weeks, and it holds 140 orders. Which of the following is the most likely effect?
 
 - Invalid orders post to revenue and receivables uncorrected
   > The edit checks keep a rejected order out of the ERP system. It sits in the queue and posts nothing until someone corrects and resubmits it.
@@ -254,7 +254,7 @@ EDI removes the rekeying and the paper trail, so the controls must be built into
 
 <MultipleChoice id="MCQ-ISC-00036">
 
-Polar Inc. sends purchase orders to Bear Co. by EDI through a value-added network, and each order becomes a sales order in Bear's ERP system. Bear checks each incoming order against its customer master file and approved price list. An outsider who has gained access to the network begins sending Bear orders formatted as if they came from Polar, using Polar's customer number and products on the approved price list. Which control would best prevent Bear from accepting these orders?
+Bear Co.'s ERP system receives Polar Inc.'s purchase orders by EDI and checks them against the customer master file and approved price list. An outsider on the value-added network sends orders with Polar's customer number and approved products. Which of the following controls would best prevent Bear from accepting these orders?
 
 - [o] Authenticating each trading partner that sends documents
   > Authentication confirms that a document really comes from the partner it claims to come from, so orders from the outsider are rejected before they become sales orders.
@@ -283,7 +283,7 @@ The 2026 Blueprint also asked candidates to explain how the COSO internal contro
 
 <MultipleChoice id="MCQ-ISC-00037">
 
-Polar Inc. and its suppliers record each shipment of raw materials on a permissioned blockchain that only approved members can join. Each night, Polar's ERP system imports the day's shipment records through an interface and updates inventory. Polar's controller says that because every block carries a hash of the block before it, the imported data needs no further controls. Which is the best reply to the controller?
+Polar Inc. and its suppliers record shipments on a permissioned blockchain, and Polar's ERP system imports the records each night through an interface. The controller says the data needs no further controls because every block carries a hash of the block before it. Which of the following is the best reply?
 
 - Permissioned blockchains need interface controls, but public blockchains do not
   > Whether a blockchain is public or permissioned changes who may take part, not whether the data crossing an interface is complete and accurate. Both need interface controls.
@@ -310,7 +310,7 @@ For control purposes, the difference shows up in the interfaces and the master d
 
 <MultipleChoice id="MCQ-ISC-00038">
 
-Panda Industries plans to replace the sales module of its ERP suite with a specialized order management system from another vendor, chosen for its stronger online pricing tools. The new system will keep its own database and send each order to the ERP system for billing and posting to the general ledger. Which control consideration does this change create most directly?
+Panda Industries plans to replace its ERP suite's sales module with another vendor's order management system, which will keep its own database and send each order to the ERP system for billing and posting. Which of the following control considerations does this change create most directly?
 
 - Panda will no longer need edit checks on incoming orders
   > Orders still need edit checks wherever they are entered. Moving order entry to another system does not remove the need.
@@ -371,7 +371,7 @@ Batch totals compare a control figure prepared before entry with the same figure
 
 <MultipleChoice id="MCQ-ISC-00040">
 
-Grizzly Inc. received a vendor's invoice by mail and, a week later, the same invoice as an emailed PDF. Two different clerks entered the copies, each with the same vendor number, invoice number, and amount, and the accounts payable system paid the invoice twice. The vendor number is in the vendor master file, the amount is within the limit set for that vendor, and every required field was filled in. Which input control would have prevented the second payment?
+Grizzly Inc. entered and paid a vendor's invoice twice, once from a mailed copy and once from an emailed one. Both entries were complete, with the same invoice number, valid vendor number, and amount within the vendor's limit. Which of the following input controls would have prevented the second payment?
 
 - Validity check
   > A validity check compares an entry with a list of valid values, such as the vendor master file. The vendor number was valid both times.
@@ -419,7 +419,7 @@ Each SOC 2® finding is either a design deficiency, where a needed control is mi
 
 <MultipleChoice id="MCQ-ISC-00042">
 
-Kingfisher Industries runs a payroll processing service for client companies. It gives every client a document setting out the file layout and field definitions that client payroll files must follow, the deadlines for each pay period, and the specifications of the payroll registers it returns. Kingfisher updates the document whenever the service changes. In a SOC 2® engagement with processing integrity in scope, which criterion does this control most directly address?
+Kingfisher Industries, a payroll processor, gives each client a document with the required file layout, field definitions, and deadlines and the specifications of the registers it returns. In a SOC 2® engagement on processing integrity, which of the following criteria does this control most directly address?
 
 - [o] PI1.1, which covers defining and communicating processing specifications
   > PI1.1 asks the entity to define and communicate what it processes: data definitions and product and service specifications. Kingfisher's document does exactly that.
@@ -446,7 +446,7 @@ A **sequence check** confirms that records are in order and that a series of pre
 
 <MultipleChoice id="MCQ-ISC-00043">
 
-Panda Industries' payroll clerk prepares a control slip showing the total hours on each batch of time cards, and after the cards are keyed, the time entry run compares the hours entered with the slip. The time entry run then passes the records to a separate run that calculates gross pay. Which control would detect a time card that was keyed correctly but lost between the time entry run and the pay calculation run?
+Panda Industries' time entry run compares the hours keyed for each batch of time cards with a control slip, then passes the records to a separate run that calculates gross pay. Which of the following controls would detect a time card keyed correctly but lost between the two runs?
 
 - A batch total of hours checked against the control slip
   > The batch total compares the slip with what was keyed, and those agreed. It checks entry, so it cannot see a record lost afterward.
@@ -463,7 +463,7 @@ Each control total works between two specific points. Batch totals and hash tota
 
 <MultipleChoice id="MCQ-ISC-00044">
 
-Grizzly Inc.'s accounts payable system prints prenumbered checks and records each check in the disbursements journal. Grizzly wants a daily report listing any check number that is missing from the journal or appears in it twice, since a missing number could mean a blank check was lost, stolen, or used without being recorded. Which control produces this report?
+Grizzly Inc.'s accounts payable system prints prenumbered checks and records each check in the disbursements journal. Grizzly wants a daily report listing any check number that is missing from the journal or appears in it twice, since a missing number could mean a blank check was lost, stolen, or used without being recorded. Which of the following controls produces this report?
 
 - [o] A sequence check
   > A sequence check confirms that a series of prenumbered documents has no gaps and no duplicates, and it reports each one for investigation.
@@ -513,7 +513,7 @@ Organizations document their processes as **flowcharts**, **business process dia
 
 <MultipleChoice id="MCQ-ISC-00046">
 
-In a walkthrough of Bear Co.'s purchasing process, the auditor compares each step with Bear's narrative. The narrative says the receiving clerk signs a paper receiving report for every delivery. The auditor observes that the clerk instead scans each packing slip into the ERP system, which records the quantity received, the clerk's user ID, and the time, and will not release payment until the receipt is recorded. The electronic record serves the same purpose as the signed report. How should the auditor classify this difference?
+Bear Co.'s narrative says the receiving clerk signs a paper receiving report for every delivery. The auditor finds that the clerk instead scans each packing slip into the ERP system, which records the quantity, user ID, and time and blocks payment until the receipt is entered. Which of the following best describes this difference?
 
 - [o] Out-of-date documentation
   > The control still operates, in electronic form, and does what the signed report did. The narrative simply has not caught up with the process and should be updated.
@@ -530,7 +530,7 @@ A walkthrough compares the observed process with the documentation, and each dif
 
 <MultipleChoice id="MCQ-ISC-00047">
 
-In a walkthrough of Kodiak Corp.'s sales process, the auditor traces an order from a new customer from order entry through shipping and billing. Each step, document, and person matches Kodiak's flowchart. Neither the flowchart nor the process includes any check of a new customer's credit before goods ship, and the order traced was shipped on open account to a customer with no credit history. How should the auditor classify this finding?
+In a walkthrough of Kodiak Corp.'s sales process, every step matches the flowchart. Neither the process nor the flowchart includes a credit check before goods ship, and the order traced went on open account to a new customer with no credit history. Which of the following best describes this finding?
 
 - Out-of-date documentation
   > Documentation is out of date when the process has changed but the flowchart has not. Here the flowchart and the process agree step for step.
@@ -580,7 +580,7 @@ RPA suits tasks that are repetitive, high in volume, rule-based, and drawn from 
 
 <MultipleChoice id="MCQ-ISC-00049">
 
-Polar Inc. outsources payroll processing to Kingfisher Industries to cut costs. Kingfisher's SOC 1® Type 2 report says that its controls achieve their objectives only if user entities review the change reports Kingfisher sends them each pay period, which list every change to pay rates and bank accounts. Polar's payroll manager has never reviewed the reports, reasoning that outsourcing moved responsibility for payroll controls to Kingfisher. Which statement is correct?
+Kingfisher Industries processes Polar Inc.'s payroll. Its SOC 1® Type 2 report says its controls achieve their objectives only if user entities review its reports of pay rate and bank account changes. Polar has never reviewed them, reasoning that outsourcing moved responsibility to Kingfisher. Which of the following statements is correct?
 
 - Polar has no gap, because the Type 2 report shows Kingfisher's controls operated
   > The report's conclusions assume that user entities perform the controls it lists. Kingfisher's controls operating does not cover a review that only Polar can do.
@@ -656,7 +656,7 @@ Master data is used by every transaction that draws on it, so one change to it a
 
 <MultipleChoice id="MCQ-ISC-00051">
 
-Bear Co.'s cash collections clerk keys each customer payment from its remittance advice, entering the customer's six-digit account number and the amount. Bear has about 4,000 active customers, and every payment is deposited the day it arrives. Last month the clerk transposed two digits of an account number, and the payment was applied to another customer's valid account. Which input control would most likely have caught the error at entry?
+Bear Co.'s cash collections clerk keys the customer's account number and the amount from each remittance advice. The clerk transposed two digits of an account number, and the payment went to another customer's valid account. Which of the following input controls would most likely have caught the error at entry?
 
 - A validity check against the customer master file
   > The transposed number belonged to another customer, so it was in the master file and passed the validity check.
@@ -673,7 +673,7 @@ Applying payments to customer accounts is part of the cash collections process, 
 
 <MultipleChoice id="MCQ-ISC-00052">
 
-Kodiak Corp. receives customer purchase orders by EDI, and each becomes a sales order in its ERP system. Kodiak authenticates each trading partner, encrypts every transmission, and acknowledges each order it receives. A customer whose orders for one product have never exceeded 500 units sends an order for 50,000 units because of a keying error in its own system. Which control would best keep Kodiak from processing the order as received?
+Kodiak Corp.'s ERP system receives customer orders by EDI, authenticates each trading partner, encrypts every transmission, and acknowledges each order. A customer that has never ordered more than 500 units mistakenly keys and sends an order for 50,000. Which of the following controls would best keep Kodiak from processing the order as received?
 
 - [o] A limit check on the quantity ordered
   > A limit (range) check holds any quantity outside set bounds, so an order 100 times larger than any before would be stopped for review.
@@ -690,7 +690,7 @@ EDI lets orders flow into the ERP system with little human review, so the edit c
 
 <MultipleChoice id="MCQ-ISC-00053">
 
-A service organization engages Honeycomb & Hollow LLP for a SOC 2® examination of its claims processing system, and processing integrity is one of the categories in scope. Against which criteria does the service auditor evaluate the controls?
+A service organization engages Honeycomb & Hollow LLP for a SOC 2® examination of its claims processing system, and processing integrity is one of the categories in scope. Against which of the following criteria does the service auditor evaluate the controls?
 
 - [o] The common criteria plus PI1.1 through PI1.5
   > The common criteria apply to every SOC 2® engagement, and including processing integrity adds its five criteria on top of them.
@@ -707,7 +707,7 @@ Every SOC 2® engagement uses the common criteria. Each additional Trust Service
 
 <MultipleChoice id="MCQ-ISC-00054">
 
-Kingfisher Industries' payroll processing system is the subject of a SOC 2® Type 2 examination that includes processing integrity. Kingfisher's clients pay their hourly employees between \$15 and \$90 an hour. Kingfisher's input control, as described, rejects any hourly rate above \$5,000, and the service auditor's tests show that the system rejected every rate above \$5,000 during the period. Several clients' payrolls nevertheless included rates keyed as \$650 instead of \$65. How should the service auditor classify the finding?
+Kingfisher Industries' payroll system rejected every hourly rate above \$5,000, as its control describes. Clients pay between \$15 and \$90 an hour, but the system accepted some rates keyed as \$650 instead of \$65. In a SOC 2® Type 2 examination that includes processing integrity, how should the service auditor classify the finding?
 
 - No finding, because the control rejected every rate above its limit
   > The control did what it was set to do, but a \$5,000 limit cannot catch the errors it exists to catch.
@@ -724,7 +724,7 @@ A range (limit) check confirms that a value falls within set bounds, and it is o
 
 <MultipleChoice id="MCQ-ISC-00055">
 
-In a walkthrough of Polar Inc.'s disbursements process, the auditor compares each step with Polar's flowchart. The ERP system routes each vendor invoice for approval and records the approver's user ID and the time, as the flowchart shows. The auditor also observes that after each approval, an accounts payable clerk prints the approval screen and files the printout in a cabinet. The flowchart does not show this step, and no one ever retrieves the printouts. How should the auditor classify the printing step?
+Polar Inc.'s ERP system records the approver's user ID and the time for each vendor invoice, as the flowchart shows. In a walkthrough, a clerk also prints and files each approval screen, which the flowchart omits. No one uses the printouts. Which of the following best describes the printing step?
 
 - Out-of-date documentation
   > The flowchart describes the approval control correctly. The fix is to drop the printing, not to add it to the flowchart.
@@ -741,7 +741,7 @@ A walkthrough compares each observed step with the documentation and sorts every
 
 <MultipleChoice id="MCQ-ISC-00056">
 
-Kodiak Corp.'s accounts payable clerks match 1,500 vendor invoices a month to purchase orders and receiving reports by hand. Kodiak's ERP system already holds the purchase orders and receiving reports, and it includes an automatic three-way match feature that was never switched on. Kodiak is considering several changes. Which is likely to be the least costly improvement?
+Kodiak Corp.'s accounts payable clerks match 1,500 vendor invoices a month to purchase orders and receiving reports by hand. Kodiak's ERP system already holds the purchase orders and receiving reports, and it includes an automatic three-way match feature that was never switched on. Kodiak is considering several changes. Which of the following is likely to be the least costly improvement?
 
 - Building a software bot to perform the invoice matching
   > A bot would work, but it must be built, given credentials, maintained when systems change, and monitored, all to do what the ERP system can already do.
@@ -758,7 +758,7 @@ The blueprint names RPA, outsourcing, and system changes as ways to improve an A
 
 <MultipleChoice id="MCQ-ISC-00057">
 
-Bear Co.'s RPA bot matches vendor invoices to purchase orders and receiving reports. To get the bot running quickly, IT let it sign in with the accounts payable supervisor's user ID, which can also approve payments and change vendor master records. The bot's matching rules were approved and tested, and a clerk works its exceptions every day. Which weakness does this setup create?
+Bear Co.'s RPA bot matches vendor invoices to purchase orders and receiving reports using the accounts payable supervisor's user ID, which can also approve payments and change vendor records. The bot's rules were approved and tested, and a clerk works its exceptions daily. Which of the following weaknesses does this setup create?
 
 - The bot's matching rules are not under change management
   > The rules were approved and tested before the bot went live, which is what change management requires.

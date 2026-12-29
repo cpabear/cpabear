@@ -14,7 +14,7 @@ These questions test [Enterprise Resource Planning (ERP) Systems](/textbook/isc/
 
 <MultipleChoice id="MCQ-ISC-00832">
 
-Panda Industries runs its business on an ERP system. Its cost accountant uses the system to set a standard cost for each product, to track the spending of each factory department as a cost center, and to compare the margins of its product lines as profit centers. The bills of materials that list each product's components are maintained by Panda's production engineers. Which ERP module supports the cost accountant's work?
+Panda Industries' cost accountant uses its ERP system to set products' standard costs, track factory departments' spending as cost centers, and compare product lines' margins as profit centers. Production engineers maintain the bills of materials. Which of the following ERP modules supports the cost accountant's work?
 
 - Production planning
   > Production planning holds the bills of materials, production schedules, and capacity plans the engineers maintain. It supplies quantities, but costing products and tracking cost and profit centers is not its work.
@@ -35,7 +35,7 @@ These questions test [Master Data Controls](/textbook/isc/information-systems/en
 
 <MultipleChoice id="MCQ-ISC-00833">
 
-Kodiak Corp.'s master data team adds and changes vendor records in its ERP system, and it makes each change only after a purchasing manager approves a written request. The team files every approved request, about 60 a month, and the ERP system can print a report of every change made to the vendor master file. Kodiak wants a monthly control that would detect a vendor record changed without approval. Which procedure would best achieve this?
+Kodiak Corp.'s master data team changes vendor records only after a purchasing manager approves a written request. The team files approved requests, and the ERP system can report every change made to the vendor master file. Which of the following monthly procedures would best detect a vendor record changed without approval?
 
 - The master data team leader confirms in writing that every change was approved
   > The team that makes the changes is not independent of them, so its own leader's confirmation adds no independent evidence.
@@ -56,7 +56,7 @@ These questions test [Accounting Information Systems (AIS)](/textbook/isc/inform
 
 <MultipleChoice id="MCQ-ISC-00834">
 
-At Grizzly Inc., each customer order is entered in the order entry system, and before the order can be released to the warehouse, a credit analyst compares the order total with the customer's credit limit less its unpaid balance. Customers pay by check to a lockbox, and Grizzly's treasury staff invests any cash not needed for the next week's payments. In which AIS business process does the credit analyst's review take place?
+Before Grizzly Inc. releases an order to the warehouse, a credit analyst compares its total with the customer's credit limit less the unpaid balance. Customers pay by check to a lockbox, and treasury staff invests idle cash. In which of the following AIS business processes does the credit review take place?
 
 - [o] Sales
   > Sales covers order entry, credit approval, shipping, and billing. Approving credit before an order ships is part of selling to the customer.
@@ -77,7 +77,7 @@ These questions test [Batch and Real-Time Processing](/textbook/isc/information-
 
 <MultipleChoice id="MCQ-ISC-00835">
 
-Polar Inc.'s web store updates inventory and customer balances in its master files as each order is entered, and the orders post to the general ledger in a nightly batch. Each night at midnight, the system copies the master files to a backup, and it logs every transaction with the user and the time. At 2 p.m. one day, a disk failure corrupts the master files after 1,800 orders have been entered since midnight. Which approach restores the master files to their correct state?
+Polar Inc.'s web store updates the inventory and customer master files as each order is entered, logs every transaction, and posts orders to the general ledger in a nightly batch. The master files are backed up at midnight. At 2 p.m., after 1,800 more orders, a disk failure corrupts them. Which of the following approaches correctly restores them?
 
 - Restoring the master files from the midnight backup
   > The backup holds the files as they stood at midnight. Restoring it alone loses the updates from the 1,800 orders entered since then.
@@ -98,7 +98,7 @@ These questions test [The Audit Trail](/textbook/isc/information-systems/enterpr
 
 <MultipleChoice id="MCQ-ISC-00836">
 
-Bear Co.'s ERP system assigns a unique number to every document, records the user ID and time of each entry and approval, logs every change to data after entry, and blocks edits to posted entries. Its billing, however, runs from a spreadsheet of the day's shipments that a clerk uploads each evening, and the invoices it creates carry no sales order or shipping document number. An auditor tracing recorded revenue back to shipments cannot tell which shipment an invoice bills. Which element of the audit trail is missing?
+Bear Co.'s ERP system gives every document a unique number, records the user ID and time of each entry and approval, logs later changes, and blocks edits to posted entries. Its invoices carry no sales order or shipping document number. Which of the following elements of the audit trail is missing?
 
 - Unique identifiers for each transaction
   > Every document already has a unique system-assigned number. The trouble is that an invoice does not point to the numbers of the records related to it.
@@ -109,7 +109,7 @@ Bear Co.'s ERP system assigns a unique number to every document, records the use
 - Logs of changes made after entry
   > Changes after entry are logged, and posted entries cannot be edited. Those protect records from alteration but do not connect an invoice to its shipment.
 
-An audit trail links every reported amount back to the transactions behind it and every transaction forward to where it was recorded. In an AIS it exists only if the system keeps it, through four elements: a unique identifier for each transaction, a record of who entered and approved it and when, links between related records, and logs of changes after entry. Bear has three of them. Its invoices, created from an uploaded spreadsheet, carry no reference to the sales order or shipping document, so the link from revenue to shipment is broken, and the auditor cannot tell whether every invoice bills a real shipment.
+An audit trail links every reported amount back to the transactions behind it and every transaction forward to where it was recorded. In an AIS it exists only if the system keeps it, through four elements: a unique identifier for each transaction, a record of who entered and approved it and when, links between related records, and logs of changes after entry. Bear has three of them. Its invoices carry no reference to the sales order or shipping document, so the link from revenue to shipment is broken, and the auditor cannot tell whether every invoice bills a real shipment.
 
 </MultipleChoice>
 
@@ -119,7 +119,7 @@ These questions test [Systems That Interact with ERP and AIS](/textbook/isc/info
 
 <MultipleChoice id="MCQ-ISC-00837">
 
-Each afternoon, Bear Co.'s ERP system sends a payment file to its bank through an interface, and the bank returns a confirmation of the payments it received, which Bear compares with the file. On one day, the file Bear sent held 212 payments totaling \$1,846,300, including a single \$25,000 payment to Polar Inc. The bank's confirmation showed 213 payments totaling \$1,871,300. What does the comparison most likely show?
+Bear Co.'s ERP system sent its bank, through an interface, a file of 212 payments totaling \$1,846,300, including a single \$25,000 payment to Polar Inc. The bank's confirmation showed 213 payments totaling \$1,871,300. Which of the following does the comparison most likely show?
 
 - A payment was lost on the way to the bank
   > A lost payment would leave the bank with fewer payments and a smaller total than Bear sent. The bank received more of both.
@@ -140,7 +140,7 @@ These questions test [Electronic Data Interchange (EDI)](/textbook/isc/informati
 
 <MultipleChoice id="MCQ-ISC-00838">
 
-Bear Co. and Grizzly Inc. plan to exchange purchase orders, invoices, and payment remittances by EDI through a value-added network. Before the first transmission, they want to settle in writing which of them bears the loss if an order is garbled in transmission, how soon each document must be acknowledged, and which security methods each will use. Which EDI control are they putting in place?
+Before exchanging purchase orders by EDI through a value-added network, Bear Co. and Grizzly Inc. settle in writing who bears the loss from a garbled order, how soon documents must be acknowledged, and which security methods each will use. Which of the following EDI controls are they putting in place?
 
 - [o] A trading partner agreement
   > A trading partner agreement sets out each party's responsibilities in the exchange, such as who bears the loss from transmission errors, how documents are acknowledged, and what security each uses.
@@ -161,7 +161,7 @@ These questions test [Blockchain](/textbook/isc/information-systems/enterprise-a
 
 <MultipleChoice id="MCQ-ISC-00839">
 
-Grizzly Inc. settles payments with its suppliers on a permissioned blockchain, and its ERP system imports each settled payment through an interface every night. Grizzly's transfers on the blockchain are authorized with a private key, which the treasurer keeps in a file on a shared drive that all 30 accounting employees can open. Which risk does this arrangement create most directly?
+Grizzly Inc. pays suppliers on a permissioned blockchain, and its ERP system imports the payments nightly through an interface. The treasurer keeps the private key that authorizes Grizzly's transfers in a file that all 30 accounting employees can open. Which of the following risks does this arrangement create most directly?
 
 - Other members of the network could alter Grizzly's earlier payment records
   > Each block carries a hash of the block before it, so changing an old record would break the chain and be obvious to everyone. Where Grizzly keeps its key does not change that.
@@ -182,7 +182,7 @@ These questions test [Integrated Suites and Best-of-Breed Systems](/textbook/isc
 
 <MultipleChoice id="MCQ-ISC-00840">
 
-Polar Inc. runs a specialized e-commerce platform beside its ERP system, and each keeps its own database. Customer names and shipping addresses are held in both. Customers update their addresses on the web store, while Polar's customer service staff update them in the ERP system, and the two copies now differ for about 8% of customers. Web orders reach the ERP system through an interface with daily record counts compared on both sides. Which control most directly addresses the differences?
+Polar Inc.'s e-commerce platform and ERP system each keep customer addresses in their own databases. Customers update one and staff update the other, and the copies now differ for 8% of customers. Polar compares daily counts of web orders sent and received. Which of the following controls most directly addresses the differences?
 
 - [o] Naming one system the authoritative source of customer records
   > With one authoritative copy, each change is made in one place and passed to the other system, so the two copies cannot drift apart.
@@ -233,7 +233,7 @@ These questions test [Processing Integrity in a SOC 2® Engagement](/textbook/is
 
 <MultipleChoice id="MCQ-ISC-00842">
 
-Honeycomb & Hollow LLP is performing a SOC 2® engagement on Kingfisher Industries' payroll processing service, with processing integrity in scope. Kingfisher keeps each client's submitted payroll files, the files from runs in progress, and the registers it returned in a storage system. Each night, a job compares every stored file's record count and control total with the figures logged when the file was created, and an operator investigates any difference. Which processing integrity criterion does this control most directly address?
+Kingfisher Industries, a payroll processor, stores clients' input files, files from runs in progress, and returned registers. A nightly job compares each stored file's record count and control total with the figures logged when it was created. In a SOC 2® engagement, which of the following processing integrity criteria does this control most directly address?
 
 - PI1.2, which covers the completeness and accuracy of inputs
   > PI1.2 is met by controls that check inputs as they are received, such as edit checks and batch totals. This control checks files after they are stored.
@@ -254,7 +254,7 @@ These questions test [Run-to-Run Totals and Sequence Checks](/textbook/isc/infor
 
 <MultipleChoice id="MCQ-ISC-00843">
 
-Panda Industries' shipping system gives each shipping document the next number in sequence, and each invoice in its billing system records the number of the one shipping document it bills. During one week, the shipping system issued documents 8401 through 8600, an average of 40 a day. A sequence check of the shipping document numbers on that week's invoices finds 197 invoices, each citing a number in that range, and shipping document 8455 appears on two of them. How many gaps will the sequence check report?
+In one week, Panda Industries' shipping system issued documents 8401 through 8600 in sequence. Each invoice cites the one shipping document it bills. That week's 197 invoices all cite numbers in the range, but document 8455 appears on two of them. How many gaps will a sequence check of the invoices report?
 
 - 2
   > This adjusts for the duplicate in the wrong direction. The second invoice for 8455 bills no new shipment, so it leaves one more number unbilled, not one fewer.
@@ -275,7 +275,7 @@ These questions test [Output Controls](/textbook/isc/information-systems/enterpr
 
 <MultipleChoice id="MCQ-ISC-00844">
 
-Grizzly Inc.'s payroll register for a two-week period agrees in record count and total gross pay with the pay calculation run, and it is posted to a folder that only the payroll manager and the controller can open, with each opening logged. One hourly employee, who usually earns about \$2,800 a period, shows gross pay of \$28,000 because his pay rate was keyed as \$350 instead of \$35. Which output control is most likely to catch the error before the direct deposits are released?
+Grizzly Inc.'s payroll register agrees with the pay calculation run in record count and total gross pay and is posted to a restricted folder. An employee who usually earns about \$2,800 shows gross pay of \$28,000 because his rate was keyed as \$350 instead of \$35. Which of the following output controls is most likely to catch the error?
 
 - [o] Scanning the register for unexpected amounts
   > Someone reviewing the register for reasonableness would see gross pay ten times the employee's usual amount, even though the register agrees with its control totals.
@@ -296,7 +296,7 @@ These questions test [Reconciling Actual Processes to Documented Procedures](/te
 
 <MultipleChoice id="MCQ-ISC-00845">
 
-In a walkthrough of Polar Inc.'s payroll process, the auditor traces one pay rate change from the request through approval, entry, and the next payroll run. Every step, document, and person matches Polar's narrative, and the change carries the payroll manager's documented approval, with her user ID and the date. Polar processed about 900 pay rate changes during the year. What does the walkthrough allow the auditor to conclude about the approval control?
+In a walkthrough of Polar Inc.'s payroll process, the auditor traces one of the year's 900 pay rate changes from request through the next payroll run. Every step matches the narrative, including the payroll manager's documented approval. Which of the following can the auditor conclude about the approval control?
 
 - It operated effectively for all 900 changes during the year
   > One transaction cannot show how a control worked throughout a period. That takes tests of operating effectiveness over a sample of the year's changes.
@@ -317,7 +317,7 @@ These questions test [Improving the Performance of an AIS](/textbook/isc/informa
 
 <MultipleChoice id="MCQ-ISC-00846">
 
-Panda Industries' accounts payable clerks match 3,600 vendor invoices a month to purchase orders and receiving reports by hand, at about 5 minutes each. Panda plans a software bot that would match the invoices that agree and route the rest to a clerk. Panda expects 85% of the invoices to match automatically, and each exception would take a clerk about 8 minutes, since only the harder cases remain. The bot's license costs \$9,000 a year. How many hours of clerk time a month would the bot save?
+Panda Industries' clerks match 3,600 vendor invoices a month by hand at about 5 minutes each. A software bot would match 85% of the invoices and route the rest to a clerk, who would take about 8 minutes on each. How many hours of clerk time a month would the bot save?
 
 - 72 hours
   > This is the clerk time that remains with the bot, 540 exceptions at 8 minutes each, not the time saved.
@@ -328,6 +328,6 @@ Panda Industries' accounts payable clerks match 3,600 vendor invoices a month to
 - 300 hours
   > This is all the clerk time spent now, as if the bot handled every invoice. Clerks still resolve the 540 exceptions.
 
-Measure the clerk time now, then the clerk time with the bot. Now: 3,600 × 5 minutes = 18,000 minutes, or 300 hours a month. With the bot, 15% of the invoices are exceptions: 3,600 × 15% = 540, at 8 minutes each = 4,320 minutes, or 72 hours. The bot saves 300 - 72 = 228 hours a month. The license cost matters when Panda weighs the savings against the cost, but not to the hours. Panda would also need the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
+Measure the clerk time now, then the clerk time with the bot. Now: 3,600 × 5 minutes = 18,000 minutes, or 300 hours a month. With the bot, 15% of the invoices are exceptions: 3,600 × 15% = 540, at 8 minutes each = 4,320 minutes, or 72 hours. The bot saves 300 - 72 = 228 hours a month. Panda would also need the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
 
 </MultipleChoice>

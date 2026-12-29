@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01205",
-  "hash": "028a20ae028a",
+  "hash": "ca940c49f5d9",
   "answers": [
     {
       "id": "MCQ-ISC-01205.mcq-explain-choices.v3",
@@ -19,7 +19,7 @@
       "preset": "mcq-concept",
       "text": "The question tests two parts of evaluating a deletion control: separating items the control handles from true deviations, and measuring the deviation rate after an extended sample.\n\nThe idea: not every item that looks wrong is an exception. A control that provides for legal holds is working when it keeps data under a valid hold. But management's explanation is only evidence to corroborate, so the service auditor inspects the hold notices before treating the items as handled.\n\nThe rule: an item kept under a documented, approved legal hold that was in place before the deletion due date is neither a design deficiency nor an operating deviation. A real deviation with an isolated cause in a sample of 25 lets the service auditor test 15 more items and evaluate all 40 together; the control is supported only if nothing else turns up. When one control serves two criteria, its failure is one deviation, evaluated against each.\n\nApplied to Bear: 4 of 25 clients still had data. Three were on legal holds that the service auditor corroborated, so they are not deviations. The fourth was a skipped script with an isolated cause. After 15 more contracts came back clean, the rate is 1 / 40 = 2.5%, which is evaluated against the tolerable rate for both C1.2 and P4.3. The deviation is still reported in the results.\n\nThe chapter's [Case 4: Confidentiality and Privacy](/textbook/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy) works through the same evidence at Polar Inc.",
       "followups": [
-        "Why query all tickets closed without a script log?",
+        "Why look for every deletion that has no script log?",
         "Do the legal holds appear in the results entry?",
         "Is 1 deviation in 40 within the usual tolerable rate?"
       ],

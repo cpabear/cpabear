@@ -54,7 +54,7 @@ Inquiry alone is not enough in a walkthrough, because people describe a process 
 
 <MultipleChoice id="MCQ-ISC-00309">
 
-Polar Inc.'s internal auditors plan a walkthrough of accounts payable. Invoices under \$10,000 are paid after the ERP's automatic match; invoices of \$10,000 or more also need the AP manager's approval in the ERP; and invoices for services, which have no purchase order, are approved by the requesting department's head by email. Which selection best suits the walkthrough?
+Polar Inc.'s internal auditors plan a walkthrough of accounts payable. Invoices under \$10,000 are paid after the ERP's automatic match; invoices of \$10,000 or more also need the AP manager's approval in the ERP; and invoices for services, which have no purchase order, are approved by the requesting department's head by email. Which of the following selections best suits the walkthrough?
 
 - The single largest invoice paid during the year
   > One invoice follows only one path. The largest invoice shows nothing about invoices under \$10,000 or about service invoices approved by email.
@@ -86,7 +86,7 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 
 <MultipleChoice id="MCQ-ISC-00310">
 
-Panda Industries' payroll narrative states that only the human resources department can add employees to the employee master file. During a walkthrough, the IT auditor inspects the system's access listing and finds that the payroll clerk's role, which enters hours and runs each payroll, can also add employees. The clerk says she has never used that ability, and the year's change log confirms that HR added every new employee. How should the auditor classify this difference?
+The payroll narrative at Panda Industries says that only human resources can add employees to the employee master file. An IT auditor finds that the payroll clerk, who enters hours and runs payroll, can also add them, though the change log shows that HR made every addition. How should the auditor classify this difference?
 
 - [o] A control gap, because the restriction was never set up in the system
   > The narrative describes a restriction the system does not enforce, so there is nothing to perform and nothing to stop the clerk from adding a fictitious employee. That is a design problem, whether or not she has used the access.
@@ -103,7 +103,7 @@ Two questions sort a difference: does it affect a control, and would the control
 
 <MultipleChoice id="MCQ-ISC-00311">
 
-Bear Co.'s payroll narrative says the payroll supervisor reviews the payroll register before each payroll is released. In a walkthrough, the auditor watches her review it as described. The register she reviews shows only total hours and total pay for each department, not amounts for each employee, so an added employee or a changed pay rate would not stand out. How should the auditor classify this finding?
+Bear Co.'s payroll supervisor reviews the payroll register before each payroll is released, as the payroll narrative says. The register shows only total hours and pay for each department, so an added employee or a changed pay rate would not stand out. How should an auditor classify this finding?
 
 - A deviation, because the review does not work as the narrative intends
   > A deviation is a well-designed control that is not performed, or not performed as designed. The supervisor performs the review exactly as designed.
@@ -128,7 +128,7 @@ A control compensates only if it addresses the same risk, is performed by someon
 
 <MultipleChoice id="MCQ-ISC-00312">
 
-Kodiak Corp.'s ERP system lets the cash receipts clerk, who posts customer payments, also issue credit memos to customer accounts, so the clerk could keep a customer's check and hide the theft with a credit memo. Until the clerk's role is changed, which existing control would best compensate for this weakness?
+Kodiak Corp.'s ERP system lets the cash receipts clerk, who posts customer payments, also issue credit memos to customer accounts, so the clerk could keep a customer's check and hide the theft with a credit memo. Until the clerk's role is changed, which of the following existing controls would best compensate for this weakness?
 
 - The clerk initials each credit memo she issues to show who prepared it
   > Initials record who issued a memo, but no one else looks at it. The clerk would not flag her own concealment.
@@ -145,7 +145,7 @@ A compensating control addresses the same risk as the weakness, is performed by 
 
 <MultipleChoice id="MCQ-ISC-00313">
 
-In a walkthrough of Grizzly Inc.'s payroll process, the auditor finds that the payroll clerk's system role can change employees' pay rates, though the narrative says only human resources can. The auditor also finds that each pay period an HR manager reviews a system report of every pay rate change against approved change forms, and tests of that review show it operated throughout the year. How should the auditor treat the finding about the clerk's access?
+Grizzly Inc.'s narrative says only human resources can change pay rates, but the payroll clerk's system role can too. Each pay period, an HR manager reviews every rate change against approved forms, and tests show that the review operated all year. How should the auditor treat the finding about the clerk's access?
 
 - [o] Report it as a control gap whose severity the HR review lowers
   > The restriction the narrative describes was never set up in the system, a control gap. The HR review is an effective compensating control, so the gap matters less, but it is still reported and the clerk's access removed.
@@ -225,7 +225,7 @@ Process mining rebuilds a process from an event log in which each event has at l
 
 <MultipleChoice id="MCQ-ISC-00317">
 
-Kodiak Corp.'s internal auditors have completed a walkthrough of purchasing and now apply process mining to a year of purchasing events from the ERP system. Which question can process mining answer that the walkthrough could not?
+Kodiak Corp.'s internal auditors have completed a walkthrough of purchasing and now apply process mining to a year of purchasing events from the ERP system. Which of the following questions can process mining answer that the walkthrough could not?
 
 - Why buyers phone some urgent orders to vendors before entering them
   > The reason for a practice comes from asking the people involved. An event log records what happened in the system, not why.
@@ -262,7 +262,7 @@ Once the problems are known, the Application task asks what to change. Consider 
 
 <MultipleChoice id="MCQ-ISC-00318">
 
-Bear Co. plans to outsource payroll processing to a service organization, which will calculate pay, file payroll tax returns, and send direct deposits. Bear's management, and its external auditor, want to rely on the provider's controls over payroll throughout the year. Which report should Bear obtain from the provider?
+Bear Co. plans to outsource payroll processing to a service organization, which will calculate pay, file payroll tax returns, and send direct deposits. Bear's management, and its external auditor, want to rely on the provider's controls over payroll throughout the year. Which of the following reports should Bear obtain from the provider?
 
 - A SOC 1® Type 1 report on the design of the provider's controls as of a date
   > A Type 1 report covers only the design and implementation of controls as of a date. Relying on controls throughout the year requires evidence that they operated effectively over a period.
@@ -279,7 +279,7 @@ Outsourcing moves the process but not the responsibility for it. For a process t
 
 <MultipleChoice id="MCQ-ISC-00319">
 
-Kodiak Corp. is considering robotic process automation (RPA) for four tasks. For which task is RPA best suited?
+Kodiak Corp. is considering robotic process automation (RPA) for four tasks. For which of the following tasks is RPA best suited?
 
 - Deciding which disputed customer charges deserve a credit
   > Judging disputes calls for case-by-case judgment. A bot follows fixed rules and cannot weigh the facts of each dispute.
@@ -405,7 +405,7 @@ Warnings have their place where legitimate exceptions are common and a block wou
 
 <MultipleChoice id="MCQ-ISC-00323">
 
-Bear Co. configures its ERP system to compare each new vendor invoice with the invoices already recorded for the same vendor. When an invoice's amount and date match an earlier one, the system shows a warning that the AP clerk can acknowledge before posting the invoice. Bear records about 2,000 invoices a month. Which additional control does this design most need?
+When a new invoice's amount and date match an earlier invoice from the same vendor, Bear Co.'s ERP system shows a warning that the AP clerk can acknowledge before posting the invoice. Which of the following additional controls does this design most need?
 
 - A second warning when the clerk acknowledges the first one
   > A second message is still answered by the same clerk. It adds a click, not an independent review.
@@ -416,7 +416,7 @@ Bear Co. configures its ERP system to compare each new vendor invoice with the i
 - [o] An independent review of a report of overridden warnings
   > A warning is only as strong as the review of its overrides. Someone independent of the clerks reviewing each override would find a duplicate posted in error or on purpose.
 
-A warning control lets the user carry on, so it depends on the review of overrides. A warning suits Bear's duplicate check, since a vendor may send two genuine invoices for the same amount on the same day, but each override should be logged and reviewed by someone independent of the clerks, who confirms that each invoice passed was not a duplicate. A second warning or more training still leaves the clerk as the only check, and a subledger reconciliation cannot detect a duplicate that is recorded in both ledgers. The invoice volume does not change what the design needs.
+A warning control lets the user carry on, so it depends on the review of overrides. A warning suits Bear's duplicate check, since a vendor may send two genuine invoices for the same amount on the same day, but each override should be logged and reviewed by someone independent of the clerks, who confirms that each invoice passed was not a duplicate. A second warning or more training still leaves the clerk as the only check, and a subledger reconciliation cannot detect a duplicate that is recorded in both ledgers.
 
 </MultipleChoice>
 
@@ -470,7 +470,7 @@ flowchart TB
 
 <MultipleChoice id="MCQ-ISC-00324">
 
-Under the documented process in Polar Inc.'s narrative, which step is designed to prevent an AP clerk from redirecting a vendor's payments to her own bank account?
+Under the documented process in Polar Inc.'s narrative, which of the following steps is designed to prevent an AP clerk from redirecting a vendor's payments to her own bank account?
 
 - [o] Step 1, under which only the vendor master team changes vendor details
   > Bank accounts are kept in the vendor master file. Step 1 leaves changes to the vendor master team, which verifies them by calling the vendor back, and gives AP staff view-only access.
@@ -487,7 +487,7 @@ The risk of redirected payments sits in the vendor master file, where bank accou
 
 <MultipleChoice id="MCQ-ISC-00325">
 
-Compare Polar Inc.'s narrative with the flowchart in the same file. Which control described in the narrative does not appear on the flowchart at all?
+Compare Polar Inc.'s narrative with the flowchart in the same file. Which of the following controls described in the narrative does not appear on the flowchart at all?
 
 - The three-way match of every invoice (step 4)
   > The flowchart shows the match as a step in the AP clerk's box, fed by the PO and receipt data.
@@ -572,7 +572,7 @@ Difference 6 is a reminder to record what agrees as well as what does not.
 
 <MultipleChoice id="MCQ-ISC-00328">
 
-Kodiak Corp.'s narrative says the controller approves every manual journal entry over \$50,000 in the ERP system before it posts. In a walkthrough, the team finds that when the controller is traveling she approves large entries by email, and the senior accountant then posts them using an override that his ERP role allows. How should the team classify the emailed approvals and the override, respectively?
+Under Kodiak Corp.'s narrative, the controller approves manual journal entries over \$50,000 in the ERP system before they post. When traveling, she approves them by email, and the senior accountant posts them with an override his ERP role allows. How should a walkthrough team classify the emailed approvals and the override, respectively?
 
 - Control gap; control gap
   > The override is a control gap, but the approval itself is a sound control. Performing it by email rather than in the system is a deviation.
@@ -648,7 +648,7 @@ The numbers support the change. The clerks now spend 230 hours a month on this w
 
 <MultipleChoice id="MCQ-ISC-00330">
 
-Polar Inc.'s improved process moves the three-way match from the AP clerk to the ERP system, which matches every invoice automatically within a 2% tolerance and sends the rest to an exception queue. Which new control does this change require?
+Polar Inc.'s improved process moves the three-way match from the AP clerk to the ERP system, which matches every invoice automatically within a 2% tolerance and sends the rest to an exception queue. Which of the following new controls does this change require?
 
 - [o] Change management over the match's tolerance and rules
   > Once the match is automated, whoever can change its tolerance or rules can change which invoices pass. Changes need approval, testing, and a record, under the ERP's IT general controls.
@@ -762,7 +762,7 @@ Improvements are considered roughly in order: eliminate, then configure, automat
 
 <MultipleChoice id="MCQ-ISC-00334">
 
-Grizzly Inc. is replacing its accounts payable system and will move 3,200 open vendor invoices, totaling \$4.6 million, from the old system to the new one over a weekend. Which control best addresses the risk that invoices are lost or changed in the move?
+Grizzly Inc. is replacing its accounts payable system and will move 3,200 open vendor invoices, totaling \$4.6 million, from the old system to the new one over a weekend. Which of the following controls best addresses the risk that invoices are lost or changed in the move?
 
 - Approval of the conversion plan by the project steering committee
   > Approving the plan is part of project governance, but it does not show whether the invoices arrived intact.
@@ -796,7 +796,7 @@ Outsourcing moves the work but not the responsibility. Under option C, the provi
 
 <MultipleChoice id="MCQ-ISC-00336">
 
-Bear Co. is comparing two ways to improve invoice processing. An RPA bot would key each invoice into the ERP system and run the match through its screens. Configuring the ERP system's own invoice-capture module would capture each invoice's data once and match it within the system. Both options have the same 3-year net benefit, and both pay back within six months. Which consideration should decide between them?
+To process vendor invoices, Bear Co. can have an RPA bot key and match them in its ERP system or use the ERP system's own module to capture and match them. Both options have the same 3-year net benefit and pay back within six months. Which of the following considerations should decide between them?
 
 - Which option recovers its one-time cost sooner
   > Both pay back within six months, so a difference of a few weeks says little, and payback ignores everything after the cost is recovered.
@@ -830,7 +830,7 @@ Process mining sees only what the ERP system records. Three of these differences
 
 <MultipleChoice id="MCQ-ISC-00338">
 
-Polar Inc.'s walkthrough notes say that each Thursday a treasury analyst exports the ERP system's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch. No one compares the batch in the portal with the ERP's payment proposal. Which control best addresses the risk that a payment is added, or an amount changed, after the file leaves the ERP system?
+A treasury analyst at Polar Inc. exports the ERP system's payment file to a shared folder and uploads it to the bank portal, where the treasurer approves the batch. No one compares it with the ERP's payment proposal. Which of the following controls best addresses the risk that a payment is added or an amount changed in the folder?
 
 - [o] Agreeing the batch's count and total to the ERP proposal
   > The comparison ties what the bank will pay back to what the ERP proposed, so a payment added or an amount changed in the folder would show as a difference before the treasurer approves.
@@ -847,7 +847,7 @@ Between the ERP export and the bank upload, the payment file sits in a shared fo
 
 <MultipleChoice id="MCQ-ISC-00339">
 
-In Polar Inc.'s improved process, the ERP system captures all 1,500 invoices a month, a clerk spends 1 minute checking each invoice's captured data, and the clerk spends 6 minutes on each invoice that fails the automatic match. At an 85% match rate, the work takes 47.5 hours a month. If better purchase order data raised the match rate to 95%, how many clerk hours a month would the process take?
+Polar Inc.'s ERP system captures 1,500 invoices a month. A clerk spends 1 minute checking each invoice's data and 6 minutes on each invoice that fails the automatic match, a total of 47.5 hours a month at an 85% match rate. At a 95% match rate, how many clerk hours a month would the process take?
 
 - 7.5 hours
   > This counts only the 75 exceptions. The clerk still checks the captured data on all 1,500 invoices.

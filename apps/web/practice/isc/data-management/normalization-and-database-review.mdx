@@ -14,7 +14,7 @@ These questions test [Normalization](/textbook/isc/data-management/normalization
 
 <MultipleChoice id="MCQ-ISC-00916">
 
-Bear Co.'s WarehouseStock table has the composite primary key (WarehouseID, ProductID) and two other fields, QuantityOnHand and WarehouseCity. Every field holds a single value, and the table's 2,400 rows cover 6 warehouses. A trainer checks each field against the rule that every non-key field must depend on the key, the whole key, and nothing but the key. Which part of the rule does WarehouseCity break, and which normal form states that part, respectively?
+Bear Co.'s WarehouseStock table has the composite primary key (WarehouseID, ProductID) and the fields QuantityOnHand and WarehouseCity, each holding a single value. Every non-key field must depend on the key, the whole key, and nothing but the key. Which part of this rule does WarehouseCity break, and which normal form states it, respectively?
 
 - The key; first normal form
   > "The key" is the first normal form test: a key that identifies each row and a single value in every field. WarehouseStock has a composite key, and WarehouseCity holds one value, so the table passes it.
@@ -25,7 +25,7 @@ Bear Co.'s WarehouseStock table has the composite primary key (WarehouseID, Prod
 - The whole key; third normal form
   > "The whole key" is the right part of the rule, but it states second normal form. Third normal form adds "nothing but the key": no field may depend on another non-key field.
 
-The phrase sums up the first three normal forms. "The key" is first normal form: every field holds one atomic value and a key identifies each row. "The whole key" is second normal form: every non-key field depends on all of a composite key, not part of it. "Nothing but the key" is third normal form: no non-key field depends on another non-key field. A warehouse's city does not change from product to product, so WarehouseID alone determines WarehouseCity, a partial dependency that repeats each city on an average of 400 rows (2,400 rows for 6 warehouses). The fix moves WarehouseCity to a Warehouses table keyed by WarehouseID, and WarehouseID stays in WarehouseStock, as part of its key and as a foreign key to Warehouses. QuantityOnHand depends on both the warehouse and the product, so it stays.
+The phrase sums up the first three normal forms. "The key" is first normal form: every field holds one atomic value and a key identifies each row. "The whole key" is second normal form: every non-key field depends on all of a composite key, not part of it. "Nothing but the key" is third normal form: no non-key field depends on another non-key field. A warehouse's city does not change from product to product, so WarehouseID alone determines WarehouseCity, a partial dependency that repeats each city on every one of the warehouse's rows. The fix moves WarehouseCity to a Warehouses table keyed by WarehouseID, and WarehouseID stays in WarehouseStock, as part of its key and as a foreign key to Warehouses. QuantityOnHand depends on both the warehouse and the product, so it stays.
 
 </MultipleChoice>
 
@@ -35,7 +35,7 @@ These questions test [Anomalies: Why Normalize](/textbook/isc/data-management/no
 
 <MultipleChoice id="MCQ-ISC-00917">
 
-Before moving to a relational database, Panda Industries kept its sales in a single table with one row for each product on each order, and every row repeated the customer's name and shipping address. Polar Inc., a customer, has placed 8 orders with a total of 26 lines, for sales of \$41,600. Polar then moves to a new warehouse. How many rows must a clerk change to record Polar's new address in the single table, and in the same data normalized to third normal form, respectively?
+Panda Industries keeps its sales in one table with a row for each product on each order, and every row repeats the customer's address. Polar Inc., a customer with 8 orders and 26 lines in all, moves. How many rows must a clerk change in this table, and in the same data normalized to third normal form, respectively?
 
 - 8; 1
   > This counts orders, but the single table has one row per line, so the address repeats on all 26 of Polar's lines, and every one of them must change.
@@ -46,7 +46,7 @@ Before moving to a relational database, Panda Industries kept its sales in a sin
 - 26; 26
   > This treats one row per line as the finished design. That is only first normal form, which still repeats every customer fact on every line.
 
-A fact stored on several rows must be changed on all of them, and missing one is an update anomaly: the table then gives two addresses for Polar. In Panda's single table, the address repeats on every line, so recording the move means changing 26 rows. Normalizing to third normal form gives the shape of Bear Co.'s sales database: order lines keyed by order and product, Products, Orders with the customer's ID as a foreign key, and Customers. The address depends on the customer alone, so it sits in one row of Customers, and one change updates it for every order, past and future. The number of orders matters only to a design that stops at second normal form, and the \$41,600 of sales does not affect the count at all.
+A fact stored on several rows must be changed on all of them, and missing one is an update anomaly: the table then gives two addresses for Polar. In Panda's single table, the address repeats on every line, so recording the move means changing 26 rows. Normalizing to third normal form gives the shape of Bear Co.'s sales database: order lines keyed by order and product, Products, Orders with the customer's ID as a foreign key, and Customers. The address depends on the customer alone, so it sits in one row of Customers, and one change updates it for every order, past and future. The number of orders matters only to a design that stops at second normal form.
 
 </MultipleChoice>
 
@@ -56,7 +56,7 @@ These questions test [First Normal Form](/textbook/isc/data-management/normaliza
 
 <MultipleChoice id="MCQ-ISC-00918">
 
-Grizzly Inc. tracks purchase requisitions in a spreadsheet with one row per requisition and the columns RequisitionID, RequestedBy, Department, and Items. The Items column lists every item on the requisition in one cell, such as "4410 Printer Paper, 30 boxes; 4475 Toner, 6 units". Requisitions 301 to 305 list 2, 3, 1, 4, and 2 items. Item 4410 appears on three of them, but no item appears twice on one requisition. Grizzly brings the data into first normal form, with ItemCode and Quantity in columns of their own. How many rows will the table have, and what is its primary key, respectively?
+Grizzly Inc.'s requisition spreadsheet has one row per requisition, with RequisitionID, RequestedBy, Department, and Items, a cell that lists every item. Requisitions 301 to 305 list 2, 3, 1, 4, and 2 items. Item 4410 is on three of them, but none lists an item twice. In first normal form, with ItemCode and Quantity columns, how many rows will the table have, and what is its primary key, respectively?
 
 - 5; RequisitionID
   > One row per requisition leaves several items in one cell, the list that first normal form forbids. Each item on a requisition needs a row of its own.
@@ -77,7 +77,7 @@ These questions test [Second Normal Form](/textbook/isc/data-management/normaliz
 
 <MultipleChoice id="MCQ-ISC-00919">
 
-Polar Inc.'s VendorItems table records the price Polar has agreed with each vendor for each item it buys. Its primary key is (VendorID, ItemCode), and its other fields are AgreedUnitCost, VendorName, and ItemDescription. Every field holds a single value. The table has 1,200 rows covering 40 vendors, and several vendors supply the same item at different agreed costs. Which field or fields must move to other tables to bring VendorItems into second normal form?
+Polar Inc.'s VendorItems table records the cost agreed with each vendor for each item. Its primary key is (VendorID, ItemCode), and its other fields, each holding a single value, are AgreedUnitCost, VendorName, and ItemDescription. Which field or fields must move to other tables to bring VendorItems into second normal form?
 
 - [o] VendorName and ItemDescription
   > Each depends on only part of the key, VendorName on VendorID and ItemDescription on ItemCode, so each moves to a table keyed by that part.
@@ -88,7 +88,7 @@ Polar Inc.'s VendorItems table records the price Polar has agreed with each vend
 - VendorName, ItemDescription, and AgreedUnitCost
   > The agreed cost differs from vendor to vendor for the same item and from item to item for the same vendor, so it depends on the whole key and stays in VendorItems.
 
-A table is in second normal form when it is in first normal form and every non-key field depends on the whole primary key. To test each field, ask what you need to know to determine it. AgreedUnitCost needs both the vendor and the item. VendorName needs only VendorID, and ItemDescription only ItemCode: two partial dependencies. Each moves to a table keyed by the part it depends on, Vendors (VendorID, VendorName) and Items (ItemCode, ItemDescription), while VendorItems keeps (VendorID, ItemCode, AgreedUnitCost), with each part of its key a foreign key. Each vendor's name is then stored once instead of on an average of 30 rows (1,200 rows for 40 vendors).
+A table is in second normal form when it is in first normal form and every non-key field depends on the whole primary key. To test each field, ask what you need to know to determine it. AgreedUnitCost needs both the vendor and the item. VendorName needs only VendorID, and ItemDescription only ItemCode: two partial dependencies. Each moves to a table keyed by the part it depends on, Vendors (VendorID, VendorName) and Items (ItemCode, ItemDescription), while VendorItems keeps (VendorID, ItemCode, AgreedUnitCost), with each part of its key a foreign key. Each vendor's name is then stored once instead of on every one of the vendor's rows.
 
 </MultipleChoice>
 
@@ -98,7 +98,7 @@ These questions test [Third Normal Form](/textbook/isc/data-management/normaliza
 
 <MultipleChoice id="MCQ-ISC-00920">
 
-Kodiak Corp.'s FixedAssets table has the primary key AssetID and the fields Description, AcquisitionDate, Cost, AssetClass, and UsefulLife. Kodiak's policy assigns one useful life to each asset class, such as 5 years for vehicles and 7 years for furniture. The table holds 3,600 assets in 12 classes, and every field holds a single value. Which field depends on the key only through another non-key field?
+Kodiak Corp.'s FixedAssets table has the primary key AssetID and the fields AcquisitionDate, Cost, AssetClass, and UsefulLife, each holding a single value. Kodiak's policy assigns one useful life to each asset class, such as 5 years for vehicles. Which of the following fields depends on the key only through another non-key field?
 
 - AcquisitionDate
   > The date an asset was acquired is a fact about that asset, so AssetID determines it directly.
@@ -109,7 +109,7 @@ Kodiak Corp.'s FixedAssets table has the primary key AssetID and the fields Desc
 - AssetClass
   > Each asset belongs to one class, so AssetID determines AssetClass directly. AssetClass is the field the useful life depends on, and it stays in the table as a foreign key.
 
-Third normal form requires that no non-key field depend on another non-key field. The table has a single-field key, so it is in second normal form as soon as it is in first, and every field holds one value. The chain from AssetID to AssetClass to UsefulLife is a transitive dependency: the life describes the class, not the asset. Stored on every asset row, it repeats on an average of 300 rows per class (3,600 assets in 12 classes), so a change in a class's life must be made on all of them, and missing one leaves two lives for one class. The fix moves UsefulLife to an AssetClasses table keyed by AssetClass and keeps AssetClass in FixedAssets as a foreign key.
+Third normal form requires that no non-key field depend on another non-key field. The table has a single-field key, so it is in second normal form as soon as it is in first, and every field holds one value. The chain from AssetID to AssetClass to UsefulLife is a transitive dependency: the life describes the class, not the asset. Stored on every asset row, it repeats for every asset in the class, so a change in a class's life must be made on all of those rows, and missing one leaves two lives for one class. The fix moves UsefulLife to an AssetClasses table keyed by AssetClass and keeps AssetClass in FixedAssets as a foreign key.
 
 </MultipleChoice>
 
@@ -119,7 +119,7 @@ These questions test [Calculated Fields](/textbook/isc/data-management/normaliza
 
 <MultipleChoice id="MCQ-ISC-00921">
 
-Grizzly Inc.'s InvoiceLines table stores LineTotal, which the billing program sets to Quantity times UnitPrice when a line is first saved and never recalculates. After invoice 6120 was saved, a clerk corrected the quantity on line 2 and the price on line 3. These are the invoice's lines as they stand today:
+Grizzly Inc.'s InvoiceLines table stores LineTotal, which is calculated when a line is first saved and never recalculated. After invoice 6120 was saved, a clerk corrected the quantity on line 2 and the price on line 3. Its lines now read:
 
 | LineNumber | ProductID | Quantity | UnitPrice | LineTotal |
 |---:|---:|---:|---:|---:|
@@ -127,7 +127,7 @@ Grizzly Inc.'s InvoiceLines table stores LineTotal, which the billing program se
 | 2 | 202 | 20 | 80 | 2,000 |
 | 3 | 203 | 10 | 45 | 500 |
 
-Grizzly changes its sales report to calculate each line's total from Quantity and UnitPrice when the report runs, rather than reading LineTotal. What amount does the report now show for invoice 6120?
+Grizzly changes its sales report to calculate each line's total from Quantity and UnitPrice. What amount does the report now show for invoice 6120?
 
 - [o] \$5,650
   > Calculated from the corrected fields, the lines total 30 × \$120 + 20 × \$80 + 10 × \$45 = \$3,600 + \$1,600 + \$450 = \$5,650.
@@ -148,7 +148,7 @@ These questions test [When Denormalization Is Deliberate](/textbook/isc/data-man
 
 <MultipleChoice id="MCQ-ISC-00922">
 
-Polar Inc.'s Customers table stores OpenBalance, the total of each customer's unpaid invoices, so that credit checks do not have to add up invoices each time. The posting program updates the field whenever an invoice or payment is posted, and no user can edit it. The data dictionary describes the field, its source, and how it is kept current. Each month the controller runs a query that compares every customer's OpenBalance with the total of its unpaid invoices and follows up each exception. What should an examiner conclude about OpenBalance?
+Polar Inc.'s Customers table stores OpenBalance, each customer's total unpaid invoices, to speed credit checks. The posting program updates it, no user can edit it, and the data dictionary describes it. Each month the controller compares it with the unpaid invoices and follows up exceptions. What should an examiner conclude about OpenBalance?
 
 - It is a finding, because a total that can be calculated must not be stored
   > Calculating when reading is the cure for a calculated field that nobody controls. A stored total is acceptable when it is deliberate, documented, and reconciled.
@@ -190,7 +190,7 @@ These questions test [Examining a Database's Structure](/textbook/isc/data-manag
 
 <MultipleChoice id="MCQ-ISC-00924">
 
-An examiner reviewing Grizzly Inc.'s inventory database compares the data dictionary with the schema. The dictionary was written two years ago, names an owner for each of the 14 tables, and describes every field that existed then. The schema now has 9 fields that the dictionary does not mention, all added since by program changes that were approved, tested, and moved to production by a release manager. Which conclusion does this evidence most directly support?
+Grizzly Inc.'s data dictionary names an owner for every table but omits 9 of the schema's fields. Program changes that were approved, tested, and moved to production by a release manager added all 9 after the dictionary was written. Which of the following conclusions does this evidence most directly support?
 
 - [o] Dictionary updates are not part of Grizzly's change management
   > Nine approved changes added fields without updating the dictionary, so the change process leaves the dictionary out, and it falls further behind the schema with each change.
@@ -277,7 +277,7 @@ These questions test [Solution](/textbook/isc/data-management/normalization-and-
 
 <MultipleChoice id="MCQ-ISC-00927">
 
-Polar Inc.'s data dictionary says changes to vendor bank accounts must be approved by the treasurer. In the purchasing database as the auditor found it, Vendors stores each vendor's accounts in BankAccount1 and BankAccount2. The internal auditor wants to test whether any account was added to a vendor's record without the treasurer's approval, as a fraudulent change of bank details would be. Which feature of the corrected design makes that test possible?
+Polar Inc.'s policy requires the treasurer to approve changes to vendor bank accounts. Its Vendors table stores each vendor's accounts in BankAccount1 and BankAccount2. An auditor wants to test whether any account was added without the treasurer's approval. Which feature of a corrected design makes that test possible?
 
 - Declaring TaxID as NOT NULL and UNIQUE in Vendors
   > This keeps a second vendor record from reusing a TIN, which closes the duplicate vendor finding. It records nothing about when an account was added or who approved it.

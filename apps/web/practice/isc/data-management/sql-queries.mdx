@@ -102,7 +102,7 @@ These questions test [Excluding Several Values](/textbook/isc/data-management/sq
 
 <MultipleChoice id="MCQ-ISC-00931">
 
-Another team is testing Bear Co.'s open invoices of more than \$10,000. An auditor wants every other invoice in the sample Invoices table, none of which has a NULL status or amount. Which `WHERE` clause returns them?
+Another team is testing Bear Co.'s open invoices of more than \$10,000. An auditor wants every other invoice in the sample Invoices table, none of which has a NULL status or amount. Which of the following `WHERE` clauses returns them?
 
 - `WHERE Status <> 'Open' AND Amount <= 10000`
   > This keeps only invoices that are both not open and \$10,000 or less, which is invoice 5004 alone. An invoice that fails either of the other team's tests belongs here, so the negated tests are joined with `OR`.

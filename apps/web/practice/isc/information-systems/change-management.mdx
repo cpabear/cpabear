@@ -14,7 +14,7 @@ These questions test [Purpose of Change Management](/textbook/isc/information-sy
 
 <MultipleChoice id="MCQ-ISC-00860">
 
-Kodiak Corp.'s payroll application, which pays 1,200 employees, began computing overtime incorrectly sometime in March. During the quarter, the IT manager approved each change request by email before work on it began, the QA team tested each change in staging, and a release manager, not the programmers, moved each change into production. Kodiak keeps no record of what each change actually altered, who made it, or when it went live, so IT cannot tell which of the quarter's changes caused the error. Which element of sound change management does Kodiak's process lack?
+Kodiak Corp. cannot tell which recent change to its payroll application caused an overtime error. The IT manager approved each change by email before work began, the QA team tested it in staging, and a release manager deployed it. Nothing records what each change altered, who made it, or when. Which element of sound change management is lacking?
 
 - Authorization
   > The IT manager approved each change request before work on it began, so the changes were authorized. The gap is in the record of what each change did once it was made.
@@ -35,7 +35,7 @@ These questions test [Tools and Documentation](/textbook/isc/information-systems
 
 <MultipleChoice id="MCQ-ISC-00861">
 
-A security advisory warns of a critical vulnerability in version 8.2 of a widely used database product, and the vendor expects to release a patch within a week. Polar Inc. runs about 300 servers in three data centers, and its IT security team needs to find out at once which of them run version 8.2. Which document supports this most directly?
+A security advisory warns of a critical vulnerability in version 8.2 of a database product. Polar Inc. runs about 300 servers and needs to find out at once which of them run that version. Which of the following documents supports this most directly?
 
 - [o] A system component inventory
   > The inventory is a complete list of the hardware, software, and configuration items in the environment, so the team can look up every server that runs version 8.2.
@@ -56,7 +56,7 @@ These questions test [Environments](/textbook/isc/information-systems/change-man
 
 <MultipleChoice id="MCQ-ISC-00862">
 
-Grizzly Inc.'s developers write changes to its inventory application on a shared server, and the QA team tests each change on that same server while the developers continue to edit code there. When the tests pass and the application owner approves the change, a release manager copies the code from the shared server into production. Developers have no access to production, and every change has a ticket. Which weakness does this process show?
+Grizzly Inc.'s QA team tests each change on the same server where developers continue to edit code. After the application owner approves a tested change, a release manager copies it from that server into production. Developers cannot access production. Which of the following weaknesses does this process show?
 
 - Changes are promoted by a release manager rather than by the developers
   > Promotion by someone other than the developer is the control the environments are built around, not a weakness.
@@ -77,7 +77,7 @@ These questions test [Types of Testing](/textbook/isc/information-systems/change
 
 <MultipleChoice id="MCQ-ISC-00863">
 
-Panda Industries is replacing its order-to-cash system. Each module has passed unit testing, and the QA team has confirmed that the modules pass data correctly to one another. The QA team now runs a full month of sample transactions through the complete system, from order entry to cash receipt, and checks the results against the system's written specifications, including its required processing times. Panda's sales and billing staff will review the system later, before it goes live. Which type of testing is the QA team now performing?
+The modules of Panda Industries' new order-to-cash system pass data correctly to one another. The QA team now runs a month of sample transactions through the complete system and compares the results with its written specifications. Sales and billing staff will review it later. Which type of testing is the QA team performing?
 
 - Integration testing
   > Integration testing confirms that components work correctly when combined, which the QA team has already done. It is now testing the complete system.
@@ -98,7 +98,7 @@ These questions test [Acceptance Criteria and User Sign-Off](/textbook/isc/infor
 
 <MultipleChoice id="MCQ-ISC-00864">
 
-Bear Co.'s billing manager requested a change so that the billing system charges a 1.5% monthly fee on invoices more than 30 days past due, and the change was approved. After the developer finished the change and demonstrated it, the billing manager wrote the acceptance criteria in the ticket, based on what the demonstration showed. The QA team's system tests passed, the billing staff ran the acceptance tests in staging, and the billing manager signed off that the criteria were met. Which weakness does this change show?
+After a developer demonstrated a finished change to Bear Co.'s billing system, the billing manager who had requested it wrote the acceptance criteria. The QA team's system tests passed, the billing staff ran the acceptance tests in staging, and the billing manager signed off. Which of the following weaknesses does this change show?
 
 - [o] The criteria were written after the change was built
   > Acceptance criteria should be agreed with the business owner when the change is requested, before anyone builds it. Criteria written from a demonstration of the finished change tend to describe whatever was built.
@@ -109,7 +109,7 @@ Bear Co.'s billing manager requested a change so that the billing system charges
 - The QA team's system tests were finished before acceptance testing
   > System testing normally comes before acceptance testing, which is usually the last step before deployment. The order was right.
 
-User acceptance testing is measured against acceptance criteria: the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. Criteria set in advance keep the test honest. Bear's billing manager wrote the criteria from a demonstration of the finished change, so they record what the change does rather than what billing needed, and the sign-off confirms little more than that the change matches itself. An error in the build, such as charging the fee from the invoice date rather than after day 30, could be written into the criteria and then accepted. The other facts describe sound practice: users run and sign the acceptance, in staging, after the QA team's system tests.
+User acceptance testing is measured against acceptance criteria: the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. Criteria set in advance keep the test honest. Bear's billing manager wrote the criteria from a demonstration of the finished change, so they record what the change does rather than what billing needed, and the sign-off confirms little more than that the change matches itself. An error in the build could be written into the criteria and then accepted. The other facts describe sound practice: users run and sign the acceptance, in staging, after the QA team's system tests.
 
 </MultipleChoice>
 
@@ -119,7 +119,7 @@ These questions test [System Conversion Approaches](/textbook/isc/information-sy
 
 <MultipleChoice id="MCQ-ISC-00865">
 
-Polar Inc. is replacing the accounting software used at all three of its offices with a new ERP system. In January, all three offices start using the new general ledger module and stop using the old general ledger. The payables module follows in April and payroll in July, and each old module is retired as its replacement goes live. Which conversion approach is Polar using?
+All three of Polar Inc.'s offices start using a new ERP system's general ledger module in January, its payables module in April, and its payroll module in July. Each old module is retired as its replacement goes live. Which of the following conversion approaches is Polar using?
 
 - Direct cutover
   > A direct cutover turns off the old system and puts the whole new system into use at once. Polar is bringing in one module at a time.
@@ -140,7 +140,7 @@ These questions test [Data Conversion Controls](/textbook/isc/information-system
 
 <MultipleChoice id="MCQ-ISC-00866">
 
-Grizzly Inc. is converting its vendor master file to a new purchasing system. The old file holds 6,200 vendors, including about 450 duplicates and 900 vendors with no activity in the past five years. Go-live is set for the first day of the next fiscal year, and the conversion team will compare record counts and hash totals of vendor numbers between the two systems. Which plan for the old vendor data is most appropriate?
+Grizzly Inc. is converting its vendor master file to a new purchasing system. The old file holds 6,200 vendors, including about 450 duplicates and 900 with no activity in the past five years. Which of the following plans for the old vendor data is most appropriate?
 
 - Convert all 6,200 vendors, then remove the duplicates in the new system
   > Records carried over with their problems corrupt the new system from its first day, and duplicate vendors make duplicate payments easier in the meantime. Cleaning belongs before the move.
@@ -191,7 +191,7 @@ These questions test [When a Patch Cannot Be Applied](/textbook/isc/information-
 
 <MultipleChoice id="MCQ-ISC-00868">
 
-Kodiak Corp.'s laboratory analyzer runs an operating system whose vendor stopped supporting it two years ago, and a critical vulnerability in that operating system has just been published. IT documented the vulnerability, why no patch can be applied, and the risk that remains. It moved the analyzer to its own network segment, blocked the vulnerable service at the firewall, and began monitoring the analyzer more closely, and the laboratory director, who owns the system, approved the exception. The exception has no end date, and no one has planned to upgrade or replace the analyzer. What should be added to make the exception sound?
+The operating system of Kodiak Corp.'s laboratory analyzer is no longer supported by its vendor and has a newly published critical vulnerability. IT documented the risk, isolated the analyzer, blocked the vulnerable service, and increased monitoring, and the laboratory director, who owns the analyzer, approved an exception with no end date. What should be added to make the exception sound?
 
 - Approval of the exception by the IT staff who documented it
   > The business owner, or another manager with authority to accept the risk, approves the exception. The laboratory director already has, and approval by IT staff adds nothing.
@@ -212,7 +212,7 @@ These questions test [Emergency Changes](/textbook/isc/information-systems/chang
 
 <MultipleChoice id="MCQ-ISC-00869">
 
-Panda Industries' emergency change policy defines what qualifies as an emergency, names the managers who may approve one by phone, grants access through a temporary, logged emergency account, and requires documented testing and formal approval of each emergency change by the next business day. During the year, 54 of Panda's 180 production changes were logged as emergencies. An auditor's sample of 15 of them found next-day testing and approval for every one. Which matter should concern the auditor most?
+Panda Industries logged 54 of its 180 production changes this year as emergencies. Its policy defines an emergency, allows approval by phone and access through a temporary, logged account, and requires documented testing and formal approval by the next business day. All 15 emergencies that an auditor sampled complied. Which of the following should concern the auditor most?
 
 - [o] The share of changes logged as emergencies
   > Of 180 changes, 54, or 30%, were logged as emergencies. A high share is a warning sign that the emergency route may be used to skip normal review, so the auditor should ask whether they were genuine emergencies.
@@ -233,7 +233,7 @@ These questions test [Standard Changes](/textbook/isc/information-systems/change
 
 <MultipleChoice id="MCQ-ISC-00870">
 
-Bear Co. plans to move its general ledger database to a new server cluster. The move will take the order entry, billing, and payroll applications offline for six hours, and its timing must avoid the month-end close. The change is not urgent, and Bear's IT staff have never made one like it. Under the ITIL change categories in Bear's change policy, how should the change be handled?
+Bear Co. plans to move its general ledger database to new servers, which its IT staff have never done. The move is not urgent, but it will take three applications offline for six hours and must avoid the month-end close. Under the ITIL change categories, how should the change be handled?
 
 - As a standard change, pre-authorized through the change catalog
   > Standard changes are low-risk, made often, and follow a documented procedure with a known outcome. A first-time move that takes three applications offline is none of these.
@@ -254,7 +254,7 @@ These questions test [Configuration Parameters](/textbook/isc/information-system
 
 <MultipleChoice id="MCQ-ISC-00871">
 
-Polar Inc. records the approved settings of its ERP system, including the three-way match tolerance and the second-approval threshold for payments, in a baseline configuration, and its policy allows only its two system administrators to change parameters. An IT auditor testing the design and implementation of these controls wants to determine whether the ability to change parameters is in fact limited to those two administrators. Which procedure addresses that objective most directly?
+Polar Inc. records its ERP system's approved settings, such as the three-way match tolerance, in a baseline configuration, and its policy allows only two system administrators to change parameters. Which of the following procedures most directly tests whether the ability to change parameters is in fact limited to those two?
 
 - Inspect the baseline configuration for the approved settings
   > The baseline shows what the settings should be. It says nothing about who is able to change them.
@@ -275,7 +275,7 @@ These questions test [Selecting Parameters for Acquired Software](/textbook/isc/
 
 <MultipleChoice id="MCQ-ISC-00872">
 
-During the implementation of its cloud payables application, Panda Industries' payables manager chose to block duplicate invoices, the controller approved the choice, and the setting was recorded in the baseline configuration. Last quarter the vendor released an upgrade. Panda tested it in staging by rerunning its regression tests of invoice entry, approval routing, and payment calculations, then applied it to production. Two months later, Panda found that it had paid 14 duplicate invoices, because the upgrade had reset the duplicate check to the vendor's default, which allows duplicates. Which step in testing the upgrade would most likely have caught the reset before any duplicate was paid?
+Panda Industries' payables application blocks duplicate invoices, a setting recorded in its approved baseline configuration. A vendor upgrade that passed Panda's regression tests in staging reset the duplicate check to the vendor's default, and Panda paid 14 duplicate invoices. Which step in testing the upgrade would most likely have caught the reset?
 
 - Having the vendor certify that the upgrade passed its own testing
   > Vendor testing shows that the software works, not that Panda's own settings survived the upgrade.
@@ -296,7 +296,7 @@ These questions test [Testing Change Control Policies](/textbook/isc/information
 
 <MultipleChoice id="MCQ-ISC-00873">
 
-Grizzly Inc.'s change control policy requires each change to its billing application to be approved by the application owner before deployment, tested in staging with the results kept in the ticket, and deployed by the release manager rather than by the developer. Under its emergency procedure, an emergency change may be deployed by the developer through a temporary, logged emergency account and approved by the next business day. An IT auditor inspects 6 changes drawn from the production system's change log:
+Under Grizzly Inc.'s policy, each change must be approved before deployment, tested in staging with the results kept in the ticket, and deployed by the release manager. An emergency change may instead be deployed by the developer through a temporary, logged emergency account and approved by the next business day. An auditor inspects 6 changes from the production system's change log:
 
 | Change | Type | Approved | Deployed | Test Results in Ticket | Deployed By |
 |---|---|---|---|---|---|
@@ -328,7 +328,7 @@ These questions test [Compensating Controls in Small IT Departments](/textbook/i
 
 <MultipleChoice id="MCQ-ISC-00874">
 
-Kodiak Corp.'s two-person IT department writes and installs every change to its accounting system. As a compensating control, the system emails a report from its own change log, which the IT staff cannot edit or switch off without that being recorded, directly to the CFO each month. The CFO reads each report, matches every change on it to an approved request, and asks the IT staff in person about any change without one. She then deletes the email and keeps no notes of her questions or the answers. Which element of a sound compensating control does Kodiak's review lack?
+Each month, Kodiak Corp.'s accounting system emails the CFO a log of all changes to it, which the two-person IT department cannot edit or switch off. The CFO matches each change to an approved request, asks IT about any without one, and then deletes the email and keeps no notes. Which element of a sound compensating control is lacking?
 
 - [o] Documentation of the review and its follow-up
   > The reviewer documents the review so that there is evidence it happened. With the reports deleted and no notes kept, nothing shows that the CFO performed the review or followed up on unmatched changes.
