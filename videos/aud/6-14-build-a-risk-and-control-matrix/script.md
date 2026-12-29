@@ -197,7 +197,7 @@ list plain
 --- @lif
 # Row five: __@ti2 the system does it__
 [left 52]
-doc Lives by type of machine ;; Only the controller can change this
+doc Lives by type of machine ;; Kodiak Corp.
 - @t1 Diggers | __@t1+1.0 10 years__
 - @t1+0.2 Loaders | 8 years
 - @t1+0.4 Trailers | 12 years

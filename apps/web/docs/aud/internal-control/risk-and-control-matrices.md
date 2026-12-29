@@ -131,6 +131,31 @@ The team walks through one purchase, one repair, and one sale, and fills in the 
 
 One control can answer several rows. The count goes in two directions. From the register to the machines, it finds one that is recorded and not there (rows 1 and 2, existence). From the machines to the register, it finds one that is there and not recorded (row 3, completeness).
 
+```drawing
+# The count goes both ways
+text: The fixed asset register on the left and the machines on the right. From the register to the machines, the count asks whether each machine is there, which answers rows 1 and 2, for existence. From the machines to the register, it asks whether each one is on the register, which answers row 3, for completeness.
+slide: aud/6.14/count/2
+svg h=470
+<picture name="plan" x="170" y="380" width="230" height="230" />
+<text x="170" y="444" text-anchor="middle" font-weight="500">Register</text>
+<picture name="excavator" x="1390" y="380" width="260" height="260" />
+<text x="1390" y="444" text-anchor="middle" font-weight="500">Machines</text>
+<arrow x="350" y="40" width="850" class="green" text="Is it there?" />
+<text x="374" y="186">Rows 1 and 2: existence</text>
+<arrow x="350" y="250" width="850" class="gray" way="back" text="Is it on the register?" />
+<text x="400" y="396">Row 3: completeness</text>
+[phone]
+svg h=690 w=760
+<picture name="plan" x="140" y="220" width="210" height="210" />
+<text x="140" y="280" text-anchor="middle" font-weight="500">Register</text>
+<picture name="excavator" x="610" y="220" width="220" height="220" />
+<text x="610" y="280" text-anchor="middle" font-weight="500">Machines</text>
+<arrow x="20" y="330" width="720" class="green" text="Is it there?" />
+<text x="44" y="472">Rows 1 and 2: existence</text>
+<arrow x="20" y="520" width="720" class="gray" way="back" text="Is it on the register?" />
+<text x="70" y="662">Row 3: completeness</text>
+```
+
 The kinds tell the team where each control could fail. P1 and P5 rest on the system's settings, so they need effective general IT controls. P2 rests on somebody remembering a form, and a yard manager who took a machine would not fill one out for it. P4 is only as good as the list: a purchase that the list leaves out is never read. And a detective control has to come in time. Kodiak's December count does, because any difference can be corrected before the statements are issued.
 
 #### Describe the Control as It Works {/* #describe-the-control-as-it-works */}
@@ -158,6 +183,25 @@ A missing necessary control is a deficiency in design. Control risk for that ris
 Kodiak's controller points out one more control. **P6:** each month, an accountant reconciles the register to the general ledger, and the controller reviews and signs it. It looks like an answer to rows 1, 2, and 3, and it is an answer to none of them. A digger that was stolen is still in the register and still in the ledger, so the two agree. A trailer recorded as a repair is in neither the register nor the ledger's equipment account, so they agree again.
 
 It needs a row of its own: **row 7, the register and the ledger disagree** (completeness and accuracy). And that row matters more than it seems to. The count ties the machines to the register, but the balance sheet comes from the ledger. Without the reconciliation, a perfect count proves nothing about the number in the financial statements.
+
+```drawing
+# From the machines to the balance sheet takes two controls
+text: The machines, the register, and the ledger in a row. The count ties the machines to the register, and the reconciliation ties the register to the ledger, where the balance sheet gets its number.
+slide: aud/6.14/seven/3
+svg h=370
+<picture name="excavator" x="170" y="290" width="240" height="240" /><text x="170" y="350" text-anchor="middle">Machines</text>
+<picture name="plan" x="790" y="290" width="210" height="210" /><text x="790" y="350" text-anchor="middle">Register</text>
+<picture name="ledger" x="1410" y="290" width="230" height="230" /><text x="1410" y="350" text-anchor="middle">Ledger</text>
+<arrow x="310" y="140" width="350" class="green" text="The count" />
+<arrow x="920" y="140" width="350" class="green" text="Reconciliation" />
+[phone]
+svg h=390 w=760
+<picture name="excavator" x="110" y="190" width="190" height="190" /><text x="110" y="250" text-anchor="middle">Machines</text>
+<picture name="plan" x="380" y="190" width="170" height="170" /><text x="380" y="250" text-anchor="middle">Register</text>
+<picture name="ledger" x="650" y="190" width="190" height="190" /><text x="650" y="250" text-anchor="middle">Ledger</text>
+<arrow x="20" y="290" width="350" class="green" text="The count" />
+<arrow x="390" y="290" width="350" class="green" text="Reconciliation" />
+```
 
 #### Choose the Rows to Test {/* #choose-the-rows-to-test */}
 
@@ -767,6 +811,31 @@ The response to C3 is to analyze all of the credit memos that nobody approved. T
 
 Small returns are common and large ones are rare, so the team would expect each group to be smaller than the one before. The first four are. The last is not: 120 credit memos sit just under the \$2,500 limit. They average \$2,400 and total \$288,000, which is 72% of materiality.
 
+```drawing
+# 120 credits sit just under the limit
+text: The number of credit memos that nobody approved, January through October, by size. There are 480 of $500 or less, 300 from there to $1,000, 110 from there to $1,500, 42 from there to $2,000, and then 120 from there to $2,500, the limit for a credit with no approval.
+slide: aud/6.15/credits/2
+columns h=400
+- Up to // $500 | 480
+- $501 to // $1,000 | 300
+- $1,001 to // $1,500 | 110
+- $1,501 to // $2,000 | 42
+- green $2,001 to // $2,500 | 120
+small Number of credits with no approval, January through October
+[phone]
+stack max=480 $500 or less
+- gray 480 480
+stack max=480 $501 to $1,000
+- gray 300 300
+stack max=480 $1,001 to $1,500
+- gray 110 110
+stack max=480 $1,501 to $2,000
+- gray 42 42
+stack max=480 $2,001 to $2,500
+- green 120 120
+small Number of credits with no approval, January through October
+```
+
 That is a pattern, not proof. A clerk may be stealing with a customer's help, or may be splitting a \$4,800 credit in two so that a customer doesn't have to wait for the sales manager. Either way, someone is steering around the approval. So the team looks closer at the 120:
 
 1. **Who?** Sort them by the clerk who entered them, and by customer.
@@ -777,6 +846,18 @@ That is a pattern, not proof. A clerk may be stealing with a customer's help, or
 ### How Large Could It Get? {/* #how-large-could-it-get */}
 
 Severity depends on what could get past a control, not only on what did ([Evaluating Severity](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity)). C5 is the clearest example. The 46 unbilled shipments come to \$212,450, or 53.1% of materiality, and it would be easy to call that immaterial and stop. But Bear Co. ships about \$304,000 on an average weekday. If the nightly interface failed on just two nights late in December, \$608,000 of sales would be missing, 152% of materiality, and nobody would be reading the report that shows it.
+
+```drawing
+# Judge what could get past a control, not only what did
+text: Three amounts. The 46 shipments that were found unbilled came to $212,450. Overall materiality is $400,000. If the interface failed on two nights late in December, $608,000 of sales would be missing.
+slide: aud/6.15/report/3
+stack max=608000 Found by November 12: 46 shipments
+- green 212450 $212,450
+stack max=608000 Overall materiality
+- gray 400000 $400,000
+stack max=608000 If two nights fail late in December
+- dark 608000 $608,000
+```
 
 Then the team looks at the gaps together. C2 and C3 both affect the valuation of receivables, so they are evaluated as a combination: most customers' balances are never compared with their limits, and the clerks can change the limits. If somebody raised Sun Bear's limit to \$200,000, its October balance of \$163,400 would look fine. That is why the team agrees the limits to the credit manager's approvals before it compares anything with them.
 
@@ -883,17 +964,17 @@ AU-C 265 distinguishes two kinds of deficiency. A deficiency in design exists wh
 
 <MultipleChoice id="MCQ-AUD-00423">
 
-In the Bear Co. case, the billing supervisor's review of the shipments-not-invoiced report (C5) has not been performed since August 21. Which of the following year-end procedures most directly addresses the risk that this control was meant to cover?
+Bear Co. uses one system for its warehouse and another for billing, and a daily report lists the shipments that have no invoice. Nobody has reviewed the report since August. Which of the following year-end procedures most directly addresses the risk that this control was meant to cover?
 
 - Vouching a sample of recorded sales invoices to shipping documents
   > Vouching from invoices to shipments tests whether recorded sales occurred. It starts from the recorded population, so it cannot find shipments that were never billed.
-- [o] Matching the year's warehouse shipments to ERP invoices with data analytics
+- [o] Matching the year's warehouse shipments to sales invoices with data analytics
   > The risk is unbilled shipments, a completeness and cutoff risk. Starting from every shipment in the warehouse system and looking for a matching invoice tests in the right direction and covers the whole population.
 - Confirming a sample of receivables balances with customers
   > A confirmation asks customers about the balances Bear recorded. An unbilled shipment is not in any recorded balance, so customers are unlikely to report it.
 - Testing the controller's monthly receivables reconciliations for the last quarter of the year
-  > An unbilled sale is in neither the subledger nor the ledger, so the reconciliation cannot detect it, as the case itself points out.
+  > An unbilled sale is in neither the subledger nor the ledger, so the two agree and the reconciliation cannot detect it.
 
-This question combines the Bear Co. case with the direction of testing for completeness. C5 was designed to catch shipments lost between the warehouse system and the ERP, and with the review not performed, control risk for completeness and cutoff is at the maximum. The substantive response must start from the population that should have been recorded, the warehouse system's shipments (after testing the completeness of that data), and look for a matching invoice for each. Procedures that start from recorded sales or balances cannot find what was never recorded.
+The report was designed to catch shipments that never reach the billing system, and with nobody reviewing it, control risk for the completeness and cutoff of sales is at the maximum. The substantive response must start from the population that should have been recorded, the warehouse system's shipments (after testing the completeness of that data), and look for a matching invoice for each. Procedures that start from recorded sales or balances cannot find what was never recorded.
 
 </MultipleChoice>

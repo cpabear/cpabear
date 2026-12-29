@@ -664,7 +664,7 @@
     "minutes": 10,
     "visual": "Sales order SO-48213 followed from document to document, with the spot where the credit limit was passed marked",
     "question": "MCQ-AUD-00376",
-    "chapter": "Risk and Control Matrices",
+    "chapter": "Business Processes and Walkthroughs",
     "sources": [
       "/textbook/aud/internal-control/risk-and-control-matrices#case-bear-co-order-to-cash",
       "/textbook/aud/internal-control/risk-and-control-matrices#walkthrough-notes-sales-order-so-48213",
