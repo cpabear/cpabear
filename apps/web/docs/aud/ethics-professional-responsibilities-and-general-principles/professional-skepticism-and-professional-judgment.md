@@ -18,7 +18,7 @@ Both sets of standards require them. For nonissuers, AU-C 200 requires the audit
 ```drawing
 # A skeptical auditor stands in the middle
 text: A line with three points. At one end, the auditor assumes that management is honest and stops asking. At the other end, the auditor assumes that management is dishonest and believes nothing. Professional skepticism is in the middle: the evidence decides.
-slide: aud/1.4/mid
+slide: aud/1.6/mid
 svg h=270
 <path d="M276 100H1404" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" />
 <text x="840" y="42" text-anchor="middle" font-weight="500" fill="var(--green-text)">Professional skepticism</text>
@@ -157,7 +157,7 @@ That test rules out hindsight. An estimate can turn out wrong because of events 
 ```drawing
 # Only what was known by the report date counts
 text: A timeline of Year 2. The auditor's report on Bear Co.'s Year 1 statements is dated February 15. The facts known up to that date are the test of the auditor's judgment. The design flaw that comes to light in July does not count.
-slide: aud/1.4/judge/3
+slide: aud/1.6/judge/3
 timeline 0..12 pad=0
 - year gray 0..12 Year 2
 - 1.5 w=420 February 15 ;; The report on // Year 1 is dated
@@ -236,7 +236,7 @@ On the exam, as on an audit, a bias shows up as something that sounds reasonable
 ```drawing
 # What each bias sounds like
 text: Five things an auditor might say, one for each bias. Confirmation bias: most of the evidence agrees with me. Anchoring bias: it is close to last year's number. Availability bias: I just read about a fraud like this. Overconfidence bias: I know them, so nothing changed. Automation bias: the software matched it.
-slide: aud/1.4/bias/3
+slide: aud/1.6/bias/3
 svg h=370
 <g><picture name="one-odd-paper" x="170" y="200" width="230" height="200" /><text x="170" y="260" text-anchor="middle" font-weight="500">Confirmation</text><text class="ax" x="170" y="312" text-anchor="middle">"Most of it</text><text class="ax" x="170" y="358" text-anchor="middle">agrees with me"</text></g>
 <g><picture name="calculator-tape" x="505" y="200" width="230" height="200" /><text x="505" y="260" text-anchor="middle" font-weight="500">Anchoring</text><text class="ax" x="505" y="312" text-anchor="middle">"It's close to</text><text class="ax" x="505" y="358" text-anchor="middle">last year's"</text></g>
@@ -366,7 +366,7 @@ Under time or cognitive pressure, auditors fall back on mental shortcuts: accept
 ```drawing
 # Two papers against one, but who wrote them?
 text: Two bars of the weight of one shipment. Polar's own invoice and shipping record say 4,800 pounds, which is 120 heaters, on December 30. The trucking company's bill says 1,600 pounds, which is 40 heaters, on January 4. The other 3,200 pounds, or 80 heaters, were not on the truck.
-slide: aud/1.4/papers/3
+slide: aud/1.6/papers/3
 stack max=4800 Polar's own invoice and shipping record: December 30
 - gray 4800 4,800 pounds ;; 120 heaters
 stack max=4800 The trucking company's bill: January 4

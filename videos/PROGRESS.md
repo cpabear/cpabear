@@ -1,22 +1,22 @@
 # Where the series stands
 
-As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
+As of December 29, 2026. All 563 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 98 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 307 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 100 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 309 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. AUD 1.4 and 1.5, on assertions, are new, and what was 1.4 is 1.6 now.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 112 | 1 | 111 | None | None (Rob: $14) |
-| AUD | 98 | 1 | 97 | None | None (Rob: $11) |
+| AUD | 100 | 1 | 99 | None | None (Rob: $11) |
 | REG | 100 | 1 | 99 | None | None (Rob: $12) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **561** | **91** | **470** | **None** | **255,000** |
+| **All** | **563** | **91** | **472** | **None** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -86,14 +86,14 @@ One of them tells a story that isn't over, so look it up again before you voice 
 | 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
 | 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
 
-### AUD: 97 videos with Rob, about 839,000 characters, or $11
+### AUD: 99 videos with Rob, about 856,000 characters, or $11
 
 These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT`, so ask the project's owner before raising it. The 61 that had Lauren's voice need a new recording too, since every script has new words.
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 8,900 |
-| 1. Foundations | 4 of 4 | 1.1, 1.2, 1.3, 1.4 | 34,700 |
+| 1. Foundations | 6 of 6 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 51,800 |
 | 2. Ethics and independence | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 58,300 |
 | 3. Accepting, documenting, and communicating | 7 of 7 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 | 58,600 |
 | 4. Planning and materiality | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 54,500 |

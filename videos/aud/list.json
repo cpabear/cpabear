@@ -49,17 +49,50 @@
     "minutes": 9,
     "visual": "One receivables balance opened into its assertions, each with the misstatement it would catch",
     "question": "MCQ-AUD-00190",
-    "chapter": "Planning the Audit",
+    "chapter": "Financial Statement Assertions",
     "sources": [
-      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-in-the-audit-plan",
       "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-assertions-one-at-a-time",
-      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#assertions-about-disclosures"
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-two-groups-of-assertions",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#assertions-about-disclosures",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-in-the-audit-plan"
     ]
   },
   {
     "number": "1.4",
+    "title": "Assertions: which one is it?",
+    "folder": "1-4-assertions-which-one-is-it",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Five questions along one line, each with the assertion that fails when the answer is no",
+    "question": "MCQ-AUD-01903",
+    "chapter": "Financial Statement Assertions",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#telling-similar-assertions-apart",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#which-way-the-error-runs",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#the-pcaobs-five-assertions",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#a-year-of-transactions-grizzlys-sales"
+    ]
+  },
+  {
+    "number": "1.5",
+    "title": "Assertions: what does this test prove?",
+    "folder": "1-5-assertions-what-does-this-test-prove",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One machine and four tests, each beside the one claim that it checks",
+    "question": "MCQ-AUD-01905",
+    "chapter": "Financial Statement Assertions",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#from-an-assertion-to-a-procedure",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#relevant-assertions",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#assertions-about-disclosures",
+      "/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#completeness"
+    ]
+  },
+  {
+    "number": "1.6",
     "title": "Skepticism: the shipment that did not add up",
-    "folder": "1-4-professional-skepticism-and-bias",
+    "folder": "1-6-professional-skepticism-and-bias",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Three documents side by side with the contradictions marked, then the bias behind each easy answer",

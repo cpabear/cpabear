@@ -1,9 +1,9 @@
 # The AUD series
 
-A series of 98 videos for the AUD section, about 14.9 hours in total. The average is 9.1 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
+A series of 100 videos for the AUD section, about 15.3 hours in total. The average is 9.2 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
 
 - **Lesson** (23 videos): one idea, a diagram that builds as you talk, and one question at the end.
-- **Worked problem** (69): one case, with something to look at from start to finish. A document is marked up, a schedule is filled in line by line, a sample is worked with numbers, or facts are sorted until there is a decision. One question at the end.
+- **Worked problem** (71): one case, with something to look at from start to finish. A document is marked up, a schedule is filled in line by line, a sample is worked with numbers, or facts are sorted until there is a decision. One question at the end.
 - **Simulation** (6): one of the site's own simulations worked in the exam view. Another 67 videos have a simulation listed to link to as the next step.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
@@ -15,7 +15,7 @@ The questions have short stems: a median of 47 words and at most 66, counting an
 | Unit | Videos | Minutes |
 |---|---:|---:|
 | 0. Start here | 1 | 6 |
-| 1. Foundations | 4 | 36 |
+| 1. Foundations | 6 | 56 |
 | 2. Ethics and independence | 7 | 63 |
 | 3. Accepting, documenting, and communicating | 7 | 65 |
 | 4. Planning and materiality | 6 | 53 |
@@ -30,7 +30,7 @@ The questions have short stems: a median of 47 words and at most 66, counting an
 | 13. The auditor's report | 6 | 57 |
 | 14. Other reporting | 4 | 33 |
 | 15. Reviews, attestation, and government audits | 8 | 69 |
-| **Total** | **98** | **896** |
+| **Total** | **100** | **916** |
 
 Six topics leave the book's order, each so that a viewer meets the idea it rests on first, or sees two halves of one subject together:
 
@@ -50,7 +50,7 @@ Six topics leave the book's order, each so that a viewer meets the idea it rests
 | III. Performing further procedures and obtaining evidence | 36% | 30-40% | 35% |
 | IV. Forming conclusions and reporting | 16% | 10-20% | 15% |
 
-Videos 0.1 and 1.3 (assertions, which every area uses) are left out of that split. Every content group and topic in the AUD blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`. The book's AUD introduction says that for 2027 four tasks in Area III are reworded and that QC 1000, SAS 149, and SSARS 27 become eligible. 3.7, 8.7, and 15.1 teach them as the chapters do.
+Videos 0.1 and 1.3 to 1.5 (assertions, which every area uses) are left out of that split. Every content group and topic in the AUD blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`. The book's AUD introduction says that for 2027 four tasks in Area III are reworded and that QC 1000, SAS 149, and SSARS 27 become eligible. 3.7, 8.7, and 15.1 teach them as the chapters do.
 
 ## Make these five first
 
@@ -89,7 +89,9 @@ Question and simulation IDs are from the book. 10 of the 91 questions come from 
 | 1.1 | One audit from start to finish | Lesson | 9 | Timeline of one Bear Co. audit, from acceptance to the report, that the later units come back to | [AUD-00176](https://cpabear.com/ref/MCQ-AUD-00176) |  | [Nature and Scope of Engagements](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is), [Planning the Audit](https://cpabear.com/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities) |
 | 1.2 | Audit, review, compilation, or preparation? | Lesson | 9 | Columns that rise from no assurance to reasonable assurance, with one client request dropped into each | [AUD-00092](https://cpabear.com/ref/MCQ-AUD-00092) |  | [Nature and Scope of Engagements](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services), [Accounting and Review Services](https://cpabear.com/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels) |
 | 1.3 | Assertions: how one number can be wrong | Lesson | 9 | One receivables balance opened into its assertions, each with the misstatement it would catch | [AUD-00190](https://cpabear.com/ref/MCQ-AUD-00190) |  | [Financial Statement Assertions](https://cpabear.com/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions) |
-| 1.4 | Skepticism: the shipment that did not add up | Worked problem | 9 | Three documents side by side with the contradictions marked, then the bias behind each easy answer | [AUD-00037](https://cpabear.com/ref/MCQ-AUD-00037) | TBS-AUD-00053 | [Professional Skepticism and Professional Judgment](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism) |
+| 1.4 | Assertions: which one is it? | Worked problem | 10 | Five questions along one line, each with the assertion that fails when the answer is no | [AUD-01903](https://cpabear.com/ref/MCQ-AUD-01903) |  | [Financial Statement Assertions](https://cpabear.com/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#telling-similar-assertions-apart) |
+| 1.5 | Assertions: what does this test prove? | Worked problem | 10 | One machine and four tests, each beside the one claim that it checks | [AUD-01905](https://cpabear.com/ref/MCQ-AUD-01905) |  | [Financial Statement Assertions](https://cpabear.com/textbook/aud/audit-planning-and-risk-assessment/financial-statement-assertions#from-an-assertion-to-a-procedure) |
+| 1.6 | Skepticism: the shipment that did not add up | Worked problem | 9 | Three documents side by side with the contradictions marked, then the bias behind each easy answer | [AUD-00037](https://cpabear.com/ref/MCQ-AUD-00037) | TBS-AUD-00053 | [Professional Skepticism and Professional Judgment](https://cpabear.com/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism) |
 
 ### 2. Ethics and independence
 
@@ -307,7 +309,7 @@ In December 2026 the owner chose the pilot's format for this section too, after 
 | 1.1 | Why assurance is only reasonable (estimates, samples, collusion and override, time and cost); "must" against "should"; the general requirements of GAAS; what to do when an objective can't be met (qualify, disclaim, or withdraw, and document it); other kinds of audits (integrated, compliance, single audit from $1,000,000, ERISA) |
 | 1.2 | A signed engagement letter for all three SSARS services; what a compilation report says when the CPA isn't independent (it must say so, and may give all of the reasons or none); statements that leave out disclosures; no legend possible means a disclaimer, a compilation, or withdrawal; attestation: examination, review, and agreed-upon procedures; an interim review of an audit client is AU-C 930 or AS 4105, not SSARS |
 | 1.3 | Vouching for existence and occurrence, tracing for completeness; which procedure fits which assertion (confirmation: existence; the search for unrecorded liabilities: completeness; aging and later collections: valuation); the PCAOB's five by name; assertions about disclosures |
-| 1.4 | Professional judgment: what it is and that it's documented; judged on what was known up to the report's date, not in hindsight; incentives and pressures that wear skepticism down; what the firm does about it (budgets, resources, partners' pay); no search for only the evidence that agrees; is a system's or an AI tool's output complete and accurate? |
+| 1.6 | Professional judgment: what it is and that it's documented; judged on what was known up to the report's date, not in hindsight; incentives and pressures that wear skepticism down; what the firm does about it (budgets, resources, partners' pay); no search for only the evidence that agrees; is a system's or an AI tool's output complete and accurate? |
 | 2.1 | Independence of mind and in appearance; the six principles, and which parts of the Code can be enforced; the steps for a client that broke a law, and for a CPA told to go along with a wrong number; conflicts of interest: tell and get consent; the narrow exception for an expert witness |
 | 2.2 | Loans from a client: which are allowed (car loans, credit cards of $10,000 or less, some old mortgages); a job offer from the client: report it and step off; a former partner at the client (fixed, immaterial payments, no part in the firm); network firms; the new definition of the engagement team from December 15, 2026 |
 | 2.3 | Contingent fees: which clients and which tax work; depending on one client for fees, and safeguards after five years; an audit fee set on its own merits; a lawsuit by shareholders that names both; the revised tax services rule from January 15, 2027 |
