@@ -197,7 +197,7 @@ columns h=420 $
 [left 38]
 image shrug 1:1 w=500
 [right]
-big @x2 "The implicit rate, 8%, // is __@x2b not known to Panda Industries__"
+big @x2 "The implicit rate, 8%, // is __@x2b not known to Panda Industries"__
 text @x3 Or it is __@x3b* "not readily determinable"__
 text @x4 Then use __@x5* its own rate, 6%__
 ```

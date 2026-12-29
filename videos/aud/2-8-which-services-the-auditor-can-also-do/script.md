@@ -276,7 +276,7 @@ image apartments 1:1 w=480
 big @wy1 It has to be reasonable to conclude // that __@wy1+2.2* it won't__
 list
 - (v@wy2) @wy2 A valuation __@wy2+0.7 only for the tax return__
-- (x@wy3) @wy3 "The amount __@wy3+0.8=yellow is too small__"
+- (x@wy3) @wy3 "The amount __@wy3+0.8=yellow is too small"__
 - @wy4 What is small is __@wy4+0.6 an audit question__, too
 ```
 

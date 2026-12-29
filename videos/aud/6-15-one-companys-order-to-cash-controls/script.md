@@ -134,7 +134,7 @@ list
 - (v@g1) @g1 Is it in use? __@g1+0.6 Yes__ ;; It does what the story says
 - (x@g3) @g3 Would it work? __@g3+0.6=yellow* No__ ;; It checks new customers only
 --- @dec
-# "We'll turn it on for everybody __@ti3 on December 1__"
+# "We'll turn it on for everybody __@ti3 on December 1"__
 [left 38]
 image calendar 1:1 w=500
 [right]

@@ -189,7 +189,7 @@ So which one do you use? Ask what kind of mistake it is. Say that the suppliers 
 ## A mistake that looks like bad luck (oneoff)
 
 ```screen
-# "It will not __@ti1 happen again__"
+# "It will not __@ti1 happen again"__
 [left 40]
 image double-count 1:1 w=500
 [right]

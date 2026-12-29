@@ -77,7 +77,7 @@ image empty-spot 1:1 w=500
 [right]
 list
 - (x@d1) @d1 "Nobody approves it // when a machine is sold" ;; That is __@d2=yellow* a missing control__
-- (v@d3) @d3 "A machine leaves, // and __@d3+0.8* stays on the books__" ;; That is __@d4* what could go wrong__
+- (v@d3) @d3 "A machine leaves, // and __@d3+0.8* stays on the books"__ ;; That is __@d4* what could go wrong__
 ```
 
 Start with the first column, what could go wrong. There's an easy way to fill it in. Take an assertion, and [ti1] say the opposite. [a1] The books say that the machines are there. That's existence, and it can fail in two ways. [b1] One: a machine was recorded, and it never came. [b2] Two: it's gone, and it's still on the books. So that's two rows. [a3] The books also say that they're all recorded, which is completeness. [b3] So, three: a machine is here, and it's not on the books. [oth] Then there are [ti2] the amounts. [c4] Four: a repair is recorded as a machine, or the other way around. [c5] Five: the machine has the wrong life, so its depreciation is wrong. [c6] And six: it's on the books for more than it's worth to Kodiak. [bad] Here's a common mistake. People write, [d1] "nobody approves it when a machine is sold." That [ti3] isn't a risk. [d2] It's a missing control. [d3] What could go wrong is that a machine leaves, and stays on the books. [d4] Write it that way, and you may find a better control than an approval.

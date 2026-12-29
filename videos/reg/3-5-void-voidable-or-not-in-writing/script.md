@@ -229,7 +229,7 @@ timeline 0..19.8
 - @y3 17.9 w=300 September 30 ;; It ends
 - @y4 span gray 1.9..13.9 One year
 text @cou Count from __@cow* the day that they agree__
-text @lif A job "__@liw for the rest of my life__" needs no writing: // it __@lix=yellow could__ end this year
+text @lif A job __@liw "for the rest of my life"__ needs no writing: // it __@lix=yellow could__ end this year
 ```
 
 Now say that nobody lies, but Kate and Emil only [ti1] shake hands. [shk] Is that [shw] enough? [pause 1] Not for a lighthouse. [sta] The rule is called [stw] the Statute of Frauds. [som] It says that [sow] some contracts need a signed writing. [wit] Without one, they're real, but [wix] unenforceable. [leg] To remember which ones, think of [ti2] {MY|my} {LEGS|legs}. [m1] [m1w] Marriage, when somebody promises something in return for it. [m2] [m2w] A year, when the job can't be done in one. [m3] [m3w] Land. [m4] [m4w] An executor, who promises to pay a dead person's debts with their own money. [m5] [m5w] Goods, for $500 or more. [m6] And [m6w] a surety, who promises to pay somebody else's debt. [yea] The year is the one that catches people. [y0] [y1] On June 1, Kate hires a guide [y2] for one year, [y2w] starting on October 1. [y3] The job ends 16 months after they agreed. [cou] [y4] The year runs from [cow] the day that they agree, so this one [ti3] needs a writing. [lif] But a job for [liw] the rest of your life doesn't, because you [lix] could die this year.

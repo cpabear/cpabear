@@ -104,7 +104,7 @@ We'll build one [ti1] for Bear Co. [tents] It sells [tsh] tents and sleeping bag
 ## What did you conclude? (opinion)
 
 ```screen
-# "__@ti1 What did you conclude__?"
+# __@ti1 "What did you conclude__?"
 [left 44]
 svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:30px">
@@ -241,7 +241,7 @@ What comes next depends on the client. [gp] Right after the basis, there's a pla
 ## Whose numbers are these? (mgmt)
 
 ```screen
-# "__@ti1 Whose numbers__ are these?"
+# __@ti1 "Whose numbers__ are these?"
 [left 44]
 svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:30px">

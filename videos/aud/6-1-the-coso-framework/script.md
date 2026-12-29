@@ -136,7 +136,7 @@ svg h=690
 ## The control environment (env)
 
 ```screen
-# "__@ti0 I trust you__. __@ti1=yellow Just get it paid__."
+# __@ti0 "I trust you__. __@ti1=yellow Just get it paid__."
 [left 38]
 image just-pay 1:1 w=500 | @own The owner
 [right]

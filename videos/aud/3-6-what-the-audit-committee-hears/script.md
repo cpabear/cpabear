@@ -90,7 +90,7 @@ buckets h=170
 [left 54]
 image chair-asks 3:2 w=760 | @ti3 The chair | @no The auditor
 [right]
-big @ask "__@ask1 Which warehouses__ // will you count?"
+big @ask __@ask1 "Which warehouses__ // will you count?"
 text @hlp "So the managers // can __@hlp1 get ready__."
 big @no "I __@no1=yellow can't tell you__ that."
 text @why If the managers know, // __@why1* only those warehouses__ // will be in order

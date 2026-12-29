@@ -133,7 +133,7 @@ Message number two. What's our new [ti1] brand worth? [lam] Panda bought a small
 ## A share of the savings (share)
 
 ```screen
-# "Find us tax savings, and __@ti1 keep 20%__"
+# "Find us tax savings, and __@ti1 keep 20%"__
 [left 38]
 image stake 1:1 w=460
 [right]
@@ -190,7 +190,7 @@ Message number three. Find us some tax savings, and [ti1] keep 20% of them. [cf]
 ## Last year's bill (bill)
 
 ```screen
-# "Last year's bill __@ti1 will have to wait__"
+# "Last year's bill __@ti1 will have to wait"__
 [left 38]
 image waiting-bill 1:1 w=480
 [right]
@@ -224,7 +224,7 @@ Message number four. Last year's bill [ti1] will have to wait. [ln] If a client 
 ## The price of the audit (price)
 
 ```screen
-# "Make the audit cheap, and __@ti1 we'll buy tax work__"
+# "Make the audit cheap, and __@ti1 we'll buy tax work"__
 [left 38]
 image scale 1:1 w=460
 [right]
@@ -256,7 +256,7 @@ text @yr5 After five years, __@fv* safeguards are required__
 ## An armchair for Eli (gift)
 
 ```screen
-# "This one is __@ti1 for Eli__"
+# "This one is __@ti1 for Eli"__
 [left 38]
 image gift-chair 1:1 w=500 | @ti1 Eli
 [right]
@@ -281,7 +281,7 @@ Message number five is an armchair, and it's [ti1] for Eli. [tm] He's on the aud
 ## We are going to sue you (sue)
 
 ```screen
-# "We are __@ti1=yellow going to sue you__"
+# "We are __@ti1=yellow going to sue you"__
 [left 38]
 image lawyer 1:1 w=460
 [right]

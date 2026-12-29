@@ -108,7 +108,7 @@ How you ask matters, too. [a1] If you ask, "Are all sales final?", [a2] you'll g
 [left 38]
 image coffee-talk 1:1 w=500
 [right]
-note @q1 "How was the year?" ;; @q2 "We hit our target. __@q3=yellow We always do.__"
+note @q1 "How was the year?" ;; @q2 "We hit our target. __@q3=yellow We always do."__
 big @q4 That sounds __@q4b* rehearsed__
 text @q5 So ask about __@q5b one day__
 --- @p1

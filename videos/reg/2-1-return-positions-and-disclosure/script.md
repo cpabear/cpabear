@@ -15,7 +15,7 @@ links: Federal Tax Procedures: the chapter, practice questions, and a simulation
 [left 38]
 image tax-return 1:1 w=480
 [right]
-big @dd "__@dd+0.3 The law lets me deduct this__"
+big @dd __@dd+0.3 "The law lets me deduct this"__
 list plain
 - @cl Most of the time, __@cl2 the law is clear__
 - @nc When it is not, // __@sure* how sure__ do you have to be?
@@ -173,7 +173,7 @@ cards h=240
 [left 38]
 image broken-ladder 1:1 w=480
 [right]
-big @wag "__@wag2=yellow Wages are not income__"
+big @wag __@wag2=yellow "Wages are not income"__
 list plain
 - @fri That is __@fri2* frivolous__
 - @f5 A return like that can // __@f5b cost $5,000__ by itself

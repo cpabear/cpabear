@@ -70,7 +70,7 @@ text @c3 With both, it is not revenue __@c3b=yellow until the barrier is behind 
 # Look for both in __@ti2 the $500 million promise__
 table | As reported
 - @kb1 The barrier | Raise $500 million __@kb1b in two years__
-- @kb2 The way out | "we are __@kb2b relieved of our pledge__"
+- @kb2 The way out | "we are __@kb2b relieved of our pledge"__
 - @kb4 What happened | Raised in __@kb4b less than two years__
 --- @kb3
 # What does __@kb6 today's rule__ say?
@@ -242,7 +242,7 @@ And Kodiak's letter? In December, the museum records nothing. [k2] Then, on Febr
 ## Wills, phone calls, and grants (wills)
 
 ```screen
-# "The museum is __@ti1=yellow in my will__"
+# "The museum is __@ti1=yellow in my will"__
 svg h=540
 <g data-at="w1"><picture name="will" x="230" y="340" width="320" height="320" /><text x="230" y="410" text-anchor="middle" hl="w1a">Year 1: only an intention</text><text x="230" y="460" text-anchor="middle" hl="w1b=yellow">Nothing</text></g>
 <road y="200" from="430" to="1150" around="790" data-at="w3" />

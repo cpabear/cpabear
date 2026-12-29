@@ -211,14 +211,14 @@ Passage 6 gives us access to [f0] the records that [f1] management considers rel
 ## Passage 8: the letter to the bank (bank)
 
 ```screen
-# "Tell our bank that you __@ti1=yellow found nothing__"
+# "Tell our bank that you __@ti1=yellow found nothing"__
 [left 38]
 image banker 1:1 w=500
 [right]
 big @h0 "...our audit identified // __@h1=yellow no significant deficiencies__..."
 list plain
 - @h2 Significant deficiencies are // __@h2b weak spots in internal control__
-- @h3 The bank would read: // "__@h3b=yellow the control is fine__"
+- @h3 The bank would read: // __@h3b=yellow "the control is fine"__
 --- @lk
 # Did we __@ti2 look for all of them__?
 stack max=100 Internal control at Marlowe Cabinetry Inc.
@@ -241,7 +241,7 @@ Now we come to the client's three requests. The first one is passage 8, the lett
 ## Passage 9: a promised opinion (clean)
 
 ```screen
-# "Promise us __@ti1=yellow a clean opinion__"
+# "Promise us __@ti1=yellow a clean opinion"__
 [left 38]
 image stamp 1:1 w=460
 [right]
@@ -260,7 +260,7 @@ The second request is passage 9. [y0] It says that our opinion [y1] won't be mod
 ## Passage 10: the fee (fee)
 
 ```screen
-# "We'll pay you __@ti1=yellow if the bank says yes__"
+# "We'll pay you __@ti1=yellow if the bank says yes"__
 [left 38]
 image fee-bait 1:1 w=500
 [right]

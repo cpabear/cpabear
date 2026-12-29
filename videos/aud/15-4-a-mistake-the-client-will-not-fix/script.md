@@ -234,7 +234,7 @@ One missing note can be bigger than all the others. [z0] [z1] The machine cracke
 ## Can we just say it's wrong? (adv)
 
 ```screen
-# "These statements are __@ti1=yellow wrong__"
+# "These statements are __@ti1=yellow wrong"__
 [left 38]
 image signing-no 1:1 w=460
 [right]

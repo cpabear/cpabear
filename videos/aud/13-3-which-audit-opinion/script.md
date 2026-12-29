@@ -358,8 +358,8 @@ For the last box, there's no flood. Kodiak's managers [ti1] just say no. [n1] We
 table The heading (AICPA) | What it says
 - @h1 Qualified Opinion | @h1b "except for __@h1c the effects__ of..."
 - @h2 Qualified Opinion | @h2b "except for the __@h2c* possible__ effects of..."
-- @h3 Adverse Opinion | @h3b "__@h3c do not present fairly__"
-- @h4 Disclaimer of Opinion | @h4b "we __@h4c do not express an opinion__"
+- @h3 Adverse Opinion | @h3b __@h3c "do not present fairly"__
+- @h4 Disclaimer of Opinion | @h4b "we __@h4c do not express an opinion"__
 --- @ba
 # Where do we __@ti2 say why__?
 buckets h=190
@@ -378,7 +378,7 @@ doc Disclaimer of Opinion
 - @d4 on the accompanying financial statements...
 [right]
 list plain
-- @d1 Not "we __@d1c=yellow* have audited__"
+- @d1 Not "we __@d1c=yellow* have audited"__
 - @d2 No line about // __@d2b=yellow* enough evidence__
 - @d3 No __@d3b=yellow* key audit matters__
 ```

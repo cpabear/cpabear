@@ -70,7 +70,7 @@ text @w3 Most of what a client tells a CPA // is confidential, and __@w4=yellow 
 image insurance 1:1 w=480
 [right]
 list plain
-- @i1 "Please send me // __@i1b Polar Inc.'s tax return__"
+- @i1 "Please send me // __@i1b Polar Inc.'s tax return"__
 - @i2 The client __@i2b said yes on the phone__
 big @i3 That is not enough: // the law wants it __@i3b* in writing__
 --- @doc

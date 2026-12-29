@@ -297,8 +297,8 @@ note @bad __@bad+0.2=yellow* Not yet__ ;; It is about __@b2 the answer itself__
 --- @mor
 # Is it about the bank, or __@ti2 about the answer__?
 table The bank writes | Can we use it?
-- @r1 "provided __@e1 solely for use in your audit__" | @r1b __@r1b+0.1* Yes__
-- @r2 "not guaranteed to be __@e2=yellow accurate or current__" | @r2b __@r2b+0.1=yellow* Not yet__
+- @r1 "provided __@e1 solely for use in your audit"__ | @r1b __@r1b+0.1* Yes__
+- @r2 "not guaranteed to be __@e2=yellow accurate or current"__ | @r2b __@r2b+0.1=yellow* Not yet__
 - @r3 "the recipient __@e3=yellow may not rely__ on this information" | @r3b __@r3b+0.1=yellow* Not yet__
 text @clr Not yet: ask the bank to __@clr+0.6 clear it up__, or __@els find the evidence somewhere else__
 --- @bel

@@ -96,7 +96,7 @@ note @pas __@paw=yellow* Past consideration__ ;; He did all the work __@bef befo
 --- @two
 # Now change __@ti2 what she says__
 buckets h=200
-- @g1 ![gift] "$500 for the work // that you __@g1w=yellow did__"
+- @g1 ![gift] "$500 for the work // that you __@g1w=yellow did"__
   - @g1a He gives nothing new
   - @g1b He __@g1x=yellow* cannot collect it__
 - @g2 ![jack] "$500 if you // __@g2w paint the sign__, too"
@@ -297,7 +297,7 @@ list numbers
 [left 38]
 image jack 1:1 w=500
 [right]
-big @say "I finished because // __@syw you promised me more__"
+big @say "I finished because // __@syw you promised me more"__
 list plain
 - @had He __@haw had to finish anyway__
 - @los So he lost nothing, // and the answer is __@low=yellow* still no__

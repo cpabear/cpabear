@@ -98,7 +98,7 @@ text @c4 Nobody knows, so a company has to __@c4+0.4 estimate__
 # The draft makes __@ti2=yellow a promise__
 [left 50]
 doc Note 1, draft ;; Use of estimates
-- @d1 Actual results "__@d1+0.5=yellow will not differ // materially__" from these estimates
+- @d1 Actual results __@d1+0.5=yellow "will not differ // materially"__ from these estimates
 [right]
 cap @d3 The answer
 big @d3 Actual results __@d3+0.6* could differ__ // from those estimates.
@@ -139,7 +139,7 @@ timeline pad=0 0..12
 - @n2 9 __@n2+0.3 February 1__ ;; Paid back
 - @n1+0.5 span green 4..9 __@n4 Five months__
 - @n3 8 ^ __@n3+0.4 December 31__ ;; One month left
-text @n5 "__@n5+0.6=yellow Remaining__" maturity is one of the choices: __@n6=yellow wrong day__
+text @n5 __@n5+0.6=yellow "Remaining"__ maturity is one of the choices: __@n6=yellow wrong day__
 --- @ow
 # What counts is the time __@ti3* left when you buy__
 buckets h=210

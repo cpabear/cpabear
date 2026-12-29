@@ -273,7 +273,7 @@ image letter-desk 1:1 w=480
 [right]
 list plain
 - @r1 Its reply can go __@r1a in the same letter__
-- @r2 "We will hire // __@r2a a second person__"
+- @r2 "We will hire // __@r2a a second person"__
 - @r3 We say that we give // __@r3a=yellow* no opinion on the reply__
 ```
 
