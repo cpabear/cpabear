@@ -124,6 +124,7 @@ export default function PracticeSectionPage({
             }),
             detail: `${QUICK.count} random multiple-choice questions from all of ${code}`,
           }}
+          picking={chapters.length > 0}
         />
         <SectionTabs current={sectionId} picks={picks} to={(id) => pageUrl(id, from)} />
         <PracticeOptions available={all} unit={`${one}s`} />
@@ -153,7 +154,12 @@ export default function PracticeSectionPage({
           onClear={() => history.replace(pageUrl(sectionId, ""))}
         >
           <StartButton to={all > 0 && !stuck ? start(from) : null} icon={Play}>
-            Start
+            <span>
+              Start
+              {all > 0 && !stuck ? (
+                <span className={picker.startCount}> {plural(drawn, one)}</span>
+              ) : null}
+            </span>
           </StartButton>
         </Dock>
       </main>
