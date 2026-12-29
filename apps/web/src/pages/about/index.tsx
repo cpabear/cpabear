@@ -113,7 +113,10 @@ export default function About(): React.JSX.Element {
 
         <Section title="Independent">
           <p>
-            CPA Bear is not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+            CPA Bear is not affiliated with or endorsed by the AICPA, NASBA, or Prometric, or by any
+            company that the book uses as an example. Companies' logos are there for educational
+            purposes only, to identify who an example is about, and{" "}
+            <Link to="/license#other-companies-names-and-logos">belong to their owners</Link>.
           </p>
         </Section>
       </main>

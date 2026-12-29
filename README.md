@@ -71,6 +71,12 @@ The site's folder, `apps/web/`. Other paths in this file start there too:
 | `worker/` | The Worker behind `/api/*`: sign-in, Ask AI, accounts, and history |
 | `docusaurus.config.ts` | Site configuration |
 
+## Licenses and Logos
+
+The source code is under the MIT License ([LICENSE](LICENSE)), and the book's content under CC BY-NC 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Neither covers the CPA Bear name, logo, and bears, or `apps/mobile`. The site's [license page](https://cpabear.com/license) explains the split.
+
+**Other companies' logos.** The book and the videos show the logos of real companies and organizations (`videos/logos/`) for educational purposes only, to identify who an example is about. Names, logos, and trademarks belong to their owners, and neither license covers them. CPA Bear is not affiliated with, sponsored by, or endorsed by any of them.
+
 ## Writing Content
 
 The book should read like a book, not a rulebook. Open each chapter by saying what the topic is and why it matters, explain an idea before stating the rule, and follow with a short worked example. Cover what the blueprint tests and leave out the rest.

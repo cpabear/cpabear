@@ -62,17 +62,35 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 ## Not covered by either license
 
-**The CPA Bear name, logo, and bear illustrations.** The name, the bear logo, and the bear illustrations on the home page and in the repository's `apps/web/brand` folder are not licensed for reuse, and neither license grants trademark rights. The [brand guidelines](/brand) say how to write the name, and when to ask before using the rest.
+### The CPA Bear name, logo, and bear illustrations
 
-**Other companies' names and logos.** The book and its videos name real companies when they teach from those companies' own filings or from court cases, and show their logos beside those examples. Names and logos belong to their owners and are not licensed for reuse. They do not mean that a company sponsors or endorses CPA Bear.
+The name, the bear logo, and the bear illustrations on the home page and in the repository's `apps/web/brand` folder are not licensed for reuse, and neither license grants trademark rights. The [brand guidelines](/brand) say how to write the name, and when to ask before using the rest.
 
-**The videos' music.** The music for the videos is in the repository only so that the videos can be made. It is not licensed for any other use.
+### Other companies' names and logos
 
-**Quoted and third-party material.** The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
+The book and its videos teach from real companies and organizations: their own filings, court cases, and regulators' orders. They name each one, and may show its logo beside the example.
 
-**The mobile app.** CPA Bear for Android and iOS is in development, in the repository's `apps/mobile` folder. No license has been chosen for that folder yet, so until one is, neither license covers it and all rights are reserved.
+- **What the logos are for.** They are shown for educational purposes only, to identify who an example is about.
+- **Whose they are.** Names, logos, and trademarks belong to their owners. Neither license covers them, so to reuse one, follow its owner's own rules.
+- **What they do not mean.** CPA Bear is not affiliated with, sponsored by, or endorsed by any company or organization that it names or whose logo it shows. An example says only what its source says, and recommends no company, product, or investment.
 
-**Fonts and software.** Inter, Source Serif 4, and Archivo are loaded from Google Fonts under the SIL Open Font License. The exam view of the practice sets uses Roboto, Roboto Condensed, and Carlito, under the same license. The site is built on open-source packages, each under its own license as published on npm, among them Docusaurus, React, KaTeX, Mermaid, Pagefind, Base UI, and Better Auth (MIT License), lucide-react (ISC License), and the Anthropic SDK (Apache License 2.0).
+In the textbook, the "i" beside each logo says the same. If you own one of these logos and have a question or a concern about it, write to [info@cpabear.com](mailto:info@cpabear.com).
+
+### The videos' music
+
+The music for the videos is in the repository only so that the videos can be made. It is not licensed for any other use.
+
+### Quoted and third-party material
+
+The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
+
+### The mobile app
+
+CPA Bear for Android and iOS is in development, in the repository's `apps/mobile` folder. No license has been chosen for that folder yet, so until one is, neither license covers it and all rights are reserved.
+
+### Fonts and software
+
+Inter, Source Serif 4, and Archivo are loaded from Google Fonts under the SIL Open Font License. The exam view of the practice sets uses Roboto, Roboto Condensed, and Carlito, under the same license. The site is built on open-source packages, each under its own license as published on npm, among them Docusaurus, React, KaTeX, Mermaid, Pagefind, Base UI, and Better Auth (MIT License), lucide-react (ISC License), and the Anthropic SDK (Apache License 2.0).
 
 ## Questions
 

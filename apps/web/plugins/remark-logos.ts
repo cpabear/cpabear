@@ -6,9 +6,10 @@
 //
 // Each name is a file's in videos/logos. The plugin finds the files and works
 // out how tall each is, as the slides do, so that a long name and a square
-// mark take about the same room, and hands both to src/components/Logos. The
-// build fails on a name with no logo. plugins/drawings.ts takes the files
-// along.
+// mark take about the same room, and hands both to src/components/Logos, with
+// each owner's name from the table in videos/logos/README.md, for the note
+// beside the logo. The build fails on a name with no logo or no owner.
+// plugins/drawings.ts takes the files along.
 
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -26,8 +27,8 @@ type Node = {
   position?: { start: { line: number } };
 };
 
-/** A logo as the page draws it: its address, and its size in ems. */
-export type Logo = { src: string; wide: number; tall: number };
+/** A logo as the page draws it: whose it is, its address, and its size in ems. */
+export type Logo = { owner: string; src: string; wide: number; tall: number };
 
 /** The tag, on its line in a chapter. */
 const TAG = /^<Logos of="([^"]*)" \/>$/gm;
@@ -48,6 +49,16 @@ function placeOf(name: string): string | null {
 export const logosIn = (source: string): string[] =>
   [...source.matchAll(TAG)].flatMap(([, list]) => namesOf(list).flatMap((name) => placeOf(name) ?? []));
 
+/** Whose logo it is, from the README's table, without the words there that
+ *  only explain ("Dynegy (Vistra)", "Tupperware, its logo before the green
+ *  one"). */
+function ownerOf(name: string): string {
+  const table = readFileSync(path.join(VIDEOS, "logos/README.md"), "utf8");
+  const [, owner] = new RegExp(`^\\| \`${name}\\.\\w+\` \\| ([^|]+) \\|`, "m").exec(table) ?? [];
+  if (!owner) throw new Error(`the table in videos/logos/README.md does not say whose logo "${name}" is`);
+  return owner.split(/ \(|, /)[0];
+}
+
 function logoFor(name: string): Logo {
   const files = {
     logo: () => {
@@ -66,7 +77,7 @@ function logoFor(name: string): Logo {
   };
   const logo = logoOf(files as unknown as Page, name);
   const tall = logoTall(logo, ...ROOM);
-  return { src: logo.src, wide: +(tall * logo.shape).toFixed(3), tall: +tall.toFixed(3) };
+  return { owner: ownerOf(name), src: logo.src, wide: +(tall * logo.shape).toFixed(3), tall: +tall.toFixed(3) };
 }
 
 export default function remarkLogos() {
