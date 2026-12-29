@@ -100,7 +100,7 @@ Suppose a Bear Co. furniture maker paid \$20 an hour works 50 hours in a week, 1
 
 <MultipleChoice id="MCQ-BAR-00077">
 
-Grizzly Inc. builds custom cabinets and pays its cabinetmakers \$24 an hour, with time and a half for overtime. In one week its crew was paid for 500 hours, 60 of them overtime. Twenty of the 500 hours were idle time while the crew waited for a saw to be repaired. The overtime was needed to work through Grizzly's general backlog, not to rush any particular order. Grizzly applies overhead to jobs at \$15 per direct labor hour. What amount of the crew's pay for the week should Grizzly charge to manufacturing overhead?
+Grizzly Inc. pays its cabinetmaking crew \$24 an hour, with time and a half for overtime, and applies overhead at \$15 per direct labor hour. The 500 hours it paid for in one week included 60 overtime hours worked to reduce a general backlog and 20 idle hours during a saw repair. What amount of this pay should Grizzly charge to manufacturing overhead?
 
 - \$480
   > This counts only the idle time and charges the overtime premium to the jobs worked during the overtime hours. The overtime came from the general backlog, so every job should share the premium through overhead.
@@ -162,7 +162,7 @@ Some companies use direct labor **cost** as the base, which makes the rate a per
 
 <MultipleChoice id="MCQ-BAR-00079">
 
-Panda Industries builds custom store fixtures. Its factory heating bills peak in the winter, and its production volume rises and falls with orders from month to month. Panda applies overhead to jobs with a predetermined annual rate based on direct labor hours, rather than a rate computed each month from that month's actual overhead and hours. Which of the following is the main advantage of Panda's approach?
+Panda Industries makes custom store fixtures. Its heating bills peak in the winter, and its production varies by month. Which of the following is the main advantage of applying overhead at a predetermined annual rate based on direct labor hours, rather than at a rate computed each month from actual overhead and hours?
 
 - It assigns each job the overhead the job actually caused
   > A predetermined rate charges an estimate, the rate times the job's hours, not the overhead the job caused. Overhead cannot be traced to jobs.
@@ -196,7 +196,7 @@ The \$550 per table is the basis for the job's gross margin and for bidding on s
 
 <MultipleChoice id="MCQ-BAR-00080">
 
-Sun Bear Co. builds custom display cases and applies manufacturing overhead on machine hours. At the start of Year 2, it estimated overhead of \$720,000, 48,000 machine hours, and 30,000 direct labor hours. Job 52, an order for 30 display cases, used \$3,000 of direct materials and 150 direct labor hours at \$18 an hour, and it ran 90 machine hours. Actual overhead for Year 2 turned out to be \$750,000. What is the cost of one display case in Job 52?
+Sun Bear Co. applies overhead at a predetermined rate based on machine hours. For Year 2, it estimated overhead of \$720,000, 48,000 machine hours, and 30,000 direct labor hours; actual overhead was \$750,000. Job 52, for 30 display cases, used \$3,000 of direct materials, 150 direct labor hours at \$18 an hour, and 90 machine hours. What is the cost of one display case in Job 52?
 
 - \$190
   > This leaves out overhead. A job's cost includes the overhead applied to it as well as its direct materials and direct labor.
@@ -479,7 +479,7 @@ Under the step-down method, Maintenance sends \$20,000 (1,000 of its 5,000 hours
 
 <MultipleChoice id="MCQ-BAR-00086">
 
-Sun Bear Co. builds custom display cases in two production departments, Fabrication and Finishing, supported by two service departments, Maintenance and Information Technology (IT). It allocates service department costs with the direct method. For Year 2, Maintenance's costs of \$120,000 are allocated on maintenance hours: 500 for IT, 2,700 for Fabrication, and 1,800 for Finishing. IT's costs of \$80,000 are allocated on help desk tickets: 40 from Maintenance, 60 from Fabrication, and 100 from Finishing. What total service department cost should Sun Bear allocate to Fabrication?
+Sun Bear Co. uses the direct method to allocate Maintenance's \$120,000 of costs on maintenance hours (500 for Information Technology (IT), 2,700 for Fabrication, and 1,800 for Finishing) and IT's \$80,000 on help desk tickets (40 from Maintenance, 60 from Fabrication, and 100 from Finishing). What total service department cost should Sun Bear allocate to Fabrication?
 
 - \$88,800
   > This divides by each service department's total usage, including the other service department's (54% of Maintenance and 30% of IT). The direct method ignores service between service departments and divides by the production departments' usage alone, so all of the cost reaches production.
@@ -638,7 +638,7 @@ The total cost per equivalent unit is \$14.80, and costs are assigned at that ra
 
 <MultipleChoice id="MCQ-BAR-00091">
 
-Grizzly Industries' Molding Department adds materials when units are 60% converted and adds conversion costs evenly. It uses the weighted average method. On May 1, Year 2, it had 2,000 units in process that were 70% converted, carrying \$9,000 of materials cost and \$8,400 of conversion cost. It started 18,000 units in May and added \$66,000 of materials cost and \$127,600 of conversion cost. On May 31, it had 5,000 units in process that were 40% converted. What cost should the department assign to its May 31 work in process?
+Grizzly Industries' Molding Department uses the weighted average method, adding materials when units are 60% converted and conversion costs evenly. It began May with 2,000 units, 70% converted, carrying \$9,000 of materials and \$8,400 of conversion cost. In May it started 18,000 units and added \$66,000 of materials and \$127,600 of conversion cost. It ended May with 5,000 units, 40% converted. What cost should it assign to its May 31 work in process?
 
 - [o] \$16,000
   > The ending units are 40% converted, short of the 60% point where materials go in, so they hold no materials. They hold 5,000 × 40% = 2,000 equivalent units of conversion at \$8.00 (\$136,000 ÷ 17,000).
@@ -717,7 +717,7 @@ In the Freezing Department, the \$251,100 is **transferred-in cost**, treated li
 
 <MultipleChoice id="MCQ-BAR-00093">
 
-Moon Bear Outdoors' Molding Department adds all materials at the start of the process and conversion costs evenly, and it uses the FIFO method. On June 1, Year 2, it had 4,000 units in process that were 30% converted, carrying \$27,200 of costs from May. It started 16,000 units in June, and on June 30 it had 2,000 units in process that were 50% converted. June's costs per equivalent unit were \$5.00 for materials and \$7.50 for conversion. What cost should the department transfer out for the units it completed in June?
+Moon Bear Outdoors' Molding Department uses the FIFO method, adding materials at the start and conversion costs evenly. On June 1, it had 4,000 units in process, 30% converted, carrying \$27,200 of costs from May. In June it started 16,000 units, and its costs per equivalent unit were \$5.00 for materials and \$7.50 for conversion. On June 30, 2,000 units were in process, 50% converted. What cost should the department transfer out for June?
 
 - \$202,200
   > This leaves out the June cost of finishing the beginning units: 4,000 × 70% = 2,800 equivalent units of conversion at \$7.50, or \$21,000.
@@ -734,7 +734,7 @@ The department completed 4,000 + 16,000 - 2,000 = 18,000 units: the 4,000 beginn
 
 <MultipleChoice id="MCQ-BAR-00094">
 
-Polar Inc.'s Freezing Department receives ice cream mix from the Mixing Department and adds its own conversion costs evenly. Freezing uses the FIFO method, and its July costs per equivalent unit were \$15.00 for transferred-in cost and \$6.00 for conversion. On July 31, it had 5,000 gallons in process that were 60% complete as to conversion. How many equivalent units of transferred-in cost and of conversion, respectively, are in Freezing's July 31 work in process?
+On July 31, Polar Inc.'s Freezing Department, which receives mix from the Mixing Department and adds conversion costs evenly, had 5,000 gallons in process, 60% converted. July's FIFO costs per equivalent unit were \$15.00 for transferred-in cost and \$6.00 for conversion. How many equivalent units of each, respectively, are in Freezing's July 31 work in process?
 
 - 0; 3,000
   > This leaves out the transferred-in cost, as if it belonged only to the Mixing Department. The mix brings its Mixing cost into Freezing, where it counts like a material.
@@ -765,7 +765,7 @@ FIFO equivalent units equal weighted average equivalent units minus the work alr
 
 <MultipleChoice id="MCQ-BAR-00095">
 
-Cub Co.'s Mixing Department makes paint. It adds all materials at the start of the process and conversion costs evenly. On July 1, Year 2, it had 5,000 gallons in process that were 60% complete as to conversion. It started 30,000 gallons in July, and on July 31 it had 8,000 gallons in process that were 25% complete as to conversion. Conversion costs added in July were \$520,000. Under the FIFO method, what are the department's equivalent units of conversion for July?
+Cub Co.'s Mixing Department adds conversion costs evenly. On July 1, it had 5,000 gallons in process, 60% complete as to conversion. In July it started 30,000 gallons, and on July 31 it had 8,000 gallons in process, 25% complete as to conversion. Conversion costs added in July were \$520,000. Under the FIFO method, what are the department's equivalent units of conversion for July?
 
 - 24,000
   > This counts the 22,000 gallons started and completed and the 2,000 equivalent units in ending work in process, but leaves out the work done in July to finish the beginning gallons.
@@ -865,7 +865,7 @@ Joint costs are sunk by the time the products split off, so they play no part in
 
 <MultipleChoice id="MCQ-BAR-00099">
 
-Panda Industries makes two joint products, Alpha and Beta, in one process. In Year 2 the joint process cost \$250,000 and yielded 4,000 pounds of Alpha and 6,000 pounds of Beta, neither of which can be sold at the split-off point. Panda processed Alpha further at a cost of \$80,000 and sold it for \$320,000, and processed Beta further at a cost of \$20,000 and sold it for \$180,000. Its selling and administrative expenses were \$45,000. Panda allocates joint costs by the net realizable value method and had no inventories at the start or end of the year. What gross profit should Panda report on Alpha for Year 2?
+In Year 2, Panda Industries' \$250,000 joint process yielded 4,000 pounds of Alpha and 6,000 pounds of Beta, neither salable at split-off. Panda processed Alpha further for \$80,000 and sold it all for \$320,000, and processed Beta further for \$20,000 and sold it all for \$180,000. It allocates joint costs by the net realizable value method. What gross profit should Panda report on Alpha for Year 2?
 
 - \$80,000
   > This allocates the joint cost by final sales value, so Alpha receives 64% (\$320,000 ÷ \$500,000), or \$160,000. The NRV method first deducts each product's separable costs.
@@ -876,13 +876,13 @@ Panda Industries makes two joint products, Alpha and Beta, in one process. In Ye
 - \$170,000
   > This leaves out Alpha's \$80,000 of separable costs. Costs incurred after split-off to process Alpha further are part of Alpha's cost of goods sold.
 
-The NRVs are \$320,000 - \$80,000 = \$240,000 for Alpha and \$180,000 - \$20,000 = \$160,000 for Beta, \$400,000 in all. Alpha receives \$250,000 × 240/400 = \$150,000 of joint cost and Beta \$100,000. Alpha's cost of goods sold is \$150,000 + \$80,000 = \$230,000, so its gross profit is \$320,000 - \$230,000 = \$90,000; Beta's is \$180,000 - \$120,000 = \$60,000. Selling and administrative expenses are deducted after gross profit. The allocation method changes how the total gross profit of \$150,000 is split, not the total.
+The NRVs are \$320,000 - \$80,000 = \$240,000 for Alpha and \$180,000 - \$20,000 = \$160,000 for Beta, \$400,000 in all. Alpha receives \$250,000 × 240/400 = \$150,000 of joint cost and Beta \$100,000. Alpha's cost of goods sold is \$150,000 + \$80,000 = \$230,000, so its gross profit is \$320,000 - \$230,000 = \$90,000; Beta's is \$180,000 - \$120,000 = \$60,000. The allocation method changes how the total gross profit of \$150,000 is split, not the total.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00100">
 
-Sun Bear Co.'s joint process cost \$120,000 in June, Year 2, and yielded two main products and a by-product. Product M, 7,000 pounds, had a sales value at split-off of \$100,000, and Product N, 3,000 pounds, had a sales value at split-off of \$60,000. The by-product, a residue, will sell for \$8,000 after \$2,000 of selling and delivery costs. Sun Bear records its by-product in inventory when it is produced and allocates the rest of the joint cost by relative sales value at split-off. How much joint cost should Sun Bear allocate to Product M for June?
+Sun Bear Co.'s \$120,000 joint process yielded 7,000 pounds of Product M and 3,000 pounds of Product N, with sales values at split-off of \$100,000 and \$60,000, and a by-product, a residue that will sell for \$8,000 and cost \$2,000 to sell. Sun Bear records the by-product when it is produced and allocates the remaining joint cost by relative sales value at split-off. How much should it allocate to Product M?
 
 - \$70,000
   > This deducts the by-product's full \$8,000 sales value from the joint cost. The production method deducts its net realizable value, \$8,000 less \$2,000 of costs to sell.
@@ -993,7 +993,7 @@ Applied overhead is the predetermined rate times actual hours, so it rises and f
 
 <MultipleChoice id="MCQ-BAR-00103">
 
-Grizzly Inc. builds custom cabinets in two production departments, Machining and Assembly, supported by two service departments, Maintenance and Personnel. It allocates service department costs with the direct method and then computes a rate for each production department. For Year 2, Maintenance's \$120,000 of cost is allocated on maintenance hours: 2,000 for Personnel, 4,000 for Machining, and 2,000 for Assembly. Personnel's \$50,000 is allocated on employees: 10 in Maintenance, 20 in Machining, and 30 in Assembly. Assembly's own estimated overhead is \$300,000, and it applies overhead on 20,000 estimated direct labor hours. Job 75 used 80 machine hours in Machining and 120 direct labor hours in Assembly. How much Assembly Department overhead should Grizzly apply to Job 75?
+Grizzly Inc. allocates service department costs by the direct method: Maintenance's \$120,000 on hours (2,000 for Personnel, 4,000 for Machining, and 2,000 for Assembly) and Personnel's \$50,000 on employees (10 in Maintenance, 20 in Machining, and 30 in Assembly). Assembly estimates its own overhead at \$300,000 and applies overhead on 20,000 estimated direct labor hours. Job 75 used 80 machine hours in Machining and 120 direct labor hours in Assembly. How much Assembly Department overhead should Grizzly apply to Job 75?
 
 - \$1,800
   > This uses Assembly's own overhead alone, \$300,000 ÷ 20,000 = \$15 an hour. Service department costs are product costs too, and they reach jobs through the production departments' rates.
@@ -1010,7 +1010,7 @@ Under the direct method, Maintenance's cost is allocated on the 6,000 hours work
 
 <MultipleChoice id="MCQ-BAR-00104">
 
-Sun Bear Co.'s Pressing Department adds all materials at the start of the process and conversion costs evenly, and it uses the weighted average method. On April 1, Year 2, it had 2,000 units in process, 50% converted, carrying \$8,800 of materials cost and \$4,400 of conversion cost. In April it started 20,000 units and added \$101,200 of materials cost and \$166,600 of conversion cost. On April 30, 4,000 units were in process, 25% converted. What cost should the department transfer out for April?
+Sun Bear Co.'s Pressing Department uses the weighted average method, adding materials at the start and conversion costs evenly. On April 1, it had 2,000 units in process, 50% converted, carrying \$8,800 of materials and \$4,400 of conversion cost. In April it started 20,000 units and added \$101,200 of materials and \$166,600 of conversion cost. On April 30, 4,000 units were in process, 25% converted. What cost should the department transfer out for April?
 
 - [o] \$252,000
   > The 18,000 units completed cost \$14.00 each: \$5.00 of materials (\$110,000 ÷ 22,000) and \$9.00 of conversion (\$171,000 ÷ 19,000).

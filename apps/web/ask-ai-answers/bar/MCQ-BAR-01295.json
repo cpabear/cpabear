@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01295",
-  "hash": "c2f2f73c035c",
+  "hash": "3989ed2c811d",
   "answers": [
     {
       "id": "MCQ-BAR-01295.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01295.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the sell-or-process-further decision for a joint product.\n\nA joint process makes several products at once, and the costs up to the split-off point, the joint costs, cannot be traced to any one product. For inventory costing, they are allocated by physical units, by relative sales value at split-off, or by net realizable value. But by the time the products split off, the joint costs have been spent. Whatever Polar does with the skim milk, it has already paid to separate the milk.\n\nThe rule from the chapter: joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.\n\nFor Polar:\n\n- Added revenue: $45,000 for yogurt - $15,000 for skim milk at split-off = $30,000\n- Separable cost of making yogurt: $22,000\n- Increase in operating income: $30,000 - $22,000 = $8,000\n\nPolar should process the skim milk into yogurt. The $12,000 of joint cost allocated to the skim milk is the same under either choice, so it drops out.\n\nSee [Joint Products and By-Products](/textbook/bar/business-analysis-historical/costing-methods#joint-products-and-by-products) for the allocation methods and the decision rule.",
+      "text": "The question tests the sell-or-process-further decision for a joint product.\n\nA joint process makes several products at once, and the costs up to the split-off point, the joint costs, cannot be traced to any one product. For inventory costing, they are allocated by physical units, by relative sales value at split-off, or by net realizable value. But by the time the products split off, the joint costs have been spent. Whatever Polar does with the skim milk, it has already paid for the joint process.\n\nThe rule from the chapter: joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.\n\nFor Polar:\n\n- Added revenue: $45,000 for yogurt - $15,000 for skim milk at split-off = $30,000\n- Separable cost of making yogurt: $22,000\n- Increase in operating income: $30,000 - $22,000 = $8,000\n\nPolar should process the skim milk into yogurt. The $12,000 of joint cost allocated to the skim milk is the same under either choice, so it drops out.\n\nSee [Joint Products and By-Products](/textbook/bar/business-analysis-historical/costing-methods#joint-products-and-by-products) for the allocation methods and the decision rule.",
       "followups": [
         "What yogurt price would make Polar indifferent?",
         "Why are value-based allocations preferred to physical units?",

@@ -33,7 +33,7 @@ A few terms recur throughout. The **parent** holds a controlling financial inter
 
 <MultipleChoice id="MCQ-BAR-00632">
 
-Bear Co. owns 60% of the voting shares of Sun Bear Leasing LLC, which buys trucks and leases them to delivery companies. Sun Bear's equity at risk is too small to finance its activities without additional subordinated financial support, so it is a variable interest entity. Kodiak Corp. owns none of Sun Bear's equity, but under a management agreement that the equity holders cannot cancel, it makes Sun Bear's leasing and financing decisions, and it guarantees all of Sun Bear's debt. How should Bear account for its interest in Sun Bear?
+Bear Co. owns 60% of the voting shares of Sun Bear Leasing LLC, a variable interest entity. Kodiak Corp. owns none of Sun Bear's equity, but it makes the leasing and financing decisions under a management agreement that the equity holders cannot cancel, and it guarantees all of Sun Bear's debt. How should Bear account for its interest in Sun Bear?
 
 - Consolidate Sun Bear, since Bear owns most of its voting shares
   > This applies the voting interest model. Because Sun Bear is a variable interest entity, the VIE model applies instead, and a majority of the votes does not decide who consolidates.
@@ -63,7 +63,7 @@ Consolidating means four things:
 
 <MultipleChoice id="MCQ-BAR-00633">
 
-Bear Co. owns 60% of the voting shares of Polar Co. and controls it. For Year 2, Bear reports revenue of \$2,400,000, including \$300,000 of sales to Polar, and Polar reports revenue of \$1,000,000, including \$100,000 of sales to Bear. Each company resold to outside customers, before December 31, Year 2, all of the goods it bought from the other. Net income attributable to the noncontrolling interest is \$48,000. What amount should Bear report as revenue in its Year 2 consolidated income statement?
+Bear Co. owns 60% of the voting shares of Polar Co. and controls it. For Year 2, Bear reports revenue of \$2,400,000, including \$300,000 of sales to Polar, and Polar reports revenue of \$1,000,000, including \$100,000 of sales to Bear. All of the goods were resold to outside customers before December 31, Year 2. Net income attributable to the noncontrolling interest is \$48,000. What amount should Bear report as revenue in its Year 2 consolidated income statement?
 
 - [o] \$3,000,000
   > Combined revenue of \$3,400,000 less all \$400,000 of intercompany sales, in both directions, regardless of the 60% ownership.
@@ -207,7 +207,7 @@ Private companies may elect not to apply the VIE guidance to a legal entity when
 
 <MultipleChoice id="MCQ-BAR-00638">
 
-On January 1, Year 1, Polar Co. pays \$200,000 for 20% of the equity of Den Holdings LLC, a variable interest entity that is not a business, and signs an agreement that makes Polar Den's primary beneficiary. On that date, Den's identifiable assets have a fair value of \$3,000,000 and a carrying amount of \$2,800,000, and its liabilities have a fair value and a carrying amount of \$2,100,000. The fair value of the other investors' 80% interest is \$760,000. What amount of loss, if any, should Polar recognize when it first consolidates Den?
+Polar Co. pays \$200,000 for 20% of the equity of Den Holdings LLC, a variable interest entity that is not a business, and becomes its primary beneficiary. Den's identifiable assets have a fair value of \$3,000,000 and a carrying amount of \$2,800,000, and its liabilities have a fair value and a carrying amount of \$2,100,000. The other investors' 80% interest has a fair value of \$760,000. What amount of loss, if any, should Polar recognize when it first consolidates Den?
 
 - \$0
   > This records the \$60,000 as goodwill, as when the VIE is a business. When the VIE is not a business, the primary beneficiary recognizes no goodwill, and the difference is a loss.
@@ -232,7 +232,7 @@ For example, Bear Co. and Polar Co., which are unrelated, each own half of Den H
 
 <MultipleChoice id="MCQ-BAR-00639">
 
-Kodiak Corp. and Grizzly Inc., which are unrelated, each hold half of the equity of Den Energy LLC, a variable interest entity, and each has guaranteed half of Den's debt. Den's operating plan, its capital spending, and the hiring of its managers, the decisions that most significantly affect its economic performance, each require the approval of both Kodiak and Grizzly. Which of the following describes how Kodiak and Grizzly should account for Den?
+Kodiak Corp. and Grizzly Inc., which are unrelated, each hold half of the equity of Den Energy LLC, a variable interest entity, and each has guaranteed half of its debt. The decisions that most significantly affect Den's economic performance require the approval of both companies. Which of the following describes how Kodiak and Grizzly should account for Den?
 
 - Each consolidates half of Den's assets and liabilities
   > Consolidation is never proportionate. A primary beneficiary consolidates all of a VIE, and here no party is the primary beneficiary.
@@ -269,7 +269,7 @@ Under ASU 2025-03 (eligible for testing starting January 1, 2027), when a VIE th
 
 <MultipleChoice id="MCQ-BAR-00640">
 
-Cub Leasing LLC buys equipment and leases it to customers. Its equity at risk is only 4% of its total assets, too little to finance its activities without additional subordinated financial support, so Cub is a variable interest entity. Polar Co. owns 25% of Cub's equity, has made a subordinated loan to Cub equal to 40% of Cub's total assets, and, under a management agreement, decides which equipment Cub buys and to whom it leases it. An unrelated investor owns the other 75% of the equity and has no say over those decisions. How should Polar account for its interest in Cub?
+Cub Leasing LLC is a variable interest entity because its equity at risk, 4% of its total assets, is insufficient. Polar Co. owns 25% of that equity, has made Cub a subordinated loan equal to 40% of its total assets, and, under a management agreement, directs its buying and leasing of equipment. An unrelated investor owns the other 75% and has no say in those decisions. How should Polar account for its interest in Cub?
 
 - [o] Consolidate Cub as its primary beneficiary
   > Polar has the power to direct the activities that most affect Cub's performance (buying and leasing equipment) and is exposed to potentially significant losses through its equity and its subordinated loan. Having both makes it the primary beneficiary.
@@ -481,7 +481,7 @@ The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000
 
 <MultipleChoice id="MCQ-BAR-00647">
 
-Polar Co. owns 75% of Kodiak Corp. On July 1, Year 3, Kodiak's net assets, including goodwill, are carried at \$2,000,000 in Polar's consolidated statements, and the noncontrolling interest is carried at \$500,000. On that date, Polar sells 45% of Kodiak's shares to outside investors for \$1,170,000 in cash. It keeps 30%, which gives it significant influence but not control, and the retained 30% has a fair value of \$780,000. Kodiak has no accumulated other comprehensive income. What amount of gain should Polar report in its Year 3 net income on the transaction?
+On July 1, Year 3, Polar Co. sells 45% of the shares of Kodiak Corp., its 75%-owned subsidiary, for \$1,170,000 in cash. The 30% it keeps has a fair value of \$780,000 and gives it significant influence but not control. Polar's consolidated statements carry Kodiak's net assets, including goodwill, at \$2,000,000 and the noncontrolling interest at \$500,000. Kodiak has no accumulated other comprehensive income. What amount of gain should Polar report in its Year 3 net income on the transaction?
 
 - \$0
   > This treats the sale as a transaction between owners, recorded in additional paid-in capital. That treatment applies only when the parent keeps control, and Polar's remaining 30% gives it significant influence, not control.
@@ -507,7 +507,7 @@ Cr. Gain on Deconsolidation[g] 450,000
 
 <MultipleChoice id="MCQ-BAR-00648">
 
-Bear Co. owns 100% of Kodiak SA, a French subsidiary whose functional currency is the euro. On September 30, Year 3, Kodiak's net assets, including goodwill, are carried at \$3,000,000 in Bear's consolidated statements, and Bear's AOCI includes a \$120,000 credit balance of cumulative translation adjustment from translating Kodiak's statements. On that date, Bear sells 80% of Kodiak's shares to an outside investor for \$2,600,000 in cash. It keeps 20%, which gives it significant influence but not control, and the retained 20% has a fair value of \$650,000. What amount of gain should Bear report in its Year 3 net income on the transaction?
+On September 30, Year 3, Bear Co. sells 80% of the shares of Kodiak SA, its 100%-owned French subsidiary, for \$2,600,000 in cash. The 20% it keeps has a fair value of \$650,000 and gives it significant influence but not control. Bear's consolidated statements carry Kodiak's net assets, including goodwill, at \$3,000,000, and AOCI includes a \$120,000 credit balance of cumulative translation adjustment for Kodiak. What amount of gain should Bear report in its Year 3 net income on the transaction?
 
 - \$130,000
   > This subtracts the cumulative translation adjustment. A credit balance is an accumulated translation gain, so reclassifying it into net income increases the gain.
@@ -547,7 +547,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00649">
 
-Bear Co. owns 70% of the voting shares of Polar Co. and controls it. Bear acquired its interest when Polar's assets and liabilities were carried at their fair values, so there is no goodwill and no fair value adjustment. At December 31, Year 2, Bear's own balance sheet shows total assets of \$5,000,000, including its \$840,000 investment in Polar and a \$100,000 receivable from Polar. Polar's balance sheet shows total assets of \$2,000,000 and equity of \$1,200,000. What amount should Bear report as total assets in its December 31, Year 2, consolidated balance sheet?
+Bear Co. owns 70% of the voting shares of Polar Co. and controls it, with no goodwill or fair value adjustments. At December 31, Year 2, Bear's own balance sheet shows total assets of \$5,000,000, including its \$840,000 investment in Polar and a \$100,000 receivable from Polar. Polar's shows total assets of \$2,000,000 and equity of \$1,200,000. What amount should Bear report as total assets in its December 31, Year 2, consolidated balance sheet?
 
 - \$5,460,000
   > This includes only 70% of Polar's assets. Consolidation combines 100% of the subsidiary's assets, and the noncontrolling interest's share appears in equity.
@@ -564,7 +564,7 @@ Consolidation combines 100% of Polar's assets with Bear's, even though Bear owns
 
 <MultipleChoice id="MCQ-BAR-00650">
 
-Den Storage LLC's equity at risk is sufficient to finance its activities, and its equity holders direct its activities through their votes. Under Den's governing documents, however, the equity holders' return is capped at 6% a year, and all of Den's returns above that go to Polar Co. under a separate agreement; Polar holds no equity in Den. Which of the following describes Den?
+Den Storage LLC's equity at risk is sufficient to finance its activities, which its equity holders direct through their votes. Den's governing documents cap the equity holders' return at 6% a year, and all returns above that go by agreement to Polar Co., which holds no equity in Den. Which of the following describes Den?
 
 - [o] A VIE, since its equity holders' returns are capped
   > Equity holders whose return is capped do not have the right to receive the entity's expected residual returns, which is one of the conditions that make an entity a VIE.
@@ -598,7 +598,7 @@ Only one party can be a VIE's primary beneficiary: the one with both the power t
 
 <MultipleChoice id="MCQ-BAR-00652">
 
-Bear Co. owns 30% of the units of Kodiak Receivables LLC, a variable interest entity, and is its primary beneficiary because it directs Kodiak's purchasing and collections and guarantees most of its debt. Kodiak's equity holders share its profits in proportion to their units. For Year 2, Bear's own operations earn net income of \$1,000,000, and Kodiak reports net income of \$200,000. There are no intercompany transactions. What amount should Bear report as net income attributable to Bear Co. for Year 2?
+Bear Co. owns 30% of the units of Kodiak Receivables LLC, a variable interest entity, and is its primary beneficiary because it directs Kodiak's purchasing and collections and guarantees most of its debt. Kodiak's equity holders share its profits in proportion to their units. For Year 2, Bear's own operations earn net income of \$1,000,000, Kodiak reports net income of \$200,000, and there are no intercompany transactions. What amount should Bear report as net income attributable to Bear Co. for Year 2?
 
 - \$1,000,000
   > This leaves out Kodiak's income entirely. Bear consolidates Kodiak, and its 30% share of Kodiak's income is part of the net income attributable to Bear.
@@ -615,7 +615,7 @@ As primary beneficiary, Bear consolidates all of Kodiak's revenues and expenses,
 
 <MultipleChoice id="MCQ-BAR-00653">
 
-Bear Co. owns 90% of Kodiak Corp., whose net assets, including goodwill, are carried at \$1,000,000 in Bear's consolidated statements; the noncontrolling interest is carried at \$100,000. On January 1, Year 3, Bear sells 20% of Kodiak to outside investors for \$260,000 and keeps control. On January 1, Year 4, Bear sells another 40% for \$560,000 and keeps 30%, which gives it significant influence; the retained 30% has a fair value of \$420,000. Assume Kodiak's carrying amount does not change between the two sales and Kodiak has no accumulated other comprehensive income. What total amount should Bear report in net income for Years 3 and 4 from the two sales?
+Bear Co. owns 90% of Kodiak Corp. Its consolidated statements carry Kodiak's net assets, including goodwill, at \$1,000,000 and the noncontrolling interest at \$100,000. On January 1, Year 3, Bear sells 20% of Kodiak for \$260,000 and keeps control. On January 1, Year 4, it sells another 40% for \$560,000 and keeps 30%, which has a fair value of \$420,000 and gives it significant influence. Kodiak's carrying amount does not change between the sales, and it has no accumulated other comprehensive income. What total amount should Bear report in net income for Years 3 and 4 from the two sales?
 
 - \$80,000
   > This uses the \$100,000 noncontrolling interest from before the Year 3 sale. That sale raised the NCI to \$300,000, which is the carrying amount removed when control is lost.

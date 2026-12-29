@@ -95,7 +95,7 @@ For example, Panda City's MD&A discusses its parking authority, a discretely pre
 
 <MultipleChoice id="MCQ-BAR-00964">
 
-Grizzly County has three discretely presented component units. Its airport authority holds 80% of the component units' total assets, depends on the county for operating subsidies, and issues separately audited financial statements. The other two, a library foundation and a housing corporation, are small. Which of the following approaches to the airport authority is most appropriate for Grizzly County's MD&A?
+Grizzly County's airport authority holds 80% of the total assets of the county's discretely presented component units, depends on county operating subsidies, and issues separately audited financial statements. Which of the following approaches to the airport authority is most appropriate for the county's management's discussion and analysis (MD&A)?
 
 - [o] Discuss it apart from the county and refer to its own report
   > The airport authority is significant among the component units and closely tied to the county, so MD&A should discuss it, keeping it distinct from the primary government and referring readers to its separately issued statements.
@@ -210,7 +210,7 @@ MD&A analyzes the current year against the prior year in five sections. The stat
 
 <MultipleChoice id="MCQ-BAR-00968">
 
-Panda City's statistical section lists the city's ten largest property taxpayers for the current year and for nine years earlier, with each one's share of the total taxable assessed value. In which category of the statistical section does this schedule belong?
+Panda City's statistical section lists the city's ten largest property taxpayers for the current year and for nine years earlier, with each one's share of the total taxable assessed value. In which of the following categories of the statistical section does this schedule belong?
 
 - Financial trends
   > Financial trends schedules show how the government's financial position changed over time: net position, changes in net position, and fund balances.
@@ -347,7 +347,7 @@ GASB 103's detailed analyses must explain why the government's financial positio
 
 <MultipleChoice id="MCQ-BAR-00971">
 
-Panda City's funds are the general fund, a major capital projects fund, six nonmajor special revenue funds, a major water utility enterprise fund, two internal service funds, and a pension trust fund. During the current year, the balance of one nonmajor special revenue fund fell by half. Which of the following must Panda City explain in the major fund analysis of its MD&A?
+Panda City has a general fund, a major capital projects fund, six nonmajor special revenue funds, a major water utility enterprise fund, two internal service funds, and a pension trust fund. The balance of one nonmajor special revenue fund fell by half this year. Which of the following must Panda City explain in the major fund analysis of its MD&A?
 
 - The change in the nonmajor special revenue fund's balance
   > Nonmajor funds need no analysis in MD&A, even when their balances change sharply. GASB proposed an analysis of nonmajor funds in the aggregate but dropped it from the final standard.

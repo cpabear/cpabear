@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01094",
-  "hash": "788d73fe68ee",
+  "hash": "a47b1e5ce59f",
   "answers": [
     {
       "id": "MCQ-BAR-01094.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-01094.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the committed adjustment.** The $250,000 spent on the design was closed to unassigned, so committed must fall from $600,000 to $600,000 - $250,000 = $350,000. Debit Fund Balance (Committed) $250,000.\n2. **Find the nonspendable adjustment.** Supplies fell from $80,000 to $50,000, so nonspendable must fall by $80,000 - $50,000 = $30,000. Debit Fund Balance (Nonspendable) $30,000.\n3. **Check for other changes.** The board took no other action, so nothing else moves.\n4. **Net the credit to unassigned.** Both debits are balanced by a credit to Fund Balance (Unassigned): $250,000 + $30,000 = $280,000.\n\nThe answer is $280,000.\n\nOn the exam, set each classification's direction first: a balance that falls is debited and its amount goes to unassigned; a balance that rises is credited and its amount comes from unassigned.",
+      "text": "1. **Find the committed adjustment.** The $250,000 spent on the design was closed to unassigned, so committed must fall from $600,000 to $600,000 - $250,000 = $350,000. Debit Fund Balance (Committed) $250,000.\n2. **Find the nonspendable adjustment.** Supplies fell from $80,000 to $50,000, so nonspendable must fall by $80,000 - $50,000 = $30,000. Debit Fund Balance (Nonspendable) $30,000.\n3. **Check for other changes.** The question gives no other change, so nothing else moves.\n4. **Net the credit to unassigned.** Both debits are balanced by a credit to Fund Balance (Unassigned): $250,000 + $30,000 = $280,000.\n\nThe answer is $280,000.\n\nOn the exam, set each classification's direction first: a balance that falls is debited and its amount goes to unassigned; a balance that rises is credited and its amount comes from unassigned.",
       "followups": [
         "What if the county spent only $100,000 on the design?",
         "How would a $20,000 rise in supplies change the credit?",

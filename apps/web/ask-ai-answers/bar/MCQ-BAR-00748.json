@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00748",
-  "hash": "6336f9e952d6",
+  "hash": "b521b93d539f",
   "answers": [
     {
       "id": "MCQ-BAR-00748.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-00748.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check the leaseback.** It is an operating lease, so it does not block a sale. (Three of eight years is 37.5% of the remaining life, and $90,000 is 20% of fair value.)\n2. **Check the repurchase option.** The price is fair value at exercise, and similar equipment is readily available, so the option does not block a sale either.\n3. **Conclude.** Kodiak obtains control: the transfer is a sale.\n4. **Check the price.** $450,000 is fair value, so there is no off-market adjustment.\n5. **Compute the gain.** $450,000 - $300,000 = $150,000, recognized in full at the sale.\n6. **Record the leaseback.** Right-of-use asset and lease liability of $90,000; this does not change the gain.\n\nThe answer is $150,000.\n\nOn the exam, a repurchase option needs both conditions to pass: a fair value price **and** readily available similar assets. Missing either one makes the transfer a failed sale.",
+      "text": "1. **Check the leaseback.** It is an operating lease, so it does not block a sale.\n2. **Check the repurchase option.** The price is fair value at exercise, and similar equipment is readily available, so the option does not block a sale either.\n3. **Conclude.** Kodiak obtains control: the transfer is a sale.\n4. **Check the price.** $450,000 is fair value, so there is no off-market adjustment.\n5. **Compute the gain.** $450,000 - $300,000 = $150,000, recognized in full at the sale.\n6. **Record the leaseback.** Right-of-use asset and lease liability of $90,000; this does not change the gain.\n\nThe answer is $150,000.\n\nOn the exam, a repurchase option needs both conditions to pass: a fair value price **and** readily available similar assets. Missing either one makes the transfer a failed sale.",
       "followups": [
         "What if similar equipment were not readily available?",
         "How would a failed sale change Grizzly's entries?",

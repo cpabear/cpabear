@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00209",
-  "hash": "c4b9596985fa",
+  "hash": "89c00e911095",
   "answers": [
     {
       "id": "MCQ-BAR-00209.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $560,000; $47. The machine adds two fixed costs, the maintenance contract and depreciation, and it lowers variable cost, which raises the contribution margin.\n\n**$460,000; $47.** This adds the $60,000 contract but leaves out depreciation because it is not a cash cost: $400,000 + $60,000 = $460,000. Depreciation of $500,000 ÷ 5 = $100,000 a year is still a fixed cost of owning the machine, and breakeven and operating income must cover it.\n\n**$560,000; $23.** The fixed costs are right, but this subtracts the $12 saving from the old margin: $35 - $12 = $23. The saving lowers variable cost from $55 to $43, so it adds to the contribution margin: $90 - $43 = $47.\n\n**$560,000; $47.** This is the answer. Fixed costs are $400,000 + $60,000 + $100,000 = $560,000, and the contribution margin is $90 - ($55 - $12) = $47.\n\n**$960,000; $47.** This charges the machine's whole $500,000 cost to one year: $400,000 + $60,000 + $500,000. Straight-line depreciation spreads the cost over the five-year life at $100,000 a year.\n\nThe 25% tax rate is there to distract. Fixed costs and contribution margin are pretax amounts, so the rate changes neither one.",
+      "text": "The answer is $560,000; $47. The machine adds two fixed costs, the maintenance contract and depreciation, and it lowers variable cost, which raises the contribution margin.\n\n**$460,000; $47.** This adds the $60,000 contract but leaves out depreciation because it is not a cash cost: $400,000 + $60,000 = $460,000. Depreciation of $500,000 ÷ 5 = $100,000 a year is still a fixed cost of owning the machine, and breakeven and operating income must cover it.\n\n**$560,000; $23.** The fixed costs are right, but this subtracts the $12 saving from the old margin: $35 - $12 = $23. The saving lowers variable cost from $55 to $43, so it adds to the contribution margin: $90 - $43 = $47.\n\n**$560,000; $47.** This is the answer. Fixed costs are $400,000 + $60,000 + $100,000 = $560,000, and the contribution margin is $90 - ($55 - $12) = $47.\n\n**$960,000; $47.** This charges the machine's whole $500,000 cost to one year: $400,000 + $60,000 + $500,000. Straight-line depreciation spreads the cost over the five-year life at $100,000 a year.",
       "followups": [
         "What is Sun Bear's breakeven before and after the machine?",
         "Why does depreciation count here but not in cash flows?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-00209.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the depreciation.** $500,000 ÷ 5 years = $100,000 a year, straight-line with no salvage value.\n2. **Add the new fixed costs.** $400,000 + $60,000 maintenance contract + $100,000 depreciation = $560,000.\n3. **Find the new variable cost.** $55 - $12 = $43 a unit.\n4. **Find the new contribution margin.** $90 - $43 = $47 a unit, up from $90 - $55 = $35.\n5. **Set aside the tax rate.** Fixed costs and contribution margin are measured before tax, so the 25% rate does not enter.\n6. **Answer in the order asked.** Fixed costs first, then contribution margin: $560,000; $47.\n\nOn the exam, a saving in variable cost per unit raises the contribution margin; it never comes out of it. And depreciation is a fixed cost in CVP even though it uses no cash.",
+      "text": "1. **Find the depreciation.** $500,000 ÷ 5 years = $100,000 a year, straight-line with no salvage value.\n2. **Add the new fixed costs.** $400,000 + $60,000 maintenance contract + $100,000 depreciation = $560,000.\n3. **Find the new variable cost.** $55 - $12 = $43 a unit.\n4. **Find the new contribution margin.** $90 - $43 = $47 a unit, up from $90 - $55 = $35.\n5. **Answer in the order asked.** Fixed costs first, then contribution margin: $560,000; $47.\n\nOn the exam, a saving in variable cost per unit raises the contribution margin; it never comes out of it. And depreciation is a fixed cost in CVP even though it uses no cash.",
       "followups": [
         "What if the machine had a $50,000 salvage value?",
         "What would Sun Bear's cash breakeven be with the machine?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00539",
-  "hash": "89827de2ffaa",
+  "hash": "a5d7e8ba3f41",
   "answers": [
     {
       "id": "MCQ-BAR-00539.mcq-explain-choices.v4",
@@ -21,7 +21,7 @@
       "followups": [
         "Does brief possession of the goods make Grizzly a principal?",
         "What other ratios would gross reporting distort?",
-        "How would a cutoff error show up on the dashboard?"
+        "How would a cutoff error show up on a revenue dashboard?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

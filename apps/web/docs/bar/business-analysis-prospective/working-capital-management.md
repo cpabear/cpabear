@@ -193,7 +193,7 @@ The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term de
 
 <MultipleChoice id="MCQ-BAR-00360">
 
-Polar Inc.'s seasonal current assets are \$0 in the first quarter, \$1,000,000 in the second, \$3,000,000 in the third, and \$2,000,000 in the fourth, an average of \$1,500,000. Under a conservative strategy, Polar would finance the full \$3,000,000 peak with long-term debt at 7% all year and hold any unused funds in Treasury bills earning 4%. Short-term bank borrowing costs 5%. Using quarterly averages, what is the annual net interest cost of financing Polar's seasonal needs under the conservative strategy?
+Polar Inc.'s seasonal current assets are \$0 in the first quarter, \$1,000,000 in the second, \$3,000,000 in the third, and \$2,000,000 in the fourth, an average of \$1,500,000. Under a conservative strategy, Polar would finance the \$3,000,000 peak with 7% long-term debt all year and invest any unused funds in 4% Treasury bills. Short-term borrowing costs 5%. Using quarterly averages, what is the annual net interest cost of the conservative strategy?
 
 - \$75,000
   > This is the cost under the matching strategy, which borrows the average seasonal need of \$1,500,000 short term at 5%.
@@ -246,7 +246,7 @@ Rankings are predictable: the aggressive strategy has the highest expected retur
 
 <MultipleChoice id="MCQ-BAR-00362">
 
-Sun Bear Sporting follows a matching strategy: long-term debt and equity finance its fixed assets and its \$6,000,000 of permanent current assets, and a bank line finances its seasonal inventory. Its long-term debt costs 8%, and short-term notes cost 6%. The CFO proposes to repay \$2,000,000 of long-term debt with the proceeds of 90-day notes that Sun Bear would roll over each quarter. What effect would the proposal most likely have on Sun Bear's current ratio and its expected return on equity, respectively?
+Sun Bear Sporting follows a matching strategy. The company's long-term debt costs 8%, and short-term notes cost 6%. If it repays \$2,000,000 of long-term debt with 90-day notes that it rolls over each quarter, what is the most likely effect on its current ratio and its expected return on equity, respectively?
 
 - [o] Decrease; increase
   > Current liabilities rise by \$2,000,000 while current assets stay the same, so the current ratio falls. Interest falls by \$40,000 a year (2% × \$2,000,000), so net income and return on equity rise.
@@ -429,7 +429,7 @@ A few businesses run a negative cycle, because they collect from customers befor
 
 <MultipleChoice id="MCQ-BAR-00368">
 
-Sun Bear Sporting has annual sales of \$18,250,000, all on credit, and cost of goods sold of \$10,950,000. Its days sales outstanding is 40, its days inventory outstanding is 60, and its days payables outstanding is 30. Sun Bear expects sales and cost of goods sold to grow 20% next year, with the same days figures. Its bank line costs 7%. Using a 365-day year, by how much will Sun Bear's investment in receivables and inventory, net of payables, increase?
+Sun Bear Sporting has annual credit sales of \$18,250,000 and cost of goods sold of \$10,950,000. Its days sales outstanding is 40, days inventory outstanding 60, and days payables outstanding 30. It expects sales and cost of goods sold to grow 20% next year, with the same days figures. Its bank line costs 7%. Using a 365-day year, by how much will its investment in receivables and inventory, net of payables, increase?
 
 - \$420,000
   > This converts the whole 70-day cycle at the increase in cost of goods sold per day (\$6,000). The 40 days of receivables are worth the increase in sales per day, \$10,000.
@@ -446,7 +446,7 @@ Sales per day rise from \$50,000 to \$60,000, and cost of goods sold per day fro
 
 <MultipleChoice id="MCQ-BAR-00369">
 
-Kodiak Partners sells outdoor gear online. Its customers pay by card, and the card processor deposits the money 2 days after each sale. Kodiak holds 25 days of inventory and pays its suppliers in 60 days. Its annual sales are \$36,500,000, and its cost of goods sold is \$21,900,000. Kodiak expects sales and cost of goods sold to grow 10% next year, with the same days figures. Using a 365-day year, what effect will the growth have on Kodiak's cash, through its receivables, inventory, and payables?
+Kodiak Partners collects cash 2 days after each sale, holds 25 days of inventory, and pays its suppliers in 60 days. Its annual sales are \$36,500,000, and its cost of goods sold is \$21,900,000. Kodiak expects both to grow 10% next year, with the same days figures. Using a 365-day year, what effect will the growth have on Kodiak's cash, through its receivables, inventory, and payables?
 
 - Use \$190,000 of cash
   > The amount is right, but the direction is reversed. Kodiak's payables exceed its receivables and inventory combined, so growth adds more supplier credit than investment.
@@ -500,7 +500,7 @@ The lockbox frees 3 days × \$150,000 = \$450,000, worth \$450,000 × 5% = \$22,
 
 <MultipleChoice id="MCQ-BAR-00371">
 
-Sun Bear Sporting receives about \$60,000 a day in customer checks. Each check now spends 4 days in the mail, 1 day in Sun Bear's office before it is deposited, and 1.5 days clearing at the bank. A lockbox near Sun Bear's customers would cut mail time to 1.5 days, and because the bank would deposit the checks at once, it would remove the day in Sun Bear's office. Clearing would still take 1.5 days. How much cash would the lockbox free?
+Sun Bear Sporting receives \$60,000 a day in customer checks. Each check spends 4 days in the mail, 1 day in Sun Bear's office, and 1.5 days clearing at the bank. A lockbox would cut mail time to 1.5 days and eliminate the day in Sun Bear's office, with no change in clearing time. How much cash would the lockbox free?
 
 - \$150,000
   > This counts only the 2.5 days of mail time saved. The lockbox also removes the day the checks now spend in Sun Bear's office.
@@ -552,7 +552,7 @@ A **zero-balance account (ZBA)** works on the payment side. Panda's payroll and 
 
 <MultipleChoice id="MCQ-BAR-00373">
 
-Kodiak Partners keeps five disbursement accounts at its main bank, one for payroll and one for each division, and each holds an average of \$60,000 to cover checks as they are presented. The bank offers to keep all five at a zero balance and, each day, move just enough from Kodiak's master account to cover the checks presented, for a fee of \$3,000 a year. Kodiak earns 4% on its invested cash. What is this arrangement called, and what is its net annual benefit to Kodiak, respectively?
+Kodiak Partners keeps an average of \$60,000 in each of its five payroll and divisional disbursement accounts. For a fee of \$3,000 a year, its bank would keep all five at a zero balance and, each day, move just enough from a master account to cover the checks presented. Kodiak earns 4% on its invested cash. What is this arrangement called, and what is its net annual benefit to Kodiak, respectively?
 
 - Concentration banking; \$9,000
   > The benefit is right, but concentration banking sweeps collections from many deposit accounts into one central account. This arrangement funds disbursement accounts from a master account.
@@ -569,7 +569,7 @@ In a zero-balance account system, payroll and divisional accounts hold nothing u
 
 <MultipleChoice id="MCQ-BAR-00374">
 
-Polar Inc. deposits its collections at five regional banks, and each account ends the day with about \$120,000 of idle balances. Its main bank offers concentration banking: daily automated transfers would sweep the regional accounts into one central account, leaving \$100,000 in total in the five accounts. The transfers would cost \$7,500 a year. Polar would invest the cash freed in Treasury bills at 4%. Its bank line, on which nothing is drawn, costs 7%. What is the net annual benefit of concentration banking to Polar?
+Polar Inc. has about \$120,000 of idle balances in each of its five regional bank accounts. With concentration banking, daily transfers costing \$7,500 a year would sweep the accounts into one central account, leaving \$100,000 in total in the five. Polar would invest the cash freed in Treasury bills at 4%. Its bank line, on which nothing is drawn, costs 7%. What is the net annual benefit of concentration banking to Polar?
 
 - [o] \$12,500
   > The sweeps free \$600,000 - \$100,000 = \$500,000, which earns \$20,000 a year at 4%, less the \$7,500 cost.
@@ -660,7 +660,7 @@ The commercial paper's after-tax yield is 4.4% × (1 - 25%) = 3.3%, or \$66,000,
 
 <MultipleChoice id="MCQ-BAR-00377">
 
-Kodiak Partners finances its permanent current assets with long-term debt, following the matching strategy. The yield curve is inverted: 90-day notes cost 7.5%, and five-year debt costs 6%. Kodiak's CFO proposes to repay \$2,000,000 of long-term debt with 90-day notes that Kodiak would roll over each quarter. What effect would the proposal most likely have on Kodiak's interest cost and its refinancing risk, respectively?
+Kodiak Partners finances its permanent current assets with long-term debt. The yield curve is inverted: 90-day notes cost 7.5%, and five-year debt costs 6%. If Kodiak repays \$2,000,000 of long-term debt with 90-day notes that it rolls over each quarter, what is the most likely effect on its interest cost and its refinancing risk, respectively?
 
 - Decrease; increase
   > This assumes short-term debt is cheaper, as it usually is. With an inverted yield curve, the 90-day notes cost 1.5 percentage points more than the long-term debt.
@@ -724,7 +724,7 @@ Before the purchase, working capital is \$4,000,000 - \$2,000,000 = \$2,000,000,
 
 <MultipleChoice id="MCQ-BAR-00379">
 
-Polar Inc. pays 7.5% on its long-term debt and 5.5% on short-term bank notes. It plans two changes. First, it will use \$1,500,000 of cash that it holds beyond its operating needs, in an account that pays no interest, to repay long-term debt. Second, it will refinance another \$2,000,000 of long-term debt with short-term notes that it will roll over as they mature. Polar's income tax rate is 25%, and its current ratio is 1.8. By how much will the two changes increase Polar's annual net income?
+Polar Inc. pays 7.5% on its long-term debt and 5.5% on short-term notes. It will use \$1,500,000 of excess cash, which earns no interest, to repay long-term debt, and it will refinance another \$2,000,000 of long-term debt with short-term notes that it rolls over. Polar's income tax rate is 25%, and its current ratio is 1.8. By how much will the two changes increase Polar's annual net income?
 
 - \$30,000
   > This counts only the refinancing: \$2,000,000 × 2% = \$40,000 of interest saved before tax, or \$30,000 after tax. Repaying \$1,500,000 of debt at 7.5% saves another \$112,500 before tax.

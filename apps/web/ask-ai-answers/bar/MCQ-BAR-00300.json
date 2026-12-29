@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00300",
-  "hash": "753885cb1374",
+  "hash": "b8f1e63c7f95",
   "answers": [
     {
       "id": "MCQ-BAR-00300.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,852,347. The cash flows after Year 4 form a growing perpetuity whose first payment is the Year 5 cash flow, $200,000 × 1.04 = $208,000. Its value at the end of Year 4 is $208,000 ÷ (0.12 - 0.04) = $2,600,000, worth $2,600,000 × 0.635518 = $1,652,347 today. Adding the $1,200,000 for Years 1 to 4 gives $2,852,347.\n\n**$2,301,565.** This divides the Year 5 cash flow by the 12% required return alone: $208,000 ÷ 0.12 = $1,733,333, worth $1,101,565 today, plus $1,200,000. Dividing by r alone values a level perpetuity. These cash flows grow 4% a year, so the denominator is r - g = 8%.\n\n**$2,675,310.** This discounts the terminal value for five periods: $2,600,000 × 0.567427 = $1,475,310, plus $1,200,000. The growing perpetuity formula gives a value one period before its first payment. The first payment is in Year 5, so the $2,600,000 is a Year 4 value and needs only four periods of discounting.\n\n**$2,788,795.** This puts the Year 4 cash flow in the numerator: $200,000 ÷ 0.08 = $2,500,000, worth $1,588,795 today, plus $1,200,000. The formula uses the next period's cash flow, so the $200,000 must first grow one year to $208,000.\n\n**$2,852,347.** This is the answer, with the right numerator ($208,000), the right denominator (8%), and the right timing (four periods).\n\nThe 6% after-tax cost of debt is there to distract. Kodiak discounts the business's cash flows at its 12% required return.",
+      "text": "The answer is $2,852,347. The cash flows after Year 4 form a growing perpetuity whose first payment is the Year 5 cash flow, $200,000 × 1.04 = $208,000. Its value at the end of Year 4 is $208,000 ÷ (0.12 - 0.04) = $2,600,000, worth $2,600,000 × 0.635518 = $1,652,347 today. Adding the $1,200,000 for Years 1 to 4 gives $2,852,347.\n\n**$2,301,565.** This divides the Year 5 cash flow by the 12% required return alone: $208,000 ÷ 0.12 = $1,733,333, worth $1,101,565 today, plus $1,200,000. Dividing by r alone values a level perpetuity. These cash flows grow 4% a year, so the denominator is r - g = 8%.\n\n**$2,675,310.** This discounts the terminal value for five periods: $2,600,000 × 0.567427 = $1,475,310, plus $1,200,000. The growing perpetuity formula gives a value one period before its first payment. The first payment is in Year 5, so the $2,600,000 is a Year 4 value and needs only four periods of discounting.\n\n**$2,788,795.** This puts the Year 4 cash flow in the numerator: $200,000 ÷ 0.08 = $2,500,000, worth $1,588,795 today, plus $1,200,000. The formula uses the next period's cash flow, so the $200,000 must first grow one year to $208,000.\n\n**$2,852,347.** This is the answer, with the right numerator ($208,000), the right denominator (8%), and the right timing (four periods).",
       "followups": [
         "What if the growth rate were 12% or higher?",
         "Why is the terminal value so large a share of the total?",
@@ -33,7 +33,7 @@
       "followups": [
         "What if the Year 5 cash flow were given directly?",
         "What if the forecast ran five years instead of four?",
-        "Why is the cost of debt not used here?"
+        "Why is the five-period factor not used here?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

@@ -30,7 +30,7 @@ Capital assets are tangible and intangible assets used in operations with initia
 
 <MultipleChoice id="MCQ-BAR-01102">
 
-Bear City's history museum buys a collection of historical photographs for \$80,000. The city holds the collection for public exhibition rather than financial gain, protects and preserves it, and has a policy that requires the proceeds from any sale of collection items to be used to buy other collection items. With proper care, the photographs will last indefinitely. How should Bear City account for the collection in its government-wide statements?
+Bear City's museum pays \$80,000 for a collection of historical photographs that will last indefinitely with proper care. The city holds the collection for public exhibition, protects and preserves it, and by policy must use the proceeds of any sale to buy other collection items. How should Bear City account for the collection in its government-wide statements?
 
 - It must capitalize the collection and depreciate it
   > This treats the collection like an ordinary exhaustible asset. A collection that meets all three conditions need not be capitalized, and an inexhaustible item is not depreciated even when it is capitalized.
@@ -62,7 +62,7 @@ A \$12,000 map that the museum buys for the collection is simply a \$12,000 cult
 
 <MultipleChoice id="MCQ-BAR-01103">
 
-Polar County's art museum holds a collection of paintings that meets all three conditions for not being capitalized, and the county has chosen not to capitalize it. During Year 2, a donor gave the museum a painting for the collection. The donor had paid \$90,000 for it, and its acquisition value on the date of the gift was \$250,000. The museum also bought a sculpture for the collection for \$40,000. What amounts should Polar County report as revenue and as expense for these two additions in its Year 2 government-wide statement of activities, respectively?
+Polar County does not capitalize its art museum's collection, which meets all three conditions for that choice. In Year 2, a donor gave the collection a painting that had cost the donor \$90,000 and had an acquisition value of \$250,000, and the museum bought a sculpture for \$40,000. What amounts should Polar County report as revenue and as expense for these additions in its Year 2 government-wide statement of activities, respectively?
 
 - \$0; \$40,000
   > This ignores the gift because the collection is not capitalized. A donated item is still recognized as contribution revenue, with an equal program expense when it joins a noncapitalized collection.
@@ -121,7 +121,7 @@ Under **GASB 89**, interest incurred during construction is **not** capitalized.
 
 <MultipleChoice id="MCQ-BAR-01105">
 
-In Year 2, a developer donated a parcel of land to Grizzly County for a public park. The developer had bought the land for \$400,000 several years earlier. On the date of the donation, the county would have had to pay \$950,000 to acquire land with equivalent service potential, while the parcel could have been sold for \$900,000 in an orderly transaction between market participants. What amount should Grizzly report as land for the donated parcel in its government-wide statements?
+In Year 2, a developer donated land that had cost it \$400,000 to Grizzly County for a public park. On the date of the donation, the county would have had to pay \$950,000 for land with equivalent service potential, while the donated land could have been sold for \$900,000 in an orderly transaction between market participants. What amount should Grizzly report as land for the parcel in its government-wide statements?
 
 - \$0
   > This applies the governmental fund treatment. The governmental funds make no entry because no financial resources were received, but the government-wide statements record the land.
@@ -253,7 +253,7 @@ The first 12 years keep their \$75,000 of depreciation each. The same prospectiv
 
 <MultipleChoice id="MCQ-BAR-01108">
 
-Grizzly County placed a public works garage in service on January 1, Year 1, at a cost of \$4,800,000. It used straight-line depreciation over a 30-year life with a \$300,000 salvage value. At the beginning of Year 9, after a review, the county concluded that the garage will last 12 more years and that its salvage value will be \$180,000. The garage's current replacement cost is \$6,500,000. What amount should Grizzly report as depreciation expense for the garage in its Year 9 government-wide statements?
+Grizzly County placed a garage in service on January 1, Year 1, at a cost of \$4,800,000, with straight-line depreciation over 30 years and a \$300,000 salvage value. At the beginning of Year 9, it concluded that the garage will last 12 more years and have a \$180,000 salvage value. The garage's current replacement cost is \$6,500,000. What amount should Grizzly report as depreciation expense for the garage in its Year 9 government-wide statements?
 
 - \$150,000
   > This keeps the original estimates. A change in useful life or salvage value is applied from the year of the change onward.
@@ -335,7 +335,7 @@ Cr. Construction in Progress[a] 6,000,000
 
 <MultipleChoice id="MCQ-BAR-01110">
 
-Polar County began building a library in Year 1. It spent \$1,500,000 on the library in Year 1 and \$900,000 in Year 2, and placed the library in service on October 1, Year 2. In Year 2, Polar also began building a fire station. It spent \$2,200,000 on the station and incurred \$100,000 of interest on bonds issued to finance it, and the station was unfinished at December 31, Year 2. What amount should Polar report as construction in progress in its December 31, Year 2, government-wide statement of net position?
+Polar County spent \$1,500,000 in Year 1 and \$900,000 in Year 2 to build a library, which it placed in service on October 1, Year 2. In Year 2, it also spent \$2,200,000 on a fire station, unfinished at year-end, and incurred \$100,000 of interest on bonds issued to finance the station. What amount should Polar report as construction in progress in its December 31, Year 2, government-wide statement of net position?
 
 - \$0
   > This applies the governmental fund treatment, where construction costs are expenditures. The government-wide statements capitalize them as construction in progress until the project is placed in service.
@@ -380,7 +380,7 @@ If the lease is paid from a governmental fund, the fund records the lease at com
 
 <MultipleChoice id="MCQ-BAR-01111">
 
-On January 1, Year 2, Bear City began a four-year lease of road maintenance equipment that has a useful life of eight years. The lease has no purchase option. At commencement, Bear City paid the first annual installment of \$80,000, paid \$6,000 of initial direct costs needed to place the equipment into service, and received a \$10,000 lease incentive from the lessor. The present value of the remaining lease payments is \$300,000. What amount of amortization expense should Bear City report for the lease asset in its Year 2 government-wide statements?
+On January 1, Year 2, Bear City began a four-year lease, with no purchase option, of equipment with a useful life of eight years. At commencement, it paid the first \$80,000 installment and \$6,000 of initial direct costs needed to place the equipment into service, and it received a \$10,000 lease incentive from the lessor. The present value of the remaining payments is \$300,000. What amount of amortization expense should Bear City report for the lease asset in its Year 2 government-wide statements?
 
 - \$47,000
   > This amortizes the lease asset over the equipment's eight-year useful life. A lease asset is amortized over the shorter of the lease term or the useful life, here four years.
@@ -413,7 +413,7 @@ Bear City subscribes to a permitting system for five years. The present value of
 
 <MultipleChoice id="MCQ-BAR-01112">
 
-On January 1, Year 2, Grizzly County began a four-year subscription to a cloud-based financial system. The present value of the subscription payments expected during the term is \$300,000. At commencement, the county paid the vendor \$75,000 and received a \$15,000 incentive from the vendor. Before commencement, the county spent \$25,000 evaluating alternatives and choosing the vendor and \$80,000 on configuration, coding, and testing. It also spent \$12,000 training employees to use the system. What amount should Grizzly report as the subscription asset at commencement in its government-wide statements?
+On January 1, Year 2, Grizzly County began a four-year cloud software subscription whose expected payments have a present value of \$300,000. At commencement, it paid the vendor \$75,000 and received a \$15,000 vendor incentive. It had already spent \$25,000 choosing the vendor and \$80,000 on configuration, coding, and testing, and it spent \$12,000 training employees. What amount should Grizzly report as the subscription asset at commencement in its government-wide statements?
 
 - [o] \$440,000
   > The \$300,000 subscription liability, plus the \$75,000 paid at commencement and the \$80,000 of initial implementation costs, less the \$15,000 incentive.
@@ -688,7 +688,7 @@ The capitalization threshold applies per item, so the \$1,500 laptops are expens
 
 <MultipleChoice id="MCQ-BAR-01120">
 
-Bear City owns three buildings: city hall, which the General Fund pays for and uses; a treatment plant building used by its water utility, which it reports in an enterprise fund; and an office building used to administer the employee pension plan that it reports in a pension trust fund. In which fund financial statements should Bear City report these buildings as capital assets?
+Bear City's General Fund pays for and uses city hall, its water utility enterprise fund uses a treatment plant building, and its pension trust fund uses an office building to administer the employee pension plan. In which fund financial statements should Bear City report these buildings as capital assets?
 
 - In none of the three funds
   > This limits capital assets to the government-wide statements. Proprietary and fiduciary funds use the economic resources measurement focus, so their own statements report capital assets.
@@ -705,7 +705,7 @@ Capital assets are reported in the government-wide statements and in the proprie
 
 <MultipleChoice id="MCQ-BAR-01121">
 
-On January 1, Year 2, Bear City's General Fund began a five-year lease of copiers with a useful life of seven years. The present value of the lease payments is \$90,000, and no payment was due at commencement. The General Fund paid \$2,000 of initial direct costs needed to place the copiers into service. What amounts should Bear City report at commencement as an other financing source in the General Fund and as the lease asset in its government-wide statements, respectively?
+On January 1, Year 2, Bear City's General Fund began a five-year lease of copiers with a seven-year useful life. The present value of the lease payments is \$90,000, with no payment due at commencement, and the General Fund paid \$2,000 of initial direct costs needed to place the copiers into service. What amounts should Bear City report at commencement as an other financing source in the General Fund and as the lease asset in its government-wide statements, respectively?
 
 - \$0; \$92,000
   > This treats the lease as having no effect on the General Fund. A governmental fund records a lease at commencement as a capital outlay expenditure and an other financing source equal to the initial lease liability.
@@ -730,7 +730,7 @@ Grizzly County reports the following for its governmental activities at December
 | Buildings, at cost | 20,000,000 |
 | Accumulated depreciation on buildings, after Year 2 depreciation | 8,000,000 |
 
-The county also uses the modified approach for its road network and has documented that the roads are preserved at the condition level it established. The roads' carrying amount was \$50,000,000 at January 1, Year 2. During Year 2, the county spent \$2,000,000 to resurface roads and \$3,000,000 to add a lane that increases a highway's capacity. Straight-line depreciation on the roads would have been \$1,500,000. What amount should Grizzly report as capital assets, net, in its December 31, Year 2, government-wide statement of net position?
+The county properly uses the modified approach for its roads, whose carrying amount was \$50,000,000 at January 1, Year 2. In Year 2, it spent \$2,000,000 to resurface roads and \$3,000,000 to add a lane that increases a highway's capacity. Straight-line depreciation on the roads would have been \$1,500,000. What amount should Grizzly report as capital assets, net, in its December 31, Year 2, government-wide statement of net position?
 
 - \$67,000,000
   > This expenses the new lane. Additions that increase capacity or efficiency are capitalized, even under the modified approach.
@@ -747,7 +747,7 @@ Net capital assets are cost less accumulated depreciation across every class. La
 
 <MultipleChoice id="MCQ-BAR-01123">
 
-In Year 2, a storm damaged Polar County's public works garage. The decline in its service utility is significant and unexpected. The garage cost \$6,000,000 and had accumulated depreciation of \$2,000,000 before the storm. Restoring it would cost \$1,000,000 today, and replacing it would cost \$8,000,000. The county's insurer disputed the claim throughout Year 2, then agreed to it and paid \$300,000 in Year 3. What amounts should Polar report as the impairment loss in its Year 2 government-wide statements and as the insurance recovery in its Year 3 government-wide statements, respectively?
+In Year 2, a storm caused a significant, unexpected decline in the service utility of Polar County's garage, which cost \$6,000,000 and had accumulated depreciation of \$2,000,000. Restoring the garage would cost \$1,000,000, and replacing it \$8,000,000. The insurer disputed the claim throughout Year 2, then agreed to it and paid \$300,000 in Year 3. What amounts should Polar report as the impairment loss in its Year 2 government-wide statements and as the insurance recovery in its Year 3 government-wide statements, respectively?
 
 - \$200,000; \$0
   > This nets the recovery against the Year 2 loss. A recovery is netted only when it is recognized in the same year as the loss, and this one was not realized or realizable until Year 3.

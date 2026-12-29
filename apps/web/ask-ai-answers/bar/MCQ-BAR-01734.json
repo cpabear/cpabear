@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01734",
-  "hash": "17117a102583",
+  "hash": "00ea9a06d6e0",
   "answers": [
     {
       "id": "MCQ-BAR-01734.mcq-explain-choices.v3",
@@ -9,7 +9,7 @@
       "followups": [
         "How would the roads and public safety lines change?",
         "What if the August amendment applied to the next year?",
-        "How is the final-to-actual variance computed here?"
+        "How is the final-to-actual variance computed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01734.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how GASB defines the two budget columns, because the definitions decide where each change goes.\n\nIn plain English, the original budget is the budget as it stood once complete at the start of the year, and the final budget is that year's budget after every legally authorized change, no matter when the change was approved.\n\nThe rule:\n\n- The **original budget** is the first complete appropriated budget. It includes legally authorized changes made before the fiscal year begins, such as supplemental appropriations, and appropriations that a law carries over automatically from prior years.\n- The **final budget** is the original budget adjusted for all legally authorized changes applicable to the fiscal year, whenever they are signed into law or otherwise authorized. That includes an amendment approved after year-end for the year just ended.\n- The original-to-final variance column shows the difference between them.\n\nApplied to Grizzly County: the original budget is the $12,000,000 adopted in May plus the $300,000 approved in June, before July 1: $12,300,000. During the year, the commission added $500,000 and cut $200,000. Moving $150,000 from roads to public safety shifts money between functions without changing the total. The $80,000 approved in August applies to the year just ended, so it belongs in the final budget. Final appropriations are $12,680,000, and the original-to-final variance is a $380,000 increase.\n\nThe chapter works a similar case in [Original and Final Budget Amounts](/textbook/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts).",
+      "text": "The question tests how GASB defines the two budget columns, because the definitions decide where each change goes.\n\nIn plain English, the original budget is the budget as it stood once complete at the start of the year, and the final budget is that year's budget after every legally authorized change, no matter when the change was approved.\n\nThe rule:\n\n- The **original budget** is the first complete appropriated budget. It includes legally authorized changes made before the fiscal year begins, such as supplemental appropriations, and appropriations that a law carries over automatically from prior years.\n- The **final budget** is the original budget adjusted for all legally authorized changes applicable to the fiscal year, whenever they are signed into law or otherwise authorized. That includes an amendment approved after year-end for the year just ended.\n- The original-to-final variance column shows the difference between them.\n\nApplied to Grizzly County: the original budget is the $12,000,000 adopted in May plus the $300,000 approved in June, before July 1: $12,300,000. During the year, the county added $500,000 and cut $200,000. Moving $150,000 from roads to public safety shifts money between functions without changing the total. The $80,000 approved in August applies to the year just ended, so it belongs in the final budget. Final appropriations are $12,680,000, and the original-to-final variance is a $380,000 increase.\n\nThe chapter works a similar case in [Original and Final Budget Amounts](/textbook/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts).",
       "followups": [
         "Are automatic carryovers for encumbrances in the original budget?",
         "Where are significant original-to-final variances explained?",
@@ -31,7 +31,7 @@
       "preset": "mcq-steps",
       "text": "1. **Find the original budget.** Start with the adopted budget and add changes authorized before July 1, Year 1: $12,000,000 + $300,000 = $12,300,000.\n2. **List the changes applicable to the year.** During the year: +$500,000 for snow removal and -$200,000 for parks. After year-end, for the year just ended: +$80,000.\n3. **Net out moves between functions.** The $150,000 moved from roads to public safety is +$150,000 and -$150,000, so it changes the total by $0.\n4. **Compute the final budget.** $12,300,000 + $500,000 - $200,000 + $0 + $80,000 = $12,680,000.\n5. **Compute the variance.** $12,680,000 - $12,300,000 = $380,000 increase.\n\nThe original-to-final variance is a $380,000 increase. On the exam, sort each change by when it was authorized and whether it changes the total, and set aside actual spending, which belongs to the other variance column.",
       "followups": [
-        "What final-to-actual variance would Grizzly County report?",
+        "Which variance column shows whether the county overspent?",
         "What would the public safety line's variance be?",
         "What if the June supplemental had come in July?"
       ],

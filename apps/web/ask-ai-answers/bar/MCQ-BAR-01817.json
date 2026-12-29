@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01817",
-  "hash": "acfd73fb8ac9",
+  "hash": "2cb7f30b2bcb",
   "answers": [
     {
       "id": "MCQ-BAR-01817.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-01817.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Find what the retiree pays.** Half of the blended premium: $8,400 × 50% = $4,200.\n2. **Start from the retiree's age-adjusted claims cost.** The actuary's estimate for a 60-year-old retiree is $13,200 a year.\n3. **Subtract the retiree's premium.** $13,200 - $4,200 = $9,000.\n4. **Check by subsidy.** Explicit: the $4,200 of premium the county pays. Implicit: $13,200 - $8,400 = $4,800, carried by the premiums for active employees. Total: $4,200 + $4,800 = $9,000.\n5. **Ignore the active employees' claims cost.** The $7,500 does not enter the retiree's projected benefit payment.\n\nThe answer is $9,000. On the exam, compute both subsidies separately to make sure neither is missed.",
+      "text": "1. **Find what the retiree pays.** Half of the blended premium: $8,400 × 50% = $4,200.\n2. **Start from the retiree's age-adjusted claims cost.** The expected claims cost for a 60-year-old retiree is $13,200 a year.\n3. **Subtract the retiree's premium.** $13,200 - $4,200 = $9,000.\n4. **Check by subsidy.** Explicit: the $4,200 of premium the county pays. Implicit: $13,200 - $8,400 = $4,800, carried by the premiums for active employees. Total: $4,200 + $4,800 = $9,000.\n5. **Ignore the active employees' claims cost.** The $7,500 does not enter the retiree's projected benefit payment.\n\nThe answer is $9,000. On the exam, compute both subsidies separately to make sure neither is missed.",
       "followups": [
         "What would the amount be if the county paid nothing?",
         "Why isn't the active employees' claims cost used?",

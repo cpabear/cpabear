@@ -276,7 +276,7 @@ A common way to set a project's rate is the **pure-play method**. Find companies
 
 <MultipleChoice id="MCQ-BAR-00277">
 
-Moon Bear Outdoors has a beta of 1.2, a capital structure of 25% debt and 75% equity, and an after-tax cost of debt of 6%. The risk-free rate is 4%, and the expected market return is 10%, which gives Moon Bear a weighted average cost of capital of 9.9%. It is considering a project in a new line of business that is expected to return 11.5%. Companies that operate only in that line have betas of 1.8 and capital structures like Moon Bear's. What discount rate should Moon Bear use for the project?
+Moon Bear Outdoors, financed 25% with debt and 75% with equity, has a beta of 1.2, an after-tax cost of debt of 6%, and a weighted average cost of capital of 9.9%. The risk-free rate is 4%, and the expected market return is 10%. It expects an 11.5% return on a project in a new line of business, in which companies have betas of 1.8 and similar capital structures. What discount rate should Moon Bear use for the project?
 
 - 9.9%
   > This is Moon Bear's own WACC, which reflects the risk of its existing business. The new line is riskier, as its betas of 1.8 show, so it needs a higher rate.
@@ -494,7 +494,7 @@ Check each covenant and take the lower limit. Debt-to-equity: equity stays at \$
 
 <MultipleChoice id="MCQ-BAR-00283">
 
-At December 31, Year 1, Kodiak Partners was in violation of the debt-to-equity covenant in its \$3,000,000 long-term loan, which made the loan callable by the lender. Kodiak has made every interest payment on time, and no principal is due until Year 5. Before Kodiak issued its Year 1 financial statements, the lender waived its right to demand repayment for 18 months from December 31, Year 1. How should Kodiak classify the loan in its December 31, Year 1, balance sheet?
+At December 31, Year 1, a covenant violation made Kodiak Partners' \$3,000,000 loan, due in Year 5, callable, although every payment had been on time. Before the financial statements were issued, the lender waived its right to demand repayment for 18 months from the balance sheet date. How should Kodiak classify the loan in its December 31, Year 1, balance sheet?
 
 - As current, because the covenant was breached at the balance sheet date
   > A violation at the balance sheet date normally makes callable debt current, but there is an exception: a waiver, obtained before the statements are issued, that lasts more than one year.
@@ -715,7 +715,7 @@ CAPM gives the cost of equity as the risk-free rate plus beta times the market r
 
 <MultipleChoice id="MCQ-BAR-00291">
 
-Grizzly Industries is financed 20% with debt and 80% with common equity, at market values. Its bonds yield 6% before tax, its cost of equity is 11%, and its income tax rate is 25%. Grizzly is considering a recapitalization to 50% debt and 50% equity. Its bankers estimate that the added risk would raise the pretax cost of debt to 8% and the cost of equity to 14%. What would Grizzly's weighted average cost of capital be after the recapitalization?
+Grizzly Industries is financed 20% with debt and 80% with common equity. Its bonds yield 6% before tax, its cost of equity is 11%, and its income tax rate is 25%. A recapitalization to 50% debt and 50% equity would raise the pretax cost of debt to 8% and the cost of equity to 14%. What would Grizzly's weighted average cost of capital be after the recapitalization?
 
 - 8.25%
   > This takes the cost of equity after tax as well, 14% × 75% = 10.5%. Dividends are not deductible, so only the cost of debt gets the tax adjustment.
@@ -766,7 +766,7 @@ With \$0.60 of debt for each \$1.00 of equity, total assets are \$1.60 per dolla
 
 <MultipleChoice id="MCQ-BAR-00294">
 
-Polar Inc.'s new loan agreement includes the four provisions below. Which of them is a financial covenant?
+Which of the following provisions of Polar Inc.'s new loan agreement is a financial covenant?
 
 - [o] Keep times interest earned at 3.0 or higher every quarter
   > A financial covenant sets a ratio threshold the borrower must maintain, here a minimum interest coverage.
@@ -783,7 +783,7 @@ Covenants come in three kinds. Affirmative covenants require actions, such as ma
 
 <MultipleChoice id="MCQ-BAR-00295">
 
-At December 31, Year 1, Moon Bear Outdoors had current assets of \$3,000,000, including inventory of \$600,000, and current liabilities of \$1,000,000. The current liabilities include the \$400,000 current portion of a \$2,400,000 term loan; the other \$2,000,000 is scheduled for repayment after Year 2. At year-end, Moon Bear was in violation of the loan's debt-to-equity covenant, which made the whole loan callable. Before Moon Bear issued its financial statements, the lender waived its right to demand repayment for nine months from December 31, Year 1. What current ratio should Moon Bear report at December 31, Year 1?
+At December 31, Year 1, Moon Bear Outdoors had current assets of \$3,000,000, including \$600,000 of inventory, and current liabilities of \$1,000,000, including \$400,000 of a \$2,400,000 term loan. The other \$2,000,000 is due after Year 2, but a covenant violation at year-end made the whole loan callable. Before the statements were issued, the lender waived its right to demand repayment for nine months from year-end. What current ratio should Moon Bear report at December 31, Year 1?
 
 - 0.80
   > This leaves inventory out of current assets, which gives the quick ratio. The current ratio includes inventory.

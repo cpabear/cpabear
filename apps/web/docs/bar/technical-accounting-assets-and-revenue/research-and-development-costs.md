@@ -30,7 +30,7 @@ Activities unique to the extractive industries (such as oil and gas exploration)
 
 <MultipleChoice id="MCQ-BAR-00573">
 
-Panda Industries incurs each of the following costs in Year 1. Which one should Panda capitalize rather than charge to research and development expense as incurred?
+Which of the following Year 1 costs should Panda Industries capitalize rather than charge to research and development expense as incurred?
 
 - Building and testing a preproduction prototype of a new kitchen appliance
   > A preproduction prototype comes before commercial production, so designing, building, and testing it is R&D, expensed as incurred.
@@ -152,7 +152,7 @@ Bear's balance sheet shows \$180,000 of prepaid research and development at Dece
 
 <MultipleChoice id="MCQ-BAR-00576">
 
-On September 1, Year 1, Kodiak Corp. paid a contract research organization a nonrefundable \$450,000 advance to run laboratory tests for one of Kodiak's own research projects over the next 18 months. The organization had performed \$150,000 of the tests by December 31, Year 1, and expects to finish the rest by February 28, Year 3. Kodiak also paid \$500,000 of salaries to its own research staff in Year 1. What amount should Kodiak report as prepaid research and development in its December 31, Year 1, balance sheet?
+On September 1, Year 1, Kodiak Corp. paid a contract research organization a nonrefundable \$450,000 advance for tests on Kodiak's own research project over the next 18 months. By December 31, Year 1, the organization had performed \$150,000 of the tests, and it expects to finish the rest. Kodiak also paid \$500,000 of salaries to its own research staff in Year 1. What amount should Kodiak report as prepaid research and development in its December 31, Year 1, balance sheet?
 
 - \$0
   > This expenses the advance when it is paid. A nonrefundable advance for services to be rendered in future R&D activities is capitalized and expensed as the services are performed.
@@ -169,7 +169,7 @@ Under ASC 730-20, a nonrefundable advance payment for goods or services to be us
 
 <MultipleChoice id="MCQ-BAR-00577">
 
-In Year 1, Polar Inc. paid a contract research organization a nonrefundable \$400,000 advance for clinical trial services on one of its drug projects. The organization performed \$120,000 of the services in Year 1 and \$100,000 more in Year 2 before Polar halted the project on June 30, Year 2. Polar does not expect the remaining services to be performed and cannot recover any of the advance. What amount of expense related to the advance should Polar recognize for Year 2?
+In Year 1, Polar Inc. paid a contract research organization a nonrefundable \$400,000 advance for clinical trial services. The organization performed \$120,000 of the services in Year 1 and \$100,000 more before Polar halted the project on June 30, Year 2. Polar does not expect the remaining services to be performed and cannot recover any of the advance. What amount of expense related to the advance should Polar recognize for Year 2?
 
 - \$100,000
   > This expenses only the services performed in Year 2 and keeps the rest of the advance as an asset. When services are no longer expected to be rendered, the remaining capitalized advance is charged to expense.
@@ -425,7 +425,7 @@ Cr. Obligation Under R&D Funding Arrangement[l] 500,000
 
 <MultipleChoice id="MCQ-BAR-00583">
 
-Kodiak Corp. had essentially completed the development of a new filtration process when, on July 1, Year 1, it entered into an arrangement under which unrelated investors provided \$800,000. The written agreement requires Kodiak to repay the investors only if the process is commercially successful, and no evidence rebuts the presumption that Kodiak will repay. During Year 1, Kodiak spent \$100,000 finishing the process and \$400,000 on its other research projects. What amounts should Kodiak report as research and development expense for Year 1 and as a liability for the funding at December 31, Year 1, respectively?
+On July 1, Year 1, with a new process essentially complete, Kodiak Corp. received \$800,000 from unrelated investors under a written agreement to repay them only if the process is commercially successful. No evidence rebuts the presumption that Kodiak will repay. In Year 1, Kodiak spent \$100,000 finishing the process and \$400,000 on other research projects. What amounts should Kodiak report as research and development expense for Year 1 and as a liability at December 31, Year 1, respectively?
 
 - \$400,000; \$0
   > This follows the written terms and treats the arrangement as R&D performed for others. Because Kodiak had essentially completed the project before entering into it, Kodiak is presumed to have an obligation to repay.
@@ -462,7 +462,7 @@ IPR&D acquired in a **business combination** is capitalized even if it has no al
 
 <MultipleChoice id="MCQ-BAR-00584">
 
-On January 1, Year 1, Grizzly Inc. acquired Kodiak Biotech in a business combination and recognized \$600,000 for Kodiak's in-process research and development project. The project was completed on January 1, Year 2, and the resulting technology has a 5-year useful life. Also on January 1, Year 1, in an asset acquisition, Grizzly paid \$200,000 for an unfinished research compound that it can use in several of its other research programs; it estimates the compound's useful life at 4 years. Grizzly uses the straight-line method with no residual values, and neither asset is impaired. What total carrying amount should Grizzly report for these two assets in its December 31, Year 2, balance sheet?
+On January 1, Year 1, Grizzly Inc. acquired Kodiak Biotech in a business combination, recognizing \$600,000 for its in-process research and development project. In an asset acquisition that day, it paid \$200,000 for an unfinished compound with a 4-year useful life that several of its other research programs can use. The project was completed on January 1, Year 2, with a 5-year useful life. Neither asset is impaired or has a residual value, and Grizzly uses the straight-line method. What total carrying amount should Grizzly report for the two assets at December 31, Year 2?
 
 - \$460,000
   > This amortizes Kodiak's project from the acquisition date. While the project was in process, it was an indefinite-lived intangible and was not amortized; amortization began when it was completed.
@@ -521,7 +521,7 @@ Cr. Cash[a] 1,200,000
 
 <MultipleChoice id="MCQ-BAR-00585">
 
-During Year 1, Bear Co. acquired all of Kodiak Biotech in a business combination. The acquisition-date fair value of Kodiak's in-process research and development project, which has no alternative future use, was \$900,000. In a separate transaction that was not a business combination, Bear paid an unrelated company \$400,000 for the rights to an unfinished drug compound that also has no alternative future use. On January 1, Year 1, Bear bought laboratory equipment for \$250,000 that it will use on this and future research projects; the equipment has a 5-year life and no residual value. What amount should Bear report as research and development expense for Year 1 from these transactions?
+In Year 1, Bear Co. acquired Kodiak Biotech in a business combination, including an in-process research and development project with a fair value of \$900,000. In an asset acquisition, it paid \$400,000 for an unfinished drug compound. Neither has an alternative future use. On January 1, Year 1, Bear paid \$250,000 for laboratory equipment, with a 5-year life and no residual value, to use on this and future research projects. What amount should Bear report as research and development expense for Year 1?
 
 - \$50,000
   > This capitalizes the \$400,000 compound as if it had been acquired in a business combination. In-process R&D bought in an asset acquisition with no alternative future use is expensed at once.
@@ -554,7 +554,7 @@ Cr. In-Process R&D[a] 300,000
 
 <MultipleChoice id="MCQ-BAR-00586">
 
-In Year 1, Grizzly Inc. acquired a medical device company in a business combination and recognized \$1,000,000 for an in-process research and development project. During Year 2, Grizzly spent \$250,000 to continue the project. At December 31, Year 2, after a competitor launched a similar device, Grizzly estimated the project's fair value at \$600,000 and its undiscounted expected future cash flows at \$1,400,000. Grizzly will continue the project. What impairment loss should Grizzly recognize on the project for Year 2?
+Grizzly Inc. recognized \$1,000,000 for an in-process research and development project acquired in a Year 1 business combination, and in Year 2 it spent \$250,000 to continue the project. At December 31, Year 2, the project's fair value is \$600,000 and its undiscounted expected future cash flows are \$1,400,000, and Grizzly will continue it. What impairment loss should Grizzly recognize on the project for Year 2?
 
 - \$0
   > This applies the recoverability step of the ASC 360 model for finite-lived assets. In-process R&D is indefinite-lived, so its fair value is compared directly with its carrying amount.
@@ -571,7 +571,7 @@ In-process R&D acquired in a business combination is an indefinite-lived intangi
 
 <MultipleChoice id="MCQ-BAR-00587">
 
-On January 1, Year 1, Panda Industries acquired a biotech company in a business combination and recognized \$750,000 for an in-process research and development project with no alternative future use. During Year 1, Panda spent \$200,000 to complete the project, and on December 31, Year 1, the project was completed. The resulting technology has a 5-year useful life with no residual value. What amount should Panda report as the carrying amount of the technology in its December 31, Year 1, balance sheet?
+On January 1, Year 1, Panda Industries recognized \$750,000 in a business combination for an in-process research and development project with no alternative future use. During Year 1, it spent \$200,000 to complete the project, which was finished on December 31. The resulting technology has a 5-year useful life with no residual value. What amount should Panda report as the carrying amount of the technology in its December 31, Year 1, balance sheet?
 
 - \$0
   > This applies the asset acquisition rule and expenses the project because it has no alternative future use. In-process R&D acquired in a business combination is capitalized whether or not it has an alternative future use.
@@ -719,7 +719,7 @@ ASC 730 excludes activities unique to the extractive industries, so the explorat
 
 <MultipleChoice id="MCQ-BAR-00592">
 
-Panda Industries' engineering department paid salaries of \$800,000 in Year 2. Its engineers spent 50% of their time designing and testing preproduction prototypes of a new product line, 30% on engineering follow-through in an early phase of commercial production of an existing product, and 20% on routine quality control testing of products in commercial production. Depreciation on the department's building was \$100,000, which Panda reasonably allocates on the basis of the engineers' time. Materials consumed in building the prototypes cost \$60,000. What amount should Panda report as research and development expense for Year 2?
+In Year 2, Panda Industries paid its engineers salaries of \$800,000. They spent 50% of their time designing and testing preproduction prototypes, 30% on engineering follow-through in an early phase of commercial production, and 20% on routine quality control testing during commercial production. Depreciation of \$100,000 on their building is allocated by their time, and materials consumed in the prototypes cost \$60,000. What amount should Panda report as research and development expense for Year 2?
 
 - \$460,000
   > This leaves out the building depreciation. R&D includes a reasonable allocation of indirect costs clearly related to it, here 50% of the \$100,000.
@@ -761,7 +761,7 @@ Who owns the results decides the treatment. Research that others perform for Bea
 
 <MultipleChoice id="MCQ-BAR-00594">
 
-On January 1, Year 1, Kodiak Corp. acquired a drug developer in a business combination and recognized two in-process research and development projects: Project North at \$900,000 and Project South at \$400,000. During Year 2, Kodiak spent \$150,000 to complete Project North, which was completed on July 1, Year 2; the resulting technology has a 5-year useful life with no residual value. Kodiak abandoned Project South in Year 2. What total carrying amount should Kodiak report for the two projects in its December 31, Year 2, balance sheet?
+On January 1, Year 1, Kodiak Corp. recognized two in-process research and development projects in a business combination: Project North at \$900,000 and Project South at \$400,000. In Year 2, it abandoned Project South and spent \$150,000 to complete Project North. The North technology, completed on July 1, Year 2, has a 5-year useful life with no residual value. What total carrying amount should Kodiak report for the two projects in its December 31, Year 2, balance sheet?
 
 - [o] \$810,000
   > Project North less six months of amortization (\$900,000 ÷ 5 × 6/12 = \$90,000); Project South was written off when it was abandoned.

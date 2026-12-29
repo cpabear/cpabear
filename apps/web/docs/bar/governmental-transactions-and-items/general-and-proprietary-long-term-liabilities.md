@@ -302,7 +302,7 @@ Cr. Other Financing Sources (Premium on Bonds)[ofs] 100,000
 
 <MultipleChoice id="MCQ-BAR-01132">
 
-Bear City's fiscal year ends December 31. On April 1, Year 1, it issues \$4,000,000 of 6%, 10-year general obligation bonds at 97 to build a library. Interest is paid from the debt service fund each April 1 and October 1, and the city has not provided resources to the debt service fund in Year 1 for the April 1, Year 2, payment. The city amortizes the discount on a straight-line basis, which does not differ materially from the effective interest method. What amounts should Bear City report as interest expense in its Year 1 government-wide statement of activities and as interest expenditures of its debt service fund for Year 1, respectively?
+On April 1, Year 1, Bear City issues \$4,000,000 of 6%, 10-year general obligation bonds at 97 and amortizes the discount straight-line. Interest is due each April 1 and October 1, and the debt service fund received no resources in Year 1 for the April 1, Year 2, payment. What amounts should Bear City report as interest expense in its government-wide statement of activities and as interest expenditures of the debt service fund, respectively, for the year ended December 31, Year 1?
 
 - \$171,000; \$120,000
   > This subtracts the discount amortization, as for a premium. A discount is additional interest cost, so its amortization increases interest expense.
@@ -381,7 +381,7 @@ Cr. Cash[a] 1,000,000
 
 <MultipleChoice id="MCQ-BAR-01134">
 
-On July 1, Year 1, Bear City issued \$6,000,000 of 5%, 10-year general obligation serial bonds at 102. Interest is paid each January 1 and July 1, and principal is repaid in installments of \$600,000 each July 1, beginning July 1, Year 2. The \$120,000 premium is amortized straight-line over the 20 interest periods, which does not differ materially from the effective interest method. The city's fiscal year ends December 31. What amount should Bear report as interest expense on the bonds in its Year 2 government-wide statement of activities?
+On July 1, Year 1, Bear City issued \$6,000,000 of 5%, 10-year serial bonds at 102. Interest is paid each January 1 and July 1, and principal of \$600,000 each July 1, beginning in Year 2. The \$120,000 premium is amortized straight-line over the 20 interest periods. What amount should Bear City report as interest expense on the bonds in its government-wide statement of activities for the year ended December 31, Year 2?
 
 - [o] \$273,000
   > January to June: \$150,000 - \$6,000 = \$144,000. July to December, on the \$5,400,000 still outstanding: \$135,000 - \$6,000 = \$129,000.
@@ -576,7 +576,7 @@ A cost-sharing employer reports its proportionate share of the plan's collective
 
 <MultipleChoice id="MCQ-BAR-01139">
 
-Kodiak County's single-employer pension plan is administered through a qualifying trust. The plan's assets are projected to be enough to pay benefits to current members through Year 40, after which they are projected to run out. The plan's long-term expected rate of return is 7%, the 20-year, tax-exempt AA municipal bond rate is 4%, and the county can borrow at 4.5%. Which discount rate should Kodiak use to measure its total pension liability?
+Kodiak County's pension plan has a qualifying trust whose assets are projected to cover current members' benefits only through Year 40. The plan's long-term expected rate of return is 7%, the 20-year, tax-exempt AA municipal bond rate is 4%, and the county can borrow at 4.5%. Which of the following discount rates should Kodiak use to measure its total pension liability?
 
 - [o] A blend of 7% through Year 40 and 4% after that
   > The single discount rate uses the expected rate of return for as long as plan assets are projected to cover benefit payments, and the municipal bond rate for later periods.
@@ -703,7 +703,7 @@ The total pension liability is \$80,000,000 + \$2,500,000 + \$5,600,000 - \$1,00
 
 <MultipleChoice id="MCQ-BAR-01142">
 
-Kodiak County's single-employer pension plan is administered through a qualifying trust, and its measurement date is its fiscal year-end, December 31. Kodiak had no pension deferrals before Year 2. During Year 2:
+Kodiak County's single-employer pension plan has a qualifying trust and is measured at December 31, the county's fiscal year-end. Kodiak had no pension deferrals before Year 2. During Year 2:
 
 | Item | Amount |
 |---|--:|
@@ -711,7 +711,7 @@ Kodiak County's single-employer pension plan is administered through a qualifyin
 | Change of assumptions that decreased the total pension liability | 800,000 |
 | Shortfall of actual earnings on plan investments below projected earnings | 1,000,000 |
 
-The average expected remaining service life is four years for all employees in the plan, active and inactive, and eight years for active employees alone. What amount should Kodiak report as deferred outflows of resources related to pensions in its December 31, Year 2, government-wide statement of net position?
+The average expected remaining service life is four years for all employees in the plan, active and inactive, and eight years for active employees alone. What amount should Kodiak report as pension-related deferred outflows of resources in its December 31, Year 2, government-wide statement of net position?
 
 - [o] \$1,700,000
   > The unrecognized three-fourths of the experience loss (\$900,000) and four-fifths of the earnings shortfall (\$800,000).
@@ -752,7 +752,7 @@ In both cases, changes of benefit terms go straight into OPEB expense, while exp
 
 <MultipleChoice id="MCQ-BAR-01143">
 
-Polar County's fiscal year ends June 30. Its retiree health plan is administered through a trust: contributions are irrevocable, the assets are dedicated to paying the plan's benefits, and the assets are legally protected from the creditors of the county, the plan administrator, and the plan members. The county measures its OPEB liability as of June 30, Year 1, the end of its prior fiscal year. At that date, the total OPEB liability was \$12,000,000 and the plan's fiduciary net position was \$4,500,000. During fiscal Year 2, the county contributed \$300,000 to the trust. Separately, the county board has set aside \$1,000,000 in a general fund reserve for future retiree health costs. What amount should Polar report as its OPEB liability in its June 30, Year 2, government-wide statement of net position?
+Polar County's retiree health plan has a trust with irrevocable contributions and assets that are dedicated to the benefits and protected from creditors. At the June 30, Year 1, measurement date, the total OPEB liability was \$12,000,000 and the plan's fiduciary net position \$4,500,000. The county has since contributed \$300,000 to the trust, and its general fund holds a \$1,000,000 reserve for retiree health costs. What amount should Polar report as its OPEB liability in its June 30, Year 2, government-wide statement of net position?
 
 - \$6,500,000
   > This also subtracts the general fund reserve. Money the county holds outside the qualifying trust is not plan assets, so it does not reduce the liability.
@@ -769,7 +769,7 @@ For a plan administered through a qualifying trust, the employer reports a net O
 
 <MultipleChoice id="MCQ-BAR-01144">
 
-Bear City pays retiree health benefits through a trust whose assets are dedicated to the plan's benefits and protected from the city's creditors, but the city may withdraw its contributions from the trust at any time. At the measurement date, the trust holds \$2,000,000. Measured with the 20-year municipal bond rate, the total OPEB liability is \$9,000,000; measured with a blended rate that uses the trust's expected rate of return, it would be \$7,500,000. What amount should Bear report as its OPEB liability in its government-wide statement of net position?
+The trust for Bear City's retiree health plan holds \$2,000,000 that is dedicated to the benefits and protected from creditors, but the city may withdraw its contributions at any time. The total OPEB liability is \$9,000,000 at the 20-year municipal bond rate and \$7,500,000 at a blended rate that uses the trust's expected rate of return. What amount should Bear City report as its OPEB liability in its government-wide statement of net position?
 
 - \$5,500,000
   > This treats the plan as administered through a qualifying trust. Because the city can withdraw its contributions, they are not irrevocable, and the trust fails the first criterion.
@@ -845,7 +845,7 @@ For example, Kodiak County is self-insured for health care and charges every par
 
 <MultipleChoice id="MCQ-BAR-01146">
 
-Grizzly County is self-insured for health care. Retirees under age 65 may remain in the county's plan by paying the same blended premium charged for active employees, and the county pays nothing toward retirees' premiums. The county's actuary estimates that the age-adjusted claims costs of these retirees exceed the blended premium they pay. The plan is not administered through a trust. How should Grizzly account for the retirees' coverage in its government-wide financial statements?
+Grizzly County lets retirees under age 65 stay in its self-insured health plan by paying the same blended premium charged for active employees. The county's actuary estimates that their age-adjusted claims costs exceed the premium. The plan has no trust. How should Grizzly account for the retirees' coverage in its government-wide financial statements?
 
 - Report no liability, because retirees pay the full premium
   > The blended premium is less than retirees' expected claims costs, so the premiums for active employees, which the county pays, subsidize them. That implicit subsidy is an OPEB.
@@ -912,7 +912,7 @@ Unused leave is generally measured at each employee's **pay rate as of the state
 
 <MultipleChoice id="MCQ-BAR-01148">
 
-At December 31, Year 2, Grizzly County employees have unused vacation and sick leave, both of which carry forward. Based on its history, the county expects 15,000 hours of vacation and 5,000 hours of sick leave to be used as time off (sick leave is not paid at termination). Employees also used 500 hours of vacation in the last week of December, which will be paid at \$32 per hour with the first January payroll. Most of the unused leave was earned when the average pay rate was \$30 per hour. The rate at December 31, Year 2, is \$32, and a raise to \$33.60 takes effect January 1, Year 3. Ignore salary-related payments. What amount should Grizzly report as its compensated absences liability in its December 31, Year 2, government-wide statement of net position?
+At December 31, Year 2, Grizzly County expects its employees to use 15,000 hours of accumulated vacation and 5,000 hours of accumulated sick leave, which is not paid at termination. Most was earned at \$30 an hour. The pay rate is now \$32 and rises to \$33.60 on January 1, Year 3. In January, the county will also pay \$32 an hour for 500 hours of vacation used in December. Ignore salary-related payments. What amount should Grizzly report as its compensated absences liability in its December 31, Year 2, government-wide statement of net position?
 
 - \$496,000
   > This leaves out the sick leave, as the old GASB 16 rules did for sick leave not paid at termination. Under GASB 101, sick leave expected to be used as time off is a liability too.
@@ -968,7 +968,7 @@ The whole \$1,937,700 is reported in the government-wide statements. If \$120,00
 
 <MultipleChoice id="MCQ-BAR-01150">
 
-At December 31, Year 2, Kodiak County employees have unused vacation and sick leave, both of which carry forward to future years. Based on its leave policies and history, the county expects the unused leave to be used or settled as follows:
+At December 31, Year 2, Kodiak County expects its employees' unused vacation and sick leave, both of which carry forward, to be used or settled as follows:
 
 | Expected use or settlement | Hours |
 |---|--:|
@@ -976,7 +976,7 @@ At December 31, Year 2, Kodiak County employees have unused vacation and sick le
 | Sick leave used as time off (sick leave is not paid at termination) | 12,000 |
 | Sick leave converted into service credit in the county's defined benefit pension plan at retirement | 4,000 |
 
-The average pay rate at December 31, Year 2, is \$30 per hour, and the employer's share of Social Security and Medicare taxes is 7.65%. What amount should Kodiak report as its compensated absences liability in its December 31, Year 2, government-wide statement of net position?
+The average pay rate is \$30 per hour, and the employer's share of Social Security and Medicare taxes is 7.65%. What amount should Kodiak report as its compensated absences liability in its December 31, Year 2, government-wide statement of net position?
 
 - \$581,310
   > This leaves out the sick leave, as the old GASB 16 rules did for sick leave not paid at termination. Under GASB 101, sick leave that is more likely than not to be used as time off is a liability too.
@@ -1076,7 +1076,7 @@ The collective net pension liability is the total pension liability less the pla
 
 <MultipleChoice id="MCQ-BAR-01154">
 
-Grizzly County provides supplemental pensions to its senior managers through a single-employer defined benefit plan that is not administered through a trust meeting the GASB criteria. The county keeps \$1,500,000 in a reserve to pay the benefits. At the measurement date, the total pension liability is \$6,000,000 measured with the 20-year, tax-exempt AA municipal bond rate of 4%; measured with the 7% long-term expected return on the reserve's investments, it would be \$5,000,000. The county attributes 80% of the liability to governmental activities and 20% to its water utility, an enterprise fund. What amount should Grizzly report as the pension liability of governmental activities in its government-wide statement of net position?
+Grizzly County's pension plan for senior managers has no trust that meets the GASB criteria, but the county keeps \$1,500,000 in a reserve to pay the benefits. The total pension liability is \$6,000,000 at the 20-year, tax-exempt AA municipal bond rate of 4% and \$5,000,000 at the reserve's 7% expected return. The county attributes 80% of the liability to governmental activities and 20% to its water utility, an enterprise fund. What amount should Grizzly report as the pension liability of governmental activities in its government-wide statement of net position?
 
 - \$3,600,000
   > This subtracts the reserve. Money set aside outside a qualifying trust is not plan assets, so it does not reduce the liability.
@@ -1093,7 +1093,7 @@ A pension plan not administered through a qualifying trust falls under GASB 73: 
 
 <MultipleChoice id="MCQ-BAR-01155">
 
-Bear City sponsors a single-employer defined benefit pension plan and a retiree health plan, both administered through qualifying trusts. Which actuarial cost method must the city's actuary use to attribute the present value of projected benefit payments to periods of employee service in measuring the total pension liability and the total OPEB liability?
+Bear City sponsors a single-employer defined benefit pension plan and a retiree health plan, both administered through qualifying trusts. Which of the following actuarial cost methods must the city's actuary use to attribute the present value of projected benefit payments to periods of employee service in measuring the total pension liability and the total OPEB liability?
 
 - [o] Entry age, with service cost level as a percentage of pay
   > GASB 68 and GASB 75 both require the entry age actuarial cost method, with service cost attributed as a level percentage of each employee's projected pay.
@@ -1110,7 +1110,7 @@ GASB 68 for pensions and GASB 75 for OPEB use the same measurement framework. Bo
 
 <MultipleChoice id="MCQ-BAR-01156">
 
-Polar County's general fund pays the county's contributions to a single-employer defined benefit pension plan administered through a qualifying trust, and all of the plan's members work in governmental activities. The measurement date is the county's fiscal year-end, December 31. For Year 2, the required employer contributions were \$2,000,000: the county paid \$1,800,000 during the year, and the remaining \$200,000 was due on December 31, Year 2, and paid in January, Year 3. No contributions were unpaid at the start of the year. The actuary reports:
+Polar County's general fund pays the contributions to its single-employer pension plan, which has a qualifying trust and covers only employees in governmental activities. In Year 2, the county paid \$1,800,000 of contributions. Another \$200,000, due on December 31, Year 2, was paid in January, Year 3. No contributions were unpaid at the start of the year. The actuary reports the following for Year 2, measured at December 31:
 
 | Item | Amount |
 |---|--:|
@@ -1121,7 +1121,7 @@ Polar County's general fund pays the county's contributions to a single-employer
 | Plan administrative expense | 50,000 |
 | Difference between expected and actual experience that increased the total pension liability, recognized over four years | 1,600,000 |
 
-What amounts should Polar report as pension expenditures in the general fund and as pension expense in the government-wide statement of activities for Year 2, respectively?
+What amounts should Polar report for Year 2 as pension expenditures in the general fund and as pension expense in the government-wide statement of activities, respectively?
 
 - \$1,800,000; \$1,950,000
   > This records only the contributions paid in cash. The \$200,000 due at year-end has matured, so it is a fund liability and an expenditure of Year 2.

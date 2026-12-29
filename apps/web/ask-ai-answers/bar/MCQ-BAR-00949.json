@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00949",
-  "hash": "84dbf7489aec",
+  "hash": "bd345e21ed7e",
   "answers": [
     {
       "id": "MCQ-BAR-00949.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $450,000. GASB 38 requires interest on variable-rate debt in the schedule of debt service requirements to be computed at the rate in effect at the statement date, and the full $15,000,000 is outstanding all of fiscal Year 3.\n\n**$300,000.** This uses the 2% rate in effect when the bonds were issued: $15,000,000 × 2% = $300,000. The schedule uses the rate in effect at the statement date, June 30, Year 2, not the original rate.\n\n**$450,000.** This is the answer: $15,000,000 × 3% = $450,000. The principal payment is not due until June 30, Year 3, the last day of the fiscal year, so the whole balance bears interest for the year.\n\n**$600,000.** This uses the advisor's 4% forecast: $15,000,000 × 4% = $600,000. GASB 38 requires the rate in effect at the statement date, not a projected or average rate.\n\n**$1,450,000.** This adds the $1,000,000 principal payment to the interest: $450,000 + $1,000,000 = $1,450,000. The schedule shows principal and interest in separate columns, and the question asks for interest.\n\nThat interest is paid monthly does not change the year's total. The notes also describe the terms by which the rate changes, here a weekly reset with a market index.",
+      "text": "The answer is $450,000. GASB 38 requires interest on variable-rate debt in the schedule of debt service requirements to be computed at the rate in effect at the statement date, and the full $15,000,000 is outstanding all of fiscal Year 3.\n\n**$300,000.** This uses the 2% rate in effect when the bonds were issued: $15,000,000 × 2% = $300,000. The schedule uses the rate in effect at the statement date, June 30, Year 2, not the original rate.\n\n**$450,000.** This is the answer: $15,000,000 × 3% = $450,000. The principal payment is not due until June 30, Year 3, the last day of the fiscal year, so the whole balance bears interest for the year.\n\n**$600,000.** This uses the advisor's 4% forecast: $15,000,000 × 4% = $600,000. GASB 38 requires the rate in effect at the statement date, not a projected or average rate.\n\n**$1,450,000.** This adds the $1,000,000 principal payment to the interest: $450,000 + $1,000,000 = $1,450,000. The schedule shows principal and interest in separate columns, and the question asks for interest.\n\nThe notes also describe the terms by which the rate changes.",
       "followups": [
         "What do the notes say about how the rate changes?",
         "Why isn't the advisor's forecast used?",

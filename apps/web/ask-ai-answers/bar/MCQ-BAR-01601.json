@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01601",
-  "hash": "7e2f55516c8f",
+  "hash": "7aeee963812b",
   "answers": [
     {
       "id": "MCQ-BAR-01601.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01601.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests what happens when two rules meet: the available-for-sale rule and fair value hedge accounting. Normally, unrealized gains and losses on available-for-sale debt securities go to OCI. In a fair value hedge, the hedged item's change in fair value from the hedged risk goes to earnings, where it offsets the derivative.\n\nThe hedge rule wins for the hedged risk, and the usual rule covers the rest:\n\n- The part of the bonds' change in fair value caused by the hedged risk, here the benchmark interest rate, goes to earnings, in the same line as the swap's gain or loss.\n- Any other change, such as one from the issuer's credit spread, stays in OCI.\n- The bonds are carried at fair value either way.\n\nGrizzly's bonds pay a fixed rate, so they gain value when market rates fall. Its pay-fixed, receive-variable swap loses value when rates fall, which is the offset. In Year 1, the bonds rose $90,000: $75,000 from the benchmark rate and $15,000 from the credit spread. The swap became a $73,000 liability. Earnings get the $75,000 hedged gain and the $73,000 loss, a net $2,000 gain, presented with the interest income on the bonds. OCI gets the $15,000, and the bonds are carried $90,000 higher than at the start of the year.\n\nSee [Hedging an Available-for-Sale Debt Security](/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-an-available-for-sale-debt-security).",
+      "text": "The question tests what happens when two rules meet: the available-for-sale rule and fair value hedge accounting. Normally, unrealized gains and losses on available-for-sale debt securities go to OCI. In a fair value hedge, the hedged item's change in fair value from the hedged risk goes to earnings, where it offsets the derivative.\n\nThe hedge rule wins for the hedged risk, and the usual rule covers the rest:\n\n- The part of the bonds' change in fair value caused by the hedged risk, here the benchmark interest rate, goes to earnings, in the same line as the swap's gain or loss.\n- Any other change, such as one from the issuer's credit spread, stays in OCI.\n- The bonds are carried at fair value either way.\n\nGrizzly's bonds pay a fixed rate, so they gain value when market rates fall. A pay-fixed, receive-variable swap, the kind that hedges them, loses value when rates fall, which is the offset. In Year 1, the bonds rose $90,000: $75,000 from the benchmark rate and $15,000 from the credit spread. The swap became a $73,000 liability. Earnings get the $75,000 hedged gain and the $73,000 loss, a net $2,000 gain, presented with the interest income on the bonds. OCI gets the $15,000, and the bonds are carried $90,000 higher than at the start of the year.\n\nSee [Hedging an Available-for-Sale Debt Security](/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-an-available-for-sale-debt-security).",
       "followups": [
         "What if the credit spread had widened instead?",
         "Why use a pay-fixed swap to hedge fixed-rate bonds?",

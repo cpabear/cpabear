@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01450",
-  "hash": "d515c82eb289",
+  "hash": "13ddffbebfae",
   "answers": [
     {
       "id": "MCQ-BAR-01450.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-01450.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Amount to borrow.** Grizzly can use only 90% of what it draws, so divide the need by 90%: $1,800,000 ÷ 0.90 = $2,000,000.\n2. **Compensating balance.** 10% × $2,000,000 = $200,000. Grizzly cannot spend it, but it is still Grizzly's cash and a current asset.\n3. **Current assets.** Add the receivables and inventory and that balance: $4,000,000 + $1,800,000 + $200,000 = $6,000,000.\n4. **Current liabilities.** The bank line is short-term debt: $2,000,000 + $2,000,000 = $4,000,000.\n5. **Current ratio.** $6,000,000 ÷ $4,000,000 = **1.50**, down from 2.00. Adding equal amounts to both parts lowers a ratio that starts above 1.0.\n6. **Interest rate.** The 6% stays out, because the question asks for the ratio right after the borrowing.\n\nThe most common slip is to borrow only $1,800,000, which gives 1.53 and leaves too little to use. Another is to leave the $200,000 out of current assets, which gives 1.45.",
+      "text": "1. **Amount to borrow.** Grizzly can use only 90% of what it draws, so divide the need by 90%: $1,800,000 ÷ 0.90 = $2,000,000.\n2. **Compensating balance.** 10% × $2,000,000 = $200,000. Grizzly cannot spend it, but it is still Grizzly's cash and a current asset.\n3. **Current assets.** Add the receivables and inventory and that balance: $4,000,000 + $1,800,000 + $200,000 = $6,000,000.\n4. **Current liabilities.** The bank line is short-term debt: $2,000,000 + $2,000,000 = $4,000,000.\n5. **Current ratio.** $6,000,000 ÷ $4,000,000 = **1.50**, down from 2.00. Adding equal amounts to both parts lowers a ratio that starts above 1.0.\n\nThe most common slip is to borrow only $1,800,000, which gives 1.53 and leaves too little to use. Another is to leave the $200,000 out of current assets, which gives 1.45.",
       "followups": [
         "What would the ratio be with a five-year term loan?",
         "What happens to working capital under each choice?",

@@ -183,7 +183,7 @@ There is one optional exception. If the government has already provided resource
 
 <MultipleChoice id="MCQ-BAR-01205">
 
-On July 1, Year 2, Bear City issued \$4,000,000 of 6% general obligation bonds at par and deposited the proceeds in a capital projects fund. Interest is payable each January 1 and July 1, beginning January 1, Year 3, and the first \$400,000 principal installment is due July 1, Year 3. At December 31, Year 2, the city had not transferred any resources to its debt service fund for the January 1 payment. What amount should Bear report as debt service expenditures in its debt service fund for Year 2?
+On July 1, Year 2, Bear City issued \$4,000,000 of 6% general obligation bonds at par. Interest is payable each January 1 and July 1, and the first \$400,000 of principal is due July 1, Year 3. By December 31, Year 2, the city had transferred no resources to its debt service fund for the January 1 payment. What amount should that fund report as debt service expenditures for Year 2?
 
 - [o] \$0
   > No principal or interest came due in Year 2, and no resources had been provided for the January 1 payment, so the fund records no expenditure.
@@ -204,7 +204,7 @@ Under **GASB 101** (testable since January 1, 2024), a governmental fund recogni
 
 <MultipleChoice id="MCQ-BAR-01206">
 
-At December 31, Year 2, Polar County's compensated absences liability for its General Fund employees is \$900,000. It includes \$30,000 of accumulated vacation owed to employees who retired in December and have not been paid, and \$18,000 of leave that employees used in late December, which will be paid with the first January payroll. The rest is leave expected to be used in future years. During Year 2, employees used and were paid for \$400,000 of leave. What amount should Polar report as the compensated absences liability in its General Fund balance sheet at December 31, Year 2?
+At December 31, Year 2, Polar County's liability to General Fund employees for compensated absences is \$900,000, including \$30,000 of vacation owed to employees who retired in December and \$18,000 of leave used in late December, to be paid in January. The rest is expected to be used in future years. During Year 2, the county paid \$400,000 for leave. What amount of the liability should Polar report in its December 31, Year 2, General Fund balance sheet?
 
 - \$0
   > This reports the whole liability only in the government-wide statements. The fund reports the matured portion, which will be paid with expendable available financial resources.
@@ -254,7 +254,7 @@ Under modified accrual, an expenditure is recognized when the fund liability is 
 
 <MultipleChoice id="MCQ-BAR-01208">
 
-During Year 2, Bear City's General Fund paid \$700,000 of pension contributions, including \$50,000 that was due to the plan at December 31, Year 1. At December 31, Year 2, \$80,000 of required contributions was due to the plan and unpaid. In December, Year 2, the city also settled a lawsuit for \$300,000, payable \$100,000 on December 31, Year 2, which it paid, and \$200,000 on March 1, Year 3. Pension expense for the government-wide statements is \$950,000. What total amount should Bear report as General Fund expenditures for the pension contributions and the settlement for Year 2?
+During Year 2, Bear City's General Fund paid \$700,000 of pension contributions, including \$50,000 due at December 31, Year 1, and owed \$80,000 more, due at December 31, Year 2. It settled a lawsuit for \$300,000, paying \$100,000 when due on December 31, Year 2, with \$200,000 due March 1, Year 3. Pension expense in the government-wide statements is \$950,000. What total amount should Bear report as General Fund expenditures for the pension contributions and the settlement for Year 2?
 
 - \$730,000
   > This leaves out the \$100,000 installment. The part of a settlement that is due and payable at year-end is a fund expenditure; only the \$200,000 due in Year 3 is a long-term liability.
@@ -287,7 +287,7 @@ The \$1,200,000 of work not yet performed is neither an expenditure nor a liabil
 
 <MultipleChoice id="MCQ-BAR-01209">
 
-On March 1, Year 2, Polar County's capital projects fund signed a \$3,000,000 contract to build a library and recorded an encumbrance for that amount. During Year 2, the contractor billed \$1,500,000 for work completed. Under the contract, the county withholds 10% of each billing until the library is finished and accepted. By December 31, Year 2, the county had paid \$1,200,000 of the billings, and it paid the rest of the amount then due in January, Year 3. What amount should the capital projects fund report as capital outlay expenditures for Year 2?
+On March 1, Year 2, Polar County's capital projects fund recorded an encumbrance for a \$3,000,000 contract to build a library. In Year 2, the contractor billed \$1,500,000 for completed work, 10% of which is withheld until the library is accepted. The county paid \$1,200,000 by December 31, Year 2, and the rest of the amount then due in January. What amount should the fund report as capital outlay expenditures for Year 2?
 
 - \$1,200,000
   > This counts only the cash paid. A governmental fund recognizes an expenditure when the fund liability is incurred, as the work is performed and billed, whether or not it has been paid.
@@ -314,7 +314,7 @@ For example, Kodiak County receives \$500,000 of state road aid that it must dis
 
 <MultipleChoice id="MCQ-BAR-01210">
 
-In Year 2, Polar County received a \$600,000 federal grant for housing rehabilitation that it must pass through to local nonprofit organizations. The county selects the organizations that receive awards and monitors their compliance with the grant's requirements. The grant also requires a local match, so the county paid the organizations \$150,000 of its own general fund money for the program. By December 31, Year 2, the county had paid out all of the grant. What amounts should Polar report as revenue and expenditures for this program in its governmental funds for Year 2, respectively?
+In Year 2, Polar County received a \$600,000 federal housing grant and passed all of it through to local nonprofit organizations that it selects and monitors for compliance. To meet the grant's match requirement, it also paid them \$150,000 of its own general fund money. What amounts should Polar report as revenue and expenditures for this program in its governmental funds for Year 2, respectively?
 
 - \$0; \$150,000
   > This treats the county as a cash conduit and reports only its own matching money. Because the county selects and monitors the subrecipients, the grant is its own revenue and expenditure.
@@ -331,7 +331,7 @@ Under GASB 24, a cash pass-through grant is the recipient government's revenue a
 
 <MultipleChoice id="MCQ-BAR-01211">
 
-State law requires Bear City to remit a state school transportation grant to the three school districts in the city, which are legally separate governments outside the city's reporting entity. State law fixes each district's share, the city has no say in how the money is used, and it is not liable for how the districts spend it. During Year 2, the city received and remitted \$2,000,000 of the grant. How should Bear City report the \$2,000,000?
+State law requires Bear City to remit a state grant to three school districts outside its reporting entity and fixes each district's share. The city has no say in, and no liability for, how the money is spent. How should Bear City report the \$2,000,000 it received and remitted in Year 2?
 
 - [o] As additions and deductions of a custodial fund
   > A government that only transmits grantor-supplied money, with no administrative or direct financial involvement, is a cash conduit and reports the money in a custodial fund.
@@ -485,7 +485,7 @@ For example, Bear City rents a backhoe for 10 months at \$5,000 a month, with no
 
 <MultipleChoice id="MCQ-BAR-01214">
 
-On July 1, Year 2, Bear City's general fund leased a street sweeper for 12 months at \$3,000 a month, paid at the end of each month. The contract gives the city an option to extend the lease for another 12 months, which the city does not expect to exercise. At the city's incremental borrowing rate, the present value of the 12 payments is \$35,000, and the present value of 24 payments would be \$68,000. What amount should the general fund report as a capital outlay expenditure at the commencement of the lease?
+On July 1, Year 2, Bear City's general fund leased a street sweeper for 12 months at \$3,000 a month, with an option to extend for 12 months that it does not expect to exercise. At the city's incremental borrowing rate, the present value of 12 payments is \$35,000, and of 24 payments, \$68,000. What amount should the general fund report as a capital outlay expenditure at the commencement of the lease?
 
 - \$0
   > This treats the lease as short-term. The option to extend makes the maximum possible term 24 months, and the short-term test counts every option, however unlikely its exercise.
@@ -555,7 +555,7 @@ Under the consumption method, purchases are recorded as inventory, and the expen
 
 <MultipleChoice id="MCQ-BAR-01217">
 
-Bear City's debt service fund pays interest on \$5,000,000 of 6% general obligation bonds each January 15 and July 15, and the first \$500,000 principal installment is due January 15, Year 3. The January 15, Year 2, interest payment was not accrued in Year 1. In December, Year 2, the general fund transferred \$650,000 to the debt service fund for the January 15, Year 3, payment, and the city's policy is to accrue debt service when it has provided resources in this way. The city's fiscal year ends December 31. What amounts should Bear report as expenditures of the debt service fund and as interest expense of governmental activities for Year 2, respectively?
+Bear City pays interest on \$5,000,000 of 6% bonds each January 15 and July 15, and the first \$500,000 of principal is due January 15, Year 3. In December, Year 2, the general fund transferred \$650,000 to the debt service fund for that payment. The city accrues debt service for which it has provided resources, but it did not accrue the January 15, Year 2, payment in Year 1. What amounts should Bear report as debt service fund expenditures and as interest expense of governmental activities for the year ended December 31, Year 2, respectively?
 
 - \$300,000; \$300,000
   > The expenditure amount ignores the optional exception. The city provided resources in Year 2 for debt service due within one month after year-end, and its policy is to accrue, so the \$650,000 is a Year 2 expenditure.

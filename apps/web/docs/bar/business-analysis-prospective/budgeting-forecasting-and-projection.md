@@ -27,7 +27,7 @@ The old rule "garbage in, garbage out" applies. A budget built on duplicate tran
 
 <MultipleChoice id="MCQ-BAR-00183">
 
-Before building its Year 2 sales budget, Panda Industries' analyst exports 36 months of sales orders from its ERP system. She then checks every order line against the company's business rules, flags the lines that show a negative quantity or a ship date earlier than the order date, and sends them to the sales team to resolve. Which data transformation step is she performing?
+An analyst at Panda Industries tests sales orders exported from the ERP system against the company's business rules, flags lines with a negative quantity or a ship date before the order date, and has the sales team resolve them. Which of the following data transformation steps is the analyst performing?
 
 - Cleaning
   > Cleaning removes duplicate records, corrects known errors, and standardizes formats. Testing each record against business rules and resolving the anomalies it turns up is scrubbing.
@@ -170,7 +170,7 @@ Bear Co. stays above its \$20,000 minimum every month, so it does not need to bo
 
 <MultipleChoice id="MCQ-BAR-00186">
 
-Panda Industries budgets sales of 12,000 units at \$45 each for the third quarter of Year 2. It expects to have 2,000 finished units on hand at the start of the quarter and wants 3,000 at the end. Each unit uses 4 pounds of material costing \$2.50 a pound. Panda expects to have 9,000 pounds of material on hand at the start of the quarter and wants 10,000 pounds at the end. What amount should Panda budget for purchases of material in the third quarter?
+Panda Industries budgets sales of 12,000 units at \$45 each for the third quarter. It expects to begin the quarter with 2,000 finished units and 9,000 pounds of material and wants to end it with 3,000 units and 10,000 pounds. Each unit uses 4 pounds of material costing \$2.50 a pound. What amount should Panda budget for purchases of material in the third quarter?
 
 - \$122,500
   > This bases material needs on the 12,000 units sold rather than the 13,000 units to be produced. Production must also build finished goods inventory by 1,000 units.
@@ -212,7 +212,7 @@ Interest follows the loan agreement. A common arrangement is that interest accru
 
 <MultipleChoice id="MCQ-BAR-00188">
 
-Panda Industries is preparing its cash budget for September. It expects to begin the month with \$35,000 of cash, to collect \$410,000 from customers, and to pay \$440,000 for purchases and operating costs. It will also pay \$40,000 in cash for new equipment. September's income statement will include \$18,000 of depreciation. Panda keeps a minimum cash balance of \$30,000 and borrows from its bank in multiples of \$10,000 at the start of a month. How much should Panda budget to borrow in September?
+Panda Industries will begin September with \$35,000 of cash. It expects collections of \$410,000, payments of \$440,000 for purchases and operating costs and \$40,000 for new equipment, and depreciation of \$18,000. Panda keeps a minimum cash balance of \$30,000 and borrows from its bank in multiples of \$10,000. How much should Panda budget to borrow in September?
 
 - \$30,000
   > This leaves out the \$40,000 equipment purchase. Capital spending paid in cash is a disbursement in the cash budget, just like purchases and operating costs.
@@ -297,7 +297,7 @@ A flexible budget keeps the budgeted cost behavior and applies it to the actual 
 
 <MultipleChoice id="MCQ-BAR-00191">
 
-Bear Co.'s new chief financial officer believes that department managers have built slack into their budgets for years by starting from the prior year's amounts and adding a percentage. For Year 2, she wants each manager to justify every expense, including those that have been in the budget for years, as if it were a new request. Which budgeting approach is she proposing?
+Bear Co.'s chief financial officer believes that managers have built slack into their budgets by adding a percentage to the prior year's amounts. The officer wants them to justify every expense, including long-standing ones, as if it were a new request. Which of the following budgeting approaches is the officer proposing?
 
 - Activity-based budgeting
   > Activity-based budgeting builds costs from expected activities and their cost drivers. It improves accuracy where overhead is large, but it does not require each expense to be justified anew.
@@ -490,7 +490,7 @@ $$
 
 <MultipleChoice id="MCQ-BAR-00197">
 
-Polar Inc. had sales of \$5,000,000 in Year 1 and projects sales 20% higher in Year 2. Its current assets have run at 30% of sales, and its accounts payable and accrued liabilities at 10% of sales. Its fixed assets of \$2,000,000 have enough spare capacity to support the higher sales without new investment. Polar expects a net profit margin of 4% in Year 2 and pays out 40% of net income as dividends. Using the percentage-of-sales method, what external financing will Polar need for Year 2?
+Polar Inc. projects Year 2 sales 20% higher than Year 1 sales of \$5,000,000. Current assets run at 30% of sales, and accounts payable and accrued liabilities at 10%. Fixed assets of \$2,000,000 have enough spare capacity for the higher sales. Polar expects a net profit margin of 4% and pays out 40% of net income as dividends. Using the percentage-of-sales method, what external financing will Polar need for Year 2?
 
 - [o] \$56,000
   > Current assets grow by 30% × \$1,000,000 = \$300,000. Payables and accruals supply \$100,000, and retained earnings supply \$6,000,000 × 4% × 60% = \$144,000.
@@ -563,7 +563,7 @@ A projection that departs sharply from the indices needs an explanation. If Kodi
 
 <MultipleChoice id="MCQ-BAR-00199">
 
-Kodiak Partners, a building supplier, projects that its revenue will grow 12% in Year 2: 3% from price increases and 9% from selling more units. Economists expect consumer price inflation of 3% and real GDP growth of 2%, and industry revenue, in dollars, is forecast to grow 4%. Kodiak plans no new products, locations, or acquisitions. Which conclusion about the projection is best supported?
+Kodiak Partners projects 12% revenue growth for Year 2: 3% from price increases and 9% from selling more units. Economists expect 3% inflation and 2% real GDP growth, and industry revenue, in dollars, is forecast to grow 4%. Kodiak plans no new products, locations, or acquisitions. Which of the following conclusions about the projection is best supported?
 
 - The projection is reasonable because it exceeds expected inflation.
   > Beating inflation says nothing about whether the volume growth is achievable. Revenue growth three times the industry's needs a reason.
@@ -580,7 +580,7 @@ Test each part of the projection against the index that answers its question. Th
 
 <MultipleChoice id="MCQ-BAR-00200">
 
-Polar Inc.'s pro forma balance sheet at December 31, Year 2, shows current assets of \$1,200,000, total assets of \$4,800,000, current liabilities of \$600,000, and total liabilities of \$2,700,000. Polar's loan agreement requires a current ratio of at least 1.5 and a debt-to-equity ratio of no more than 1.2. What is Polar's projected debt-to-equity ratio, and does the projection comply with that covenant, respectively?
+Polar Inc.'s pro forma balance sheet shows current assets of \$1,200,000, total assets of \$4,800,000, current liabilities of \$600,000, and total liabilities of \$2,700,000. Its loan agreement requires a current ratio of at least 1.5 and a debt-to-equity ratio of no more than 1.2. What is the projected debt-to-equity ratio, and does it comply with the covenant, respectively?
 
 - 0.56; complies
   > This divides total liabilities by total assets (\$2,700,000 ÷ \$4,800,000), which is the debt ratio. Debt-to-equity divides by equity, total assets less total liabilities.
@@ -686,7 +686,7 @@ The policy sets both inventory levels. Ending inventory for April is 25% of May'
 
 <MultipleChoice id="MCQ-BAR-00204">
 
-Panda Industries' budgeted sales are \$300,000 for July, \$350,000 for August, and \$400,000 for September. It collects 70% of each month's sales in the month of sale and 28% in the following month; the other 2% is never collected. Each month it buys merchandise equal to 60% of the next month's budgeted sales and pays for it in the month of purchase. Monthly operating expenses are \$70,000, including \$10,000 of depreciation. Panda expects to have \$40,000 of cash on August 1. What ending cash balance should Panda budget for August?
+Panda Industries budgets sales of \$300,000 for July, \$350,000 for August, and \$400,000 for September. It collects 70% in the month of sale and 28% in the following month; the other 2% is never collected. Each month it buys and pays for merchandise equal to 60% of the next month's sales. Monthly operating expenses are \$70,000, including \$10,000 of depreciation. If cash is \$40,000 on August 1, what ending cash balance should Panda budget for August?
 
 - \$59,000
   > This deducts the full \$70,000 of operating expenses. Depreciation is an expense but not a cash payment, so only \$60,000 leaves the bank.
@@ -720,7 +720,7 @@ A rolling (continuous) budget adds a new period as each period ends, so it alway
 
 <MultipleChoice id="MCQ-BAR-00206">
 
-Cub Co. regressed its monthly utilities cost on machine hours, using 30 months in which machine hours ranged from 4,000 to 9,000. The output shows an intercept of \$15,000, a coefficient of \$2.40 on machine hours, and an $R^2$ of 0.88. Cub's static budget for June was based on 6,000 machine hours. In June, Cub actually used 8,000 machine hours, and its utilities cost was \$36,500. Using the regression as its cost formula, what is Cub's flexible budget variance for utilities in June?
+Cub Co. regressed its monthly utilities cost on machine hours, which ranged from 4,000 to 9,000. The output shows an intercept of \$15,000, a coefficient of \$2.40, and an $R^2$ of 0.88. June's static budget was based on 6,000 machine hours, but Cub used 8,000, and its utilities cost was \$36,500. Using the regression as its cost formula, what is Cub's flexible budget variance for utilities in June?
 
 - [o] \$2,300 unfavorable
   > The flexible budget for 8,000 hours is \$15,000 + \$2.40 × 8,000 = \$34,200, and the actual cost of \$36,500 is \$2,300 higher.
@@ -737,7 +737,7 @@ The regression gives the cost formula Utilities = \$15,000 + \$2.40 × machine h
 
 <MultipleChoice id="MCQ-BAR-00207">
 
-Bear Co. had sales of \$5,000,000 in Year 1 and projects sales of \$6,000,000 for Year 2. Its current assets have run at 30% of sales and its accounts payable and accrued liabilities at 12% of sales. It also owes a \$480,000 note payable to its bank, due within a year and renewed each year, which it plans to keep at that amount, and \$2,000,000 of long-term debt. Using the percentage-of-sales method, what is Bear's projected current ratio at the end of Year 2?
+Bear Co. projects Year 2 sales of \$6,000,000, up from \$5,000,000 in Year 1. Current assets run at 30% of sales, and accounts payable and accrued liabilities at 12%. Bear also owes \$2,000,000 of long-term debt and a \$480,000 note payable that is due within a year and will be renewed at that amount. Using the percentage-of-sales method, what is Bear's projected current ratio at the end of Year 2?
 
 - 0.67
   > This divides current liabilities by current assets, inverting the ratio. The current ratio puts current assets on top.

@@ -165,7 +165,7 @@ A **positive** value means the goods are **substitutes** (for example, competing
 
 <MultipleChoice id="MCQ-BAR-00426">
 
-Bear Co. sells camping stoves for \$60 each. Another company makes the fuel canisters the stoves burn. When the canister maker raised its price from \$8 to \$10, Bear's monthly stove sales fell from 5,000 to 4,500 units. Bear's own price and its customers' incomes did not change. Measuring each percentage change from the starting values, what is the cross-price elasticity of demand for Bear's stoves with respect to the price of canisters, and what does it show about the two products, respectively?
+When the price of fuel canisters rose from \$8 to \$10, sales of Bear Co.'s \$60 camping stoves, which burn them, fell from 5,000 to 4,500 units, with nothing else changed. Measuring each change from its starting value, what is the cross-price elasticity of demand, and what does it show about the products, respectively?
 
 - -2.50; complements
   > This divides the 25% change in the canister price by the 10% change in stove sales. Cross-price elasticity puts the change in quantity of the good being studied, the stoves, on top.
@@ -202,7 +202,7 @@ This is why income elasticity matters for planning: it tells a company how hard 
 
 <MultipleChoice id="MCQ-BAR-00427">
 
-Average household income in Bear Co.'s market rose from \$80,000 to \$84,000 last year, while Bear's unit sales of school notebooks rose from 20,000 to 20,600. Bear kept the notebooks' price at \$12, and nothing else that affects demand changed. Measuring each change from its starting value, what is the income elasticity of demand for the notebooks, and what kind of good does it show them to be, respectively?
+Average household income in Bear Co.'s market rose from \$80,000 to \$84,000, and sales of its \$12 notebooks rose from 20,000 to 20,600 units, with nothing else changed. Measuring each change from its starting value, what is the income elasticity of demand, and what kind of good are the notebooks, respectively?
 
 - [o] 0.60; a necessity
   > Sales rose 3% (600 ÷ 20,000) while income rose 5% (\$4,000 ÷ \$80,000), so the elasticity is 0.60. A positive value below 1 marks a necessity.
@@ -383,7 +383,7 @@ A **zero-coupon bond** pays nothing until maturity, so its Macaulay duration equ
 
 <MultipleChoice id="MCQ-BAR-00432">
 
-Kodiak Partners' treasurer is choosing among four bonds of the same credit quality, each with a yield to maturity of 6%. Which bond's price would fall by the largest percentage if market interest rates rose by 1 percentage point?
+Kodiak Partners' treasurer is choosing among four bonds of the same credit quality, each with a yield to maturity of 6%. The price of which of the following bonds would fall by the largest percentage if market interest rates rose by 1 percentage point?
 
 - A 5-year zero-coupon bond
   > A zero's duration equals its maturity, so this bond's duration is 5 years, half that of the 10-year zero.
@@ -412,7 +412,7 @@ An entity that buys, sells, or operates abroad is exposed to changes in exchange
 
 <MultipleChoice id="MCQ-BAR-00433">
 
-Sloth Security makes all of its alarm systems in the United States, sells them only to U.S. customers, and invoices and pays its suppliers in U.S. dollars. Its main competitor makes similar systems in Japan and sells them in the United States. If the yen weakens sharply against the dollar, which type of exchange rate exposure does Sloth face?
+Sloth Security makes all of its alarm systems in the United States, sells them only to U.S. customers, and invoices and pays its suppliers in U.S. dollars. Its main competitor makes similar systems in Japan and sells them in the United States. If the yen weakens sharply against the dollar, which of the following types of exchange rate exposure does Sloth face?
 
 - [o] Economic exposure
   > A weaker yen lets the Japanese competitor cut its dollar prices and still earn as many yen, which threatens Sloth's competitive position and long-run cash flows.
@@ -548,7 +548,7 @@ $$
 
 <MultipleChoice id="MCQ-BAR-00437">
 
-Polar Inc. sells insulated jackets for \$80. Each jacket's variable costs are \$34 of manufacturing cost and a \$6 sales commission, and fixed manufacturing overhead is \$15 a jacket at normal volume. A ski club offers to buy 5,000 jackets with its own logo, which would cost \$10,000 in total to set up. No commission would be paid on the order, and Polar has enough idle capacity to fill it. What is the lowest price per jacket Polar could accept without reducing its operating income?
+Polar Inc. sells jackets for \$80. Unit costs are \$34 of variable manufacturing cost, a \$6 sales commission, and \$15 of fixed manufacturing overhead at normal volume. Polar has idle capacity to fill a ski club's order for 5,000 jackets, which would need \$10,000 of logo setup in total. No commission would be paid. What is the lowest price per jacket Polar could accept without reducing its operating income?
 
 - \$34
   > This covers the variable manufacturing cost but leaves out the \$10,000 logo setup, which the order adds: \$2 a jacket.
@@ -596,7 +596,7 @@ Market forces shape where a company buys its inputs, what it sells, where it sel
 
 <MultipleChoice id="MCQ-BAR-00439">
 
-Bear Co. makes notebooks and has bought all of its paper from a single mill. After a fire at the mill stopped deliveries for two months, Bear bought a paper mill of its own to secure its supply. Which response to market forces does the purchase illustrate?
+Bear Co. makes notebooks and has bought all of its paper from a single mill. After a fire at the mill stopped deliveries for two months, Bear bought a paper mill of its own to secure its supply. Which of the following responses to market forces does the purchase illustrate?
 
 - [o] Backward vertical integration
   > Bear has bought a supplier of one of its own production inputs. That secures its supply, at the cost of tying up capital in the mill.
@@ -816,7 +816,7 @@ Under the current rate method, assets and liabilities are translated at the curr
 
 <MultipleChoice id="MCQ-BAR-00447">
 
-Grizzly Industries makes 20,000 units a year of a part at a variable cost of \$12 a unit. It also allocates \$5 a unit of fixed overhead to the part, which would continue if it stopped making it. An outside supplier offers to sell the part for \$15 a unit. If Grizzly buys the part, it can rent the space it frees up to another company for \$40,000 a year. What is the annual net advantage (disadvantage) of buying the part?
+Grizzly Industries makes 20,000 units of a part a year at a variable cost of \$12 a unit, plus \$5 a unit of allocated fixed overhead that would continue if it stopped. An outside supplier offers the part for \$15 a unit. If Grizzly buys the part, it can rent out the freed space for \$40,000 a year. What is the annual net advantage (disadvantage) of buying the part?
 
 - (\$60,000)
   > This compares the \$300,000 purchase price with the \$240,000 variable cost of making but leaves out the \$40,000 of rent. Using the space to make the part gives up that rent, an opportunity cost.
@@ -833,7 +833,7 @@ Relevant costs are those that differ between the alternatives. Making costs \$12
 
 <MultipleChoice id="MCQ-BAR-00448">
 
-Sloth Security installs home alarm systems. A new company can start in the business with a few vans and trained installers, little capital, and no special technology or licenses, and several new installers open in Sloth's region each year. Sloth buys its equipment from several competing distributors. Which of Porter's five forces do these facts most clearly identify as a threat to Sloth's profitability?
+Sloth Security's business, installing home alarm systems, takes little capital and no special technology or licenses. Several new installers open in its region each year, and several competing distributors sell it equipment. Which of Porter's five forces do these facts most clearly identify as a threat to Sloth's profitability?
 
 - [o] Threat of new entrants
   > Low capital needs and no technology or licensing barriers let new competitors enter easily, as the steady stream of new installers shows. Easy entry holds down prices and margins.
@@ -850,7 +850,7 @@ Barriers to entry, such as large capital requirements, proprietary technology, l
 
 <MultipleChoice id="MCQ-BAR-00449">
 
-Panda Industries is valuing a target company with discounted cash flows. It projects the target's free cash flows at \$1,100,000 for Year 1 and \$1,210,000 for Year 2, and a terminal value of \$12,100,000 at the end of Year 2. The target has debt of \$3,500,000, cash of \$500,000, and a book value of equity of \$6,000,000. Panda discounts at 10%, and the present value factors at 10% are 0.909091 for one period and 0.826446 for two periods. What is the approximate value of the target's equity?
+Panda Industries projects a target company's free cash flows at \$1,100,000 for Year 1 and \$1,210,000 for Year 2, with a terminal value of \$12,100,000 at the end of Year 2. The target has debt of \$3,500,000, cash of \$500,000, and book equity of \$6,000,000. The present value factors at Panda's 10% discount rate are 0.909091 for one period and 0.826446 for two. What is the approximate value of the target's equity?
 
 - [o] \$9,000,000
   > The present value of the cash flows and terminal value is about \$12,000,000, the enterprise value. Subtracting the \$3,500,000 of debt and adding the \$500,000 of cash leaves \$9,000,000.

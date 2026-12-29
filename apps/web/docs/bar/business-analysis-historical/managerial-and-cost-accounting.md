@@ -98,7 +98,7 @@ Direct and indirect describe a cost's relationship to a cost object, so the same
 
 <MultipleChoice id="MCQ-BAR-00060">
 
-Kodiak Partners is deciding whether to make 5,000 brackets or buy them from a supplier. Making them would require \$8 a unit of direct materials and direct labor and a \$5,000 fixture used only for this order. It would also use a machine that Kodiak bought two years ago for \$60,000. The machine has a carrying amount of \$36,000, no other use, and no resale value, and its depreciation of \$12,000 a year will be recorded either way. Kodiak's cost system would also allocate \$10,000 of existing plant overhead to the brackets, though total plant overhead would not change. What total cost of making the brackets is relevant to the decision?
+Kodiak Partners can buy 5,000 brackets or make them for \$8 a unit of direct materials and direct labor plus \$5,000 for a fixture used only for this order. Making them would use a machine bought two years ago for \$60,000, now carried at \$36,000, with depreciation of \$12,000 a year and no other use or resale value. The brackets would be allocated \$10,000 of plant overhead, which would not change in total. What total cost of making the brackets is relevant to the decision?
 
 - [o] \$45,000
   > Only costs that differ between making and buying are relevant: \$40,000 of materials and labor (5,000 × \$8) and the \$5,000 fixture, which Kodiak would buy only to make the brackets.
@@ -144,7 +144,7 @@ Segment margin is the contribution margin less the fixed costs traceable to the 
 
 <MultipleChoice id="MCQ-BAR-00062">
 
-Grizzly Inc.'s cooler line reported Year 2 sales of \$300,000, variable costs of \$180,000, traceable fixed costs of \$100,000, and allocated common costs of \$45,000, an operating loss of \$25,000. The traceable fixed costs include \$30,000 of depreciation on equipment used only for coolers, which has no other use and no resale value; the rest of the traceable fixed costs would be eliminated if the line were dropped. Grizzly's common costs would not change. What would be the effect on Grizzly's total operating income if it dropped the cooler line?
+Grizzly Inc.'s cooler line has sales of \$300,000, variable costs of \$180,000, traceable fixed costs of \$100,000, and allocated common costs of \$45,000, an operating loss of \$25,000. The traceable fixed costs include \$30,000 of depreciation on equipment with no other use or resale value; the rest would be eliminated with the line. Common costs would not change. What would be the effect on Grizzly's total operating income if it dropped the line?
 
 - (\$120,000)
   > This counts the contribution margin lost but no costs saved. The \$70,000 of traceable fixed costs other than depreciation would be eliminated with the line.
@@ -374,7 +374,7 @@ Within the relevant range, and with the price and fixed costs unchanged, the cha
 
 <MultipleChoice id="MCQ-BAR-00068">
 
-Kodiak Partners' income statement for Year 2 showed sales of \$1,000,000, cost of goods sold of \$600,000, selling and administrative expenses of \$250,000, and operating income of \$150,000. Cost of goods sold included \$200,000 of fixed manufacturing overhead, and the only variable selling and administrative cost was \$100,000 of sales commissions. Kodiak expects to sell 10% more units in Year 3 at the same price, with no change in variable cost per unit or fixed costs, and production will equal sales. By how much should Kodiak's operating income increase in Year 3?
+Kodiak Partners' Year 2 income statement shows sales of \$1,000,000, cost of goods sold of \$600,000, selling and administrative expenses of \$250,000, and operating income of \$150,000. Cost of goods sold includes \$200,000 of fixed manufacturing overhead, and the only variable selling and administrative cost is \$100,000 of sales commissions. If Kodiak makes and sells 10% more units in Year 3, with no change in price, variable cost per unit, or fixed costs, by how much should its operating income increase?
 
 - \$15,000
   > This raises operating income by 10%, as if every cost were variable. Fixed costs do not grow with sales, so operating income grows faster than 10%.
@@ -466,7 +466,7 @@ Cost behavior and traceability are separate classifications, so a cost can be va
 
 <MultipleChoice id="MCQ-BAR-00071">
 
-Grizzly Inc. makes camp tables and has idle capacity. Its cost per table at normal volume is direct materials of \$10, direct labor of \$8, variable manufacturing overhead of \$4, fixed manufacturing overhead of \$10 (allocated on normal volume), and a sales commission of \$3. A retailer offers to buy 2,000 tables at a special price. No commission would be paid on the order, and it would not affect Grizzly's regular sales or its fixed costs. What is the lowest price per table Grizzly could accept without lowering its operating income?
+Grizzly Inc., which has idle capacity, makes camp tables at a unit cost of \$10 for direct materials, \$8 for direct labor, \$4 for variable overhead, \$10 for allocated fixed overhead, and \$3 for a sales commission. A retailer offers a special price for 2,000 tables. No commission would be paid, and regular sales and fixed costs would not change. What is the lowest price per table Grizzly could accept without lowering its operating income?
 
 - [o] \$22
   > Only the costs that the order would add are relevant: direct materials, direct labor, and variable overhead, \$10 + \$8 + \$4.

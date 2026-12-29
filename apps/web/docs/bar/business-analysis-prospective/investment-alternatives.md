@@ -127,7 +127,7 @@ A perpetuity is worth its payment divided by the discount rate: \$45,000 ÷ 0.09
 
 <MultipleChoice id="MCQ-BAR-00300">
 
-Kodiak Partners is valuing a business it may buy. It forecasts the business's free cash flows for Years 1 through 4, which have a present value of \$1,200,000 at Kodiak's 12% required return. It expects the Year 4 cash flow of \$200,000 to grow 4% a year forever after that. Kodiak's after-tax cost of debt is 6%. Present value of \$1 factors at 12% are 0.635518 for four periods and 0.567427 for five periods. What is the value today of the business's cash flows?
+Kodiak Partners is valuing a business at a 12% required return. The free cash flows for Years 1 through 4 have a present value of \$1,200,000, and the Year 4 cash flow of \$200,000 is expected to grow 4% a year forever after that. Present value of \$1 factors at 12% are 0.635518 for four periods and 0.567427 for five periods. What is the value today of the business's cash flows?
 
 - \$2,301,565
   > This divides the Year 5 cash flow by the 12% required return alone. A growing perpetuity is divided by the rate less the growth rate, 12% - 4% = 8%.
@@ -138,7 +138,7 @@ Kodiak Partners is valuing a business it may buy. It forecasts the business's fr
 - [o] \$2,852,347
   > The terminal value at the end of Year 4 is \$208,000 ÷ (0.12 - 0.04) = \$2,600,000, worth \$1,652,347 today, and \$1,200,000 + \$1,652,347 = \$2,852,347.
 
-The cash flows after Year 4 form a growing perpetuity whose first payment is the Year 5 cash flow, \$200,000 × 1.04 = \$208,000. Its value at the end of Year 4 is \$208,000 ÷ (0.12 - 0.04) = \$2,600,000. Discounted four periods, that is \$2,600,000 × 0.635518 = \$1,652,347. Adding the \$1,200,000 present value of the Year 1 to 4 cash flows gives \$2,852,347. The cost of debt is not used, because the cash flows are discounted at Kodiak's required return.
+The cash flows after Year 4 form a growing perpetuity whose first payment is the Year 5 cash flow, \$200,000 × 1.04 = \$208,000. Its value at the end of Year 4 is \$208,000 ÷ (0.12 - 0.04) = \$2,600,000. Discounted four periods, that is \$2,600,000 × 0.635518 = \$1,652,347. Adding the \$1,200,000 present value of the Year 1 to 4 cash flows gives \$2,852,347.
 
 </MultipleChoice>
 
@@ -170,7 +170,7 @@ NPV uses **incremental after-tax cash flows**, not accounting income. Depreciati
 
 <MultipleChoice id="MCQ-BAR-00301">
 
-Cub Entertainment is considering a \$120,000 sound system with a five-year life. The system would produce after-tax operating cash flows of \$32,000 a year, including the tax saved by depreciation. At the end of Year 5, Cub expects to sell the system for \$10,000. It will be fully depreciated by then, so the whole \$10,000 will be taxed at Cub's 25% rate. Last year Cub spent \$8,000 on an acoustic study for the project. Cub's required return is 10%, and the factors at 10% for five periods are:
+Cub Entertainment is considering a \$120,000 sound system that would produce after-tax operating cash flows of \$32,000 a year for five years, including depreciation tax savings, and be sold, fully depreciated, for \$10,000 at the end of Year 5. Last year Cub spent \$8,000 on an acoustic study for it. Its income tax rate is 25%, and the five-period factors at its 10% required return are:
 
 | Factor | Value |
 |---|---:|
@@ -204,7 +204,7 @@ $$
 
 <MultipleChoice id="MCQ-BAR-00302">
 
-Kodiak Partners is considering a \$200,000 machine with a four-year life and no salvage value, depreciated straight-line. The machine would add \$150,000 a year of cash revenue and \$70,000 a year of cash operating costs. It also requires \$20,000 of added inventory at the start, which Kodiak will recover at the end of Year 4. Kodiak's income tax rate is 25%, and its required return is 10%. Present value factors at 10% for four periods are:
+Kodiak Partners is considering a \$200,000 machine with a four-year life and no salvage value, depreciated straight-line. It would add \$150,000 a year of cash revenue, \$70,000 a year of cash operating costs, and \$20,000 of inventory at the start, recovered at the end of Year 4. Kodiak's income tax rate is 25%, and the four-period factors at its 10% required return are:
 
 | Factor | Value |
 |---|---:|
@@ -240,7 +240,7 @@ Both schedules save \$60,000 of tax in total, but the accelerated one is worth \
 
 <MultipleChoice id="MCQ-BAR-00303">
 
-Sun Bear Co. is buying a \$400,000 machine with a four-year life and no salvage value. The machine would save \$130,000 a year of cash operating costs before tax. In its financial statements, Sun Bear will depreciate the machine straight-line. On its tax returns, it will deduct \$160,000, \$120,000, \$80,000, and \$40,000 in Years 1 through 4. Sun Bear's income tax rate is 25%, and its required return is 10%. Present value factors at 10% are:
+Sun Bear Co. is buying a \$400,000 machine with no salvage value that will save \$130,000 a year of cash operating costs for four years. It will depreciate the machine straight-line in its financial statements but deduct \$160,000, \$120,000, \$80,000, and \$40,000 on its tax returns for Years 1 through 4. Its income tax rate is 25%. Present value factors at its 10% required return are:
 
 | Period | Present value of \$1 |
 |---|---:|
@@ -249,7 +249,7 @@ Sun Bear Co. is buying a \$400,000 machine with a four-year life and no salvage 
 | 3 | 0.751315 |
 | 4 | 0.683013 |
 
-The present value of an ordinary annuity of \$1 for four periods at 10% is 3.169865. What is the present value of the tax the machine's depreciation will save?
+The present value of an ordinary annuity of \$1 for four periods is 3.169865. What is the present value of the tax the machine's depreciation will save?
 
 - \$79,247
   > This uses the straight-line depreciation in the financial statements, \$100,000 a year, which would save \$25,000 of tax a year. The tax savings come from the deductions on the tax return.
@@ -325,7 +325,7 @@ Choose the alternative with the higher EAA. When the alternatives produce the sa
 
 <MultipleChoice id="MCQ-BAR-00305">
 
-Polar Inc. needs a pump for a process it will run indefinitely, replacing the pump whenever it wears out. Pump X costs \$50,000, lasts three years, and costs \$8,000 a year to operate. Pump Y costs \$80,000, lasts six years, and costs \$6,000 a year to operate. Neither has a salvage value, and both pump the same volume. Polar's required return is 10%. The present value of an ordinary annuity of \$1 at 10% is 2.486852 for three periods and 4.355261 for six periods. Ignore income taxes. What is the equivalent annual cost of the pump Polar should choose?
+Polar Inc. needs a pump for a process it will run indefinitely. Pump X costs \$50,000 plus \$8,000 a year to operate and lasts three years. Pump Y costs \$80,000 plus \$6,000 a year and lasts six years. Neither has a salvage value. Annuity factors at Polar's 10% required return are 2.486852 for three periods and 4.355261 for six. Ignoring income taxes, what is the equivalent annual cost of the pump Polar should choose?
 
 - \$18,369
   > This spreads Pump Y's \$80,000 price over its six years but leaves out its \$6,000 a year of operating cost.
@@ -544,7 +544,7 @@ The project lowers ROI but raises EVA by \$30,000 (\$150,000 - 12% × \$1,000,00
 
 <MultipleChoice id="MCQ-BAR-00310">
 
-Kodiak Partners' Eastern division earns NOPAT of \$900,000 on invested capital of \$6,000,000. The division's manager can invest \$2,000,000 in a project that would add \$260,000 a year to NOPAT. Kodiak's weighted average cost of capital is 10%, and its income tax rate is 25%. The manager's bonus depends on the division's return on investment, measured as NOPAT divided by invested capital. If she acts in her own interest, what will the manager do, and why?
+Kodiak Partners' Eastern division earns NOPAT of \$900,000 on invested capital of \$6,000,000. A \$2,000,000 project would add \$260,000 a year to NOPAT, and Kodiak's weighted average cost of capital is 10%. The division manager's bonus depends on return on investment. If she acts in her own interest, what will the manager do, and why?
 
 - [o] Reject it, because it would lower the division's ROI
   > The division earns 15% now (\$900,000 ÷ \$6,000,000). The project earns 13% (\$260,000 ÷ \$2,000,000), so with it the division's ROI falls to \$1,160,000 ÷ \$8,000,000 = 14.5%, and the manager's bonus falls with it.
@@ -555,7 +555,7 @@ Kodiak Partners' Eastern division earns NOPAT of \$900,000 on invested capital o
 - Accept it, because its return exceeds the cost of capital
   > This is what Kodiak wants and what a manager judged on EVA would do. This manager is judged on ROI, which the project lowers.
 
-The project's 13% return exceeds Kodiak's 10% cost of capital, so it adds value: the division's EVA rises from \$900,000 - \$600,000 = \$300,000 to \$1,160,000 - \$800,000 = \$360,000. But it earns less than the division's current 15% ROI, so it drags ROI down to 14.5%. A manager paid on ROI rejects a project the company would want, which is the goal-congruence problem that EVA avoids. The tax rate is not needed, because NOPAT is already after tax.
+The project's 13% return exceeds Kodiak's 10% cost of capital, so it adds value: the division's EVA rises from \$900,000 - \$600,000 = \$300,000 to \$1,160,000 - \$800,000 = \$360,000. But it earns less than the division's current 15% ROI, so it drags ROI down to 14.5%. A manager paid on ROI rejects a project the company would want, which is the goal-congruence problem that EVA avoids.
 
 </MultipleChoice>
 
@@ -581,7 +581,7 @@ When a question asks which method is most appropriate, remember the pattern: **N
 
 <MultipleChoice id="MCQ-BAR-00311">
 
-Which capital budgeting method ignores the time value of money and measures returns with accounting income rather than cash flows?
+Which of the following capital budgeting methods ignores the time value of money and measures returns with accounting income rather than cash flows?
 
 - [o] Accounting rate of return
   > ARR divides average annual net income by the average investment, with no discounting, so it uses income and ignores when the returns arrive.
@@ -623,7 +623,7 @@ A **system replacement** decision compares the incremental cash flows of the new
 
 <MultipleChoice id="MCQ-BAR-00312">
 
-Polar Inc. makes 20,000 units a year of a part used in its products, at these costs per unit:
+Polar Inc. makes 20,000 units a year of a part, at these costs per unit:
 
 | Cost | Per unit |
 |---|---:|
@@ -632,7 +632,7 @@ Polar Inc. makes 20,000 units a year of a part used in its products, at these co
 | Variable overhead | 4 |
 | Fixed overhead | 8 |
 
-Of the fixed overhead, \$2 per unit is the salary of a supervisor who would be let go if Polar stopped making the part; the rest is allocated plant cost that would continue. A supplier has offered the part at \$22 per unit. If Polar buys, it can rent out the freed space for \$50,000 a year. What is the highest price per unit Polar could pay the supplier without lowering its operating income?
+Of the fixed overhead, \$2 per unit is the salary of a supervisor whom Polar would let go if it bought the part; the rest is allocated plant cost that would continue. A supplier offers the part at \$22 per unit. Buying it would free space that Polar could rent out for \$50,000 a year. What is the highest price per unit Polar could pay without lowering its operating income?
 
 - \$19.00
   > This counts only the variable costs of making the part. The \$2 supervisor's salary is also avoidable, and buying frees space worth \$50,000 a year.
@@ -678,7 +678,7 @@ The same logic applies at the end of the project. The terminal cash flow is the 
 
 <MultipleChoice id="MCQ-BAR-00314">
 
-Bear Co. is considering replacing a packing machine. The old machine has a book value of \$60,000, which it would depreciate at \$15,000 a year over its remaining four years, and it could be sold today for \$40,000. The new machine costs \$200,000 and would be depreciated straight-line over four years to no salvage value. The new machine would cut cash operating costs by \$45,000 a year. Bear's income tax rate is 30%. What is the incremental after-tax cash flow from the replacement in each of Years 1 through 4?
+Bear Co. may replace a packing machine that has four years of depreciation left at \$15,000 a year and could be sold today for \$40,000. The new machine would cost \$200,000, be depreciated straight-line to zero over four years, and cut cash operating costs by \$45,000 a year. Bear's income tax rate is 30%. What is the incremental after-tax cash flow from the replacement in each of Years 1 through 4?
 
 - \$7,000
   > This is the change in net income, (\$45,000 - \$35,000) × 70%. Depreciation is not a cash outflow, so the \$35,000 increase in depreciation must be added back.
@@ -695,7 +695,7 @@ The new machine's depreciation is \$200,000 ÷ 4 = \$50,000 a year, \$35,000 mor
 
 <MultipleChoice id="MCQ-BAR-00315">
 
-Sloth Security is deciding whether to replace its servers. If it replaces them, it expects to sell the new servers for \$30,000 at the end of Year 4. If it keeps the old servers instead, it could sell them for \$8,000 at the end of Year 4. Either set would be fully depreciated by then. The new servers would save \$20,000 a year of operating costs, and Sloth's income tax rate is 25%. What is the incremental after-tax cash flow from salvage at the end of Year 4?
+If Sloth Security replaces its servers, it can sell the new ones for \$30,000 at the end of Year 4. If it keeps the old ones, it can sell them then for \$8,000. Either set would be fully depreciated. The new servers would save \$20,000 a year of operating costs, and Sloth's income tax rate is 25%. What is the incremental after-tax cash flow from salvage at the end of Year 4?
 
 - [o] \$16,500
   > The new servers bring in \$30,000 × 75% = \$22,500 after tax, and replacing gives up the \$8,000 × 75% = \$6,000 the old servers would have brought, so the difference is \$16,500.
@@ -868,7 +868,7 @@ The answer also depends on the assumptions. If Grizzly's required return rose to
 
 <MultipleChoice id="MCQ-BAR-00320">
 
-Kodiak Partners is comparing two mutually exclusive projects, each costing \$300,000. Project Early returns \$420,000 in total, most of it in Years 1 and 2. Project Late returns \$520,000 in total, most of it in Years 4 and 5. At Kodiak's 10% required return, both have positive NPVs, and Late's is slightly higher. If Kodiak's required return rises to 14%, which of the following is most likely?
+At Kodiak Partners' 10% required return, two mutually exclusive \$300,000 projects have positive NPVs. Project Early returns most of its cash in Years 1 and 2, and Project Late, whose NPV is slightly higher, in Years 4 and 5. If the required return rises to 14%, which of the following is most likely?
 
 - Both NPVs fall by the same amount, since both face the same higher rate
   > The same rate does not shrink every cash flow by the same amount. The higher rate is compounded over more periods for distant cash flows, so they lose more value.
@@ -983,7 +983,7 @@ EVA = NOPAT - (WACC × invested capital), so the NOPAT needed is \$150,000 + \$5
 
 <MultipleChoice id="MCQ-BAR-00326">
 
-Sun Bear Co. is considering replacing a machine. The new machine costs \$100,000 and would be depreciated straight-line over four years to no salvage value. The old machine has a book value of \$20,000, which it would depreciate at \$5,000 a year over its remaining four years, and it can be sold today for \$12,000; the loss on the sale is deductible. Neither machine would have any salvage value at the end of Year 4. The new machine would save \$30,000 a year of cash operating costs. Sun Bear's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for four periods at 10% is 3.169865. What is the net present value of the replacement?
+Sun Bear Co. may replace a machine with a book value of \$20,000 and four years of depreciation left at \$5,000 a year, selling it today for \$12,000 at a deductible loss. The new \$100,000 machine would be depreciated straight-line over four years and save \$30,000 a year of cash operating costs. Neither would have a salvage value after Year 4. The income tax rate is 25%, and the four-period ordinary annuity factor at the 10% required return is 3.169865. What is the net present value of the replacement?
 
 - (\$14,678)
   > This leaves out the tax saved by the \$20,000 increase in depreciation, \$5,000 a year, and discounts only the after-tax savings of \$22,500 a year.

@@ -40,7 +40,7 @@ The automated plant's fixed costs are the current \$360,000 plus the \$90,000 co
 
 <MultipleChoice id="MCQ-BAR-00209">
 
-Sun Bear Co. makes one product, which sells for \$90 and has a variable cost of \$55 a unit. Its fixed costs are \$400,000 a year. Sun Bear is considering a machine that costs \$500,000, would last five years with no salvage value, and would be depreciated straight-line. The machine would cut variable cost by \$12 a unit and requires a maintenance contract of \$60,000 a year. Sun Bear's income tax rate is 25%. If Sun Bear buys the machine, what will its annual fixed costs and its contribution margin per unit be, respectively?
+Sun Bear Co. sells one product for \$90, with a variable cost of \$55 a unit and fixed costs of \$400,000 a year. It may buy a \$500,000 machine, depreciated straight-line over five years with no salvage value. The machine would cut variable cost by \$12 a unit but require a \$60,000 annual maintenance contract. With the machine, what will Sun Bear's annual fixed costs and contribution margin per unit be, respectively?
 
 - \$460,000; \$47
   > This leaves out depreciation because it is not a cash cost. It is still a fixed cost of running the machine, so breakeven and operating income must cover it.
@@ -51,7 +51,7 @@ Sun Bear Co. makes one product, which sells for \$90 and has a variable cost of 
 - \$960,000; \$47
   > This charges the machine's whole \$500,000 cost to one year: \$400,000 + \$60,000 + \$500,000. Its cost is spread over its five-year life as straight-line depreciation of \$100,000 a year.
 
-Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost, as Bear Co.'s automated line does: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47). The tax rate does not affect either amount.
+Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and variable cost falls from \$55 to \$43, so the contribution margin rises from \$35 to \$47. The machine trades variable cost for fixed cost, as Bear Co.'s automated line does: breakeven rises from about 11,429 units (\$400,000 ÷ \$35) to about 11,915 (\$560,000 ÷ \$47).
 
 </MultipleChoice>
 
@@ -93,7 +93,7 @@ Here 3.79079 is the present value factor for a five-year ordinary annuity at 10%
 
 <MultipleChoice id="MCQ-BAR-00210">
 
-Polar Inc. is considering a \$240,000 inventory system that would cut cash operating costs by \$100,000 a year, before tax, for four years. The system would be depreciated straight-line over four years with no salvage value. Polar has already paid a consultant \$15,000 to evaluate the system. Its income tax rate is 25%, and it requires an 8% return. The savings arrive at the end of each year. Present value factors at 8% for four periods are:
+A \$240,000 inventory system would cut Polar Inc.'s cash operating costs by \$100,000, before tax, at the end of each of the next four years, over which it would be depreciated straight-line with no salvage value. Polar has already paid a consultant \$15,000 to evaluate it. Its income tax rate is 25%, and its required return is 8%. Present value factors at 8% for four periods are:
 
 | Factor | Value |
 |---|---:|
@@ -159,7 +159,7 @@ Because the 10% rate is nominal, the cash flows must be nominal too: \$50,000 ×
 
 <MultipleChoice id="MCQ-BAR-00213">
 
-Polar Inc. is evaluating a five-year automation project with a nominal required return of 11%. The project would save labor of \$80,000 a year after tax at today's wage rates, and Polar expects wage rates to rise 3% each year, beginning in Year 1. Straight-line depreciation on the project's \$400,000 machine would save \$20,000 of income tax a year. In a nominal analysis, what amounts should Polar use for the Year 2 labor savings and the Year 2 depreciation tax savings, respectively?
+A project would save Polar Inc. labor of \$80,000 a year after tax at today's wage rates, which Polar expects to rise 3% each year, beginning in Year 1. Straight-line depreciation on the project's \$400,000 machine would save \$20,000 of income tax a year. In a nominal analysis at an 11% required return, what amounts should Polar use for the Year 2 labor savings and the Year 2 depreciation tax savings, respectively?
 
 - \$80,000; \$20,000
   > This uses the labor savings at today's wage rates. With a nominal rate, the labor savings must be inflated to the wages Polar will actually pay in Year 2.
@@ -182,7 +182,7 @@ Quantify what you reasonably can (warranty costs have a history) and describe th
 
 <MultipleChoice id="MCQ-BAR-00214">
 
-Cub Entertainment is evaluating a ticketing system with a net present value of -\$47,548 over its four-year life at Cub's 10% required return. Management believes the system would also raise customer satisfaction and cut ticket fraud in ways it cannot price. Cub's income tax rate is 25%, and the present value of an ordinary annuity of \$1 for four periods at 10% is 3.169865. What is the smallest annual pretax value those unpriced benefits must have for the system to be worth buying?
+A four-year ticketing system has a net present value of -\$47,548 at Cub Entertainment's 10% required return, before counting higher customer satisfaction and less ticket fraud, which Cub cannot price. Cub's income tax rate is 25%, and the present value of an ordinary annuity of \$1 for four periods at 10% is 3.169865. What is the smallest annual pretax value those unpriced benefits must have for the system to be worth buying?
 
 - \$15,000
   > This is the annual amount after tax, \$47,548 ÷ 3.169865. Benefits such as fraud savings would be taxed, so before tax they must be worth \$15,000 ÷ (1 - 25%).
@@ -263,7 +263,7 @@ A bundle of four Standard lanterns and one Deluxe has contribution margin of 4 �
 
 <MultipleChoice id="MCQ-BAR-00217">
 
-Kodiak Partners sells two backpacks in a constant mix of two Day packs for every three Expedition packs. The Day pack sells for \$30 and has a variable cost of \$18. The Expedition pack sells for \$50 and has a variable cost of \$30. Fixed costs are \$336,000 a year. How many Expedition packs must Kodiak sell to break even?
+Kodiak Partners sells two Day packs for every three Expedition packs. The Day pack sells for \$30 and has a variable cost of \$18, and the Expedition pack sells for \$50 and has a variable cost of \$30. Fixed costs are \$336,000 a year. How many Expedition packs must Kodiak sell to break even?
 
 - 4,000 packs
   > This is the number of bundles. Each bundle holds three Expedition packs, so breakeven is 12,000 of them.
@@ -303,7 +303,7 @@ The contribution margins are \$30 for the Basic (\$80 - \$50) and \$70 for the P
 
 <MultipleChoice id="MCQ-BAR-00219">
 
-Moon Bear Outdoors sells two tents. The Scout has a budgeted contribution margin of \$40 a tent, and the Summit \$110. In Year 2, Moon Bear sold exactly the 8,000 tents it had budgeted, at its budgeted selling prices, and its variable cost per tent and its fixed costs matched the budget. Even so, its operating income was \$84,000 below budget. Which variance explains the shortfall?
+Moon Bear Outdoors sells two tents, the Scout, with a budgeted contribution margin of \$40, and the Summit, with \$110. In Year 2, it sold the 8,000 tents it had budgeted. Prices, variable cost per tent, and fixed costs matched the budget, but operating income was \$84,000 below it. Which of the following variances explains the shortfall?
 
 - [o] An unfavorable sales mix variance
   > With total units, prices, and costs all on budget, only the proportion of the two tents can have changed. Selling more Scouts and fewer Summits lowers the weighted-average contribution margin.
@@ -452,7 +452,7 @@ Each cooler above 7,000 adds \$30 more to the automated plant's income than to t
 
 <MultipleChoice id="MCQ-BAR-00224">
 
-Polar Inc. can process a product in one of two ways. Leasing its own machine would cost \$180,000 a year in fixed costs plus \$14 a unit. Outsourcing the processing would cost \$60,000 a year in fixed costs plus \$20 a unit. Each unit sells for \$35. At what annual volume would the two methods produce the same operating income, and which method would earn more at Polar's expected volume of 18,000 units, respectively?
+Polar Inc. sells a product for \$35 a unit and can process it in one of two ways. Leasing a machine would cost \$180,000 a year plus \$14 a unit. Outsourcing would cost \$60,000 a year plus \$20 a unit. At what annual volume would the two methods produce the same operating income, and which would earn more at 18,000 units, respectively?
 
 - 10,000 units; leasing
   > This divides only outsourcing's \$60,000 of fixed costs by the \$6 difference in variable cost. The indifference point divides the difference in fixed costs, \$120,000.
@@ -473,7 +473,7 @@ Every result above rests on CVP's simplifying assumptions, and an Analysis quest
 
 <MultipleChoice id="MCQ-BAR-00225">
 
-Sun Bear Co. computed a breakeven point of 7,500 units for its single product with the standard cost-volume-profit formula. Its plant can make up to 12,000 units a year with its current staff and equipment. Marketing now reports that to sell more than 9,000 units a year, Sun Bear would have to cut the price of every unit by 5%. For volumes above 9,000 units, which assumption of the cost-volume-profit model does the report call into question?
+Sun Bear Co. breaks even at 7,500 units of its only product. Its plant can make 12,000 units a year with its current staff and equipment. Marketing reports that selling more than 9,000 units a year would require a 5% price cut on every unit. Above 9,000 units, which of the following cost-volume-profit assumptions does the report call into question?
 
 - Fixed costs stay the same throughout the relevant range
   > The plant can make 12,000 units with its current staff and equipment, so fixed costs do not step up at the volumes being considered.
@@ -490,7 +490,7 @@ Cost-volume-profit analysis assumes that revenue and costs are linear within the
 
 <MultipleChoice id="MCQ-BAR-00226">
 
-Panda Industries sells one product for \$50 a unit, and its variable cost is \$30 a unit. With one shift, its plant can make up to 10,000 units a year, and fixed costs are \$180,000. Making more requires a second shift, which raises capacity to 20,000 units and adds \$60,000 a year of fixed costs. How many units must Panda sell to earn operating income of \$50,000?
+Panda Industries' only product sells for \$50 and has a variable cost of \$30. One shift can make up to 10,000 units a year at fixed costs of \$180,000. A second shift would raise capacity to 20,000 units and add \$60,000 a year of fixed costs. How many units must Panda sell to earn operating income of \$50,000?
 
 - 9,000 units
   > This is the breakeven volume with one shift, \$180,000 ÷ \$20. It covers fixed costs but earns no profit.
@@ -538,7 +538,7 @@ The price rises to \$55, so the contribution margin rises from \$20 to \$25 a st
 
 <MultipleChoice id="MCQ-BAR-00228">
 
-Polar Inc. sells 12,000 water filters a year at \$80 each. Variable costs are \$56 a filter, and fixed costs are \$180,000 a year. Polar is considering a 10% price cut, which would not change its variable cost per filter or its fixed costs. How many filters would Polar have to sell at the lower price to keep its operating income at the current level?
+Polar Inc. sells 12,000 water filters a year at \$80 each, with variable costs of \$56 a filter and fixed costs of \$180,000 a year. If it cuts its price by 10%, with no change in these costs, how many filters must it sell to keep its operating income at the current level?
 
 - 11,250 filters
   > This is the breakeven volume at the new price, \$180,000 ÷ \$16. Holding operating income at its current \$108,000 takes far more.
@@ -716,7 +716,7 @@ The margin of safety is \$2,000,000 - \$1,600,000 = \$400,000, or 20% of budgete
 
 <MultipleChoice id="MCQ-BAR-00234">
 
-Grizzly Inc. can make a new product on a manual line, with fixed costs of \$150,000 a year and a variable cost of \$36 a unit, or on an automated line, with fixed costs of \$330,000 a year and a variable cost of \$24 a unit. The product sells for \$60, and Grizzly expects to sell 12,000 units a year. At the expected volume, which line would earn more operating income, and which would have the higher degree of operating leverage, respectively?
+Grizzly Inc. can make a product that sells for \$60 on a manual line, with fixed costs of \$150,000 a year and variable costs of \$36 a unit, or on an automated line, with \$330,000 and \$24. The company expects to sell 12,000 units a year. At that volume, which line would earn more operating income, and which would have the higher degree of operating leverage, respectively?
 
 - Automated; automated
   > The automated line does have the higher DOL, but 12,000 units is below the 15,000-unit indifference point, where the line with lower fixed costs earns more: \$138,000 against \$102,000.
@@ -733,7 +733,7 @@ The lines earn the same operating income at (\$330,000 - \$150,000) ÷ (\$36 - \
 
 <MultipleChoice id="MCQ-BAR-00235">
 
-Moon Bear Outdoors computed the breakeven point for its tents with the standard cost-volume-profit formula. A cost study then found that its setup and inspection costs rise with the number of production batches and the number of tent styles it makes, not with the number of tents. Which cost-volume-profit assumption does the study call into question?
+Moon Bear Outdoors computed the breakeven point for its tents with the standard cost-volume-profit formula. A cost study then found that its setup and inspection costs rise with the number of production batches and the number of tent styles it makes, not with the number of tents. Which of the following cost-volume-profit assumptions does the study call into question?
 
 - The sales mix of the products stays constant
   > Nothing in the study concerns the mix of tents sold. It concerns what causes setup and inspection costs to rise.

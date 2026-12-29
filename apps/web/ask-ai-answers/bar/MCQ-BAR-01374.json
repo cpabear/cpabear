@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01374",
-  "hash": "8137235a3594",
+  "hash": "a020d4328888",
   "answers": [
     {
       "id": "MCQ-BAR-01374.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-01374.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **What differs.** The $500,000 cost, the $30 labor saving, and the depreciation are the same under either price, so they drop out. Only the contract cost differs.\n2. **Contract cost at 7,000 units.** The per-unit price falls with volume, and the fixed price does not: 7,000 × $8 = $56,000 against $72,000.\n3. **Yearly saving before tax.** $72,000 - $56,000 = $16,000.\n4. **Yearly saving after tax.** The contract is deductible, so paying less for it raises taxable income: $16,000 × (1 - 25%) = $12,000.\n5. **Present value.** The saving comes back in each of the five years, so use the annuity factor: $12,000 × 3.790787 = **$45,489**. That is the rise in NPV.\n\nThe most common slip is to discount the saving before tax, which gives $60,653. Another is to stop at one year's saving, $12,000. Answering $0 relies on the budget, where 9,000 × $8 = $72,000, but volume did not reach that level.",
+      "text": "1. **What differs.** The line's cost, the labor saving, and the depreciation are the same under either price, so they drop out. Only the contract cost differs.\n2. **Contract cost at 7,000 units.** The per-unit price falls with volume, and the fixed price does not: 7,000 × $8 = $56,000 against $72,000.\n3. **Yearly saving before tax.** $72,000 - $56,000 = $16,000.\n4. **Yearly saving after tax.** The contract is deductible, so paying less for it raises taxable income: $16,000 × (1 - 25%) = $12,000.\n5. **Present value.** The saving comes back in each of the five years, so use the annuity factor: $12,000 × 3.790787 = **$45,489**. That is the rise in NPV.\n\nThe most common slip is to discount the saving before tax, which gives $60,653. Another is to stop at one year's saving, $12,000. Answering $0 relies on the budget, where 9,000 × $8 = $72,000, but volume did not reach that level.",
       "followups": [
         "How much would the fixed price win at 11,000 units?",
         "Which price suits a company unsure about its volume?",

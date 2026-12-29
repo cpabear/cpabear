@@ -932,7 +932,7 @@ Before the payment, the current ratio is \$160,000 ÷ \$200,000 = 0.80 and worki
 
 <MultipleChoice id="MCQ-BAR-00028">
 
-Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsidiary's system records the date 03/04 as March 4, and the other's records it as April 3. Which attribute of the data must the analyst reconcile before combining the two files?
+Grizzly Inc.'s analyst is combining sales data from two subsidiaries. One subsidiary's system records the date 03/04 as March 4, and the other's records it as April 3. Which of the following attributes of the data must the analyst reconcile before combining the two files?
 
 - [o] Format
   > Format covers data types and encoding, including how dates are written. The dates must be converted to one format, or March 4 and April 3 will be confused.

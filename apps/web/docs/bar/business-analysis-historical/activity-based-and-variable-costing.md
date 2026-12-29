@@ -108,7 +108,7 @@ A company that prices at cost plus a markup would, under the traditional system,
 
 <MultipleChoice id="MCQ-BAR-00109">
 
-Polar Inc. makes vanilla ice cream in long runs and a dozen seasonal flavors in small batches. Vanilla uses 85% of the plant's direct labor hours. The seasonal flavors use the other 15% but cause 60% of its machine setups and quality inspections. Polar now applies all overhead at a single plantwide rate per direct labor hour. If it adopts activity-based costing with separate pools for setups and inspections, what will most likely happen to the reported overhead cost per gallon of vanilla and of the seasonal flavors, respectively?
+Polar Inc.'s vanilla ice cream uses 85% of its direct labor hours. Its small-batch seasonal flavors use 15% but cause 60% of its setups and inspections. If Polar replaces a plantwide overhead rate per labor hour with activity-based costing, what will most likely happen to the reported overhead cost per gallon of vanilla and of the seasonal flavors, respectively?
 
 - Increase; decrease
   > This reverses the shift. The labor hour rate charges vanilla with 85% of the setup and inspection costs although it causes only 40% of them, so ABC moves cost away from vanilla.
@@ -480,7 +480,7 @@ Process costing would average the two batches at \$47.50 a jacket, hiding the di
 
 <MultipleChoice id="MCQ-BAR-00121">
 
-Moon Bear Outdoors makes tents in batches and uses operation costing. Its conversion costs per tent are \$8 in Cutting, \$20 in Sewing, and \$6 in Seam Sealing. In March, Year 2, Batch 41, 200 backpacking tents, used \$9,000 of materials and went through all three operations. Batch 42, 300 family tents, used \$12,000 of materials and went through Cutting and Sewing only. Moon Bear's selling costs are \$5 per tent sold. What is the cost of one tent in Batch 42?
+Moon Bear Outdoors uses operation costing, with conversion costs per tent of \$8 in Cutting, \$20 in Sewing, and \$6 in Seam Sealing. Batch 41, 200 backpacking tents, used \$9,000 of materials and went through all three operations. Batch 42, 300 family tents, used \$12,000 of materials and went through Cutting and Sewing only. Selling costs are \$5 per tent. What is the cost of one tent in Batch 42?
 
 - [o] \$68.00
   > Batch 42's own materials are \$12,000 ÷ 300 = \$40 a tent, and its two operations add \$8 + \$20 = \$28 of conversion cost.
@@ -530,7 +530,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00122">
 
-Grizzly Industries uses activity-based costing. Its rates are \$600 per setup and \$150 per inspection, both batch-level activities, and \$20 per machine hour. Each unit of Product Q needs 0.25 machine hours. Grizzly makes 12,000 units of Product Q a year in batches of 300, with one setup and one inspection per batch, and it plans to make the same 12,000 units in batches of 1,200. Assuming batch-level costs change with the number of batches, by what amount, if any, would the overhead assigned to Product Q decrease?
+Grizzly Industries' activity-based costing rates are \$600 per setup, \$150 per inspection, and \$20 per machine hour. It makes 12,000 units of Product Q a year in batches of 300, with one setup and one inspection per batch and 0.25 machine hours per unit. If it made the same 12,000 units in batches of 1,200, by what amount, if any, would the overhead assigned to Product Q decrease?
 
 - \$0
   > This treats all the overhead as driven by volume. The units and machine hours stay the same, but batch-level costs fall with the number of batches.
@@ -598,7 +598,7 @@ The rate per unit is based on normal capacity: \$400,000 ÷ 20,000 = \$20. Produ
 
 <MultipleChoice id="MCQ-BAR-00126">
 
-Polar Inc. prepares its internal reports under variable costing. In September, Year 2, its Freezing Department added direct labor of \$70,000, variable overhead of \$30,000, and fixed overhead of \$50,000, and its equivalent units of conversion under the FIFO method were 20,000. Transferred-in cost, measured under variable costing, was \$15.00 per equivalent unit. On September 30, Freezing had 4,000 gallons in process, 50% complete as to conversion. What amount should Polar's internal reports show for Freezing's September 30 work in process?
+In September, Polar Inc.'s Freezing Department added direct labor of \$70,000, variable overhead of \$30,000, and fixed overhead of \$50,000 for 20,000 equivalent units of conversion under the FIFO method. Transferred-in cost was \$15.00 per equivalent unit under variable costing. On September 30, 4,000 gallons were in process, 50% complete as to conversion. Under variable costing, what is the cost of Freezing's September 30 work in process?
 
 - \$67,000
   > This costs conversion at direct labor alone, \$3.50 per equivalent unit. Variable overhead is a product cost under variable costing too.

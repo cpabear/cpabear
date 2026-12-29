@@ -75,7 +75,7 @@ Because the set is not a business, Polar accounts for an asset acquisition rathe
 
 <MultipleChoice id="MCQ-BAR-00597">
 
-On March 1, Year 1, Kodiak Corp. pays \$20,500,000 in cash for a set of assets and activities: an office building with a fair value of \$19,400,000, office furniture with a fair value of \$600,000, and the building's property management staff, who carry out its leasing and maintenance processes. Kodiak also pays \$300,000 of legal and closing costs. Which of the following describes how Kodiak should account for the purchase?
+Kodiak Corp. pays \$20,500,000 for an office building with a fair value of \$19,400,000, office furniture with a fair value of \$600,000, and the building's staff, who carry out its leasing and maintenance processes. Kodiak also pays \$300,000 of legal and closing costs. Which of the following describes how Kodiak should account for the purchase?
 
 - A business combination, with \$500,000 of goodwill and the costs expensed
   > This skips the screen test and treats the staff and their processes as making the set a business. The screen comes first, and with 97% of the fair value in one building, the set is not a business.
@@ -102,7 +102,7 @@ The **acquisition date** is the date the acquirer obtains control, usually the c
 
 <MultipleChoice id="MCQ-BAR-00598">
 
-On July 1, Year 1, Bear Co. acquires all of the equity of Polar Inc. by issuing new Bear shares to Polar's owners; no cash changes hands. Polar is a variable interest entity that meets the definition of a business, and after the exchange Bear is its primary beneficiary. Polar's former owners now hold 65% of the combined entity's voting rights and appoint a majority of its board, and Polar's revenue and assets are about twice Bear's. Under current U.S. GAAP, which entity is the acquirer for accounting purposes?
+Bear Co. issues new shares to acquire all of the equity of Polar Inc., a variable interest entity that is a business, and becomes its primary beneficiary. Polar's former owners now hold 65% of the combined entity's votes and appoint a majority of its board, and Polar's revenue and assets are about twice Bear's. Under current U.S. GAAP, which entity is the accounting acquirer?
 
 - [o] Polar, because its former owners hold most of the votes and board seats
   > When a deal is effected mainly by exchanging equity interests, the general acquirer factors now apply even when the legal acquiree is a VIE that is a business. Voting rights, board control, and relative size all point to Polar, so this is a reverse acquisition.
@@ -119,7 +119,7 @@ The acquirer is the entity that obtains control. In a deal effected mainly by ex
 
 <MultipleChoice id="MCQ-BAR-00599">
 
-On March 1, Year 1, Grizzly Inc. announces an agreement to acquire all of the shares of Panda Industries for \$500,000 in cash and 40,000 shares of Grizzly's \$1 par common stock. The number of shares was set using Grizzly's average share price of \$32 for the 20 days before the announcement, and the share price is \$34 on March 1. The deal closes on June 30, Year 1, when Grizzly obtains control, pays the cash, and issues the shares; the share price that day is \$30. Grizzly pays \$60,000 of legal fees for the deal. What amount should Grizzly report as the consideration transferred?
+On March 1, Year 1, Grizzly Inc. announces that it will acquire all of the shares of Panda Industries for \$500,000 in cash and 40,000 shares of its \$1 par common stock, based on its average share price of \$32 for the prior 20 days. Its share price is \$34 on March 1 and \$30 on June 30, Year 1, when it obtains control. Grizzly also pays \$60,000 of legal fees. What amount should Grizzly report as the consideration transferred?
 
 - [o] \$1,700,000
   > The \$500,000 of cash plus the 40,000 shares at their \$30 fair value on June 30, the acquisition date, when Grizzly obtains control.
@@ -177,7 +177,7 @@ An intangible asset is recognized apart from goodwill if it arises from contract
 
 <MultipleChoice id="MCQ-BAR-00601">
 
-On July 1, Year 1, Bear Co. acquires all of the shares of Polar Inc. in a business combination. Polar sells annual software support contracts. Its remaining performance obligations under them total \$250,000, of which customers have paid \$100,000 in advance; the rest has not yet been billed. Polar accounts for the contracts under U.S. GAAP, using the same policies Bear uses, and reports a contract liability of \$100,000 for the advance payments. The fair value of the support Polar still owes for the advance payments, based on the cost to provide it plus a normal profit margin, is \$60,000. What amount should Bear recognize as a contract liability for the support contracts on July 1, Year 1?
+On July 1, Year 1, Bear Co. acquires Polar Inc. in a business combination. Polar's support contracts have remaining performance obligations of \$250,000, of which customers have paid \$100,000 in advance; the rest is unbilled. Applying U.S. GAAP and Bear's own policies, Polar reports a contract liability of \$100,000. The support it owes for the advance payments has a fair value of \$60,000. What amount should Bear recognize as a contract liability on July 1, Year 1?
 
 - \$0
   > This assumes nothing is owed because Polar, not Bear, received the cash. Bear has taken on Polar's obligation to provide the support that customers have already paid for, so it recognizes the contract liability.
@@ -200,7 +200,7 @@ Suppose Bear Co. had granted Polar Inc. a franchise to run Bear-branded stores i
 
 <MultipleChoice id="MCQ-BAR-00602">
 
-On January 1, Year 1, Panda Industries acquires all of Sun Bear Sporting, which holds an exclusive license, granted by Panda, to sell Panda-brand goods in Mexico. Five years remain on the license, its terms are at market, and market participants would expect Sun Bear to renew it twice, for five years each time. Valued over its five remaining years, the license is worth \$300,000; including the expected renewals, it would be worth \$720,000. What amount of amortization should Panda recognize on the reacquired license for Year 1?
+On January 1, Year 1, Panda Industries acquires Sun Bear Sporting, which holds an exclusive license from Panda, at market terms, to sell Panda-brand goods in Mexico. Five years remain on the license, and market participants would expect two five-year renewals. The license is worth \$300,000 over its remaining term and \$720,000 with the expected renewals. What amount of amortization should Panda recognize on the reacquired license for Year 1?
 
 - \$0
   > This treats the license as an indefinite-lived intangible because renewals are expected. A reacquired right is amortized over the remaining contractual term of the contract.
@@ -225,7 +225,7 @@ Suppose Bear Co. acquires Grizzly Inc. and with it Grizzly's trade name, which m
 
 <MultipleChoice id="MCQ-BAR-00603">
 
-On January 1, Year 1, Kodiak Corp. acquires all of Panda Industries. Panda's brand name has a fair value of \$600,000, based on market participants continuing to use it. Kodiak will not use the brand; it will retire it so that Panda's customers switch to Kodiak's own brand, and it expects the retired brand to lose its value evenly over four years. What amount should Kodiak recognize for the brand at the acquisition date, and as amortization for Year 1, respectively?
+On January 1, Year 1, Kodiak Corp. acquires Panda Industries, whose brand name has a fair value of \$600,000, based on market participants continuing to use it. Kodiak will retire the brand so that customers switch to its own brand, and it expects the retired brand to lose its value evenly over four years. What amounts should Kodiak recognize for the brand at the acquisition date and as Year 1 amortization, respectively?
 
 - \$0; \$0
   > This measures the brand by Kodiak's own plan not to use it. An acquired asset is measured at fair value based on how market participants would use it.
@@ -250,7 +250,7 @@ Suppose Sloth Security is a defendant in a lawsuit when Bear Co. acquires it, an
 
 <MultipleChoice id="MCQ-BAR-00604">
 
-On March 1, Year 1, Grizzly Inc. pays \$3,000,000 in cash for all of the shares of Cub Entertainment. Cub is a defendant in a copyright lawsuit. Its lawyers judge an unfavorable outcome reasonably possible but not probable, so Cub has accrued nothing. Using recent settlements of similar suits, Grizzly determines that the acquisition-date fair value of the liability is \$150,000; if Cub loses, the damages are expected to be about \$400,000. The fair value of Cub's other identifiable net assets is \$2,500,000. What amount should Grizzly recognize as goodwill?
+Grizzly Inc. pays \$3,000,000 in cash for all of the shares of Cub Entertainment, a defendant in a lawsuit. An unfavorable outcome is reasonably possible but not probable, with expected damages of about \$400,000 if Cub loses. Using recent settlements of similar suits, Grizzly determines that the acquisition-date fair value of the liability is \$150,000. The fair value of Cub's other identifiable net assets is \$2,500,000. What amount should Grizzly recognize as goodwill?
 
 - \$350,000
   > This adds the liability to the identifiable net assets. A liability assumed reduces the identifiable net assets, which increases goodwill.
@@ -267,7 +267,7 @@ In a business combination, an assumed contingency whose acquisition-date fair va
 
 <MultipleChoice id="MCQ-BAR-00605">
 
-On July 1, Year 1, Polar Inc. acquires all of Kodiak Corp., which faces an environmental claim. Polar cannot determine the claim's fair value, and the information it obtains during the measurement period shows that a loss is reasonably possible but not probable; if a loss occurs, it would likely be between \$80,000 and \$250,000. Kodiak's former owner, who is financially sound, agrees to reimburse Polar for any loss on the claim up to \$200,000. What amount should Polar recognize as an indemnification asset at the acquisition date?
+Polar Inc. acquires all of Kodiak Corp., which faces an environmental claim. The claim's fair value cannot be determined, and a loss, likely between \$80,000 and \$250,000, is reasonably possible but not probable. Kodiak's former owner, who is financially sound, agrees to reimburse Polar for any loss on the claim up to \$200,000. What amount should Polar recognize as an indemnification asset at the acquisition date?
 
 - [o] \$0
   > The claim's fair value cannot be determined and a loss is not probable, so no liability is recognized, and an indemnification asset is recognized only with the item it indemnifies.
@@ -292,7 +292,7 @@ Suppose Bear Co. pays \$1,000,000 for all of the shares of Panda Industries, who
 
 <MultipleChoice id="MCQ-BAR-00606">
 
-On January 1, Year 1, Polar Inc. pays \$2,400,000 in cash for all of the shares of Kodiak Corp. The tax bases of Kodiak's assets and liabilities carry over, and the goodwill will not be deductible for tax purposes. Kodiak's identifiable assets have a fair value of \$2,600,000 and tax bases of \$1,800,000; its liabilities have a fair value and a tax basis of \$600,000. Polar's enacted tax rate is 25%, and it pays \$50,000 of legal fees for the deal. What amount should Polar recognize as goodwill?
+Polar Inc. pays \$2,400,000 in cash for all of the shares of Kodiak Corp., whose tax bases carry over. Kodiak's identifiable assets have a fair value of \$2,600,000 and tax bases of \$1,800,000, and its liabilities have a fair value and a tax basis of \$600,000. The goodwill is not tax deductible. Polar's enacted tax rate is 25%, and it pays \$50,000 of legal fees. What amount should Polar recognize as goodwill?
 
 - \$200,000
   > This subtracts the deferred tax liability from goodwill. A deferred tax liability reduces the identifiable net assets, so it increases goodwill.
@@ -358,7 +358,7 @@ Cr. Cash[a] 45,000
 
 <MultipleChoice id="MCQ-BAR-00608">
 
-On July 1, Year 1, Polar Inc. acquires all of the shares of Kodiak Corp. Polar pays \$600,000 in cash, issues 30,000 shares of its \$1 par common stock with a fair value of \$25 per share, and transfers land with a carrying amount of \$200,000 and a fair value of \$260,000. Polar also agrees to pay the sellers up to \$150,000 more if Kodiak meets an earnings target; the acquisition-date fair value of that obligation is \$90,000. Polar pays \$70,000 of legal and advisory fees and \$20,000 to register and issue the shares. What amount should Polar report as the consideration transferred?
+Polar Inc. acquires all of the shares of Kodiak Corp. for \$600,000 in cash, 30,000 shares of its \$1 par common stock with a fair value of \$25 per share, land with a carrying amount of \$200,000 and a fair value of \$260,000, and up to \$150,000 more if Kodiak meets an earnings target, an obligation with a fair value of \$90,000. Polar pays \$70,000 of legal and advisory fees and \$20,000 to register and issue the shares. What amount should Polar report as the consideration transferred?
 
 - \$1,610,000
   > This leaves out the earn-out. Contingent consideration in a business combination is part of the consideration transferred, at its acquisition-date fair value of \$90,000, however uncertain the payment.
@@ -385,7 +385,7 @@ Suppose Bear Co.'s acquisition of Sloth Security obligates it to replace Sloth's
 
 <MultipleChoice id="MCQ-BAR-00609">
 
-On January 1, Year 1, Kodiak Corp. pays \$2,000,000 in cash for all of the shares of Cub Entertainment, which is owned by its two founders. Both founders become Kodiak employees at salaries comparable to those of Kodiak's other executives. The agreement also promises each founder \$150,000 at the end of Year 2 if Cub meets a revenue target, but a founder who leaves Kodiak before then forfeits the payment. How should Kodiak account for the promised payments?
+Kodiak Corp. pays \$2,000,000 in cash for all of the shares of Cub Entertainment, whose two founders own it and become Kodiak employees. The agreement also promises each founder \$150,000 at the end of Year 2 if Cub meets a revenue target, but a founder who leaves Kodiak before then forfeits it. How should Kodiak account for the promised payments?
 
 - [o] As compensation for the founders' postcombination services
   > Because a founder who leaves forfeits the payment, the payments are compensation for services after the acquisition, not part of the price paid for Cub.
@@ -402,7 +402,7 @@ ASC 805 separates from the business combination any transaction that mainly bene
 
 <MultipleChoice id="MCQ-BAR-00610">
 
-On January 1, Year 1, Polar Inc. acquires all of Kodiak Corp., and the acquisition agreement obligates Polar to replace the stock options held by Kodiak's employees. Kodiak's options had an original 4-year cliff-vesting period, of which the employees had completed 3 years by the acquisition date, and on that date they have a fair-value-based measure of \$400,000. Polar's replacement options have a fair-value-based measure of \$440,000 and vest after one more year of service. What amount for the replacement options should Polar include in the consideration transferred?
+Polar Inc. acquires all of Kodiak Corp. and is obligated to replace the stock options held by Kodiak's employees. Kodiak's options have a fair-value-based measure of \$400,000 and an original 4-year cliff-vesting period, of which 3 years were completed by the acquisition date. Polar's replacement options have a fair-value-based measure of \$440,000 and vest after one more year of service. What amount for the replacement options should Polar include in the consideration transferred?
 
 - [o] \$300,000
   > The \$400,000 value of Kodiak's options times 3/4: the precombination service completed over the greater of the total and the original service periods, both 4 years.
@@ -446,7 +446,7 @@ Cr. Contingent Consideration Liability[l] 80,000
 
 <MultipleChoice id="MCQ-BAR-00611">
 
-On January 1, Year 1, Kodiak Corp., a private company, pays \$2,000,000 in cash for all of the shares of Cub Entertainment. Cub's identifiable net assets have a fair value of \$1,520,000 and a book value of \$1,100,000. Kodiak has elected the private company alternative to amortize goodwill and uses a 10-year life, and goodwill is not impaired in Year 1 or Year 2. What carrying amount of goodwill should Kodiak report in its December 31, Year 2, balance sheet?
+On January 1, Year 1, Kodiak Corp., a private company, pays \$2,000,000 in cash for all of the shares of Cub Entertainment, whose identifiable net assets have a fair value of \$1,520,000 and a book value of \$1,100,000. Kodiak has elected the private company alternative to amortize goodwill, over 10 years, and goodwill is not impaired. What carrying amount of goodwill should Kodiak report in its December 31, Year 2, balance sheet?
 
 - [o] \$384,000
   > Goodwill of \$480,000 (\$2,000,000 - \$1,520,000) less two years of amortization at \$48,000 a year.
@@ -471,7 +471,7 @@ If Cub Entertainment had elected pushdown accounting after Bear Co.'s acquisitio
 
 <MultipleChoice id="MCQ-BAR-00612">
 
-On October 1, Year 1, Polar Inc. pays \$900,000 in cash for all of the shares of Kodiak Corp. in a forced sale. After reassessing its measurements, Polar confirms that Kodiak's identifiable net assets have a fair value of \$1,000,000 and recognizes a \$100,000 bargain purchase gain in its consolidated statements. Kodiak, which carried its net assets at \$700,000, elects pushdown accounting in its separate financial statements. How should Kodiak report the \$100,000 in those statements?
+Polar Inc. pays \$900,000 for all of the shares of Kodiak Corp., whose identifiable net assets have a fair value of \$1,000,000 and a carrying amount of \$700,000. After reassessing its measurements, Polar recognizes a \$100,000 bargain purchase gain in its consolidated statements. Kodiak elects pushdown accounting in its separate financial statements. How should Kodiak report the \$100,000 in those statements?
 
 - In its income statement, as a gain
   > This follows Polar's consolidated statements. The gain is Polar's, earned by buying Kodiak for less than the fair value of its net assets; Kodiak's own income statement does not report it.
@@ -488,7 +488,7 @@ Under pushdown accounting, Kodiak's separate statements reflect the new basis Po
 
 <MultipleChoice id="MCQ-BAR-00613">
 
-On January 1, Year 1, Bear Co. pays \$2,000,000 in cash for all of the shares of Panda Industries. Bear borrows \$1,500,000 of the price from a bank; Panda is not a party to the loan and does not guarantee it. Panda's identifiable net assets have a fair value of \$1,700,000 and a carrying amount in Panda's books of \$1,200,000. Panda elects pushdown accounting. What amount should Panda report as total equity in its separate balance sheet immediately after the acquisition?
+Bear Co. pays \$2,000,000 in cash for all of the shares of Panda Industries. It borrows \$1,500,000 of the price from a bank; Panda is not a party to the loan and does not guarantee it. Panda's identifiable net assets have a fair value of \$1,700,000 and a carrying amount of \$1,200,000. Panda elects pushdown accounting. What amount should Panda report as total equity in its separate balance sheet immediately after the acquisition?
 
 - \$500,000
   > This pushes Bear's bank loan down to Panda. Debt the acquirer incurs for the acquisition appears in the acquiree's statements only if the acquiree is obligated on it, and Panda is not.
@@ -523,7 +523,7 @@ Cr. Gain on Bargain Purchase[g] 60,000
 
 <MultipleChoice id="MCQ-BAR-00614">
 
-On October 1, Year 1, Polar Inc. pays \$600,000 in cash for 80% of the shares of Kodiak Corp. in a forced sale. The fair value of the 20% noncontrolling interest is \$140,000. After reassessing how it identified and measured Kodiak's assets and liabilities, Polar confirms that Kodiak's identifiable net assets have a fair value of \$800,000. Polar also pays \$25,000 of legal fees for the acquisition. What amount, if any, should Polar recognize as a gain on bargain purchase?
+On October 1, Year 1, Polar Inc. pays \$600,000 in cash for 80% of the shares of Kodiak Corp. in a forced sale. The 20% noncontrolling interest has a fair value of \$140,000. After reassessing its measurements, Polar confirms that Kodiak's identifiable net assets have a fair value of \$800,000. Polar also pays \$25,000 of legal fees. What amount, if any, should Polar recognize as a gain on bargain purchase?
 
 - \$0
   > This treats the excess as something other than a gain, as older standards did by reducing the acquired noncurrent assets. Under ASC 805, an excess that remains after the reassessment is a gain in earnings on the acquisition date.
@@ -540,7 +540,7 @@ A bargain purchase gain is the excess of the fair value of the identifiable net 
 
 <MultipleChoice id="MCQ-BAR-00615">
 
-On May 1, Year 1, Panda Industries pays \$800,000 in cash for all of the shares of Kodiak Corp., whose owner must sell quickly. Panda's first measurement puts the fair value of Kodiak's identifiable net assets at \$900,000. Because that exceeds the price, Panda reassesses its work and finds two items it missed: a registered trademark that Kodiak never recorded, with a fair value of \$30,000, and a warranty obligation that Kodiak never recorded, with a fair value of \$40,000. Panda also pays \$20,000 of legal fees for the acquisition. What amount should Panda recognize as a gain on bargain purchase?
+Panda Industries pays \$800,000 in cash for all of the shares of Kodiak Corp. in a forced sale. It first measures Kodiak's identifiable net assets at a fair value of \$900,000. On reassessment, it finds two items it missed that Kodiak never recorded: a registered trademark with a fair value of \$30,000 and a warranty obligation with a fair value of \$40,000. Panda also pays \$20,000 of legal fees. What amount should Panda recognize as a gain on bargain purchase?
 
 - \$60,000
   > This adds the warranty obligation but leaves out the trademark. A registered trademark arises from legal rights, so it is recognized at fair value even though Kodiak never recorded it.
@@ -639,7 +639,7 @@ The trap is to plug the old interest in at its \$260,000 carrying amount. That w
 
 <MultipleChoice id="MCQ-BAR-00617">
 
-Bear Co. owns 20% of Cub Entertainment and accounts for it by the equity method at a carrying amount of \$170,000. On July 1, Year 2, Bear pays \$720,000 in cash for another 60% of Cub's shares and obtains control. On that date, Bear's original 20% interest has a fair value of \$230,000, the 20% held by other shareholders has a fair value of \$230,000, and Cub's identifiable net assets have a fair value of \$1,000,000. What amount of goodwill should Bear recognize?
+Bear Co. owns 20% of Cub Entertainment, an equity method investment with a carrying amount of \$170,000. On July 1, Year 2, Bear pays \$720,000 in cash for another 60% of Cub's shares and obtains control. On that date, Bear's original 20% and the 20% held by other shareholders each have a fair value of \$230,000, and Cub's identifiable net assets have a fair value of \$1,000,000. What amount of goodwill should Bear recognize?
 
 - \$120,000
   > This includes the previously held interest at its \$170,000 carrying amount. Bear remeasures that interest to its \$230,000 fair value, recognizes a \$60,000 gain, and uses the fair value in the goodwill calculation.
@@ -707,7 +707,7 @@ Cr. Cash[a] 75,000
 
 <MultipleChoice id="MCQ-BAR-00618">
 
-On January 1, Year 1, Bear Co. acquires all of Cub Entertainment. Besides paying cash, Bear agrees to two earn-outs if Cub meets revenue targets over the next two years: a cash payment of up to \$100,000, with an acquisition-date fair value of \$60,000, and the issue of a fixed 5,000 shares of Bear common stock, classified in equity, with an acquisition-date fair value of \$40,000. By December 31, Year 1, Cub's revenue has grown faster than expected, and the fair values are \$85,000 for the cash earn-out and \$55,000 for the share earn-out. Both changes result from events after the acquisition date. What amount of loss should Bear recognize in its Year 1 earnings on the earn-outs?
+On January 1, Year 1, Bear Co. acquires Cub Entertainment and agrees to two earn-outs if Cub meets revenue targets: a cash payment of up to \$100,000, with a fair value of \$60,000, and a fixed 5,000 Bear shares, classified in equity, with a fair value of \$40,000. By December 31, Year 1, strong revenue growth since the acquisition has raised the fair values to \$85,000 and \$55,000, respectively. What amount of loss should Bear recognize in its Year 1 earnings on the earn-outs?
 
 - \$0
   > This adds the changes to goodwill. Changes in the fair value of contingent consideration that result from events after the acquisition date, such as progress toward a target, are not measurement period adjustments and never adjust goodwill.
@@ -730,7 +730,7 @@ Cr. Contingent Consideration Liability[l] 25,000
 
 <MultipleChoice id="MCQ-BAR-00619">
 
-On January 1, Year 1, Polar Inc. acquires all of Panda Industries. Part of the consideration is an earn-out, classified as a liability: Polar will pay the sellers \$90,000 in cash if Panda's Year 2 revenue exceeds a target. The earn-out's fair value is \$50,000 on January 1, Year 1, and \$65,000 on December 31, Year 1. Panda's Year 2 revenue falls short of the target, so Polar pays nothing. What amount of gain should Polar recognize in its Year 2 earnings on the earn-out?
+On January 1, Year 1, Polar Inc. acquires Panda Industries and agrees to pay the sellers \$90,000 in cash if Panda's Year 2 revenue exceeds a target. The earn-out, classified as a liability, has a fair value of \$50,000 on January 1, Year 1, and \$65,000 on December 31, Year 1. Panda misses the target, so Polar pays nothing. What amount of gain should Polar recognize in its Year 2 earnings on the earn-out?
 
 - \$0
   > This takes the unpaid earn-out out of goodwill. Changes in the fair value of contingent consideration after the acquisition date go to earnings and never adjust goodwill.
@@ -765,7 +765,7 @@ After the measurement period ends, the acquisition accounting is revised only to
 
 <MultipleChoice id="MCQ-BAR-00620">
 
-On October 1, Year 1, Bear Co. acquires all of Sloth Security and records Sloth's equipment at a provisional fair value of \$300,000, depreciated by the straight-line method over a 5-year remaining life with no residual value. Bear issues its Year 1 financial statements using the provisional amounts. On March 31, Year 2, the appraisal Bear ordered for the acquisition shows that the equipment was worth \$340,000 on October 1, Year 1. Bear reports annually on a calendar year. What amount of depreciation on the \$40,000 increase should Bear recognize in its Year 2 earnings?
+On October 1, Year 1, Bear Co. acquires Sloth Security and records its equipment at a provisional fair value of \$300,000, depreciated straight-line over 5 years with no residual value. On March 31, Year 2, after Bear issues its December 31, Year 1, financial statements, an appraisal shows that the equipment was worth \$340,000 on October 1, Year 1. What amount of depreciation on the \$40,000 increase should Bear recognize in its Year 2 earnings?
 
 - \$6,000
   > This depreciates the increase only from April 1, Year 2, after the appraisal. The effect on earnings is calculated as if the accounting had been completed on the acquisition date, so the increase is depreciated from October 1, Year 1.
@@ -794,7 +794,7 @@ Bear Co. also records, in the current period, any extra amortization on the \$25
 
 <MultipleChoice id="MCQ-BAR-00621">
 
-On March 1, Year 1, Grizzly Inc. acquired all of Panda Industries. It recorded provisional goodwill of \$400,000, along with a liability for contingent consideration. On June 1, Year 1, a storm damaged one of Panda's warehouses, causing a \$45,000 loss. On September 10, Year 1, an independent appraisal ordered for the acquisition showed that Panda's equipment had been worth \$60,000 more on March 1 than its provisional amount. On November 30, Year 1, the fair value of the contingent consideration rose by \$30,000 because Panda's sales exceeded expectations. Goodwill is not impaired. What amount should Grizzly report as goodwill in its December 31, Year 1, balance sheet?
+On March 1, Year 1, Grizzly Inc. acquired Panda Industries and recorded provisional goodwill of \$400,000. On June 1, a storm caused a \$45,000 loss at Panda's warehouse. On September 10, an appraisal showed that Panda's equipment had been worth \$60,000 more on March 1 than its provisional amount. On November 30, the contingent consideration liability rose by \$30,000 because Panda's sales exceeded expectations. Goodwill is not impaired. What amount should Grizzly report as goodwill in its December 31, Year 1, balance sheet?
 
 - [o] \$340,000
   > Only the appraisal is a measurement period adjustment: it is new information about the equipment's value on March 1, so equipment rises by \$60,000 and goodwill falls by the same amount.
@@ -919,7 +919,7 @@ A newly formed **joint venture** is not a business combination, because no party
 
 <MultipleChoice id="MCQ-BAR-00623">
 
-Grizzly Inc. and Polar Inc. form Kodiak Ventures, a new joint venture that they control jointly, by contributing businesses to it. On the formation date, the fair value of 100% of Kodiak's equity is \$5,000,000, and the fair value of its identifiable net assets is \$5,300,000. The contributed net assets were carried at \$4,100,000 in the two venturers' books. How should Kodiak report the \$300,000 difference in its own financial statements at formation?
+Grizzly Inc. and Polar Inc. form Kodiak Ventures, a joint venture they control jointly, by contributing businesses with net assets carried at \$4,100,000. The fair value of 100% of Kodiak's equity is \$5,000,000, and the fair value of its identifiable net assets is \$5,300,000. How should Kodiak report the \$300,000 difference in its own financial statements at formation?
 
 - A gain on bargain purchase in its income statement
   > Forming a joint venture is not a business combination, because no party obtains control, so no bargain purchase gain arises. ASC 805-60 records the difference in equity.
@@ -957,7 +957,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00624">
 
-On April 1, Year 1, Polar Inc. buys a set of assets from Grizzly Inc. for \$1,000,000 in cash and pays \$20,000 of legal costs. The set consists of laboratory equipment with a fair value of \$300,000 and an in-process research and development project with a fair value of \$900,000 and no alternative future use. The set has no employees or substantive processes, so it is not a business. What amount should Polar recognize as expense on April 1, Year 1?
+On April 1, Year 1, Polar Inc. pays \$1,000,000 in cash and \$20,000 of legal costs for laboratory equipment with a fair value of \$300,000 and an in-process research and development project with a fair value of \$900,000 and no alternative future use. The set has no employees or substantive processes, so it is not a business. What amount should Polar recognize as expense on April 1, Year 1?
 
 - \$0
   > This capitalizes the project, as a business combination would, at fair value. In an asset acquisition, in-process research and development with no alternative future use is expensed.
@@ -974,7 +974,7 @@ Because the set is not a business, Polar accounts for an asset acquisition. Its 
 
 <MultipleChoice id="MCQ-BAR-00625">
 
-On January 1, Year 1, Kodiak Corp., a private company, pays \$3,000,000 in cash for all of the shares of Cub Entertainment. The identifiable net assets Cub has recorded have a fair value of \$2,200,000. Kodiak also identifies three intangible assets Cub never recorded: customer relationships that arise from Cub's contracts with its customers but cannot be sold or licensed separately, with a fair value of \$300,000; a noncompete agreement, with a fair value of \$100,000; and a patent, with a fair value of \$200,000. Kodiak has elected the private company alternatives to subsume certain intangibles into goodwill and to amortize goodwill over 10 years, and goodwill is not impaired. What carrying amount of goodwill should Kodiak report in its December 31, Year 1, balance sheet?
+On January 1, Year 1, Kodiak Corp., a private company, pays \$3,000,000 for Cub Entertainment, whose recorded identifiable net assets have a fair value of \$2,200,000. Cub's unrecorded intangibles are contractual customer relationships that cannot be sold or licensed separately, worth \$300,000; a noncompete agreement, worth \$100,000; and a patent, worth \$200,000. Kodiak has elected the private company alternatives to subsume certain intangibles into goodwill and to amortize goodwill over 10 years. What carrying amount of goodwill, which is not impaired, should Kodiak report in its December 31, Year 1, balance sheet?
 
 - \$180,000
   > This ignores the intangibles election and recognizes the customer relationships and the noncompete agreement apart from goodwill, since both arise from contracts, while still amortizing the \$200,000 of goodwill that remains (\$20,000 a year). Kodiak elected to subsume both into goodwill.
@@ -991,7 +991,7 @@ Under the private company alternative, Kodiak does not recognize customer-relate
 
 <MultipleChoice id="MCQ-BAR-00626">
 
-On August 1, Year 1, Grizzly Inc. acquires all of the shares of Sun Bear Sporting by issuing 50,000 shares of its \$1 par common stock, which have a fair value of \$24 per share on that date. The deal was announced on May 1, Year 1, when the share price was \$26. Grizzly pays \$30,000 to register and issue the shares and \$45,000 of legal and advisory fees for the acquisition. What net amount should Grizzly record in additional paid-in capital for the share issue?
+On August 1, Year 1, Grizzly Inc. acquires Sun Bear Sporting by issuing 50,000 shares of its \$1 par common stock. Its share price is \$24 on that date and was \$26 on May 1, Year 1, when the deal was announced. Grizzly pays \$30,000 to register and issue the shares and \$45,000 of legal and advisory fees. What net amount should Grizzly record in additional paid-in capital for the share issue?
 
 - [o] \$1,120,000
   > The shares' fair value in excess of par, 50,000 × (\$24 - \$1) = \$1,150,000, less the \$30,000 of registration and issuance costs.
@@ -1008,7 +1008,7 @@ Shares issued as consideration are measured at their fair value on the acquisiti
 
 <MultipleChoice id="MCQ-BAR-00627">
 
-Bear Co. owns 25% of Panda Industries and accounts for it by the equity method at a carrying amount of \$150,000. On July 1, Year 2, Bear pays \$540,000 in cash for the other 75% of Panda's shares, buying from an owner who must sell quickly. On that date, Bear's 25% interest has a fair value of \$200,000, and after reassessing its measurements, Bear confirms that Panda's identifiable net assets have a fair value of \$800,000. What amount should Bear recognize as a gain on bargain purchase?
+Bear Co. owns 25% of Panda Industries, an equity method investment with a carrying amount of \$150,000 and a fair value of \$200,000. On July 1, Year 2, Bear pays \$540,000 in cash for the other 75% of Panda's shares in a forced sale. After reassessing its measurements, it confirms that Panda's identifiable net assets have a fair value of \$800,000. What amount should Bear recognize as a gain on bargain purchase?
 
 - \$50,000
   > This is the gain on remeasuring Bear's 25% interest to fair value (\$200,000 - \$150,000), a separate gain recognized when control is obtained.
@@ -1025,7 +1025,7 @@ In a business combination achieved in stages, Bear first remeasures its 25% inte
 
 <MultipleChoice id="MCQ-BAR-00628">
 
-On January 1, Year 1, Polar Inc. pays \$900,000 in cash for 75% of the shares of Kodiak Corp. The fair value of the 25% noncontrolling interest is \$280,000, and Polar records Kodiak's identifiable net assets at a provisional fair value of \$1,000,000, so provisional goodwill is \$180,000. On May 1, Year 1, an appraisal Polar ordered for the acquisition shows that a Kodiak building was worth \$60,000 less on January 1 than its provisional amount. On November 1, Year 1, a fire damages a Kodiak warehouse, causing a \$30,000 loss. Goodwill is not impaired. What amount should Polar report as goodwill in its December 31, Year 1, consolidated balance sheet?
+On January 1, Year 1, Polar Inc. pays \$900,000 for 75% of the shares of Kodiak Corp. It records provisional goodwill of \$180,000, based on fair values of \$280,000 for the 25% noncontrolling interest and \$1,000,000 for Kodiak's identifiable net assets. On May 1, an appraisal shows that a Kodiak building was worth \$60,000 less on January 1 than its provisional amount. On November 1, a fire causes a \$30,000 loss at a Kodiak warehouse. Goodwill is not impaired. What amount should Polar report as goodwill in its December 31, Year 1, consolidated balance sheet?
 
 - \$120,000
   > This moves goodwill the wrong way. A lower fair value for the building decreases the identifiable net assets, which increases goodwill.
@@ -1059,7 +1059,7 @@ Contingent consideration is usually an obligation to pay more, but it can be a r
 
 <MultipleChoice id="MCQ-BAR-00630">
 
-On March 1, Year 1, Panda Industries acquires all of Kodiak Corp. and records provisional goodwill of \$500,000. On November 30, Year 1, an appraisal Panda ordered for the acquisition shows that Kodiak's equipment was worth \$30,000 less on March 1 than its provisional amount. On April 30, Year 2, a second appraiser, hired after Panda had completed its acquisition accounting, concludes that Kodiak's customer list was worth \$40,000 more on March 1 than the amount Panda recorded; Panda's original measurement was not an error. Goodwill is not impaired. What amount should Panda report as goodwill in its December 31, Year 2, balance sheet?
+On March 1, Year 1, Panda Industries acquires all of Kodiak Corp. and records provisional goodwill of \$500,000. On November 30, Year 1, an appraisal shows that Kodiak's equipment was worth \$30,000 less on March 1 than its provisional amount. On April 30, Year 2, after Panda has completed its acquisition accounting, a second appraisal shows that Kodiak's customer list was worth \$40,000 more on March 1 than recorded; the original measurement was not an error. Goodwill is not impaired. What amount should Panda report as goodwill in its December 31, Year 2, balance sheet?
 
 - \$470,000
   > This moves goodwill the wrong way for the equipment. A lower fair value for an acquired asset decreases the identifiable net assets, which increases goodwill.

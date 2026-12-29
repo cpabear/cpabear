@@ -58,7 +58,7 @@ Custodial funds replaced the old **agency funds** when GASB 84 took effect (fisc
 
 <MultipleChoice id="MCQ-BAR-00918">
 
-Grizzly County's treasurer invests cash for the county and for several independent school districts in a single investment pool. The pool is administered through a trust agreement that dedicates each participant's share to that participant and protects it from the county's creditors. In which fund should Grizzly County report the school districts' share of the pool?
+Grizzly County's treasurer invests cash for the county and for several independent school districts in a single investment pool. The pool is administered through a trust agreement that dedicates each participant's share to that participant and protects it from the county's creditors. In which of the following funds should Grizzly County report the school districts' share of the pool?
 
 - Custodial fund
   > A custodial fund reports fiduciary activities that are not held in a qualifying trust. This pool's external portion is held in a trust, so it goes in a trust fund.
@@ -444,7 +444,7 @@ Custodial funds that normally hold resources for three months or less may report
 
 <MultipleChoice id="MCQ-BAR-00928">
 
-Grizzly County collects property taxes for two independent school districts and reports the activity in a custodial fund that held nothing at the start of the year. During the year it collected \$9,000,000 and remitted \$8,200,000. Of the \$800,000 it held at year-end, the districts had already requested \$500,000, which was due to them. The other \$300,000 will be released when each district files a disbursement request, which neither has done. What amount, if any, should the custodial fund report as net position restricted for other governments at year-end?
+Grizzly County's custodial fund, which held nothing at the start of the year, collected \$9,000,000 of property taxes for two independent school districts and remitted \$8,200,000. Of the \$800,000 held at year-end, the districts had requested \$500,000, which was due to them. The other \$300,000 will be released when they file disbursement requests. What amount, if any, should the fund report as net position restricted for other governments at year-end?
 
 - \$0
   > This treats the custodial fund like the old agency fund, which reported only assets and offsetting liabilities. Under GASB 84, a liability arises only when an event compels the county to pay.
@@ -471,7 +471,7 @@ For example, Bear City issues \$2,000,000 of special assessment bonds to pave st
 
 <MultipleChoice id="MCQ-BAR-00929">
 
-Grizzly County issues \$3,000,000 of special assessment bonds to build sidewalks in a residential district. The bonds are payable only from assessments levied on the benefited property owners, which are due over 10 years with 5% interest. The county is not legally liable for the bonds and has given no indication that it will pay them if owners default. What amount of special assessment debt should the county report as a liability in its government-wide statements, and in which fund should it report the collection of the assessments and the payments to bondholders, respectively?
+Grizzly County issues \$3,000,000 of special assessment bonds for sidewalks, payable only from assessments on the benefited property owners. The county is not legally liable for the bonds and has given no indication that it will pay if owners default. What amount of the debt should the county report as a liability in its government-wide statements, and in which fund should it report collecting the assessments and paying the bondholders, respectively?
 
 - [o] \$0; custodial fund
   > The county is not obligated in any manner, so it reports no liability and acts as an agent, collecting and paying through a custodial fund.
@@ -540,7 +540,7 @@ For example, Bear City receives a \$1,000,000 state grant for the Bear Valley Li
 
 <MultipleChoice id="MCQ-BAR-00931">
 
-Bear City receives a \$1,500,000 federal grant to pass to the Bear Valley Transit District, an independent government that the federal agency selected. The city does not monitor the district, has no matching requirement, and has no discretion over the money, but the grant agreement makes the city liable to the federal agency for any costs it later disallows. How should Bear City report the grant?
+Bear City receives a \$1,500,000 federal grant to pass to an independent transit district that the federal agency selected. The city does not monitor the district, match the grant, or have discretion over the money, but the grant agreement makes it liable for any costs later disallowed. How should Bear City report the grant?
 
 - As additions and deductions in a custodial fund
   > This is the treatment for a cash conduit. Liability for disallowed costs is direct financial involvement, so the city is more than a conduit.
@@ -601,7 +601,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00933">
 
-Bear City's employees participate in a cost-sharing multiple-employer defined benefit pension plan that the state retirement system administers through a qualifying trust. Bear City pays its required contributions each month, but it does not hold the plan's assets and has no ability to direct how they are used. The city's proportionate share of the plan's fiduciary net position is \$85,000,000. How, if at all, should Bear City report the plan's assets in its own fiduciary fund statements?
+Bear City's employees participate in a cost-sharing multiple-employer pension plan that the state retirement system administers through a qualifying trust. The city contributes to the plan but does not hold its assets and cannot direct their use. How, if at all, should Bear City report the assets in its own fiduciary fund statements?
 
 - In a pension trust fund, for its own employees' share
   > A qualifying trust is not enough by itself. A government reports plan assets in a pension trust fund only when it controls them, by holding them or directing their use.

@@ -375,7 +375,7 @@ A transfer from a capital projects fund to the General Fund to cover an operatin
 
 <MultipleChoice id="MCQ-BAR-01167">
 
-Bear City finished building its new library in Year 2. The capital projects fund that built it then sent its remaining \$90,000 of cash to the debt service fund that pays the library bonds, with no repayment required, and the capital projects fund was closed. How should the debt service fund report the \$90,000 in its Year 2 statement of revenues, expenditures, and changes in fund balances?
+In Year 2, Bear City closed its library capital projects fund and sent the fund's remaining \$90,000 of cash to the debt service fund, with no repayment required. How should the debt service fund report the \$90,000 in its Year 2 statement of revenues, expenditures, and changes in fund balances?
 
 - [o] As a transfer in among other financing sources
   > Every interfund transfer, routine or one-time, is reported as a transfer in or out in the other financing sources and uses section.
@@ -666,7 +666,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-01173">
 
-During Year 2, Bear City's general fund paid a \$12,000 insurance premium for the city's parking garage, which is accounted for in the parking fund, an enterprise fund. The general fund recorded the payment as an expenditure, and later in Year 2 the parking fund repaid it. What should the general fund and the parking fund report for the \$12,000 in their Year 2 operating statements, respectively?
+In Year 2, Bear City's general fund paid a \$12,000 insurance premium for the garage of the city's parking fund, an enterprise fund, and recorded an expenditure. The parking fund repaid it later that year. What should the general fund and the parking fund report for the \$12,000 in their Year 2 operating statements, respectively?
 
 - Revenue; insurance expense
   > This treats the repayment as revenue of the general fund. A repayment of a cost paid on another fund's behalf is a reimbursement, which reduces the general fund's expenditures.

@@ -109,7 +109,7 @@ Under modified accrual, revenue must be measurable and available. For property t
 
 <MultipleChoice id="MCQ-BAR-00858">
 
-Grizzly County's road fund, a special revenue fund, receives a state grant that reimburses the county for qualifying road repair costs, up to \$900,000. The county's fiscal year ends December 31, and it treats grant revenue as available if collected within 60 days after year-end. In Year 2, the county incurred \$600,000 of qualifying costs. The state paid \$450,000 of them during Year 2 and \$100,000 within 60 days after year-end, and it is expected to pay the other \$50,000 five months after year-end. What amount should the road fund report as grant revenue for Year 2?
+Grizzly County's road fund, a special revenue fund, receives a state grant that reimburses qualifying road repair costs, up to \$900,000. In Year 2, the county incurred \$600,000 of qualifying costs. The state paid \$450,000 of them during Year 2 and \$100,000 within 60 days after year-end, the county's availability period, and is expected to pay the other \$50,000 five months after year-end. What amount should the road fund report as grant revenue for Year 2?
 
 - \$450,000
   > This is the cash received during Year 2. Reimbursements collected within the 60-day availability period after year-end are also available.
@@ -270,7 +270,7 @@ In a governmental fund, long-term borrowing is an other financing source because
 
 <MultipleChoice id="MCQ-BAR-00863">
 
-In November, Year 2, Grizzly County's capital projects fund issued \$5,000,000 of six-month bond anticipation notes to begin building a courthouse, and it spent \$1,200,000 on construction by December 31. In February, Year 3, before its Year 2 financial statements were issued, the county sold \$5,000,000 of 20-year general obligation bonds and used the proceeds to repay the notes. What amounts should the capital projects fund report as notes payable at December 31, Year 2, and as other financing sources for Year 2, respectively?
+In November, Year 2, Grizzly County's capital projects fund issued \$5,000,000 of six-month bond anticipation notes for a courthouse and spent \$1,200,000 on construction by December 31. In February, Year 3, before its Year 2 financial statements were issued, the county sold \$5,000,000 of 20-year bonds and repaid the notes with the proceeds. What amounts should the capital projects fund report as notes payable at December 31, Year 2, and as other financing sources for Year 2, respectively?
 
 - [o] \$0; \$5,000,000
   > The county refinanced the notes on a long-term basis before the statements were issued, so they are general long-term liabilities, reported only government-wide. The fund reports their proceeds as an other financing source.
@@ -359,7 +359,7 @@ The general fund classifies fund balance from most to least constrained: nonspen
 
 <MultipleChoice id="MCQ-BAR-00865">
 
-At December 31, Year 2, Bear City's library construction fund, a capital projects fund, reports total fund balance of \$700,000. Of that amount, \$500,000 is unspent bond proceeds that the bond covenants require the city to spend on the library. The other \$200,000 is left from a transfer from the general fund, and neither an outside party nor an ordinance of the city council constrains it. What amounts should the library construction fund report as restricted and assigned fund balance, respectively?
+Bear City's library construction fund, a capital projects fund, has a fund balance of \$700,000. Of that amount, \$500,000 is unspent bond proceeds that the bond covenants require the city to spend on the library. The other \$200,000 is from a general fund transfer, and neither an outside party nor a city ordinance constrains it. What amounts should the library construction fund report as restricted and assigned fund balance, respectively?
 
 - \$0; \$700,000
   > This treats the bond proceeds as assigned. Bond covenants are a constraint imposed by creditors, an outside party, so the unspent proceeds are restricted.
@@ -603,7 +603,7 @@ For example, on January 1, Year 2, Bear City's general fund leases copiers for t
 
 <MultipleChoice id="MCQ-BAR-00870">
 
-On January 1, Year 2, Grizzly County's general fund leased road equipment for four years, with payments of \$100,000 due each December 31, beginning December 31, Year 2. The equipment has a useful life of 10 years, and the lease has no purchase option. The county's discount rate is 6%, and the present value of an ordinary annuity of \$1 for four periods at 6% is 3.465106. What total amount should the general fund report as expenditures for the lease for Year 2?
+On January 1, Year 2, Grizzly County's general fund leased road equipment with a 10-year useful life for four years, with payments of \$100,000 due each December 31 and no purchase option. The county's discount rate is 6%, and the present value of an ordinary annuity of \$1 for four periods at 6% is 3.465106. What total amount should the general fund report as expenditures for the lease for Year 2?
 
 - \$100,000
   > This reports only the December 31 payment, as if no lease liability were recognized. At commencement, the fund also reports a capital outlay expenditure equal to the initial lease liability.
@@ -1184,7 +1184,7 @@ GASB 103 replaced special and extraordinary items with a single category: transa
 
 <MultipleChoice id="MCQ-BAR-00886">
 
-Bear City's governmental funds are the general fund; a debt service fund and a park capital projects fund, both of which meet the major fund criteria; a library capital projects fund and three special revenue funds, none of which meets them; and a cemetery permanent fund that does not meet the criteria but that management reports as major because of its importance to readers. How many fund columns, not counting the total column, should Bear City's governmental funds balance sheet present?
+Bear City's governmental funds are the general fund; a debt service fund and a park capital projects fund, which meet the major fund criteria; a library capital projects fund and three special revenue funds, which do not; and a cemetery permanent fund, which does not but which management reports as major because of its importance to readers. How many fund columns, not counting the total column, should the city's governmental funds balance sheet present?
 
 - 4
   > This puts the permanent fund in the nonmajor column. Management may report any governmental fund it considers particularly important to users as a major fund, in its own column.

@@ -99,7 +99,7 @@ For example, at June 30 Bear City's general fund owes its employees' pension tru
 
 <MultipleChoice id="MCQ-BAR-00831">
 
-At June 30, Year 2, Bear City's general fund owes the city's employees' pension trust fund \$300,000 of employer contributions for June, which it will pay in July. The general fund also owes the water utility, an enterprise fund, \$120,000 for water service. How should Bear City report the \$300,000 owed to the pension trust fund in its June 30, Year 2, government-wide statement of net position?
+At June 30, Year 2, Bear City's general fund owes the city's employees' pension trust fund \$300,000 of employer contributions for June and owes the water utility, an enterprise fund, \$120,000 for water service. How should Bear City report the \$300,000 in its June 30, Year 2, government-wide statement of net position?
 
 - As internal balances, offset by the trust fund's receivable
   > Internal balances are amounts owed between governmental and business-type activities, such as the \$120,000 owed to the water utility. The pension trust fund is not in the government-wide statements, so no receivable there offsets the payable.
@@ -276,7 +276,7 @@ Restricted net position is restricted assets less the liabilities related to the
 
 <MultipleChoice id="MCQ-BAR-00837">
 
-In Year 2, Grizzly County issued \$3,000,000 of general obligation bonds to build a new jail. At December 31, Year 2, none of the proceeds had been spent, and the bond covenants restrict the \$3,000,000 of cash to construction of the jail. How do the unspent proceeds and the related debt affect the components of net position of governmental activities?
+At December 31, Year 2, Grizzly County had spent none of the proceeds of \$3,000,000 of general obligation bonds issued to build a jail, and the bond covenants restrict the cash to construction. How do the unspent proceeds and the related debt affect the components of net position of governmental activities?
 
 - [o] Both go in restricted net position, which they leave unchanged
   > Debt attributable to unspent proceeds goes in the same component as the proceeds. The restricted cash and the \$3,000,000 of debt offset, adding nothing to restricted net position.
@@ -576,7 +576,7 @@ GASB 103 replaced extraordinary items and special items with one category: trans
 
 <MultipleChoice id="MCQ-BAR-00845">
 
-During Year 2, Bear City's general fund paid the city's water utility, an enterprise fund, \$150,000 for water used in city buildings, billed at the rates charged to other customers. The general fund also transferred \$400,000 to a capital projects fund to help pay for a new library. How should Bear City report the water purchase and the transfer, respectively, in its Year 2 government-wide statement of activities?
+In Year 2, Bear City's general fund bought \$150,000 of water from the city's water utility, an enterprise fund, at the rates other customers pay. It also transferred \$400,000 to a capital projects fund. How should Bear City report the water purchase and the transfer, respectively, in its Year 2 government-wide statement of activities?
 
 - Eliminated; eliminated
   > Interfund services provided and used are not eliminated. The water was a real service sold at regular rates, so it stays as an expense of governmental activities and revenue of business-type activities.
