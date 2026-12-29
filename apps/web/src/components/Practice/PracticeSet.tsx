@@ -13,7 +13,7 @@ import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import type { TOCItem } from "@docusaurus/mdx-loader";
-import { examSection } from "@cpabear/core/sections";
+import { chapterUrl as chapterOf, examSection } from "@cpabear/core/sections";
 import { layoutTables } from "@site/src/clientModules/tableLayout";
 import { useExamScreen, useSwitchView } from "./examScreen";
 import { questionAt, readExam } from "./questions";
@@ -60,11 +60,12 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
   const history = useHistory();
   const { hash } = useLocation();
 
-  // /practice/far/assets/inventory practices /far/assets/inventory.
+  // /practice/far/assets/inventory practices
+  // /textbook/far/assets/inventory.
   const { permalink, title } = metadata;
   const section = examSection(permalink.split("/")[2]);
   const name = String(metadata.frontMatter.sidebar_label ?? title);
-  const chapterUrl = permalink.replace(/^\/practice/, "");
+  const chapterUrl = chapterOf(permalink);
 
   // The chapter's page, and then what was read from it. When it cannot be
   // loaded, the set goes on with its own questions.
@@ -131,6 +132,13 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
   );
   // The chapter's questions bring tables of their own.
   useEffect(() => layoutTables(), [page]);
+  // They also join the page after the browser has looked for the question that
+  // the address names, so one of theirs is brought into view now.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    const theirs = chapter?.some((part) => part.questions.some((node) => node.props.id === id));
+    if (theirs) document.getElementById(id)?.scrollIntoView();
+  }, [chapter]);
   const leave = useCallback(() => history.push(section.practice), [history, section.practice]);
 
   return (

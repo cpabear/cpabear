@@ -132,7 +132,7 @@ The more-than-50% tests count shares a taxpayer owns **directly** and shares the
 | **Partner** | An individual who owns stock in a corporation (other than through family attribution) is also treated as owning the stock owned by his or her partners |
 | **No double family attribution** | Stock attributed to someone under the family or partner rule cannot be attributed again under those rules. Stock attributed from an entity is treated as actually owned, so it can be attributed again. |
 
-The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
+The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
 
 <MultipleChoice id="MCQ-TCP-00782">
 
@@ -873,8 +873,8 @@ A seller-financed sale with too little interest is recast whatever the price. Wh
 
 Two more related party rules appear in the property transactions chapters:
 
-- **Installment sales:** if a related buyer resells within 2 years, the seller's deferred gain is accelerated, and depreciable property sold to a controlled entity cannot use the installment method. See [Gains and Losses on Asset Disposition](/tcp/property-transactions/gains-and-losses-on-asset-disposition).
-- **Like-kind exchanges:** related parties must each hold the exchanged property for 2 years. See [Nontaxable Disposition of Assets](/tcp/property-transactions/nontaxable-disposition-of-assets).
+- **Installment sales:** if a related buyer resells within 2 years, the seller's deferred gain is accelerated, and depreciable property sold to a controlled entity cannot use the installment method. See [Gains and Losses on Asset Disposition](/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition).
+- **Like-kind exchanges:** related parties must each hold the exchanged property for 2 years. See [Nontaxable Disposition of Assets](/textbook/tcp/property-transactions/nontaxable-disposition-of-assets).
 
 ---
 

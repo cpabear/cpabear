@@ -117,7 +117,7 @@ export interface TbsQuestion {
   blueprint?: string;
   /** Simulations test the higher skill levels: Application, Analysis or Evaluation. */
   skill?: "Application" | "Analysis" | "Evaluation";
-  /** The page of the companion textbook that teaches the topic: its path, such as /far/assets/inventory. */
+  /** The page of the companion textbook that teaches the topic: its path, such as /textbook/far/assets/inventory. */
   reference?: string;
   exhibits: Exhibit[];
   /** Guidance set in bold above the task, such as that it runs past the screen. */

@@ -22,7 +22,7 @@ export const simulations: TbsQuestion[] = [
     title: "Statement of cash flows: classifying cash flows",
     blueprint: "I-A-5",
     skill: "Application",
-    reference: "/far/financial-statement-presentation/statement-of-cash-flows",
+    reference: "/textbook/far/financial-statement-presentation/statement-of-cash-flows",
     directions: SCROLL,
     exhibits: [
       exhibit("ledger", "Cash Ledger", table(["Date", "Description", "Amount ($)"], [["Mar. 3", "...", "120,000"]], { align: ["left", "left", "right"] })),
@@ -43,7 +43,7 @@ export const simulations: TbsQuestion[] = [
 - **title.** A few words on what the task is about: "Lessee accounting: finance lease schedule". The exam screen does not show it; it heads the task in the study view and names it in the exam's Overview.
 - **blueprint.** The area, group and topic code from the section's research note, such as `II-B` or `I-A-5`, for the topic that most of the scored responses test. Where the Blueprint has topics under a group, use the topic: a group code is right only for a group with no topics.
 - **skill.** `Application` or `Analysis` (AUD may use `Evaluation`), and one the Blueprint lists for the code: the skill of the representative task that most of the points test. Simulations test the higher skill levels, so a topic whose tasks are all Remembering and Understanding is not one to write for while another topic covers the content. `blueprint-skills.ts` holds the skills each code lists, and the tests fail on a code it does not have or a skill the code does not list. The few simulations kept on a Remembering and Understanding topic that no other topic covers are listed there, each with its reason, in `SKILL_EXCEPTIONS`.
-- **reference.** The URL of the textbook chapter that teaches the topic, such as `/far/assets/inventory`. It decides which chapter the simulation is picked with, and the build fails when there is no such chapter.
+- **reference.** The URL of the textbook chapter that teaches the topic, such as `/textbook/far/assets/inventory`. It decides which chapter the simulation is picked with, and the build fails when there is no such chapter.
 - **directions.** `SCROLL` when the task runs past one screen, as most do.
 - **exhibits.** One to five documents the candidate opens beside the task, usually two to four. Each has a short id and a title in title case ("Bank Statement", "Email from Controller").
 - **body.** The task from top to bottom: a paragraph or two of scenario, the instructions, then the response areas, with more prose between them where a task has parts.

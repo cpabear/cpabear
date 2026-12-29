@@ -50,7 +50,7 @@ const bankIndependence: TbsQuestion = {
   title: "AICPA independence: financial interests, relatives, loans and nonattest services at a bank client",
   blueprint: "I-A-1",
   skill: "Application",
-  reference: "/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
+  reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -211,7 +211,7 @@ const planningLetter: TbsQuestion = {
   title: "Communicating the planned scope and timing to an audit committee: review of a draft letter",
   blueprint: "I-F-1",
   skill: "Application",
-  reference: "/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance",
+  reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -419,7 +419,7 @@ const relatedParties: TbsQuestion = {
   title: "Related parties: finding undisclosed relationships in minutes, vendor data, confirmations and a loan",
   blueprint: "II-G-3",
   skill: "Application",
-  reference: "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties",
+  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -634,7 +634,7 @@ const estimatesRisk: TbsQuestion = {
   title: "Accounting estimates: placing warranty, credit loss and rebate estimates on the spectrum of inherent risk",
   blueprint: "II-E",
   skill: "Analysis",
-  reference: "/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates",
+  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -834,7 +834,7 @@ const groupAudit: TbsQuestion = {
   title: "Group audit under SAS 149: component auditors, making reference and component performance materiality",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/aud/audit-evidence-and-procedures/using-the-work-of-others",
+  reference: "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -998,7 +998,7 @@ const payrollData: TbsQuestion = {
   title: "Payroll analytic: requesting, reconciling and transforming the data",
   blueprint: "III-A-1",
   skill: "Application",
-  reference: "/aud/audit-evidence-and-procedures/audit-data-analytics",
+  reference: "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1246,7 +1246,7 @@ const receivableConfirmations: TbsQuestion = {
   title: "Accounts receivable confirmations: choosing the form, evaluating results and alternative procedures",
   blueprint: "III-D-3",
   skill: "Analysis",
-  reference: "/aud/audit-evidence-and-procedures/external-confirmations",
+  reference: "/textbook/aud/audit-evidence-and-procedures/external-confirmations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1517,7 +1517,7 @@ const legalLetters: TbsQuestion = {
   title: "Litigation, claims and assessments: letters of audit inquiry, an accrual and the effect on the report",
   blueprint: "III-E-4",
   skill: "Application",
-  reference: "/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments",
+  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1717,7 +1717,7 @@ const evaluateMisstatements: TbsQuestion = {
   title: "Evaluating misstatements: projected and judgmental amounts, prior-period effects and control deficiencies",
   blueprint: "III-F",
   skill: "Analysis",
-  reference: "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies",
+  reference: "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1970,7 +1970,7 @@ const reportSections: TbsQuestion = {
   title: "Auditor's report sections on required supplementary, supplementary and other information: review of a draft",
   blueprint: "IV-A",
   skill: "Application",
-  reference: "/aud/completing-the-audit-and-reporting/supplementary-information",
+  reference: "/textbook/aud/completing-the-audit-and-reporting/supplementary-information",
   directions: SCROLL,
   exhibits: [
     exhibit(

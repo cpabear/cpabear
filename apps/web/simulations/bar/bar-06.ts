@@ -57,7 +57,7 @@ const responsibility: TbsQuestion = {
   title: "Responsibility accounting: ROI, residual income, and transfer prices between divisions",
   blueprint: "I-A-3",
   skill: "Analysis",
-  reference: "/bar/business-analysis-historical/financial-statement-analysis",
+  reference: "/textbook/bar/business-analysis-historical/financial-statement-analysis",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -247,7 +247,7 @@ const operatingBudgets: TbsQuestion = {
   title: "Operating budgets: sales, production, materials purchases, and a flexible budget",
   blueprint: "I-B-1",
   skill: "Application",
-  reference: "/bar/business-analysis-prospective/budgeting-forecasting-and-projection",
+  reference: "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -419,7 +419,7 @@ const enterpriseRisk: TbsQuestion = {
   title: "COSO enterprise risk management: components, risk responses, appetite and tolerance",
   blueprint: "I-B-4",
   skill: "Application",
-  reference: "/bar/business-analysis-prospective/risk-management",
+  reference: "/textbook/bar/business-analysis-prospective/risk-management",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -649,7 +649,7 @@ const remeasurement: TbsQuestion = {
   title: "Foreign currency remeasurement: the temporal method and the remeasurement gain",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation",
+  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -851,7 +851,7 @@ const derivatives: TbsQuestion = {
   title: "Derivatives: identifying derivatives, scope exceptions, and embedded derivatives",
   blueprint: "II-H",
   skill: "Application",
-  reference: "/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
+  reference: "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1081,7 +1081,7 @@ const fluxAnalysis: TbsQuestion = {
   title: "Flux analysis: adjusting preliminary results and explaining changes from the prior year and budget",
   blueprint: "I-A-1",
   skill: "Analysis",
-  reference: "/bar/business-analysis-historical/financial-statement-analysis",
+  reference: "/textbook/bar/business-analysis-historical/financial-statement-analysis",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1268,7 +1268,7 @@ const longTermDebt: TbsQuestion = {
   title: "General long-term liabilities: reviewing a memo on a bond issue and the city's debt",
   blueprint: "III-C-4",
   skill: "Application",
-  reference: "/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities",
+  reference: "/textbook/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1502,7 +1502,7 @@ const interfund: TbsQuestion = {
   title: "Interfund activity: classification, fund entries, and government-wide eliminations",
   blueprint: "III-C-5",
   skill: "Application",
-  reference: "/bar/governmental-transactions-and-items/interfund-activity-and-transfers",
+  reference: "/textbook/bar/governmental-transactions-and-items/interfund-activity-and-transfers",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1670,7 +1670,7 @@ const nonexchange: TbsQuestion = {
   title: "Nonexchange revenues: classes, modified accrual and accrual amounts, and deferred inflows",
   blueprint: "III-C-6",
   skill: "Application",
-  reference: "/bar/governmental-transactions-and-items/nonexchange-revenue-transactions",
+  reference: "/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1831,7 +1831,7 @@ const fundBalance: TbsQuestion = {
   title: "Fund balance: classifications in the general fund and a special revenue fund",
   blueprint: "III-C-2",
   skill: "Application",
-  reference: "/bar/governmental-transactions-and-items/fund-balances-and-components",
+  reference: "/textbook/bar/governmental-transactions-and-items/fund-balances-and-components",
   directions: SCROLL,
   exhibits: [
     exhibit(

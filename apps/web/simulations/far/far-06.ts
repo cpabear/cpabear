@@ -179,7 +179,7 @@ export const simulations: TbsQuestion[] = [
     title: "Balance sheet: adjusting a draft balance sheet to the year-end source documents",
     blueprint: "I-A-1",
     skill: "Analysis",
-    reference: "/far/accounting-basics/reconciling-inventory-ppe-and-payables",
+    reference: "/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -408,7 +408,7 @@ export const simulations: TbsQuestion[] = [
     title: "Public company reporting: filer status, deadlines and Forms 10-K, 10-Q and 8-K",
     blueprint: "I-D",
     skill: "Application",
-    reference: "/far/specialized-reporting/public-company-reporting",
+    reference: "/textbook/far/specialized-reporting/public-company-reporting",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -602,7 +602,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP statement of financial position: net asset classes, board designations and an underwater endowment",
     blueprint: "I-B-1",
     skill: "Application",
-    reference: "/far/specialized-reporting/nfp-statement-of-financial-position",
+    reference: "/textbook/far/specialized-reporting/nfp-statement-of-financial-position",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -785,7 +785,7 @@ export const simulations: TbsQuestion[] = [
     title: "Inventory: year-end count, goods in transit, consignments and a loss on a purchase commitment",
     blueprint: "II-C",
     skill: "Analysis",
-    reference: "/far/assets/inventory",
+    reference: "/textbook/far/assets/inventory",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -978,7 +978,7 @@ export const simulations: TbsQuestion[] = [
     title: "Available-for-sale debt securities: credit loss limit, OCI and reclassification on sale",
     blueprint: "II-E-1",
     skill: "Application",
-    reference: "/far/assets/investments",
+    reference: "/textbook/far/assets/investments",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1140,7 +1140,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership capital: dividing income with allowances, a retirement and an admission by the bonus method",
     blueprint: "II-I",
     skill: "Application",
-    reference: "/far/equity/partnerships",
+    reference: "/textbook/far/equity/partnerships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1277,7 +1277,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue recognition: licenses, warranties and contract modifications",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/far/special-topics-and-transactions/revenue-recognition",
+    reference: "/textbook/far/special-topics-and-transactions/revenue-recognition",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1445,7 +1445,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue recognition: significant financing components, noncash consideration and payments to customers",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/far/special-topics-and-transactions/revenue-recognition",
+    reference: "/textbook/far/special-topics-and-transactions/revenue-recognition",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1580,7 +1580,7 @@ export const simulations: TbsQuestion[] = [
     title: "Income taxes: valuation allowance, an uncertain tax position and the income tax note",
     blueprint: "III-D",
     skill: "Application",
-    reference: "/far/special-topics-and-transactions/accounting-for-income-taxes",
+    reference: "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1833,7 +1833,7 @@ export const simulations: TbsQuestion[] = [
     title: "Lessee accounting: index-based payments, remeasurement for a renewal option and short-term leases",
     blueprint: "III-F",
     skill: "Application",
-    reference: "/far/special-topics-and-transactions/lease-accounting",
+    reference: "/textbook/far/special-topics-and-transactions/lease-accounting",
     directions: SCROLL,
     exhibits: [
       exhibit(

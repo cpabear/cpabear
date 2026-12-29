@@ -67,7 +67,7 @@ const qualityManagement: TbsQuestion = {
   title: "System of quality management: responses, monitoring findings and the annual evaluation",
   blueprint: "I-G",
   skill: "Application",
-  reference: "/aud/ethics-professional-responsibilities-and-general-principles/quality-management",
+  reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -340,7 +340,7 @@ const governmentIndependence: TbsQuestion = {
   title: "Independence under Government Auditing Standards and the Department of Labor's rules",
   blueprint: "I-A-3",
   skill: "Application",
-  reference: "/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules",
+  reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -524,7 +524,7 @@ const skepticism: TbsQuestion = {
   title: "Professional skepticism: reviewing a staff memo on contradictory evidence and management bias",
   blueprint: "III-B",
   skill: "Analysis",
-  reference: "/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment",
+  reference: "/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -754,7 +754,7 @@ const understandingEntity: TbsQuestion = {
   title: "Understanding the entity: economic data, board minutes and the risks they raise",
   blueprint: "II-B-1",
   skill: "Application",
-  reference: "/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment",
+  reference: "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -945,7 +945,7 @@ const lawsAndRegulations: TbsQuestion = {
   title: "Compliance with laws and regulations: categories, communications and a fine",
   blueprint: "II-G-1",
   skill: "Application",
-  reference: "/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations",
+  reference: "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1159,7 +1159,7 @@ const reportReliability: TbsQuestion = {
   title: "Reliability of a system report: reconciling, checking parameters and testing rows before an analytic",
   blueprint: "III-A-2",
   skill: "Application",
-  reference: "/aud/audit-evidence-and-procedures/reliability-of-data-and-information",
+  reference: "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1379,7 +1379,7 @@ const investments: TbsQuestion = {
   title: "Investments in securities: fair value procedures, equity method and credit losses",
   blueprint: "III-E-2",
   skill: "Application",
-  reference: "/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments",
+  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1558,7 +1558,7 @@ const inventoryObservation: TbsQuestion = {
   title: "Inventory observation: reviewing a draft memo on test counts, consignment and a rollforward",
   blueprint: "III-E-3",
   skill: "Evaluation",
-  reference: "/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales",
+  reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1772,7 +1772,7 @@ const singleAuditCompliance: TbsQuestion = {
   title: "Single audits: compliance requirements, questioned costs and reportable findings",
   blueprint: "III-E-6",
   skill: "Application",
-  reference: "/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits",
+  reference: "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1958,7 +1958,7 @@ const agreedUponProcedures: TbsQuestion = {
   title: "Agreed-upon procedures report under AT-C 215: revising a draft",
   blueprint: "IV-B-2",
   skill: "Application",
-  reference: "/aud/attestation-and-review-engagements/attestation-engagements",
+  reference: "/textbook/aud/attestation-and-review-engagements/attestation-engagements",
   directions: SCROLL,
   exhibits: [
     exhibit(

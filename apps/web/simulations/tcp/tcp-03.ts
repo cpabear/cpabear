@@ -90,7 +90,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation: built-in gains tax and passive investment income",
     blueprint: "III-C",
     skill: "Analysis",
-    reference: "/tcp/entity-tax-planning/tax-planning-for-s-corporations",
+    reference: "/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -271,7 +271,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation: shareholder basis, AAA, and distributions",
     blueprint: "II-B-1",
     skill: "Analysis",
-    reference: "/tcp/entity-tax-compliance/s-corporations",
+    reference: "/textbook/tcp/entity-tax-compliance/s-corporations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -454,7 +454,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership: partner basis, liability shares, and the basis limit on losses",
     blueprint: "II-C-1",
     skill: "Analysis",
-    reference: "/tcp/entity-tax-compliance/how-to-review-basis-schedules",
+    reference: "/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -682,7 +682,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership: liquidating distribution and partner basis",
     blueprint: "II-C-3",
     skill: "Application",
-    reference: "/tcp/entity-tax-compliance/partnerships",
+    reference: "/textbook/tcp/entity-tax-compliance/partnerships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -861,7 +861,7 @@ export const simulations: TbsQuestion[] = [
     title: "Sale of a partnership interest: hot assets and the section 743(b) adjustment",
     blueprint: "II-C-4",
     skill: "Application",
-    reference: "/tcp/entity-tax-compliance/partnerships",
+    reference: "/textbook/tcp/entity-tax-compliance/partnerships",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1012,7 +1012,7 @@ export const simulations: TbsQuestion[] = [
     title: "Complex trust: distributable net income and the distribution deduction",
     blueprint: "II-D-2",
     skill: "Application",
-    reference: "/tcp/entity-tax-compliance/trusts",
+    reference: "/textbook/tcp/entity-tax-compliance/trusts",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1148,7 +1148,7 @@ export const simulations: TbsQuestion[] = [
     title: "Tax-exempt organization: unrelated business taxable income",
     blueprint: "II-E-2",
     skill: "Application",
-    reference: "/tcp/entity-tax-compliance/tax-exempt-organizations",
+    reference: "/textbook/tcp/entity-tax-compliance/tax-exempt-organizations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1307,7 +1307,7 @@ export const simulations: TbsQuestion[] = [
     title: "Multistate tax planning: nexus, apportionment, and allocation",
     blueprint: "III-B",
     skill: "Analysis",
-    reference: "/tcp/entity-tax-planning/tax-planning-for-c-corporations",
+    reference: "/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1491,7 +1491,7 @@ export const simulations: TbsQuestion[] = [
     title: "Consolidated return: intercompany transactions and consolidated taxable income",
     blueprint: "II-A-3",
     skill: "Application",
-    reference: "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns",
+    reference: "/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1648,7 +1648,7 @@ export const simulations: TbsQuestion[] = [
     title: "International tax: foreign tax credit limitation by category",
     blueprint: "II-A-4",
     skill: "Application",
-    reference: "/tcp/entity-tax-compliance/c-corporations",
+    reference: "/textbook/tcp/entity-tax-compliance/c-corporations",
     directions: SCROLL,
     exhibits: [
       exhibit(

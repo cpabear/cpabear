@@ -40,7 +40,7 @@ const Node = forwardRef<
   { section: Section; chapters?: number; side: "left" | "right" }
 >(({ section, chapters, side }, ref) => {
   return (
-    <Link to={`/${section.id}`} className={styles.beamNode} data-side={side}>
+    <Link to={`/textbook/${section.id}`} className={styles.beamNode} data-side={side}>
       <span className={styles.beamBearWrap}>
         <img
           className={styles.beamBear}

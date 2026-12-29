@@ -139,7 +139,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue cycle: matching risks to controls and assertions",
     blueprint: "II-C-3",
     skill: "Analysis",
-    reference: "/aud/internal-control/controls-in-business-processes",
+    reference: "/textbook/aud/internal-control/controls-in-business-processes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -257,7 +257,7 @@ export const simulations: TbsQuestion[] = [
     title: "Purchasing and cash disbursements: identifying design deficiencies",
     blueprint: "II-C-3",
     skill: "Evaluation",
-    reference: "/aud/internal-control/controls-in-business-processes",
+    reference: "/textbook/aud/internal-control/controls-in-business-processes",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -428,7 +428,7 @@ export const simulations: TbsQuestion[] = [
     title: "Control deficiencies: deficiency, significant deficiency or material weakness",
     blueprint: "III-F",
     skill: "Analysis",
-    reference: "/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies",
+    reference: "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -579,7 +579,7 @@ export const simulations: TbsQuestion[] = [
     title: "Service organizations: using SOC 1 reports and complementary user entity controls",
     blueprint: "II-C-4",
     skill: "Application",
-    reference: "/aud/internal-control/soc-reports",
+    reference: "/textbook/aud/internal-control/soc-reports",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -781,7 +781,7 @@ export const simulations: TbsQuestion[] = [
     title: "Materiality for the financial statements as a whole: benchmarks and amounts",
     blueprint: "II-D-1",
     skill: "Application",
-    reference: "/aud/audit-planning-and-risk-assessment/materiality",
+    reference: "/textbook/aud/audit-planning-and-risk-assessment/materiality",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -914,7 +914,7 @@ export const simulations: TbsQuestion[] = [
     title: "Performance materiality, clearly trivial amount and revising materiality",
     blueprint: "II-D-2",
     skill: "Application",
-    reference: "/aud/audit-planning-and-risk-assessment/materiality",
+    reference: "/textbook/aud/audit-planning-and-risk-assessment/materiality",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1056,7 +1056,7 @@ export const simulations: TbsQuestion[] = [
     title: "Fraud risk factors: classifying conditions and choosing responses",
     blueprint: "II-E",
     skill: "Analysis",
-    reference: "/aud/audit-planning-and-risk-assessment/fraud-risk",
+    reference: "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1214,7 +1214,7 @@ export const simulations: TbsQuestion[] = [
     title: "Responding to assessed risks: nature, timing and extent of further procedures",
     blueprint: "II-E",
     skill: "Analysis",
-    reference: "/aud/audit-planning-and-risk-assessment/risk-assessment-procedures",
+    reference: "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1388,7 +1388,7 @@ export const simulations: TbsQuestion[] = [
     title: "Using the work of internal auditors and specialists",
     blueprint: "II-F",
     skill: "Application",
-    reference: "/aud/audit-evidence-and-procedures/using-the-work-of-others",
+    reference: "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1569,7 +1569,7 @@ export const simulations: TbsQuestion[] = [
     title: "Related parties and accounting estimates: identifying risks",
     blueprint: "II-G-3",
     skill: "Application",
-    reference: "/aud/auditing-specific-accounts-and-transactions/auditing-related-parties",
+    reference: "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties",
     directions: SCROLL,
     exhibits: [
       exhibit(

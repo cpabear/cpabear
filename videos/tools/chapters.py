@@ -99,7 +99,8 @@ def fingerprint(chapter, blobs, asked):
         folder = f"videos/{section}/{v['folder']}"; script = (REPO / folder / "script.md").read_text()
         meta = dict(re.findall(r"^(\w+): *(.*)$", script.split("---\n")[1], re.M))
         shown = set(re.findall(r"\{([a-z][\w-]*)\}", script)) | set(re.findall(r"[a-z][\w-]*", " ".join(re.findall(r"^logo (.*)$", script, re.M))))  # the logos on its slides
-        parts.append({k: v[k] for k in sorted(v) if k not in ("minutes", "visual", "type")})
+        own = {k: v[k] for k in sorted(v) if k not in ("minutes", "visual", "type")}
+        parts.append(own | {"sources": [s.removeprefix("/textbook") for s in v["sources"]]})  # no slide shows them, and chapters moved under /textbook after many videos were made
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith(folder + "/")]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/logos/") and Path(p).stem in shown]
         parts += [[p, blobs[p]] for p in sorted(blobs) if p.startswith("videos/pictures/") and Path(p).stem in pictured(script)]  # the shared pictures on them

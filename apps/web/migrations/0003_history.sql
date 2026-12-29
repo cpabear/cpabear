@@ -9,7 +9,7 @@
 create table "reading_history" (
   "id" integer primary key,
   "user_id" text not null references "user" ("id") on delete cascade,
-  -- The page's path, such as /far/assets/inventory or
+  -- The page's path, such as /textbook/far/assets/inventory or
   -- /practice/far/assets/inventory. A practice session's has its query, which
   -- holds the chapters and options it drew its questions from.
   "path" text not null,

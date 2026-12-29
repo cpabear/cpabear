@@ -3,7 +3,7 @@ import { STUDY_PATH } from "@cpabear/core/flashcards/address";
 import { studyUrl } from "@cpabear/core/flashcards/session";
 import { chaptersOf, readPicks, writePicks } from "@cpabear/core/picks";
 import { SESSION_PATH, sessionUrl, versionOf } from "@cpabear/core/practice/session";
-import { EXAM_SECTIONS } from "@cpabear/core/sections";
+import { EXAM_SECTIONS, setUrl } from "@cpabear/core/sections";
 import { newSeed } from "@cpabear/core/shuffle";
 import type { Settings } from "./settings";
 
@@ -53,14 +53,14 @@ export function placeOf(catalog: AppCatalog | null, address: string, site: strin
   if (TABS.includes(path)) return { href: path };
 
   const [, first, second, ...rest] = path.split("/");
-  const exam = EXAM_SECTIONS.find(({ id }) => id === (TABS.includes(`/${first}`) ? second : first));
+  const exam = TABS.includes(`/${first}`) && EXAM_SECTIONS.find(({ id }) => id === second);
   if (!exam) return null;
   if (path === exam.textbook) return { href: path + url.hash };
   if (path === exam.practice || path === exam.flashcards) {
     return { href: `/${first}`, section: exam.id };
   }
   const chapters = catalog?.sections.flatMap(chaptersOf) ?? [];
-  const chapter = chapters.find((c) => c.url === path || `/practice${c.url}` === path);
+  const chapter = chapters.find((c) => c.url === path || setUrl(c.url) === path);
   if (!catalog || !chapter) return null;
   if (chapter.url === path) return { href: path + url.hash };
   // A chapter's practice set is a session of all of its questions here.

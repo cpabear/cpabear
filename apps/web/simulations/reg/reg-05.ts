@@ -89,7 +89,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership formation: partner basis, holding period, and liabilities assumed",
     blueprint: "V-D-2",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/general-partnership",
+    reference: "/textbook/reg/taxation-of-entities/general-partnership",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -247,7 +247,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partnership: ordinary business income versus separately stated items",
     blueprint: "V-D-1",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/general-partnership",
+    reference: "/textbook/reg/taxation-of-entities/general-partnership",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -398,7 +398,7 @@ export const simulations: TbsQuestion[] = [
     title: "Partner's outside basis rollforward and current distributions",
     blueprint: "V-D-2",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/general-partnership",
+    reference: "/textbook/reg/taxation-of-entities/general-partnership",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -535,7 +535,7 @@ export const simulations: TbsQuestion[] = [
     title: "Guaranteed payments and self-employment income of partners",
     blueprint: "V-D-1",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/general-partnership",
+    reference: "/textbook/reg/taxation-of-entities/general-partnership",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -732,7 +732,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation: shareholder stock and debt basis and loss limits",
     blueprint: "V-C-3",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/s-corporation",
+    reference: "/textbook/reg/taxation-of-entities/s-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -838,7 +838,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation: accumulated adjustments account and distributions",
     blueprint: "V-C-3",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/s-corporation",
+    reference: "/textbook/reg/taxation-of-entities/s-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -975,7 +975,7 @@ export const simulations: TbsQuestion[] = [
     title: "S corporation eligibility, election and termination",
     blueprint: "V-C-1",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/s-corporation",
+    reference: "/textbook/reg/taxation-of-entities/s-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1159,7 +1159,7 @@ export const simulations: TbsQuestion[] = [
     title: "Tax preparation: Form 1120 from a trial balance",
     blueprint: "V-B-1",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/c-corporation",
+    reference: "/textbook/reg/taxation-of-entities/c-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1336,7 +1336,7 @@ export const simulations: TbsQuestion[] = [
     title: "Tax preparation: reviewing a draft Form 1120-S and its diagnostics",
     blueprint: "V-C-2",
     skill: "Analysis",
-    reference: "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065",
+    reference: "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1524,7 +1524,7 @@ export const simulations: TbsQuestion[] = [
     title: "Corporate formation under section 351: gain recognized and basis",
     blueprint: "V-B-1",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/c-corporation",
+    reference: "/textbook/reg/taxation-of-entities/c-corporation",
     directions: SCROLL,
     exhibits: [
       exhibit(

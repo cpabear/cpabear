@@ -8,9 +8,9 @@
     "visual": "One bar in five parts, one for each area and its weight",
     "chapter": "Regulation",
     "sources": [
-      "/reg#what-the-2027-blueprint-covers",
-      "/reg#assumptions-the-exam-states",
-      "/reg#study-guide"
+      "/textbook/reg#what-the-2027-blueprint-covers",
+      "/textbook/reg#assumptions-the-exam-states",
+      "/textbook/reg#study-guide"
     ]
   },
   {
@@ -23,10 +23,10 @@
     "question": "MCQ-REG-00904",
     "chapter": "Ethics and Responsibilities in Tax Practice",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-may-practice",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#limited-practice-without-enrollment",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#signing-and-nonsigning-preparers"
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-may-practice",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#limited-practice-without-enrollment",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#signing-and-nonsigning-preparers"
     ]
   },
   {
@@ -40,10 +40,10 @@
     "simulation": "TBS-REG-00001",
     "chapter": "Ethics and Responsibilities in Tax Practice",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#return-positions-and-written-advice",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising"
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#return-positions-and-written-advice",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising"
     ]
   },
   {
@@ -57,10 +57,10 @@
     "simulation": "TBS-REG-00002",
     "chapter": "Ethics and Responsibilities in Tax Practice",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#willful-or-reckless-conduct-6694b",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695",
-      "/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status"
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#willful-or-reckless-conduct-6694b",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status"
     ]
   },
   {
@@ -74,11 +74,11 @@
     "simulation": "TBS-REG-00051",
     "chapter": "Licensing and Disciplinary Systems",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority",
-      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits",
-      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline",
-      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#practicing-in-other-states",
-      "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators"
+      "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority",
+      "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits",
+      "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline",
+      "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#practicing-in-other-states",
+      "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators"
     ]
   },
   {
@@ -92,10 +92,10 @@
     "simulation": "TBS-REG-00004",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appeals",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appellate-courts"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appeals",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appellate-courts"
     ]
   },
   {
@@ -108,8 +108,8 @@
     "question": "MCQ-REG-00053",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income"
     ]
   },
   {
@@ -123,8 +123,8 @@
     "simulation": "TBS-REG-00005",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position"
     ]
   },
   {
@@ -138,9 +138,9 @@
     "simulation": "TBS-REG-00052",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#substantiation",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reporting-foreign-accounts-fbar",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#financial-interest-and-signature-authority"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#substantiation",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reporting-foreign-accounts-fbar",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#financial-interest-and-signature-authority"
     ]
   },
   {
@@ -154,8 +154,8 @@
     "simulation": "TBS-REG-00062",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty"
     ]
   },
   {
@@ -168,9 +168,9 @@
     "question": "MCQ-REG-00930",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#fraud",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reasonable-cause-and-good-faith"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#fraud",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reasonable-cause-and-good-faith"
     ]
   },
   {
@@ -183,8 +183,8 @@
     "simulation": "TBS-REG-00003",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662"
     ]
   },
   {
@@ -197,8 +197,8 @@
     "question": "MCQ-REG-00078",
     "chapter": "Federal Tax Procedures",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy",
-      "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions"
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions"
     ]
   },
   {
@@ -212,10 +212,10 @@
     "simulation": "TBS-REG-00006",
     "chapter": "Legal Duties and Responsibilities",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#breach-of-contract",
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence",
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#fraud-and-constructive-fraud",
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses"
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#breach-of-contract",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#fraud-and-constructive-fraud",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses"
     ]
   },
   {
@@ -228,7 +228,7 @@
     "question": "MCQ-REG-00095",
     "chapter": "Legal Duties and Responsibilities",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties"
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties"
     ]
   },
   {
@@ -242,10 +242,10 @@
     "simulation": "TBS-REG-00007",
     "chapter": "Legal Duties and Responsibilities",
     "sources": [
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#duties-to-protect-client-information",
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications",
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney",
-      "/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers"
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#duties-to-protect-client-information",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers"
     ]
   },
   {
@@ -259,12 +259,12 @@
     "simulation": "TBS-REG-00011",
     "chapter": "Agency",
     "sources": [
-      "/reg/business-law/agency#actual-authority",
-      "/reg/business-law/agency#apparent-authority",
-      "/reg/business-law/agency#ratification",
-      "/reg/business-law/agency#timing-and-effect-of-ratification",
-      "/reg/business-law/agency#notice-to-third-parties",
-      "/reg/business-law/agency#formation-of-an-agency"
+      "/textbook/reg/business-law/agency#actual-authority",
+      "/textbook/reg/business-law/agency#apparent-authority",
+      "/textbook/reg/business-law/agency#ratification",
+      "/textbook/reg/business-law/agency#timing-and-effect-of-ratification",
+      "/textbook/reg/business-law/agency#notice-to-third-parties",
+      "/textbook/reg/business-law/agency#formation-of-an-agency"
     ]
   },
   {
@@ -278,10 +278,10 @@
     "simulation": "TBS-REG-00012",
     "chapter": "Agency",
     "sources": [
-      "/reg/business-law/agency#the-agents-duties",
-      "/reg/business-law/agency#contracts",
-      "/reg/business-law/agency#torts",
-      "/reg/business-law/agency#intentional-torts-and-misrepresentations"
+      "/textbook/reg/business-law/agency#the-agents-duties",
+      "/textbook/reg/business-law/agency#contracts",
+      "/textbook/reg/business-law/agency#torts",
+      "/textbook/reg/business-law/agency#intentional-torts-and-misrepresentations"
     ]
   },
   {
@@ -295,8 +295,8 @@
     "simulation": "TBS-REG-00013",
     "chapter": "Contracts",
     "sources": [
-      "/reg/business-law/contracts#offer",
-      "/reg/business-law/contracts#acceptance"
+      "/textbook/reg/business-law/contracts#offer",
+      "/textbook/reg/business-law/contracts#acceptance"
     ]
   },
   {
@@ -309,8 +309,8 @@
     "question": "MCQ-REG-00123",
     "chapter": "Contracts",
     "sources": [
-      "/reg/business-law/contracts#consideration",
-      "/reg/business-law/contracts#settling-a-debt-for-less"
+      "/textbook/reg/business-law/contracts#consideration",
+      "/textbook/reg/business-law/contracts#settling-a-debt-for-less"
     ]
   },
   {
@@ -323,11 +323,11 @@
     "question": "MCQ-REG-00119",
     "chapter": "Contracts",
     "sources": [
-      "/reg/business-law/contracts#capacity-and-legality",
-      "/reg/business-law/contracts#defenses-based-on-defective-assent",
-      "/reg/business-law/contracts#the-statute-of-frauds",
-      "/reg/business-law/contracts#exceptions-to-the-writing-requirement",
-      "/reg/business-law/contracts#types-of-contracts"
+      "/textbook/reg/business-law/contracts#capacity-and-legality",
+      "/textbook/reg/business-law/contracts#defenses-based-on-defective-assent",
+      "/textbook/reg/business-law/contracts#the-statute-of-frauds",
+      "/textbook/reg/business-law/contracts#exceptions-to-the-writing-requirement",
+      "/textbook/reg/business-law/contracts#types-of-contracts"
     ]
   },
   {
@@ -341,8 +341,8 @@
     "simulation": "TBS-REG-00015",
     "chapter": "Contracts",
     "sources": [
-      "/reg/business-law/contracts#conditions-and-the-standard-of-performance",
-      "/reg/business-law/contracts#ways-a-contract-is-discharged"
+      "/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance",
+      "/textbook/reg/business-law/contracts#ways-a-contract-is-discharged"
     ]
   },
   {
@@ -356,8 +356,8 @@
     "simulation": "TBS-REG-00016",
     "chapter": "Contracts",
     "sources": [
-      "/reg/business-law/contracts#conditions-and-the-standard-of-performance",
-      "/reg/business-law/contracts#remedies-for-breach"
+      "/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance",
+      "/textbook/reg/business-law/contracts#remedies-for-breach"
     ]
   },
   {
@@ -371,10 +371,10 @@
     "simulation": "TBS-REG-00014",
     "chapter": "Sales Article of the UCC",
     "sources": [
-      "/reg/business-law/sales-article-of-the-ucc#overview",
-      "/reg/business-law/sales-article-of-the-ucc#merchants-firm-offer",
-      "/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms",
-      "/reg/business-law/sales-article-of-the-ucc#statute-of-frauds"
+      "/textbook/reg/business-law/sales-article-of-the-ucc#overview",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#merchants-firm-offer",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#statute-of-frauds"
     ]
   },
   {
@@ -387,9 +387,9 @@
     "question": "MCQ-REG-00236",
     "chapter": "Sales Article of the UCC",
     "sources": [
-      "/reg/business-law/sales-article-of-the-ucc#delivery-terms",
-      "/reg/business-law/sales-article-of-the-ucc#risk-of-loss",
-      "/reg/business-law/sales-article-of-the-ucc#passage-of-title"
+      "/textbook/reg/business-law/sales-article-of-the-ucc#delivery-terms",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#risk-of-loss",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#passage-of-title"
     ]
   },
   {
@@ -403,10 +403,10 @@
     "simulation": "TBS-REG-00072",
     "chapter": "Sales Article of the UCC",
     "sources": [
-      "/reg/business-law/sales-article-of-the-ucc#express-warranties",
-      "/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-merchantability",
-      "/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose",
-      "/reg/business-law/sales-article-of-the-ucc#buyers-remedies"
+      "/textbook/reg/business-law/sales-article-of-the-ucc#express-warranties",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-merchantability",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#buyers-remedies"
     ]
   },
   {
@@ -420,10 +420,10 @@
     "simulation": "TBS-REG-00017",
     "chapter": "Debtor-Creditor Relationships",
     "sources": [
-      "/reg/business-law/debtor-creditor-relationships#the-suretys-rights",
-      "/reg/business-law/debtor-creditor-relationships#the-suretys-defenses",
-      "/reg/business-law/debtor-creditor-relationships#co-sureties",
-      "/reg/business-law/debtor-creditor-relationships#release-of-a-co-surety"
+      "/textbook/reg/business-law/debtor-creditor-relationships#the-suretys-rights",
+      "/textbook/reg/business-law/debtor-creditor-relationships#the-suretys-defenses",
+      "/textbook/reg/business-law/debtor-creditor-relationships#co-sureties",
+      "/textbook/reg/business-law/debtor-creditor-relationships#release-of-a-co-surety"
     ]
   },
   {
@@ -437,9 +437,9 @@
     "simulation": "TBS-REG-00063",
     "chapter": "Debtor-Creditor Relationships",
     "sources": [
-      "/reg/business-law/debtor-creditor-relationships#key-terms",
-      "/reg/business-law/debtor-creditor-relationships#attachment",
-      "/reg/business-law/debtor-creditor-relationships#perfection"
+      "/textbook/reg/business-law/debtor-creditor-relationships#key-terms",
+      "/textbook/reg/business-law/debtor-creditor-relationships#attachment",
+      "/textbook/reg/business-law/debtor-creditor-relationships#perfection"
     ]
   },
   {
@@ -453,8 +453,8 @@
     "simulation": "TBS-REG-00018",
     "chapter": "Debtor-Creditor Relationships",
     "sources": [
-      "/reg/business-law/debtor-creditor-relationships#priority",
-      "/reg/business-law/debtor-creditor-relationships#default"
+      "/textbook/reg/business-law/debtor-creditor-relationships#priority",
+      "/textbook/reg/business-law/debtor-creditor-relationships#default"
     ]
   },
   {
@@ -468,10 +468,10 @@
     "simulation": "TBS-REG-00073",
     "chapter": "Debtor-Creditor Relationships",
     "sources": [
-      "/reg/business-law/debtor-creditor-relationships#starting-a-case",
-      "/reg/business-law/debtor-creditor-relationships#the-three-main-chapters",
-      "/reg/business-law/debtor-creditor-relationships#the-bankruptcy-estate",
-      "/reg/business-law/debtor-creditor-relationships#discharge"
+      "/textbook/reg/business-law/debtor-creditor-relationships#starting-a-case",
+      "/textbook/reg/business-law/debtor-creditor-relationships#the-three-main-chapters",
+      "/textbook/reg/business-law/debtor-creditor-relationships#the-bankruptcy-estate",
+      "/textbook/reg/business-law/debtor-creditor-relationships#discharge"
     ]
   },
   {
@@ -484,8 +484,8 @@
     "simulation": "TBS-REG-00019",
     "chapter": "Debtor-Creditor Relationships",
     "sources": [
-      "/reg/business-law/debtor-creditor-relationships#distribution-of-the-debtors-property",
-      "/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers"
+      "/textbook/reg/business-law/debtor-creditor-relationships#distribution-of-the-debtors-property",
+      "/textbook/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers"
     ]
   },
   {
@@ -499,10 +499,10 @@
     "simulation": "TBS-REG-00053",
     "chapter": "Government Regulation of Business",
     "sources": [
-      "/reg/business-law/government-regulation-of-business#fica",
-      "/reg/business-law/government-regulation-of-business#futa",
-      "/reg/business-law/government-regulation-of-business#the-common-law-control-test",
-      "/reg/business-law/government-regulation-of-business#why-it-matters"
+      "/textbook/reg/business-law/government-regulation-of-business#fica",
+      "/textbook/reg/business-law/government-regulation-of-business#futa",
+      "/textbook/reg/business-law/government-regulation-of-business#the-common-law-control-test",
+      "/textbook/reg/business-law/government-regulation-of-business#why-it-matters"
     ]
   },
   {
@@ -515,8 +515,8 @@
     "question": "MCQ-REG-00989",
     "chapter": "Government Regulation of Business",
     "sources": [
-      "/reg/business-law/government-regulation-of-business#the-employer-mandate",
-      "/reg/business-law/government-regulation-of-business#counting-full-time-equivalents"
+      "/textbook/reg/business-law/government-regulation-of-business#the-employer-mandate",
+      "/textbook/reg/business-law/government-regulation-of-business#counting-full-time-equivalents"
     ]
   },
   {
@@ -529,9 +529,9 @@
     "question": "MCQ-REG-00189",
     "chapter": "Government Regulation of Business",
     "sources": [
-      "/reg/business-law/government-regulation-of-business#anti-bribery-provisions",
-      "/reg/business-law/government-regulation-of-business#who-is-a-foreign-official",
-      "/reg/business-law/government-regulation-of-business#accounting-provisions"
+      "/textbook/reg/business-law/government-regulation-of-business#anti-bribery-provisions",
+      "/textbook/reg/business-law/government-regulation-of-business#who-is-a-foreign-official",
+      "/textbook/reg/business-law/government-regulation-of-business#accounting-provisions"
     ]
   },
   {
@@ -544,10 +544,10 @@
     "question": "MCQ-REG-00198",
     "chapter": "Business Structures",
     "sources": [
-      "/reg/business-law/business-structures#formation-and-operation",
-      "/reg/business-law/business-structures#partners-authority-to-bind-the-partnership",
-      "/reg/business-law/business-structures#liability",
-      "/reg/business-law/business-structures#dissociation-and-dissolution"
+      "/textbook/reg/business-law/business-structures#formation-and-operation",
+      "/textbook/reg/business-law/business-structures#partners-authority-to-bind-the-partnership",
+      "/textbook/reg/business-law/business-structures#liability",
+      "/textbook/reg/business-law/business-structures#dissociation-and-dissolution"
     ]
   },
   {
@@ -561,11 +561,11 @@
     "simulation": "TBS-REG-00020",
     "chapter": "Business Structures",
     "sources": [
-      "/reg/business-law/business-structures#limited-partnership",
-      "/reg/business-law/business-structures#llc",
-      "/reg/business-law/business-structures#llp",
-      "/reg/business-law/business-structures#formation",
-      "/reg/business-law/business-structures#comparison-of-business-structures"
+      "/textbook/reg/business-law/business-structures#limited-partnership",
+      "/textbook/reg/business-law/business-structures#llc",
+      "/textbook/reg/business-law/business-structures#llp",
+      "/textbook/reg/business-law/business-structures#formation",
+      "/textbook/reg/business-law/business-structures#comparison-of-business-structures"
     ]
   },
   {
@@ -579,10 +579,10 @@
     "simulation": "TBS-REG-00054",
     "chapter": "Business Structures",
     "sources": [
-      "/reg/business-law/business-structures#owners-and-managers",
-      "/reg/business-law/business-structures#derivative-suits",
-      "/reg/business-law/business-structures#limited-liability-and-piercing-the-veil",
-      "/reg/business-law/business-structures#fiduciary-duties-of-managers"
+      "/textbook/reg/business-law/business-structures#owners-and-managers",
+      "/textbook/reg/business-law/business-structures#derivative-suits",
+      "/textbook/reg/business-law/business-structures#limited-liability-and-piercing-the-veil",
+      "/textbook/reg/business-law/business-structures#fiduciary-duties-of-managers"
     ]
   },
   {
@@ -596,10 +596,10 @@
     "simulation": "TBS-REG-00074",
     "chapter": "Determination of Basis",
     "sources": [
-      "/reg/property-transactions/determination-of-basis#cost-basis",
-      "/reg/property-transactions/determination-of-basis#adjusted-basis",
-      "/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits",
-      "/reg/property-transactions/determination-of-basis#capitalize-or-expense"
+      "/textbook/reg/property-transactions/determination-of-basis#cost-basis",
+      "/textbook/reg/property-transactions/determination-of-basis#adjusted-basis",
+      "/textbook/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits",
+      "/textbook/reg/property-transactions/determination-of-basis#capitalize-or-expense"
     ]
   },
   {
@@ -613,9 +613,9 @@
     "simulation": "TBS-REG-00064",
     "chapter": "Determination of Basis",
     "sources": [
-      "/reg/property-transactions/determination-of-basis#when-fmv-is-at-least-the-donors-basis",
-      "/reg/property-transactions/determination-of-basis#when-fmv-is-below-the-donors-basis-the-dual-basis-rule",
-      "/reg/property-transactions/determination-of-basis#transfers-between-spouses"
+      "/textbook/reg/property-transactions/determination-of-basis#when-fmv-is-at-least-the-donors-basis",
+      "/textbook/reg/property-transactions/determination-of-basis#when-fmv-is-below-the-donors-basis-the-dual-basis-rule",
+      "/textbook/reg/property-transactions/determination-of-basis#transfers-between-spouses"
     ]
   },
   {
@@ -629,10 +629,10 @@
     "simulation": "TBS-REG-00008",
     "chapter": "Determination of Basis",
     "sources": [
-      "/reg/property-transactions/determination-of-basis#basis-is-fmv-at-death",
-      "/reg/property-transactions/determination-of-basis#alternative-valuation-date",
-      "/reg/property-transactions/determination-of-basis#income-in-respect-of-a-decedent",
-      "/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses"
+      "/textbook/reg/property-transactions/determination-of-basis#basis-is-fmv-at-death",
+      "/textbook/reg/property-transactions/determination-of-basis#alternative-valuation-date",
+      "/textbook/reg/property-transactions/determination-of-basis#income-in-respect-of-a-decedent",
+      "/textbook/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses"
     ]
   },
   {
@@ -646,8 +646,8 @@
     "simulation": "TBS-REG-00021",
     "chapter": "Determination of Basis",
     "sources": [
-      "/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale",
-      "/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use"
+      "/textbook/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale",
+      "/textbook/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use"
     ]
   },
   {
@@ -661,10 +661,10 @@
     "simulation": "TBS-REG-00010",
     "chapter": "Determination of Basis",
     "sources": [
-      "/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business",
-      "/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs",
-      "/reg/property-transactions/determination-of-basis#loan-costs",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles"
+      "/textbook/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business",
+      "/textbook/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs",
+      "/textbook/reg/property-transactions/determination-of-basis#loan-costs",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles"
     ]
   },
   {
@@ -678,13 +678,13 @@
     "simulation": "TBS-REG-00024",
     "chapter": "Gains and Losses",
     "sources": [
-      "/reg/property-transactions/gains-and-losses#netting-gains-and-losses",
-      "/reg/property-transactions/gains-and-losses#the-3000-loss-limit-and-carryforwards",
-      "/reg/property-transactions/gains-and-losses#which-losses-carry-forward",
-      "/reg/property-transactions/gains-and-losses#rates",
-      "/reg/property-transactions/gains-and-losses#holding-period",
-      "/reg/property-transactions/gains-and-losses#assets-that-are-not-capital",
-      "/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward"
+      "/textbook/reg/property-transactions/gains-and-losses#netting-gains-and-losses",
+      "/textbook/reg/property-transactions/gains-and-losses#the-3000-loss-limit-and-carryforwards",
+      "/textbook/reg/property-transactions/gains-and-losses#which-losses-carry-forward",
+      "/textbook/reg/property-transactions/gains-and-losses#rates",
+      "/textbook/reg/property-transactions/gains-and-losses#holding-period",
+      "/textbook/reg/property-transactions/gains-and-losses#assets-that-are-not-capital",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward"
     ]
   },
   {
@@ -697,8 +697,8 @@
     "question": "MCQ-REG-01046",
     "chapter": "Gains and Losses",
     "sources": [
-      "/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121",
-      "/reg/property-transactions/gains-and-losses#depreciation-and-nonqualified-use"
+      "/textbook/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121",
+      "/textbook/reg/property-transactions/gains-and-losses#depreciation-and-nonqualified-use"
     ]
   },
   {
@@ -712,9 +712,9 @@
     "simulation": "TBS-REG-00034",
     "chapter": "Gains and Losses",
     "sources": [
-      "/reg/property-transactions/gains-and-losses#related-party-losses-267",
-      "/reg/property-transactions/gains-and-losses#personal-use-property",
-      "/reg/taxation-of-individuals/loss-limitations#hobby-losses-183"
+      "/textbook/reg/property-transactions/gains-and-losses#related-party-losses-267",
+      "/textbook/reg/property-transactions/gains-and-losses#personal-use-property",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#hobby-losses-183"
     ]
   },
   {
@@ -728,11 +728,11 @@
     "simulation": "TBS-REG-00022",
     "chapter": "Cost Recovery, Depreciation, and Amortization",
     "sources": [
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#methods",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#half-year-convention",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-month-convention"
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#methods",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#half-year-convention",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-month-convention"
     ]
   },
   {
@@ -745,11 +745,11 @@
     "question": "MCQ-REG-01058",
     "chapter": "Cost Recovery, Depreciation, and Amortization",
     "sources": [
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-rule",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#eligible-property",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-election",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-limits",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#combining-section-179-bonus-and-macrs"
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-rule",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#eligible-property",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-election",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-limits",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#combining-section-179-bonus-and-macrs"
     ]
   },
   {
@@ -763,8 +763,8 @@
     "simulation": "TBS-REG-00055",
     "chapter": "Cost Recovery, Depreciation, and Amortization",
     "sources": [
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles",
-      "/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture"
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture"
     ]
   },
   {
@@ -777,9 +777,9 @@
     "simulation": "TBS-REG-00009",
     "chapter": "How to Review a Depreciation Schedule",
     "sources": [
-      "/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule",
-      "/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years",
-      "/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist"
+      "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule",
+      "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years",
+      "/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist"
     ]
   },
   {
@@ -793,10 +793,10 @@
     "simulation": "TBS-REG-00075",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#wages-salaries-bonuses-and-tips",
-      "/reg/taxation-of-individuals/gross-income#fringe-benefits",
-      "/reg/taxation-of-individuals/gross-income#group-term-life-insurance-above-50000",
-      "/reg/taxation-of-individuals/gross-income#qualified-employee-discounts"
+      "/textbook/reg/taxation-of-individuals/gross-income#wages-salaries-bonuses-and-tips",
+      "/textbook/reg/taxation-of-individuals/gross-income#fringe-benefits",
+      "/textbook/reg/taxation-of-individuals/gross-income#group-term-life-insurance-above-50000",
+      "/textbook/reg/taxation-of-individuals/gross-income#qualified-employee-discounts"
     ]
   },
   {
@@ -809,9 +809,9 @@
     "question": "MCQ-REG-00392",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#interest",
-      "/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates",
-      "/reg/taxation-of-individuals/gross-income#dividends"
+      "/textbook/reg/taxation-of-individuals/gross-income#interest",
+      "/textbook/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates",
+      "/textbook/reg/taxation-of-individuals/gross-income#dividends"
     ]
   },
   {
@@ -825,9 +825,9 @@
     "simulation": "TBS-REG-00076",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security",
-      "/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio",
-      "/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax"
+      "/textbook/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security",
+      "/textbook/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio",
+      "/textbook/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax"
     ]
   },
   {
@@ -841,9 +841,9 @@
     "simulation": "TBS-REG-00023",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#other-common-inclusions",
-      "/reg/taxation-of-individuals/gross-income#major-exclusions",
-      "/reg/taxation-of-individuals/gross-income#capital-gains-gifts-and-inherited-property"
+      "/textbook/reg/taxation-of-individuals/gross-income#other-common-inclusions",
+      "/textbook/reg/taxation-of-individuals/gross-income#major-exclusions",
+      "/textbook/reg/taxation-of-individuals/gross-income#capital-gains-gifts-and-inherited-property"
     ]
   },
   {
@@ -856,8 +856,8 @@
     "question": "MCQ-REG-00403",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#digital-assets",
-      "/reg/property-transactions/gains-and-losses#digital-assets"
+      "/textbook/reg/taxation-of-individuals/gross-income#digital-assets",
+      "/textbook/reg/property-transactions/gains-and-losses#digital-assets"
     ]
   },
   {
@@ -870,10 +870,10 @@
     "question": "MCQ-REG-00410",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#constructive-receipt",
-      "/reg/taxation-of-individuals/gross-income#assignment-of-income",
-      "/reg/taxation-of-individuals/gross-income#community-property",
-      "/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule"
+      "/textbook/reg/taxation-of-individuals/gross-income#constructive-receipt",
+      "/textbook/reg/taxation-of-individuals/gross-income#assignment-of-income",
+      "/textbook/reg/taxation-of-individuals/gross-income#community-property",
+      "/textbook/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule"
     ]
   },
   {
@@ -887,8 +887,8 @@
     "simulation": "TBS-REG-00035",
     "chapter": "Gross Income",
     "sources": [
-      "/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death",
-      "/reg/taxation-of-individuals/filing-status#joint-returns-in-the-year-a-spouse-dies"
+      "/textbook/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death",
+      "/textbook/reg/taxation-of-individuals/filing-status#joint-returns-in-the-year-a-spouse-dies"
     ]
   },
   {
@@ -902,10 +902,10 @@
     "simulation": "TBS-REG-00066",
     "chapter": "Filing Status and Dependency",
     "sources": [
-      "/reg/taxation-of-individuals/filing-status#determining-marital-status-the-december-31-rule",
-      "/reg/taxation-of-individuals/filing-status#2-qualifying-surviving-spouse-qss",
-      "/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh",
-      "/reg/taxation-of-individuals/filing-status#filing-status-selection-flowchart"
+      "/textbook/reg/taxation-of-individuals/filing-status#determining-marital-status-the-december-31-rule",
+      "/textbook/reg/taxation-of-individuals/filing-status#2-qualifying-surviving-spouse-qss",
+      "/textbook/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh",
+      "/textbook/reg/taxation-of-individuals/filing-status#filing-status-selection-flowchart"
     ]
   },
   {
@@ -919,10 +919,10 @@
     "simulation": "TBS-REG-00030",
     "chapter": "Filing Status and Dependency",
     "sources": [
-      "/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test",
-      "/reg/taxation-of-individuals/filing-status#qualifying-relative",
-      "/reg/taxation-of-individuals/filing-status#the-gross-income-test",
-      "/reg/taxation-of-individuals/filing-status#what-counts-as-support"
+      "/textbook/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test",
+      "/textbook/reg/taxation-of-individuals/filing-status#qualifying-relative",
+      "/textbook/reg/taxation-of-individuals/filing-status#the-gross-income-test",
+      "/textbook/reg/taxation-of-individuals/filing-status#what-counts-as-support"
     ]
   },
   {
@@ -936,11 +936,11 @@
     "simulation": "TBS-REG-00026",
     "chapter": "Adjustments and Deductions",
     "sources": [
-      "/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#educator-expenses",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#student-loan-interest",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#alimony",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments"
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#educator-expenses",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#student-loan-interest",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#alimony",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments"
     ]
   },
   {
@@ -953,8 +953,8 @@
     "question": "MCQ-REG-01119",
     "chapter": "Adjustments and Deductions",
     "sources": [
-      "/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#ira-contributions"
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#ira-contributions"
     ]
   },
   {
@@ -968,10 +968,10 @@
     "simulation": "TBS-REG-00057",
     "chapter": "Adjustments and Deductions",
     "sources": [
-      "/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap"
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#standard-deduction",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#state-and-local-taxes-salt",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap"
     ]
   },
   {
@@ -985,9 +985,9 @@
     "simulation": "TBS-REG-00027",
     "chapter": "Adjustments and Deductions",
     "sources": [
-      "/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest"
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest"
     ]
   },
   {
@@ -1001,9 +1001,9 @@
     "simulation": "TBS-REG-00065",
     "chapter": "Adjustments and Deductions",
     "sources": [
-      "/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated",
-      "/reg/taxation-of-individuals/adjustments-and-deductions#casualty-and-theft-losses"
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#casualty-and-theft-losses"
     ]
   },
   {
@@ -1017,7 +1017,7 @@
     "simulation": "TBS-REG-00028",
     "chapter": "Adjustments and Deductions",
     "sources": [
-      "/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction"
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction"
     ]
   },
   {
@@ -1031,9 +1031,9 @@
     "simulation": "TBS-REG-00025",
     "chapter": "Pass-Through Entity Reporting for Individuals",
     "sources": [
-      "/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated",
-      "/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040",
-      "/reg/taxation-of-individuals/pass-through-entity-reporting#guaranteed-payments"
+      "/textbook/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated",
+      "/textbook/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040",
+      "/textbook/reg/taxation-of-individuals/pass-through-entity-reporting#guaranteed-payments"
     ]
   },
   {
@@ -1047,11 +1047,11 @@
     "simulation": "TBS-REG-00029",
     "chapter": "Loss Limitations",
     "sources": [
-      "/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles",
-      "/reg/taxation-of-individuals/loss-limitations#hurdle-1-basis",
-      "/reg/taxation-of-individuals/loss-limitations#hurdle-2-at-risk-465",
-      "/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l",
-      "/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses"
+      "/textbook/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#hurdle-1-basis",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#hurdle-2-at-risk-465",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l",
+      "/textbook/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses"
     ]
   },
   {
@@ -1064,10 +1064,10 @@
     "question": "MCQ-REG-00527",
     "chapter": "Loss Limitations",
     "sources": [
-      "/reg/taxation-of-individuals/loss-limitations#passive-active-and-portfolio-income",
-      "/reg/taxation-of-individuals/loss-limitations#material-participation",
-      "/reg/taxation-of-individuals/loss-limitations#the-25000-rental-real-estate-allowance",
-      "/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity"
+      "/textbook/reg/taxation-of-individuals/loss-limitations#passive-active-and-portfolio-income",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#material-participation",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#the-25000-rental-real-estate-allowance",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity"
     ]
   },
   {
@@ -1080,8 +1080,8 @@
     "question": "MCQ-REG-00551",
     "chapter": "Tax Computation and Credits",
     "sources": [
-      "/reg/taxation-of-individuals/tax-computation-and-credits#ordinary-income-rates",
-      "/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends"
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#ordinary-income-rates",
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends"
     ]
   },
   {
@@ -1095,11 +1095,11 @@
     "simulation": "TBS-REG-00031",
     "chapter": "Tax Computation and Credits",
     "sources": [
-      "/reg/taxation-of-individuals/tax-computation-and-credits#refundable-and-nonrefundable-credits",
-      "/reg/taxation-of-individuals/tax-computation-and-credits#child-tax-credit-and-credit-for-other-dependents",
-      "/reg/taxation-of-individuals/tax-computation-and-credits#child-and-dependent-care-credit",
-      "/reg/taxation-of-individuals/tax-computation-and-credits#earned-income-credit-eic",
-      "/reg/taxation-of-individuals/tax-computation-and-credits#education-credits"
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#refundable-and-nonrefundable-credits",
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#child-tax-credit-and-credit-for-other-dependents",
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#child-and-dependent-care-credit",
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#earned-income-credit-eic",
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#education-credits"
     ]
   },
   {
@@ -1113,12 +1113,12 @@
     "simulation": "TBS-REG-00036",
     "chapter": "Sole Proprietorship",
     "sources": [
-      "/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses",
-      "/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment",
-      "/reg/taxation-of-entities/sole-proprietorship#home-office-deduction",
-      "/reg/taxation-of-entities/sole-proprietorship#nondeductible-expenses",
-      "/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax",
-      "/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses"
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses",
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment",
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#home-office-deduction",
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#nondeductible-expenses",
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax",
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses"
     ]
   },
   {
@@ -1132,9 +1132,9 @@
     "simulation": "TBS-REG-00067",
     "chapter": "Other Individual Taxes",
     "sources": [
-      "/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax",
-      "/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit",
-      "/reg/taxation-of-individuals/other-individual-taxes#gain-on-the-sale-of-a-home"
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax",
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit",
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#gain-on-the-sale-of-a-home"
     ]
   },
   {
@@ -1148,8 +1148,8 @@
     "simulation": "TBS-REG-00032",
     "chapter": "Other Individual Taxes",
     "sources": [
-      "/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty",
-      "/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies"
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty",
+      "/textbook/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies"
     ]
   },
   {
@@ -1162,9 +1162,9 @@
     "simulation": "TBS-REG-00077",
     "chapter": "How to Review Form 1040",
     "sources": [
-      "/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message",
-      "/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040",
-      "/reg/taxation-of-individuals/reviewing-form-1040#review-checklist"
+      "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message",
+      "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040",
+      "/textbook/reg/taxation-of-individuals/reviewing-form-1040#review-checklist"
     ]
   },
   {
@@ -1177,8 +1177,8 @@
     "question": "MCQ-REG-00650",
     "chapter": "Book-Tax Differences",
     "sources": [
-      "/reg/taxation-of-entities/book-tax-differences#permanent-differences",
-      "/reg/taxation-of-entities/book-tax-differences#temporary-differences"
+      "/textbook/reg/taxation-of-entities/book-tax-differences#permanent-differences",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#temporary-differences"
     ]
   },
   {
@@ -1192,10 +1192,10 @@
     "simulation": "TBS-REG-00068",
     "chapter": "Book-Tax Differences",
     "sources": [
-      "/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3",
-      "/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format",
-      "/reg/taxation-of-entities/book-tax-differences#walkthrough-example",
-      "/reg/taxation-of-entities/book-tax-differences#goodwill"
+      "/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#walkthrough-example",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#goodwill"
     ]
   },
   {
@@ -1208,8 +1208,8 @@
     "simulation": "TBS-REG-00037",
     "chapter": "Book-Tax Differences",
     "sources": [
-      "/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format",
-      "/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences"
+      "/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences"
     ]
   },
   {
@@ -1222,8 +1222,8 @@
     "question": "MCQ-REG-01268",
     "chapter": "C Corporation",
     "sources": [
-      "/reg/taxation-of-entities/c-corporation#charitable-contributions",
-      "/reg/taxation-of-entities/c-corporation#contributions-of-property"
+      "/textbook/reg/taxation-of-entities/c-corporation#charitable-contributions",
+      "/textbook/reg/taxation-of-entities/c-corporation#contributions-of-property"
     ]
   },
   {
@@ -1237,8 +1237,8 @@
     "simulation": "TBS-REG-00038",
     "chapter": "C Corporation",
     "sources": [
-      "/reg/taxation-of-entities/c-corporation#dividends-received-deduction",
-      "/reg/taxation-of-entities/c-corporation#dividends-that-do-not-qualify"
+      "/textbook/reg/taxation-of-entities/c-corporation#dividends-received-deduction",
+      "/textbook/reg/taxation-of-entities/c-corporation#dividends-that-do-not-qualify"
     ]
   },
   {
@@ -1252,9 +1252,9 @@
     "simulation": "TBS-REG-00040",
     "chapter": "C Corporation",
     "sources": [
-      "/reg/taxation-of-entities/c-corporation#capital-gains-and-losses",
-      "/reg/taxation-of-entities/c-corporation#net-operating-losses",
-      "/reg/taxation-of-entities/c-corporation#putting-it-together"
+      "/textbook/reg/taxation-of-entities/c-corporation#capital-gains-and-losses",
+      "/textbook/reg/taxation-of-entities/c-corporation#net-operating-losses",
+      "/textbook/reg/taxation-of-entities/c-corporation#putting-it-together"
     ]
   },
   {
@@ -1267,9 +1267,9 @@
     "question": "MCQ-REG-00766",
     "chapter": "C Corporation",
     "sources": [
-      "/reg/taxation-of-entities/c-corporation#compensation",
-      "/reg/taxation-of-entities/c-corporation#bad-debts",
-      "/reg/taxation-of-entities/c-corporation#business-interest-expense-limitation"
+      "/textbook/reg/taxation-of-entities/c-corporation#compensation",
+      "/textbook/reg/taxation-of-entities/c-corporation#bad-debts",
+      "/textbook/reg/taxation-of-entities/c-corporation#business-interest-expense-limitation"
     ]
   },
   {
@@ -1283,9 +1283,9 @@
     "simulation": "TBS-REG-00078",
     "chapter": "C Corporation",
     "sources": [
-      "/reg/taxation-of-entities/c-corporation#the-21-flat-rate",
-      "/reg/taxation-of-entities/c-corporation#tax-credits",
-      "/reg/taxation-of-entities/c-corporation#estimated-tax-payments"
+      "/textbook/reg/taxation-of-entities/c-corporation#the-21-flat-rate",
+      "/textbook/reg/taxation-of-entities/c-corporation#tax-credits",
+      "/textbook/reg/taxation-of-entities/c-corporation#estimated-tax-payments"
     ]
   },
   {
@@ -1299,9 +1299,9 @@
     "simulation": "TBS-REG-00041",
     "chapter": "General Partnership",
     "sources": [
-      "/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership",
-      "/reg/taxation-of-entities/general-partnership#outside-basis",
-      "/reg/taxation-of-entities/general-partnership#inside-basis"
+      "/textbook/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership",
+      "/textbook/reg/taxation-of-entities/general-partnership#outside-basis",
+      "/textbook/reg/taxation-of-entities/general-partnership#inside-basis"
     ]
   },
   {
@@ -1315,10 +1315,10 @@
     "simulation": "TBS-REG-00042",
     "chapter": "General Partnership",
     "sources": [
-      "/reg/taxation-of-entities/general-partnership#how-form-1065-works",
-      "/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items",
-      "/reg/taxation-of-entities/general-partnership#nondeductible-expenses",
-      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference"
+      "/textbook/reg/taxation-of-entities/general-partnership#how-form-1065-works",
+      "/textbook/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items",
+      "/textbook/reg/taxation-of-entities/general-partnership#nondeductible-expenses",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference"
     ]
   },
   {
@@ -1332,11 +1332,11 @@
     "simulation": "TBS-REG-00044",
     "chapter": "General Partnership",
     "sources": [
-      "/reg/taxation-of-entities/general-partnership#guaranteed-payments",
-      "/reg/taxation-of-entities/general-partnership#guaranteed-payments-and-outside-basis",
-      "/reg/taxation-of-entities/general-partnership#self-employment-tax",
-      "/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income",
-      "/reg/taxation-of-individuals/gross-income#guaranteed-payments-from-a-partnership"
+      "/textbook/reg/taxation-of-entities/general-partnership#guaranteed-payments",
+      "/textbook/reg/taxation-of-entities/general-partnership#guaranteed-payments-and-outside-basis",
+      "/textbook/reg/taxation-of-entities/general-partnership#self-employment-tax",
+      "/textbook/reg/taxation-of-entities/general-partnership#items-that-are-not-self-employment-income",
+      "/textbook/reg/taxation-of-individuals/gross-income#guaranteed-payments-from-a-partnership"
     ]
   },
   {
@@ -1350,9 +1350,9 @@
     "simulation": "TBS-REG-00043",
     "chapter": "General Partnership",
     "sources": [
-      "/reg/taxation-of-entities/general-partnership#the-base-mnemonic",
-      "/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses",
-      "/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions"
+      "/textbook/reg/taxation-of-entities/general-partnership#the-base-mnemonic",
+      "/textbook/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses",
+      "/textbook/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions"
     ]
   },
   {
@@ -1366,9 +1366,9 @@
     "simulation": "TBS-REG-00080",
     "chapter": "Limited Partnership",
     "sources": [
-      "/reg/taxation-of-entities/limited-partnership#basis-and-liabilities",
-      "/reg/taxation-of-entities/limited-partnership#amount-at-risk",
-      "/reg/taxation-of-entities/limited-partnership#passive-activity-treatment"
+      "/textbook/reg/taxation-of-entities/limited-partnership#basis-and-liabilities",
+      "/textbook/reg/taxation-of-entities/limited-partnership#amount-at-risk",
+      "/textbook/reg/taxation-of-entities/limited-partnership#passive-activity-treatment"
     ]
   },
   {
@@ -1381,9 +1381,9 @@
     "simulation": "TBS-REG-00070",
     "chapter": "General Partnership",
     "sources": [
-      "/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items",
-      "/reg/taxation-of-entities/general-partnership#guaranteed-payments",
-      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message"
+      "/textbook/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items",
+      "/textbook/reg/taxation-of-entities/general-partnership#guaranteed-payments",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message"
     ]
   },
   {
@@ -1397,10 +1397,10 @@
     "simulation": "TBS-REG-00059",
     "chapter": "Limited Liability Company",
     "sources": [
-      "/reg/taxation-of-entities/limited-liability-company#default-classification-rules",
-      "/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes",
-      "/reg/taxation-of-entities/limited-liability-company#elections",
-      "/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis"
+      "/textbook/reg/taxation-of-entities/limited-liability-company#default-classification-rules",
+      "/textbook/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes",
+      "/textbook/reg/taxation-of-entities/limited-liability-company#elections",
+      "/textbook/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis"
     ]
   },
   {
@@ -1414,10 +1414,10 @@
     "simulation": "TBS-REG-00047",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#eligibility-requirements",
-      "/reg/taxation-of-entities/s-corporation#trusts-as-shareholders",
-      "/reg/taxation-of-entities/s-corporation#filing-form-2553",
-      "/reg/taxation-of-entities/s-corporation#shareholder-consent"
+      "/textbook/reg/taxation-of-entities/s-corporation#eligibility-requirements",
+      "/textbook/reg/taxation-of-entities/s-corporation#trusts-as-shareholders",
+      "/textbook/reg/taxation-of-entities/s-corporation#filing-form-2553",
+      "/textbook/reg/taxation-of-entities/s-corporation#shareholder-consent"
     ]
   },
   {
@@ -1430,10 +1430,10 @@
     "question": "MCQ-REG-00780",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#1-voluntary-revocation",
-      "/reg/taxation-of-entities/s-corporation#2-ceasing-to-be-eligible",
-      "/reg/taxation-of-entities/s-corporation#3-excess-passive-investment-income-former-c-corporations-only",
-      "/reg/taxation-of-entities/s-corporation#short-years-and-the-5-year-wait"
+      "/textbook/reg/taxation-of-entities/s-corporation#1-voluntary-revocation",
+      "/textbook/reg/taxation-of-entities/s-corporation#2-ceasing-to-be-eligible",
+      "/textbook/reg/taxation-of-entities/s-corporation#3-excess-passive-investment-income-former-c-corporations-only",
+      "/textbook/reg/taxation-of-entities/s-corporation#short-years-and-the-5-year-wait"
     ]
   },
   {
@@ -1447,7 +1447,7 @@
     "simulation": "TBS-REG-00069",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items"
+      "/textbook/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items"
     ]
   },
   {
@@ -1460,8 +1460,8 @@
     "question": "MCQ-REG-00789",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#stock-basis-ordering",
-      "/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists"
+      "/textbook/reg/taxation-of-entities/s-corporation#stock-basis-ordering",
+      "/textbook/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists"
     ]
   },
   {
@@ -1475,10 +1475,10 @@
     "simulation": "TBS-REG-00045",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#debt-basis",
-      "/reg/taxation-of-entities/s-corporation#payments-on-a-guarantee-and-back-to-back-loans",
-      "/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis",
-      "/reg/taxation-of-entities/s-corporation#repayment-of-a-shareholder-loan-with-reduced-basis"
+      "/textbook/reg/taxation-of-entities/s-corporation#debt-basis",
+      "/textbook/reg/taxation-of-entities/s-corporation#payments-on-a-guarantee-and-back-to-back-loans",
+      "/textbook/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis",
+      "/textbook/reg/taxation-of-entities/s-corporation#repayment-of-a-shareholder-loan-with-reduced-basis"
     ]
   },
   {
@@ -1492,8 +1492,8 @@
     "simulation": "TBS-REG-00046",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year",
-      "/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists"
+      "/textbook/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year",
+      "/textbook/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists"
     ]
   },
   {
@@ -1507,9 +1507,9 @@
     "simulation": "TBS-REG-00079",
     "chapter": "S Corporation",
     "sources": [
-      "/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders",
-      "/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder",
-      "/reg/taxation-of-entities/s-corporation#compensation-issues"
+      "/textbook/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders",
+      "/textbook/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder",
+      "/textbook/reg/taxation-of-entities/s-corporation#compensation-issues"
     ]
   },
   {
@@ -1523,10 +1523,10 @@
     "simulation": "TBS-REG-00049",
     "chapter": "Review Exercise: Forms 1120-S and 1065",
     "sources": [
-      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message",
-      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#messages-raised-by-the-software",
-      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution",
-      "/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account"
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#messages-raised-by-the-software",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account"
     ]
   },
   {
@@ -1540,12 +1540,12 @@
     "simulation": "TBS-REG-00060",
     "chapter": "Tax-Exempt Organizations",
     "sources": [
-      "/reg/taxation-of-entities/tax-exempt-organizations#exempt-purposes",
-      "/reg/taxation-of-entities/tax-exempt-organizations#key-characteristics",
-      "/reg/taxation-of-entities/tax-exempt-organizations#public-charities",
-      "/reg/taxation-of-entities/tax-exempt-organizations#private-foundations",
-      "/reg/taxation-of-entities/tax-exempt-organizations#other-section-501c-organizations",
-      "/reg/taxation-of-entities/tax-exempt-organizations#section-527-political-organizations"
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#exempt-purposes",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#key-characteristics",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#public-charities",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#private-foundations",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#other-section-501c-organizations",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#section-527-political-organizations"
     ]
   },
   {
@@ -1558,8 +1558,8 @@
     "question": "MCQ-REG-00864",
     "chapter": "State and Local Taxation",
     "sources": [
-      "/reg/taxation-of-entities/state-and-local-taxation#nexus",
-      "/reg/taxation-of-entities/state-and-local-taxation#sales-and-use-taxes"
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#nexus",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#sales-and-use-taxes"
     ]
   },
   {
@@ -1572,8 +1572,8 @@
     "question": "MCQ-REG-00868",
     "chapter": "State and Local Taxation",
     "sources": [
-      "/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment",
-      "/reg/taxation-of-entities/state-and-local-taxation#gains-on-business-property"
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#gains-on-business-property"
     ]
   },
   {
@@ -1587,10 +1587,10 @@
     "simulation": "TBS-REG-00058",
     "chapter": "State and Local Taxation",
     "sources": [
-      "/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula",
-      "/reg/taxation-of-entities/state-and-local-taxation#throwback-sales",
-      "/reg/taxation-of-entities/state-and-local-taxation#weighted-and-single-sales-factor-formulas",
-      "/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income"
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#throwback-sales",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#weighted-and-single-sales-factor-formulas",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income"
     ]
   }
 ]

@@ -30,10 +30,10 @@ import {
  * and related party loans and sales. Written for this project, under the law
  * in force for 2026.
  */
-const passive = "/tcp/passive-activity-and-at-risk-loss-limitations";
-const compliance = "/tcp/entity-tax-compliance";
-const planning = "/tcp/entity-tax-planning";
-const property = "/tcp/property-transactions";
+const passive = "/textbook/tcp/passive-activity-and-at-risk-loss-limitations";
+const compliance = "/textbook/tcp/entity-tax-compliance";
+const planning = "/textbook/tcp/entity-tax-planning";
+const property = "/textbook/tcp/property-transactions";
 
 const MONEY2: ("left" | "right")[] = ["left", "right"];
 

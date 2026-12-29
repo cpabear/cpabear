@@ -90,7 +90,7 @@ export const simulations: TbsQuestion[] = [
     title: "Statement of cash flows: operating activities by the indirect method",
     blueprint: "I-A-5",
     skill: "Application",
-    reference: "/far/financial-statement-presentation/statement-of-cash-flows",
+    reference: "/textbook/far/financial-statement-presentation/statement-of-cash-flows",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -281,7 +281,7 @@ export const simulations: TbsQuestion[] = [
     title: "Statement of cash flows: investing, financing and noncash activities",
     blueprint: "I-A-5",
     skill: "Analysis",
-    reference: "/far/financial-statement-presentation/statement-of-cash-flows",
+    reference: "/textbook/far/financial-statement-presentation/statement-of-cash-flows",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -443,7 +443,7 @@ export const simulations: TbsQuestion[] = [
     title: "Income statement: discontinued operations, unusual items and foreign currency transactions",
     blueprint: "I-A-2",
     skill: "Analysis",
-    reference: "/far/financial-statement-presentation/income-statement",
+    reference: "/textbook/far/financial-statement-presentation/income-statement",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -604,7 +604,7 @@ export const simulations: TbsQuestion[] = [
     title: "Statement of comprehensive income and AOCI rollforward",
     blueprint: "I-A-3",
     skill: "Application",
-    reference: "/far/financial-statement-presentation/comprehensive-income",
+    reference: "/textbook/far/financial-statement-presentation/comprehensive-income",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -771,7 +771,7 @@ export const simulations: TbsQuestion[] = [
     title: "Classified balance sheet: current and noncurrent debt, refinancing and callable debt",
     blueprint: "I-A-1",
     skill: "Analysis",
-    reference: "/far/financial-statement-presentation/balance-sheet",
+    reference: "/textbook/far/financial-statement-presentation/balance-sheet",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -903,7 +903,7 @@ export const simulations: TbsQuestion[] = [
     title: "Consolidation of a wholly owned subsidiary: worksheet elimination entries",
     blueprint: "I-A-6",
     skill: "Application",
-    reference: "/far/special-topics-and-transactions/consolidated-financial-statements",
+    reference: "/textbook/far/special-topics-and-transactions/consolidated-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1066,7 +1066,7 @@ export const simulations: TbsQuestion[] = [
     title: "Consolidated amounts with a noncontrolling interest and intercompany sales",
     blueprint: "I-A-6",
     skill: "Analysis",
-    reference: "/far/special-topics-and-transactions/consolidated-financial-statements",
+    reference: "/textbook/far/special-topics-and-transactions/consolidated-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1212,7 +1212,7 @@ export const simulations: TbsQuestion[] = [
     title: "Notes to financial statements: review of the policies note and the related party note",
     blueprint: "I-A-7",
     skill: "Analysis",
-    reference: "/far/financial-statement-presentation/notes-to-financial-statements",
+    reference: "/textbook/far/financial-statement-presentation/notes-to-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1431,7 +1431,7 @@ export const simulations: TbsQuestion[] = [
     title: "Statement of changes in stockholders' equity: dividends and treasury stock",
     blueprint: "I-A-4",
     skill: "Application",
-    reference: "/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity",
+    reference: "/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1592,7 +1592,7 @@ export const simulations: TbsQuestion[] = [
     title: "Basic and diluted earnings per share",
     blueprint: "I-D",
     skill: "Application",
-    reference: "/far/specialized-reporting/public-company-reporting",
+    reference: "/textbook/far/specialized-reporting/public-company-reporting",
     directions: SCROLL,
     exhibits: [
       exhibit(

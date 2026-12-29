@@ -136,7 +136,7 @@ export const simulations: TbsQuestion[] = [
     title: "Licensing and disciplinary systems: which body can sanction a CPA",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems",
+    reference: "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -324,7 +324,7 @@ export const simulations: TbsQuestion[] = [
     title: "Substantiation, Form 8275 disclosure and the period for assessment",
     blueprint: "I-C-2",
     skill: "Application",
-    reference: "/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
+    reference: "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -534,7 +534,7 @@ export const simulations: TbsQuestion[] = [
     title: "Worker classification and the anti-bribery provisions of the FCPA",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/reg/business-law/government-regulation-of-business",
+    reference: "/textbook/reg/business-law/government-regulation-of-business",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -713,7 +713,7 @@ export const simulations: TbsQuestion[] = [
     title: "Rights and duties of owners and managers: reviewing a letter to a shareholder",
     blueprint: "II-E-2",
     skill: "Application",
-    reference: "/reg/business-law/business-structures",
+    reference: "/textbook/reg/business-law/business-structures",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -926,7 +926,7 @@ export const simulations: TbsQuestion[] = [
     title: "Listed property: business use, passenger automobile limits, ADS and recapture",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/reg/property-transactions/cost-recovery-depreciation-and-amortization",
+    reference: "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1094,7 +1094,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reporting a partner's Schedule K-1 on Form 1040: self-employment tax, Section 179 and portfolio items",
     blueprint: "IV-B",
     skill: "Application",
-    reference: "/reg/taxation-of-individuals/pass-through-entity-reporting",
+    reference: "/textbook/reg/taxation-of-individuals/pass-through-entity-reporting",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1242,7 +1242,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reviewing draft Forms 1040: the SALT phase-down, grandfathered mortgage debt and standard versus itemized deductions",
     blueprint: "IV-C",
     skill: "Analysis",
-    reference: "/reg/taxation-of-individuals/adjustments-and-deductions",
+    reference: "/textbook/reg/taxation-of-individuals/adjustments-and-deductions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1433,7 +1433,7 @@ export const simulations: TbsQuestion[] = [
     title: "Multistate income tax: nexus, P.L. 86-272, throwback and weighted apportionment",
     blueprint: "V-B-2",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/state-and-local-taxation",
+    reference: "/textbook/reg/taxation-of-entities/state-and-local-taxation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1610,7 +1610,7 @@ export const simulations: TbsQuestion[] = [
     title: "LLC classification: default rules, Forms 8832 and 2553, the 60-month limit and a change to disregarded status",
     blueprint: "V-E",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/limited-liability-company",
+    reference: "/textbook/reg/taxation-of-entities/limited-liability-company",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1800,7 +1800,7 @@ export const simulations: TbsQuestion[] = [
     title: "Exempt organizations: types of exemption, the Form 990 series, the private foundation excise tax and donors' deductions",
     blueprint: "V-F",
     skill: "Application",
-    reference: "/reg/taxation-of-entities/tax-exempt-organizations",
+    reference: "/textbook/reg/taxation-of-entities/tax-exempt-organizations",
     directions: SCROLL,
     exhibits: [
       exhibit(

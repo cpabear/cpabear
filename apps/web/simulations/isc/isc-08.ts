@@ -174,7 +174,7 @@ export const simulations: TbsQuestion[] = [
     title: "Payroll process against its documentation: walkthrough findings and run-to-run totals",
     blueprint: "I-A-2",
     skill: "Analysis",
-    reference: "/isc/information-systems/enterprise-and-accounting-information-systems",
+    reference: "/textbook/isc/information-systems/enterprise-and-accounting-information-systems",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -371,7 +371,7 @@ export const simulations: TbsQuestion[] = [
     title: "Business impact analysis: tolerable downtime, recovery options, and a recovery test",
     blueprint: "I-A-3",
     skill: "Application",
-    reference: "/isc/information-systems/availability",
+    reference: "/textbook/isc/information-systems/availability",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -564,7 +564,7 @@ export const simulations: TbsQuestion[] = [
     title: "System conversion: methods, converted data, and go-live criteria",
     blueprint: "I-A-4",
     skill: "Application",
-    reference: "/isc/information-systems/change-management",
+    reference: "/textbook/isc/information-systems/change-management",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -753,7 +753,7 @@ export const simulations: TbsQuestion[] = [
     title: "SQL: repairing queries that repeat, drop, or misread rows",
     blueprint: "I-B",
     skill: "Application",
-    reference: "/isc/data-management/sql-joins-and-query-review",
+    reference: "/textbook/isc/data-management/sql-joins-and-query-review",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -963,7 +963,7 @@ export const simulations: TbsQuestion[] = [
     title: "Threat model and risk register for a customer portal",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/isc/security/threats-and-attacks",
+    reference: "/textbook/isc/security/threats-and-attacks",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1154,7 +1154,7 @@ export const simulations: TbsQuestion[] = [
     title: "Reviewing remote access and administrator logs against the access policy",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1358,7 +1358,7 @@ export const simulations: TbsQuestion[] = [
     title: "Privacy requests and vendor files against the company's procedure",
     blueprint: "II-C",
     skill: "Analysis",
-    reference: "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
+    reference: "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1579,7 +1579,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revising an incident response plan after a ransomware exercise",
     blueprint: "II-D",
     skill: "Application",
-    reference: "/isc/confidentiality-privacy-and-incident-response/incident-response",
+    reference: "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response",
     exhibits: [
       exhibit(
         "scenario",
@@ -1763,7 +1763,7 @@ export const simulations: TbsQuestion[] = [
     title: "A customer's review of its vendor's SOC 2 Type 2 report",
     blueprint: "III-A",
     skill: "Application",
-    reference: "/isc/soc-engagements/planning-and-performing-soc-engagements",
+    reference: "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements",
     exhibits: [
       exhibit(
         "standard",
@@ -1973,7 +1973,7 @@ export const simulations: TbsQuestion[] = [
     title: "Drafting the tests and results section of a SOC 2 Type 2 report",
     blueprint: "III-B",
     skill: "Application",
-    reference: "/isc/soc-engagements/reporting-on-soc-engagements",
+    reference: "/textbook/isc/soc-engagements/reporting-on-soc-engagements",
     exhibits: [
       exhibit(
         "guide",

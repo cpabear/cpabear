@@ -8,9 +8,9 @@
     "visual": "Bar in three parts, one for each content area, over a strip of the five testlets",
     "chapter": "Information Systems and Controls (ISC)",
     "sources": [
-      "/isc#the-2027-isc-blueprint",
-      "/isc#what-this-section-covers",
-      "/isc#how-to-study-isc"
+      "/textbook/isc#the-2027-isc-blueprint",
+      "/textbook/isc#what-this-section-covers",
+      "/textbook/isc#how-to-study-isc"
     ]
   },
   {
@@ -23,8 +23,8 @@
     "question": "MCQ-ISC-00006",
     "chapter": "IT Infrastructure",
     "sources": [
-      "/isc/information-systems/it-infrastructure#key-components-of-it-architecture",
-      "/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack"
+      "/textbook/isc/information-systems/it-infrastructure#key-components-of-it-architecture",
+      "/textbook/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack"
     ]
   },
   {
@@ -38,11 +38,11 @@
     "simulation": "TBS-ISC-00001",
     "chapter": "IT Infrastructure",
     "sources": [
-      "/isc/information-systems/it-infrastructure#cloud-computing",
-      "/isc/information-systems/it-infrastructure#cloud-service-models",
-      "/isc/information-systems/it-infrastructure#choosing-a-service-model",
-      "/isc/information-systems/it-infrastructure#the-shared-responsibility-model",
-      "/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider"
+      "/textbook/isc/information-systems/it-infrastructure#cloud-computing",
+      "/textbook/isc/information-systems/it-infrastructure#cloud-service-models",
+      "/textbook/isc/information-systems/it-infrastructure#choosing-a-service-model",
+      "/textbook/isc/information-systems/it-infrastructure#the-shared-responsibility-model",
+      "/textbook/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider"
     ]
   },
   {
@@ -55,9 +55,9 @@
     "question": "MCQ-ISC-00011",
     "chapter": "IT Infrastructure",
     "sources": [
-      "/isc/information-systems/it-infrastructure#cloud-deployment-models",
-      "/isc/information-systems/it-infrastructure#multi-cloud",
-      "/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance"
+      "/textbook/isc/information-systems/it-infrastructure#cloud-deployment-models",
+      "/textbook/isc/information-systems/it-infrastructure#multi-cloud",
+      "/textbook/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance"
     ]
   },
   {
@@ -70,10 +70,10 @@
     "question": "MCQ-ISC-00028",
     "chapter": "Enterprise and Accounting Information Systems",
     "sources": [
-      "/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail"
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail"
     ]
   },
   {
@@ -87,9 +87,9 @@
     "simulation": "TBS-ISC-00019",
     "chapter": "Enterprise and Accounting Information Systems",
     "sources": [
-      "/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#blockchain"
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#blockchain"
     ]
   },
   {
@@ -103,10 +103,10 @@
     "simulation": "TBS-ISC-00052",
     "chapter": "Enterprise and Accounting Information Systems",
     "sources": [
-      "/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#output-controls",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing"
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#output-controls",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing"
     ]
   },
   {
@@ -120,9 +120,9 @@
     "simulation": "TBS-ISC-00072",
     "chapter": "Availability",
     "sources": [
-      "/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery",
-      "/isc/information-systems/availability#alternate-processing-sites",
-      "/isc/information-systems/availability#business-impact-analysis-bia"
+      "/textbook/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery",
+      "/textbook/isc/information-systems/availability#alternate-processing-sites",
+      "/textbook/isc/information-systems/availability#business-impact-analysis-bia"
     ]
   },
   {
@@ -136,8 +136,8 @@
     "simulation": "TBS-ISC-00005",
     "chapter": "Availability",
     "sources": [
-      "/isc/information-systems/availability#data-backup-types",
-      "/isc/information-systems/availability#recovery-considerations"
+      "/textbook/isc/information-systems/availability#data-backup-types",
+      "/textbook/isc/information-systems/availability#recovery-considerations"
     ]
   },
   {
@@ -150,9 +150,9 @@
     "question": "MCQ-ISC-00850",
     "chapter": "Availability",
     "sources": [
-      "/isc/information-systems/availability#mirroring-and-replication",
-      "/isc/information-systems/availability#redundant-disks-raid",
-      "/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule"
+      "/textbook/isc/information-systems/availability#mirroring-and-replication",
+      "/textbook/isc/information-systems/availability#redundant-disks-raid",
+      "/textbook/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule"
     ]
   },
   {
@@ -166,8 +166,8 @@
     "simulation": "TBS-ISC-00053",
     "chapter": "Availability",
     "sources": [
-      "/isc/information-systems/availability#measures-of-system-availability",
-      "/isc/information-systems/availability#availability-from-mtbf-and-mttr"
+      "/textbook/isc/information-systems/availability#measures-of-system-availability",
+      "/textbook/isc/information-systems/availability#availability-from-mtbf-and-mttr"
     ]
   },
   {
@@ -180,9 +180,9 @@
     "simulation": "TBS-ISC-00063",
     "chapter": "Availability",
     "sources": [
-      "/isc/information-systems/availability#business-impact-analysis-bia",
-      "/isc/information-systems/availability#data-backup-types",
-      "/isc/information-systems/availability#recovery-considerations"
+      "/textbook/isc/information-systems/availability#business-impact-analysis-bia",
+      "/textbook/isc/information-systems/availability#data-backup-types",
+      "/textbook/isc/information-systems/availability#recovery-considerations"
     ]
   },
   {
@@ -196,9 +196,9 @@
     "simulation": "TBS-ISC-00007",
     "chapter": "Change Management",
     "sources": [
-      "/isc/information-systems/change-management#environments",
-      "/isc/information-systems/change-management#types-of-testing",
-      "/isc/information-systems/change-management#acceptance-criteria-and-user-sign-off"
+      "/textbook/isc/information-systems/change-management#environments",
+      "/textbook/isc/information-systems/change-management#types-of-testing",
+      "/textbook/isc/information-systems/change-management#acceptance-criteria-and-user-sign-off"
     ]
   },
   {
@@ -212,12 +212,12 @@
     "simulation": "TBS-ISC-00008",
     "chapter": "Change Management",
     "sources": [
-      "/isc/information-systems/change-management#purpose-of-change-management",
-      "/isc/information-systems/change-management#tools-and-documentation",
-      "/isc/information-systems/change-management#emergency-changes",
-      "/isc/information-systems/change-management#standard-changes",
-      "/isc/information-systems/change-management#testing-change-control-policies",
-      "/isc/information-systems/change-management#walking-through-the-change-management-process"
+      "/textbook/isc/information-systems/change-management#purpose-of-change-management",
+      "/textbook/isc/information-systems/change-management#tools-and-documentation",
+      "/textbook/isc/information-systems/change-management#emergency-changes",
+      "/textbook/isc/information-systems/change-management#standard-changes",
+      "/textbook/isc/information-systems/change-management#testing-change-control-policies",
+      "/textbook/isc/information-systems/change-management#walking-through-the-change-management-process"
     ]
   },
   {
@@ -231,8 +231,8 @@
     "simulation": "TBS-ISC-00073",
     "chapter": "Change Management",
     "sources": [
-      "/isc/information-systems/change-management#system-conversion-approaches",
-      "/isc/information-systems/change-management#data-conversion-controls"
+      "/textbook/isc/information-systems/change-management#system-conversion-approaches",
+      "/textbook/isc/information-systems/change-management#data-conversion-controls"
     ]
   },
   {
@@ -246,9 +246,9 @@
     "simulation": "TBS-ISC-00064",
     "chapter": "Change Management",
     "sources": [
-      "/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd",
-      "/isc/information-systems/change-management#testing-change-control-policies",
-      "/isc/information-systems/change-management#tools-and-documentation"
+      "/textbook/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd",
+      "/textbook/isc/information-systems/change-management#testing-change-control-policies",
+      "/textbook/isc/information-systems/change-management#tools-and-documentation"
     ]
   },
   {
@@ -262,8 +262,8 @@
     "simulation": "TBS-ISC-00009",
     "chapter": "Change Management",
     "sources": [
-      "/isc/information-systems/change-management#configuration-parameters",
-      "/isc/information-systems/change-management#selecting-parameters-for-acquired-software"
+      "/textbook/isc/information-systems/change-management#configuration-parameters",
+      "/textbook/isc/information-systems/change-management#selecting-parameters-for-acquired-software"
     ]
   },
   {
@@ -277,12 +277,12 @@
     "simulation": "TBS-ISC-00013",
     "chapter": "Data Management",
     "sources": [
-      "/isc/data-management#data-extraction-methods-and-techniques",
-      "/isc/data-management#etl-and-elt",
-      "/isc/data-management#data-storage-types",
-      "/isc/data-management#operational-databases-and-data-warehouses",
-      "/isc/data-management#database-schemas",
-      "/isc/data-management#the-grain-of-a-fact-table"
+      "/textbook/isc/data-management#data-extraction-methods-and-techniques",
+      "/textbook/isc/data-management#etl-and-elt",
+      "/textbook/isc/data-management#data-storage-types",
+      "/textbook/isc/data-management#operational-databases-and-data-warehouses",
+      "/textbook/isc/data-management#database-schemas",
+      "/textbook/isc/data-management#the-grain-of-a-fact-table"
     ]
   },
   {
@@ -295,11 +295,11 @@
     "question": "MCQ-ISC-00164",
     "chapter": "Relational Databases",
     "sources": [
-      "/isc/data-management/relational-databases#the-sample-database",
-      "/isc/data-management/relational-databases#tables-records-and-fields",
-      "/isc/data-management/relational-databases#keys",
-      "/isc/data-management/relational-databases#relationships-and-cardinality",
-      "/isc/data-management/relational-databases#data-integrity-rules"
+      "/textbook/isc/data-management/relational-databases#the-sample-database",
+      "/textbook/isc/data-management/relational-databases#tables-records-and-fields",
+      "/textbook/isc/data-management/relational-databases#keys",
+      "/textbook/isc/data-management/relational-databases#relationships-and-cardinality",
+      "/textbook/isc/data-management/relational-databases#data-integrity-rules"
     ]
   },
   {
@@ -312,11 +312,11 @@
     "question": "MCQ-ISC-00204",
     "chapter": "Normalization and Database Review",
     "sources": [
-      "/isc/data-management/normalization-and-database-review#normalization",
-      "/isc/data-management/normalization-and-database-review#anomalies-why-normalize",
-      "/isc/data-management/normalization-and-database-review#first-normal-form",
-      "/isc/data-management/normalization-and-database-review#second-normal-form",
-      "/isc/data-management/normalization-and-database-review#third-normal-form"
+      "/textbook/isc/data-management/normalization-and-database-review#normalization",
+      "/textbook/isc/data-management/normalization-and-database-review#anomalies-why-normalize",
+      "/textbook/isc/data-management/normalization-and-database-review#first-normal-form",
+      "/textbook/isc/data-management/normalization-and-database-review#second-normal-form",
+      "/textbook/isc/data-management/normalization-and-database-review#third-normal-form"
     ]
   },
   {
@@ -330,9 +330,9 @@
     "simulation": "TBS-ISC-00012",
     "chapter": "Relational Databases",
     "sources": [
-      "/isc/data-management/relational-databases#the-data-dictionary",
-      "/isc/data-management/normalization-and-database-review#examining-a-databases-structure",
-      "/isc/data-management/normalization-and-database-review#example-examining-polar-incs-purchasing-database"
+      "/textbook/isc/data-management/relational-databases#the-data-dictionary",
+      "/textbook/isc/data-management/normalization-and-database-review#examining-a-databases-structure",
+      "/textbook/isc/data-management/normalization-and-database-review#example-examining-polar-incs-purchasing-database"
     ]
   },
   {
@@ -346,11 +346,11 @@
     "simulation": "TBS-ISC-00011",
     "chapter": "SQL Queries",
     "sources": [
-      "/isc/data-management/sql-queries#reading-a-select-query",
-      "/isc/data-management/sql-queries#the-order-a-query-runs-in",
-      "/isc/data-management/sql-queries#filtering-rows-with-where",
-      "/isc/data-management/sql-queries#summarizing-with-aggregate-functions",
-      "/isc/data-management/sql-queries#group-by-and-having"
+      "/textbook/isc/data-management/sql-queries#reading-a-select-query",
+      "/textbook/isc/data-management/sql-queries#the-order-a-query-runs-in",
+      "/textbook/isc/data-management/sql-queries#filtering-rows-with-where",
+      "/textbook/isc/data-management/sql-queries#summarizing-with-aggregate-functions",
+      "/textbook/isc/data-management/sql-queries#group-by-and-having"
     ]
   },
   {
@@ -364,11 +364,11 @@
     "simulation": "TBS-ISC-00074",
     "chapter": "SQL Joins and Query Review",
     "sources": [
-      "/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins",
-      "/isc/data-management/sql-joins-and-query-review#inner-joins",
-      "/isc/data-management/sql-joins-and-query-review#missing-join-conditions",
-      "/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records",
-      "/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins"
+      "/textbook/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins",
+      "/textbook/isc/data-management/sql-joins-and-query-review#inner-joins",
+      "/textbook/isc/data-management/sql-joins-and-query-review#missing-join-conditions",
+      "/textbook/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records",
+      "/textbook/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins"
     ]
   },
   {
@@ -381,10 +381,10 @@
     "question": "MCQ-ISC-00267",
     "chapter": "SQL Joins and Query Review",
     "sources": [
-      "/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness",
-      "/isc/data-management/sql-joins-and-query-review#string-functions",
-      "/isc/data-management/sql-queries#filtering-rows-with-where",
-      "/isc/data-management/sql-queries#missing-values-null"
+      "/textbook/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness",
+      "/textbook/isc/data-management/sql-joins-and-query-review#string-functions",
+      "/textbook/isc/data-management/sql-queries#filtering-rows-with-where",
+      "/textbook/isc/data-management/sql-queries#missing-values-null"
     ]
   },
   {
@@ -398,8 +398,8 @@
     "simulation": "TBS-ISC-00014",
     "chapter": "Data Management",
     "sources": [
-      "/isc/data-management#data-integration",
-      "/isc/data-management#data-quality-dimensions"
+      "/textbook/isc/data-management#data-integration",
+      "/textbook/isc/data-management#data-quality-dimensions"
     ]
   },
   {
@@ -412,8 +412,8 @@
     "simulation": "TBS-ISC-00017",
     "chapter": "SQL Joins and Query Review",
     "sources": [
-      "/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins",
-      "/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness"
+      "/textbook/isc/data-management/sql-joins-and-query-review#combining-tables-with-joins",
+      "/textbook/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness"
     ]
   },
   {
@@ -426,9 +426,9 @@
     "question": "MCQ-ISC-00295",
     "chapter": "Business Process Models",
     "sources": [
-      "/isc/data-management/business-process-models#the-running-case",
-      "/isc/data-management/business-process-models#three-ways-to-draw-a-process",
-      "/isc/data-management/business-process-models#which-notation-answers-which-question"
+      "/textbook/isc/data-management/business-process-models#the-running-case",
+      "/textbook/isc/data-management/business-process-models#three-ways-to-draw-a-process",
+      "/textbook/isc/data-management/business-process-models#which-notation-answers-which-question"
     ]
   },
   {
@@ -442,9 +442,9 @@
     "simulation": "TBS-ISC-00015",
     "chapter": "Business Process Models",
     "sources": [
-      "/isc/data-management/business-process-models#reading-a-model-for-improvements",
-      "/isc/data-management/business-process-models#value-added-analysis",
-      "/isc/data-management/business-process-models#cycle-time-and-capacity"
+      "/textbook/isc/data-management/business-process-models#reading-a-model-for-improvements",
+      "/textbook/isc/data-management/business-process-models#value-added-analysis",
+      "/textbook/isc/data-management/business-process-models#cycle-time-and-capacity"
     ]
   },
   {
@@ -458,8 +458,8 @@
     "simulation": "TBS-ISC-00061",
     "chapter": "Reconciling and Improving Processes",
     "sources": [
-      "/isc/data-management/reconciling-and-improving-processes#reconciling-the-observed-process-to-the-documented-process",
-      "/isc/data-management/reconciling-and-improving-processes#case-polar-inc-purchase-to-pay"
+      "/textbook/isc/data-management/reconciling-and-improving-processes#reconciling-the-observed-process-to-the-documented-process",
+      "/textbook/isc/data-management/reconciling-and-improving-processes#case-polar-inc-purchase-to-pay"
     ]
   },
   {
@@ -473,8 +473,8 @@
     "simulation": "TBS-ISC-00062",
     "chapter": "Reconciling and Improving Processes",
     "sources": [
-      "/isc/data-management/reconciling-and-improving-processes#choosing-improvements",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais"
+      "/textbook/isc/data-management/reconciling-and-improving-processes#choosing-improvements",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais"
     ]
   },
   {
@@ -488,7 +488,7 @@
     "simulation": "TBS-ISC-00021",
     "chapter": "HIPAA, GDPR, and PCI DSS",
     "sources": [
-      "/isc/regulations-standards-and-frameworks#hipaa"
+      "/textbook/isc/regulations-standards-and-frameworks#hipaa"
     ]
   },
   {
@@ -501,7 +501,7 @@
     "question": "MCQ-ISC-00352",
     "chapter": "HIPAA, GDPR, and PCI DSS",
     "sources": [
-      "/isc/regulations-standards-and-frameworks#gdpr"
+      "/textbook/isc/regulations-standards-and-frameworks#gdpr"
     ]
   },
   {
@@ -514,7 +514,7 @@
     "question": "MCQ-ISC-00364",
     "chapter": "HIPAA, GDPR, and PCI DSS",
     "sources": [
-      "/isc/regulations-standards-and-frameworks#pci-dss"
+      "/textbook/isc/regulations-standards-and-frameworks#pci-dss"
     ]
   },
   {
@@ -527,8 +527,8 @@
     "question": "MCQ-ISC-00384",
     "chapter": "NIST, CIS, and COBIT Frameworks",
     "sources": [
-      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-cybersecurity-framework-csf",
-      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework"
+      "/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-cybersecurity-framework-csf",
+      "/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework"
     ]
   },
   {
@@ -541,8 +541,8 @@
     "question": "MCQ-ISC-00401",
     "chapter": "NIST, CIS, and COBIT Frameworks",
     "sources": [
-      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53",
-      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81"
+      "/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53",
+      "/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81"
     ]
   },
   {
@@ -555,8 +555,8 @@
     "question": "MCQ-ISC-00414",
     "chapter": "NIST, CIS, and COBIT Frameworks",
     "sources": [
-      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019",
-      "/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together"
+      "/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019",
+      "/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together"
     ]
   },
   {
@@ -569,7 +569,7 @@
     "question": "MCQ-ISC-00459",
     "chapter": "Threats and Attacks",
     "sources": [
-      "/isc/security/threats-and-attacks#types-of-attacks"
+      "/textbook/isc/security/threats-and-attacks#types-of-attacks"
     ]
   },
   {
@@ -582,7 +582,7 @@
     "question": "MCQ-ISC-00432",
     "chapter": "Threats and Attacks",
     "sources": [
-      "/isc/security/threats-and-attacks#types-of-attacks"
+      "/textbook/isc/security/threats-and-attacks#types-of-attacks"
     ]
   },
   {
@@ -595,8 +595,8 @@
     "question": "MCQ-ISC-00443",
     "chapter": "Threats and Attacks",
     "sources": [
-      "/isc/security/threats-and-attacks#types-of-attacks",
-      "/isc/security/threats-and-attacks#cyber-attack-techniques"
+      "/textbook/isc/security/threats-and-attacks#types-of-attacks",
+      "/textbook/isc/security/threats-and-attacks#cyber-attack-techniques"
     ]
   },
   {
@@ -610,7 +610,7 @@
     "simulation": "TBS-ISC-00023",
     "chapter": "Threats and Attacks",
     "sources": [
-      "/isc/security/threats-and-attacks#stages-of-a-cyber-attack"
+      "/textbook/isc/security/threats-and-attacks#stages-of-a-cyber-attack"
     ]
   },
   {
@@ -624,10 +624,10 @@
     "simulation": "TBS-ISC-00024",
     "chapter": "Threats and Attacks",
     "sources": [
-      "/isc/security/threats-and-attacks#types-of-threat-agents",
-      "/isc/security/threats-and-attacks#cloud-iot-and-mobile-risks",
-      "/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape",
-      "/isc/security/threats-and-attacks#determining-the-threats-to-an-organization"
+      "/textbook/isc/security/threats-and-attacks#types-of-threat-agents",
+      "/textbook/isc/security/threats-and-attacks#cloud-iot-and-mobile-risks",
+      "/textbook/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape",
+      "/textbook/isc/security/threats-and-attacks#determining-the-threats-to-an-organization"
     ]
   },
   {
@@ -640,7 +640,7 @@
     "question": "MCQ-ISC-00473",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#protecting-networks-and-remote-access"
+      "/textbook/isc/security/mitigation#protecting-networks-and-remote-access"
     ]
   },
   {
@@ -654,8 +654,8 @@
     "simulation": "TBS-ISC-00076",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#protecting-networks-and-remote-access",
-      "/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know"
+      "/textbook/isc/security/mitigation#protecting-networks-and-remote-access",
+      "/textbook/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know"
     ]
   },
   {
@@ -668,7 +668,7 @@
     "simulation": "TBS-ISC-00055",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#protecting-networks-and-remote-access"
+      "/textbook/isc/security/mitigation#protecting-networks-and-remote-access"
     ]
   },
   {
@@ -682,9 +682,9 @@
     "simulation": "TBS-ISC-00028",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#vulnerability-management",
-      "/isc/security/mitigation#layered-security-and-defense-in-depth",
-      "/isc/information-systems/change-management#patch-management"
+      "/textbook/isc/security/mitigation#vulnerability-management",
+      "/textbook/isc/security/mitigation#layered-security-and-defense-in-depth",
+      "/textbook/isc/information-systems/change-management#patch-management"
     ]
   },
   {
@@ -698,7 +698,7 @@
     "simulation": "TBS-ISC-00025",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#preventive-detective-and-corrective-controls"
+      "/textbook/isc/security/mitigation#preventive-detective-and-corrective-controls"
     ]
   },
   {
@@ -712,8 +712,8 @@
     "simulation": "TBS-ISC-00066",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#identification-and-authentication",
-      "/isc/security/threats-and-attacks#types-of-attacks"
+      "/textbook/isc/security/mitigation#identification-and-authentication",
+      "/textbook/isc/security/threats-and-attacks#types-of-attacks"
     ]
   },
   {
@@ -727,8 +727,8 @@
     "simulation": "TBS-ISC-00027",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know",
-      "/isc/security/mitigation#authorization-models"
+      "/textbook/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know",
+      "/textbook/isc/security/mitigation#authorization-models"
     ]
   },
   {
@@ -741,7 +741,7 @@
     "question": "MCQ-ISC-00501",
     "chapter": "Security Mitigation",
     "sources": [
-      "/isc/security/mitigation#technology-acceptable-use-policies"
+      "/textbook/isc/security/mitigation#technology-acceptable-use-policies"
     ]
   },
   {
@@ -755,8 +755,8 @@
     "simulation": "TBS-ISC-00031",
     "chapter": "Security Testing",
     "sources": [
-      "/isc/security/security-testing#security-awareness-training-programs",
-      "/isc/security/security-testing#walkthroughs-of-it-security-procedures"
+      "/textbook/isc/security/security-testing#security-awareness-training-programs",
+      "/textbook/isc/security/security-testing#walkthroughs-of-it-security-procedures"
     ]
   },
   {
@@ -770,7 +770,7 @@
     "simulation": "TBS-ISC-00030",
     "chapter": "Security Testing",
     "sources": [
-      "/isc/security/security-testing#security-assessment-reports"
+      "/textbook/isc/security/security-testing#security-assessment-reports"
     ]
   },
   {
@@ -784,7 +784,7 @@
     "simulation": "TBS-ISC-00058",
     "chapter": "Confidentiality and Privacy",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#encryption-fundamentals"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#encryption-fundamentals"
     ]
   },
   {
@@ -798,8 +798,8 @@
     "simulation": "TBS-ISC-00033",
     "chapter": "Confidentiality and Privacy",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#encryption-fundamentals",
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#encryption-fundamentals",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications"
     ]
   },
   {
@@ -813,7 +813,7 @@
     "simulation": "TBS-ISC-00035",
     "chapter": "Confidentiality and Privacy",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp"
     ]
   },
   {
@@ -827,8 +827,8 @@
     "simulation": "TBS-ISC-00034",
     "chapter": "Confidentiality and Privacy",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data",
-      "/isc/data-management#the-data-life-cycle"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data",
+      "/textbook/isc/data-management#the-data-life-cycle"
     ]
   },
   {
@@ -842,9 +842,9 @@
     "simulation": "TBS-ISC-00077",
     "chapter": "Confidentiality and Privacy",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared",
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walkthroughs-of-confidentiality-and-privacy-procedures",
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walkthroughs-of-confidentiality-and-privacy-procedures",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data"
     ]
   },
   {
@@ -858,9 +858,9 @@
     "simulation": "TBS-ISC-00040",
     "chapter": "Confidentiality and Privacy",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach",
-      "/isc/security/mitigation#coso-frameworks-for-cyber-risk",
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#financial-and-operational-implications-of-a-data-breach",
+      "/textbook/isc/security/mitigation#coso-frameworks-for-cyber-risk",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance"
     ]
   },
   {
@@ -874,8 +874,8 @@
     "simulation": "TBS-ISC-00037",
     "chapter": "HIPAA, GDPR, and PCI DSS",
     "sources": [
-      "/isc/regulations-standards-and-frameworks#one-organization-under-all-three",
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track"
+      "/textbook/isc/regulations-standards-and-frameworks#one-organization-under-all-three",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track"
     ]
   },
   {
@@ -889,10 +889,10 @@
     "simulation": "TBS-ISC-00038",
     "chapter": "Incident Response",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents",
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response",
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
     ]
   },
   {
@@ -905,8 +905,8 @@
     "simulation": "TBS-ISC-00039",
     "chapter": "Incident Response",
     "sources": [
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
-      "/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
     ]
   },
   {
@@ -920,9 +920,9 @@
     "simulation": "TBS-ISC-00042",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions"
     ]
   },
   {
@@ -936,8 +936,8 @@
     "simulation": "TBS-ISC-00041",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#the-trust-services-criteria",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#the-trust-services-criteria",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements"
     ]
   },
   {
@@ -951,9 +951,9 @@
     "simulation": "TBS-ISC-00043",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods",
-      "/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods",
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods"
     ]
   },
   {
@@ -967,9 +967,9 @@
     "simulation": "TBS-ISC-00044",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs",
-      "/isc/information-systems/it-infrastructure#the-shared-responsibility-model",
-      "/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs",
+      "/textbook/isc/information-systems/it-infrastructure#the-shared-responsibility-model",
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report"
     ]
   },
   {
@@ -983,10 +983,10 @@
     "simulation": "TBS-ISC-00050",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#independence",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#materiality",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#independence",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#materiality",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment"
     ]
   },
   {
@@ -1000,8 +1000,8 @@
     "simulation": "TBS-ISC-00060",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts"
     ]
   },
   {
@@ -1015,9 +1015,9 @@
     "simulation": "TBS-ISC-00069",
     "chapter": "The System Description",
     "sources": [
-      "/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it",
-      "/isc/soc-engagements/the-system-description#common-sections-of-a-description",
-      "/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries"
+      "/textbook/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it",
+      "/textbook/isc/soc-engagements/the-system-description#common-sections-of-a-description",
+      "/textbook/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries"
     ]
   },
   {
@@ -1031,9 +1031,9 @@
     "simulation": "TBS-ISC-00049",
     "chapter": "Evaluating the System Description",
     "sources": [
-      "/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria",
-      "/isc/soc-engagements/evaluating-the-system-description#case-polar-incs-draft-soc-2-description",
-      "/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
+      "/textbook/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria",
+      "/textbook/isc/soc-engagements/evaluating-the-system-description#case-polar-incs-draft-soc-2-description",
+      "/textbook/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
     ]
   },
   {
@@ -1046,9 +1046,9 @@
     "question": "MCQ-ISC-01138",
     "chapter": "Planning and Performing SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints",
-      "/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description",
-      "/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints",
+      "/textbook/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description",
+      "/textbook/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
     ]
   },
   {
@@ -1061,9 +1061,9 @@
     "question": "MCQ-ISC-00527",
     "chapter": "Evaluating SOC 2® Controls",
     "sources": [
-      "/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation",
-      "/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations",
-      "/isc/security/security-testing#evaluating-security-controls-in-a-soc-2-engagement"
+      "/textbook/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation",
+      "/textbook/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations",
+      "/textbook/isc/security/security-testing#evaluating-security-controls-in-a-soc-2-engagement"
     ]
   },
   {
@@ -1077,9 +1077,9 @@
     "simulation": "TBS-ISC-00046",
     "chapter": "Evaluating SOC 2® Controls",
     "sources": [
-      "/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations",
-      "/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes",
-      "/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness"
+      "/textbook/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations",
+      "/textbook/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness"
     ]
   },
   {
@@ -1093,10 +1093,10 @@
     "simulation": "TBS-ISC-00006",
     "chapter": "SOC 2® Control Cases",
     "sources": [
-      "/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity",
-      "/isc/soc-engagements/soc-2-control-cases#case-2-availability",
-      "/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement",
-      "/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement"
+      "/textbook/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity",
+      "/textbook/isc/soc-engagements/soc-2-control-cases#case-2-availability",
+      "/textbook/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement"
     ]
   },
   {
@@ -1110,8 +1110,8 @@
     "simulation": "TBS-ISC-00068",
     "chapter": "SOC 2® Control Cases",
     "sources": [
-      "/isc/soc-engagements/soc-2-control-cases#case-3-security",
-      "/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations"
+      "/textbook/isc/soc-engagements/soc-2-control-cases#case-3-security",
+      "/textbook/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations"
     ]
   },
   {
@@ -1125,8 +1125,8 @@
     "simulation": "TBS-ISC-00036",
     "chapter": "SOC 2® Control Cases",
     "sources": [
-      "/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy",
-      "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#soc-2-confidentiality-and-privacy-criteria"
+      "/textbook/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#soc-2-confidentiality-and-privacy-criteria"
     ]
   },
   {
@@ -1140,7 +1140,7 @@
     "simulation": "TBS-ISC-00080",
     "chapter": "Reporting on SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/reporting-on-soc-engagements#preparing-test-results-for-a-soc-2-report"
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#preparing-test-results-for-a-soc-2-report"
     ]
   },
   {
@@ -1154,8 +1154,8 @@
     "simulation": "TBS-ISC-00047",
     "chapter": "Reporting on SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications",
-      "/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified"
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications",
+      "/textbook/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified"
     ]
   },
   {
@@ -1169,8 +1169,8 @@
     "simulation": "TBS-ISC-00079",
     "chapter": "Reporting on SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/reporting-on-soc-engagements#form-and-content-of-soc-1-and-soc-2-reports",
-      "/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared"
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#form-and-content-of-soc-1-and-soc-2-reports",
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared"
     ]
   },
   {
@@ -1183,8 +1183,8 @@
     "simulation": "TBS-ISC-00048",
     "chapter": "Reporting on SOC Engagements",
     "sources": [
-      "/isc/soc-engagements/reporting-on-soc-engagements#form-and-content-of-soc-1-and-soc-2-reports",
-      "/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications"
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#form-and-content-of-soc-1-and-soc-2-reports",
+      "/textbook/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications"
     ]
   }
 ]

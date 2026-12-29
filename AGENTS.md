@@ -569,11 +569,11 @@ sidebar_label: Inventory
 description: Practice questions on inventory for the FAR section of the CPA exam, grouped by the sections of the Inventory chapter.
 ---
 
-These questions practice the [Inventory](/far/assets/inventory) chapter. ...
+These questions practice the [Inventory](/textbook/far/assets/inventory) chapter. ...
 
 ## Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
 
-These questions test [Lower of Cost and Net Realizable Value](/far/assets/inventory#lower-of-cost-and-net-realizable-value).
+These questions test [Lower of Cost and Net Realizable Value](/textbook/far/assets/inventory#lower-of-cost-and-net-realizable-value).
 
 <MultipleChoice id="MCQ-FAR-01012">
 

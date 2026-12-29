@@ -163,7 +163,7 @@ export const simulations: TbsQuestion[] = [
     title: "HIPAA, GDPR and PCI DSS: practices for handling patient, personal and card data",
     blueprint: "II-C",
     skill: "Application",
-    reference: "/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
+    reference: "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -452,7 +452,7 @@ export const simulations: TbsQuestion[] = [
     title: "Threat agents and attack types: classifying a year's incidents",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/isc/security/threats-and-attacks",
+    reference: "/textbook/isc/security/threats-and-attacks",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -602,7 +602,7 @@ export const simulations: TbsQuestion[] = [
     title: "Stages of a cyber-attack: mapping a SIEM timeline",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/isc/security/threats-and-attacks",
+    reference: "/textbook/isc/security/threats-and-attacks",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -783,7 +783,7 @@ export const simulations: TbsQuestion[] = [
     title: "Threats from customer, vendor and partner connections and to cloud assets",
     blueprint: "II-B-1",
     skill: "Application",
-    reference: "/isc/security/threats-and-attacks",
+    reference: "/textbook/isc/security/threats-and-attacks",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -940,7 +940,7 @@ export const simulations: TbsQuestion[] = [
     title: "Preventive, detective and corrective controls: classifying a control matrix",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1089,7 +1089,7 @@ export const simulations: TbsQuestion[] = [
     title: "Authentication factors, authorization models and least privilege",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1309,7 +1309,7 @@ export const simulations: TbsQuestion[] = [
     title: "User access review: exceptions in an ERP user listing",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1494,7 +1494,7 @@ export const simulations: TbsQuestion[] = [
     title: "Vulnerability management: prioritizing scan findings and testing deadlines",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1706,7 +1706,7 @@ export const simulations: TbsQuestion[] = [
     title: "Network and device protection: reviewing a draft protection standard",
     blueprint: "II-B-2",
     skill: "Application",
-    reference: "/isc/security/mitigation",
+    reference: "/textbook/isc/security/mitigation",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1906,7 +1906,7 @@ export const simulations: TbsQuestion[] = [
     title: "Security assessment report: reviewing draft findings and recommendations",
     blueprint: "II-B-3",
     skill: "Application",
-    reference: "/isc/security/security-testing",
+    reference: "/textbook/isc/security/security-testing",
     directions: SCROLL,
     exhibits: [
       exhibit(
