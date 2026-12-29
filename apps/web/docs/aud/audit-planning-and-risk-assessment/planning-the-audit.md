@@ -184,6 +184,8 @@ Two supporting documents keep the plan practical:
 
 **Example:** Polar Inc. replaced its accounting system in the middle of the year. The auditor adds IT audit work on the new system and the data conversion, increases the budgeted hours for cash and revenue, and adds to the client assistance request list a reconciliation of balances converted from the old system to the new one.
 
+<Logos of="marks-and-spencer" />
+
 A change at the client can remake the whole audit. In April 2025, someone broke into the network of Marks & Spencer, a British retailer, and the company took systems offline, its main financial reporting systems among them. The year before, its auditor had relied on controls in a number of processes. For the year ended March 28, 2026, it relied on almost none, brought in more specialists, attended more inventory counts, and confirmed balances directly with suppliers. Its [auditor's report](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf), under the United Kingdom's auditing standards, says that the incident "necessitated a change in our audit strategy". In the United States too, the auditor updates the strategy and the plan when the client changes.
 
 The auditor also communicates an overview of the **planned scope and timing** of the audit, including the significant risks identified, to those charged with governance (see [Communication With Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md)). The overview stays general. Describing the nature and timing of detailed procedures, such as which locations will get surprise inventory counts or which journal entries will be tested, could make those procedures predictable and less effective, especially when some of those charged with governance also manage the entity.
@@ -519,6 +521,8 @@ svg h=520
 <g><icon name="book-text" x="640" y="180" size="80" /><text x="640" y="316" text-anchor="middle" font-weight="500">The records</text></g>
 <arrow x="0" y="380" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
 ```
+
+<Logos of="luckin-coffee, monsanto" />
 
 Two SEC cases show the two problems. In December 2020, the SEC said that Luckin Coffee had made up more than \$300 million of retail sales from at least April 2019 through January 2020 ([press release](https://www.sec.gov/newsroom/press-releases/2020-319)). A sale that is in the books and never happened is a problem of occurrence. In 2016, the SEC found that Monsanto had left \$44.5 million of rebates that it had promised to two distributors out of its books for fiscal 2009, which made its revenue too high ([order](https://www.sec.gov/files/litigation/admin/2016/33-10037.pdf)). A rebate that is owed and not in the books is a problem of completeness. Both companies settled without admitting or denying what the SEC said.
 

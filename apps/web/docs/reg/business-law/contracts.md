@@ -67,6 +67,8 @@ stairs
 
 > **Example:** Polar Co. writes to Kodiak Inc.: "We will sell you 1,000 widgets at \$10 each, delivery within 30 days." This is an offer. It identifies the parties, the subject matter, the quantity, and the price, and it shows intent to be bound.
 
+<Logos of="pepsi" />
+
 "Objectively" means as a reasonable person would see it. In 1996, a Pepsi commercial that offered prizes for Pepsi Points ended with a Harrier fighter jet for 7,000,000 points. Points could also be bought for ten cents each, so a man sent in an order form and a check for \$700,008.50 and asked for the jet, which cost roughly \$28 million. In 1999, a [federal court in New York](https://static.case.law/f-supp-2d/88/html/0116-01.html) ruled for Pepsi, and in 2000 the [appeals court](https://static.case.law/f3d/210/html/0088-01.html) agreed. A commercial is usually not an offer, and no reasonable person would have taken this one as a real offer of a fighter jet.
 
 An offer ends in any of these ways:
@@ -177,6 +179,8 @@ stack max=8000 Panda agrees that it owes $8,000
 stack max=8000 The bill is honestly disputed, and they settle
 - gray 6000 $6,000 ;; Paid, and nothing more is owed
 ```
+
+<Logos of="con-edison" />
 
 Cashing a check can settle a disputed debt too. A Con Edison customer in New York thought that his electric bills for three summers were far too high. He wrote to the company to explain, and then he sent it five checks for \$35 each, marked as payment in full. Con Edison cashed them and sued him for the rest. In 1971, a [New York City court](https://static.case.law/misc2d/66/html/0816-01.html) found that the meter had been right, and Con Edison still lost, because the customer had honestly disputed the bills. Today, the UCC in most states gives a business ways to protect itself, such as naming an office where disputed checks must be sent.
 
@@ -579,6 +583,8 @@ An accord and satisfaction discharges a contract only when both parts are comple
 | **Liquidated damages** | An amount agreed in the contract; enforceable if actual damages were hard to estimate and the amount is reasonable, but void as a penalty if excessive |
 | **Specific performance** | A court order to perform; available only when money damages are inadequate because the subject matter is **unique**, such as land or a rare item. Not available to force someone to perform personal services |
 | **Rescission and restitution** | Cancel the contract and return each party what it gave |
+
+<Logos of="new-england-patriots" />
 
 Liquidated damages can be a large sum and still not be a penalty. A fan signed up for two club seats at the New England Patriots' stadium for ten seasons, 2002 to 2011, at \$3,750 a seat each year. The contract said that if he stopped paying, all the remaining years were due at once, and he stopped in the first year. The trial judge called that a penalty and awarded \$6,000. In 2008, [Massachusetts's highest court](https://static.case.law/mass/451/html/0417-01.html) enforced the clause for \$65,500 plus interest: the loss was hard to estimate when he signed, and he owed no more than he had promised to pay.
 

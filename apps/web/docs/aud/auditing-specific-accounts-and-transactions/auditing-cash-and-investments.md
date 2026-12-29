@@ -79,6 +79,8 @@ table Check | On the list | At the bank
 
 **Example.** Kodiak Partners' December 31 bank reconciliation shows a balance per bank of \$425,000, outstanding checks of \$42,000, and a deposit in transit of \$15,000. The auditor agrees \$425,000 to the bank confirmation and recalculates: \$425,000 - \$42,000 + \$15,000 = \$398,000, which agrees with the general ledger. Using the cutoff bank statement through January 10, the auditor confirms that the outstanding checks cleared and that the bank recorded the \$15,000 deposit on January 2.
 
+<Logos of="patisserie-valerie" />
+
 Every reconciling item has to be followed up. Patisserie Valerie was a chain of cake shops in Britain. In 2016, one of its bank accounts held about £543,000 by the bank's own letter, next to £10.6 million of reconciling items. In another account, more than 300 of the deposits that it counted at year-end, September 30, were dated in October. The auditor did not follow them up. Britain's Financial Reporting Council, which [fined the audit firm £2.34 million](https://www.frc.org.uk/documents/1405/Grant_Thornton_Patisserie_Valerie_Final_Report.pdf) in 2021, wrote that "no reconciliation can be audited properly without checking the transaction date to see that it was before year end." The audit followed British standards, but the test is the same one.
 
 <MultipleChoice id="MCQ-AUD-00661">
@@ -204,6 +206,8 @@ Lapping requires an employee who handles cash receipts and can also post to cust
 ### Kiting {/* #kiting */}
 
 **Kiting** exploits the float, the days between depositing a check in one bank and that check clearing the bank it was drawn on. Near year-end, an employee at Bear Co. writes a check on Bank A and deposits it in Bank B. If the deposit is recorded before year-end but the disbursement is recorded after year-end, the same cash appears in both accounts on the balance sheet, overstating cash. Kiting can also conceal a shortage in one account.
+
+<Logos of="keybank" />
 
 A kite can also be a way to borrow from the banks without asking. A payroll company in Indiana wrote checks on its account at one bank and deposited them at KeyBank, covered those with checks from a third bank, and covered the third bank with wires from KeyBank. The scheme began in 2014. In July 2019 the checks came back unpaid, and KeyBank [said that it was out about \$122 million](https://www.bankingdive.com/news/KeyCorp-SEC-fraud-wire-transfer/558946/). The company's owner pleaded guilty and in 2023 was [sentenced to eight years in prison](https://www.wvpe.org/wvpe-news/2023-11-03/elkhart-business-owner-to-serve-eight-years-in-prison-for-fraud). An audit looks for the same trick in the days around year-end.
 

@@ -27,6 +27,8 @@ Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that m
 
 A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
 
+<Logos of="chrysler" />
+
 In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group LLC had two members at the end of that year: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. So it was taxed as a partnership. Nearly all of the U.S. subsidiaries that it owned alone were LLCs too, and for federal tax they were disregarded, according to its 2013 Form 10-K (the notes on [ownership](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R9.htm) and on [income taxes](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R21.htm)).
 
 ```drawing

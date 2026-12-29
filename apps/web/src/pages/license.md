@@ -64,7 +64,7 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 **The CPA Bear name, logo, and bear illustrations.** The name, the bear logo, and the bear illustrations on the home page and in the repository's `apps/web/brand` folder are not licensed for reuse, and neither license grants trademark rights. The [brand guidelines](/brand) say how to write the name, and when to ask before using the rest.
 
-**Other companies' names and logos.** The book and its videos name real companies when they teach from those companies' own filings or from court cases, and the videos show their logos beside the name. Names and logos belong to their owners and are not licensed for reuse. They do not mean that a company sponsors or endorses CPA Bear.
+**Other companies' names and logos.** The book and its videos name real companies when they teach from those companies' own filings or from court cases, and show their logos beside those examples. Names and logos belong to their owners and are not licensed for reuse. They do not mean that a company sponsors or endorses CPA Bear.
 
 **The videos' music.** The music for the videos is in the repository only so that the videos can be made. It is not licensed for any other use.
 

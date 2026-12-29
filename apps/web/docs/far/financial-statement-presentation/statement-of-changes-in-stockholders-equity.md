@@ -236,6 +236,8 @@ stack max=1006000 December 31
 - green 201000 $201,000 ;; Net income and OCI
 ```
 
+<Logos of="ralph-lauren" />
+
 A real company can earn a great deal and add little to its equity. In fiscal 2026, Ralph Lauren earned \$941 million, but its equity rose by only about \$253 million, to \$2.84 billion. It added \$627 million to treasury stock, including shares withheld for its employees' taxes, and it declared \$221 million of dividends, while stock-based compensation and OCI added about \$160 million ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/R8.htm)). By our arithmetic, the shares and the dividends together took about 90 cents of every dollar that it earned:
 
 ```drawing

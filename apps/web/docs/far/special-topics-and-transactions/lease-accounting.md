@@ -7,6 +7,8 @@ description: "Lessee accounting under ASC 842: finance and operating leases, the
 
 Before Accounting Standards Codification (ASC) 842, a lessee could keep most of its leases off the balance sheet. Today a lessee recognizes almost every lease as an asset and a liability, and the classification question (finance lease or operating lease) decides only how the cost shows up in the income statement. FAR tests lessee accounting: classifying the lease, measuring the lease liability and right-of-use asset, recording the entries, computing lease cost, and handling residual value guarantees, purchase options, and variable payments. Lessor accounting is a BAR topic, covered in the BAR [Leases](../../bar/technical-accounting-combinations-and-reporting/leases.md) chapter.
 
+<Logos of="walgreens" />
+
 The change was large for companies that rent their stores. When Walgreens adopted ASC 842 on September 1, 2019, it recorded \$24 billion of lease liabilities, and its total assets went from \$67.6 billion to \$89.1 billion ([Form 10-K for fiscal 2020](https://www.sec.gov/Archives/edgar/data/1618921/000161892120000082/R47.htm)).
 
 ## What Is a Lease? {/* #what-is-a-lease */}
@@ -393,6 +395,8 @@ chart h=500 x=0..3 y=0..90000:30000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3"
 - line green 0,80812 1,54853 2,28096 3,0 at=0.35,38000 ;; ROU asset
 ```
 
+<Logos of="new-york-knicks" />
+
 The New York Knicks and the New York Rangers play their home games at Madison Square Garden under [leases](https://www.sec.gov/Archives/edgar/data/1636519/000162828026056812/R18.htm) that run through June 30, 2055, with rent that rises 3% a year. The company that owned both teams still reported the same lease cost, \$67.6 million, in each of fiscal 2024, 2025, and 2026 ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1636519/000162828026056812/R28.htm)). The fiscal 2026 rent was only about \$45 million, which we worked out from the terms of the leases, so rent was still accruing.
 
 <MultipleChoice id="MCQ-FAR-00554">
@@ -415,6 +419,8 @@ Straight-line lease cost is \$100,000 ÷ 4 = \$25,000 a year. Interest on the li
 ### Impairment of the ROU Asset {/* #impairment-of-the-rou-asset */}
 
 An ROU asset is a long-lived asset, so it is tested for impairment under the same rules as property and equipment. When events suggest its carrying amount may not be recoverable, such as a decision to close a leased store, the lessee compares the undiscounted cash flows of the asset group with its carrying amount and, if they fall short, writes the assets down to fair value. Impairment reduces the ROU asset only. The lease liability still equals the present value of the remaining payments and does not change.
+
+<Logos of="dropbox" />
 
 In late 2020, Dropbox made remote work its main way of working and planned to sublet part of its offices. It wrote down its ROU assets by about \$216 million and other lease-related assets, such as leasehold improvements, by about \$182 million. The rent was still owed: its operating lease liabilities were about \$848 million at the end of the year ([Form 10-K for 2020](https://www.sec.gov/Archives/edgar/data/1467623/000146762321000012/R17.htm)).
 
@@ -710,6 +716,8 @@ For Grizzly's finance lease above, the analysis at the end of Year 1 would read:
 | Lease liability | \$59,912 |
 
 The \$6,088 is the interest the schedule will recognize in Years 2 through 4 (\$2,996 + \$2,045 + \$1,047).
+
+<Logos of="chipotle" />
 
 The longer the leases, the wider this gap. At the end of 2025, Chipotle expected to pay about \$7.5 billion of rent, and after \$2.4 billion of imputed interest, its lease liability was about \$5.1 billion. About \$3.0 billion of the payments were for option periods that it was reasonably certain to use, which count in the lease term ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/R16.htm)).
 

@@ -121,6 +121,8 @@ The core procedures are:
 
 **Example:** While reviewing Bear Co.'s third-quarter information, the auditor notices that the gross margin fell from 42% in the third quarter of last year to 28%. That is far outside what the auditor expected, so the auditor asks management why. Management explains that Bear Co. wrote down a product line it discontinued in August. The auditor reads the board minutes approving the discontinuance and agrees the write-down to the accounting records, and the explanation holds up.
 
+<Logos of="delta" />
+
 Delta Air Lines gives a real quarter to compare. From July through September 2026, its revenue rose 21% over the same quarter of 2025, but its operating income fell 14% (we worked them out from its [Form 10-Q](https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm)). The biggest jump in its costs was fuel, from \$2.6 billion to \$4.4 billion, and a reviewer would ask about that. The filing includes the auditor's review report, dated nine days after the quarter ended. Its conclusion has the usual words: "we are not aware of any material modifications that should be made."
 
 ```drawing

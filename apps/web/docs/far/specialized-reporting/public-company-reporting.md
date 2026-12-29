@@ -294,6 +294,8 @@ The **Form 8-K** reports **material events** that occur between periodic filings
 
 Because the 8-K is event-driven, it does not contain a regular set of financial statements. The main exception is a significant business acquisition, which requires the acquired business's financial statements and pro forma financial information (these may be filed later by amendment).
 
+<Logos of="berkshire-hathaway" />
+
 Berkshire Hathaway used the whole window in 2025. On Sunday, May 4, its board voted for a new chief executive, effective January 1, 2026. That is an event under Item 5.02, and Berkshire filed its [Form 8-K](https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310d8k.htm) on Thursday, May 8. When an event falls on a weekend, the count starts on the next business day, so by our count that was the fourth day.
 
 ```drawing
@@ -492,6 +494,8 @@ $$
 
 A stock dividend or split changes the number of shares without bringing in any resources, so it is treated as if it had occurred at the **beginning of the earliest period presented**. The shares are **retroactively adjusted** for all periods presented, and the new shares are **not** weighted by their issue date. The same treatment applies to a split or stock dividend that occurs **after year-end but before the statements are issued**. If Bear Co. declared a 2-for-1 stock split on July 1, the weighted average computation would use post-split share counts for the **entire year**, and prior-year EPS would be restated.
 
+<Logos of="nvidia" />
+
 NVIDIA split its stock ten for one in June 2024, after it had filed its [10-K for fiscal 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/R3.htm), which reported basic EPS of \$12.05. Its [10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm) shows \$1.21 for that same year. Net income for the year did not change, about \$29.8 billion in both. Only the shares were restated, from about 2.5 billion to about 24.7 billion.
 
 <MultipleChoice id="MCQ-FAR-00831">
@@ -639,6 +643,8 @@ stack max=10000 10,000 shares go out, and $200,000 comes in
 - green 6000 6,000 ;; Net new shares
 ```
 
+<Logos of="palantir" />
+
 Palantir's employees hold stock options and restricted stock units. In 2025, Palantir's basic EPS was \$0.69 and its diluted EPS was \$0.63, on the same net income. The treasury stock method added about 196 million shares to the roughly 2.4 billion in the basic denominator ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/R20.htm)).
 
 <MultipleChoice id="MCQ-FAR-00835">
@@ -689,6 +695,8 @@ $$
 $$
 
 The test always uses **income from continuing operations** (after preferred dividends) as the benchmark, called the control number, even when the entity also reports discontinued operations. So if an entity reports a **loss from continuing operations**, every potential common share is antidilutive and diluted EPS equals basic EPS on every line, even if a gain on discontinued operations makes net income positive.
+
+<Logos of="snapchat" />
 
 Snap, the company behind Snapchat, had a net loss of about \$460 million in 2025, and its loss per share was \$0.27, basic and diluted alike. It had more than [200 million potential shares](https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/R53.htm), mostly employees' stock units, and it left all of them out. With more shares, the loss per share would have been smaller.
 

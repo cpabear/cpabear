@@ -494,6 +494,8 @@ A control is effectively designed if, operated as prescribed by people with the 
 
 A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
 
+<Logos of="macys" />
+
 In 2024, Macy's found that one employee, who no longer works there, had made false accounting entries for almost three years and had hidden about \$151 million of delivery expenses. The company [reported a material weakness](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) and said that "the design of the controls did not consider the potential for employee circumvention of these controls." With a design like that, everyone else can do their part perfectly and the false entry still gets through.
 
 <MultipleChoice id="MCQ-AUD-00401">
@@ -533,6 +535,8 @@ A control is effectively designed if, operated as prescribed, it can prevent, or
 ### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
+
+<Logos of="unitedhealth-group" />
 
 A case about security rather than financial reporting shows how far apart the two can be. In February 2024, criminals used a stolen login to get into a remote access system at Change Healthcare, which handles medical claims, and nine days later they locked its systems with ransomware. Its parent, UnitedHealth, told the Senate that year that its [policy called for](https://www.finance.senate.gov/imo/media/doc/responses_for_questions_for_the_record_to_andrew_witty.pdf) multi-factor authentication, a second step at sign-in, but that "[the portal did not have](https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf) multi-factor authentication." Reading the policy would not have shown that. Watching someone sign in would have.
 

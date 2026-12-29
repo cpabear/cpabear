@@ -142,6 +142,8 @@ stack max=500000 Operating income: $110,000
 
 Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
 
+<Logos of="exxonmobil, lululemon" />
+
 Real companies use both. ExxonMobil's statement has the single-step shape. For 2025, it added up \$332 billion of revenues and other income, subtracted \$291 billion of costs and other deductions at once, and reported \$41 billion of income before income taxes, with no line for gross profit or operating income ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/R3.htm)). The statement of lululemon stops along the way. For fiscal 2025, it went from \$11.1 billion of net revenue to \$6.3 billion of gross profit, \$2.2 billion of income from operations, and \$1.6 billion of net income ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
 
 <MultipleChoice id="MCQ-FAR-00046">

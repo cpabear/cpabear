@@ -68,6 +68,8 @@ Tax software raises two kinds of messages. **Validation checks** test whether th
 
 Work every message the same way: find the asset and amount, trace them to the source document, apply the rule, then correct the input that caused the problem (the date, class, business-use percentage, or election) and rerun the schedule. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed deduction or suppress a message to make it go away. Remember too that some errors raise no message, because software cannot read a mileage log or a purchase agreement; steps 1 to 7 are what find them. And fix Section 179 **last**, because the business income limit depends on every other deduction.
 
+<Logos of="wm" />
+
 A schedule can also add up perfectly and still be wrong, because of what somebody put into it. In March 2002, the SEC [sued six former officers of Waste Management](https://www.sec.gov/newsroom/press-releases/2002-44-waste-management-founder-five-other-former-top-officers-sued-massive-fraud) over its financial statements for 1992 to 1997. Among other things, the SEC said that they had "avoided depreciation expenses on their garbage trucks by both assigning unsupported and inflated salvage values and extending their useful lives." The company had already corrected its profits in 1998, by about \$1.7 billion, for this and other items. A tax schedule is not open to those two changes, because MACRS sets the years and ignores salvage value. The rest of what goes into it still comes from a person.
 
 ```drawing

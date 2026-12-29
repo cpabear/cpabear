@@ -64,6 +64,8 @@ buckets h=200
 
 Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder. When a shareholder sells his or her entire interest during the year, the S corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the date of the sale and allocate the items actually earned before and after it, which requires the agreement of the corporation and every affected shareholder (the seller and the buyers).
 
+<Logos of="enterprise-products" />
+
 An owner can owe tax without getting any cash. Enterprise Products Partners runs pipelines, and it is a partnership whose units trade on the New York Stock Exchange. It generally pays no federal income tax itself, and each of its owners gets a K-1. For 2024, it declared \$2.10 of cash a unit, but its [2024 letter to investors](https://enterpriseproducts.com/media-library/epd/2562a37b-fee6-4334-bccf-5627b532b793.pdf) says that unitholders have to report their share of its income "whether or not any cash distributions are paid."
 
 <MultipleChoice id="MCQ-REG-00502">

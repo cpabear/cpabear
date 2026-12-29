@@ -38,6 +38,8 @@ chart h=560 x=0..12 y=-400000..1000000:200000 $ xt="0 March, 8 Nov., 12 March"
 text Cash falls by $70,000 a month. On November 15, a $400,000 loan comes due, and by the next March, Koala is $340,000 short.
 ```
 
+<Logos of="wework" />
+
 WeWork, which rents out shared offices, reached this point in 2023. Its [results for the second quarter](https://www.wework.com/ideas/newsroom-landing-page/wework-reports-second-quarter-2023-results) showed a loss of \$397 million and \$205 million of cash. Its Form 10-Q, filed on August 8, said that "substantial doubt exists about the Company's ability to continue as a going concern." Three months later, on November 6, it [filed for bankruptcy](https://www.pbs.org/newshour/nation/wework-files-for-bankruptcy-in-stunning-turn-for-company-once-valued-at-nearly-50-billion).
 
 The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, AS 2415 bases the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
@@ -297,6 +299,8 @@ fork
 - Will it probably be enough? | No > The doubt remains
 - (end) The doubt is alleviated
 ```
+
+<Logos of="kodak" />
 
 A plan can fail this test although management believes in it. At the end of June 2025, Kodak had \$155 million of cash. It planned to pay down its debt with surplus money from its pension plan, and to extend or refinance the rest. Its [second-quarter results](https://www.kodak.com/en/company/press-release/q2-2025-financial-results/), released in August, said that these plans "are not solely within Kodak's control" and so were not probable under U.S. GAAP, and that substantial doubt existed. By November, Kodak [reported](https://www.kodak.com/en/company/press-release/q3-2025-financial-results/) that the problem was fully resolved. Substantial doubt is not a prediction that the company will fail.
 

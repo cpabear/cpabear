@@ -35,6 +35,8 @@ stack max=5 A winery: a cycle of three years
 - gray 2 Noncurrent
 ```
 
+<Logos of="brown-forman" />
+
 Whiskey works the same way. Brown-Forman, the maker of Jack Daniel's, ages most of its whiskey in barrels for three years or more. At April 30, 2026, it had about \$1.6 billion of whiskey in barrels and reported all of it as a current asset. Its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/14693/000001469326000024/R10.htm) gives industry practice as the reason, and the operating cycle rule leads to the same answer.
 
 <MultipleChoice id="MCQ-FAR-00086">
@@ -292,6 +294,8 @@ stack max=100 The $100,000 note at December 31
 ```
 
 The order matters. If Panda had paid the whole note with cash and issued the new notes afterward, all \$100,000 would be current at December 31, because paying the note used up current assets that the new notes only replaced.
+
+<Logos of="marriott" />
 
 An agreement can show the ability too. At the end of 2025, Marriott owed about \$1.2 billion of commercial paper, which generally comes due in 45 days or less, and it reported all of that paper as long-term debt. According to its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/R18.htm), it intends to refinance the paper on a long-term basis, and a \$4.5 billion bank facility that runs to December 2027 gives it the ability to.
 

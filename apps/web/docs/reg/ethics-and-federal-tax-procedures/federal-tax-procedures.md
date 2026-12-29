@@ -794,6 +794,8 @@ A U.S. person (a citizen, resident, or domestic entity) with a financial interes
 | **Willful** | The greater of \$100,000 (adjusted for inflation) or 50% of the account balance at the time of the violation |
 | **Criminal** | Fines and imprisonment for willful violations |
 
+<Logos of="ty" />
+
 A willful violation can cost far more than the tax. Ty Warner, who created Beanie Babies, hid money in a Swiss bank and evaded \$5.6 million of U.S. tax. Warner pleaded guilty to tax evasion, paid back the tax, and [paid a separate penalty of \$53.6 million](https://static.case.law/f3d/792/html/0847-01.html) for not reporting the account. That was half of its highest balance in 2008, and almost ten times the tax.
 
 The FBAR is separate from **Form 8938**, which certain taxpayers attach to their income tax return to report specified foreign financial assets above higher thresholds. A taxpayer may have to file both.

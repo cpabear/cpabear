@@ -178,6 +178,8 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
 
+<Logos of="new-york-community-bank" />
+
 New York Community Bancorp, a large regional bank, shows what a weak foundation does to the rest. In its [Form 10-K for 2023](https://s203.q4cdn.com/110803960/files/doc_financials/2023/q4/12-31-2023-10-K.pdf), it reported material weaknesses in four of the five components. The bank said that its board "did not exercise sufficient oversight responsibilities," and that this led to weak risk assessment and monitoring. The review of its loans, a control activity, was the last link in the chain. The bank said that its financial statements were still fairly presented. Its auditor gave them a clean opinion, with an adverse opinion on the controls. The bank is now called Flagstar.
 
 ```drawing

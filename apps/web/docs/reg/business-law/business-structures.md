@@ -489,6 +489,8 @@ svg h=480
 <g><text x="410" y="38" text-anchor="middle" font-weight="500">A derivative suit</text></g>
 ```
 
+<Logos of="boeing" />
+
 In a real case, pension funds that owned Boeing stock sued its directors on Boeing's behalf after the 737 MAX crashes, and in November 2021 the two sides agreed to settle. The directors' insurers would pay \$237.5 million, less the lawyers' fees, and all of it would go to Boeing. The [notice to shareholders](https://investors.boeing.com/investors/news/press-release-details/2021/Summary-Notice-of-Pendency-of-Derivative-Action-Proposed-Settlement-of-Derivative-Action-Settlement-Hearing-and-Right-to-Appear/default.aspx) said that "Individual Boeing stockholders will not receive any direct payment from the Settlement." A Delaware judge [approved the settlement](https://www.lieffcabraser.com/securities/boeing/) in February 2022. A settlement is not a finding that anyone did wrong.
 
 <MultipleChoice id="MCQ-REG-00210">

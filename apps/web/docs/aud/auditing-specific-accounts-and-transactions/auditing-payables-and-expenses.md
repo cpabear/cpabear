@@ -71,9 +71,13 @@ svg h=696 w=760
 eq 480 units | × $10 | = [g:$4,800 to pay]
 ```
 
+<Logos of="amazon" />
+
 A bill for the wrong goods fails the same test. In August 2020, prosecutors in New York [charged four people](https://www.theregister.com/2020/08/20/amazon_fraud_bust/) who sold goods to Amazon. In one example, prosecutors said, the sellers had promised disinfectant spray, sent 7,000 toothbrushes instead, and billed \$94.03 for each one, and Amazon paid \$658,210. Comparing the item on the invoice with the item on the purchase order is meant to stop such a bill before anyone pays it.
 
 Two more controls protect the payments themselves. Adding a vendor to the **vendor master file**, or changing a vendor's address or bank account, requires approval, and the people who process invoices and payments cannot make those changes themselves, so no one in the cycle can set up a fictitious vendor and pay it. And when the treasurer signs or releases a payment, the invoice and its supporting documents are **canceled** (stamped or perforated "paid"), so they cannot support a second payment.
+
+<Logos of="google, facebook" />
 
 The match does not check whose bank account the money goes to. From 2013 to 2015, a man in Lithuania used a company with the same name as a real hardware supplier of Google and Facebook. The two companies received fake bills, with forged contracts and letters, and [paid more than \$100 million](https://www.npr.org/2019/03/25/706715377/) into his accounts. He pleaded guilty in 2019, and both companies said that they had recovered all or most of the money. That is why a new bank account for a vendor is confirmed with the vendor, at a phone number already on file, and approved by someone who does not pay the bills.
 

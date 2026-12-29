@@ -38,6 +38,8 @@ table Sloth's equipment, at cost |
 - (total) This year's general ledger | $2,730,000
 ```
 
+<Logos of="worldcom" />
+
 When the rollforward does not agree, the difference has to be run down. In 2001, WorldCom, then a giant phone company, began to book rent that it paid to other phone companies as equipment under construction. For the first nine months of that year, its auditor's rollforward showed \$2.7 billion moving out of construction in progress, and the company's own showed \$5.6 billion, "a difference of \$2.9 billion." A [committee of WorldCom's board](https://sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) reported in 2003 that it had found no sign that anyone asked why, and that the auditor had tested "only a handful" of the construction projects.
 
 <MultipleChoice id="MCQ-AUD-00716">

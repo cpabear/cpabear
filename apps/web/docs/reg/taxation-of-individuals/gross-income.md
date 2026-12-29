@@ -579,6 +579,8 @@ buckets h=200
 
 **Reporting.** Brokers report sales on **Form 1099-DA** (gross proceeds since 2025, and basis for assets acquired in the account starting in 2026), the taxpayer reports each sale on Form 8949 and Schedule D, and every Form 1040 asks a yes-or-no question about digital asset transactions. When reviewing a return, compare the Forms 1099-DA and the taxpayer's own records against the gains reported, and remember that income received in digital assets (wages, staking rewards) does not appear on a 1099-DA at all. [Gains and Losses](../property-transactions/gains-and-losses.md) covers basis tracking, reporting, and the wash sale rule in more detail.
 
+<Logos of="coinbase" />
+
 The question and the form help to close a wide gap. The IRS went to court for the records of customers of Coinbase, an exchange, for 2013 to 2015. Coinbase served 5.9 million customers, but only 800 to 900 people a year had reported a gain on bitcoin on an electronically filed Form 8949. In November 2017, a [federal court in San Francisco](https://www.govinfo.gov/app/details/USCOURTS-cand-3_17-cv-01431) ordered part of what the IRS wanted: the records of accounts with at least \$20,000 of one kind of transaction in a year, about 14,355 account holders in all. Coinbase itself was not accused of breaking any law.
 
 > **Example:** In June 2025, Marcus buys 10 units of a digital asset for \$5,000 plus a \$50 fee, a basis of \$5,050. In August 2026 he exchanges all 10 units for a different token worth \$8,000. He has a **long-term capital gain of \$2,950** (\$8,000 - \$5,050), and his basis in the new token is \$8,000. In September 2026 he receives staking rewards worth \$300; he reports **\$300 of ordinary income** and takes a \$300 basis in those units.

@@ -210,6 +210,8 @@ Compliance opinions follow the same logic as audit opinions:
 
 When material noncompliance exists, the practitioner reports directly on compliance (the subject matter), not on management's assertion.
 
+<Logos of="ford" />
+
 One mistake was enough for a qualified opinion on compliance at Ford's finance company, which collects payments on loans and passes the money to investors. SEC rules make it have an accountant examine whether it follows a list of servicing rules. In July 2006, some investors were paid too little interest because of a mistake with an interest rate, and the company [paid them the rest, \$281,110.30](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex33_1.htm), a week later. PwC's [report for 2006](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex34_1.htm) said that the company complied "except for the material noncompliance referenced in the preceding paragraph." It followed the PCAOB's attestation standards, not the AICPA's AT-C 315, because the investors' notes were registered with the SEC. The idea is the same under both: the noncompliance was material but not pervasive, and the opinion was on compliance itself.
 
 **Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of the four quarterly reports required for the year, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.

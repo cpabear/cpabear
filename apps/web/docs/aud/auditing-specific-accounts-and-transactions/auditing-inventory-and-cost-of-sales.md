@@ -320,6 +320,8 @@ svg h=690 w=760
 <path d="M660 498V650" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="638" y="520" text-anchor="end">Title passes in January</text>
 ```
 
+<Logos of="trafigura" />
+
 Shipping papers show who owns goods in transit, and they do not show what is in the box. Trafigura, one of the world's largest traders of metal and oil, paid about \$500 million for 107 cargoes of nickel in containers at sea, with shipping papers for every one. In November 2022, some of the containers were opened in Rotterdam, and they held what looked like carbon steel. What was in the cargoes sold for just under \$10 million. In January 2026, [a court in England](https://www.judiciary.uk/wp-content/uploads/2026/01/Trafigura-v-Gupta-and-others.pdf) called the company a "victim of fraud on a grand scale." When goods in transit are this material, papers alone may not be enough.
 
 **Example.** Kodiak Partners' last receiving report before December 31 is #2945. The auditor confirms that the goods on #2945 were counted and that the related payable was recorded. Report #2946, dated January 2, covers goods that are properly excluded from both year-end inventory and accounts payable.

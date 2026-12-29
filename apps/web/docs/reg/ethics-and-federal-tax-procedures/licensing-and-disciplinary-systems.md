@@ -103,6 +103,8 @@ To keep a license active, a CPA must complete **CPE**. Requirements vary by boar
 
 A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license.
 
+<Logos of="ey" />
+
 Cheating on this work is a serious matter, too. From 2017 to 2021, 49 of EY's audit professionals sent or received answer keys to the ethics exams that CPAs take for a license in most states, and hundreds more cheated on courses for their continuing education. In June 2022, EY admitted the facts and agreed to pay \$100 million, at that time the [largest penalty the SEC had ever imposed on an audit firm](https://www.sec.gov/news/press-release/2022-114). The SEC could fine the firm, but only a state board can take away a CPA's license.
 
 <MultipleChoice id="MCQ-REG-00032">

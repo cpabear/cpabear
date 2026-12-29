@@ -585,6 +585,8 @@ Work from the balance sheet. If assets do not equal liabilities plus equity, rol
 
 :::
 
+<Logos of="spirit-airlines" />
+
 A set can also tie and still be wrong. In March 2020, Spirit Airlines said that its 2019 statement of cash flows had \$142.1 million in the wrong section. When it was corrected, cash provided by operating activities went from \$409.2 million to \$551.3 million, and cash used in investing activities from \$314.8 million to \$456.9 million. The decrease in cash was \$25.8 million both times, so the bottom line gave no sign of the error ([Form 10-K/A for 2019](https://s204.q4cdn.com/112592003/files/doc_financials/2019/ar/2019-Form-10-KA.pdf), Note 22). A total that agrees proves the total, not the lines above it.
 
 <MultipleChoice id="MCQ-FAR-00985">
@@ -630,6 +632,8 @@ Every company that files with the SEC includes its audited statements in its ann
 Two things stand out before you read a single number. Real statements are **consolidated**, combining the parent and every company it controls. And a fiscal year need not end on December 31: Apple's ends on the last Saturday of September and Costco's on the Sunday nearest the end of August, so both report 52- or 53-week years.
 
 ### Apple {/* #apple */}
+
+<Logos of="apple" />
 
 Apple designs and sells iPhones, Macs, and other devices, and sells services such as the App Store, iCloud, and AppleCare. SEC rules require a company to show each class of revenue that is more than 10% of the total, such as sales of products and revenue from services, as its own line, with its own cost. Services are about a quarter of Apple's sales, so Apple shows them separately, and the split shows how different the two businesses are: products earn a gross margin of about 39%, services about 76%.
 
@@ -834,6 +838,8 @@ When a company withholds shares from a vesting award to cover the employee's tax
 
 ### Costco {/* #costco */}
 
+<Logos of="costco" />
+
 Costco runs membership warehouse clubs. It shows **membership fees** as a separate line of revenue, recognized ratably over the one-year membership period, and the fees collected but not yet earned are a current liability, **deferred membership fees**. Membership fees are only 2% of Costco's revenue, but they equal about half of its operating income, because Costco prices its merchandise to earn a gross margin of only about 11%. Its income statement has no gross profit line: merchandise costs are simply the first of its operating expenses.
 
 ```statement
@@ -985,6 +991,8 @@ The fees total 20,000 × \$60 = \$1,200,000. Membership gives the right to shop 
 
 Apple and Costco both sell goods, so their statements share a shape with Bear's. A bank and a regulated utility look quite different, because their businesses are different.
 
+<Logos of="jpmorgan-chase" />
+
 **A bank: JPMorgan Chase.** A bank's main business is borrowing money, mostly as deposits, and lending or investing it at a higher rate. So its income statement leads with revenue from fees and trading, then reports **interest income**, **interest expense**, and their difference, **net interest income**, which together make **total net revenue**. There is no cost of goods sold. The **provision for credit losses**, the expense that brings the allowance for credit losses to the losses the bank expects on its loans, gets its own line, because it is one of a bank's largest and most closely watched costs.
 
 ```statement
@@ -1074,6 +1082,8 @@ Stockholders' equity:
 Total liabilities and stockholders' equity | $4,424,900 | $4,002,814
 ===
 ```
+
+<Logos of="con-edison" />
 
 **A utility: Con Edison.** Con Edison delivers electricity, gas, and steam in and around New York City at rates set by its regulators. Its revenues are reported by service, and its largest operating costs are the power and gas it buys for its customers. **Taxes other than income taxes**, mostly property taxes on its plant, are 22% of its revenues. Interest is reduced by an **allowance for borrowed funds used during construction**, the utility version of capitalized interest: interest on money borrowed to build plant is added to the plant's cost instead of being expensed.
 

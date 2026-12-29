@@ -1,6 +1,6 @@
 # Companies' logos
 
-The logos of the real companies that the videos talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)).
+The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, over the paragraph that tells the example (see Companies' logos in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
 
 **They belong to their owners.** Neither of this repository's licenses covers them ([LICENSE](../../LICENSE), [LICENSE-CONTENT](../../LICENSE-CONTENT)), and CPA Bear is not affiliated with, sponsored by, or endorsed by any of these companies. Before you reuse a file from here, look at its owner's own rules.
 

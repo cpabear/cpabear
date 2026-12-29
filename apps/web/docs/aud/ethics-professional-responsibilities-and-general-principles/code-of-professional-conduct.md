@@ -273,6 +273,8 @@ The Code names seven categories of threats. Most exam questions in this area des
 
 The same threat can come from very different services. Advocacy, for example, arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims in a lawsuit, or representing it in court. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.
 
+<Logos of="ey" />
+
 Ernst & Young's group in Washington shows how a service can turn into advocacy. The SEC found that the group had lobbied for two of the firm's audit clients: it sent congressional staff letters that urged them to pass bills one client wanted, and it marked up a draft bill with words the other client had written. In 2014, the firm agreed to pay [\$4.07 million](https://www.sec.gov/newsroom/press-releases/2014-136), without admitting or denying the findings. The rule was the SEC's, not the AICPA's, but the threat is the same one.
 
 For expert witness work, a specific interpretation settles the question. Under the forensic accounting interpretation, the advocacy threat from serving as an expert witness for an attest client cannot be reduced to an acceptable level by any safeguard, so independence is impaired. The one exception is testimony for a large group of plaintiffs or defendants that includes attest clients, if at the outset the firm's attest clients make up less than 20% of the group's members, voting interests, and claim, none of them is the lead plaintiff or defendant, and none alone can select or approve the expert.
@@ -457,6 +459,8 @@ The period of the professional engagement begins when the member signs an initia
 
 A **direct financial interest** in an attest client, such as stock, bonds, or a partnership interest held by a covered member or the member's immediate family, impairs independence no matter how small. An **indirect financial interest**, held through an intermediary like a diversified mutual fund, impairs independence only if it is material to the covered member.
 
+<Logos of="kpmg" />
+
 An accident is no excuse. The SEC found that in May 2000, KPMG put \$25 million of its own cash into a money market fund that it audited, and that the money stayed there until December. Nobody had checked the firm's list of banned investments. In 2002, the SEC [censured the firm](https://www.sec.gov/news/press/2002-4.txt), which settled without admitting or denying the findings. That was the SEC's rule, but the AICPA's Code reaches the same place, because the firm itself is a covered member.
 
 **Example:** An audit partner on the Grizzly Industries engagement inherits 10 shares of Grizzly Industries stock. A direct interest of any size would normally impair independence. Because the shares were unsolicited (an inheritance), independence is not impaired if the partner disposes of them as soon as practicable, and no later than 30 days after learning of the shares and gaining the right to sell them. If the partner instead holds a diversified mutual fund that owns some Grizzly Industries stock, that is an indirect interest, and independence is impaired only if the partner's interest is material to the partner.
@@ -592,6 +596,8 @@ list numbers
 - Post it ;; The firm
 - Take responsibility ;; __Kodiak__
 ```
+
+<Logos of="pwc" />
 
 What counts is the work done, not what the engagement letter calls it. The SEC found that PwC broke the agency's independence rules in 2014, when it managed, designed, and set up a risk and compliance software system for a technology company that it audited. The letter called the work assessments and recommendations, but the client let the firm "make those decisions for us". In 2019, the firm agreed to pay [about \$7.9 million](https://www.sec.gov/newsroom/press-releases/2019-184), without admitting or denying the findings. Those were SEC and PCAOB rules, but the AICPA's ban on management responsibilities is much the same.
 
@@ -838,6 +844,8 @@ A member in public practice may not disclose confidential client information wit
 - complying with a validly issued and enforceable subpoena or summons, or with applicable laws and regulations;
 - having the work reviewed in a peer review or similar quality review; or
 - responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy.
+
+<Logos of="herbalife" />
 
 A leak can cost the client, too. A senior partner at Herbalife's audit firm told a friend secret news about five audit clients, and was paid with cash and a Rolex. The friend made [more than \$1.2 million](https://www.sec.gov/newsroom/press-releases/2013-2013-58htm) by trading on it. In April 2013, the firm resigned from Herbalife and [said](https://www.sec.gov/Archives/edgar/data/0001180262/000129993313000642/htm_47441.htm) that it "had no option but to withdraw its audit reports" for 2010 through 2012. Another firm audited the three years again, with no material changes, and Herbalife spent [about \$20.4 million](https://www.sec.gov/Archives/edgar/data/0001180262/000119312514057107/d646721d10k.htm) in 2013 on the second audit and related costs.
 

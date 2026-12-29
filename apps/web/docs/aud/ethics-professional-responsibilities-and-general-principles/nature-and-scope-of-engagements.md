@@ -174,6 +174,8 @@ cards h=200
 - ![calendar] Time and cost ;; The audit has to end
 ```
 
+<Logos of="walmart, ey" />
+
 Even the largest audits work against a calendar and a budget. Walmart's fiscal 2026 ended on January 31, 2026, and its auditor, EY, signed the report on March 13, 41 days later ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm)). Walmart paid EY about \$44.7 million in audit fees for that year, which also covered the audit of internal control and the reviews of each quarter ([2026 proxy statement](https://stock.walmart.com/2026-proxy-statement)).
 
 The practical consequence of these limits is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
@@ -414,6 +416,8 @@ svg h=710
 ```
 
 A **review** of financial statements consists mainly of **inquiry** and **analytical procedures**. The accountant obtains written representations from management but is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records. The result is limited assurance, expressed as a conclusion that the accountant is not aware of any material modifications needed.
+
+<Logos of="microsoft, deloitte" />
 
 One company can receive both kinds of report within months. On July 29, 2026, Deloitte signed its [audit report on Microsoft's fiscal 2026](https://www.microsoft.com/investor/reports/ar26/index.html), which gives an opinion. On October 28, it signed a [review report on the next quarter](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), which gives none and says that a review "is substantially less in scope than an audit". Both followed PCAOB standards, since Microsoft is an issuer, but the review's main sentence is the one that the SSARSs use too:
 

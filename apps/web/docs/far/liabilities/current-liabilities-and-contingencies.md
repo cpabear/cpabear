@@ -940,6 +940,8 @@ Dr. Employee medical claims expense[x] 55,000
     Cr. Self-insurance liability[l] 55,000
 ```
 
+<Logos of="fedex" />
+
 FedEx insures itself for risks such as workers' compensation and vehicle accidents. At May 31, 2026, it [owed about \$2.0 billion](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R63.htm) for claims that it expected to pay within a year, and another \$4.4 billion after that. According to its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R35.htm), the estimate "includes incurred-but-not-reported claims," like the \$15,000 in Sloth's.
 
 :::caution[Exam trap]
@@ -1012,6 +1014,8 @@ $$
 $$
 
 Leases are handled differently. Under ASC 842, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate ASC 420 liability.
+
+<Logos of="meta" />
 
 Meta's restructuring charges for 2022, about \$4.6 billion, were three different costs. About \$1.0 billion was for severance and other personnel costs, after it announced in November that it would lay off about 11,000 employees. Another \$2.3 billion was for offices that it was giving up, and \$1.3 billion was for data center projects that it canceled or redesigned. Most of those two were write-downs of assets, not new liabilities. The liability for the layoff was \$772 million at the end of 2022 ([Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/R11.htm)) and zero at the end of 2023 ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/R50.htm)).
 
@@ -1163,6 +1167,8 @@ buckets h=220
   - __The original rate__
 ```
 
+<Logos of="chevron" />
+
 Chevron owes the cost of closing its oil and gas wells and taking down the equipment, and one year of that liability has nearly every step in it. During 2025, it grew from about \$12.7 billion to \$15.0 billion. Assets that Chevron bought or built brought new obligations, accretion added to the old ones, and Chevron raised its estimates. In the other direction, it finished some of the work and sold some of the assets. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm), rounded, and we grouped some of them:
 
 ```drawing
@@ -1250,6 +1256,8 @@ From Year 5 on, accretion is computed on the reduced liability, and depreciation
 Some retirement obligations are certain to exist but uncertain in timing or method. A building with asbestos is the classic case: the law requires special handling of the asbestos whenever the building is renovated or demolished, but the owner may not know when that will be. ASC 410-20 calls this a **conditional asset retirement obligation**. The condition is about when and how the company will settle, not whether it must, because the legal duty already exists. So the company recognizes the liability at fair value when it is incurred if the fair value can be reasonably estimated. Uncertainty about timing is built into the measurement, usually by weighting each possible settlement date by its probability in an expected present value, rather than being a reason to wait.
 
 When the company lacks the information to estimate fair value, for example because it cannot estimate the range of possible settlement dates, it recognizes no liability yet. It discloses the obligation and the reasons its fair value cannot be reasonably estimated, and it recognizes the liability in the first period in which a reasonable estimate can be made.
+
+<Logos of="chevron" />
 
 Chevron's [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm) gives this reason for having recorded no significant AROs on its downstream assets: "indeterminate settlement dates for the asset retirements prevent estimation of the fair value of the associated ARO."
 
