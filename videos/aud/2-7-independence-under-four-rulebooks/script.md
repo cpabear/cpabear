@@ -210,12 +210,12 @@ svg h=650
 # The Labor Department covers __@ti2* every partner__
 table Who has shares of Grizzly Inc. | __@mf Member of the firm?__ | The plan's audit
 - @m1 A partner, in Miami | Yes | __@m1b=yellow* A problem__
-- @m2 A staff member, in Miami | No | __@m2b Fine__
-- @m3 A staff member in Chicago, // who only works for other clients | Yes | __@m3b=yellow A problem__
+- @m2 A staff accountant, in Miami | No | __@m2b Fine__
+- @m3 A staff accountant in Chicago, // who only works for other clients | Yes | __@m3b=yellow A problem__
 text @m4 And it looks at __@m4+0.8* the employer__, not only the plan
 ```
 
-The Labor Department's rules are the ones that surprise people. Carl is a partner in our firm, and he owns [ti1] ten shares of Grizzly. [l1] He works in Miami. [l2] Our Chicago office does both of Grizzly's audits, for the company, and for the plan. [l3] Carl has never done any work for Grizzly, or for the plan. [ro] Can he keep the shares? For the audit of Grizzly itself, yes. [n1] The AICPA [n2] and the SEC look at the team, its bosses, and the lead partner's office, and he isn't in any of them. [n3] A county has no shares, so the GAO's column doesn't matter here. [n4] But for the plan's audit, he can't own them. [em] The Labor Department covers what it calls [mf] members of the firm. That's [ti2] every partner, wherever they work. [m1] So Carl is [m1b] a problem. [m2] A staff member in Miami with the same shares is [m2b] fine. [m3] But a staff member in Chicago is [m3b] a problem, even on other clients, because that office does the audit. [m4] And notice whose shares they are. The rule looks at the employer, not only at the plan.
+The Labor Department's rules are the ones that surprise people. Carl is a partner in our firm, and he owns [ti1] ten shares of Grizzly. [l1] He works in Miami. [l2] Our Chicago office does both of Grizzly's audits, for the company, and for the plan. [l3] Carl has never done any work for Grizzly, or for the plan. [ro] Can he keep the shares? For the audit of Grizzly itself, yes. [n1] The AICPA [n2] and the SEC look at the team, its bosses, and the lead partner's office, and he isn't in any of them. [n3] A county has no shares, so the GAO's column doesn't matter here. [n4] But for the plan's audit, he can't own them. [em] The Labor Department covers what it calls [mf] members of the firm. That's [ti2] every partner, wherever they work. [m1] So Carl is [m1b] a problem. [m2] A staff accountant in Miami with the same shares is [m2b] fine. [m3] But a staff accountant in Chicago is [m3b] a problem, even on other clients, because that office does the audit. [m4] And notice whose shares they are. The rule looks at the employer, not only at the plan.
 
 ## It looks back, too (back)
 

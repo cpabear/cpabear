@@ -306,7 +306,7 @@ list
 - @u2 The statements say __@u2a "unaudited"__
 - @u3 Our report goes in __@u3a only if__ the // company says that it was reviewed
 - @u4 We __@u4a read the other pages__, too
-text @u5 Five companies skipped it, and paid __@u5a=yellow $250,000__
+text @u5 The SEC found that five companies // skipped it. They paid __@u5a=yellow $250,000__
 small SEC, press release 2018-207, September 21, 2018
 --- @df
 # What the __@ti4 PCAOB does differently__

@@ -97,16 +97,16 @@ Meet Sun Bear Hotels. [nin] It runs nine hotels, [pri] and it isn't a public com
 
 ```screen
 # The more __@ti1 judgment__ it takes, the more __@ti2 we do ourselves__
-svg h=600
-<text class="sm" x="602" y="30" data-at="a1+0.3">Their work</text>
-<text class="sm" x="1580" y="30" text-anchor="end" data-at="a1+0.3" hl="own">Our own work</text>
-<g data-at="a1"><text x="0" y="86" font-weight="500">Supply invoices</text><text class="ax" x="0" y="130" hl="b1">Routine, low risk</text></g>
-<g data-at="a1" data-fx="sweep"><bar x="602" y="54" width="700" class="gray" /><bar x="1318" y="54" width="262" class="green" /></g>
-<g data-at="a2"><text x="0" y="266" font-weight="500">The payroll account</text><text class="ax" x="0" y="310" hl="b2">A little more risk</text></g>
-<g data-at="a2" data-fx="sweep"><bar x="602" y="234" width="400" class="gray" /><bar x="1018" y="234" width="562" class="green" /></g>
-<g data-at="a3"><text x="0" y="446" font-weight="500">Bad debts</text><text class="ax" x="0" y="490" hl="b3">An estimate</text></g>
-<g data-at="a3" data-fx="sweep"><bar x="602" y="414" width="978" class="green" /></g>
-<text class="sm" x="602" y="582" data-at="a1+0.3">The lengths show the idea, not a rule</text>
+buckets h=190
+- @a1 ![invoice] Supply invoices
+  - @a1 __@b1 Routine__, low risk
+  - @own __@own+0.3 Mostly their work__
+- @a2 ![bank] The payroll account
+  - @a2 __@b2 A little more risk__
+  - @mor We do __@mor+0.3 more__
+- @a3 ![torn-contract] Bad debts
+  - @a3 __@b3 An estimate__
+  - @ti2 We do it __@ti2+0.4* ourselves__
 --- @jud
 # So when do we __@ti3 do more__ of it?
 [left 38]
@@ -143,7 +143,7 @@ table Who tested the control? (PCAOB) | Can we use it?
 text @pif ...if they are __@pif2* objective and competent__. One can't make up for the other.
 ```
 
-With the audit committee in charge, we can use the team's work. But how much of it? That depends on what they tested. [a1] Checking an invoice for soap is [b1] routine, and the risk is low, so their work can carry a lot of it, and [own] we do a little. [a2] The bank account for the payroll has [b2] a little more risk, so we do more. [a3] And bad debts are [b3] an estimate. That takes [ti1] judgment, so [ti2] we do it ourselves. [jud] So we [ti3] do more of the work when [m1] it takes [m1b] more judgment, [m2] when [m2b] the risk is higher, [m3] or when the internal auditors are [m3b] a little less objective, or less skilled. [sig] And [sig2] every significant judgment in the audit is ours. [red] Now, back to those invoices. [r1] They tested [r1b] 500. We can't only put their report in our file. [r2] We take some of them, say [r2b] 40, and [ti4] go through the same steps again. That's called [r2c] reperforming. [r3] Do we get [r3b] the same answer? If we do, their work holds up. [pap] Then we [ti5] write it down: [d1] why [d1b] we could use their work, [d2] [d2b] what we used, [d3] and what we did [d3b] to check it. [pub] What if Sun Bear were a public company? For the audit of its internal control, the PCAOB lets [ti6] more people help. [p1] Internal auditors, [p2] [p2b] a compliance group that tests controls, [p3] or a consulting firm that [p3b] the audit committee hired. [pif] They all have to be [pif2] objective and competent, and one can't make up for the other. [p4] But if a supervisor tests [p4b] a control that they run themselves, [p5] we don't use that.
+With the audit committee in charge, we can use the team's work. But how much of it? That depends on what they tested. [a1] Checking an invoice for soap is [b1] routine, and the risk is low, so [own] their work can carry most of it. [a2] The bank account for the payroll has [b2] a little more risk, so [mor] we do more. [a3] And bad debts are [b3] an estimate. That takes [ti1] judgment, so [ti2] we do it ourselves. [jud] So we [ti3] do more of the work when [m1] it takes [m1b] more judgment, [m2] when [m2b] the risk is higher, [m3] or when the internal auditors are [m3b] a little less objective, or less skilled. [sig] And [sig2] every significant judgment in the audit is ours. [red] Now, back to those invoices. [r1] They tested [r1b] 500. We can't only put their report in our file. [r2] We take some of them, say [r2b] 40, and [ti4] go through the same steps again. That's called [r2c] reperforming. [r3] Do we get [r3b] the same answer? If we do, their work holds up. [pap] Then we [ti5] write it down: [d1] why [d1b] we could use their work, [d2] [d2b] what we used, [d3] and what we did [d3b] to check it. [pub] What if Sun Bear were a public company? For the audit of its internal control, the PCAOB lets [ti6] more people help. [p1] Internal auditors, [p2] [p2b] a compliance group that tests controls, [p3] or a consulting firm that [p3b] the audit committee hired. [pif] They all have to be [pif2] objective and competent, and one can't make up for the other. [p4] But if a supervisor tests [p4b] a control that they run themselves, [p5] we don't use that.
 
 ## When we borrow the people (borrow)
 
@@ -192,7 +192,7 @@ image rock-core 1:1 w=470
 list plain
 - @ex Its own geologists and engineers // __@e2* estimate__ what is underground
 - @wri That decides how fast it // __@w2 depreciates its wells__
-- @fig __@f1 $21 billion__ of depreciation and depletion // in 2025, on __@f2 $228 billion__ of property
+- @fig __@f1 $21 billion__ of depreciation and depletion // in 2025, on __@f2 $228 billion__ // of oil and gas property
 small @fig ExxonMobil, Form 10-K for 2025, auditor's report, February 18, 2026
 --- @two
 # A specialist works for __@ti2 one side or the other__
@@ -212,7 +212,7 @@ list ticks
 - (v@o3) @o3 What they __@o3b found__
 ```
 
-Now, a different kind of help. [ex] ExxonMobil has to know how much oil and gas is underground, and [ti1] nobody can see it. So its own geologists and engineers [e2] estimate it. [wri] That estimate decides how fast the company [w2] depreciates its wells. In 2025, that came to [fig] [f1] $21 billion, on [f2] $228 billion of property. An auditor isn't an engineer. So the first thing to ask is, [ti2] whose expert is this? [two] [g1] Management's specialist works for [g1b] the company, [g2] and what they come up with goes [g2b] into its books. [h1] An auditor's specialist works for [h1b] us, on our own staff or hired for the job, [h2] and we hold their answer [h2b] up against the books. [g3] [h3] For either one, we ask if they know their job, and how close they are to the company. [g4] If it's management's, we decide if the work is [g4b] good evidence. [h4] If it's ours, we also [h4b] agree on the job before it starts. [quo] So which are ExxonMobil's? They're [ti3] management's. And its auditor's report says that [q1] "the specialists' qualifications were understood," and that the company's [q2] "relationship with the specialists was assessed." [o1] Then the auditor looked at [o1b] their methods and assumptions, [o2] tested [o2b] the data, [o3] and looked at [o3b] what they found.
+Now, a different kind of help. [ex] ExxonMobil has to know how much oil and gas is underground, and [ti1] nobody can see it. So its own geologists and engineers [e2] estimate it. [wri] That estimate decides how fast the company [w2] depreciates its wells. In 2025, that came to [fig] [f1] $21 billion, on [f2] $228 billion of oil and gas property. An auditor isn't an engineer. So the first thing to ask is, [ti2] whose expert is this? [two] [g1] Management's specialist works for [g1b] the company, [g2] and what they come up with goes [g2b] into its books. [h1] An auditor's specialist works for [h1b] us, on our own staff or hired for the job, [h2] and we hold their answer [h2b] up against the books. [g3] [h3] For either one, we ask if they know their job, and how close they are to the company. [g4] If it's management's, we decide if the work is [g4b] good evidence. [h4] If it's ours, we also [h4b] agree on the job before it starts. [quo] So which are ExxonMobil's? They're [ti3] management's. And its auditor's report says that [q1] "the specialists' qualifications were understood," and that the company's [q2] "relationship with the specialists was assessed." [o1] Then the auditor looked at [o1b] their methods and assumptions, [o2] tested [o2b] the data, [o3] and looked at [o3b] what they found.
 
 ## Checking our own expert (check)
 

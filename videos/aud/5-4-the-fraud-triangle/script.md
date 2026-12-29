@@ -196,7 +196,7 @@ small @kr SEC, complaints against Koss and its former officer, 2010 and 2011
 --- @what
 # What would __@ti3 you__ rather steal?
 cards h=320
-- @beam ![steel-beams] Steel beams ;; __@hvy Heavy__, and hard to sell
+- @beam ![steel-beams] Steel beams ;; __@hvy Heavy__, and hard to carry
 - @ctl ![small-controllers] Controllers, $2,000 each ;; __@ctl+0.8=yellow* Small, worth a lot__, // and __@lkd=yellow easy to take__
 --- @vac
 # Who __@nev=yellow never takes a vacation__?
@@ -209,7 +209,7 @@ list plain
 - @prf It is __@prf+0.3* a warning sign__, not proof
 ```
 
-Say that you run Sloth. Which side can you change? [no1] You can't pay off Dale's cards, and [no2] you can't change his mind. [yes] But you can have somebody else approve the bills. Then [aln] Dale can't do this alone, and his chance gets a lot smaller. So controls work mainly on [ti1] opportunity. [kr] And they only help if there's [ti2] no way around them. Go back to Koss. [ceo] The SEC said that the CEO had to approve [inv] every invoice of $5,000 or more. [wire] But the officer used wire transfers and cashier's checks, and [ninv] those aren't invoices. [oct] In one month, October 2009, there were [sev] 17 wires, for [amt] about $1.5 million. [what] It also matters what there is to steal. [ti3] Which of these would you take? [beam] A steel beam is [hvy] heavy, and hard to sell. [ctl] But one of these controllers is worth $2,000, and it fits in a backpack. [lkd] If it's in a room that nobody locks, the risk is even higher. [vac] And notice who [nev] never takes a vacation. [aw] Somebody who's hiding something can't be away, [sub] because then another person does their job, and may find it. [prf] That doesn't prove anything. But it's a warning sign.
+Say that you run Sloth. Which side can you change? [no1] You can't pay off Dale's cards, and [no2] you can't change his mind. [yes] But you can have somebody else approve the bills. Then [aln] Dale can't do this alone, and his chance gets a lot smaller. So controls work mainly on [ti1] opportunity. [kr] And they only help if there's [ti2] no way around them. Go back to Koss. [ceo] The SEC said that the CEO had to approve [inv] every invoice of $5,000 or more. [wire] But the officer used wire transfers and cashier's checks, and [ninv] those aren't invoices. [oct] In one month, October 2009, there were [sev] 17 wires, for [amt] about $1.5 million. [what] It also matters what there is to steal. [ti3] Which of these would you take? [beam] A steel beam is [hvy] heavy, and hard to carry. [ctl] But one of these controllers is worth $2,000, and it fits in a backpack. [lkd] If it's in a room that nobody locks, the risk is even higher. [vac] And notice who [nev] never takes a vacation. [aw] Somebody who's hiding something can't be away, [sub] because then another person does their job, and may find it. [prf] That doesn't prove anything. But it's a warning sign.
 
 ## Which side is it? (sort)
 

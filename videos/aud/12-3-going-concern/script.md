@@ -243,7 +243,7 @@ image film 6:5 w=480
 [right]
 big @ko August 2025
 list plain
-- @kc __@kc+0.2 $155 million__ in cash
+- @kc __@kc+0.2 $155 million__ in cash, on June 30
 - @kd __@ldb A lot of debt__ to deal with
 - @k2 The plan: __@pof pay it off__ with // __@z1 extra pension money__
 --- @k3

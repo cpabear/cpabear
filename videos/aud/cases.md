@@ -849,7 +849,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 A pair: one case for each direction.
 
 ### Evergrande's empty lots: vouch (logo: evergrande)
-- What happened: Evergrande was one of China's largest property developers. In 2019 and 2020, China's securities regulator said, it reported almost $80 billion too much revenue. Its auditor had papers to show that people had visited the building sites. In 2024, the regulator said that it had gone to look for itself. It found that about 88 percent of those records did not match what had really been done, and that some of the finished buildings were still a piece of vacant land.
+- What happened: Evergrande was one of China's largest property developers. In 2019 and 2020, China's securities regulator said, it reported almost $80 billion too much revenue. Its auditor had papers to show that people had visited the building sites. In 2024, the regulator said that it had gone to look for itself. It found that about 88 percent of those records did not match what had really been done, and that some of the buildings that the auditor had passed as ready for buyers were still a piece of vacant land.
 - What it shows: vouching goes from the books to the thing itself. You start with a sale that was recorded, and you go and look for the building. That tests occurrence. And it only works if you pick the sites: the regulator said that the auditor let the company swap some and leave out others.
 - Figures: about 88 percent; almost $80 billion of revenue in two years (CNN says $78 billion); 441 million yuan in penalties for the auditor, about $62 million, and six months' suspension.
 - Quote, exact, as the Boston Globe gives it in English: "a piece of vacant land"
