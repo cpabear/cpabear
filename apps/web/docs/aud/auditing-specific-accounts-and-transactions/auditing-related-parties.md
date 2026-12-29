@@ -100,7 +100,7 @@ ASC 850 requires disclosure of material related party transactions, with two exc
 
 <MultipleChoice id="MCQ-AUD-00795">
 
-Polar Inc. and Panda Industries are both wholly owned by the same individual, who serves as chief executive officer of each. Polar and Panda did no business with each other during Year 1, but the owner could direct customers and contracts from one company to the other, which could significantly change Polar's results. What should Polar's Year 1 notes disclose about Panda?
+One individual owns all of Polar Inc. and Panda Industries and could significantly change Polar's results by moving customers and contracts between them. The companies did no business with each other during Year 1. What should Polar's Year 1 notes disclose about Panda?
 
 - Nothing, because Polar and Panda had no transactions during the year
   > Disclosure of a control relationship does not depend on transactions. Common control that could significantly affect Polar's results is disclosed even when the companies did no business together.
@@ -297,7 +297,7 @@ The auditor generally cannot confirm that a related party transaction was on the
 
 <MultipleChoice id="MCQ-AUD-00799">
 
-Bear Co., a nonissuer, buys most of its packaging from a supplier owned by Bear's CEO. Note 11 discloses the relationship and the purchases, and states that they were made on terms equivalent to those in arm's-length transactions. Management cannot provide evidence to support that statement and refuses to remove it. The auditor concludes that the effect is material but not pervasive. What type of opinion should the auditor express?
+Bear Co., a nonissuer, states in Note 11 that purchases from its CEO's company were on arm's-length terms. Management cannot support the statement and refuses to remove it. The effect is material but not pervasive. What type of opinion should the auditor express?
 
 - An unmodified opinion with an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph can point only to a matter that is appropriately disclosed. A note that makes an unsupported arm's-length claim is not, so a paragraph cannot cure it.
@@ -357,7 +357,7 @@ stairs
 
 <MultipleChoice id="MCQ-AUD-00801">
 
-Panda Industries, a nonissuer, bought \$900,000 of equipment during Year 1 from a company owned by Panda's chief executive officer. Management disclosed the relationship and the purchases but refuses to give the auditor the contracts and invoices for them or to let the auditor contact the seller, and the auditor cannot obtain evidence about the purchases another way. The auditor concludes that the possible effects are material but not pervasive. What type of opinion should the auditor express?
+Panda Industries, a nonissuer, disclosed equipment purchases from its CEO's company. Management refuses to provide the contracts and invoices, no other evidence is available, and the possible effects are material but not pervasive. What type of opinion should the auditor express?
 
 - [o] A qualified opinion because of a scope limitation
   > The auditor cannot obtain sufficient appropriate evidence about the purchases, and the possible effects are material but not pervasive, so the opinion is qualified.
@@ -422,7 +422,7 @@ ASC 850 treats principal owners, those owning more than 10% of the voting intere
 
 <MultipleChoice id="MCQ-AUD-00804">
 
-During Year 1, Bear Co., a nonissuer, sold \$500,000 of goods to Kodiak Partners, a company owned by Bear's chief financial officer. At December 31, Year 1, Kodiak owed Bear \$200,000. Management cannot substantiate that the terms of the sales were equivalent to arm's-length terms. Which disclosure should the auditor expect in Bear's Year 1 notes?
+During Year 1, Bear Co., a nonissuer, sold \$500,000 of goods to Kodiak Partners, a company owned by Bear's chief financial officer. At December 31, Year 1, Kodiak owed Bear \$200,000. Management cannot substantiate that the terms of the sales were equivalent to arm's-length terms. Which of the following disclosures should the auditor expect in Bear's Year 1 notes?
 
 - [o] The relationship, the sales and their amount, and the \$200,000 owed
   > The notes disclose the nature of the relationship, a description of the transactions, their dollar amounts for the year, and the amounts due at year-end.
@@ -439,7 +439,7 @@ Kodiak is owned by a member of Bear's management, so it is a related party, and 
 
 <MultipleChoice id="MCQ-AUD-00805">
 
-In the last week of Year 1, Grizzly Industries sold land with a carrying amount of \$2,000,000 to a newly formed company for \$5,000,000 and recorded a \$3,000,000 gain. Grizzly received a note with no payments due for five years. Management did not identify the buyer as a related party, and the auditor does not know who owns it. Grizzly's board approved the sale. What should the auditor do first?
+In the last week of Year 1, Grizzly Industries sold land to a newly formed company, whose owners are unknown, at a \$3,000,000 gain, taking a note with no payments due for five years. Grizzly's board approved the sale. What should the auditor do first?
 
 - Accept the gain, because Grizzly's board approved the sale
   > Approval shows that the sale was authorized, not that it was made at arm's length. It does not answer who owns the buyer or why the terms are so unusual.

@@ -50,7 +50,7 @@ Performance audits have no counterpart in the AICPA standards. Their reports des
 
 <MultipleChoice id="MCQ-AUD-01198">
 
-The legislature of Grizzly County, a county, asks the county's audit office to evaluate whether the road maintenance program uses its resources efficiently and economically and to recommend improvements. The audit office follows Government Auditing Standards, and an outside firm audits the county's financial statements each year. Which type of GAGAS engagement is this, and which standards govern it, respectively?
+The legislature of Grizzly County asks the county's audit office, which follows Government Auditing Standards, to evaluate whether the road maintenance program uses its resources efficiently and economically and to recommend improvements. Which type of GAGAS engagement is this, and which standards govern it, respectively?
 
 - Financial audit; GAAS plus GAGAS
   > A financial audit gives an opinion on financial statements. The legislature wants an evaluation of how well a program uses its resources, which is not a financial statement audit.
@@ -61,7 +61,7 @@ The legislature of Grizzly County, a county, asks the county's audit office to e
 - [o] Performance audit; GAGAS only
   > A performance audit assesses whether a government program is effective, efficient, and economical. Because the AICPA has no standards for it, GAGAS alone governs it.
 
-GAGAS covers three kinds of engagements. Financial audits follow GAAS plus GAGAS. Attestation engagements and reviews of financial statements follow the AICPA's attestation or SSARS standards plus GAGAS. Performance audits, which ask whether a program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works, follow GAGAS only. Their reports describe the objectives, scope, and methodology and present findings and recommendations. The separate financial statement audit does not change the nature of this engagement.
+GAGAS covers three kinds of engagements. Financial audits follow GAAS plus GAGAS. Attestation engagements and reviews of financial statements follow the AICPA's attestation or SSARS standards plus GAGAS. Performance audits, which ask whether a program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works, follow GAGAS only. Their reports describe the objectives, scope, and methodology and present findings and recommendations.
 
 </MultipleChoice>
 
@@ -159,7 +159,7 @@ eq 3/4 × 24 government-related hours | = 18 hours
 
 <MultipleChoice id="MCQ-AUD-01201">
 
-Honeycomb & Hollow LLP's two-year CPE period runs from January 1, Year 1, through December 31, Year 2. The firm hires an auditor on October 15, Year 1, and immediately assigns her to plan and perform GAGAS engagements, which take about 70% of her time. The firm prorates CPE by the number of full six-month intervals remaining in the period. How many CPE hours must she complete by December 31, Year 2?
+An auditor hired on October 15, Year 1, spends most of her time planning and performing GAGAS engagements. The firm's two-year CPE period ends on December 31, Year 2, and the firm prorates CPE by the full six-month intervals remaining. How many CPE hours must she complete in the period?
 
 - 12 hours
   > This is only the prorated government-related requirement, 2/4 × 24 = 12. She must also complete the prorated share of the other hours, for 40 in total.
@@ -188,7 +188,7 @@ GAGAS also cares about who sees the result. An **external** audit organization, 
 
 <MultipleChoice id="MCQ-AUD-01202">
 
-Honeycomb & Hollow LLP, a CPA firm that performs audits under Government Auditing Standards, has just received its peer review report, which gives a rating of pass with deficiencies. The review team also issued a separate letter detailing its findings and recommendations. Bear City, which is choosing an auditor, has not asked to see either document. Which of the following must the firm do?
+A CPA firm that performs audits under Government Auditing Standards has received a peer review report with a rating of pass with deficiencies and a separate letter detailing the findings and recommendations. Which of the following must the firm do?
 
 - [o] Make the peer review report publicly available
   > An external audit organization, such as a CPA firm, makes its most recent peer review report publicly available, usually by posting it on a website.
@@ -199,7 +199,7 @@ Honeycomb & Hollow LLP, a CPA firm that performs audits under Government Auditin
 - Send the report only to its own management committee
   > Giving the report to those charged with governance is the rule for an internal audit organization. A CPA firm is an external audit organization, so its report goes public.
 
-GAGAS requires an external audit organization, such as a CPA firm, to make its most recent peer review report publicly available, for example by posting it on a publicly available website. A separate communication detailing findings, conclusions, and recommendations need not be made public. An internal audit organization instead gives its report to those charged with governance. Separately, a firm seeking a GAGAS contract gives the contracting party its most recent peer review report, and any later ones received during the contract, when asked, so Bear City can have it whenever it asks. The pass with deficiencies rating does not change any of these requirements.
+GAGAS requires an external audit organization, such as a CPA firm, to make its most recent peer review report publicly available, for example by posting it on a publicly available website. A separate communication detailing findings, conclusions, and recommendations need not be made public. An internal audit organization instead gives its report to those charged with governance. Separately, a firm seeking a GAGAS contract gives the contracting party its most recent peer review report, and any later ones received during the contract, when asked. The pass with deficiencies rating does not change any of these requirements.
 
 </MultipleChoice>
 
@@ -253,7 +253,7 @@ doc The GAGAS report ;; Polar Foundation
 
 <MultipleChoice id="MCQ-AUD-01203">
 
-Honeycomb & Hollow LLP audits the financial statements of Bear City, a city, in accordance with GAAS and Government Auditing Standards. Bear City expended \$600,000 of federal awards during the year, so no single audit is required. The auditor's tests of internal control and compliance identified no significant deficiencies, no material weaknesses, and no noncompliance that must be reported. What should the auditor do about the report on internal control over financial reporting and on compliance?
+In a GAGAS audit of Bear City, the auditor's tests identified no significant deficiencies, material weaknesses, or reportable noncompliance. The city expended \$600,000 of federal awards during the year. What should the auditor do about the report on internal control over financial reporting and on compliance?
 
 - Omit the report, because it is required only when there are findings
   > The report is part of every GAGAS financial audit. When the testing finds nothing to report, the report says so.
@@ -270,7 +270,7 @@ A GAGAS financial audit adds a report on internal control over financial reporti
 
 <MultipleChoice id="MCQ-AUD-01204">
 
-Honeycomb & Hollow LLP audits Bear City, a city, under Government Auditing Standards. A state grant agreement requires a department head to approve every disbursement charged to the grant. The auditor finds that 6 of the 40 disbursements tested were paid without that approval, because the department head was on leave for two months and no backup approver was named. As a result, up to \$45,000 of costs that do not meet the grant's terms could be charged to the grant. In developing this finding, which of the following is the condition?
+In a GAGAS audit of Bear City, the auditor finds that 6 of 40 disbursements charged to a state grant lacked the approval the grant agreement requires, because the department head was on leave. In developing this finding, which of the following is the condition?
 
 - The grant's requirement that a department head approve each disbursement
   > This is the criteria element: what should be. The condition is what the auditor actually found.
@@ -308,7 +308,7 @@ flow
 
 <MultipleChoice id="MCQ-AUD-01205">
 
-Honeycomb & Hollow LLP is auditing Polar Foundation, a nongovernmental, not-for-profit entity, under Government Auditing Standards. It finds that the foundation's program director charged \$250,000 of personal expenses to a state grant, a fraud likely to have a material effect on the financial statements, and that management has taken no action. The firm reports management's inaction to the foundation's board, but months pass with no response, and the board then dismisses the firm before the audit is complete. What must Honeycomb & Hollow do?
+An auditor following Government Auditing Standards tells the board of Polar Foundation that management has taken no action on a material fraud involving a state grant. The board does not respond for months, then dismisses the auditor before the audit is complete. What must the auditor do?
 
 - Nothing more, since it no longer audits the foundation
   > GAGAS applies the duty to report directly to outside parties even when the auditor resigns or is dismissed before the audit is complete.
@@ -319,7 +319,7 @@ Honeycomb & Hollow LLP is auditing Polar Foundation, a nongovernmental, not-for-
 - [o] Report the failure directly to the state funding agency
   > When management fails to take timely and appropriate steps on material fraud involving government funding, and the entity still does not act after the auditor tells those charged with governance, the auditor reports that failure directly to the funding agency.
 
-GAGAS requires auditors to report fraud or noncompliance directly to parties outside the audited entity in two situations. One is when management fails to take timely and appropriate steps to respond to fraud or noncompliance that is likely to have a material effect and involves funding received directly or indirectly from a government agency. The auditor first reports management's failure to those charged with governance and, if the entity still does not act as soon as practicable, reports the failure directly to the funding agency. Honeycomb & Hollow has told the board, and months have passed with no action, so it reports to the state agency that made the grant. Its dismissal does not end the duty.
+GAGAS requires auditors to report fraud or noncompliance directly to parties outside the audited entity in two situations. One is when management fails to take timely and appropriate steps to respond to fraud or noncompliance that is likely to have a material effect and involves funding received directly or indirectly from a government agency. The auditor first reports management's failure to those charged with governance and, if the entity still does not act as soon as practicable, reports the failure directly to the funding agency. The auditor has told the board, and months have passed with no action, so it reports to the state agency that made the grant. Its dismissal does not end the duty.
 
 </MultipleChoice>
 
@@ -333,7 +333,7 @@ When the comments conflict with the findings, the auditor evaluates them. If the
 
 <MultipleChoice id="MCQ-AUD-01206">
 
-Honeycomb & Hollow LLP sends Bear City, a city, a draft of its GAGAS report on internal control and compliance, which includes a finding that the city paid several vendors without the required competitive bids. Bear City's finance director meets with the auditors and comments on the finding orally, describing the corrective steps the city plans, but will not put the comments in writing before the report is due. What should the auditors do?
+Bear City's finance director comments orally on a finding in the draft GAGAS report, describing the city's planned corrective steps, but will not put the comments in writing before the report is due. What should the auditors do?
 
 - Issue the report stating that no comments were received
   > Oral comments are comments. Stating that none were provided is for an entity that refuses to comment or cannot comment within a reasonable time.
@@ -408,7 +408,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01207">
 
-Bear City, a city, asks Honeycomb & Hollow LLP, which audits its financial statements under Government Auditing Standards, to hold the city's \$2,000,000 of investment certificates in the firm's vault while the city treasurer is on leave. The deputy treasurer, who has suitable skill and experience, would oversee the arrangement, and the firm would assign staff who are not on the audit team. May the firm provide this service?
+Bear City asks the firm that audits it under Government Auditing Standards to hold its investment certificates in the firm's vault. A qualified deputy treasurer would oversee the service, and staff outside the audit team would perform it. May the firm provide it?
 
 - Yes, because a qualified city official would oversee it
   > Designating a qualified official to oversee a nonaudit service is required, but it cannot make a management responsibility acceptable.
@@ -425,7 +425,7 @@ Under GAGAS, auditors who perform management responsibilities for an audited ent
 
 <MultipleChoice id="MCQ-AUD-01208">
 
-Honeycomb & Hollow LLP's IT audit specialist tests information system controls on several of the firm's GAGAS engagements. She charges about 15% of her time, roughly 300 hours a year, to GAGAS engagements, and she only performs engagement procedures; she does not plan, direct, or report on any engagement. If the firm grants every exemption GAGAS allows, what is the minimum number of CPE hours she must complete in the firm's two-year CPE period?
+An IT audit specialist charges 15% of her time, about 300 hours a year, to GAGAS engagements and only performs engagement procedures. With every exemption GAGAS allows, what is the minimum number of CPE hours she must complete in the firm's two-year CPE period?
 
 - 0 hours
   > A full exemption is available only to nonsupervisory auditors who charge less than 40 hours a year to GAGAS engagements. She charges about 300.
@@ -442,7 +442,7 @@ GAGAS requires 80 hours of CPE every two years: 24 hours directly related to gov
 
 <MultipleChoice id="MCQ-AUD-01209">
 
-Honeycomb & Hollow LLP, a CPA firm, follows the AICPA's quality management standards and performs audits under Government Auditing Standards. Its peer review team finds that the firm did not document its independence evaluations on 2 of the 12 GAGAS engagements reviewed. The team concludes that this is a deficiency but not a significant deficiency, because the firm's system taken as a whole still provides reasonable assurance of performing and reporting in conformity with professional standards. Which rating should the peer review report give?
+A GAGAS peer review finds that a CPA firm did not document its independence evaluations on 2 of the 12 engagements reviewed. The team concludes that this is a deficiency but not a significant deficiency. Which rating should the peer review report give?
 
 - Pass
   > A pass rating is for a review that identifies no deficiencies. The team found one, so the rating must reflect it.
@@ -453,13 +453,13 @@ Honeycomb & Hollow LLP, a CPA firm, follows the AICPA's quality management stand
 - Pass, with the deficiencies in a separate letter
   > Under a pass with deficiencies rating, the deficiencies are described in the report itself. A pass rating is only for reviews that identify no deficiencies.
 
-A GAGAS peer review ends with one of three ratings. Pass means no deficiencies were identified. Pass with deficiencies means the system is suitably designed and complied with except for the deficiencies described in the report. Fail means significant deficiencies were found, so the system as a whole does not provide reasonable assurance. The team found a deficiency that is not significant, so the rating is pass with deficiencies. Following the AICPA's quality management standards spares the firm a second, GAGAS-only system of quality management, but not the peer review.
+A GAGAS peer review ends with one of three ratings. Pass means no deficiencies were identified. Pass with deficiencies means the system is suitably designed and complied with except for the deficiencies described in the report. Fail means significant deficiencies were found, so the system as a whole does not provide reasonable assurance. The team found a deficiency that is not significant, so the rating is pass with deficiencies.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01210">
 
-Honeycomb & Hollow LLP audits Grizzly County, a county, under GAAS and Government Auditing Standards. During the fiscal year, Grizzly County expended \$3,000,000 of federal awards, and two of its federal programs are major programs. The auditor's testing found one significant deficiency in internal control over financial reporting. Besides the opinion on the financial statements, which of the following does the auditor issue?
+In an audit of Grizzly County under GAAS and Government Auditing Standards, the auditor found one significant deficiency in internal control over financial reporting. The county expended \$3,000,000 of federal awards. Besides the opinion on the financial statements, which of the following does the auditor issue?
 
 - [o] The GAGAS report plus an opinion on compliance for each major program
   > Grizzly County expended more than \$1,000,000 of federal awards, so it needs a single audit, which adds an opinion on compliance for each major program to the reports every GAGAS financial audit produces.

@@ -119,7 +119,7 @@ Neither set of standards insists on these labels. An auditor may group or word t
 
 <MultipleChoice id="MCQ-AUD-01898">
 
-The auditor of Grizzly Industries, an issuer, finds that goods Grizzly shipped on January 4, Year 3, were recorded as Year 2 sales. The audit team works with the five assertions in PCAOB standards. Which assertion about Year 2 revenue does this misstatement most directly affect?
+The auditor of Grizzly Industries, an issuer, finds that goods Grizzly shipped on January 4, Year 3, were recorded as Year 2 sales. The audit team works with the five assertions in PCAOB standards. Which of the following assertions about Year 2 revenue does this misstatement most directly affect?
 
 - [o] Existence or occurrence
   > The sale did not occur in Year 2, so Year 2 revenue includes a transaction that had not happened yet.
@@ -151,7 +151,7 @@ Each assertion answers a plain question. Learn the question first, and the name 
 
 <MultipleChoice id="MCQ-AUD-00189">
 
-The auditor of Grizzly Inc. selects a sample of entries recorded in the sales journal during the year and examines the customer order, shipping document, and sales invoice for each. Which assertion does this procedure primarily address?
+The auditor of Grizzly Inc. selects a sample of entries recorded in the sales journal during the year and examines the customer order, shipping document, and sales invoice for each. Which of the following assertions does this procedure primarily address?
 
 - Completeness
   > Completeness is tested in the opposite direction: starting from shipping documents and tracing them into the sales journal to see whether every shipment was recorded.
@@ -184,7 +184,7 @@ The month that isn't there is December, which was neither paid nor accrued. Only
 
 <MultipleChoice id="MCQ-AUD-01899">
 
-Cub Entertainment runs 14 theaters. Each has its own electric meter and gets one bill a month. The auditor counts the electric bills that Cub recorded in Year 2 and compares the number with 168, which is 14 theaters times 12 months. Which assertion about utilities expense does this procedure primarily address?
+Cub Entertainment runs 14 theaters. Each has its own electric meter and gets one bill a month. The auditor counts the electric bills that Cub recorded in Year 2 and compares the number with 168, which is 14 theaters times 12 months. Which of the following assertions about utilities expense does this procedure primarily address?
 
 - Accuracy
   > Accuracy would be tested by comparing the recorded amounts with the bills. This procedure counts bills and does not look at amounts.
@@ -212,7 +212,7 @@ Learning that an asset is **pledged** is part of this work, but a pledge is not 
 
 <MultipleChoice id="MCQ-AUD-00190">
 
-During Year 2, Polar Inc. sold a group of its customer accounts to a finance company without recourse. At December 31, Year 2, the auditor reads the sale agreements and compares the accounts sold with Polar's year-end receivables listing to see whether any of them are still included. Which assertion does this procedure primarily address?
+During Year 2, Polar Inc. sold a group of its customer accounts to a finance company without recourse. At December 31, Year 2, the auditor reads the sale agreements and compares the accounts sold with Polar's year-end receivables listing to see whether any of them are still included. Which of the following assertions does this procedure primarily address?
 
 - Completeness
   > Completeness asks whether every receivable Polar is owed has been recorded. This procedure looks for items that should not be on the listing, the opposite concern.
@@ -250,7 +250,7 @@ Three assertions hold, and the allocation is wrong.
 
 <MultipleChoice id="MCQ-AUD-01900">
 
-Grizzly Industries, an issuer, assigns part of its factory overhead to the goods in ending inventory. The auditor recomputes the overhead rate from Grizzly's cost and production records and applies it to the units on hand at December 31, Year 2. Using the assertions in PCAOB standards, which assertion about inventory does this procedure primarily address?
+Grizzly Industries, an issuer, assigns part of its factory overhead to the goods in ending inventory. The auditor recomputes the overhead rate from Grizzly's cost and production records and applies it to the units on hand at December 31, Year 2. Using the assertions in PCAOB standards, which of the following assertions about inventory does this procedure primarily address?
 
 - Existence or occurrence
   > Existence concerns whether the units are there, which the auditor tests by observing the count. This procedure takes the units as given and tests their cost.
@@ -276,7 +276,7 @@ A cutoff error touches two years. A January sale recorded in December makes this
 
 <MultipleChoice id="MCQ-AUD-00196">
 
-The auditor of Cub Entertainment, a nonissuer, selects the sales recorded in the last five days of Year 2 and the first five days of Year 3 and compares the date each was recorded with the date on its shipping document. Which assertion does this procedure primarily address?
+The auditor of Cub Entertainment, a nonissuer, selects the sales recorded in the last five days of Year 2 and the first five days of Year 3 and compares the date each was recorded with the date on its shipping document. Which of the following assertions does this procedure primarily address?
 
 - Occurrence
   > Vouching recorded sales from across the year to shipping documents tests whether the sales happened. This test is aimed at the days around year-end and asks when the sales happened.
@@ -304,7 +304,7 @@ Other classification errors do change net income. A \$30,000 repair recorded as 
 
 <MultipleChoice id="MCQ-AUD-01901">
 
-In December, Bear Co. made a \$40,000 payment on its bank loan, which was \$34,000 of principal and \$6,000 of interest. Bear's bookkeeper recorded the payment on the day it was made and charged all \$40,000 to interest expense. The amount agrees with the bank's statement. Which assertion does this error most directly relate to?
+In December, Bear Co. made a \$40,000 payment on its bank loan, which was \$34,000 of principal and \$6,000 of interest. Bear's bookkeeper recorded the payment on the day it was made and charged all \$40,000 to interest expense. The amount agrees with the bank's statement. Which of the following assertions does this error most directly relate to?
 
 - [o] Classification
   > The payment was real, for the right total, and in the right period, but \$34,000 of it was recorded in interest expense when it belonged in the loan payable account.
@@ -343,7 +343,7 @@ The completeness assertion deserves particular care, because an omitted disclosu
 
 <MultipleChoice id="MCQ-AUD-00191">
 
-Near the end of the audit of Sloth Security, a nonissuer, the auditor reads the minutes of board meetings, the responses to its inquiries of Sloth's lawyers, and Sloth's significant contracts, looking for guarantees and commitments that the notes to the financial statements do not mention. Which assertion about disclosures does this procedure primarily address?
+Near the end of the audit of Sloth Security, a nonissuer, the auditor reads the minutes of board meetings, the responses to its inquiries of Sloth's lawyers, and Sloth's significant contracts, looking for guarantees and commitments that the notes to the financial statements do not mention. Which of the following assertions about disclosures does this procedure primarily address?
 
 - Occurrence
   > Occurrence asks whether the events and transactions that are disclosed actually happened and pertain to Sloth. This procedure looks for items left out of the notes.
@@ -402,7 +402,7 @@ Two SEC cases show the two problems. In December 2020, the SEC said that Luckin 
 
 <MultipleChoice id="MCQ-AUD-01902">
 
-Kodiak Corp.'s loan agreement does not allow its total liabilities to be more than twice its equity. At December 31, Year 2, by Kodiak's own figures, liabilities are 1.95 times equity. For which assertion about accounts payable does this most increase the auditor's concern?
+Kodiak Corp.'s loan agreement does not allow its total liabilities to be more than twice its equity. At December 31, Year 2, by Kodiak's own figures, liabilities are 1.95 times equity. For which of the following assertions about accounts payable does this most increase the auditor's concern?
 
 - [o] Completeness
   > Kodiak stays inside the limit only if its liabilities are low, so it has a reason to leave some payables out.
@@ -453,7 +453,7 @@ These are the pairs that are easiest to confuse:
 
 <MultipleChoice id="MCQ-AUD-01903">
 
-Sloth Security lists six vans among its fixed assets. The auditor sees all six in Sloth's parking lot. The registration papers show that a rental company owns two of the vans and rents them to Sloth by the week. Which assertion about the two vans is false?
+Sloth Security lists six vans among its fixed assets. The auditor sees all six in Sloth's parking lot. The registration papers show that a rental company owns two of the vans and rents them to Sloth by the week. Which of the following assertions about the two vans is false?
 
 - Existence
   > The auditor saw both vans in the parking lot, so they exist. The problem is who owns them.
@@ -470,7 +470,7 @@ Existence and rights and obligations are easy to confuse, because both fail when
 
 <MultipleChoice id="MCQ-AUD-01904">
 
-On December 30, Year 1, Polar Inc., a nonissuer, shipped goods to a customer FOB shipping point for \$48,000. The auditor finds that Polar recorded the sale on January 5, Year 2. How does this affect Polar's Year 1 financial statements, and which assertion does it most directly relate to?
+On December 30, Year 1, Polar Inc., a nonissuer, shipped goods to a customer FOB shipping point for \$48,000. The auditor finds that Polar recorded the sale on January 5, Year 2. How does this affect Polar's Year 1 financial statements, and which of the following assertions does it most directly relate to?
 
 - Revenue is overstated; occurrence
   > The sale took place in Year 1 but is not in Year 1's revenue, so that revenue is too low. Occurrence fails when a recorded sale did not happen.
@@ -532,7 +532,7 @@ Interest expense gives the auditor a view of debt that does not depend on the li
 
 <MultipleChoice id="MCQ-AUD-01906">
 
-The auditor of Panda Industries has observed the year-end inventory count and is satisfied that the goods are there and belong to Panda. The remaining concern is that some toys are out of fashion. Which procedure best addresses the assertion at risk?
+The auditor of Panda Industries has observed the year-end inventory count and is satisfied that the goods are there and belong to Panda. The remaining concern is that some toys are out of fashion. Which of the following procedures best addresses the assertion at risk?
 
 - Tracing more test counts from the warehouse floor to the count sheets
   > This tests whether goods on the floor were left off the list, which is completeness. It says nothing about what the goods are worth.
@@ -671,7 +671,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01908">
 
-In auditing the receivables of Polar Inc., an issuer, at December 31, Year 2, the auditor makes two findings. A customer that owes \$75,000 filed for bankruptcy in December. And \$60,000 of receivables that Polar sold without recourse in November is still on its list. Under the assertions in PCAOB standards, which assertions about receivables do the two findings affect, respectively?
+At year-end, a customer that owes Polar Inc., an issuer, \$75,000 is bankrupt, and receivables that Polar sold without recourse in November are still on its list. Under the assertions in PCAOB standards, which assertions about receivables do the two findings affect, respectively?
 
 - [o] Valuation or allocation; rights and obligations
   > The bankruptcy lowers the amount Polar can expect to collect, and the receivables that were sold no longer belong to Polar.
@@ -722,7 +722,7 @@ The PCAOB's five assertions are existence or occurrence, completeness, valuation
 
 <MultipleChoice id="MCQ-AUD-01911">
 
-Grizzly Industries, an issuer, holds 10,000 shares of another listed company and reports them at fair value. The auditor has confirmed the number of shares with Grizzly's broker. The auditor then compares the price per share that Grizzly used with the exchange's closing price on December 31, Year 2. Using the assertions in PCAOB standards, which assertion does the comparison of prices primarily address?
+Grizzly Industries, an issuer, reports 10,000 shares of a listed company at fair value. The auditor confirms the shares with the broker and compares the price Grizzly used with the exchange's closing price on December 31, Year 2. Under PCAOB standards, which of the following assertions does the price comparison primarily address?
 
 - [o] Valuation or allocation
   > The investment is reported at fair value, so its price on December 31 decides the amount. Checking that price tests whether the balance is stated at the right amount.
@@ -756,7 +756,7 @@ Rights and obligations has two halves. The entity holds the rights to its assets
 
 <MultipleChoice id="MCQ-AUD-01913">
 
-Grizzly Inc.'s long-term debt is stated correctly in its balance sheet at \$6,000,000. The note on debt includes every item that the framework requires and is clearly written. But its table of maturities shows \$400,000 due in Year 4, while the loan agreements show \$4,000,000. Which assertion about disclosures does this error relate to?
+Grizzly Inc.'s long-term debt is stated correctly in its balance sheet at \$6,000,000. The note on debt includes every item that the framework requires and is clearly written. But its table of maturities shows \$400,000 due in Year 4, while the loan agreements show \$4,000,000. Which of the following assertions about disclosures does this error relate to?
 
 - Occurrence
   > Occurrence asks whether the events and transactions that are disclosed happened and pertain to Grizzly. The loans are real, and they are Grizzly's.

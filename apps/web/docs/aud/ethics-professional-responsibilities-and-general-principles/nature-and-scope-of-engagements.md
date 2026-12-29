@@ -39,7 +39,7 @@ One review of a nonissuer does not follow the SSARSs. When the firm that audits 
 
 <MultipleChoice id="MCQ-AUD-00079">
 
-Honeycomb & Hollow LLP audited the Year 1 financial statements of Panda Industries, a nonissuer, and has been engaged to audit its Year 2 statements. Panda's bank also asks the firm to review Panda's financial information for the quarter ended March 31, Year 2, which Panda prepares under the same framework as its annual statements. Which standards govern the review?
+Honeycomb & Hollow LLP audits the annual financial statements of Panda Industries, a nonissuer, and is asked to review Panda's first-quarter financial information, prepared under the same framework. Which of the following standards govern the review?
 
 - SSARSs, issued by the ARSC
   > The SSARSs' review standard, AR-C 90, governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
@@ -83,7 +83,7 @@ The SASs are not the only auditing guidance an auditor of a nonissuer reads. AU-
 
 <MultipleChoice id="MCQ-AUD-00081">
 
-Panda Industries, a nonissuer, operates in an industry covered by an AICPA Audit and Accounting Guide. Panda's engagement partner at Honeycomb & Hollow LLP concludes that one procedure described in the guide's auditing guidance does not suit Panda's circumstances, and the firm does not apply it. Panda's revenue grew 8% during the year. What should the firm do about the guidance it did not apply?
+The auditor of Panda Industries, a nonissuer, concludes that a procedure in the auditing guidance of an applicable AICPA Audit and Accounting Guide does not suit Panda's circumstances, and does not apply it. What should the auditor do about that guidance?
 
 - Apply the guidance anyway, since a guide is an auditing standard that must be followed
   > The auditing guidance in an Audit and Accounting Guide is an interpretive publication. Interpretive publications are not auditing standards, so the auditor may decide not to apply their guidance.
@@ -94,7 +94,7 @@ Panda Industries, a nonissuer, operates in an industry covered by an AICPA Audit
 - Disclose in the auditor's report that the guide's guidance was not applied
   > The auditor's report does not list publications the auditor did not follow. The decision is supported in the audit documentation.
 
-Interpretive publications, which include the auditing guidance in AICPA Audit and Accounting Guides, are recommendations on how to apply GAAS in specific circumstances. They are not auditing standards, but the auditor should consider the applicable ones. When the auditor does not apply the auditing guidance in one, it documents how it complied with GAAS in the circumstances that guidance addresses. Panda's revenue growth does not affect the answer.
+Interpretive publications, which include the auditing guidance in AICPA Audit and Accounting Guides, are recommendations on how to apply GAAS in specific circumstances. They are not auditing standards, but the auditor should consider the applicable ones. When the auditor does not apply the auditing guidance in one, it documents how it complied with GAAS in the circumstances that guidance addresses.
 
 </MultipleChoice>
 
@@ -182,7 +182,7 @@ The practical consequence of these limits is that an auditor is not a guarantor.
 
 <MultipleChoice id="MCQ-AUD-00084">
 
-Honeycomb & Hollow LLP issued an unmodified opinion on the Year 1 financial statements of Kodiak Corp., a nonissuer. In Year 2, Kodiak discovers that its CFO and two vendors had colluded to record fictitious purchases supported by forged invoices and forged confirmation replies, materially overstating Year 1 inventory. Which of the following statements about the firm's audit is accurate?
+After a CPA firm's unmodified opinion on Kodiak Corp., a nonissuer, Kodiak discovers that its CFO and two vendors had colluded to record fictitious Year 1 purchases, backed by forged invoices and confirmation replies, that materially overstated inventory. Which of the following statements about the firm's audit is accurate?
 
 - The firm failed to meet GAAS, because its opinion turned out to be wrong
   > An auditor is not a guarantor. A properly planned and performed audit can miss a material misstatement, especially one concealed by collusion and forgery, so a misstatement found later does not by itself show a failure.
@@ -293,7 +293,7 @@ AU-C 200 tells the auditor to use the objectives in the AU-C sections to judge w
 
 <MultipleChoice id="MCQ-AUD-00088">
 
-Most of the Year 2 accounting records of Honey Entertainment, a nonissuer, cannot be located, and the auditor cannot obtain sufficient appropriate evidence about most of the accounts in the financial statements. The auditor concludes that it cannot obtain reasonable assurance and that a qualified opinion would not be enough to inform the users of the statements. Withdrawal is possible under applicable law. Which response do GAAS require?
+Because most accounting records of Honey Entertainment, a nonissuer, are missing, the auditor cannot obtain reasonable assurance and concludes that a qualified opinion would not be enough to inform users of the statements. Withdrawal is possible under applicable law. Which of the following responses do GAAS require?
 
 - [o] Disclaim an opinion or withdraw from the engagement
   > When reasonable assurance cannot be obtained and a qualified opinion would not be enough to inform the users of the statements, GAAS require the auditor to disclaim an opinion or withdraw, where withdrawal is possible.
@@ -322,7 +322,7 @@ The blueprint asks you to distinguish the kinds of audits performed for issuers 
 
 <MultipleChoice id="MCQ-AUD-00089">
 
-Four entities each engage Honeycomb & Hollow LLP to audit their financial statements for the current year. Which entity is required by law to obtain an integrated audit that includes an opinion on internal control over financial reporting?
+Four entities each engage Honeycomb & Hollow LLP to audit their financial statements for the current year. Which of the following entities is required by law to obtain an integrated audit that includes an opinion on internal control over financial reporting?
 
 - A nonissuer whose bank loan agreement requires audited financial statements
   > A lender's requirement for audited statements calls for a financial statement audit. A nonissuer has an audit of internal control under AU-C 940 only when it engages its auditor to perform one.
@@ -339,7 +339,7 @@ An integrated audit combines the financial statement audit with an opinion on th
 
 <MultipleChoice id="MCQ-AUD-00090">
 
-The administrator of the Polar Inc. 401(k) plan, which is subject to ERISA, engages Honeycomb & Hollow LLP to audit the plan's financial statements. The plan's investments, about 90% of its net assets, are held by a qualified bank that certifies the investment information, and plan management elects an ERISA section 103(a)(3)(C) audit. How does the election affect the auditor's work on the certified investment information?
+A qualified bank holds the investments of the Polar Inc. 401(k) plan, which is subject to ERISA, and certifies the investment information. Plan management elects an ERISA section 103(a)(3)(C) audit. How does the election affect the auditor's work on the certified information?
 
 - The auditor audits it like the plan's other balances
   > Without the election, the auditor would audit the investments like other balances. The election lets the auditor exclude the certified investment information from audit procedures.
@@ -350,7 +350,7 @@ The administrator of the Polar Inc. 401(k) plan, which is subject to ERISA, enga
 - The auditor reports on it in a separate compliance audit report
   > A compliance audit (AU-C 935) is a different engagement, performed when a law, regulation, or the terms of an award require an opinion on compliance. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
 
-Audits of employee benefit plans subject to ERISA follow AU-C 703. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information. The size of the investments does not change the rule.
+Audits of employee benefit plans subject to ERISA follow AU-C 703. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information.
 
 </MultipleChoice>
 
@@ -467,7 +467,7 @@ Match the engagement to the assurance and the wording. Audits and examinations g
 
 <MultipleChoice id="MCQ-AUD-00091">
 
-Bear Co., a nonissuer, needs its Year 2 financial statements for a bank loan, and the bank requires them to be accompanied by an accountant's report. Bear asks Honeycomb & Hollow LLP to perform the engagement. The firm has concluded that it is not independent of Bear. Which engagement may the firm perform?
+Bear Co., a nonissuer, needs its Year 2 financial statements for a bank loan, and the bank requires them to be accompanied by an accountant's report. Bear asks Honeycomb & Hollow LLP to perform the engagement. The firm has concluded that it is not independent of Bear. Which of the following engagements may the firm perform?
 
 - [o] A compilation, with the lack of independence disclosed in the report
   > A compilation provides no assurance, so independence is not required. The accountant may issue a compilation report if the report discloses that the accountant is not independent.
@@ -522,7 +522,7 @@ An audit is conducted on the premise that management, not the auditor, is respon
 
 <MultipleChoice id="MCQ-AUD-00094">
 
-In the audit of Polar Inc., a nonissuer, the auditor has assessed a significant risk of misstatement in revenue cutoff. The procedure that would address the risk would cost more than the remaining fee budget allows, and the engagement partner suggests omitting it because an audit must be completed in a reasonable time and at a reasonable cost. Which response is appropriate?
+The auditor of Polar Inc., a nonissuer, assesses a significant risk in revenue cutoff. The procedure needed to address it would exceed the fee budget, and the engagement partner suggests omitting it because an audit must be completed at a reasonable cost. Which response is appropriate?
 
 - Omit it, since cost is one of the inherent limitations of an audit
   > The need to finish at a reasonable cost explains why the auditor focuses on the areas where misstatement is most likely. It is not an excuse to skip a procedure the audit needs.
@@ -556,7 +556,7 @@ When an objective in a relevant AU-C section cannot be achieved, the auditor eva
 
 <MultipleChoice id="MCQ-AUD-00096">
 
-Bear County engages Honeycomb & Hollow LLP to evaluate how well the county's job-training program achieves its goals and to recommend improvements. A state law requires the engagement to follow Government Auditing Standards. The county's financial statements are audited each year by another firm. Which kind of GAGAS engagement is this?
+Bear County engages Honeycomb & Hollow LLP to evaluate how well the county's job-training program achieves its goals and to recommend improvements. A state law requires the engagement to follow Government Auditing Standards. The county's financial statements are audited each year by another firm. Which of the following kinds of GAGAS engagement is this?
 
 - [o] A performance audit
   > A performance audit examines how well a government program works, such as whether it achieves its goals, and often includes recommendations.
@@ -590,7 +590,7 @@ A compilation goes one step below a review. The accountant helps management pres
 
 <MultipleChoice id="MCQ-AUD-00098">
 
-Polar Inc., a nonissuer, pays royalties to Grizzly Industries under a license agreement. Grizzly asks Polar to engage a CPA to perform specified procedures on Polar's royalty calculation and report the results, and Polar and Grizzly agree that the procedures are appropriate for their purpose. Polar's financial statements are audited by another firm. Which standards govern the engagement, and what does the CPA's report provide, respectively?
+Grizzly Industries asks its licensee, Polar Inc., to engage a CPA to perform specified procedures, which both agree are appropriate, on Polar's royalty calculation and to report the results. Which standards govern the engagement, and what does the CPA's report provide, respectively?
 
 - SSARSs; a conclusion that no material modifications are needed
   > The SSARSs cover preparation, compilation, and review of financial statements, and the conclusion described is a review's. A royalty calculation is subject matter other than historical financial statements.
@@ -601,6 +601,6 @@ Polar Inc., a nonissuer, pays royalties to Grizzly Industries under a license ag
 - [o] SSAEs; the procedures performed and their findings
   > Agreed-upon procedures engagements follow the SSAEs (AT-C 215). The report lists the procedures and the findings, and the users draw their own conclusions.
 
-Engagements on subject matter other than historical financial statements, such as a royalty calculation, follow the SSAEs, issued by the Auditing Standards Board. In an agreed-upon procedures engagement, the practitioner performs the procedures that the engaging party agreed are appropriate and reports the procedures and findings without an opinion or conclusion. Grizzly, as a user, draws its own conclusion about whether Polar calculated the royalties correctly. Who audits Polar's financial statements does not matter.
+Engagements on subject matter other than historical financial statements, such as a royalty calculation, follow the SSAEs, issued by the Auditing Standards Board. In an agreed-upon procedures engagement, the practitioner performs the procedures that the engaging party agreed are appropriate and reports the procedures and findings without an opinion or conclusion. Grizzly, as a user, draws its own conclusion about whether Polar calculated the royalties correctly.
 
 </MultipleChoice>

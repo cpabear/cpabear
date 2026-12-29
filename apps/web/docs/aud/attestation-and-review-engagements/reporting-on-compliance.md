@@ -50,7 +50,7 @@ flow
 
 <MultipleChoice id="MCQ-AUD-01238">
 
-Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Which engagement should the CPA perform?
+Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Which of the following engagements should the CPA perform?
 
 - [o] An attestation examination of Kodiak's compliance
   > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under the attestation standards (AT-C 315).
@@ -120,7 +120,7 @@ stack max=3000000 With a 15-month waiver, to March 31, Year 4
 
 <MultipleChoice id="MCQ-AUD-01240">
 
-Honeycomb & Hollow LLP is completing its audit of the Year 2 financial statements of Polar Inc., a nonissuer, and Polar's bank has asked for a report, in connection with the audit, on Polar's compliance with the accounting covenants in its \$2,000,000 term loan agreement. At December 31, Year 2, Polar's current ratio was 1.3, below the 1.5 the agreement requires, and the violation makes the entire loan callable at the bank's option. The bank has not waived its right to call the loan, although its loan officer says the bank has no plans to do so. Polar met every other covenant and will reflect whatever GAAP requires in its statements. How should Polar classify the loan in its December 31, Year 2, balance sheet, and what should the compliance report do about the current ratio covenant, respectively?
+A current ratio covenant violation makes Polar Inc.'s \$2,000,000 term loan callable at December 31, Year 2. A loan officer says the bank has no plans to call it, but the bank has not waived its right. How should Polar, a nonissuer, classify the loan under GAAP, and what should its auditor's report on covenant compliance, issued in connection with the audit, do about the covenant, respectively?
 
 - Noncurrent; describe the violation
   > The report treatment is right, but the classification is not. A loan officer's statement that the bank has no plans to call the loan is not a waiver of the right to call it.
@@ -131,7 +131,7 @@ Honeycomb & Hollow LLP is completing its audit of the Year 2 financial statement
 - Current; express a qualified opinion on it
   > An AU-C 806 report gives no opinion on compliance. An opinion on compliance would come from an examination under AT-C 315.
 
-A covenant violation affects both the financial statements and the compliance report. Under GAAP, long-term debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. The loan officer's comment is not a waiver, so the full \$2,000,000 is current, and the auditor evaluates that classification and the related disclosure before issuing its opinion. In the AU-C 806 report, the auditor describes the noncompliance with the current ratio covenant rather than giving negative assurance on it. Because Polar will classify the loan correctly, the opinion can be unmodified, and the AU-C 806 report remains available.
+A covenant violation affects both the financial statements and the compliance report. Under GAAP, long-term debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. The loan officer's comment is not a waiver, so the full \$2,000,000 is current, and the auditor evaluates that classification and the related disclosure before issuing its opinion. In the AU-C 806 report, the auditor describes the noncompliance with the current ratio covenant rather than giving negative assurance on it. As long as Polar classifies the loan correctly, the opinion can be unmodified, and the AU-C 806 report remains available.
 
 </MultipleChoice>
 
@@ -178,7 +178,7 @@ In an examination, the practitioner obtains **reasonable assurance** about wheth
 
 <MultipleChoice id="MCQ-AUD-01242">
 
-Kodiak Corp. engages a CPA to examine its compliance with the data security requirements of a government contract for Year 2, as the contracting agency requires. Kodiak's management accepted responsibility for compliance at the start of the engagement, but near the end it refuses to provide a written assertion about whether Kodiak complied. The CPA's tests found no exceptions. What should the CPA ordinarily do?
+In an examination of Kodiak Corp.'s compliance with a government contract, a CPA's tests find no exceptions, but management refuses to provide a written assertion about whether Kodiak complied. What should the CPA ordinarily do?
 
 - Issue an unmodified opinion, since testing found no exceptions
   > Clean test results do not replace the written assertion. The practitioner requests it in every examination of compliance.
@@ -218,7 +218,7 @@ One mistake was enough for a qualified opinion on compliance at Ford's finance c
 
 <MultipleChoice id="MCQ-AUD-01243">
 
-Polar Inc. engages a CPA to examine its compliance with a state agency's recordkeeping requirements for Year 2. A fire at Polar's records center destroyed the documentation for ten of the twelve months, and no other evidence of compliance for those months exists. The two months the CPA could test showed no exceptions. The CPA concludes that the possible effects of undetected noncompliance could be both material and pervasive. Management has provided a written assertion that Polar complied. Which opinion should the CPA express?
+A fire destroyed ten months of Polar Inc.'s Year 2 records, so a CPA examining its compliance with state recordkeeping requirements can test only two months, which show no exceptions. The possible effects could be both material and pervasive. Which opinion should the CPA express?
 
 - An unmodified opinion, based on the two months tested
   > Two months of clean results do not give reasonable assurance about a full year when ten months cannot be tested.
@@ -229,7 +229,7 @@ Polar Inc. engages a CPA to examine its compliance with a state agency's recordk
 - [o] A disclaimer of opinion
   > When the practitioner cannot obtain sufficient appropriate evidence and the possible effects could be material and pervasive, the practitioner disclaims an opinion.
 
-Compliance opinions follow the same logic as audit opinions. Material noncompliance leads to a qualified opinion, or an adverse opinion if it is also pervasive. An inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, and to a disclaimer if they could be material and pervasive. Ten of twelve months cannot be tested, so the CPA disclaims an opinion. Management's written assertion does not supply the missing evidence.
+Compliance opinions follow the same logic as audit opinions. Material noncompliance leads to a qualified opinion, or an adverse opinion if it is also pervasive. An inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, and to a disclaimer if they could be material and pervasive. Ten of twelve months cannot be tested, so the CPA disclaims an opinion.
 
 </MultipleChoice>
 
@@ -259,7 +259,7 @@ buckets h=190
 
 <MultipleChoice id="MCQ-AUD-01244">
 
-Honeycomb & Hollow LLP examines Kodiak Corp.'s compliance with the requirements of a state grant under the AICPA attestation standards and Government Auditing Standards, as the grant agreement requires. Kodiak complied in all material respects. Midway through the engagement, the auditor identified a significant deficiency in Kodiak's controls over grant reporting and discussed it with Kodiak's controller, who began fixing it. How should the auditor handle the significant deficiency?
+In an examination under Government Auditing Standards, Kodiak Corp. complied with a state grant in all material respects. The auditor identified a significant deficiency in Kodiak's controls and discussed it with the controller during the engagement. How should the auditor handle the significant deficiency?
 
 - Report nothing more, since it was communicated during the engagement
   > Early communication does not take a significant deficiency out of the report. GAGAS requires all significant deficiencies and material weaknesses identified, even those communicated early, to be included.
@@ -276,7 +276,7 @@ GAGAS incorporates AT-C 315 and adds reporting requirements. The examination rep
 
 <MultipleChoice id="MCQ-AUD-01245">
 
-Honeycomb & Hollow LLP examines Grizzly County's compliance with the requirements of a state transportation grant under the AICPA attestation standards and Government Auditing Standards. The auditor finds that the county charged \$8,000 of fuel for nongrant vehicles to the grant. This noncompliance is not material to the county's compliance with the grant requirements, but the auditor believes it warrants the attention of those charged with governance. The county otherwise complied in all material respects. How should the auditor report this noncompliance?
+In examining Grizzly County's compliance with a state grant under Government Auditing Standards, the auditor finds \$8,000 of fuel for nongrant vehicles charged to the grant. The noncompliance is not material but warrants the attention of those charged with governance. How should the auditor report it?
 
 - Qualify the opinion on compliance because of the noncompliance
   > A qualified opinion answers material noncompliance. This noncompliance is not material, so the opinion stays unmodified.
@@ -322,7 +322,7 @@ tree
 
 <MultipleChoice id="MCQ-AUD-01246">
 
-Bruin Community Foundation, a nongovernmental, not-for-profit entity, has a single audit for Year 2 with two major programs: a housing program that expended \$4,000,000 and a food assistance program that expended \$600,000. The auditor finds \$45,000 of costs charged to the food assistance program that its grant does not allow. The auditor judges this noncompliance material, but not pervasive, to the food assistance program, and immaterial to total federal awards expended and to the financial statements. How should the auditor report on compliance for the major programs?
+In a single audit, the auditor finds \$45,000 of unallowable costs in Bruin Community Foundation's \$600,000 food program. The noncompliance is material, but not pervasive, to that program. The other major program, housing, has no reportable noncompliance. How should the auditor report on compliance?
 
 - Unmodified opinions on both, since \$45,000 is immaterial to total federal awards
   > Materiality in a compliance audit is judged for each major program separately, not against total federal awards or the financial statements.
@@ -347,7 +347,7 @@ The auditor assesses the risks of material noncompliance, whether due to fraud o
 
 <MultipleChoice id="MCQ-AUD-01247">
 
-In the single audit of Bruin Community Foundation, a nongovernmental, not-for-profit entity, the auditor assesses inherent risk of noncompliance with the housing program's allowable-costs requirement as high, because the program pays thousands of small claims. The auditor also finds that Bruin's controls over compliance with that requirement are poorly designed. The housing program expended \$4,000,000, and the auditor wants to hold audit risk of noncompliance at a low level. How should the auditor respond?
+In a single audit, inherent risk of noncompliance with the housing program's allowable-costs requirement is high, and Bruin Community Foundation's controls over that requirement are poorly designed. Which of the following should the auditor do to keep audit risk of noncompliance low?
 
 - Accept a higher detection risk and reduce tests of allowable costs
   > This reverses the relationship. A higher risk of material noncompliance calls for a lower detection risk, not a higher one.
@@ -358,7 +358,7 @@ In the single audit of Bruin Community Foundation, a nongovernmental, not-for-pr
 - Lower materiality for the financial statements as a whole
   > Financial statement materiality does not govern the compliance opinion. Materiality in a compliance audit is set for each major program.
 
-AU-C 935 applies the audit risk model to compliance. Audit risk of noncompliance depends on the risk of material noncompliance (inherent risk and control risk of noncompliance) and on detection risk of noncompliance, and the auditor assesses the risk of material noncompliance for each applicable compliance requirement. High inherent risk and poorly designed controls make the risk of material noncompliance for allowable costs high, so to keep audit risk low the auditor must accept a lower detection risk. That means more extensive tests of compliance, such as a larger sample of claims. The program's size does not change this reasoning.
+AU-C 935 applies the audit risk model to compliance. Audit risk of noncompliance depends on the risk of material noncompliance (inherent risk and control risk of noncompliance) and on detection risk of noncompliance, and the auditor assesses the risk of material noncompliance for each applicable compliance requirement. High inherent risk and poorly designed controls make the risk of material noncompliance for allowable costs high, so to keep audit risk low the auditor must accept a lower detection risk. That means more extensive tests of compliance, such as a larger sample.
 
 </MultipleChoice>
 
@@ -381,7 +381,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01248">
 
-Honeycomb & Hollow LLP audited the Year 2 financial statements of Bear Co., a nonissuer, and issued an unmodified opinion. Bear's lender asks the auditor for a separate report, in connection with the audit, on Bear's compliance with the covenants in its loan agreement that relate to accounting matters. The audit found no noncompliance. Which of the following statements should the report include?
+The audit of Bear Co., a nonissuer, found no noncompliance and led to an unmodified opinion. Bear's lender asks the auditor for a separate report, in connection with the audit, on compliance with its accounting covenants. Which of the following statements should the report include?
 
 - [o] Our audit was not directed primarily toward compliance
   > An AU-C 806 report notes that the audit was not directed primarily toward obtaining knowledge of compliance, because compliance is incidental to the financial statement audit.
@@ -398,7 +398,7 @@ An AU-C 806 report is a by-product of the financial statement audit. It states t
 
 <MultipleChoice id="MCQ-AUD-01249">
 
-Honeycomb & Hollow LLP expressed an adverse opinion on the Year 2 financial statements of Panda Industries, a nonissuer, because Panda did not consolidate a material subsidiary. Panda's lender asks the auditor for a report, in connection with the audit, giving negative assurance on Panda's compliance with the accounting covenants in its loan agreement. The audit evidence indicates that Panda's own balance sheet meets the debt-to-equity covenant. What should the auditor do?
+An auditor expressed an adverse opinion on the financial statements of Panda Industries, a nonissuer, which did not consolidate a material subsidiary. The lender asks the auditor for negative assurance on Panda's compliance with its accounting covenants. What should the auditor do?
 
 - Give negative assurance in a separate report on compliance
   > The form of the report is not the problem. Negative assurance under AU-C 806 is not available after an adverse opinion, in a separate report or anywhere else.
@@ -409,13 +409,13 @@ Honeycomb & Hollow LLP expressed an adverse opinion on the Year 2 financial stat
 - [o] Decline, because negative assurance is unavailable
   > AU-C 806 negative assurance is available only when the auditor has expressed an unmodified or qualified opinion. An adverse opinion rules it out.
 
-An auditor may give negative assurance on compliance with accounting-related covenants only when it has expressed an unmodified or qualified opinion on the financial statements. After an adverse opinion or a disclaimer, the statements as a whole cannot support a statement that nothing came to the auditor's attention about compliance. The auditor therefore declines, whatever form the report would take and whatever Panda's own balance sheet shows.
+An auditor may give negative assurance on compliance with accounting-related covenants only when it has expressed an unmodified or qualified opinion on the financial statements. After an adverse opinion or a disclaimer, the statements as a whole cannot support a statement that nothing came to the auditor's attention about compliance. The auditor therefore declines, whatever form the report would take.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01250">
 
-The state agency that funds a job-training grant to Bruin Community Foundation, a nongovernmental, not-for-profit entity, engages a CPA to compare each of Bruin's 24 monthly reimbursement requests with its invoices and payroll records and to report every difference. The agency wants to draw its own conclusions about Bruin's compliance with the grant's cost requirements. Bruin expends no federal awards, and another firm audits its financial statements. Which of the following should the CPA's report contain?
+A state agency engages a CPA, who is not Bruin Community Foundation's auditor, to compare Bruin's grant reimbursement requests with its records and report every difference. The agency will draw its own conclusions about compliance. Which of the following should the CPA's report contain?
 
 - An opinion on whether Bruin complied in all material respects
   > An opinion comes from an examination of compliance. The agency asked only for specific procedures and wants to draw its own conclusions.
@@ -426,13 +426,13 @@ The state agency that funds a job-training grant to Bruin Community Foundation, 
 - A conclusion that the CPA is not aware of any needed modifications
   > This is a review conclusion, and the SSAEs do not permit a review of compliance.
 
-Compliance is the principal objective here, and Bruin has no governmental audit requirement that would bring in AU-C 935, so the engagement falls under AT-C 315. Because the agency specifies the procedures and wants only the results, the CPA performs agreed-upon procedures on compliance and reports each procedure and its findings, with no opinion or conclusion. An examination would end in an opinion, a review is not permitted, and AU-C 806 negative assurance is available only to the entity's financial statement auditor.
+Compliance is the principal objective here, so the engagement falls under AT-C 315. Because the agency specifies the procedures and wants only the results, the CPA performs agreed-upon procedures on compliance and reports each procedure and its findings, with no opinion or conclusion. An examination would end in an opinion, a review is not permitted, and AU-C 806 negative assurance is available only to the entity's financial statement auditor.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01251">
 
-Polar Inc. engages a CPA to examine its compliance with a state regulator's emissions reporting requirements for Year 2. Management's written assertion states that Polar complied, in all material respects, with the requirements. The CPA finds that Polar filed one of its twelve monthly reports with understated figures, noncompliance that is material but not pervasive, and management will not change its assertion. How should the CPA report?
+In an examination of Polar Inc.'s compliance with emissions reporting requirements, a CPA finds one of twelve monthly reports understated. The noncompliance is material but not pervasive, and management will not change its written assertion that Polar complied. How should the CPA report?
 
 - A qualified opinion on management's assertion about compliance
   > When material noncompliance exists, the practitioner reports directly on compliance, the subject matter, rather than on management's assertion, which is itself wrong.
@@ -449,7 +449,7 @@ In an examination of compliance, the practitioner requests a written assertion f
 
 <MultipleChoice id="MCQ-AUD-01252">
 
-Grizzly Foundation, a nongovernmental, not-for-profit entity, has a single audit for Year 2 with three major programs. For the research program, the case files for 10 of the 12 months were lost in a ransomware attack, and no other evidence of compliance for those months exists. The auditor concludes that the possible effects of undetected noncompliance could be material and pervasive to that program. Testing of the other two major programs found no material noncompliance. How should the auditor report on compliance?
+In a single audit, lost case files prevent testing of most of Grizzly Foundation's research program. The possible effects could be material and pervasive to that program. The other two major programs had no material noncompliance. How should the auditor report on compliance?
 
 - [o] A disclaimer on the research program, unmodified on the other two
   > Each major program gets its own opinion. A scope limitation whose possible effects could be material and pervasive to one program leads to a disclaimer on that program only.

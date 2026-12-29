@@ -62,7 +62,7 @@ svg w=820 h=890
 
 <MultipleChoice id="MCQ-AUD-00154">
 
-Honeycomb & Hollow LLP adopts an AI tool for analyzing journal entries. Before engagement teams may use it, the firm's methodology group tests whether it flags the entries it is designed to flag, and the firm limits teams to the approved version. Under the AICPA's quality management standards, these policies relate most directly to which component of the firm's system of quality management?
+A CPA firm tests an AI tool for analyzing journal entries before audit teams may use it and limits teams to the approved version. Under the AICPA's quality management standards, these policies relate most directly to which component of its system of quality management?
 
 - [o] Resources
   > The resources component covers human, technological, and intellectual resources. Testing and approving a technology tool before teams use it addresses the firm's technological resources.
@@ -195,7 +195,7 @@ small For a nonissuer, the AICPA's SQMS 2 sets no number of years.
 
 <MultipleChoice id="MCQ-AUD-00158">
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of each annual audit of Bear Co., a nonissuer. The partner who served as engagement partner on Bear's audits of Years 1 through 3 moves to other work, and a different partner leads the audits from Year 4 on. The firm is considering the former engagement partner as Bear's engagement quality reviewer for Year 5. What do the AICPA's quality management standards require in this situation?
+The partner who led a CPA firm's audits of Bear Co., a nonissuer, for Years 1 through 3 has since left the engagement team. The firm is considering the partner as engagement quality reviewer for Year 5. What do the AICPA's quality management standards require?
 
 - No restriction, since the partner has left the engagement team
   > Leaving the team does not remove the threat. Reviewing judgments the partner once made, or that grew out of them, creates a self-review threat that the firm's policies must address.
@@ -271,7 +271,7 @@ The PCAOB reaches the same place through concurring approval. Under AS 1220, the
 
 <MultipleChoice id="MCQ-AUD-00161">
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of its audit of Bear Co., a nonissuer. The reviewer concludes that the team's judgment about Bear's warranty reserve is not appropriate and tells the engagement partner. After further discussion, the engagement partner stands by the team's conclusion, and the reviewer's concern remains unresolved. Under the AICPA's quality management standards, what should the reviewer do next?
+An engagement quality reviewer tells the engagement partner that the team's judgment about Bear Co.'s warranty reserve is not appropriate. The partner disagrees, and after further discussion the reviewer's concern remains unresolved. Under the AICPA's quality management standards, what should the reviewer do next?
 
 - Test the warranty claims data and revise the reserve herself
   > The reviewer evaluates the team's judgments from outside the team. Performing procedures and setting the reserve would make her part of the work she is reviewing.
@@ -351,7 +351,7 @@ The partner does not decide alone. SQMS 1 requires the firm to have policies for
 
 <MultipleChoice id="MCQ-AUD-00164">
 
-During Honeycomb & Hollow LLP's audit of Panda Industries, a nonissuer, the engagement team learns that Panda's CFO was dismissed by a former employer for falsifying expense reports. Panda concealed this fact when the firm evaluated the engagement for acceptance, and the engagement partner believes the firm would have declined the engagement had it known. Under generally accepted auditing standards, what should the engagement partner do?
+An audit team learns that Panda Industries concealed its CFO's dismissal by a former employer for falsifying expense reports. The engagement partner believes the firm would have declined the engagement had it known. Under GAAS, what should the engagement partner do?
 
 - Withdraw from the engagement and notify Panda's board of directors
   > Withdrawal is one possible outcome, but the firm decides it under its policies, which may call for consultation and discussion with Panda first. The engagement partner's duty is to bring the information to the firm.
@@ -462,7 +462,7 @@ Information from outside the firm feeds the same process. AICPA members' firms t
 
 <MultipleChoice id="MCQ-AUD-00168">
 
-A CPA firm that is not registered with the PCAOB performs audits of nonissuers under the SASs. Its annual inspection of completed engagements finds that several audit files did not document the auditor's evaluation of management's going concern assessment. The firm concludes that the findings indicate a deficiency in its system of quality management. Under the AICPA's quality management standards, which of the following must the firm do?
+A CPA firm not registered with the PCAOB inspects completed audits, finds no going concern documentation in several files, and concludes that its system of quality management has a deficiency. Under the AICPA's quality management standards, which of the following must the firm do?
 
 - [o] Investigate the root cause of the deficiency
   > SQMS 1 requires the firm to investigate the root cause of each identified deficiency and to design and implement remedial actions that address it.
@@ -518,7 +518,7 @@ flow
 
 <MultipleChoice id="MCQ-AUD-00170">
 
-Honeycomb & Hollow LLP's managing partner performs the firm's annual evaluation of its system of quality management under the AICPA's quality management standards. Monitoring found that the firm's small employee benefit plan audit group did not obtain independence confirmations from its staff. The firm judges the deficiency severe but not pervasive, and it has not been remediated at the date of the evaluation. What should the managing partner conclude?
+A CPA firm's small benefit plan audit group did not obtain independence confirmations from its staff, a deficiency that the firm judges severe but not pervasive and has not remediated. Under the AICPA's quality management standards, what should the managing partner conclude in the annual evaluation?
 
 - The system provides reasonable assurance that its objectives are being achieved
   > This conclusion fits a system without severe unremediated deficiencies, or one whose severe deficiencies were remediated and their effects corrected by the evaluation date. This deficiency is still open.
@@ -569,7 +569,7 @@ SQMS 1 applies to every firm that performs engagements under the SASs, SSARSs, o
 
 <MultipleChoice id="MCQ-AUD-00172">
 
-Honeycomb & Hollow LLP's policies require an engagement quality review of its audit of Bear Co., a nonissuer. During the audit, the team consulted the firm's national office on whether a new equipment agreement contains a lease, and the engagement partner implemented the conclusion agreed with the national office. Under the AICPA's quality management standards, what should the engagement quality reviewer do about this matter?
+An audit team consulted its firm's national office on whether Bear Co.'s equipment agreement contains a lease, and the engagement partner implemented the agreed conclusion. Under the AICPA's quality management standards, what should the engagement quality reviewer do about the matter?
 
 - Repeat the consultation with the national office's leasing group
   > The reviewer evaluates the consultation that took place. Repeating it would duplicate the team's work rather than evaluate it.
@@ -586,7 +586,7 @@ This question draws on both the engagement quality review and the engagement par
 
 <MultipleChoice id="MCQ-AUD-00173">
 
-Honeycomb & Hollow LLP's monitoring finds that, on several audits, teams tested journal entries without considering entries made outside the general ledger system. The firm treats the finding as a deficiency and communicates it to all engagement teams. Under generally accepted auditing standards, what is the responsibility of the engagement partner on the audit of Panda Industries, a nonissuer, whose file was not inspected?
+After several audit teams overlooked journal entries made outside the general ledger system, a CPA firm communicates the deficiency to all engagement teams. Under GAAS, what is the responsibility of the engagement partner on the audit of Panda Industries, whose file was not inspected?
 
 - Act on it only if the Panda audit was one of the files inspected
   > The firm communicates monitoring information to all engagement teams because a deficiency found on some files may exist on others. AU-C 220 does not limit the partner's duty to inspected files.
@@ -620,7 +620,7 @@ Grizzly is an issuer, so its audit follows PCAOB standards. For a registered fir
 
 <MultipleChoice id="MCQ-AUD-00175">
 
-Honeycomb & Hollow LLP's annual inspection of completed engagements produces the findings below. Under the AICPA's quality management standards, which finding most clearly indicates a deficiency in the firm's system of quality management?
+Honeycomb & Hollow LLP's annual inspection of completed engagements produces the findings below. Under the AICPA's quality management standards, which of the following findings most clearly indicates a deficiency in the firm's system of quality management?
 
 - One reviewer's sign-off date was missing from a single workpaper
   > An isolated lapse on one workpaper is a finding, but by itself it points to no gap in the firm's quality objectives, risks, or responses.

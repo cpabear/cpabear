@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-00691",
-  "hash": "ea2b70dfe8eb",
+  "hash": "7ce10acea2a9",
   "answers": [
     {
       "id": "MCQ-AUD-00691.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $71,000. The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: $80,000 + expense - $65,000 + $9,000 = $95,000. Before expense the allowance stands at $80,000 - $65,000 + $9,000 = $24,000, so expense is $95,000 - $24,000 = $71,000.\n\n**$56,000.** This is net write-offs, $65,000 - $9,000 = $56,000, as if Grizzly used the direct write-off method and expensed losses as they occurred. Under the allowance method, expense is whatever brings the allowance to the year-end estimate.\n\n**$71,000.** This is the answer, computed above.\n\n**$80,000.** This ignores the recoveries: $95,000 - $80,000 + $65,000 = $80,000. Cash collected on accounts written off in Year 1 reinstates those accounts and goes back into the allowance, which reduces the expense needed to reach $95,000.\n\n**$89,000.** This treats the recoveries as reducing the allowance, like write-offs: $95,000 - $80,000 + $65,000 + $9,000 = $89,000. A recovery adds back to the allowance.\n\nThe $1,900,000 of gross receivables is there to distract. It matters for evaluating management's $95,000 estimate, which the auditor has already done, but it does not enter the rollforward.",
+      "text": "The answer is $71,000. The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: $80,000 + expense - $65,000 + $9,000 = $95,000. Before expense the allowance stands at $80,000 - $65,000 + $9,000 = $24,000, so expense is $95,000 - $24,000 = $71,000.\n\n**$56,000.** This is net write-offs, $65,000 - $9,000 = $56,000, as if Grizzly used the direct write-off method and expensed losses as they occurred. Under the allowance method, expense is whatever brings the allowance to the year-end estimate.\n\n**$71,000.** This is the answer, computed above.\n\n**$80,000.** This ignores the recoveries: $95,000 - $80,000 + $65,000 = $80,000. Cash collected on accounts written off in Year 1 reinstates those accounts and goes back into the allowance, which reduces the expense needed to reach $95,000.\n\n**$89,000.** This treats the recoveries as reducing the allowance, like write-offs: $95,000 - $80,000 + $65,000 + $9,000 = $89,000. A recovery adds back to the allowance.",
       "followups": [
         "Why doesn't a write-off change credit loss expense?",
         "How does the auditor test the write-offs in the rollforward?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-AUD-00691.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Write the rollforward.** Beginning allowance + expense - write-offs + recoveries = ending allowance.\n2. **Start with the beginning balance.** $80,000.\n3. **Subtract the write-offs.** $80,000 - $65,000 = $15,000.\n4. **Add the recoveries.** Recoveries go back into the allowance: $15,000 + $9,000 = $24,000.\n5. **Solve for expense.** The allowance must end at management's $95,000 estimate: $95,000 - $24,000 = $71,000.\n6. **Check the rollforward.** $80,000 + $71,000 - $65,000 + $9,000 = $95,000, the year-end estimate.\n7. **Set aside the gross receivables.** The $1,900,000 does not enter the rollforward.\n\nGrizzly should report credit loss expense of $71,000 for Year 2.\n\nOn the exam, treat expense as the plug. Move the allowance through the year's write-offs and recoveries first, then ask how much expense it takes to reach the year-end estimate.",
+      "text": "1. **Write the rollforward.** Beginning allowance + expense - write-offs + recoveries = ending allowance.\n2. **Start with the beginning balance.** $80,000.\n3. **Subtract the write-offs.** $80,000 - $65,000 = $15,000.\n4. **Add the recoveries.** Recoveries go back into the allowance: $15,000 + $9,000 = $24,000.\n5. **Solve for expense.** The allowance must end at management's $95,000 estimate: $95,000 - $24,000 = $71,000.\n6. **Check the rollforward.** $80,000 + $71,000 - $65,000 + $9,000 = $95,000, the year-end estimate.\n\nGrizzly should report credit loss expense of $71,000 for Year 2.\n\nOn the exam, treat expense as the plug. Move the allowance through the year's write-offs and recoveries first, then ask how much expense it takes to reach the year-end estimate.",
       "followups": [
         "What if there had been no recoveries in Year 2?",
         "How would net receivables look at December 31?",

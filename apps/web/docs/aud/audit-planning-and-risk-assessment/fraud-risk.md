@@ -69,7 +69,7 @@ buckets h=270
 
 <MultipleChoice id="MCQ-AUD-00257">
 
-In planning the audit of Panda Industries, the auditor considers four ways a fraud could occur. Which of them is misappropriation of assets?
+In planning the audit of Panda Industries, the auditor considers four ways a fraud could occur. Which of the following is misappropriation of assets?
 
 - [o] A purchasing manager approves invoices from a shell company she secretly owns
   > Paying a sham vendor diverts Panda's cash to the manager. It is theft of the entity's assets, hidden by false records.
@@ -139,7 +139,7 @@ columns h=380 $
 
 <MultipleChoice id="MCQ-AUD-00258">
 
-In planning the audit of Grizzly Inc., the auditor considers four fraud risk factors. Which of them indicates an opportunity to commit fraudulent financial reporting?
+In planning the audit of Grizzly Inc., the auditor considers four fraud risk factors. Which of the following indicates an opportunity to commit fraudulent financial reporting?
 
 - Senior management's bonuses depend on meeting an aggressive earnings target
   > A bonus tied to earnings gives management a reason to misstate results. It is an incentive or pressure, not an opportunity.
@@ -246,7 +246,7 @@ doc Employee master file ;; Who works at Sloth
 
 <MultipleChoice id="MCQ-AUD-00261">
 
-The auditor of Polar Inc., a nonissuer, assesses a risk that a payroll clerk, who can add employees to the payroll system, has added fictitious employees and diverted their pay to accounts he controls. Which procedure best responds to this risk?
+The auditor of Polar Inc., a nonissuer, assesses a risk that a payroll clerk, who can add employees to the payroll system, has added fictitious employees and diverted their pay to accounts he controls. Which of the following procedures best responds to this risk?
 
 - Recomputing gross pay for a sample of employees listed in the payroll register
   > A fictitious employee's pay is computed correctly from the rate the clerk entered. Recomputation tests accuracy, not whether the employees exist.
@@ -363,7 +363,7 @@ buckets h=280
 
 <MultipleChoice id="MCQ-AUD-00265">
 
-In planning the audit of Panda Industries, the auditor considers which of Panda's assets are most susceptible to misappropriation. Each of the four is material to Panda's balance sheet. Which is most susceptible?
+In planning the audit of Panda Industries, the auditor considers which of Panda's assets are most susceptible to misappropriation. Each of the four is material to Panda's balance sheet. Which of the following is most susceptible?
 
 - Steel coils weighing 20 tons each, stored in an open yard
   > Bulky, heavy items are hard to remove unnoticed and hard to sell. Their size works against theft, even without a fence.
@@ -380,7 +380,7 @@ Assets are more susceptible to misappropriation when they are easy to take and e
 
 <MultipleChoice id="MCQ-AUD-00266">
 
-In planning the audit of Bear Co., the auditor identifies the four conditions below. Which one most directly gives someone an opportunity to misappropriate Bear's assets?
+In planning the audit of Bear Co., the auditor identifies the four conditions below. Which of the following most directly gives someone an opportunity to misappropriate Bear's assets?
 
 - A cashier at one of Bear's stores is known to have large gambling debts
   > Personal debts create a pressure, a reason to steal. They do not give the cashier a way to do it.
@@ -447,7 +447,7 @@ columns h=400 max=75
 
 <MultipleChoice id="MCQ-AUD-00268">
 
-Panda Industries makes a single product at one plant, which can produce at most 500,000 units a year, and it does not buy finished goods from others. For Year 2 it recorded revenue of \$66,000,000 at an average selling price of \$120 per unit. Finished goods inventory was 20,000 units at the start of Year 2 and 30,000 units at the end. Panda's gross margin is 35%. By what amount does Panda's recorded revenue exceed the most it could have earned from units it was able to produce and sell?
+Panda Industries can make at most 500,000 units a year. For Year 2, it recorded revenue of \$66,000,000 at an average price of \$120 per unit, and finished goods inventory rose from 20,000 to 30,000 units. By what amount does recorded revenue exceed the most that Panda could have earned?
 
 - \$4,800,000
   > This reverses the inventory change: it subtracts beginning inventory and adds ending inventory, giving 510,000 units available instead of 490,000.
@@ -458,13 +458,13 @@ Panda Industries makes a single product at one plant, which can produce at most 
 - \$9,600,000
   > This subtracts ending inventory but leaves out the 20,000 units on hand at the start of the year, which were also available to sell.
 
-Comparing the sales volume implied by recorded revenue with production capacity is one of the analytical procedures AU-C 240 cites for detecting fictitious sales. Recorded revenue of \$66,000,000 at \$120 per unit implies 550,000 units sold. The most Panda could have sold is beginning inventory plus maximum production less ending inventory: 20,000 + 500,000 - 30,000 = 490,000 units. The 60,000-unit excess × \$120 = \$7,200,000 of revenue that Panda could not have earned, a strong sign of fictitious sales. The gross margin is not needed.
+Comparing the sales volume implied by recorded revenue with production capacity is one of the analytical procedures AU-C 240 cites for detecting fictitious sales. Recorded revenue of \$66,000,000 at \$120 per unit implies 550,000 units sold. The most Panda could have sold is beginning inventory plus maximum production less ending inventory: 20,000 + 500,000 - 30,000 = 490,000 units. The 60,000-unit excess × \$120 = \$7,200,000 of revenue that Panda could not have earned, a strong sign of fictitious sales.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00269">
 
-The auditor of Kodiak Corp., a nonissuer, performs a trend analysis of revenue and sales returns by month. Sales in December, the last month of the year, were 60% higher than in any other month, and returns of December shipments recorded in January were five times Kodiak's normal monthly returns. Kodiak's business is not seasonal. Which of the following does this pattern most likely indicate?
+Kodiak Corp.'s business is not seasonal, but sales in December, the last month of its year, were 60% higher than in any other month, and January returns of December shipments were five times the normal level. Which of the following does this most likely indicate?
 
 - [o] Side agreements allowing customers to return December shipments
   > A trend analysis of sales and returns by month around year-end can reveal undisclosed side agreements giving customers a right of return, which, if known, would preclude recognizing the revenue.
@@ -557,7 +557,7 @@ Fraud is an intentional act involving deception that results in a misstatement; 
 
 <MultipleChoice id="MCQ-AUD-00272">
 
-At the planning meeting for the audit of Polar Inc., a nonissuer, the engagement partner leads the team's discussion of fraud risks. A senior who has worked on the engagement for eight years says that Polar's CFO has always been honest and cooperative, so the team need not discuss how management could commit fraudulent financial reporting. How should the partner respond?
+In the engagement team's discussion of fraud risks, a senior says that Polar Inc.'s CFO has always been honest, so the team need not discuss fraudulent financial reporting by management. How should the engagement partner respond?
 
 - Agree, and limit the discussion to how employees could misappropriate assets
   > Management fraud is harder to detect than employee fraud, and the discussion must cover how management could commit and conceal fraudulent financial reporting.
@@ -568,7 +568,7 @@ At the planning meeting for the audit of Polar Inc., a nonissuer, the engagement
 - [o] Have the team set aside beliefs about the CFO's honesty in the discussion
   > The discussion sets aside any belief that management is honest, and professional skepticism recognizes that fraud could exist regardless of past experience with management's honesty and integrity.
 
-The engagement partner and key team members discuss how and where the statements could be materially misstated due to fraud, including how management could commit and conceal fraudulent financial reporting. The discussion sets aside any belief that management is honest, and professional skepticism recognizes that a material misstatement due to fraud could exist regardless of past experience with management's honesty and integrity. Eight years of good experience with the CFO does not remove the need to consider management fraud, which is harder to detect than employee fraud.
+The engagement partner and key team members discuss how and where the statements could be materially misstated due to fraud, including how management could commit and conceal fraudulent financial reporting. The discussion sets aside any belief that management is honest, and professional skepticism recognizes that a material misstatement due to fraud could exist regardless of past experience with management's honesty and integrity. Good experience with the CFO does not remove the need to consider management fraud, which is harder to detect than employee fraud.
 
 </MultipleChoice>
 
@@ -608,7 +608,7 @@ When the auditor identifies fraud, it communicates the matter on a timely basis 
 
 <MultipleChoice id="MCQ-AUD-00275">
 
-Honeycomb & Hollow LLP has assessed the risk of material misstatement in the accounting estimates of Bear Co., a nonissuer, as low, and it plans to rely on Bear's controls over them. Which procedure must Honeycomb still perform, regardless of that assessment?
+Honeycomb & Hollow LLP has assessed the risk of material misstatement in the accounting estimates of Bear Co., a nonissuer, as low, and it plans to rely on Bear's controls over them. Which of the following procedures must Honeycomb still perform, regardless of that assessment?
 
 - Engaging a specialist to develop an independent estimate of each one
   > A specialist may help with a complex estimate, but AU-C 240 does not require one. The override procedure on estimates is a review for bias.

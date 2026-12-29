@@ -50,7 +50,7 @@ Under AU-C 700, the auditor's report for a nonissuer has a title that includes t
 
 <MultipleChoice id="MCQ-AUD-00885">
 
-Bear Co., a nonissuer, receives an unmodified opinion. In which section of the auditor's report does the auditor state that it considers internal control relevant to the audit in order to design appropriate procedures, but not to express an opinion on the effectiveness of Bear's internal control?
+Bear Co., a nonissuer, receives an unmodified opinion. In which of the following sections of the auditor's report does the auditor state that it considers internal control relevant to the audit in order to design appropriate procedures, but not to express an opinion on the effectiveness of Bear's internal control?
 
 - Opinion
   > The Opinion section identifies the entity, the statements, and the periods, and states the opinion under the named framework. It does not describe the audit work.
@@ -206,7 +206,7 @@ Under AU-C 700, the report is dated no earlier than the date on which the audito
 
 <MultipleChoice id="MCQ-AUD-00888">
 
-Honeycomb & Hollow LLP dates its report on Bear Co.'s December 31, Year 1, financial statements March 6, Year 2. On March 12, Year 2, before the report is released, a fire destroys Bear's main warehouse. Management adds Note 15 to disclose the fire, and the auditor obtains sufficient appropriate evidence about the note the same day. The auditor does not extend its other subsequent events procedures, and the report is released on March 20, Year 2. How should the report be dated?
+The auditor's report on Bear Co. is dated March 6, Year 2. On March 12, before its release, a fire destroys Bear's warehouse. The same day, the auditor audits Note 15 on the fire but extends no other subsequent events procedures. How should the report be dated?
 
 - March 6, Year 2, with no separate date for Note 15
   > The original date alone would mean the auditor's responsibility for subsequent events ended on March 6, yet Note 15 describes a March 12 event. The note needs its own date.
@@ -304,7 +304,7 @@ fork
 
 <MultipleChoice id="MCQ-AUD-00891">
 
-Honeycomb & Hollow LLP expresses an unqualified opinion on the financial statements of Grizzly Industries, an issuer, and its report describes two critical audit matters. Which statement must the introduction to the CAM section include?
+Honeycomb & Hollow LLP expresses an unqualified opinion on the financial statements of Grizzly Industries, an issuer, and its report describes two critical audit matters. Which of the following statements must the introduction to the CAM section include?
 
 - That management has reviewed and agrees with each CAM described
   > Management does not approve the CAM section. The auditor determines and describes the CAMs, although it provides a draft of the report to the audit committee.
@@ -321,7 +321,7 @@ The CAM section opens with standard language: it defines critical audit matters,
 
 <MultipleChoice id="MCQ-AUD-00892">
 
-During the audit of Polar Inc., an issuer, the auditor communicates five matters to the audit committee. Three relate to accounts that are material to the financial statements: one involved especially subjective judgment and is reported as a CAM, and two did not. The other two relate to immaterial accounts. For which matters must the auditor document whether the matter is a CAM and the basis for that determination?
+The auditor of Polar Inc., an issuer, communicates five matters to the audit committee. Three relate to material accounts, one of them a reported CAM, and two to immaterial accounts. For which must the auditor document whether the matter is a CAM and why?
 
 - Only the matter reported as a CAM
   > Documenting only the CAM would leave no record of why the other two material matters are not CAMs. The requirement covers every candidate, whatever the outcome.
@@ -346,7 +346,7 @@ For each KAM, the auditor describes why it was considered one of the most signif
 
 <MultipleChoice id="MCQ-AUD-00893">
 
-Kodiak Partners, a nonissuer, engages Honeycomb & Hollow LLP to audit its financial statements and to communicate key audit matters in the report. The auditor concludes that substantial doubt about Kodiak's ability to continue as a going concern exists, that Kodiak's disclosure of it is adequate, and that the opinion should be unmodified. How should the report present the going concern matter?
+The auditor of Kodiak Partners, a nonissuer, is engaged to communicate key audit matters. Substantial doubt about going concern exists, Kodiak's disclosure of it is adequate, and the opinion is unmodified. How should the report present the going concern matter?
 
 - Describe it in the key audit matters section only, with no separate section
   > Substantial doubt about going concern is a key audit matter by its nature, but AU-C 701 does not let the auditor describe it in the KAM section. AU-C 570 requires it to be reported in its own section.
@@ -496,7 +496,7 @@ The question has to be asked for each set of statements that gets an opinion. Fo
 
 <MultipleChoice id="MCQ-AUD-00894">
 
-Bear Co., a nonissuer, is a holding company with significant influence over an investee, and its investment in the investee makes up 70% of Bear's total assets. Bear carries the investment at cost instead of using the equity method, and it refuses to correct the error. The investee has retained most of its earnings for years, so the investment is understated by an amount equal to 40% of Bear's reported total assets. The misstatement affects only the investment account and the related line of the income statement. How should the auditor assess the effect of the misstatement?
+Bear Co. refuses to use the equity method for an investment, understating it by an amount equal to 40% of total assets. The misstatement affects only the investment account and the related income statement line. How should the auditor assess its effect?
 
 - Not pervasive, because it is confined to specific accounts
   > Being confined to specific accounts does not end the test. A confined effect is still pervasive when it represents a substantial portion of the statements, and this understatement equals 40% of total assets.
@@ -519,7 +519,7 @@ An **adverse opinion** says the statements are **not** fairly presented. It is r
 
 <MultipleChoice id="MCQ-AUD-00895">
 
-Polar Inc., a nonissuer, refuses to correct three misstatements that its auditor has found: it has not consolidated a material subsidiary that it controls, it has left significant liabilities unrecorded, and it has overstated revenue in every segment. Together the misstatements affect most of the major captions in the financial statements. The auditor obtained sufficient appropriate evidence for its conclusions. What type of opinion should the auditor express?
+Polar Inc., a nonissuer, refuses to consolidate a material subsidiary, record significant liabilities, or correct revenue overstated in every segment. The auditor has sufficient appropriate evidence that the misstatements affect most major captions in the statements. What type of opinion should the auditor express?
 
 - An unmodified opinion with an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph points readers to a matter that is properly presented. It cannot cure misstatements that management refuses to correct.
@@ -592,7 +592,7 @@ svg w=760 h=1080
 
 <MultipleChoice id="MCQ-AUD-00896">
 
-Panda Industries, a nonissuer, consolidates a foreign subsidiary that accounts for 60% of consolidated total assets and revenue. A fire destroyed the subsidiary's accounting records, and the auditor cannot obtain sufficient appropriate evidence about the subsidiary's amounts by any other means. The auditor's procedures on the rest of the group found no misstatements. What type of opinion should the auditor express on Panda's consolidated financial statements?
+A fire destroyed the records of a subsidiary that makes up 60% of Panda Industries' consolidated assets and revenue. The auditor cannot obtain sufficient appropriate evidence about it by other means. What type of opinion should the auditor express on the consolidated financial statements?
 
 - An unmodified opinion with an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph draws attention to a matter that is properly presented and supported. It cannot make up for evidence the auditor could not obtain.
@@ -617,7 +617,7 @@ The rule covers only limitations that would force a disclaimer; one that would l
 
 <MultipleChoice id="MCQ-AUD-00897">
 
-Before engaging an auditor, the chief executive officer of Panda Industries, a nonissuer, says that the auditor will not be allowed to communicate with Panda's outside lawyers or to see the records of its foreign subsidiary, which holds 70% of consolidated assets. The auditor concludes that these limitations would result in a disclaimer of opinion on the financial statements as a whole. No law or regulation requires Panda to have an audit. What should the auditor do?
+Before being engaged, an auditor learns that Panda Industries, a nonissuer, will withhold the records of a subsidiary holding 70% of its assets, which would result in a disclaimer of opinion. No law or regulation requires an audit. What should the auditor do?
 
 - [o] Decline to accept the engagement as an audit
   > When management imposes a limitation in the proposed terms that the auditor believes will result in a disclaimer, the auditor should not accept the engagement as an audit unless law or regulation requires it.
@@ -628,7 +628,7 @@ Before engaging an auditor, the chief executive officer of Panda Industries, a n
 - Accept, and plan to replace the restricted work with other procedures
   > The auditor has already concluded that the limitations would result in a disclaimer, which takes into account what other procedures could achieve. Planning them does not change the rule against accepting.
 
-AU-C 210 addresses limitations imposed before the engagement is accepted: if management or those charged with governance impose a limitation in the terms of a proposed audit that the auditor believes will result in a disclaimer of opinion on the financial statements as a whole, the auditor should not accept the limited engagement as an audit, unless law or regulation requires it. Panda's restrictions reach its lawyers and a subsidiary holding 70% of assets, so the auditor expects a disclaimer and declines. A limitation that arose after acceptance would instead lead the auditor to ask for its removal, inform those charged with governance, and then qualify, disclaim, or withdraw.
+AU-C 210 addresses limitations imposed before the engagement is accepted: if management or those charged with governance impose a limitation in the terms of a proposed audit that the auditor believes will result in a disclaimer of opinion on the financial statements as a whole, the auditor should not accept the limited engagement as an audit, unless law or regulation requires it. Panda's restriction reaches a subsidiary holding 70% of assets, so the auditor expects a disclaimer and declines. A limitation that arose after acceptance would instead lead the auditor to ask for its removal, inform those charged with governance, and then qualify, disclaim, or withdraw.
 
 </MultipleChoice>
 
@@ -644,7 +644,7 @@ A disclaimer changes more than the opinion. The report states that the auditor w
 
 <MultipleChoice id="MCQ-AUD-00898">
 
-Grizzly Industries, a nonissuer, engaged Honeycomb & Hollow LLP to audit its Year 1 financial statements and to report key audit matters. A flood destroyed most of Grizzly's accounting records. The auditor cannot obtain sufficient appropriate evidence by other means, and the possible effects are material and pervasive, so it disclaims an opinion. Which of the following will the auditor's report include?
+The auditor engaged to audit Grizzly Industries, a nonissuer, and to report key audit matters disclaims an opinion because a flood destroyed most of Grizzly's accounting records. Which of the following will the auditor's report include?
 
 - [o] A statement that the auditor was engaged to audit the statements
   > A disclaimer states that the auditor was engaged to audit the financial statements, not that it audited them, because the audit could not be completed.
@@ -703,7 +703,7 @@ Under AU-C 705, when a material misstatement relates to specific amounts, the ba
 
 <MultipleChoice id="MCQ-AUD-00900">
 
-Cub Entertainment, a nonissuer, has engaged its auditor to report key audit matters. Cub has not consolidated a subsidiary it controls, and the auditor concludes that the misstatement is material and pervasive. Separately, the auditor could not obtain sufficient appropriate evidence about Cub's \$400,000 investment in a private company, a limitation that on its own would be material but not pervasive. The auditor expresses an adverse opinion. What should the Basis for Adverse Opinion section describe?
+Engaged to report key audit matters, the auditor of Cub Entertainment, a nonissuer, expresses an adverse opinion because Cub did not consolidate a subsidiary. It also could not obtain enough evidence about an investment, a limitation that alone would be material but not pervasive. What should the Basis for Adverse Opinion section describe?
 
 - Only the consolidation failure, which alone causes the adverse opinion
   > Even with an adverse opinion, the basis section describes any other matter the auditor knows of that would have required a modification. The investment would have led to a qualified opinion on its own.
@@ -759,7 +759,7 @@ When a question asks which opinion to issue, ask two questions in order. First, 
 
 <MultipleChoice id="MCQ-AUD-00902">
 
-Cub Entertainment, a nonissuer, is the defendant in a lawsuit. Cub's lawyer and management agree that an unfavorable outcome is reasonably possible but not probable, with a possible loss of \$2,000,000 to \$3,000,000. Management has not accrued a loss and refuses to disclose the lawsuit in the notes. The auditor concludes that the omission is material but not pervasive. What type of opinion should the auditor express?
+A \$2,000,000 to \$3,000,000 loss from a lawsuit against Cub Entertainment, a nonissuer, is reasonably possible but not probable. Management refuses to disclose the lawsuit, an omission that is material but not pervasive. What type of opinion should the auditor express?
 
 - An unmodified opinion with no added paragraph
   > Not accruing is correct for a reasonably possible loss, but U.S. GAAP still requires disclosure of the matter and the possible range. Omitting a required disclosure is a departure from the framework.
@@ -799,7 +799,7 @@ Both report models put the opinion first and follow it with the basis for the op
 
 <MultipleChoice id="MCQ-AUD-00904">
 
-Grizzly Industries is an emerging growth company that files reports with the SEC, and its auditor does not choose to include critical audit matters voluntarily. Kodiak Partners is a nonissuer that has not engaged its auditor to report key audit matters. No law or regulation requires either kind of matter. Each company receives a clean opinion. Which of the two reports must include a section on critical audit matters or key audit matters?
+Grizzly Industries is an emerging growth company that files with the SEC. Kodiak Partners is a nonissuer whose auditor is neither engaged nor legally required to report key audit matters. Which of the two auditors' reports must include a section on critical or key audit matters?
 
 - [o] Neither report
   > Audits of emerging growth companies are exempt from the CAM requirements, and key audit matters are reported only when the auditor is engaged to report them or law or regulation requires them.
@@ -816,7 +816,7 @@ CAMs are required in issuer audit reports except for audits of emerging growth c
 
 <MultipleChoice id="MCQ-AUD-00905">
 
-Panda Industries, a nonissuer, has not recorded a \$900,000 impairment loss on one of its asset groups, and management refuses to record it. The auditor concludes that the misstatement is material but confined to the asset group and the related income statement line, which are not a substantial portion of the financial statements. What heading does the auditor give the section of the report that explains the reason for the modification?
+Panda Industries, a nonissuer, refuses to record a \$900,000 impairment loss. The misstatement is material but confined to one asset group and one income statement line, not a substantial portion of the statements. What heading does the auditor give the section explaining the modification?
 
 - Emphasis of Matter
   > An emphasis-of-matter paragraph points to a matter that is properly presented. An unrecorded impairment loss is a misstatement, which requires a modified opinion.
@@ -833,7 +833,7 @@ Two questions place the matter in the grid. The problem is a misstatement, becau
 
 <MultipleChoice id="MCQ-AUD-00906">
 
-Kodiak Partners, a nonissuer, will not let its auditor confirm its accounts receivable, which are material and make up 8% of total assets. The auditor asks management to remove the limitation, management refuses, and the auditor informs those charged with governance. Alternative procedures cannot provide sufficient appropriate evidence about the receivables, and the auditor concludes that the possible effects are material but not pervasive. What type of opinion should the auditor express?
+Kodiak Partners, a nonissuer, refuses to let its auditor confirm material accounts receivable. Alternative procedures cannot provide sufficient appropriate evidence, and the possible effects are material but not pervasive. What type of opinion should the auditor express?
 
 - [o] A qualified opinion
   > The auditor cannot obtain sufficient appropriate evidence about the receivables, and the possible effects are material but not pervasive, so the opinion is qualified, whoever imposed the limitation.
@@ -850,7 +850,7 @@ A limitation imposed by management goes through set steps: the auditor asks mana
 
 <MultipleChoice id="MCQ-AUD-00907">
 
-Polar Inc., an issuer, is the defendant in a major patent lawsuit. Management has accrued its best estimate of the probable loss and disclosed the case fully, and the auditor has obtained sufficient appropriate evidence about it. The auditor has concluded that the lawsuit is not a critical audit matter but wants to draw readers' attention to the litigation note. Which report should the auditor issue?
+Polar Inc., an issuer, accrued its best estimate of a probable lawsuit loss and disclosed the case fully, and the auditor has sufficient appropriate evidence. The lawsuit is not a critical audit matter, but the auditor wants to draw readers' attention to the note. Which report should the auditor issue?
 
 - A qualified opinion because of the uncertainty
   > An uncertainty that is properly accounted for and disclosed is not a departure from the framework, so it does not call for a qualified opinion.

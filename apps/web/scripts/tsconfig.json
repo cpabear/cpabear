@@ -17,5 +17,5 @@
     "isolatedModules": true,
     "verbatimModuleSyntax": true
   },
-  "include": ["./write-ask-ai-answers.ts", "./write-app-content.ts", "./write-search-index.ts"]
+  "include": ["./keep-ask-ai-answers.ts", "./write-ask-ai-answers.ts", "./write-app-content.ts", "./write-search-index.ts"]
 }

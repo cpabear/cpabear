@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01464",
-  "hash": "b22ef1445d9f",
+  "hash": "5a6470b4ee95",
   "answers": [
     {
       "id": "MCQ-AUD-01464.mcq-explain-choices.v3",
@@ -33,7 +33,7 @@
       "followups": [
         "What if the past-due amount were excluded from the balance?",
         "Would the answer change if the stoves cost $100 each?",
-        "How would the auditor document this walkthrough step?"
+        "How would the auditor document this step in a walkthrough?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -66,7 +66,7 @@ stack max=2400000 Bear Co.'s receivables: $2,400,000
 
 <MultipleChoice id="MCQ-AUD-00639">
 
-The auditor of Grizzly Industries plans a nonstatistical sample to test the pricing of inventory recorded at \$3,600,000. It will test every item over \$50,000, which together total \$1,200,000, and sample the rest. Performance materiality is \$150,000, tolerable misstatement for inventory is \$120,000, and the auditor's risk assessments call for an assurance factor of 2.1. Using the formula in the AICPA's audit sampling guide, how many items should the sample contain, not counting the items tested in full?
+The auditor of Grizzly Industries will test in full the inventory items over \$50,000, which total \$1,200,000 of a recorded \$3,600,000, and sample the rest. Performance materiality is \$150,000, tolerable misstatement is \$120,000, and the assurance factor is 2.1. Under the AICPA audit sampling guide's formula, what is the size of the nonstatistical sample?
 
 - 20
   > This divides the population to be sampled by tolerable misstatement (\$2,400,000 ÷ \$120,000 = 20) and leaves out the assurance factor, which reflects the assessed risks.
@@ -124,7 +124,7 @@ The auditor picks a random starting dollar between 1 and 66,667 and then selects
 
 <MultipleChoice id="MCQ-AUD-00640">
 
-The auditor of Grizzly Industries plans a PPS sample of accounts receivable, which have a recorded balance of \$3,000,000. No misstatements are expected. Performance materiality for the engagement is \$120,000, and the auditor sets tolerable misstatement for this test at \$90,000. The auditor will accept a 10% risk of incorrect acceptance and a 5% risk of incorrect rejection. The reliability factors for zero misstatements are 3.00 at 95% confidence and 2.31 at 90% confidence. What sample size should the auditor use?
+Grizzly Industries' auditor plans a PPS sample of receivables recorded at \$3,000,000 and expects no misstatements. Performance materiality is \$120,000, tolerable misstatement is \$90,000, and the risks of incorrect acceptance and incorrect rejection are 10% and 5%, respectively. The reliability factors are 3.00 at 95% confidence and 2.31 at 90%. What is the sample size?
 
 - 34
   > This divides the recorded balance by tolerable misstatement (\$3,000,000 ÷ \$90,000 = 33.3, rounded up) and leaves out the reliability factor, which reflects the confidence level.
@@ -171,7 +171,7 @@ stack max=100000 $10,000 expected: 72 balances
 
 <MultipleChoice id="MCQ-AUD-00641">
 
-The auditor of Polar Inc. plans a PPS sample to test the pricing of inventory recorded at \$4,000,000. Tolerable misstatement is \$200,000, the auditor expects \$25,000 of misstatement, and it will accept a 5% risk of incorrect acceptance. The reliability factor for zero misstatements is 3.00 at 95% confidence and 2.31 at 90% confidence. The expansion factor is 1.6 at 95% confidence and 1.5 at 90% confidence. What sample size should the auditor use?
+Polar Inc.'s auditor plans a PPS sample of inventory recorded at \$4,000,000. Tolerable misstatement is \$200,000, expected misstatement is \$25,000, and the risk of incorrect acceptance is 5%. The reliability and expansion factors are 3.00 and 1.6 at 95% confidence and 2.31 and 1.5 at 90%. What is the sample size?
 
 - 60
   > This ignores the expected misstatement (\$4,000,000 × 3.00 ÷ \$200,000 = 60). Expecting misstatement calls for a larger sample.
@@ -330,7 +330,7 @@ For an item at least as large as the interval, the projected misstatement is the
 
 <MultipleChoice id="MCQ-AUD-00644">
 
-The auditor of Kodiak Corp. uses PPS sampling to test accounts receivable at 95% confidence, with a sampling interval of \$60,000 and tolerable misstatement of \$180,000. The reliability factors at 95% confidence are 3.00 for zero misstatements and 4.75 for one misstatement. The only misstatement found is in a customer balance recorded at \$15,000 with an audited amount of \$12,000. What is the upper misstatement limit?
+Kodiak Corp.'s auditor uses PPS sampling at 95% confidence, with a sampling interval of \$60,000 and tolerable misstatement of \$180,000. The reliability factors are 3.00 for zero misstatements and 4.75 for one. The only misstatement found is in a customer balance recorded at \$15,000 but audited at \$12,000. What is the upper misstatement limit?
 
 - \$185,250
   > This uses the \$3,000 actually found instead of projecting it. The balance is smaller than the interval, so its 20% tainting is applied to the \$60,000 interval, giving a projected misstatement of \$12,000.
@@ -369,7 +369,7 @@ PPS is well suited to testing for **overstatement**, such as the existence of re
 
 <MultipleChoice id="MCQ-AUD-00645">
 
-The auditor of Bear Co. is deciding which of four substantive tests of details to perform with probability-proportional-to-size sampling. For which test would PPS sampling be **least** appropriate?
+The auditor of Bear Co. is deciding which of four substantive tests of details to perform with probability-proportional-to-size sampling. For which of the following tests would PPS sampling be **least** appropriate?
 
 - [o] Testing the completeness of Bear's accounts payable
   > PPS selects recorded dollars, so a liability recorded at too small an amount is unlikely to be chosen and one not recorded at all cannot be. It is poorly suited to finding understatements.
@@ -480,7 +480,7 @@ small Misstatement of each item, for items of up to $5,000
 
 <MultipleChoice id="MCQ-AUD-00648">
 
-Panda Industries' perpetual inventory records list a recorded cost for each of its 6,000 items, and the auditor has tested the records and found them reliable. From prior years, the auditor expects to find many pricing errors, and those errors have been roughly proportional to each item's recorded cost: larger items have had larger errors. Which variables sampling method is most appropriate?
+Panda Industries' perpetual inventory records are reliable and list a cost for each of its 6,000 items. The auditor expects to find many pricing errors, roughly proportional to each item's recorded cost. Which of the following variables sampling methods is most appropriate?
 
 - Difference estimation
   > Difference estimation works best when misstatements are about the same dollar amount regardless of item size. Here they grow with the size of the item.
@@ -593,7 +593,7 @@ The auditor then compares projected misstatement to tolerable misstatement. If p
 
 <MultipleChoice id="MCQ-AUD-00651">
 
-Panda Industries' accounts payable total \$3,000,000. The auditor tests all 10 balances over \$100,000, which total \$1,200,000, and finds overstatements of \$8,000. From the remaining \$1,800,000, the auditor selects a nonstatistical sample of balances with recorded amounts totaling \$360,000 and finds overstatements of \$4,500. Using the ratio of misstatement to dollars sampled, what is the total projected misstatement for accounts payable?
+The auditor of Panda Industries tests in full the 10 payables over \$100,000, which total \$1,200,000 of a recorded \$3,000,000, and finds \$8,000 of overstatements. A nonstatistical sample of \$360,000 from the other \$1,800,000 contains \$4,500 of overstatements. Using the ratio approach, what is the total projected misstatement?
 
 - \$12,500
   > This is only the misstatement actually found (\$8,000 + \$4,500). The \$4,500 found in the sample must be projected to the \$1,800,000 it was drawn from.
@@ -646,7 +646,7 @@ stack max=64000 Projected misstatement: $64,000
 
 <MultipleChoice id="MCQ-AUD-01889">
 
-Kodiak Partners, a nonissuer, has accounts receivable of \$3,600,000, and no balances were tested in full. The auditor's nonstatistical sample of balances with recorded amounts of \$400,000 contains \$2,000 of pricing errors and one \$6,000 invoice that was billed twice when the billing system restarted after a power failure. The auditor examined every invoice billed that day and found no other duplicates. Using the ratio of misstatement to dollars sampled, what is the total projected misstatement?
+Kodiak Partners, a nonissuer, has receivables of \$3,600,000. A nonstatistical sample of \$400,000 contains \$2,000 of pricing errors and a \$6,000 invoice billed twice after a power failure, the only duplicate found among that day's invoices. Using the ratio approach, what is the total projected misstatement?
 
 - \$18,000
   > This projects the pricing errors (0.5% of \$3,600,000) but drops the duplicate invoice. Every misstatement in the sample counts, even one whose cause seems isolated.
@@ -701,7 +701,7 @@ With no misstatements expected, the PPS sampling interval is tolerable misstatem
 
 <MultipleChoice id="MCQ-AUD-00656">
 
-The auditor of Kodiak Corp. plans a test of details of the existence of receivables, recorded at \$4,500,000 over 1,800 customer accounts. Kodiak's records are reliable and few misstatements are expected. The auditor has no reliable estimate of the population's standard deviation, and it wants to start selecting items at an interim date by applying a sampling interval to invoices as they are posted. Which sampling method fits best?
+Kodiak Corp.'s auditor plans to test the existence of receivables and to start selecting items at an interim date. Kodiak's records are reliable, few misstatements are expected, and the population's standard deviation cannot be estimated reliably. Which of the following sampling methods fits best?
 
 - Mean-per-unit estimation
   > Mean-per-unit ignores recorded values and needs an estimate of the standard deviation to set its sample size, which is usually the largest of the methods.
@@ -718,7 +718,7 @@ PPS sampling, also called monetary unit sampling, fits every feature here. It is
 
 <MultipleChoice id="MCQ-AUD-00657">
 
-The auditor of Cub Entertainment uses difference estimation to test accounts receivable, recorded at \$5,200,000 over 3,000 customer accounts. A random sample of 120 accounts has a recorded total of \$180,000 and an audited total of \$176,400. At the planned confidence level, the precision (allowance for sampling risk) is ±\$60,000. What is the estimated audited value of the receivables, and does the recorded balance fall inside or outside the confidence interval, respectively?
+The auditor of Cub Entertainment tests 3,000 receivables recorded at \$5,200,000. A random sample of 120 has a recorded total of \$180,000 and an audited total of \$176,400. Using difference estimation with precision of ±\$60,000, what is the estimated audited value, and is the recorded balance inside or outside the confidence interval, respectively?
 
 - [o] \$5,110,000; outside
   > The average overstatement of \$30 per account projects to \$90,000, so the estimate is \$5,110,000. The interval of \$5,050,000 to \$5,170,000 does not include the recorded \$5,200,000.

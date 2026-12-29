@@ -53,18 +53,18 @@ Interest expense and the related accrual are tested by recalculation. Bear Co. h
 
 <MultipleChoice id="MCQ-AUD-00745">
 
-On August 1, Year 1, Panda Industries borrowed \$3,000,000 from a bank under a five-year note at 8%. Interest is payable quarterly in arrears on October 31, January 31, April 30, and July 31, and Panda made the October 31, Year 1, payment on time. The bank confirmation agrees with the \$3,000,000 principal, and the note is secured by Panda's equipment. What amount of accrued interest payable should the auditor's recalculation produce at December 31, Year 1?
+On August 1, Year 1, Panda Industries borrowed \$3,000,000 on a five-year, 8% note with interest payable quarterly. It made the first payment on October 31. What amount of accrued interest payable should the auditor's recalculation produce at December 31, Year 1?
 
 - \$20,000
   > This is one month of interest, \$3,000,000 × 8% ÷ 12. Interest has been accruing since the last payment on October 31, so both November and December are unpaid.
 - [o] \$40,000
   > Two months of interest, for November and December, have accrued since the October 31 payment: \$3,000,000 × 8% × 2/12 = \$40,000.
 - \$60,000
-  > This is the full quarterly payment due January 31, Year 2. One month of that payment, for January, is interest for Year 2.
+  > This is the full quarterly payment due in January, Year 2. One month of that payment, for January, is interest for Year 2.
 - \$100,000
   > This is interest expense for Year 1, five months from August 1 through December 31. The October 31 payment already settled \$60,000 of it.
 
-Annual interest on the note is \$3,000,000 × 8% = \$240,000, or \$20,000 a month. The October 31 payment covered August through October, so at December 31 two months of interest are unpaid, \$40,000. Interest expense for Year 1 is five months, \$100,000, of which \$60,000 was paid and \$40,000 is accrued. The collateral and the confirmed principal do not change the calculation.
+Annual interest on the note is \$3,000,000 × 8% = \$240,000, or \$20,000 a month. The October 31 payment covered August through October, so at December 31 two months of interest are unpaid, \$40,000. Interest expense for Year 1 is five months, \$100,000, of which \$60,000 was paid and \$40,000 is accrued.
 
 </MultipleChoice>
 
@@ -106,7 +106,7 @@ A covenant can matter before it is broken. At the end of 2022, Tupperware Brands
 
 <MultipleChoice id="MCQ-AUD-00746">
 
-Grizzly Industries has a \$4,000,000 note payable that matures on December 31, Year 5. At December 31, Year 1, the auditor recalculates Grizzly's current ratio from the audited balance sheet as 1.3 to 1, below the 1.5 to 1 that the loan agreement requires. The violation allows the lender to demand repayment, the agreement provides no grace period, and Grizzly has made every interest payment on time. Which of the following, obtained before the financial statements are issued, would allow Grizzly to continue to classify the note as noncurrent?
+At December 31, Year 1, a covenant violation lets the lender demand repayment of Grizzly Industries' note, due December 31, Year 5, with no grace period. Which of the following, obtained before the financial statements are issued, would allow Grizzly to classify the note as noncurrent?
 
 - A waiver of the lender's right to demand repayment until June 30, Year 2
   > This waiver lasts only six months from the balance sheet date. Because the lender regains the right to demand repayment within a year, the note is current.
@@ -117,7 +117,7 @@ Grizzly Industries has a \$4,000,000 note payable that matures on December 31, Y
 - [o] A waiver of the lender's right to demand repayment until March 31, Year 3
   > This waiver runs 15 months from the balance sheet date, more than a year, so the lender cannot demand repayment within the next 12 months and the note stays noncurrent.
 
-When a covenant violation lets the lender demand repayment, long-term debt is generally reclassified as current unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement provides a grace period and it is probable the violation will be cured within it. Only the waiver through March 31, Year 3, extends beyond December 31, Year 2. The auditor bases the conclusion on the ratio recalculated from audited figures, not on management's computation, and also considers whether the violation bears on the going concern evaluation.
+When a covenant violation lets the lender demand repayment, long-term debt is generally reclassified as current unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement provides a grace period and it is probable the violation will be cured within it. Only the waiver through March 31, Year 3, extends beyond December 31, Year 2. The auditor also considers whether the violation bears on the going concern evaluation.
 
 </MultipleChoice>
 
@@ -131,7 +131,7 @@ Intent is easy to assert, so the auditor's work goes into ability. It reads the 
 
 <MultipleChoice id="MCQ-AUD-00747">
 
-Kodiak Corp. has a \$2,000,000 note payable due April 30, Year 2, and intends to refinance it on a long-term basis. On February 10, Year 2, before its Year 1 statements are issued, Kodiak issues \$1,500,000 of 10-year bonds, and on February 12 it repays the note with the bond proceeds and \$500,000 of cash on hand. The auditor confirms the bond issue with the trustee. What amount of the note should the auditor expect Kodiak to report as a noncurrent liability at December 31, Year 1?
+Kodiak Corp. has a \$2,000,000 note due April 30, Year 2. In February, Year 2, before its Year 1 statements are issued, it repays the note with \$1,500,000 from new 10-year bonds and \$500,000 of cash. How much of the note is noncurrent at December 31, Year 1?
 
 - \$0
   > A note due within a year can be excluded from current liabilities when it is refinanced on a long-term basis before the statements are issued. Kodiak did that with \$1,500,000 of it.
@@ -164,7 +164,7 @@ stack max=300000 Interest that Polar recorded: $300,000
 
 <MultipleChoice id="MCQ-AUD-00748">
 
-Grizzly Industries had notes payable of \$4,000,000 at January 1, Year 1. On April 1, Year 1, it borrowed another \$2,000,000. All of its notes bear interest at 8%, it repaid no principal during the year, and its notes are secured by its plant. Grizzly recorded interest expense of \$470,000 for Year 1. What is the difference between recorded interest expense and the auditor's expectation?
+Grizzly Industries had \$4,000,000 of 8% notes payable outstanding throughout Year 1 and borrowed another \$2,000,000 at 8% on April 1. It recorded interest expense of \$470,000 for the year. What is the difference between recorded interest expense and the auditor's expectation?
 
 - [o] \$30,000
   > The expectation is \$4,000,000 × 8% + \$2,000,000 × 8% × 9/12 = \$440,000, which is \$30,000 less than the \$470,000 recorded.
@@ -175,7 +175,7 @@ Grizzly Industries had notes payable of \$4,000,000 at January 1, Year 1. On Apr
 - \$150,000
   > This leaves the April borrowing out of the expectation, \$4,000,000 × 8% = \$320,000. Interest on the new note is expected for the nine months it was outstanding.
 
-Interest on the original notes is \$4,000,000 × 8% = \$320,000 for the year, and interest on the April 1 note is \$2,000,000 × 8% × 9/12 = \$120,000, so the expectation is \$440,000. Recorded interest of \$470,000 exceeds it by \$30,000, which the auditor investigates as a possible sign of a borrowing missing from Grizzly's records or of an error in the debt schedule. The collateral does not affect the calculation.
+Interest on the original notes is \$4,000,000 × 8% = \$320,000 for the year, and interest on the April 1 note is \$2,000,000 × 8% × 9/12 = \$120,000, so the expectation is \$440,000. Recorded interest of \$470,000 exceeds it by \$30,000, which the auditor investigates as a possible sign of a borrowing missing from Grizzly's records or of an error in the debt schedule.
 
 </MultipleChoice>
 
@@ -191,7 +191,7 @@ The auditor vouches stock issuances and treasury stock purchases to the board au
 
 <MultipleChoice id="MCQ-AUD-00749">
 
-Kodiak Corp. uses an independent registrar and transfer agent to maintain its shareholder records. During the year, Kodiak issued common stock for cash and repurchased some of its shares as treasury stock. Which procedure would provide the most persuasive evidence of the number of shares issued and outstanding at December 31, Year 1?
+Kodiak Corp. uses an independent registrar and transfer agent to maintain its shareholder records. During the year, Kodiak issued common stock for cash and repurchased some of its shares as treasury stock. Which of the following procedures would provide the most persuasive evidence of the number of shares issued and outstanding at December 31, Year 1?
 
 - [o] Confirming the shares issued and outstanding with the transfer agent
   > The transfer agent keeps the shareholder records independently of Kodiak and replies directly to the auditor, so its confirmation is strong external evidence of the shares issued and outstanding.
@@ -222,7 +222,7 @@ The auditor also reads Cub's loan agreement, which prohibits dividends if retain
 
 <MultipleChoice id="MCQ-AUD-00750">
 
-Polar Inc.'s general ledger shows retained earnings of \$4,000,000 at January 1, Year 1, and \$4,770,000 at December 31, Year 1. Polar's audited net income for Year 1 is \$900,000. The board declared cash dividends of \$250,000 during the year, of which \$50,000 was unpaid at year-end. Polar also bought back shares for \$60,000 and recorded them as treasury stock under the cost method. What amount of other direct entries to retained earnings should the auditor investigate?
+Polar Inc.'s retained earnings were \$4,000,000 at January 1, Year 1, and \$4,770,000 at December 31, Year 1. Audited net income was \$900,000, dividends declared were \$250,000, and treasury stock bought for \$60,000 was recorded under the cost method. What amount of other direct entries to retained earnings should the auditor investigate?
 
 - [o] \$120,000
   > The expected ending balance is \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger shows \$4,770,000, so \$120,000 of credits came from other entries, which bypass the income statement.
@@ -233,7 +233,7 @@ Polar Inc.'s general ledger shows retained earnings of \$4,000,000 at January 1,
 - \$770,000
   > This is the total change in retained earnings. Most of it is explained by net income and dividends, which the auditor has already agreed to the audited income statement and the board's declaration.
 
-The auditor analyzes the change in retained earnings by starting with the beginning balance, adding net income, and subtracting dividends declared, whether or not they have been paid: \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger balance of \$4,770,000 leaves \$120,000 of other credits, such as a prior period adjustment or the cumulative effect of adopting a new standard. Because such entries bypass the income statement, the auditor examines their support closely. The \$50,000 of unpaid dividends is a liability and does not change the analysis.
+The auditor analyzes the change in retained earnings by starting with the beginning balance, adding net income, and subtracting dividends declared, whether or not they have been paid: \$4,000,000 + \$900,000 - \$250,000 = \$4,650,000. The ledger balance of \$4,770,000 leaves \$120,000 of other credits, such as a prior period adjustment or the cumulative effect of adopting a new standard. Because such entries bypass the income statement, the auditor examines their support closely.
 
 </MultipleChoice>
 
@@ -260,7 +260,7 @@ timeline 0..50 pad=0
 
 <MultipleChoice id="MCQ-AUD-00751">
 
-On November 20, Year 1, Grizzly Industries' board declared a cash dividend of \$0.50 per share, payable January 10, Year 2, to shareholders of record on December 15, Year 1. On the record date, Grizzly had 1,000,000 shares authorized, 480,000 shares issued, and 30,000 shares held in treasury. On December 20, Year 1, Grizzly issued another 20,000 shares. What amount should the auditor expect Grizzly to report as dividends payable at December 31, Year 1?
+On November 20, Year 1, Grizzly Industries declared a \$0.50 per share dividend payable January 10, Year 2, to shareholders of record on December 15, when it had 480,000 shares issued and 30,000 in treasury. It issued 20,000 more shares on December 20. What dividends payable should it report at December 31, Year 1?
 
 - \$0
   > A cash dividend is a liability from the date the board declares it. Payment in January does not delay the liability until Year 2.
@@ -271,7 +271,7 @@ On November 20, Year 1, Grizzly Industries' board declared a cash dividend of \$
 - \$240,000
   > This pays the dividend on all 480,000 issued shares. Treasury shares are not outstanding and receive no dividends.
 
-The auditor recalculates a dividend as the rate per share times the shares outstanding on the record date. On December 15, Grizzly had 480,000 shares issued and 30,000 in treasury, so 450,000 shares receive \$0.50 each, \$225,000. The dividend was declared in November, so it is a liability at December 31 even though it is paid in January. Authorized shares and shares issued after the record date do not enter the calculation.
+The auditor recalculates a dividend as the rate per share times the shares outstanding on the record date. On December 15, Grizzly had 480,000 shares issued and 30,000 in treasury, so 450,000 shares receive \$0.50 each, \$225,000. The dividend was declared in November, so it is a liability at December 31 even though it is paid in January. Shares issued after the record date do not enter the calculation.
 
 </MultipleChoice>
 
@@ -301,7 +301,7 @@ The auditor's procedures follow from that risk:
 
 <MultipleChoice id="MCQ-AUD-00752">
 
-Polar Inc. pays all of its employees by direct deposit. The auditor is concerned that the payroll clerk, who can add employees to the payroll system, has added fictitious employees and is collecting their pay. Which procedure would most likely detect this?
+Polar Inc. pays all of its employees by direct deposit. The auditor is concerned that the payroll clerk, who can add employees to the payroll system, has added fictitious employees and is collecting their pay. Which of the following procedures would most likely detect this?
 
 - Recalculating gross pay, withholdings, and net pay for a sample of employees
   > Recalculation tests whether pay was computed correctly. A fictitious employee's pay can be computed perfectly, so this does not test whether the employee exists.
@@ -336,7 +336,7 @@ timeline 0..10 pad=0
 
 <MultipleChoice id="MCQ-AUD-00753">
 
-Polar Inc. pays its employees every two weeks, for the 10 working days ending on the payday. The first payroll of Year 2 covers 10 working days, 4 of which fell in Year 1, and totals \$150,000 of gross pay. The last payroll of Year 1 totaled \$146,000. Polar's December 31, Year 1, balance sheet reports no accrued wages. What amount of accrued wages should the auditor's recalculation produce at December 31, Year 1?
+Polar Inc.'s first payroll of Year 2 totals \$150,000 and covers 10 working days, 4 of them in Year 1. Polar recorded no accrued wages at December 31, Year 1. What amount of accrued wages should the auditor's recalculation produce at that date?
 
 - \$0
   > This records wages when they are paid. Employees earned four days of the January payroll in Year 1, and Polar owed those wages at December 31.
@@ -347,7 +347,7 @@ Polar Inc. pays its employees every two weeks, for the 10 working days ending on
 - \$150,000
   > This accrues the entire January payroll. Only the part earned on or before December 31 is a Year 1 liability.
 
-The auditor recalculates accrued wages from the first payroll after year-end: \$150,000 × 4/10 = \$60,000 for the working days that fell in Year 1. Polar recorded no accrual, so the auditor proposes an entry to record \$60,000 of wages expense and accrued wages. The last Year 1 payroll was paid in December and is not part of the accrual.
+The auditor recalculates accrued wages from the first payroll after year-end: \$150,000 × 4/10 = \$60,000 for the working days that fell in Year 1. Polar recorded no accrual, so the auditor proposes an entry to record \$60,000 of wages expense and accrued wages.
 
 </MultipleChoice>
 
@@ -357,7 +357,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00754">
 
-Polar Inc.'s loan agreement requires a current ratio of at least 1.5 to 1; a violation lets the lender demand repayment of Polar's \$3,000,000 note, which matures in Year 5. Polar's December 31, Year 1, balance sheet before audit adjustments shows current assets of \$2,700,000 and current liabilities of \$1,800,000. The auditor finds \$200,000 of consulting services received in December that Polar did not record. Before the statements are issued, the lender waives its right to demand repayment until June 30, Year 2. What is Polar's current ratio after the auditor's adjustment, and how should the note be classified, respectively?
+At December 31, Year 1, Polar Inc. has current assets of \$2,700,000 and current liabilities of \$1,800,000, before accruing \$200,000 of December consulting services. Its \$3,000,000 note, due in Year 5, requires a current ratio of 1.5 to 1, but the lender has waived its right to demand repayment until June 30, Year 2. What are the adjusted current ratio and the note's classification, respectively?
 
 - [o] 1.35 to 1; current
   > Recording the \$200,000 liability gives \$2,700,000 ÷ \$2,000,000 = 1.35 to 1, below the covenant. The waiver ends within a year of the balance sheet date, so the note is current.
@@ -391,7 +391,7 @@ Board minutes are a primary source of evidence for equity transactions, because 
 
 <MultipleChoice id="MCQ-AUD-00756">
 
-Grizzly Industries' loan agreement prohibits dividends that would reduce retained earnings below \$2,000,000, and any violation of the agreement lets the lender demand repayment of Grizzly's \$5,000,000 note. Retained earnings were \$2,400,000 at January 1, Year 1. For Year 1, Grizzly reported audited net income of \$300,000, and its board declared and paid cash dividends of \$800,000. What should the auditor do?
+Grizzly Industries' loan agreement lets the lender demand repayment if dividends reduce retained earnings below \$2,000,000. Retained earnings of \$2,400,000 at January 1, Year 1, increased by \$300,000 of income and decreased by \$800,000 of dividends declared and paid. What should the auditor do?
 
 - Accept the dividend, because the board properly declared it
   > Board approval shows the dividend was authorized, but it does not make the dividend comply with the loan agreement. Retained earnings fell to \$1,900,000.
@@ -402,13 +402,13 @@ Grizzly Industries' loan agreement prohibits dividends that would reduce retaine
 - [o] Evaluate how the violation affects the debt's classification
   > The dividend left retained earnings below the floor, which violates the loan agreement. A violation that lets the lender demand repayment can require the note to be classified as current.
 
-The auditor looks for restrictions on retained earnings and compares the year's activity with them. Retained earnings end the year at \$2,400,000 + \$300,000 - \$800,000 = \$1,900,000, below the \$2,000,000 the loan agreement requires, so the dividend violated a covenant. The lender can therefore demand repayment, and the \$5,000,000 note must be classified as current unless the lender waives that right for more than a year from the balance sheet date. The auditor also checks that the restriction and the violation are disclosed and considers the effect on the going concern evaluation.
+The auditor looks for restrictions on retained earnings and compares the year's activity with them. Retained earnings end the year at \$2,400,000 + \$300,000 - \$800,000 = \$1,900,000, below the \$2,000,000 the loan agreement requires, so the dividend violated a covenant. The lender can therefore demand repayment, and the note must be classified as current unless the lender waives that right for more than a year from the balance sheet date. The auditor also checks that the restriction and the violation are disclosed and considers the effect on the going concern evaluation.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00757">
 
-At Kodiak Corp., the payroll clerk enters new hires and pay rates in the payroll system, computes each period's payroll, and sends the direct deposit file to the bank after the treasurer approves the payroll total. Which change would most effectively prevent the clerk from adding a ghost employee to the payroll?
+At Kodiak Corp., the payroll clerk enters new hires and pay rates in the payroll system, computes each period's payroll, and sends the direct deposit file to the bank after the treasurer approves the payroll total. Which of the following changes would most effectively prevent the clerk from adding a ghost employee to the payroll?
 
 - Having the treasurer review each period's payroll total
   > A ghost employee's pay is a small part of the total, so a review of the total is unlikely to reveal it, and it would not stop the clerk from adding the employee.

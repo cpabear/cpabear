@@ -122,7 +122,7 @@ list plain
 
 <MultipleChoice id="MCQ-AUD-00489">
 
-Grizzly Inc.'s billing system automatically computes the sales tax on every invoice from rates stored in a table. The auditor plans to rely on this automated control. Tests of the IT general controls over program changes and access found them effective throughout the year, and the change log shows no changes to the billing program or the rate table. Which approach to testing the automated control is most appropriate?
+The billing system at Grizzly Inc. automatically computes sales tax from a rate table. The IT general controls were effective all year, and neither the program nor the table changed. Which of the following approaches to testing the automated control is most appropriate?
 
 - [o] Test the calculation on one or a few invoices and rely on the IT general controls
   > An automated control performs the same way every time unless the program or its data change. With effective program change and access controls, testing a single operation can support reliance for the whole year.
@@ -176,7 +176,7 @@ Audit teams still get these tests wrong. About half of the comments that the PCA
 
 <MultipleChoice id="MCQ-AUD-00491">
 
-Each week, Kodiak Partners' credit manager reviews a system report listing the customers whose balances exceed their credit limits, places a hold on new orders from each of them until the balance is paid down, and initials the report. The auditor plans to rely on this review in testing the valuation of receivables. Which procedure would provide the best evidence that the review operated effectively?
+Each week, the credit manager of Kodiak Partners reviews a system report of customers over their credit limits, places a hold on their new orders, and initials the report. Which of the following procedures would provide the best evidence that the review operated effectively?
 
 - Inspecting a sample of weekly reports for the credit manager's initials
   > Initials show that the credit manager looked at each report, not that the customers listed on it were stopped. A sign-off alone does not show that the review worked.
@@ -193,7 +193,7 @@ A review control works only if the reviewer acts on what the review finds. Initi
 
 <MultipleChoice id="MCQ-AUD-00492">
 
-Each quarter, Polar Inc.'s chief financial officer reviews a report comparing revenue in each of Polar's two regions with the same quarter of the prior year and investigates any change of more than \$3,000,000. Each region's revenue is about \$40,000,000 a quarter, and materiality for Polar's financial statements is \$1,500,000. The auditor selects two quarters and finds that the CFO investigated every change over \$3,000,000 and documented the explanations. What should the auditor conclude about relying on the review to address the risk that revenue is materially misstated?
+Each quarter, the CFO of Polar Inc. investigates any change of more than \$3,000,000 in a region's revenue of about \$40,000,000. Materiality is \$1,500,000. The auditor finds that every such change was investigated. What should the auditor conclude about relying on the review to detect a material misstatement of revenue?
 
 - Supported, because the CFO investigated every change over the threshold
   > The test shows that the review operated as designed, not that the design can catch a material misstatement. Whether a review operated and whether it is precise enough are separate questions.
@@ -227,7 +227,7 @@ The statistics behind sample sizes and deviation rates (attribute sampling) are 
 
 <MultipleChoice id="MCQ-AUD-00493">
 
-The auditor of Grizzly Inc. plans to rely on a control that requires a manager's approval of every credit memo, and set a tolerable deviation rate of 6% during planning. The auditor tests 50 credit memos issued during the year and finds 4 without approval. Each of the 4 was for a legitimate return of less than \$500 and was recorded correctly. What should the auditor conclude?
+The auditor of Grizzly Inc. plans to rely on a manager's approval of credit memos and set a tolerable deviation rate of 6%. Of 50 credit memos tested, 4 lacked approval, although each was under \$500 and recorded correctly. What should the auditor conclude?
 
 - Reliance is supported, because the four memos involved small amounts
   > The size of the transactions does not change the deviation rate. A control that was skipped on small memos may be skipped on large ones too.
@@ -244,7 +244,7 @@ The auditor compares the sample deviation rate with the tolerable rate set durin
 
 <MultipleChoice id="MCQ-AUD-00494">
 
-Each month, Cub Entertainment's assistant controller reconciles the cash account in the general ledger to the bank statement, and the controller reviews and initials the reconciliation. About 3,000 checks and transfers clear Cub's bank account each month. The auditor plans to rely on the controller's review for the whole year. How should the auditor select items to test the control?
+Each month, the controller of Cub Entertainment reviews and initials the bank reconciliation. The auditor plans to rely on this review for the whole year. How should the auditor select items to test the control?
 
 - [o] A sample of the monthly reconciliations, from across the year
   > The control operates once a month, so the population is the twelve monthly reconciliations. For each month sampled, the auditor looks past the controller's initials to how the reconciling items were followed up and resolved.
@@ -255,7 +255,7 @@ Each month, Cub Entertainment's assistant controller reconciles the cash account
 - A sample of the reconciling items on the year-end bank reconciliation
   > Testing reconciling items is a substantive test of the cash balance, not a test of whether the monthly review operated.
 
-The auditor evaluates how a control was applied at relevant times during the period, how consistently, by whom, and by what means. For a control that operates on every transaction, such as an approval, the auditor samples transactions. For a periodic control, such as a monthly reconciliation and its review, the auditor samples the periods. Because initials alone do not show that a review worked, the auditor inspects, for each month selected, how the controller investigated and resolved the reconciling items. The 3,000 monthly transactions are not the population for this control, and the December reconciliation alone covers only one month of the year of reliance.
+The auditor evaluates how a control was applied at relevant times during the period, how consistently, by whom, and by what means. For a control that operates on every transaction, such as an approval, the auditor samples transactions. For a periodic control, such as a monthly reconciliation and its review, the auditor samples the periods. Because initials alone do not show that a review worked, the auditor inspects, for each month selected, how the controller investigated and resolved the reconciling items. The transactions that clear the bank are not the population for this control, and the December reconciliation alone covers only one month of the year of reliance.
 
 </MultipleChoice>
 
@@ -332,7 +332,7 @@ small Check: ask, and observe or inspect, to confirm that the control has not ch
 
 <MultipleChoice id="MCQ-AUD-00496">
 
-Honeycomb & Hollow LLP audits Bear Co., a nonissuer. In the Year 2 audit, it tested four controls and found them operating effectively. In the Year 3 audit, it plans to rely on the same four controls, and inquiry combined with inspection shows that none of them has changed. The only significant risk identified in Year 3 is improper recognition of revenue on bill-and-hold sales. Which control must Honeycomb test in the Year 3 audit?
+Honeycomb & Hollow LLP found four controls of Bear Co., a nonissuer, effective in Year 2, and none has changed. The only significant risk is improper revenue recognition on bill-and-hold sales. To rely on the controls in Year 3, which of the following must Honeycomb test again?
 
 - The approval of purchase orders over \$5,000 by a department manager
   > This control has not changed, was tested in the prior audit, and does not address a significant risk, so Honeycomb may use the Year 2 evidence this year.
@@ -349,7 +349,7 @@ Under AU-C 330, the auditor may use evidence about operating effectiveness from 
 
 <MultipleChoice id="MCQ-AUD-00497">
 
-Honeycomb & Hollow LLP audits Polar Inc., a nonissuer, every year. In the Year 1 audit, it tested Polar's control over approving new vendors and found it operating effectively. Honeycomb plans to rely on the control in each later audit. The control does not address a significant risk, and in each audit, inquiry combined with inspection is expected to show that it has not changed. What is the latest audit in which Honeycomb must test the control's operating effectiveness again?
+Honeycomb & Hollow LLP found a control of Polar Inc., a nonissuer, effective in Year 1 and plans to rely on it in later audits. The control addresses no significant risk and is not expected to change. What is the latest audit in which Honeycomb must test it again?
 
 - The Year 2 audit
   > Testing every relied-on control every year is the PCAOB approach for issuers. For a nonissuer, AU-C 330 lets the auditor use prior-audit evidence about an unchanged control that does not address a significant risk.
@@ -374,7 +374,7 @@ Benchmarking suits stable applications whose controls can be traced to a defined
 
 <MultipleChoice id="MCQ-AUD-00498">
 
-Honeycomb & Hollow LLP performs integrated audits of Sloth Security, an issuer. In Year 1, it tested four of Sloth's controls and found them effective, and it plans to rely on all four in Year 2. Its Year 2 tests found the IT general controls over Sloth's ERP system effective, but found that programmers can move changes to Sloth's separate billing system into production without approval. For which control may Honeycomb conclude that the control remains effective without repeating its Year 1 tests?
+At Sloth Security, an issuer, the ERP system's IT general controls are effective in Year 2, but programmers can change the billing system without approval. Which of the following controls, all found effective in Year 1, may the auditor rely on without repeating its Year 1 tests?
 
 - An automated credit check in the ERP system, whose program changed in Year 2
   > Benchmarking requires verifying that the program has not changed since the baseline. A changed control must be tested again, which sets a new baseline.
@@ -385,7 +385,7 @@ Honeycomb & Hollow LLP performs integrated audits of Sloth Security, an issuer. 
 - [o] An automated three-way match in the ERP system, unchanged per its log
   > The match is automated, the ERP system's IT general controls were tested in Year 2 and found effective, and the log shows no change since the Year 1 baseline, so benchmarking applies.
 
-Under PCAOB standards, the auditor obtains evidence each year about the controls it relies on. For an automated control, benchmarking lets that evidence come from current tests of the IT general controls over program changes, access, and computer operations, plus verification that the program has not changed since the auditor last tested the control. All three conditions hold only for the three-way match: it is automated, the ERP system's IT general controls are effective, and its program is unchanged. The credit check has changed, the billing system's change controls are deficient, and the review is manual, so Honeycomb must test each of those three controls in Year 2.
+Under PCAOB standards, the auditor obtains evidence each year about the controls it relies on. For an automated control, benchmarking lets that evidence come from current tests of the IT general controls over program changes, access, and computer operations, plus verification that the program has not changed since the auditor last tested the control. All three conditions hold only for the three-way match: it is automated, the ERP system's IT general controls are effective, and its program is unchanged. The credit check has changed, the billing system's change controls are deficient, and the review is manual, so the auditor must test each of those three controls in Year 2.
 
 </MultipleChoice>
 
@@ -407,7 +407,7 @@ timeline 0..12 pad=60
 
 <MultipleChoice id="MCQ-AUD-00499">
 
-Polar Inc. counts all of its inventory on December 31, Year 1, its year-end, and adjusts its records to the count. The auditor plans to rely on Polar's controls over the count, such as prenumbered count tags, counting in pairs, and recounts by supervisors, in designing its substantive procedures for inventory. Polar's warehouse also has controls over receiving and shipping that operate all year. When should the auditor test the controls over the count?
+Polar Inc. counts all of its inventory on December 31, Year 1, its year-end. The auditor plans to rely on controls over the count, such as prenumbered tags, counting in pairs, and recounts by supervisors. When should the auditor test these controls?
 
 - [o] During the count, the only time the controls operate
   > Count controls operate while the count is taken. Evidence from that point in time covers the whole period in which the auditor relies on them.
@@ -424,7 +424,7 @@ How long a test must cover depends on how the control operates and how the audit
 
 <MultipleChoice id="MCQ-AUD-00500">
 
-Until June 30, Year 1, a manager at Grizzly Inc. manually approved each purchase order over \$5,000. On July 1, Grizzly replaced the manual approval with an automated workflow that will not send a purchase order over \$5,000 until an authorized manager approves it in the system. The auditor tested the workflow and the related IT general controls and found them effective. The auditor plans to rely on approval controls over purchases for all of Year 1. What else must the auditor do to support that reliance?
+On July 1, Year 1, Grizzly Inc. replaced a manager's manual approval of purchase orders over \$5,000 with an automated workflow. The auditor found the workflow and its IT general controls effective. To rely on approval controls for all of Year 1, what else must the auditor do?
 
 - Nothing more, since the workflow was effective at year-end
   > Reliance for the whole year needs evidence for the whole year. The workflow did not exist in the first half, so its effectiveness says nothing about January through June.
@@ -457,7 +457,7 @@ Even with excellent controls, substantive procedures can be reduced but never el
 
 <MultipleChoice id="MCQ-AUD-00501">
 
-Honeycomb & Hollow LLP decides not to test Panda Industries' controls over payroll, because a substantive approach is more efficient for Panda's small, stable workforce. Honeycomb evaluated the design of the payroll controls and determined that they have been implemented, and it assessed inherent risk for payroll as moderate. How should Honeycomb assess the risk of material misstatement for payroll?
+Honeycomb & Hollow LLP evaluates the design and implementation of Panda Industries' payroll controls but decides not to test whether they operate effectively. It assessed inherent risk for payroll as moderate. How should Honeycomb assess the risk of material misstatement for payroll?
 
 - Below inherent risk, because the controls are designed well and implemented
   > Design and implementation show that a control exists, not that it worked. Without tests of operating effectiveness, control risk cannot be assessed below the maximum.
@@ -497,7 +497,7 @@ tree
 
 <MultipleChoice id="MCQ-AUD-00502">
 
-For a dual-purpose test at Panda Industries, the auditor selects 50 sales invoices. For each one, it inspects for evidence that a supervisor approved the customer's credit before shipment and agrees the invoice amount to the shipping document and customer order. Four invoices lack evidence of credit approval. Two invoices were billed at the wrong price: one of the four without approval, and one that was approved. What is the sample deviation rate for the test of the credit approval control?
+Of 50 sales invoices in a dual-purpose test at Panda Industries, four lack evidence of credit approval. Two were billed at the wrong price: one of those four and one that was approved. What is the sample deviation rate for the credit approval control?
 
 - 4%
   > This counts the two pricing errors (2 ÷ 50). A wrong price is a monetary misstatement in the test of details; the control deviations are the missing approvals.
@@ -533,7 +533,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00503">
 
-Sloth Security is an issuer, and Honeycomb & Hollow LLP performs an integrated audit of its financial statements and its internal control over financial reporting. Sloth earns its revenue from about 40 large installation contracts a year, and revenue is a significant account. For the financial statement audit alone, Honeycomb would prefer a substantive approach to revenue. What must Honeycomb do about Sloth's controls over revenue?
+In an integrated audit of Sloth Security, an issuer, Honeycomb & Hollow LLP would prefer a substantive approach to revenue, a significant account, for the financial statement audit alone. What must Honeycomb do about Sloth's controls over revenue?
 
 - Nothing beyond risk assessment, because a substantive approach is more efficient
   > A substantive approach is a choice for a nonissuer, or in a financial statement audit alone. An opinion on internal control over financial reporting requires evidence that the controls operated.
@@ -544,13 +544,13 @@ Sloth Security is an issuer, and Honeycomb & Hollow LLP performs an integrated a
 - [o] Test their operating effectiveness to support the internal control opinion
   > An integrated audit requires the auditor to test the operating effectiveness of the controls important to its conclusion about each relevant assertion in a significant account, such as revenue.
 
-Outside an integrated audit, testing controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient appropriate evidence; otherwise a substantive approach, with control risk at the maximum, is a choice. An integrated audit adds a third requirement. To report on Sloth's internal control over financial reporting under SOX Section 404(b), Honeycomb must test the operating effectiveness of the controls important to its conclusion about each relevant assertion in a significant account, and revenue is one. Design and implementation alone do not support that opinion, and management's own tests cannot replace Honeycomb's. The small number of large contracts still shapes how Honeycomb designs its substantive procedures for revenue.
+Outside an integrated audit, testing controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient appropriate evidence; otherwise a substantive approach, with control risk at the maximum, is a choice. An integrated audit adds a third requirement. To report on Sloth's internal control over financial reporting under SOX Section 404(b), Honeycomb must test the operating effectiveness of the controls important to its conclusion about each relevant assertion in a significant account, and revenue is one. Design and implementation alone do not support that opinion, and management's own tests cannot replace Honeycomb's.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00504">
 
-Kodiak Partners requires its purchasing manager to approve each purchase order over \$5,000 before the order is placed. Kodiak's policy lets a designated backup manager approve orders while the purchasing manager is away, and an approval may be signed on the order or entered in the purchasing system. The auditor tests 50 purchase orders over \$5,000 and sets a tolerable deviation rate of 5%. Two orders were approved by the purchasing manager only after the goods had been ordered, one was approved by a buyer with no approval authority, one was approved by the backup manager while the purchasing manager was on vacation, and one was approved in the purchasing system and bears no signature. The rest were signed by the purchasing manager before the orders were placed. What is the sample deviation rate?
+Kodiak Partners' purchasing manager, or a designated backup during absences, must approve purchase orders before they are placed, by signature or in the system. Of 50 orders tested, two were approved after ordering, a third by a buyer without authority, a fourth by the backup during the manager's vacation, and a fifth only in the system. The tolerable rate is 5%. What is the sample deviation rate?
 
 - 2%
   > This counts only the buyer's approval (1 ÷ 50). An approval given after the goods were ordered is also a deviation, because the control requires approval before the order is placed, when it can still stop an unauthorized purchase.
@@ -567,7 +567,7 @@ A deviation is a failure to perform the control as designed, and the auditor loo
 
 <MultipleChoice id="MCQ-AUD-00505">
 
-Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. In the Year 1 audit, it tested Panda's monthly review of changes to payroll rates and found it operating effectively. In the Year 2 audit, Honeycomb plans to rely on the review again and to use the Year 1 evidence of its operating effectiveness. The review does not address a significant risk, and Panda's payroll expense rose 4% in Year 2. Which procedure would be sufficient to establish that the review has not changed?
+In its Year 2 audit of Panda Industries, a nonissuer, Honeycomb & Hollow LLP plans to use Year 1 evidence that a monthly review of payroll rate changes operated effectively. Which of the following procedures would be sufficient to establish that the review has not changed?
 
 - [o] Inquiry of the payroll manager and inspection of a Year 2 review
   > AU-C 330 requires inquiry combined with observation or inspection. Inspecting a review performed in Year 2 corroborates the payroll manager's answer that the review still works as it did in Year 1.
@@ -578,7 +578,7 @@ Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. In the Year 1 audit
 - A comparison of Year 2 payroll expense with Year 1 payroll expense
   > An analytical comparison is a substantive procedure about the expense. It says nothing about whether the review has changed.
 
-Under AU-C 330, the auditor may use evidence from a prior audit about a control that does not address a significant risk, but only after confirming that the control has not changed, through inquiry combined with observation or inspection. Inquiry alone is never sufficient, however many people are asked, and a written representation is not evidence about how a control works. The 4% rise in payroll expense is a matter for substantive procedures. If the inquiry and inspection showed that the review had changed, Honeycomb would have to test it in Year 2.
+Under AU-C 330, the auditor may use evidence from a prior audit about a control that does not address a significant risk, but only after confirming that the control has not changed, through inquiry combined with observation or inspection. Inquiry alone is never sufficient, however many people are asked, and a written representation is not evidence about how a control works. If the inquiry and inspection showed that the review had changed, Honeycomb would have to test it in Year 2.
 
 </MultipleChoice>
 
@@ -601,7 +601,7 @@ Under SAS 145, the auditor assesses inherent risk and control risk separately. T
 
 <MultipleChoice id="MCQ-AUD-00507">
 
-Polar Inc.'s auditor plans a dual-purpose test of purchase vouchers: for each voucher, it will inspect for the accounts payable supervisor's approval and agree the amount to the vendor's invoice and the receiving report. The test of the approval control needs 60 vouchers. The test of details would need 40 vouchers if control risk were low and 90 if control risk were at the maximum. The auditor selects 60 vouchers and performs both tests on each. The control test finds a deviation rate well above the tolerable rate, and the auditor assesses control risk at the maximum. How many more vouchers must the auditor examine for the test of details?
+Because of deviations in a dual-purpose test of 60 purchase vouchers at Polar Inc., the auditor assesses control risk at the maximum. The test of details requires 40 vouchers at low control risk and 90 at the maximum. How many more vouchers must the auditor examine for that test?
 
 - 0
   > This keeps the original plan. The 60 vouchers exceed the 40 needed at low control risk, but control risk is now at the maximum, so the test of details needs 90.

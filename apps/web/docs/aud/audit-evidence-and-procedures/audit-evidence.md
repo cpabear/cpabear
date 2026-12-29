@@ -20,7 +20,7 @@ Evidence accumulates throughout the engagement, from planning through the subseq
 
 <MultipleChoice id="MCQ-AUD-00445">
 
-Planning the Year 2 audit of Bear Co., the auditor performs risk assessment procedures on payroll, a significant class of transactions: inquiries of the payroll manager, observation of the payroll process, and analytical procedures comparing payroll with headcount. None shows anything unusual, and the auditor assesses the risk of material misstatement for payroll as low. The audit senior proposes no other procedures on payroll, because the risk assessment procedures already produced evidence. Which of the following best evaluates the senior's proposal?
+After risk assessment procedures, Bear Co.'s auditor assesses the risk of material misstatement as low for payroll, a significant class of transactions. The audit senior proposes no other procedures on payroll. Which of the following best evaluates the senior's proposal?
 
 - Appropriate, since risk assessment procedures produce audit evidence
   > Risk assessment procedures do produce evidence, but they are not enough on their own to support the opinion.
@@ -58,7 +58,7 @@ buckets h=200
 
 <MultipleChoice id="MCQ-AUD-00446">
 
-In the Year 2 audit of Grizzly Inc., the auditor wants to use items from its Year 1 audit documentation as evidence. Grizzly replaced its accounting system in March, Year 2, and the auditor has read Grizzly's current agreements. Which item is most likely to remain relevant audit evidence for Year 2?
+In the Year 2 audit of Grizzly Inc., the auditor wants to use items from its Year 1 audit documentation as evidence. Grizzly replaced its accounting system in March, Year 2, and the auditor has read Grizzly's current agreements. Which of the following items is most likely to remain relevant audit evidence for Year 2?
 
 - The Year 1 confirmation of a \$900,000 receivable from a major customer
   > A confirmation shows a balance at one date. Year 1 balances have been collected and replaced by new ones, so prior-year substantive evidence gives little or no evidence about Year 2 amounts.
@@ -171,7 +171,7 @@ Cost has a limit, though. The difficulty, time, or cost involved is **not in its
 
 <MultipleChoice id="MCQ-AUD-00450">
 
-Kodiak Partners carries \$3,000,000 of construction equipment, about 30% of its total assets, at a remote site. The auditor has assessed the risk that the equipment does not exist as a significant risk, and no outside party can confirm it. Physical inspection, which would cost about \$15,000 in travel, is the only procedure that would provide sufficient appropriate evidence of existence. Kodiak's controller offers the fixed asset register and recent photographs of the equipment instead. What should the auditor do?
+An auditor assesses the existence of Kodiak Partners' equipment at a remote site as a significant risk. Only physical inspection, at a cost of \$15,000, would provide sufficient appropriate evidence. The controller offers the fixed asset register and photographs instead. What should the auditor do?
 
 - Rely on the register and the photographs, since the trip's cost exceeds its benefit
   > The difficulty, time, or cost of a procedure is not in itself a valid reason to omit a procedure for which there is no alternative, or to accept evidence that is less than persuasive.
@@ -313,7 +313,7 @@ Evidence is generally more reliable when it comes from an independent source out
 
 <MultipleChoice id="MCQ-AUD-00452">
 
-While auditing Polar Inc.'s lease liabilities, the auditor notices that one page of the lease agreement Polar provided for its main warehouse is in a different font from the rest, and the monthly payment on that page is lower than the amount in Polar's payment records. Polar's controller says the page was retyped from an earlier draft. What should the auditor do?
+An auditor notices that one page of a warehouse lease provided by Polar Inc. is in a different font and shows a lower payment than Polar's payment records. The controller says the page was retyped from an earlier draft. Which of the following should the auditor do?
 
 - Accept the page, since auditors are not required to authenticate documents
   > The auditor is not required to authenticate documents, but conditions like these, which suggest a document may not be authentic, require the auditor to investigate further.
@@ -353,12 +353,12 @@ buckets h=200
 
 <MultipleChoice id="MCQ-AUD-00453">
 
-During Panda Industries' year-end inventory count, the auditor makes 60 test counts, tracing 30 items from the floor to the count sheets and 30 from the count sheets to the floor, and finds no differences. The auditor has also read Panda's supplier contracts and found no goods held on consignment. Inventory totals \$4,200,000, and several product lines have not sold in more than a year. Which procedure does the auditor most need to add?
+The auditor's test counts of Panda Industries' inventory, traced in both directions between the floor and the count sheets, show no differences, and supplier contracts show no consigned goods. Several product lines have not sold in more than a year. Which procedure does the auditor most need to add?
 
 - Tracing more test counts from the floor to the count sheets
-  > Tracing from the floor to the count sheets tests completeness, which the 30 floor-to-sheet test counts already address. More of the same evidence cannot fill a gap in another assertion.
+  > Tracing from the floor to the count sheets tests completeness, which the floor-to-sheet test counts already address. More of the same evidence cannot fill a gap in another assertion.
 - Tracing more test counts from the count sheets to the floor
-  > Tracing from the count sheets to the floor tests existence, which the other 30 test counts already address.
+  > Tracing from the count sheets to the floor tests existence, which the test counts in that direction already address.
 - Repeating the test counts at the same locations one week after year-end
   > A second round of counts adds more evidence about quantities, which are already supported. It says nothing about what the goods are worth.
 - [o] Comparing slow-moving goods' costs with expected selling prices
@@ -409,7 +409,7 @@ The standards describe seven types of audit procedures. Each can be used as a ri
 
 <MultipleChoice id="MCQ-AUD-00455">
 
-The auditor of Sloth Security obtains the June bank statement and the general ledger cash account and independently prepares a bank reconciliation. The auditor then compares it with the reconciliation that Sloth's accountant prepared and the controller approved, and finds that the two agree. Which type of audit procedure has the auditor performed?
+The auditor of Sloth Security obtains the June bank statement and the general ledger cash account and independently prepares a bank reconciliation. The auditor then compares it with the reconciliation that Sloth's accountant prepared and the controller approved, and finds that the two agree. Which of the following types of audit procedure has the auditor performed?
 
 - Inspection
   > Inspection examines records, documents, or assets. Reading the accountant's reconciliation would be inspection, but the auditor redid the reconciliation.
@@ -506,7 +506,7 @@ svg h=590
 
 <MultipleChoice id="MCQ-AUD-00457">
 
-The auditor of Polar Inc. is deciding how to select items for four tests. For which test would examining every item in the population be most appropriate?
+The auditor of Polar Inc. is deciding how to select items for four tests. For which of the following tests would examining every item in the population be most appropriate?
 
 - [o] Vouching Polar's seven investment purchases during the year, which total \$5,600,000
   > A population made up of a small number of large items is the classic case for examining all items. Testing all seven costs little more than testing a few and leaves no sampling risk.
@@ -623,7 +623,7 @@ The sample must be drawn from the right population. To test **existence or occur
 
 <MultipleChoice id="MCQ-AUD-00459">
 
-The auditor of Bear Co. wants evidence that all goods Bear received in the last two weeks of the year were recorded as purchases and accounts payable. Which procedure would best achieve this objective?
+The auditor of Bear Co. wants evidence that all goods Bear received in the last two weeks of the year were recorded as purchases and accounts payable. Which of the following procedures would best achieve this objective?
 
 - [o] Select receiving reports from those weeks and trace them to the purchases journal
   > Receiving reports record what actually arrived. Tracing them forward shows whether each receipt reached the records, which tests completeness.
@@ -644,7 +644,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00460">
 
-Early in the audit of Bear Co., the auditor compares each month's gross margin by product line with the prior year to identify areas where misstatements could occur. Near year-end, the auditor develops an expectation of Bear's interest expense from its average debt and average interest rate and compares it with the recorded amount. How should the two procedures be described, respectively?
+The auditor of Bear Co. compares monthly gross margins with the prior year to identify where misstatements could occur. The auditor also compares recorded interest expense with an expectation based on average debt and interest rates. How should the two procedures be described, respectively?
 
 - Risk assessment procedure; test of controls
   > The interest expense comparison evaluates a recorded amount against an expectation. It gives no evidence about whether a control operated.
@@ -661,7 +661,7 @@ Each type of procedure can serve as a risk assessment procedure, a test of contr
 
 <MultipleChoice id="MCQ-AUD-00461">
 
-Kodiak Corp.'s auditor plans a substantive analytical procedure for revenue that compares each store's monthly sales with an expectation based on the store's floor space. Kodiak's system produces a report of annual revenue for each of its four regions. The auditor has tested the report's logic and agreed its \$96,000,000 total to the general ledger. What is the main problem with using this report for the planned procedure?
+Kodiak Corp.'s auditor plans to use a report of annual revenue for four regions to compare each store's monthly sales with an expectation. The auditor has tested the report's logic and agreed its total to the general ledger. What is the main problem with using this report?
 
 - [o] It is too summarized for a store-by-month comparison
   > Information produced by the entity must be precise and detailed enough for the auditor's purpose. Annual totals for four regions cannot support an expectation of each store's monthly sales.
@@ -712,7 +712,7 @@ Recalculation checks the mathematical accuracy of documents or records, and auto
 
 <MultipleChoice id="MCQ-AUD-00464">
 
-Polar Inc.'s sales staff earn bonuses on recorded sales, and the auditor is concerned that Polar recorded fictitious sales in the last two weeks of the year. The audit senior plans to select 40 shipping documents from those two weeks and trace each to the sales journal. The manager suggests doubling the selection to 80. Which of the following best evaluates the plan?
+An auditor is concerned that Polar Inc. recorded fictitious sales late in the year. The audit senior plans to trace 40 shipping documents from the last two weeks to the sales journal, and the manager suggests doubling the selection. Which of the following best evaluates the plan?
 
 - Effective, since doubling the selection makes the evidence sufficient
   > Sufficiency cannot rescue relevance. More documents traced in the same direction still test the wrong assertion.

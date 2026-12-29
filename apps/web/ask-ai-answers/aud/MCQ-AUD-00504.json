@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00504",
-  "hash": "557d26aa0c38",
+  "hash": "90f720faf534",
   "answers": [
     {
       "id": "MCQ-AUD-00504.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-AUD-00504.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Write down the control as designed.** The purchasing manager, or the designated backup while the manager is away, approves each order over $5,000 before it is placed, by signature or in the purchasing system.\n2. **Classify each exception.**\n   - Two approved only after the goods were ordered: deviations, because the approval came too late to stop the purchase.\n   - One approved by a buyer with no authority: a deviation, because the wrong person approved.\n   - One approved by the backup during the manager's vacation: not a deviation, because the policy allows it.\n   - One approved in the system with no signature: not a deviation, because the policy allows system approval.\n3. **Count the deviations.** 2 + 1 = 3.\n4. **Compute the rate.** 3 ÷ 50 = 6%.\n5. **Compare with the tolerable rate.** 6% is above 5%, so the auditor cannot rely on the control as planned and evaluates the deviations as a possible control deficiency.\n\nThe sample deviation rate is 6%.\n\nOn the exam, test each exception against three questions from the stem's policy: approved by the right person, at the right time, by an allowed means? Anything the policy permits is not a deviation, however unusual it looks.",
+      "text": "1. **Write down the control as designed.** The purchasing manager, or the designated backup while the manager is away, approves each order before it is placed, by signature or in the purchasing system.\n2. **Classify each exception.**\n   - 2 approved only after the goods were ordered: deviations, because the approval came too late to stop the purchase.\n   - One approved by a buyer with no authority: a deviation, because the wrong person approved.\n   - One approved by the backup during the manager's vacation: not a deviation, because the policy allows it.\n   - One approved in the system with no signature: not a deviation, because the policy allows system approval.\n3. **Count the deviations.** 2 + 1 = 3.\n4. **Compute the rate.** 3 ÷ 50 = 6%.\n5. **Compare with the tolerable rate.** 6% is above 5%, so the auditor cannot rely on the control as planned and evaluates the deviations as a possible control deficiency.\n\nThe sample deviation rate is 6%.\n\nOn the exam, test each exception against three questions from the stem's policy: approved by the right person, at the right time, by an allowed means? Anything the policy permits is not a deviation, however unusual it looks.",
       "followups": [
         "What if the backup approved while the manager was working?",
         "Would three deviations in 100 orders support reliance?",

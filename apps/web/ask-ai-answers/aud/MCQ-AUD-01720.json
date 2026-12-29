@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01720",
-  "hash": "c9dd6f308ca8",
+  "hash": "bee18df715e5",
   "answers": [
     {
       "id": "MCQ-AUD-01720.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $360,000; unmodified. A report on comparative statements expresses an opinion on each period, and only Year 2 is misstated, so the Year 2 effects are quantified after tax and the Year 1 opinion stays unmodified.\n\n**$120,000; unmodified.** The opinion half is right, but $120,000 is the reduction in Year 2 income taxes: $480,000 × 25%. Net income falls by the other 75% of the write-down.\n\n**$360,000; qualified.** The amount is right, but this qualifies the Year 1 statements too. No write-down was needed at December 31, Year 1, so the Year 1 balance sheet and income statement are correct. Qualifying them because they appear beside a qualified year would misdescribe Year 1.\n\n**$360,000; unmodified.** This is the answer. The $480,000 write-down increases Year 2 cost of sales by $480,000, reduces income taxes by $120,000, and reduces net income by $360,000. The firm qualifies the Year 2 opinion and expresses an unmodified opinion on Year 1.\n\n**$480,000; unmodified.** The opinion half is right, but $480,000 is the pretax increase in cost of sales. Net income falls by only $480,000 × 75% = $360,000.\n\n| Year 2 effect | Amount |\n|---|---|\n| Inventories at December 31, Year 2 | $480,000 decrease |\n| Cost of sales | $480,000 increase |\n| Income taxes | $120,000 decrease |\n| Net income and stockholders' equity | $360,000 decrease |\n\nThe 1,000,000 shares would matter only for earnings per share, which this question does not ask about.",
+      "text": "The answer is $360,000; unmodified. A report on comparative statements expresses an opinion on each period, and only Year 2 is misstated, so the Year 2 effects are quantified after tax and the Year 1 opinion stays unmodified.\n\n**$120,000; unmodified.** The opinion half is right, but $120,000 is the reduction in Year 2 income taxes: $480,000 × 25%. Net income falls by the other 75% of the write-down.\n\n**$360,000; qualified.** The amount is right, but this qualifies the Year 1 statements too. No write-down was needed at December 31, Year 1, so the Year 1 balance sheet and income statement are correct. Qualifying them because they appear beside a qualified year would misdescribe Year 1.\n\n**$360,000; unmodified.** This is the answer. The $480,000 write-down increases Year 2 cost of sales by $480,000, reduces income taxes by $120,000, and reduces net income by $360,000. The firm qualifies the Year 2 opinion and expresses an unmodified opinion on Year 1.\n\n**$480,000; unmodified.** The opinion half is right, but $480,000 is the pretax increase in cost of sales. Net income falls by only $480,000 × 75% = $360,000.\n\n| Year 2 effect | Amount |\n|---|---|\n| Inventories at December 31, Year 2 | $480,000 decrease |\n| Cost of sales | $480,000 increase |\n| Income taxes | $120,000 decrease |\n| Net income and stockholders' equity | $360,000 decrease |",
       "followups": [
         "What if Year 1 had needed a $200,000 write-down?",
         "What would Year 2 earnings per share decrease by?",
@@ -33,7 +33,7 @@
       "followups": [
         "How would the Year 2 opinion sentence be worded?",
         "What if the Year 2 misstatement were pervasive?",
-        "Why don't the 1,000,000 shares matter here?"
+        "Would Bear's number of shares matter here?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

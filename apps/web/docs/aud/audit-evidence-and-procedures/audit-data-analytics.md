@@ -35,7 +35,7 @@ The planning step is where many analytics go wrong. An analysis without a clear 
 
 <MultipleChoice id="MCQ-AUD-00540">
 
-The audit team at Polar Inc. plans an ADA to identify Year 2 sales recorded without a matching shipment. It has defined the objective, the population, the technique, and what will count as a notable item. Polar's IT staff then extracted the sales and shipping tables, and the team transformed them into a usable form. Under the AICPA's ADA process, what should the team do next?
+The audit team at Polar Inc. planned an ADA to find sales without a matching shipment, extracted the sales and shipping tables, and transformed them into a usable form. Under the AICPA's ADA process, which of the following should the team do next?
 
 - Run the matching query on the prepared tables
   > Performing the ADA is the fourth step. Before relying on the data, the team must consider their relevance and reliability.
@@ -92,7 +92,7 @@ The ISC chapters [Relational Databases](../../isc/data-management/relational-dat
 
 <MultipleChoice id="MCQ-AUD-00541">
 
-Bear Co.'s invoices table and shipments table are linked by order number, a foreign key in the invoices table. The shipments table holds every shipment from the start of Year 2 through February, Year 3. The auditor writes a query that lists each invoice recorded as Year 2 revenue whose order number has no matching record in the shipments table. Which assertion about Year 2 revenue does this query most directly test?
+Bear Co.'s shipments table holds every shipment through February, Year 3. The auditor lists each invoice recorded as Year 2 revenue whose order number has no match in that table. Which assertion about Year 2 revenue does this query most directly test?
 
 - Completeness
   > Completeness is tested in the other direction: listing shipments with no matching invoice, which points to sales that were never billed or recorded.
@@ -143,7 +143,7 @@ A good **data extraction request** is specific. It identifies the source system 
 
 <MultipleChoice id="MCQ-AUD-00543">
 
-The auditor of Polar Inc. sends Polar's IT department a request for the year's sales transactions from its ERP system. The request names the source tables and fields, covers January 1 through December 31, Year 2, asks for a delimited text file, and includes a data dictionary template for Polar to fill in. Which additional item in the request would best let the auditor confirm that the file received contains every transaction?
+The auditor of Polar Inc. requests a file of the year's sales transactions from Polar's ERP system, naming the tables, fields, period, and file format. Which additional item would best let the auditor confirm that the file contains every transaction?
 
 - The data type and maximum length of each field in the file
   > Data types help the auditor load and interpret the data correctly, but they say nothing about whether records are missing.
@@ -205,7 +205,7 @@ Loading can lose records, too. In eight days in the fall of 2020, [15,841 COVID-
 
 <MultipleChoice id="MCQ-AUD-00544">
 
-While preparing Bear Co.'s Year 2 vendor payment file for analysis, an audit staff member removes rows that look like duplicates, converts dates stored as text into date fields, and standardizes vendor names. The source system reported 18,400 payments totaling \$62.5 million; the cleaned file holds 18,150 payments totaling \$61.9 million. Tolerable misstatement for disbursements is \$900,000. What should the auditor do before running the analysis?
+An auditor removes apparent duplicates from Bear Co.'s vendor payment file and standardizes its dates and names. The source system reported 18,400 payments of \$62.5 million; the cleaned file holds 18,150 of \$61.9 million. Tolerable misstatement is \$900,000. What should the auditor do next?
 
 - [o] Reconcile the cleaned file to the source and explain the gap
   > Prepared data should still reconcile to the source totals. The 250 payments and \$600,000 removed must be explained and documented, because cleaning that silently drops records is a common way for an analysis to go wrong.
@@ -256,7 +256,7 @@ Most audit analytics in use today are descriptive or diagnostic. Be ready to cla
 
 <MultipleChoice id="MCQ-AUD-00546">
 
-Grizzly Inc.'s gross margin fell from 38% to 32% this year. To find out why, the audit team breaks the decline down by product line, region, and month, and finds that it came almost entirely from one region, where a large customer began receiving volume rebates. Which category of data analytics did the team use?
+Grizzly Inc.'s gross margin fell from 38% to 32% this year. To find out why, the audit team breaks the decline down by product line, region, and month, and finds that it came almost entirely from one region, where a large customer began receiving volume rebates. Which of the following categories of data analytics did the team use?
 
 - [o] Diagnostic
   > Drilling into the decline by product line, region, and month to find its cause answers "Why did it happen?", the question diagnostic analytics address.
@@ -320,7 +320,7 @@ svg w=820 h=640
 
 <MultipleChoice id="MCQ-AUD-00547">
 
-Planning the audit of Polar Inc., the auditor runs a Benford's Law analysis on all 40,000 employee expense reimbursements for Year 2. Reimbursements of \$5,000 or more require a vice president's approval. Benford's Law predicts that about 30% of amounts begin with the digit 1, about 10% with 4, and about 5% with 9. Which result would most likely point to a risk of misstatement?
+Polar Inc.'s expense reimbursements of \$5,000 or more need a vice president's approval. Under Benford's Law, about 30% of amounts begin with 1, 10% with 4, and 5% with 9. Which result of analyzing all 40,000 reimbursements most likely points to a risk of misstatement?
 
 - About 30% of the amounts begin with the digit 1
   > This matches what Benford's Law predicts for naturally occurring amounts, so it raises no flag.
@@ -352,7 +352,7 @@ In data like these, the leading digits reflect the numbering system, the cap, or
 
 <MultipleChoice id="MCQ-AUD-00548">
 
-Planning the audit of Polar Inc., the auditor wants to run a Benford's Law analysis on one of Polar's Year 2 populations to look for signs of fabricated amounts. Polar's controller says each population below was extracted from the ERP system and reconciled to the general ledger. Which population is best suited to the analysis?
+Planning the audit of Polar Inc., the auditor wants to run a Benford's Law analysis on one of Polar's Year 2 populations to look for signs of fabricated amounts. Polar's controller says each population below was extracted from the ERP system and reconciled to the general ledger. Which of the following populations is best suited to the analysis?
 
 - Check numbers of all 8,000 checks Polar issued during Year 2
   > Check numbers are assigned in sequence, so their leading digits depend on where the numbering started, not on any natural process.
@@ -377,7 +377,7 @@ ADAs can provide direct evidence about assertions: matching the full revenue pop
 
 <MultipleChoice id="MCQ-AUD-00549">
 
-To obtain evidence about the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 of Kodiak's recorded sales for Year 2 to shipping records, using data the auditor has tested and found reliable. The analysis flags 30 sales with no matching shipment and finds a match for every other sale. Under PCAOB auditing standards, which of the following must the auditor do?
+To test the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 recorded sales to reliable shipping data. The analysis flags 30 sales with no match. Under PCAOB auditing standards, which of the following must the auditor do?
 
 - Rely on the matched sales without considering them further
   > The amended PCAOB standards also require the auditor to consider whether items the analysis did not flag could still be materially misstated, for example sales matched to the wrong shipment.
@@ -462,7 +462,7 @@ Dates are one clue. A late entry made by hand, with little behind it, is another
 
 <MultipleChoice id="MCQ-AUD-00550">
 
-Before testing journal entries at Polar Inc., the auditor rolls forward accounts receivable using Polar's journal entry file for Year 2. Receivables were \$820,000 at the beginning of the year, agreed to the prior year's audited statements. The file shows debits to receivables of \$5,400,000 and credits of \$5,150,000. The trial balance shows receivables of \$1,000,000 at December 31, Year 2, and an allowance for credit losses of \$45,000. By what amount does the file fail to reconcile to the trial balance?
+Polar Inc.'s Year 2 journal entry file shows debits to accounts receivable of \$5,400,000 and credits of \$5,150,000. Receivables were \$820,000 at the beginning of the year and are \$1,000,000 in the year-end trial balance. By what amount does the file fail to reconcile?
 
 - [o] \$70,000
   > The roll-forward gives \$820,000 + \$5,400,000 - \$5,150,000 = \$1,070,000, which is \$70,000 more than the \$1,000,000 in the trial balance.
@@ -473,7 +473,7 @@ Before testing journal entries at Polar Inc., the auditor rolls forward accounts
 - \$430,000
   > This treats the debits as decreases and the credits as increases. Receivables are an asset, so debits add. Reversing them gives \$820,000 - \$5,400,000 + \$5,150,000 = \$570,000, which is \$430,000 below the trial balance.
 
-The roll-forward checks that the journal entry file is complete before the auditor relies on it to select entries. Receivables, an asset, roll forward as beginning balance plus debits minus credits: \$820,000 + \$5,400,000 - \$5,150,000 = \$1,070,000. The trial balance shows \$1,000,000, so the file holds \$70,000 more net debits than the ledger reflects, whether from entries in the file that never posted or credits missing from the file. The auditor resolves the difference before selecting entries. The allowance is a separate account and does not enter the roll-forward of receivables.
+The roll-forward checks that the journal entry file is complete before the auditor relies on it to select entries. Receivables, an asset, roll forward as beginning balance plus debits minus credits: \$820,000 + \$5,400,000 - \$5,150,000 = \$1,070,000. The trial balance shows \$1,000,000, so the file holds \$70,000 more net debits than the ledger reflects, whether from entries in the file that never posted or credits missing from the file. The auditor resolves the difference before selecting entries.
 
 </MultipleChoice>
 
@@ -531,7 +531,7 @@ svg w=760 h=1260
 
 <MultipleChoice id="MCQ-AUD-00552">
 
-The auditor of Grizzly Inc. wants to find customer invoices that took unusually long to collect for their size, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. The data include each invoice's amount, customer, invoice date, and number of days until payment. Which visualization best suits this objective?
+The auditor of Grizzly Inc. wants to find customer invoices that took unusually long to collect for their size, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. The data include each invoice's amount, customer, invoice date, and number of days until payment. Which of the following visualizations best suits this objective?
 
 - [o] A scatter plot of amount against days to pay
   > Plotting each invoice by its amount and its days to payment shows the relationship between the two, so invoices that fall far from the pattern stand out.
@@ -556,7 +556,7 @@ Match the chart to the question. Bar charts compare categories, line charts show
 
 <MultipleChoice id="MCQ-AUD-00553">
 
-The auditor models Cub Entertainment's monthly revenue by regression on active subscribers and a seasonal index. The model predicts March, Year 2, revenue of \$2,400,000; recorded March revenue is \$2,750,000, and the auditor's threshold for investigation is \$150,000. Investigation shows that Cub recorded \$300,000 of annual memberships sold in March entirely as March revenue. The membership contracts, which the auditor inspected, give 12 months of access starting March 1. By what amount is March revenue overstated because of the memberships?
+An auditor's regression model predicts March revenue of \$2,400,000 for Cub Entertainment. Recorded revenue is \$2,750,000, including all \$300,000 of 12-month memberships sold in March with access from March 1. The investigation threshold is \$150,000. By what amount do the memberships overstate March revenue?
 
 - \$200,000
   > This is the \$350,000 difference less the \$150,000 threshold. The threshold decides what needs investigating; it is not subtracted from a misstatement.
@@ -612,7 +612,7 @@ svg w=800 h=860
 
 <MultipleChoice id="MCQ-AUD-00554">
 
-The auditor of Polar Inc. models monthly freight-out expense by regression on units shipped, using 36 months of data from a shipping system whose controls the auditor tested. The model is freight-out expense = \$20,000 + (\$3.50 × units shipped). In December, Year 2, Polar shipped 60,000 units and received orders for 62,000 units; in December, Year 1, it shipped 50,000 units. Recorded freight-out expense for December, Year 2, is \$262,000. What is the auditor's expectation of freight-out expense for December, Year 2?
+Using regression, an auditor models Polar Inc.'s monthly freight-out expense as \$20,000 + (\$3.50 × units shipped). In December, Year 2, Polar shipped 60,000 units, compared with 50,000 in December, Year 1, and received orders for 62,000. What expense should the auditor expect for the month?
 
 - \$195,000
   > This applies the model to December, Year 1's 50,000 units. The expectation for December, Year 2, uses that month's actual units shipped.
@@ -623,13 +623,13 @@ The auditor of Polar Inc. models monthly freight-out expense by regression on un
 - \$237,000
   > This applies the model to the 62,000 units ordered. Freight-out is driven by units shipped, the driver the model was built on.
 
-The auditor applies the model's intercept and coefficient to the period's actual driver: \$20,000 + (\$3.50 × 60,000) = \$230,000. Recorded expense of \$262,000 is \$32,000 above that expectation, which the auditor compares with the threshold set for the procedure. Units ordered and the prior year's shipments are not the driver the model uses for December, Year 2.
+The auditor applies the model's intercept and coefficient to the period's actual driver: \$20,000 + (\$3.50 × 60,000) = \$230,000. The auditor compares recorded expense with that expectation and investigates a difference above the threshold set for the procedure. Units ordered and the prior year's shipments are not the driver the model uses for December, Year 2.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00555">
 
-Bear Co. runs 40 retail stores. As a substantive analytical procedure for sales, its auditor will build a regression model of monthly sales by store from 36 months of data. The auditor is choosing among four models, each with a different driver. Which model would give the most reliable expectation of sales?
+Bear Co. runs 40 retail stores. As a substantive analytical procedure for sales, its auditor will build a regression model of monthly sales by store from 36 months of data. The auditor is choosing among four models, each with a different driver. Which of the following models would give the most reliable expectation of sales?
 
 - Receivables from Bear's own sales ledger, with an $R^2$ of 0.97
   > Receivables come from the same sales entries being audited, so a fictitious sale would raise both and the model would predict the misstatement instead of revealing it.
@@ -679,7 +679,7 @@ An ADA that finds **no exceptions** does not prove the assertion is free of miss
 
 <MultipleChoice id="MCQ-AUD-00556">
 
-To address a cutoff risk for revenue at Panda Industries, the auditor's ADA joins every invoice recorded in Year 2 to the shipments table by order number. Every invoice has a matching shipment, so the ADA reports no exceptions. The auditor extracted the shipments table directly from Panda's system and tested its reliability. What is the most appropriate conclusion about cutoff?
+To address a cutoff risk for Panda Industries' revenue, the auditor's ADA matches every Year 2 invoice, by order number, to reliable shipping data. Every invoice has a match. Which of the following is the most appropriate conclusion about cutoff?
 
 - Cutoff is supported, because every invoice matched a shipment
   > No exceptions does not prove an assertion. A December invoice for a January shipment still matches by order number, so this design could not detect a cutoff error.
@@ -726,7 +726,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00557">
 
-Panda Industries' ERP system keeps a customers table, in which each record is identified by its customer number, and an invoices table, in which each record is identified by its invoice number. Each invoice record also carries the number of the customer billed. The auditor will join the two tables to compare each invoice with the customer's credit limit. As it appears in the invoices table, how is the customer number field best described?
+In Panda Industries' ERP system, the customers table identifies each record by customer number, and the invoices table by invoice number. Each invoice record also carries the customer's number. How is the customer number field in the invoices table best described?
 
 - A primary key, measured on a nominal scale
   > The invoices table's primary key is the invoice number. A customer number repeats on every invoice to that customer, so it cannot identify each invoice uniquely.
@@ -737,13 +737,13 @@ Panda Industries' ERP system keeps a customers table, in which each record is id
 - A foreign key, measured on a ratio scale
   > Being made of digits does not make a field a quantity. Adding or averaging customer numbers produces a meaningless result.
 
-A primary key uniquely identifies each record in its own table, and a foreign key is a field in one table that refers to another table's primary key. The customer number is the primary key of the customers table; on each invoice it is a foreign key, which is what lets the auditor join an invoice to its customer's credit limit. As data, a customer number is a label, so it is nominal: useful for counting and grouping, such as invoices per customer, but not for arithmetic.
+A primary key uniquely identifies each record in its own table, and a foreign key is a field in one table that refers to another table's primary key. The customer number is the primary key of the customers table; on each invoice it is a foreign key, which is what lets the auditor join an invoice to its customer's record. As data, a customer number is a label, so it is nominal: useful for counting and grouping, such as invoices per customer, but not for arithmetic.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00558">
 
-Grizzly Inc.'s auditor plans to compute, for every Year 2 invoice, the number of days between the shipment date and the invoice date, to look for sales billed before the goods shipped. In the file Grizzly provided, both date fields are stored as text, all in the same month/day/year format. On what scale are the dates measured, and what must the auditor do to the fields before computing the days, respectively?
+Grizzly Inc.'s auditor will compute the days between each invoice's shipment date and invoice date, both stored as text in the same format. On what scale are the dates measured, and what must the auditor first do to the fields, respectively?
 
 - [o] Interval; convert both fields from text to a date data type
   > Dates are ordered with equal gaps but no true zero, so differences between them are meaningful, and a program can subtract them only once they are stored as dates.
@@ -760,7 +760,7 @@ Calendar dates are the standard example of interval data: they are ordered with 
 
 <MultipleChoice id="MCQ-AUD-00559">
 
-Panda Industries gives customers 90 days to return goods. To evaluate Panda's refund liability at December 31, Year 2, the auditor uses three years of sales and return data to estimate how many of the units Panda sold in the last 90 days of Year 2 customers will send back. Which category of data analytics is the auditor using?
+Panda Industries gives customers 90 days to return goods. To evaluate Panda's refund liability at December 31, Year 2, the auditor uses three years of sales and return data to estimate how many of the units Panda sold in the last 90 days of Year 2 customers will send back. Which of the following categories of data analytics is the auditor using?
 
 - Descriptive
   > Descriptive analytics summarize what happened, such as last year's total returns. The auditor is estimating returns that have not happened yet.
@@ -777,7 +777,7 @@ Descriptive analytics answer what happened, diagnostic analytics why it happened
 
 <MultipleChoice id="MCQ-AUD-00560">
 
-Planning the audit of Kodiak Partners, the auditor wants to see at a glance whether any of Kodiak's 25 accounting staff posted unusual numbers of journal entries late at night, which could point to a risk of management override. The auditor has every entry's user, posting date, posting time, and amount. Which visualization best suits this objective?
+Planning the audit of Kodiak Partners, the auditor wants to see at a glance whether any of Kodiak's 25 accounting staff posted unusual numbers of journal entries late at night, which could point to a risk of management override. The auditor has every entry's user, posting date, posting time, and amount. Which of the following visualizations best suits this objective?
 
 - A line chart of the number of entries posted each month
   > A line chart shows trends over time, but monthly totals hide both the users and the hours of posting.
@@ -794,7 +794,7 @@ In risk assessment, ADAs look for journal entries posted at odd hours or by unus
 
 <MultipleChoice id="MCQ-AUD-00561">
 
-As a test of controls, the auditor of Kodiak Corp., a nonissuer, uses an ADA to check all 9,000 of Kodiak's Year 2 disbursements over \$10,000 for the second approval Kodiak's policy requires. The auditor tested the data and found them reliable. The ADA flags 6 disbursements, totaling \$84,000, with no second approval recorded. Tolerable misstatement for disbursements is \$600,000, and the auditor had planned to rely on the control. What should the auditor do next?
+The auditor plans to rely on Kodiak Corp.'s second approval of disbursements over \$10,000. An ADA using reliable data checks all 9,000 and flags 6, totaling \$84,000, with no second approval recorded. Tolerable misstatement is \$600,000. Which of the following should the auditor do next?
 
 - Accept the control as effective, since \$84,000 is below tolerable misstatement
   > Whether a control operated effectively depends on the deviations and their causes, not on comparing their dollar amount with tolerable misstatement.

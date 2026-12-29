@@ -35,7 +35,7 @@ cards h=220
 
 <MultipleChoice id="MCQ-AUD-00117">
 
-The engagement partner on the audit of Panda Industries, a nonissuer, reviews the workpapers for Panda's warranty reserve. The senior who did the work explains that the file is brief because everyone on the team knows what was done and can explain it if asked. Under generally accepted auditing standards, the documentation must be sufficient to enable whom to understand the procedures performed, the evidence obtained, and the significant judgments made?
+The documentation of Panda Industries' warranty reserve is brief because, the senior says, the team can explain the work if asked. Under generally accepted auditing standards, documentation must enable whom to understand the procedures performed, the evidence obtained, and the significant judgments made?
 
 - [o] An experienced auditor with no prior connection to the audit
   > The test is whether an experienced auditor, having no previous connection with the engagement, could understand the nature, timing, and extent of the procedures, their results and the evidence obtained, and the significant findings, conclusions, and judgments.
@@ -112,7 +112,7 @@ The dates have to be the real ones. The SEC found that the audit of AmTrust Fina
 
 <MultipleChoice id="MCQ-AUD-00119">
 
-To test sales cutoff for Bear Co., a nonissuer, a staff accountant selects 25 sales haphazardly from those recorded in the last five days of Year 1 and the first five days of Year 2 and compares each with its shipping document. Which of the following entries in the workpaper best meets the requirement to record the identifying characteristics of the specific items tested?
+To test sales cutoff for Bear Co., a staff accountant haphazardly selects 25 sales recorded near year-end and compares each with its shipping document. Which of the following workpaper entries best records the identifying characteristics of the specific items tested?
 
 - A statement that 25 sales near year-end were tested with no exceptions
   > A count and a conclusion do not let another auditor find the items. The file must identify the specific sales tested.
@@ -135,7 +135,7 @@ The most important part of the file is the record of the hard calls. Significant
 
 <MultipleChoice id="MCQ-AUD-00120">
 
-Ursa Security, a nonissuer, measures its allowance for credit losses using a loss rate well below its recent experience, a matter the auditor has identified as a significant risk. The team runs alternative loss-rate scenarios, consults the firm's credit risk specialists, and concludes that Ursa must increase the allowance by \$900,000, which Ursa records. In addition to the basis for that conclusion, what must the file document for this matter?
+In auditing Ursa Security's allowance for credit losses, a significant risk, the team runs alternative loss-rate scenarios, consults the firm's credit risk specialists, and concludes that the allowance must be increased. Besides the basis for that conclusion, what must the audit file document?
 
 - Only the team's conclusion and the final allowance balance
   > A significant finding or issue calls for more than the outcome. The auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.
@@ -233,7 +233,7 @@ Watch the entity type. Nonissuer: **60 days and 5 years**. Issuer: **14 days and
 
 <MultipleChoice id="MCQ-AUD-00122">
 
-Honeycomb & Hollow LLP completed its audit of Honey Entertainment, a nonissuer, and dated its report March 2, Year 2. On March 9, Year 2, the firm gave Honey Entertainment permission to use the report, and Honey Entertainment sent its financial statements to its lenders on March 20, Year 2. What is the latest date by which the firm must complete the assembly of the final audit file?
+The auditor's report on Honey Entertainment, a nonissuer, is dated March 2, Year 2. The auditor gave Honey permission to use it on March 9, and Honey sent the statements to its lenders on March 20. What is the latest date for assembling the final audit file?
 
 - March 23, Year 2
   > This is 14 days after the report release date, the PCAOB's deadline for audits of issuers. Honey Entertainment is a nonissuer, so AU-C 230's 60 days applies.
@@ -250,7 +250,7 @@ The documentation completion date for an audit of a nonissuer is no later than 6
 
 <MultipleChoice id="MCQ-AUD-00123">
 
-Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Polar Inc., an issuer, March 3, Year 2. It gave Polar permission to use the report on March 10, Year 2, and completed the assembly of the final audit file on March 20, Year 2. Until what date, at a minimum, must the firm retain the audit documentation?
+The auditor of Polar Inc., an issuer, dated its report March 3, Year 2, gave Polar permission to use it on March 10, and completed the audit file on March 20. Until what date, at a minimum, must the auditor retain the documentation?
 
 - March 10, Year 7
   > This applies the five-year minimum that AU-C 230 sets for nonissuer audits. Polar is an issuer, so AS 1215's seven years applies.
@@ -288,7 +288,7 @@ timeline 2..16 pad=0
 
 <MultipleChoice id="MCQ-AUD-00124">
 
-Honeycomb & Hollow LLP completes fieldwork on the audit of Polar Inc., a nonissuer, on February 18, Year 2. The engagement partner completes her review of the audit documentation on February 24, Year 2. Polar's management finishes the notes to the financial statements and asserts its responsibility for the statements on February 26, Year 2. The firm grants Polar permission to use the report on March 3, Year 2. What is the earliest date the firm may date its report?
+For Polar Inc., a nonissuer, fieldwork ends on February 18, Year 2, the partner finishes reviewing the documentation on February 24, and management completes the notes and asserts its responsibility for the statements on February 26. The auditor releases the report on March 3. What is the earliest date for the report?
 
 - February 18, Year 2
   > Finishing fieldwork is not enough. The report cannot be dated before the documentation has been reviewed and management has taken responsibility for the completed statements.
@@ -352,7 +352,7 @@ A file that is quietly improved is an altered file. In 2019, KPMG paid a \$50 mi
 
 <MultipleChoice id="MCQ-AUD-00126">
 
-Eight months after the documentation completion date for the audit of Ursa Security, a nonissuer, the firm's internal inspection asks how the team concluded on the inventory obsolescence reserve. Before the report was dated, the senior and the engagement partner discussed the reserve and agreed that it was reasonable, but the file contains only the reserve schedule with the senior's sign-off. What should the firm do?
+Eight months after the documentation completion date for Ursa Security, a nonissuer, an internal inspection finds that the file does not show the team's discussion and conclusion on the inventory reserve, which preceded the report date. Which of the following should the firm do?
 
 - Replace the reserve workpaper with a revised one that describes the discussion
   > Documentation may not be deleted or discarded before the end of the retention period. The original schedule stays in the file, and anything new is added alongside it.
@@ -399,7 +399,7 @@ AU-C 230 and AS 1215 share the experienced auditor test and most of the content 
 
 <MultipleChoice id="MCQ-AUD-00128">
 
-During a PCAOB inspection of Honeycomb & Hollow LLP's audit of Grizzly Industries, an issuer, the inspector finds no documentation that the team tested the operating effectiveness of controls over payroll, as the audit plan called for. The senior assigned to the work says she remembers performing the tests and finding no exceptions. Under PCAOB auditing standards, which of the following is accurate?
+A PCAOB inspector finds no documentation that the auditor of Grizzly Industries, an issuer, tested controls over payroll as planned. The senior remembers performing the tests and finding no exceptions. Under PCAOB auditing standards, which of the following is accurate?
 
 - [o] The firm must prove the tests were done with persuasive other evidence
   > If the documentation does not show that a procedure was performed, AS 1215 requires the auditor to demonstrate with persuasive other evidence that it was.
@@ -450,7 +450,7 @@ Documentation is the main support for the auditor's report. It also helps the te
 
 <MultipleChoice id="MCQ-AUD-00130">
 
-A staff accountant's workpaper for the payroll test at Panda Industries, a nonissuer, lists the employee number and pay date of each of the 25 paychecks tested, shows the staff accountant's initials and the date she finished the test, and states her conclusion that payroll expense is not materially misstated. The senior reviewed the workpaper but left no record of the review. What must be added to meet the documentation requirements of generally accepted auditing standards?
+A workpaper for Panda Industries' payroll test lists the employee number and pay date of each of the 25 paychecks tested, the staff accountant's initials and completion date, and the conclusion. The senior reviewed it but left no record of the review. What must be added to the workpaper?
 
 - The number of hours the staff accountant spent on the test
   > Time spent may be tracked for billing or budgets, but AU-C 230 does not require it in the workpaper.
@@ -467,7 +467,7 @@ For the audit procedures performed, AU-C 230 requires the auditor to record the 
 
 <MultipleChoice id="MCQ-AUD-00131">
 
-During the audit of Bear Co., a nonissuer, the engagement partner and Bear's CFO disagree about whether a bill-and-hold arrangement supports recognizing revenue. After several meetings with the CFO, the partner raises the matter in a phone call with the chair of Bear's audit committee, and Bear ultimately accepts the firm's position and adjusts revenue. Besides the basis for the conclusion and the alternatives considered, what must the file record about the discussions?
+The engagement partner and the CFO of Bear Co., a nonissuer, disagree about bill-and-hold revenue. After several meetings and a call to the audit committee chair, Bear adjusts its revenue. What must the audit file record about these discussions?
 
 - Only the final resolution, since the disagreement was resolved
   > A disagreement with management about revenue is a significant finding or issue, and the discussions of it must be documented, not only how it ended.
@@ -484,7 +484,7 @@ A disagreement with management over revenue recognition is a significant finding
 
 <MultipleChoice id="MCQ-AUD-00132">
 
-Honeycomb & Hollow LLP released its report on the financial statements of Grizzly Industries, an issuer, on March 2, Year 2. On March 12, Year 2, the senior discards superseded drafts of the revenue memo. On April 10, Year 2, she finds a superseded draft of the inventory memo that she overlooked and wants to discard it as well. Which of the following is accurate?
+The auditor of Grizzly Industries, an issuer, releases its report on March 2, Year 2. The senior discards superseded drafts on March 12 and wants to discard another superseded draft on April 10. Which of the following is accurate?
 
 - Both are permitted, because the drafts were superseded
   > A nonissuer's 60-day assembly period would still be open on April 10, but Grizzly is an issuer, so its documentation completion date was March 16, 14 days after release.
@@ -495,7 +495,7 @@ Honeycomb & Hollow LLP released its report on the financial statements of Grizzl
 - [o] The March discard is permitted, but the April discard is not
   > March 12 falls within the 14-day assembly period for an issuer. April 10 is after the documentation completion date, when nothing may be deleted or discarded.
 
-For an issuer, AS 1215 requires the complete and final audit file to be assembled within 14 days after the report release date, here by March 16, Year 2. During that period, discarding superseded drafts is ordinary administrative work. After the documentation completion date, audit documentation must not be deleted or discarded before the end of the retention period; information may only be added, with a record of when, by whom, and why. The overlooked draft therefore stays in the file.
+For an issuer, AS 1215 requires the complete and final audit file to be assembled within 14 days after the report release date, here by March 16, Year 2. During that period, discarding superseded drafts is ordinary administrative work. After the documentation completion date, audit documentation must not be deleted or discarded before the end of the retention period; information may only be added, with a record of when, by whom, and why. The remaining draft therefore stays in the file.
 
 </MultipleChoice>
 

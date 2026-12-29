@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00324",
-  "hash": "b5d17fecc603",
+  "hash": "8a7b6795700a",
   "answers": [
     {
       "id": "MCQ-AUD-00324.mcq-explain-choices.v3",
@@ -32,7 +32,7 @@
       "text": "1. **Identify what moved.** Goods shipped January 1 through January 8, Year 3, belong in Year 3, but their sales of $500,000 and their cost of $350,000 were recorded in Year 2.\n2. **Find the revenue effect.** Year 2 sales are overstated by $500,000, which raises Year 2 pretax income by $500,000.\n3. **Find the cost effect.** Year 2 cost of goods sold is overstated by $350,000, which lowers Year 2 pretax income by $350,000.\n4. **Net the two.** $500,000 - $350,000 = $150,000. Year 2 pretax income is overstated by $150,000, the actual gross profit on the shifted sales.\n5. **Set aside the distractor.** The usual 32% margin would give $500,000 × 32% = $160,000, but the actual cost was recorded, so use it. Income taxes are ignored, as the question says.\n6. **Check the other year.** Year 3 pretax income is understated by $150,000. The errors offset over the two years, but Year 2 is still misstated.\n\nThe answer is $150,000.\n\nOn the exam, ask in every cutoff question whether cost of goods sold moved with the sales. If it did, the income effect is the gross profit; if only the revenue moved, it is the full sales amount.",
       "followups": [
         "How does this error affect Year 3's statements?",
-        "What if the CFO had also held December invoices?",
+        "What if management had also held December invoices?",
         "Which override technique does keeping the books open illustrate?"
       ],
       "model": "claude-code",

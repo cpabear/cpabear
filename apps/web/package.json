@@ -16,6 +16,7 @@
     "check-drawings": "jiti scripts/check-drawings.ts",
     "write-question-ids": "node --no-warnings scripts/write-question-ids.mjs",
     "write-ask-ai-answers": "jiti scripts/write-ask-ai-answers.ts",
+    "keep-ask-ai-answers": "jiti scripts/keep-ask-ai-answers.ts",
     "test": "vitest run",
     "typecheck": "tsc && tsc -p worker && tsc -p scripts"
   },

@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01578",
-  "hash": "03c7c1fe33de",
+  "hash": "a8e512cb404c",
   "answers": [
     {
       "id": "MCQ-AUD-01578.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 135. The guide's formula sizes the sample from the part of the population actually sampled, and the balances tested in full are added on top.\n\n**55.** This divides the $3,000,000 sampled population by $75,000 to get 40 and adds the 15 large balances, but it skips the assurance factor. The factor reflects the assessed risk of material misstatement and the risk that other substantive procedures miss a misstatement. With both at the maximum it is 3.0, which triples the sample.\n\n**120.** This is the right sample size: ($4,500,000 - $1,500,000) ÷ $75,000 × 3.0 = 120. But the question asks how many balances the auditor confirms in all, and the 15 balances over $100,000 are confirmed too.\n\n**135.** This is the answer: 120 sampled balances plus the 15 balances tested in full.\n\n**180.** This leaves the $1,500,000 of large balances in the population amount: $4,500,000 ÷ $75,000 × 3.0 = 180. Items tested in full are not part of the sample, so they come out of the population before the formula is applied and are counted separately.\n\nOverall materiality of $250,000 plays no part. The formula uses tolerable misstatement, which is set at or below performance materiality.",
+      "text": "The answer is 135. The guide's formula sizes the sample from the part of the population actually sampled, and the balances tested in full are added on top.\n\n**55.** This divides the $3,000,000 sampled population by $75,000 to get 40 and adds the 15 large balances, but it skips the assurance factor. The factor reflects the assessed risk of material misstatement and the risk that other substantive procedures miss a misstatement. With both at the maximum it is 3.0, which triples the sample.\n\n**120.** This is the right sample size: ($4,500,000 - $1,500,000) ÷ $75,000 × 3.0 = 120. But the question asks how many balances the auditor confirms in all, and the 15 balances over $100,000 are confirmed too.\n\n**135.** This is the answer: 120 sampled balances plus the 15 balances tested in full.\n\n**180.** This leaves the $1,500,000 of large balances in the population amount: $4,500,000 ÷ $75,000 × 3.0 = 180. Items tested in full are not part of the sample, so they come out of the population before the formula is applied and are counted separately.\n\nThe formula uses tolerable misstatement, which is set at or below performance materiality.",
       "followups": [
         "What assurance factor applies when both risks are low?",
         "Can the auditor adjust the formula's result with judgment?",

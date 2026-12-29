@@ -138,7 +138,7 @@ Accountants who provide client advisory services often produce financial stateme
 
 <MultipleChoice id="MCQ-AUD-01154">
 
-Grizzly Inc., a nonissuer, hires a CPA under the AICPA's consulting standards to build a model that forecasts Grizzly's cash flows. To test the model, the CPA prepares monthly financial statements from Grizzly's records, and Grizzly's managers also use them to run the business. Preparing the statements is not the primary objective of the engagement. Which standards govern the CPA's work, including the monthly statements?
+Under the AICPA's consulting standards, a CPA is building a model that forecasts cash flows for Grizzly Inc., a nonissuer, and prepares monthly financial statements to test the model. Which of the following standards govern the CPA's work, including the monthly statements?
 
 - [o] The AICPA consulting standards
   > SSARS 27 clarifies that AR-C 70, the SSARS section on preparation engagements, does not apply to statements prepared during a consulting engagement under the consulting standards (CS 100) when preparing them is not the engagement's primary objective.
@@ -149,7 +149,7 @@ Grizzly Inc., a nonissuer, hires a CPA under the AICPA's consulting standards to
 - The SSAEs, the attestation standards
   > The attestation standards apply when a practitioner examines, reviews, or performs agreed-upon procedures on subject matter. Building a forecasting model for management is a consulting service.
 
-SSARS 27, an amendment to the Statements on Standards for Accounting and Review Services (SSARSs), clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is a consulting service under CS 100. That Grizzly's managers also use the statements does not change the engagement's primary objective. Had Grizzly hired the CPA mainly to prepare monthly statements, AR-C 70 would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
+SSARS 27, an amendment to the Statements on Standards for Accounting and Review Services (SSARSs), clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is a consulting service under CS 100. Had Grizzly hired the CPA mainly to prepare monthly statements, AR-C 70 would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
 
 </MultipleChoice>
 
@@ -163,7 +163,7 @@ The exception is disclosure. Historical statements may omit substantially all di
 
 <MultipleChoice id="MCQ-AUD-01155">
 
-Grizzly Inc., a nonissuer, engages a CPA in a preparation engagement to prepare a financial projection of its results for the next two years, assuming Grizzly opens three new stores that its board has not yet approved. Grizzly will give the projection to a bank that is considering a \$2,000,000 loan to build the stores. Grizzly's owner wants the projection kept to a single page with no notes, and the CPA's brother is Grizzly's controller. Which of the following must the projection include?
+In a preparation engagement, a CPA whose brother is the controller of Grizzly Inc., a nonissuer, prepares a financial projection that assumes Grizzly opens three new stores its board has not approved. Which of the following must the projection include?
 
 - A compilation report disclaiming assurance
   > A preparation engagement ends in no report, whether the information is historical or prospective; a statement on each page that no assurance is provided takes its place. A compilation report comes only from a compilation under AR-C 80.
@@ -174,7 +174,7 @@ Grizzly Inc., a nonissuer, engages a CPA in a preparation engagement to prepare 
 - [o] A summary of the significant assumptions
   > AR-C 70 does not allow the accountant to prepare prospective financial information that leaves out the summary of significant assumptions, even though historical statements may omit substantially all disclosures.
 
-AR-C 70 governs the preparation of prospective financial information as well as historical statements, and most of its rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. The exception is disclosure. Users cannot understand a forecast or projection without its assumptions, so the accountant may not prepare one that leaves out the summary of significant assumptions. Because this is a projection, it must also identify the hypothetical assumption (the three unapproved stores) and describe the limitations on the presentation's usefulness. If Grizzly's owner insists on a single page with none of this, the CPA does not prepare the projection.
+AR-C 70 governs the preparation of prospective financial information as well as historical statements, and most of its rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. The exception is disclosure. Users cannot understand a forecast or projection without its assumptions, so the accountant may not prepare one that leaves out the summary of significant assumptions. Because this is a projection, it must also identify the hypothetical assumption (the three unapproved stores) and describe the limitations on the presentation's usefulness. If Grizzly's owner insisted on leaving all of this out, the CPA would not prepare the projection.
 
 </MultipleChoice>
 
@@ -315,7 +315,7 @@ The letter is **dated as of the date of the accountant's review report**, so man
 
 <MultipleChoice id="MCQ-AUD-01160">
 
-Birch & Burrow CPAs is reviewing the financial statements of Kodiak Corp., a nonissuer, for the year ended December 31, Year 2. Kodiak's controller delivered the trial balance on February 2, Year 3. The accountant completed its inquiries and analytical procedures, obtained sufficient review evidence on March 9, Year 3, and dated its review report that day. Kodiak will deliver the report to its bank on March 16, Year 3. As of what date should Kodiak's management date its representation letter?
+An accountant reviewing Kodiak Corp.'s December 31, Year 2, financial statements received the trial balance on February 2, Year 3. The review report will be dated March 9 and delivered on March 16. As of what date should management date its representation letter?
 
 - December 31, Year 2
   > This is the balance sheet date. The representations must run through the date of the accountant's conclusion, more than two months later, so they cover subsequent events.
@@ -326,7 +326,7 @@ Birch & Burrow CPAs is reviewing the financial statements of Kodiak Corp., a non
 - March 16, Year 3
   > This is the date the report is delivered, not the date of the report. The representation letter matches the report date.
 
-AR-C 90 requires the accountant to request written representations for all statements and periods covered by the review report, dated as of the date of the review report. Birch & Burrow obtained sufficient review evidence and dated its report March 9, Year 3, so the letter is dated March 9, Year 3. That way management's representations, including those about subsequent events, run through the same date as the accountant's conclusion. The balance sheet date, the date the trial balance arrived, and the date the report reaches the bank all miss that match.
+AR-C 90 requires the accountant to request written representations for all statements and periods covered by the review report, dated as of the date of the review report. The accountant's report is dated March 9, Year 3, so the letter is dated March 9, Year 3. That way management's representations, including those about subsequent events, run through the same date as the accountant's conclusion. The balance sheet date, the date the trial balance arrived, and the date the report is delivered all miss that match.
 
 </MultipleChoice>
 
@@ -379,7 +379,7 @@ The going concern section may not use conditional language: it says that substan
 
 <MultipleChoice id="MCQ-AUD-01162">
 
-During a review of the Year 2 financial statements of Panda Industries, a nonissuer, the accountant learns that Panda has lost money for two years and must repay a \$3,000,000 note in eight months. Management's plan to sell a warehouse does not alleviate the substantial doubt about Panda's ability to continue as a going concern, and a note to the statements describes the conditions, management's plan, and the substantial doubt. The accountant finds no other problems. How should the accountant report?
+In a review of Panda Industries, a nonissuer, management's plan does not alleviate the substantial doubt about Panda's ability to continue as a going concern. The notes describe the conditions, the plan, and the substantial doubt. How should the accountant report?
 
 - With no mention, since the notes already disclose the matter
   > Adequate disclosure keeps the conclusion unmodified, but when substantial doubt remains, AR-C 90 also requires a separate section in the report that draws attention to the note.
@@ -396,7 +396,7 @@ After considering the conditions and management's plan, the accountant concludes
 
 <MultipleChoice id="MCQ-AUD-01163">
 
-During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer, the accountant identifies conditions that raised substantial doubt about Grizzly's ability to continue as a going concern: the bankruptcy of its largest customer and a loan covenant violation. Grizzly's owner has since signed a binding commitment to contribute \$1,500,000 of new equity, and the accountant agrees that this plan alleviates the substantial doubt. Management refuses to describe the conditions or its plan in the notes, as GAAP requires, and the accountant concludes that the omission is material but not pervasive. How should the accountant report?
+In a review of Grizzly Inc., a nonissuer, management's plan alleviates the substantial doubt about Grizzly's ability to continue as a going concern. Management refuses to make the disclosures GAAP requires, an omission that is material but not pervasive. How should the accountant report?
 
 - [o] A qualified conclusion, because the disclosure is inadequate
   > Inadequate going concern disclosure is a departure from GAAP even when the doubt has been alleviated, and a material departure that is not pervasive leads to a qualified conclusion.
@@ -437,7 +437,7 @@ The pattern follows the ladder: the accountant never gives more assurance on the
 
 <MultipleChoice id="MCQ-AUD-01164">
 
-Birch & Burrow CPAs reviewed the Year 2 financial statements of Kodiak Corp., a nonissuer. Kodiak included a schedule of general and administrative expenses after the notes, and the accountant applied the same inquiries and analytical procedures to the schedule that it applied to the basic statements. The procedures found no problems, and Kodiak's bank asked for the schedule. Which of the following statements belongs in the other-matter paragraph on the schedule?
+In a review of Kodiak Corp., a nonissuer, the accountant applied the review procedures to the basic statements and to a schedule of general and administrative expenses and found no problems. Which of the following statements belongs in the other-matter paragraph on the schedule?
 
 - In our opinion, it is fairly stated in all material respects in relation to the statements
   > An opinion on supplementary information "in relation to the financial statements as a whole" comes from an audit. A review report gives no opinion on anything.
@@ -507,7 +507,7 @@ Sometimes the accountant learns, after the report date, of facts that existed at
 
 <MultipleChoice id="MCQ-AUD-01166">
 
-Birch & Burrow CPAs issued its review report on the Year 2 financial statements of Polar Inc., a nonissuer, on March 14, Year 3. In May, Year 3, the accountant learns that \$600,000 of inventory included in Polar's December 31, Year 2, balance sheet had been destroyed by a flood in late December, Year 2. Polar's bank relies on the reviewed statements. What should the accountant do first?
+After issuing a review report, an accountant learns that \$600,000 of inventory in the December 31, Year 2, balance sheet of Polar Inc., a nonissuer, had been destroyed by a flood before year-end. Which of the following should the accountant do first?
 
 - Notify Polar's bank that the review report should no longer be relied on
   > Steps to prevent further use of the report come only if management does not take appropriate action, and they begin with notifying management and those charged with governance.
@@ -538,7 +538,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01167">
 
-A CPA prepares the Year 2 financial statements of Bear Co., a nonissuer, in a preparation engagement, including all the notes GAAP requires. Bear's management insists on carrying land at its \$900,000 appraised value rather than its \$600,000 cost, and it refuses to change the statements after the CPA explains the departure from GAAP. The CPA is not independent of Bear. If the CPA does not withdraw, what should the CPA do about the departure?
+In a preparation engagement, management of Bear Co., a nonissuer, insists on carrying land at its \$900,000 appraised value rather than its \$600,000 cost, a departure from GAAP. If the CPA does not withdraw, what should the CPA do about the departure?
 
 - Describe the departure in a separate paragraph of the accountant's report
   > A separate paragraph in the report is how a compilation discloses a departure. A preparation engagement has no report, so there is no paragraph to add.
@@ -549,7 +549,7 @@ A CPA prepares the Year 2 financial statements of Bear Co., a nonissuer, in a pr
 - Release the statements unchanged, since no assurance is provided on them
   > The no-assurance statement on each page does not excuse a known departure. AR-C 70 requires the departure to be disclosed so that users are not misled.
 
-Each rung of the ladder handles a known departure that management will not correct in its own way. A preparation engagement has no report, so AR-C 70 requires the departure to be disclosed in the statements themselves, on their face or in a note, unless the accountant withdraws. A compilation discloses the departure in a separate paragraph of the compilation report, and a review modifies the conclusion (qualified, or adverse if the effects are pervasive). Carrying land \$300,000 above its cost is a departure from GAAP that must be disclosed here. The CPA's lack of independence does not matter in a preparation engagement.
+Each rung of the ladder handles a known departure that management will not correct in its own way. A preparation engagement has no report, so AR-C 70 requires the departure to be disclosed in the statements themselves, on their face or in a note, unless the accountant withdraws. A compilation discloses the departure in a separate paragraph of the compilation report, and a review modifies the conclusion (qualified, or adverse if the effects are pervasive). Carrying land \$300,000 above its cost is a departure from GAAP that must be disclosed here.
 
 </MultipleChoice>
 
@@ -572,7 +572,7 @@ A compilation report is short, but two facts add to it here. Because management 
 
 <MultipleChoice id="MCQ-AUD-01169">
 
-A CPA is compiling the Year 2 financial statements of Panda Industries, a nonissuer, which are meant to include all the disclosures GAAP requires. During the engagement, management tells the CPA that Panda's only lender has called a \$5,000,000 loan that Panda cannot repay, and management agrees that substantial doubt exists about Panda's ability to continue as a going concern. Management refuses to add a going concern note. The CPA concludes that modifying the report would adequately communicate the problem. How should the CPA report?
+Management of Panda Industries, a nonissuer, refuses to disclose substantial doubt about Panda's ability to continue as a going concern in compiled statements meant to include all GAAP disclosures. The CPA concludes that modifying the report would adequately communicate the problem. How should the CPA report?
 
 - Issue the standard compilation report, since a compilation tests nothing
   > A compilation does not call for procedures to find going concern problems, but the accountant cannot ignore a known departure that comes to its attention.
@@ -589,7 +589,7 @@ Panda's statements are meant to include all GAAP disclosures, so leaving out the
 
 <MultipleChoice id="MCQ-AUD-01170">
 
-Birch & Burrow CPAs is reviewing the Year 2 financial statements of Grizzly Inc., a nonissuer. Its inquiries and analytical procedures found no material departures from GAAP. When the accountant asks for the representation letter, Grizzly's CEO refuses to sign it, saying that management has already answered every question orally. Grizzly's bank expects a review report by March 31, Year 3. How should the accountant respond?
+In a review of Grizzly Inc., a nonissuer, the accountant's procedures found no material departures from GAAP, but Grizzly's CEO refuses to sign the representation letter, saying that management has already answered every question orally. How should the accountant respond?
 
 - [o] Issue no review report, because the review is incomplete
   > The representation letter is required review evidence. Without it the review is incomplete, and AR-C 90 does not permit a report on an incomplete review.
@@ -600,13 +600,13 @@ Birch & Burrow CPAs is reviewing the Year 2 financial statements of Grizzly Inc.
 - Issue an unmodified report, since the procedures found no departures
   > Clean results from inquiry and analytical procedures do not replace the written representations, which AR-C 90 requires in every review.
 
-AR-C 90 requires written representations from management for all statements and periods covered by the review report. Together with inquiry and analytical procedures, they are a keystone of a review, so a refusal leaves the review incomplete. No review report may be issued on an incomplete review, and a review has no disclaimer or qualification for missing evidence to fall back on. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity. The bank's deadline does not change the answer.
+AR-C 90 requires written representations from management for all statements and periods covered by the review report. Together with inquiry and analytical procedures, they are a keystone of a review, so a refusal leaves the review incomplete. No review report may be issued on an incomplete review, and a review has no disclaimer or qualification for missing evidence to fall back on. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01171">
 
-Birch & Burrow CPAs dated its review report on the Year 2 financial statements of Kodiak Corp., a nonissuer, March 10, Year 3, and Kodiak gave the reviewed statements to its bank. On June 5, Year 3, a fire destroys Kodiak's main warehouse and \$800,000 of inventory. The bank still uses the Year 2 statements in monitoring Kodiak's loan. What is the accountant's responsibility for the fire?
+An accountant dated its review report on the Year 2 financial statements of Kodiak Corp., a nonissuer, March 10, Year 3. On June 5, Year 3, a fire destroys Kodiak's main warehouse. What is the accountant's responsibility for the fire?
 
 - [o] None, because the fire occurred after the report date
   > The subsequent discovery steps apply to facts that existed at the report date. A fire in June, Year 3, is a new event that the December 31, Year 2, statements could not have reflected.

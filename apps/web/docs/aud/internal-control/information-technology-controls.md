@@ -58,7 +58,7 @@ Moving to the cloud shifts some general IT controls to the provider, but never a
 
 <MultipleChoice id="MCQ-AUD-00340">
 
-Kodiak Corp. runs its general ledger on a software-as-a-service (SaaS) application. The provider hosts the application in its own data centers and develops and releases all changes to the software. Kodiak's auditor plans to use the provider's SOC 1 Type 2 report. Which general IT control is most likely Kodiak's own responsibility rather than the provider's?
+Kodiak Corp. runs its general ledger on a software-as-a-service (SaaS) application. The provider hosts the application in its own data centers and develops and releases all changes to the software. Kodiak's auditor plans to use the provider's SOC 1 Type 2 report. Which of the following general IT controls is most likely Kodiak's own responsibility rather than the provider's?
 
 - [o] Approving and removing users' access to the application
   > Even in a SaaS arrangement, the customer decides who may use the application and what each user can do. Kodiak grants, changes, and removes its own users' access.
@@ -141,7 +141,7 @@ Effective access management rests on a few principles: **least privilege** (user
 
 <MultipleChoice id="MCQ-AUD-00342">
 
-Polar Inc.'s IT department disables a user's ERP account only when the user's manager submits a request. The auditor finds 14 active accounts belonging to people who left Polar during the year, including two former accounts payable clerks. Which control would best address this risk?
+Polar Inc.'s IT department disables a user's ERP account only when the user's manager submits a request. The auditor finds 14 active accounts belonging to people who left Polar during the year, including two former accounts payable clerks. Which of the following controls would best address this risk?
 
 - Requiring all users to change their ERP passwords every 90 days
   > A former employee who still has an active account can change the password too. Password rotation does not remove access that should not exist.
@@ -166,7 +166,7 @@ Because privileged access cannot simply be taken away, the controls aim to limit
 
 <MultipleChoice id="MCQ-AUD-00343">
 
-Grizzly Industries' database administrator can change data in the payables tables directly, outside the ERP application and its approval workflow. Management says the access is needed to fix data errors. Which control would best address the risk that the administrator makes unauthorized changes to vendor payment data?
+Grizzly Industries' database administrator can change data in the payables tables directly, outside the ERP application and its approval workflow. Management says the access is needed to fix data errors. Which of the following controls would best address the risk that the administrator makes unauthorized changes to vendor payment data?
 
 - Requiring the administrator to sign in with multi-factor authentication
   > Multi-factor authentication confirms who is signing in. It does nothing to limit what an authorized administrator does once signed in.
@@ -191,7 +191,7 @@ Knight Capital, which traded stocks by computer, shows what one unchecked step c
 
 <MultipleChoice id="MCQ-AUD-00344">
 
-Ursa Security's change process for its billing system requires a written change request, testing in a separate environment, and approval by the IT manager and the controller. After approval, the programmer who wrote each change moves it into the live system herself; apart from that step, programmers have no access to the live system. Which feature of this process should concern the auditor most?
+Each change to Ursa Security's billing system requires a written request, separate testing, and approval by the IT manager and the controller. The programmer who wrote it then moves it into the live system, which programmers cannot otherwise access. Which feature should concern the auditor most?
 
 - Changes are tested in an environment separate from the live system
   > Testing in a separate environment is one of the key elements of change management, not a weakness.
@@ -227,7 +227,7 @@ timeline 0..12 pad=0
 
 <MultipleChoice id="MCQ-AUD-00345">
 
-Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which additional control is most important for these changes?
+Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which of the following additional controls is most important for these changes?
 
 - Recording how long each emergency fix took to complete
   > Timing information does not show whether the change was appropriate. The risk is an untested, unapproved change in production.
@@ -263,7 +263,7 @@ timeline 0..12
 
 <MultipleChoice id="MCQ-AUD-00346">
 
-Bear Co. will move its fixed asset register to a new ERP system at the start of Year 2. Which control would best ensure that the register is converted completely and accurately?
+Bear Co. will move its fixed asset register to a new ERP system at the start of Year 2. Which of the following controls would best ensure that the register is converted completely and accurately?
 
 - Backing up all of the old system's data before the conversion
   > A backup lets Bear recover if the conversion fails. It does not show that the records that arrived in the new system match those that left the old one.
@@ -280,7 +280,7 @@ A data conversion can introduce errors into many records at once, so the control
 
 <MultipleChoice id="MCQ-AUD-00347">
 
-Grizzly Industries replaced its payroll system on July 1, Year 2. Its auditor plans to rely on automated payroll controls for all of Year 2. In October, the auditor tested the automated controls in the new system and found them effective, and the general IT controls over the new system were effective for the rest of the year. The auditor also has evidence that the data conversion was reconciled and approved. What else does the auditor need in order to rely on payroll controls for the whole year?
+Grizzly Industries replaced its payroll system on July 1, Year 2, and reconciled the data conversion. The auditor's October test found the new system's automated controls effective, and its general IT controls were effective through year-end. What else does the auditor need in order to rely on payroll controls for the whole year?
 
 - No further evidence, since the new system's controls are effective
   > The new system ran only from July. Evidence about its controls says nothing about the system Grizzly used from January through June.
@@ -303,7 +303,7 @@ IT operations controls keep systems running as intended day to day: **job schedu
 
 <MultipleChoice id="MCQ-AUD-00348">
 
-Panda Industries runs a nightly batch job that posts the day's subledger activity to the general ledger. Last year the job failed on three nights, and no one noticed until the month-end close, when the ledger did not agree with the subledgers. Which control would best address this risk?
+Panda Industries runs a nightly batch job that posts the day's subledger activity to the general ledger. Last year the job failed on three nights, and no one noticed until the month-end close, when the ledger did not agree with the subledgers. Which of the following controls would best address this risk?
 
 - Restricting the job scheduler to authorized IT operations staff
   > Restricting who can change the schedule is an access control. It does nothing to detect a job that fails while running as scheduled.
@@ -366,7 +366,7 @@ A check can also be there and not be enough. On August 11, 2020, Citibank meant 
 
 <MultipleChoice id="MCQ-AUD-00349">
 
-A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account 40217. Account 40217 belongs to another active customer, so the order was billed to the wrong customer's account. Which input control would most likely have prevented this error?
+A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account 40217. Account 40217 belongs to another active customer, so the order was billed to the wrong customer's account. Which of the following input controls would most likely have prevented this error?
 
 - [o] Check digit
   > A check digit is computed from the other digits and stored as part of each account number. Swapping two digits produces a number that no longer fits the formula, so the system would have rejected the entry even though 40217 is a real customer.
@@ -504,7 +504,7 @@ The risks have some distinctive features. Outputs depend on the **quality and co
 
 <MultipleChoice id="MCQ-AUD-00353">
 
-Panda Industries uses an AI tool to code vendor invoices to general ledger accounts. Each month its data science team retrains the model on recent invoices and puts the new version into use the same day, outside the IT change management process. Which control would best address the risk that a retrained model starts miscoding invoices?
+Panda Industries uses an AI tool to code vendor invoices to general ledger accounts. Each month its data science team retrains the model on recent invoices and puts the new version into use the same day, outside the IT change management process. Which of the following controls would best address the risk that a retrained model starts miscoding invoices?
 
 - Encrypting the invoice data that the model reads and stores
   > Encryption protects the confidentiality of data. It does nothing to show that a new version of the model codes invoices correctly.
@@ -529,7 +529,7 @@ Cyber incidents such as data breaches, ransomware, and unauthorized access can a
 
 <MultipleChoice id="MCQ-AUD-00354">
 
-In November, a ransomware attack locks Bear Co.'s billing system for two weeks. Sales staff keep taking orders and shipping goods, recording each sale on paper forms to be entered once the system is restored. The system is restored in early December, well before Bear's December 31 year-end. Which assertion about revenue is most directly at risk because of the attack?
+In November, a ransomware attack locks Bear Co.'s billing system for two weeks. Staff keep shipping goods and record sales on paper for later entry. The system is restored in early December, before Bear's December 31 year-end. Which assertion about revenue is most directly at risk?
 
 - Classification
   > Sales entered from the paper forms still post to the revenue accounts. Nothing about the outage makes misclassification the main risk.
@@ -579,7 +579,7 @@ Costco's annual report for fiscal 2018 shows how far such a weakness reaches. In
 
 <MultipleChoice id="MCQ-AUD-00355">
 
-During risk assessment for Polar Inc., a nonissuer, the auditor learns that programmers can move their own changes to the ERP system into production without testing or approval, and no one reviews the change log. Polar's access and IT operations controls are effectively designed and implemented. The auditor had planned to rely on two automated controls in the ERP system, the three-way match and an edit check that rejects duplicate vendor invoices, by testing each one once. What is the most likely effect on the audit?
+Programmers at Polar Inc. can move their own ERP changes into production without testing, approval, or review of the change log. Access and IT operations controls are effective. The auditor had planned to test the three-way match and duplicate invoice check once each. What is the most likely effect on the audit?
 
 - Each automated control can still be tested once, because the access and operations controls are effective
   > A single test of an automated control covers the whole period only if program change controls show that its logic stayed the same. Effective access and operations controls do not fill that gap.
@@ -634,7 +634,7 @@ Application controls are grouped by the stage of processing they address. Input 
 
 <MultipleChoice id="MCQ-AUD-00358">
 
-Kodiak Corp.'s credit manager reviews a system-generated aged receivables report each month and follows up on every customer balance more than 90 days past due. Kodiak's auditor plans to rely on this review in assessing the risk of material misstatement for the allowance for credit losses. Besides how the credit manager performs the review, what must the auditor obtain evidence about?
+Kodiak Corp.'s credit manager reviews a system-generated aged receivables report each month and follows up on balances more than 90 days past due. The auditor plans to rely on this review for the allowance for credit losses. Besides the review itself, what must the auditor obtain evidence about?
 
 - The credit manager's initials on each month's report
   > Initials show that someone looked at the report. They do not show that the report lists every customer and ages each balance correctly.
@@ -651,7 +651,7 @@ A manual control that works from a system report depends on IT more than it seem
 
 <MultipleChoice id="MCQ-AUD-00359">
 
-Bear Co. uses an AI tool to estimate the allowance for credit losses on its small customer accounts. The tool's estimates look precise, but no one at Bear can explain how any particular estimate was produced. Which control would best address the risk that the tool's estimates are wrong?
+Bear Co. uses an AI tool to estimate the allowance for credit losses on its small customer accounts. The tool's estimates look precise, but no one at Bear can explain how any particular estimate was produced. Which of the following controls would best address the risk that the tool's estimates are wrong?
 
 - Encrypting the customer data that the tool reads and stores
   > Encryption protects the confidentiality of data. It does nothing to show that the estimates are right.
@@ -668,7 +668,7 @@ For the auditor, an AI tool is another IT application with some distinctive risk
 
 <MultipleChoice id="MCQ-AUD-00360">
 
-Panda Industries sells its products only through its website. About 300,000 orders a year are accepted, priced, shipped, billed, and recorded electronically, with no paper documents at any step. Panda's auditor would prefer a substantive approach to revenue. Which conclusion is most appropriate?
+Panda Industries sells its products only through its website. About 300,000 orders a year are accepted, priced, shipped, billed, and recorded electronically, with no paper documents at any step. Panda's auditor would prefer a substantive approach to revenue. Which of the following conclusions is most appropriate?
 
 - Substantive procedures can always replace tests of controls
   > A substantive approach is usually available when controls are weak, but not always. When processing is highly automated with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence.

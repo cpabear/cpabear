@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00877",
-  "hash": "0f64fdbbd2c5",
+  "hash": "ff7e46ffd52c",
   "answers": [
     {
       "id": "MCQ-AUD-00877.mcq-explain-choices.v3",
@@ -8,7 +8,7 @@
       "text": "The answer is that misstatements at Sloth and other components could add up to a material amount. That is aggregation risk, and setting component performance materiality below group performance materiality is how SAS 149 addresses it.\n\n**Sloth's auditors are outside the engagement team, so their work is less reliable.** Under SAS 149, a component auditor that the group auditor involves in the group audit is a member of the engagement team, directed, supervised, and reviewed like the firm's own staff. The lower amount has nothing to do with doubts about their work.\n\n**The group report must disclose Sloth's portion.** The report states the portion audited by others only when the group auditor makes reference to a referred-to auditor. Here it involves Sloth's auditors instead, and the report does not mention them.\n\n**Misstatements at Sloth and other components could add up.** This is the answer. If work at each component were designed only around the $400,000 group amount, misstatements just under it at Sloth and at other components could together be material to Bear's group statements. Setting Sloth's component performance materiality at $150,000 designs the work there to catch smaller misstatements, which reduces that risk.\n\n**Sloth's own statements must receive a separate unmodified opinion.** The component work serves the group audit. Nothing in the group audit calls for a separate opinion on Sloth's own statements.\n\nThe idea mirrors the reason any audit sets performance materiality below overall materiality: a cushion, so that small misstatements do not add up to a material one.",
       "followups": [
         "Who communicates the $150,000 amount to Sloth's auditors?",
-        "Would the report mention Sloth's auditors if Honeycomb made reference?",
+        "Would the report mention Sloth's auditors if the group auditor made reference?",
         "How does the group auditor evaluate Sloth's auditors?"
       ],
       "model": "claude-code",

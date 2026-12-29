@@ -38,7 +38,7 @@ cards h=230
 
 <MultipleChoice id="MCQ-AUD-01131">
 
-Bear Co. pays royalties to Grizzly Inc. under a license agreement. Bear engages a CPA to examine its schedule of royalties payable to Grizzly for Year 2, measured against the royalty terms of the agreement, and Bear's management provides a written assertion about the schedule. The agreement is confidential, so its terms are available only to Bear and Grizzly. The CPA concludes that the terms are relevant, objective, measurable, and complete. How does the limited availability of the criteria affect the engagement?
+A CPA is asked to examine Bear Co.'s schedule of royalties payable to Grizzly Inc. The criteria, the terms of a confidential license agreement, are relevant, objective, measurable, and complete but available only to Bear and Grizzly. How does this limited availability affect the engagement?
 
 - The CPA must decline, because suitable criteria must be publicly available
   > Criteria must be available to the intended users, not necessarily to the public. Criteria available only to specified parties are acceptable when the report's use is restricted to those parties.
@@ -55,7 +55,7 @@ Suitable criteria are relevant, objective, measurable, and complete, and they mu
 
 <MultipleChoice id="MCQ-AUD-01132">
 
-Panda Industries asks a CPA to examine its statement that its three plants met an energy-use target for Year 2. The criteria were written by an outside engineering firm with no stake in the results, are published on Panda's website, and spell out exactly how to measure each kilowatt-hour so that different measurers reach the same totals. But they count electricity only and leave out natural gas, which supplies 40% of the energy the plants use. Which characteristic of suitable criteria do the criteria lack?
+A CPA is asked to examine Panda Industries' statement that its plants met an energy-use target. The criteria, published by an independent engineering firm, spell out how to measure each kilowatt-hour but omit natural gas, 40% of the energy used. Which characteristic of suitable criteria do they lack?
 
 - Relevance
   > The criteria do relate to the subject matter, the plants' energy use. The problem is not what they measure but what they leave out.
@@ -165,7 +165,7 @@ When the subject matter is **materially misstated**, the practitioner expresses 
 
 <MultipleChoice id="MCQ-AUD-01134">
 
-Grizzly Inc. engages a CPA to examine its schedule of water usage for Year 2, measured against criteria described in the notes to the schedule. Management provides a written assertion that the schedule is presented in accordance with the criteria. The CPA finds that usage at one of Grizzly's six plants is understated by an amount that is material but not pervasive, and management will not revise the schedule. How should the CPA report?
+In examining Grizzly Inc.'s schedule of water usage, a CPA finds a material but not pervasive understatement at one of six plants. Management provided a written assertion but will not revise the schedule. How should the CPA report?
 
 - [o] A qualified opinion directly on the schedule of water usage
   > A material misstatement that is not pervasive calls for a qualified opinion, and when the subject matter is materially misstated, the practitioner reports directly on it rather than on management's assertion.
@@ -182,7 +182,7 @@ In an assertion-based examination under AT-C 205, the practitioner may usually r
 
 <MultipleChoice id="MCQ-AUD-01135">
 
-Kodiak Partners engages a CPA to measure its Year 2 greenhouse gas emissions against a published emissions protocol and to express an opinion on the results. The protocol is suitable and publicly available. Kodiak's management accepts responsibility for its emissions but has not measured them itself and will not provide a written assertion about them. Which engagement may the CPA perform?
+Kodiak Partners engages a CPA to measure its greenhouse gas emissions against a suitable, published protocol and express an opinion on the results. The company accepts responsibility for the emissions but has not measured them and will not provide a written assertion. Which engagement may the CPA perform?
 
 - [o] A direct examination of the emissions
   > In a direct examination (AT-C 206), the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.
@@ -268,7 +268,7 @@ Big college sports programs get reports like this one for the National Collegiat
 
 <MultipleChoice id="MCQ-AUD-01137">
 
-A bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a loan. Midway through the engagement, the bank asks the CPA to add a procedure: compare the invoice dates of 20 selected receivables with the aging categories in Panda's aged trial balance. The CPA helped the bank word the new procedure. Which of the following must the CPA obtain before issuing the report?
+A bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, a loan applicant. During the engagement, the bank adds a procedure that the CPA helped word. Which of the following must the CPA obtain before reporting?
 
 - A written assertion from Panda's management about its receivables
   > Since SSAE 19, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement.
@@ -325,7 +325,7 @@ A real finding with an exception is just as plain. In [a report on Louisiana Tec
 
 <MultipleChoice id="MCQ-AUD-01139">
 
-Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, which has applied for a \$4,000,000 loan. One procedure compares 40 customer balances with the related invoices. Kodiak Bank and the CPA agree in the engagement letter that differences of less than \$250 will not be reported. The CPA finds seven differences: four under \$250 that total \$410, and three of \$900, \$1,600, and \$5,200. Which of the following should the CPA's report include?
+Kodiak Bank engages a CPA to perform agreed-upon procedures on Panda Industries' receivables and agrees that differences under \$250 will not be reported. The CPA finds four such differences, totaling \$410, and three of \$900, \$1,600, and \$5,200. Which of the following should the report include?
 
 - All seven differences, since materiality does not apply to findings
   > Materiality does not apply to findings unless the engaging party agrees to a limit. Kodiak Bank agreed to one, so the differences under \$250 are left out.
@@ -336,7 +336,7 @@ Kodiak Bank engages a CPA to perform agreed-upon procedures on the accounts rece
 - A conclusion that the receivables are not materially misstated
   > An agreed-upon procedures report presents procedures and findings only. It gives no opinion or conclusion, however small the differences.
 
-In an agreed-upon procedures engagement, the practitioner reports all findings, because users draw their own conclusions from them. Materiality does not apply unless the engaging party agrees to a limit, and any agreed-upon limit must be described in the report. Kodiak Bank agreed that differences under \$250 need not be reported, so the report lists the three differences of \$900, \$1,600, and \$5,200 and describes the \$250 limit. The four small differences, \$410 in total, are left out under the limit. The size of the loan does not affect the findings, and the report gives no conclusion on the receivables.
+In an agreed-upon procedures engagement, the practitioner reports all findings, because users draw their own conclusions from them. Materiality does not apply unless the engaging party agrees to a limit, and any agreed-upon limit must be described in the report. Kodiak Bank agreed that differences under \$250 need not be reported, so the report lists the three differences of \$900, \$1,600, and \$5,200 and describes the \$250 limit. The four small differences, \$410 in total, are left out under the limit. The report gives no conclusion on the receivables.
 
 </MultipleChoice>
 
@@ -416,7 +416,7 @@ Since SSARS 23, a compilation of prospective financial information is an SSARS e
 
 <MultipleChoice id="MCQ-AUD-01142">
 
-Bear Co., a nonissuer, engages its CPA to compile a financial projection of its results for the next two years if it acquires a competitor, an acquisition Bear's board has not yet approved. Bear will use the projection in negotiating a loan with Kodiak Bank. Bear's draft includes a summary of significant assumptions, but management refuses to identify the acquisition as a hypothetical assumption or to describe the limitations on the projection's usefulness. What should the CPA do?
+Bear Co. engages its CPA to compile a projection for Kodiak Bank that assumes an acquisition Bear's board has not approved. Management summarizes the significant assumptions but refuses to identify the acquisition as hypothetical or to describe the limitations on the projection's usefulness. What should the CPA do?
 
 - Issue the compilation report, since a compilation gives no assurance
   > Giving no assurance does not relax the presentation requirements. AR-C 80 bars a compilation report on a projection that lacks these items.
@@ -451,7 +451,7 @@ flow
 
 <MultipleChoice id="MCQ-AUD-01143">
 
-Bear Co. acquires Polar Inc., a significant business, and prepares pro forma financial information showing combined results for Year 2 as if the acquisition had occurred on January 1, Year 2. Bear's Year 2 financial statements were audited; Polar's were reviewed but not audited. Bear asks its CPA for the highest level of assurance available on the pro forma information. What may the CPA provide?
+Bear Co. prepares pro forma financial information as if it had acquired Polar Inc., a significant business, on January 1, Year 2. Bear's Year 2 statements were audited, but Polar's were only reviewed. What is the highest level of assurance the CPA may provide?
 
 - A compilation, since Polar's statements were not audited
   > Reviewed statements support more than a compilation, which gives no assurance at all. Compiling pro forma information is also an SSARS engagement under AR-C 120, not an attestation engagement.
@@ -480,7 +480,7 @@ A review gives a negative-form conclusion on the same three matters. The report 
 
 <MultipleChoice id="MCQ-AUD-01144">
 
-Bear Co. sold its furniture division and engages Honeycomb & Hollow LLP to examine pro forma financial information showing Bear's Year 2 income as if the sale had occurred on January 1, Year 2. Bear's Year 2 statements were audited. Management assumes that the division's \$2,000,000 of revenue and \$1,500,000 of expenses are removed and that the sale proceeds repaid a loan that carried \$100,000 of interest expense. The practitioner finds these assumptions reasonable, and the adjustments column reflects them correctly. Historical income before taxes was \$3,000,000, but the pro forma column shows \$2,400,000. Which part of the practitioner's opinion does this affect?
+A CPA examines Bear Co.'s pro forma income as if it had sold a division on January 1, Year 2. Management's assumptions are reasonable, and the adjustments correctly remove \$2,000,000 of revenue, \$1,500,000 of expenses, and \$100,000 of interest expense. Audited pretax income of \$3,000,000 becomes \$2,400,000 in the pro forma column. Which part of the opinion does this affect?
 
 - Whether the historical statements are presented fairly under GAAP
   > The pro forma opinion does not cover the historical statements, which were audited separately. The historical \$3,000,000 is not in question.
@@ -509,7 +509,7 @@ Some attestation engagements involve more than one firm. **SSAE 23** aligned the
 
 <MultipleChoice id="MCQ-AUD-01145">
 
-Bear Co. engages Honeycomb & Hollow LLP to examine its statement of greenhouse gas emissions for Year 2. Two other firms help. Thicket & Den LLP lends staff who test emissions data at Bear's plants under the direction and supervision of Honeycomb & Hollow's engagement partner. Birch & Burrow CPAs examines the emissions of Bear's foreign subsidiary, issues its own report on that part, and is not on Honeycomb & Hollow's engagement team; Honeycomb & Hollow plans to refer to that report. Under the AICPA attestation standards, how should Honeycomb & Hollow describe Thicket & Den and Birch & Burrow, respectively?
+In examining Bear Co.'s emissions, Honeycomb & Hollow LLP directs staff of Thicket & Den LLP and refers to a separate report on a subsidiary by Birch & Burrow CPAs, which is not on the engagement team. Under the AICPA attestation standards, what are Thicket & Den and Birch & Burrow, respectively?
 
 - Participating practitioner; participating practitioner
   > Birch & Burrow is not on the engagement team and reports on its part separately. Doing work on part of the subject matter does not by itself make a firm a participating practitioner.
@@ -544,7 +544,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01146">
 
-Kodiak Partners processes payroll for hundreds of employers. The auditors of those employers need a report on the design and operating effectiveness of Kodiak's controls that are relevant to their clients' financial reporting, and they want an opinion, not just findings. Kodiak's management will provide a written assertion. Which engagement should Kodiak request?
+Kodiak Partners processes payroll for hundreds of employers. The auditors of those employers need a report on the design and operating effectiveness of Kodiak's controls that are relevant to their clients' financial reporting, and they want an opinion, not just findings. Kodiak's management will provide a written assertion. Which of the following engagements should Kodiak request?
 
 - A SOC 2 examination against the trust services criteria
   > A SOC 2 report covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, measured against the trust services criteria. User auditors need controls relevant to financial reporting.
@@ -561,7 +561,7 @@ Controls at a service organization that matter to user entities' financial repor
 
 <MultipleChoice id="MCQ-AUD-01147">
 
-Grizzly Inc. engages a CPA to examine its schedule of royalties receivable from eight licensees for Year 2, measured against the terms of the license agreements, and Grizzly's management provides a written assertion. One licensee will not let the CPA see the sales records on which its royalties are based, and no other procedures can provide the evidence. How should the CPA report if the possible effects of this limitation are material but not pervasive, and if they are material and pervasive, respectively?
+In an examination of Grizzly Inc.'s schedule of royalties receivable, one licensee withholds its sales records, and no other procedures can provide the evidence. How should the CPA report if the possible effects are material but not pervasive, and if material and pervasive, respectively?
 
 - [o] Qualified opinion; disclaimer of opinion
   > A scope limitation is a lack of evidence, so it leads to a qualified opinion when the possible effects are material but not pervasive and to a disclaimer of opinion when they are pervasive.
@@ -595,7 +595,7 @@ A review under AT-C 210 gives limited assurance, mainly through inquiry and anal
 
 <MultipleChoice id="MCQ-AUD-01149">
 
-Kodiak Bank engages a CPA to perform agreed-upon procedures on the inventory records of Panda Industries, which has applied for a loan. Panda's other lenders would also like to read the report. The CPA sees no need to restrict the report's use, and Kodiak Bank has acknowledged that the procedures are appropriate for its purpose. Which of the following is true of the CPA's report?
+Kodiak Bank engages a CPA to perform agreed-upon procedures on Panda Industries' inventory records and acknowledges that the procedures suit its purpose. The CPA sees no need to restrict the report, which Panda's other lenders want to read. Which of the following is true of the report?
 
 - Its use must be restricted to Kodiak Bank, the engaging party
   > An agreed-upon procedures report is not automatically restricted to the engaging party. It includes a restricted-use alert only when the practitioner decides one is needed.
@@ -629,7 +629,7 @@ An examination of prospective financial information under AT-C 305 ends in an op
 
 <MultipleChoice id="MCQ-AUD-01151">
 
-Kodiak Bank requires Panda Industries to provide a CPA's report on Panda's compliance with the covenants in its loan agreement for Year 2. Panda approaches a CPA who serves on Panda's board of directors. Kodiak Bank would accept an examination, a review, or agreed-upon procedures, and offers to engage the CPA itself if that helps. What should the CPA do?
+Kodiak Bank wants a CPA's examination, review, or agreed-upon procedures report on Panda Industries' compliance with its loan covenants. The bank offers to engage a CPA who serves on Panda's board of directors. What should the CPA do?
 
 - Perform an examination and disclose the lack of independence in the report
   > Disclosing a lack of independence is allowed only in a compilation of financial statements under SSARSs. An examination requires independence, and disclosure does not cure its absence.

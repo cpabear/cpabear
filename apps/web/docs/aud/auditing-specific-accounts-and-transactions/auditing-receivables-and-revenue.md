@@ -38,7 +38,7 @@ The same logic applies to write-offs. Writing off an uncollectible account shoul
 
 <MultipleChoice id="MCQ-AUD-00682">
 
-At Polar Inc., one employee opens the mail containing customer payments and also maintains the accounts receivable subsidiary ledger, including recording write-offs of uncollectible accounts. The auditor is concerned that this employee could keep a customer's payment and conceal the theft by writing off the customer's balance. Which control would best address this risk?
+At Polar Inc., one employee opens the mail containing customer payments and also maintains the accounts receivable subsidiary ledger, including recording write-offs of uncollectible accounts. The auditor is concerned that this employee could keep a customer's payment and conceal the theft by writing off the customer's balance. Which of the following controls would best address this risk?
 
 - [o] Treasurer's office approval of each write-off before posting
   > An approver independent of cash and receivables reviews each write-off, so the employee cannot clear a customer's balance alone. Without the write-off, the stolen payment would leave the balance open, and the theft would surface when the customer is billed again.
@@ -112,7 +112,7 @@ The SEC found that in 1997 Sunbeam, which made grills, blankets, and mixers, tol
 
 <MultipleChoice id="MCQ-AUD-00684">
 
-In testing Panda Industries' Year 1 revenue, the auditor examines four bill-and-hold sales that Panda recorded in late December. In each case the customer has been billed and the goods remain in Panda's warehouse at year-end. For which arrangement may Panda recognize revenue in Year 1?
+In testing Panda Industries' Year 1 revenue, the auditor examines four bill-and-hold sales that Panda recorded in late December. In each case the customer has been billed and the goods remain in Panda's warehouse at year-end. For which of the following arrangements may Panda recognize revenue in Year 1?
 
 - Units the customer asked Panda to hold, still awaiting final assembly
   > Goods must be ready for physical transfer to the customer. Units that still need assembly are not, so revenue waits until they are finished and the other criteria are met.
@@ -173,7 +173,7 @@ Ask where the sample came from. A sample drawn from the **journal or ledger** ca
 
 <MultipleChoice id="MCQ-AUD-00685">
 
-In auditing Panda Industries' revenue for Year 1, the auditor selects a sample of bills of lading from the shipping department's file for the year and traces each one to the related sales invoice and to an entry in the sales journal. Which assertion about sales does this procedure most directly test?
+In auditing Panda Industries' revenue for Year 1, the auditor selects a sample of bills of lading from the shipping department's file for the year and traces each one to the related sales invoice and to an entry in the sales journal. Which of the following assertions about sales does this procedure most directly test?
 
 - Classification
   > Classification is about whether sales are recorded in the proper accounts. Tracing a shipment to the sales journal shows that it was recorded, not that the account was right.
@@ -344,7 +344,7 @@ Exceptions, nonresponses, and the alternative procedures that replace a missing 
 
 <MultipleChoice id="MCQ-AUD-00689">
 
-Polar Inc., an issuer, has several thousand small, similar retail receivable balances. The auditor has assessed the risk of material misstatement for these balances as low, has tested the related controls and found them effective, expects very few exceptions, and has no reason to think customers will ignore the requests. The auditor plans to send negative confirmation requests to a sample of these customers. Which of the following is correct?
+The auditor of Polar Inc., an issuer, plans to send negative confirmation requests for many small, similar receivables. The assessed risk is low, controls are effective, few exceptions are expected, and nothing suggests that customers will ignore the requests. Which of the following is correct?
 
 - The negative requests may be the only substantive procedure for these balances
   > This is the AICPA rule for a nonissuer that meets all four conditions. Polar is an issuer, and under PCAOB AS 2310 negative confirmations are never sufficient on their own.
@@ -373,7 +373,7 @@ The allowance is an accounting estimate, so the approaches in [Auditing Accounti
 
 <MultipleChoice id="MCQ-AUD-00690">
 
-At December 31, Year 1, Grizzly Industries owes Kodiak Partners \$80,000, and the balance is 120 days past due. Kodiak's management believes the balance is fully collectible and has included no allowance for it. Which procedure would provide the most persuasive evidence that the balance was collectible at year-end?
+At December 31, Year 1, Grizzly Industries owes Kodiak Partners \$80,000, and the balance is 120 days past due. Kodiak's management believes the balance is fully collectible and has included no allowance for it. Which of the following procedures would provide the most persuasive evidence that the balance was collectible at year-end?
 
 - [o] Examining Grizzly's payment of the balance after year-end
   > Cash collected after year-end is direct evidence that the balance was collectible, which is exactly what the allowance estimate turns on.
@@ -422,7 +422,7 @@ svg h=520 w=760
 
 <MultipleChoice id="MCQ-AUD-00691">
 
-Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 2. During Year 2, Grizzly wrote off \$65,000 of customer accounts and collected \$9,000 on accounts it had written off in Year 1. Management's estimate of expected credit losses at December 31, Year 2, is \$95,000, and the auditor has concluded that it is reasonable. Gross receivables at that date are \$1,900,000. What credit loss expense should the auditor expect Grizzly to report for Year 2?
+Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 2, and is reasonably estimated at \$95,000 at December 31. During the year, Grizzly wrote off \$65,000 of accounts and collected \$9,000 on accounts written off in Year 1. What credit loss expense should the auditor expect for Year 2?
 
 - \$56,000
   > This is net write-offs (\$65,000 - \$9,000), as if Grizzly used the direct write-off method. Under the allowance method, expense is whatever brings the allowance to the year-end estimate.
@@ -433,7 +433,7 @@ Grizzly Industries' allowance for credit losses was \$80,000 at January 1, Year 
 - \$89,000
   > This treats the recoveries as reducing the allowance, like write-offs. A recovery reinstates the account and adds back to the allowance.
 
-The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: \$80,000 + expense - \$65,000 + \$9,000 = \$95,000, so expense is \$71,000. The \$1,900,000 of gross receivables matters for evaluating management's estimate, which the auditor has already done; it does not enter the rollforward.
+The rollforward is beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance: \$80,000 + expense - \$65,000 + \$9,000 = \$95,000, so expense is \$71,000.
 
 </MultipleChoice>
 
@@ -445,7 +445,7 @@ The auditor also checks that the notes and the balance sheet tell users what the
 
 <MultipleChoice id="MCQ-AUD-00692">
 
-In December, Year 1, Kodiak Partners sold \$400,000 of its receivables to a factor without recourse and pledged its remaining receivables as collateral for a bank line of credit. The auditor learns of both arrangements from the factoring agreement, the loan agreement, and the bank confirmation. Which assertion about Kodiak's receivables do these findings most directly bear on?
+In December, Year 1, Kodiak Partners sold \$400,000 of its receivables to a factor without recourse and pledged its remaining receivables as collateral for a bank line of credit. The auditor learns of both arrangements from the factoring agreement, the loan agreement, and the bank confirmation. Which of the following assertions about Kodiak's receivables do these findings most directly bear on?
 
 - Existence
   > The customers still owe these balances, so the amounts are real. The issue is whether Kodiak, rather than the factor, holds them and what claims the bank has on the rest.
@@ -476,7 +476,7 @@ Cr. Amounts Due to Customers[l] 20,000
 
 <MultipleChoice id="MCQ-AUD-00693">
 
-Panda Industries' aged trial balance of customer accounts at December 31, Year 1, lists debit balances of \$800,000 and credit balances of \$20,000 that arose from customer prepayments and overpayments. The general ledger shows accounts receivable of \$780,000, which agrees with the trial balance, and an allowance for credit losses of \$30,000. Panda's draft balance sheet reports accounts receivable, net, of \$750,000. The auditor considers the \$20,000 material. What should the auditor propose?
+Panda Industries' aged trial balance at December 31, Year 1, lists customer debit balances of \$800,000 and material credit balances of \$20,000 from prepayments and overpayments. The net \$780,000 agrees with the general ledger, and Panda reports \$750,000 after a \$30,000 allowance. What should the auditor propose?
 
 - [o] Reclassifying the \$20,000 as a liability owed to customers
   > Credit balances are amounts Panda owes its customers. Reported as a liability, they no longer reduce receivables, which are \$800,000 before the allowance and \$770,000 net.
@@ -499,7 +499,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00694">
 
-At Kodiak Partners, a mail clerk lists incoming customer checks on a remittance list, sends the checks to the cashier for deposit, sends one copy of the list to accounts receivable for posting, and sends another copy to general accounting. The cashier, who has no access to the accounting records, keeps one check listed on a day's remittance list and deposits the rest. Which control would most likely detect the theft?
+At Kodiak Partners, a mail clerk lists customer checks, sends them to the cashier, and sends copies of the list to accounts receivable and general accounting. The cashier, who has no access to the accounting records, steals a check. Which of the following controls would most likely detect the theft?
 
 - Accounts receivable's posting of the remittance list to customer accounts
   > The customer's account is credited from the remittance list, so it shows the payment and looks correct. Posting does not compare the list with the cash deposited.
@@ -516,7 +516,7 @@ The revenue cycle separates handling cash from recording it. The mail clerk's re
 
 <MultipleChoice id="MCQ-AUD-00695">
 
-In planning the audit of Bear Co.'s Year 1 financial statements, the auditor identifies a fraud risk that sales staff, whose bonuses depend on annual sales, recorded fictitious sales in December. Which procedure responds most directly to this risk?
+In planning the audit of Bear Co.'s Year 1 financial statements, the auditor identifies a fraud risk that sales staff, whose bonuses depend on annual sales, recorded fictitious sales in December. Which of the following procedures responds most directly to this risk?
 
 - Tracing December bills of lading from the shipping file to the sales journal
   > Tracing from shipping documents tests completeness. A fictitious sale has no bill of lading, so a sample drawn from the shipping file can never select it.
@@ -558,7 +558,7 @@ Goods shipped FOB shipping point pass control at shipment, so the \$50,000 sale 
 
 <MultipleChoice id="MCQ-AUD-00697">
 
-Grizzly Industries, a nonissuer, has accounts receivable of \$5,000,000. Four distributors owe \$3,200,000 in total, and two of them disputed invoices last year. About 3,000 retail customers owe the rest in small, similar balances. For the retail balances, the auditor has assessed the risk of material misstatement as low, has tested the related controls and found them effective, expects very few exceptions, and has no reason to think customers will ignore requests. Which confirmation plan is most appropriate?
+Four distributors, two of which disputed invoices last year, owe Grizzly Industries, a nonissuer, \$3,200,000 of its \$5,000,000 of receivables. About 3,000 retail customers owe small balances with low risk, effective controls, few expected exceptions, and no sign that requests would be ignored. Which confirmation plan is most appropriate?
 
 - [o] Positive requests to distributors and negative requests to retail customers
   > Large balances with a history of disputes call for positive requests, which require a reply. The retail balances meet all four conditions for negative requests, which suit many small, similar balances where few exceptions are expected.

@@ -49,7 +49,7 @@ table Polar Inc. | Estimated | Went unpaid
 
 <MultipleChoice id="MCQ-AUD-00758">
 
-Polar Inc. reports the following four accounting estimates at December 31, Year 2. The auditor does not plan to test controls over any of them. Which estimate most likely carries the highest inherent risk?
+Polar Inc. reports the following four accounting estimates at December 31, Year 2. The auditor does not plan to test controls over any of them. Which of the following estimates most likely carries the highest inherent risk?
 
 - Accrued utilities, based on the January bill for December service
   > The actual bill is known before the statements are issued, so there is almost no estimation uncertainty.
@@ -74,7 +74,7 @@ First, the auditor identifies the controls that address the risk, evaluates thei
 
 <MultipleChoice id="MCQ-AUD-00759">
 
-Kodiak Corp. measures its investment in a private company at fair value with a discounted cash flow model built on unobservable inputs, and the auditor assesses the risk of material misstatement of the valuation as a significant risk. Last year's audit tested Kodiak's controls over the valuation and found them effective. This year, the auditor plans to respond with substantive procedures only. Which of the following must that response include?
+The auditor of Kodiak Corp. assesses the discounted cash flow valuation of an investment as a significant risk and plans to respond with substantive procedures only. Last year's tests found the valuation controls effective. Which of the following must the response include?
 
 - Substantive analytical procedures comparing the value with last year's
   > Analytical procedures can be part of the response, but when the response to a significant risk is substantive only, analytical procedures alone are not enough. It must include tests of details.
@@ -117,7 +117,7 @@ Ford's auditor worked this way on a very large estimate. At the end of 2025, For
 
 <MultipleChoice id="MCQ-AUD-00760">
 
-Grizzly Industries measures a Level 3 investment in a private company at fair value, using a discounted cash flow model with a 12% discount rate. The auditor's valuation specialist takes management's model and cash flow projections, replaces the discount rate with a 14% rate she develops from market data on comparable companies, and computes her own value for the investment. The auditor then compares that value with management's amount. Which approach to auditing the estimate does this procedure represent?
+The auditor of Grizzly Industries has a specialist replace the 12% discount rate in management's cash flow model for an investment's fair value with a 14% rate she develops from market data, then compare her value with management's. Which approach to auditing the estimate does this procedure represent?
 
 - Obtaining evidence from events occurring up to the date of the auditor's report
   > This approach uses actual events after year-end, such as a sale of the investment, as evidence about the year-end amount. The specialist's work uses no later events.
@@ -134,7 +134,7 @@ Under AU-C 540, as revised by SAS 143, the auditor responds to the risks in an e
 
 <MultipleChoice id="MCQ-AUD-00761">
 
-Sloth Security estimates its allowance for credit losses with a model that applies historical loss rates, adjusted for its forecast of the regional unemployment rate, to its aged receivables. The auditor is testing how management made the estimate. Which procedure addresses the reasonableness of a significant assumption?
+Sloth Security estimates its allowance for credit losses with a model that applies historical loss rates, adjusted for its forecast of the regional unemployment rate, to its aged receivables. The auditor is testing how management made the estimate. Which of the following procedures addresses the reasonableness of a significant assumption?
 
 - [o] Comparing the unemployment forecast with outside forecasts
   > The unemployment forecast is a significant assumption. Comparing it with independent forecasts tests whether it is reasonable and supported.
@@ -199,7 +199,7 @@ svg h=520
 
 <MultipleChoice id="MCQ-AUD-00762">
 
-Panda Industries records a warranty reserve of \$620,000 at December 31, Year 1. Warranty claims paid during Year 1 were \$450,000. Using Panda's claim history and industry data, the auditor develops a range of reasonable amounts for the reserve from \$520,000 to \$580,000 and has no basis for treating any amount in the range as more likely than another. What amount, if any, should the auditor treat as a misstatement of the warranty reserve?
+Panda Industries records a warranty reserve of \$620,000. The auditor develops a range of reasonable amounts for the reserve from \$520,000 to \$580,000. What amount, if any, should the auditor treat as a misstatement of the warranty reserve?
 
 - \$0
   > This treats an overstated reserve as acceptable because it is conservative. An estimate outside the auditor's range is misstated whichever way it errs, and an overstated reserve can be released later to boost income.
@@ -210,7 +210,7 @@ Panda Industries records a warranty reserve of \$620,000 at December 31, Year 1.
 - \$100,000
   > This measures from the far end of the range, \$520,000. Any amount from \$520,000 to \$580,000 is reasonable, so the auditor cannot claim an overstatement larger than the distance to \$580,000.
 
-When management's estimate falls outside the auditor's range, the misstatement is at least the difference between management's amount and the nearest end of the range: \$620,000 - \$580,000 = \$40,000. The auditor records it on the summary of misstatements as a judgmental misstatement, here an overstatement of the reserve and of warranty expense. Claims paid during the year do not enter the comparison. A reserve set above the range is also a possible indicator of management bias, which the auditor considers together with the entity's other estimates.
+When management's estimate falls outside the auditor's range, the misstatement is at least the difference between management's amount and the nearest end of the range: \$620,000 - \$580,000 = \$40,000. The auditor records it on the summary of misstatements as a judgmental misstatement, here an overstatement of the reserve and of warranty expense. A reserve set above the range is also a possible indicator of management bias, which the auditor considers together with the entity's other estimates.
 
 </MultipleChoice>
 
@@ -280,7 +280,7 @@ When the evidence shows that management has not taken appropriate steps to under
 
 <MultipleChoice id="MCQ-AUD-00765">
 
-Polar Inc.'s analysis of its slow-moving goods produced possible inventory obsolescence reserves from \$150,000 to \$250,000 at December 31, Year 1, and management recorded \$150,000. Using January sales prices and its own analysis of the aging report, the auditor develops a point estimate of \$210,000, which the evidence supports. The auditor's threshold for clearly trivial misstatements is \$5,000. What amount should the auditor treat as a misstatement of the reserve?
+Polar Inc. estimates that its inventory obsolescence reserve could be \$150,000 to \$250,000 and records \$150,000. The auditor develops a point estimate of \$210,000, which the evidence supports. What amount should the auditor treat as a misstatement of the reserve?
 
 - \$0
   > This accepts \$150,000 because it lies within management's own range. Management's range is not audit evidence; the auditor compares management's amount with the auditor's point estimate, which the evidence supports.
@@ -291,7 +291,7 @@ Polar Inc.'s analysis of its slow-moving goods produced possible inventory obsol
 - \$100,000
   > This measures to the \$250,000 top of management's range. Management's range does not set the misstatement; the auditor's point estimate does.
 
-When the audit evidence supports a point estimate, the difference between the auditor's point estimate and management's amount is a misstatement: \$210,000 - \$150,000 = \$60,000, an understatement of the reserve. The nearest-end rule applies only when the evidence supports a range. The \$60,000 is well above the clearly trivial threshold, so it goes on the summary of misstatements as a judgmental misstatement.
+When the audit evidence supports a point estimate, the difference between the auditor's point estimate and management's amount is a misstatement: \$210,000 - \$150,000 = \$60,000, an understatement of the reserve. The nearest-end rule applies only when the evidence supports a range. The \$60,000 goes on the summary of misstatements as a judgmental misstatement.
 
 </MultipleChoice>
 
@@ -494,7 +494,7 @@ When management's amount falls outside the auditor's range, the misstatement is 
 
 <MultipleChoice id="MCQ-AUD-00772">
 
-Kodiak Corp.'s impairment test for one of its factories assumes that sales of the factory's products will grow 8% a year, a figure taken from Kodiak's board-approved budget. While reading the minutes of the board's December meeting, the auditor learns that the largest customer for those products has given notice that it will stop buying them next year. Kodiak's other factories are operating at full capacity. What should the auditor do?
+Kodiak Corp.'s impairment test for a factory assumes 8% annual sales growth, taken from its board-approved budget. The auditor reads in the board's minutes that the largest customer for the factory's products will stop buying them next year. What should the auditor do?
 
 - Accept the growth assumption, since it comes from the approved budget
   > An approved budget is not evidence that an assumption is reasonable when other evidence contradicts it. The auditor evaluates all the evidence, not only the evidence that supports management.
@@ -511,7 +511,7 @@ The auditor evaluates all the evidence, including evidence that contradicts mana
 
 <MultipleChoice id="MCQ-AUD-00773">
 
-Bear Co. measures an investment in a private company at \$4,600,000, using a model with unobservable inputs. The auditor's range of reasonable amounts runs from \$4,500,000 to \$5,100,000, and small changes in Bear's discount rate and growth assumptions move the value a great deal. Bear's notes report the amount but omit the valuation technique and the significant assumptions, which the framework requires Bear to disclose. What should the auditor conclude?
+Bear Co. measures an investment at \$4,600,000 with unobservable inputs. The auditor's range of reasonable amounts is \$4,500,000 to \$5,100,000. Bear's notes omit the valuation technique and significant assumptions, which the framework requires Bear to disclose. What should the auditor conclude?
 
 - The estimate and its related disclosures are both reasonable
   > The amount falls within the auditor's range, but the auditor concludes on the estimate and its related disclosures together, and a required disclosure is missing.

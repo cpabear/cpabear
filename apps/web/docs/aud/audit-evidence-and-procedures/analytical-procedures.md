@@ -78,7 +78,7 @@ Receivables grew about twice as fast as sales, and inventories about three times
 
 <MultipleChoice id="MCQ-AUD-00524">
 
-The auditor of Grizzly Inc. computes days' sales in receivables during planning. Grizzly's credit sales were \$3,650,000 in Year 1 and \$4,380,000 in Year 2. Its accounts receivable were \$300,000 at December 31, Year 1, and \$600,000 at December 31, Year 2. Its gross margin was 35% in both years. Using year-end receivables and a 365-day year, what is Grizzly's days' sales in receivables for Year 2?
+Grizzly Inc.'s credit sales were \$3,650,000 in Year 1 and \$4,380,000 in Year 2. Its receivables at December 31 were \$300,000 in Year 1 and \$600,000 in Year 2. Using year-end receivables and a 365-day year, what is its days' sales in receivables for Year 2?
 
 - 25 days
   > This divides the Year 1 receivables (\$300,000) by Year 2 daily sales (\$12,000). The ratio pairs each year's receivables with that year's sales.
@@ -89,7 +89,7 @@ The auditor of Grizzly Inc. computes days' sales in receivables during planning.
 - 60 days
   > This divides the Year 2 receivables by Year 1 daily sales (\$10,000). Year 2 receivables are compared with Year 2 sales.
 
-Days' sales in receivables is year-end receivables divided by average daily credit sales. For Year 2, daily credit sales are \$4,380,000 ÷ 365 = \$12,000, so the ratio is \$600,000 ÷ \$12,000 = 50 days, up from \$300,000 ÷ \$10,000 = 30 days in Year 1. Receivables doubled while sales rose 20%, which points the auditor toward the existence and valuation of receivables and the occurrence of revenue. The gross margin does not enter the computation.
+Days' sales in receivables is year-end receivables divided by average daily credit sales. For Year 2, daily credit sales are \$4,380,000 ÷ 365 = \$12,000, so the ratio is \$600,000 ÷ \$12,000 = 50 days, up from \$300,000 ÷ \$10,000 = 30 days in Year 1. Receivables doubled while sales rose 20%, which points the auditor toward the existence and valuation of receivables and the occurrence of revenue.
 
 </MultipleChoice>
 
@@ -201,7 +201,7 @@ Analytical procedures alone are rarely enough for a **significant risk**. When t
 
 <MultipleChoice id="MCQ-AUD-00528">
 
-In the audit of Polar Inc., a nonissuer, the auditor identifies a significant risk that sales are recorded in Year 2 for goods shipped in Year 3. The auditor does not plan to rely on controls over shipping and billing and will respond with substantive procedures only. Polar's monthly sales follow a stable seasonal pattern. Which of the following responses meets AICPA standards?
+The auditor of Polar Inc., a nonissuer, identifies a significant risk that Year 2 sales include goods shipped in Year 3 and will respond with substantive procedures only. Polar's sales follow a stable seasonal pattern. Which of the following responses meets AICPA standards?
 
 - Substantive analytical procedures alone, if they are precise enough
   > Analytical procedures alone are rarely enough for a significant risk, and when the response is substantive procedures only, tests of details are required. A stable seasonal pattern does not change that.
@@ -227,7 +227,7 @@ The expectation is only as good as the data it is built on. The auditor consider
 
 <MultipleChoice id="MCQ-AUD-00529">
 
-Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the industry's, is mostly part-time. Its auditor plans a substantive analytical procedure for wages expense and is choosing the data for the expectation. Which source would give the most reliable basis for the expectation?
+Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the industry's, is mostly part-time. Its auditor plans a substantive analytical procedure for wages expense and is choosing the data for the expectation. Which of the following sources would give the most reliable basis for the expectation?
 
 - Average wages per worker published by a national trade group
   > External data are generally reliable, but an industry average may not be comparable to Grizzly's mostly part-time workforce.
@@ -253,7 +253,7 @@ The auditor forms an independent expectation of the recorded amount. Precision d
 
 <MultipleChoice id="MCQ-AUD-00530">
 
-Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a substantive analytical procedure, the auditor wants an expectation of room revenue precise enough to detect a misstatement of \$300,000. The auditor has tested the controls over Kodiak's reservation system, which records occupied room-nights and room rates. Which expectation would most likely be precise enough?
+Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a substantive analytical procedure, the auditor wants an expectation of room revenue precise enough to detect a misstatement of \$300,000. The auditor has tested the controls over Kodiak's reservation system, which records occupied room-nights and room rates. Which of the following expectations would most likely be precise enough?
 
 - Total room revenue for the current year compared with the prior year's total
   > A trend in annual totals is the least precise kind of expectation. It cannot detect a misstatement of half of one percent of revenue.
@@ -392,7 +392,7 @@ You could run the same procedure on a real company. Domino's [annual report for 
 
 <MultipleChoice id="MCQ-AUD-00533">
 
-As a substantive analytical procedure, the auditor of Panda Industries develops an expectation of interest expense for Year 2. Panda had \$5,000,000 of 6% notes payable outstanding all year, and on April 1, Year 2, it borrowed another \$2,000,000 on an 8% note. No interest was capitalized. The auditor agreed both notes' principal amounts and rates to confirmations from the lenders. Recorded interest expense is \$436,000, and the auditor will investigate any difference over \$12,000. What is the auditor's expectation of interest expense for Year 2?
+According to its lenders' confirmations, Panda Industries had \$5,000,000 of 6% notes payable outstanding throughout Year 2 and borrowed another \$2,000,000 at 8% on April 1, Year 2. What is the auditor's expectation of interest expense for Year 2?
 
 - \$340,000
   > This includes only three months of interest on the new note, as if it ran from January through March. The note was outstanding from April 1 to December 31, nine months.
@@ -403,7 +403,7 @@ As a substantive analytical procedure, the auditor of Panda Industries develops 
 - \$460,000
   > This charges a full year of interest on the new note. It was borrowed on April 1, so only nine months of interest accrued in Year 2.
 
-Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data the auditor has tested (the confirmed principal amounts and rates). Recorded interest expense of \$436,000 exceeds the expectation by \$16,000, more than the \$12,000 threshold, so the auditor asks management for an explanation, corroborates it with evidence such as the loan documents, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
+Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data the auditor has tested (the confirmed principal amounts and rates). If recorded interest expense differs from the expectation by more than the threshold, the auditor asks management for an explanation, corroborates it with evidence such as the loan documents, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
 
 </MultipleChoice>
 
@@ -417,7 +417,7 @@ If the review reveals a previously unrecognized risk of material misstatement, f
 
 <MultipleChoice id="MCQ-AUD-00534">
 
-During the overall review near the end of the audit of Grizzly Inc., the auditor notices that December revenue was 30% of the year's revenue, compared with about 10% in each of the prior three years, and that year-end receivables nearly doubled. None of the audit procedures performed addressed December sales. The report is due to the bank in five days. What should the auditor do?
+The auditor's overall review of Grizzly Inc. shows that December revenue was 30% of the year's revenue, compared with about 10% in prior years, and that receivables nearly doubled. None of the audit procedures performed addressed December sales. What should the auditor do?
 
 - [o] Revise the risk assessment and perform additional audit procedures
   > A previously unrecognized risk found in the overall review leads the auditor to revise the risk assessment and perform further procedures before issuing the report, including considering whether the pattern points to fraud.
@@ -459,7 +459,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00535">
 
-Bear Co. owns an office building with 50 units leased under one-year leases at fixed monthly rents. As a substantive procedure, the auditor multiplies the units leased each month, taken from lease records the auditor tested, by each lease's monthly rent and compares the total with recorded rental revenue. Bear's tenants pay by the fifth of each month. Which type of analytical procedure is the auditor performing, and is rental revenue the kind of account that generally suits a substantive analytical procedure, respectively?
+To test Bear Co.'s rental revenue, the auditor multiplies the units leased each month, taken from tested lease records, by their fixed rents. Which type of analytical procedure is this, and does rental revenue generally suit a substantive analytical procedure, respectively?
 
 - Ratio analysis; yes
   > Ratio analysis compares ratios such as gross margin with prior periods, budgets, or the industry. Building an estimate from units and rents is a different technique.
@@ -470,13 +470,13 @@ Bear Co. owns an office building with 50 units leased under one-year leases at f
 - Regression analysis; yes
   > A regression uses a statistical model of the relationship between the account and its drivers. Multiplying units by rent is a direct estimate, not a statistical model.
 
-A reasonableness test builds an independent estimate of an amount from operating data, such as units times price, and typically gives moderate to high precision. Here the units leased each month come from tested lease records and the rents are fixed by the leases, so the relationship is plausible and predictable. That is why income statement accounts such as rental revenue often suit substantive analytical procedures better than balance sheet accounts, which are snapshots that a few unusual transactions can affect. When tenants pay does not affect the procedure.
+A reasonableness test builds an independent estimate of an amount from operating data, such as units times price, and typically gives moderate to high precision. Here the units leased each month come from tested lease records and the rents are fixed by the leases, so the relationship is plausible and predictable. That is why income statement accounts such as rental revenue often suit substantive analytical procedures better than balance sheet accounts, which are snapshots that a few unusual transactions can affect.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00536">
 
-Kodiak Corp., an issuer, recorded several large sales contracts near year-end, and its auditor identifies a significant risk that revenue is overstated. The auditor tested the controls over revenue, found them effective, and will rely on them. For substantive evidence, the auditor plans only an analytical procedure that compares revenue with an expectation built from tested shipping data, by product line and by month. Is the substantive plan acceptable under PCAOB standards?
+The auditor of Kodiak Corp., an issuer, identifies a significant risk that large year-end contracts overstate revenue. Relying on effective controls, the auditor plans only one substantive procedure, an analytical procedure using tested, disaggregated shipping data. Is the substantive plan acceptable under PCAOB standards?
 
 - Acceptable, since the auditor will rely on effective controls
   > Reliance on controls does not remove the requirement. AICPA standards require tests of details for a significant risk only when the response is substantive procedures alone, but PCAOB standards require them for every significant risk.
@@ -493,7 +493,7 @@ Analytical procedures are rarely enough by themselves for a significant risk. Un
 
 <MultipleChoice id="MCQ-AUD-00537">
 
-As a substantive analytical procedure, the auditor of Grizzly Inc. develops an expectation of wages expense for Year 2. The tested payroll system shows 120 employees from January through June and 130 employees from July through December, and the union contract fixes average pay at \$5,000 per employee per month all year. Recorded wages expense is \$7,640,000. Performance materiality is \$200,000, and the auditor will investigate any difference over \$100,000. What is the auditor's expectation of wages expense, and should the auditor investigate the difference, respectively?
+Grizzly Inc.'s tested payroll system shows 120 employees from January through June and 130 from July through December, at average pay of \$5,000 per month. Recorded wages are \$7,640,000, performance materiality is \$200,000, and the investigation threshold is \$100,000. What is the auditor's expectation, and should the auditor investigate the difference, respectively?
 
 - \$7,200,000; yes
   > This uses 120 employees for all 12 months. Headcount rose to 130 on July 1, so the second half of the year needs the higher count.

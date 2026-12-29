@@ -51,7 +51,7 @@ Watch for answer choices that overstate or understate skepticism. "The auditor s
 
 <MultipleChoice id="MCQ-AUD-00036">
 
-To test the valuation of Bear Co.'s inventory, the auditor plans to use an aging report of inventory items produced by Bear's ERP system. Bear's controller says the company has used the report for years without any problems. Which action by the auditor best reflects professional skepticism?
+To test the valuation of Bear Co.'s inventory, the auditor plans to use an aging report of inventory items produced by Bear's ERP system. Bear's controller says the company has used the report for years without any problems. Which of the following actions by the auditor best reflects professional skepticism?
 
 - Use the report as given, because the system produced it rather than a person
   > Accepting system output without question is automation bias. A report can look precise and still be incomplete or built on the wrong data.
@@ -93,7 +93,7 @@ In practice, that means drawing on more than one source, inside and outside the 
 
 <MultipleChoice id="MCQ-AUD-00038">
 
-Honeycomb & Hollow LLP is planning the audit of Polar Inc., a nonissuer. The senior proposes to base the risk assessment on interviews with Polar's CFO and controller, who explain that the business is unchanged from last year. Polar's revenue grew 4%, in line with its industry. Which change to the plan best meets the requirement that risk assessment procedures not be biased toward corroborating evidence?
+The senior auditing Polar Inc., a nonissuer, plans to base the risk assessment on interviews with the CFO and controller, who say that the business is unchanged. Which change to the plan best meets the requirement that risk assessment procedures not be biased toward corroborating evidence?
 
 - [o] Add sources such as sales staff, industry data, and trade reports
   > Drawing on several sources inside and outside the entity, including people outside the accounting function, keeps the procedures from leaning toward evidence that corroborates management's account.
@@ -104,7 +104,7 @@ Honeycomb & Hollow LLP is planning the audit of Polar Inc., a nonissuer. The sen
 - Postpone skepticism until substantive testing, after risks are assessed
   > Skepticism applies throughout the audit, starting with planning. The requirement applies to the design of the risk assessment procedures themselves.
 
-AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory. A plan built only on interviews with the CFO and controller leans toward corroboration. Adding sources inside and outside the entity, such as sales staff, industry data, and trade reports, gives the team a chance to find information that management's account leaves out. Revenue growth in line with the industry does not remove the need.
+AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory. A plan built only on interviews with the CFO and controller leans toward corroboration. Adding sources inside and outside the entity, such as sales staff, industry data, and trade reports, gives the team a chance to find information that management's account leaves out.
 
 </MultipleChoice>
 
@@ -131,7 +131,7 @@ The areas that call for the most judgment are the ones that shape the whole audi
 
 <MultipleChoice id="MCQ-AUD-00039">
 
-Grizzly Industries, a nonissuer, estimates its environmental remediation liability with an internal model. After considering the model's complexity, the accuracy of Grizzly's past estimates, and how close the liability is to materiality, the engagement partner decides to develop an independent estimate rather than test management's model. The workpapers show the independent estimate and the team's conclusion but not why the partner chose that approach. Which of the following is accurate?
+The partner on the audit of Grizzly Industries, a nonissuer, develops an independent estimate of its environmental liability rather than test management's model. The workpapers show the estimate and the conclusion but not why the partner chose that approach. Which of the following is accurate?
 
 - [o] The file should also record the reasons for choosing that approach
   > A professional judgment must be documented well enough that an experienced auditor with no connection to the engagement could understand its basis. Without the reasons, the decision is not supported.
@@ -168,7 +168,7 @@ timeline 0..12 pad=0
 
 <MultipleChoice id="MCQ-AUD-00040">
 
-Honeycomb & Hollow LLP's report on the Year 1 financial statements of Panda Industries, a nonissuer, is dated March 3, Year 2. The team concluded that Panda's allowance for credit losses was reasonable, based on customers' payment histories and current credit reports. In September, Year 2, Panda's largest customer unexpectedly files for bankruptcy after a fire destroys its main plant. The firm's inspectors review the engagement in October. On what basis should they evaluate the team's judgment about the allowance?
+The auditor's report on Panda Industries, a nonissuer, is dated March 3, Year 2. In September, Panda's largest customer files for bankruptcy after a fire. On what basis should the firm's inspectors evaluate the team's judgment that the Year 1 allowance for credit losses was reasonable?
 
 - Whether the allowance proved adequate once the customer's bankruptcy was known
   > That is hindsight. A judgment is evaluated against the facts and circumstances known to the auditor up to the date of the report, not against later events.
@@ -256,7 +256,7 @@ Because these biases are unconscious, telling auditors to "be less biased" does 
 
 <MultipleChoice id="MCQ-AUD-00042">
 
-At the planning meeting for the audit of Polar Inc., the senior concluded that Polar's 30% revenue growth came from a new distribution agreement. During fieldwork, 3 of the 40 customer confirmations report balances well below Polar's records. The senior attributes the differences to timing without investigating them and highlights in the workpapers the 37 confirmations that agreed. Which bias does the senior's behavior most likely reflect?
+The senior auditing Polar Inc. concludes in planning that a new distribution agreement explains revenue growth. When 3 of 40 customer confirmations report balances well below Polar's records, the senior blames timing without investigating and highlights the 37 that agreed. Which bias does this most likely reflect?
 
 - [o] Confirmation bias
   > The senior favors the evidence that supports the conclusion reached at planning (the 37 agreeing confirmations) and explains away the evidence that contradicts it (the three exceptions).
@@ -325,7 +325,7 @@ The second concerns people. Personnel must demonstrate a commitment to quality t
 
 <MultipleChoice id="MCQ-AUD-00045">
 
-Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%, without regard to changes in a client's risks. The firm's inspections find that several teams cut procedures to stay within budget. The firm's realization rate rose last year. Under the AICPA's quality management standards, which change best addresses the problem?
+Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%, without regard to changes in a client's risks. The firm's inspections find that several teams cut procedures to stay within budget. The firm's realization rate rose last year. Under the AICPA's quality management standards, which of the following changes best addresses the problem?
 
 - Remind teams that budgets are targets and quality comes first
   > A reminder leaves the budgeting method, and the pressure it creates, in place. The firm's resources, including its financial resources, must be planned consistently with its commitment to quality.
@@ -342,7 +342,7 @@ Fee pressure and tight budgets can encourage cutting procedures, and SQMS No. 1 
 
 <MultipleChoice id="MCQ-AUD-00046">
 
-Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under the AICPA's quality management standards, which change is most appropriate?
+Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under the AICPA's quality management standards, which of the following changes is most appropriate?
 
 - Leave pay unchanged, since the quality standards do not address pay
   > SQMS No. 1, the AICPA's quality management standard, does address it: personnel are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives.
@@ -378,7 +378,7 @@ So none of the \$84,000 belongs in Year 2. The workpapers show the trucker's bil
 
 <MultipleChoice id="MCQ-AUD-00047">
 
-Near the end of the audit of Ursa Security, a nonissuer, the team concludes that inventory, a significant account, is not materially misstated. A staff accountant then finds an email from Ursa's warehouse manager describing a large quantity of obsolete product, which is inconsistent with that conclusion. The team investigates and finds that Ursa wrote the product off before year-end, so the conclusion stands. What must the auditor do about the email?
+After concluding that inventory, a significant account, is not materially misstated, the auditor of Ursa Security, a nonissuer, finds an email about a large quantity of obsolete product. Ursa had written it off before year-end, so the conclusion stands. What must the auditor do about the email?
 
 - Nothing further, because the final conclusion did not change
   > Even when the conclusion stands, the auditor must document how information inconsistent with the final conclusion on a significant matter was addressed.
@@ -430,7 +430,7 @@ Professional skepticism is the attitude: a questioning mind, alertness to condit
 
 <MultipleChoice id="MCQ-AUD-00049">
 
-The senior on the audit of Bear Co., a nonissuer, is known for designing efficient, well-documented procedures. When Bear's gross margin rises from 30% to 38% while its industry's margins are flat, the senior accepts the controller's explanation of better purchasing and moves on to planning tests of other accounts. Which of the following best describes the weakness in the senior's approach?
+The senior auditing Bear Co. designs efficient, well-documented procedures. When Bear's gross margin rises from 30% to 38% in an industry with flat margins, the senior accepts the controller's explanation of better purchasing and moves on. Which of the following best describes the weakness in this approach?
 
 - Too much skepticism, which slows the audit with needless questions
   > The senior asked no questions about the margin increase. The problem is too little skepticism, not too much.
@@ -447,7 +447,7 @@ Skepticism and judgment work in a cycle: skepticism identifies the issue, judgme
 
 <MultipleChoice id="MCQ-AUD-00050">
 
-Shortly after a widely reported ransomware attack shut down a large retailer, the senior planning the audit of Kodiak Partners, a small nonissuer consulting firm, assigns most of the risk assessment hours to IT security and few to revenue. Nothing at Kodiak points to unusual IT risks, and its revenue comes from complex long-term contracts. Which bias does the senior's planning most likely reflect?
+After a widely reported ransomware attack on a large retailer, the senior auditing Kodiak Partners, a consulting firm with complex long-term contracts, assigns most risk assessment hours to IT security. Nothing at Kodiak points to unusual IT risks. Which bias does the plan most likely reflect?
 
 - Anchoring bias
   > Anchoring is relying too heavily on a starting number, such as last year's balance, and adjusting too little from it. No starting number drives the senior's plan.
@@ -464,7 +464,7 @@ Availability bias leads auditors to overweight information that is recent or viv
 
 <MultipleChoice id="MCQ-AUD-00051">
 
-The senior on the audit of Ursa Security, a nonissuer, has worked on the engagement for six years and vacations each summer with Ursa's controller. This year the senior skips the planned walkthrough of the purchasing process, sure that nothing important has changed. Which bias does skipping the walkthrough most likely reflect, and which threat does the friendship with the controller create, respectively?
+The senior auditing Ursa Security for the sixth year vacations each summer with its controller. Sure that nothing important has changed, the senior skips the planned purchasing walkthrough. Which bias does skipping it most likely reflect, and which threat does the friendship create, respectively?
 
 - Anchoring bias; self-interest threat
   > Anchoring involves adjusting too little from a starting number, and self-interest involves the firm's or the auditor's own financial interest, such as fee dependence. Neither fits these facts.
@@ -481,7 +481,7 @@ Overconfidence bias is overestimating one's own knowledge or accuracy, and long 
 
 <MultipleChoice id="MCQ-AUD-00052">
 
-The audit of Polar Inc., a nonissuer, is behind schedule, and Polar has asked for the report two weeks early. To save time, the manager proposes rolling forward last year's inventory procedures unchanged, although Polar began selling a perishable product line this year. Which response is appropriate?
+The audit of Polar Inc., a nonissuer, is behind schedule, and Polar has asked for the report two weeks early. To save time, the manager proposes rolling forward last year's inventory procedures unchanged, although Polar began selling a perishable product line this year. Which of the following responses is appropriate?
 
 - Roll the procedures forward, since they produced no exceptions last year
   > Rolling forward last year's work without asking whether conditions have changed is a judgment-making shortcut. A new perishable product line raises valuation questions last year's procedures did not address.

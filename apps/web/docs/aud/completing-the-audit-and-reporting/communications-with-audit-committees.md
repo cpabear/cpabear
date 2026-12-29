@@ -103,7 +103,7 @@ text The auditor tells the committee why. There is nothing to correct.
 
 <MultipleChoice id="MCQ-AUD-01024">
 
-Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Panda estimates its allowance for credit losses using loss rates drawn from industry data, and the allowance falls within the auditor's range of reasonable amounts. Panda now has several years of its own collection history, which the auditor believes would better reflect Panda's customers, but management prefers to keep the industry rates. Panda's net income exceeded its budget for the year. What should the auditor do about the method?
+Panda Industries, a nonissuer, bases its allowance for credit losses on industry loss rates, and the amount is within the auditor's reasonable range. The auditor believes Panda's own collection history would fit better, but management disagrees. What should the auditor do about the method?
 
 - Propose an adjustment to bring the allowance to the auditor's amount
   > The allowance is within the auditor's range of reasonable amounts, so there is no misstatement to adjust. An acceptable practice, correctly applied, is not a misstatement.
@@ -114,7 +114,7 @@ Honeycomb & Hollow LLP audits Panda Industries, a nonissuer. Panda estimates its
 - [o] Explain to the audit committee why the method is not the best fit
   > When the auditor considers a significant accounting practice acceptable under the framework but not the most appropriate to the entity's circumstances, AU-C 260 has the auditor explain why to those charged with governance.
 
-Under AU-C 260, the auditor's views about the qualitative aspects of the entity's significant accounting practices include, when applicable, an explanation of why the auditor considers a practice that is acceptable under the applicable financial reporting framework not to be the most appropriate to the entity's circumstances. Panda's allowance is within the auditor's range, so there is nothing to adjust and no reason to modify the opinion, and the budget comparison does not change that. The matter still goes to the audit committee, because it says something about the quality, not only the acceptability, of Panda's financial reporting.
+Under AU-C 260, the auditor's views about the qualitative aspects of the entity's significant accounting practices include, when applicable, an explanation of why the auditor considers a practice that is acceptable under the applicable financial reporting framework not to be the most appropriate to the entity's circumstances. Panda's allowance is within the auditor's range, so there is nothing to adjust and no reason to modify the opinion. The matter still goes to the audit committee, because it says something about the quality, not only the acceptability, of Panda's financial reporting.
 
 </MultipleChoice>
 
@@ -149,7 +149,7 @@ The purpose is to show the committee a discussion it would not otherwise see. Ma
 
 <MultipleChoice id="MCQ-AUD-01026">
 
-Honeycomb & Hollow LLP audits Grizzly Industries, an issuer. During the audit, the engagement team and Grizzly's CFO discussed two methods that GAAP permits for a material item. Grizzly adopted the method the CFO favored, although the engagement team would have preferred the other. Both methods are acceptable, the financial statements are fairly presented, and the auditor expects to issue an unqualified opinion. What must the auditor communicate to Grizzly's audit committee about this matter?
+The auditor and the CFO of Grizzly Industries, an issuer, discussed two methods that GAAP permits for a material item. Grizzly adopted the CFO's choice, not the auditor's, and its statements are fairly presented. Which of the following must the auditor communicate to the audit committee?
 
 - [o] Both alternatives, their ramifications, and the treatment the auditor prefers
   > For an issuer, the auditor communicates the alternative treatments within GAAP for policies and practices related to material items that were discussed with management, the ramifications of using them, and the treatment the auditor prefers.
@@ -303,7 +303,7 @@ buckets
 
 <MultipleChoice id="MCQ-AUD-01030">
 
-Honeycomb & Hollow LLP audits Cub Entertainment, a nonissuer whose sole owner is also its chief executive. Cub has no board of directors, and no one else has a governance role. Cub's bank requires audited financial statements each year. At the end of the audit, the engagement partner discusses the auditor's significant findings with the owner in her role as chief executive. What more do generally accepted auditing standards require the auditor to do about these findings?
+The sole owner of Cub Entertainment, a nonissuer, is its chief executive and the only person with a governance role. The auditor discusses the significant findings with her as chief executive. What more do generally accepted auditing standards require for these findings?
 
 - Repeat the findings to the owner in a separate governance meeting
   > The owner is the only person charged with governance. Matters already communicated to her as a manager need not be communicated to her again in her governance role.
@@ -314,7 +314,7 @@ Honeycomb & Hollow LLP audits Cub Entertainment, a nonissuer whose sole owner is
 - Ask the owner to appoint an audit committee to receive them
   > The standard adapts to the entity's governance structure. It does not require a small entity to create an audit committee so that the auditor has someone else to tell.
 
-AU-C 260 recognizes that in some entities everyone charged with governance is also involved in managing the entity. When matters are communicated to persons with management responsibilities who also have governance responsibilities, the auditor need not communicate them again to the same persons in their governance role, as long as it is satisfied that the communication adequately informs everyone it would otherwise communicate with in a governance capacity. Cub's owner is the only person charged with governance, so the discussion is enough. The bank's requirement for audited statements does not make it a recipient of the auditor's communications.
+AU-C 260 recognizes that in some entities everyone charged with governance is also involved in managing the entity. When matters are communicated to persons with management responsibilities who also have governance responsibilities, the auditor need not communicate them again to the same persons in their governance role, as long as it is satisfied that the communication adequately informs everyone it would otherwise communicate with in a governance capacity. Cub's owner is the only person charged with governance, so the discussion is enough.
 
 </MultipleChoice>
 
@@ -373,7 +373,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01033">
 
-At the planning meeting for the audit of Cub Entertainment, a nonissuer, a member of the audit committee asks whether the audit will tell the committee if Cub's internal control is effective. Cub has not engaged the auditor to report on internal control, and Cub's revenue grew 25% during the year. How should the auditor describe its responsibility for internal control?
+Cub Entertainment, a nonissuer, has not engaged its auditor to report on internal control. An audit committee member asks whether the audit will tell the committee if the controls are effective. How should the auditor describe its responsibility for internal control?
 
 - [o] It considers internal control in designing procedures, without an opinion on it
   > The auditor explains that it considers internal control relevant to the audit in order to design procedures that are appropriate in the circumstances, not to express an opinion on the effectiveness of internal control.
@@ -384,13 +384,13 @@ At the planning meeting for the audit of Cub Entertainment, a nonissuer, a membe
 - It has no responsibility for internal control, which belongs to management alone
   > Management is responsible for internal control, but the auditor still obtains an understanding of the controls relevant to the audit and uses it to assess risks and design procedures.
 
-When the auditor communicates its responsibilities, it explains that it forms and expresses an opinion on the financial statements, that the audit provides reasonable rather than absolute assurance, and that it considers internal control to design its procedures, not to express an opinion on internal control, unless it is performing an integrated audit. Setting this expectation early keeps the committee from assuming that a clean audit report means the controls are effective. Cub's revenue growth does not change the auditor's responsibility.
+When the auditor communicates its responsibilities, it explains that it forms and expresses an opinion on the financial statements, that the audit provides reasonable rather than absolute assurance, and that it considers internal control to design its procedures, not to express an opinion on internal control, unless it is performing an integrated audit. Setting this expectation early keeps the committee from assuming that a clean audit report means the controls are effective.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01034">
 
-In October, during interim fieldwork for the audit of Kodiak Partners, a nonissuer, Kodiak's controller repeatedly fails to provide schedules the team has requested, and the audit falls several weeks behind. The auditor judges this a significant difficulty encountered during the audit. Kodiak expects the auditor's report to be released in March. When should the auditor communicate the difficulty to Kodiak's audit committee?
+During interim fieldwork, the controller of Kodiak Partners, a nonissuer, repeatedly fails to provide requested schedules, and the audit falls weeks behind. The auditor judges this a significant difficulty. When should the auditor communicate it to Kodiak's audit committee?
 
 - No later than 60 days after the report release date
   > The 60-day deadline applies to the written communication of significant deficiencies and material weaknesses under AU-C 265, not to significant findings such as difficulties encountered.
