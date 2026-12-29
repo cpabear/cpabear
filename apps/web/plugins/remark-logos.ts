@@ -34,7 +34,7 @@ export type Logo = { owner: string; src: string; wide: number; tall: number };
 const TAG = /^<Logos of="([^"]*)" \/>$/gm;
 /** How much room a logo takes, in square ems, and the least and the most it
  *  may be tall, in ems. */
-const ROOM = [6.5, 0.95, 1.9] as const;
+const ROOM = [20, 1.65, 3.3] as const;
 
 const namesOf = (list: string): string[] => list.split(",").map((name) => name.trim());
 

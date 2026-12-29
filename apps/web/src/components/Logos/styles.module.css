@@ -3,15 +3,15 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.6em 1.1em;
-  margin: 1.75em 0 0.65em;
+  gap: 0.75em 1.6em;
+  margin: 2em 0 0.8em;
 }
 
 /* A logo and the "i" of its note, which stay on one line. */
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.25em;
+  gap: 0.4em;
   max-width: 100%;
 }
 
@@ -19,6 +19,13 @@
   min-width: 0;
   max-width: 100%;
   object-fit: contain;
+}
+
+/* A phone has less room, so its logos are three quarters of the size. */
+@media (max-width: 996px) {
+  .logo img {
+    font-size: 0.75em;
+  }
 }
 
 .logo .info {
@@ -37,7 +44,7 @@
 :global([data-theme="dark"]) .logos {
   width: fit-content;
   max-width: 100%;
-  padding: 0.4em 0.35em 0.4em 0.65em;
+  padding: 0.6em 0.5em 0.6em 0.9em;
   border-radius: 6px;
   background: #f1f3f4;
 }
