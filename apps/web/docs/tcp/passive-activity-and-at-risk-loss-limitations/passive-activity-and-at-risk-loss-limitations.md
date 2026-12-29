@@ -77,7 +77,7 @@ Casey's basis is \$30,000 + \$10,000 + \$25,000 = \$65,000, so the whole \$60,00
 
 <MultipleChoice id="MCQ-TCP-00119">
 
-In 2026, Riley became a limited partner in Kodiak Partners by contributing \$40,000 of cash. Kodiak allocated Riley a \$55,000 ordinary loss for 2026, and Riley's share of Kodiak's liabilities was \$20,000 of nonrecourse debt that is not qualified nonrecourse financing. Of the loss, \$40,000 cleared the at-risk limit and \$15,000 was suspended. For 2027, Kodiak allocates Riley \$10,000 of ordinary income and distributes \$4,000 of cash to Riley, and Riley's share of the nonrecourse debt does not change. What amount of the suspended loss clears the at-risk limit in 2027?
+In 2026, Riley became a limited partner in Kodiak Partners by contributing \$40,000 of cash. Riley's \$20,000 share of its nonrecourse debt, which is not qualified nonrecourse financing, does not change. Of Riley's \$55,000 ordinary loss for 2026, \$15,000 was suspended by the at-risk limit. For 2027, Kodiak allocates Riley \$10,000 of ordinary income and distributes \$4,000 of cash. What amount of the suspended loss clears the at-risk limit in 2027?
 
 - [o] \$6,000
   > Riley's amount at risk was zero at the end of 2026. The \$10,000 of income raises it and the \$4,000 distribution lowers it, leaving \$6,000 at the end of 2027.
@@ -102,7 +102,7 @@ Section 465(e) closes that gap with **recapture**. If the amount at risk in an a
 
 <MultipleChoice id="MCQ-TCP-00120">
 
-Toni became a limited partner in Kodiak Partners in 2024 by contributing \$20,000 of cash. Losses of \$20,000 cleared the at-risk limit and were deducted in 2024 and 2025, leaving Toni with nothing at risk at the end of 2025. Toni's share of the partnership's nonrecourse debt, which is not qualified nonrecourse financing, is \$30,000 and does not change. For 2026, the partnership allocates Toni \$5,000 of income and distributes \$15,000 of cash to Toni. What amount must Toni include in gross income for 2026 under the at-risk recapture rule?
+Toni, a limited partner in Kodiak Partners, had nothing at risk at the end of 2025, after deducting \$20,000 of losses for 2024 and 2025. Toni's \$30,000 share of its nonrecourse debt, which is not qualified nonrecourse financing, does not change. For 2026, the partnership allocates Toni \$5,000 of income and distributes \$15,000 of cash to Toni. What amount must Toni include in gross income for 2026 under the at-risk recapture rule?
 
 - \$0
   > This tests the distribution only against basis. Toni's \$35,000 of basis covers it, but recapture depends on the amount at risk, which the distribution pushes below zero.
@@ -152,7 +152,7 @@ Both partnership interests are passive activities, because Avery does not materi
 
 <MultipleChoice id="MCQ-TCP-00122">
 
-Robin owns two properties and uses neither personally. She rents a house to a tenant under a one-year lease; she approves tenants, sets the rent, and approves repairs, and a property manager handles daily operations. She also rents a beach cottage to vacationers by the night, with an average guest stay of four days. A management company runs the cottage, and its staff spend far more hours on it than Robin, who spends 80 hours. For 2026, the house produces a \$10,000 loss and the cottage a \$30,000 loss. Robin's MAGI is \$95,000, and she has no passive income. What amount of the two losses can Robin deduct against nonpassive income for 2026?
+Robin rents out a house under a one-year lease, approving tenants, rent, and repairs while a property manager runs it. A management company, whose staff work far more hours than Robin's 80, rents Robin's beach cottage to vacationers for an average of four days. Robin uses neither property personally. For 2026, the house loses \$10,000 and the cottage \$30,000, and Robin has MAGI of \$95,000 and no passive income. What amount of the losses can Robin deduct against nonpassive income?
 
 - \$0
   > This denies the allowance on the house as well. Approving tenants, setting the rent, and approving repairs are active participation, even when a property manager runs the property day to day.
@@ -204,7 +204,7 @@ A taxpayer materially participates by meeting any one of the seven tests. The re
 
 <MultipleChoice id="MCQ-TCP-00124">
 
-Lane is a general partner in Honeycomb & Hollow, a partnership that provides accounting services. Lane worked in the firm full time in 2018, 2019, and 2020, the only years Lane worked there, and retired at the end of 2020. Lane has done no work for the firm since but remains a partner and shares in its profits. Which of the following describes Lane's share of the firm's income for 2026?
+Lane worked full time in 2018, 2019, and 2020 for Honeycomb & Hollow, a partnership that provides accounting services. Lane has done no other work for the firm but is still a general partner. Which of the following describes Lane's share of the firm's income for 2026?
 
 - Passive, because Lane worked no hours in the firm in 2026
   > Two of the tests look back to earlier years. A taxpayer can materially participate in a year without working in it.
@@ -229,7 +229,7 @@ Grouping has limits. A rental activity generally cannot be grouped with a trade 
 
 <MultipleChoice id="MCQ-TCP-00125">
 
-Shea owns two bakeries in the same town that share a manager, suppliers, and a payroll system. In 2026, Shea works 420 hours in one bakery and 95 hours in the other, and in each the employees work more hours than Shea. Shea has never materially participated in either before and has properly grouped them as one activity, with the required disclosure. How are the bakeries treated for 2026?
+Shea owns two bakeries in the same town that share a manager, suppliers, and a payroll system, properly grouped and disclosed as one activity. In 2026, Shea works 420 hours in one and 95 in the other, fewer than the employees in each, and has never materially participated in either before. How are the bakeries treated for 2026?
 
 - Two passive activities, because Shea works 500 hours or less in each
   > This tests each bakery separately. Shea has grouped them as one activity, so the hours in both count together.
@@ -279,7 +279,7 @@ The rule applies whatever the form of the business: a sole proprietorship, a par
 
 <MultipleChoice id="MCQ-TCP-00127">
 
-Hayden owns a warehouse and leases it to Panda Industries, an S corporation in which Hayden owns 60% and works full time. The lease produces \$36,000 of net rental income for 2026. Hayden is also a limited partner in Kodiak Partners, which allocates Hayden a \$45,000 loss that clears the basis and at-risk limits, and in another partnership, which allocates Hayden \$5,000 of net income. Hayden does not materially participate in either partnership. What amount of the Kodiak loss is suspended for 2026?
+Hayden leases a warehouse to Panda Industries, an S corporation in which Hayden owns 60% and works full time, for \$36,000 of net rental income in 2026. As a limited partner who does not materially participate, Hayden is allocated a \$45,000 loss by Kodiak Partners, which clears the basis and at-risk limits, and \$5,000 of net income by another partnership. What amount of the Kodiak loss is suspended for 2026?
 
 - \$0
   > This deducts the whole loss, as if it were nonpassive. A limited partner who does not materially participate has a passive loss, which offsets only passive income.
@@ -457,7 +457,7 @@ Because the limit comes last, it sees only losses that the earlier hurdles allow
 
 <MultipleChoice id="MCQ-TCP-00134">
 
-Kai and Lee file jointly for 2026. Kai's sole proprietorship, in which Kai materially participates, has a \$750,000 loss that clears the basis and at-risk limits. Lee is a limited partner in Kodiak Partners, which allocates Lee a \$60,000 loss, and because the couple has no passive income, that loss is suspended under the passive activity rules. Lee earns \$600,000 of wages, and the couple has \$50,000 of interest income. The excess business loss threshold for joint filers is \$512,000 for 2026. What is the couple's excess business loss for 2026?
+Kai and Lee file jointly for 2026. Kai's sole proprietorship, in which Kai materially participates, has a \$750,000 loss that clears the basis and at-risk limits. Lee has \$600,000 of wages and a \$60,000 limited partnership loss suspended under the passive activity rules, and the couple has \$50,000 of interest income. The excess business loss threshold for joint filers is \$512,000. What is the couple's excess business loss for 2026?
 
 - \$0
   > This lets the wages absorb the loss. Wages are not business income for §461(l), so they cannot reduce the excess business loss.
@@ -474,7 +474,7 @@ The excess business loss limit is the last hurdle, so it counts only business lo
 
 <MultipleChoice id="MCQ-TCP-00135">
 
-Drew and Jesse file jointly for 2026. Drew's sole proprietorship, in which Drew materially participates, has an \$800,000 loss that clears the basis, at-risk, and passive activity limits. Jesse materially participates in Polar Inc., an S corporation, which allocates Jesse \$120,000 of ordinary business income. Jesse also earns \$600,000 of wages from an unrelated employer, and the couple has \$40,000 of qualified dividends. The excess business loss threshold for 2026 is \$512,000 for joint filers and \$256,000 for other filers. What is the couple's excess business loss for 2026?
+Drew and Jesse file jointly for 2026. Drew's sole proprietorship has an \$800,000 loss that clears the basis, at-risk, and passive activity limits. Jesse has \$120,000 of ordinary business income from Polar Inc., an S corporation in which Jesse materially participates. The couple also has \$600,000 of wages and \$40,000 of qualified dividends. The excess business loss threshold is \$512,000 for joint filers and \$256,000 for others. What is the couple's excess business loss for 2026?
 
 - \$128,000
   > This treats the \$40,000 of dividends as business income. Dividends are portfolio income, not income from a trade or business.
@@ -597,7 +597,7 @@ The blueprint asks you to review an owner's basis schedules and the source docum
 
 <MultipleChoice id="MCQ-TCP-00140">
 
-Harper is a limited partner in Kodiak Partners and does not materially participate. At the end of 2026, before the year's loss, Harper's outside basis is \$50,000: \$20,000 of cash contributed and a \$30,000 share of nonrecourse debt that is not qualified nonrecourse financing. Harper's amount at risk is \$20,000. Kodiak allocates Harper a \$65,000 ordinary loss for 2026, and Harper has \$8,000 of net income from another passive activity. What amounts of the loss are suspended under the at-risk rules and under the passive activity rules, respectively?
+Harper, a limited partner in Kodiak Partners, does not materially participate. Before the 2026 loss, Harper's outside basis is \$50,000: \$20,000 of cash contributed and a \$30,000 share of nonrecourse debt that is not qualified nonrecourse financing. For 2026, Harper has a \$65,000 ordinary loss from Kodiak and \$8,000 of net income from another passive activity. What amounts of the loss are suspended under the at-risk rules and under the passive activity rules, respectively?
 
 - \$0; \$42,000
   > This counts the nonrecourse debt as at risk, so all \$50,000 that cleared basis would clear the at-risk limit. Nonrecourse debt that is not qualified nonrecourse financing is not at risk.
@@ -669,7 +669,7 @@ A rental activity is passive whatever the owner's participation, unless the owne
 
 <MultipleChoice id="MCQ-TCP-00143">
 
-In 2026, Corey owns three businesses, none of them a rental or a personal service activity, and has not grouped them. Corey works 300 hours in a restaurant, 220 hours in a bakery, and 90 hours in a car wash. In each business the employees work more hours than Corey, and Corey has never materially participated in any of them before. In which businesses does Corey materially participate for 2026?
+Corey owns a restaurant, a bakery, and a car wash and has not grouped them. In 2026, Corey works 300, 220, and 90 hours in them, respectively, fewer than the employees in each, and has never materially participated in any before. In which businesses does Corey materially participate for 2026?
 
 - None of them, because Corey works 500 hours or less in each
   > This applies only the 500-hour test to each business. Under the significant participation test, hours in businesses where Corey works more than 100 hours are added together.
@@ -686,7 +686,7 @@ A significant participation activity is a trade or business in which the taxpaye
 
 <MultipleChoice id="MCQ-TCP-00144">
 
-In 2026, Finley has three passive activities: Activity A produces \$10,000 of net income, Activity B a \$30,000 net loss, and Activity C a \$10,000 net loss. Finley has no other passive income. In 2027, Finley sells the entire interest in Activity B to an unrelated buyer in a fully taxable sale at a \$5,000 gain. Apart from that gain, Activity B has no income or loss in 2027, and Activities A and C break even. What amount of Activity B's suspended loss is treated as a nonpassive loss in 2027?
+For 2026, Finley's only passive activities are Activity A, with \$10,000 of net income, Activity B, with a \$30,000 net loss, and Activity C, with a \$10,000 net loss. In 2027, Activities A and C break even, and Finley sells the entire interest in B, which has no other income or loss, to an unrelated buyer in a fully taxable sale at a \$5,000 gain. What amount of B's suspended loss is a nonpassive loss in 2027?
 
 - \$15,000
   > This nets all of Activity A's income against Activity B's loss, leaving B \$20,000 of suspended loss. The 2026 net loss is shared by both loss activities in proportion to their losses.
@@ -703,7 +703,7 @@ The 2026 net passive loss is \$10,000 - \$30,000 - \$10,000 = (\$30,000), suspen
 
 <MultipleChoice id="MCQ-TCP-00145">
 
-Sasha is a real estate agent who works 1,800 hours a year in a brokerage Sasha owns and has no other job. Sasha also owns three rental houses and spends 80 hours on each, actively participating in each; a property manager works more hours than Sasha on every house. Sasha has not elected to treat the rentals as one activity. Sasha's MAGI is \$130,000, Sasha has no passive income, and the houses produce a \$45,000 net loss for 2026. What amount of the loss can Sasha deduct against nonpassive income?
+Sasha's only job is 1,800 hours a year as a real estate agent in a brokerage Sasha owns. Sasha also actively participates in three rental houses, each for 80 hours, fewer than a property manager, and has not elected to treat them as one activity. For 2026, the houses have a \$45,000 net loss, and Sasha has MAGI of \$130,000 and no passive income. What amount of the loss can Sasha deduct against nonpassive income?
 
 - \$0
   > This treats the rentals as passive with no exception. Sasha actively participates, so the \$25,000 allowance, reduced for MAGI, still applies.

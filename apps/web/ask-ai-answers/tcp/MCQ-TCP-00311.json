@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00311",
-  "hash": "d2a80d57552d",
+  "hash": "fe61a909b350",
   "answers": [
     {
       "id": "MCQ-TCP-00311.mcq-explain-choices.v4",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00311.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests two consolidated rules working together: netting §1231 and capital items on group totals, and deferring an intercompany gain.\n\nIn plain English, the group computes §1231 and capital results as one taxpayer, so one member's gain can absorb another member's loss. But a gain on property that never left the group is not part of the group's results yet.\n\nThe rules:\n\n1. **§1231 netting is a consolidated item.** All members' §1231 gains and losses are netted together. A net gain is treated as long-term capital gain (unless prior net §1231 losses must be recaptured); a net loss is ordinary.\n2. **Capital gains and losses are netted on group totals**, after the net §1231 gain joins them.\n3. **Intercompany gains are deferred** until the property leaves the group.\n\n| Item | Amount |\n|---|---:|\n| Cub Supply's §1231 gain, parking lot | $60,000 |\n| Kodiak Realty's §1231 loss, equipment | (25,000) |\n| Net §1231 gain, treated as long-term capital gain | $35,000 |\n| Bear Co.'s long-term capital loss | (20,000) |\n| Cub Supply's $80,000 land gain: deferred | 0 |\n| Consolidated capital gain net income | $15,000 |\n\nThe group reports $15,000 of capital gain net income. Cub Supply's $80,000 will come in when Kodiak Realty sells the land to an outsider. See [2026: The Consolidation Worksheet](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
+      "text": "This question tests two consolidated rules working together: netting §1231 and capital items on group totals, and deferring an intercompany gain.\n\nIn plain English, the group computes §1231 and capital results as one taxpayer, so one member's gain can absorb another member's loss. But a gain on property that never left the group is not part of the group's results yet.\n\nThe rules:\n\n1. **§1231 netting is a consolidated item.** All members' §1231 gains and losses are netted together. A net gain is treated as long-term capital gain (unless prior net §1231 losses must be recaptured); a net loss is ordinary.\n2. **Capital gains and losses are netted on group totals**, after the net §1231 gain joins them.\n3. **Intercompany gains are deferred** until the property leaves the group.\n\n| Item | Amount |\n|---|---:|\n| Cub Supply's §1231 gain | $60,000 |\n| Kodiak Realty's §1231 loss | (25,000) |\n| Net §1231 gain, treated as long-term capital gain | $35,000 |\n| Bear Co.'s long-term capital loss | (20,000) |\n| Cub Supply's $80,000 land gain: deferred | 0 |\n| Consolidated capital gain net income | $15,000 |\n\nThe group reports $15,000 of capital gain net income. Cub Supply's $80,000 will come in when Kodiak Realty sells the land to an outsider. See [2026: The Consolidation Worksheet](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet).",
       "followups": [
         "Why would separate returns treat Kodiak Realty's loss as ordinary?",
         "What happens if the group has a net capital loss?",

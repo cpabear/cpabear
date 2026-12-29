@@ -1,11 +1,11 @@
 {
   "question": "MCQ-TCP-00643",
-  "hash": "89e7ae3b6396",
+  "hash": "9d32a8a4a19b",
   "answers": [
     {
       "id": "MCQ-TCP-00643.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is April 15, 2027. The exchange period ends on the earlier of 180 days after the transfer or the due date, with extensions, of the return for the year of the transfer.\n\n**December 4, 2026.** This is 45 days after the October 20 transfer, the end of the identification period. Bear identified the office building on November 20, well within it, and receiving the property has its own, later deadline.\n\n**April 15, 2027.** This is the answer. One hundred eighty days after October 20, 2026, is April 18, 2027. But Bear's 2026 return is due April 15, 2027, and Bear did not extend it, so the earlier date controls.\n\n**April 18, 2027.** This is the correct count of 180 days, but the 180-day date applies only when it comes first. Bear's unextended return is due three days earlier.\n\n**October 15, 2027.** This is the due date of an extended return. Bear did not extend, and even with an extension the exchange period could never run past the 180th day, April 18, 2027.\n\nThe $800,000 of proceeds is there to distract: the amount the qualified intermediary holds has nothing to do with either deadline.",
+      "text": "The answer is April 15, 2027. The exchange period ends on the earlier of 180 days after the transfer or the due date, with extensions, of the return for the year of the transfer.\n\n**December 4, 2026.** This is 45 days after the October 20 transfer, the end of the identification period. Bear identified the office building on November 20, well within it, and receiving the property has its own, later deadline.\n\n**April 15, 2027.** This is the answer. One hundred eighty days after October 20, 2026, is April 18, 2027. But Bear's 2026 return is due April 15, 2027, and Bear did not extend it, so the earlier date controls.\n\n**April 18, 2027.** This is the correct count of 180 days, but the 180-day date applies only when it comes first. Bear's unextended return is due three days earlier.\n\n**October 15, 2027.** This is the due date of an extended return. Bear did not extend, and even with an extension the exchange period could never run past the 180th day, April 18, 2027.",
       "followups": [
         "What if Bear had extended its 2026 return?",
         "What if the transfer had been on March 1 instead?",

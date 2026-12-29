@@ -30,7 +30,7 @@ An **includible corporation** is any corporation except those listed in §1504(b
 
 <MultipleChoice id="MCQ-TCP-00263">
 
-Grizzly Inc., a domestic corporation, owns all of the stock of Cub Supply Inc., also a domestic corporation, and the two file a consolidated return. Grizzly also holds stock in the four corporations below, none of which has any preferred stock. Which of them can be included in the group's consolidated return?
+Grizzly Inc., a domestic corporation, owns all of the stock of Cub Supply Inc., also a domestic corporation, and the two file a consolidated return. Grizzly also holds stock in four other corporations, none of which has any preferred stock. Which of the following can be included in the group's consolidated return?
 
 - [o] Den Builders Inc., owned 45% by Grizzly and 40% by Cub Supply
   > Grizzly and Cub Supply are both members, and together they own 85% of Den Builders' vote and value. Ownership by members is combined for the 80% test.
@@ -47,7 +47,7 @@ An affiliated group is a common parent and the includible corporations that it a
 
 <MultipleChoice id="MCQ-TCP-00264">
 
-Bear Co. owns all of the common stock of Den Builders Inc., a domestic corporation. The common stock carries all of the votes and makes up 75% of the value of Den Builders' stock. Unrelated investors own all of Den Builders' preferred stock, which makes up the other 25% of the value and has no voting rights. Den Builders can be a member of Bear Co.'s affiliated group only if the preferred stock is left out of the value test. Which of the following terms of the preferred stock would cause it to be counted?
+Bear Co. owns all of the common stock of Den Builders Inc. The common stock has all of the votes and 75% of the value. Unrelated investors own the rest, nonvoting preferred stock. Which of the following terms of the preferred stock would keep Den Builders out of Bear Co.'s affiliated group?
 
 - [o] A right to convert into Den Builders common stock
   > Stock that can be converted into another class is not plain preferred stock. It counts, so Bear Co. owns only 75% of the value, short of 80%.
@@ -127,7 +127,7 @@ Filing a separate return does not get a member out. If a member of a group that 
 
 <MultipleChoice id="MCQ-TCP-00267">
 
-The Bear Co. group has filed calendar-year consolidated returns since 2020. At the end of the day on March 31, 2026, Bear Co. buys all of the stock of Sloth Security Inc., a calendar-year domestic corporation. Sloth Security expects a \$75,000 operating loss for April through December 2026, and its managers would like it to file its own return for that period so that the loss can carry forward against Sloth Security's own future income. Which of the following is true?
+The Bear Co. group files calendar-year consolidated returns. At the end of the day on March 31, 2026, Bear Co. buys all of the stock of Sloth Security Inc., a domestic corporation that expects a \$75,000 operating loss for April through December 2026. Which of the following is true?
 
 - Sloth Security may file separately for 2026 and join the group in 2027
   > This lets a new member choose when to join. A corporation becomes a member at the end of the day it is bought, and from the next day its items belong on the group's return.
@@ -152,7 +152,7 @@ Two more administrative rules follow from treating the group as one taxpayer.
 
 <MultipleChoice id="MCQ-TCP-00268">
 
-Bear Co. is the common parent of a calendar-year consolidated group that includes Cub Supply Inc. and Kodiak Realty Inc. At the end of the day on August 31, 2026, Bear Co. sells all of the Kodiak Realty stock to an unrelated buyer, and Kodiak Realty keeps the calendar year. On April 12, 2027, Bear Co. files one Form 7004 for the group's consolidated return, with the list of members attached, and it files that return on September 20, 2027. Kodiak Realty files no extension request of its own. By what dates must the group's 2026 consolidated return and Kodiak Realty's separate return for September through December 2026 be filed, respectively?
+On August 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a member of its calendar-year consolidated group. Bear Co. files the group's Form 7004 on April 12, 2027, and its return on September 20, 2027. Kodiak Realty keeps the calendar year and requests no extension. What are the due dates of the group's 2026 return and Kodiak Realty's separate return for September through December 2026, respectively?
 
 - April 15, 2027; April 15, 2027
   > This treats the group's return as unextended, as if each member had to file its own Form 7004. One Form 7004 from the common parent, with the list of members, extends the consolidated return.
@@ -169,7 +169,7 @@ Bear Co., as common parent, extends the group's consolidated return by filing on
 
 <MultipleChoice id="MCQ-TCP-00269">
 
-Panda Industries and its wholly owned subsidiary Panda Retail filed separate calendar-year returns through 2025. They file their first consolidated return for 2026 and will keep filing consolidated returns. Panda Retail had a loss in 2025 and expects income in 2026. For which years may the group pay its estimated tax member by member rather than on a consolidated basis?
+Panda Industries and its wholly owned subsidiary, Panda Retail, filed separate returns through 2025 and will file consolidated returns beginning with 2026. For which years may the group pay its estimated tax member by member rather than on a consolidated basis?
 
 - No year
   > This requires consolidated payments from the start. For its first two consolidated return years, a group may pay either way.
@@ -180,7 +180,7 @@ Panda Industries and its wholly owned subsidiary Panda Retail filed separate cal
 - 2026, 2027, and 2028
   > This adds a third year. After two consecutive consolidated returns, for 2026 and 2027, the payments for every later year must be consolidated.
 
-For its first two consolidated return years, 2026 and 2027, the Panda group may pay estimated tax either on a consolidated basis or separately by member. Having filed consolidated returns for two consecutive years, it must make consolidated payments for 2028 and every later year until it returns to separate returns. Panda Retail's 2025 loss does not affect the rule.
+For its first two consolidated return years, 2026 and 2027, the Panda group may pay estimated tax either on a consolidated basis or separately by member. Having filed consolidated returns for two consecutive years, it must make consolidated payments for 2028 and every later year until it returns to separate returns.
 
 </MultipleChoice>
 
@@ -198,7 +198,7 @@ A corporation that joins brings its own NOLs with it, but the group's use of tho
 
 <MultipleChoice id="MCQ-TCP-00270">
 
-Bear Co. and its wholly owned subsidiary Cub Supply Inc. file calendar-year consolidated returns. In 2025, Bear Co. sold land to Cub Supply at a \$40,000 gain, which is still deferred because Cub Supply still holds the land. At the end of the day on September 30, 2026, Bear Co. sells all of the Cub Supply stock to an unrelated buyer. Cub Supply's taxable income is \$90,000 for January 1 through September 30 and \$30,000 for October 1 through December 31, and no election is made to allocate the year's items ratably. What total amount of Cub Supply's income and Bear Co.'s deferred gain is included in the group's 2026 consolidated return?
+On September 30, 2026, Bear Co. sells all of the stock of Cub Supply Inc., a member of its calendar-year consolidated group, to an unrelated buyer. Cub Supply still holds land that Bear Co. sold it in 2025 at a \$40,000 gain. Its taxable income is \$90,000 for January 1 through September 30 and \$30,000 for October 1 through December 31, with no ratable allocation election. What total amount of this income and gain is included in the group's 2026 return?
 
 - \$40,000
   > This leaves all of Cub Supply's 2026 income off the group's return. Cub Supply was a member through the end of the day on September 30, so its income through that day belongs on the group's return.
@@ -215,7 +215,7 @@ Cub Supply stops being a member at the end of the day on September 30, so its ye
 
 <MultipleChoice id="MCQ-TCP-00271">
 
-Bear Co. and its subsidiaries file calendar-year consolidated returns. At the end of the day on April 30, 2026, Bear Co. buys all of the stock of Sloth Security Inc., a domestic corporation with a June 30 tax year. Sloth Security's taxable income is \$40,000 for January 1 through April 30, 2026, \$20,000 for May 1 through June 30, 2026, and \$70,000 for July 1 through December 31, 2026. No election is made to allocate items ratably. What amount of Sloth Security's income is included in the group's 2026 consolidated return?
+On April 30, 2026, Bear Co., whose group files calendar-year consolidated returns, buys all of the stock of Sloth Security Inc., which has a June 30 tax year. Sloth Security's 2026 taxable income is \$40,000 for January 1 through April 30, \$20,000 for May 1 through June 30, and \$70,000 for July 1 through December 31, with no ratable allocation election. What amount of it is included in the group's 2026 return?
 
 - \$20,000
   > This keeps Sloth Security on its June 30 year, so only May and June fall in the group's 2026 return. A member must use the common parent's tax year from the day after it joins.
@@ -240,7 +240,7 @@ Splitting a member's year at the day it joins or leaves normally means closing i
 
 <MultipleChoice id="MCQ-TCP-00272">
 
-Bear Co. and its subsidiaries file calendar-year consolidated returns. At the end of the day on May 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc. to an unrelated buyer, and Kodiak Realty keeps the calendar year. Kodiak Realty's 2026 taxable income, all from ordinary rental operations, is \$73,000: \$36,000 earned from January through May and \$37,000 from June through December. Bear Co. and Kodiak Realty make the election to allocate Kodiak Realty's items ratably. What amount of Kodiak Realty's income is included in the group's 2026 consolidated return?
+On May 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a member of its calendar-year consolidated group, to an unrelated buyer. Kodiak Realty keeps the calendar year, and its 2026 taxable income, all from ordinary rental operations, is \$73,000, \$36,000 of it earned from January through May. The parties elect to allocate its items ratably. What amount of its income is included in the group's 2026 consolidated return?
 
 - [o] \$30,200
   > With the ratable election, \$73,000 / 365 = \$200 a day, and Kodiak Realty was a member for the 151 days from January 1 through May 31.
@@ -257,7 +257,7 @@ Kodiak Realty stops being a member at the end of the day on May 31, so its 2026 
 
 <MultipleChoice id="MCQ-TCP-00273">
 
-Grizzly Inc. is the common parent of a calendar-year consolidated group. At the end of the day on April 30, 2026, Grizzly buys all of the stock of Salmon Logistics Inc., a calendar-year domestic corporation, and the parties make the election to allocate Salmon Logistics' items ratably. For 2026, Salmon Logistics has \$365,000 of ordinary income from operations. It also has a \$73,000 long-term capital gain from selling investment stock on November 15, 2026, which is not included in the \$365,000. What total amount of Salmon Logistics' income and gain is included in the Grizzly group's 2026 consolidated return?
+On April 30, 2026, Grizzly Inc., the parent of a calendar-year consolidated group, buys all of the stock of Salmon Logistics Inc., a calendar-year domestic corporation, and they elect to allocate its items ratably. For 2026, Salmon Logistics has \$365,000 of ordinary operating income and a \$73,000 long-term capital gain on stock sold on November 15. What total amount of these is included in the group's 2026 consolidated return?
 
 - \$120,000
   > This gives the group the 120 days from January 1 through April 30, and so leaves out the November gain too. That is the part of the year before Salmon Logistics joined, which goes on its own separate return.
@@ -292,7 +292,7 @@ The costs are real:
 
 <MultipleChoice id="MCQ-TCP-00274">
 
-Bear Co. and its wholly owned subsidiary Kodiak Realty Inc. have always filed separate calendar-year returns. Kodiak Realty expects a \$200,000 operating loss for 2026, and in 2026 Bear Co. plans to sell land with a basis of \$300,000 and a value of \$250,000 to Kodiak Realty. Both corporations give to charity every year. If the two file a consolidated return for 2026, which of the following is true?
+Bear Co. and its wholly owned subsidiary Kodiak Realty Inc. have always filed separately. For 2026, Kodiak Realty expects a \$200,000 operating loss, and Bear Co. plans to sell it land with a \$300,000 basis and a \$250,000 value. Which of the following is true if they file a consolidated return for 2026?
 
 - [o] Kodiak Realty's 2026 loss offsets Bear Co.'s 2026 income
   > Filing together lets one member's current loss reduce another member's income in the same year, the main benefit of the election.
@@ -341,7 +341,7 @@ A consolidated return has no noncontrolling interest: an 85%-owned member's taxa
 
 <MultipleChoice id="MCQ-TCP-00276">
 
-Bear Co. and its wholly owned subsidiary Cub Supply Inc. file a consolidated return for 2026. Cub Supply's 2026 items, none of which involves another member, are \$300,000 of operating income (sales less cost of goods sold and deductible operating expenses), a \$40,000 dividend from Polar Inc., a domestic corporation in which Cub Supply owns 25%, a \$15,000 Section 1231 gain on land it used in its business, and \$12,000 of cash contributions to public charities. In the first step of the consolidated computation, what is Cub Supply's separate taxable income?
+Cub Supply Inc. files a consolidated return for 2026 with its parent, Bear Co. Cub Supply has \$300,000 of operating income, a \$40,000 dividend from Polar Inc., a domestic corporation in which it owns 25%, a \$15,000 Section 1231 gain, and \$12,000 of charitable contributions, none involving another member. In the first step of the consolidated computation, what is Cub Supply's separate taxable income?
 
 - \$300,000
   > This leaves out the dividend. Only the DRD waits for the group computation; the dividend itself is gross income and belongs in separate taxable income.
@@ -389,7 +389,7 @@ Charitable contributions are a consolidated item. The members' gifts are added t
 
 <MultipleChoice id="MCQ-TCP-00278">
 
-Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026. Their ordinary taxable income, computed without capital and Section 1231 items, is \$400,000 for Bear Co., \$200,000 for Cub Supply, and \$0 for Kodiak Realty. Bear Co. has a \$30,000 long-term capital loss on stock of an unrelated company, Cub Supply has a \$10,000 long-term capital gain on another stock, and Kodiak Realty has a \$15,000 Section 1231 loss on business equipment. None of these items involves another member, and the group has no carryovers or other items. What is the group's 2026 CTI?
+Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026. Their ordinary taxable income is \$400,000, \$200,000, and \$0, respectively. Bear Co. also has a \$30,000 long-term capital loss, Cub Supply a \$10,000 long-term capital gain, and Kodiak Realty a \$15,000 Section 1231 loss, all with outside parties. The group has no carryovers. What is the group's 2026 CTI?
 
 - \$565,000
   > This deducts the group's \$20,000 net capital loss against ordinary income. A consolidated net capital loss cannot offset ordinary income; it carries back 3 years and forward 5.
@@ -414,7 +414,7 @@ If the limit applies, the group may deduct business interest expense up to its *
 
 <MultipleChoice id="MCQ-TCP-00279">
 
-The Bear Co. group's average annual gross receipts are far above the small business threshold, so the business interest expense limitation applies. For 2026, the group's ATI is \$1,500,000. Kodiak Realty Inc. pays \$480,000 of interest on its bank mortgage and \$40,000 of interest to Bear Co. on an intercompany loan. Bear Co. earns \$10,000 of interest on customer accounts receivable, and no other member has interest income or expense. Kodiak Realty's own items account for \$200,000 of the group's ATI. What amount of business interest expense may the group deduct for 2026?
+The Bear Co. group, which is subject to the business interest expense limitation, has 2026 ATI of \$1,500,000, including \$200,000 from Kodiak Realty Inc. Kodiak Realty pays interest of \$480,000 to a bank and \$40,000 to Bear Co. The group's only other interest is \$10,000 that Bear Co. earns on customer accounts receivable. What amount of business interest expense may the group deduct for 2026?
 
 - \$60,000
   > This applies the limit to Kodiak Realty alone, 30% × \$200,000. The group computes one limit on the totals for all members.
@@ -445,7 +445,7 @@ When more than one member has a loss, the CNOL is split among them by their **se
 
 <MultipleChoice id="MCQ-TCP-00280">
 
-Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026, the group's first loss year. Bear Co. has \$120,000 of taxable income, and Cub Supply and Kodiak Realty have losses of \$300,000 and \$100,000, all from ordinary items. At the end of the day on December 31, 2026, Bear Co. sells all of the Cub Supply stock to an unrelated buyer. What amount of the group's 2026 CNOL does Cub Supply carry to its separate return for 2027?
+Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for 2026, the group's first loss year. Bear Co. has \$120,000 of taxable income, and Cub Supply and Kodiak Realty have operating losses of \$300,000 and \$100,000. On December 31, 2026, Bear Co. sells all of the Cub Supply stock to an unrelated buyer. What amount of the 2026 CNOL does Cub Supply carry to 2027?
 
 - \$140,000
   > This splits the \$280,000 CNOL equally between the two loss members. It is apportioned by their separate losses, 3 to 1.
@@ -533,7 +533,7 @@ The SRLY rule also reaches a **net capital loss carryover** that a member brings
 
 <MultipleChoice id="MCQ-TCP-00284">
 
-Bear Co. has owned 70% of Den Builders Inc. since 2018. At the close of December 31, 2025, it buys another 15%, and Den Builders joins the Bear Co. consolidated group for 2026. Bear Co.'s ownership rose only 15 points within three years, so there is no ownership change. Den Builders brings a \$60,000 net capital loss carryover from 2024. In 2026, Bear Co. has a \$100,000 long-term capital gain, Den Builders has a \$25,000 long-term capital gain, and Cub Supply Inc., another member, has a \$5,000 long-term capital loss. The group has no Section 1231 items. What is the group's 2026 capital gain net income?
+On December 31, 2025, Bear Co., which has owned 70% of Den Builders Inc. since 2018, buys another 15%, which is not an ownership change. Den Builders joins its consolidated group with a \$60,000 net capital loss carryover from 2024. The group's only 2026 capital or Section 1231 items are long-term capital gains of \$100,000 for Bear Co. and \$25,000 for Den Builders and a \$5,000 long-term capital loss for Cub Supply Inc. What is the group's 2026 capital gain net income?
 
 - \$60,000
   > This deducts the whole \$60,000 carryover against the group's gains. Den Builders' carryover arose in a separate return year, so only Den Builders' own gain can absorb it.
@@ -605,7 +605,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-TCP-00285">
 
-Polar Inc., an S corporation, owns all of the stock of two C corporations, Den Builders Inc. and Honey Supply Inc. Den Builders owns all of the stock of Cub Supply Inc., also a C corporation. All four are domestic corporations, and Polar has not elected to treat either subsidiary as a qualified subchapter S subsidiary. Which of these corporations may file a consolidated return together?
+Polar Inc., an S corporation, owns all of the stock of two domestic C corporations, Den Builders Inc. and Honey Supply Inc. Den Builders owns all of the stock of Cub Supply Inc., another domestic C corporation. Which of these corporations may file a consolidated return together?
 
 - [o] Den Builders and Cub Supply
   > Den Builders is an includible corporation that directly owns all of Cub Supply, so it can be the common parent of an affiliated group of its own.
@@ -622,7 +622,7 @@ An affiliated group needs a common parent that is itself an includible corporati
 
 <MultipleChoice id="MCQ-TCP-00286">
 
-Bear Co. owns all of the stock of Cub Supply Inc. Cub Supply owns 65% of the stock of Honey Supply Inc., and Bear Co. owns another 15%. Bear Co. also owns 50% of the stock of Polar Inc., and Polar owns 70% of the stock of Den Builders Inc., in which Bear Co. owns another 15%. Unrelated individuals own the rest of each corporation. All are domestic C corporations with a single class of stock. Which corporations can join Bear Co. in a consolidated return?
+Bear Co. owns all of the stock of Cub Supply Inc., 50% of Polar Inc., and 15% each of Honey Supply Inc. and Den Builders Inc. Cub Supply owns 65% of Honey Supply, and Polar owns 70% of Den Builders. All are domestic C corporations with one class of stock. Which of them can join Bear Co. in a consolidated return?
 
 - Cub Supply only
   > This counts only stock that one member owns 80% of by itself. Stock held by several members is combined, so Cub Supply's 65% and Bear Co.'s 15% of Honey Supply make 80%.
@@ -639,7 +639,7 @@ Every member other than the common parent must be owned at the 80% level, by vot
 
 <MultipleChoice id="MCQ-TCP-00287">
 
-Bear Co. and its subsidiaries have always filed separate calendar-year returns. Bear Co. extends its 2026 return with Form 7004, and on June 1, 2027, it files the group's first consolidated return, with Form 851 and each subsidiary's consent. On August 1, 2027, the group concludes that separate returns would have produced less tax for 2026. Which of the following is true?
+On June 1, 2027, after extending the 2026 return with Form 7004, Bear Co. files its calendar-year group's first consolidated return. On August 1, 2027, it concludes that separate returns would have produced less tax for 2026. Which of the following is true?
 
 - [o] The group may switch to separate returns by October 15, 2027
   > A consolidated return cannot be withdrawn after its due date, including extensions, but until then the group may change the basis of its return. The extended due date is October 15, 2027.
@@ -656,7 +656,7 @@ The group makes the election by filing a consolidated return by Bear Co.'s due d
 
 <MultipleChoice id="MCQ-TCP-00288">
 
-The IRS examines the Bear Co. group's 2026 consolidated return and proposes a deficiency that arises entirely from depreciation deducted by Kodiak Realty Inc., which was a member for all of 2026. Kodiak Realty has its own officers and tax staff. With whom does the IRS deal during the examination, and to whom does it send the notice of deficiency?
+The IRS examines the Bear Co. group's 2026 consolidated return and proposes a deficiency that arises entirely from depreciation deducted by Kodiak Realty Inc., a member for all of 2026. With whom does the IRS deal during the examination, and to whom does it send the notice of deficiency?
 
 - [o] Bear Co., as the agent for every member of the group
   > The common parent is the sole agent for each member in all matters relating to the group's tax for the year, including examinations and notices.
@@ -673,7 +673,7 @@ The common parent is the sole agent for every member in all matters relating to 
 
 <MultipleChoice id="MCQ-TCP-00289">
 
-Bear Co. has owned all of the stock of Kodiak Realty Inc. since 2018, and the two file calendar-year consolidated returns. At the end of the day on June 30, 2026, Kodiak Realty issues new common stock with limited voting rights to unrelated investors. Afterward, Bear Co. holds 88% of Kodiak Realty's voting power and 76% of the value of its stock. Kodiak Realty's 2026 taxable income is \$30,000 for January 1 through June 30 and \$90,000 for July 1 through December 31. No election is made to allocate items ratably, and there are no deferred intercompany items. What amount of Kodiak Realty's income is included in the group's 2026 consolidated return?
+On June 30, 2026, Kodiak Realty Inc., a wholly owned member of Bear Co.'s calendar-year consolidated group, issues common stock with limited voting rights to unrelated investors, leaving Bear Co. with 88% of the voting power and 76% of the value. Kodiak Realty's taxable income is \$30,000 for January 1 through June 30 and \$90,000 for July 1 through December 31. No ratable allocation election is made. What amount of this income is included in the group's 2026 return?
 
 - [o] \$30,000
   > Kodiak Realty stops being a member at the end of the day on June 30, when Bear Co.'s share of the value falls below 80%, so only its income through that day is included.
@@ -690,7 +690,7 @@ Affiliation requires 80% of both the total voting power and the total value of t
 
 <MultipleChoice id="MCQ-TCP-00290">
 
-At the end of the day on December 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a member of its consolidated group since 2018, to an unrelated buyer. On March 1, 2028, Bear Co. buys all of the Kodiak Realty stock back. The IRS has not waived any rule for Kodiak Realty. Which of the following is true?
+On December 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a member of its consolidated group, to an unrelated buyer. On March 1, 2028, it buys the stock back. The IRS has granted no waiver. Which of the following is true?
 
 - Kodiak Realty rejoins the group the day after the repurchase
   > That is the rule for a corporation joining for the first time. A corporation that has left a group generally cannot be included in its consolidated return again for about five years.
@@ -707,7 +707,7 @@ A corporation that leaves a consolidated group generally cannot be included in t
 
 <MultipleChoice id="MCQ-TCP-00291">
 
-Bear Co., Cub Supply Inc., and Kodiak Realty Inc. have filed consolidated returns since 2018. In 2026, Bear Co. has a \$50,000 long-term capital loss on stock of an unrelated company, Cub Supply has a \$20,000 long-term capital gain on other stock, and Kodiak Realty has no capital or Section 1231 items. The group's ordinary income is \$600,000. Its consolidated capital gain net income was \$12,000 for 2023, \$10,000 for 2024, and \$0 for 2025, and none of it has been offset by another carryback. What amount of the 2026 consolidated net capital loss carries forward to 2027?
+The Bear Co. group has filed consolidated returns since 2018. In 2026, it has \$600,000 of ordinary income, no Section 1231 items, and, on stock of unrelated companies, a \$50,000 long-term capital loss of Bear Co. and a \$20,000 long-term capital gain of Cub Supply Inc. Its capital gain net income was \$12,000 for 2023, \$10,000 for 2024, and \$0 for 2025, none of it already offset. What amount of the 2026 consolidated net capital loss carries forward to 2027?
 
 - \$0
   > This deducts what is left after the carrybacks against 2026 ordinary income. A consolidated net capital loss cannot offset ordinary income.

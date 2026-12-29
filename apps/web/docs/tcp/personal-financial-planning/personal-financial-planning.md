@@ -86,7 +86,7 @@ Converted money then comes out of the Roth IRA after regular contributions and b
 
 <MultipleChoice id="MCQ-TCP-00177">
 
-Riley, age 50, has two traditional IRAs. One holds \$30,000, made up of \$20,000 of nondeductible contributions and \$10,000 of earnings. The other is a rollover IRA from a former employer's 401(k), all pretax, worth \$70,000 at the end of 2026. In 2026, Riley converts the entire \$30,000 IRA to a Roth IRA and takes no other distributions. What amount of the conversion is included in Riley's gross income for 2026, and what amount of 10% additional tax is due, respectively?
+Riley, age 50, has two traditional IRAs: one of \$30,000, made up of \$20,000 of nondeductible contributions and \$10,000 of earnings, and an all-pretax rollover IRA worth \$70,000 at the end of 2026. In 2026, Riley converts the entire \$30,000 IRA to a Roth IRA and takes no other distributions. What amount of the conversion is included in Riley's gross income for 2026, and what amount of 10% additional tax is due, respectively?
 
 - \$6,000; \$0
   > This taxes the basis share of the conversion instead of the rest. Riley's basis is 20% of the total, so 20% of the conversion is tax-free and 80% is income.
@@ -131,7 +131,7 @@ Roth IRA withdrawals come out in order: regular contributions, then conversions 
 
 <MultipleChoice id="MCQ-TCP-00179">
 
-Jamie was born in 1951. She left Bear Co. in 2015 and now works full time for Polar Co., where she owns 2% of the stock. At the end of 2025, she has a balance in each of the following accounts. From which account must Jamie take a required minimum distribution for 2026?
+Jamie was born in 1951. She left Bear Co. in 2015 and now works full time for Polar Co., where she owns 2% of the stock. At the end of 2025, she has a balance in each of four retirement accounts. From which of the following must Jamie take a required minimum distribution for 2026?
 
 - A traditional 401(k) account in Polar Co.'s plan
   > Jamie still works for Polar Co. and is not a 5% owner, so she can wait until the year she retires from Polar to begin RMDs from its plan.
@@ -364,7 +364,7 @@ The blueprint asks you to understand the risks of common investments and to comp
 
 <MultipleChoice id="MCQ-TCP-00188">
 
-Jordan holds U.S. Treasury notes that mature next year and plans to buy new notes with the proceeds. Jordan will hold the current notes to maturity, so their market value does not matter to Jordan. Jordan's concern is that market interest rates will fall before the notes mature, so the new notes will pay less interest. Which risk is Jordan concerned about?
+Jordan will hold U.S. Treasury notes until they mature next year and then buy new notes with the proceeds. Jordan is concerned that market interest rates will fall by then, so the new notes will pay less interest. Which of the following risks is Jordan concerned about?
 
 - Credit risk
   > Credit risk is the chance that the issuer will not pay interest or principal. Treasury securities carry minimal credit risk, and Jordan's concern is the rate on the new notes.
@@ -394,7 +394,7 @@ State tax can change the ranking of bonds. Federal law bars states from taxing i
 
 <MultipleChoice id="MCQ-TCP-00189">
 
-Kai is in the 24% federal bracket and is not subject to the net investment income tax. Kai's state taxes interest income at 6%, including interest on other states' municipal bonds but not on its own. Kai is comparing four bonds with similar maturities. Ignore any federal deduction for state income tax. Which bond gives Kai the highest after-tax yield?
+Kai is in the 24% federal bracket and is not subject to the net investment income tax. Kai's state taxes interest at 6%, including interest on other states' municipal bonds but not on its own. Ignoring any federal deduction for state income tax, which of the following bonds gives Kai the highest after-tax yield?
 
 - [o] A U.S. Treasury note yielding 5.0%
   > Treasury interest is taxed federally but not by the state: 5.0% × (1 - 0.24) = 3.80%, the highest of the four.
@@ -549,7 +549,7 @@ Put precisely, the expenses that support a tax-free 529 distribution are the stu
 
 <MultipleChoice id="MCQ-TCP-00194">
 
-In 2026, Morgan's son is a first-year student enrolled full time at Polar University. His tuition and required fees are \$12,000, and his room and board, within the university's cost-of-attendance allowance, is \$6,000. He receives a \$5,000 tax-free scholarship that must be used for tuition. Morgan's MAGI is well below the AOTC phase-out, and Morgan plans to claim the full \$2,500 American opportunity tax credit for her son and pay the rest of the costs from his 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
+In 2026, Morgan's son is a full-time, first-year student at Polar University. His tuition and required fees are \$12,000, his room and board, within the cost-of-attendance allowance, is \$6,000, and he receives a \$5,000 tax-free scholarship that must be used for tuition. Morgan will claim the full \$2,500 American opportunity tax credit (AOTC) and pay the rest of the costs from his 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
 
 - [o] \$9,000
   > Qualified expenses of \$18,000, less the \$5,000 scholarship and the \$4,000 of tuition used for the AOTC, leave \$9,000.
@@ -628,7 +628,7 @@ $$\text{Excluded Interest} = \text{Interest} \times \frac{\text{Qualified Expens
 
 <MultipleChoice id="MCQ-TCP-00197">
 
-In 2026, Alex redeems Series EE savings bonds for \$10,000, of which \$4,000 is interest. Alex bought the bonds at age 30, in Alex's own name. During 2026, Alex pays \$9,000 of tuition and required fees and \$5,000 of room and board for Alex's son, a dependent, at Polar University, and claims the American opportunity tax credit based on \$4,000 of the tuition. Alex's modified AGI is below the phase-out range for the exclusion. What amount of the bond interest is included in Alex's gross income for 2026?
+In 2026, Alex redeems Series EE savings bonds, bought in Alex's own name at age 30, for \$10,000, including \$4,000 of interest. Alex pays \$9,000 of tuition and required fees and \$5,000 of room and board at Polar University for a dependent son and claims the American opportunity tax credit based on \$4,000 of the tuition. Alex's modified AGI is below the phase-out range for the exclusion. What amount of the bond interest is included in Alex's gross income for 2026?
 
 - \$0
   > This counts room and board as a qualified expense. For savings bonds, only tuition and required fees count, unlike for a 529 plan.
@@ -907,7 +907,7 @@ Distributions from an inherited IRA never bear the 10% additional tax, whatever 
 
 <MultipleChoice id="MCQ-TCP-00206">
 
-Kim dies in 2026 at age 68, before her required beginning date. Her traditional IRA names four beneficiaries in equal shares, and it is divided into a separate inherited IRA for each of them. None of them is disabled or chronically ill. Which beneficiary may take distributions from his inherited IRA over his own life expectancy?
+Kim dies in 2026 at age 68, before her required beginning date. Her traditional IRA names four beneficiaries in equal shares, and it is divided into a separate inherited IRA for each of them. None of them is disabled or chronically ill. Which of the following beneficiaries may take distributions from his inherited IRA over his own life expectancy?
 
 - [o] Kim's brother, 7 years younger than Kim
   > A beneficiary who is not more than 10 years younger than the owner is an eligible designated beneficiary and can stretch distributions over his life expectancy.
@@ -1070,7 +1070,7 @@ A Trump account is a traditional IRA, so a withdrawal is ordinary income except 
 
 <MultipleChoice id="MCQ-TCP-00214">
 
-In 2026, Ari's daughter, age 23, is a full-time graduate student at Polar University and Ari's dependent. Her tuition and required fees are \$14,000, and her room and board, within the university's cost-of-attendance allowance, is \$8,000. She receives no scholarships. Ari's modified AGI is below the phase-out range, and Ari plans to claim the largest lifetime learning credit available and pay the rest of the costs from a 529 plan for her daughter. What is the largest 529 distribution for 2026 that can be entirely tax-free?
+In 2026, Ari's dependent daughter, age 23, is a full-time graduate student at Polar University with no scholarships. Her tuition and required fees are \$14,000, and her room and board, within the cost-of-attendance allowance, is \$8,000. Ari, whose modified AGI is below the phase-out range, will claim the largest lifetime learning credit available and pay the rest of the costs from the daughter's 529 plan. What is the largest 529 distribution for 2026 that can be entirely tax-free?
 
 - [o] \$12,000
   > Qualified expenses of \$22,000, less the \$10,000 of tuition used for the largest lifetime learning credit, leave \$12,000.

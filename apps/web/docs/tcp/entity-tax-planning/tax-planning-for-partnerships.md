@@ -212,7 +212,7 @@ A guaranteed payment is fixed without regard to partnership income, so Pat repor
 
 <MultipleChoice id="MCQ-TCP-00611">
 
-Riley is a limited partner in Sun Bear Partners, a limited partnership, and takes no part in managing it. In 2026, as the partnership agreement provides, Sun Bear pays him a \$30,000 guaranteed payment, fixed without regard to its income, for marketing services he performs for it as a partner, and his distributive share of Sun Bear's ordinary income, after the deduction for that payment, is \$50,000. Sun Bear also distributes \$20,000 of cash to him. What amount of net earnings from self-employment does Riley have from Sun Bear for 2026, before the 92.35% adjustment?
+In 2026, Sun Bear Partners pays Riley, a limited partner who takes no part in managing it, a \$30,000 guaranteed payment for marketing services performed as a partner. Riley's distributive share of its ordinary income after that payment is \$50,000, and Riley also receives a \$20,000 cash distribution. What are Riley's 2026 net earnings from self-employment from Sun Bear, before the 92.35% adjustment?
 
 - \$0
   > This treats a limited partner as never having self-employment income. A limited partner's guaranteed payments for services are still subject to self-employment tax.
@@ -223,7 +223,7 @@ Riley is a limited partner in Sun Bear Partners, a limited partnership, and take
 - \$80,000
   > This treats Riley as a general partner, who pays self-employment tax on the distributive share as well as on guaranteed payments for services.
 
-Self-employment income from a partnership depends on the kind of partner. A general partner includes both guaranteed payments for services and the distributive share of ordinary income. A limited partner's self-employment income is limited to guaranteed payments for services, so Riley's is \$30,000. The payment is a §707(c) guaranteed payment, not a §707(a) payment, because the agreement pays it for services Riley performs as a partner rather than as an outsider would. His \$50,000 distributive share is still taxable income, just not self-employment income, and the \$20,000 cash distribution reduces his outside basis without affecting either amount.
+Self-employment income from a partnership depends on the kind of partner. A general partner includes both guaranteed payments for services and the distributive share of ordinary income. A limited partner's self-employment income is limited to guaranteed payments for services, so Riley's is \$30,000. The payment is a §707(c) guaranteed payment, not a §707(a) payment, because it is for services Riley performs as a partner rather than as an outsider would. His \$50,000 distributive share is still taxable income, just not self-employment income, and the \$20,000 cash distribution reduces his outside basis without affecting either amount.
 
 </MultipleChoice>
 
@@ -356,7 +356,7 @@ So a partner who receives land the partnership held for years can sell it at onc
 
 <MultipleChoice id="MCQ-TCP-00617">
 
-Kodiak Partners, a cash-method partnership, distributes to Sam accounts receivable (inside basis \$0, FMV \$20,000) and inventory (inside basis \$12,000, FMV \$18,000) in a nonliquidating distribution. Sam's outside basis is \$50,000, and the disproportionate distribution rules for hot assets do not apply. Sam collects the receivables in full two years later. Six years after the distribution, he sells the inventory, which he has held as an investment, for \$25,000. What total amount of ordinary income does Sam report from the receivables and the inventory?
+In a nonliquidating distribution, Kodiak Partners, a cash-method partnership, distributes to Sam accounts receivable (inside basis \$0, FMV \$20,000) and inventory (inside basis \$12,000, FMV \$18,000). Sam's outside basis is \$50,000, and the disproportionate distribution rules do not apply. Sam collects the receivables in full two years later and, six years after the distribution, sells the inventory, held as an investment, for \$25,000. What total amount of ordinary income does Sam report from these assets?
 
 - \$0
   > This treats the receivables as capital assets in Sam's hands. Unrealized receivables distributed by a partnership produce ordinary income whenever the partner collects or sells them.
@@ -473,7 +473,7 @@ For an individual, that is an unwelcome mix. The ordinary income is taxed at ful
 
 <MultipleChoice id="MCQ-TCP-00620">
 
-Jordan sells his 25% interest in Grizzly Partners to an unrelated buyer for \$60,000 of cash. Grizzly has no liabilities, and Jordan's outside basis is \$90,000. If Grizzly sold all of its assets at FMV, Jordan's share of the results would be a \$15,000 gain on equipment, all of it Section 1245 recapture, and a \$45,000 loss on land held for investment; the rest of his share is cash. What amounts of ordinary income and capital loss does Jordan report on the sale, respectively?
+Jordan sells a 25% interest in Grizzly Partners, which has no liabilities, to an unrelated buyer for \$60,000 of cash. Jordan's outside basis is \$90,000. If Grizzly sold its assets at FMV, Jordan would be allocated a \$15,000 gain on equipment, all of it Section 1245 recapture, and a \$45,000 loss on investment land. What amounts of ordinary income and capital loss does Jordan report on the sale, respectively?
 
 - \$0; \$30,000
   > This treats the whole \$30,000 loss as capital because the sale produced a loss. Section 751 applies to a sale at a loss too, so the recapture is ordinary income.
@@ -500,7 +500,7 @@ Jordan's overall loss is \$60,000 - \$90,000 = \$30,000. Section 751 looks throu
 
 <MultipleChoice id="MCQ-TCP-00621">
 
-Riley sells her 30% interest in Grizzly Partners to an unrelated buyer for \$170,000 of cash, and the buyer takes over her \$40,000 share of the partnership's liabilities. Riley's outside basis on the date of sale, including her share of the liabilities, is \$110,000. Grizzly uses the cash method. Riley's share of its assets includes accounts receivable with a basis of \$0 and an FMV of \$30,000, and equipment with \$15,000 of potential Section 1245 recapture. Grizzly's other assets are cash and land held for investment. What amount of capital gain does Riley report on the sale?
+Riley sells a 30% interest in Grizzly Partners, a cash-method partnership, to an unrelated buyer, who pays \$170,000 of cash and takes over Riley's \$40,000 share of liabilities, which is included in Riley's \$110,000 outside basis. Riley's share of the assets is accounts receivable (basis \$0, FMV \$30,000), equipment with \$15,000 of potential Section 1245 recapture, cash, and investment land. What amount of capital gain does Riley report on the sale?
 
 - [o] \$55,000
   > The amount realized is \$170,000 + \$40,000 = \$210,000, for a \$100,000 gain. The \$45,000 attributable to the receivables and the recapture is ordinary income under §751, which leaves \$55,000 of capital gain.
@@ -639,7 +639,7 @@ In a partnership where **capital is not a material income-producing factor** (ty
 
 <MultipleChoice id="MCQ-TCP-00626">
 
-Sun Bear Partners is a cash-method service partnership in which capital is not a material income-producing factor. Morgan, a general partner, retires in 2026 and receives \$250,000 from the partnership in complete liquidation of her interest: \$100,000 for her share of the partnership's cash, \$60,000 for her share of its unrealized receivables, which have a basis of \$0, and \$90,000 for her share of goodwill. The partnership agreement does not provide for a payment for goodwill. Morgan's outside basis is \$100,000, and the partnership has no liabilities. What amount of ordinary income does Morgan report?
+Morgan retires as a general partner in Sun Bear Partners, a service partnership with no liabilities in which capital is not a material income-producing factor. In complete liquidation of her interest, she receives \$250,000: \$100,000 for her share of cash, \$60,000 for unrealized receivables with a \$0 basis, and \$90,000 for goodwill, for which the partnership agreement provides no payment. Morgan's outside basis is \$100,000. What amount of ordinary income does Morgan report?
 
 - \$0
   > This treats every payment as a §736(b) payment for partnership property. In a service partnership, payments to a retiring general partner for unrealized receivables, and for goodwill the agreement does not provide for, are §736(a) payments.
@@ -712,7 +712,7 @@ Riley's outside basis starts with her \$200,000 basis in the warehouse. The \$10
 
 <MultipleChoice id="MCQ-TCP-00629">
 
-Dana is a general partner in Kodiak Partners, whose business is a qualified trade or business. For 2026, Kodiak pays her a \$60,000 guaranteed payment for services, and her distributive share of Kodiak's ordinary income, after the deduction for guaranteed payments, is \$40,000. Kodiak also distributes \$70,000 of cash to her. Dana's qualified business income deduction is not limited. What are Dana's net earnings from self-employment from Kodiak, before the 92.35% adjustment, and her qualified business income from Kodiak, respectively?
+Dana is a general partner in Kodiak Partners, whose business is a qualified trade or business. For 2026, Dana has a \$60,000 guaranteed payment for services, a \$40,000 distributive share of Kodiak's ordinary income after guaranteed payments, and a \$70,000 cash distribution. What are Dana's net earnings from self-employment from Kodiak, before the 92.35% adjustment, and her qualified business income from Kodiak, respectively?
 
 - \$40,000; \$40,000
   > This leaves the guaranteed payment out of self-employment income. A guaranteed payment for services is self-employment income for every partner.
@@ -814,7 +814,7 @@ The distribution comes more than 2 years after the contribution, so it is presum
 
 <MultipleChoice id="MCQ-TCP-00635">
 
-Alex retires from Grizzly Partners, a manufacturer in which capital is a material income-producing factor, and Grizzly pays him \$300,000 of cash in complete liquidation of his interest: \$180,000 for his share of its land and cash and \$120,000 for his share of its goodwill. The partnership agreement does not provide for a payment for goodwill. Alex's outside basis is \$150,000, and Grizzly has no receivables, no inventory, and no liabilities. What amounts of ordinary income and capital gain does Alex report, respectively?
+Alex retires from Grizzly Partners, a manufacturer in which capital is a material income-producing factor. Grizzly has no receivables, inventory, or liabilities. In complete liquidation of his interest, he receives \$300,000 of cash: \$180,000 for his share of land and cash and \$120,000 for goodwill, for which the partnership agreement provides no payment. His outside basis is \$150,000. What amounts of ordinary income and capital gain does Alex report, respectively?
 
 - [o] \$0; \$150,000
   > Because capital is material to Grizzly's business, the goodwill payment is a §736(b) payment for partnership property, like the rest, so Alex has a capital gain of \$300,000 - \$150,000.

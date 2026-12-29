@@ -106,7 +106,7 @@ Section 707(b) applies the same idea to partnerships. A loss on a sale between a
 
 <MultipleChoice id="MCQ-TCP-00781">
 
-Morgan owns a 60% capital and profits interest in Kodiak Partners. In 2027, Kodiak sells Morgan two parcels of land it has held as investments for several years, each at its fair market value. Parcel A, with a basis of \$100,000, sells for \$250,000, and Morgan will subdivide it into lots to sell to customers. Parcel B, with a basis of \$140,000, sells for \$100,000, and Morgan will hold it as an investment. What amounts of ordinary income and deductible loss does Kodiak Partners recognize on the sales, respectively?
+Morgan owns a 60% capital and profits interest in Kodiak Partners. In 2027, Kodiak sells Morgan two parcels of investment land at fair market value: Parcel A, with a basis of \$100,000, for \$250,000, which Morgan will subdivide into lots to sell to customers, and Parcel B, with a basis of \$140,000, for \$100,000, which Morgan will hold as an investment. What amounts of ordinary income and deductible loss does Kodiak recognize on the sales, respectively?
 
 - \$0; \$0
   > This treats Parcel A's gain as capital gain because the land was a capital asset to the partnership. Under §707(b), the character depends on what the property is in the buyer's hands.
@@ -300,7 +300,7 @@ The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if 
 
 <MultipleChoice id="MCQ-TCP-00786">
 
-Polar Inc. owns 80% of the stock of Grizzly Inc., so the two corporations are members of the same controlled group. In 2026, Polar sells Grizzly land with an adjusted basis of \$500,000 for its \$420,000 fair market value. In 2027, Grizzly sells the land to an unrelated buyer for \$450,000. Which of the following describes the treatment of Polar's \$80,000 loss?
+Polar Inc. owns 80% of the stock of Grizzly Inc. In 2026, Polar sells Grizzly land with an adjusted basis of \$500,000 for its \$420,000 fair market value. In 2027, Grizzly sells the land to an unrelated buyer for \$450,000. Which of the following describes the treatment of Polar's \$80,000 loss?
 
 - [o] Polar recognizes it in 2027, when Grizzly sells the land
   > A loss on a sale between members of a controlled group is deferred, not disallowed, and the seller recognizes it when the property leaves the group.
@@ -481,7 +481,7 @@ Section 1041 applies to a sale between spouses as well as a gift, so Taylor reco
 
 <MultipleChoice id="MCQ-TCP-00793">
 
-Alex sells stock to each of the following buyers for its fair market value, which is less than his basis. None of the sales is required by a divorce instrument or related to ending a marriage. In which sale does the buyer take Alex's adjusted basis in the stock?
+Alex sells stock for its fair market value, which is less than his basis. None of his sales is required by a divorce instrument or related to ending a marriage. In which of the following sales does the buyer take Alex's adjusted basis in the stock?
 
 - To his brother, Blake, who holds it as an investment
   > Siblings are related under §267, so Alex's loss is disallowed, but Blake's basis is his cost. Only a later gain can use Alex's loss.
@@ -550,7 +550,7 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 
 <MultipleChoice id="MCQ-TCP-00795">
 
-Harper owns 20% of the stock of Kodiak Corp., and Harper's son owns 35%; unrelated investors own the rest. Harper sells Kodiak a building and its land that she had used in her sole proprietorship, and Kodiak will use the building in its business. The price allocates \$330,000 to the building, whose adjusted basis is \$210,000 after \$90,000 of straight-line depreciation, and \$70,000 to the land, which equals its basis. What amount of ordinary income does Harper recognize on the sale?
+Harper owns 20% of the stock of Kodiak Corp., Harper's son owns 35%, and unrelated investors own the rest. Harper sells Kodiak a building and its land from her sole proprietorship, and Kodiak will use the building in its business. The price allocates \$330,000 to the building, whose adjusted basis is \$210,000 after \$90,000 of straight-line depreciation, and \$70,000 to the land, which equals its basis. What amount of ordinary income does Harper recognize on the sale?
 
 - \$0
   > This treats Kodiak as unrelated, so the gain is §1231 gain with no §1250 recapture. Harper's son's shares are attributed to her, giving her 55% of Kodiak.
@@ -567,7 +567,7 @@ Section 1239 measures control with the §267(c) attribution rules: Harper owns 2
 
 <MultipleChoice id="MCQ-TCP-00796">
 
-Priya owns 20% of the stock of Grizzly Inc. Kendall, Priya's partner in Kodiak Partners but not a family member, owns 35%; unrelated investors own the rest, and Kodiak Partners owns no Grizzly stock. Priya sells Grizzly two assets she has used in her sole proprietorship: land, at a \$30,000 loss, and a building that Grizzly will depreciate, at a \$100,000 gain. Priya has claimed \$60,000 of straight-line depreciation on the building. What amount of loss can Priya deduct, and what amount of ordinary income does she recognize, respectively?
+Priya owns 20% of the stock of Grizzly Inc. Kendall, her unrelated partner in Kodiak Partners, owns 35%, unrelated investors own the rest, and Kodiak owns none. Priya sells Grizzly two assets used in her sole proprietorship: land, at a \$30,000 loss, and a building that Grizzly will depreciate, at a \$100,000 gain, on which she claimed \$60,000 of straight-line depreciation. What amount of loss can Priya deduct, and what amount of ordinary income does she recognize, respectively?
 
 - [o] \$0; \$0
   > The partner rule gives Priya 55% for §267, so the loss is disallowed. Section 1239 ignores the partner rule, so at 20% Grizzly is not her controlled entity, and the gain stays §1231 gain.
@@ -678,7 +678,7 @@ The employee does not come out even. The deemed compensation is taxable, but the
 
 <MultipleChoice id="MCQ-TCP-00799">
 
-On January 1, 2027, Grizzly Inc. lends \$150,000 to Casey, its marketing director, as an interest-free demand loan, and Casey uses the money to buy a car for personal use. Casey owns no Grizzly stock and is not related to its owners. The loan is outstanding all year and has no tax avoidance purpose. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. By what amounts does the loan increase Grizzly's and Casey's 2027 taxable income, respectively?
+On January 1, 2027, Grizzly Inc. makes a \$150,000 interest-free demand loan to Casey, an employee who owns no Grizzly stock and is not related to its owners. Casey uses it to buy a used car for personal use. The loan is outstanding all year. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. By what amounts does the loan increase Grizzly's and Casey's 2027 taxable income, respectively?
 
 - \$0; \$0
   > This lets Casey deduct the deemed interest against the deemed compensation. Interest on a loan used to buy a personal car is nondeductible personal interest.
@@ -689,7 +689,7 @@ On January 1, 2027, Grizzly Inc. lends \$150,000 to Casey, its marketing directo
 - \$6,000; \$6,000
   > This treats the deemed transfer as a dividend, which Grizzly could not deduct. On a loan to an employee who owns no stock, it is compensation, which Grizzly deducts.
 
-The forgone interest on a demand loan is computed at the short-term AFR: \$150,000 × 4% = \$6,000. Because the loan is compensation-related, Grizzly is treated as paying Casey \$6,000 of compensation, which it deducts, and Casey as paying it back as interest, which is income to Grizzly, so Grizzly's taxable income does not change. Casey reports \$6,000 of compensation, and because the loan paid for a personal car, the \$6,000 of interest is nondeductible personal interest.
+The forgone interest on a demand loan is computed at the short-term AFR: \$150,000 × 4% = \$6,000. Because the loan is compensation-related, Grizzly is treated as paying Casey \$6,000 of compensation, which it deducts, and Casey as paying it back as interest, which is income to Grizzly, so Grizzly's taxable income does not change. Casey reports \$6,000 of compensation, and because the loan paid for a personal car, the \$6,000 of interest is nondeductible personal interest. (The deduction for car loan interest covers only new cars.)
 
 </MultipleChoice>
 
@@ -777,7 +777,7 @@ Forgone interest is \$90,000 × (5% - 1%) = \$3,600. Because this gift loan betw
 
 <MultipleChoice id="MCQ-TCP-00803">
 
-On January 1, 2027, Morgan lends his son, Casey, \$9,000 as an interest-free demand loan, and Casey uses the money to buy dividend-paying stock. It is the only loan between them, and it is outstanding all year. The short-term AFR is 5% and the mid-term AFR is 6% for all of 2027; ignore compounding. Casey's net investment income for 2027 is \$1,500, and the loan has no tax avoidance purpose. What amount of interest income does Morgan report for 2027 from the loan?
+On January 1, 2027, Morgan makes a \$9,000 interest-free demand loan to his son, Casey, who uses it to buy dividend-paying stock. It is the only loan between them, is outstanding all year, and has no tax avoidance purpose. The AFR for 2027 is 5% short-term and 6% mid-term; ignore compounding. Casey's net investment income for 2027 is \$1,500. What amount of interest income does Morgan report for 2027 from the loan?
 
 - \$0
   > This applies the \$10,000 de minimis exception. It does not cover a gift loan used to buy or carry income-producing assets, such as dividend-paying stock.
@@ -966,7 +966,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-TCP-00809">
 
-Each of the following sales is made at fair market value and produces a loss for the seller. In which sale can the seller deduct the loss?
+In which of the following sales, all made at fair market value and at a loss, can the seller deduct the loss?
 
 - A trust's sale of stock to a beneficiary of the same trust
   > A fiduciary of a trust and a beneficiary of that trust are related under §267, so the loss is disallowed.
@@ -983,7 +983,7 @@ Section 267(b) makes an estate's executor and the estate's beneficiaries related
 
 <MultipleChoice id="MCQ-TCP-00810">
 
-Drew owns 30% of the stock of Polar Inc., an accrual-method, calendar-year C corporation. Kodiak Partners, in which Drew has a 60% capital and profits interest, owns another 40%, and unrelated investors own the rest. Drew, a cash-method taxpayer, has lent money to Polar, and Polar accrues \$20,000 of interest on the loan for 2026. Polar pays \$12,000 of that interest on January 10, 2027, and the other \$8,000 on January 10, 2028. What amount of the interest may Polar deduct for 2026 and for 2027, respectively?
+Drew, a cash-method taxpayer, owns 30% of the stock of Polar Inc., an accrual-method, calendar-year C corporation. Kodiak Partners, in which Drew has a 60% capital and profits interest, owns 40%, and unrelated investors own the rest. For 2026, Polar accrues \$20,000 of interest on a loan from Drew. It pays \$12,000 on January 10, 2027, and \$8,000 on January 10, 2028. What amount of the interest may Polar deduct for 2026 and for 2027, respectively?
 
 - \$0; \$0
   > This treats the interest as permanently disallowed, like a loss on a sale to a related party. The matching rule only defers the deduction until Drew includes the interest in income.
@@ -1034,7 +1034,7 @@ Because Ellis owns Bear stock directly, the partner rule treats him as owning Re
 
 <MultipleChoice id="MCQ-TCP-00813">
 
-Sasha owns 30% of the stock of Grizzly Inc. Kodiak Partners, in which Sasha has a 50% capital and profits interest, owns another 50% of Grizzly, and unrelated parties own the rest of each. Sasha sells Grizzly a building she used in her sole proprietorship, and Grizzly will depreciate it in its business. Her gain on the building is \$100,000, and she had claimed \$30,000 of straight-line depreciation on it. What amounts of ordinary income and Section 1231 gain does Sasha recognize, respectively?
+Sasha owns 30% of the stock of Grizzly Inc. Kodiak Partners, in which Sasha has a 50% capital and profits interest, owns another 50%, and unrelated parties own the rest of each. Sasha sells Grizzly a building used in her sole proprietorship, which Grizzly will depreciate in its business. Her gain is \$100,000, and she had claimed \$30,000 of straight-line depreciation. What amounts of ordinary income and Section 1231 gain does Sasha recognize, respectively?
 
 - \$0; \$100,000
   > This leaves out the stock Sasha owns through Kodiak Partners, as if §1239's exclusion of the partner rule also excluded entity attribution. Stock owned by a partnership is attributed to its partners in proportion.
@@ -1051,7 +1051,7 @@ Section 1239 measures control with the §267(c) rules other than the partner rul
 
 <MultipleChoice id="MCQ-TCP-00814">
 
-Each of the following sales by Ellis is at a gain, and in each the buyer will use the property in its business or rent it to tenants. No one related to Ellis owns stock in either corporation. In which sale is Ellis's gain ordinary income because of his relationship to the buyer?
+Ellis makes four sales, each at a gain. In each, the buyer will use the property in its business or rent it to tenants. No one related to Ellis owns stock in a corporation that buys from him. In which of the following sales is Ellis's gain ordinary income because of his relationship to the buyer?
 
 - A rental building sold to his sister for its fair market value
   > Siblings selling directly to each other are not related under §1239, so the gain keeps its normal character.
@@ -1068,7 +1068,7 @@ Section 1239 makes gain ordinary when depreciable property is sold between relat
 
 <MultipleChoice id="MCQ-TCP-00815">
 
-On January 1, 2026, Harper lends her daughter, Reese, \$150,000 as an interest-free demand loan to help Reese buy a home. It is the only loan between them, it is outstanding all year, and it has no tax avoidance purpose. The short-term AFR is 4% for all of 2026; ignore compounding. Reese's net investment income for 2026 is \$800. The annual gift tax exclusion is \$19,000, and Harper makes no other gifts to Reese in 2026. What amount of interest income does Harper report for 2026, and what is her taxable gift to Reese from the loan, respectively?
+On January 1, 2026, Harper makes a \$150,000 interest-free demand loan to her daughter, Reese, to buy a home. The loan is the only one between them and is outstanding all year. The short-term AFR for 2026 is 4%; ignore compounding. Reese's net investment income is \$800, the annual gift tax exclusion is \$19,000, and Harper makes no other gifts to Reese. What amount of interest income does Harper report for 2026, and what is her taxable gift from the loan, respectively?
 
 - \$0; \$0
   > This treats the imputed interest as zero because Reese's net investment income is \$1,000 or less. That rule covers only gift loans of \$100,000 or less.
@@ -1102,7 +1102,7 @@ For compensation-related and corporation-shareholder loans, no interest is imput
 
 <MultipleChoice id="MCQ-TCP-00817">
 
-On January 1, 2027, Drew sells investment land with an adjusted basis of \$400,000 to Grizzly Inc., which Drew owns entirely, for \$420,000. Grizzly gives a note with no stated interest, payable in a single \$420,000 payment on December 31, 2029. The short-term AFR is 4%, compounded annually for simplicity, and the present value of \$1 for three periods at 4% is 0.888996. What loss can Drew deduct on the sale, and what is Grizzly's basis in the land, respectively?
+On January 1, 2027, Drew sells investment land with an adjusted basis of \$400,000 to Grizzly Inc., which Drew owns entirely, for a \$420,000 note with no stated interest, payable in a single payment on December 31, 2029. The short-term AFR is 4%, compounded annually for simplicity, and the present value of \$1 for three periods at 4% is 0.888996. What loss can Drew deduct on the sale, and what is Grizzly's basis in the land, respectively?
 
 - [o] \$0; \$373,378
   > The price is reduced to the note's present value, which is below Drew's basis, and his \$26,622 loss on a sale to his own corporation is disallowed.

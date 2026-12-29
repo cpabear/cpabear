@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00375",
-  "hash": "470090c73d50",
+  "hash": "6761d4ba5032",
   "answers": [
     {
       "id": "MCQ-TCP-00375.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-TCP-00375.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Check that outside basis covers the property.** Jordan's $100,000 exceeds Kodiak's $12,000 + $40,000 = $52,000, and there is no cash, so each property takes Kodiak's basis.\n2. **Compute the inventory gain.** $22,000 - $12,000 = $10,000.\n3. **Decide its character.** Distributed in 2026, sold in 2028: within 5 years, so ordinary, even though Jordan is not a dealer.\n4. **Compute the land gain.** $75,000 - $40,000 = $35,000.\n5. **Decide its character.** Land is not inventory or a receivable, and Jordan's holding period includes Kodiak's six years, so the gain is long-term capital gain.\n6. **Total the ordinary income.** $10,000 from the inventory, $0 from the land.\n\nAnswer: $10,000.\n\nFor distributed inventory, check the calendar before the partner's purpose. Within 5 years, purpose does not matter.",
+      "text": "1. **Check that outside basis covers the property.** Jordan's $100,000 exceeds Kodiak's $12,000 + $40,000 = $52,000, and there is no cash, so each property takes Kodiak's basis.\n2. **Compute the inventory gain.** $22,000 - $12,000 = $10,000.\n3. **Decide its character.** Distributed in 2026, sold in 2028: within 5 years, so ordinary, even though Jordan holds it as an investment.\n4. **Compute the land gain.** $75,000 - $40,000 = $35,000.\n5. **Decide its character.** Land is not inventory or a receivable, and Jordan's holding period includes Kodiak's six years, so the gain is long-term capital gain.\n6. **Total the ordinary income.** $10,000 from the inventory, $0 from the land.\n\nAnswer: $10,000.\n\nFor distributed inventory, check the calendar before the partner's purpose. Within 5 years, purpose does not matter.",
       "followups": [
         "What if the inventory sold for $9,000 in 2028?",
         "What if Jordan's outside basis had been $30,000?",

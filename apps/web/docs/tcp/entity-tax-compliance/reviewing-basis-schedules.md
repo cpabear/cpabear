@@ -119,7 +119,7 @@ The draft overstated Dana's deductions by \$45,000 and her capital gains by \$9,
 
 <MultipleChoice id="MCQ-TCP-00426">
 
-Sarah owns all of the stock of Grizzly Inc., an S corporation, and her stock basis is \$10,000. During the year she contributes land she has held as an investment (adjusted basis \$20,000, FMV \$90,000) for additional shares, and Grizzly assumes the land's \$35,000 mortgage. The mortgage was placed on the land five years ago, not in anticipation of the transfer. What amount of gain does Sarah recognize on the contribution, and what is her stock basis immediately afterward, respectively?
+Sarah contributes land held as an investment (adjusted basis \$20,000, FMV \$90,000) to Grizzly Inc., her wholly owned S corporation, for additional shares. Grizzly assumes the land's \$35,000 mortgage, which was placed on it five years ago, not in anticipation of the transfer. Her stock basis before the contribution is \$10,000. What amount of gain does Sarah recognize on the contribution, and what is her stock basis immediately afterward, respectively?
 
 - \$0; \$0
   > This nets the mortgage against her total basis and stops at zero without recognizing gain. Under §357(c), liabilities in excess of the property's basis are gain, which keeps the new shares' basis from going below zero.
@@ -436,7 +436,7 @@ Panda's ending amount at risk is **zero**, not \$40,000. The amount at risk fall
 
 <MultipleChoice id="MCQ-TCP-00432">
 
-Pat is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. His 2026 Schedule K-1 shows a \$50,000 net rental real estate loss. His outside basis before the loss is \$45,000, which includes a \$10,000 share of a bank mortgage on the warehouses (qualified nonrecourse financing) and a \$15,000 share of a nonrecourse note Panda gave the seller of one warehouse. Pat's only other passive activity is a rental house that produced \$12,000 of net income, and he also has \$20,000 of dividends. What amount of Panda's loss is suspended under the passive activity rules for 2026?
+Limited partner Pat's 2026 Schedule K-1 from Panda Warehouses LP shows a \$50,000 net rental real estate loss. His outside basis before the loss is \$45,000, including a \$10,000 share of a bank mortgage that is qualified nonrecourse financing and a \$15,000 share of a nonrecourse note to the seller of a warehouse. His only other passive activity is a rental house with \$12,000 of net income, and he has \$20,000 of dividends. What amount of the loss is suspended under the passive activity rules for 2026?
 
 - \$0
   > This counts the dividends as passive income. Dividends are portfolio income, which passive losses cannot offset.
@@ -505,7 +505,7 @@ Gains that Polar realizes on its own property pass through on the K-1, whatever 
 
 <MultipleChoice id="MCQ-TCP-00435">
 
-Jordan is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. At the start of 2026, his amount at risk is \$50,000 and his outside basis is \$65,000, which includes a \$15,000 share of a nonrecourse note Panda gave the seller of one warehouse. His 2026 Schedule K-1 shows a \$30,000 net rental real estate loss and no other items, and his share of Panda's liabilities does not change. His only other passive activity produces \$12,000 of net income. What amount at risk should Jordan's Form 6198 carry forward to 2027?
+At the start of 2026, limited partner Jordan's amount at risk in Panda Warehouses LP is \$50,000, and his outside basis is \$65,000, including a \$15,000 share of a nonrecourse note to the seller of a warehouse. For 2026, his Schedule K-1 shows only a \$30,000 net rental real estate loss, and his share of Panda's liabilities does not change. His only other passive activity produces \$12,000 of net income. What amount at risk should Jordan's Form 6198 carry forward to 2027?
 
 - [o] \$20,000
   > The whole \$30,000 loss clears the at-risk limit, so it reduces the amount at risk even though the passive rules suspend \$18,000 of it.
@@ -539,7 +539,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-TCP-00436">
 
-Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation, and has elected to reduce her basis by losses and deductions before nondeductible expenses. For 2026, her stock basis before distributions is \$63,000, after all of the year's income items. Sun Bear distributes \$55,000 to her and reports \$3,000 of nondeductible expenses, a \$72,000 ordinary business loss, and \$8,000 of cash charitable contributions. Dana's debt basis is \$30,000, and no net increase restores it. What amount of the ordinary business loss is allowed under the basis limitation for 2026?
+Dana owns all of Sun Bear Outfitters Inc., an S corporation, and has elected to deduct losses before nondeductible expenses. For 2026, after all income items but before distributions, her stock basis is \$63,000, and her debt basis is \$30,000. Sun Bear distributes \$55,000 to her and reports \$3,000 of nondeductible expenses, a \$72,000 ordinary business loss, and \$8,000 of cash charitable contributions. What amount of the ordinary business loss is allowed under the basis limitation for 2026?
 
 - \$7,200
   > This stops at stock basis. Losses and deductions in excess of stock basis reduce debt basis, so \$38,000 of basis is available.
@@ -556,7 +556,7 @@ Distributions still come before losses: \$63,000 - \$55,000 leaves \$8,000 of st
 
 <MultipleChoice id="MCQ-TCP-00437">
 
-Dana owns all of the stock of Sun Bear Outfitters Inc., an S corporation with no accumulated E&P. She enters 2027 with stock basis of zero, debt basis of zero on a \$50,000 written note Sun Bear owes her, and \$45,000 of losses suspended under the basis limit. For 2027, Sun Bear reports \$60,000 of ordinary business income and no other items, distributes \$10,000 of cash to Dana, and on December 31, 2027, repays \$25,000 of the note's principal. What gain does Dana recognize on the repayment?
+Dana owns all of Sun Bear Outfitters Inc., an S corporation with no accumulated E&P. She enters 2027 with no stock basis, no debt basis in its \$50,000 written note to her, and \$45,000 of losses suspended under the basis limit. For 2027, Sun Bear has \$60,000 of ordinary business income and no other items, distributes \$10,000 of cash to her, and repays \$25,000 of the note on December 31. What gain does Dana recognize on the repayment?
 
 - \$0
   > This leaves the \$45,000 of carried-in losses out of the net increase, so it restores debt basis in full. Losses carried from 2026 are decreases of 2027 and shrink the net increase to \$5,000.
@@ -573,7 +573,7 @@ The net increase is the year's income less all of its decreases, including the d
 
 <MultipleChoice id="MCQ-TCP-00438">
 
-Grizzly Partners LP has two partners who share profits, losses, and excess nonrecourse liabilities 50/50: Jamie, the general partner, and Sarah, a limited partner. At the start of 2026, Grizzly owes \$80,000 on a recourse line of credit, on which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse mortgage. During 2026, Grizzly pays off the line of credit with a new \$80,000 nonrecourse loan; Jamie contributes a lot subject to a \$20,000 nonrecourse mortgage, which is then shared 50/50 like Grizzly's other nonrecourse debt; and Sarah lends Grizzly \$30,000 on a note on which no other partner is liable. By what amount does Sarah's share of Grizzly's liabilities increase during 2026?
+Jamie, the general partner of Grizzly Partners LP, and Sarah, its limited partner, share profits, losses, and excess nonrecourse liabilities 50/50. During 2026, Grizzly refinances an \$80,000 recourse line of credit, on which Jamie alone bears the economic risk of loss, with an \$80,000 nonrecourse loan; Jamie contributes a lot subject to a \$20,000 nonrecourse mortgage, also shared 50/50; and Sarah lends Grizzly \$30,000 on a note on which no other partner is liable. Its only other debt, a \$100,000 nonrecourse mortgage, does not change. By what amount does Sarah's share of Grizzly's liabilities increase during 2026?
 
 - \$40,000
   > This makes no entry for the refinancing, as Grizzly's preparer did, because total debt did not change. Sarah's share rose by half of the new \$80,000 nonrecourse loan.
@@ -607,7 +607,7 @@ Contributions to either kind of entity come in at the property's adjusted basis,
 
 <MultipleChoice id="MCQ-TCP-00440">
 
-Riley, who is single, is a limited partner in Panda Warehouses LP, which owns and leases warehouses, and he does no work for it. He enters 2027 with an outside basis of zero and three carryforwards from Panda: \$10,000 suspended under the basis limit, \$20,000 suspended under the at-risk rules, and \$35,000 suspended under the passive activity rules. Early in 2027, Panda replaces a nonrecourse note it gave the seller of one warehouse with a bank mortgage that is qualified nonrecourse financing; Riley's \$20,000 share of the debt does not change. Panda has no income or loss for 2027. Riley's rental house produces \$25,000 of net rental income, and he also has \$180,000 of wages and \$15,000 of interest and dividends. What amount of Panda's losses remains suspended under the passive activity rules at the end of 2027?
+Limited partner Riley enters 2027 with an outside basis of zero in Panda Warehouses LP and Panda losses of \$10,000 suspended under the basis limit, \$20,000 under the at-risk rules, and \$35,000 under the passive activity rules. In 2027, Panda, which has no income or loss, replaces a nonrecourse note to the seller of a warehouse with a bank mortgage that is qualified nonrecourse financing; Riley's share of the debt stays at \$20,000. He also has \$25,000 of net income from a rental house, \$180,000 of wages, and \$15,000 of interest and dividends. What amount of Panda's losses remains suspended under the passive activity rules at the end of 2027?
 
 - \$5,000
   > This applies the \$25,000 allowance for active participation on top of the house income. A limited partner cannot use the allowance, and Riley's income would phase it out anyway.

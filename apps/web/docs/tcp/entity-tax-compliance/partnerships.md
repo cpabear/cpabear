@@ -134,7 +134,7 @@ When a partner lends money to the partnership, the partnership has a liability t
 
 <MultipleChoice id="MCQ-TCP-00358">
 
-Sarah is a limited partner with a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During the year, Grizzly takes on three liabilities: a \$100,000 recourse bank loan, for which Jamie alone bears the economic risk of loss; a \$50,000 nonrecourse note to the seller of equipment, which is not qualified nonrecourse financing; and a \$200,000 nonrecourse bank mortgage on its office building, which is qualified nonrecourse financing. By what amounts do these liabilities increase Sarah's outside basis and her amount at risk, respectively?
+Grizzly Partners LP, in which Sarah is a limited partner with a 40% share of profits and losses, takes on a \$100,000 recourse bank loan, for which Jamie, the general partner, alone bears the economic risk of loss; a \$50,000 nonrecourse note to the seller of equipment; and a \$200,000 nonrecourse bank mortgage on its office building, which is qualified nonrecourse financing. By what amounts do these liabilities increase Sarah's outside basis and her amount at risk, respectively?
 
 - \$80,000; \$80,000
   > This leaves the seller note out of basis. Every nonrecourse liability is shared by profit ratios for basis; only the at-risk amount excludes the seller note.
@@ -151,7 +151,7 @@ The recourse loan is allocated entirely to Jamie, who bears its risk of loss. Th
 
 <MultipleChoice id="MCQ-TCP-00359">
 
-Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During 2026, Sarah lends Grizzly \$60,000 at 7% interest on a note on which no other partner is liable. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
+Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP. During 2026, she lends Grizzly \$60,000 at 7% interest on a note on which no other partner is liable. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie, the general partner, alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
 
 - \$40,000
   > This leaves out Sarah's own loan. A loan from a partner is a partnership liability, and it increases the lending partner's outside basis.
@@ -256,7 +256,7 @@ Without a §754 election, a §743(b) adjustment is still required when the partn
 
 <MultipleChoice id="MCQ-TCP-00362">
 
-Four partnerships want to elect out of the centralized partnership audit regime for 2026, so that any audit adjustments are made partner by partner. Each has gross receipts of more than \$5 million, and each will make the election on its timely filed 2026 return. Their partners are described below. Which partnership is eligible to elect out?
+Four partnerships want to elect out of the centralized partnership audit regime for 2026, so that any audit adjustments are made partner by partner. Each has gross receipts of more than \$5 million, and each will make the election on its timely filed 2026 return. Which of the following is eligible to elect out?
 
 - [o] Kodiak Partners, with 40 individuals and 2 C corporations
   > Kodiak has 42 partners, no more than 100, and individuals and C corporations are both eligible types of partner.
@@ -341,7 +341,7 @@ Kodiak deducts the \$50,000 guaranteed payment, which turns its \$35,000 of inco
 
 <MultipleChoice id="MCQ-TCP-00365">
 
-On July 1, 2026, Pat receives a fully vested 20% interest in the capital and profits of Kodiak Partners for services she performed in opening its new store. She contributes no cash or property. Just before she joins, Kodiak's assets have a total adjusted basis of \$200,000 and a total FMV of \$500,000, and Kodiak has no liabilities. Kodiak expects to earn \$150,000 of ordinary income for 2026. What amount of ordinary income must Pat report because she received the interest?
+On July 1, 2026, Pat receives a fully vested 20% interest in the capital and profits of Kodiak Partners, solely for services she performed. On that date, Kodiak has no liabilities, and its assets have a total adjusted basis of \$200,000 and a total FMV of \$500,000. It expects to earn \$150,000 of ordinary income for 2026. What amount of ordinary income must Pat report because she received the interest?
 
 - \$0
   > This treats the interest as a profits interest, or the exchange as a tax-free §721 contribution. Services are not property, and a capital interest received for them is taxed when it is received.
@@ -423,7 +423,7 @@ The partnership recognizes no gain or loss. If the partner's remaining outside b
 
 <MultipleChoice id="MCQ-TCP-00368">
 
-Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating distribution, Grizzly distributes to her \$25,000 of cash and land with an inside basis of \$30,000 and an FMV of \$50,000. On the same day, Grizzly uses other cash to pay off a \$50,000 nonrecourse bank loan, which reduces Sarah's share of its liabilities by \$20,000. Grizzly has no income, gain, loss, or deduction for the year. What gain does Sarah recognize, and what is her basis in the land, respectively?
+Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating distribution, Grizzly distributes \$25,000 of cash and land (inside basis \$30,000, FMV \$50,000) to her. On the same day, it pays off a \$50,000 nonrecourse bank loan, which reduces Sarah's share of its liabilities by \$20,000. Grizzly has no income or loss for the year. What gain does Sarah recognize, and what is her basis in the land, respectively?
 
 - \$0; \$0
   > This assigns the land the right basis but treats the excess cash as tax-free. Cash, including a decrease in liabilities, in excess of outside basis is gain.
@@ -584,7 +584,7 @@ A distribution does not turn ordinary income into capital gain. Under §735, a p
 
 <MultipleChoice id="MCQ-TCP-00375">
 
-In 2026, Kodiak Partners makes a distribution to Jordan that does not end his interest. It distributes inventory (Kodiak's basis \$12,000, FMV \$20,000) and land that Kodiak had held as an investment for six years (Kodiak's basis \$40,000, FMV \$70,000). Jordan's outside basis before the distribution is \$100,000, and Kodiak has no liabilities. In 2028, Jordan, who is not a dealer and holds both as investments, sells the inventory for \$22,000 and the land for \$75,000. What amount of ordinary income does Jordan report on the two sales?
+In 2026, in a distribution that does not end his interest, Kodiak Partners distributes to Jordan inventory (Kodiak's basis \$12,000, FMV \$20,000) and land it had held as an investment for six years (Kodiak's basis \$40,000, FMV \$70,000). Jordan's outside basis before the distribution is \$100,000. In 2028, Jordan, who holds both as investments, sells the inventory for \$22,000 and the land for \$75,000. What amount of ordinary income does Jordan report on the two sales?
 
 - \$0
   > This uses Jordan's investment purpose for both. Inventory sold within 5 years of the distribution produces ordinary income however the partner holds it.
@@ -605,7 +605,7 @@ A partner might try to sell property to the partnership tax-free by "contributin
 
 <MultipleChoice id="MCQ-TCP-00376">
 
-On March 1, 2025, Jordan contributes land (adjusted basis \$60,000, FMV \$150,000) to Kodiak Partners for a 30% interest. On November 1, 2026, Kodiak makes a special distribution of \$90,000 of cash to Jordan, which the other partners do not share. Nothing in the facts shows that the contribution and the distribution are unrelated. How are the two transfers treated?
+On March 1, 2025, Jordan contributes land (adjusted basis \$60,000, FMV \$150,000) to Kodiak Partners for a 30% interest. On November 1, 2026, Kodiak distributes \$90,000 of cash to Jordan alone. Nothing shows that the contribution and the distribution are unrelated. How are the two transfers treated?
 
 - As a contribution and a distribution, because the distribution came more than a year later
   > The presumption is not limited to one year. A contribution and a distribution within 2 years of each other are presumed to be a sale.
@@ -641,7 +641,7 @@ The partnership's tax year closes for the seller on the date of the sale, and th
 
 <MultipleChoice id="MCQ-TCP-00377">
 
-On June 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat for \$80,000 of cash. Sam's outside basis on January 1, 2026, was \$50,000, and he received no distributions in 2026. Kodiak has no liabilities and no unrealized receivables or inventory. It earns \$60,000 of ordinary income from January 1 through June 30 and \$40,000 from July 1 through December 31, and the partners do not agree to use the proration method. What gain does Sam recognize on the sale?
+On June 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat for \$80,000 of cash. His outside basis on January 1, 2026, was \$50,000, and he received no distributions in 2026. Kodiak, which has no liabilities, unrealized receivables, or inventory, earns \$60,000 of ordinary income from January 1 through June 30 and \$40,000 afterward. The partners do not agree to use the proration method. What gain does Sam recognize on the sale?
 
 - \$5,000
   > This adds Sam's 25% share of the full year's \$100,000 of income to his basis. Under an interim closing, he is allocated only the income earned through June 30.
@@ -664,7 +664,7 @@ The same allocation rules apply when the partnership admits a new partner during
 
 <MultipleChoice id="MCQ-TCP-00378">
 
-Grizzly Partners LP uses a calendar year and allocates its items among partners whose interests change by an interim closing of its books. On July 1, 2026, Blake joins Grizzly by contributing \$100,000 of cash for a 25% interest. Grizzly's 2026 ordinary loss is \$240,000: \$180,000 from January 1 through June 30 and \$60,000 from July 1 through December 31. The amended partnership agreement allocates Blake 25% of the loss for the whole year. What is Blake's share of Grizzly's 2026 ordinary loss?
+On July 1, 2026, Blake contributes \$100,000 of cash for a 25% interest in Grizzly Partners LP, a calendar-year partnership that uses an interim closing of its books when interests change. Grizzly's 2026 ordinary loss is \$240,000: \$180,000 from January 1 through June 30 and \$60,000 from July 1 through December 31. The amended partnership agreement allocates Blake 25% of the loss for the whole year. What is Blake's share of the loss?
 
 - [o] \$15,000
   > With an interim closing, Blake shares only in the \$60,000 lost after he joined, and his 25% share of it is \$15,000.
@@ -792,7 +792,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-TCP-00382">
 
-Sarah is a limited partner with a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. Sarah's outside basis on January 1, 2026, is \$50,000. During 2026, Grizzly borrows \$60,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and repays in full a \$50,000 nonrecourse note that it owed on January 1. It distributes \$5,000 of cash to Sarah, and her share of its 2026 ordinary loss is \$60,000. What amount of the loss can Sarah deduct for 2026, before the at-risk and passive activity limits?
+On January 1, 2026, Sarah, a limited partner with a 40% share of the profits and losses of Grizzly Partners LP, has an outside basis of \$50,000. During 2026, Grizzly repays a \$50,000 nonrecourse note that it owed on January 1; borrows \$60,000 on a recourse loan, for which Jamie, the general partner, alone bears the economic risk of loss; and distributes \$5,000 of cash to Sarah. Her share of its 2026 ordinary loss is \$60,000. Before the at-risk and passive activity limits, what amount of the loss can Sarah deduct?
 
 - [o] \$25,000
   > Sarah's basis falls by her \$20,000 share of the repaid note and the \$5,000 of cash, to \$25,000, and the recourse loan adds nothing for her.
@@ -817,7 +817,7 @@ Kodiak Partners' partners and their tax years are shown below. Each partner's sh
 | Panda Industries | 25% | September 30 |
 | 35 individuals, 1% each | 35% | December 31 |
 
-Kodiak has no business purpose for a different year and makes no election to use a different fiscal year. Which tax year must Kodiak use?
+Kodiak has no business purpose for a different year and makes no election to use a different fiscal year. Which of the following tax years must Kodiak use?
 
 - [o] A year ending June 30
   > Neither of the first two tests applies, and June 30 produces the least aggregate deferral, 2.85, against 4.65 for each of the other two years.
@@ -902,7 +902,7 @@ Being relieved of his \$30,000 share of Kodiak's liabilities is a deemed cash di
 
 <MultipleChoice id="MCQ-TCP-00388">
 
-Sam's outside basis in Kodiak Partners on January 1, 2026, is \$70,000, which includes his \$20,000 share of Kodiak's liabilities. On April 30, 2026, he sells his 25% interest to Pat for \$110,000 of cash, and his share of the liabilities passes to Pat. Kodiak's 2026 ordinary income is \$365,000, of which \$150,000 is earned from January 1 through April 30, and the partners agree to allocate the year's income by the proration method. Sam received no distributions in 2026, and Kodiak has no unrealized receivables or inventory. What gain does Sam recognize on the sale?
+On April 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat, who takes over his \$20,000 share of its liabilities, for \$110,000 of cash. His outside basis on January 1, 2026, including that share, was \$70,000, and he received no distributions in 2026. Kodiak's 2026 ordinary income is \$365,000, of which \$150,000 is earned through April 30, and the partners agree to use the proration method. Kodiak has no unrealized receivables or inventory. What gain does Sam recognize on the sale?
 
 - \$10,000
   > This leaves the \$20,000 of liabilities out of the amount realized. Relief from Sam's share of Kodiak's liabilities is part of what he receives.

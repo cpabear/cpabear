@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00064",
-  "hash": "c75aaebc6659",
+  "hash": "c8da9c2c6c95",
   "answers": [
     {
       "id": "MCQ-TCP-00064.mcq-explain-choices.v4",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-TCP-00064.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the payments made on schedule.** The 12 installments from January 1 through December 1, 2026, included $21,600 of interest, all paid in 2026. The $1,850 for December 2025 counts too: it was paid in 2026 for a past period, so it is not prepaid.\n2. **Look at the January 1, 2027, installment.** Paid December 28, 2026; its $1,820 of interest is for December 2026, a period within the year. Deductible in 2026.\n3. **Look at the February 1, 2027, installment.** Its $1,815 is for January 2027, so it is prepaid interest, deductible in 2027.\n4. **Drop the principal.** The $900 of principal in each early installment is never deductible.\n5. **Add.** $21,600 + $1,820 = $23,420.\n\nAnswer: $23,420.\n\nOn the exam, label each interest amount with the month it covers. Interest for past or current periods counts in the year paid; interest for future periods waits.",
+      "text": "1. **Start with the payments made on schedule.** The 12 installments from January 1 through December 1, 2026, included $21,600 of interest, all paid in 2026. The $1,850 for December 2025 counts too: it was paid in 2026 for a past period, so it is not prepaid.\n2. **Look at the January 1, 2027, installment.** Paid December 28, 2026; its $1,820 of interest is for December 2026, a period within the year. Deductible in 2026.\n3. **Look at the February 1, 2027, installment.** Its $1,815 is for January 2027, so it is prepaid interest, deductible in 2027.\n4. **Drop the principal.** The principal in each installment is never deductible.\n5. **Add.** $21,600 + $1,820 = $23,420.\n\nAnswer: $23,420.\n\nOn the exam, label each interest amount with the month it covers. Interest for past or current periods counts in the year paid; interest for future periods waits.",
       "followups": [
         "Is the $1,815 lost or only deferred?",
         "Would the answer change for an accrual-method taxpayer?",
