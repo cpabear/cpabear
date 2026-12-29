@@ -2,11 +2,11 @@
 
 As of December 28, 2026. All 561 scripts are written and checked. What is left is the voice, and the new format for the four sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and so are 30 of AUD's 98, whose rewrite is under way. 239 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts and all 112 FAR scripts are in it now,** each checked by a second reader and with its pictures, and so are 32 of AUD's 98, whose rewrite is under way. 241 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
 **FAR's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 239 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 241 rewritten videos have only been built and checked since, so the renders of those show the old scripts.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
@@ -95,9 +95,9 @@ One of them tells a story that isn't over, so look it up again before you voice 
 | 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
 | 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
 
-### AUD: 29 videos with Rob so far, about 248,000 characters
+### AUD: 31 videos with Rob so far, about 264,000 characters
 
-The section is being rewritten, a few videos at a time, and these are done. Don't voice the other 68: their words are about to change.
+The section is being rewritten, a few videos at a time, and these are done. Don't voice the other 66: their words are about to change.
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
@@ -106,6 +106,7 @@ The section is being rewritten, a few videos at a time, and these are done. Don'
 | 5. Risk, fraud, and the law | 3 of 6 | 5.3, 5.4, 5.6 | 25,500 |
 | 6. Internal control | 7 of 10 | 6.1, 6.2, 6.4, 6.7, 6.8, 6.9, 6.10 | 60,100 |
 | 7. Evidence and data | 5 of 7 | 7.3, 7.4, 7.5, 7.6, 7.7 | 41,700 |
+| 9. Sampling | 2 of 5 | 9.1, 9.3 | 16,900 |
 | 14. Other reporting | 3 of 4 | 14.2, 14.3, 14.4 | 25,700 |
 | 15. Reviews, attestation, and government audits | 5 of 8 | 15.1, 15.2, 15.4, 15.7, 15.8 | 42,300 |
 

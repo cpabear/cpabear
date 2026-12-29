@@ -1424,12 +1424,12 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 - Source: https://www.sec.gov/files/litigation/admin/2021/33-10967.pdf (opened, yes)
 
 ### CrowdStrike and Delta: "it is not possible to estimate" (logos: crowdstrike, new, and delta)
-- What happened: In July 2024, a bad update from CrowdStrike crashed computers around the world, and Delta canceled flights for days. Delta sued that October. Two years later, the case was still going. CrowdStrike's report says that it's reasonably possible that it will lose money on this, and that it can't say how much. So it's in the notes, and there's nothing on the balance sheet for it.
+- What happened: In July 2024, a bad update from CrowdStrike crashed computers around the world, and Delta canceled flights for days. Delta sued that October. Two years later, the case was still going. CrowdStrike's report says that it's reasonably possible that it could lose money on this, and that it can't say how much. So the notes explain it, and no loss that it can't estimate is recorded.
 - What it shows: What "reasonably possible" looks like in a real note. The company says it can't estimate the loss. A lawyer who says the same isn't limiting our audit. We check that the note says it.
 - Figures: filed October 25, 2024; the note is at October 31, 2026. Delta "is seeking unspecified monetary damages": give no amount.
 - Quote, exact: "it is not possible to estimate the amount of any loss"
 - For the slide's source line: CrowdStrike Holdings, Form 10-Q for October 31, 2026, Note 11
-- Careful: the case is open, so do not say who is right, and check for news before the video is recorded. The sentence covers all of the lawsuits from the outage, not Delta's alone. In May 2025 the court let part of Delta's case go on, and threw part out. "Canceled flights for days" is common knowledge and not in the note: keep it that short. We have not seen any lawyer's letter: say what one could say, not what it did.
+- Careful: do not say that nothing is on the balance sheet. The same note shows $9.3 million accrued at October 31, 2026, for the incident "and related matters", without saying what for. What it says is that where a loss is only reasonably possible, or can't be estimated, "no accrual is established". The case is open, so do not say who is right, and check for news before the video is recorded. The sentence covers all of the lawsuits from the outage, not Delta's alone. In May 2025 the court let part of Delta's case go on, and threw part out. "Canceled flights for days" is common knowledge and not in the note: keep it that short. We have not seen any lawyer's letter: say what one could say, not what it did.
 - Source: https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/R18.htm (opened, yes)
 
 ### RPM: the company's own lawyer knew (no logo), one line at most
@@ -1442,12 +1442,12 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 ## 11.6 Related parties: find the deal behind the deal
 
 ### Adelphia: the family's debt that the company had to pay (logo: adelphia, new)
-- What happened: Adelphia was one of the largest cable companies in America, and one family ran it. The family had other companies of its own, and some of them borrowed money together with Adelphia. If they didn't pay, Adelphia had to. At the end of 2000, that was $1.6 billion, and the notes didn't say so. Deloitte was the auditor. It had read the loan agreements. It asked for a better note in six drafts of the annual report, management said no, and Deloitte dropped it. In March 2002 the company told everybody. The debt was $2.3 billion by then.
+- What happened: Adelphia was one of the largest cable companies in America, and one family ran it. The family had other companies of its own, and some of them borrowed money together with Adelphia. If they didn't pay, Adelphia had to. At the end of 2000, that was $1.6 billion, and the notes didn't say so. Deloitte was the auditor. The company had given it copies of the loan agreements. It put the amount of the family's debt in at least six drafts of the annual report, management resisted, and Deloitte dropped it. In March 2002 the company told everybody. The debt was $2.3 billion by then.
 - What it shows: The auditor found the related party. Finding it isn't enough. If the note is wrong and management won't fix it, that's a departure from GAAP, and the opinion has to change.
 - Figures: $1.6 billion at December 31, 2000; about $2.3 billion at December 31, 2001 (told on March 27, 2002). Deloitte paid $50 million: a $25 million penalty and $25 million to a fund for investors. The family had five of the nine seats on the board, and about 63 companies.
 - Quote, exact: "in at least six drafts"
 - For the slide's source line: SEC, order against Deloitte & Touche LLP, April 26, 2005
-- Careful: Deloitte settled without admitting or denying. The auditor had rated the client's risk "much greater than normal", which is a good detail for a slide. Say "the founding family", with no name, and "Deloitte" with no partner. Unit 0 or 2 may use Deloitte for something else. The standards then were AICPA ones, before AS 2410. Adelphia is gone; its logo is the one from its last years.
+- Careful: Deloitte settled without admitting or denying. The order says that Adelphia provided copies of the loan agreements, not that Deloitte read them: say that it "had" them. The auditor had rated the client's risk "much greater than normal", which is a good detail for a slide. Say "the founding family", with no name, and "Deloitte" with no partner. Unit 0 or 2 may use Deloitte for something else. The standards then were AICPA ones, before AS 2410. Adelphia is gone; its logo is the one from its last years.
 - Source: https://www.sec.gov/litigation/admin/34-51606.pdf (opened, yes); https://www.sec.gov/litigation/litreleases/lr-17627 (opened, yes)
 
 ### Skechers: the bosses' relatives on the payroll (logo: skechers)
@@ -1455,7 +1455,7 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 - What it shows: How ordinary a related party can be. It isn't always a secret company. It can be somebody's brother or sister with a job.
 - Figures: 2018 and 2019: $210,000 a year to the consultant. 2020: $213,645 to an in-law. 2021: $155,419 to an in-law and $486,790 to a brother or sister. Penalty: $1,250,000.
 - For the slide's source line: SEC, order against Skechers U.S.A., Inc., March 7, 2024
-- Careful: settled without admitting or denying. The rule is the SEC's for the yearly letter to shareholders (deals over $120,000 with executives' families), not GAAP's note and not the auditor's standard. The pay was not said to be too high. Name nobody, and do not guess who is who. A short second beat, beside Leo.
+- Careful: settled without admitting or denying. The rule is the SEC's for the proxy statement and the annual report (deals over $120,000 with executives' families), not GAAP's note and not the auditor's standard. The pay was not said to be too high. Name nobody, and do not guess who is who. A short second beat, beside Leo.
 - Source: https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf (opened, yes)
 
 ## 12.1 After year-end: adjust, disclose, or leave it out?
