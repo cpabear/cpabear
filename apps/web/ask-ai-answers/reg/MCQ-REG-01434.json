@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01434",
+  "hash": "036724209f2f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Grizzly elected to spread the costs over 60 months, and the period starts in August, when it first benefits from the app.\n\n**$40,000.** This is the answer: $480,000 ÷ 60 = $8,000 a month for August through December, five months.\n\n**$48,000.** This spreads the costs over five years from the middle of 2026: $96,000 × 1/2. It mixes the election up with the old rule. U.S. research costs paid in 2022 through 2024 had to be amortized over five years from the midpoint of the year. Sixty months is five years as well, but under the election they start with the month of first benefit.\n\n**$96,000.** This is a full year, $480,000 ÷ 5. It is what Grizzly will deduct in 2027. In 2026, only five of the 60 months have passed.\n\n**$480,000.** This is what Grizzly could have deducted without the election. U.S. research costs, including the costs of developing software, are deducted currently unless the taxpayer chooses otherwise. The election is a real choice, and Grizzly has to stay with it for its research costs of later years too, unless the IRS approves a change.\n\nA company might elect this when it has little income now and expects more later, so that the deductions are worth more in the years ahead.",
+      "followups": [
+        "What if the developers had worked in Canada?",
+        "When must Grizzly make the election?",
+        "Could Grizzly choose a period longer than 60 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the choice that a taxpayer has for its U.S. research costs.\n\nFor tax years that begin after 2024, the general rule is simple: domestic research and experimental costs are **deducted currently**. Developing software counts as research, so the pay of the people who write an app is covered.\n\nA deduction is worth the most when there is income for it to offset. A young company may have little. So the law lets a taxpayer elect to **capitalize** the costs and amortize them instead:\n\n- over a period of its choice, but **at least 60 months**\n- starting with the **month in which it first benefits** from the costs\n- by the due date of the return, extensions included\n- for later years too, unless the IRS approves a change\n\nResearch done outside the United States is another matter. There is no choice: 15 years, from the midpoint of the year in which the costs are paid.\n\nEach rule has its own starting point, and that is where they are easily confused. The election starts with a month, and foreign research with the middle of the year.\n\nGrizzly's developers work in the United States, it elected 60 months, and it first benefits from the app in August. So 2026 has five months of $480,000 ÷ 60 = $8,000, or $40,000, and the other $440,000 follows over the next 55 months. See [The Choices for Research Costs](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-choices-for-research-costs).",
+      "followups": [
+        "What does Grizzly deduct for these costs in 2027?",
+        "What is the 10-year election for research costs?",
+        "How are research costs from 2022 to 2024 treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01434.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the costs.** Developing software is research, and the employees work in the United States. These are domestic research costs.\n2. **Check for an election.** Without one, all $480,000 would be deducted in 2026. Grizzly elected to capitalize the costs and amortize them over 60 months.\n3. **Find a month's amount.** $480,000 ÷ 60 = $8,000.\n4. **Find the first month.** The period starts when Grizzly first benefits from the app, in August 2026.\n5. **Count the months of 2026.** August through December is five.\n6. **Multiply.** $8,000 × 5 = $40,000.\n\nThe slip to avoid is starting at the wrong time. Half a year gives $48,000, and a full year gives $96,000. The date that counts is when the benefit starts, not when the money was spent.",
+      "followups": [
+        "What is Grizzly's deduction for 2027?",
+        "What would a 120-month period give for 2026?",
+        "What if Grizzly first benefits from the app in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01434.mcq-explain-choices": 1,
+    "MCQ-REG-01434.mcq-concept": 1,
+    "MCQ-REG-01434.mcq-steps": 1
+  }
+}

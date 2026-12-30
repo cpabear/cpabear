@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01470",
+  "hash": "7be979f7bf4a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01470.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The part of the Grizzly loss within basis and at risk goes on Form 8582, because it is the only one of the four that the passive activity rules stop.\n\n**The part of the Grizzly loss within basis and at risk.** This is the answer. It has cleared the first two limits. The client does no work in the partnership, so the loss is passive, and with no passive income it cannot be used. Form 8582 carries it until the client has passive income or sells the interest.\n\n**The part of the Grizzly loss above the client's basis.** It is the same loss from the same K-1, which makes this tempting. But the basis limit comes first and stops this part before the passive rules are reached. It waits in the client's own record of basis, and it needs new basis to go any further.\n\n**The part of a net capital loss above the $3,000 limit.** This is a capital loss, not a loss from an activity. It is figured on the Capital Loss Carryover Worksheet and goes on next year's Schedule D, as short-term or long-term.\n\n**The loss on stock bought back 10 days after the sale.** This is a wash sale. The loss is not carried on a form at all. It is added to the basis of the new shares, so the record to keep is that basis.",
+      "followups": [
+        "What would let the client use the loss over basis?",
+        "What if the client worked 600 hours there?",
+        "What happens when the client sells the interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01470.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A loss that cannot be deducted this year has to be recorded where it will be found again, and the place depends on **which limit stopped it**.\n\nA partner's loss meets three limits in order: basis, at risk, and passive activity. What one limit stops does not reach the next. So a single loss can end up in two places, and each part needs something different before it can be used:\n\n- **Over basis:** the partner's own record of basis. It waits for new basis, such as a contribution or a share of income.\n- **Not at risk:** Form 6198. It waits for an increase in the amount at risk.\n- **Passive:** Form 8582. It waits for passive income or a sale of the whole interest.\n\nOther losses have their own homes. A net capital loss over $3,000 goes on the Capital Loss Carryover Worksheet and keeps its label. A wash sale loss moves into the basis of the new shares. A loss on the sale of a personal residence is not deductible at all, so it is recorded nowhere.\n\nPutting a loss in the wrong place has a cost. If the part over basis went on Form 8582, the first passive income would release it too soon.\n\nHere the client does no work in the partnership and has no passive income. Only the part within basis and at risk is stopped by the passive rules. See [Losses That Depend on Each Other](/textbook/reg/taxation-of-individuals/reviewing-form-1040#losses-that-depend-on-each-other).",
+      "followups": [
+        "Which form shows an S corporation shareholder's basis?",
+        "Can passive losses offset interest and dividends?",
+        "Does a partner's share of debt add to basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01470.mcq-explain-choices": 1,
+    "MCQ-REG-01470.mcq-concept": 1
+  }
+}

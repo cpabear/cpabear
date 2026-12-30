@@ -9,7 +9,7 @@ The REG blueprint does not stop at computing ordinary business income. For both 
 
 There is often something to find. In December 2009, the [Government Accountability Office](https://www.gao.gov/products/gao-10-195) reported on S corporation returns for tax years 2003 and 2004. About 68% of them misreported at least one item, small errors included, and the most frequent error was a deduction for an expense that did not qualify.
 
-This chapter starts with how to work a diagnostic message and a one-page classification reference. Then come two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
+This chapter starts with how to work a diagnostic message, a one-page classification reference, and twenty items placed on both returns. Then come a worked review of a small partnership's Form 1065 and two exercises: an S corporation on Form 1120-S and a partnership on Form 1065, each for tax year 2026, each with source data, a draft return, the messages the software raised, and a worked solution. A short checklist and exam tips close the chapter. The rules themselves are taught in [S Corporation](./s-corporation.md), [General Partnership](./general-partnership.md), [Book-Tax Differences](./book-tax-differences.md), and [Pass-Through Entity Reporting](../taxation-of-individuals/pass-through-entity-reporting.md); this chapter applies them.
 
 ## How to work a diagnostic message {/* #how-to-work-a-diagnostic-message */}
 
@@ -156,6 +156,60 @@ Page 1 reports only trade or business income and expenses. The warehouse lease i
 
 </MultipleChoice>
 
+#### Rentals that stay on page 1 {/* #rentals-that-stay-on-page-1 */}
+
+Not everything that customers pay to use is a rental on the return. The [instructions](https://www.irs.gov/pub/irs-pdf/i1120s.pdf) to both forms take their meaning of a rental activity from the [passive activity regulations](https://www.law.cornell.edu/cfr/text/26/1.469-1T), and those leave out property that customers use for an average of **7 days or less**. They also leave out property used for an average of 30 days or less when the owner provides significant personal services with it. A business that hires things out for a day or a weekend is therefore a trade or business like any other, and its income and costs stay on page 1. The average is the total number of days in all of the year's rental periods, divided by the number of rentals.
+
+> **Example:** Three partnerships each received \$18,000 in 2026 from customers who used their property, and each had \$6,000 of costs for it.
+>
+> | What it rents out | For how long | Where the \$12,000 goes on Form 1065 |
+> |---|---|---|
+> | An apartment above its shop | A year | Form 8825, then Schedule K, line 2 |
+> | An oven, leased to a bakery | A year | Schedule K, line 3c |
+> | A tea cart, for weddings | Two days on average | Page 1, with the partnership's other sales and costs |
+
+<MultipleChoice id="MCQ-REG-01404">
+
+Polar Partners sells camping gear and also rents canoes to visitors. In 2026, it made 500 canoe rentals that came to 2,000 days in all. A few lasted three weeks. Polar provides no personal services with the canoes. How should Polar report the net income from the rentals on its Form 1065?
+
+- [o] In ordinary business income on page 1
+  > The average rental is 2,000 ÷ 500 = 4 days. Property that customers use for an average of 7 days or less is not a rental activity, so its income and costs stay on page 1.
+- As net rental real estate income from Form 8825
+  > Form 8825 is for real estate, such as a floor of a building leased to a tenant. A canoe is not real estate, whatever the length of the rental.
+- As other net rental income on Schedule K
+  > This is where equipment goes when its rental is a rental activity, as with a lease for a year. An average of 4 days is too short for that.
+- On page 1 for the short rentals and on Schedule K for the rest
+  > The test uses one average for all of the year's rentals. The few that lasted three weeks raise the average a little, but they are not reported apart from the others.
+
+A rental on the return is a rental activity as the passive activity regulations define it, and they leave out property that customers use for an average of 7 days or less. The average is the total days in the year's rental periods divided by the number of rentals: 2,000 ÷ 500 = 4 days. Polar's canoe rentals are therefore part of its trade or business, reported on page 1 with its sales and other costs, even though it provides no services with them. Services matter only when the average is more than 7 days and not more than 30.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01405">
+
+Grizzly Partners has 2026 ordinary business income of \$140,000 before the following activities, each of which rents property to unrelated customers:
+
+| Property | Average use by a customer | Personal services provided with it | Net income |
+|---|---|---|---:|
+| Snowmobiles | 3 days | None | \$20,000 |
+| Festival stages | 21 days | Significant | 15,000 |
+| Cargo trailers | 25 days | None | 12,000 |
+
+What is Grizzly's ordinary business income after they are reported correctly?
+
+- \$140,000
+  > This treats all three as rental activities. The snowmobiles and the stages are outside that term, so their net income belongs on page 1.
+- \$160,000
+  > This applies only the 7-day test. Property used for an average of 30 days or less also stays on page 1 when the owner provides significant personal services with it, as Grizzly does with the stages.
+- [o] \$175,000
+  > \$140,000 + \$20,000 from the snowmobiles (7 days or less) + \$15,000 from the stages (30 days or less, with significant personal services).
+- \$187,000
+  > This adds the trailers too. An average of 25 days is within the 30-day limit, but that limit helps only when significant personal services come with the property.
+
+Two kinds of short rental are not rental activities: property that customers use for an average of 7 days or less, and property used for an average of 30 days or less with significant personal services from the owner. The snowmobiles pass the first test and the stages the second, so ordinary business income is \$140,000 + \$20,000 + \$15,000 = \$175,000. The trailers pass neither, so their \$12,000 is other net rental income, separately stated on Schedule K, line 3.
+
+</MultipleChoice>
+
 ### Sales of business property {/* #sales-of-business-property */}
 
 A sale of business property is split on Form 4797, and the split decides what lands on page 1. Gain on equipment up to the depreciation taken is **§1245 recapture**, ordinary income that flows from Form 4797, Part II, to page 1 (line 4 of Form 1120-S, line 6 of Form 1065), as does gain or loss on business property held one year or less. Gain above the recapture, and gain or loss on business property held more than a year that has no recapture, is **§1231 gain or loss**. It goes from Form 4797, Part I, to Schedule K (line 9 of Form 1120-S, line 10 of Form 1065), because each owner nets it with his or her own §1231 items. So a loss on equipment held more than a year is a separately stated §1231 loss, not a page 1 deduction. (The sale of property on which a §179 deduction passed through to the owners is reported to them on the K-1 instead.)
@@ -239,6 +293,230 @@ What amount of interest should Grizzly deduct on page 1?
 Interest follows the use of the borrowed money. The warehouse mortgage (\$12,000) and the loan whose proceeds paid for inventory (\$3,000) financed the business, so \$15,000 stays on page 1. The second mortgage and the margin loan financed investments, so their \$9,000 of interest is investment interest expense on Schedule K, line 12c, which each shareholder deducts only up to his or her own net investment income. Ordinary business income rises by \$9,000, and line 18 does not change.
 
 </MultipleChoice>
+
+### Twenty items on two returns {/* #twenty-items-on-two-returns */}
+
+Most items go to the same place on both forms, and only the line number changes. To see which ones do not, give an S corporation and a partnership the same year. Panda Tea Inc. is an S corporation, and Panda Tea Partners is a general partnership. Each is a tea shop that uses the accrual method and the calendar year. Clara runs the shop (the corporation made her its president), and she and Bruno each own half of it. In 2026, both shops had the twenty items below, in the same amounts. (Payroll taxes are left out.)
+
+#### Sixteen that match {/* #sixteen-that-match */}
+
+| Item | Form 1120-S | Form 1065 |
+|---|---|---|
+| 1. Sales of \$600,000, less \$220,000 for the tea sold | Page 1, line 3 | Page 1, line 3 |
+| 2. Wages of the staff, \$150,000 | Page 1, line 8 | Page 1, line 9 |
+| 3. Bonus depreciation on a new oven, \$30,000 | Page 1, line 14 | Page 1, line 16c |
+| 4. Lunches with customers, \$2,000 | Page 1, line 20: \$1,000. Schedule K, line 16c: \$1,000 | Page 1, line 21: \$1,000. Schedule K, line 18c: \$1,000 |
+| 5. Interest from the bank, \$900 | Schedule K, line 4 | Schedule K, line 5 |
+| 6. Qualified dividends, \$1,500 | Schedule K, lines 5a and 5b | Schedule K, lines 6a and 6b |
+| 7. Long-term gain on shares, \$4,000 | Schedule K, line 8a | Schedule K, line 9a |
+| 8. §179 deduction for a van, \$25,000 | Schedule K, line 11 | Schedule K, line 12 |
+| 9. Cash gift to a food bank, \$3,000 | Schedule K, line 12a | Schedule K, line 13a |
+| 10. Interest on a city's bonds, \$700 | Schedule K, line 16a | Schedule K, line 18a |
+| 11. Fine paid to the city, \$500 | Schedule K, line 16c | Schedule K, line 18c |
+| 12. Game tickets for customers, \$800 | Schedule K, line 16c | Schedule K, line 18c |
+| 13. Cash paid out to the owners, \$80,000 | Schedule K, line 16d | Schedule K, line 19a |
+| 14. Loan interest, \$6,000: two-thirds of the loan remodeled the shop, and one-third bought shares | Page 1, line 13: \$4,000. Schedule K, line 12c: \$2,000 | Page 1, line 15: \$4,000. Schedule K, line 13c: \$2,000 |
+| 15. A tea boiler, used for years, that cost \$20,000, with \$12,000 of depreciation taken, sold for \$23,000 | Page 1, line 4: \$12,000. Schedule K, line 9: \$3,000 | Page 1, line 6: \$12,000. Schedule K, line 10: \$3,000 |
+| 16. Rent from the apartment upstairs, \$18,000, with \$6,000 of costs | Form 8825; Schedule K, line 2: \$12,000 | Form 8825; Schedule K, line 2: \$12,000 |
+
+The items fall into four groups, and each has a reason:
+
+- **Items 1 to 4 are the everyday business.** They come out the same whoever the owner is, so they go into one total.
+- **Items 5 to 10 meet something on the owner's own return:** a rate (dividends and long-term gains), a limit (bank interest counts toward the net investment income that limits an owner's investment interest deduction, and the §179 deduction and gifts have limits of their own), or an exclusion (tax-exempt interest, which still raises the owner's basis). Bonus depreciation meets none of these, so if the van had been written off that way, the same \$25,000 would be on page 1.
+- **Items 11 to 13 are deducted by nobody.** They are on Schedule K only because the money left the business, which lowers the owners' basis. If the lunches in item 4 had been free meals that the shop bought for its staff, eaten on its premises for its own convenience, the whole \$2,000 would have joined this group in 2026.
+- **Items 14 to 16 depend on a fact:** what the loan bought, what the boiler sold for, and what is rented out for how long.
+
+```drawing
+# What waits for items 5 to 10 on the owner's return
+text: Three groups. Dividends and the long-term gain meet a rate of their own. The Section 179 deduction, the gift, and the bank interest each count toward a limit. The interest on a city's bonds is not taxed, but it still raises basis.
+slide: reg/13.4/own/2
+buckets h=190
+- ![shares] __A rate__
+  - Dividends
+  - Long-term gain
+- ![donation-jar] __A limit__
+  - Section 179
+  - The gift
+  - Bank interest
+- ![statehouse] __No tax__
+  - A city's bonds
+  - It still raises basis
+```
+
+The boiler shows how much one fact can change. At \$23,000, its gain is split between the two places. Had it sold for \$5,000, there would be no recapture: the \$3,000 loss would be a §1231 loss on Schedule K, and nothing would go on page 1.
+
+```drawing
+# One boiler, two prices
+text: Two bars for a boiler with an adjusted basis of $8,000. Sold for $23,000, it has a gain of $15,000: $12,000 of recapture on page 1 and a $3,000 Section 1231 gain on Schedule K. Sold for $5,000, it has a loss of $3,000, all of it on Schedule K.
+slide: reg/13.4/loan/4
+stack max=15000 Sold for $23,000: a gain of $15,000
+- dark 12000 $12,000 ;; Page 1, as recapture
+- green 3000 $3,000 ;; Schedule K
+stack max=15000 Sold for $5,000: a loss of $3,000
+- green 3000 $3,000 ;; Schedule K
+```
+
+<MultipleChoice id="MCQ-REG-01406">
+
+Bear Co., an S corporation that sells kitchen tools, earned \$4,000 of interest in 2026 on its savings account. Its shareholders are individuals who pay tax on interest at the same rates as on ordinary business income. Which of the following explains why Bear states the interest separately on Schedule K?
+
+- It is taxed at a lower rate than ordinary income on a shareholder's return
+  > That is the reason for qualified dividends and long-term capital gains. Interest is taxed at ordinary rates.
+- [o] It can raise the limit on a shareholder's investment interest deduction
+  > Interest counts toward net investment income, and a shareholder may deduct investment interest only up to that amount, so each one has to see his or her share.
+- It is excluded from income, although it raises a shareholder's stock basis
+  > That is the reason for interest on state and local government bonds. Interest on a savings account is taxable.
+- It is taxed to a shareholder only when the corporation distributes the cash
+  > A shareholder reports a share of every income item for the year in which the S corporation earns it, whether or not any cash is distributed.
+
+An item is separately stated when it can come out differently for different owners. For interest, the difference is not the rate but a limit: it is part of an owner's net investment income, which caps the deduction for investment interest expense. A shareholder who borrowed to buy investments may use a share of Bear's interest to deduct more of that expense, and one with no such debt has no use for it. If the \$4,000 were netted on page 1, nobody could tell.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01407">
+
+In 2026, Panda Industries, an S corporation, sold a machine that it had used in its business for four years for \$31,000. The machine cost \$40,000, and Panda had taken \$24,000 of MACRS depreciation on it, with no Section 179 deduction. What amounts from the sale should Panda report in ordinary business income and as net Section 1231 gain (loss) on Schedule K, respectively?
+
+- \$0; \$15,000
+  > This treats the whole gain as Section 1231 gain. Gain on equipment is ordinary income up to the depreciation taken, and only gain above that is Section 1231 gain.
+- [o] \$15,000; \$0
+  > The gain is \$31,000 - \$16,000 of adjusted basis = \$15,000. It is less than the \$24,000 of depreciation taken, so all of it is recapture on page 1.
+- \$24,000; \$0
+  > This reports all of the depreciation taken as recapture. Recapture can never be more than the gain, which is \$15,000.
+- \$24,000; (\$9,000)
+  > This also reports the drop from the \$40,000 cost to the \$31,000 price as a loss. A sale has one gain or loss, measured from the adjusted basis, and this one is a gain.
+
+The adjusted basis is \$40,000 - \$24,000 = \$16,000, so the gain is \$15,000. Section 1245 recapture is the smaller of the gain and the depreciation taken: \$15,000. It flows from Form 4797, Part II, to page 1, and nothing is left for Schedule K. The price decides the split. Above \$40,000, the excess over cost would be a separately stated Section 1231 gain. Below \$16,000, there would be no recapture, and the whole loss would be a separately stated Section 1231 loss.
+
+</MultipleChoice>
+
+#### Four that differ {/* #four-that-differ */}
+
+The last four are about an owner who works in the business. An S corporation shareholder can be its employee, and a partner cannot be an employee of the partnership, so the same pay has two names. Two sections later in this chapter teach the rules behind the table: [Amounts owed to owners at year end](#amounts-owed-to-owners-at-year-end) for item 19, and [Partners' pay and self-employment earnings](#partners-pay-and-self-employment-earnings) for items 17 and 20.
+
+| Item | Form 1120-S | Form 1065 |
+|---|---|---|
+| 17. Clara's pay for running the shop, \$60,000 | Wages: page 1, line 7, and a Form W-2 | Guaranteed payment: page 1, line 10, and Schedule K, line 4a |
+| 18. Clara's health insurance, \$9,000 | Added to her W-2 wages: page 1, line 7 | Guaranteed payment: page 1, line 10, and Schedule K, line 4a |
+| 19. Clara's year-end bonus, a fixed \$10,000, set in December 2026 and paid in January 2027 | Deducted in 2027, when she is paid | Guaranteed payment, deducted in 2026: page 1, line 10, and Schedule K, line 4a |
+| 20. Net earnings from self-employment | None | Schedule K, line 14a |
+
+```drawing
+# Item 19: the same bonus, deducted in two different years
+text: A timeline of 2026 and 2027. Each shop sets Clara's $10,000 bonus in December 2026 and pays it in January 2027. Panda Tea Partners deducts it in 2026, when it is accrued. Panda Tea Inc. deducts it in 2027, when Clara is paid.
+slide: reg/13.4/late
+timeline 0..12 pad=0
+- year gray 0..6 2026
+- year gray 6..12 2027
+- 4.4 December 2026 ;; The bonus is set
+- 7.6 January 2027 ;; Clara is paid
+- span green row=1 0..6 Panda Tea Partners deducts it
+- span gray row=1 6..12 Panda Tea Inc. deducts it
+```
+
+Two details of item 18 are easy to miss. The premiums never go with the staff's insurance on the line for employee benefit programs (line 18 of Form 1120-S, line 19 of Form 1065). And because Clara may be able to deduct them on her own return, each form tells her the amount: box 14 of her Form W-2 for the S corporation, and Schedule K, line 13e, with code M in box 13 of her K-1, for the [partnership](https://www.irs.gov/pub/irs-pdf/i1065.pdf).
+
+For item 20, the [instructions to Form 1120-S](https://www.irs.gov/pub/irs-pdf/i1120s.pdf) say it directly: unlike most partnership income, a shareholder's share of the corporation's income is not self-employment income. Schedule K of Form 1120-S has no line for it.
+
+<MultipleChoice id="MCQ-REG-01408">
+
+Dana is the president of Bear Co., an S corporation, and owns 60% of its stock. In 2026, Bear paid the following:
+
+| Item | Amount |
+|---|---:|
+| Dana's salary | \$90,000 |
+| Health insurance premiums for Dana | 10,000 |
+| Health insurance premiums for employees who own no stock | 36,000 |
+
+What amounts should Bear deduct on page 1 of its 2026 Form 1120-S as compensation of officers and as employee benefit programs, respectively?
+
+- \$90,000; \$36,000
+  > This leaves Dana's premiums out of both lines, as if they were a distribution. Bear deducts them as part of Dana's compensation.
+- \$90,000; \$46,000
+  > This puts Dana's premiums with the staff's insurance. Premiums for a shareholder who owns more than 2% of the stock are included in that shareholder's wages instead.
+- [o] \$100,000; \$36,000
+  > The premiums for a more-than-2% shareholder are added to W-2 wages, so officer compensation is \$90,000 + \$10,000. Only the other employees' premiums are an employee benefit.
+- \$100,000; \$46,000
+  > This deducts Dana's \$10,000 twice, once as wages and once as an employee benefit.
+
+An S corporation that pays health insurance premiums for an employee who owns more than 2% of its stock includes them in the shareholder's W-2 wages. Dana is an officer, so the \$10,000 joins the \$90,000 salary in compensation of officers, for \$100,000. Employee benefit programs has only the \$36,000 for employees who own no stock. A partnership would report the same premiums for a partner as a guaranteed payment. In both cases ordinary business income is unchanged by the choice of line, but the wrong line hides pay that the owner has to report.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01409">
+
+Polar Inc., an S corporation, and Kodiak Partners, a general partnership, each report 2026 ordinary business income of \$120,000 after deducting \$50,000 for the services of an owner with a 50% interest. Polar paid Dana wages through its payroll, and Kodiak paid Ben a guaranteed payment. Neither business sold any property. What are Dana's and Ben's net earnings from self-employment from these businesses, respectively?
+
+- \$0; \$60,000
+  > This leaves out Ben's guaranteed payment. A guaranteed payment for services is self-employment income to the partner who receives it.
+- [o] \$0; \$110,000
+  > Dana is an employee, and a share of an S corporation's income is not self-employment income. Ben has a \$60,000 share of ordinary business income and the \$50,000 guaranteed payment.
+- \$50,000; \$110,000
+  > This treats Dana's wages as self-employment income. Social Security and Medicare taxes are withheld from wages, so they are not taxed again as self-employment income.
+- \$60,000; \$110,000
+  > This treats Dana's share of Polar's income like a general partner's. A shareholder's share of an S corporation's income is not self-employment income.
+
+An owner who works in the business is treated differently on the two returns. A shareholder of an S corporation can be its employee, so Dana's \$50,000 is wages, and the \$60,000 share of ordinary business income is not self-employment income. A partner cannot be an employee of the partnership. Ben, a general partner, has net earnings from self-employment of 50% × \$120,000 + \$50,000 = \$110,000. Schedule K of Form 1065 has a line for this amount, and Schedule K of Form 1120-S has none.
+
+</MultipleChoice>
+
+#### Page 1 of each shop {/* #page-1-of-each-shop */}
+
+| Page 1 | Panda Tea Inc. | Panda Tea Partners |
+|---|---:|---:|
+| Sales, less the tea sold | \$380,000 | \$380,000 |
+| Wages, depreciation, lunches, and business interest | (185,000) | (185,000) |
+| Recapture on the tea boiler | 12,000 | 12,000 |
+| Clara's pay and health insurance | (69,000) | (69,000) |
+| Clara's year-end bonus | 0 | (10,000) |
+| **Ordinary business income** | **\$138,000** | **\$128,000** |
+
+Of the twenty items, only the bonus makes the two totals different, and only until 2027, when Panda Tea Inc. deducts it. Clara's pay and insurance have other names and other lines, but they lower page 1 by the same amount.
+
+The larger difference is in what the owners pay self-employment tax on. For Panda Tea Partners, line 14a starts from page 1, leaves out the recapture, and adds the three guaranteed payments: \$128,000 - \$12,000 + \$79,000 = **\$195,000**. Clara's part is half of \$116,000, plus \$79,000, or \$137,000, and Bruno's is \$58,000. For Panda Tea Inc., there is nothing to compute. Clara's \$60,000 of pay has Social Security and Medicare taxes taken out, and neither owner's share of the \$138,000 is self-employment income.
+
+<MultipleChoice id="MCQ-REG-01410">
+
+Panda Industries, an S corporation, and Grizzly Partners, a general partnership, use the accrual method and the calendar year. In 2026, they had identical sales and other costs, and each paid \$70,000 to an owner for managing the business. In December 2026, each also set a fixed \$15,000 bonus for that owner, a cash-method individual, and paid it in January 2027. Panda's correct 2026 ordinary business income is \$160,000. What is Grizzly's?
+
+- [o] \$145,000
+  > The bonus is a guaranteed payment, which Grizzly deducts for 2026, when it accrues it. Panda deducts the bonus in 2027, so Grizzly's income is \$15,000 lower.
+- \$160,000
+  > This treats the bonus the same way on both returns. An S corporation waits until a cash-method shareholder is paid, and a partnership deducts a guaranteed payment when it accrues it.
+- \$175,000
+  > This reverses the two rules, as if Panda had deducted the bonus for 2026 and Grizzly had to wait.
+- \$230,000
+  > This adds back the \$70,000, as if a partner's pay were a draw. Pay for services that is set without regard to income is a guaranteed payment, deducted on page 1.
+
+The \$70,000 has two names, wages for the shareholder and a guaranteed payment for the partner, but both businesses deduct it on page 1 for 2026. Only the bonus makes a difference. An S corporation cannot deduct an amount owed to a cash-method shareholder until the shareholder includes it in income, which is 2027. A guaranteed payment is an exception to that rule: Grizzly deducts it for 2026, and the partner reports it for the same year. So Grizzly's income is \$160,000 - \$15,000 = \$145,000. The difference reverses in 2027, when Panda takes its deduction.
+
+</MultipleChoice>
+
+#### How often each line is used {/* #how-often-each-line-is-used */}
+
+For tax year 2023, the IRS estimates that S corporations filed about 5.4 million returns. About 96% of them had an amount for ordinary business income or loss, and about 54% had nondeductible expenses. Far fewer had the common separately stated items: about 22% passed through charitable contributions, 21% interest, 11% a §179 deduction, and 4% a net §1231 gain or loss. (The counts are in [Publication 5108](https://www.irs.gov/pub/irs-pdf/p5108.pdf). The percentages are ours.) So on more than half of the returns, somebody had to decide that an expense in the books was not deductible, which is a good reason to read the expense accounts one by one.
+
+```drawing
+# What S corporations put on their returns
+text: Five columns, for every 100 S corporation returns for tax year 2023. About 96 had ordinary business income or loss, 54 had nondeductible expenses, 22 had charitable contributions, 21 had interest, and 11 had a Section 179 deduction.
+slide: reg/13.4/nobody/4
+columns h=300 lines=2
+- (legend) green Out of 100 S corporation returns, 2023
+- Page 1 // total | 96
+- Not // deducted | 54
+- Gifts | 22
+- Interest | 21
+- Section // 179 | 11
+small Rounded, from IRS Publication 5108, estimates for tax year 2023
+[phone]
+table Out of 100 returns, 2023 | Had it
+- Page 1 total | 96
+- Not deducted | 54
+- Gifts | 22
+- Interest | 21
+- Section 179 | 11
+small Rounded, from IRS Publication 5108
+```
 
 ## Other review points {/* #other-review-points */}
 
@@ -377,7 +655,7 @@ Outside basis and the tax capital account move together for contributions, incom
 
 Form 1120-S and Form 1065 are due on the 15th day of the 3rd month after the tax year ends, March 15 for a calendar year, and Form 7004 extends the due date by six months. Some returns can skip the balance sheet schedules. An S corporation whose total receipts for the year and total assets at year end are both under \$250,000 need not complete Schedules L and M-1. A partnership may skip Schedules L, M-1, and M-2, and item L of the K-1s, only if it meets all four conditions in Schedule B: total receipts under \$250,000, total assets at year end under \$1 million, Schedules K-1 filed and furnished to the partners on time, and no requirement to file Schedule M-3.
 
-A partnership or S corporation that files late, or files a return missing required information, owes a penalty for each month or part of a month the failure continues, up to 12 months, multiplied by the number of persons who were partners or shareholders at any time during the year. The base amount, \$195 per person per month in the statute, is indexed for inflation. The penalty applies even though the entity owes no income tax, and only reasonable cause excuses it.
+A partnership or S corporation that files late, or files a return missing required information, owes a penalty for each month or part of a month the failure continues, up to 12 months, multiplied by the number of persons who were partners or shareholders at any time during the year. The base amount, \$195 per person per month in the statute, is indexed for inflation. For a return due in 2027 it is [\$260](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), and the exam gives you the amount. The penalty applies even though the entity owes no income tax, and only reasonable cause excuses it.
 
 <MultipleChoice id="MCQ-REG-00820">
 
@@ -607,6 +885,279 @@ Grizzly Inc., an S corporation, is computing its 2026 ordinary business income. 
   > The meals limit shapes the business's own deduction, so Grizzly applies it on page 1 and reports the disallowed half as a nondeductible expense.
 
 A limit on the business's own deductions, such as the 50% limit on business meals, the disallowance of entertainment, or the business interest limitation, is applied by the S corporation in computing ordinary business income. Limits that depend on the owner's situation, including the charitable contribution limits, the investment interest limit, and the passive activity, at-risk, basis, and excess business loss limits, are applied by each shareholder.
+
+</MultipleChoice>
+
+---
+
+## A worked review: Inkpaw Press (Form 1065) {/* #a-worked-review-inkpaw-press-form-1065 */}
+
+Before you work the exercises, follow one review from the first message to the last total. Inkpaw Press is a calendar-year general partnership that prints posters and wedding invitations. Goldie runs the shop, and Mabel designs what it prints. The software raised eight messages on the draft of its 2026 return. Six of them are answered by papers in the client's file, and the other two depend on those answers.
+
+### The draft and its messages {/* #the-draft-and-its-messages */}
+
+| Draft Form 1065, page 1 | Amount |
+|---|---:|
+| Line 1c, gross receipts | \$600,000 |
+| Line 7, other income (rent \$24,000, gain on sale of a press \$35,000) | \$59,000 |
+| Line 8, total income | \$659,000 |
+| Line 9, salaries and wages | \$210,000 |
+| Line 10, guaranteed payments to partners | \$0 |
+| Line 11, repairs and maintenance | \$20,000 |
+| Line 14, taxes and licenses | \$24,000 |
+| Line 15, interest | \$12,000 |
+| Line 16c, depreciation | \$45,000 |
+| Line 21, other deductions | \$140,000 |
+| Line 22, total deductions | \$451,000 |
+| **Line 23, ordinary business income** | **\$208,000** |
+
+The preparer carried the \$208,000 to Schedule K, line 1, and again to line 14a, and reported \$238,000 of cash distributions on line 19a (Goldie \$146,000, Mabel \$92,000). Every other line of Schedule K is zero, so the Analysis of Net Income (Loss) is \$208,000 as well. Each partner's K-1 has half of the income, \$104,000.
+
+| No. | Message | The paper that answers it |
+|---|---|---|
+| 1 | Schedule M-1, line 9 (\$268,000) does not equal Analysis of Net Income (Loss), line 1 (\$208,000). | None of its own |
+| 2 | Salaries and wages (line 9) include \$60,000 paid to a partner. | The partnership agreement |
+| 3 | Other income (line 7) includes rent of \$24,000. | The leases and the building's bills |
+| 4 | Other income (line 7) includes "Gain on sale of press" of \$35,000. | The bill of sale and the depreciation schedule |
+| 5 | Repairs and maintenance (line 11) are \$20,000, against \$8,000 the year before. | The invoices |
+| 6 | The partners' beginning and ending percentages on Schedules K-1, item J, are not the same. | The amendment to the agreement |
+| 7 | Net earnings from self-employment (line 14a) equal ordinary business income (line 1). | None of its own |
+| 8 | Goldie's ending capital account on Schedule K-1, item L, is negative (\$12,000). | The bank loan |
+
+### Amounts first, results after {/* #amounts-first-results-after */}
+
+Sort the messages before you work them. Messages 2 through 6 are about something that a person entered: an amount on a line, or a percentage. Messages 1, 7, and 8 are about a result, a figure worked out from everything that was entered. A result built from wrong amounts is wrong whatever you do to it, so fix the amounts first, run the checks again, and only then look at the results. Some of those messages will be gone, and the first message on the list is often one of the last to be settled.
+
+<MultipleChoice id="MCQ-REG-01411">
+
+Software raises four messages on the draft 2026 Form 1065 of Kodiak Partners, a general partnership. The reviewer finds that each one describes the draft accurately and that each will lead to a change. Which message should the reviewer leave until the other three have been settled?
+
+- Salaries and wages include payments to a partner
+  > This is about an amount that was entered on the wrong line. Moving it to guaranteed payments is a first step, because other figures on the return are computed from it.
+- Other income includes rent from an apartment
+  > This is about an amount that was entered in the wrong place. The rent and its costs move to Form 8825, which changes ordinary business income, so it comes early.
+- Repairs and maintenance include a bill for a partner's home
+  > This is about an amount that does not belong among the deductions. Taking it out changes ordinary business income, so it comes before anything computed from that total.
+- [o] Self-employment earnings equal ordinary business income
+  > This is about a result. Self-employment earnings are worked out from ordinary business income and the guaranteed payments, so they cannot be right until those are.
+
+Some messages are about an amount that somebody entered, and others are about a figure that is worked out from the amounts. A result built from wrong amounts stays wrong, so the amounts come first. Here, each of the other three corrections changes self-employment earnings: the partner's pay becomes a guaranteed payment that is added, the rent leaves ordinary business income, and the partner's bill comes out of the deductions. Working the last message first would mean working it again.
+
+</MultipleChoice>
+
+### Five amounts, five papers {/* #five-amounts-five-papers */}
+
+**Message 2: the partnership agreement.** The agreement pays Goldie \$5,000 a month for running the shop, whether or not there is a profit. That is a guaranteed payment for services, and a partner is not an employee. Move the \$60,000 from line 9 to line 10, and report it on Schedule K, line 4a, and on Goldie's K-1 alone. Both lines are deductions, so ordinary business income does not change.
+
+**Message 3: the leases.** Inkpaw owns its building and has rented the two apartments over the shop since July 1, at \$2,000 a month each: \$2,000 × 2 × 6 months = \$24,000. That is rental real estate, so it belongs on Form 8825, and so do the costs of those two floors. The draft spread them over four lines of page 1: \$2,000 of property taxes, \$3,000 of interest on the building's loan, \$3,000 of depreciation, and \$1,000 of insurance. The net, \$24,000 - \$9,000 = \$15,000, goes to Schedule K, line 2. Ordinary business income **decreases \$15,000**, not \$24,000.
+
+**Message 4: the bill of sale.** In October, a collector paid \$45,000 for an old hand press that Inkpaw had used for years. The depreciation schedule shows a cost of \$40,000 and \$30,000 of depreciation, so the adjusted basis was \$10,000 and the gain is \$35,000. The first \$30,000, up to the depreciation taken, is §1245 recapture. It stays on page 1, but on line 6, from Form 4797, Part II. The other \$5,000, the part of the price above the original cost, is §1231 gain and goes to Schedule K, line 10. Ordinary business income **decreases \$5,000**. Now change the price: at \$35,000, the gain would be \$25,000, less than the depreciation taken, so all of it would be recapture and line 10 would be zero.
+
+```drawing
+# The gain on the press has two parts
+text: The $45,000 price of the old press as a bar in three parts. The first $10,000 is its adjusted basis. The next $30,000, up to the depreciation taken, is ordinary income on page 1, line 6. The last $5,000, above the original cost, is Section 1231 gain on Schedule K, line 10.
+slide: reg/12.8/press/3
+stack max=45000 The price: $45,000
+- gray 10000 $10,000 ;; Basis
+- green 30000 $30,000 ;; Ordinary income: // page 1, line 6
+- dark 5000 $5,000 ;; Section 1231: // Schedule K
+```
+
+**Message 5: an invoice.** One invoice explains the jump: \$12,000 for a new roof, at the address of Goldie's own house. A taxpayer generally may not deduct [personal, living, and family expenses](https://www.law.cornell.edu/cfr/text/26/1.262-1), and when a partnership pays a partner's personal bill, it has in effect handed the partner the money. The payment is a distribution to that partner. The Tax Court treated a farm partnership's payments on its partners' own land debt that way in [Bitker v. Commissioner](https://law.onecle.com/tax/2003/bitker.tcm.wpd24.html) (2003), where nothing showed that the payments were rent for the land. Take the \$12,000 out of line 11, and add it to Schedule K, line 19a, and to Goldie's K-1. Ordinary business income **increases \$12,000**.
+
+**Message 6: the amendment.** The partners shared profits and losses 60% to Goldie and 40% to Mabel until July 1. On that day Mabel put in another \$30,000 of cash, and they signed an amendment that made it 50% each from then on. Percentages may change during a year, so the message is only a question, but its answer is that both K-1s are wrong: the draft gave each partner half of the whole year. A partnership closes its books at the change unless the partners agree to prorate, and these two did not. With the other corrections made, the books show:
+
+```drawing
+# The books close at the change
+text: Ordinary business income in two columns, one for each half of 2026. From January to June, $80,000 is shared $48,000 to Goldie and $32,000 to Mabel. From July to December, $120,000 is shared $60,000 to each.
+slide: reg/12.8/shares/2
+columns h=380 stacked
+- (legend) green Goldie
+- (legend) gray Mabel
+- January to June: // $80,000 in all | $48,000 | $32,000
+- July to December: // $120,000 in all | $60,000 | $60,000
+```
+
+| Ordinary business income | Total | Goldie | Mabel |
+|---|---:|---:|---:|
+| January to June, 60% and 40% | \$80,000 | \$48,000 | \$32,000 |
+| July to December, 50% each | \$120,000 | \$60,000 | \$60,000 |
+| **Line 1 for the year** | **\$200,000** | **\$108,000** | **\$92,000** |
+
+The apartments were rented and the press was sold after July 1, so each partner gets half of those two items. Would an agreement to prorate have changed that for the press? Generally not. The partners may agree to spread the year's everyday items over its days, but gain on business property sold outside the ordinary course of business is an [extraordinary item](https://www.law.cornell.edu/cfr/text/26/1.706-4), shared by the partners' interests on the day of the sale under either method.
+
+Nothing in the software said that the K-1s were wrong. Two halves of any total add up to the total, so the check of the K-1s against Schedule K passed.
+
+<MultipleChoice id="MCQ-REG-01412">
+
+Polar Partners' draft 2026 Form 1065 deducts \$18,000 of repairs on page 1. The invoices show that \$11,000 of it paid for a new kitchen in the home of Jordan, a 40% partner. The payment was not for services, and Jordan does not have to repay it. How should Polar report the \$11,000?
+
+- As a guaranteed payment to Jordan, deducted on page 1
+  > A guaranteed payment is for a partner's services or the use of the partner's capital. This payment was for neither, so nothing supports a deduction.
+- As a nondeductible expense shared by all of the partners
+  > That is the treatment of the business's own nondeductible costs, such as a fine. It would reduce the other partners' bases for a kitchen that only Jordan received.
+- [o] As a cash distribution to Jordan alone
+  > Paying a partner's personal bill has the same effect as handing the partner the cash. It is not deductible, and it goes on Jordan's K-1 only.
+- As a cash distribution to all partners by profit share
+  > Profit shares divide the partnership's income. A distribution is reported to the partner who received it, at the amount received.
+
+Personal, living, and family expenses are generally not deductible, and they do not become business expenses because a partnership pays them. When it pays a partner's personal bill, it has in effect distributed the money to that partner. Polar takes the \$11,000 out of repairs, which raises ordinary business income by \$11,000, and reports it as a distribution on Schedule K, line 19a, and on Jordan's K-1. The distribution reduces Jordan's tax capital account and outside basis, and no other partner's.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01413">
+
+In 2026, Sarah bought part of another partner's interest in Polar Partners, a calendar-year partnership. Her share of every item was 20% for the first 146 days and 50% for the last 219. The partners agreed to prorate the year's items by day. In November, outside the ordinary course of business, Polar sold a warehouse at a \$200,000 net Section 1231 gain. What amount of the gain should Sarah's Schedule K-1 report?
+
+- \$40,000
+  > This uses the 20% share that Sarah had at the start of the year. By the day of the sale, her share was 50%.
+- \$70,000
+  > This uses the simple average of 20% and 50%. No method allocates a year's items that way, because the two periods are not the same length.
+- \$76,000
+  > This prorates the gain by day: \$200,000 × (20% × 146 ÷ 365 + 50% × 219 ÷ 365). Proration spreads the everyday items, but not a gain on business property sold outside the ordinary course.
+- [o] \$100,000
+  > The gain is an extraordinary item, shared by the partners' interests on the day of the sale: 50% × \$200,000.
+
+Partners whose interests change during the year may agree to prorate its items instead of closing the books. The agreement covers the everyday items, such as sales and wages. Gain on business property sold outside the ordinary course of business is an extraordinary item, which is generally allocated by the partners' interests on the day it occurs, under either method. Sarah had a 50% interest in November, so her K-1 reports \$100,000. An S corporation differs: unless it closes its books, it spreads every item over the year, a gain like this one included.
+
+</MultipleChoice>
+
+### Three results {/* #three-results */}
+
+The five papers bring line 23 to \$200,000:
+
+| Form 1065, page 1 | Draft | Change | Corrected |
+|---|---:|---:|---:|
+| Line 1c, gross receipts | \$600,000 | \$0 | \$600,000 |
+| Line 6, net gain from Form 4797, Part II | \$0 | \$30,000 | \$30,000 |
+| Line 7, other income | \$59,000 | (\$59,000) | \$0 |
+| Line 8, total income | \$659,000 | (\$29,000) | \$630,000 |
+| Line 9, salaries and wages | \$210,000 | (\$60,000) | \$150,000 |
+| Line 10, guaranteed payments to partners | \$0 | \$60,000 | \$60,000 |
+| Line 11, repairs and maintenance | \$20,000 | (\$12,000) | \$8,000 |
+| Line 14, taxes and licenses | \$24,000 | (\$2,000) | \$22,000 |
+| Line 15, interest | \$12,000 | (\$3,000) | \$9,000 |
+| Line 16c, depreciation | \$45,000 | (\$3,000) | \$42,000 |
+| Line 21, other deductions | \$140,000 | (\$1,000) | \$139,000 |
+| Line 22, total deductions | \$451,000 | (\$21,000) | \$430,000 |
+| **Line 23, ordinary business income** | **\$208,000** | **(\$8,000)** | **\$200,000** |
+
+**Message 1 clears by itself.** The preparer built Schedule M-1 from the books: \$208,000 of net income plus Goldie's \$60,000, which the books call a guaranteed payment, for \$268,000. The return had no guaranteed payment on Schedule K, and that was the whole gap. Now the Analysis of Net Income (Loss) is \$200,000 + \$15,000 + \$60,000 + \$5,000 = **\$280,000**, and Schedule M-1 is \$220,000 + \$60,000 = **\$280,000**. Book income went up by \$12,000 because the books had called the roof a repair too. So this check could never have found the roof. It compares the return with the books, and when both have the same mistake, it passes.
+
+```drawing
+# Now both totals are $280,000
+text: Two bars of the same length, $280,000. Schedule M-1 is $220,000 of book income, with the roof corrected, and Goldie's $60,000 guaranteed payment. The Analysis of Net Income (Loss) is $200,000 of ordinary business income, the $60,000 guaranteed payment, and $20,000 for the apartments and the press's Section 1231 gain.
+slide: reg/12.8/rerun/3
+stack max=280000 Schedule M-1, from the books
+- gray 220000 $220,000 ;; Income, with the roof corrected
+- green 60000 $60,000 ;; Goldie's pay
+stack max=280000 Schedule K, added up
+- gray 200000 $200,000 ;; Ordinary business income
+- green 60000 $60,000 ;; Goldie's pay
+- gray 20000 $20,000 ;; Rent, press
+```
+
+**Message 7 is worked out last.** Line 14a starts from line 1, so it had to wait. Take out the \$30,000 of recapture, since gain on business property is not self-employment income, and add the guaranteed payment for services: \$200,000 - \$30,000 + \$60,000 = **\$230,000**. The rent, which was wrongly in the draft's figure, left with line 7.
+
+**Message 8 needs only a note.** After the corrections, Goldie's capital account ends at -\$10,000, so the message comes back. Nothing is wrong. Inkpaw owes the bank \$200,000, and Goldie and Mabel would each have to repay half of it. Goldie's outside basis is the capital account plus that share of the debt, -\$10,000 + \$100,000 = \$90,000, and it is outside basis, not tax capital, that can never go below zero. Leave the balance as it is, and write down what you found and which paper shows it.
+
+```drawing
+# Goldie's basis is well above zero
+text: A line marks zero. Goldie's tax capital account is a short bar that ends $10,000 below it. Half of the bank loan, $100,000, is a long bar that starts at the same place, $10,000 below zero, and ends at $90,000, Goldie's outside basis.
+slide: reg/12.8/note/3
+svg h=310
+<path d="M200 20V250" stroke="var(--line)" stroke-width="4" />
+<text class="ax" x="200" y="300" text-anchor="middle">Zero</text>
+<bar x="80" y="40" width="120" class="gray" /><text x="236" y="82">-$10,000: the capital account</text>
+<bar x="80" y="160" width="1200" class="green" /><text x="1280" y="290" text-anchor="end">+$100,000: half of the loan</text>
+<text x="1316" y="202">Basis: $90,000</text>
+[phone]
+svg h=430 w=820
+<path d="M100 20V290" stroke="var(--line)" stroke-width="4" />
+<text class="ax" x="100" y="340" text-anchor="middle">Zero</text>
+<bar x="40" y="40" width="60" class="gray" /><text x="130" y="82">-$10,000: the capital account</text>
+<bar x="40" y="190" width="600" class="green" /><text x="660" y="232">$90,000</text>
+<text x="640" y="336" text-anchor="end">+$100,000: half of the loan</text>
+```
+
+<MultipleChoice id="MCQ-REG-01414">
+
+A preparer built Schedule M-1 of Kodiak Partners' draft 2026 Form 1065 from the books, with adjustments for the guaranteed payments and the tax-exempt interest that the books show. The schedule agrees with the Analysis of Net Income (Loss). Which of the following errors could still be in the return?
+
+- Partner draws, which the books do not treat as an expense, deducted on page 1
+  > The return would show less income than the books, with no adjustment to explain it, so the two totals would differ by the draws.
+- [o] A partner's home repair recorded as an expense in the books and on page 1
+  > The books and the return have the same mistake, so both totals are too low by the same amount, and they agree.
+- Municipal bond interest reported with the taxable interest on Schedule K
+  > Schedule M-1 subtracts the tax-exempt interest from book income, but the return's total would include it, so the two would differ.
+- A guaranteed payment deducted on page 1 but left off Schedule K
+  > Schedule M-1 adds the guaranteed payment to book income, but the return's total would leave it out, so the two would differ by that amount.
+
+Schedule M-1 compares the return with the books. It finds an error that is in one of them and not in the other, such as a deduction that the books never took or income that the return left out. It cannot find an error that they share. If a partner's personal bill was recorded as a repair, book income and the return's income are both too low by the same amount, and the check passes. Only the invoice shows whose house was repaired, which is why a reviewer reads the source documents even when every total agrees.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01415">
+
+After every other correction to Grizzly Partners' 2026 Form 1065, one message remains: Ben's ending tax capital account in item L of the Schedule K-1 is negative \$15,000. The reviewer recomputes the balance and finds it right. Ben, a general partner, has a \$90,000 share of the partnership's bank debt. What should the reviewer do?
+
+- Report Ben's ending balance as zero, the lowest it can be
+  > Outside basis can never go below zero, but a tax capital account can. Raising it to zero would replace a right figure with a wrong one.
+- Add the \$90,000 to the balance, so that it becomes positive
+  > Debt is part of outside basis, not of the tax capital account. Adding it would give Ben's outside basis, \$75,000, on a line that asks for capital.
+- Move \$15,000 of Ben's distributions to another partner's K-1
+  > Distributions are reported to the partner who received them, at the amount received. Changing them to clear a message would make two K-1s wrong.
+- [o] Leave the balance as it is and write a note that explains it
+  > The balance is right. The note says that Ben's share of the debt keeps outside basis positive and names the loan papers that show it.
+
+A message is a question, and sometimes the answer is that nothing is wrong. A tax capital account goes below zero when deductions and distributions come to more than the partner put in and earned, usually because the partnership borrowed the money for them. Ben's outside basis, which includes a share of the debt, is -\$15,000 + \$90,000 = \$75,000, well above zero. So the reviewer changes nothing and documents the reason, and whoever reads the file next does not have to work it out again.
+
+</MultipleChoice>
+
+### Prove that the return agrees {/* #prove-that-the-return-agrees */}
+
+| Corrected Schedule K | Total | Goldie | Mabel |
+|---|---:|---:|---:|
+| Line 1, ordinary business income | \$200,000 | \$108,000 | \$92,000 |
+| Line 2, net rental real estate income | \$15,000 | \$7,500 | \$7,500 |
+| Line 4a, guaranteed payments for services | \$60,000 | \$60,000 | \$0 |
+| Line 10, net §1231 gain | \$5,000 | \$2,500 | \$2,500 |
+| **Analysis of Net Income (Loss), line 1** | **\$280,000** | **\$178,000** | **\$102,000** |
+| Line 14a, net earnings from self-employment | \$230,000 | \$153,000 | \$77,000 |
+| Line 19a, cash distributions | \$250,000 | \$158,000 | \$92,000 |
+
+Each partner's self-employment earnings leave out half of the \$30,000 of recapture: \$108,000 - \$15,000 + \$60,000 for Goldie, and \$92,000 - \$15,000 for Mabel.
+
+| Tax-basis capital accounts | Total | Goldie | Mabel |
+|---|---:|---:|---:|
+| Beginning balance | \$50,000 | \$30,000 | \$20,000 |
+| Cash contributed | \$30,000 | \$0 | \$30,000 |
+| Net income, without the guaranteed payment | \$220,000 | \$118,000 | \$102,000 |
+| Distributions | (\$250,000) | (\$158,000) | (\$92,000) |
+| **Ending balance** | **\$50,000** | **(\$10,000)** | **\$60,000** |
+
+Three pairs of totals have to agree before the review is finished, and now they do:
+
+1. **Schedule K and the K-1s.** On every line, the two partners' amounts add up to the partnership's.
+2. **Schedule M-1 and the Analysis of Net Income (Loss).** Both are \$280,000.
+3. **Schedule M-2 and item L.** The partnership's ending capital, \$50,000, is the sum of the partners' ending balances. Schedule M-2 starts its income line from the \$280,000, and its [instructions](https://www.irs.gov/pub/irs-pdf/i1065.pdf) take the guaranteed payment back out on line 7, because it is income to Goldie but no part of the capital accounts.
+
+The draft already passed the first and the third of these, with both partners' shares wrong. The totals prove the arithmetic; only the papers prove the rest.
+
+<MultipleChoice id="MCQ-REG-01416">
+
+On January 1, 2026, the tax capital accounts of the three partners in Kodiak Partners totaled \$120,000. During 2026, they contributed \$25,000 of cash and received \$160,000 of cash distributions. Kodiak's Analysis of Net Income (Loss) is \$240,000, including a \$45,000 guaranteed payment for services. Kodiak has no tax-exempt income or nondeductible expenses. What total should the partners' ending capital accounts in item L of their Schedules K-1 add up to?
+
+- \$135,000
+  > This subtracts the guaranteed payment twice. It is in the \$240,000 once, so taking it out once is enough.
+- \$155,000
+  > This leaves out the \$25,000 of cash contributed. Contributions increase the capital accounts.
+- [o] \$180,000
+  > \$120,000 + \$25,000 + (\$240,000 - \$45,000) - \$160,000.
+- \$225,000
+  > This leaves the guaranteed payment in the year's income. It is income to the partner who received it, but it is not part of the capital accounts.
+
+The total in item L has to agree with the partnership's ending capital on Schedule M-2. The year's income starts from the Analysis of Net Income (Loss), \$240,000, and the \$45,000 guaranteed payment comes back out, because it was paid to the partner as compensation rather than credited to capital. That leaves \$195,000. Ending capital is \$120,000 + \$25,000 + \$195,000 - \$160,000 = \$180,000. If the partners' ending balances add up to anything else, an amount was entered differently on Schedule M-2 and on a K-1.
 
 </MultipleChoice>
 

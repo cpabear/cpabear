@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01488",
+  "hash": "f3bb484d1ee0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,300; $2,600. What Kit earned and what gets reported on forms are separate questions, with separate rules.\n\n**$2,600; $2,600.** The forms are right: only Grizzly's payment gets one. The gross receipts are not, because they leave out everything that no form reports. Income is taxable whether or not a payer tells the IRS about it.\n\n**$5,600; $5,600.** This applies the $2,000 threshold to all three payments and uses it for both questions. The threshold is only about a payer's duty to file. It does not make $1,700 of pay tax-free, and it does not reach a family that pays for its own garden.\n\n**$7,300; $2,600.** This is the answer. Kit earned $1,700 + $2,600 + $3,000. Grizzly is a business that paid at least $2,000, so it files a Form 1099-NEC for $2,600. No one else does.\n\n**$7,300; $5,600.** The gross receipts are right. The $5,600 counts the family's $3,000, because it is more than $2,000. But Form 1099-NEC is for payments made in the course of a trade or business, and a family garden is not one.\n\nMore than half of Kit's income comes with no form. The IRS's match cannot see it, so the return depends on Kit's own records, such as invoices and deposits.",
+      "followups": [
+        "What if Polar had paid Kit $2,000 exactly?",
+        "Which records should Kit keep?",
+        "What if the pay came through a payment app?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules that are easy to run together: what counts as income, and when a payer has to report it.\n\n**Income does not depend on a form.** A self-employed person's gross receipts are everything that customers paid for the work. All of it goes on Schedule C, line 1. No minimum amount is left out.\n\n**A Form 1099-NEC depends on the payer.** Two conditions matter here:\n\n- **The payer is a business.** Someone who hires a gardener for their own home, or a sitter for their children, does not file.\n- **The payments reach the threshold.** For payments made in 2026, it is $2,000 for the year. It was $600 before, and it is adjusted for inflation after 2026.\n\n**What follows from the higher threshold.** Many workers who used to get a form for each small client no longer do. Their income has not changed, only the paper that comes with it. A reviewer who adds up the forms and stops there will find less income than there was, so the useful question is what a client was paid without a form.\n\nKit has one payer below the threshold, one above it, and one that is not a business. All three payments are income, and only the second brings a form. See [A Wrong Form, and No Form](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#a-wrong-form-and-no-form).",
+      "followups": [
+        "Does a business file a form for paying a corporation?",
+        "What happens to a business that does not file?",
+        "When does Kit owe self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01488.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Answer the two questions one at a time, since each uses a different test.\n\n**Gross receipts**\n\n1. Ask of each payment: was it for Kit's work? All three were.\n2. Add them: $1,700 + $2,600 + $3,000 = $7,300.\n\n**Amounts on Forms 1099-NEC**\n\n1. **Polar, $1,700:** a business, but the payment is less than $2,000. No form.\n2. **Grizzly, $2,600:** a business, and the payment is at least $2,000. It files a form.\n3. **The family, $3,000:** more than $2,000, but not a business. No form.\n4. The forms report $2,600.\n\nThe answer is **$7,300; $2,600**.\n\nThe $4,700 between the two amounts is income that Kit reports with no form behind it. Each wrong choice leaves some of it out, expects a form for the family's $3,000 because it is large, or does both.",
+      "followups": [
+        "What if Grizzly had paid in two parts?",
+        "What if Kit had $1,000 of supplies?",
+        "What if the family ran a business from the home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01488.mcq-explain-choices": 1,
+    "MCQ-REG-01488.mcq-concept": 1,
+    "MCQ-REG-01488.mcq-steps": 1
+  }
+}

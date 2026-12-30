@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01372",
+  "hash": "b5091d3de380",
+  "answers": [
+    {
+      "id": "MCQ-REG-01372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $58,000, all of the net operating loss (NOL) that Carl still has in 2028. For 2027, the deduction stops at 80% × $90,000 = $72,000, which leaves $130,000 - $72,000 = $58,000. The 2028 limit, $88,000, is higher than that.\n\n**$40,000.** This assumes that the NOL wiped out all $90,000 of the 2027 income. An NOL that arose after 2017 cannot do that. At least 20% of taxable income stays taxed, $18,000 here, so less of the NOL was used and more is left for 2028.\n\n**$58,000.** In 2028, the amount available is what binds, not the 80% limit.\n\n**$72,000.** This is the deduction for 2027. It answers the question for the wrong year, which is easy to do when the first computation gives a neat number.\n\n**$88,000.** This is 80% × $110,000, the most that Carl could deduct in 2028 if he had enough NOL. The percentage is a ceiling, not an entitlement. He has only $58,000 left.\n\nThe two years stop for different reasons. In 2027, the limit binds and part of the NOL is left. In 2028, the NOL runs out and part of the limit is left. Every year's deduction is the smaller of the two amounts, so compute both each time. After 2028, Carl has no NOL, and $110,000 - $58,000 = $52,000 of that year's income is taxed.",
+      "followups": [
+        "What if the NOL had arisen before 2018?",
+        "What is Carl's taxable income for 2027?",
+        "What if Carl had no income at all in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NOL is used up over more than one year.\n\nAn NOL that arose after 2017 carries forward with no time limit, but it cannot erase a later year's income. The deduction is capped at 80% of taxable income, figured before the NOL deduction and the qualified business income deduction. So a taxpayer with income pays some tax each year, however large the old loss is.\n\nEach year is worked the same way. The deduction is the smaller of:\n\n- the NOL still available, and\n- 80% of that year's taxable income before the deduction.\n\nWhat is not used moves to the next year, where the test starts again with new income. The carryforward has to be used as soon as there is room for it. A taxpayer cannot skip a year to save it for a better one.\n\nThe order of the years matters, because the 2028 deduction depends on what 2027 left. For 2027, the limit is $72,000 and the NOL is $130,000, so the limit decides. That leaves $58,000. For 2028, the limit is $88,000 and the NOL is $58,000, so the NOL decides.\n\nNOLs from before 2018 are the exception. They have no 80% limit and are used first. See [Using an NOL in Later Years](/textbook/reg/taxation-of-individuals/loss-limitations#using-an-nol-in-later-years).",
+      "followups": [
+        "What happens with NOLs from both before and after 2018?",
+        "Does an NOL deduction lower self-employment tax?",
+        "Can an NOL be carried back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Work the years in order, since each depends on the one before.\n\n1. **2027, find the limit.** 80% × $90,000 = $72,000.\n2. **2027, take the smaller amount.** The NOL available is $130,000, so the deduction is $72,000.\n3. **Carry the rest to 2028.** $130,000 - $72,000 = $58,000.\n4. **2028, find the limit.** 80% × $110,000 = $88,000.\n5. **2028, take the smaller amount.** The NOL available is $58,000, so the deduction is $58,000. Nothing carries to 2029.\n\nThe answer is $58,000.\n\nAs a check, the two deductions add up to the whole NOL: $72,000 + $58,000 = $130,000.\n\nThe slip to avoid is applying the 80% limit in 2028 and stopping there with $88,000. The limit is only the most that could be deducted. Always compare it with what is left.",
+      "followups": [
+        "What if the 2028 income were only $50,000?",
+        "How would a second NOL from 2027 change this?",
+        "How much income is taxed in each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01372.mcq-explain-choices": 1,
+    "MCQ-REG-01372.mcq-concept": 1,
+    "MCQ-REG-01372.mcq-steps": 1
+  }
+}

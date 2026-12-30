@@ -553,9 +553,9 @@ Loss deductions are limited to stock basis plus debt basis, and debt basis arise
 
 ### Repaying a Shareholder Loan {/* #repaying-a-shareholder-loan */}
 
-If losses have reduced debt basis, repaying the loan produces gain. A full repayment produces gain equal to the repayment minus the reduced debt basis, and a partial repayment produces gain in the same proportion (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) in REG). The gain is capital if the loan is evidenced by a note and ordinary if it is an open account. Net income restores debt basis before stock basis, and income for the year of a repayment restores it before the repayment is measured, so the timing of a repayment matters.
+If losses have reduced debt basis, repaying the loan produces gain. A full repayment produces gain equal to the repayment minus the reduced debt basis, and a partial repayment produces gain in the same proportion (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) in REG). The gain is capital if the loan is evidenced by a note and ordinary if it is an open account. A year's net increase (income less losses and distributions) restores debt basis before stock basis, and in the year of a repayment it does so before the repayment is measured, so the timing of a repayment matters.
 
-> **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000), capital if the loan is evidenced by a note. If Panda first allocates \$35,000 of net income to her, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
+> **Example:** Dana lent \$50,000 to Panda Industries, an S corporation, and losses have reduced her debt basis to \$15,000. If Panda repays the full loan now, Dana recognizes a **\$35,000 gain** (\$50,000 - \$15,000), capital if the loan is evidenced by a note. If Panda first allocates \$35,000 of net income to her and makes no distributions, that income restores her debt basis to \$50,000, and the repayment is then tax-free.
 
 <MultipleChoice id="MCQ-TCP-00591">
 
@@ -699,7 +699,7 @@ The transition period runs until the later of 1 year after the last day of the l
 | Property distributions | Gain recognized and passed through; no loss, so sell loss property first; BIG tax applies within the recognition period |
 | AAA and AE&P | Default order is AAA first; the §1368(e)(3) or deemed dividend election purges AE&P |
 | Loans | Direct and back-to-back loans create debt basis; guarantees do not until paid |
-| Loan repayments | Gain to the extent repayment exceeds reduced debt basis (proportionate for a partial repayment); net income restores debt basis first |
+| Loan repayments | Gain to the extent repayment exceeds reduced debt basis (proportionate for a partial repayment); a net increase restores debt basis first |
 | Reasonable compensation | Salary bears FICA and is not QBI; distributions bear neither payroll nor self-employment tax; too little salary invites recharacterization |
 | PTTP | About 1 year to take AAA distributions tax-free and deduct suspended losses against stock basis |
 

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01342",
+  "hash": "621b5df7cec4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Neither Panda nor Sam is liable, because Grizzly knew from Panda's own letter that Sam could not place an $18,000 order.\n\n**Panda only, because Sam signed the order in its name.** Writing Panda's name on an order does not bind Panda. It is bound only if Sam had actual or apparent authority, or if it ratified. Panda had limited Sam to $10,000, it had told Grizzly so, and it promptly rejected the order, so all three are missing.\n\n**Sam only, because he implied that he had authority to sign.** This is the usual result, and that is why it is tempting. An agent without authority is personally liable for breaching the implied promise that the authority exists. But the promise is there to protect a third party who was misled. Grizzly had read the letter, so Sam's signature did not mislead it.\n\n**Both Panda and Sam, because Sam was still Panda's buyer.** Sam's job matters only for orders within his authority. If Panda had set the limit in private, Sam's position as its buyer might have given him apparent authority for a larger order. Panda did not keep the limit private: Grizzly knew exactly where Sam's authority ended.\n\n**Neither of them, because Grizzly knew of Sam's limit.** This is the answer. The same fact ends both claims. Grizzly could not reasonably believe that Panda had approved the order, so Sam had no apparent authority. And it was not misled by Sam, so he broke no promise to it. The loss stays with Grizzly, which could have called Panda before it accepted the order.",
+      "followups": [
+        "What if Panda had never told Grizzly about the limit?",
+        "What if Panda had kept and used the tools?",
+        "Would Panda owe the first $10,000 of the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when the third party **knows** that the agent has no authority.\n\nUsually, somebody is liable on a contract that an agent signs. If the agent had actual or apparent authority, the principal is bound. If not, the agent answers for breaching an **implied promise of authority**: anyone who signs for somebody else is taken to promise, \"I am allowed to do this.\"\n\nBoth of those rules protect a third party who relied on something untrue. A third party who knows the truth has not relied on it:\n\n- **Apparent authority** needs a reasonable belief that the agent is authorized. A third party who has been told the limit cannot have that belief for an order over it.\n- **The implied promise** is not broken toward somebody who was not misled.\n\nSo unless the principal ratifies, the third party has no claim against either of them. This is not harsh. The third party was the one in the best position to avoid the problem, by asking the principal or refusing the order.\n\nHere, Panda's letter gave Grizzly the $10,000 limit. The $18,000 order was over it, Panda rejected the order at once, and Grizzly has no claim against Panda or Sam. If Grizzly had not known of the limit, Sam's position as Panda's buyer might have given him apparent authority, and then Panda would have been bound.\n\nSee [When Nobody Is Bound](/textbook/reg/business-law/agency#when-nobody-is-bound).",
+      "followups": [
+        "When is a private limit on an agent's authority ineffective?",
+        "What must a principal know before it can ratify?",
+        "Is an agent liable when the principal is disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01342.mcq-explain-choices": 1,
+    "MCQ-REG-01342.mcq-concept": 1
+  }
+}

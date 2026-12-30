@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01438",
+  "hash": "5689634c3e52",
+  "answers": [
+    {
+      "id": "MCQ-REG-01438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000; $140,000. Lee's share of the debt falls from all $200,000 of the old loan to 30% of the new mortgage, or $60,000, and Dana's rises from nothing to 70% of the mortgage, or $140,000.\n\n**$0; $0.** Grizzly owes $200,000 before and after, so it is tempting to say that nothing changed. But a partner's basis follows that partner's own share of the debt, not the total. When a loan that nobody must repay replaces one that Lee had to repay, debt moves from him to Dana.\n\n**$140,000; $0.** Lee's side is right, but Dana is left out. A limited partner has no share of a recourse loan that only the general partner would have to repay. A nonrecourse mortgage is different. No partner is liable for it, so all of them share it by profits, limited partners included, and Dana's part is 70% × $200,000 = $140,000.\n\n**$140,000; $140,000.** This is the answer. Lee gives up $200,000 and takes on 30% × $200,000 = $60,000, for a net decrease of $140,000. Dana had no share of the old loan, so her whole $140,000 share of the new one is an increase.\n\n**$200,000; $140,000.** This counts the loan that was paid off and forgets that Lee has a share of its replacement. When one transaction both lowers and raises a partner's share, only the net change counts, so the $60,000 has to be subtracted.\n\nNo money went to Lee or came from Dana. The tax law treats Lee as if he had received a cash distribution and Dana as if she had contributed cash.",
+      "followups": [
+        "Would Lee have a gain if his basis were only $100,000?",
+        "What if Dana guaranteed the new mortgage?",
+        "Does Dana's new share also raise her amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A partner's basis includes a share of what the partnership owes, and that share is worked out again each time something changes. This question tests who has the debt before and after a refinancing.\n\nThe test is who would have to pay the loan if the partnership could not:\n\n- **Recourse debt** belongs to the partners who bear the economic risk of loss. In a limited partnership, that is usually the general partner.\n- **Nonrecourse debt** can be collected only from the property, so no partner bears the risk. The partners generally share it in proportion to profits.\n\nA change in a partner's share moves basis the way cash would. An increase is treated as money that the partner contributed, and a decrease as money that the partnership distributed. The decrease is tax free up to basis, and any part beyond basis is gain. If one transaction both raises and lowers a partner's share, only the net change counts.\n\nSo a refinancing can change every partner's basis although the business owes the same amount as before. Here the old loan was all Lee's. The new mortgage is 30% his and 70% Dana's, which moves $140,000 of basis from him to her.\n\nA guarantee would change the result. If Lee had guaranteed the new mortgage, he would still bear the loss, and nothing would have moved. See [When a partner's share of the debt changes](/textbook/reg/taxation-of-entities/limited-partnership#when-a-partners-share-of-the-debt-changes).",
+      "followups": [
+        "What other events change a partner's share of the debt?",
+        "Why is nonrecourse debt shared by profits and not by capital?",
+        "When does a decrease in a partner's share become taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01438.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find who has the old loan.** It is recourse, and only Lee was liable, so all $200,000 is in his share. Dana has none.\n2. **Divide the new mortgage.** It is nonrecourse, so the partners share it by profits. Lee has 30% × $200,000 = $60,000, and Dana has 70% × $200,000 = $140,000.\n3. **Find Lee's net change.** $60,000 - $200,000 = a decrease of $140,000. It is treated as cash distributed to him, so his basis falls by that much.\n4. **Find Dana's net change.** $140,000 - $0 = an increase of $140,000. It is treated as cash that she contributed.\n5. **Check.** Grizzly's total debt did not change, so the decrease and the increase have to be equal. They are.\n\nThe answer is $140,000; $140,000. An easy slip is to stop at the loan that was paid off and give Lee a decrease of $200,000. Write each partner's share before and after, and subtract.",
+      "followups": [
+        "What if Lee's profit interest were 10%?",
+        "What if the new mortgage were only $150,000?",
+        "How would a gain on Lee's decrease be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01438.mcq-explain-choices": 1,
+    "MCQ-REG-01438.mcq-concept": 1,
+    "MCQ-REG-01438.mcq-steps": 1
+  }
+}

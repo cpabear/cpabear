@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01352",
+  "hash": "bc4f8f229de6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear owes Grizzly nothing, because it asked for proof of the assignment and Grizzly never sent any, so Bear was free to go on paying Cub.\n\n**Yes, because Bear paid Cub after it had notice of the assignment.** This is the general rule, and it is what would have happened if Bear had simply ignored the letter. But a request for reasonable proof puts the general rule on hold. Until the proof arrives, paying the assignor still discharges the debt.\n\n**Yes, because an assignment is valid without the obligor's consent.** The statement is true: between Cub and Grizzly, the assignment took effect when it was made. It answers a different question, though. Whether Bear is discharged depends on whether Bear could safely pay Cub on the day it did.\n\n**No, because Bear never agreed to deal with Grizzly Finance.** Bear had no right to refuse. It costs an obligor no more to pay one party than another, so its agreement is not needed. If Grizzly had sent the proof, Bear would have had to pay Grizzly.\n\n**No, because Grizzly never gave the proof that Bear asked for.** This is the answer. Bear asked at once, and Grizzly had three weeks to send something as simple as a copy of the assignment signed by Cub. It did not, so Bear's $12,000 payment to Cub counts in full. Grizzly now has to get the money from Cub.\n\nThat the assignment turned out to be genuine does not matter. Bear had no way to know it when the debt came due.",
+      "followups": [
+        "What if Grizzly had sent the proof a day after Bear paid?",
+        "What counts as reasonable proof of an assignment?",
+        "What if Bear had thrown the letter away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an obligor can protect itself when a stranger says, \"Pay me instead.\"\n\nThree rules work together. Before an obligor receives notice of an assignment, it may pay the assignor, and the payment discharges the debt. After notice, it must pay the assignee, and a payment to the assignor no longer counts. The third rule covers the obligor's doubts about the notice itself: it may ask the assignee for **reasonable proof** of the assignment, and until the assignee provides it, the obligor may go on **paying the assignor**.\n\nThe third rule is needed because the second one is strict. An obligor who pays the wrong party may have to pay twice, and a letter that redirects a payment is an easy kind of fraud. The assignee can end the doubt cheaply, with a copy of the signed assignment, so the law puts the burden on the assignee.\n\nThe protection is not automatic. An obligor that has doubts but keeps them to itself, and then pays the assignor, has to pay again if the assignment was genuine. It must ask.\n\nBear did ask, as soon as the letter came. Grizzly did not answer in three weeks, and Bear paid Cub when the debt was due. So the debt is discharged, although Bear had notice and the assignment was real. Grizzly can recover the $12,000 only from Cub.\n\nSee [What the Obligor Can Hold Against the Assignee](/textbook/reg/business-law/contracts#what-the-obligor-can-hold-against-the-assignee).",
+      "followups": [
+        "What does notice of an assignment change?",
+        "When does an assignment take effect between its parties?",
+        "What if Bear had asked for proof and received it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01352.mcq-explain-choices": 1,
+    "MCQ-REG-01352.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01379",
+  "hash": "21084af4c6fe",
+  "answers": [
+    {
+      "id": "MCQ-REG-01379.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The last date is July 8, 2027. Circular 230 allows a contingent fee on an amended return only if it is filed within 120 days after the client receives written notice of an examination, and Panda received its notice on March 10.\n\n**June 8, 2027.** This is 90 days after March 10. Ninety days is a familiar period in tax procedure, but it is not the one that this exception uses. A CPA who stopped on June 8 would give up a month that the rule allows.\n\n**July 1, 2027.** This counts the right number of days from the wrong day. It starts on March 3, the date printed on the notice. The period starts when the client receives the notice, a week later here.\n\n**July 8, 2027.** This is the answer. The 120 days after March 10 take up 21 days in March, 30 in April, 31 in May, 30 in June, and 8 in July.\n\n**July 10, 2027.** This moves four calendar months ahead from March 10. Four months look the same as 120 days, but May has 31 days and March has 31, so the count of days ends two days earlier. A return filed on July 10 would be too late for this fee.\n\nThe examination is what opens the exception. If the IRS had sent no notice, the fee of 20% of the refund would fall under the general ban. Once July 8 has passed, the CPA may still prepare the amended return, but for a fee that does not depend on the refund.",
+      "followups": [
+        "What if the CPA charged a flat fee instead?",
+        "Which other contingent fees does Circular 230 allow?",
+        "What did a court say about ordinary refund claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01379.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Circular 230 generally bans a fee that depends on the result of a tax matter. A percentage of a refund is the plainest example. One exception is for work in connection with an **IRS examination**, or a challenge by the IRS, because an examiner is already looking at the return and will test whatever is claimed.\n\nThe exception covers two things:\n\n- the examination of, or challenge to, an **original return**, and\n- an **amended return or a claim for refund** filed within **120 days after the client receives** a written notice of the examination, or a written challenge to the original return.\n\nThe limit of 120 days keeps the second part honest. Without it, any refund claim filed years after an old audit could be called part of that audit.\n\nTwo details decide the date. The period starts when the client **receives** the notice, not on the date printed on it. And it is counted in **days**, not in months. Panda received its notice on March 10, 2027, so the last day is July 8, 2027.\n\nThe two other exceptions have no such period. A contingent fee is allowed for a claim that asks only for a refund of statutory interest or penalties, and for services in a court case under the Internal Revenue Code. In every case, the fee still may not be unconscionable.\n\nSee [Fees That Depend on the Result](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-that-depend-on-the-result).",
+      "followups": [
+        "Why are original returns left out of the exceptions?",
+        "Is a money-back promise a contingent fee?",
+        "Does the AICPA Code allow this fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01379.mcq-explain-choices": 1,
+    "MCQ-REG-01379.mcq-concept": 1
+  }
+}

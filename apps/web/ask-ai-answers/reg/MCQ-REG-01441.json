@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01441",
+  "hash": "c7e3b34004e8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Only the mortgage is shared by profits, and Morgan's part of it falls from 50% to 40% of $200,000.\n\n**$0.** This looks for cash that Morgan was paid and finds none. But a partner's basis includes a share of the partnership's debt, and a decrease in that share is treated as a distribution of cash. Morgan's basis falls although nothing reached his bank account.\n\n**$20,000.** This is the answer. Morgan's share of the mortgage goes from 50% × $200,000 = $100,000 to 40% × $200,000 = $80,000. The loan that he guaranteed is not divided again, so nothing else in his basis changes.\n\n**$29,000.** This takes the 10-point drop on both loans: 10% × ($200,000 + $90,000). The $90,000 loan is not shared by profits. Morgan would have to pay it if Polar could not, so it stays all his, whatever his interest in profits is.\n\n**$40,000.** This is Riley's whole share of the mortgage, 20% × $200,000. Riley does take on that much, but not from Morgan alone. Every partner who was there before gives up a part, and Morgan's part is the 10% of the mortgage by which his interest fell.\n\nIf Morgan's basis were less than $20,000 at that point, the excess would be a gain to him. For Riley, the $40,000 share of the mortgage works the other way: it is added to the $60,000 of cash, for a starting basis of $100,000.",
+      "followups": [
+        "What if Morgan had not guaranteed the bank loan?",
+        "Can Morgan's decrease be taxed if he received no cash?",
+        "Would Riley's cash contribution change Morgan's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a new partner does to the basis of the partners who were already there.\n\nA partner's basis includes a share of the partnership's debt. Nonrecourse debt, which no partner is liable for, is generally shared in proportion to profits. When someone new takes an interest in profits, the same debt is divided among more people, so the earlier partners' shares get smaller. Each decrease is treated as cash that the partnership distributed, and it lowers basis. The new partner's share is treated as cash contributed, and it raises that partner's basis.\n\nThe rule has two limits:\n\n- **Only shared debt is divided again.** A loan that one partner guaranteed, or for which one partner is personally liable, follows the risk of loss and not the profit percentages. It stays where it is.\n- **The decrease is tax free only up to basis.** A partner whose basis has already been used up by losses and distributions can have a gain, although no money was received.\n\nHere the mortgage is shared debt, and the guaranteed loan is not. Morgan's interest falls by 10 percentage points, so his share of the $200,000 mortgage falls by $20,000. The $90,000 that he guaranteed does not move.\n\nThe cash that Riley pays in goes to the partnership, so it does not change Morgan's basis. See [When a new partner joins](/textbook/reg/taxation-of-entities/limited-partnership#when-a-new-partner-joins).",
+      "followups": [
+        "How is the new partner's own basis computed?",
+        "What happens to a guaranteed loan when the guarantor leaves?",
+        "When would Morgan have a taxable gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01441.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the loans.** The $200,000 mortgage is nonrecourse and shared by profits. The $90,000 bank loan is all Morgan's, because he guaranteed it.\n2. **Set the guaranteed loan aside.** Morgan bears the risk on it before and after Riley joins, so his share does not change.\n3. **Find Morgan's old share of the mortgage.** 50% × $200,000 = $100,000.\n4. **Find his new share.** 40% × $200,000 = $80,000.\n5. **Subtract.** $100,000 - $80,000 = **$20,000**. The decrease is treated as cash distributed to him, so his basis falls by that amount.\n\nA shortcut is the drop in percentage times the shared debt: 10% × $200,000 = $20,000. The slip to avoid is applying that 10% to all $290,000 of debt, which gives $29,000. Decide which loans are shared before you use a percentage.",
+      "followups": [
+        "What is Riley's starting basis?",
+        "What if the mortgage were $500,000?",
+        "What if Morgan's interest had not changed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01441.mcq-explain-choices": 1,
+    "MCQ-REG-01441.mcq-concept": 1,
+    "MCQ-REG-01441.mcq-steps": 1
+  }
+}

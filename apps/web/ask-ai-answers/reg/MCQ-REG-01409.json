@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01409",
+  "hash": "dec6fe0c4d95",
+  "answers": [
+    {
+      "id": "MCQ-REG-01409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $110,000. An S corporation shareholder can be an employee and has no self-employment income from the corporation. A general partner cannot be an employee of the partnership, so both the partner's share of ordinary business income and the guaranteed payment for services count.\n\n**$0; $60,000.** This gives Ben only 50% × $120,000. The $50,000 guaranteed payment is pay for Ben's work, and nobody withheld Social Security or Medicare tax from it. It is self-employment income as well.\n\n**$0; $110,000.** This is the answer. For Ben, $60,000 + $50,000 = $110,000. For Dana, the $50,000 is wages, and the share of Polar's income is not self-employment income.\n\n**$50,000; $110,000.** This treats Dana's wages as self-employment income. The confusion is natural, since the two owners were paid the same amount for similar work. But Polar withheld Dana's Social Security and Medicare taxes and paid its own part. Wages are taxed that way once and not again as self-employment income.\n\n**$60,000; $110,000.** This treats a shareholder's share of ordinary business income like a general partner's. The K-1s look alike, but the rule differs. A shareholder's share of an S corporation's income is not self-employment income, whether or not the shareholder works there.",
+      "followups": [
+        "Why must Polar pay Dana a reasonable salary?",
+        "What if Ben were a limited partner?",
+        "What if Kodiak's income included recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how owners who work in a pass-through business pay Social Security and Medicare taxes.\n\nThe two forms start from a different relationship. A corporation is separate from its shareholders, so a shareholder can also be its **employee**. A partnership is its partners, so a partner **cannot** be an employee of it.\n\n**S corporation.** Pay for work is wages. The corporation withholds the shareholder's part of the taxes and pays its own. The share of ordinary business income is a return on ownership and is not self-employment income. That is why the IRS looks for reasonable wages: a shareholder who takes only distributions avoids both taxes on what is really pay.\n\n**General partnership.** Nothing is withheld. A general partner pays self-employment tax on the share of ordinary business income plus guaranteed payments for services. Interest, dividends, rents from real estate, and gains on business property are left out.\n\nDana and Ben each bring home about the same economic result: $50,000 for work and a $60,000 share of income. Dana has $0 of net earnings from self-employment, and Ben has $110,000. Schedule K of Form 1065 has a line for that figure. Schedule K of Form 1120-S does not, because there would never be anything to put on it. See [Four that differ](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#four-that-differ).",
+      "followups": [
+        "What do limited partners include in self-employment earnings?",
+        "Is a guaranteed payment qualified business income?",
+        "What happens if a partner receives a Form W-2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01409.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take Dana first.** Polar is an S corporation. The $50,000 is wages, already subject to Social Security and Medicare taxes through payroll.\n2. **Look at Dana's share of income.** 50% × $120,000 = $60,000. An S corporation shareholder's share is not self-employment income. Dana's total is $0.\n3. **Take Ben's share of income.** Kodiak is a general partnership: 50% × $120,000 = $60,000 counts.\n4. **Add Ben's guaranteed payment for services.** $60,000 + $50,000 = $110,000.\n5. **Look for anything to remove.** Gain on business property would come out of ordinary business income first. Neither business sold any, so nothing does.\n\nThe slip to watch for is stopping at step 3. The $120,000 is after the deduction for Ben's pay, so the $50,000 is not in it. It has to be added, and all of it is Ben's.",
+      "followups": [
+        "What if the $120,000 included $20,000 of recapture?",
+        "What if Ben had a 30% interest instead?",
+        "How is self-employment tax computed from the $110,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01409.mcq-explain-choices": 1,
+    "MCQ-REG-01409.mcq-concept": 1,
+    "MCQ-REG-01409.mcq-steps": 1
+  }
+}

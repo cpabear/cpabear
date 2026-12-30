@@ -323,6 +323,43 @@ Parol evidence rule: four exceptions
 3. A **condition precedent** that had to occur before the contract took effect.
 4. That the writing was **not** intended as the complete agreement.
 
+## admitted-earlier-promise
+title: Earlier promise that everybody admits
+section: one-contract-and-four-claims
+
+Both sides admit an earlier oral promise: does it join a complete written contract?
+
+???
+
+**No.** The parol evidence rule asks **when** the promise was made and what it is for, not whether the witness is honest. An earlier promise that adds to a complete writing stays out.
+
+## side-agreement-conditions
+title: Oral side agreement
+section: which-side-promises-are-kept-out
+
+Oral side agreement beside a written contract: three conditions
+
+???
+
+1. It is a **separate** (collateral) agreement in form.
+2. It does **not contradict** the written contract.
+3. The parties would **not ordinarily be expected to put it in the writing**.
+
+It must meet all three.
+
+## ucc-evidence-beside-a-writing
+title: Evidence beside a final writing for goods
+section: which-side-promises-are-kept-out
+
+Sale of goods, final writing: what may explain or add to it?
+
+???
+
+- **Course of performance**, **course of dealing**, or **usage of trade:** always.
+- **Consistent additional terms:** unless the writing was meant to be the **complete and exclusive** statement of the deal.
+
+An earlier agreement may never contradict the writing.
+
 ## intended-vs-incidental-beneficiary
 title: Third-party beneficiaries
 section: third-party-beneficiaries
@@ -335,6 +372,45 @@ Intended vs. incidental beneficiary: who can enforce the contract?
 
 An incidental beneficiary gains only indirectly and has no rights in the contract.
 
+## donee-vs-creditor-beneficiary
+title: Two types of intended beneficiary
+section: third-party-beneficiaries
+
+Donee vs. creditor beneficiary
+
+???
+
+- **Donee:** a party wants to make the beneficiary a **gift**.
+- **Creditor:** a party **owes** the beneficiary something that the contract will pay.
+
+Both are intended beneficiaries. Anybody else who would gain from the contract is only incidental.
+
+## vesting-of-beneficiary-rights
+title: Vesting of a beneficiary's rights
+section: when-a-beneficiarys-rights-vest
+
+Intended beneficiary's rights vest: three ways
+
+???
+
+Before hearing of any change, the beneficiary:
+
+1. **Relies** on the promise by materially changing its position,
+2. **Sues** to enforce it, or
+3. **Agrees** to it at the request of a party.
+
+After that, the parties cannot take the promise away without the beneficiary's consent.
+
+## defenses-against-a-beneficiary
+title: Defenses against a beneficiary
+section: when-a-beneficiarys-rights-vest
+
+Creditor beneficiary sues; the other party never performed: is that a defense?
+
+???
+
+**Yes.** The party who made the promise may raise against the beneficiary any **defense** that it has under that contract. The beneficiary's rights are only as good as the contract they come from, even after they vest.
+
 ## rights-not-assignable
 title: Contract rights that cannot be assigned
 section: assignment-and-delegation
@@ -343,7 +419,7 @@ Contract rights are generally assignable: three exceptions
 
 ???
 
-1. The **contract prohibits** assignment.
+1. The **contract prohibits** assignment. (The UCC generally overrides this for a business's right to be paid.)
 2. It would **materially change** the other party's duties or risk.
 3. The rights are **personal** in nature.
 
@@ -373,6 +449,55 @@ Koala still owes the bank without notice? With notice?
 
 - **No notice: \$0.** Paying the assignor discharges the debt, and the bank must collect from Cub.
 - **Notice: \$15,000.** Payment to the assignor no longer counts, so Koala pays twice.
+
+## claims-against-an-assignee
+title: Claims the obligor may subtract
+section: what-the-obligor-can-hold-against-the-assignee
+
+Assignee demands payment: which claims against the assignor count?
+
+???
+
+- From the **same contract:** all, whenever they come up.
+- **Other claims:** only those that arose **before notice** of the assignment.
+
+They only reduce what the obligor owes. They never make the assignee pay money out.
+
+## proof-of-an-assignment
+title: Letter from an unknown assignee
+section: what-the-obligor-can-hold-against-the-assignee
+
+Stranger claims to be the assignee: how can the obligor protect itself?
+
+???
+
+Ask for **reasonable proof** of the assignment. Until the assignee provides it, the obligor may go on paying the assignor.
+
+An obligor that never asks and pays the assignor anyway has to pay twice.
+
+## assignment-that-changes-the-job
+title: Assignment of a right to services
+section: rights-that-cannot-be-assigned
+
+Right to have a store painted: assign it to the store's buyer? To another store's owner?
+
+???
+
+- **The store's buyer: yes.** It is the same job in the same place.
+- **Another store's owner: no.** An assignment may not materially change the other party's duty, increase its burden or risk, or reduce its chance of getting what it was promised in return.
+
+## liability-after-a-delegation
+title: Liability after a delegation
+section: who-answers-for-a-delegated-duty
+
+Delegate agrees to do the work and does it badly: who is liable?
+
+???
+
+**Both**, but the loss is paid only once.
+
+- **Delegating party:** still liable on its own promise.
+- **Delegate:** its promise was made for the other party's benefit, so the other party is an intended beneficiary.
 
 ## substantial-performance
 title: Recovery after substantial performance

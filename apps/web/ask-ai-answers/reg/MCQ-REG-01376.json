@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01376",
+  "hash": "c96eb3582fdb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The dates are May 10, 2027, for the writing and September 15, 2030, for keeping it. The two periods start on different days: the first when the clients consent, the second when the work ends.\n\n**May 10, 2027; April 10, 2030.** The first date is right. The second counts 36 months from the consent. That would let the CPA throw the consents away about five months too soon, because the engagement went on until September 15, 2027.\n\n**May 10, 2027; September 15, 2030.** This is the answer. The clients consented on April 10, 2027, and 30 days later is May 10, 2027. The work ended on September 15, 2027, and 36 months later is September 15, 2030.\n\n**October 15, 2027; September 15, 2030.** The second date is right. The first counts 30 days from the end of the engagement. A client who confirmed the consent that late would have been represented for months with nothing in writing, which is what the 30-day limit is there to prevent.\n\n**October 15, 2027; October 15, 2030.** Both dates are wrong. The first again starts from the end of the work. The second then adds 36 months to the day of the writing, but the date on the paper does not start that period.\n\nMay 10 is a last day, not a target. The rule asks for the writing within a reasonable time, and 30 days is the longest that can be. Both clients have to confirm, since each of them is affected. Keeping the papers for longer than 36 months is allowed.",
+      "followups": [
+        "What if one client never confirms in writing?",
+        "Who may ask to see the written consents?",
+        "When is consent not enough to go ahead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When two clients' positions are adverse, Circular 230 lets one practitioner represent both only with the informed consent of each. This question is about the paper trail that proves it.\n\n**The writing.** A client may consent out loud, in a meeting or on the phone. The client then has to confirm it in writing within a reasonable time, and no later than **30 days after the consent**. The limit is short because the consent protects the client only while it is fresh and can be checked. A note that the practitioner writes for the file does not count, because the confirmation has to come from the client.\n\n**The keeping.** The practitioner keeps the written consents for at least **36 months after the engagement ends**, and shows them to the IRS on request. The period starts at the end because questions about a conflict tend to come up once the work is over and one client is unhappy with the result.\n\nHere the consent came on April 10, 2027, so the writing is due by May 10, 2027. The engagement ended on September 15, 2027, so the consents stay on file until September 15, 2030.\n\nThe paper is only one part of the rule. The practitioner also has to believe, reasonably, that each client will get competent and diligent work, and no law may prohibit the representation. With either of those missing, a consent signed on time changes nothing.\n\nSee [When Consent Is Not Enough](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#when-consent-is-not-enough).",
+      "followups": [
+        "Does an oral consent count before it is confirmed?",
+        "What counts as informed consent?",
+        "How long are copies of clients' returns kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01376.mcq-explain-choices": 1,
+    "MCQ-REG-01376.mcq-concept": 1
+  }
+}

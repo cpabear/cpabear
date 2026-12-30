@@ -962,6 +962,53 @@
       }
     },
     {
+      "question": "reg-sales-article-of-the-ucc.retracting-a-repudiation",
+      "hash": "62adf93b3267",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.retracting-a-repudiation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A party that says \"we will not perform\" has not always had its last word. Before the due date, nobody has missed anything yet, so the law leaves the door open for a change of mind. It closes the door once the other party has acted on the refusal, because that party should not be caught between two contracts.\n\nEach of the three limits protects that reliance:\n\n- **Canceling** ends the contract, so there is nothing left to return to.\n- **A material change of position** means that the other party has made other plans, such as buying substitute goods or selling the goods to a third party.\n- **Calling the refusal final** is the simplest way. One sentence in a letter is enough, with no lawsuit and no new deal.\n\nIf none of these has happened, the retraction works without the other party's consent.\n\n**How to retract.** Any method will do if it clearly shows that the party now means to perform. A vague \"let's talk again\" is not enough. If the other party has reasonably asked for assurance, such as a deposit or proof of funds, the retraction has to include it.\n\n**What the other party gets.** Its rights under the contract come back, and it is excused for any delay that the refusal caused, such as the days when it stopped work.\n\nDo not confuse this with **revoking an offer**. An offer is not yet a contract, so different rules apply. A retraction restores a contract that already exists.",
+          "followups": [
+            "How long may the other party wait before acting?",
+            "What counts as a demand for adequate assurance?",
+            "What damages follow a repudiation that stands?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.retracting-a-repudiation.card-example.v1",
+          "preset": "card-example",
+          "text": "On February 1, Koala Co. orders 60 ovens from Cub Co. for delivery on May 1. On March 10, Koala writes that it will not take them. Cub stops building.\n\n1. **Koala writes on March 24 that it wants the ovens after all.** Delivery is not yet due, and Cub has not canceled, resold the ovens, or said that the refusal is final. The retraction works, and the contract is back.\n2. **Cub loses two weeks of work and delivers on May 12.** Koala's refusal caused the delay, so it is excused. Koala cannot reject the ovens for being late.\n3. **Cub had also asked in writing, on March 12, for proof that Koala can pay.** If that demand was justified, Koala's letter must include the proof, or it is not a proper retraction.\n\n**Change one fact.** On March 15, Cub signs a contract to sell the ovens to Panda Industries. It has materially changed its position. Koala's letter of March 24 comes too late, although delivery was still weeks away. Cub may claim its damages from Koala.",
+          "followups": [
+            "What if Cub had only written \"we consider this final\"?",
+            "What if Koala had written on May 5?",
+            "How would Cub's damages be measured after the resale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.retracting-a-repudiation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A refusal starts a period of doubt, and money can be lost on both sides by misreading who is still bound.\n\nSuppose Grizzly Inc. refuses in April to take $80,000 of flooring that is due in July. Polar Co., the seller, is annoyed but does nothing. By June, prices have risen, and Polar is about to sign a contract to sell the flooring to someone else for $95,000. Before it does, Grizzly writes that it will take the flooring after all.\n\n- The refusal is undone, because Polar never canceled, never said that it was final, and had not yet committed itself elsewhere.\n- Polar must deliver to Grizzly for $80,000.\n- If it signs with the new buyer anyway, it will break one of the two contracts.\n\nOne line in April, \"we accept your cancellation as final,\" would have left Polar free to sell to anyone.\n\nThe party that refused has the opposite lesson. Its chance to come back can end on any day without warning. If it has second thoughts, it should say so at once, in clear words, and send whatever assurance the other side has fairly asked for.",
+          "followups": [
+            "May Polar suspend its work while it decides?",
+            "What if Polar waits too long before it resells?",
+            "Can a party ask for assurance after a retraction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.retracting-a-repudiation.card-detail": 1,
+        "reg-sales-article-of-the-ucc.retracting-a-repudiation.card-example": 1,
+        "reg-sales-article-of-the-ucc.retracting-a-repudiation.card-matters": 1
+      }
+    },
+    {
       "question": "reg-sales-article-of-the-ucc.seller-resale-damages",
       "hash": "3f5a8c747606",
       "answers": [
@@ -1007,6 +1054,194 @@
         "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps": 3,
         "reg-sales-article-of-the-ucc.seller-resale-damages.card-matters": 2,
         "reg-sales-article-of-the-ucc.seller-resale-damages.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.notice-before-resale",
+      "hash": "351e91d1f81b",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.notice-before-resale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a seller resells after a breach, someone else pays for a low price: the first buyer owes the difference. The notice gives that buyer a chance to protect itself.\n\n**Why the two kinds of sale differ.** In a private sale, there is no fixed event to attend, so it is enough to say that a resale is coming. The buyer can offer a better price, or send someone who will. In a public sale, which is an auction, the price depends on who is there. So the buyer must know when and where, in order to bid or bring other bidders.\n\n**The exception for public sales.** Fresh fish cannot wait for a letter to be answered. When the goods are perishable or threaten to lose value quickly, the seller may hold the auction without this notice.\n\n**Notice is not the only condition.** The method, time, place, and terms of the resale must all be commercially reasonable too.\n\n**What a mistake costs.** The seller does not lose its claim. It loses the right to use its own resale price. If the goods sold below the market price, the seller bears that part of the loss. If they sold at the market price, the missing notice may cost it nothing.\n\nThe notice is owed to the **buyer**, not to the public. Advertising an auction well is part of holding a reasonable sale, but it does not replace telling the buyer. The buyer has no veto either: the seller needs to give notice, not to get consent.",
+          "followups": [
+            "May the seller bid at its own auction?",
+            "Who keeps the gain if the resale brings more?",
+            "Does a lost-volume seller need a resale at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.notice-before-resale.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. refuses to take 500 chairs that it agreed to buy from Kodiak Co. for $25,000. The market price at tender is $22,000. Kodiak finds a private buyer at $19,000.\n\n1. **Kodiak first writes to Bear that it will resell the chairs.** The sale is otherwise commercially reasonable. Kodiak may use the resale price: $25,000 - $19,000 = **$6,000**.\n2. **Kodiak says nothing and sells.** The resale price no longer counts. It recovers $25,000 - $22,000 = **$3,000** and bears the other $3,000 itself.\n3. **Kodiak plans an auction instead.** A letter saying only \"we will resell\" is not enough now. Bear must be told the time and place, so that it can attend.\n\n**Change one fact.** The goods are not chairs but 500 crates of ripe peaches. Kodiak sends them straight to a produce auction the same evening without telling Bear the time and place. That is allowed, because the peaches would spoil. If the auction is run reasonably, Kodiak may use the price that it brought.\n\nIn every case, incidental damages are added and expenses saved come off.",
+          "followups": [
+            "What if Kodiak had not resold the chairs at all?",
+            "What if the private buyer were Kodiak's own affiliate?",
+            "What if the chairs had been resold for $27,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.notice-before-resale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missing letter can turn a loss that the buyer should pay into one that the seller keeps.\n\nSuppose Panda Industries has $200,000 of machine parts ready when its customer, Koala Co., backs out. Panda's sales manager acts fast and sells them within a week for $150,000. It feels like good work. Nobody tells Koala. At the time and place of tender, the parts had a market price of $185,000.\n\n- With one email before the sale, Panda could have claimed $200,000 - $150,000 = $50,000.\n- Without it, Panda is limited to $200,000 - $185,000 = $15,000.\n- The other $35,000 comes out of Panda's own pocket.\n\nThe rule also improves the sale itself. If Koala had known, it might have found someone to pay $180,000, and its own bill would have been smaller. A buyer that is told and does nothing has little ground to complain about the price later.\n\nFor a company's controls, the lesson is simple. When a customer refuses goods, the first step is not a call to other customers. It is a dated message to the first one that says the goods will be resold, kept in the file with the invoice from the resale.",
+          "followups": [
+            "How should the seller prove the market price?",
+            "What makes a resale careless?",
+            "Does the buyer owe the seller's storage costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.notice-before-resale.card-detail": 1,
+        "reg-sales-article-of-the-ucc.notice-before-resale.card-example": 1,
+        "reg-sales-article-of-the-ucc.notice-before-resale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.unfinished-goods",
+      "hash": "8a480d243004",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.unfinished-goods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A seller in the middle of a job has a real choice to make, and the test is what looks sensible for business at that moment.\n\n**Compare two numbers.** On one side is the cost of the remaining work. On the other is how much more the finished goods would bring than the unfinished ones. If a little work turns scrap into something that sells, finishing keeps the loss down. If the goods suit only the first buyer, more work may be money thrown away.\n\n**The seller decides.** It does not have to ask the buyer that broke the contract. It also is not judged by hindsight. If finishing looked reasonable and the market then fell, the choice still stands, and the buyer owes the larger difference.\n\n**What follows from each choice**\n\n- **After finishing,** the seller resells and claims the contract price minus the resale price, plus incidental damages. The cost of finishing is not a saving, so nothing comes off for it.\n- **After stopping,** the scrap or salvage value counts in the buyer's favor, and so does the cost of the work that the seller no longer has to do.\n\n**What it is easily confused with.** Under the common law, a contractor that is told to stop usually must stop, because more work only makes the damages grow. Services cannot be resold to someone else. Goods often can, and so the UCC lets the seller go on.\n\nNeither choice gives the seller the whole price automatically. That still requires goods that cannot be resold at a reasonable price.",
+          "followups": [
+            "What notice does the seller give before a resale?",
+            "What if the finished goods cannot be sold to anyone?",
+            "What does it mean to mitigate damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.unfinished-goods.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. orders 10 wooden boats from Kodiak Co. for $50,000. Halfway through, Grizzly refuses to go on. The remaining work costs $12,000, and the half-built boats are worth $4,000 as timber.\n\n1. **Other customers would pay $47,000 for finished boats.** Finishing costs $12,000 and adds $43,000 of value, so it is the reasonable choice.\n2. **Kodiak finishes, gives notice, and resells for $47,000.** Its damages are $50,000 - $47,000 = **$3,000**, plus any incidental damages.\n3. **If it had stopped,** it would have saved $12,000 and received $4,000, so its loss would have been $50,000 - $12,000 - $4,000 = $34,000. Grizzly is better off because Kodiak finished.\n\n**Change one fact.** The boats are an odd design that only Grizzly wanted, and finished ones would bring $6,000. Now $12,000 of work adds just $2,000 of value. Kodiak should stop and sell the timber. If it finishes them anyway, Grizzly will argue that it should not pay for a loss that Kodiak chose to make bigger.",
+          "followups": [
+            "What if Kodiak had not started building yet?",
+            "What if the market fell after Kodiak finished the boats?",
+            "Does Kodiak need Grizzly's permission to continue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.unfinished-goods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong choice in the first days after a breach can cost more than the breach itself, and the seller may have to bear the extra loss.\n\nSuppose Polar Inc. is building $300,000 of shelving for Bear Co., and Bear cancels when $180,000 has been spent and $40,000 of work is left. The shelving is a common size. Other stores would pay $270,000 for it finished, while the loose panels would bring $20,000.\n\n- **Polar stops out of caution.** It claims $300,000 - $40,000 saved - $20,000 = $240,000. Bear answers that a sensible seller would have finished, and that the loss would have been $30,000. A court may well agree that the difference was avoidable.\n- **Polar finishes and resells.** It claims $300,000 - $270,000 = $30,000 from Bear and collects the rest from the new customers.\n\nThe amounts also reach the financial statements. While Polar decides, it still holds unfinished inventory, and accountants have to ask what that inventory will bring and at what further cost. That is the same comparison that the law asks for.\n\nA short memo made at the time, with quotes from possible buyers and the cost to finish, shows later that the judgment was reasonable.",
+          "followups": [
+            "What happens to a deposit that Bear had paid?",
+            "When could Polar claim the full $300,000?",
+            "What if Polar could build shelving for everyone who asks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.unfinished-goods.card-detail": 1,
+        "reg-sales-article-of-the-ucc.unfinished-goods.card-example": 1,
+        "reg-sales-article-of-the-ucc.unfinished-goods.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.lost-volume-seller",
+      "hash": "655da1a25d14",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.lost-volume-seller.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The resale at $60,000 looks as if it repaired everything, but the dealer has still earned less than it would have. With a truck for every customer, it would have made two profits of $8,000. The breach left it with one.\n\n**Why the usual formula fails.** The contract price minus the resale price is $0 here. That formula treats the second buyer as a replacement for the first. A replacement is needed only when supply is limited.\n\n**What qualifies a seller.** It must have been able to supply both buyers, and the second sale must be one that it would have made anyway. Dealers with a steady supply and manufacturers with spare capacity can meet the test. A person selling a used truck, or a factory that is already running at full capacity, cannot.\n\n**What the profit includes.** It is the price minus the cost of the goods, and it includes reasonable overhead. That means that the seller does not have to reduce the profit by a share of rent and office salaries, which it pays with or without this sale.\n\n**What is added.** Incidental damages, such as storing the truck or advertising it again, come on top. Consequential damages do not, because a seller cannot recover them.\n\nThis is not an extra reward. If the first buyer had performed, the dealer would hold the same $8,000. It is also not the full $60,000: the dealer still has the truck to sell, so it is owed only the profit.",
+          "followups": [
+            "What if the second buyer had paid only $57,000?",
+            "Does the dealer have to give notice of the resale?",
+            "What happens to a deposit the first buyer paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.lost-volume-seller.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask whether supply was limited.** The dealer's supply is unlimited, so it could have sold a truck to each of the two buyers.\n2. **Reject the resale formula.** The contract price minus the resale price is $60,000 - $60,000 = $0. It would count the second buyer as a stand-in for the first, and that buyer was not.\n3. **Compute the profit on the lost sale.** $60,000 - $52,000 = **$8,000**.\n4. **Look for incidental damages.** The card gives none. If the dealer had paid $300 to store the truck, the total would be $8,300.\n5. **Check the result.** With both sales, the dealer's profit would have been $8,000 × 2 = $16,000. It made $8,000 on the second sale and recovers $8,000 from the first buyer, for the same $16,000.\n\nAn easy mistake is to answer $0 because the truck was sold again at the full price. Another is to answer $60,000, as if the dealer had delivered the truck to the first buyer. It still had that truck to sell.",
+          "followups": [
+            "What if the dealer had only one truck?",
+            "What if the trucks cost the dealer $55,000?",
+            "What if the first buyer had paid a $1,000 deposit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.lost-volume-seller.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many businesses sell identical goods in any number, so for them a broken order is a lost sale, even when the goods find another customer the next day.\n\nSuppose Bear Co. sells hot tubs from a warehouse that is never empty. In one season, 25 customers sign contracts and then back out. Each tub sells for $7,000 and costs Bear $5,000. Bear's bookkeeper looks at each file, sees that the tub was later sold for $7,000, writes \"no loss,\" and refunds every deposit in full.\n\n- Bear had a claim of about $2,000 for each lost sale.\n- Over 25 customers, that is $50,000 of profit given up.\n- The deposits could have been kept toward those amounts.\n\nThe mistake can run the other way too. A dealer that has one rare vintage tub, or a factory that already sells everything it can make, loses nothing when a second buyer pays the same price. If it demands a lost profit, it asks the first buyer to pay for a sale that it could never have made.\n\nSo the useful evidence is about supply, not price: inventory records, the supplier's delivery times, and production capacity. They show whether the seller could have served one more customer.",
+          "followups": [
+            "How much of a deposit may a seller with no loss keep?",
+            "Can a contract set the damages in advance?",
+            "Why can a seller not claim consequential damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.lost-volume-seller.card-detail": 1,
+        "reg-sales-article-of-the-ucc.lost-volume-seller.card-steps": 1,
+        "reg-sales-article-of-the-ucc.lost-volume-seller.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.deposit-after-a-breach",
+      "hash": "00691b2d76b6",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.deposit-after-a-breach.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Money already paid does not simply belong to the seller when the buyer breaks the contract. The UCC asks what the seller really lost, and gives it a small fixed amount if it cannot show a loss.\n\n**The two parts of the limit.** The 20% is taken from the **total price**, not from the deposit. It is the smaller figure when the price is under $2,500, since 20% of $2,500 is $500. Above that price, the $500 is smaller, however large the contract is.\n\n**A clause comes first.** The parties may agree in advance on damages for a breach, and may say that the seller keeps the deposit. The clause works if the amount is reasonable in light of the expected or actual harm. An unreasonably large amount is a penalty, and then the clause is void.\n\n**A proven loss replaces the fixed amount.** Suppose the seller proves $900 of damages under a $6,000 contract. It keeps $900 of the deposit. It does not keep $1,400, because the $500 is not a bonus on top. If the deposit is smaller than the loss, the seller keeps it all and may claim the rest.\n\n**Why a buyer in breach gets anything back.** Contract damages make up for losses and do not punish. Without this rule, a buyer that had paid 90% of the price before backing out would be treated far worse than one that had paid nothing.\n\nThe rule is for the buyer's breach. If the **seller** breaks the contract, the buyer can recover all that it has paid.",
+          "followups": [
+            "What makes a liquidated damages clause unreasonable?",
+            "How would a dealer prove a lost profit?",
+            "Does the rule cover deposits on real estate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.deposit-after-a-breach.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley orders a one-of-a-kind clock from Cub Co., pays a deposit, and then changes their mind. The contract says nothing about deposits, and Cub resells the clock at once for the same price, with no expenses.\n\n1. **The price is $1,500, and Riley paid $500.** 20% of $1,500 is $300, which is less than $500. Cub keeps **$300** and returns $200.\n2. **The price is $8,000, and Riley paid $2,000.** 20% of $8,000 is $1,600, so the $500 is smaller. Cub keeps **$500** and returns $1,500.\n\n**Change one fact.** In the second case, Cub gets only $7,300 for the clock in a proper resale and pays $100 to advertise it. Now it can prove a loss of $8,000 - $7,300 + $100 = $800. It keeps **$800** of the deposit in place of the $500, and returns $1,200.\n\nLook at how little the size of the deposit matters. It decides how much goes back to Riley. What Cub may keep depends on the price and on Cub's loss.",
+          "followups": [
+            "What if the contract had said the deposit is nonrefundable?",
+            "What if Riley had paid only a $200 deposit?",
+            "What if Cub sold many identical clocks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.deposit-after-a-breach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A deposit stays on a seller's books as a liability until the seller has a right to it, so this rule decides how much of it ever becomes income.\n\nSuppose Panda Industries sells custom-order sofas and writes \"deposit forfeited\" whenever a customer cancels. One customer cancels a $20,000 order after paying $6,000. Panda has not started work and resells the slot, so it has no loss. Its bookkeeper records the whole $6,000 as income.\n\n- With no liquidated damages clause and no proven loss, Panda may keep only $500.\n- The other $5,500 still belongs to the customer. Panda's liabilities are understated, and its income is overstated, by that amount.\n- If the customer sues, Panda pays the $5,500 and its own lawyer.\n\nA reasonable clause in the contract would have avoided the argument. It could set, say, $1,500 for a cancellation before work begins, an estimate of the selling and design costs that Panda really loses.\n\nBuyers lose money here too, by silence. Many assume that a deposit is gone once they cancel, and never ask for it back. Under a large contract, the part that must be returned can be most of what they paid.",
+          "followups": [
+            "When does a clause become an unenforceable penalty?",
+            "What could Panda count as a proven loss?",
+            "What if Panda, not the customer, had canceled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.deposit-after-a-breach.card-detail": 1,
+        "reg-sales-article-of-the-ucc.deposit-after-a-breach.card-example": 1,
+        "reg-sales-article-of-the-ucc.deposit-after-a-breach.card-matters": 1
       }
     },
     {
@@ -1058,6 +1293,147 @@
       }
     },
     {
+      "question": "reg-sales-article-of-the-ucc.goods-held-for-the-price",
+      "hash": "53b15facc881",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.goods-held-for-the-price.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A seller that sues for the full price is asking the court to treat the sale as if it had gone through. So the goods have to be there for the buyer, just as they would be after a normal sale.\n\n**Holding the goods.** The seller must keep them for the buyer until it collects. It cannot take the price and then also sell the goods for itself. Once the buyer pays the judgment, any goods not resold are the buyer's.\n\n**Reselling in the meantime.** The remedy is allowed because the goods could not be sold at a reasonable price, but that can change. If a buyer turns up before the judgment is collected, the seller may take the chance. The money, after the costs of that sale, reduces what the first buyer owes. The seller ends up with the price once, partly from each.\n\n**An offer is not a sale.** A scrap dealer's low offer that the seller turns down does not reduce the claim. Only money actually received does.\n\n**Costs along the way.** Storage and insurance paid because of the breach are incidental damages, and the seller adds them to the price.\n\n**When this applies.** It concerns goods that the seller still has, usually because they were made for one buyer. If the buyer has accepted the goods, or they burned after the risk passed to the buyer, the seller also recovers the price, but it has nothing to hold.\n\nThe normal claim is different. A seller whose goods can be resold keeps or sells them as its own, and claims only the difference in price.",
+          "followups": [
+            "What effort to resell must the seller show?",
+            "How does this differ from damages after a resale?",
+            "When has a buyer accepted goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.goods-held-for-the-price.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. orders 3,000 mugs printed with its logo from Bear Co. for $12,000, then refuses them. Bear asks a dozen shops, and nobody wants the mugs. It sues for the price and pays $400 to store them.\n\n1. **Can Bear claim the price?** Yes. It made a reasonable effort to resell, and it failed.\n2. **What does Koala owe?** The price plus incidental damages: $12,000 + $400 = **$12,400**.\n3. **What about the mugs?** Bear holds them. If Koala pays the judgment, it can collect all 3,000.\n\n**Change one fact.** Before the judgment is paid, a festival offers $2,500 for the mugs. Bear accepts and spends $300 to deliver them. The net proceeds are $2,500 - $300 = $2,200, so Koala now owes $12,400 - $2,200 = **$10,200**, and it no longer gets the mugs.\n\nBear receives the same total either way: $10,200 from Koala and $2,200 from the festival make $12,400. The sale to the festival moves part of the bill away from Koala. It does not give Bear a second payment.",
+          "followups": [
+            "What if the mugs had no logo on them?",
+            "What if Bear had refused the festival's offer?",
+            "What if Koala had already accepted the mugs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.goods-held-for-the-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps a seller from being paid twice, and it keeps goods from being wasted while a lawsuit goes on.\n\nSuppose Grizzly Inc. orders $90,000 of display cases in an unusual size and refuses them. Polar Co. cannot sell them, wins a judgment for $90,000, and puts the cases in the back of its warehouse. Months later, before Grizzly has paid, a museum buys them for $30,000. Polar's controller records the $30,000 as a new sale and goes on demanding $90,000 from Grizzly.\n\n- The museum's money, less the costs of that sale, has to come off Grizzly's debt.\n- If the sale cost Polar $2,000, Grizzly owes $90,000 - $28,000 = $62,000.\n- Collecting the full $90,000 as well would overcharge Grizzly by $28,000, and Polar's receivable and income would be overstated until the error was found.\n\nPolar could also go wrong by throwing the cases away to free up space. It held them for Grizzly, which was entitled to them on paying.\n\nSo a company that sues for a price should tag the goods, keep them apart from its own stock, and tell the people who sell surplus inventory whose goods they are.",
+          "followups": [
+            "Who pays for storing the cases?",
+            "Why could Polar not just keep the difference in price?",
+            "What if the cases had been a standard size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.goods-held-for-the-price.card-detail": 1,
+        "reg-sales-article-of-the-ucc.goods-held-for-the-price.card-example": 1,
+        "reg-sales-article-of-the-ucc.goods-held-for-the-price.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.stopping-goods-by-size",
+      "hash": "12705cbf676f",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.stopping-goods-by-size.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two interests pull against each other here. The seller wants to keep its goods away from a buyer that will not pay. The carrier wants to finish its route without searching through a truck full of other people's boxes.\n\n**Why insolvency always wins.** A buyer that cannot pay is the worst risk that a seller faces. Once the goods arrive, the seller is likely to become one of many unsecured creditors. That danger justifies the trouble, even for one small box.\n\n**Why other breaches need a large shipment.** A solvent buyer that repudiates or misses a payment can still be sued and made to pay. So the seller may interrupt the carrier only when that is easy: when its goods fill a whole truck, railcar, or plane.\n\n**What insolvent means.** Any one of three signs is enough. The buyer has generally stopped paying its debts in the ordinary course of business, it cannot pay them as they come due, or it is insolvent under bankruptcy law. Refusing to pay one bill because of a genuine dispute does not count.\n\n**How it is done.** The seller tells the carrier in time for it to act, and pays the charges that result. It can recover those as incidental damages.\n\n**Cash still buys the goods.** Stopping an insolvent buyer's goods does not cancel the contract. It ends the credit.\n\nDo not confuse the right to stop goods with **title** or the **risk of loss**. Both may already have passed to the buyer when the goods were shipped, and the seller may still stop them.",
+          "followups": [
+            "What events end the right to stop goods?",
+            "Can the seller get goods back after delivery?",
+            "Must the seller demand assurance before it stops goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.stopping-goods-by-size.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. ships goods to two customers on the same Monday, both on credit.\n\n1. **Panda Industries is getting 8 boxes on a mixed truck.** On Tuesday, Cub learns that Panda has stopped paying its bills because it has run out of money. Panda is insolvent, so the size does not matter. Cub calls the carrier, which holds the 8 boxes back.\n2. **Panda offers $4,000 in cash for the boxes.** It also owes $1,500 for an earlier delivery under the same contract. Cub may insist on **$5,500** before it lets the boxes go.\n3. **Koala Co. is getting a full truckload.** On Tuesday, Koala, which is financially healthy, writes that it no longer wants the goods. That is a repudiation, and a truckload is large enough. Cub may stop it.\n\n**Change one fact.** Healthy Koala's order is 8 boxes on the mixed truck, not a truckload. Cub may not stop them, although Koala has clearly repudiated. The boxes travel on. If Koala then refuses them, Cub must use its other remedies, such as reselling the goods and claiming the difference.",
+          "followups": [
+            "What if Panda had already received the 8 boxes?",
+            "Who pays the carrier for holding the boxes?",
+            "What if Koala had only missed one disputed invoice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.stopping-goods-by-size.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goods on the road are the last ones that a seller can still save easily, and there may be only a day or two to act.\n\nSuppose Kodiak Co. has $45,000 of heaters on a shared truck to Bear Co. On Wednesday, a bank tells Kodiak that Bear can no longer pay its suppliers. Kodiak's credit manager remembers something about truckloads, decides that a partial load cannot be stopped, and does nothing. The heaters arrive on Friday.\n\n- The size limit did not apply, because Bear was insolvent. One call on Wednesday would have kept the heaters.\n- Now Kodiak has to demand them back within 10 days of delivery, and it can get only those that Bear has not sold.\n- For the rest, it waits in line with Bear's other unsecured creditors.\n\nThe opposite mistake costs money too. If Kodiak stops a few boxes because a healthy customer is late with a payment, it has no right to do so. The delay may then make Kodiak the party in breach.\n\nSo the facts to collect first are why the buyer is not paying and how large the shipment is. The answer also affects the books, since a receivable from an insolvent customer may be worth very little.",
+          "followups": [
+            "How does a seller reclaim goods already delivered?",
+            "What counts as proof that a buyer is insolvent?",
+            "Can Kodiak refuse later shipments to Bear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.stopping-goods-by-size.card-detail": 1,
+        "reg-sales-article-of-the-ucc.stopping-goods-by-size.card-example": 1,
+        "reg-sales-article-of-the-ucc.stopping-goods-by-size.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.end-of-the-right-to-stop",
+      "hash": "30c8817deb6b",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.end-of-the-right-to-stop.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The right to stop goods lasts only while they are truly on their way. Each of the three events means that the buyer has gained control of the goods, or of the document that stands for them.\n\n**The buyer receives the goods.** This is the plain case. Delivery to the carrier is not receipt by the buyer, even when title and the risk of loss passed at that moment.\n\n**A warehouse or other bailee says that it holds them for the buyer.** A bailee is someone who keeps goods that belong to another. Once it tells the buyer \"these are yours, collect them when you like,\" the journey is over. A **carrier** is treated differently. Its notice that the goods have arrived does not count. Its word ends the right only if it is reshipping the goods or storing them as a warehouse would.\n\n**The buyer receives a negotiable document of title.** Such a document is made out to \"bearer\" or to someone's \"order,\" and whoever properly holds it can claim the goods or sell them by handing it over. If the seller could still stop the goods, nobody could safely buy the paper. A **nonnegotiable** document does not have this effect.\n\n**What is left afterward.** If the buyer is insolvent, the seller has a narrow right to reclaim goods by demanding them within 10 days after the buyer receives them. Otherwise it claims the price as an ordinary creditor.\n\nThese events end the right for every shipment, whatever its size and whatever the reason for stopping it.",
+          "followups": [
+            "What is the size limit on shipments a seller may stop?",
+            "When may a seller reclaim goods after 10 days?",
+            "How does a negotiable document pass the risk of loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.end-of-the-right-to-stop.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. ships furniture to Bear Co. on credit. On Thursday, it learns that Bear is insolvent and wants the furniture stopped.\n\n1. **The truck is still on the road.** Bear has nothing yet, neither goods nor a document of title. Polar may stop the truck.\n2. **The truck arrived on Wednesday, and Bear signed for the furniture.** Bear has received it, so it is too late to stop it. Polar can only try to reclaim it, by a demand within 10 days after Wednesday.\n3. **The furniture went to Cub Storage, which emailed Bear on Wednesday, \"We are holding your furniture for you.\"** The right ended with that email, although the furniture is still in a warehouse.\n\n**Change one fact.** In the third case, the email came from the trucking company and said, \"Your shipment has arrived at our depot and will be delivered on Friday.\" A carrier's notice like this does not mean that it is storing the goods for Bear. Polar may still stop the delivery on Thursday.",
+          "followups": [
+            "What if Polar had mailed Bear a negotiable bill of lading?",
+            "What if Bear were solvent and only late with a payment?",
+            "What may Polar do with the furniture once it is stopped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.end-of-the-right-to-stop.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The three events draw a line in time, and a seller that finds out which side of it the goods are on knows which remedy it still has.\n\nSuppose Grizzly Inc. sells $70,000 of grain to Koala Co. on credit. To help Koala, Grizzly mails it a negotiable bill of lading on the day that the grain leaves by rail. Two days later, Grizzly learns that Koala is insolvent. The grain is still 800 miles away, so Grizzly feels safe and asks the railroad to turn it around.\n\n- Koala already has the bill, so the right to stop the grain is gone.\n- Koala may even have passed the bill to a bank or another buyer, who can now claim the grain.\n- Grizzly is left with a claim for $70,000 against a company that cannot pay.\n\nThe careful way is to hold the document until the money arrives, or to have a bank hand it over only against payment. The paper then protects the seller in the same way as holding the goods would.\n\nA buyer, or a bank that lends on such documents, relies on the same line from the other side. A negotiable bill would be worth little as security if the seller could still call the goods back.",
+          "followups": [
+            "How does payment against documents protect a seller?",
+            "What makes a document of title negotiable?",
+            "Could Grizzly reclaim the grain once Koala receives it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.end-of-the-right-to-stop.card-detail": 1,
+        "reg-sales-article-of-the-ucc.end-of-the-right-to-stop.card-example": 1,
+        "reg-sales-article-of-the-ucc.end-of-the-right-to-stop.card-matters": 1
+      }
+    },
+    {
       "question": "reg-sales-article-of-the-ucc.buyer-cover-damages",
       "hash": "010e94f48491",
       "answers": [
@@ -1103,6 +1479,194 @@
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps": 3,
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters": 3,
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.ways-to-accept-goods",
+      "hash": "e3ca79838c54",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.ways-to-accept-goods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Acceptance is about ownership, not satisfaction. A buyer accepts when it shows, by words, silence, or conduct, that the goods are now its own.\n\n**Saying so.** The buyer first gets a reasonable chance to inspect. Signing a delivery slip at the door, before anyone has opened a box, normally shows only that the goods arrived. Telling the seller after an inspection that they are fine, or that the buyer will keep them in spite of a flaw, is acceptance.\n\n**Staying silent.** A buyer that wants to reject must tell the seller within a reasonable time after delivery. If it lets that time pass, the law treats its silence as a yes. The seller needs to know where it stands while it can still fix the problem or sell the goods elsewhere.\n\n**Acting as the owner.** Selling the goods, building them into a product, or altering them does not fit with leaving them to the seller. This can turn even an earlier rejection into an acceptance.\n\n**What changes at that moment**\n\n- The buyer can no longer reject.\n- It owes the contract price.\n- It has to give notice of a defect, within a reasonable time after it finds the defect or should have, to keep any remedy.\n\nAcceptance is not the same as **payment**. A buyer that pays before it can inspect has not accepted, and one that accepts may still owe the money. It also differs from **title**, which can pass long before.",
+          "followups": [
+            "Can a buyer undo an acceptance?",
+            "What damages can a buyer claim for goods it keeps?",
+            "What must a buyer do with goods it rejects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.ways-to-accept-goods.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. delivers 200 desk lamps to three customers, and every lamp has the wrong shade.\n\n1. **Bear Co. inspects them and writes, \"The shades are wrong, but we will keep the lamps.\"** Bear has accepted by saying so. It owes the price, and since it named the defect at once, it may claim the lower value.\n2. **Cub Co. leaves the boxes unopened for three months.** An inspection on the first day would have shown the problem. Cub has accepted by failing to reject in time, and its late complaint may cost it every remedy.\n3. **Koala Co. says nothing and installs the lamps in its hotel rooms.** It has accepted by treating them as its own.\n\n**Change one fact.** Koala opens two boxes on the day of delivery, sees the wrong shades, tells Polar that it rejects the lamps, and stores them for Polar to collect. Opening boxes is inspection, not use as an owner. Koala has not accepted, so it does not owe the price.",
+          "followups": [
+            "What if Polar still has time to send the right lamps?",
+            "What if Koala had paid before opening the boxes?",
+            "How is the lower value of Bear's lamps measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.ways-to-accept-goods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can accept goods without anyone deciding to, and from then on it owes the full price.\n\nSuppose Grizzly Inc. orders $60,000 of flour of a certain grade for its bakeries. The wrong grade arrives. The receiving clerk signs for it, the quality report lies on a desk, and the bakers start using the flour. Three weeks later, the purchasing manager reads the report and tells the seller to take the flour back.\n\n- Grizzly can no longer reject. It waited, and it used the flour as its own.\n- It owes the $60,000.\n- What remains is a claim for the lower value, perhaps $5,000, and only because it still gave notice in a reasonable time.\n\nOn the day of delivery, one email would have let Grizzly refuse the whole load and buy the right flour.\n\nThis is why companies match each delivery to the purchase order and hold new goods apart until someone approves them. The accounting follows the same facts. Once goods are accepted, the full liability belongs in accounts payable, and a complaint about quality does not remove it.",
+          "followups": [
+            "How long is a reasonable time to reject goods?",
+            "What if the flour had been one of 12 monthly deliveries?",
+            "May the seller replace the flour after Grizzly rejects it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.ways-to-accept-goods.card-detail": 1,
+        "reg-sales-article-of-the-ucc.ways-to-accept-goods.card-example": 1,
+        "reg-sales-article-of-the-ucc.ways-to-accept-goods.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.rejecting-vs-revoking",
+      "hash": "f8c4772e0ba6",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.rejecting-vs-revoking.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two remedies end in nearly the same place: the goods go back, and the buyer can recover what it paid and its damages. They start from different places, and the later one is harder to use.\n\n**Why rejecting is easy.** The buyer has not yet said yes. It agreed to buy conforming goods, so it may refuse anything else, even for a small flaw. The seller's protection is the right to cure.\n\n**Why revoking is hard.** The buyer has already kept the goods, and the seller has started to rely on the sale. Two things are therefore needed.\n\n- **A serious defect.** It must substantially impair the value of the goods to this buyer. A scratch will not do, and an engine that keeps failing will.\n- **A good reason for having accepted.** Either the buyer reasonably expected a cure that never came, or it did not discover the defect because it was hard to find or because the seller's assurances hid it.\n\n**Time.** A buyer that rejects must act within a reasonable time after delivery. One that revokes must act within a reasonable time after it finds the defect, or should have. It must also act before the goods change substantially for any cause other than their own defects.\n\n**If neither works,** the buyer keeps the goods and claims damages for the defect, as long as it gave notice in time.\n\nAn installment contract has a stricter test for rejecting. There, the buyer may refuse a lot only if the defect substantially impairs that lot and cannot be cured.",
+          "followups": [
+            "When can a seller cure after the buyer rejects?",
+            "What are the damages for goods the buyer keeps?",
+            "What counts as accepting goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.rejecting-vs-revoking.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. buys a $30,000 delivery van from Panda Industries.\n\n1. **On delivery, the van is blue instead of the white that was ordered.** Koala notices at once and tells Panda. It may **reject** the van, although the color does not affect how it drives. No serious harm has to be shown.\n2. **The van is white, and Koala accepts it. A month later, the gearbox fails because of a hidden flaw.** It is too late to reject. But the flaw ruins the van's value, and no inspection would have shown it. If Koala notifies Panda promptly, it may **revoke** its acceptance and claim back the $30,000.\n3. **Instead, a month later, the radio stops working.** The van's value is not substantially impaired. Koala keeps the van and claims the cost of the radio.\n\n**Change one fact.** In the second case, Koala drives the van for a year after the gearbox first fails and then tells Panda. That is no longer a reasonable time. Koala has lost the right to revoke, and because it gave no timely notice, it has lost its claim for damages too.",
+          "followups": [
+            "Could Panda send a white van instead of losing the sale?",
+            "What if Koala had accepted the blue van and then objected?",
+            "What if the van had been damaged in Koala's own accident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.rejecting-vs-revoking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer that waits a day too long moves from the easy remedy to the hard one, and the difference can be the whole price.\n\nSuppose Bear Co. receives $120,000 of office partitions in the wrong height. The height can be seen as soon as one box is opened. The office manager puts off opening the boxes until the new floor is ready, seven weeks later, and then asks the seller to take everything back.\n\n- Bear cannot reject, because a reasonable time has passed, and its silence was an acceptance.\n- It cannot revoke either. The defect was not hard to find, and Bear was not waiting for a promised cure.\n- It keeps partitions that it does not want and owes $120,000, less at most a claim for their lower value.\n\nOn the first day, a two-line email would have been enough to refuse all of them.\n\nSellers should watch the same line. Until the time for rejecting has passed, a sale can still come back, so a seller has to consider likely returns when it measures revenue. After acceptance, the main risk left is a hidden and serious defect, or a repair that the seller promised and never made.",
+          "followups": [
+            "Would notice in the first week have saved Bear's remedies?",
+            "What if the seller had promised to replace the partitions?",
+            "How does perfect tender differ from substantial performance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.rejecting-vs-revoking.card-detail": 1,
+        "reg-sales-article-of-the-ucc.rejecting-vs-revoking.card-example": 1,
+        "reg-sales-article-of-the-ucc.rejecting-vs-revoking.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.market-price-date",
+      "hash": "730f0d985ff8",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.market-price-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The market price stands in for a deal that was never made. A party that neither resold nor covered has no actual price to show, so the UCC asks what the market would have offered it, and picks the moment that fits each side.\n\n**The seller: when and where it tendered.** That is when the seller had the goods ready and the buyer should have taken them. A seller that knows its goods were refused can turn to the market right then. The place matters too, since the same goods may be worth more in one city than in another.\n\n**The buyer: when it learned of the breach.** A buyer may not know on the due date that nothing is coming. A truck can be late, or a seller can make excuses. Only when it learns the truth can it go shopping.\n\n**Why the order flips.** A seller is hurt when the market is **below** the contract price, so its formula starts with the contract price. A buyer is hurt when the market is **above** it, so its formula starts with the market price. If the market moved the other way, there is no loss on the price.\n\n**When these formulas give way.** An actual resale or cover, properly done, replaces the market price. And a dealer that could have supplied everyone may claim its lost profit.\n\nIf a seller refuses before the goods are due, courts have disagreed about the exact day. The UCC's words point to the day that the buyer learned of the refusal.",
+          "followups": [
+            "What makes a resale proper?",
+            "What counts as buying substitute goods without unreasonable delay?",
+            "What are incidental damages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.market-price-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. and Kodiak Co. have a contract for 1,000 crates of nails at $40,000, to be tendered at Bear's dock on June 1. The market price there is $36,000 on June 1 and $43,000 on June 9.\n\n1. **Bear, the buyer, refuses the nails on June 1.** Kodiak does not resell them. Use the market price at tender: $40,000 - $36,000 = **$4,000**. The price on June 9 has no effect.\n2. **Kodiak, the seller, never sends the nails, and Bear learns this on June 9.** Bear does not cover. Use the market price on that day: $43,000 - $40,000 = **$3,000**.\n3. **Kodiak saved $500 of freight, or Bear did.** Whoever claims takes off what it saved itself, so the results become $3,500 and $2,500.\n\n**Change one fact.** In the second case, Bear learns on June 1 that the nails are not coming. The market price that day is $36,000, less than the contract price. Bear can replace the nails for less than it promised to pay, so it has no loss on the price.",
+          "followups": [
+            "What if Bear had bought nails elsewhere on June 10?",
+            "What if Kodiak had resold the nails for $34,000?",
+            "Which city's market price counts for a shipment contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.market-price-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Prices can move a great deal in a few weeks, so the wrong date can add or erase most of a claim.\n\nSuppose Panda Industries agrees to buy $500,000 of copper from Cub Co. for delivery on March 1. No copper comes. Cub blames a storm, then a strike, and on March 20 it admits that it has none. The market price of such copper was $505,000 on March 1 and $560,000 on March 20.\n\n- Measured on March 1, Panda's claim is only $5,000.\n- Measured on March 20, when Panda learned the truth, it is $60,000.\n\nIf Panda's lawyer or accountant uses the delivery date out of habit, Panda may settle for $5,000 and give up $55,000. A company that is estimating the claim for its financial statements, or for a loan application, would make the same error.\n\nThe date can also cut the other way. If copper had fallen by March 20, Panda's claim would have shrunk or vanished.\n\nThat makes the date of knowledge a fact worth recording. Panda should keep the emails in which Cub made its excuses, the one in which it gave up, and the market quotes for that day.",
+          "followups": [
+            "What if Panda had covered on March 22?",
+            "Could Panda add profits it lost in its own business?",
+            "What price counts if the buyer is the one in breach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.market-price-date.card-detail": 1,
+        "reg-sales-article-of-the-ucc.market-price-date.card-example": 1,
+        "reg-sales-article-of-the-ucc.market-price-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-sales-article-of-the-ucc.consequential-damages-by-side",
+      "hash": "3d7225b3d37d",
+      "answers": [
+        {
+          "id": "reg-sales-article-of-the-ucc.consequential-damages-by-side.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A breach can set off a chain of losses, and the UCC lets only the buyer follow the chain past the first link.\n\n**Which losses are which**\n\n- **Incidental damages** are the costs of handling the breach: storing goods, stopping a shipment, a broker's fee for a resale, or the freight on substitute goods. Either side may add them.\n- **Consequential damages** happen further away, in the injured party's other dealings: a profit missed on a resale, or a factory line that stood still.\n\n**Why buyers get them.** Goods are often needed for something. When a part does not come, the harm may be far larger than its price, and the difference between two prices does not measure it.\n\n**Why sellers do not.** A seller is owed money. It has the goods to resell, and it can usually find funds elsewhere. So a seller that misses another deal for lack of the buyer's cash bears that loss itself, even if the buyer could foresee it.\n\n**The two limits on buyers**\n\n- The seller had **reason to know** of the need when the contract was made. A buyer with an unusual risk should mention it before signing.\n- The buyer **could not reasonably have prevented** the loss, by cover or otherwise. A buyer that could have bought the part elsewhere the next day cannot claim a month of lost sales.\n\nA contract may exclude these damages, unless the exclusion is unconscionable. A lost-volume seller's lost profit is not an exception: it is the profit on **this** sale, not on another one.",
+          "followups": [
+            "What does it mean to cover?",
+            "When is excluding consequential damages unconscionable?",
+            "Are the seller's costs of storing goods recoverable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.consequential-damages-by-side.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. agrees to sell Koala Co. an oven for $20,000. Koala tells Cub, before signing, that it needs the oven to fill a $9,000 wedding order. Such ovens take weeks to get anywhere else.\n\n1. **Cub does not deliver.** Koala buys a similar oven for $23,000, pays $400 for freight, and still loses the wedding order's $5,000 of profit. It recovers $3,000 for the higher price, $400 of incidental damages, and **$5,000** of consequential damages, which is $8,400.\n2. **Koala refuses the oven instead.** Cub gives notice and properly resells it for $18,000, at a cost of $400. Without Koala's cash, it also misses a chance to earn $5,000 on another deal. It recovers $2,000 + $400 = **$2,400**. The $5,000 is consequential, and a seller cannot claim it.\n\n**Change one fact.** In the first case, Koala never mentioned the wedding order, and nothing suggested it. Cub had no reason to know, so Koala recovers $3,400 and bears the lost $5,000 itself.",
+          "followups": [
+            "What if Koala could have rented an oven for the wedding?",
+            "What if the contract excluded consequential damages?",
+            "What if Cub sells unlimited ovens from stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-sales-article-of-the-ucc.consequential-damages-by-side.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a buyer, consequential damages can be many times the price of the goods, so both sides should know before they sign who carries that risk.\n\nSuppose Polar Co. sells Grizzly Inc. a $3,000 pump. Grizzly tells Polar that its whole plant stops if the pump fails to arrive by May 1, and that no other supplier has one. Polar sends it three weeks late. The plant loses $150,000 of profit.\n\n- Polar may owe the $150,000, although it stood to earn a few hundred dollars on the sale.\n- A clause that excludes consequential damages would normally have protected it, because Grizzly is a business with a commercial loss.\n- Polar's accountants may have to consider a liability that is 50 times the invoice.\n\nThe opposite case surprises sellers. Suppose Grizzly breaks a $400,000 contract, and Polar, short of cash, cannot take a profitable order from someone else. Polar may budget on being repaid for that profit. It will not be. It recovers its loss on this contract and its incidental damages, and no more.\n\nSo a seller should protect itself in other ways, such as deposits, a bank line, or payment before shipment. A buyer with a special need should say so in writing before it signs.",
+          "followups": [
+            "What if Grizzly could have rented a pump?",
+            "When would a court refuse to enforce such an exclusion?",
+            "Which damages can the parties fix in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-sales-article-of-the-ucc.consequential-damages-by-side.card-detail": 1,
+        "reg-sales-article-of-the-ucc.consequential-damages-by-side.card-example": 1,
+        "reg-sales-article-of-the-ucc.consequential-damages-by-side.card-matters": 1
       }
     },
     {

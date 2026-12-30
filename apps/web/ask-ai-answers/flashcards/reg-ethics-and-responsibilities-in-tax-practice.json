@@ -530,6 +530,53 @@
       }
     },
     {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict",
+      "hash": "42f97fc8c5d8",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Letting one client go looks like a clean solution. It removes the problem of representing both, and leaves another one behind. While the practitioner worked for the client who left, that client shared facts and trusted the practitioner's advice. Those duties do not end on the day the engagement does.\n\nCircular 230 looks for a **significant risk that the work will be materially limited**. The things that can limit it are:\n\n- **Duties to another client,** who is still being represented.\n- **Duties to a former client.** The practitioner may know something about that person that would help the client who stayed, and may not feel free to use it.\n- **Duties to a third person,** such as a trust that the practitioner runs.\n- **The practitioner's own interests.** Owning part of the business, or having to defend one's own earlier work, can pull in a different direction from the client.\n\nSo the practitioner has to ask the same questions again about the one who stays. Is it reasonable to believe that the work will be competent and diligent? Does any law prohibit it? Does each affected client consent, with confirmation in writing no later than 30 days afterward?\n\nSometimes the answer to the first question is no for both people. Then the practitioner has to leave both cases, and each client needs somebody new.\n\nA conflict is not the same as a disagreement. Two clients may dislike each other and have tax matters that never touch. What counts is whether the work for one can be held back.",
+          "followups": [
+            "What makes two clients directly adverse?",
+            "How long are written consents kept?",
+            "Does the practitioner have to tell the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict.card-example.v1",
+          "preset": "card-example",
+          "text": "Nadia, a CPA, represents two brothers, Theo and Marc, in an audit of the restaurant they own together. Each now says that the other one took cash from the register and never reported it.\n\n1. **Together:** Defending Theo means accusing Marc. Nadia cannot reasonably believe that she can do both jobs well, so consent does not help.\n2. **Dropping Marc:** Marc is now a former client. He told Nadia about the restaurant's cash while she worked for him. She cannot argue hard for Theo without turning against Marc.\n3. **Result:** The conflict is still there. Unless she can honestly say that Theo will get her best work, and gets the consents in writing, she has to give up both.\n\n**Change one fact.** Marc sold his half years ago and nobody questions his part. Theo needs help only with the depreciation on a new oven. Nothing that Nadia owes Marc limits that work, so there is no conflict, and no consent is needed.",
+          "followups": [
+            "What if Nadia owned part of the restaurant?",
+            "Could both brothers simply sign a consent?",
+            "When must a written consent be confirmed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client pays for someone who is on their side. When the practitioner is quietly protecting somebody else, the client gets weaker work and does not know it. That is why the rule looks past current clients.\n\nTake Rosa, whose accountant used to represent her former business partner as well. The IRS says that the partnership left out $60,000 of income. The accountant remembers that the partner once spoke of keeping some sales off the books, and says nothing to Rosa, because it was told in confidence.\n\n- **Rosa loses a defense.** She never learns that the missing income may have been the partner's doing. She agrees to her share, $30,000, and pays the tax on it.\n- **The partner is exposed too.** If the accountant had spoken, a former client's secret would have been used against that client.\n- **The accountant broke a rule either way.** Taking the case with that knowledge, without written consent, can lead to discipline.\n\nNobody lied, and the harm was real. It would have been avoided at the first meeting, if the accountant had listed everyone with an interest in the case, former clients included, and had sent Rosa to somebody else.",
+          "followups": [
+            "What discipline can follow a conflict of interest?",
+            "What are the three conditions for going ahead?",
+            "Could Rosa have consented to this conflict?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.former-client-conflict.card-matters": 1
+      }
+    },
+    {
       "question": "reg-ethics-and-responsibilities-in-tax-practice.advising-on-penalties",
       "hash": "28d5c2606e95",
       "answers": [
@@ -623,6 +670,53 @@
         "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.written-advice-audit-odds.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice",
+      "hash": "3b0e092529eb",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Tax advice often rests on somebody else's work: a lawyer's reading of a contract, or an actuary's calculation. Circular 230 allows that, because nobody is an expert in everything. What it does not allow is using another person's name to cover a doubt.\n\nThe three reasons ask about three different things:\n\n- **The opinion itself.** It may skip a fact, rest on a law that has changed, or contradict itself. An opinion can be unreliable even if its author is excellent.\n- **The author's ability.** A good business lawyer may know nothing about tax credits. A title is not enough. The person needs the knowledge for this subject.\n- **The author's loyalty.** Someone with a conflict of interest that the rules do not allow may be writing for another person's benefit.\n\n\"Knows, or **should know**\" sets the standard. The practitioner does not have to investigate every author. But a warning sign that a reasonable practitioner would have noticed counts as if it had been noticed.\n\nOne reason is enough. A brilliant opinion from an author with a forbidden conflict is still out.\n\nFacts from a client or an appraiser follow a similar idea with other words: the practitioner may not rely on a statement that is incorrect, incomplete, or inconsistent.\n\nWhen a doubt comes up, the practitioner has choices. They can ask the author about it, get a second opinion, or work out the point themselves. Leaving the opinion in the letter with a line such as \"we relied on\" does not fix anything.",
+          "followups": [
+            "When may a practitioner rely on a client's facts?",
+            "What does the reasonable practitioner standard mean?",
+            "Must written advice mention the risk of an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Co. asks its CPA for a letter on how much of a new building's cost belongs to equipment, which is depreciated faster than the building. Bruin sends along an engineer's report that divides the cost.\n\n1. **Is the report reliable?** The CPA reads it. It lists each item, what it does, and what it cost, and the items add up to the price of the project.\n2. **Is the author qualified?** The engineer is licensed and has done many studies of this kind.\n3. **Is there a forbidden conflict?** The engineer has no stake in Bruin or in the size of the deduction.\n\nNothing stands in the way, so the CPA may rely on the report and say so in the letter.\n\n**Change one fact.** The report divides a cost of $9,000,000, and the contract that the CPA saw last month says $6,000,000. The engineer is as qualified as before, but the opinion rests on a wrong fact, and the CPA knows it. The CPA may not rely on the report until the engineer explains the difference or corrects it.",
+          "followups": [
+            "What if the engineer were paid a share of the savings?",
+            "Must the CPA check the engineer's figures?",
+            "Does this rule cover an email to Bruin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client who holds a letter from a CPA tends to stop asking questions. If the letter leans on an opinion that the CPA should have doubted, the client's confidence rests on nothing.\n\nFollow one letter. Cub Co. wants to deduct a $200,000 payment. Its CPA writes that the deduction is sound and attaches an opinion from a lawyer, who also represents the company that received the payment. The CPA knows that and does not mention it.\n\n- **Cub deducts the $200,000.** At a tax rate of 21%, that saves $42,000.\n- **The IRS turns it down.** The lawyer's opinion left out a clause that hurt the lawyer's other client.\n- **Cub owes the $42,000 with interest,** and perhaps a penalty. Its best defense, that it relied on professional advice, is weaker because the advice was tainted.\n- **The CPA faces discipline,** because a reasonable practitioner would have seen the lawyer's two clients.\n\nThe CPA did not make anything up. The mistake was treating a signature as proof. Three questions before the letter went out would have caught it: does this opinion hold together, does its author know this subject, and whom does the author work for?",
+          "followups": [
+            "What penalties could Cub itself owe?",
+            "Could the CPA have fixed the problem with disclosure?",
+            "Which sanctions can follow from bad written advice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.relying-on-others-advice.card-matters": 1
       }
     },
     {
@@ -815,6 +909,100 @@
         "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.enrolled-agent-advertising.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee",
+      "hash": "a4bbcecd186c",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A flat fee feels like the opposite of a contingent fee. To tell them apart, look at the end of the story, not at the price list. If the practitioner keeps $4,000 when the deduction stands and nothing when it falls, the fee has two possible amounts, and the IRS's answer picks one.\n\nAny arrangement with that effect counts, whatever it is called: a guarantee, a refund policy, or a right to cancel the bill. It counts for a partial refund too, and for a refund that is due as soon as the IRS **challenges** the position, even if the position wins in the end.\n\nThe reason for the ban is the practitioner's judgment. Somebody who will lose the fee if a deduction fails has a personal stake in it. That person may leave out a warning, play down a doubt, or avoid telling the client about a disclosure that would draw attention.\n\nWhat a practitioner may still do:\n\n- **Charge a flat or hourly fee** that stays the same whatever happens.\n- **Correct their own mistakes** without charging for the extra work.\n- **Charge a contingent fee** where an exception allows it, as for representing a client in an IRS examination of an original return.\n\nThis is not the same as an **unconscionable** fee. That rule is about how much is charged. A fee can be modest and contingent, or fixed and far too high, and either one breaks a rule.",
+          "followups": [
+            "What are the three exceptions to the ban?",
+            "Is a success bonus treated the same way?",
+            "What makes a fee unconscionable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Tax Service charges $2,500 to prepare Glacier Co.'s original return and advertises \"Your money back if the IRS says no.\" The return deducts the cost of a new roof as a repair.\n\n1. **What can Koala end up with?** $2,500 if the deduction stands, $0 if it does not.\n2. **What decides?** The IRS's answer on the roof, so the fee depends on the result.\n3. **Does an exception apply?** The work is preparing an original return, which is not one of them.\n\nThe fee is contingent, and Circular 230 bars it.\n\n**Change one fact.** Koala promises instead to redo the work for free if it makes an arithmetic mistake. That does not depend on whether a tax position succeeds. It depends on whether Koala did its job. The $2,500 is Koala's to keep whatever the IRS decides about the roof, so the fee is not contingent.",
+          "followups": [
+            "What if Koala refunds only half the fee?",
+            "Could Koala offer this for an audit instead?",
+            "May Koala advertise its flat fees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A money-back promise is good news in a shop. On a tax return it turns the adviser into a partner in the bet, and the client is the last to notice.\n\nSuppose that Ursa Inc. pays a preparer $6,000, with a full refund if the IRS disallows a $100,000 deduction. While working on the return, the preparer finds a ruling that goes against the deduction.\n\n- **An adviser with a fixed fee** would tell Ursa about it and suggest disclosing the position or dropping it. The bill is the same either way.\n- **This preparer** has $6,000 at stake if Ursa asks too many questions, and says only that there is \"some risk.\"\n- **Ursa files without disclosing.** The deduction fails, and Ursa owes $21,000 of tax at 21%, plus interest and a penalty that disclosure might have avoided.\n\nThe refund of $6,000 does not come close to covering that. The promise was worth much less than the warning that it silenced.\n\nFor the preparer, the fee itself is a violation, even in the years when every deduction stands. The IRS does not have to show that the advice was bad. It is enough that the fee depended on the answer.",
+          "followups": [
+            "What must a practitioner tell clients about penalties?",
+            "How does disclosure protect a client?",
+            "Does the AICPA Code ban this fee too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.money-back-fee.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records",
+      "hash": "ea0cf03f419a",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A client in a fee dispute still has to file its returns, so Circular 230 asks where each paper **came from**, not who is holding it now.\n\n- **Before the engagement.** Old ledgers, deeds, and bank statements belonged to the client before the practitioner ever saw them.\n- **From the client or a third party.** A spreadsheet that the client made last week is the client's, and so is an appraisal by an outside expert. The practitioner did not make either one.\n- **Delivered in an earlier engagement.** Last year's return was the practitioner's work once. It was handed over, and the client may need it now, for a carryover or for the cost of an asset. This group has a condition: the client has to need the paper for current tax obligations.\n\nWhat is left is the practitioner's own current work. It may be held, but only while the fee for that very document is unpaid. A bill for something else does not count.\n\n\"Return\" means that the client gets the papers back promptly after asking for them. The practitioner may keep copies.\n\nOne state-law exception narrows the duty. If state law lets a practitioner keep records during a fee dispute, only what must be attached to the return has to go back, and the client may review and copy the rest.\n\nThe usual mix-up is with working papers. Notes and calculations that the practitioner made to prepare a return are not on the list, since they did not come from the client.",
+          "followups": [
+            "What if the client has paid for the return?",
+            "How quickly must the records go back?",
+            "Must the practitioner keep copies of anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records.card-example.v1",
+          "preset": "card-example",
+          "text": "Aspen Bakery fires its CPA in March with a bill unpaid and asks for its file. State law gives the CPA no right to keep records.\n\n| In the file | Goes back? | Why |\n|---|---|---|\n| Payroll reports from an outside payroll company | Yes | A third party prepared them |\n| The purchase contract for an oven, from four years ago | Yes | It existed before the engagement |\n| Last year's depreciation schedule, already delivered | Yes | Aspen needs it for this year's depreciation |\n| This year's return, finished and unpaid | Not yet | The CPA made it, and its fee is open |\n\n**Change one fact.** Aspen pays for this year's return but still owes for bookkeeping. The CPA's only reason for holding the return was its own fee, and that is settled. Now it goes to Aspen as well, and the CPA collects the bookkeeping bill in some other way.",
+          "followups": [
+            "What if state law allows the CPA to keep records?",
+            "May the CPA copy the file before returning it?",
+            "Does firing the CPA change any of these duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax deadlines do not wait for a quarrel about a bill. If a practitioner could keep the client's papers, the client would have to pay even a wrong bill in order to file on time.\n\nConsider Birch Co., which disputes a $4,000 charge on March 1. Its return is due on April 15. The CPA answers that nothing leaves the office until the bill is paid.\n\n- **Birch cannot switch.** A new preparer needs the bank statements, the invoices, and last year's return, and all of them are in the first CPA's cabinet.\n- **The clock runs.** Birch files late or guesses at its numbers. A late return brings a penalty, and a wrong one brings a bigger problem later.\n- **The CPA has turned a $4,000 disagreement into a violation** of Circular 230, which can lead to a sanction and cost far more than the bill.\n\nThe rule leaves the CPA something to stand on. The return that the CPA has just finished for Birch may stay in the office until its fee is paid. So each side keeps what it made or brought, and the dispute can be settled on its own.\n\nAn office can prepare for this by keeping the client's papers and its own work in two separate files from the first day.",
+          "followups": [
+            "What sanctions can follow from keeping records?",
+            "What does reasonable access to records mean?",
+            "Who in a firm answers for repeated violations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.what-counts-as-client-records.card-matters": 1
       }
     },
     {
@@ -1059,50 +1247,50 @@
     },
     {
       "question": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition",
-      "hash": "c0d32aa6d851",
+      "hash": "5bf2b716a7ed",
       "answers": [
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-detail.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"Preparer\" is not a job title or a license. It describes anyone who meets the definition for a particular return, so the same person can be a preparer for one return and not for the next.\n\nTake the definition in pieces:\n\n- **For compensation.** Payment is what separates a business from a favor. No pay, no preparer, however many returns the person does.\n- **Prepares, or employs others to prepare.** The owner of a tax office is a preparer even if the staff fill in every line. Otherwise the one collecting the fees could avoid the rules.\n- **All or a substantial portion.** Someone who prepares one major schedule, or gives paid advice on a large entry, can be a preparer without touching the rest. Size is judged against the return as a whole.\n- **Tax return or claim for refund.** An amended return asking for money back counts just as an original does.\n\nCredentials do not matter. A CPA who prepares a friend's return for nothing is not a preparer for it, while an unlicensed person who charges $50 is.\n\nSome people are paid and still fall outside: those who give only typing or other mechanical help, employees preparing their regular employer's return, and fiduciaries such as executors.\n\nAn exam question may change one fact, such as the payment. Check for compensation first, then size, then the exclusions. If the person passes all three, the PTIN, the recordkeeping rules, and the preparer penalties come with the label.",
+          "text": "\"Preparer\" is not a job title or a license. It describes anyone who meets the definition for a particular return, so the same person can be a preparer for one return and not for the next.\n\nTake the definition in pieces:\n\n- **For compensation.** Payment is what separates a business from a favor. No pay, no preparer, however many returns the person does.\n- **Prepares, or employs others to prepare.** The owner of a tax office is a preparer even if the staff fill in every line. Otherwise the one collecting the fees could avoid the rules.\n- **All or a substantial portion.** Someone who prepares one major schedule, or gives paid advice on a large entry, can be a preparer without touching the rest. Size is judged against the return as a whole.\n- **Tax return or claim for refund.** An amended return asking for money back counts just as an original does.\n\nCredentials do not matter. An unlicensed person who charges $50 for a return is a preparer, and a CPA who does one for nothing is not.\n\nSome people are paid and still fall outside: those who give only mechanical help, employees preparing their regular employer's return, and fiduciaries such as executors.\n\nNeeding a **PTIN** is a narrower question than being a preparer. A substantial portion makes a person a preparer, and the preparer penalties can follow. The PTIN is for someone who is paid to prepare, or help prepare, all or substantially all of the return. A lawyer who is paid to advise on one large deduction can be a preparer without needing a number.",
           "followups": [
             "What size of item counts as a substantial portion?",
             "Which preparer has to sign the return?",
             "Does being a preparer give the right to represent clients?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-example.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-example.v3",
           "preset": "card-example",
-          "text": "Ava owns a small tax office and pays Ben a salary to prepare its clients' returns. Mira, a neighbor, prepares a friend's whole Form 1040 for free.\n\n1. **Ben.** Ben is paid and prepares entire returns for the office's clients. Ben is a preparer. The returns belong to the clients, not to Ben's employer, so the exclusion for employees does not apply.\n2. **Ava.** Ava employs Ben to prepare returns for compensation. Ava is a preparer too, without filling in a line.\n3. **Mira.** Mira does the same work as Ben, but for nothing. Mira is **not** a preparer.\n\n**Change one fact.** The next year the friend insists on paying Mira $100. Mira now prepares a whole return for compensation, so Mira is a preparer. For that return, Mira needs a PTIN, must sign, must give the friend a copy, and must keep a copy or a list of it for 3 years. The amount is small, but the definition has no minimum fee.",
+          "text": "Ava owns a small tax office and pays Ben a salary to prepare its clients' returns. Mira, a neighbor, prepares a friend's whole Form 1040 for free.\n\n1. **Ben.** Ben is paid and prepares entire returns for the office's clients, so Ben is a preparer. The returns belong to the clients, not to Ben's employer, so the exclusion for employees does not apply.\n2. **Ava.** Ava employs Ben to prepare returns for compensation. Ava is a preparer too, without filling in a line.\n3. **Mira.** Mira does the same work as Ben, but for nothing. Mira is **not** a preparer.\n\n**Change one fact.** The next year the friend insists on paying Mira $100. Mira now prepares a whole return for compensation, so Mira is a preparer. For that return, Mira needs a PTIN, must sign, must give the friend a copy, and must keep a copy or a list of it for 3 years. The amount is small, but the definition has no minimum fee.",
           "followups": [
             "What penalties could Mira face for forgetting to sign?",
             "What if Mira were paid to prepare only one schedule?",
             "Is an intern who only enters data a preparer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-matters.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-matters.v3",
           "preset": "card-matters",
-          "text": "The government can check only a small share of returns, so it relies on being able to find the paid people behind them. The definition decides who has to be findable and who answers when a position is too weak.\n\nConsider Jordan, who prepares returns for 40 coworkers each spring at $75 apiece and thinks of it as a favor.\n\n- **What Jordan earns.** 40 × $75 = $3,000.\n- **What Jordan has taken on.** Jordan is paid, so Jordan is a preparer for all 40 returns, with no PTIN, no signature, and no records.\n- **The penalties.** Leaving off the PTIN and the signature are two failures on each return. At the $65 set for returns filed in 2027, that is 40 × 2 × $65 = **$5,200**, more than the whole season's fees, even if every return is right.\n\nThe coworkers are exposed as well. If a deduction turns out to be wrong, each of them answers to the IRS alone, because nothing on the return shows that anyone else was involved.\n\nFor the person paying, the label is a useful test. Someone who charges for a return but will not sign it or give a PTIN is asking the client to hide a preparer. That is a good reason to go elsewhere.",
+          "text": "The government can check only a small share of returns, so it relies on being able to find the paid people behind them. The definition decides who has to be findable and who answers when a position is too weak.\n\nConsider Jordan, who prepares whole returns for 40 coworkers each spring at $75 apiece and thinks of it as a favor.\n\n- **What Jordan earns.** 40 × $75 = $3,000.\n- **What Jordan has taken on.** Jordan is paid, so Jordan is a preparer for all 40 returns, and has filed them with no PTIN and no signature.\n- **The penalties.** Those are two failures on each return. At the $65 set for returns filed in 2027, that is 40 × 2 × $65 = **$5,200**, more than the whole season's fees, even if every return is right.\n\nThe coworkers are exposed as well. If a deduction turns out to be wrong, each of them answers to the IRS alone, because nothing on the return shows that anyone else was involved.\n\nFor the person paying, the label is a useful test. Someone who charges for a whole return but will not sign it or give a PTIN is asking the client to hide a preparer. That is a good reason to go elsewhere.",
           "followups": [
             "Are these small penalties capped each year?",
             "What if one of Jordan's positions were unreasonable?",
             "Does a PTIN allow Jordan to represent the coworkers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         }
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-plain": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-example": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-matters": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-detail": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-example": 3,
+        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-matters": 3,
+        "reg-ethics-and-responsibilities-in-tax-practice.preparer-definition.card-detail": 2
       }
     },
     {
@@ -1202,6 +1390,288 @@
       }
     },
     {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after",
+      "hash": "ca33465f55ea",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Preparing a return means reporting what has happened. A deal that is still a plan has nothing to report yet, so advice about it shapes the deal and not the return. Once the deal is done, the facts are fixed, and the only thing left to decide is how they appear on the return. That is why the date matters more than the subject.\n\nThree kinds of later advice count as preparing an entry:\n\n- **Whether** it goes on the return. Is a payment deductible at all?\n- **What kind** of item it is. Is a gain ordinary or capital?\n- **How much** it is. What is the amount that goes on the line?\n\nThe adviser does not have to fill in the form. Telling the person who does is enough.\n\nThree more conditions apply before later advice makes someone a preparer. The advice has to be paid for. The entry has to be a substantial portion of the return. And the time spent afterward has to be at least 5% of all the time that the adviser spent on the position.\n\nAn adviser who meets them is a **nonsigning preparer**. The person with primary responsibility for the whole return still signs it.\n\nThis is easy to confuse with the rules on written advice in Circular 230. Those cover a practitioner's advice before a deal as much as after it. So planning advice may leave the adviser outside the preparer penalties and still has to meet a professional standard.",
+          "followups": [
+            "What if the adviser planned early to avoid the rules?",
+            "What penalties can reach a nonsigning preparer?",
+            "How big is a substantial portion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after.card-example.v1",
+          "preset": "card-example",
+          "text": "A tax adviser helps Tundra Co. with the sale of a warehouse, which closes on May 1. The gain is a substantial portion of Tundra's return.\n\n1. **February, 10 hours:** The adviser compares selling for cash with being paid over five years. The sale is only a plan, so this is tax planning and does not count.\n2. **The following January, 6 hours:** Tundra asks how much of the gain is ordinary because of past depreciation. The sale is done, and the answer decides an entry. This counts.\n3. **Is it too small to count?** 6 of 16 hours is 37.5%, far above 5%.\n\nThe adviser is a nonsigning preparer of Tundra's return.\n\n**Change one fact.** Tundra's own tax department works out the gain, and the adviser is never asked again. All 10 hours came before May 1. The adviser is not a preparer, although the sale and its gain are on the return exactly as the adviser had planned them.",
+          "followups": [
+            "What if the later advice took only 20 minutes?",
+            "Which of the adviser's fees count for a penalty?",
+            "Would the adviser have to sign the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The date of the deal decides who can be penalized when an entry is wrong. An adviser who does not watch it can become a preparer without noticing.\n\nTake Remy, a lawyer who planned the sale of a client's shop for $15,000 and heard nothing for months. In March the client's accountant calls: can the $90,000 paid for a promise not to compete be reported as capital gain? Remy spends six paid hours on it and says yes. That is wrong, and there is no real support for it.\n\n- **Remy is now a preparer.** The question came after the sale and decided an entry that is a large part of the return.\n- **The planning is safe.** The $15,000 was earned before the sale and does not count toward a penalty.\n- **The answer is not.** For six hours at $500, Remy earned $3,000, and can owe 50% of it, $1,500, if the position is unreasonable and was not disclosed.\n\nThe client owes the extra tax, too. What hurt both of them was that the call felt like a favor at the end of an old job. After a deal has closed, a question about the return needs the same care as the return itself.",
+          "followups": [
+            "What support does an undisclosed position need?",
+            "Could the accountant owe a penalty as well?",
+            "What if the position had been disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.advice-before-and-after.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice",
+      "hash": "44791e8c6dd9",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Someone who planned a deal is the natural person to ask when a small question comes up later. Without this rule, one short phone call would make a planner a preparer of the whole entry, and many advisers would stop answering the phone.\n\n**The measure.** Put the time after the event on top and all of the time spent on the position underneath, before and after together. If the result is **less than 5%**, the later time is ignored. At exactly 5%, it counts. Only time on that position goes in, not other work for the same client.\n\n**What being ignored means.** The later advice is treated as if it had not been given. The planning before the event does not count either, so the adviser is not a preparer.\n\n**The guard.** A person could try to use the rule by giving the answer for the return before the deal closes. The earlier hours count after all when three things are true together:\n\n1. The position on the return comes **mainly** from that advice.\n2. The advice was given early **mainly to avoid** becoming a preparer.\n3. The adviser **confirmed it afterward** for the return.\n\nOrdinary planning fails the second point, because it is done early for the sake of the deal.\n\nDo not mix this up with the size test. The 5% measures the adviser's **hours**. The 20% in the safe harbor measures the **amount** of the item against the income on the return. An adviser can be saved by either one.",
+          "followups": [
+            "What does the safe harbor for small items say?",
+            "Does the size of the fee matter here?",
+            "Which hours count toward a penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice.card-example.v1",
+          "preset": "card-example",
+          "text": "Sable, a tax lawyer, spends 58 hours planning how Moraine Co. will split off a division. After the split, Moraine's accountant asks where one amount goes on the return, and Sable answers in 2 paid hours.\n\n1. **All the time on the position:** 58 + 2 = 60 hours.\n2. **The share afterward:** 2 ÷ 60 = 3.3%.\n3. **Compare:** 3.3% is less than 5%, so the 2 hours are ignored. The 58 hours were planning. Sable is **not a preparer**.\n\n**Change one fact.** The accountant calls again, and the later work grows to 5 hours. Now it is 5 ÷ 63 = 7.9%, which is not less than 5%. The later advice counts. If the amount is a substantial portion of Moraine's return, Sable is a **nonsigning preparer**.\n\nTo see where the line is, take 58 hours of planning. Three hours afterward is 3 ÷ 61 = 4.9%, still under it. A fourth hour is over it.",
+          "followups": [
+            "What if Sable gave the later advice for free?",
+            "What if the planning was timed to avoid the rules?",
+            "What duties would Sable have as a preparer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule protects ordinary behavior on both sides. Clients can ask a last question, and advisers can answer it. It works only for an adviser who knows how much time went into the job.\n\nConsider Lin, who planned a client's purchase in 30 hours and later took \"a few quick questions\" about the return. Nobody wrote the time down. The position fails, and the IRS asks whether Lin was a preparer.\n\n- **What Lin remembers:** about an hour. 1 ÷ 31 = 3.2%, so Lin would be outside the rules.\n- **What the emails show:** four long answers in April, perhaps 3 hours. 3 ÷ 33 = 9.1%, so the later advice counts.\n- **The result:** Lin is judged as a nonsigning preparer, and can owe the penalty for an unreasonable position, for work that was never even billed as return work.\n\nWith a time record, Lin would have seen the line coming. The planning took 30 hours, so 1.5 hours afterward is 4.8%, and anything much beyond that is over.\n\nAt that point there are two good choices. Lin can send the client's questions to the person who prepares the return, or answer them with the care and the support that a preparer's position needs.",
+          "followups": [
+            "When is a position unreasonable?",
+            "Is good faith a defense against the penalty?",
+            "Does this rule help the person who signs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.late-follow-up-advice.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.items-added-together",
+      "hash": "5f29849e138d",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.items-added-together.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The safe harbor is there for a person who had only a small part in a return. How small that part is depends on everything the person did, so the items are added before they are tested. If each item stood alone, a person could work on most of a return in slices of 10% and never be a preparer.\n\n- **What is added:** the items that **one person** worked on. Another adviser's items are not mixed in, even on the same return.\n- **What the total is tested against:** less than $10,000, or less than $400,000 **and** less than 20% of gross income. For an individual, adjusted gross income (AGI) takes the place of gross income.\n- **What does not matter:** whether the items are alike, or whether they were done in one sitting. A deduction for depreciation and one for a retirement plan are added together.\n\nThe $10,000 test works the same way. Three items of $4,000 are $12,000, so they do not pass it, although each one is small.\n\nFalling outside the safe harbor does not settle the matter. The next step is to ask how much of the tax on the return rests on the items. If it is a substantial part, the person is a nonsigning preparer.\n\nThe person who signs cannot use the safe harbor. Primary responsibility for the whole return makes someone its preparer, however small the amounts are.",
+          "followups": [
+            "What if two advisers each did one item?",
+            "How is a substantial part of the tax judged?",
+            "Do credits count in the same way as deductions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.items-added-together.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check who is asking.** The adviser does not sign the return, so the safe harbor is available.\n2. **Add the items.** One person worked on both: $30,000 + $25,000 = **$55,000**.\n3. **Try the first test.** $55,000 is not less than $10,000, so it fails.\n4. **Try the second test, first half.** $55,000 is less than $400,000. Passed.\n5. **Try the second half.** For an individual, compare with AGI: $55,000 ÷ $250,000 = **22%**, which is not less than 20%. Failed.\n6. **Conclude.** The second test needs both halves, so the work is outside the safe harbor.\n\nIt can be quicker to find the limit first: 20% × $250,000 = $50,000. A total under $50,000 passes, and $55,000 does not.\n\nThe easy mistake is testing the items one at a time. $30,000 is 12% and $25,000 is 10%, so both seem to pass, and the answer comes out as yes. Add first, and divide afterward.",
+          "followups": [
+            "What if the second item were $15,000?",
+            "What if the client's AGI were $300,000?",
+            "Is the adviser now a preparer for certain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.items-added-together.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Work on a return tends to arrive in pieces. An adviser who checks each piece alone can be a preparer for weeks before finding out.\n\nFollow Noor, a consultant who is paid to help with a client's return. The client's AGI is $150,000, so the 20% line is at $30,000.\n\n- **February:** Noor works out a $22,000 deduction for equipment. That is 14.7% of AGI, inside the safe harbor.\n- **March:** The client asks about a $12,000 retirement contribution. Alone, it is 8%, and Noor sees no reason to stop.\n- **Together:** $34,000 is 22.7% of AGI. The safe harbor is gone, for both items.\n\nNoor treats the second item as small, gives a quick answer, and does no research. It turns out to have no support. If the tax that rests on the two items is a substantial part of the return's tax, Noor is a nonsigning preparer and can owe at least $1,000, which is more than many people charge for one short question.\n\nA running list solves this. Before each new item, add it to the ones already done and compare the total with 20% of AGI. When it crosses the line, take the preparer's standards seriously, or leave the item to the person who signs.",
+          "followups": [
+            "Which duties would Noor have as a preparer?",
+            "What if Noor did the second item for free?",
+            "Who signs the return in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.items-added-together.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.items-added-together.card-steps": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.items-added-together.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer",
+      "hash": "88d8984f30f6",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two returns are at work. The partnership's return works out income and losses, and a Schedule K-1 tells each partner what to report. The partner then copies the amounts. Whoever decided those amounts has, in effect, prepared part of the partner's return.\n\nThe rule has two conditions, and both are needed:\n\n- **The entry goes directly onto the other return.** A Schedule K-1 amount does. A number that only influences the other return, such as a balance that somebody later uses in a different calculation, does not.\n- **It is a substantial portion of that return.** This is measured on the partner's return, not on the partnership's. The same $20,000 loss can be most of one partner's return and a small part of another's.\n\n\"Only preparer\" keeps the case simple. Everything on the Schedule K-1 then comes from one person's work.\n\nThe rule covers S corporations and their shareholders too, because their returns are linked in the same way.\n\nIt surprises people that the preparer never needs to meet the partner, see the partner's return, or be paid by the partner. The pay for the partnership's return is enough. The reason is practical: the partner cannot check the number, because it rests on the books of the whole business.\n\nThis does not make anyone the **signing** preparer of the partner's return. That is still the person who is responsible for the whole of it, if the partner pays somebody to prepare it.",
+          "followups": [
+            "How is a substantial portion measured on Form 1040?",
+            "Can one mistake bring a penalty on several returns?",
+            "What if the partner pays another preparer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer.card-example.v1",
+          "preset": "card-example",
+          "text": "Wren is paid to prepare the return of Tidewater Partners, and nobody else works on it. It has two partners, and each one's Schedule K-1 shows a loss of $45,000.\n\n1. **Does the entry go directly over?** Yes. Each partner copies the $45,000 loss onto Form 1040.\n2. **Partner one** has adjusted gross income of $120,000. The loss is 37.5% of it, and most of the tax on the return turns on it. It is a substantial portion, so Wren **is** a preparer of this return.\n3. **Partner two** has adjusted gross income of $900,000. The loss is 5% of it, and less than $400,000. It is not a substantial portion, so Wren **is not** a preparer of this one.\n\n**Change one fact.** Partner one's income rises to $400,000 because of a new job. Now the loss is 11.25% of adjusted gross income, which is less than 20%. Wren's work is the same as before, but Wren is no longer a preparer of either partner's return.",
+          "followups": [
+            "Would Wren have to sign partner one's return?",
+            "What if the loss were divided unequally?",
+            "Does this work for an S corporation's shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A mistake on a partnership's return does not stay there. It is copied by every partner, and none of them can see where it came from. Without this rule, the only person who could have stopped it would answer for one return and not for the others.\n\nFollow one entry. Pay for preparing Lagoon Partners' return is $9,000. The preparer claims a deduction of $500,000 that has no support and does not disclose it. Five partners each copy a loss of $100,000, which is a large part of each one's return.\n\n- **The partners** each owe more tax, with interest. None of them made the mistake.\n- **The preparer** thinks of Lagoon as one client. Under the rules, there are six returns with the same bad entry.\n- **The defense** that \"I never saw their returns\" does not work, because the entry went straight onto them.\n\nThe rule also changes how careful a preparer should be about a pass-through entity. A partnership usually pays no income tax itself, so its return can look harmless. The tax shows up on the partners' returns, and so does the harm. Before signing, it pays to ask of each large item: if five people copy this, can I support it for all of them?",
+          "followups": [
+            "What support does a disclosed position need?",
+            "What does reasonable cause mean for a preparer?",
+            "Can Lagoon's preparer rely on the client's numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.partners-return-preparer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer",
+      "hash": "bff71ef4b645",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A payroll service files returns, for pay, for many clients. By the plain words of the definition it looks like a preparer, and most of the time it is not. The reason is that the client makes the decisions. The service takes the hours, the pay, and each worker's status as given, multiplies, and files.\n\nThat is **mechanical help**, in the same group as typing and data entry. How much of it there is does not matter, and neither does the fee.\n\nThe line is crossed when the service is also paid to decide something that the return depends on:\n\n- **Who is on it.** Whether a worker is an employee or a contractor decides if the pay belongs on a payroll return at all.\n- **What is taxable.** Whether a benefit, such as a company car, counts as wages decides the amount.\n\nAfter that kind of advice, the return says what the service decided, so the service answers for it like any other preparer.\n\nAsking a question is not advice. \"Is this person an employee?\" leaves the decision with the client. \"Treat this person as a contractor\" takes it over.\n\nA close neighbor is the client's **own bookkeeper**. The bookkeeper may decide all of these things and is still not a preparer, for a different reason: the bookkeeper works regularly for the employer whose return it is. The payroll service is an outside company, so it cannot use that exclusion.",
+          "followups": [
+            "What penalties would the service face as a preparer?",
+            "Is tax software a tax return preparer?",
+            "Can data entry ever be more than mechanical help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer.card-example.v1",
+          "preset": "card-example",
+          "text": "Swift Payroll handles the payroll of Marmot Coffee, which has 14 employees. For $200 a month, it computes the withholding and files the quarterly returns.\n\n1. **Is it paid?** Yes, $200 a month.\n2. **Does it decide anything?** Marmot sends a list with each person's hours, rate, and status. Swift follows the list.\n3. **Result:** The help is mechanical, so Swift is **not** a preparer.\n\n**Change one fact.** Marmot asks whether its three weekend musicians belong on the list. For an extra $150, Swift looks at how they work, and says that they are contractors. Marmot leaves them off.\n\nSwift has now decided what the payroll returns say about three people. If they were really employees, the returns show too little tax, and that comes from Swift's paid advice. Swift is a preparer of those returns. It could have stayed outside by sending the question to Marmot's CPA.",
+          "followups": [
+            "What if Swift gave the advice for free?",
+            "Would Marmot's CPA be a preparer in that case?",
+            "Does Swift need to sign the payroll returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both sides tend to assume that the other one checked. The client thinks that the payroll company knows the rules. The payroll company thinks that it only runs the numbers.\n\nSuppose that Heron Landscaping pays a crew of six a total of $180,000 a year. Its payroll service tells it, for a fee, to treat them all as contractors.\n\n- **The payroll returns leave them out.** Social Security and Medicare tax at 15.3% on $180,000 is $27,540, and none of it is paid.\n- **Heron is the taxpayer.** If the crew were employees, the IRS comes to Heron first, for that tax and more.\n- **The service is a preparer now.** It gave paid advice that decided the returns. If the position was unreasonable, it can owe a penalty, though its contract calls it \"a processing company.\"\n\nThe definition looks at what was done and not at the label in a contract. That gives the client a useful question to ask before signing up: will you tell me how to treat my workers, or will you only process what I tell you? If the answer is the second one, the client knows that the decision, and the need for advice, is still its own.",
+          "followups": [
+            "What makes a position on a return unreasonable?",
+            "Who else is excluded from the definition?",
+            "Could the client's own bookkeeper be penalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.payroll-service-as-preparer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash",
+      "hash": "cf272af58575",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The definition of a preparer turns on **compensation**, and compensation is wider than money. The question is whether the two people made a deal. If one of them gives something in return for the other's work, the work is paid, even if no cash moves and nothing is written down.\n\n**What makes a deal:**\n\n- It can be **goods or work**, such as firewood or a painted room.\n- It can be **understood without words**. If a neighbor mows the lawn every year for the return, and both expect it, there is an agreement.\n- **The value does not matter.** There is no smallest amount.\n\n**What does not make one:** a present that comes as a surprise, or a dinner to say thank you. The person would have done the work anyway. The gift follows the favor and does not buy it.\n\nSo timing is a clue and not the test. A payment made after the return is finished is still compensation if it was agreed on, or expected by both sides, from the start.\n\nWhy does the line run here? The rules are aimed at people who prepare returns as a service in exchange for something. If only cash counted, a preparer could take payment in goods and avoid every duty.\n\nCompensation alone is not enough. The person must also prepare all or a substantial portion of the return, and must not fall under an exclusion, such as the one for a regular employee.",
+          "followups": [
+            "What must a preparer do once a deal is made?",
+            "Does volunteer tax help make someone a preparer?",
+            "Is a trustee who is paid by the trust a preparer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "Sol prepares the tax return of a friend, Imani, who runs a pottery studio.\n\n1. **Before the work,** Imani says, \"Do my return, and you can take any bowl in the shop.\" Sol agrees.\n2. **Is there a deal?** Yes. Sol's work is exchanged for a bowl worth about $60.\n3. **Is it all or a substantial portion?** Sol prepares the whole Form 1040.\n4. **Result:** Sol is a **preparer**. Sol has to sign the return, put a PTIN on it, give Imani a copy, and keep a copy or a list for 3 years.\n\n**Change one fact.** Imani promises nothing, and Sol does the return as a favor. A month later, a bowl arrives with a thank-you note. It is the same bowl, with the same value. But nobody agreed on it, so Sol was not compensated, and Sol is **not** a preparer.",
+          "followups": [
+            "What if Sol expects a bowl every year?",
+            "What does Sol owe for forgetting to sign?",
+            "What if Sol only checked the arithmetic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who trade favors rarely think of themselves as being in business. The rules can reach them all the same, with real amounts.\n\nConsider Perry, who prepares returns for 12 families in the neighborhood. No money changes hands. One family fixes Perry's car, another brings firewood, and a third looks after the garden, each by agreement.\n\n- **Perry is a preparer 12 times.** Every one of these is an exchange.\n- **The duties were skipped.** Perry signed none of the returns, put a PTIN on none, and gave out no copies. That is 3 failures on each: 12 × 3 × $65 = **$2,340**, at the amount for returns filed in 2027.\n- **The families lose something too.** If the IRS asks about a deduction, nothing on the return shows who chose it.\n\nNone of that would apply if Perry had simply helped, and a neighbor had brought a cake now and then.\n\nPerry has two easy ways to put it right. One is to do the returns with no strings attached. The other is to accept the trade and act as the preparer that Perry is: get a PTIN, sign, and hand over a copy.",
+          "followups": [
+            "Are these penalties limited to a yearly maximum?",
+            "Do they apply even if every return is right?",
+            "Is the value of a trade income for Perry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.pay-without-cash.card-matters": 1
+      }
+    },
+    {
       "question": "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning",
       "hash": "39e69abbc605",
       "answers": [
@@ -1247,6 +1717,100 @@
         "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.signing-vs-nonsigning.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable",
+      "hash": "e1d7ec57df20",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A signature on a return says, \"I am responsible for this return as a whole.\" A person cannot say that about work that they have not seen. So when the signer is away, the rules do not simply pass the pen to the next person. They ask that person to earn the signature first.\n\n**Who can step in.** Another preparer, usually from the same firm. The substitute does not need to have worked on the return, and does not need a higher rank.\n\n**What has to be reviewed.** The entire preparation, not only the finished form. That means how the facts were gathered, how the main positions were decided, and whether the numbers follow from them.\n\n**What changes.** After the review, the substitute has primary responsibility for the overall substantive accuracy of the return. The substitute's own name and PTIN go on it. If a position in it turns out to be unreasonable, the IRS starts with the person who signed.\n\nTwo shortcuts fail. Signing the absent person's name is not a signature by anyone who is responsible. And signing after a glance, because a colleague says that it is ready, leaves a name with no review behind it.\n\nThe other choice is to wait, or to ask for an extension of time to file, if the signer will be back.\n\nDo not confuse this with a preparer who **refuses** to sign. There, nobody is missing. The person who is responsible is present and breaks a duty.",
+          "followups": [
+            "What makes someone the signing preparer to begin with?",
+            "What is the penalty for an unsigned return?",
+            "Can a nonsigning preparer take over the signature?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable.card-example.v1",
+          "preset": "card-example",
+          "text": "Alma, a partner, has primary responsibility for the return of Pinecone Toys. On April 10 she goes into the hospital. The return is due on April 15.\n\n1. **Who could sign?** Reed, another partner, who has never worked on Pinecone's return.\n2. **What does Reed do first?** Reed goes through the file: the trial balance, the notes on two unusual deductions, the depreciation schedule, and the return itself. That takes most of a day.\n3. **Then Reed signs,** with Reed's own name and PTIN, and is now the signing preparer.\n\n**Change one fact.** Reed has no time. The senior who prepared most of the return says that it is fine, and Reed signs in five minutes. The form looks the same, but the condition was not met, because nobody reviewed the whole preparation. Filing for an extension would have been a better answer than a signature with nothing behind it.",
+          "followups": [
+            "Could the senior sign after a full review?",
+            "Who answers if one of the deductions is unreasonable?",
+            "Who has to give Pinecone a copy of the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client may have paid for two pairs of eyes. When the second pair is missing, the last check before filing disappears, and the signature hides that.\n\nFollow one return. Dale, a manager, prepares it and leaves one point open for the partner: \"Is this $80,000 a repair or an improvement? Please decide.\" The partner is on a flight for the next 14 hours. Another partner signs without opening the notes.\n\n- **The open question goes out the door.** The return deducts the whole $80,000 as a repair. It was a new roof, and it should have been depreciated over many years.\n- **The client** later owes the tax on most of that deduction, with interest.\n- **The partner who signed** is where the IRS starts. \"I only signed it for a colleague\" does not help, because signing is what takes on the responsibility.\n\nA review would have taken minutes to find the note. That is the point of the condition: the person who knows what is still open has to be the person who signs, or has to tell them.\n\nFirms plan for this. They name a second reviewer early in the season, so that an illness in April does not leave a return without anybody who knows it.",
+          "followups": [
+            "When does someone other than the signer answer?",
+            "May a signing preparer rely on a colleague's work?",
+            "What procedures must a firm have for its returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.signer-unavailable.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer",
+      "hash": "0d43fead485e",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The name describes how the return looks. Somebody was paid to prepare it, and nothing on it says so. To the IRS, the taxpayer seems to have done it alone.\n\nTwo mix-ups are worth clearing away.\n\n**A ghost is not a nonsigning preparer.** That term belongs to a person with a smaller role, such as an adviser on one entry, who has no duty to sign. A ghost has primary responsibility for the whole return, and so has the duty and breaks it. If leaving off a signature could change the category, the duty would mean nothing.\n\n**A ghost's returns are not always false.** The missing signature breaks a rule even if every number is right. But hiding makes it easier to invent deductions, so the two often go together, and false returns bring much larger penalties and possible criminal charges.\n\nA signing preparer has four routine duties: sign, add a PTIN, give the client a copy, and keep a copy or a list. A ghost often skips all four. Each one that is skipped is a separate failure, on each return.\n\nThe taxpayer is not free of blame either. A person who signs a return says that it is true to the best of their knowledge, and owes the right tax whoever prepared it.\n\nThe warning signs are easy to spot: a request for cash, a line for the preparer that is left empty, and a refund that is promised before anyone has looked at the papers.",
+          "followups": [
+            "What does a ghost preparer owe for one return?",
+            "How can a client check a preparer's signature?",
+            "Can a court stop a ghost preparer from working?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer.card-example.v1",
+          "preset": "card-example",
+          "text": "Vance prepares tax returns in a rented room every spring, for $120 in cash. For Marisol, Vance prepares the whole Form 1040, prints it, and says, \"Mail it yourself. It's better if I'm not on it.\"\n\n1. **Is Vance a preparer?** Yes. Vance was paid and prepared all of the return.\n2. **Which kind?** The signing kind. Nobody else had responsibility for it.\n3. **What was skipped?** The signature and the PTIN, so far. At $65 each for a return filed in 2027, that is 2 × $65 = **$130**, more than Vance's fee.\n\n**Change one fact.** Marisol prepares her own return, and pays Vance $20 to type it into the software exactly as she wrote it. Vance decides nothing about the tax. That is mechanical help, so Vance is not a preparer at all, and an empty line for the preparer is correct.",
+          "followups": [
+            "What if Vance also kept no copy or list?",
+            "What if Vance had prepared the return for free?",
+            "Could Vance represent Marisol in an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who will not be seen has nothing to lose from a bad return. The client has everything to lose, and usually finds out a year or two later.\n\nSuppose that Teo pays someone $200 in cash and gets a refund of $6,800, about $4,000 more than he expected. The line for the preparer is empty.\n\n- **What happened:** the return claims a business loss. Teo has no business.\n- **When it comes out:** the IRS writes to Teo two years later. He owes the $4,000 back, with interest, and perhaps a penalty.\n- **Where the preparer is:** the phone number no longer works. Nothing on the return shows that anyone else was involved, and Teo has no copy to show what he was told.\n\nOne look at the last page would have warned him. A paid preparer of a whole return has to sign it and enter a PTIN. If someone who is charging for the work will not do that, the reason is rarely a good one.\n\nFor the IRS, the signature does a second job. It ties all of one preparer's returns together, so a pattern of false deductions can be seen. A ghost breaks that chain, which is why the rule is enforced even when the tax is right.",
+          "followups": [
+            "What crime is helping to prepare a false return?",
+            "Does it matter if the client knew nothing?",
+            "Which records should a client keep from a preparer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.ghost-preparer.card-matters": 1
       }
     },
     {
@@ -1343,6 +1907,100 @@
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps": 3,
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual",
+      "hash": "db1f6d1ee272",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Many returns in a firm pass through a staff member, a manager, and a partner. If the penalty fell on all three, it would punish people for a decision that one of them made. So inside one firm, one individual answers for each position.\n\n**Where the IRS starts.** With the signing preparer. That person took responsibility for the whole return, so without other information, it is the signer's position.\n\n**What moves it.** Credible information that somebody else in the firm was **primarily responsible for that position**. A memo, an email, or notes in the file can show it. As a rule, it is the person who supervised the work on the position, not the junior who typed it in.\n\n**How it is counted.** The rule works position by position. On one return, the partner may answer for a deduction and the manager for a credit. For any one position, it is the signer **or** the other person.\n\n**What stays separate:**\n\n- A preparer in **another firm** is judged alone, so two people can owe a penalty on the same position if they work in different firms.\n- The **firm** has a test of its own, and can owe a penalty beside its individual.\n\nThe person must still meet the usual conditions. They knew or should have known that the position was unreasonable, and have no reasonable cause.\n\nThis rule is about the penalty. It does not say who signs, which depends on responsibility for the return as a whole.",
+          "followups": [
+            "When does the firm owe a penalty of its own?",
+            "What does credible information look like?",
+            "How is the penalty computed for that person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual.card-example.v1",
+          "preset": "card-example",
+          "text": "Harbor Tax LLP prepares a client's return. Paula signs it. Quinn, a manager, researched a $70,000 deduction and told the team to claim it. The deduction is unreasonable and was not disclosed, and both should have known.\n\n1. **Start with the signer.** Without other information, Paula would answer.\n2. **Look for credible information.** An email from Quinn says, \"I've checked this one. Claim it in full.\"\n3. **Move the penalty.** Quinn was primarily responsible for the position, so Quinn answers in Paula's place.\n4. **Compute it.** Quinn's income from the position was $2,600. 50% of that is $1,300, more than $1,000, so Quinn owes **$1,300**, and Paula owes nothing.\n\n**Change one fact.** Quinn works for a different firm, which Harbor's client had hired for advice on the deduction. Now each firm is judged alone. Quinn can owe $1,300, and Paula can owe a penalty of her own as the preparer responsible for the position at Harbor.",
+          "followups": [
+            "What if there were no email from Quinn?",
+            "Can Paula rely on another firm's advice?",
+            "What if the position had been disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule decides whose name goes on the penalty, and it rewards a firm that writes down who decided what.\n\nTake a firm where a senior partner, Grant, tells a new manager to claim a loss that has no support. The manager objects and is told to go ahead. The manager signs the return.\n\n- **On paper, the manager is the signer.** The IRS starts there, and the manager may face the penalty and its effect on a young career.\n- **In fact, Grant made the decision.** If credible information shows that, Grant answers for it, and the manager does not.\n- **With nothing in writing,** it is one person's word against another's, and the starting point tends to stay where it is.\n\nAn honest note in the file, such as \"Discussed with Grant on March 3. He decided to claim it,\" would have protected the right person.\n\nThe rule also gives the person in charge a reason to be careful. A partner cannot push a risky position and leave somebody else to sign for it, because responsibility follows the decision.\n\nFor a client, it means that one position does not produce a crowd of penalties inside a firm. It produces one, and it lands on the person who could have stopped it.",
+          "followups": [
+            "Should the manager have refused to sign?",
+            "Could Grant's firm owe a penalty as well?",
+            "What if the conduct was willful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.one-firm-one-individual.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases",
+      "hash": "0870c85bbf6a",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The penalty for an unreasonable position is aimed at the individual who was responsible. A firm does not owe it automatically because one of its people did. It owes one only when the failure was the firm's own, and the three cases describe what that looks like.\n\n1. **The top knew.** One or more of the principal managers of the firm, or of a branch office, took part in the conduct or knew of it. A firm acts through these people, so their knowledge is the firm's knowledge.\n2. **There was no net.** The firm had no reasonable procedures for reviewing the position, such as a second look at large or unusual items.\n3. **The net was ignored.** The firm had procedures, and set them aside for this position willfully, recklessly, or through gross indifference. Relying on a preparer in spite of a warning that should have led to a review is an example.\n\nOne case is enough. The firm's penalty comes **on top of** the individual's, and is worked out from the firm's own income from the return or the position.\n\nAn ordinary slip inside good procedures is none of the three. If a careful firm reviews its returns, and one bad position gets through, only the individual may owe.\n\nDo not confuse this with Circular 230's rule for the person who oversees a firm's tax practice. That one leads to discipline of a person for a **pattern** of violations. This one is a penalty on the firm for one position.",
+          "followups": [
+            "Which individual in the firm answers for the position?",
+            "What are reasonable procedures for reviewing a return?",
+            "How large is the firm's penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases.card-example.v1",
+          "preset": "card-example",
+          "text": "Lantern Tax has 20 preparers. One of them, Yael, claims a $90,000 credit on a client's return that has no support, and signs it.\n\n1. **Did the principal managers take part or know?** No. Nobody told them.\n2. **Were there reasonable procedures?** Yes. Every credit over $25,000 needs a second review.\n3. **Were they disregarded willfully, recklessly, or through gross indifference?** The review was done. The reviewer read the file with care and made an honest mistake.\n\nNone of the three cases applies. Yael may owe a penalty, and Lantern does not.\n\n**Change one fact.** It is April 14, and Lantern's tax director tells everyone to skip second reviews until the season is over. The credit goes out with nobody checking it. The procedure existed, and the firm set it aside on purpose. Lantern can now owe a penalty of its own, beside Yael's.",
+          "followups": [
+            "What if Lantern had no written procedures at all?",
+            "Could the tax director be disciplined?",
+            "Is the reviewer ever the one who answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm earns the fee, chooses the deadlines, and sets the pressure. If it could never owe a penalty, it could let its employees carry all of the risk of returns that it pushed out too fast.\n\nImagine a firm that pays each preparer by the number of returns finished and reviews none of them. In one season, a preparer claims unsupported deductions on 30 returns, for fees of $1,500 each.\n\n- **The preparer** can owe the greater of $1,000 or 50% of the income from each return.\n- **The firm** had no procedures for reviewing positions, so it can owe a penalty too. At 50% × $1,500 = $750, the $1,000 minimum applies: 30 × $1,000 = **$30,000**.\n- **The firm's income** from those returns was 30 × $1,500 = $45,000, so two thirds of it is gone.\n\nA second reader for large or unusual items would have cost a small part of that, and would have kept the clients from owing tax with interest.\n\nThe rule also tells a managing partner what to do with bad news. Once a partner in charge knows about an unreasonable position and lets it go, the mistake no longer belongs to one employee. It belongs to the firm.",
+          "followups": [
+            "What protects a firm that made an honest mistake?",
+            "Is the penalty larger for reckless conduct?",
+            "Who has to correct a return that was already filed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.firm-penalty-cases.card-matters": 1
       }
     },
     {
@@ -1535,6 +2193,100 @@
         "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.refund-check.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties",
+      "hash": "ceab9c70f99b",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A return needs one signature, one PTIN, and one set of copies. If everyone who worked on it had to provide them, the client would get the same thing three times. So those duties go to the person who is responsible for the whole return. The other duties are about each person's own conduct, and nobody can do them for somebody else.\n\n- **Refund checks.** Any preparer who endorses or cashes a client's refund check breaks the rule. Good intentions do not help, and neither does putting the money in a client trust account. The penalty is charged for each check.\n- **Due diligence.** This covers the earned income credit, the child tax credit, the American Opportunity credit, and head of household status. The person who decides that a client qualifies has to ask the questions and keep the record. A nonsigning preparer gives Form 8867 to the signer, who files it with the return.\n- **Support.** A nonsigning preparer can owe the penalty for an unreasonable position, just as a signer can.\n\nAll of this applies only to somebody who **is** a preparer. A clerk who types has none of these duties, because the help is mechanical.\n\nOne more point is easy to miss. A nonsigning preparer who is paid to prepare all or substantially all of a return needs a PTIN, even though it does not go on the return. An adviser on one item usually needs none.",
+          "followups": [
+            "What makes someone a nonsigning preparer?",
+            "What does Form 8867 ask for?",
+            "Which duties belong to the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "Owen, a staff member at Beacon Tax, interviews a client, decides that she qualifies for head of household status, and prepares most of her return. Beacon's owner reviews and signs it. It was filed in 2027.\n\n1. **Signature and copy:** missing? Not Owen's duty. The owner signs, and the firm gives the client her copy.\n2. **Due diligence:** Owen decided the filing status, so Owen has to ask about the household, write down the answers, and give Form 8867 to the owner. Owen did not. That is one failure, at **$665**.\n3. **Refund check:** Owen never touched one, so there is nothing to add.\n\nOwen owes **$665**.\n\n**Change one fact.** The client says that she cannot get to a bank, and asks Owen to deposit her refund check. Owen endorses it, deposits it, and hands her the full amount the same day. That is a second penalty of $665, for a kindness that cost her nothing.",
+          "followups": [
+            "What would the owner owe for the missing Form 8867?",
+            "Does Owen need a PTIN?",
+            "What if Owen had only entered data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"I didn't sign it\" sounds like a full defense. It covers the paperwork, and not the things that do the most harm.\n\nFollow Jules, who works in the back office of a busy tax shop and never signs anything. Over one season in 2027, Jules decides that 9 clients qualify for the earned income credit, without asking about their children, and cashes 2 refund checks for clients who are in a hurry.\n\n- **The missing signatures cost Jules nothing.** That duty belongs to the signer.\n- **The credits do.** 9 × $665 = $5,985.\n- **The checks do.** 2 × $665 = $1,330.\n- **In all,** Jules can owe $5,985 + $1,330 = **$7,315**, perhaps more than a month's pay.\n\nThe clients pay as well. A family that did not qualify has to give the credit back, often after the money has been spent.\n\nThe signer cannot see what Jules did not ask. That is why the duty sits with the person who talks to the client and makes the decision, and not only with the name at the bottom.\n\nFor anyone who works on returns, the practical rule is short: ask, write it down, have support for what you decide, and never touch a refund check.",
+          "followups": [
+            "What questions satisfy the due diligence rules?",
+            "How long are due diligence records kept?",
+            "Is there a yearly cap on these two penalties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.nonsigning-preparer-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties",
+      "hash": "c35c839ad0b8",
+      "answers": [
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The split follows who can do each job. Only a person can take responsibility for a return, so the marks of that responsibility are personal. A firm is better at handing out and storing papers, and it will still be there when the person has left.\n\n**Personal to the signing preparer:**\n\n- **The signature.** It is an individual's, not the firm's name.\n- **The PTIN.** It belongs to one person for life and does not move with a job. The firm's own identification number does not take its place.\n\n**The firm's, when the signing preparer works for one:**\n\n- **Give the client a copy** of the return, no later than when the client is asked to sign it.\n- **Keep a copy, or a list** of the returns with each taxpayer's name and number, for 3 years.\n\nSo if a client never gets a copy, the penalty goes to the firm, not to the person who signed. If the return is unsigned, it goes to the person.\n\nWhat if there is no firm? A preparer who works alone has all four duties.\n\nThe firm has one more duty that individuals do not. A firm that employs preparers has to keep and report correct information about them.\n\nIt is easy to extend this to all penalties, and that goes too far. Penalties for what the return **says**, such as an unreasonable position, start with the individual who was responsible. The firm joins only in certain cases.",
+          "followups": [
+            "Which duties reach a nonsigning preparer?",
+            "Is there a yearly cap on these penalties?",
+            "When does a firm owe for an unreasonable position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "Cobalt Tax LLP employs Rina, who prepares and signs a client's return in 2027. Four things are checked afterward, with a penalty of $65 for each failure.\n\n1. **Signature:** Rina signed. No penalty.\n2. **PTIN:** the line is blank. That is **Rina's** failure: $65.\n3. **Copy for the client:** nobody sent one. That is **Cobalt's** failure: $65.\n4. **Copy or list for the file:** Cobalt's system saved the return. No penalty.\n\nRina owes $65, and Cobalt owes $65.\n\n**Change one fact.** Rina leaves Cobalt and opens an office of her own. The next year she makes the same two mistakes on another client's return. There is no firm behind her, so both are hers, and she owes 2 × $65 = **$130**. Keeping the copy or list for 3 years is now her job as well.",
+          "followups": [
+            "What if Rina had forgotten to sign?",
+            "What if the tax on the return was wrong?",
+            "What information must a firm keep about its preparers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a duty belongs to \"the office,\" it is easy for each person to think that somebody else has done it. The rule names one owner for each step.\n\nSuppose that Fern & Co. files 700 returns in the 2027 season, and nobody sends the clients their copies. The partners who signed thought that the front desk did it.\n\n- **The penalty** is $65 for each copy: 700 × $65 = $45,500. A yearly cap of $33,000 applies, so the firm owes **$33,000**.\n- **The partners** owe nothing for this. They signed and gave their PTINs, and the copies were the firm's duty.\n- **The clients** notice later. One needs her return for a mortgage, and another needs last year's carryover. Both have to ask, and wait.\n\nA step at the end of the process would have caught it: no return is filed until the system shows that the copy went out.\n\nThe split helps the client too. The preparer may change jobs or retire. The firm that has to keep the copy or the list for 3 years is still at the same address, so there is always somebody to ask.",
+          "followups": [
+            "What if the firm kept a list but no copies?",
+            "Do these penalties apply if the tax is right?",
+            "Must a firm return a client's own records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties.card-detail": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties.card-example": 1,
+        "reg-ethics-and-responsibilities-in-tax-practice.firm-and-individual-duties.card-matters": 1
       }
     },
     {

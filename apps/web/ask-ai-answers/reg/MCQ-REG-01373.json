@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01373",
+  "hash": "35597c91c162",
+  "answers": [
+    {
+      "id": "MCQ-REG-01373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the self-employment tax on her profit. That tax is figured on the net earnings from self-employment of the year itself, with no deduction for a net operating loss (NOL) from another year. The other three amounts all come after the NOL deduction on the return.\n\n**The self-employment tax on her profit.** Self-employment tax pays for Social Security and Medicare, and it follows what a person earned from self-employment in that year. A loss from 2026 does not change what Lena earned in 2027.\n\n**The adjusted gross income that she reports.** An NOL deduction goes on Schedule 1 as a negative amount in other income. It is therefore part of adjusted gross income, not an itemized deduction that comes later. That also helps with other rules that look at adjusted gross income.\n\n**The taxable income left after her deductions.** Taxable income starts from adjusted gross income, so it falls as well. It is easy to be misled by the 80% limit, which uses taxable income *before* the NOL deduction. That number is only a yardstick for the limit. The taxable income on the return comes after the deduction.\n\n**The income tax from the tax rate schedule.** This is figured on taxable income, so it falls with it.\n\nThe practical point is that an old loss may leave a self-employed person with little income tax and still a full self-employment tax bill. Estimated payments should allow for it.",
+      "followups": [
+        "Does the 80% limit apply to Lena's deduction?",
+        "Can this year's business loss reduce self-employment tax?",
+        "Where on Schedule 1 does the deduction go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an NOL deduction reaches.\n\nAn NOL moves a business loss from the year it arose to a later year with income. It is a tool of the *income* tax. It evens out good and bad years, so that a person is taxed on something closer to income over time.\n\nOn the return, the deduction appears on Schedule 1 as a negative amount. Everything figured from there falls:\n\n- adjusted gross income\n- taxable income\n- the income tax\n\nSelf-employment tax is separate. It pays for Social Security and Medicare, and it is based on what the person earned from self-employment in that year alone. The law figures those earnings without any NOL from another year. So a loss in one year and a profit in the next do not offset for this tax.\n\nA loss does help in the year it arises. If a person has two sole proprietorships in the same year, a loss in one reduces the net earnings from the other. It is only the carryforward that does not count.\n\nFor Lena, the 2026 loss lowers her 2027 adjusted gross income, taxable income, and income tax, subject to the limit of 80% of taxable income before the deduction. Her self-employment tax is the same as if the loss had never happened. See [Using an NOL in Later Years](/textbook/reg/taxation-of-individuals/loss-limitations#using-an-nol-in-later-years).",
+      "followups": [
+        "How is the 80% limit computed?",
+        "What are net earnings from self-employment?",
+        "Does half of self-employment tax stay deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01373.mcq-explain-choices": 1,
+    "MCQ-REG-01373.mcq-concept": 1
+  }
+}

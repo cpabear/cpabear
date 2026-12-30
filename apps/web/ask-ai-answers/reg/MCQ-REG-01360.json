@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01360",
+  "hash": "654eea4773dc",
+  "answers": [
+    {
+      "id": "MCQ-REG-01360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 25 days: Rita's 9 vacation days, her brother's 10, and the friend's 6. Personal use reaches past the owner's own stays to family members at any price, and to anyone who pays less than a fair rental.\n\n**9 days.** This counts Rita alone. If that were the rule, an owner could hand the home to family and friends all season and still call it a rental. So their use is treated as hers.\n\n**15 days.** This adds the friend but not the brother, because the brother paid the full price. Price settles the matter for a stranger, not for a brother or sister. A relative's days are personal even at a fair rental, unless the home is that relative's main home, and her brother's main home is elsewhere.\n\n**25 days.** The three personal uses add up: 9 + 10 + 6. The friend's 6 days are personal in full. Half of a fair rental does not make them half rental days.\n\n**29 days.** This includes the 4 days of repairs. Days on which the owner works substantially full time on repairs and upkeep are not personal use, since the owner is not there to enjoy the home. They are not rental days either.\n\nThe count matters because of what follows. With 120 rental days, the limit is 14 days, the greater of 14 and 12. At 25 days, the condominium is used as a residence, so its rental expenses stop at the rent.",
+      "followups": [
+        "What if the condominium were her brother's main home?",
+        "What if the friend had paid a fair rental?",
+        "How do empty days affect the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort the days in a vacation home's year.\n\nThe tax result depends on whether the owner uses the home as a residence, which means personal use for more than the greater of 14 days or 10% of the days rented at a fair rental. So each day has to go into one of three groups.\n\n**Personal days.** The owner's own stays come first. Then come stays by family (a spouse, brother, sister, parent, grandparent, child, or grandchild), even at a fair rental. The one exception is a relative who pays a fair rental and lives there as a main home. Any day at less than a fair rental is personal as well, whoever the guest is, and so is a stay in exchange for the use of another home.\n\n**Rental days.** Someone outside those groups pays a fair rental and stays. The skiers' 120 days are the only ones here.\n\n**Neither.** The home is empty, or the owner is there working substantially full time on repairs.\n\nThe reason for the wide reach is simple. A family member's visit is close to the owner's own enjoyment, even when money changes hands, and a discount to a friend is partly a gift.\n\nFor Rita, 9 + 10 + 6 = 25 personal days. The limit is 14, so she used the condominium as a residence. See [Counting the Days of Use](/textbook/reg/taxation-of-individuals/loss-limitations#counting-the-days-of-use).",
+      "followups": [
+        "What are the results of using a home as a residence?",
+        "Does a week given to a charity auction count as personal?",
+        "Which days are used to share the costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01360.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Take each group of days and ask who used the home and what they paid.\n\n1. **Skiers, 120 days at a fair rental.** Not family, full price: rental days.\n2. **Brother, 10 days at a fair rental.** Family, and his main home is elsewhere: 10 personal days.\n3. **Friend, 6 days at half price.** Less than a fair rental: 6 personal days.\n4. **Rita's vacation, 9 days.** The owner's own use: 9 personal days.\n5. **Rita's repairs, 4 days.** Full-time work on the home: neither personal nor rental.\n6. **Add the personal days.** 10 + 6 + 9 = 25.\n\nThe answer is 25 days. To take it further, the limit is the greater of 14 days and 10% × 120 = 12 days, so 25 days make the condominium a residence.\n\nThe slip to watch for is letting the brother's fair rental turn his days into rental days, which gives 15.",
+      "followups": [
+        "What would the limit be with 200 rental days?",
+        "Is the rent from her brother still income?",
+        "What if Rita only painted for an hour each day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01360.mcq-explain-choices": 1,
+    "MCQ-REG-01360.mcq-concept": 1,
+    "MCQ-REG-01360.mcq-steps": 1
+  }
+}

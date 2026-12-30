@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01433",
+  "hash": "e6a82e5cfc67",
+  "answers": [
+    {
+      "id": "MCQ-REG-01433.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. The permit has a fixed term of eight years and did not come with a business, so its cost is spread over that term, and 2026 has four of its 96 months.\n\n**$3,200.** This uses 15 years: $144,000 ÷ 180 × 4. Government permits do take 15 years as a rule, even when the taxpayer gets one directly from the government. The exception is for a permit with a fixed term of less than 15 years that does not come with a business. Polar's permit meets both conditions.\n\n**$6,000.** This is the answer. $144,000 ÷ 96 = $1,500 a month, and September through December is four months.\n\n**$9,000.** This uses the right term but gives 2026 half of a year. The half-year convention belongs to MACRS, which covers tangible property. A permit is counted by the month.\n\n**$18,000.** This is the amount for a full year, $144,000 ÷ 8. Polar has the permit for only four months of 2026.\n\nThe words \"cannot be renewed\" do real work. The term includes any renewals that can reasonably be expected. If the city renewed such permits as a matter of course, the expected term could reach 15 years or more, and then the 15-year period would apply after all.",
+      "followups": [
+        "What if Polar had bought a business that held the permit?",
+        "What if one eight-year renewal were expected?",
+        "How would a liquor license with no fixed term be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01433.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the cost of a government permit is recovered when no business comes with it.\n\nLicenses and permits from a government are on the list of Section 197 intangibles, and they are among the few kinds that count even when the taxpayer gets them directly from the government. Many have no real end: they are renewed year after year, so nobody can say how long they will last. Fifteen years settles the matter.\n\nA permit with a short, fixed term raises no such doubt. So there is an exception for one that meets two conditions:\n\n- it did **not** come with the purchase of a business, and\n- it lasts for a **fixed term of less than 15 years**, counting any renewals that can reasonably be expected.\n\nIts cost is spread over the term. The result is the usual idea behind amortization: a cost is matched with the time in which it helps the business.\n\nIf either condition fails, the 15 years come back. The same eight-year permit would take 15 years if Polar had bought it as part of a food stand business.\n\nPolar got the permit from the city itself, it runs for eight years, and it cannot be renewed. Both conditions are met. The cost comes back at $144,000 ÷ 96 = $1,500 a month from September 2026, which gives $6,000 for the year. See [What a Company Builds Itself](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#what-a-company-builds-itself).",
+      "followups": [
+        "Why does it matter whether a business comes with the permit?",
+        "What other intangibles can taxpayers create and amortize over 15 years?",
+        "When will the cost of the permit be fully deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01433.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether a business came with it.** No. Polar got the permit directly from the city.\n2. **Ask whether the term is fixed and under 15 years.** Yes. It is eight years, and no renewal can be expected.\n3. **Choose the period.** Both conditions are met, so the cost is spread over the term and not over 15 years. Eight years is 96 months.\n4. **Find a month's amount.** $144,000 ÷ 96 = $1,500.\n5. **Count the months in 2026.** The permit starts on September 1, so there are four: September, October, November, and December.\n6. **Multiply.** $1,500 × 4 = $6,000.\n\nThe slip to avoid is going straight from \"government permit\" to 15 years, which gives $144,000 ÷ 180 × 4 = $3,200. Check the term first, and then whether a business was bought.",
+      "followups": [
+        "What is the deduction for 2027?",
+        "What if the permit had a 20-year term?",
+        "In which month does the last deduction fall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01433.mcq-explain-choices": 1,
+    "MCQ-REG-01433.mcq-concept": 1,
+    "MCQ-REG-01433.mcq-steps": 1
+  }
+}

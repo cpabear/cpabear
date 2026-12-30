@@ -90,6 +90,57 @@ On **Form 8949 with code W and a \$3,000 adjustment**, which brings the result t
 
 The basis of the replacement shares goes up by \$3,000.
 
+## software-blind-spots
+title: Errors with no software message
+section: when-the-software-says-nothing
+
+Errors that tax software cannot flag
+
+???
+
+What was **never entered**: an information return left in a drawer, income that the client did not mention, a purchase at another broker.
+
+Software compares what was typed in only with other things that were typed in.
+
+## broker-box-1g-blank
+title: Wash sale the broker misses
+section: when-the-software-says-nothing
+
+Form 1099-B, box 1g blank: can it still be a wash sale?
+
+???
+
+**Yes.** A broker must report one only when the sale and the purchase are of the same security in the **same account**.
+
+A purchase within 30 days at another broker, in an IRA, or in a spouse's account still disallows the loss.
+
+## loss-review-order
+title: Order for reviewing losses
+section: losses-that-depend-on-each-other
+
+Several losses on one return: order of the review
+
+???
+
+1. **Schedule D**, for the capital loss that goes into AGI
+2. **Pass-through losses:** basis, at risk, passive activity
+3. **The rental allowance**, which depends on modified AGI
+4. **The total**, and what goes on to next year
+
+## rental-allowance-modified-agi
+title: Modified AGI for the rental allowance
+section: losses-that-depend-on-each-other
+
+Wages \$130,000, \$3,000 capital loss deduction, \$10,000 passive partnership loss.
+
+Allowance for a rental loss?
+
+???
+
+**\$11,500.** Modified AGI is \$130,000 - \$3,000 = \$127,000. The capital loss lowers it, but **passive losses are left out**.
+
+\$25,000 - 50% × \$27,000 = \$11,500
+
 ## loss-limit-forms
 title: Forms behind an S corporation loss
 section: review-checklist

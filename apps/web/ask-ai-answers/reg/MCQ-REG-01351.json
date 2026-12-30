@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01351",
+  "hash": "e7963748ac2d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Polar may recover $0 from the bank, because an obligor's claims against the assignor can only reduce what it owes the assignee and never make the assignee pay money out.\n\n**$0.** This is the answer. The bad work comes from the same contract as the debt, so Polar may raise it against the bank, even though it found the problem after the notice. The $18,000 is more than the $15,000 that Polar owes, so it wipes out the whole debt. That is as far as the claim goes against the bank.\n\n**$3,000.** This is the right computation for a different question: $18,000 - $15,000 is the part of the loss that Polar has not yet covered. But the bank did not build the roof and never promised a good one. Polar has to claim the $3,000 from Cub.\n\n**$4,000.** This compares the $18,000 loss with the $14,000 that the bank paid Cub. The price of the assignment is a matter between the bank and Cub. It changes neither what Polar owes nor what it can claim.\n\n**$18,000.** This makes the bank answer for all of Cub's bad work. An assignment moves a right, not a duty. The bank received the right to be paid, while the duty to build a good roof, and the liability for a bad one, stayed with Cub.\n\nIf the repairs had cost $6,000 instead, Polar would still have owed the bank $15,000 - $6,000 = $9,000.",
+      "followups": [
+        "What if Polar had already paid the bank $5,000?",
+        "What if Cub also owed Polar an unrelated debt?",
+        "Can the bank recover its $14,000 from Cub?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an obligor's claims work against an **assignee**, and where they stop.\n\nAn assignee stands in the assignor's shoes. It receives the assignor's right to be paid, with whatever is wrong with that right. Selling a debt should not leave the person who owes it worse off, so the obligor keeps its complaints:\n\n- Claims from the **same contract**, whenever they come up\n- **Other claims** against the assignor, if they arose before the obligor received notice\n\nBut an assignee takes only the right. It did not promise to do the work, and it did not take on the assignor's liabilities. So the obligor may use these claims as a shield, to **reduce** what it owes, and not as a sword, to make the assignee pay. Whatever is left over is a claim against the assignor.\n\nHere, the badly built roof comes from the same contract as the debt, so it counts, although Polar found out after the notice. The $18,000 cost reduces the $15,000 debt to $0. The other $3,000 can be claimed only from Cub. The $14,000 that the bank paid for the assignment plays no part.\n\nThis is the risk that a buyer of receivables takes. It may collect less than it paid, so it usually asks about the work first and has the seller promise to make up a shortfall.\n\nSee [What the Obligor Can Hold Against the Assignee](/textbook/reg/business-law/contracts#what-the-obligor-can-hold-against-the-assignee).",
+      "followups": [
+        "Can a contract take these defenses away?",
+        "Why does the date of the notice matter?",
+        "How does an assignment differ from a delegation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01351.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what Polar owes the bank.** The bank took over Cub's right to be paid $15,000, and Polar has paid nothing, so the starting point is $15,000.\n2. **Decide whether the bad roof counts.** It comes from the same contract as the debt. Such a claim counts whenever it comes up, so it does not matter that Polar found the problem after the notice.\n3. **Subtract it.** The cost of repair, $18,000, is more than the debt, so it reduces the $15,000 to $0. Polar owes the bank nothing.\n4. **Deal with the rest.** $18,000 - $15,000 = $3,000 is not covered. A claim against the assignor may reduce the debt, but it cannot make the assignee pay money out. Polar must claim the $3,000 from Cub.\n5. **Answer the question asked.** It asks what Polar may recover from the bank, and that is **$0**.\n\nLeave out the $14,000 that the bank paid Cub. The slip to avoid is choosing $3,000. That claim is real, but it is against Cub.",
+      "followups": [
+        "What if the repairs had cost only $6,000?",
+        "What if Polar had paid Cub before the notice?",
+        "What if the claim came from another contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01351.mcq-explain-choices": 1,
+    "MCQ-REG-01351.mcq-concept": 1,
+    "MCQ-REG-01351.mcq-steps": 1
+  }
+}

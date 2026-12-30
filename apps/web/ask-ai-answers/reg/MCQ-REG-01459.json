@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01459",
+  "hash": "2cce658db478",
+  "answers": [
+    {
+      "id": "MCQ-REG-01459.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. Only the part of the Section 1244 loss above $50,000 is a capital loss, and it is netted with the carryover and the year's gain.\n\n**$0.** This uses the $100,000 limit, which is for a joint return. All $65,000 would then be ordinary, the $9,000 gain would absorb the $4,000 carried in, and nothing would be left to carry. Luis files single, so his limit is $50,000.\n\n**$3,000.** This forgets where the year began. Without the $4,000, the long-term items net to $15,000 - $9,000 = $6,000, and $6,000 - $3,000 = $3,000. A carryover is treated as a loss of the new year, so it has to be in the netting.\n\n**$7,000.** This is the answer. The long-term items are the $4,000 carried in, the $15,000 over the limit, and the $9,000 gain, which net to a $10,000 loss. Luis deducts $3,000 and carries $7,000.\n\n**$57,000.** This nets the whole $65,000 as a capital loss: $65,000 + $4,000 - $9,000 - $3,000. It would be right if Luis had bought the shares from another owner. He bought them from the corporation, so $50,000 is ordinary.\n\nIn all, the losses take $53,000 off Luis's other income for 2026: $50,000 of ordinary loss and $3,000 of capital loss.",
+      "followups": [
+        "What if Luis had sold half the shares in 2027?",
+        "What if the $9,000 gain had been short-term?",
+        "On which forms do the two parts go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01459.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question joins two rules, and the order in which they apply decides it.\n\n**Section 1244 comes first.** It splits one loss into two kinds. For stock bought from a qualifying small business corporation, up to $50,000 a year is an ordinary loss, or $100,000 on a joint return. That part never meets capital gains and has no $3,000 limit. Anything above it is a capital loss, long-term here because Luis held the stock for more than a year.\n\n**The yearly netting comes second.** The capital part joins everything else in its group: the year's other sales and any carryover from last year. The carryover is easy to leave out, because no sale in the current year points to it. After netting, up to $3,000 of a net loss comes off other income, and the rest carries forward with its label.\n\nLuis's $65,000 loss is $50,000 ordinary and $15,000 capital. The long-term group is then:\n\n- $4,000 of loss carried in\n- $15,000 of loss over the limit\n- $9,000 of gain on the other stock\n\nThat nets to a $10,000 loss, so he deducts $3,000 and carries $7,000 to 2027.\n\nThe yearly limit also makes timing matter. Because it starts again each January, a loss spread over two years can use it twice. See [Three Years of Losses, Step by Step](/textbook/reg/property-transactions/gains-and-losses#three-years-of-losses-step-by-step).",
+      "followups": [
+        "Can the ordinary part create a net operating loss?",
+        "What if Luis were married and filed jointly?",
+        "What if he had inherited the Section 1244 stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01459.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the loss on the Section 1244 stock.** $75,000 - $10,000 = $65,000.\n2. **Split it.** Luis files single, so **$50,000** is ordinary. The other $65,000 - $50,000 = **$15,000** is a long-term capital loss.\n3. **List the long-term items.** $9,000 gain, $4,000 loss carried in, and $15,000 loss.\n4. **Net them.** $9,000 - $4,000 - $15,000 = a $10,000 net loss. There are no short-term items.\n5. **Deduct and carry.** $10,000 - $3,000 = **$7,000**, all long-term.\n\nThe slip that is easiest to make is in step 3. The carryover is not one of the year's sales, so write it down first, before you look at them. Leaving it out gives $3,000. The $50,000 is the other thing to watch: it comes off wages and must not appear in step 3 at all.",
+      "followups": [
+        "What if the stock had been sold for $30,000?",
+        "What if the carryover had been short-term?",
+        "What is Luis's total deduction for these losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01459.mcq-explain-choices": 1,
+    "MCQ-REG-01459.mcq-concept": 1,
+    "MCQ-REG-01459.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01476",
+  "hash": "2795843a2790",
+  "answers": [
+    {
+      "id": "MCQ-REG-01476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the unrealized loss on the public company's shares. The books count it before the sale and the return counts it at the sale, so by then both have reported the same total.\n\n**Impairment loss on goodwill that came with the purchase of another company's stock.** For tax, Bear bought shares, and the cost of shares is not amortized. The return never deducts this goodwill, so the loss never reverses. If Bear had bought the other company's assets, the difference would be temporary.\n\n**Dividends-received deduction on dividends from a domestic corporation that is 30% owned.** This investment does have a difference that reverses, which makes the choice tempting. That one is between the investee's earnings and its dividends. The deduction itself is on the return only. The books never record it, so it is permanent.\n\n**Expense for nonqualified options that were exercised when the spread was less than the expense.** This one reverses in part. The deduction for the spread turns around the same amount of the add-backs, and the rest of the expense is never deducted. The question asks for a difference that reverses in full.\n\n**Unrealized loss on a public company's shares, which Bear will sell in a later year.** This is the answer. Bear adds the loss back now. In the year of sale, the return measures the gain or loss from cost and the books from the last carrying amount, and the adjustment for that gap undoes the earlier one, whatever the price is.",
+      "followups": [
+        "Which of these creates deferred tax?",
+        "What if the options' spread had been larger than the expense?",
+        "How does the loss on the shares reverse if they recover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to tell a difference that turns around completely from one that turns around partly or never.\n\nOne test sorts them. Take the whole life of the item, and ask whether the books and the return end up counting the **same total**. If they do, every adjustment in one year is undone in another, and the difference is temporary. If one side counts an amount that the other never does, that amount is permanent.\n\nRun the test on four common items:\n\n- **Shares at fair value.** Both sides end with the sale price less the cost. Everything reverses by the sale.\n- **An equity method investment.** The investee's earnings and its dividends even out by the sale. The dividends-received deduction does not, because only the return has it.\n- **Goodwill.** Bought with a business's assets, it is deducted by both sides on different schedules. Bought with stock, it is on the books only.\n- **Nonqualified options.** The books count the fair value at the grant, and the return counts the spread at exercise. The smaller of the two reverses, and the gap between them is permanent.\n\nSo one account can hold a difference of each kind, and the label belongs to an amount rather than to an account.\n\nFor Bear, only the shares pass the test for the whole amount. See [Four Accounts on One Schedule M-1](/textbook/reg/taxation-of-entities/book-tax-differences#four-accounts-on-one-schedule-m-1).",
+      "followups": [
+        "Which of these differences affects the effective tax rate?",
+        "Where do incentive stock options fit?",
+        "How does Schedule M-3 show an item with both kinds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01476.mcq-explain-choices": 1,
+    "MCQ-REG-01476.mcq-concept": 1
+  }
+}

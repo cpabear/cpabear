@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01437",
+  "hash": "757bfcaad4c4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Kodiak bought the franchise before its business existed, so amortization waits until August, when the restaurant opens, and 2026 gets five months.\n\n**$9,000.** This is the answer: $324,000 ÷ 180 = $1,800 a month, for August through December. August counts in full. Here the restaurant opened on the first, but a later day in August would give the same result.\n\n**$10,800.** This is half of a year's $21,600. The half-year convention belongs to MACRS, which covers equipment and furniture. Equipment for the restaurant may follow it, but the franchise does not.\n\n**$18,000.** This counts ten months, from March. The month of purchase is the usual starting point, and it would be right for a company that was already in business. Kodiak was not. Until the restaurant opened, the franchise was not yet serving a business.\n\n**$21,600.** This is a full year, $324,000 ÷ 15. A full year comes in 2027.\n\nA franchise takes 15 years whatever its own term is, and even though Kodiak did not buy an existing business. Franchises, trademarks, and trade names are on the list of intangibles that take 15 years when they are bought alone.\n\nThe late start does not cost Kodiak any of the deduction. The 180 months run from August 2026, so the last month is July 2041.",
+      "followups": [
+        "How are costs of getting ready to open treated?",
+        "What if Kodiak had already owned another restaurant?",
+        "When does amortization start for off-the-shelf software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the month in which the amortization of a Section 197 intangible begins.\n\nAmortization matches a cost with the income that it helps to earn. As a rule, the 15 years begin with the **month of purchase**, because a buyer that is already in business can use the intangible at once. A buyer that is still getting ready cannot. So the period begins with the **later** of two months:\n\n- the month in which the intangible is acquired\n- the month in which the business begins\n\nWhichever it is, that month counts in full. From then on, the cost is spread evenly over 180 months.\n\nThe other costs of a new business have starting points of their own. Off-the-shelf software starts with the month in which it is placed in service. Equipment follows a MACRS convention. The costs of getting ready to open, such as training staff before the first day, are start-up costs with separate rules. A single opening can have several clocks.\n\nKodiak acquired the franchise in March 2026 and began business in August. The later month is August, so five months count: $324,000 ÷ 180 × 5 = $9,000. If its first restaurant had opened before March, amortization would have begun in March, and 2026 would have had ten months, or $18,000. See [Years, Start, and Form](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#years-start-and-form).",
+      "followups": [
+        "What counts as the start of a business?",
+        "How are start-up costs deducted?",
+        "What if the restaurant never opens?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01437.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the asset.** A franchise is a Section 197 intangible, so its cost is spread over 15 years, or 180 months.\n2. **Find a month's amount.** $324,000 ÷ 180 = $1,800.\n3. **Find the starting month.** Take the later of the month of purchase, March, and the month in which the business begins, August. This is Kodiak's first business, so the start is August.\n4. **Count the months of 2026.** August, September, October, November, and December: five.\n5. **Multiply.** $1,800 × 5 = $9,000.\n\nThe word \"new\" and the phrase \"its first business\" are the signal to compare the two dates. For a company already in business, the opening date of one more restaurant would not matter in this way. The slip to avoid is starting in March, which gives $1,800 × 10 = $18,000.",
+      "followups": [
+        "What is the deduction for 2027?",
+        "In which year does the amortization end?",
+        "What if Kodiak bought the franchise after opening?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01437.mcq-explain-choices": 1,
+    "MCQ-REG-01437.mcq-concept": 1,
+    "MCQ-REG-01437.mcq-steps": 1
+  }
+}

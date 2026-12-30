@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01414",
+  "hash": "99c34863c8ca",
+  "answers": [
+    {
+      "id": "MCQ-REG-01414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A partner's home repair could still be in the return, because the books and the return both treat it as an expense. Schedule M-1 compares the two, and it finds only what one has and the other does not.\n\n**Partner draws, which the books do not treat as an expense, deducted on page 1.** Book income is right and the return's income is too low. Nothing on Schedule M-1 explains the gap, so the totals would differ by the draws. Since the totals agree, this error is ruled out.\n\n**A partner's home repair recorded as an expense in the books and on page 1.** This is the answer. Book income and the return's income are both too low by the cost of the repair. The two mistakes match, so the schedule agrees.\n\n**Municipal bond interest reported with the taxable interest on Schedule K.** The books include the interest in income, and Schedule M-1 subtracts it as tax-exempt. The return's total would still have it, because taxable interest is part of that total. The two would differ by the interest.\n\n**A guaranteed payment deducted on page 1 but left off Schedule K.** Schedule M-1 adds the payment back to book income, since the partnership's total includes it as income to the partner. A return that left it off Schedule K would be lower by the whole payment, and the check would fail.",
+      "followups": [
+        "What document would reveal the home repair?",
+        "Which misclassifications also leave Schedule M-1 in agreement?",
+        "How is the home repair reported correctly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a reconciliation can prove and what it cannot.\n\nSchedule M-1 starts with net income in the books and adjusts it for each known difference between the books and the return. On Form 1065 the result has to equal the Analysis of Net Income (Loss), which adds up the income and deduction items on Schedule K. It is a comparison of two records.\n\nA comparison finds what one record has and the other lacks. It has two blind spots:\n\n- **A mistake in both records.** If the bookkeeper and the preparer both call a partner's personal bill a repair, both incomes are too low by the same amount. The totals agree.\n- **An item in the wrong place on the return.** The analysis adds up ordinary business income and the separately stated items. Moving a gain or a donation from one to the other leaves the total alone.\n\nA failed check, on the other hand, always means that something is wrong, and the size of the difference helps to find it.\n\nIn this question, three of the errors are in the return and not in the books, so each would have opened a gap. Only the home repair is in both. The way to find it is to read the invoices behind the repairs account and ask whose property was repaired. See [Three results](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#three-results).",
+      "followups": [
+        "What adjustments does Schedule M-1 usually include?",
+        "Can the K-1s add up and still be wrong?",
+        "What should a reviewer do with an unexplained difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01414.mcq-explain-choices": 1,
+    "MCQ-REG-01414.mcq-concept": 1
+  }
+}

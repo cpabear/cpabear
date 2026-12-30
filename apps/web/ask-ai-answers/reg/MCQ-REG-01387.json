@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01387",
+  "hash": "b8facf5dd3fd",
+  "answers": [
+    {
+      "id": "MCQ-REG-01387.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Casey is a signing preparer who failed to sign the return. She was paid to prepare all of it and nobody else shared the work, so primary responsibility for it is hers, with or without a signature.\n\n**Not a tax return preparer, because Omar filed the return as his own.** That is how it looks to the IRS, and it is why some preparers work this way. The definition asks who prepared the return for pay. Omar is still responsible for his tax, but that does not remove Casey from the rules.\n\n**A nonsigning preparer, because she did not sign the return.** The name invites this mistake. \"Nonsigning\" describes a person's role, such as an adviser on one entry, not whether a signature is missing. If leaving it off made Casey a nonsigning preparer, a person could escape the duty to sign by not signing.\n\n**A signing preparer who failed to sign the return.** This is the answer. The duty comes with the responsibility. Casey broke it, and the missing signature has a penalty of its own, even if every number on Omar's return is right.\n\n**Not a tax return preparer until she gets a PTIN.** This turns a duty into part of the definition. A person who is paid to prepare a whole return must have a PTIN and put it on the return. Casey did neither, which is a second failure, not an excuse.",
+      "followups": [
+        "What penalties does Casey owe for one return?",
+        "How can Omar protect himself from such preparers?",
+        "Could Casey represent Omar if the return is audited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01387.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The rules for preparers work only if the IRS can see who prepared a return. That is why the person in charge of it has to sign, add a PTIN, give the client a copy, and keep a copy or a list.\n\nA **signing preparer** is the individual with primary responsibility for the overall substantive accuracy of the return. A **nonsigning preparer** is anyone else who is paid to prepare a substantial portion of it, or to advise on one. The words describe who is responsible, not what is written at the bottom of the form.\n\nSo a person who prepares a whole return for pay and leaves it unsigned is a signing preparer who has broken a rule. The IRS calls such a person a **ghost preparer**, because the return looks as if the taxpayer had prepared it alone.\n\nThe harm falls on the client first. If the IRS questions the return, nothing on it leads back to the person who chose the numbers, and the client answers alone. The preparer owes a separate penalty for each duty that was skipped, on each return, whether or not the tax is right.\n\nCasey was paid $350, prepared all of Omar's Form 1040, and asked him to hide that. She is a preparer, and the signing one.\n\nSee [Preparers Who Will Not Sign](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#preparers-who-will-not-sign).",
+      "followups": [
+        "Would Casey be a preparer if she charged nothing?",
+        "Can a court stop someone from preparing returns?",
+        "Which duties does a nonsigning preparer have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01387.mcq-explain-choices": 1,
+    "MCQ-REG-01387.mcq-concept": 1
+  }
+}

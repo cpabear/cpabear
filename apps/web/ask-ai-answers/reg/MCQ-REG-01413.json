@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01413",
+  "hash": "5a7fc98034f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-01413.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. A gain on business property sold outside the ordinary course is an extraordinary item, generally shared by the partners' interests on the day of the sale. In November Sarah had 50%, so her share is 50% × $200,000, even though the partners agreed to prorate.\n\n**$40,000.** This is 20% × $200,000, Sarah's share at the start of the year. That share ended after 146 days, long before the sale. It would be right only if the warehouse had been sold in that first part of the year.\n\n**$70,000.** This is 35% × $200,000, using the simple average of 20% and 50%. It gives the two periods equal weight, although one is 146 days and the other 219. Even for the everyday items, proration goes by days.\n\n**$76,000.** This prorates by day: 20% × 146 ÷ 365 + 50% × 219 ÷ 365 = 38%, and 38% × $200,000 = $76,000. It is the right method for sales, wages, and the other everyday items. It is wrong for this gain, because an agreement to prorate does not reach an extraordinary item.\n\n**$100,000.** This is the answer. The gain came about on one day, and the partners who owned the business that day share it. Closing the books would give the same result, since the sale falls in the second period.",
+      "followups": [
+        "What other items are extraordinary?",
+        "What if the warehouse had been sold in March?",
+        "How would an S corporation allocate this gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01413.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership divides the year when a partner's interest changes partway through it.\n\nA partner should share only in what the business earned while he or she held the interest. There are two ways to get there:\n\n- **Close the books.** The partnership works out what it earned before and after the change. This is the method unless the partners agree otherwise.\n- **Prorate.** The partners agree to spread the year's items evenly over its days.\n\nProration is a convenience for everyday items, such as sales and wages, that come in all year. It would give a strange result for a large one-time event. A partner could be given a share of a gain from before joining, or lose a share of one that came after. So **extraordinary items** are generally kept out of it. Each is allocated by the partners' interests at the time it occurs. Gain or loss on business property sold outside the ordinary course is one of them.\n\nPolar's sale took place in November, when Sarah's share was 50%. Her part is $100,000. The rest of Polar's items for the year follow the 38% that proration by day gives her.\n\nAn S corporation has no such exception. Unless it closes its books, it spreads every item over all the days of the year. See [Allocations when ownership changes](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#allocations-when-ownership-changes).",
+      "followups": [
+        "Who must agree before a partnership prorates?",
+        "When may an S corporation close its books?",
+        "Does a mid-year change affect the partners' item J percentages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01413.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the method.** The partners agreed to prorate by day, so Sarah's share of the everyday items is a blend of 20% and 50%.\n2. **Ask whether this item is an everyday one.** The gain is from business property sold outside the ordinary course. That is an extraordinary item, so proration does not apply to it.\n3. **Find the interest on the day of the sale.** The 20% period was the first 146 days, which end in May. In November, Sarah had 50%.\n4. **Allocate the gain.** 50% × $200,000 = $100,000.\n\nThe slip to watch for is going straight to the days. The question gives 146 and 219, and they produce a neat 38%, or $76,000. Those figures belong to the ordinary items. Check first what kind of item you are allocating, and then whether the days matter at all.",
+      "followups": [
+        "What is Sarah's share of $300,000 of ordinary income here?",
+        "What if the partners had not agreed to prorate?",
+        "What does the partner who sold the interest report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01413.mcq-explain-choices": 1,
+    "MCQ-REG-01413.mcq-concept": 1,
+    "MCQ-REG-01413.mcq-steps": 1
+  }
+}

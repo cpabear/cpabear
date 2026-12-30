@@ -86,6 +86,45 @@ Missed depreciation: one wrong return vs. two or more
 - **One return:** generally an **amended return** for that year.
 - **Two or more consecutive returns:** **Form 3115** with the current year's return. The impermissible method has become a method of accounting, so amending the old returns is not allowed.
 
+## last-years-new-asset
+title: Error on last year's new asset
+section: errors-that-are-not-a-method
+
+Asset placed in service last year, wrong on that one return: two ways to fix it
+
+???
+
+1. **Amend** last year's return, before filing this year's.
+2. File **Form 3115** with this year's return, as if the method had already been adopted.
+
+A missed deduction lands in last year with the first, and in this year with the second.
+
+## errors-not-a-method
+title: Depreciation errors outside Form 3115
+section: errors-that-are-not-a-method
+
+Three depreciation errors that Form 3115 does not fix
+
+???
+
+1. An **arithmetic or posting error**
+2. A wrong **placed-in-service date**
+3. A late or revoked **election**
+
+They are not methods of accounting, however many returns have them, so they bring no §481(a) adjustment.
+
+## positive-adjustment
+title: Adjustment after too much depreciation
+section: when-too-much-was-deducted
+
+Section 481(a) adjustment for too much depreciation: taxed when?
+
+???
+
+Evenly over **four years**, the year of the change and the next three. If the whole adjustment is less than **\$50,000**, the taxpayer may elect to report it all in the year of the change.
+
+An adjustment for too little depreciation is deducted at once.
+
 ## allowed-or-allowable
 title: Gain after missed depreciation
 section: errors-from-earlier-years
@@ -99,6 +138,47 @@ Gain?
 **\$6,000.** Basis falls by depreciation **allowed or allowable**: the amount claimed, but never less than the amount the taxpayer was entitled to. Basis is \$50,000 - \$30,000 = \$20,000.
 
 Bear is taxed on depreciation it never deducted.
+
+## class-too-long
+title: Correcting a class too long
+section: the-trucks-three-wrong-years
+
+5-year asset depreciated over 7 years on three returns: two corrections this year
+
+???
+
+1. **This year's depreciation** comes from the 5-year table.
+2. **The shortfall from earlier years** is deducted all at once, as a negative §481(a) adjustment with Form 3115.
+
+The second is not depreciation for this year, so it stays off Form 4562.
+
+## equipment-trade-in
+title: Trading in old equipment
+section: six-messages-and-the-papers-that-answer-them
+
+Old machine, basis \$9,000, traded in at its \$14,000 value, plus \$36,000 cash.
+
+Gain? Cost of the new machine?
+
+???
+
+**A \$5,000 gain and a \$50,000 cost.** A trade-in of equipment is a sale and a purchase: \$14,000 - \$9,000, and \$36,000 + \$14,000.
+
+Like-kind exchanges, which put off the gain, are now only for real property.
+
+## commuting-miles
+title: Commuting miles and business use
+section: six-messages-and-the-papers-that-answer-them
+
+Car log: 10,000 miles, 4,800 to clients, 1,000 commuting, 4,200 personal.
+
+Business use? Bonus depreciation?
+
+???
+
+**48%, and no bonus depreciation.** Driving between home and a regular workplace is personal, so only the 4,800 miles count.
+
+At 50% or less, listed property gets no bonus and no Section 179, only ADS straight-line.
 
 ## missed-section-179
 title: Asset not expensed in its first year

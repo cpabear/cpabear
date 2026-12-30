@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01346",
+  "hash": "b395c5a4211f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01346.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A court would most likely enforce the sale of the conference table, because it is a separate deal that nobody would expect to find in a contract to sell a warehouse.\n\n**Bear would replace the warehouse's furnace before the closing.** This does not contradict anything in the contract. But it is work on the very building that is being sold, to be done as part of the sale. In a detailed contract, buyer and seller would ordinarily write that down, so it fails the third condition for a side agreement.\n\n**Bear would accept $590,000 if Polar paid the price in cash.** The contract says $600,000. An oral agreement made just before the signing may not change the price in the writing. Agreements that contradict the contract stay out, whatever else is true of them.\n\n**Bear would include its four forklifts in the $600,000 price.** This is about what Polar gets for its $600,000, which is the heart of the contract. The place to list the forklifts is the contract itself. That they are goods and not part of the building does not make this a separate deal, because they have no price of their own.\n\n**Polar would sell Bear a used conference table for $300.** This is the answer. The roles are even reversed: Polar is the seller here. The table has its own price, it conflicts with no term, and leaving it out of the warehouse contract is natural. At $300, it is also below the $500 at which a sale of goods needs a writing.",
+      "followups": [
+        "What if the contract said it was the complete agreement?",
+        "What if the table had cost $5,000?",
+        "Could Polar prove an agreement made after the signing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01346.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an oral **side agreement** can stand beside a written contract.\n\nThe parol evidence rule keeps earlier promises from changing a final writing. But two parties can make more than one contract on the same day, and the law does not make them put every deal on one paper. So courts ask whether the oral agreement is really a contract of its own or a missing piece of the written one. An oral side agreement may come in only if it meets all three conditions:\n\n1. It is **separate** (collateral) in form.\n2. It does **not contradict** the written contract.\n3. The parties would **not ordinarily be expected to put it in the writing**.\n\nThe third condition does most of the work. The more detailed the writing is, and the closer the promise is to its subject, the more a court will expect to see the promise there. When it is missing, the court treats it as something that the parties talked about and dropped.\n\nHere, the lower price fails the second condition. The furnace and the forklifts belong to the warehouse deal, and a detailed contract would have mentioned them, so they fail the third. The table is a small sale in the other direction, with its own price, and passes all three.\n\nJudges can disagree about the third condition in a close case, so the safe course is to write everything down.\n\nSee [Which Side Promises Are Kept Out](/textbook/reg/business-law/contracts#which-side-promises-are-kept-out).",
+      "followups": [
+        "Which exceptions does the parol evidence rule have?",
+        "How does the UCC treat an extra term?",
+        "Why does the amount of detail in the contract matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01346.mcq-explain-choices": 1,
+    "MCQ-REG-01346.mcq-concept": 1
+  }
+}

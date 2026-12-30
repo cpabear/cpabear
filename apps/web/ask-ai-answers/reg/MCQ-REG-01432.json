@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01432",
+  "hash": "ddc83aa56c8b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear must amortize the lawyers' fees to register the trademark. A trademark takes 15 years even when the taxpayer creates it, and the cost of registering it is part of its cost.\n\n**Advertising that makes its name better known.** This builds goodwill, and goodwill takes 15 years when it is bought. But a company does not buy the goodwill that it earns. Advertising is generally deducted as it is paid, although its effect may last for years.\n\n**Lawyers' fees to patent a tent that it developed.** These look like the trademark fees: the same kind of lawyer, and the same kind of legal protection. But the costs of developing a patent, the fees to get it included, are research costs. For work in the United States, they can be deducted currently.\n\n**Wages of the employees who look after its customers.** A purchased customer list takes 15 years. The daily work of keeping customers is an ordinary business expense, and it is deducted as it is paid.\n\n**Lawyers' fees to register a new trademark.** This is the answer. Franchises, trademarks, and trade names are on a short list of intangibles that take 15 years without the purchase of a business.\n\nThe four costs have the same amount and all help Bear for years. So neither the size of a cost nor how long it helps decides the question. What decides it is which intangible the cost belongs to.",
+      "followups": [
+        "What if Bear pays to defend the trademark in court?",
+        "What other self-created intangibles take 15 years?",
+        "How would foreign research costs for the tent be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the costs of intangibles that a company creates itself are treated.\n\nSection 197 was written for purchases. Its 15-year period applies to a cost that was paid for an intangible, and a company that builds its own reputation usually has no such cost. It pays wages, rent, and advertising, and it deducts them as it goes. By the time its name is worth something, there is nothing left to amortize. So self-created intangibles are generally left out.\n\nThree kinds are kept in, even when the taxpayer creates them or gets them without buying a business:\n\n- a **license or permit** from a government, unless it has a fixed term of less than 15 years\n- a **covenant not to compete** made in connection with buying an interest in a business\n- a **franchise, trademark, or trade name**\n\nFor a trademark, the cost includes what is capitalized to register or defend it.\n\nA patent is the case to keep apart. It is not on the list. When a company develops one, the costs are research costs, with rules of their own: a current deduction for work in the United States, unless the taxpayer elects to capitalize, and 15 years for work done abroad.\n\nBear has never bought a business, so only the list can bring one of its costs under Section 197. The trademark fees are the only cost that belongs to something on it. See [What a Company Builds Itself](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#what-a-company-builds-itself).",
+      "followups": [
+        "When does the amortization of the trademark start?",
+        "How is a patent treated when it comes with a business?",
+        "What does the 60-month election for research costs do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01432.mcq-explain-choices": 1,
+    "MCQ-REG-01432.mcq-concept": 1
+  }
+}

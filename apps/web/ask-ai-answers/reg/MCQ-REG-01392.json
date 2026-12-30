@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01392",
+  "hash": "acb48eefe38f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear, because late deliveries to others are not a repudiation. Bear ended a contract that Kodiak had not broken or refused to perform, so Bear is the party in breach.\n\n**Bear, because late deliveries to others are not a repudiation.** This is the answer. A repudiation is a clear sign that a party will not perform. Kodiak gave none, and its work for Bear was on schedule. What Bear learned was a reason to ask a question, not a reason to leave. Its own email was a clear refusal to perform, so the email was the repudiation.\n\n**Bear, because only a late delivery to Bear could justify a demand for assurance.** This names the right party for the wrong reason. Between merchants, commercial standards decide what gives reasonable grounds for a demand. A supplier that fails its other customers may fail the next one too, so its record with them can be enough. Bear breached because it skipped the demand and canceled.\n\n**Kodiak, because its late deliveries gave Bear reasonable grounds for insecurity.** This gives insecurity too strong an effect. Reasonable grounds let Bear demand assurance in writing and hold back its own performance while it waited. Kodiak would be in breach only if it then failed to give adequate assurance within a reasonable time, at most 30 days.\n\n**Neither, because Bear canceled before Kodiak's delivery was due.** A contract can be broken early. A party that clearly refuses to perform before the due date repudiates, and the other party may use its remedies at once, without waiting for July 1.",
+      "followups": [
+        "What should Bear have written on April 10?",
+        "Could Bear take back its cancellation in May?",
+        "How would Kodiak measure its damages from Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A worry about the other party lets you ask for proof that it will perform. It does not let you leave the contract.\n\nThe UCC separates two situations that can look alike:\n\n- **Repudiation.** Before its performance is due, a party clearly shows that it will not perform. The other party may treat the contract as broken at once.\n- **Reasonable grounds for insecurity.** Something raises a real doubt, such as unpaid suppliers or late deliveries to other customers. The contract still binds both sides.\n\nThe second situation calls for a middle step. The worried party demands **adequate assurance in writing**. While it waits, it may suspend any performance that it has not already been paid for, if that is commercially reasonable. If no adequate assurance comes within a reasonable time, never more than 30 days, that failure is a repudiation, and the worried party may then cancel.\n\nThe rule protects a party that may be about to do exactly what it promised. Many sound businesses have a late delivery now and then. The demand gives them a chance to answer, and it gives the other side certainty within weeks.\n\nBear had a reason to worry but never took the middle step. Kodiak was on schedule and had refused nothing. By canceling, Bear refused to perform without an excuse, so Bear repudiated, and Kodiak may use a seller's remedies. See [When the Other Side Looks Shaky](/textbook/reg/business-law/sales-article-of-the-ucc#when-the-other-side-looks-shaky).",
+      "followups": [
+        "What makes an assurance adequate?",
+        "May a party stop work while it waits for assurance?",
+        "Until when can a party retract a repudiation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01392.mcq-explain-choices": 1,
+    "MCQ-REG-01392.mcq-concept": 1
+  }
+}

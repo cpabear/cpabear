@@ -242,6 +242,147 @@
       }
     },
     {
+      "question": "reg-gains-and-losses.loan-or-gift-evidence",
+      "hash": "b7f8b345e5ff",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.loan-or-gift-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Family money is presumed to be a gift because, in most families, it is one. Parents and siblings hand over money without expecting it back, so a relative who claims a loan has to show that this time was different.\n\nTwo things need proof: a real duty to repay, and a real expectation of being repaid. Each kind of evidence speaks to one or both:\n\n- **A signed note** shows the duty.\n- **Interest and a due date** show terms that a gift would not have.\n- **Payments** show that the borrower took the duty seriously.\n- **Letters asking for money** show that the lender still expected it.\n\nTiming is what separates strong evidence from weak. The question is what both sides meant on the day of the transfer. A note signed that day records it. A note signed years later records only what they wish they had meant, and by then the lender wants a deduction.\n\nThe borrower's situation counts too. If the relative had no income and no plan to earn any, a note alone may not convince anyone that repayment was expected.\n\nProving the loan is only the first step. A nonbusiness debt must also be wholly worthless before the lender deducts anything, and the loss is then a short-term capital loss. Do not confuse the two questions. A bankrupt brother proves that the money is gone. He does not prove that it was ever a loan.",
+          "followups": [
+            "Must a loan to a relative charge interest?",
+            "What if the relative repaid half and then stopped?",
+            "Does the presumption apply to loans to friends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.loan-or-gift-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2024, Hana gives her cousin $16,000 to open a food truck. They sign a note that day, with 5% interest and payments of $400 a month. The cousin pays for ten months and then stops. Hana writes twice to ask for the rest. In 2026, the cousin goes bankrupt with nothing for creditors.\n\n1. **Was it a loan?** Yes. The note, the interest, and ten payments all show that both of them expected repayment.\n2. **Is it worthless?** Yes. She asked for the money, and the bankruptcy leaves nothing to collect.\n3. **What does she deduct?** The part of the $16,000 that was never repaid, as a short-term capital loss for 2026.\n\n**Change one fact.** Suppose there was no note and no payment, and in 2026 Hana asks her cousin to sign a paper that says \"this was a loan.\" The paper is dated after the money was lost. Nothing from 2024 shows a duty to repay, so the transfer looks like a gift, and Hana deducts nothing.",
+          "followups": [
+            "How does Hana report the loss on her return?",
+            "What if creditors were to receive 10% later?",
+            "Is the interest that Hana received taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.loan-or-gift-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps gifts from turning into deductions. If the label were enough, anyone who helped a relative could call it a bad loan as soon as the money was spent.\n\nIt also decides cases where the money really was lent. Take a parent who lends a son $30,000 on a handshake. The son's shop fails. The parent has $30,000 of gains on stock that year and uses the loss to cancel them. At a 15% rate, that saves $4,500.\n\nThen the IRS asks for the note. There is none, and no payments and no letters either. The deduction is denied, so the parent owes the $4,500 with interest and perhaps a penalty. The money was lost all the same. What was missing was one page, signed on the right day.\n\nA preparer meets this problem after the fact, when it is too late to create good evidence. That is why the questions come before the entry. Was there a note, and when was it signed? Did the borrower ever pay? What did the lender do to collect? If the answers are weak, the loss does not belong on the return. If they are strong, copies go in the file with the statement that must accompany the deduction.",
+          "followups": [
+            "What must the statement about the debt say?",
+            "Which year is right for the deduction?",
+            "Is a gift to a son ever deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.loan-or-gift-evidence.card-detail": 1,
+        "reg-gains-and-losses.loan-or-gift-evidence.card-example": 1,
+        "reg-gains-and-losses.loan-or-gift-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.guarantee-as-a-favor",
+      "hash": "5e60f1970a98",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.guarantee-as-a-favor.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A bad debt deduction is for people who lost money that they lent, or put at risk, for a reason of their own. A guarantee signed as a favor has no such reason. The guarantor gained nothing by it and expected nothing. When the bank calls on the guarantee, the payment does for the friend what a gift would do: it pays the friend's bill.\n\nIt helps to look at the reason for the guarantee, not at the payment:\n\n- **As a favor to a friend or relative:** a gift, and nothing is deductible.\n- **To protect an investment,** such as shares in the company that borrowed: a nonbusiness bad debt, which is a short-term capital loss once it is wholly worthless.\n- **Mainly to protect one's own business:** a business bad debt, which is an ordinary loss.\n\nThe payment is real in all three cases, and so is the bank's loan. That is what makes the first one easy to get wrong. People feel that money paid to a bank must count for something.\n\nA direct loan is different. Someone who lends a friend money under a signed note with interest has a debt of their own, and that debt can go bad. A guarantor who acts as a favor never lent anything.\n\nThe time to think about it is before signing. After the payment, the reason can no longer be changed.",
+          "followups": [
+            "What if the friend had paid a fee for the guarantee?",
+            "Can a guarantee add to an S corporation shareholder's basis?",
+            "What if the friend promises to repay the guarantor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.guarantee-as-a-favor.card-example.v1",
+          "preset": "card-example",
+          "text": "Marcus guarantees his friend's $18,000 car loan as a favor. The friend loses a job and stops paying. The bank turns to Marcus, who pays the last $11,000.\n\n1. **Why did he sign?** To help a friend. He had no stake in the car and was paid nothing.\n2. **What is the payment?** A gift to the friend, made through the bank.\n3. **What does he deduct?** Nothing. There is no short-term capital loss, and there is no other place on the return for it.\n\n**Change one fact.** Marcus owns 40% of Kodiak Corp. and guarantees the company's $11,000 bank loan to protect his investment. Kodiak fails, he pays the bank, and Kodiak can never repay him. Now he had a reason of his own. The payment is a nonbusiness bad debt, so he has an $11,000 short-term capital loss. It offsets his capital gains first, and then up to $3,000 a year of other income.",
+          "followups": [
+            "When would the guarantee be a business bad debt?",
+            "What if Kodiak could repay part of the money?",
+            "How long can the unused loss be carried forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.guarantee-as-a-favor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule marks the line between helping someone and losing money on a venture. The tax law shares in the second kind of loss and not in the first.\n\nSuppose Nora signs for her roommate's $20,000 loan and ends up paying all of it. She tells her preparer about a \"bad debt,\" and it goes on the return as a $20,000 short-term capital loss. She has $20,000 of short-term gains that year, taxed at 24%, so the loss seems to save her $4,800. When the IRS asks why she made the guarantee, she says that she wanted to help. That honest answer ends the deduction. She owes the $4,800 with interest, on top of the $20,000 that she has already paid.\n\nThe preparer could have caught it with one question: what was in it for you? \"Bad debt\" is a client's phrase, and it covers loans, guarantees, unpaid wages, and gifts that were never returned. Only some of them are deductible.\n\nFor anyone asked to sign, the lesson is about the size of the risk. A favor that goes wrong costs the full amount, with no tax benefit to soften it.",
+          "followups": [
+            "Which other losses only look like bad debts?",
+            "What records show why a guarantee was made?",
+            "What if the roommate had signed a note to repay her?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.guarantee-as-a-favor.card-detail": 1,
+        "reg-gains-and-losses.guarantee-as-a-favor.card-example": 1,
+        "reg-gains-and-losses.guarantee-as-a-favor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.dominant-reason-bad-debt",
+      "hash": "ce02b345f9fb",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.dominant-reason-bad-debt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Someone who works for a company and owns part of it wears two hats. A loan from the owner protects an investment. A loan from the employee protects a salary. The law asks which hat mattered most, because a test of \"one of the reasons\" would let nearly every owner pass.\n\nThe size of each stake is the best evidence. Suppose the salary is $15,000 a year, and the owner lends the company $200,000. Nobody would risk that much to save so little pay. If the same person had put little into the company and earned $180,000 from it, the job would be the better explanation.\n\nWinning that argument used to be worth a lot, since a business bad debt is an ordinary loss. For an employee, it is now worth nothing. The deduction would be a miscellaneous itemized deduction, and individuals can no longer take those. A nonbusiness bad debt at least gives a short-term capital loss, which offsets capital gains and up to $3,000 a year of other income.\n\nThe dominant-reason test still matters for people who run a business of their own. A shop owner who lends to a supplier to keep the shop open has a business bad debt, deductible in full.\n\nTwo facts do not decide the question: the interest rate on the loan, and how long the owner has worked there. Look at what the lender stood to lose.",
+          "followups": [
+            "Can a nonbusiness bad debt be deducted when partly worthless?",
+            "What if the owner had bought more stock instead of lending?",
+            "Does the test cover guarantees as well as loans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.dominant-reason-bad-debt.card-example.v1",
+          "preset": "card-example",
+          "text": "Theo owns 50% of Polar Inc., in which he has invested $150,000. He works there one day a week for $10,000 a year. In 2025, he lends Polar $80,000 under a signed note. Polar fails in 2026, and the note is wholly worthless.\n\n1. **List his reasons.** The loan could save his pay, and it could save his investment.\n2. **Compare them.** An $80,000 loan makes little sense to protect $10,000 a year. It makes more sense to protect $150,000.\n3. **Name the loss.** The investment was the dominant reason, so this is a nonbusiness bad debt: an $80,000 short-term capital loss. With no gains, he deducts $3,000 for 2026 and carries $77,000 forward.\n\n**Change one fact.** Theo owns no part of Polar. He runs a print shop, and Polar is his only source of paper. He lends the $80,000 so that the paper keeps coming. The shop is the dominant reason, so he has a business bad debt, and all $80,000 is an ordinary loss.",
+          "followups": [
+            "What if Theo had been paid $150,000 a year?",
+            "Could Theo have used Section 1244 by buying stock?",
+            "What if Polar repays $20,000 in 2027?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.dominant-reason-bad-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides whether a loss helps now or over many years. An owner who calls a loan loss \"business\" deducts all of it at once. The correct label may allow only $3,000 a year.\n\nTake an owner who lends a family company $90,000, works there part time, and earns $12,000. The company fails. A return that shows a $90,000 business loss wipes out a large part of the family's income. If the investment was the real reason, the correct loss is a short-term capital loss. With no gains, that means $3,000 this year and up to 29 more years for the rest. For a couple in the 22% bracket, the first year's tax is off by $87,000 × 22% = $19,140.\n\nThat kind of error does not look like one. The amount is right, and the loss is real. Only the reason for the loan is wrong, and no form asks for it. A reviewer has to ask how much the client earned there, how much the client had invested, and why the money was lent.\n\nOwners can learn from it before they lend. The same $90,000 paid for new Section 1244 stock could have been an ordinary loss of up to $50,000 for a single filer, or $90,000 on a joint return.",
+          "followups": [
+            "Why did the law treat owners as investors?",
+            "Which records show the reason for a loan?",
+            "What if a spouse made the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.dominant-reason-bad-debt.card-detail": 1,
+        "reg-gains-and-losses.dominant-reason-bad-debt.card-example": 1,
+        "reg-gains-and-losses.dominant-reason-bad-debt.card-matters": 1
+      }
+    },
+    {
       "question": "reg-gains-and-losses.one-year-holding-period",
       "hash": "8112172f4345",
       "answers": [
@@ -530,6 +671,147 @@
       }
     },
     {
+      "question": "reg-gains-and-losses.capital-loss-low-income",
+      "hash": "58c85be460dd",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.capital-loss-low-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A capital loss is used up only when it lowers taxable income. The $3,000 on Form 1040 is a limit on the deduction. It does not say how much the taxpayer got out of it.\n\nSo there are two numbers to compare, and the smaller one is the part that is used:\n\n- the capital loss deduction, at most $3,000 ($1,500 for a married person who files separately)\n- taxable income without that deduction, and never less than zero\n\nFor this taxpayer, the second number is only $900, because the standard deduction already covers nearly all of the wages. The other $2,100 of the deduction would have pushed taxable income below zero, and below zero there is nothing to save.\n\nThree results are possible in any year. With income well above the deductions, all $3,000 is used. With a little income left, part of it is used, as here. With none left, the whole loss carries forward.\n\nThe unused loss keeps its short-term or long-term label. If the taxpayer has both kinds, the part that is used comes out of the short-term loss first.\n\nThe usual mistake is to subtract $3,000 from the loss without looking at income. The return itself gives no warning, because it shows the full deduction. The right figure comes from the Capital Loss Carryover Worksheet in the Schedule D instructions, not from Schedule D.",
+          "followups": [
+            "What if the wages were $15,000?",
+            "Is the same rule used in a year with an NOL?",
+            "Does the deduction still lower AGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.capital-loss-low-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the deduction.** The net capital loss is $5,000, and a single filer may deduct up to **$3,000** of it.\n2. **Find taxable income without it.** $17,000 - $16,100 = **$900**. This is all the income that the loss can reduce.\n3. **Take the smaller number.** $900 is less than $3,000, so $900 of the loss is used up.\n4. **Find the carryover.** $5,000 - $900 = **$4,100**.\n\nAs a check, look at the part of the deduction that did nothing: $3,000 - $900 = $2,100. Add it to the $2,000 of loss that was never deducted, and you get $4,100 again.\n\nThe mistake that gives a wrong amount is $5,000 - $3,000 = $2,000. It is right for most taxpayers, whose income is far above their deductions. Here it would throw away $2,100 of loss. The opposite mistake is to carry all $5,000. That would be right only if the wages were $16,100 or less.",
+          "followups": [
+            "What if the wages were $19,500?",
+            "What if the loss were only $700?",
+            "What if this were a joint return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.capital-loss-low-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule saves a loss for a year in which it is worth something. People who earn little in a year would otherwise waste $3,000 of it each time, for no tax saved.\n\nFollow a graduate student with a $20,000 capital loss from a stock that failed. For four years, a small stipend stays below the standard deduction. A preparer who subtracts $3,000 each year shows a carryover of $20,000 - $12,000 = $8,000 at the end. The right carryover is still $20,000, because none of the deductions lowered any tax.\n\nThen the student takes a good job and sells stock at a $20,000 short-term gain. With the right carryover, the gain is fully offset. With the wrong one, $12,000 of it is taxed. At 22%, that is $2,640 of tax that nobody owed.\n\nNothing on the later return would show the mistake. The carryover is copied from the year before, and it agrees. So the place to check it is the year with low income. When a client was a student, was between jobs, or had just retired, rework the carryover for that year before relying on it.",
+          "followups": [
+            "How far back can a wrong carryover be corrected?",
+            "What if the student married during those years?",
+            "Which years should a reviewer check first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.capital-loss-low-income.card-detail": 1,
+        "reg-gains-and-losses.capital-loss-low-income.card-steps": 1,
+        "reg-gains-and-losses.capital-loss-low-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.carryover-separate-returns",
+      "hash": "8f65695dab81",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.carryover-separate-returns.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A joint return adds two people's results together, but each of them stays a separate taxpayer underneath. When they stop filing jointly, each one's losses go home with that person.\n\nThat makes the records important. To divide a carryover, look back at whose sales made the losses. If a couple's records show only the joint total, someone has to rebuild the split from old brokerage statements. Stock that they owned together is divided according to what each of them owned.\n\nThe two parts of the carryover, short-term and long-term, are divided the same way, and each part keeps its label.\n\nThe limit on the yearly deduction then depends on the new filing status:\n\n- **Married, filing separately:** $1,500 each. Two separate returns get no more in total than one joint return.\n- **Divorced by the end of the year:** $3,000 each, since each of them is unmarried for the whole year.\n\nMarriage works in the other direction. The new spouses' carryovers go into one netting, so one spouse's old loss can offset the other's new gain. But the $3,000 limit does not double.\n\nTwo mistakes are easy to make. One is to split the total in half, because it was a joint return. The other is to use $3,000 for a spouse who is still married. Ask whose losses they were, and then ask what the filing status is.",
+          "followups": [
+            "What if the couple divorces in December?",
+            "How is a loss on jointly owned stock divided?",
+            "What happens if one spouse dies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.carryover-separate-returns.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan and Casey have a $20,000 long-term capital loss carryover from joint returns. Morgan's own stock produced $17,000 of it and Casey's $3,000. They separate, and for 2026 each files as married filing separately. Morgan has no gains. Casey has a $5,000 long-term gain.\n\n1. **Divide the carryover.** Morgan takes $17,000 and Casey takes $3,000.\n2. **Morgan's return.** With no gains, Morgan deducts $1,500 and carries $17,000 - $1,500 = $15,500 to 2027.\n3. **Casey's return.** The $3,000 offsets part of the gain, which leaves $2,000 to be taxed. Casey has nothing to carry.\n\n**Change one fact.** Their divorce is final on December 20, 2026. The split stays the same, but both are now unmarried for the whole year. Morgan deducts $3,000 and carries $14,000. Casey's result does not change, since the gain uses up the whole $3,000 loss before the yearly limit matters.",
+          "followups": [
+            "What would a joint return have shown for 2026?",
+            "Can Casey use some of Morgan's share?",
+            "What if part of the carryover were short-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.carryover-separate-returns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides who gets tax savings that can last for years, and a couple who are parting may not notice that it is there. A carryover is on a worksheet, not in a bank account.\n\nTake a couple with a $60,000 carryover, all from one spouse's trading. In the divorce, everyone assumes that it will be shared, and each new return starts with $30,000. The other spouse soon sells an investment at a $30,000 gain and reports no tax. That is wrong. None of the loss was that spouse's, so the whole gain is taxable: $4,500 at a 15% rate, plus interest when the IRS finds it.\n\nThe trader is harmed too, by starting with $30,000 instead of $60,000. At $3,000 a year, that is ten years of deductions left out.\n\nA preparer who takes on a newly divorced client should ask for the old joint returns and the sales behind the losses. The first separate return sets the starting point for every year after it. If the split is wrong there, each later return will repeat it, and every one of them will look consistent with the one before.",
+          "followups": [
+            "Can a divorce agreement change who gets the carryover?",
+            "What records show whose losses they were?",
+            "What if both spouses had losses of their own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.carryover-separate-returns.card-detail": 1,
+        "reg-gains-and-losses.carryover-separate-returns.card-example": 1,
+        "reg-gains-and-losses.carryover-separate-returns.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.carryover-at-death",
+      "hash": "3949bd9f2f29",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.carryover-at-death.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A capital loss carryover is a tax attribute of one person, not a piece of property. It cannot be left in a will, and it does not move to whoever takes over the assets.\n\nThe final return covers January 1 to the date of death. It works like any other return. The carryover joins the gains and losses of that part of the year, and up to $3,000 of a net loss comes off other income. A death early in the year does not reduce the $3,000.\n\nAfter that, the estate is a new taxpayer with its own return, and so is each heir. Their gains start with no help from the old loss.\n\nThe loss in the property itself disappears as well. Inherited assets generally take a basis equal to their value at the date of death. Stock that cost $50,000 and is worth $20,000 passes with a $20,000 basis, so nobody ever deducts the $30,000 drop.\n\nMarried couples need one more step. On the joint return for the year of death, both spouses' carryovers can be used. After it, the survivor keeps only what came from the survivor's own losses.\n\nDo not confuse this with the ordinary rule that an individual's carryover never expires. Time does not end it, but death does.",
+          "followups": [
+            "What if all of the losses were the survivor's?",
+            "What happens to an NOL carryover at death?",
+            "What happens to suspended passive losses at death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.carryover-at-death.card-example.v1",
+          "preset": "card-example",
+          "text": "Priya, who is single, carries a $25,000 long-term capital loss into 2026. In March, she sells Bear Co. stock at a $9,000 gain. She dies in June, having earned $40,000 of wages.\n\n1. **Net the final return.** $9,000 - $25,000 = a $16,000 net capital loss, so no tax is due on the gain.\n2. **Take the deduction.** $3,000 comes off her wages.\n3. **Find what ends.** $16,000 - $3,000 = $13,000 is never used.\n\nHer estate sells other stock in September at a $4,000 gain. The estate reports the full $4,000, because Priya's loss did not pass to it.\n\n**Change one fact.** Priya sells another stock herself in May, at a $4,000 gain. That gain is on her own final return, so the carryover covers it. The net loss is $25,000 - $9,000 - $4,000 = $12,000. After the $3,000 deduction, $9,000 is lost instead of $13,000.",
+          "followups": [
+            "What basis does the estate have in her stock?",
+            "What if Priya had been married?",
+            "What if Priya had died with very little income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.carryover-at-death.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule matters most to people who are old or ill and carry a large loss. While they live, the loss can shelter gains. Once they die, it is worth nothing.\n\nConsider a widower with a $100,000 carryover and stock with a $70,000 gain. He believes that his children will inherit the loss, so he does nothing. When he dies, the final return deducts $3,000, and $97,000 disappears. The stock passes with a basis equal to its value, so its gain is never taxed, and the loss has nothing left to do.\n\nThe harm falls on the next generation if they rely on it. An heir who enters the leftover $97,000 on a later return and offsets a $50,000 gain has underpaid. At 15%, that is $7,500 of tax, plus interest.\n\nFor a preparer, the final return is the last chance to use the loss, so it deserves care. All gains up to the date of death belong on it, and the carryover from the prior year has to be right. The first return of an estate, or of an heir, should start with no capital loss carryover from the person who died.",
+          "followups": [
+            "Can gains of the estate go on the final return?",
+            "What else ends when a taxpayer dies?",
+            "Do gains need to be planned before death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.carryover-at-death.card-detail": 1,
+        "reg-gains-and-losses.carryover-at-death.card-example": 1,
+        "reg-gains-and-losses.carryover-at-death.card-matters": 1
+      }
+    },
+    {
       "question": "reg-gains-and-losses.worthless-securities",
       "hash": "4ec4f2926f5a",
       "answers": [
@@ -623,6 +905,241 @@
         "reg-gains-and-losses.section-1244-computation.card-steps": 3,
         "reg-gains-and-losses.section-1244-computation.card-matters": 2,
         "reg-gains-and-losses.section-1244-computation.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.missed-worthless-stock-loss",
+      "hash": "8c814415a7a8",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.missed-worthless-stock-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The longer time exists because the right year is so hard to see. A sale has a date. Worthlessness builds up: a company defaults, a receiver takes over, operations stop, and creditors divide what is left. Reasonable people can place the end in different years.\n\nA taxpayer who guesses wrong could lose the deduction completely under the usual limit. By the time the IRS says that the year was an earlier one, the 3 years for that return may be over. Seven years leaves room to go back.\n\nThe two clocks also start at different moments. The usual 3 years run from the day the return was filed. The 7 years run from the return's **due date**.\n\nWhat the extra time does not do is just as important:\n\n- It does not let the investor pick a year. The loss stays in the year when the stock became wholly worthless.\n- It does not cover an ordinary sale at a loss. A sale that was left off a return has the usual time limit.\n- It does not make a drop in value deductible. Until the stock is wholly worthless, sold, or abandoned, there is no loss.\n\nIf the year is in doubt, a careful taxpayer claims the loss for the earliest year that the facts support. If the IRS then argues for a later year, that later return is still open.",
+          "followups": [
+            "Which events show that stock has become worthless?",
+            "What date is used for the holding period?",
+            "Does the longer time cover business bad debts too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.missed-worthless-stock-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Kim paid $12,000 for Grizzly Inc. stock in 2015. In June 2021, Grizzly closed its doors, owing far more than it owned. Kim filed the 2021 return in April 2022 and never mentioned the stock. In 2027, a new preparer asks about it.\n\n1. **Find the year.** Everything ended in 2021, so the loss is on the 2021 return, as a sale for nothing on December 31, 2021.\n2. **Find the time limit.** That return was due in April 2022. Seven years later is April 2029, so there is still time.\n3. **Act.** Kim amends the 2021 return to claim a $12,000 long-term capital loss.\n\n**Change one fact.** Kim sold the stock in June 2021 for $500 and forgot to report the sale. Now it is an ordinary sale at a loss, not a worthless security. The usual 3 years from filing ended in April 2025, so in 2027 it is too late to claim a refund for 2021.",
+          "followups": [
+            "What if Grizzly had lingered until 2023?",
+            "How is the $12,000 used if Kim had no gains?",
+            "Would Section 1244 change the character of the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.missed-worthless-stock-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two different mistakes cost investors this loss. One is to claim it in the wrong year. The other is to think that it is too late.\n\nFollow an investor whose $40,000 of stock became worthless in 2022. She hears about it in 2027 and asks her preparer. The preparer thinks of the 3-year rule and says that nothing can be done. In fact, there is time until April 2030. She had $40,000 of long-term gains in 2022, taxed at 15%, so the wrong answer costs her a $6,000 refund.\n\nA second preparer tries to help by putting the loss on the 2027 return. It looks fine, and the software accepts it. But the stock was already worthless in 2022, so the IRS disallows the loss for 2027. If that happens after April 2030, the right year is closed as well, and the loss is gone.\n\nThe habit that prevents both is to ask every year about stock that no longer trades. A client may not think of dead shares as something to report, because no broker sends a form for a sale that never took place. The file should hold the evidence of when the company failed: court notices, news of its closing, or a final report to shareholders.",
+          "followups": [
+            "What if the IRS and the investor disagree on the year?",
+            "How is worthless stock reported on Form 8949?",
+            "Can the owner sell the shares instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.missed-worthless-stock-loss.card-detail": 1,
+        "reg-gains-and-losses.missed-worthless-stock-loss.card-example": 1,
+        "reg-gains-and-losses.missed-worthless-stock-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.nearly-worthless-stock",
+      "hash": "c014e75e8f1c",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.nearly-worthless-stock.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The law counts a loss when the investment ends, not while it shrinks. An owner who still holds the stock still holds a chance that it will recover, however small.\n\nEach way out has conditions:\n\n- **A sale** needs a real buyer. A sale to a brother, a parent, or a child gives no loss, because they are related parties. Neither does a sale followed by a purchase of the same stock within 30 days, which is a wash sale.\n- **An abandonment** has to be complete. The owner gives up every right in the stock, for good, and gets nothing at all for it. Stock handed over for even a small payment has been sold, not abandoned.\n\nThe two can differ in timing. A sale counts on the day of the sale. Abandoned stock counts as sold on December 31, so the holding period runs to the end of the year. For stock bought late in the year before, that can turn a short-term loss into a long-term one.\n\nThe amount differs a little too. A sale for $300 reduces the loss by $300.\n\nDo not confuse either one with stock that has become wholly worthless. That needs no action by the owner. The company's failure fixes the year, and the owner must claim the loss for that year, whether or not anyone gave anything up.",
+          "followups": [
+            "Which relatives are related parties under the loss rule?",
+            "What evidence shows that stock was abandoned?",
+            "Can a bond be abandoned too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.nearly-worthless-stock.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan holds Panda Industries stock that cost $20,000. It is now worth $400, and the company is still in business. Jordan wants the loss for 2026.\n\n1. **Sell.** Jordan sells the shares to a stranger in November. The loss is $20,000 - $400 = $19,600, on the date of the sale.\n2. **Or abandon.** Jordan gives up all rights in the shares for nothing. The loss is $20,000, as of December 31, 2026.\n3. **Or do nothing.** The shares have lost 98% of their value, and Jordan deducts $0.\n\n**Change one fact.** Jordan bought the shares on December 1, 2025, and acts in October 2026. A sale in October comes after about 10 months, so the $19,600 loss is short-term. Abandoned shares count as sold on December 31, 2026, which is more than a year after the purchase, so the $20,000 loss is long-term. If Jordan has gains of both kinds this year, the sale may be the better choice, because a short-term loss offsets the short-term gains first.",
+          "followups": [
+            "What if Jordan has no gains this year?",
+            "What if Jordan's sister wants to buy the shares?",
+            "What if Panda recovers after the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.nearly-worthless-stock.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A rule that let owners deduct a fall in price would let them take losses while keeping every chance of a gain. So the law asks for an ending, and an owner who wants a loss this year has to bring one about before December 31.\n\nSuppose an investor has a $30,000 gain in 2026 and shares that have dropped from $30,000 to $600. Her account shows them at almost nothing, so she tells her preparer that they are worthless, and the return offsets the gain. But the company was still operating and its stock still traded. The IRS disallows the loss, and at 15% she owes $4,500 with interest. One sale before year-end, for $600, would have allowed a loss of $29,400.\n\nBy the time the return is prepared in the spring, the chance is gone. The preparer can only tell her what to do for next year. That is why the question belongs in a talk in the fall, not in April.\n\nA reviewer who sees \"worthless\" on Form 8949 should ask what ended: did the company fail, or did only the price? If buyers are still paying something for the shares, the entry is wrong.",
+          "followups": [
+            "How does worthless stock differ from a sale for $1?",
+            "What limits the loss when there are no gains?",
+            "What if the company stopped operating in December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.nearly-worthless-stock.card-detail": 1,
+        "reg-gains-and-losses.nearly-worthless-stock.card-example": 1,
+        "reg-gains-and-losses.nearly-worthless-stock.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.section-1244-added-capital",
+      "hash": "278e160777c4",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.section-1244-added-capital.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Section 1244 rewards one act: buying stock that a small corporation issues for money or property. Each share has to come with the payment. A contribution to capital with no new shares is a different act, even though the cash and the company are the same.\n\nThe contribution still counts for basis. The owner has more invested, so a later gain is smaller or a later loss is larger. The extra loss is a capital loss, because it comes from the part of the basis with no stock behind it.\n\nWork the loss in this order:\n\n1. Divide it between the original purchase and the later contributions.\n2. Apply the yearly limit, $50,000 or $100,000 on a joint return, to the original part.\n3. Add anything over the limit to the contribution's part. That total is the capital loss.\n\nDoing step 2 first is the usual mistake. A total below the limit then looks fully ordinary, though part of it never qualified.\n\nA loan from the owner is different again. If the company cannot repay it, the loss is a bad debt, which for an investor is a short-term capital loss.\n\nOwners can avoid the split. If the corporation issues more shares for the new money, and it still meets the tests for a small business corporation, the new shares qualify in their own right. The paperwork at the time of the payment decides it.",
+          "followups": [
+            "What tests must the corporation meet?",
+            "How much may a corporation receive for its stock?",
+            "Does added property count the same as added cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.section-1244-added-capital.card-example.v1",
+          "preset": "card-example",
+          "text": "Elena, who files single, pays Cub Corp. $45,000 for new shares that are Section 1244 stock. A year later, Cub needs cash, and she puts in another $15,000 with no new shares. Cub fails, and her stock is wholly worthless.\n\n1. **Find the loss.** $45,000 + $15,000 = $60,000.\n2. **Find the part that can be ordinary.** Only the $45,000 paid for shares. It is under her $50,000 limit, so all of it is an **ordinary loss**.\n3. **The rest.** The $15,000 is a **capital loss**.\n\n**Change one fact.** Cub issues new shares to Elena for the $15,000, and they qualify too. Now the whole $60,000 is a loss on Section 1244 stock. Her limit is $50,000 a year, so $50,000 is ordinary and $10,000 is a capital loss. The new shares move $5,000 from capital to ordinary, and it is now the limit that stops the rest.",
+          "followups": [
+            "What if Elena were married and filed jointly?",
+            "What if she had lent Cub the $15,000?",
+            "What happens to the capital loss next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.section-1244-added-capital.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small companies often need cash in a hurry, and the owner writes a check without asking for shares. If the company survives, it hardly matters. If it fails, the missing shares can cost a great deal.\n\nTake a married couple who paid $30,000 for stock and later sent in $70,000 more, with no shares issued. The company closes. They expect a $100,000 ordinary loss, because that is the limit on a joint return. Only $30,000 is ordinary. The other $70,000 is a capital loss, and with no gains they deduct $3,000 of it a year. In a 22% bracket, that means $67,000 × 22% = $14,740 less in tax savings for the first year.\n\nA preparer can miss it from the other side. The loss on the return equals the owner's basis, and the basis is correct. Nothing shows that part of it came without shares. The company's stock records do. They list each issue of stock, its date, and what was paid.\n\nSo a loss on Section 1244 stock should come with a question: did you ever put in money and get no shares? For a client whose company is still alive, the better time to ask is before the next check is written.",
+          "followups": [
+            "What if the company had issued shares for the $70,000?",
+            "What records support a Section 1244 loss?",
+            "Is a loan to the company ever better than stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.section-1244-added-capital.card-detail": 1,
+        "reg-gains-and-losses.section-1244-added-capital.card-example": 1,
+        "reg-gains-and-losses.section-1244-added-capital.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.section-1244-reporting",
+      "hash": "16c581fb92b1",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.section-1244-reporting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each result has its own place because each is a different kind of income or loss.\n\nThe **ordinary part** goes on Form 4797 because that form reports sales of business property, and it is where an ordinary loss on a sale belongs. From there it reaches the return without passing through Schedule D, so the $3,000 limit never touches it. It also counts as a loss from a trade or business. That matters when it is larger than the year's income, since only business losses can create a net operating loss.\n\nThe **part over the limit** is a plain capital loss. On Form 8949 and Schedule D, it meets the year's other gains and losses, and any carryover from last year.\n\nA **gain** stays a capital gain because Section 1244 is a rule about losses only. This makes it a one-way rule in the owner's favor: a gain gets the lower long-term rates, and a loss gets ordinary treatment.\n\nThe limit is $50,000 a year, or $100,000 on a joint return. It covers all of a taxpayer's Section 1244 losses for the year together, not each company.\n\nIt is easy to confuse this with property used in a business, which also goes on Form 4797. Section 1244 stock is still stock, a capital asset. Only the character of the loss changes, and only up to the limit.",
+          "followups": [
+            "What if the owner sells the stock over two years?",
+            "Can the ordinary loss offset wages?",
+            "What if the stock was bought from another owner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.section-1244-reporting.card-example.v1",
+          "preset": "card-example",
+          "text": "Owen files single. In 2026, he sells Section 1244 stock in Sun Bear Co., which he bought from the company in 2021, at a $70,000 loss. He also has a $12,000 long-term gain on other stock.\n\n1. **Within the limit.** $50,000 goes on Form 4797 as an ordinary loss and comes off his wages in full.\n2. **Over the limit.** $70,000 - $50,000 = $20,000 goes on Form 8949 as a long-term capital loss.\n3. **Net on Schedule D.** $12,000 - $20,000 = an $8,000 net capital loss. Owen deducts $3,000 and carries $5,000 to 2027.\n\nHis other income falls by $53,000 in all.\n\n**Change one fact.** Owen sells the Sun Bear stock at a $70,000 gain. Section 1244 no longer plays a part. The whole gain goes on Form 8949 as a long-term capital gain, and Schedule D shows $70,000 + $12,000 = $82,000 of long-term gain.",
+          "followups": [
+            "What if Owen's wages were only $30,000?",
+            "What if Owen were married and filed jointly?",
+            "Could part of the gain be excluded under Section 1202?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.section-1244-reporting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss on the wrong form gets the wrong limit. Tax software sends anything entered as a stock sale to Form 8949, so the ordinary part ends up on Schedule D unless someone moves it.\n\nSay a single owner loses $60,000 on qualifying stock and has $120,000 of wages and no gains. Entered as a stock sale, the loss lowers income by $3,000, and $57,000 carries forward. Entered correctly, $50,000 goes on Form 4797 and $3,000 more comes through Schedule D, for $53,000. In a 22% bracket, the difference is $50,000 × 22% = $11,000 of tax in the first year.\n\nNo message appears, because a $60,000 loss on stock is a normal entry. The clue is in the documents: stock of a small private company, bought from the company itself.\n\nThe error can run the other way too. A preparer who puts the whole $60,000 on Form 4797 has ignored the limit and overstated the ordinary loss by $10,000. And if the loss is larger than the owner's income, the right form decides whether there is a net operating loss to carry forward. Only the part on Form 4797 can add to one.",
+          "followups": [
+            "How does the ordinary loss create an NOL?",
+            "What documents prove that the stock qualifies?",
+            "Can a mistake like this be fixed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.section-1244-reporting.card-detail": 1,
+        "reg-gains-and-losses.section-1244-reporting.card-example": 1,
+        "reg-gains-and-losses.section-1244-reporting.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-gains-and-losses.loss-carryover-two-kinds",
+      "hash": "c4780fbb2dbc",
+      "answers": [
+        {
+          "id": "reg-gains-and-losses.loss-carryover-two-kinds.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A total would be simpler to carry, but it would not be enough, because short-term and long-term losses go on to meet different gains. So each kind has its own column, and each year begins by putting last year's leftovers back where they came from.\n\nThree rules of order decide what is left:\n\n- **Own kind first.** The gain is long-term, so it meets the long-term loss before anything else.\n- **Cross over only with a net gain.** A column's gain crosses to the other column only if something is left after its own losses. Here nothing is, so the two columns never meet.\n- **The deduction takes short-term first.** The $3,000 uses up short-term loss and reaches the long-term loss only if the short-term loss runs out.\n\nThe rules can leave a loss in both columns, as they do here, or in only one.\n\nA change in the gain's label changes the answer. If the $4,000 gain were short-term, it would cut the short-term loss to $1,000. The deduction would take that $1,000 and $2,000 of the long-term loss. The carryover would still be $4,000, but all of it would be long-term.\n\nIt is easy to confuse the two kinds of order. The gain goes to its own kind. The deduction goes to the short-term loss, whatever kind of gain there was.",
+          "followups": [
+            "What if the long-term gain had been $8,000?",
+            "Which gains does a long-term carryover offset first?",
+            "Where do the two parts go on next year's Schedule D?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.loss-carryover-two-kinds.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set up two columns.** Short-term: a $5,000 loss carried in. Long-term: a $6,000 loss carried in.\n2. **Put the gain in its column.** It is long-term: $4,000 - $6,000 = a **$2,000 long-term loss**.\n3. **See whether the columns meet.** Both are losses, so nothing crosses over. The net capital loss is $5,000 + $2,000 = $7,000.\n4. **Take the $3,000 from the short-term loss.** $5,000 - $3,000 = **$2,000 short-term** left. The long-term loss is not touched.\n5. **Carry both parts.** $2,000 short-term and $2,000 long-term.\n\nAs a check, $11,000 carried in, less the $4,000 gain, less the $3,000 deduction, leaves $4,000.\n\nThe mistake to avoid is using the gain on the short-term loss because that column is listed first. It gives $5,000 - $4,000 = $1,000 short-term and $6,000 long-term. After the deduction, the answer would be $4,000, all long-term. The total passes the check, and the labels are wrong.",
+          "followups": [
+            "What if the taxpayer were married and filed separately?",
+            "What if there were no gain this year?",
+            "What if the taxpayer had almost no income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-gains-and-losses.loss-carryover-two-kinds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The labels decide what a loss is worth next year. A short-term loss offsets short-term gains first, which are taxed at ordinary rates. A long-term loss offsets long-term gains first, which are taxed at lower rates.\n\nSuppose a client in the 32% bracket has the right carryover, $2,000 of each kind. Next year brings a $2,000 short-term gain and a $2,000 long-term gain. Each loss cancels a gain of its own kind, and no tax is due on either one.\n\nMislabeled as $4,000 long-term, the loss still cancels both gains, and the tax is the same. Now let the year bring only a $5,000 long-term gain and a $2,000 short-term gain. With the right labels, the short-term gain disappears and $3,000 of long-term gain is taxed at 15%, for $450. With the wrong ones, $1,000 of long-term gain and the $2,000 short-term gain are left, for $150 + $640 = $790.\n\nThat is how the error hides. In many years it changes nothing. Then one mix of gains brings it out, long after the year in which it was made. A reviewer therefore ties both parts of the carryover to last year's worksheet, not only the total.",
+          "followups": [
+            "Why are short-term gains taxed at higher rates?",
+            "How can a wrong label be corrected later?",
+            "Do collectibles gains use up a long-term carryover first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-gains-and-losses.loss-carryover-two-kinds.card-detail": 1,
+        "reg-gains-and-losses.loss-carryover-two-kinds.card-steps": 1,
+        "reg-gains-and-losses.loss-carryover-two-kinds.card-matters": 1
       }
     },
     {

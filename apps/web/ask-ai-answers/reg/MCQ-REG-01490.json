@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01490",
+  "hash": "8c0f993a6e52",
+  "answers": [
+    {
+      "id": "MCQ-REG-01490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $98,700. Three of the amounts were added to income and should not have been, and one was income and was left off.\n\n**$96,200.** This takes out the $12,000, the $1,800, and the $30,000 and stops there. The $2,500 of fees is income, even though no payer sent a form for it. Checking only the papers in the file finds what was reported wrongly and misses what was never reported.\n\n**$98,700.** This is the answer: $140,000 - $12,000 - $1,800 - $30,000 + $2,500.\n\n**$100,500.** This leaves the $1,800 in. Box 1a holds all of the ordinary dividends, and box 1b says how much of box 1a is qualified. Adding them counts the qualified part twice. Box 1b affects the tax rate, not the income.\n\n**$110,700.** This leaves the $12,000 in. Code DD shows what health coverage through the employer cost, the employer's part and the employee's part together. It is there to inform the employee, and it is not wages.\n\nNo choice leaves the rollover in, but it is the largest of the four and worth a second look. Code G and a traditional IRA together make it tax-free. It still goes on the return, as a gross amount with $0 taxable.",
+      "followups": [
+        "What do the other box 12 codes mean?",
+        "How does the side business affect AGI?",
+        "What if the rollover had gone to a Roth IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge an amount on a tax form by what it is. A figure in a box is not always income, and income does not always come in a box.\n\n**Some boxes only inform.** Form W-2, box 12, code DD is the cost of employer-sponsored health coverage. It goes nowhere on the return.\n\n**Some boxes are part of another box.** On Form 1099-DIV, box 1b is the share of box 1a that gets the lower rates for qualified dividends. Only box 1a adds to income.\n\n**Some amounts are shown and not taxed.** A direct rollover from a 401(k) plan to a traditional IRA, code G on Form 1099-R, goes on the gross line with $0 on the taxable line.\n\n**Some income has no form.** Small clients, and people who are not in business, may send nothing. The income still counts, and only a question to the taxpayer will find it.\n\nSo a review works in both directions: from each form to the return, to catch amounts that do not belong, and from the taxpayer's life to the return, to catch what is missing.\n\nHere the first direction takes $43,800 out, and the second puts $2,500 in. See [From the Draft to Line 9](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#from-the-draft-to-line-9).",
+      "followups": [
+        "Which questions find income without a form?",
+        "Which other boxes are for information only?",
+        "How are qualified dividends taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01490.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Take each source in turn and ask what it should add to total income.\n\n1. **Code DD, $12,000:** it should add $0, since it is health coverage shown for information. Take out $12,000. Running total: $128,000.\n2. **Box 1b, $1,800:** it should add $0, since it is already in box 1a. Take out $1,800. Running total: $126,200.\n3. **Code G, $30,000:** it should add $0, since a direct rollover to a traditional IRA is not taxable. Take out $30,000. Running total: $96,200.\n4. **Fees, $2,500:** they should add $2,500, since there were no expenses to deduct. Put them in. Total: **$98,700**.\n\nThe running total after the third step is one of the choices, so stopping before the fees gives a wrong answer that looks finished.",
+      "followups": [
+        "What would AGI be after self-employment tax?",
+        "What if the side business had $700 of expenses?",
+        "Where does each corrected amount go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01490.mcq-explain-choices": 1,
+    "MCQ-REG-01490.mcq-concept": 1,
+    "MCQ-REG-01490.mcq-steps": 1
+  }
+}

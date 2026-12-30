@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01364",
+  "hash": "aa896973fe5a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Under the courts' method, interest and property taxes are spread over all 365 days of the year. The rental's share is 73 / 365 = 20%, or $3,000, and the other 80% is left to itemize.\n\n**$3,000.** This is the part that goes against the rent. It is the first number that the computation gives, so it is easy to stop there. The question asks what remains for Quinn's itemized deductions.\n\n**$4,050.** This is the amount left under the method in IRS publications, which divides by the 100 days on which the house was used. The rental would then take 73%, or $10,950, and leave 27%. The facts say that Quinn uses the other method.\n\n**$10,950.** This is the rental's share under the method in IRS publications, 73% × $15,000. It is wrong twice: it uses the other method, and it is the part that comes off against the rent.\n\n**$12,000.** This is $15,000 - $3,000. It counts the empty days, since interest and taxes build up on those days too.\n\nThe choice of method matters only for interest and property taxes. Utilities, insurance, repairs, and depreciation are shared by the days of use under either one, at 73% here. By moving $7,950 of interest and taxes from the rental to the itemized side, the courts' method also leaves more of the $14,000 of rent for those other costs.",
+      "followups": [
+        "What if Quinn took the standard deduction instead?",
+        "Which method should I use when none is named?",
+        "What limits apply to the $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second way to share a residence's mortgage interest and property taxes.\n\nWhen a home is used as a residence and rented for 15 days or more, the rental deductions stop at the rent. Interest and taxes come off first. A large rental share of them fills up the room under the rent and leaves less for operating costs and depreciation. So the owner would like that share to be small, as long as the rest can be itemized.\n\nTwo methods exist:\n\n- **The IRS's method** divides rental days by the days the home was *used*. It treats every cost alike.\n- **The courts' method** divides rental days by *all the days of the year*, for interest and taxes only. The courts reasoned that these build up every day, whether or not anyone is there.\n\nOther costs are shared by days of use under both.\n\nThe courts' method always gives the rental a smaller share when the home stands empty for part of the year, because 365 is more than the days of use. The difference moves to the itemized deductions, where the usual limits apply.\n\nQuinn's house was empty for 265 days, so the gap is wide: 20% against 73%. The rental takes $3,000, and $12,000 is left. Unless a question names the courts' method, use the one in IRS publications. See [Sharing the Costs Two Ways](/textbook/reg/taxation-of-individuals/loss-limitations#sharing-the-costs-two-ways).",
+      "followups": [
+        "Why is a smaller rental share of interest better?",
+        "When do the two methods give the same result?",
+        "How are utilities shared under the courts' method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01364.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Quinn uses the one that the courts accepted, so interest and taxes are spread over every day of the year.\n2. **Find the rental share.** 73 rental days / 365 days = 20%. The 27 personal days and the 265 empty days are all in the denominator.\n3. **Apply it.** 20% × $15,000 = $3,000 goes against the rent.\n4. **Find what is left.** $15,000 - $3,000 = $12,000, which Quinn may itemize, before any limits.\n5. **Compare with the other method.** By days of use, the rental share would be 73 / 100 = 73%, or $10,950, leaving $4,050.\n\nThe answer is $12,000. The $14,000 of rent does not enter this computation. It matters only for how much of the other costs can be deducted.\n\nThe slip to watch for is answering with the rental share, $3,000. Read the last line of the question again before choosing.",
+      "followups": [
+        "What if the house had been empty for only 100 days?",
+        "How much rent is left for the other costs?",
+        "Does the method change the total deducted against the rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01364.mcq-explain-choices": 1,
+    "MCQ-REG-01364.mcq-concept": 1,
+    "MCQ-REG-01364.mcq-steps": 1
+  }
+}

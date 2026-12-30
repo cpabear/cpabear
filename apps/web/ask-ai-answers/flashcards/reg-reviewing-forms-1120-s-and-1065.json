@@ -146,6 +146,100 @@
       }
     },
     {
+      "question": "reg-reviewing-forms-1120-s-and-1065.short-rental-tests",
+      "hash": "83f44566aad4",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.short-rental-tests.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The return borrows its meaning of \"rental activity\" from the passive activity regulations. A rental activity is generally passive, and each owner applies the passive rules, so its net income is separately stated. The regulations leave out rentals that work like an ordinary business, and these two tests find them.\n\n**The 7-day test.** A business whose customers keep its property for a week or less is always serving somebody new. It takes bookings, checks what comes back, and gets it ready again. The law treats that turnover as business enough, so nothing more is needed.\n\n**The 30-day test.** With longer rentals, the owner has to do something besides letting people use the property. The services must be personal, meaning work done by people, and they must be significant. Routine repairs that keep the property usable are not enough.\n\nBoth tests use the **average** for the year, so one long rental does not decide the matter.\n\nIf a rental passes neither test, the kind of property decides where it goes:\n\n- **Real estate** goes on Form 8825, and the net to Schedule K, line 2.\n- **Other property**, such as equipment, goes to Schedule K, line 3.\n\nThe easy mistake is to remember \"30 days\" by itself. Property out for 20 days on average, with no services, is a rental activity. The other mistake is to think that anything called rent must leave page 1. The word on the invoice does not matter. The average use and the services do.",
+          "followups": [
+            "How is the average period computed?",
+            "What counts as a personal service?",
+            "Why are rental activities generally passive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.short-rental-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Events is a partnership that rents party tents. In 2026, customers kept a tent for 12 days on average, and Honey's crew put up each tent, checked it daily, and took it down. The net income is $30,000.\n\n1. **Try the 7-day test.** 12 days is more than 7, so it fails.\n2. **Try the 30-day test.** 12 days is within 30, and the crew's daily work is a significant personal service. It passes.\n3. **Place the income.** The tents are not a rental activity. The $30,000 stays in ordinary business income on page 1.\n\n**Change one fact.** Customers pick up the tents and set them up themselves. The average is still 12 days, but the services are gone, so both tests fail. The tents are now a rental activity. They are not real estate, so the $30,000 is other net rental income on Schedule K, line 3.\n\n**Change another.** Customers still do the work, but the average falls to 5 days. The 7-day test needs no services, so the $30,000 is back on page 1.",
+          "followups": [
+            "What if some tents were leased for a whole year?",
+            "Is the $30,000 self-employment income for general partners?",
+            "Does an S corporation use the same two tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.short-rental-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label follows the income to each owner's return, where it decides which losses it can meet and which taxes apply.\n\nSuppose Kai is a general partner with 50% of a partnership that rents out camping trailers for 4 days at a time. The trailers lose $20,000 in 2026. Kai materially participates in the business and also earns $80,000 at another job.\n\n- **Reported correctly on page 1:** Kai's K-1 shows a $10,000 share of an ordinary business loss. Because Kai materially participates, the loss is not passive and can offset the wages. At 22%, that is worth $2,200 now.\n- **Reported as rental income on Schedule K:** the loss looks passive. Kai has no passive income, so the $10,000 waits for a later year.\n\nNow suppose the trailers earn $20,000 instead. Under the wrong label, Kai's $10,000 looks like passive income, and Kai could set old passive losses from another investment against it. Income from a business in which Kai materially participates cannot be used that way, so the tax would come due later, with interest.\n\nNothing in the totals shows the mistake. Schedule K adds up either way, and so do the K-1s. A reviewer has to ask how long customers keep the property, and look at the bookings for the answer.",
+          "followups": [
+            "What does material participation mean?",
+            "Can a passive loss be used in a later year?",
+            "Where does a reviewer find the average rental period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.short-rental-tests.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.short-rental-tests.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.short-rental-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.average-rental-period",
+      "hash": "3be32f1249c4",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.average-rental-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The average period of customer use is one figure for the whole activity: the total days in all of the year's rental periods, divided by the number of rentals. It answers a simple question. When a customer takes a kayak, how long does the customer usually keep it?\n\nTwo details matter:\n\n- **Count each rental's days, not calendar days.** Ten kayaks out on the same day for ten customers are 10 rental days. That is why the total can be far more than 365.\n- **Count rentals, not kayaks or customers.** A customer who comes back three times has made three rentals.\n\nThe result is compared with two limits. At 7 days or less, the activity is not a rental activity, with or without services. From there to 30 days, it is out of the term only if the owner also provides significant personal services. Here the average of 4 days settles it at the first limit, so \"no services\" does not matter.\n\nOnce the activity is a trade or business, everything about it goes on page 1: the income, and the depreciation, repairs, and insurance on the kayaks.\n\nThe average is worked out for each kind of property that is rented separately. If the same partnership also leased a building to a shop for a year, the building would have its own answer, and it would go on Form 8825.\n\nThe mistake to avoid is sorting the rentals one by one, with the short ones on page 1 and the long ones on Schedule K. The test looks at the activity as a whole.",
+          "followups": [
+            "What if the average were exactly 7 days?",
+            "Where would the kayaks' depreciation go?",
+            "What if the partnership gave lessons with each kayak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.average-rental-period.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the total days.** All of the year's rental periods come to 1,600 days. Each rental's days count, even when several kayaks were out at once.\n2. **Take the number of rentals.** 400.\n3. **Divide.** 1,600 ÷ 400 = **4 days** for the average customer.\n4. **Compare with 7 days.** 4 is less than 7, so the kayaks are not a rental activity. There is no need to ask about services.\n5. **Place the income and costs.** They go on page 1, with the partnership's other business.\n\nSee how far the answer is from changing. With 400 rentals, the limit of 7 days is 400 × 7 = 2,800 days. The year could have had 1,200 more rental days before the 7-day test failed.\n\nThe mistake that gives a wrong answer is dividing by the wrong count. If the partnership owns 20 kayaks, 1,600 ÷ 20 = 80 days is how long each kayak was out during the year, not how long a customer kept one. That figure is over 30 and would send the kayaks to Schedule K for no reason.",
+          "followups": [
+            "What if there were 200 rentals for the same days?",
+            "What if a few rentals lasted a month?",
+            "What if the kayaks were leased for the season?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.average-rental-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The average decides where the income goes, so a careless count can change several people's returns.\n\nSuppose a partnership rents bicycles. It made 1,000 rentals for 5,000 days in all, an average of 5 days. The net income is $40,000, shared equally by Ava and Ben, general partners who both work in the shop full time. The preparer sees the word \"rental\" in the account name and reports the $40,000 as other net rental income on Schedule K.\n\n- **On the partnership's return,** ordinary business income is $40,000 too low, so page 1 leaves out part of the business.\n- **On Ben's return,** the $20,000 share looks passive. Ben has $15,000 of suspended passive losses from a rental house and uses them all against it. At 24%, that saves $3,600 that Ben was not entitled to save this year.\n\nWhen the IRS corrects the return, Ben owes the $3,600 with interest, for a mistake that one division would have prevented.\n\nThe average comes from the booking records, not from the ledger. If the shop does not keep the dates on which each customer took and returned a bicycle, nothing supports the answer. A reviewer should ask for those records and put the computation in the file.",
+          "followups": [
+            "Which records show the period of customer use?",
+            "What are passive losses allowed to offset?",
+            "Does the same average matter for a rented vacation home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.average-rental-period.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.average-rental-period.card-steps": 1,
+        "reg-reviewing-forms-1120-s-and-1065.average-rental-period.card-matters": 1
+      }
+    },
+    {
       "question": "reg-reviewing-forms-1120-s-and-1065.interest-tracing",
       "hash": "738175657e1e",
       "answers": [
@@ -191,6 +285,194 @@
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps": 3,
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-matters": 2,
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate",
+      "hash": "d806cb6b7ca0",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A separately stated item is usually explained by a special rate. Interest has none, so its reason is easy to miss. It matters to a **limit** on the owner's return.\n\nAn individual who borrows money to buy investments pays investment interest expense. The deduction for it is capped at **net investment income** for the year, and what is over the cap carries forward. Interest income is part of net investment income. So a partner or shareholder with investment debt may be able to deduct more because of the business's bank interest.\n\nThe entity cannot do this computation. It does not know who has investment debt, or how much other investment income each owner has. It can only give each owner the share and the label.\n\nThree more points:\n\n- **The source does not matter.** The cash may come from sales and be waiting to pay suppliers. Interest on it is still investment income.\n- **Other computations use the label too.** Interest is left out of qualified business income and out of a general partner's self-employment earnings. Both would be too high if it sat on page 1.\n- **Both forms agree.** Interest is separately stated on Form 1120-S and Form 1065 alike, on different lines.\n\nCompare municipal bond interest. It is also separately stated, but because it is excluded from income. And interest the business *pays* is another matter: it is sorted by what the loan paid for.",
+          "followups": [
+            "Do qualified dividends count as net investment income?",
+            "What happens to investment interest over the limit?",
+            "Where does interest a business pays on a loan go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners earns $6,000 of interest on its bank account in 2026. Ava and Ben own half each, so each K-1 shows $3,000 of interest income.\n\n**Ava** borrowed to buy stocks and paid $5,000 of investment interest. Ava's own net investment income is $1,000.\n\n1. **Limit without Kodiak's interest:** $1,000.\n2. **Limit with it:** $1,000 + $3,000 = $4,000.\n3. **Result:** Ava deducts $4,000 this year and carries $1,000 forward. The label on the K-1 is worth $3,000 of deduction.\n\n**Ben** has no investment debt. Ben reports the $3,000 as interest income and has no limit to compute. The same item came out differently for two partners, which is why it could not go into one total.\n\n**Change one fact.** Kodiak's $6,000 comes from city bonds instead. Now it is tax-exempt interest, on another line of Schedule K. Neither partner is taxed on it, and it no longer adds to Ava's limit. It still raises both partners' outside basis by $3,000.",
+          "followups": [
+            "What if Ava's loan had bought city bonds?",
+            "Can Ben use the $3,000 against passive losses?",
+            "How would the K-1 show qualified dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Interest is one of the items that a preparer is most tempted to leave on page 1. The tax rate is the same, and Schedule M-1 agrees either way. The harm shows up on other lines.\n\nSuppose Grizzly Partners has $100,000 of ordinary business income that wrongly includes $10,000 of bank interest. Dana is a general partner with 50%.\n\n- **Self-employment tax.** Dana's share of ordinary business income is $50,000. It should be $45,000. Dana pays self-employment tax on $5,000 that is not self-employment income, about $700.\n- **The QBI deduction.** Interest on the business's cash is not qualified business income. Dana may claim 20% of $5,000, or $1,000, that is not allowed.\n- **The investment interest limit.** If Dana has investment debt, the K-1 hides $5,000 that would have raised the limit.\n\nOne of these costs Dana money, another gives Dana a deduction to pay back with interest, and the third is a benefit that nobody mentions.\n\nThe owners cannot fix this from the K-1. It shows one number for ordinary business income and nothing about what is inside. Only somebody with the partnership's records can see that a bank paid part of it. So the reviewer reads the list of accounts behind other income every year.",
+          "followups": [
+            "Which other items hide in other income?",
+            "Does Schedule M-1 catch misplaced interest?",
+            "How is the QBI deduction affected by dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.why-interest-is-separate.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion",
+      "hash": "25de29a92c35",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ordinary business income is one number, and it works only for items that every owner treats alike. An item leaves it when the owner's own return has something waiting for it. There are three things that can be waiting, and naming the right one helps you sort an item you have not met before.\n\n**A rate.** Qualified dividends and long-term capital gains are taxed at 0%, 15%, or 20%, depending on the owner's income. If they were mixed into page 1, that lower rate would be gone.\n\n**A limit.** The Section 179 deduction has a dollar limit and a business income limit, and both apply twice: to the entity and then to each owner. Charitable contributions meet limits based on an individual's AGI. Investment interest expense is limited by net investment income, which is why interest *income* is stated too.\n\n**An exclusion.** Interest on state and local government bonds is not taxed. It still has to be reported, because it raises the owner's basis. Without that, the owner would be taxed on the same money later, when it is distributed or the interest is sold.\n\nBonus depreciation is the useful contrast. It is a large write-off, much like Section 179, but no owner-level rule meets it. So it stays on page 1 with regular depreciation.\n\nFines and entertainment are reported on Schedule K for a fourth reason. No owner deducts them. They are there to reduce basis.",
+          "followups": [
+            "Which reason applies to a Section 1231 gain?",
+            "Why does tax-exempt income raise basis?",
+            "Which reason applies to rental real estate income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., an S corporation, has these items in 2026. For each, ask what is waiting on the shareholder's return.\n\n1. **Long-term gain on stock, $12,000.** A lower **rate**, and a netting with the shareholder's own gains and losses. Separately stated.\n2. **Cash gift to a food bank, $5,000.** A **limit** based on the shareholder's AGI. Separately stated.\n3. **Interest on city bonds, $2,000.** An **exclusion**. Separately stated, on the line for tax-exempt interest.\n4. **Bonus depreciation on a truck, $40,000.** Nothing is waiting. It stays in ordinary business income.\n\n**Change one fact.** Polar elects Section 179 for the truck instead of taking bonus depreciation. The deduction is still $40,000, but now a limit applies again to each shareholder, so it moves to Schedule K. Ordinary business income goes up by $40,000, and the separately stated deduction goes up by the same amount.\n\nThe truck, the price, and the year's total deduction are the same. Only the rule that waits for the deduction is different, and that decides where it goes.",
+          "followups": [
+            "How do the Section 179 limits work for a shareholder?",
+            "Where would a penalty go on Schedule K?",
+            "What if the stock had been held for six months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each reason has its own kind of harm when an item is left on page 1, and none of them shows up in the entity's own totals.\n\nTake Ana, who owns 50% of an S corporation. Suppose the preparer nets three items into ordinary business income:\n\n- **$20,000 of qualified dividends (a rate).** Ana's $10,000 share is taxed at 24% instead of 15%. That costs Ana $900.\n- **$8,000 of charitable contributions (a limit).** Ana's own limits, such as the floor of 0.5% of AGI for itemizers, are never applied. The K-1 has already taken the whole $4,000 share off Ana's income.\n- **$6,000 of city bond interest (an exclusion).** Ana pays tax on a $3,000 share that the law exempts.\n\nTwo of the mistakes make Ana pay too much, and one makes Ana pay too little. Ana cannot see any of them, because the K-1 shows one figure for ordinary business income.\n\nThe first two leave Schedule K's total unchanged, so the check against Schedule M-1 passes. The third does not: tax-exempt interest is subtracted on Schedule M-1, so that check would fail by $6,000.\n\nFor a reviewer, the three words make a short test. For each account behind the page 1 lines, ask whether an owner has a rate, a limit, or an exclusion for it. If so, it does not belong there.",
+          "followups": [
+            "Does a separately stated item change ordinary business income?",
+            "Which items on Schedule K are never deductible?",
+            "How does Schedule M-1 treat tax-exempt interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.rate-limit-or-exclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms",
+      "hash": "aa027fbccbf3",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two forms start from two legal relationships. A corporation is separate from its shareholders, so it can hire one. A partnership is made up of its partners, so a partner cannot be its employee. The same monthly check therefore gets two names.\n\n**On Form 1120-S**, the pay is wages. The corporation withholds income tax, Social Security, and Medicare, pays its own share of the payroll taxes, and issues a Form W-2. An officer's wages have a line of their own, because the IRS compares them with the work the officer does and the distributions taken.\n\n**On Form 1065**, a payment for services that is set without regard to the partnership's income is a guaranteed payment. Nothing is withheld. The partner reports it as ordinary income and pays self-employment tax on it. It appears twice by design: as a deduction on page 1 and as the partner's income on Schedule K.\n\n**Health premiums** are the detail people miss. For most employees they are a tax-free benefit. For a partner, or a shareholder with more than 2% of an S corporation, they count as part of the owner's pay. If they stay with the staff's insurance, the deduction is right and the owner's income is too low.\n\nBoth kinds of pay lower ordinary business income by the same amount in the year they are deducted. The timing can differ for pay that is owed at year end. A partnership deducts an accrued guaranteed payment at once, and an S corporation waits until its cash-method shareholder is paid.",
+          "followups": [
+            "What if a partner receives a Form W-2 by mistake?",
+            "What is reasonable compensation for a shareholder?",
+            "Is either kind of pay qualified business income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava runs a bakery that pays her $60,000 a year for her work and $8,000 for her health insurance. She owns half of it.\n\n**The bakery is an S corporation, and Ava is its president.**\n\n1. Her W-2 wages include $60,000 + $8,000 = $68,000.\n2. Page 1 deducts $68,000 as compensation of officers.\n3. Schedule K shows nothing for her pay.\n\n**The bakery is a partnership.**\n\n1. Her guaranteed payments are $60,000 + $8,000 = $68,000.\n2. Page 1 deducts them on the line for guaranteed payments.\n3. Schedule K, line 4a, and her K-1 report $68,000 as her income.\n\nOrdinary business income is the same in both cases.\n\n**Change one fact.** Ava owns only 1% of the S corporation. The more-than-2% rule no longer applies. Her insurance is an ordinary employee benefit: $60,000 stays in officer compensation, and the $8,000 goes with the staff's benefits, tax-free to her. A 1% *partner* would see no such change, because every partner's premiums for services are a guaranteed payment.",
+          "followups": [
+            "Can Ava deduct the insurance on her own return?",
+            "What if her pay depended on the bakery's profit?",
+            "How does her pay affect W-2 wages for QBI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The name of the payment decides who pays the payroll taxes, and when. A wrong name leaves a tax unpaid or paid twice.\n\nSuppose a partnership runs its partner Jordan through payroll for $50,000 and issues a Form W-2.\n\n- **The partnership** pays $3,825 as its share of Social Security and Medicare tax (7.65%). It does not owe that tax on a partner's pay.\n- **Jordan** has the same $3,825 withheld and reports wages. Jordan should instead report a guaranteed payment and pay self-employment tax with estimated payments.\n- **Everyone's forms** then need corrections: payroll returns, a Form W-2, the K-1, and Jordan's Form 1040.\n\nThe mistake in the other direction can cost more. An S corporation reports its president's $50,000 as a \"guaranteed payment.\" No taxes were withheld, no Form W-2 was filed, and the corporation has no such line. The IRS can treat the money as wages and assess both halves of the payroll taxes, with penalties.\n\nNeither error changes ordinary business income, because each payment is deducted under either name. So no total on the return gives it away. The reviewer has to start from the list of owners and look for each name in the payroll records.",
+          "followups": [
+            "Why can't a partner be an employee?",
+            "What does a reviewer check on Form 1125-E?",
+            "How does a partner pay tax during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.owner-pay-on-two-forms.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1",
+      "hash": "200f883c0e8c",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Line 14a shows what the partners' work and business produced, for self-employment tax. Ordinary business income is close to that figure, but it was built for another purpose, so two adjustments are needed.\n\n**Recapture comes out.** When a partnership sells used equipment at a gain, the gain up to the depreciation taken is ordinary income on page 1. \"Ordinary\" describes the income tax rate. For self-employment tax, a different rule applies: gain on property that is not inventory is left out. So the $10,000 is taxed at ordinary rates and still bears no self-employment tax.\n\n**Guaranteed payments for services go in.** Page 1 deducted the $30,000, so it is not in the $90,000. For the partner who earned it, it is pay for work.\n\nWhat never enters is worth knowing too. Interest, dividends, capital gains, §1231 gains, and rents from real estate are on other lines of Schedule K, so there is nothing to remove.\n\nThe computation assumes that every partner is a general partner. A **limited** partner's share of ordinary business income is left out, and only guaranteed payments for services count.\n\nThe total is then divided among the K-1s. Each general partner takes a share of the $80,000. The $30,000 goes entirely to the partner who received it.\n\nAn S corporation has no line for this. A shareholder's share of its income is not self-employment income, and pay for work is wages.",
+          "followups": [
+            "What if one of the partners were a limited partner?",
+            "Would a loss on equipment be added back?",
+            "How is self-employment tax figured on this amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start from ordinary business income:** $90,000.\n2. **Remove the recapture.** It is a gain on the sale of business property, not income from the work of the business: $90,000 - $10,000 = $80,000.\n3. **Add the guaranteed payment for services.** Page 1 already deducted it, so it is not in the $80,000: $80,000 + $30,000 = **$110,000**.\n4. **Split it among the partners.** With two equal general partners, each has $40,000, and the one who earned the guaranteed payment has $40,000 + $30,000 = $70,000. Together, $110,000.\n\nStep 4 is also the check. The K-1s should add up to the total.\n\nTwo mistakes are easy to make. Leaving the recapture in gives $120,000, because it looks like any other ordinary income. Leaving the guaranteed payment out gives $80,000, because it seems to have been dealt with on page 1.\n\nA draft that shows $90,000 on both lines has made both mistakes at once. They partly hide each other, so the difference is only $20,000.",
+          "followups": [
+            "What if the $30,000 were for the use of capital?",
+            "What if there were also $5,000 of interest income?",
+            "What if the partnership had no recapture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Self-employment tax is about 15.3% on top of income tax, and it pays for the partner's own Social Security and Medicare. An error on this line goes straight to that bill, and also to the earnings record that later benefits are based on.\n\nSuppose a preparer copies ordinary business income to this line without a second look. The partnership has $200,000 of it, including $50,000 of recapture on a truck, after a $20,000 guaranteed payment to Mia for managing the business. Mia and Theo are equal general partners.\n\n- **Theo's K-1** shows $100,000. It should be 50% × $150,000 = $75,000. Theo pays self-employment tax on $25,000 of gain that is exempt from it, about $3,500.\n- **Mia's K-1** also shows $100,000. It should be $75,000 + $20,000 = $95,000, so Mia overpays too, on $5,000.\n\nIn a year with no sale, the same habit works the other way. The guaranteed payment is missing, the partner who earned it underpays, and the IRS can match the K-1 against the return.\n\nSoftware may flag a draft in which the two lines are equal. In a partnership that pays a partner or sold equipment, that message deserves an answer, not a click.",
+          "followups": [
+            "When can the two lines correctly be equal?",
+            "Does self-employment tax reduce a partner's income tax?",
+            "Why does recapture count as ordinary income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1.card-steps": 1,
+        "reg-reviewing-forms-1120-s-and-1065.line-14a-from-page-1.card-matters": 1
       }
     },
     {
@@ -383,6 +665,288 @@
         "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-example": 2,
         "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters": 3,
         "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.amounts-before-results",
+      "hash": "fab804482ee5",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.amounts-before-results.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A list of software messages is not a list of separate problems. Several may come from one wrong entry. Sorting them first shows which ones are causes and which are symptoms.\n\n**Amounts** are what a person typed or mapped to a line: wages, rent, a repair bill, an ownership percentage. Each has a source that settles it, such as an invoice, a lease, or the partnership agreement. You can decide what is right without knowing anything else on the return.\n\n**Results** are computed: ordinary business income, the difference on Schedule M-1, self-employment earnings, a partner's ending capital account. There is often no paper to check a result against. It is right if everything under it is right and it was computed correctly.\n\nSo a result cannot be judged early. If you adjust it while an amount below it is wrong, you will have to adjust it again, or worse, you will leave an adjustment that no longer fits.\n\nAfter the amounts are fixed, rerun the checks. A result message can then do one of three things:\n\n- **Disappear,** because its cause was one of the amounts.\n- **Stay and point to something missed.** The size of what is left is a fresh clue.\n- **Stay and need only a note,** because the figure is unusual but right.\n\nThe first message on the list deserves no priority for being first. A Schedule M-1 difference often heads the list and is often settled near the end.",
+          "followups": [
+            "Which documents settle an ownership percentage?",
+            "What makes a result unusual but right?",
+            "What should the note in the file say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.amounts-before-results.card-example.v1",
+          "preset": "card-example",
+          "text": "Software raises four messages on the draft Form 1065 of Panda Partners:\n\n- A. Schedule M-1 is $40,000 higher than the Analysis of Net Income (Loss).\n- B. Other deductions include \"partner draws,\" $40,000.\n- C. Other income includes a gain on land, $15,000.\n- D. Mia's ending capital account is negative.\n\n1. **Sort them.** B and C are amounts. A and D are results.\n2. **Work B.** Draws are distributions. Take the $40,000 out of the deductions.\n3. **Work C.** The land was used in the business for years. Move the $15,000 to Schedule K as a §1231 gain.\n4. **Rerun.** A is gone, because the $40,000 of draws was the whole difference. The gain only moved, so it did not affect A.\n5. **Look at D.** Mia's share of a bank loan explains the balance. Write a note.\n\n**Change one fact.** After step 3, Schedule M-1 still differs by $6,000. That is a new clue, much smaller and easier to trace than the first one. The reviewer looks for an item of $6,000, such as a fine that was deducted.",
+          "followups": [
+            "Why did moving the land gain not affect message A?",
+            "What if message B had been cleared by a plug?",
+            "Can fixing one amount raise a new message?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.amounts-before-results.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Working in the wrong order wastes time, but the larger danger is an adjustment that stays behind after its reason has gone.\n\nSuppose a draft Form 1065 fails the Schedule M-1 check by $25,000. It is the first message, so a new reviewer starts there and enters $25,000 as an \"other\" difference to make the totals agree. Later the same reviewer reaches a message about a partner's $25,000 guaranteed payment that is missing from Schedule K, and adds it.\n\nThat was the cause. The return's total is now right, but Schedule M-1 still has the extra $25,000, so the check fails again, this time in the other direction. If the reviewer is tired, a second plug may follow.\n\n- **The partnership** files a reconciliation with two entries that nobody can explain.\n- **Next year's preparer** rolls both of them forward.\n- **An examiner** who asks about them has found a reason to ask about everything else.\n\nThe right order would have taken less work. Add the guaranteed payment, rerun, and the first message is gone with nothing to explain.\n\nThe same thing happens with self-employment earnings and capital accounts. Both are built from other lines, so both should be read once, at the end.",
+          "followups": [
+            "What is a plug, and why is it wrong?",
+            "Why does a missing guaranteed payment affect Schedule M-1?",
+            "Which results should be checked last?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.amounts-before-results.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.amounts-before-results.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.amounts-before-results.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill",
+      "hash": "6585247533bd",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partnership's bank account pays many bills, and what makes one deductible is whose expense it is. Personal, living, and family expenses are generally not deductible by anyone. Paying them from a business account does not change what they are.\n\nSo look at what happened. The business gave up cash, and one partner is better off by that amount. That is what a distribution is, even though the money went to a roofer or a school and never passed through the partner's hands.\n\nThe reporting follows from that:\n\n- **Page 1:** the bill comes out of the expense account, so ordinary business income rises, and every partner reports a share of the increase.\n- **Schedule K and one K-1:** the amount is a cash distribution to the partner who benefited, not split by profit shares.\n- **That partner's tax:** none on the distribution itself, unless cash distributed is more than outside basis.\n\nTwo neighbors look similar. A **guaranteed payment** is compensation for services or capital, set without regard to income, and it is deductible. A **loan** to the partner is an asset of the partnership, if there is a real duty to repay. Both need support in the file, such as the agreement or a signed note. Without it, the payment is a distribution.\n\nA **nondeductible expense** is different again. That line is for the business's own costs, such as a fine, and it reduces every partner's basis.",
+          "followups": [
+            "What if the bill was partly for the business?",
+            "When is a distribution taxable to a partner?",
+            "How would an S corporation report the same payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill.card-example.v1",
+          "preset": "card-example",
+          "text": "Theo and Mia are equal partners in Honey Studio. Its repairs account includes $9,000 for new windows at Theo's house. The draft shows $100,000 of ordinary business income, $50,000 to each.\n\n1. **Remove the bill.** Ordinary business income is $100,000 + $9,000 = $109,000.\n2. **Split the income.** Each partner now has $54,500.\n3. **Report the distribution.** $9,000 goes on Schedule K and on Theo's K-1 alone.\n4. **Follow Theo's capital.** Up $4,500 for the extra income, down $9,000 for the windows, or $4,500 lower than in the draft.\n5. **Follow Mia's.** Up $4,500.\n\nThe two changes cancel: the partnership's total capital is what it was. But $4,500 has moved from Theo's account to Mia's, which is what Mia lost when the business paid for the windows.\n\n**Change one fact.** The windows were for the studio's own building. Now the bill is a business cost, a repair or an improvement to depreciate, and none of it is a distribution. The invoice's address is what tells the two cases apart.",
+          "followups": [
+            "What if Theo repaid the $9,000 the next month?",
+            "How would the books be corrected?",
+            "What if both partners' houses were repaired?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A personal bill among the expenses takes money from two places: the Treasury, and the partners who did not benefit.\n\nSuppose Ava, Ben, and Kai share equally in a partnership. It pays $30,000 for a pool at Ava's house and records the cost as repairs.\n\n- **Income tax.** Each partner's income is $10,000 too low. At 24%, each underpays $2,400, or $7,200 in all.\n- **Ben and Kai.** The bill lowered their capital accounts by $10,000 each, for a pool they will never use. If the partnership were sold, they would each collect $10,000 less.\n- **Ava** received $30,000, and the K-1 does not say so. If Ava's outside basis was less than the cash distributed, part of it was a taxable gain that nobody reported.\n\nBen and Kai did nothing wrong, and they may still owe tax and interest. That is how one invoice becomes a dispute between partners as well as a tax problem.\n\nSoftware cannot catch it. The amount is in an ordinary account, the K-1s add up, and if the books call it a repair too, Schedule M-1 agrees. What does give it away is a repairs total much larger than last year's, and a reviewer who then asks for the invoices and reads the address.",
+          "followups": [
+            "Why does Schedule M-1 agree with this error in place?",
+            "What penalties might apply to a deliberate deduction?",
+            "How is Ava's taxable gain computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.partner-personal-bill.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration",
+      "hash": "ff1f1e8431b1",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a partner's interest changes during the year, the partnership needs a way to split the year. By default it closes its books at the change and gives each period its own income. If the partners agree, it may prorate instead, which spreads the items evenly over the days.\n\nProration works well for sales, wages, and rent, which arrive all year. It works badly for a large event that happens on one day. Spreading a November gain back over the year would give part of it to somebody who left in March, and take part of it from the partners who owned the business when the building was sold.\n\nSo the regulations set apart **extraordinary items**. Each is generally shared by the partners' interests at the time it occurs, whatever the method. The common ones in a small partnership are gains and losses on capital assets and on business property, such as buildings and equipment, sold outside the ordinary course. Everyday sales of inventory are not on the list, even large ones.\n\nIf the books are closed at the change, the gain also falls to the partners of its own period, so the two methods usually agree on it.\n\nThe S corporation rule is a real contrast. It spreads *every* item over the year, per share, per day. The usual way out is an election, with the consent of the affected shareholders, to close the books when a shareholder's entire interest ends. A new partner and a new shareholder can therefore report quite different shares of the same kind of gain.",
+          "followups": [
+            "Who has to agree to prorate a partnership's year?",
+            "Is a debt cancellation an extraordinary item?",
+            "How does an S corporation count the day of sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben buys half of Kai's 40% interest in Grizzly Partners. From day 220 of 2026 on, Kai has 20% and Ben has 20%. The partners agree to prorate by day. The year has $365,000 of ordinary business income, and on December 1 Grizzly sells its old warehouse at a $100,000 gain.\n\n1. **Prorate the ordinary income.** It comes to $1,000 a day. Ben's 146 days bring 146 × $1,000 × 20% = $29,200.\n2. **Set the gain apart.** The warehouse was business property, sold outside the ordinary course. It is an extraordinary item.\n3. **Allocate the gain by the interests on December 1.** Ben has 20%: $20,000. Kai also has 20%: $20,000.\n\n**Change one fact.** The warehouse was sold on March 1, before Ben came in. Kai had 40% that day, so Kai reports $40,000 of the gain, and Ben reports none. Ben's $29,200 of ordinary income is unchanged.\n\nIf the gain had been prorated by mistake, Ben would report 146 ÷ 365 × 20% × $100,000 = $8,000 in both cases, which is wrong each time.",
+          "followups": [
+            "What if the partners closed the books instead?",
+            "How would an S corporation split the $100,000?",
+            "Does the gain change Ben's outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who buys into a partnership late in the year, or leaves early, should not be taxed on an event that belongs to somebody else.\n\nSuppose Mia sells her entire 50% interest to Theo at the end of June. The partners agree to prorate. In October the partnership sells its building at a $400,000 gain. The preparer's software prorates every item, so Mia's K-1 shows about 181 ÷ 365 × 50% × $400,000 = $99,000 of gain.\n\n- **Mia** was not a partner in October and received nothing from the sale. She pays tax on about $99,000 of somebody else's gain. At 15%, that is about $15,000.\n- **Theo** reports about $101,000 of the gain, when his share should be $200,000. His tax is too low, and the correction will come with interest.\n\nThe K-1s still add up to Schedule K, because the software divided the whole gain. No message appears.\n\nWhat should have warned the preparer are two facts that sit in different papers: a transfer of an interest during the year, and a sale of property on Form 4797. When a return has both, the reviewer should write the two dates side by side and see who the partners were on the later one.",
+          "followups": [
+            "What if Mia's sale agreement said how to split the gain?",
+            "Could the partners have closed the books instead?",
+            "Where does the sale appear on the K-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.extraordinary-item-in-proration.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find",
+      "hash": "f52e1cfdf321",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A reconciliation answers one question: do two records agree once their known differences are listed? Schedule M-1 puts book income on one side and the return's total on the other. Every line between them is a difference that somebody knows about.\n\nAn error in only **one** of the records breaks the agreement. If the return deducts partner draws that the books never called an expense, the return is lower, and nothing on the schedule explains it. The check fails by the amount of the draws.\n\nAn error in **both** records leaves them equally wrong. The bookkeeper records a partner's roof as repairs, and the preparer takes the repairs figure from the books. Each total is too low by the cost of the roof, and the difference between them is zero.\n\nThis is common, because the return is usually prepared *from* the books. Whatever the bookkeeper got wrong is copied, unless somebody goes behind the account to the document.\n\nIt is a different blind spot from misplaced items. A capital gain left on page 1 also passes the check, but for another reason: the return's total includes page 1 and the separately stated items alike. There, the total is right and the place is wrong. Here, the total itself is wrong.\n\nWhen the shared error is corrected, both sides move. Book income goes up by the bill, and so does the return's income. The check passes before and after.",
+          "followups": [
+            "Which documents reveal an error in both records?",
+            "What does the size of a Schedule M-1 difference tell you?",
+            "Would the K-1 totals reveal this error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Studio, a partnership, has $80,000 of net income in its books. It has no guaranteed payments and no other book-tax differences. The repairs account includes $7,000 that paid for one partner's garage.\n\n1. **Compare the draft totals.** Schedule M-1 is $80,000. The return, prepared from the books, also shows $80,000. The check passes.\n2. **Read the invoices.** The $7,000 bill has the partner's home address.\n3. **Correct the return.** Take $7,000 out of repairs and report a distribution. The return's income becomes $87,000.\n4. **Correct the books.** The bill is the partner's withdrawal, not an expense. Book income becomes $87,000.\n5. **Compare again.** $87,000 and $87,000. The check passes, and this time both figures are right.\n\n**Change one fact.** The bookkeeper had recorded the garage as a withdrawal, and only the preparer moved it to repairs. Book income is now $87,000, and the draft return shows $80,000. The check fails by exactly $7,000, and the message leads the reviewer to the bill in minutes.",
+          "followups": [
+            "What if the books were not corrected?",
+            "Does the correction change the partner's capital account?",
+            "How would a fine deducted in both records show up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A passed check feels like proof. The danger is a reviewer who stops there.\n\nSuppose Panda Partners pays $24,000 of tuition for a partner's child and records it as training expense. The draft return deducts it. Schedule M-1 agrees, the balance sheet balances, the K-1s add up, and the software shows no message at all. The reviewer signs.\n\n- **The partners** underreport $24,000 of income. At 24%, that is $5,760 of tax, plus interest and perhaps a penalty.\n- **The other partners** have had part of their capital spent on somebody else's child without being told.\n- **The reviewer** has a file that shows every total agreeing and no sign that anyone looked at the training account.\n\nIt can go on for years, because next year's return is compared with the same books, kept in the same way.\n\nThe cure is not a better reconciliation. It is to read what is behind the accounts where personal costs tend to land: repairs, travel, training, vehicles, and insurance. A jump from last year is a good place to start. So is any payment to a school, a store, or a home address.\n\nUse the check for what it does well. It proves that nothing was lost between the books and the return. It says nothing about whether the books were right.",
+          "followups": [
+            "How should the tuition have been reported?",
+            "Which accounts deserve a look at the invoices?",
+            "What does a balanced Schedule L prove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.error-m-1-cannot-find.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital",
+      "hash": "3b2d38c4f72a",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two schedules use the word \"income\" for different purposes, and a guaranteed payment is where they part.\n\n**The Analysis of Net Income (Loss)** asks what the partners report on their own returns because of the partnership. The partner who received a guaranteed payment reports it, so it is in the total, beside ordinary business income and the separately stated items.\n\n**Schedule M-2** asks what happened to the partners' capital. The payment left the business as compensation, the way a salary would. Its cost has already been counted, because page 1 deducted it and every partner's share of ordinary business income is lower. Adding the payment to capital as well would say that the partner still has it invested.\n\nSo Schedule M-2 begins its income with the Analysis total and then takes the payment back out. Item L on the K-1s works the same way: the partner's share of the year's income is shown without the guaranteed payment.\n\nOther items need an adjustment in the opposite direction. **Tax-exempt income** and **nondeductible expenses** are not in the Analysis, but they do change capital, so Schedule M-2 brings them in.\n\nA **distribution** is different from both. It is never in income, and it does reduce the capital of the partner who receives it. That is why calling a draw a guaranteed payment, or the reverse, puts the wrong ending balance on somebody's K-1, even when the partner received the same cash.",
+          "followups": [
+            "Does a guaranteed payment change outside basis?",
+            "Where does tax-exempt interest go on Schedule M-2?",
+            "What if the guaranteed payment was accrued but not yet paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners' two equal partners, Ana and Ben, start 2026 with $50,000 of capital each. Ordinary business income is $80,000, after a $30,000 guaranteed payment to Ana for services. There are no other items and no distributions.\n\n1. **The Analysis total:** $80,000 + $30,000 = $110,000.\n2. **The income for capital:** $110,000 - $30,000 = $80,000.\n3. **Ending capital:** $100,000 + $80,000 = $180,000.\n4. **The K-1s:** each partner's balance is $50,000 + $40,000 = $90,000, and together they make $180,000.\n\nAna reports $70,000 of income and Ben $40,000, yet their capital accounts end at the same amount. Ana's extra $30,000 is in Ana's own bank account, not in the business.\n\n**Change one fact.** There was no agreement to pay Ana for services, and the $30,000 was a draw. Ordinary business income is $110,000, or $55,000 each. Ana's capital ends at $50,000 + $55,000 - $30,000 = $75,000, and Ben's at $105,000. The total is still $180,000. Only the division between the partners changes.",
+          "followups": [
+            "What if Kodiak also had $4,000 of tax-exempt interest?",
+            "How does the payment affect self-employment earnings?",
+            "What if Ana left the $30,000 in the business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ending capital is the figure that partners look at when somebody leaves, so a wrong roll-forward can move real money.\n\nSuppose Mia received $60,000 of guaranteed payments during 2026. The preparer adds the whole Analysis total to capital and forgets to take the $60,000 back out, and Mia's K-1 shows an ending balance of $140,000. The right figure is $80,000.\n\n- **This year,** Schedule M-2 and the K-1s may still agree with each other, because both were built with the same mistake. But the balance sheet will not. The cash left the business, so the capital on Schedule L is $60,000 less than the capital on Schedule M-2.\n- **Next year,** the wrong balance becomes the opening balance, and the error is $120,000 if the habit continues.\n- **When Mia retires,** the agreement may pay partners according to their capital accounts. The other partners would be asked for money that Mia has already received.\n\nA reviewer can catch it with one comparison. Ending capital on Schedule M-2 should equal the partners' capital on the balance sheet, if that is kept on the same basis, and a difference equal to the year's guaranteed payments says exactly what was missed.\n\nThe size of a difference is a clue. Look for an amount on the return that matches it before looking anywhere else.",
+          "followups": [
+            "What else could make Schedule M-2 differ from Schedule L?",
+            "Which basis does item L use for capital?",
+            "How does a draw appear on Schedule M-2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.guaranteed-payment-and-capital.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals",
+      "hash": "59f37843cb70",
+      "answers": [
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each pair compares two places that hold the same fact, and each catches its own kind of mistake.\n\n**Schedule K and the K-1s.** Schedule K is the whole, and the K-1s are the shares. They must agree on every line, not only on income. A difference points to percentages that do not add up to 100%, an override on one K-1, or an item that belongs to one partner and was divided among all.\n\n**Schedule M-1 and the Analysis of Net Income (Loss).** One comes from the books and the other from the return. A difference means that something is in one and not in the other: a guaranteed payment left off Schedule K, a fine deducted on page 1, or tax-exempt interest reported as taxable.\n\n**Schedule M-2 and item L.** One rolls the partnership's capital forward, and the other does so partner by partner. A difference points to a contribution or distribution that was entered in only one of them, or a guaranteed payment that was not taken back out.\n\nA small partnership that meets the conditions on Schedule B may leave out Schedules M-1 and M-2 and item L. The first pair is always there.\n\nAll three pairs can agree on a wrong return. Equal shares add up to the total even if the agreement says 60% and 40%. The totals prove the arithmetic, and the documents prove the facts, so a review needs both.",
+          "followups": [
+            "When may a partnership skip Schedules M-1 and M-2?",
+            "Which totals must agree on Form 1120-S?",
+            "Which document proves the partners' shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Partners' draft Form 1065 has two equal partners, Ava and Ben. Test the three pairs.\n\n1. **Schedule K and the K-1s.** Ordinary business income is $90,000, and the K-1s show $45,000 and $45,000. They agree. Distributions are $40,000, and the K-1s show $25,000 and $15,000. They agree.\n2. **Schedule M-1 and the Analysis.** Schedule M-1 is $90,000, and so is the Analysis. They agree.\n3. **Schedule M-2 and item L.** Schedule M-2 ends at $70,000. Item L shows $38,000 and $42,000, or $80,000. They differ by $10,000.\n\nThe size is the clue. Ben contributed $10,000 in March. It is on Ben's K-1 and was never entered on Schedule M-2. Enter it, and both show $80,000.\n\n**Change one fact.** The contribution was left off both places. Now the third pair agrees at $70,000, and every total passes. Only the bank statement shows the $10,000 deposit. Agreement means that two entries match, not that nothing is missing.",
+          "followups": [
+            "What if the K-1s were off by exactly 10%?",
+            "Would Schedule L show the missing contribution?",
+            "Must the distributions follow the partners' percentages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partnership's return is the source for other people's returns. When two of its totals disagree, at least one partner is about to file something wrong.\n\nSuppose a partnership with ten partners has $500,000 of ordinary business income on Schedule K. Someone typed over one K-1 to fix a problem last week, and the K-1s add up to $480,000. The return goes out that way.\n\n- **One partner** reports $20,000 too little. At 24%, that is $4,800 of tax.\n- **The IRS** receives Schedule K and all ten K-1s, and can compare them as easily as the reviewer could have.\n- **The partnership** has to correct its return, and the partner's own return changes with it, perhaps after it was filed.\n\nThe comparison takes a few minutes before the return goes out. Afterward it involves ten people.\n\nThe three pairs also tell the reviewer where to stop searching. If the K-1s and Schedule M-2 agree and only Schedule M-1 is off, the partners' shares are probably fine, and the trouble is in what the return includes. That cuts the work to one trial balance.\n\nDo the comparisons last, after every correction, because each correction can upset a pair that agreed before. A pair tested in the morning proves nothing about the return that was changed in the afternoon.",
+          "followups": [
+            "Why is overriding one K-1 a problem?",
+            "Which pair would reveal wrong percentages?",
+            "What should be checked besides the totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals.card-detail": 1,
+        "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals.card-example": 1,
+        "reg-reviewing-forms-1120-s-and-1065.three-pairs-of-totals.card-matters": 1
       }
     },
     {

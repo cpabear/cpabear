@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01397",
+  "hash": "d9611273bfc9",
+  "answers": [
+    {
+      "id": "MCQ-REG-01397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kodiak. Its tables conformed to the contract and burned after the risk of loss had passed to the buyer, which is one of the three cases in which a seller recovers the full price.\n\n**Bear, which has not tried to resell the 80 standard chairs that its buyer refused.** Bear still has goods that someone else would buy. It must normally show a reasonable effort to resell them at a reasonable price, or that trying would be useless, before it can claim the price. For now, it is limited to the contract price minus the resale or market price, with the usual adjustments.\n\n**Cub, whose buyer promptly rejected 50 printers because they were the wrong model.** The price is owed by a buyer that accepts goods, and this one rejected them in time and for a good reason. Cub delivered the wrong model, so it is the party that has not performed.\n\n**Panda, a lamp dealer, whose lamps burned in its shop before the buyer picked them up.** Goods lost before the risk passes are the seller's loss. When a merchant seller delivers without a carrier, the risk passes only when the buyer receives the goods, and this buyer had not.\n\n**Kodiak, whose conforming tables, shipped FOB its factory, burned on the truck.** This is the answer. \"FOB its factory\" is a shipping point term, so the risk passed when Kodiak handed the tables to the carrier. The buyer bears the loss and must pay for tables that it will never receive. It may have a claim against the carrier or an insurer.",
+      "followups": [
+        "What if Kodiak had shipped FOB the buyer's store?",
+        "What if Kodiak's tables had been the wrong color?",
+        "How would Bear's damages for the chairs be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A seller gets the full price only when it has nothing left to sell to someone else.\n\nWhen a buyer backs out, the seller usually still has the goods. Paying it the whole price as well would give it the money and the goods. So its normal claim is the gap between the contract price and the resale or market price. The price itself is owed in three cases:\n\n1. **The buyer accepted the goods.** The buyer has them, so the buyer pays for them. A buyer that properly rejects them has not accepted.\n2. **Conforming goods were lost or damaged after the risk passed to the buyer.** The goods are gone, and the loss was the buyer's to bear. If the risk had not passed, or the goods did not conform, the loss stays with the seller.\n3. **The seller cannot resell identified goods at a reasonable price.** It must have made a reasonable effort, or show that trying would be useless, as with goods marked with the buyer's name. It then holds them for the buyer.\n\nThe question gives one seller for each way to go wrong. Bear has standard chairs and made no effort to resell. Cub's buyer rejected its printers for good reason. Panda, a merchant whose buyer was to pick up the lamps, still had the risk. Kodiak shipped conforming tables FOB its factory, so the risk passed at the carrier, before the fire. Its buyer owes the price. See [When the Seller Can Have the Whole Price](/textbook/reg/business-law/sales-article-of-the-ucc#when-the-seller-can-have-the-whole-price).",
+      "followups": [
+        "When does risk pass under a destination contract?",
+        "What happens to goods the seller holds during the lawsuit?",
+        "Does a buyer that accepts defective goods owe the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01397.mcq-explain-choices": 1,
+    "MCQ-REG-01397.mcq-concept": 1
+  }
+}

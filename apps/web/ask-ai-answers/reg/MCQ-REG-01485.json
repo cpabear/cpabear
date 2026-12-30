@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01485",
+  "hash": "8dafc4561de1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to sign the response form and send it back. A CP2000 is a proposal, and the response form is how a taxpayer accepts it.\n\n**File an amended return for 2025, and pay the tax with it.** This would do again what the IRS has already done. It has worked out the change for the interest, and Remy's signature is all that it needs. An amended return has a purpose only when the taxpayer has something else to report for 2025, such as more income or a credit that was missed.\n\n**Report the $2,600 as interest on the 2026 return.** A bank's interest belongs to the year in which it is paid or credited. Putting it on the 2026 return would leave 2025 wrong and make 2026 wrong too. The notice would also go unanswered, so the IRS would carry on toward a bill.\n\n**Petition the Tax Court within 90 days of the notice.** The Tax Court is for a taxpayer who disagrees, and only after a notice of deficiency, which gives 90 days to petition. A CP2000 comes earlier and does not open that door.\n\n**Sign the response form, and send it back to the IRS.** This is the answer. Remy signs, returns the form by the date in the notice, and pays the $620 with interest, either then or when the bill comes. The IRS makes the change to the 2025 account.\n\nOne more step is worth taking. If the bank paid interest in other years, those returns may have the same gap. The CP2000 covers only 2025, so Remy would amend the others.",
+      "followups": [
+        "What if Remy agreed with only part of it?",
+        "How long does Remy have to answer?",
+        "Does Remy also owe a penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a CP2000 is and how to answer one. The IRS sends it when an information return, such as a Form 1099-INT, does not match the taxpayer's return. It shows what the return said, what the payer reported, and the change in tax that would follow.\n\n**It is a proposal, not a bill.** Nothing has been assessed. The IRS is asking whether its reading is right, and the answer depends on the taxpayer's own view:\n\n| The taxpayer | Sends |\n|---|---|\n| Agrees | The signed response form |\n| Disagrees with some or all | The response form, a signed statement, and copies of the proof |\n| Has other items to report | Form 1040-X as well, with \"CP2000\" on top |\n\n**Why agreeing needs no amended return.** The notice already holds the corrected figures. An amended return would add nothing and could slow the case down. It is for items that the IRS does not know about.\n\n**When to answer.** Generally within 30 days of the date on the notice. On a joint return, both spouses sign.\n\nRemy agrees with everything and has nothing to add, so the first row applies. See [The IRS's Match and the CP2000](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#the-irs-match-and-the-cp2000).",
+      "followups": [
+        "What happens if nobody answers?",
+        "What kind of proof goes with a disagreement?",
+        "Is a CP2000 the same as an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01485.mcq-explain-choices": 1,
+    "MCQ-REG-01485.mcq-concept": 1
+  }
+}

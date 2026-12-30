@@ -379,19 +379,19 @@ S corp stock and debt basis: loss and restoration order
 
 ???
 
-Losses reduce **stock basis first**, to zero, and then debt basis. Later net income restores **debt basis first**, before it increases stock basis.
+Losses reduce **stock basis first**, to zero, and then debt basis. A later year's **net increase** (income less losses and distributions) restores **debt basis first**, before it increases stock basis.
 
 ## debt-basis-restoration-computation
 title: Income after debt basis is reduced
 section: losses-limited-to-stock-and-debt-basis
 
-S corp owner: \$15,000 loan with debt basis \$5,000, stock basis \$0. This year's income \$18,000.
+S corp owner: \$15,000 loan with debt basis \$5,000, stock basis \$0. This year: income \$18,000, no distributions.
 
 New debt and stock basis?
 
 ???
 
-**Debt \$15,000, stock \$8,000.** Net income restores debt basis first, up to the face of the loan (\$10,000 here). The rest increases stock basis.
+**Debt \$15,000, stock \$8,000.** The year's net increase restores debt basis first, up to the face of the loan (\$10,000 here). The rest increases stock basis.
 
 ## prorating-losses
 title: Several losses, not enough basis
@@ -432,6 +432,69 @@ Gain, and its kind?
 **\$3,000 of capital gain** = \$5,000 × (\$12,000 ÷ \$20,000). The fraction is the gain built into the loan, face amount minus debt basis, over the face amount.
 
 On an open account with no note, the gain would be ordinary.
+
+## repayment-after-a-distribution
+title: Repayment in a year with a distribution
+section: income-and-distributions-in-the-year-of-a-repayment
+
+S corp owes its owner \$20,000 on a note. Debt basis \$10,000, stock basis \$0. This year: income \$9,000, distribution \$3,000, \$5,000 repaid.
+
+Gain?
+
+???
+
+**\$1,000.** The net increase is \$9,000 - \$3,000 = \$6,000, so debt basis is \$16,000, or 80% of the note. The other 20% × \$5,000 is gain.
+
+## when-the-net-increase-counts
+title: Repayment before the income is earned
+section: income-and-distributions-in-the-year-of-a-repayment
+
+S corp repays its owner in March: does later income restore debt basis first?
+
+???
+
+**Yes.** The net increase for the **whole year** is added just before the year's first repayment.
+
+If the owner made several loans, it goes first to the one being repaid.
+
+## open-account-netting
+title: Repayment and new advance, one year
+section: loans-without-a-written-note
+
+S corp owes its owner \$20,000 on open account, basis \$5,000. This year: no income, \$12,000 repaid, \$8,000 advanced.
+
+Owner's income?
+
+???
+
+**\$3,000, ordinary.** The year's repayments and advances are netted to a \$4,000 repayment, and 75% of it (\$15,000 ÷ \$20,000) is income.
+
+With a written note, each repayment would count by itself, and the gain would be capital.
+
+## open-account-limit
+title: Limit on netting an open account
+section: loans-without-a-written-note
+calculation: no
+
+Shareholder's open account with an S corp is over \$25,000 at year-end: what changes?
+
+???
+
+**Netting stops.** From the next year on, each repayment counts by itself, as on a written note, and a new advance no longer covers it.
+
+The gain is still **ordinary**, because there is no note.
+
+## suspended-losses-before-restoration
+title: Suspended losses when income returns
+section: a-shareholders-basis-over-three-years
+
+S corp owner: stock and debt basis \$0, \$25,000 note, \$10,000 of suspended losses. This year: income \$28,000, no distributions.
+
+New stock and debt basis?
+
+???
+
+**Stock \$0, debt \$18,000.** The income lets in the \$10,000 of suspended losses, so the net increase is \$28,000 - \$10,000 = \$18,000. All of it goes to the note.
 
 ## reasonable-compensation
 title: Working shareholder with no salary

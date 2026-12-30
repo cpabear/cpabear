@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01422",
+  "hash": "99ff6ac1216b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,000. Polar's year ends on June 30, so its last quarter is April through June. The May equipment is 45% of the year's property, and the mid-quarter convention applies to both purchases.\n\n**$10,000.** This uses the 5% rate for all $200,000. The mid-quarter convention covers all of the year's property, but it does not give all of it the same rate. Each asset is counted from the middle of its own quarter, and August is in Polar's first quarter.\n\n**$26,500.** This gives the May equipment 5% and leaves the August equipment at the half-year rate: $110,000 × 20% + $90,000 × 5%. A year has one convention or the other. Once the 40% test is met, no asset in it keeps the half-year convention.\n\n**$40,000.** This is $200,000 × 20%, the half-year convention. It is what a reader gets by looking for purchases in October through December and finding none. The quarters are those of the tax year, not of the calendar.\n\n**$43,000.** This is the answer. August falls in the first quarter, July through September: $110,000 × 35% = $38,500. May falls in the fourth: $90,000 × 5% = $4,500. The total is higher than under the half-year convention, because the larger purchase came early in the year and gets 10.5 months instead of six.",
+      "followups": [
+        "When does the mid-quarter convention give a larger deduction?",
+        "What if the first purchase had been in January?",
+        "Where does the 35% rate come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two points about the mid-quarter convention: whose quarters count, and what the convention does once it applies.\n\n**The quarters belong to the tax year.** The convention applies when more than 40% of the year's property, leaving out buildings, was placed in service in the last three months of the **tax year**. For a company on the calendar year, that is October through December. For Polar, with a June 30 year-end, it is April through June, and August is in the first quarter.\n\n**Each asset gets its own quarter's share.** An asset counts from the middle of the quarter in which it was placed in service. For 5-year property, whose yearly rate is 40%:\n\n| Quarter | Months | First-year rate |\n|---|---:|---:|\n| First | 10.5 | 35% |\n| Second | 7.5 | 25% |\n| Third | 4.5 | 15% |\n| Fourth | 1.5 | 5% |\n\nPeople think of the convention as a penalty, because it cuts the deduction for late purchases to almost nothing. But it also raises the deduction for purchases in the first half of the year above the 20% of the half-year convention. When the early purchases are large enough, the total goes up.\n\nThat happens here. Polar's share is $90,000 ÷ $200,000 = 45%, so the convention applies, and $38,500 + $4,500 = $43,000 is $3,000 more than the $40,000 under the half-year convention. The taxpayer has no choice either way. See [A Year of Purchases, Tested](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#a-year-of-purchases-tested).",
+      "followups": [
+        "Can Polar elect to keep the half-year convention?",
+        "How would bonus depreciation change the answer?",
+        "What is the second year's deduction for each asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01422.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the quarters of the tax year.** The year runs from July 1, 2026, to June 30, 2027. The first quarter is July through September, and the last is April through June.\n2. **Place the purchases.** August is in the first quarter, May in the fourth.\n3. **Run the 40% test.** $90,000 ÷ ($110,000 + $90,000) = 45%. That is more than 40%, so the mid-quarter convention applies to both.\n4. **August equipment.** $110,000 × 35% = $38,500.\n5. **May equipment.** $90,000 × 5% = $4,500.\n6. **Add them.** $38,500 + $4,500 = $43,000.\n\nWith bonus depreciation elected out and no Section 179, nothing else is deducted. The slip to avoid is testing October through December. Polar bought nothing then, which would seem to leave the half-year convention and $200,000 × 20% = $40,000.",
+      "followups": [
+        "What if the May equipment had cost $70,000?",
+        "Does cost deducted as bonus depreciation count in the 40% test?",
+        "What would the half-year convention give in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01422.mcq-explain-choices": 1,
+    "MCQ-REG-01422.mcq-concept": 1,
+    "MCQ-REG-01422.mcq-steps": 1
+  }
+}

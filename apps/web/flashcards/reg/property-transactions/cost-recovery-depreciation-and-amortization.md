@@ -88,6 +88,31 @@ Four cases that require ADS depreciation
 
 A taxpayer may also elect ADS for any class of property.
 
+## ads-required-vs-elected
+title: Bonus depreciation on ADS property
+section: when-ads-is-required-and-when-it-is-chosen
+
+ADS required vs. elected: bonus depreciation?
+
+???
+
+- **Required**, such as for property used mainly outside the United States: **no** bonus depreciation.
+- **Elected:** bonus depreciation **still applies**. A taxpayer that wants slower deductions must elect out of it too.
+
+## ads-first-year-computation
+title: First-year ADS depreciation
+section: one-asset-under-both-systems
+
+\$54,000 of 5-year equipment used only in Canada. ADS period 9 years, half-year convention.
+
+First-year depreciation?
+
+???
+
+**\$3,000.** Property used mainly outside the United States must use ADS, which is straight-line: \$54,000 ÷ 9 = \$6,000 a year, and half of that in the first year.
+
+It gets no bonus depreciation, and no Section 179 deduction either.
+
 ## half-year-convention
 title: Half-year convention
 section: half-year-convention
@@ -125,6 +150,105 @@ First-year depreciation?
 **\$4,000.** Property placed in service in the fourth quarter gets only 1.5 months: \$80,000 × 40% × 1.5/12.
 
 Property placed in service in the first quarter would get 10.5 months.
+
+## placed-in-service-date
+title: Placed-in-service date
+section: the-date-that-counts
+
+Placed in service: meaning
+
+???
+
+**Ready and available** for the job that the property was bought to do.
+
+The date of the order, the payment, or the delivery does not decide it. Neither does the first use: property can be in service while it stands idle.
+
+## forty-percent-test-exclusions
+title: Property outside the 40% test
+section: a-year-of-purchases-tested
+calculation: no
+
+Mid-quarter 40% test: what is left out?
+
+???
+
+1. Buildings (27.5- and 39-year property).
+2. Cost expensed under Section 179.
+3. Property bought and sold in the same year.
+4. What MACRS does not cover, such as land, software, and goodwill.
+
+## mid-quarter-months-by-quarter
+title: First-year months by quarter
+section: a-year-of-purchases-tested
+calculation: no
+
+Mid-quarter convention: first-year months for each quarter
+
+???
+
+- **First:** 10.5
+- **Second:** 7.5
+- **Third:** 4.5
+- **Fourth:** 1.5
+
+Each asset counts from the middle of its own quarter. The quarters are those of the **tax year**, which may not be the calendar year.
+
+## section-179-avoids-mid-quarter
+title: Section 179 and the 40% test
+section: choosing-where-section-179-goes
+calculation: no
+
+Keep the half-year convention: Section 179 on which assets?
+
+???
+
+Those placed in service in the **last quarter**. Cost expensed under Section 179 comes off before the 40% test, from the last quarter and from the year's total.
+
+A share of exactly 40% keeps the half-year convention, because the test asks for more than 40%.
+
+## mid-quarter-second-year
+title: Second year after a fourth-quarter purchase
+section: later-years-and-a-sale
+
+\$60,000 of 5-year property, December, Year 1. Mid-quarter, no bonus.
+
+Year 2 depreciation?
+
+???
+
+**\$22,800.**
+
+1. Year 1: \$60,000 × 40% × 1.5/12 = \$3,000.
+2. Year 2: (\$60,000 - \$3,000) × 40% = \$22,800.
+
+The convention that applies to Year 2 purchases does not matter. An asset keeps its own.
+
+## mid-quarter-year-of-sale
+title: Selling a mid-quarter asset
+section: later-years-and-a-sale
+
+Mid-quarter asset, sold in August. Full year's depreciation \$12,000.
+
+Deduction in the year of sale?
+
+???
+
+**\$7,500**, or \$12,000 × 7.5/12. The asset counts as sold in the **middle of the quarter** in which it is sold, here mid-August.
+
+Under the half-year convention, a sale in any month would get half a year, \$6,000.
+
+## bonus-in-the-forty-percent-test
+title: Bonus depreciation and the 40% test
+section: why-it-still-matters-with-100-bonus
+calculation: no
+
+40% test: does cost deducted as bonus depreciation count?
+
+???
+
+**Yes.** It stays in the test, unlike cost expensed under Section 179.
+
+So a large December purchase that takes 100% bonus depreciation can put the year's other property on the mid-quarter convention.
 
 ## mid-month-computation
 title: First-year depreciation on a building
@@ -336,6 +460,70 @@ First-year tax amortization?
 
 **\$6,000.** A Section 197 intangible is amortized straight-line over 15 years (180 months), beginning with the month of acquisition: \$360,000 ÷ 180 = \$2,000 a month × 3 months.
 
+## software-period
+title: Recovery period for software
+section: what-section-197-leaves-out
+
+Software: 36 months or 15 years?
+
+???
+
+- **36 months**, from the month placed in service: off-the-shelf software, and custom software bought on its own.
+- **15 years:** custom software bought **with a business**.
+
+The 36-month kinds may take bonus depreciation instead. Only off-the-shelf software may take Section 179.
+
+## patent-bought-alone-vs-with-business
+title: Recovery period for a purchased patent
+section: what-section-197-leaves-out
+
+Patent bought alone vs. with a business: write-off period
+
+???
+
+- **Alone:** generally its remaining useful life.
+- **With a business:** 15 years, as a Section 197 intangible.
+
+Copyrights work the same way.
+
+## one-intangible-dropped
+title: Dropping one of several intangibles
+section: when-one-item-is-dropped-early
+
+One Section 197 intangible abandoned, others from the purchase kept
+
+???
+
+**No loss.** The basis that is left is added to the basis of the intangibles kept, and is amortized with them over the rest of the 15 years.
+
+A loss is allowed when the last of them goes, or for an intangible that was bought on its own.
+
+## covenant-expires
+title: When a covenant not to compete ends
+section: when-one-item-is-dropped-early
+
+Covenant not to compete expires: deduct the balance?
+
+???
+
+**No.** Amortization goes on over the 15 years. The covenant is not treated as worthless until the buyer's **entire interest in the business** is gone.
+
+That holds even if it was the only intangible in the purchase.
+
+## self-created-fifteen-years
+title: Self-created Section 197 intangibles
+section: what-a-company-builds-itself
+
+Three intangibles that take 15 years without buying a whole business
+
+???
+
+1. Government licenses and permits.
+2. Covenants not to compete, made in buying an interest in a business.
+3. Franchises, trademarks, and trade names.
+
+A permit with a fixed term under 15 years, not bought with a business, is spread over its term instead.
+
 ## domestic-vs-foreign-research
 title: Domestic vs. foreign research costs
 section: research-and-experimental-expenditures
@@ -346,3 +534,54 @@ Research costs after 2024: domestic vs. foreign
 
 - **Domestic:** deduct currently, or elect to capitalize and amortize over at least 60 months.
 - **Foreign:** amortize over 15 years from the **midpoint** of the year paid or incurred, so the first year gets half a year.
+
+## sixty-month-research-election
+title: 60-month election for research costs
+section: the-choices-for-research-costs
+
+\$180,000 of U.S. research costs, 60-month election. First benefit in September.
+
+First-year deduction?
+
+???
+
+**\$12,000**, or \$180,000 ÷ 60 = \$3,000 a month for four months.
+
+The period starts with the month in which the taxpayer **first benefits** from the costs. Without the election, all \$180,000 would be deducted currently.
+
+## foreign-research-abandoned
+title: Giving up on foreign research
+section: the-choices-for-research-costs
+
+Foreign research project abandoned: deduct the balance?
+
+???
+
+**No.** The 15-year amortization simply goes on.
+
+## old-research-costs-choices
+title: U.S. research costs from 2022 to 2024
+section: what-is-left-from-2022-to-2024
+calculation: no
+
+Unamortized U.S. research costs from 2022-2024: three choices
+
+???
+
+1. Deduct the balance in the first tax year beginning after 2024.
+2. Spread it over that year and the next.
+3. Elect neither, and go on with the 5-year amortization.
+
+Foreign research costs stay on their 15-year schedule.
+
+## amortization-start-dates
+title: When amortization starts
+section: years-start-and-form
+
+Amortization starts when: Section 197, software, foreign research
+
+???
+
+- **Section 197:** month of purchase, or the month the business begins if later.
+- **Software (36 months):** month placed in service.
+- **Foreign research:** middle of the tax year.

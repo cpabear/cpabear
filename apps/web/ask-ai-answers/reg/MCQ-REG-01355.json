@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01355",
+  "hash": "7a91b54e5eef",
+  "answers": [
+    {
+      "id": "MCQ-REG-01355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear may recover from either Cub or Grizzly, but only $4,000 in all, because both promised to do the work for Bear and Bear had only one loss.\n\n**Cub only, because Bear has no contract with Grizzly.** Cub is liable, but not alone. Grizzly promised Cub that it would plant the trees, and the work was for Bear. That makes Bear an intended beneficiary of Grizzly's promise, and an intended beneficiary can enforce a promise without being a party to it.\n\n**Grizzly only, because Bear did not object to the delegation.** Letting the delegate go ahead is not the same as releasing the party that delegated. Cub would be free only after a novation, in which Bear, Cub, and Grizzly all agreed that Grizzly would take Cub's place. Silence does not show that Bear agreed to give up its claim against Cub.\n\n**Either Cub or Grizzly, but not more than $4,000 in all.** This is the answer. Bear can choose the one that is easier to collect from, or claim against both. Once it has received $4,000, its loss is covered. If Cub pays, Cub can turn to Grizzly, which broke its promise to Cub as well.\n\n**Both Cub and Grizzly, for $4,000 from each of them.** Two people are liable, but for one loss. Damages put the injured party where it would have been if the contract had been performed. Bear paid $4,000 to have the trees replanted, and $8,000 would leave it $4,000 better off.",
+      "followups": [
+        "What if Grizzly had never promised to do the work?",
+        "What would a novation have changed?",
+        "Which duties cannot be delegated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who is liable after a **delegation** of contract duties.\n\nA delegation lets somebody else do the work. It does not let the first party walk away. The other party chose whom to deal with and may have relied on that party's skill or its ability to pay. It would be unfair if that party could hand its duty to a weaker one and be free. So the **delegating party stays liable** if the delegate performs badly or not at all.\n\nThe delegate can be liable too. When it **promises** to do the work, the promise is made to the delegating party but for the benefit of the other party. That makes the other party an **intended beneficiary**, who can enforce it. A delegation therefore leaves the other party better protected than before, with two people to look to. It can still be paid for its loss only once.\n\nThe way to release the first party is a **novation**. All three have to agree that the new party takes the place of the old one. Not objecting to a delegation is no such agreement.\n\nHere, Cub delegated and Grizzly promised to do the work. Bear knew and did not object, but nobody agreed to release Cub. So Bear may collect the $4,000 cost of replanting from Cub or from Grizzly, up to $4,000 in all.\n\nSee [Who Answers for a Delegated Duty](/textbook/reg/business-law/contracts#who-answers-for-a-delegated-duty).",
+      "followups": [
+        "When does a duty depend on personal skill?",
+        "What can Cub claim from Grizzly if it pays Bear?",
+        "How does a delegation differ from an assignment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01355.mcq-explain-choices": 1,
+    "MCQ-REG-01355.mcq-concept": 1
+  }
+}

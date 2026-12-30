@@ -53,7 +53,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "One week in a tax office, with a letter, a fee, a box of records, and a memo to judge",
-    "question": "",
+    "question": "MCQ-REG-01378",
     "chapter": "Ethics and Responsibilities in Tax Practice",
     "sources": [
       "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest",
@@ -84,7 +84,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Everyone who touched one return, sorted into signing, nonsigning, and neither, with the steps each one missed",
-    "question": "",
+    "question": "MCQ-REG-01384",
     "chapter": "Ethics and Responsibilities in Tax Practice",
     "sources": [
       "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer",
@@ -319,7 +319,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "The same triangle six times, with a line to whoever owes the money",
-    "question": "",
+    "question": "MCQ-REG-01341",
     "chapter": "Agency",
     "sources": [
       "/textbook/reg/business-law/agency#liability-to-third-parties",
@@ -379,7 +379,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Two names on a contract, and a third person who steps in from outside",
-    "question": "",
+    "question": "MCQ-REG-01351",
     "chapter": "Contracts",
     "sources": [
       "/textbook/reg/business-law/contracts#the-parol-evidence-rule",
@@ -472,7 +472,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "One order that goes wrong at four moments, with the remedies open at each",
-    "question": "",
+    "question": "MCQ-REG-01395",
     "chapter": "Sales Article of the UCC",
     "sources": [
       "/textbook/reg/business-law/sales-article-of-the-ucc#sellers-remedies",
@@ -764,7 +764,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Two columns, short and long, netted three years in a row, with what is left carried on",
-    "question": "",
+    "question": "MCQ-REG-01458",
     "chapter": "Gains and Losses",
     "sources": [
       "/textbook/reg/property-transactions/gains-and-losses#worthless-securities-and-section-1244-stock",
@@ -843,7 +843,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A year of purchases on a timeline, with the last quarter weighed against the rest",
-    "question": "",
+    "question": "MCQ-REG-01421",
     "chapter": "Cost Recovery, Depreciation, and Amortization",
     "sources": [
       "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention",
@@ -872,7 +872,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "What one buyer paid for a business, item by item, with the years each one takes",
-    "question": "",
+    "question": "MCQ-REG-01427",
     "chapter": "Cost Recovery, Depreciation, and Amortization",
     "sources": [
       "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles",
@@ -901,7 +901,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A schedule beside its invoices, with each message pinned to a line and cleared",
-    "question": "",
+    "question": "MCQ-REG-01464",
     "chapter": "Review Exercise: Depreciation Schedule",
     "sources": [
       "/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software",
@@ -1203,7 +1203,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "One big loss, with what this year may use and what moves on to the next",
-    "question": "",
+    "question": "MCQ-REG-01371",
     "chapter": "Loss Limitations",
     "sources": [
       "/textbook/reg/taxation-of-individuals/loss-limitations#computing-an-individuals-nol",
@@ -1217,7 +1217,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A calendar of rented and personal days, and the expenses in the order that they come off",
-    "question": "",
+    "question": "MCQ-REG-01363",
     "chapter": "Loss Limitations",
     "sources": [
       "/textbook/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year",
@@ -1328,7 +1328,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A stack of forms, with a line from each box to its line on the return",
-    "question": "",
+    "question": "MCQ-REG-01490",
     "chapter": "How to Review Form 1040",
     "sources": [
       "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match",
@@ -1342,7 +1342,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A draft return whose losses are crossed out and put right, one by one",
-    "question": "",
+    "question": "MCQ-REG-01469",
     "chapter": "Review Exercise: Form 1040",
     "sources": [
       "/textbook/reg/taxation-of-individuals/reviewing-form-1040#exercise-2-avery-losses",
@@ -1370,7 +1370,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Four accounts, each with a book side and a tax side that meet or never do",
-    "question": "",
+    "question": "MCQ-REG-01471",
     "chapter": "Book-Tax Differences",
     "sources": [
       "/textbook/reg/taxation-of-entities/book-tax-differences#stock-options",
@@ -1401,7 +1401,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A trial balance read line by line, with the support that decides each one",
-    "question": "",
+    "question": "MCQ-REG-01482",
     "chapter": "Book-Tax Differences",
     "sources": [
       "/textbook/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences",
@@ -1588,7 +1588,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "One stack of debt, cut into new shares each time that something changes",
-    "question": "",
+    "question": "MCQ-REG-01439",
     "chapter": "Limited Partnership",
     "sources": [
       "/textbook/reg/taxation-of-entities/limited-partnership#basis-and-liabilities",
@@ -1617,7 +1617,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "A draft Form 1065 with a message pinned to each line, and the paper that clears it",
-    "question": "",
+    "question": "MCQ-REG-01411",
     "chapter": "Review Exercise: Forms 1120-S and 1065",
     "sources": [
       "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#exercise-2-grizzly-partners-form-1065",
@@ -1695,7 +1695,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Twenty cards dropped into two trays, for an S corporation and for a partnership",
-    "question": "",
+    "question": "MCQ-REG-01407",
     "chapter": "Review Exercise: Forms 1120-S and 1065",
     "sources": [
       "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference",
@@ -1740,7 +1740,7 @@
     "type": "worked problem",
     "minutes": 10,
     "visual": "Two accounts side by side, stock and debt, over three years",
-    "question": "",
+    "question": "MCQ-REG-01446",
     "chapter": "S Corporation",
     "sources": [
       "/textbook/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis",

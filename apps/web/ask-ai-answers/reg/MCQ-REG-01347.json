@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01347",
+  "hash": "04b9d5c09078",
+  "answers": [
+    {
+      "id": "MCQ-REG-01347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear may use the parties' earlier contracts, because the UCC always lets a course of dealing explain a term of the writing, even when the writing is complete and exclusive.\n\n**Their earlier contracts, in which a standard bale was 50 pounds.** This is the answer. The earlier contracts do not add a promise or change one. They show what these two parties mean when they write \"standard bales.\" The UCC treats the past dealings between the parties as part of the background against which the words were chosen.\n\n**Polar's oral promise, the day before signing, of free delivery.** Free delivery does not conflict with the price or the quantity, so it is a consistent additional term. The UCC would let it in beside an ordinary final writing. But the parties meant this writing to be the complete and exclusive statement of their deal, and that shuts out additional terms.\n\n**Polar's letter, a week before signing, agreeing to a $15,000 price.** It is tempting because it is in writing. The rule covers earlier agreements of both kinds, written and oral. The letter contradicts the $16,000 in the final writing, so it stays out.\n\n**Their oral agreement, at the signing, to raise the order to 2,200 bales.** The writing says 2,000. An oral agreement made at the same time as the final writing may not contradict it. Had the parties agreed on 2,200 bales a week later, that would have been a modification, and this rule would not have kept it out.",
+      "followups": [
+        "What is a usage of trade?",
+        "Does a later change to a sales contract need consideration?",
+        "What if the writing were final but not complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the UCC's version of the parol evidence rule, which applies to sales of goods such as hay.\n\nIt starts from the same place as the common law. A writing that the parties intend as final may not be **contradicted** by an earlier agreement or by an oral one made at the same time. What may be used to **explain or supplement** the writing depends on the kind of evidence:\n\n| Evidence | Allowed? |\n|---|---|\n| Course of performance, course of dealing, usage of trade | Yes, always |\n| Consistent additional terms | Yes, unless the writing is the complete and exclusive statement of the deal |\n| Terms that contradict the writing | No |\n\nThe three kinds in the first row are ways of learning what the words mean. **Course of performance** is how the parties have acted under this contract, **course of dealing** is how they acted under earlier ones, and **usage of trade** is how the industry uses a term. Merchants write short contracts because they share this background, so the UCC lets a court see it too.\n\nHere, the writing is complete and exclusive, so the promise of free delivery is out. The lower price and the larger quantity contradict it, so they are out as well. The earlier contracts are a course of dealing, and they explain what \"standard bales\" means.\n\nSee [Which Side Promises Are Kept Out](/textbook/reg/business-law/contracts#which-side-promises-are-kept-out).",
+      "followups": [
+        "How does this differ from the common law rule?",
+        "Which contracts does Article 2 of the UCC cover?",
+        "How would Bear prove a usage of trade?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01347.mcq-explain-choices": 1,
+    "MCQ-REG-01347.mcq-concept": 1
+  }
+}

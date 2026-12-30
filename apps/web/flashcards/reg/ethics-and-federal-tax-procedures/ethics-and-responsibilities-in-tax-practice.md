@@ -134,6 +134,18 @@ Oral conflict consent: deadline for the writing
 
 Within a reasonable time, and **no later than 30 days** after the consent. The practitioner keeps it for at least **36 months after the engagement ends**.
 
+## former-client-conflict
+title: Dropping one of two opposed clients
+section: when-consent-is-not-enough
+
+Dropping one of two opposed clients: does the conflict end?
+
+???
+
+**No.** The other becomes a **former client**, and the practitioner still owes that person duties.
+
+A conflict can also come from duties to a third person, or from the practitioner's **own interests**, such as a share in the business under examination.
+
 ## advising-on-penalties
 title: Duty to warn about penalties
 section: return-positions-and-written-advice
@@ -158,6 +170,20 @@ May written tax advice weigh the chance of an audit?
 **No.** The practitioner may not consider the chance that a return will not be audited or an issue not raised.
 
 The advice must rest on **reasonable assumptions** and consider **all relevant facts** the practitioner knows or should know.
+
+## relying-on-others-advice
+title: Relying on another professional
+section: what-written-advice-may-rest-on
+
+Written tax advice: when another professional's opinion can't be relied on
+
+???
+
+When the practitioner knows, or should know, that:
+
+1. The opinion is **not reliable**
+2. Its author is **not competent or qualified** to give it
+3. Its author has a **conflict of interest** that Circular 230 does not allow
 
 ## contingent-fee-original-return
 title: Percentage fee on an original return
@@ -207,6 +233,32 @@ Enrolled agent's advertising: two things it may not say
 2. Anything implying **employment by the IRS**
 
 "Enrolled to represent taxpayers before the Internal Revenue Service" is allowed.
+
+## money-back-fee
+title: Flat fee with a money-back promise
+section: fees-that-depend-on-the-result
+
+Flat fee, paid back if the IRS turns down a deduction: contingent?
+
+???
+
+**Yes.** What the practitioner keeps depends on the result, so Circular 230 bars it for preparing an original return.
+
+A fee is contingent if **any part** of it depends on the result.
+
+## what-counts-as-client-records
+title: What counts as the client's records
+section: which-papers-belong-to-the-client
+
+Circular 230: three kinds of client records
+
+???
+
+1. Papers that **existed before** the engagement
+2. Anything the client or a **third party prepared** and gave to the practitioner
+3. A return or other document **already delivered** in an earlier engagement, if needed for current tax obligations
+
+Not a document held until the fee **for that document** is paid.
 
 ## published-fee-commitment
 title: Honoring a published fee
@@ -279,7 +331,7 @@ Tax return preparer
 
 Preparing, or employing others to prepare, **for compensation**, **all or a substantial portion** of a tax return or claim for refund.
 
-Someone who prepares a friend's return for free is not a preparer. Every paid preparer needs a PTIN.
+Someone who prepares a friend's return for free is not a preparer. Anyone paid to prepare, or help prepare, all or substantially all of a return needs a PTIN.
 
 ## excluded-from-preparer
 title: Helpers who are not preparers
@@ -305,6 +357,79 @@ Substantial portion of the return?
 
 **No.** For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, **or** less than \$400,000 **and** less than 20% of gross income (AGI for an individual). Here, \$30,000 is 15% of AGI, so the second test is met.
 
+## advice-before-and-after
+title: Timing of advice on a deal
+section: advice-before-and-after-the-deal
+
+Paid advice on a deal, before vs. after: which can make a preparer?
+
+???
+
+**After.** Advice on whether an item goes on the return, what kind it is, or how much it is counts as preparing that entry.
+
+Advice on a deal that is still a plan is **tax planning**, even if the deal later goes on a return.
+
+## late-follow-up-advice
+title: Small follow-up after a deal
+section: advice-before-and-after-the-deal
+
+Adviser's follow-up after a deal: when is it ignored?
+
+???
+
+When it takes **less than 5%** of all the time that the person spent on the position.
+
+The earlier hours count after all if the position comes mainly from that advice, it was given early mainly to avoid becoming a preparer, and the adviser confirmed it for the return.
+
+## items-added-together
+title: Two items and the safe harbor
+section: items-are-added-together
+
+Nonsigning adviser: \$30,000 and \$25,000 items; individual's AGI \$250,000.
+
+Inside the safe harbor?
+
+???
+
+**No.** One person's items are added together first: \$55,000 ÷ \$250,000 = 22%, which is not less than 20%.
+
+Each item alone, at 12% and 10%, would have been inside.
+
+## partners-return-preparer
+title: Preparer of an owner's return
+section: when-one-return-feeds-another
+
+Partnership return's only preparer: also the preparer of a partner's return?
+
+???
+
+**Yes, if** the amounts on the partner's **Schedule K-1** are a **substantial portion** of that return. They go directly onto it.
+
+It makes no difference that the preparer never saw the partner's return.
+
+## payroll-service-as-preparer
+title: Payroll service as a preparer
+section: one-fact-that-changes-the-answer
+
+Payroll service: what makes it a tax return preparer?
+
+???
+
+**Paid advice that decides what the return says**, such as whether workers are employees or contractors.
+
+Processing the client's numbers and filing the returns is mechanical help.
+
+## pay-without-cash
+title: Compensation without cash
+section: one-fact-that-changes-the-answer
+
+Return prepared for a favor in return vs. a surprise gift: compensation?
+
+???
+
+- **Agreed favor:** yes. The two sides agreed, in words or not, on something in return.
+- **Surprise gift:** no. Nobody agreed on any pay.
+
 ## signing-vs-nonsigning
 title: Who signs a return
 section: signing-and-nonsigning-preparers
@@ -318,6 +443,28 @@ Signing preparer?
 **The manager signs.** The signing preparer is the person with **primary responsibility for the overall substantive accuracy** of the return, regardless of hours or rank.
 
 The senior is a **nonsigning preparer**, still subject to preparer penalties.
+
+## signer-unavailable
+title: When the signer is away
+section: one-return-many-hands
+
+Signing preparer is away: who may sign?
+
+???
+
+**Another preparer**, but only after reviewing the **whole preparation** of the return.
+
+## ghost-preparer
+title: Ghost preparer
+section: preparers-who-will-not-sign
+
+Ghost preparer
+
+???
+
+Someone who is paid to prepare a return but **will not sign it**, so that it looks as if the taxpayer had prepared it.
+
+With responsibility for the whole return, that person is still its **signing preparer**, and owes penalties for the missing signature and PTIN.
 
 ## unreasonable-position-standards
 title: Confidence level a preparer needs
@@ -344,6 +491,30 @@ Preparer penalty?
 **\$1,000**: the greater of \$1,000 or 50% of the income from the return (50% × \$1,500 = \$750).
 
 It does not apply if the preparer shows reasonable cause and good faith.
+
+## one-firm-one-individual
+title: Two preparers in one firm
+section: who-answers-for-a-position
+
+Unreasonable position, signer and manager in one firm: who is penalized?
+
+???
+
+**One of them, never both.** It is the signing preparer, unless credible information shows that the other was **primarily responsible** for the position.
+
+A preparer in **another firm** is judged separately.
+
+## firm-penalty-cases
+title: When the firm is penalized too
+section: who-answers-for-a-position
+
+Unreasonable position: when does the firm owe a penalty too?
+
+???
+
+1. Its **principal managers** took part or knew
+2. It had **no reasonable procedures** for reviewing the position
+3. It **disregarded its procedures** willfully, recklessly, or through gross indifference
 
 ## two-understatement-penalties
 title: Two penalties for an understatement
@@ -394,6 +565,31 @@ May a preparer endorse a client's refund check?
 ???
 
 **No.** A preparer may never endorse or negotiate a client's refund check, even to deposit it in a client trust account. The refund should go directly to the client, and the penalty is per check.
+
+## nonsigning-preparer-duties
+title: Duties of a nonsigning preparer
+section: which-duties-reach-a-nonsigning-preparer
+
+Nonsigning preparer: three duties shared with the signer
+
+???
+
+1. Never endorse a client's **refund check**
+2. **Due diligence** for the covered credits and head of household status
+3. Enough **support** for each position
+
+Not: signing the return, putting a PTIN on it, giving the client a copy, or keeping one.
+
+## firm-and-individual-duties
+title: Duties of the firm and the signer
+section: which-duties-reach-a-nonsigning-preparer
+
+Signing preparer works for a firm: which duties are the firm's?
+
+???
+
+- **The firm:** give the client a copy of the return, and keep a copy or a list
+- **The individual:** sign the return, and put a PTIN on it
 
 ## due-diligence-scope
 title: Scope of preparer due diligence

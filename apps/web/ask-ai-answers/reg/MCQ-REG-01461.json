@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01461",
+  "hash": "7504f31a9676",
+  "answers": [
+    {
+      "id": "MCQ-REG-01461.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the truck in the wrong class. Form 3115 changes a method of accounting, and of these four problems, only a wrong recovery class is a method.\n\n**A machine's cost was entered as $68,000 instead of $86,000.** Swapped digits are a posting error, and they stay one on two returns or on ten. Kodiak amends its 2024 and 2025 returns to claim depreciation on the right cost.\n\n**A packaging line placed in service in January 2025 was entered as December 2024.** Under the tax regulations, correcting a placed-in-service date is not a change in method. Kodiak started the depreciation a year too soon, so both returns are wrong. It may amend them, or leave them alone and correct the date by adjustments on this year's return and later ones.\n\n**Bonus depreciation was elected out of for 2024 furniture, a choice that Kodiak now regrets.** The furniture was depreciated correctly for the choice that Kodiak made. A change of mind is not an error, and taking back an election generally needs the IRS's approval.\n\n**A delivery truck was depreciated as 7-year property instead of 5-year property.** This is the answer. The class sets the recovery period, and so the rate for every year, which is what makes it part of a method. Kodiak used the wrong one on two returns in a row. It files Form 3115, uses the 5-year table for 2026, and deducts what it missed in 2024 and 2025 as a §481(a) adjustment.\n\nAll four problems touched the same two returns, so counting returns cannot tell them apart. The kind of error has to be settled first, and the count matters only once the error is a method.",
+      "followups": [
+        "What if the truck's error were only on one return?",
+        "Can Kodiak still amend if a year is closed?",
+        "Is a wrong convention a method too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01461.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which depreciation errors belong on Form 3115. The form changes a *method of accounting*, a consistent way of deciding when a cost is deducted. So the first thing to ask about an old error is whether it is a method at all.\n\n| A method | Not a method |\n|---|---|\n| A wrong class, method, or convention | An arithmetic or posting error |\n| Not depreciating an asset | A wrong placed-in-service date |\n| Leaving out bonus depreciation that no one elected out of | A late or revoked election |\n\nNothing on the right is a way of computing depreciation. A typing error is a slip, a date is a fact, and an election is a choice.\n\n**If it is a method,** count the returns in a row that used it. After two or more, the taxpayer files Form 3115, uses the right method from this year on, and takes the difference from earlier years as a §481(a) adjustment. After one, it generally amends that return.\n\n**If it is not,** the count does not matter, and there is no §481(a) adjustment. Amended returns fix a posting error. They can fix a date too, though the regulations also allow adjustments on this year's return and later ones. An election generally needs the IRS's approval to change.\n\nKodiak's truck is the only method on the list. See [Errors That Are Not a Method](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-that-are-not-a-method).",
+      "followups": [
+        "What makes a class part of a method?",
+        "How does Form 3115 reach years that are closed?",
+        "When can one wrong return use Form 3115?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01461.mcq-explain-choices": 1,
+    "MCQ-REG-01461.mcq-concept": 1
+  }
+}

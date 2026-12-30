@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01412",
+  "hash": "672c202d55e0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Polar reports the $11,000 as a cash distribution to Jordan alone. The kitchen is Jordan's personal expense, so paying for it is the same as handing Jordan the money.\n\n**As a guaranteed payment to Jordan, deducted on page 1.** A guaranteed payment is set without regard to the partnership's income and pays a partner for services or for the use of capital. This payment was for neither. Calling it one would give Polar a deduction that nothing supports, and Jordan would have income that was never earned as pay.\n\n**As a nondeductible expense shared by all of the partners.** It is true that nobody may deduct the kitchen. But this treatment is for costs of the business itself, such as a fine. It would lower every partner's basis, although only Jordan received anything.\n\n**As a cash distribution to Jordan alone.** This is the answer. Polar takes the $11,000 out of repairs, which raises ordinary business income by $11,000, and reports it on Schedule K and on Jordan's K-1. The other $7,000 of repairs is not affected.\n\n**As a cash distribution to all partners by profit share.** Jordan's 40% decides how much of Polar's income Jordan reports. It does not decide who received the money. A distribution goes on the K-1 of the partner who got it, for the amount received, so Jordan's K-1 shows all $11,000.",
+      "followups": [
+        "Is the $11,000 taxable income to Jordan?",
+        "What if Jordan had agreed to repay it?",
+        "What if an S corporation had paid the bill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens on a partnership's return when the business pays a partner's personal bill.\n\nPersonal, living, and family expenses are generally not deductible. They do not turn into business expenses because a partnership's check pays for them. What really happened is that money left the business for one owner's benefit, and that is a **distribution**. It makes no difference that the cash went to a contractor and not to the partner.\n\nA distribution has three effects:\n\n- **On the partnership:** no deduction. Ordinary business income goes up by the amount that was wrongly deducted.\n- **On the partner who benefited:** the tax capital account and outside basis go down by the whole amount. It is generally not taxed unless the cash received is more than outside basis.\n- **On the other partners:** no part of the distribution. But each now reports a share of the higher ordinary business income.\n\nThe facts could change the answer. If the payment was compensation for services, set without regard to income, it would be a guaranteed payment. If the partner really owed it back, it would be a loan. The question rules out both.\n\nSo the $11,000 comes out of repairs and goes on Jordan's K-1 as a distribution. The invoice, which shows whose kitchen it was, belongs in the file. See [Five amounts, five papers](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#five-amounts-five-papers).",
+      "followups": [
+        "When does a cash distribution create a taxable gain?",
+        "Would Schedule M-1 have revealed this error?",
+        "How is a draw different from a guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01412.mcq-explain-choices": 1,
+    "MCQ-REG-01412.mcq-concept": 1
+  }
+}

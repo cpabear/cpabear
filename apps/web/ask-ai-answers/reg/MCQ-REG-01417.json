@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01417",
+  "hash": "0aa7228ce30e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Polar may claim bonus depreciation on the office furniture, because it chose ADS for the furniture. Only property that must use ADS loses bonus depreciation.\n\n**Equipment that it leases to a city for ten years.** ADS is required for property leased to a government or another tax-exempt organization, unless the lease is short. Ten years is not short. A city pays no income tax, so the law does not let it share in fast deductions through a lower rent from an owner that claims them.\n\n**Equipment financed with tax-exempt bonds.** This choice is tempting because the equipment itself is ordinary. What matters is the money behind it. The bonds already carry a tax benefit, since their interest is exempt, and property financed with them must use ADS.\n\n**Equipment used mainly at its plant in Mexico.** Property used mainly outside the United States must use ADS, although Polar owns it and files a U.S. return. It gets no bonus depreciation, and it cannot be expensed under Section 179 either.\n\n**Office furniture for which it elects ADS.** This is the answer. The election changes how the furniture's regular depreciation is figured: straight-line, over a longer period. It does not make the furniture ineligible for bonus depreciation, which comes first. At 100%, no basis is left for ADS to work on.\n\nIf Polar wants slower deductions for the furniture, it has to make a second election, out of bonus depreciation for that class.",
+      "followups": [
+        "When is a lease to a city short enough to avoid ADS?",
+        "How does Polar elect out of bonus depreciation?",
+        "What recovery period does ADS give office furniture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the Alternative Depreciation System (ADS) does to bonus depreciation. That depends on why the property is under ADS.\n\nADS is the slow track: straight-line depreciation, usually over a longer recovery period. The law requires it where Congress did not want to give an incentive, such as for equipment that works in another country. A full deduction in the first year would defeat that purpose, so property that **must** use ADS gets no bonus depreciation. The main cases are:\n\n- property used mainly outside the United States\n- property financed with tax-exempt bonds\n- property leased to a government or another tax-exempt organization, unless the lease is short\n- listed property, such as a car, used 50% or less for business\n- some property of real property and farming businesses that elect out of the business interest limit\n\nAny other taxpayer may **elect** ADS for a class of property. That is a choice about regular depreciation, and the property stays eligible for bonus depreciation. So the election does little on its own: bonus depreciation comes first, and at 100% it leaves nothing for ADS to spread. A taxpayer that wants slow deductions has to elect out of bonus depreciation too.\n\nThree of Polar's assets fall in the required cases. The furniture does not, so it is the only one that qualifies. See [When ADS Is Required, and When It Is Chosen](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#when-ads-is-required-and-when-it-is-chosen).",
+      "followups": [
+        "Why would a business choose slower deductions?",
+        "Can Section 179 be used on property that must use ADS?",
+        "Does ADS change the convention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01417.mcq-explain-choices": 1,
+    "MCQ-REG-01417.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01452",
+  "hash": "c877f02f5102",
+  "answers": [
+    {
+      "id": "MCQ-REG-01452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500; $16,500. Ada takes the part of the carryover that came from her own stock, and a married person who files separately may deduct only $1,500 a year.\n\n**$1,500; $10,500.** This has the right limit and the wrong share. It splits $24,000 evenly, gives Ada $12,000, and subtracts $1,500. A joint carryover is not shared property for this purpose. It goes back to the spouse who had the losses.\n\n**$1,500; $16,500.** This is the answer. Ada's stock produced $18,000 of the carryover, so that is her share. With no gains to offset, she deducts $1,500 from her wages and carries $18,000 - $1,500 = $16,500 to 2027.\n\n**$3,000; $9,000.** This makes both mistakes: an even split, $24,000 / 2 = $12,000, and the $3,000 limit.\n\n**$3,000; $15,000.** This has the right share and the wrong limit. The $3,000 limit is for a single person, a head of household, or a joint return. A separate return of someone who is still married gets half of it, so filing separately does not give a couple $6,000 a year in place of $3,000.\n\nIf the two had divorced by the end of 2026, Ada would file as unmarried. Her share would still be $18,000, but she could deduct $3,000 of it, and the last choice would be right.",
+      "followups": [
+        "How much does Ben carry over to 2027?",
+        "What if Ada and Ben had owned the stock jointly?",
+        "What if Ada had a $10,000 capital gain in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A capital loss carryover belongs to the person who had the loss. A joint return puts two people's carryovers together for a while, but it does not change whose they are.\n\nThat one idea settles each case:\n\n- **Two people marry and file jointly.** Their carryovers are combined and offset either spouse's gains. The joint return still deducts no more than $3,000 a year against other income.\n- **A couple stops filing jointly.** What is left is divided by whose losses it came from, not in half. The records of who sold what decide it.\n- **One of them dies.** That person's share can be used on the final return, and then it ends.\n\nThe yearly limit depends on filing status. It is $3,000 for most returns and $1,500 for a married person who files separately. The lower limit keeps a couple from doubling the deduction by filing two returns. People who are divorced by the end of the year get the full $3,000 each.\n\nFor Ada and Ben, $18,000 of the $24,000 came from Ada's stock, so $18,000 is hers. They are still married and file separately, so she deducts $1,500 and carries $16,500 to 2027. The loss stays long-term throughout. See [Who Gets the Carryforward](/textbook/reg/property-transactions/gains-and-losses#who-gets-the-carryforward).",
+      "followups": [
+        "Can Ada's carryover offset gains on a later joint return?",
+        "What if the carryover were part short-term?",
+        "Does the $3,000 limit rise with inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01452.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Ada's share.** A carryover from a joint return goes back to the spouse whose losses made it. Ada's stock produced **$18,000** of the $24,000.\n2. **Net it with her 2026 gains.** She has none, so her net capital loss is $18,000.\n3. **Pick the limit from her filing status.** She is still married and files separately, so the limit is **$1,500**, not $3,000.\n4. **Make sure that the deduction does some good.** She has $80,000 of wages, far more than her deductions, so all $1,500 is used up.\n5. **Carry the rest.** $18,000 - $1,500 = **$16,500**, still long-term.\n\nBen's numbers check the split: he starts with $6,000, deducts $1,500, and carries $4,500.\n\nThe easiest slip is step 3. Using $3,000 out of habit gives $15,000. Read whether the couple is divorced or only filing separately before you pick the limit.",
+      "followups": [
+        "What if they had divorced before the end of 2026?",
+        "What if Ada had only $15,000 of wages?",
+        "What would a joint return deduct for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01452.mcq-explain-choices": 1,
+    "MCQ-REG-01452.mcq-concept": 1,
+    "MCQ-REG-01452.mcq-steps": 1
+  }
+}

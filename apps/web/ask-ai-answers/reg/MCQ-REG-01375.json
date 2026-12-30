@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01375",
+  "hash": "e0b59bc837ec",
+  "answers": [
+    {
+      "id": "MCQ-REG-01375.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "She has a conflict of interest, because of her duties to a former client. To win for Grizzly, she would have to argue that work she did for Panda was wrong, and there is a significant risk that she will hold back.\n\n**She has no conflict of interest, because Panda is no longer her client.** One kind of conflict, being directly adverse to another client, does need a current client. There is a second kind, though. A conflict also exists when duties to someone else, a former client included, are likely to limit the work. Ending an engagement ends the work, not every duty that came with it.\n\n**She has a conflict of interest only if Panda objects in writing.** This mixes up the conflict with the paper that deals with it. Circular 230 asks for a client's consent to be confirmed in writing. It never waits for an objection. The conflict comes from the facts, and the CPA has to see it herself.\n\n**She has a conflict of interest, because of her duties to a former client.** This is the answer. She prepared the allocation for Panda, so attacking it pulls against what she still owes Panda. Her own interest pulls the same way, because she would be proving her own work wrong. Either one makes a conflict if the risk to Grizzly's case is significant.\n\n**She has no conflict of interest unless the IRS also examines Panda's return.** An examination of both companies might make matters worse, but it is not needed. What counts is what Grizzly's case asks her to argue, and it asks her to attack Panda's allocation.",
+      "followups": [
+        "Could she take the case if Grizzly consents in writing?",
+        "How long must she keep a written consent?",
+        "What if she owned shares in Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01375.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A practitioner has a conflict of interest when something may stop them from doing their best for a client. The client needs to hear about it, because work that was held back is hard to tell from work that was not.\n\nCircular 230 describes two kinds:\n\n- **Directly adverse.** Helping one client means hurting another client, as when two clients report the same payment in ways that contradict each other.\n- **Materially limited.** There is a significant risk that the work will be held back by duties to another client, a former client, or a third person, or by the practitioner's own interests.\n\nThe second kind decides this question. Panda is a former client, and Grizzly's main argument is that the CPA's work for Panda was wrong.\n\nA conflict does not always end the matter. The practitioner may go ahead if three conditions are met:\n\n1. The practitioner reasonably believes that each affected client will get competent and diligent work.\n2. No law prohibits the representation.\n3. Each affected client gives informed consent, confirmed in writing no later than 30 days after it is given.\n\nThe first condition cannot be signed away. If the CPA doubts that she can attack her own allocation as hard as Grizzly needs, consent does not help, and she has to turn the case down.\n\nSee [When Consent Is Not Enough](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#when-consent-is-not-enough).",
+      "followups": [
+        "What makes a client's consent informed?",
+        "Can the IRS ask to see the written consents?",
+        "Does competing in the same business make two clients adverse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01375.mcq-explain-choices": 1,
+    "MCQ-REG-01375.mcq-concept": 1
+  }
+}

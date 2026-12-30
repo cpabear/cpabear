@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01447",
+  "hash": "f8f5605c583b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01447.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A repayment of Ana's own loan requires Form 7203. It is one of four events that do, along with a deducted loss, a distribution other than a dividend, and a disposal of stock.\n\n**Polar allocates ordinary business income to her.** Income is taxed to Ana whatever her basis is, so the IRS does not need a basis computation to check it. It does raise her stock basis, and she should write that down for later years.\n\n**She guarantees a bank's new loan to Polar.** A guarantee may look like an investment in the corporation, but it gives her no basis, since Polar owes the bank and not her. Nothing on her return depends on it. If she later paid the bank, the payment would create debt basis.\n\n**Polar repays part of a loan that she made to it.** This is the answer. If losses had reduced her debt basis, a part of the repayment would be gain. The form shows whether they had. It is required even when her basis is whole and there is no gain, as here, where Polar has never had a loss.\n\n**Polar pays her a dividend out of its earnings and profits.** This is the closest wrong choice, because most distributions do require the form. A distribution is tax free only up to stock basis, so basis decides how it is taxed. A dividend is taxed in full, and it leaves stock basis alone.",
+      "followups": [
+        "What does Form 7203 show about a repayment?",
+        "Must Ana file the form when she sells her stock?",
+        "Should Ana compute her basis in years without the form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01447.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a shareholder has to show the IRS a computation of basis in an S corporation.\n\nThe corporation does not track a shareholder's basis for tax. The shareholder does, on **Form 7203**, S Corporation Shareholder Stock and Debt Basis Limitations. It is attached to the shareholder's own return, not to the corporation's Form 1120-S.\n\nThe form is required for a year in which any of these happens:\n\n1. **The shareholder deducts a loss** from the corporation. Losses are allowed only up to stock basis plus debt basis.\n2. **The shareholder receives a distribution other than a dividend.** It is tax free up to stock basis and a capital gain beyond it.\n3. **The shareholder disposes of stock.** The gain is measured from stock basis.\n4. **The corporation repays a loan from the shareholder.** Part of the repayment is gain if losses have reduced debt basis.\n\nWhat the four have in common is that the tax cannot be figured without basis. A year of income alone is different. The income is taxed in full, and its only effect on basis is to raise it.\n\nThe form is still worth filling in every year. A shareholder who starts only when a loss arrives has to rebuild all the earlier years first. See [A shareholder's basis over three years](/textbook/reg/taxation-of-entities/s-corporation#a-shareholders-basis-over-three-years).",
+      "followups": [
+        "What order does Form 7203 follow?",
+        "What records does a shareholder need for basis?",
+        "Do partners file a similar form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01447.mcq-explain-choices": 1,
+    "MCQ-REG-01447.mcq-concept": 1
+  }
+}

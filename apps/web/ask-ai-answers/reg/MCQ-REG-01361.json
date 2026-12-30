@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01361",
+  "hash": "e0babc821b4a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the spring lease to his son as the son's main home. A relative's use normally counts as the owner's own, but there is an exception when the relative pays a fair rental and uses the home as a main home. The son meets both conditions.\n\n**A spring lease to his son, at a fair rental, as the son's main home.** The son is an ordinary tenant with an ordinary need for a place to live. Take away either condition, and the days turn personal: a discount for the son, or a lease of a second home that he uses on weekends.\n\n**A week's vacation by his sister, who pays him a fair rental for her stay.** The fair rental makes this look like a rental, but a sister's stay is personal use at any price. She is there on vacation, so the main home exception does not help.\n\n**A week's stay by the winner of a charity auction to which Saul gave the week.** The winner paid the charity, not Saul. Saul used the week to make a gift, so it counts as his own use, however much the winner bid.\n\n**A week at a fair rental by a friend whose ski cabin Saul uses in return.** Saul gets a week in another home as part of the deal. The law treats the exchange as if he had used his own house, even when each side also pays a fair rental.\n\nThe common thread is what the owner gets. Rental days are those on which the owner gets rent and nothing else.",
+      "followups": [
+        "What if the son paid only half of a fair rental?",
+        "Which relatives does the family rule cover?",
+        "How many personal days make the house a residence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when use by someone else is treated as the owner's personal use.\n\nA vacation home's costs can be deducted against other income only if the home is mostly a rental. An owner who enjoys the home through other people is not running a rental on those days, so the law counts them as the owner's own. Paying rent does not always change that.\n\nThe uses that count as the owner's own:\n\n- **Family.** A spouse, brother, sister, parent, grandparent, child, or grandchild, even at a fair rental.\n- **Exchanges.** Anyone who lets the owner use another home in return, even at a fair rental.\n- **Bargains.** Anyone who pays less than a fair rental, including a friend who stays for free.\n- **Donated weeks.** The winner of a week that the owner gave to a charity's auction.\n\nOne exception applies to family. If the relative pays a fair rental and uses the home as a main home, the days are rental days. A relative who needs a place to live, and pays what anyone would, is a tenant.\n\nSaul's son fits the exception. The sister does not, because hers is a vacation stay. The auction winner and the friend are covered by the other rules, and no exception applies to them. See [Counting the Days of Use](/textbook/reg/taxation-of-individuals/loss-limitations#counting-the-days-of-use).",
+      "followups": [
+        "What if Saul works on repairs while his sister visits?",
+        "Do these rules apply to a co-owner's stays?",
+        "What happens once personal days pass the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01361.mcq-explain-choices": 1,
+    "MCQ-REG-01361.mcq-concept": 1
+  }
+}

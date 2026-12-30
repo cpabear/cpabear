@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01348",
+  "hash": "b968247e899f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Ana is a donee beneficiary, because the deck is a gift to her, and Polar Bank is a creditor beneficiary, because Cub's payment will settle a debt that Morgan owes it.\n\n**A creditor beneficiary; a donee beneficiary.** This has the two types the wrong way around. A creditor beneficiary is somebody to whom a party to the contract owes something. Morgan owes Ana nothing, but owes the bank $4,000.\n\n**A donee beneficiary; a creditor beneficiary.** This is the answer. Look at why Morgan wanted each promise. The deck is a wedding present, so its purpose is a gift. The $4,000 pays off Morgan's own debt, so its purpose is to satisfy a creditor. Both are what Morgan bargained for with the truck, so Ana and the bank are both intended beneficiaries.\n\n**A donee beneficiary; an incidental beneficiary.** The first half fits, but the second does not. An incidental beneficiary gains from a contract that was made for somebody else's benefit. Here, Cub promised to pay the bank itself. The bank's benefit is the very thing that was promised.\n\n**An incidental beneficiary; a creditor beneficiary.** This assumes that Ana has no rights because she paid nothing. An intended beneficiary does not have to give any consideration. Morgan gave it, with the truck, and Morgan chose to have the deck built for Ana.\n\nAn incidental beneficiary would be a neighbor whose view improves once the deck is built. The neighbor might be glad of it, but nobody made the contract for the neighbor.",
+      "followups": [
+        "When do Ana's rights under the contract vest?",
+        "May the bank still collect the debt from Morgan?",
+        "What if Morgan never handed over the truck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the types of **third-party beneficiaries**: people who are not parties to a contract but would gain from it.\n\nA contract usually gives rights only to the parties who made it. The exception is for a person whom they meant to benefit, called an **intended beneficiary**. There are two kinds, told apart by why a party wanted the promise:\n\n- A **donee beneficiary** is to receive a gift. A life insurance policy that names a relative works this way.\n- A **creditor beneficiary** is owed something by one of the parties, and the contract will pay it. A buyer who promises to pay the seller's loan makes the lender one.\n\nBoth can enforce the promise in their own names once their rights vest. Everybody else who would gain is an **incidental beneficiary** and has no rights in the contract, however much depends on it.\n\nA good test is to ask to whom the performance goes, and why. If it goes straight to the person, the person is probably an intended beneficiary. If the person would only profit from the effects of a performance given to somebody else, the person is probably incidental.\n\nHere, Cub will build the deck at Ana's home and pay the money to Polar Bank, so both performances go straight to them. The deck is a present, which makes Ana a donee beneficiary. The money settles Morgan's debt, which makes the bank a creditor beneficiary.\n\nSee [Third-Party Beneficiaries](/textbook/reg/business-law/contracts#third-party-beneficiaries).",
+      "followups": [
+        "What does it take for a beneficiary's rights to vest?",
+        "Can the parties cancel a promise to a beneficiary?",
+        "How does a beneficiary differ from an assignee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01348.mcq-explain-choices": 1,
+    "MCQ-REG-01348.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01416",
+  "hash": "7b1e73504b80",
+  "answers": [
+    {
+      "id": "MCQ-REG-01416.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Capital starts at $120,000, goes up by the $25,000 contributed and by the year's income without the guaranteed payment, $195,000, and goes down by the $160,000 distributed.\n\n**$135,000.** This takes the $45,000 out twice: once from the $240,000, and then again from the result. It may come from treating the payment as a distribution as well. The $240,000 includes the payment only once, so one subtraction removes it.\n\n**$155,000.** This leaves out the cash contributed: $120,000 + $195,000 - $160,000. Contributions are part of what the partners have put into the business, so they belong in the capital accounts even though they are not income.\n\n**$180,000.** This is the answer: $120,000 + $25,000 + $195,000 - $160,000. The guaranteed payment is left out of income, and it is not among the distributions either.\n\n**$225,000.** This uses the full $240,000 as the year's income. The Analysis of Net Income (Loss) includes the guaranteed payment, since it is income to the partner who received it. But the partnership paid that amount to the partner for services. It was never added to a capital account, so it cannot stay in the roll-forward.",
+      "followups": [
+        "Why does the Analysis include the guaranteed payment?",
+        "What if there were $5,000 of tax-exempt interest?",
+        "How does Schedule M-2 show the guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01416.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the partners' capital accounts roll forward, and why the year's income needs one adjustment first.\n\nA tax capital account follows each partner's stake in the business: what the partner put in, plus a share of income, less a share of losses and what the partner took out. Added together, the partners' accounts equal the partnership's capital. Schedule M-2 shows the total and item L of each K-1 shows one partner's part, so the two have to agree.\n\nThe income figure is where care is needed. The Analysis of Net Income (Loss) adds up the income items on Schedule K, and a **guaranteed payment** is one of them, because the partner reports it as income. Yet the partnership has already paid it out as compensation, and its deduction on page 1 has reduced the income that all of the partners share. It does not add to anybody's capital. So it comes back out.\n\nTax-exempt income and nondeductible expenses would need an adjustment too. They are not in the Analysis, but they do change capital. Kodiak has none.\n\nThat leaves $240,000 - $45,000 = $195,000 of income for capital, and $120,000 + $25,000 + $195,000 - $160,000 = $180,000 at year end. See [Prove that the return agrees](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#prove-that-the-return-agrees).",
+      "followups": [
+        "Are partnership liabilities included in item L?",
+        "How is distributed property measured in item L?",
+        "Which other totals should agree on Form 1065?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01416.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning capital.** $120,000.\n2. **Add the contributions.** $120,000 + $25,000 = $145,000.\n3. **Find the income that goes to capital.** The Analysis shows $240,000, with the $45,000 guaranteed payment in it. $240,000 - $45,000 = $195,000.\n4. **Add it.** $145,000 + $195,000 = $340,000.\n5. **Subtract the distributions.** $340,000 - $160,000 = $180,000.\n\nThe partners' ending balances in item L should add up to $180,000, the same as ending capital on Schedule M-2.\n\nThe slip to watch for is in step 3. Using $240,000 as it stands gives $225,000. The guaranteed payment is income to one partner, but it went to that partner as pay, so it is not part of anyone's capital.",
+      "followups": [
+        "What if Kodiak also had a $3,000 nondeductible fine?",
+        "What if half of the distribution were land?",
+        "Does the guaranteed payment change the partner's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01416.mcq-explain-choices": 1,
+    "MCQ-REG-01416.mcq-concept": 1,
+    "MCQ-REG-01416.mcq-steps": 1
+  }
+}

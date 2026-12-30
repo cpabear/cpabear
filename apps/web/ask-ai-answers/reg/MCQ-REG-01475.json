@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01475",
+  "hash": "3bdab51dc4c4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to add $130,000, a permanent difference. Polar bought stock, so for tax it paid for shares, and the return will never deduct the goodwill that the consolidated books show.\n\n**Subtract $60,000; temporary.** This has two mistakes. It amortizes the goodwill for tax, $900,000 ÷ 15 = $60,000, although there is no amortization for the cost of shares. It also leaves the $130,000 loss in place, as if an impairment loss were deductible.\n\n**Add $70,000; temporary.** This is the right treatment for the wrong deal. If Polar had bought the competitor's assets, it would add back the $130,000 loss, subtract $60,000 of amortization, and call both temporary. The facts say stock, with no election to treat the purchase as one of assets.\n\n**Add $130,000; temporary.** The amount is right, and the label is the one that fits goodwill bought with assets. A difference is temporary only if a later year undoes it. Here no later return deducts the goodwill, so nothing will.\n\n**Add $130,000; permanent.** This is the answer. The books take the loss, and the return has no matching deduction in 2028 or in any other year.\n\nTwo facts decide the question: what was bought, and whether there was an election. The size of the goodwill and the date of the purchase only matter for amortization, which Polar does not have.",
+      "followups": [
+        "What would change if Polar had bought the assets?",
+        "What does an election to treat stock as assets do?",
+        "Does this impairment loss create deferred tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the form of a purchase decides whether goodwill is ever deducted. The same business, bought at the same price, gives one result for a purchase of assets and another for a purchase of stock.\n\n**A purchase of assets.** The buyer owns the goodwill itself. For tax, it is amortized over 15 years, starting with the month of the purchase. An impairment loss on the books is added back, but the return recovers the same cost through amortization, so the difference is temporary.\n\n**A purchase of stock.** The buyer owns shares, and the business still belongs to the company whose shares were bought. The cost of shares is not amortized for tax. It stays in their basis until they are sold. The return has no goodwill, so an impairment loss is added back with nothing to reverse it: a permanent difference.\n\nThe books do not draw this line. A consolidated balance sheet looks through the shares to the business and shows goodwill either way. So the word \"goodwill\" on a balance sheet does not tell you that there is a tax deduction. You have to ask how the business was bought.\n\nThere is one exception. With an election, a qualifying purchase of stock can be treated for tax as a purchase of the assets.\n\nPolar bought stock and made no election, so the whole $130,000 is added back and is permanent. See [Goodwill Bought With Stock](/textbook/reg/taxation-of-entities/book-tax-differences#goodwill-bought-with-stock).",
+      "followups": [
+        "What happens to the cost of the shares for tax?",
+        "How does a permanent difference affect the effective tax rate?",
+        "Do a public company's books amortize goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01475.mcq-explain-choices": 1,
+    "MCQ-REG-01475.mcq-concept": 1
+  }
+}

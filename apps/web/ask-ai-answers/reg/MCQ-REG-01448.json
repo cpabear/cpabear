@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01448",
+  "hash": "5ca0f4f6c859",
+  "answers": [
+    {
+      "id": "MCQ-REG-01448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The best support is the interest he paid under a note signed in 2023, because the test is what both of them intended when the money changed hands.\n\n**A letter in which she forgave the balance in 2025.** This hurts her case. Someone who gives up a debt by choice looks like someone making a gift. It also skips a step: a lender has to take reasonable steps to collect, such as letters that ask for payment, before calling a debt worthless.\n\n**Her bank's record of the 2023 transfer to him.** This proves the amount and the date, so it is worth keeping. But a gift and a loan look the same on a bank statement. The record says nothing about whether he had to pay the money back.\n\n**Interest he paid under a note signed in 2023.** This is the answer. The note was made at the time of the transfer, so it shows what they agreed to then. The payments show that both of them treated it as a real debt. Together they answer the presumption that money for a family member is a gift.\n\n**A note he signed in 2026, after his bankruptcy filing.** It is tempting because a signed note is good evidence. The date spoils it. By 2026 the money was gone, and Nadia had a tax reason to want a note. It cannot show what they meant three years earlier.",
+      "followups": [
+        "Would a loan with no interest still count?",
+        "Does Nadia have to sue her brother first?",
+        "What if he could still repay part of it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A bad debt deduction needs a debt. The first question is therefore whether the money was ever a loan, and the answer depends on what both sides intended **when the money changed hands**.\n\nThe reason for the rule is simple. Without it, any gift that went badly could be renamed a loan when tax time came. So the lender has to prove two things about the start of the arrangement: a real obligation to repay, and a real expectation of being repaid.\n\nUseful evidence includes:\n\n- a signed note, interest, and a date for repayment, all from the time of the transfer\n- payments that the borrower made\n- letters that ask for the rest\n\nMoney for a relative starts behind, because the courts presume that a transfer between family members is a gift. Evidence made after the loss adds little, since by then the lender has a reason to create it.\n\nA real debt is only the first condition. The lender must also have basis in the debt, and a nonbusiness debt must be wholly worthless, after reasonable steps to collect.\n\nHere the brother is bankrupt with nothing left, so worthlessness is not in doubt. The only open question is loan or gift, and interest paid under a 2023 note is the one fact that speaks to 2023. If Nadia proves the loan, she has a $25,000 short-term capital loss for 2026. See [Was It Really a Loan?](/textbook/reg/property-transactions/gains-and-losses#was-it-really-a-loan).",
+      "followups": [
+        "What does Nadia report on Form 8949?",
+        "Why is the loss short-term after three years?",
+        "How much of the $25,000 can she deduct in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01448.mcq-explain-choices": 1,
+    "MCQ-REG-01448.mcq-concept": 1
+  }
+}

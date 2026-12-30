@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01407",
+  "hash": "b692e4a3f066",
+  "answers": [
+    {
+      "id": "MCQ-REG-01407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $0. The machine's adjusted basis is $40,000 - $24,000 = $16,000, so the gain is $31,000 - $16,000 = $15,000. That is less than the $24,000 of depreciation taken, so all of it is recapture, which is ordinary income on page 1.\n\n**$0; $15,000.** This sends the whole gain to Schedule K as Section 1231 gain. The machine was used in the business for more than a year, which makes that tempting. But depreciation on equipment reduced ordinary income in earlier years, so gain up to the depreciation taken comes back as ordinary income.\n\n**$15,000; $0.** This is the answer. Recapture takes the whole gain, and no Section 1231 gain is left.\n\n**$24,000; $0.** This reports all of the depreciation as recapture without looking at the gain. Panda cannot have more ordinary income from the sale than it gained. Recapture is the smaller of the two amounts.\n\n**$24,000; ($9,000).** This adds a loss for the drop from the $40,000 cost to the $31,000 price. The two amounts net to the right $15,000, which makes the choice look careful. But a sale has one result, measured from the adjusted basis, and here it is a gain. A Section 1231 loss would need a price below $16,000.",
+      "followups": [
+        "What if the machine had sold for $46,000?",
+        "What if it had sold for $12,000?",
+        "Why does a building have no recapture here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one sale of equipment is divided between page 1 and Schedule K.\n\nDepreciation lowers ordinary income while the business uses the machine. If the machine is then sold for more than its adjusted basis, part of that depreciation turns out not to have been a real loss of value. The law takes it back as ordinary income, which is called **Section 1245 recapture**. The amount is the smaller of two figures: the gain, or the depreciation taken.\n\nThe price decides what happens:\n\n- **Above the original cost:** recapture equals all of the depreciation, and the part above cost is Section 1231 gain.\n- **Between adjusted basis and cost:** the whole gain is recapture.\n- **Below adjusted basis:** there is no recapture, and the whole loss is a Section 1231 loss, if the asset was held more than a year.\n\nRecapture goes on page 1 because every shareholder treats it as ordinary income. A Section 1231 gain or loss is separately stated because each shareholder nets it with his or her own.\n\nPanda's price of $31,000 lies between the $16,000 adjusted basis and the $40,000 cost. So the $15,000 gain is all recapture, and Schedule K shows nothing from the sale. Depreciation is why most used equipment ends up in this middle case: it seldom sells for more than it cost. See [Sales of business property](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#sales-of-business-property).",
+      "followups": [
+        "How does a shareholder net Section 1231 gains and losses?",
+        "Would a partnership report the sale the same way?",
+        "Is recapture self-employment income for a partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01407.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the adjusted basis.** Cost less depreciation: $40,000 - $24,000 = $16,000.\n2. **Find the gain or loss.** Price less adjusted basis: $31,000 - $16,000 = $15,000 gain.\n3. **Find the recapture.** Take the smaller of the gain ($15,000) and the depreciation taken ($24,000): $15,000. It goes on page 1, through Form 4797, Part II.\n4. **Find what is left.** $15,000 - $15,000 = $0 of Section 1231 gain for Schedule K.\n\nAs a check, compare the price with the original cost. At $31,000, the machine sold for less than the $40,000 it cost, so there cannot be any Section 1231 gain.\n\nThe slip to watch for is stopping at the depreciation. Recapture of $24,000 is more than the whole gain, which is impossible. Compute the gain first, and then see how much of it the depreciation covers.",
+      "followups": [
+        "What price would give a $5,000 Section 1231 gain?",
+        "What if Panda had held the machine for ten months?",
+        "Where would a loss on the machine be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01407.mcq-explain-choices": 1,
+    "MCQ-REG-01407.mcq-concept": 1,
+    "MCQ-REG-01407.mcq-steps": 1
+  }
+}

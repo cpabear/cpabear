@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01471",
+  "hash": "80ee3d01cae6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000, the part of the book expense that the deduction does not reach. Polar deducts the spread at exercise, $210,000 - $150,000 = $60,000, and the books had expensed $90,000.\n\n**$0.** This assumes that every dollar added back for a nonqualified option comes back as a deduction. It is tempting because the expense is called a temporary difference while the options vest. But the add-backs reverse only up to the spread. They would all have reversed only if the shares had been worth at least $90,000 more than the employees paid.\n\n**$30,000.** This is the answer. The $60,000 deduction in 2027 reverses $60,000 of the add-backs from 2024 to 2026. The other $30,000 was an expense on the books and is never a deduction on the return.\n\n**$60,000.** This is the part that does reverse. It is the spread, and so Polar's deduction in 2027. A candidate who computes the spread and stops there has answered a different question: how much turns around.\n\n**$90,000.** This treats the options as if the corporation got no deduction at all. That is the result for incentive stock options when the employee holds the shares long enough. For a nonqualified option, the employee has wages equal to the spread, and the corporation deducts the same amount in that year.\n\nThe books fix the expense at the grant and do not change it when the shares turn out to be worth less than hoped. That is why the two totals seldom match.",
+      "followups": [
+        "What if the spread had been $120,000?",
+        "What is Polar's Schedule M-1 adjustment in 2027?",
+        "What happens if nobody ever exercises the options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much of a nonqualified option's book expense ever becomes a deduction. The answer depends on two amounts that are measured on two different days.\n\n**On the books,** the cost of an option is its fair value on the **grant date**. The corporation spreads that amount over the years in which the option vests and never changes it for a later share price. For tax, none of that expense is deductible as such, so it is added back on Schedule M-1 each year.\n\n**On the return,** the cost is the **spread** on the exercise date: what the shares are worth less what the employees pay for them. The employees report it as wages, and the corporation deducts the same amount in that year.\n\nComparing the two totals sorts the difference:\n\n- **The spread is smaller than the book expense.** The deduction reverses that much of the add-backs. The rest is never deducted, so it is permanent.\n- **The spread is larger.** All of the add-backs reverse, and the extra deduction never appears on the books.\n- **The options expire without being exercised.** There is no deduction, and nothing reverses.\n\nPolar expensed $90,000 and deducted $210,000 - $150,000 = $60,000. So $60,000 turned around and $30,000 never will. See [From Grant to Exercise](/textbook/reg/taxation-of-entities/book-tax-differences#from-grant-to-exercise).",
+      "followups": [
+        "Why do the books use the value on the grant date?",
+        "How are incentive stock options different?",
+        "Does the part that never reverses affect the effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01471.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total added back.** The books expensed the grant-date fair value over the three years: $90,000 ÷ 3 = $30,000 a year. None of it was deductible, so Polar added back $30,000 in each of 2024, 2025, and 2026, or $90,000 in all.\n2. **Find the deduction.** At exercise, the corporation deducts the spread: $210,000 - $150,000 = $60,000 in 2027.\n3. **Match the two.** The deduction reverses the add-backs up to its own amount, so $60,000 turns around.\n4. **Find what is left.** $90,000 - $60,000 = $30,000 was an expense on the books and is never deducted.\n5. **Check with the totals.** The books deducted $90,000 and the return $60,000. The $30,000 between them is the permanent part.\n\nAn easy slip is to stop at step 2 and choose $60,000. That is the part that reverses, and the question asks for the part that does not.",
+      "followups": [
+        "What if the shares had been worth $250,000 at exercise?",
+        "What would Polar subtract on its 2027 Schedule M-1?",
+        "What do the employees report as income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01471.mcq-explain-choices": 1,
+    "MCQ-REG-01471.mcq-concept": 1,
+    "MCQ-REG-01471.mcq-steps": 1
+  }
+}

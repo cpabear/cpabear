@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01411",
+  "hash": "15d7c57ae520",
+  "answers": [
+    {
+      "id": "MCQ-REG-01411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Leave the message about self-employment earnings for last. It is the only one about a result, a figure worked out from other lines, and each of the other three corrections changes what goes into it.\n\n**Salaries and wages include payments to a partner.** Settle this early. A partner cannot be an employee, so the payments move to guaranteed payments. Ordinary business income stays the same, but a guaranteed payment for services is added in computing self-employment earnings.\n\n**Other income includes rent from an apartment.** Settle this early too. The rent and the apartment's costs go on Form 8825, which changes ordinary business income. Rent from real estate is also generally not self-employment income, so the later figure depends on this step.\n\n**Repairs and maintenance include a bill for a partner's home.** This one has an amount and an invoice behind it, so nothing needs to happen first. The bill is a distribution to that partner. Taking it out of the deductions raises ordinary business income, and with it self-employment earnings.\n\n**Self-employment earnings equal ordinary business income.** This is the answer. For a partnership that pays a partner for services, the two figures should not be equal, so the message is a fair one. But the figure cannot be put right until ordinary business income and the guaranteed payments are right. Work it now, and it would have to be worked again.",
+      "followups": [
+        "Which other messages are about results?",
+        "When might the two figures correctly be equal?",
+        "What should be done after each correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which to work a list of software messages.\n\nSoftware prints messages in the order it finds them, not in the order that saves work. A reviewer sorts them into two groups first.\n\n**Messages about an amount.** Somebody entered a number or a percentage, and it may be on the wrong line or not belong on the return. Each one has a paper that settles it: an agreement, a lease, an invoice, a bill of sale. These can be worked at once and in any order.\n\n**Messages about a result.** The software or the preparer worked out the figure from other amounts. Self-employment earnings, the total that Schedule M-1 has to match, and a partner's ending capital are results. There may be no paper for these at all. If they are wrong, the cause is usually one of the amounts.\n\nThe rule follows: fix the amounts, rerun the checks, and only then look at the results. Some of those messages will have disappeared. The others can be judged against figures that are now right.\n\nHere, the wages, the rent, and the repair bill are amounts. Self-employment earnings are built from ordinary business income plus guaranteed payments for services, so all three corrections run through them. See [Amounts first, results after](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-first-results-after).",
+      "followups": [
+        "Is a Schedule M-1 difference an amount or a result?",
+        "What if a result message remains after the rerun?",
+        "How does a diagnostic differ from a validation check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01411.mcq-explain-choices": 1,
+    "MCQ-REG-01411.mcq-concept": 1
+  }
+}

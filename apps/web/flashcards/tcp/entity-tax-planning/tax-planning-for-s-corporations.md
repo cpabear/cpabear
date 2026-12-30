@@ -279,11 +279,11 @@ section: repaying-a-shareholder-loan
 
 \$30,000 loan to an S corp, basis cut to \$12,000 by losses.
 
-Gain on full repayment: no income this year vs. \$18,000 of income?
+Gain on full repayment: no income this year vs. \$18,000 of income, none distributed?
 
 ???
 
-**\$18,000 with no income; \$0 with the income.** Net income restores debt basis before stock basis, and income for the year of the repayment restores it **before the repayment is measured**.
+**\$18,000 with no income; \$0 with the income.** The year's net increase restores debt basis before stock basis, and **before the repayment is measured**.
 
 So a repayment is cheaper in or after a profitable year.
 

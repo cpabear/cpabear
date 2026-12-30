@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01451",
+  "hash": "1be06a24d38c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,100. The deduction uses up a capital loss only as far as there is income for it to reduce, and Dot had $1,900.\n\n**$6,000.** This is $9,000 - $3,000, the usual computation. It is tempting because the return shows a $3,000 deduction. But Dot's wages are only $18,000 - $16,100 = $1,900 more than her standard deduction. The rest of the $3,000 lowered nothing, so it is not used up.\n\n**$7,100.** This is the answer. Without the capital loss, Dot's taxable income would be $1,900. That much of the loss did some good, so it is used: $9,000 - $1,900 = $7,100 carries to 2027, still long-term.\n\n**$7,900.** This mixes up the two parts of the $3,000. Dot needed $1,900 of it and did not need the other $3,000 - $1,900 = $1,100. Subtracting $1,100 removes the wasted part from the carryover and leaves in the part that she used.\n\n**$9,000.** This keeps the whole loss, as if none of it had helped. That is the result when income is no more than the standard deduction. Dot's wages of $18,000 are above $16,100, so part of the loss did reduce her taxable income.\n\nThe Capital Loss Carryover Worksheet in the Schedule D instructions makes this adjustment, so a carryover figured from Schedule D alone can be too small in a year like this.",
+      "followups": [
+        "What if Dot's wages had been $16,000?",
+        "What if her loss had been part short-term?",
+        "Where does the carryover go on her 2027 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An individual may deduct up to $3,000 of a net capital loss each year and carry the rest forward. The question is how much of the loss that deduction uses up when there is hardly any income.\n\nThe law's answer is that a loss is used only as far as it does some good. If taxable income would have been zero without the deduction, the deduction saved nothing, and the whole loss carries forward. If a little income was left for it to reduce, only that much is used up.\n\nSo the amount used is the smaller of two numbers:\n\n- the capital loss deduction, up to $3,000 ($1,500 for a married person who files separately)\n- taxable income figured without that deduction, but not less than zero\n\nThe rule protects people whose income drops for a year, such as students, retirees, and people between jobs. They keep the loss for a year when it will save tax.\n\nIt is easy to miss, because Form 1040 still shows the full $3,000. The adjustment appears only on the Capital Loss Carryover Worksheet.\n\nDot has $18,000 of wages and a $16,100 standard deduction. Without the capital loss, her taxable income would be $1,900, which is less than $3,000. So $1,900 is used, and $9,000 - $1,900 = $7,100 carries to 2027 as a long-term capital loss. See [A Year with Little Income](/textbook/reg/property-transactions/gains-and-losses#a-year-with-little-income).",
+      "followups": [
+        "Does the carryover ever expire?",
+        "What happens to a carryover when the taxpayer dies?",
+        "How does this work in a year with a business loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01451.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net capital loss.** Dot has a $9,000 net long-term loss and nothing to net it against.\n2. **Find the deduction on the return.** The limit for a single filer is $3,000.\n3. **Find taxable income without it.** $18,000 of wages - $16,100 standard deduction = $1,900. This is all the income that the loss could reduce.\n4. **Take the smaller number.** Between $3,000 and $1,900, the part of the loss that is used up is **$1,900**.\n5. **Carry the rest.** $9,000 - $1,900 = **$7,100**, all long-term.\n\nStep 3 is the one that is easy to skip. Going straight from step 2 to $9,000 - $3,000 = $6,000 throws away $1,100 of loss that Dot can still use. When a question gives wages close to the standard deduction, stop and do step 3.",
+      "followups": [
+        "What if Dot's wages had been $25,000?",
+        "What if Dot also had $2,000 of interest income?",
+        "What if Dot were married and filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01451.mcq-explain-choices": 1,
+    "MCQ-REG-01451.mcq-concept": 1,
+    "MCQ-REG-01451.mcq-steps": 1
+  }
+}

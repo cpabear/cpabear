@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01477",
+  "hash": "b78f335ea242",
+  "answers": [
+    {
+      "id": "MCQ-REG-01477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000, the growth in the allowance during the year. That is the part of the books' estimate that has not yet become a loss the return can deduct.\n\n**$0.** This lets the return follow the books. The books are right to write slow goods down when they will probably bring in less than they cost. The return wants more than an estimate. While Cub still offers the goods at their regular prices, nothing has happened to them, so the write-down is not deductible.\n\n**$25,000.** This is the answer. The books charged $40,000 - $15,000 + $10,000 = $35,000 to income. The return deducts only the $10,000 of goods that Cub scrapped, and $35,000 - $10,000 = $25,000.\n\n**$35,000.** This adds back all of the year's expense. It overlooks the scrapped goods. Those are gone, so their $10,000 cost is a real loss that the return deducts.\n\n**$40,000.** This uses the balance at year end in place of the change. The allowance started the year with $15,000, which earlier years had already added back. Adding it again would tax the same amount twice.\n\nSo the ending balance answers one question, how much the books have deducted ahead of the return since the allowance began. The change answers the one asked here, how much of that belongs to 2026.",
+      "followups": [
+        "What if the allowance had fallen during the year?",
+        "What happens when Cub sells the slow goods?",
+        "Do bad debts and warranties work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read a book-tax difference from the change in an allowance on the balance sheet.\n\nAn allowance is the books' estimate of a loss that is likely but has not happened. GAAP asks for the estimate because investors should not have to wait for bad news. The tax law does not accept it, because a deduction for a guess could be made as large as the taxpayer liked. The return waits for an event that anyone can check, such as goods that are scrapped or sold at reduced prices.\n\nSo at any date, the balance in the allowance is what the books have deducted and the return has not. That gives a short rule for the year:\n\n- **The allowance grows:** add back the growth.\n- **The allowance shrinks:** subtract the decrease, because the return is now deducting losses that the books counted earlier.\n\nThe rule works for bad debts and for a warranty liability too. The difference is temporary, since each estimate is used up in the end.\n\nYou can reach the same answer from the expense. The expense is the change in the allowance plus the losses charged to it. The return deducts those losses, so what remains is the change.\n\nCub's allowance grew from $15,000 to $40,000, so $25,000 is added back. See [Balances That Moved](/textbook/reg/taxation-of-entities/book-tax-differences#balances-that-moved).",
+      "followups": [
+        "Does this difference create a deferred tax asset or liability?",
+        "Which other balance sheet accounts show a difference this way?",
+        "How is deferred revenue different from an allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01477.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expense on the books.** The allowance ended at $40,000, started at $15,000, and absorbed $10,000 of scrapped goods: $40,000 - $15,000 + $10,000 = $35,000.\n2. **Find the deduction on the return.** The $10,000 of scrapped goods is deductible, because they are gone. The goods still for sale at regular prices give no deduction yet.\n3. **Compare the two.** $35,000 - $10,000 = $25,000 more was deducted on the books, so it is added back.\n4. **Check it with the balances.** The growth in the allowance is $40,000 - $15,000 = $25,000, the same amount.\n5. **Name the kind.** It is temporary. It reverses when the goods are sold, scrapped, or marked down.\n\nStep 4 is also the quick way: for an allowance, the change is the adjustment. The slip to avoid is using the ending balance, $40,000, which includes $15,000 from earlier years.",
+      "followups": [
+        "What if Cub had scrapped goods that cost $30,000?",
+        "What would next year show if the allowance fell to $22,000?",
+        "Where does this amount go on Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01477.mcq-explain-choices": 1,
+    "MCQ-REG-01477.mcq-concept": 1,
+    "MCQ-REG-01477.mcq-steps": 1
+  }
+}

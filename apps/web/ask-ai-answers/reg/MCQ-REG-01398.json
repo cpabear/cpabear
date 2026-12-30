@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01398",
+  "hash": "35babaac9603",
+  "answers": [
+    {
+      "id": "MCQ-REG-01398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the solvent buyer that repudiates while a full truckload is still with the carrier. The shipment is large enough to stop for a breach other than insolvency, and nothing has ended the seller's right.\n\n**A solvent buyer repudiates while a full truckload is still with the carrier.** This is the answer. A repudiation is a good enough reason to stop a truckload, carload, planeload, or larger shipment. The carrier has only this seller's goods to deal with, so the burden on it is small.\n\n**A solvent buyer misses a payment due before delivery of 12 cartons on a shared truck.** The reason is good, but the shipment is too small. Finding and unloading a few cartons among other customers' goods is a burden that the UCC puts on a carrier only when the buyer is insolvent.\n\n**An insolvent buyer has received a negotiable bill of lading that covers the goods.** Insolvency removes the size limit, but the seller is too late. Whoever holds a negotiable document of title can claim the goods or sell them by passing it on. So the right to stop them ends when the buyer receives it.\n\n**An insolvent buyer has been told by a warehouse that it holds the goods for the buyer.** The seller is too late here as well. Once the warehouse has said that it holds the goods for the buyer, the transit is over, even though the buyer has not picked them up.\n\nIn the last two cases, the seller would have to turn to its narrow right to reclaim goods from an insolvent buyer.",
+      "followups": [
+        "Who pays the carrier's charges for stopping the goods?",
+        "How long does a seller have to reclaim goods?",
+        "Does a carrier's arrival notice end the right to stop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A seller can sometimes call back goods that it has already shipped, and two questions decide whether it can: why it wants to, and whether it is still in time.\n\n**Why?** Stopping a shipment puts a burden on the carrier, so the UCC weighs the reason against the size.\n\n- If the buyer is **insolvent**, the seller may stop a shipment of any size. It would otherwise hand its goods to someone who cannot pay.\n- For **another breach**, such as a repudiation or a missed payment due before delivery, it may stop only a truckload, carload, planeload, or larger shipment.\n\n**Still in time?** For every buyer and every size, the right ends when:\n\n- the buyer receives the goods,\n- a warehouse or other bailee tells the buyer that it holds them for the buyer, or\n- the buyer receives a negotiable document of title covering them.\n\nEach of these gives the buyer control of the goods, or of the paper that stands for them. It does not matter whether title or the risk of loss has passed, since both can pass while the goods are still on the road.\n\nTwo of the four cases fail on time, although the buyer is insolvent. One fails on size, because 12 cartons are too few when the buyer is solvent. The full truckload passes both tests: the buyer has repudiated, and the goods are still with the carrier. See [Stopping Goods in Transit](/textbook/reg/business-law/sales-article-of-the-ucc#stopping-goods-in-transit).",
+      "followups": [
+        "When is a buyer insolvent under the UCC?",
+        "Can the buyer still get the goods by paying cash?",
+        "What may the seller do with goods it has stopped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01398.mcq-explain-choices": 1,
+    "MCQ-REG-01398.mcq-concept": 1
+  }
+}

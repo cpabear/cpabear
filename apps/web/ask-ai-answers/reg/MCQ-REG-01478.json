@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01478",
+  "hash": "0afbff5508be",
+  "answers": [
+    {
+      "id": "MCQ-REG-01478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000, and all of it comes from the plans sold in 2025. Their year of deferral is over, so the return counts everything that is left of them, while the books go on for 21 more months.\n\n**$21,000.** This is the answer. The 2025 plans bring in $33,000 on the return and $12,000 on the books. The 2026 plans bring in $6,000 on both.\n\n**$33,000.** This is what the return counts for the older plans in 2026: $36,000 less the $3,000 counted in 2025. But the books count 12 months of the same plans, $12,000, so that much is in net income already.\n\n**$66,000.** This looks at the newer plans and adds what is still unearned, $72,000 - $6,000. That would be right if Salmon counted the whole payment when it came in. Under the deferral method, the $66,000 waits until 2027.\n\n**$87,000.** This takes the balance of deferred revenue at the end of 2026, $21,000 + $66,000, and adds all of it. The balance mixes money that the return has already taxed with money that it has not. Only the $21,000 has been taxed.\n\nSo with deferred revenue, first ask when each payment arrived. A payment from this year makes no difference under the deferral method. One from last year does, and the amount is what the books still defer.",
+      "followups": [
+        "What adjustment will Salmon make in 2027?",
+        "What if Salmon did not use the deferral method?",
+        "Would advance rent be treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the one-year deferral of advance payments shows up on Schedule M-1 when plans from different years sit in one account.\n\nAn accrual-method corporation that is paid before it does the work has two choices for tax. It can count the whole payment when it arrives. Or it can use the **deferral method**: count in the year of receipt what its financial statements count, and count **all** the rest in the next year. The law gives it one year to wait, however long the contract runs.\n\nThat makes a pattern for each payment:\n\n- **The year it comes in:** the return follows the books, so there is no adjustment.\n- **The next year:** the return counts all the rest and the books only a year's worth. The extra is added on Schedule M-1. It equals what the books still defer at year end.\n- **Later years:** the books go on earning revenue that has been taxed already, so it is subtracted.\n\nThe account for deferred revenue mixes payments at different points in this pattern. Its balance, or the change in it, does not give the adjustment. The dates of the payments do.\n\nFor Salmon, the 2025 plans are in their second year and add $33,000 - $12,000 = $21,000. The 2026 plans are in their first and add nothing. See [Money That Came Early](/textbook/reg/taxation-of-entities/book-tax-differences#money-that-came-early).",
+      "followups": [
+        "Does this difference create a deferred tax asset?",
+        "Why does advance rent never qualify for the deferral?",
+        "What adjustment do the 2026 plans need in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01478.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly revenue.** The 2025 plans earn $36,000 ÷ 36 = $1,000 a month, and the 2026 plans $72,000 ÷ 36 = $2,000.\n2. **2025 plans, books.** 2025 had 3 months, $3,000. 2026 has 12 months, $12,000.\n3. **2025 plans, return.** It counted the same $3,000 in 2025 and counts all the rest in 2026: $36,000 - $3,000 = $33,000.\n4. **2025 plans, adjustment.** $33,000 - $12,000 = $21,000 is added.\n5. **2026 plans.** The books count 3 months, 3 × $2,000 = $6,000. In the year of receipt, the return counts the same amount, so there is no adjustment.\n6. **Total.** $21,000 + $0 = $21,000.\n\nAs a check, 21 months of the 2025 plans are left after 2026, and 21 × $1,000 = $21,000. The slip to avoid is adding the deferred part of the new plans, $66,000, a year too soon.",
+      "followups": [
+        "What would the 2027 adjustment be for both sets of plans?",
+        "What if the older plans had been sold on January 1, 2025?",
+        "What if the plans had lasted only one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01478.mcq-explain-choices": 1,
+    "MCQ-REG-01478.mcq-concept": 1,
+    "MCQ-REG-01478.mcq-steps": 1
+  }
+}

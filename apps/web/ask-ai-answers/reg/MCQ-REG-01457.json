@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01457",
+  "hash": "5373b48d73f0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The ordinary part of a Section 1244 loss counts as a business loss, so it can create a net operating loss (NOL), and Uri's wages reduce it.\n\n**$0.** This starts from a sound idea: a loss on stock that someone holds as an investment is a capital loss, and a capital loss does not create an NOL. Section 1244 is the exception. Its ordinary part is treated as a loss from a trade or business.\n\n**$30,000.** This is the answer. Uri files single, so $50,000 of the $65,000 is ordinary. His $20,000 of wages comes off that: $50,000 - $20,000 = $30,000.\n\n**$45,000.** This uses the whole loss: $65,000 - $20,000. The $15,000 over the limit is a capital loss. It has its own carryover and stays out of the NOL.\n\n**$46,100.** This adds the $16,100 standard deduction to the $30,000. It is easy to do when you read the NOL from negative taxable income, which every deduction pushes down. But the standard deduction is a nonbusiness deduction. It counts in an NOL only as far as there is nonbusiness income, such as interest, for it to offset, and Uri has none.\n\nSo Uri leaves 2026 with two carryovers. The $30,000 is an NOL, and the $15,000 is a long-term capital loss.",
+      "followups": [
+        "How much of the NOL can Uri use in 2027?",
+        "What if Uri also had $5,000 of interest?",
+        "What would change on a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A net operating loss (NOL) exists so that a business loss too large for one year can be used in another. For an individual, that means only business items can create one. Investment losses and personal deductions do not.\n\nA loss on stock would normally be an investment loss. Section 1244 changes that for small business stock bought from the corporation. The loss is ordinary up to $50,000 a year, or $100,000 on a joint return, and the ordinary part is treated as coming from a **trade or business**. So it can create an NOL or make one larger.\n\nTo find the NOL, take the items in turn:\n\n- **Business loss:** the ordinary part of the Section 1244 loss.\n- **Wages:** business income for this purpose, so they reduce it.\n- **Standard deduction:** a nonbusiness deduction. It counts only up to nonbusiness income, such as interest and dividends.\n- **Capital loss over the limit:** left out. It carries forward separately.\n\nUri's ordinary loss is $50,000 and his wages are $20,000, so his NOL is $30,000. The other $15,000 of the stock loss is capital. With no income left to reduce, all of it carries to 2027.\n\nThe NOL carries forward with no time limit, and it can offset up to 80% of a later year's taxable income. See [More on Section 1244 Stock](/textbook/reg/property-transactions/gains-and-losses#more-on-section-1244-stock).",
+      "followups": [
+        "Why does the $15,000 not become part of the NOL?",
+        "What if Uri had bought the stock from another owner?",
+        "Are wages business income for every loss rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01457.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the stock loss.** Uri files single, so $50,000 of the $65,000 is ordinary. The other $15,000 is a capital loss.\n2. **Name the ordinary part.** It counts as a trade or business loss, so it can create an NOL.\n3. **Subtract business income.** Wages count as business income here: $50,000 - $20,000 = **$30,000**.\n4. **Test the standard deduction.** It is a nonbusiness deduction, and it counts only against nonbusiness income. Uri has none, so it adds $0.\n5. **Leave out the capital loss.** The $15,000 carries forward on its own.\n\nThe NOL is **$30,000**.\n\nThe slip to watch for is reading the NOL from negative taxable income. That includes the $16,100 standard deduction and up to $3,000 of capital loss, neither of which belongs in it. Start from the business loss and work down.",
+      "followups": [
+        "What if Uri's wages had been $60,000?",
+        "What if the total loss had been $45,000?",
+        "What if Uri had $4,000 of interest income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01457.mcq-explain-choices": 1,
+    "MCQ-REG-01457.mcq-concept": 1,
+    "MCQ-REG-01457.mcq-steps": 1
+  }
+}

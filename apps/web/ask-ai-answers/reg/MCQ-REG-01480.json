@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01480",
+  "hash": "85cf376f0999",
+  "answers": [
+    {
+      "id": "MCQ-REG-01480.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000: the $6,000 penalty to the state and the $3,000 fine to the city. Those are the only amounts paid to a government as punishment for violating a law.\n\n**$3,000.** This adds back the city's fine and deducts the whole settlement. A settlement can hold a deductible part, but only the part that the agreement identifies as restitution or as the cost of coming into compliance. The other $6,000 of this one is a penalty.\n\n**$9,000.** This is the answer. The $14,000 of restitution is deductible, because the agreement identifies it and Panda can show what it was for. The $12,000 to the customer is deductible as an ordinary business expense.\n\n**$21,000.** This gets the government payments right and adds back the $12,000 as well. The payment sits in an account called \"penalties\", and the contract may even use that word. But a customer is not a government, and a late delivery breaks a contract, not a law.\n\n**$23,000.** This treats everything paid to the state as a penalty. That is the starting point for a payment to a government over a violation. Restitution is an exception to it, and Panda meets both of its conditions for $14,000.\n\nSo the account's name decides nothing. Look at who received each payment and what it was for.",
+      "followups": [
+        "What if the agreement had not mentioned restitution?",
+        "Is this difference permanent or temporary?",
+        "What does \"identified\" mean in a settlement agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01480.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which payments the tax law refuses to deduct as fines and penalties. The rule is about punishment by a government, so the word on the invoice does not settle it.\n\n**The rule.** A corporation cannot deduct an amount paid to a government, or at its direction, over a violation of a law. A deduction would lower its tax and so soften the punishment.\n\n**The exception.** Part of such a payment may be deductible if it is **restitution** for the damage or the cost of **coming into compliance** with the law. Two conditions apply: the settlement agreement or court order identifies the amount that way, and the taxpayer can show that it was so. The reason is that this money repairs harm rather than punishes.\n\n**Outside the rule.** A payment to a private party for breaking a contract is an ordinary cost of doing business. A penalty for late delivery is deductible even though it is called a penalty.\n\nThe books expense all three kinds. The part that the return refuses is added back, and since no later year allows it, the difference is permanent.\n\nFor Panda, the customer's $12,000 is outside the rule, $14,000 of the settlement fits the exception, and $6,000 + $3,000 = $9,000 is added back. See [One Account, Several Kinds of Cost](/textbook/reg/taxation-of-entities/book-tax-differences#one-account-several-kinds-of-cost).",
+      "followups": [
+        "What counts as the cost of coming into compliance?",
+        "Does a nondeductible fine change the effective tax rate?",
+        "How does a fine appear on Schedule M-3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01480.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Payment to the customer, $12,000.** It went to a private party for breaking a contract, not to a government over a violation of a law. It is deductible: add back $0.\n2. **Settlement with the state, $20,000.** Start from the rule that a payment to a government over a violation is not deductible. Then look for the exception. The agreement identifies $14,000 as restitution, and Panda can show it, so that part is deductible. Add back $20,000 - $14,000 = $6,000.\n3. **Fine to the city, $3,000.** It is paid to a government for breaking a law, with nothing that makes it restitution. Add back $3,000.\n4. **Total.** $0 + $6,000 + $3,000 = $9,000.\n\nFor each line, ask two questions in order: was it paid to a government over a violation of a law, and if so, is part of it identified as restitution or compliance? The slip to avoid is adding back the $12,000 because of the account's name.",
+      "followups": [
+        "What if the $6,000 had been spent on new safety equipment?",
+        "What if the whole $20,000 had been restitution?",
+        "What would Panda add back if nothing were identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01480.mcq-explain-choices": 1,
+    "MCQ-REG-01480.mcq-concept": 1,
+    "MCQ-REG-01480.mcq-steps": 1
+  }
+}

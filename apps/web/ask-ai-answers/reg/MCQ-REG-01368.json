@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01368",
+  "hash": "2de9ea187f39",
+  "answers": [
+    {
+      "id": "MCQ-REG-01368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the contribution to her own self-employed retirement plan. In computing a net operating loss (NOL), it is a nonbusiness deduction, and nonbusiness deductions count only up to nonbusiness income. Any excess is left out of the NOL.\n\n**The contribution to her own self-employed retirement plan.** It sounds like a business cost, since only a self-employed person has such a plan. But the money is still hers. She has set it aside for her own retirement, much like a contribution to an IRA, so it is not a loss of the business.\n\n**The premiums that she pays for self-employed health insurance.** This also looks personal, yet the NOL computation treats it as a business deduction. It counts in full, whatever her nonbusiness income is.\n\n**One-half of the self-employment tax on the profit of her business.** This tax exists only because she has a business, so the deduction for half of it is a business deduction and counts in full.\n\n**The loss that passes through to her from the S corporation's business.** An owner's share of an S corporation's or partnership's business loss is a business item on the owner's return. It is the very thing that the NOL is meant to carry to other years.\n\nAll of these reduce adjusted gross income, so the place of a deduction on the return is no guide. The line between business and nonbusiness has to be learned item by item, and the retirement contribution is the surprise.",
+      "followups": [
+        "Which kinds of income are nonbusiness income?",
+        "Is an IRA contribution treated the same way?",
+        "What happens to the part that is left out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how deductions are sorted in computing an individual's NOL.\n\nAn NOL lets a business loss from one year reduce income in another. It is not meant to carry personal deductions along. So the computation splits every item into business and nonbusiness, and allows nonbusiness deductions only up to nonbusiness income. Any excess is added back to the year's negative taxable income.\n\n**Nonbusiness deductions:**\n\n- the standard deduction, and most itemized deductions\n- contributions to an IRA, an HSA, or one's own self-employed retirement plan\n- deductible alimony\n\n**Business deductions, which count in full:**\n\n- losses from a business or a rental, including a share of a partnership's or S corporation's loss\n- half of self-employment tax, and self-employed health insurance\n- educator expenses, and state income tax on business income and wages\n\nNonbusiness income is what comes from saving rather than working: interest, dividends, annuities, pensions, IRA distributions, and Social Security benefits. Wages count as business income here.\n\nYara has three business deductions among the four. Only the retirement contribution is capped. If she had $2,000 of interest and no other nonbusiness income, her standard deduction alone would use it up, and none of the contribution would add to her NOL. See [Business and Nonbusiness Items](/textbook/reg/taxation-of-individuals/loss-limitations#business-and-nonbusiness-items).",
+      "followups": [
+        "Do wages reduce an NOL?",
+        "Is rental income business or nonbusiness?",
+        "What if nonbusiness income is larger than the deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01368.mcq-explain-choices": 1,
+    "MCQ-REG-01368.mcq-concept": 1
+  }
+}

@@ -9,7 +9,7 @@
       "followups": [
         "When can Derek deduct the suspended $9,000?",
         "What if Kodiak had not made the distribution?",
-        "How does income next year restore Derek's debt basis?"
+        "How would a net increase next year restore Derek's debt basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

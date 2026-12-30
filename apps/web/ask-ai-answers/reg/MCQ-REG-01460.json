@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01460",
+  "hash": "89d36db4e278",
+  "answers": [
+    {
+      "id": "MCQ-REG-01460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,424, the whole amount that Grizzly deducted too much in 2024 and 2025. It used a class that is too short on two returns in a row, so it corrects the class with Form 3115, and the excess comes back into income as one adjustment.\n\n**$4,856.** This is $19,424 ÷ 4. An adjustment that adds to income is generally spread evenly over four years, the year of the change and the next three, so this would be right for a taxpayer that made no election. Grizzly's whole adjustment is less than $50,000, and it elected to report all of it in 2026.\n\n**$11,992.** This is the excess on the 2025 return alone: $19,592 deducted less $7,600 allowable. It leaves out 2024, when Grizzly deducted $11,432 and only $4,000 was allowable. The adjustment covers every earlier year that used the wrong class.\n\n**$19,424.** This is the answer. Grizzly deducted $31,024 over the two years, and the 15-year class allows $11,600. Taking back the difference puts Grizzly where it would have been with the right class from the start.\n\n**$31,024.** This is all the depreciation that Grizzly took on the sidewalks. Sidewalks are depreciable, and $11,600 of the deductions were proper, so only the excess comes back.\n\nA second correction does not change the amount here. Grizzly's 2026 depreciation also moves to the 15-year table, but that is this year's deduction. The adjustment is only about 2024 and 2025.",
+      "followups": [
+        "What if Grizzly's adjustment were $60,000?",
+        "Why would anyone elect to report it all at once?",
+        "What if only the 2025 return were wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when earlier years' depreciation was too high and the error is a method of accounting.\n\n**Why Form 3115.** A recovery class decides how fast a cost is deducted, which makes it part of a method. Once two or more returns in a row have used the wrong class, the taxpayer does not amend them. It files Form 3115 and starts using the right class in the current year.\n\n**What the adjustment is.** Changing the class only from now on would leave the earlier years wrong. So the change comes with a catch-up, the §481(a) adjustment: all the depreciation deducted in those years less all that was allowable. Too much deducted makes it positive, and it adds to income. Too little makes it negative.\n\n**When it is reported.** A negative adjustment is deducted in full in the year of the change. A positive one is generally spread evenly over four years, which softens the added tax. If the whole adjustment is less than $50,000, the taxpayer may elect on Form 3115 to report all of it in the year of the change. That suits a year with a low tax rate, or one with a loss to absorb the income.\n\nGrizzly's adjustment is below the limit, and it made the election. So 2026 takes the whole $19,424, and the next three years take none.\n\nSee [When Too Much Was Deducted](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#when-too-much-was-deducted).",
+      "followups": [
+        "Does the $50,000 limit apply to each asset?",
+        "Where does the adjustment go on the return?",
+        "How is depreciation figured after the change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01460.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "The adjustment is everything deducted in the earlier years less everything that was allowable.\n\n1. **Deducted, 7-year class:** $80,000 × 14.29% = $11,432 for 2024, and $80,000 × 24.49% = $19,592 for 2025. The total is $31,024.\n2. **Allowable, 15-year class:** $80,000 × 5.00% = $4,000 for 2024, and $80,000 × 9.50% = $7,600 for 2025. The total is $11,600.\n3. **Excess:** $31,024 - $11,600 = $19,424.\n4. **Timing:** an adjustment that adds to income is normally spread over four years. This one is less than $50,000, and Grizzly elected a single year, so nothing is spread.\n\nGrizzly adds **$19,424** to its 2026 income.\n\nA quick way to check it is to subtract the rates first. The two 7-year rates add up to 38.78% and the two 15-year rates to 14.50%. The difference is 24.28%, and $80,000 × 24.28% = $19,424.",
+      "followups": [
+        "What would each year show without the election?",
+        "How do I find the 2026 depreciation?",
+        "What if Grizzly had not elected out of bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01460.mcq-explain-choices": 1,
+    "MCQ-REG-01460.mcq-concept": 1,
+    "MCQ-REG-01460.mcq-steps": 1
+  }
+}

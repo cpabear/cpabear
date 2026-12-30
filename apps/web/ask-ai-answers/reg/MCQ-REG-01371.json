@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01371",
+  "hash": "9b9b5dce756c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. It has two parts: the $144,000 excess business loss, and the $106,000 of allowed loss that Bella's wages did not use. Together they are the business loss less the wages, $400,000 - $150,000.\n\n**$106,000.** This is the net operating loss (NOL) from the loss that counts this year: $256,000 - $150,000. It forgets the part that the threshold stopped. That part is not lost, and it does not wait under a limit of its own. It becomes part of the NOL carryforward.\n\n**$144,000.** This is only the excess business loss, $400,000 - $256,000. It assumes that the other $256,000 was used up in 2026. Bella had $150,000 of wages, and the interest was covered by her standard deduction, so $106,000 found no income to offset.\n\n**$250,000.** Both parts are here: $106,000 + $144,000.\n\n**$400,000.** This carries the whole loss forward, as if 2026 had used none of it. In computing an NOL, wages are business income, so $150,000 of the loss is gone.\n\nWages play two roles in one question. They do not reduce the excess business loss, because employee pay is not business income for that limit. They do reduce the NOL, because there it is. The $4,100 of standard deduction above the $12,000 of interest is left out, since extra nonbusiness deductions cannot add to an NOL.",
+      "followups": [
+        "How much of the $250,000 can Bella use in 2027?",
+        "What if Bella had $30,000 of interest?",
+        "Is the $144,000 tested against the threshold again in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the excess business loss limit and the net operating loss fit together.\n\nA large business loss goes through two steps in the year it arises.\n\n**First, the limit.** Only the part of the net business loss up to the threshold may be used against other income. The excess is taken off the return for the year. Wages do not matter here, because employee pay is not business income under this limit.\n\n**Second, the NOL.** The part that was allowed meets the year's income. What is left over is an NOL. Wages count as business income in this step and use up some of the loss. Nonbusiness deductions, such as the standard deduction, count only up to nonbusiness income, such as interest.\n\nThen the two are joined. The excess business loss becomes part of the NOL carryforward, so in later years there is one amount, and one limit on using it: 80% of taxable income before the deduction.\n\nThis gives a useful check. The threshold only decides how the carryforward is built, not how large it is, as long as the allowed loss is more than the year's income. The total is the business loss less the income that used it.\n\nFor Bella: $144,000 is stopped, $256,000 - $150,000 = $106,000 is left over, and $250,000 carries forward. See [From Negative Taxable Income to the NOL](/textbook/reg/taxation-of-individuals/loss-limitations#from-negative-taxable-income-to-the-nol).",
+      "followups": [
+        "What if Bella's wages were $300,000?",
+        "Why do wages count in one step and not the other?",
+        "Where does each amount go on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01371.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the excess business loss limit.** $400,000 - $256,000 = $144,000 is stopped. Ignore the wages in this step.\n2. **Take the loss that counts in 2026.** $256,000.\n3. **Subtract business income for the NOL.** Wages count now: $256,000 - $150,000 = $106,000.\n4. **Handle the nonbusiness items.** The standard deduction of $16,100 counts only up to the $12,000 of interest. They cancel, and the other $4,100 is left out.\n5. **Join the two parts.** $106,000 + $144,000 = $250,000.\n6. **Check.** The whole loss less the wages: $400,000 - $150,000 = $250,000.\n\nThe answer is $250,000.\n\nThe slip to avoid is stopping at step 3 with $106,000. The amount stopped in step 1 has to come back in, because it carries forward as part of the NOL.",
+      "followups": [
+        "What if the business loss were only $240,000?",
+        "What is Bella's taxable income for 2026?",
+        "Does any part of the $250,000 expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01371.mcq-explain-choices": 1,
+    "MCQ-REG-01371.mcq-concept": 1,
+    "MCQ-REG-01371.mcq-steps": 1
+  }
+}

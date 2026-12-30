@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01468",
+  "hash": "e2ac642bb395",
+  "answers": [
+    {
+      "id": "MCQ-REG-01468.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The loss is disallowed and added to the basis of the new shares. Rey bought the same stock 14 days after the sale, which makes it a wash sale, whatever the Form 1099-B says.\n\n**Allow it, because the broker reported no wash sale.** A broker reports what it can see. It has to fill in box 1g only when the sale and the purchase are of the same security in the same account. Kodiak Securities never saw the second purchase, so a blank box proves nothing.\n\n**Allow it, because the new shares are in another account.** This takes a rule about the broker's form and applies it to the taxpayer. The wash sale rule asks what Rey bought within 30 days of the sale. It does not ask where.\n\n**Disallow it for good, with no change to any basis.** The first half is right. But a wash sale generally puts a loss off rather than ending it. Leaving the basis alone would make Rey lose the $5,000 for good, and he would be taxed on too much gain later.\n\n**Disallow it, and add it to the basis of the new shares.** This is the answer. Rey reports the sale on Form 8949 with code W and a $5,000 adjustment, which brings the loss to zero. His basis in the new shares is their cost plus $5,000, and he recovers the loss when he sells them.",
+      "followups": [
+        "What if Rey had bought back only half the shares?",
+        "What if his wife had bought the shares instead?",
+        "What if he had bought them 31 days later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01468.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two rules meet here, and they cover different ground.\n\n**The taxpayer's rule** is broad. A loss on stock is disallowed if the taxpayer buys substantially identical stock within 30 days before or after the sale. It covers a purchase in any account, and also one in an IRA or by a spouse. The reason is that someone who sells and buys right back still owns the same investment, so nothing has really been lost yet.\n\n**The broker's rule** is narrow. A broker has to report a wash sale in box 1g of Form 1099-B only when the sale and the purchase are of the same security in the **same account**. It cannot report what it cannot see.\n\nThe space between the two is where errors hide. The client's form shows an ordinary loss, the software has nothing to compare it with, and the return looks clean. The duty to report correctly is still the taxpayer's. So for every stock loss, a reviewer asks whether the client bought the same stock within the 61-day window, anywhere.\n\nRey sold on December 1 and bought on December 15 through a different broker. The $5,000 loss is disallowed for 2026 and moves into the basis of the shares he bought. His holding period for them also takes in the time that he held the old ones. See [When the Software Says Nothing](/textbook/reg/taxation-of-individuals/reviewing-form-1040#when-the-software-says-nothing).",
+      "followups": [
+        "Does the wash sale rule apply to bitcoin?",
+        "How is a wash sale shown on Form 8949?",
+        "Does the rule apply to a sale at a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01468.mcq-explain-choices": 1,
+    "MCQ-REG-01468.mcq-concept": 1
+  }
+}

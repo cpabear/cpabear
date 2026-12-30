@@ -667,6 +667,49 @@ A party that repudiates may retract the repudiation until its performance is due
 
 </MultipleChoice>
 
+#### When the Other Side Looks Shaky {/* #when-the-other-side-looks-shaky */}
+
+Bad news about the other party is not a repudiation, and a party that cancels because of a rumor may be the one that breaches. The demand for assurance turns the worry into an answer. Between merchants, both the grounds for the demand and the answer to it are judged by **commercial standards**. A buyer that has stopped paying its other suppliers, or a seller whose first machines keep failing, can be reason enough. While it waits, the worried party may, if that is commercially reasonable, suspend any performance that it has not already been paid for, including the work of getting ready, such as building the goods.
+
+<RealExample logos="mcdonalds" title="The cash register that kept breaking down" />
+
+In 1968, McDonald's tried AMF's new computerized cash register in its busiest restaurant, and 23 more were ordered, 16 for its own restaurants and 7 for its licensees. The first one never worked well. In March 1969, McDonald's asked AMF to hold off building the others until the two agreed on how reliable they had to be, and AMF then proposed a standard under which a register could fail to work properly for 90 hours a year. McDonald's canceled the orders. In 1976, a [federal appeals court](https://static.case.law/f2d/536/html/1167-01.html) held that it could: it had "reasonable grounds for insecurity," and AMF repudiated the contract when it did not give adequate assurance. McDonald's had never put its demand in writing, and the court excused that because AMF plainly understood what McDonald's was waiting for. The rule itself, and an exam question, asks for a written demand.
+
+A party that has clearly said no may take it back by any method that clearly shows it will perform. The **retraction** must include any assurance that the other party has justifiably demanded, and the other party is excused for any delay that the repudiation caused.
+
+> **Example:** On April 1, Kodiak Inc. agrees to build 100 bicycles for Panda Industries at \$500 each, for delivery on June 1. On May 5, Panda writes, "We will not take them." Kodiak may act on that at once, or wait a commercially reasonable time. On May 20, Panda writes that it wants the bicycles after all. If Kodiak has not canceled, sold the bicycles to someone else, or told Panda that its answer is final, the contract is back on. If Kodiak sold them on May 12, Panda's change of mind comes too late.
+
+```drawing
+# Until when can Panda take back its "no"?
+text: A timeline of the order for 100 bicycles. It is signed on April 1, Panda says no on May 5, and the bicycles are due on June 1. From May 5 until June 1, Panda can still take its refusal back, unless Kodiak has canceled the contract, sold the bicycles, or said that its answer is final.
+slide: reg/3.13/order/3
+timeline 0..10
+- 0.8 April 1 ;; The order
+- 4.6 May 5 ;; Panda says no
+- 9 June 1 ;; The bicycles are due
+- span green 4.6..9 Panda can take it back
+text Unless Kodiak has already canceled, // sold the bicycles, or said that it is final
+```
+
+A party that waits longer than is commercially reasonable cannot recover the losses that it should have avoided in the meantime.
+
+<MultipleChoice id="MCQ-REG-01392">
+
+On March 1, Bear Co. agrees to buy 300 desks from Kodiak Inc. for delivery on July 1. On April 10, Bear learns that Kodiak has delivered late to two other customers, and it cancels the order by email. Kodiak was on schedule to deliver Bear's desks on time. Which party, if either, breached the contract?
+
+- [o] Bear, because late deliveries to others are not a repudiation
+  > Bad news about Kodiak did not show that Kodiak would not perform for Bear. Bear could have demanded assurance in writing, but by canceling at once, Bear became the party that repudiated.
+- Bear, because only a late delivery to Bear could justify a demand for assurance
+  > Bear did breach, but not for this reason. Under commercial standards, a seller's failures toward its other customers can give reasonable grounds for a demand. Bear never made one.
+- Kodiak, because its late deliveries gave Bear reasonable grounds for insecurity
+  > Reasonable grounds let a party demand adequate assurance and suspend its own performance. They do not put the other party in breach.
+- Neither, because Bear canceled before Kodiak's delivery was due
+  > A party can breach before performance is due by clearly refusing to perform. Bear's cancellation without a right to cancel was a repudiation.
+
+Reasonable grounds for insecurity do not end a contract. They let the worried party demand adequate assurance in writing and suspend its own performance while it waits. Only a clear refusal to perform, or a failure to give adequate assurance within a reasonable time of at most 30 days, is a repudiation. Kodiak's late deliveries to others were neither, and Bear never asked for assurance. Bear's cancellation was therefore a clear refusal to perform without an excuse, so Bear breached, and Kodiak may use a seller's remedies against it.
+
+</MultipleChoice>
+
 ### Seller's Remedies {/* #sellers-remedies */}
 
 When the **buyer** breaches or repudiates, the seller may:
@@ -678,6 +721,7 @@ When the **buyer** breaches or repudiates, the seller may:
 | **Stop delivery in transit** | Stop goods in a carrier's possession if the buyer is **insolvent** (any size shipment), or, for any other breach, only for a carload, truckload, planeload, or larger shipment |
 | **Resell and recover the difference** | Resell in a commercially reasonable manner and recover the contract price minus the resale price, plus incidental damages, minus expenses saved because of the breach |
 | **Recover damages for nonacceptance** | The contract price minus the market price at the time and place of tender, plus incidental damages, minus expenses saved |
+| **Recover the lost profit** | When the two measures above would not make the seller whole, as with a dealer that could have supplied the next buyer as well: the profit, including reasonable overhead, that it would have made from full performance, plus incidental damages |
 | **Recover the price** | Available only if the buyer accepted the goods, if conforming goods were lost or damaged after the risk passed to the buyer, or if the seller cannot resell identified goods at a reasonable price |
 
 <MultipleChoice id="MCQ-REG-00245">
@@ -697,6 +741,201 @@ A seller that resells in good faith and in a commercially reasonable manner afte
 
 </MultipleChoice>
 
+#### Reselling the Goods {/* #reselling-the-goods */}
+
+A resale may be **private** or **public** (an auction), and every part of it, including the method, time, place, and terms, must be commercially reasonable. The buyer must hear about it first:
+
+- **Private sale.** The seller must give the buyer reasonable notice that it intends to resell.
+- **Public sale.** The seller must give reasonable notice of the time and place, so that the buyer can bid or bring other bidders, unless the goods are perishable or threaten to lose value quickly. The seller itself may bid.
+
+A seller that gives no notice, or resells in a careless way, loses this measure of damages and is left with the contract price minus the **market price**. In 1974, a [North Carolina appeals court](https://static.case.law/nc-app/23/html/0001-01.html) threw out an award of \$9,355, the contract price less the resale price, to a woman whose buyer had backed out of a deal for a laundry and dry cleaning business, in effect a sale of its equipment. She had resold it without telling the buyer first, so the case went back to be measured by the market price. If a resale brings **more** than the contract price, the seller keeps the extra and owes the buyer nothing for it.
+
+If the goods are **unfinished** when the buyer breaches, the seller may use reasonable commercial judgment to complete them, or to stop and sell what there is for scrap or salvage value.
+
+> **Example:** After Panda says that it will not take the 100 bicycles, Kodiak tells Panda that it will sell them elsewhere, and sells them to another shop for \$450 each. It spends \$700 on storage and advertising. Delivery to Panda would have cost Kodiak \$1,000, and the new buyer picks the bicycles up.
+>
+> - **Lost on the price:** \$50,000 - \$45,000 = \$5,000
+> - **Plus incidental damages:** \$700
+> - **Minus expenses saved:** \$1,000
+> - **Damages:** **\$4,700**
+
+<MultipleChoice id="MCQ-REG-01393">
+
+Polar Co. contracts to sell Bear Co. 400 heaters at \$90 each. Bear repudiates. Without telling Bear that it intends to resell, Polar sells the heaters in a private sale for \$70 each. The market price at the time and place of tender is \$80. Polar pays \$600 to store the heaters and saves \$400 of delivery costs. What amount of damages can Polar recover from Bear?
+
+- \$0
+  > This treats the missing notice as the end of Polar's claim. A seller that resells without notice loses only the resale measure and can still recover damages based on the market price.
+- [o] \$4,200
+  > Polar gave no notice of the private resale, so the market price applies: (\$90 - \$80) × 400 = \$4,000, plus \$600 of incidental damages, minus \$400 of expenses saved.
+- \$4,600
+  > This uses the right market price but does not subtract the \$400 of delivery costs that Polar saved because Bear breached.
+- \$8,200
+  > This uses the \$70 resale price. That measure requires reasonable notice to the buyer that the seller intends to resell, and Polar gave none.
+
+A seller that resells privately must give the buyer reasonable notice that it intends to resell. Without the notice, the seller cannot use the resale price and is left with the contract price minus the market price at the time and place of tender. Here that is (\$90 - \$80) × 400 = \$4,000. Adding \$600 of storage and subtracting the \$400 of delivery costs saved gives \$4,200. With proper notice and a commercially reasonable sale, Polar could have recovered \$8,200.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01394">
+
+Cub Boats has half finished 20 standard kayaks that Grizzly Inc. ordered for \$20,000 when Grizzly repudiates the contract. Finishing them will cost \$6,000, and other shops would then pay \$19,000 for them. Unfinished, they are worth \$1,000 as scrap. What may Cub do?
+
+- [o] Finish the kayaks, resell them, and recover its damages from Grizzly
+  > A seller may use reasonable commercial judgment to complete unfinished goods. Finishing these adds \$18,000 of value for \$6,000 and leaves Grizzly with less to pay.
+- Finish the kayaks and recover the whole price without trying to resell them
+  > The price is available for goods that the seller cannot resell at a reasonable price. Other shops would buy these standard kayaks.
+- Finish the kayaks only if Grizzly agrees to pay for the extra work
+  > Cub does not need Grizzly's consent. The choice belongs to the seller, as long as it uses reasonable commercial judgment.
+- Stop work at once, because finishing would add to Grizzly's damages
+  > This applies the common law rule for a builder told to stop. The UCC lets a seller finish the goods when that is commercially reasonable, and here finishing makes the damages smaller.
+
+When the buyer breaches while the goods are unfinished, the seller may use reasonable commercial judgment either to complete them or to stop and sell what there is for scrap or salvage value. Finishing the kayaks costs \$6,000 and raises what they will bring from \$1,000 to \$19,000, so it is the reasonable choice. Cub may then resell them and recover the contract price minus the resale price, plus incidental damages, minus expenses saved. It cannot demand the whole price, because the kayaks can be resold.
+
+</MultipleChoice>
+
+#### The Lost-Volume Seller {/* #the-lost-volume-seller */}
+
+Subtracting the resale price assumes that the second buyer took the first buyer's place. A dealer or manufacturer that can get or build as many as it can sell would have sold to both, so the breach cost it a whole sale. **UCC §2-708(2)** gives such a **lost-volume seller** its **lost profit**, including reasonable overhead, plus incidental damages. The profit is normally the list price less the dealer's cost, or less the manufacturer's cost of making the goods.
+
+Two buyers once ordered a new boat from a dealer for \$12,587.40, put down \$4,250, and canceled six days later. About four months after that, the dealer sold the boat to someone else for the same price, so the contract price less the resale price was \$0. In 1972, [New York's highest court](https://static.case.law/ny-2d/30/html/0393-01.html) held that the dealer had still lost a sale. It could keep \$3,253 of the deposit, \$2,579 for its lost profit and \$674 for incidental costs such as storage and insurance, and had to return the other \$997. The court refused the dealer's claim for \$1,250 of lawyer's fees, which are not incidental damages.
+
+```drawing
+# The dealer lost one of its two sales
+text: Two rows of boats. When the first buyers cancel, the dealer sells one boat, to the second buyer. If they had kept their word, it would have sold two.
+slide: reg/3.13/boat/2
+svg w=1500 h=440
+<g><text x="0" y="112">The first buyers cancel</text><picture name="boat" x="720" y="190" width="200" height="190" /><text x="1230" y="112" font-weight="500">1 sale</text></g>
+<wave y="222" />
+<g><text x="0" y="350">They keep their word</text><picture name="boat" x="720" y="430" width="200" height="190" /><picture name="boat" x="960" y="430" width="200" height="190" /><text x="1230" y="350" font-weight="500">2 sales</text></g>
+[phone]
+svg w=800 h=700
+<g><text x="0" y="50">The first buyers cancel</text><picture name="boat" x="110" y="280" width="200" height="190" /><text x="560" y="200" font-weight="500">1 sale</text></g>
+<g><text x="0" y="430">They keep their word</text><picture name="boat" x="110" y="660" width="200" height="190" /><picture name="boat" x="350" y="660" width="200" height="190" /><text x="560" y="580" font-weight="500">2 sales</text></g>
+```
+
+> **Example:** Suppose that Kodiak sells the 100 bicycles to another shop for the same \$500 each. Its factory had room to build 100 more, and each one costs \$360 to make and deliver. The contract price less the resale price is \$0, but Kodiak would have made both sales, so it recovers its lost profit of (\$500 - \$360) × 100 = **\$14,000**, plus any incidental damages. If the factory could not have built more than 100, the second sale only replaced the first, and Kodiak has no lost profit to claim. The same is true of someone who sells a one-of-a-kind item.
+
+The boat case also shows what happens to a **deposit**. Unless the contract sets reasonable liquidated damages, a seller that proves no loss may still keep the **smaller of \$500 or 20%** of the total price, and must return whatever the buyer paid above that. A seller that proves a larger loss keeps that amount instead of the \$500, not on top of it. The trial court had found no loss and let the dealer keep only \$500. The highest court put the proven \$3,253 in its place.
+
+<MultipleChoice id="MCQ-REG-01395">
+
+Polar Tractors, a dealer that can get as many tractors as it can sell, contracts to sell one to Bear Co. for \$48,000. Each tractor costs Polar \$39,000. Bear repudiates. After notice to Bear, Polar sells that tractor a month later to another customer for \$48,000. Storing and insuring it for the month costs \$500. What amount can Polar recover from Bear?
+
+- \$0
+  > This is the contract price less the resale price, which assumes that the second buyer took Bear's place. Polar could have sold a tractor to both.
+- \$500
+  > This adds the incidental damages to a price difference of \$0. It leaves out the profit on the sale that Polar lost.
+- \$9,000
+  > This is the lost profit alone. The \$500 of storage and insurance is an incidental damage, which Polar also recovers.
+- [o] \$9,500
+  > Polar lost one of its two sales, so it recovers its lost profit of \$48,000 - \$39,000 = \$9,000, plus \$500 of incidental damages.
+
+A dealer that can get as many goods as it can sell would have made both sales, so the resale does not replace the one that the buyer broke. The contract price less the resale price is \$0 here and would not put Polar where performance would have. Such a lost-volume seller recovers its lost profit, including reasonable overhead, plus incidental damages: (\$48,000 - \$39,000) + \$500 = \$9,500.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01396">
+
+Ava agrees to buy a one-of-a-kind antique desk from Cub Antiques for \$1,800 and pays a \$600 deposit. The contract says nothing about deposits or damages. Ava then backs out without an excuse, and Cub promptly sells the desk to another customer for \$1,800, at no added cost. What amount, if any, of the deposit must Cub return to Ava?
+
+- \$0
+  > This lets Cub keep the whole deposit. With no liquidated damages clause and no proven loss, a seller may keep only the smaller of \$500 or 20% of the total price.
+- \$100
+  > This lets Cub keep \$500. The seller keeps the smaller of the two amounts, and 20% of \$1,800 is only \$360.
+- [o] \$240
+  > Cub may keep the smaller of \$500 or 20% of the price, \$1,800 × 20% = \$360, and must return the other \$240.
+- \$600
+  > This returns the whole deposit because Cub lost nothing. Even a seller with no loss may keep the smaller of \$500 or 20% of the price from a buyer that breaches.
+
+Unless the contract sets reasonable liquidated damages, a seller that proves no loss may keep the smaller of \$500 or 20% of the total price from the deposit of a buyer that breaches, and must return the rest. Cub sold the desk for the same price at no added cost, and because there was only one, it did not lose a second sale. So it keeps \$1,800 × 20% = \$360 and returns \$600 - \$360 = \$240.
+
+</MultipleChoice>
+
+#### When the Seller Can Have the Whole Price {/* #when-the-seller-can-have-the-whole-price */}
+
+A seller that still has goods it cannot sell must normally show that it made a reasonable effort to resell them at a reasonable price, or that trying would be useless. It must hold the goods for the buyer, who gets them by paying the judgment. If a chance to sell them comes up before then, the seller may take it, and the net proceeds come off what the buyer owes.
+
+One order, for 100 bicycles at \$50,000, can therefore be worth four different amounts:
+
+| What Happens to the Bicycles | Measure | Amount |
+|---|---|---:|
+| Kodiak resells them for \$45,000 | Contract price less resale price | \$5,000 |
+| Kodiak keeps them, and the market price at the time and place of tender is \$46,500 | Contract price less market price | \$3,500 |
+| Kodiak sells them for \$50,000 but could have filled both orders | Lost profit | \$14,000 |
+| They are painted with a panda's face, as Panda asked, and nobody else will buy them | The price | \$50,000 |
+
+Incidental damages are added in all four cases. In the first two, expenses that the seller saved come off.
+
+<MultipleChoice id="MCQ-REG-01397">
+
+Four sellers have not been paid for goods that they contracted to sell. Which of the following can most likely recover the full contract price from its buyer?
+
+- Bear, which has not tried to resell the 80 standard chairs that its buyer refused
+  > A seller that still has the goods must show that it made a reasonable effort to resell them at a reasonable price, or that trying would be useless. Standard chairs can be resold.
+- Cub, whose buyer promptly rejected 50 printers because they were the wrong model
+  > A buyer that properly rejects nonconforming goods has not accepted them and does not owe the price. Cub is the party in breach.
+- Panda, a lamp dealer, whose lamps burned in its shop before the buyer picked them up
+  > When a merchant seller delivers without a carrier, the risk stays with the seller until the buyer receives the goods. Panda bears this loss.
+- [o] Kodiak, whose conforming tables, shipped FOB its factory, burned on the truck
+  > FOB the seller's factory passes the risk to the buyer at the carrier. The buyer owes the price of conforming goods that are lost after the risk has passed.
+
+A seller can recover the full price in three cases: the buyer accepted the goods, conforming goods were lost or damaged after the risk passed to the buyer, or the seller cannot resell identified goods at a reasonable price. Kodiak's tables conformed, and the risk passed when it delivered them to the carrier under an FOB shipping point term, so its buyer owes the price. Bear can resell its chairs, Cub's buyer rightly rejected the printers, and the risk of loss of Panda's lamps had not passed.
+
+</MultipleChoice>
+
+#### Stopping Goods in Transit {/* #stopping-goods-in-transit */}
+
+Stopping a shipment is a burden on the carrier, which has other customers' goods on the same truck. So a seller may stop a small shipment only for the most serious reason, a buyer that cannot pay:
+
+| Shipment | Buyer Is Insolvent | Buyer Repudiates, or Misses a Payment Due Before Delivery |
+|---|---|---|
+| **Truckload, carload, planeload, or larger** | May stop it | May stop it |
+| **A few boxes among other shipments** | May stop it | May not stop it |
+
+A buyer is **insolvent** under the UCC if it has generally stopped paying its debts in the ordinary course of business (other than in a genuine dispute), cannot pay its debts as they come due, or is insolvent under bankruptcy law. An insolvent buyer can still have the goods by paying **cash**, including for anything already delivered under the contract.
+
+The seller's right to stop the goods ends when any of these happens:
+
+- The buyer **receives** them.
+- A **warehouse** or other bailee tells the buyer that it is holding the goods for the buyer. A carrier's word counts only if it is reshipping the goods or storing them as a warehouse would.
+- The buyer receives a **negotiable document of title** covering them.
+
+The seller must tell the carrier in time for it to act, and must pay any charges that result. It can add them to its damages, because the cost of stopping delivery is an incidental damage.
+
+<MultipleChoice id="MCQ-REG-01398">
+
+In which of the following cases may a seller stop the delivery of goods that it has shipped?
+
+- [o] A solvent buyer repudiates while a full truckload is still with the carrier
+  > For a breach other than insolvency, the seller may stop a truckload, carload, planeload, or larger shipment that the buyer has not yet received.
+- A solvent buyer misses a payment due before delivery of 12 cartons on a shared truck
+  > When the buyer is solvent, a missed payment lets the seller stop only a truckload or larger shipment. A few cartons among other customers' goods must go on.
+- An insolvent buyer has received a negotiable bill of lading that covers the goods
+  > Insolvency lets the seller stop a shipment of any size, but the right ends when the buyer receives a negotiable document of title covering the goods.
+- An insolvent buyer has been told by a warehouse that it holds the goods for the buyer
+  > Once a warehouse tells the buyer that it is holding the goods for the buyer, the seller's right to stop them has ended, even though the buyer has not picked them up.
+
+The reason for stopping goods decides how large the shipment must be. An insolvent buyer's goods may be stopped in a shipment of any size. For any other breach, such as a repudiation or a missed payment due before delivery, only a truckload, carload, planeload, or larger shipment may be stopped. In every case the right ends when the buyer receives the goods, when a warehouse or other bailee tells the buyer that it holds them for the buyer, or when the buyer receives a negotiable document of title. Only the full truckload that is still with the carrier meets both tests.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01399">
+
+Kodiak Inc. contracts to sell Bear Co. three lots of tile on 30-day credit. Bear owes \$6,000 for the first two lots and \$2,000 under a separate contract with Kodiak. Kodiak learns that Bear is insolvent and stops the third lot, priced at \$15,000, in transit. What amount of cash may Kodiak require before it lets Bear have the third lot?
+
+- \$6,000
+  > This collects what Bear owes on the first two lots but leaves the third on credit. A seller may refuse to deliver to an insolvent buyer except for cash.
+- \$15,000
+  > This is the price of the third lot alone. Kodiak may also require payment for the goods that it has already delivered under the same contract.
+- [o] \$21,000
+  > Kodiak may require cash for the third lot, \$15,000, and for the lots already delivered under the contract, \$6,000.
+- \$23,000
+  > This adds the \$2,000 owed under the separate contract. The right to require cash covers goods delivered under the contract in question, not every debt of the buyer.
+
+A seller that learns that its buyer is insolvent may stop goods in transit and refuse to deliver them except for cash, even if the contract gave the buyer credit. The cash may include payment for everything already delivered under the same contract: \$15,000 + \$6,000 = \$21,000. The \$2,000 owed under the separate contract remains an ordinary claim against Bear.
+
+</MultipleChoice>
+
 #### Reclaiming Goods from an Insolvent Buyer {/* #reclaiming-goods-from-an-insolvent-buyer */}
 
 A seller that learns the buyer is insolvent **before delivery** is protected by the remedies above: it may refuse to deliver except for cash, and it may stop goods in transit. The harder case is a credit sale in which the goods have already reached the buyer. Normally the seller is then just an unsecured creditor for the price, but **UCC §2-702** gives it a narrow right to take the goods back.
@@ -704,6 +943,22 @@ A seller that learns the buyer is insolvent **before delivery** is protected by 
 A seller that discovers the buyer **received goods on credit while insolvent** may **reclaim** them by demanding their return **within 10 days after the buyer received them**. The 10-day limit does not apply if the buyer made a **misrepresentation of solvency in writing** to that seller within **3 months before delivery**. An oral assurance, or a false statement made to someone else, does not extend the period. The right to reclaim does not reach goods the buyer has already resold to a buyer in the ordinary course of business or another good-faith purchaser, and a seller that reclaims goods gives up its other remedies for those goods.
 
 > **Example:** Kodiak Inc. sells 100 chairs to Bear Co. on 30-day credit and delivers them on March 1. On March 6, Kodiak learns that Bear has not been paying its debts as they come due, and on March 8 it demands the chairs back. The demand came within 10 days of receipt, so Kodiak may reclaim the chairs Bear still holds. Had Kodiak waited until March 15, it could reclaim them only if Bear had given Kodiak a false written statement of its solvency in the 3 months before March 1.
+
+Suppose that the 100 bicycles reached Panda on June 1, on 30-day credit, while Panda was insolvent, and that Panda has sold 30 of them to customers by June 6, when Kodiak finds out and demands them back. The demand is in time, but it reaches only the 70 that Panda still has. For those 70, Kodiak can claim nothing more. For the other 30, it is an unsecured creditor for their price, \$15,000.
+
+```drawing
+# Ten days, and only what is left
+text: A timeline and a bar. The bicycles are delivered on June 1, Kodiak finds out on June 6 that Panda is insolvent, and June 11 is the last day to demand them back. Of the 100 bicycles, the 70 that Panda still has go back, and the 30 it has sold do not.
+slide: reg/3.13/back
+timeline 0..12
+- 1 June 1 ;; Delivered, on credit
+- 6 June 6 ;; Kodiak finds out
+- 11 June 11 ;; The last day to ask
+- span green 1..11 Ten days
+stack max=100 The 100 bicycles
+- green 70 70 ;; Still there: they go back
+- gray 30 30 ;; Already sold
+```
 
 <MultipleChoice id="MCQ-REG-00246">
 
@@ -800,6 +1055,122 @@ Kodiak Inc. repudiates a contract to sell Bear Co. 2,000 units of a part at \$15
   > This adds the \$1,500 of lost resale profit. Consequential damages are recoverable only if the seller had reason to know of them when the contract was made.
 
 A buyer that covers in good faith and without unreasonable delay recovers the cover price minus the contract price, plus incidental damages and any consequential damages the seller had reason to know about. Cover cost \$35,000 against a contract price of \$30,000, a \$5,000 difference, and the extra shipping adds \$400 of incidental damages, for \$5,400. The market price is used only when the buyer does not cover, and the lost resale profit fails the foreseeability test.
+
+</MultipleChoice>
+
+#### Rejecting, Accepting, and Revoking in Time {/* #rejecting-accepting-and-revoking-in-time */}
+
+A buyer that receives the wrong goods has to do something about it, because silence becomes acceptance.
+
+- **To reject,** the buyer must act within a **reasonable time** after delivery and **notify the seller**. It should say what is wrong. If an inspection would have shown a defect, and the seller could have cured it, a buyer that did not name it cannot use it later to justify the rejection.
+- **After rejecting,** the buyer may not use the goods as its own, and if it does, the seller may treat that as an acceptance. The buyer must hold them with reasonable care until the seller can collect them. If the seller has no agent or place of business there, a **merchant** buyer must also follow the seller's reasonable instructions and, if there are none, try to sell goods that are perishable or losing value quickly for the seller's account. A buyer that has paid part of the price may keep the goods as security for the refund and its expenses, and may resell them to get that money.
+- **A buyer accepts** by telling the seller, after a reasonable chance to inspect, that it will take the goods; by failing to reject them in time; or by treating them as its own, such as by putting them on sale in its shops.
+- **After accepting,** the buyer owes the contract price. If the goods are defective, it must notify the seller within a reasonable time after it discovers the breach, or should have, or it loses **every** remedy.
+- **To revoke** an acceptance, the buyer must notify the seller within a reasonable time after it finds the reason, or should have, and before the goods change substantially for any cause other than their own defects.
+
+A seller can sometimes cure even **after the due date**. If it had reasonable grounds to believe that the buyer would take the goods as they were, with or without a lower price, and it promptly tells the buyer that it will cure, it gets a further reasonable time to deliver the right ones.
+
+> **Example:** Kodiak owes Panda 100 bicycles by June 1. On that day, it delivers this year's newer model at the same price, as it has done before without a complaint. This time Panda rejects them, because its shops cannot service the new brakes. The due date has passed, but Kodiak had good reason to think that Panda would be happy with the newer model. If it promptly says that it will cure, it has a further reasonable time to deliver the model that Panda ordered.
+
+<MultipleChoice id="MCQ-REG-01400">
+
+Cub Apparel delivers 200 jackets with the wrong lining to Panda Stores, which has paid nothing. Panda promptly notifies Cub that it rejects the jackets because of the lining. A week later, without Cub's consent, it puts all of them on sale in its shops. Cub sues for the price. Which of the following is correct?
+
+- Panda owes nothing, because it rejected the jackets promptly
+  > Panda's rejection was proper when it was made, but a buyer that rejects goods may not then use them as its own. Cub may treat the sale as an acceptance.
+- Panda owes nothing, because it may still revoke an acceptance
+  > Revocation is for a buyer that expected a cure or did not discover the defect. Panda knew of the lining and put the jackets on sale anyway.
+- Panda owes only what the jackets bring, because it sells them for Cub
+  > A merchant buyer sells rejected goods for the seller's account when the seller so instructs, or when they are perishable or losing value quickly. Neither is true here.
+- [o] Panda owes the contract price, less any damages for the lining
+  > Selling the jackets as its own is an acceptance, so Panda owes the price. It gave notice of the defect, so it may still recover damages for the wrong lining.
+
+The jackets did not conform, so Panda could reject them, and it did so in time. After that, it had to hold them with reasonable care until Cub could collect them. Putting them on sale in its own shops treated them as Panda's goods, and Cub, by suing for the price, treats that as an acceptance. A buyer that accepts goods owes the contract price. Because Panda told Cub about the lining within a reasonable time, it keeps its claim for damages.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01401">
+
+Polar Co. sells Grizzly Inc. a packaging machine for \$40,000 on 90-day credit. Grizzly accepts it, and a month later finds a defect that lowers its value by \$8,000. Grizzly keeps using the machine and tells no one. Ten months later, when Polar sues for the unpaid price, Grizzly mentions the defect for the first time. What can Polar recover?
+
+- Nothing, because the machine failed to conform to the contract
+  > This is the perfect tender rule, which lets a buyer reject goods. Grizzly accepted the machine, and a buyer that accepts goods owes their price.
+- Nothing, because a buyer that finds a hidden defect may revoke
+  > A buyer must notify the seller that it revokes within a reasonable time after it finds the defect. Grizzly used the machine for ten months without a word.
+- [o] All \$40,000, because Grizzly gave no timely notice of the defect
+  > A buyer that accepts goods must notify the seller within a reasonable time after it discovers a breach, or it loses every remedy, including an offset for the lower value.
+- The \$40,000 less \$8,000, because accepted goods must still conform
+  > A buyer can recover damages for accepted goods that are defective, but only if it notified the seller of the breach within a reasonable time.
+
+Acceptance makes the buyer liable for the contract price, but it does not end the buyer's claim for a defect. To keep that claim, the buyer must notify the seller within a reasonable time after it discovers the breach, or should have discovered it. Otherwise, it is barred from any remedy. Grizzly knew of the defect and said nothing for ten months while it used the machine, so it can neither revoke its acceptance nor reduce the price by \$8,000. Polar recovers the full \$40,000.
+
+</MultipleChoice>
+
+#### How the Two Sides' Damages Differ {/* #how-the-two-sides-damages-differ */}
+
+A seller's damages and a buyer's mirror each other, with two differences:
+
+| | Seller's Damages | Buyer's Damages |
+|---|---|---|
+| **After a substitute deal** | Contract price minus resale price | Cover price minus contract price |
+| **With no substitute deal** | Contract price minus the market price at the **time and place of tender** | Market price when the buyer **learned of the breach**, minus contract price |
+| **Incidental damages** | Added | Added |
+| **Consequential damages** | **Not available** | Added, if the seller had reason to know of them and the buyer could not reasonably have prevented them |
+| **Expenses saved** | Subtracted | Subtracted |
+
+> **Example:** On May 5, Kodiak tells Panda that it will not deliver the 100 bicycles due on June 1 for \$50,000. Panda does not buy others. Such bicycles cost \$52,000 on May 5 and \$56,000 on June 1. Panda's damages are measured on the day that it learned of the breach, so they are \$2,000, not \$6,000, plus any incidental damages and minus any expenses it saved. Panda could have bought other bicycles in May, so it cannot add the profit on sales that it lost in June for lack of them.
+
+```drawing
+# The day that Panda learns of the breach
+text: A line for the market price of 100 bicycles, which rises from $52,000 on May 5, when Panda learns of the breach, to $56,000 on June 1, when they were due. The contract price is a flat line at $50,000. Panda's damages are the $2,000 between the two lines on May 5.
+slide: reg/3.13/cover/2
+chart h=430 x=0..30 y=48000..58000:2000 $ xt="4 May 5, 30 June 1"
+- hline gray 50000 ;; The contract
+- line green 4,52000 30,56000 at=10,55700 ;; Market price
+- dot green 4,52000 at=6.4,50900 ;; $52,000
+- dot dark 30,56000 ;; $56,000
+[phone]
+table 100 bicycles | Price
+- The contract | $50,000
+- May 5: Panda learns // of the breach | __$52,000__
+- June 1: they are due | $56,000
+```
+
+When a seller refuses before the goods are due, as Kodiak did, courts have not all read "learned of the breach" the same way. The plain words point to the day of the refusal. In 1984, a [federal appeals court](https://static.case.law/f2d/736/html/1064-01.html) used the market price a commercially reasonable time later, because the UCC lets a buyer wait that long before it acts. For the exam, use the UCC's own words, the day that the buyer learned of the breach.
+
+A buyer that covers gets the full difference, even if it later passes the extra cost on. In May and June 1991, the price of lettuce shot up, and a California grower that had promised a buyer 14 truckloads a week at 9 cents a pound stopped delivering and sold to others for more. The buyer replaced the lettuce on the open market. In 1995, a [California appeals court](https://static.case.law/cal-app-4th/36/html/0376-01.html) let it recover the whole difference, \$655,960, although its own customer had paid all but \$70,000 of the extra cost. The \$233,000 that the buyer still owed for lettuce it had received came off, which left \$422,960.
+
+<MultipleChoice id="MCQ-REG-01402">
+
+Bear Co. repudiates a contract to buy machinery from Cub Inc. for \$60,000. After notice to Bear, Cub resells it in a commercially reasonable sale for \$52,000 and pays a broker \$1,000 for arranging the sale. Without Bear's payment, Cub cannot fund another deal and loses a \$2,500 profit on it, as Bear had reason to expect. What amount of damages can Cub recover from Bear?
+
+- \$8,000
+  > This is the contract price minus the resale price. It leaves out the broker's \$1,000, an incidental damage of the resale.
+- [o] \$9,000
+  > Cub recovers the contract price minus the resale price, \$60,000 - \$52,000 = \$8,000, plus \$1,000 of incidental damages.
+- \$10,500
+  > This adds the \$2,500 of lost profit in place of the broker's \$1,000. The commission is an incidental damage, while the profit lost on another deal is a consequential one.
+- \$11,500
+  > This adds the \$2,500 of profit lost on the other deal. That is a consequential damage, which the UCC gives to buyers but not to sellers, even when it was foreseeable.
+
+A seller that properly resells recovers the contract price minus the resale price, plus incidental damages, minus expenses saved: \$60,000 - \$52,000 + \$1,000 = \$9,000. The broker's commission is an incidental damage because it is a cost of the resale that the breach made necessary. The profit lost on another deal is a consequential damage. Under the UCC, a buyer may recover consequential damages that the seller had reason to know of, but a seller may not recover them at all.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01403">
+
+Polar Co. agrees to ship 500 monitors to Bear Co. on May 1 for \$100,000. Polar never ships them, and Bear learns this on May 12. Bear buys no other monitors and saves \$1,500 of freight. At the place of tender, the market price of the monitors is \$104,000 on May 1, \$109,000 on May 12, and \$112,000 on June 1, when Bear sues. What amount of damages can Bear recover?
+
+- \$2,500
+  > This uses the May 1 market price, the date of tender. That date measures a seller's damages. A buyer's damages use the market price when the buyer learned of the breach.
+- [o] \$7,500
+  > Bear learned of the breach on May 12, so it recovers \$109,000 - \$100,000 = \$9,000, minus the \$1,500 of freight that it saved.
+- \$9,000
+  > This uses the right market price but does not subtract the \$1,500 of freight that Bear saved because the monitors never came.
+- \$10,500
+  > This uses the market price on the day that Bear sued. A buyer that does not cover cannot add to its damages by waiting for a higher price.
+
+A buyer that does not cover recovers the market price when it learned of the breach minus the contract price, plus incidental and consequential damages, minus expenses saved because of the breach. Bear learned on May 12 that the monitors were never shipped, when the market price was \$109,000. Its damages are \$109,000 - \$100,000 - \$1,500 = \$7,500. The May 1 date of tender would matter to a seller whose buyer refused the goods, not to a buyer.
 
 </MultipleChoice>
 
@@ -1007,7 +1378,11 @@ Ben obtained the forklift by fraud, so he had voidable title. Under UCC §2-403,
 | Statute of limitations | 4 years from breach; may be shortened to 1 year |
 | Risk of loss | Shipment: at carrier; destination: on tender there; bailee: on the document or acknowledgment; no carrier: merchant on receipt, non-merchant on tender |
 | Warranties | Express, title, merchantability (merchants), fitness (any seller) |
+| Adequate assurance | Reasonable grounds and a written demand; no adequate answer within a reasonable time, at most 30 days, is a repudiation |
+| Seller's damages | Contract price minus resale price or market price, or the lost profit, plus incidental damages; expenses saved come off, and consequential damages are not available |
+| Stopping goods in transit | Insolvent buyer: any shipment; another breach: a truckload or larger |
 | Perfect tender | Buyer may reject for any nonconformity, subject to the seller's right to cure |
+| Acceptance | By saying so, by not rejecting in time, or by treating the goods as one's own; the buyer must still give notice of a defect |
 | Entrusting | Buyer in the ordinary course takes the entruster's title |
 
 ## Review Questions {/* #review-questions */}

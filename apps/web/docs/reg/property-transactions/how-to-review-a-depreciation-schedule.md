@@ -7,7 +7,7 @@ description: "How to review a tax depreciation schedule step by step, with a qui
 
 A depreciation schedule lists every asset a business holds, each with a cost, a placed-in-service date, a recovery period, a convention, and often an election, and it feeds Form 4562 and the return. Tax software computes flawlessly from whatever it is given, so the errors that survive are input errors, and the REG blueprint tests whether you can find them. Two of its cost recovery tasks, at the **Analysis** skill level, ask you to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that automated diagnostic and validation checks identify. Both rest on the **Application** tasks of calculating MACRS depreciation, determining which property is eligible for bonus depreciation or a Section 179 deduction, and calculating amortization of intangibles.
 
-This chapter gives you the method. It walks through a review in the order the numbers are built, shows how to work the messages tax software raises, and covers the errors that start in an earlier year or with a change in how an asset is used. A quick reference follows: recovery periods and eligibility for bonus depreciation and Section 179, amortization periods, and the rules for the year an asset is disposed of. The rules themselves are taught in [Cost Recovery, Depreciation, and Amortization](./cost-recovery-depreciation-and-amortization.md); this chapter turns them into a review. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) then applies the method to a full schedule for Kodiak Coffee Inc.
+This chapter gives you the method. It walks through a review in the order the numbers are built, shows how to work the messages tax software raises, and covers the errors that start in an earlier year or with a change in how an asset is used. A worked example then clears seven messages on one small business's schedule. A quick reference follows: recovery periods and eligibility for bonus depreciation and Section 179, amortization periods, and the rules for the year an asset is disposed of. The rules themselves are taught in [Cost Recovery, Depreciation, and Amortization](./cost-recovery-depreciation-and-amortization.md); this chapter turns them into a review. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) then applies the method to a full schedule for Kodiak Coffee Inc.
 
 ---
 
@@ -126,6 +126,8 @@ Some errors began before the current year: an asset that was never entered, a wr
 
 The error does not protect basis. Basis is reduced by the depreciation **allowed or allowable**: the amount claimed, but never less than the amount the taxpayer was entitled to claim. An asset left off the schedule still loses basis every year, so if it is sold before the missed depreciation is recovered, the taxpayer is taxed on a gain computed as if the depreciation had been taken, without ever having deducted it.
 
+The Supreme Court said so in 1943, in [Virginian Hotel Corp. v. Helvering](https://static.case.law/us/319/html/0523-01.html): "the depreciation basis is reduced by the amount 'allowable' each year whether or not it is claimed." Only the hotel's own result is out of date. It had deducted too much in years when the extra saved it no tax, and it lost basis for the extra anyway. Congress has since changed that part: a deduction above the allowable amount now reduces basis only as far as it saved tax ([26 U.S.C. 1016(a)(2)](https://www.law.cornell.edu/uscode/text/26/1016)). A year that was skipped still costs its full allowable amount.
+
 > **Example:** Panda Industries placed a \$60,000 machine in service in 2024 and depreciated it correctly that year, but left it off its 2025 return. Only one return is wrong, so Panda can amend its 2025 return to claim the missing depreciation. If the machine had been missing from both its 2024 and 2025 returns, Panda would instead file Form 3115 with its 2026 return and deduct the depreciation allowable for both years as a negative §481(a) adjustment in 2026.
 
 ```drawing
@@ -170,6 +172,95 @@ In March 2024, Kodiak Corp. placed in service a \$100,000 machine (7-year proper
   > This takes a full year's 2026 depreciation (\$17,490). Under the half-year convention, an asset sold during the year gets only half of that year's amount.
 
 Basis is reduced by the depreciation allowed or allowable: the amount claimed, but not less than the amount allowable. Kodiak's adjusted basis reflects all three years: \$100,000 - \$14,290 for 2024 - \$24,490 for 2025 (allowable, though not claimed) - \$8,745 for 2026 (half a year) = \$52,475. The gain is \$85,000 - \$52,475 = \$32,525. Kodiak can still recover the missed \$24,490: because the error appears on only one return, it can amend its 2025 return.
+
+</MultipleChoice>
+
+#### When Too Much Was Deducted {/* #when-too-much-was-deducted */}
+
+An error can run the other way. An asset in too short a class is written off too fast, and the change to the right class then adds income: a positive §481(a) adjustment. It is generally spread evenly over four years, the year of the change and the next three, as other income of the business. A taxpayer whose whole adjustment is less than \$50,000 may elect on Form 3115 to report all of it in the year of the change instead ([Publication 946](https://www.irs.gov/pub/irs-pdf/p946.pdf)), which makes sense in a year with a low tax rate or a loss to absorb it.
+
+> **Example:** In June 2024, Polar Co. paid \$40,000 for a stone patio at its cafe. It elected out of bonus depreciation and entered the patio as 7-year property. A patio is a land improvement, 15-year property, and the reviewer of the 2026 schedule finds the error after two returns.
+>
+> 1. **Deducted for 2024 and 2025:** \$40,000 × (14.29% + 24.49%) = \$15,512
+> 2. **Allowable:** \$40,000 × (5.00% + 9.50%) = \$5,800
+> 3. **Too much:** \$15,512 - \$5,800 = \$9,712
+> 4. **Added to income:** \$9,712 ÷ 4 = **\$2,428** in each year from 2026 through 2029
+> 5. **Depreciation for 2026:** \$40,000 × 8.55% = \$3,420, not the \$6,996 that the 7-year table gives
+
+```drawing
+# Too much comes back over four years
+text: Polar's positive adjustment of $9,712 is added to its income in four equal parts of $2,428, for 2026, 2027, 2028, and 2029.
+slide: reg/7.7/other/2
+columns h=360 $
+- (legend) green Added to Polar's income
+- 2026 | 2,428
+- 2027 | 2,428
+- 2028 | 2,428
+- 2029 | 2,428
+```
+
+Had Polar built the patio in June 2025, only one return would be wrong. Polar could then simply amend its 2025 return and give back \$40,000 × (14.29% - 5.00%) = \$3,716 of the deduction, all of it in that one year.
+
+<MultipleChoice id="MCQ-REG-01460">
+
+In April 2024, Grizzly Inc. put in \$80,000 of sidewalks, 15-year property. It elected out of bonus depreciation and depreciated them as 7-year property for 2024 and 2025. The rates for those years are 14.29% and 24.49% for 7-year property and 5.00% and 9.50% for 15-year property. With its 2026 return, Grizzly files Form 3115 and elects to report the whole adjustment for 2026. What amount does it add to Grizzly's 2026 income?
+
+- \$4,856
+  > This spreads the adjustment over four years (\$19,424 ÷ 4). That is the general rule for an adjustment that adds to income, but Grizzly elected a single year, as a taxpayer may when the whole adjustment is less than \$50,000.
+- \$11,992
+  > This corrects only the 2025 return: \$80,000 × (24.49% - 9.50%). The adjustment reaches back over every year that used the wrong class.
+- [o] \$19,424
+  > Grizzly deducted \$31,024 for the two years, and only \$11,600 was allowable. The difference is less than \$50,000, so Grizzly may elect to report all of it in 2026.
+- \$31,024
+  > This is everything that Grizzly deducted for the sidewalks in the two years. The \$11,600 that the 15-year class allows was a proper deduction, so it does not come back.
+
+A class that is too short is a wrong method, and two returns in a row used it, so Grizzly changes it with Form 3115 rather than amended returns. The §481(a) adjustment is the cumulative difference: \$80,000 × (14.29% + 24.49%) = \$31,024 deducted, less \$80,000 × (5.00% + 9.50%) = \$11,600 allowable, or \$19,424. An adjustment that adds to income is generally spread over the year of the change and the next three. Because the whole amount is less than \$50,000, Grizzly may elect to report it all in 2026, which can make sense in a year with a loss to absorb it.
+
+</MultipleChoice>
+
+#### Errors That Are Not a Method {/* #errors-that-are-not-a-method */}
+
+Form 3115 is for a method, and not every depreciation error is one. Some are corrected on amended returns instead, however many years they ran, and with no §481(a) adjustment ([Publication 946](https://www.irs.gov/pub/irs-pdf/p946.pdf)):
+
+- **An arithmetic or posting error,** such as a cost entered as \$52,000 instead of \$25,000.
+- **A wrong placed-in-service date.** Under the [regulations](https://www.law.cornell.edu/cfr/text/26/1.446-1), correcting the date is not a change in method. They also let a taxpayer who finds the mistake leave the old returns alone and correct it by adjustments on this year's return and later ones.
+- **A late or revoked election,** such as an election out of bonus depreciation that the taxpayer now regrets. This one generally needs the IRS's approval.
+
+A wrong class, method, or convention is a method, and so is not depreciating an asset at all or leaving out bonus depreciation that no one elected out of. So the reviewer asks two questions about an old error: is it a method, and on how many returns in a row does it appear?
+
+The second question has one exception. When the asset was placed in service only last year, so that just one return is wrong, the taxpayer may choose. It can amend that return, as long as it does so before it files this year's, or it can file Form 3115 with this year's return as if it had already adopted the method ([Rev. Proc. 2025-23, section 6.01(1)(b)](https://www.irs.gov/irb/2025-24_IRB)).
+
+<MultipleChoice id="MCQ-REG-01461">
+
+A review of Kodiak Corp.'s 2026 depreciation schedule turns up four problems. Each concerns a different asset, and each affected both the 2024 and the 2025 return. Which of them should Kodiak correct by filing Form 3115 with its 2026 return?
+
+- A machine's cost was entered as \$68,000 instead of \$86,000
+  > An arithmetic or posting error is not a method of accounting, however many returns repeat it. Kodiak corrects it on amended returns.
+- A packaging line placed in service in January 2025 was entered as December 2024
+  > Correcting a placed-in-service date is not a change in method. Kodiak may amend the old returns or correct the date by adjustments on this year's return and later ones.
+- Bonus depreciation was elected out of for 2024 furniture, a choice that Kodiak now regrets
+  > Nothing was computed wrongly. Taking back an election is not a change in method, and it generally needs the IRS's approval.
+- [o] A delivery truck was depreciated as 7-year property instead of 5-year property
+  > A wrong class is a method of accounting. Two returns in a row used it, so Kodiak changes it with Form 3115 and an adjustment for the earlier years.
+
+Form 3115 changes a method of accounting: a wrong class, depreciation method, or convention, not depreciating an asset at all, or leaving out bonus depreciation that no one elected out of. Once two or more returns in a row have used the wrong method, the taxpayer files Form 3115 instead of amending. A posting error, a wrong placed-in-service date, and an election that the taxpayer regrets are not methods, however long they ran, so they get no Form 3115 and no §481(a) adjustment.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01462">
+
+In March 2025, Dana, a sole proprietor, bought and placed in service a \$90,000 machine. She did not elect out of bonus depreciation, but her 2025 return deducted only regular MACRS. She has not yet filed her 2026 return, and she wants the missed deduction for 2026, when her tax rate is higher. What should Dana do?
+
+- Amend her 2025 return, because only one return is wrong
+  > Dana may amend, but that puts the deduction in 2025, the year with the lower rate. For an asset placed in service only last year, amending is one of two choices.
+- [o] File Form 3115 with her 2026 return
+  > The machine was placed in service only last year, so Dana may treat the error as a method that she has already adopted. The missed amount is then deducted in full for 2026.
+- Add the missed amount to the machine's 2026 MACRS deduction
+  > A later year's depreciation is never increased to make up for an earlier one. The missed amount is an adjustment of its own, and it takes Form 3115 to claim it.
+- Wait until two returns have the error, and then file Form 3115
+  > Dana does not have to wait. Waiting would mean filing a 2026 return that she knows is wrong, and it would move the deduction to 2027.
+
+Leaving out bonus depreciation that no one elected out of is a wrong method, and a taxpayer generally adopts a method only by using it on two returns in a row. So one wrong return is usually amended. There is an exception for an asset placed in service in the year just before: the taxpayer may amend that one return before filing this year's, or file Form 3115 with this year's return as if the method had been adopted. The missed deduction lowers income, so with Form 3115 all of it falls in 2026, the year that Dana prefers.
 
 </MultipleChoice>
 
@@ -273,6 +364,190 @@ In March 2025, Bear Co. bought a \$60,000 sport utility vehicle with a gross veh
   > This is the draft's figure: regular MACRS on the 75% carried forward from 2025 (\$60,000 × 75% × 32%). The log shows 45%, which also ends MACRS.
 
 Business use fell from 75% to 45%, so for 2026 and later years the vehicle is depreciated under ADS straight-line on each year's business-use basis: \$60,000 × 45% × 20% = \$5,400. Bear also recaptures the excess of the \$9,000 it claimed for 2025 over the \$4,500 ADS would have allowed (\$60,000 × 75% × 10%), including \$4,500 in 2026 income and adding it to the vehicle's basis. Because the president owns more than 5% of Bear, his personal miles cannot count as business use.
+
+</MultipleChoice>
+
+### Worked Example: Bram's Cider House {/* #worked-example-brams-cider-house */}
+
+Bram presses apples and sells the cider from a small building he owns. He is a sole proprietor, so his depreciation goes from Form 4562 to Schedule C, line 13. His profit for 2026, before any depreciation, is \$290,000. The draft return deducts \$433,641 of depreciation, which turns the profit into a loss of \$143,641, and the software raises seven messages about the schedule.
+
+Three facts apply to every asset. Bram ordered everything he bought in 2026 during that year. He wants bonus depreciation on whatever qualifies. And he elected out of it for every class of property in 2023, when he bought the old press and the truck.
+
+| Asset | What the draft enters | Draft deduction |
+|---|---|---:|
+| Old press, June 2023 | \$40,000, 7-year, fourth year | \$4,996 |
+| Refrigerated truck, June 2023 | \$50,000, 7-year, fourth year | 6,245 |
+| New press, September 2026 | \$52,000, bonus | 52,000 |
+| Bottling line, December 2026 | \$160,000, bonus | 160,000 |
+| Extension of the building, May 2026 | \$117,000, QIP, bonus | 117,000 |
+| Pickup truck, March 2026 | \$48,000, 80% business use, bonus | 38,400 |
+| Garden fence, June 2026 | \$24,000, Section 179 | 24,000 |
+| Cider tank, April 2026 | \$31,000, bonus | 31,000 |
+| **Total, Form 4562, line 22** | | **\$433,641** |
+
+#### Six Messages and the Papers That Answer Them {/* #six-messages-and-the-papers-that-answer-them */}
+
+No rule settles a message until a document has settled the fact. Take the date first, because it can change the convention for everything bought in the year, and leave Section 179 until the other deductions are right.
+
+1. **"The bottling line was placed in service in the last month of the year."** The invoice is dated November 20, and the line was delivered on December 18. The installer's report says that it was put together and tested on January 14, 2027. It was not ready for use in 2026, so the draft's \$160,000 becomes **\$0**, and the line goes on the 2027 schedule. It was acquired after January 19, 2025, so it gets 100% bonus depreciation then. Moving it also settles the convention. In December 2026, it would have been about 52% of the property that counts in the [40% test](./cost-recovery-depreciation-and-amortization.md#mid-quarter-convention). Without it, nothing was placed in service in the last quarter, so the half-year convention applies.
+2. **"Confirm that this improvement is inside the building."** The builder's invoice reads "extension," with \$30,000 for a foundation, \$52,000 for outside walls, and \$35,000 for a roof. An enlargement is not QIP. It is part of the building: 39-year property, with no bonus depreciation and no Section 179. The elective 100% allowance for [qualified production property](./cost-recovery-depreciation-and-amortization.md#bonus-depreciation) does not help, because it leaves out food and drinks that are made in the same building as the shop that sells them ([26 U.S.C. 168(n)(2)](https://www.law.cornell.edu/uscode/text/26/168)). The first-year rate for May is 1.605%, so \$117,000 becomes **\$1,878**.
+3. **"Business use is 80%. Is there written evidence?"** The mileage log shows 15,000 miles: 7,200 for deliveries and supplies, 4,800 between home and the cider house, and 3,000 for personal trips. Bram had counted the drive to work, but commuting is personal. Business use is 7,200 ÷ 15,000 = 48%, which is not more than half, so the pickup gets no bonus depreciation, only ADS straight-line over 5 years. The pickup is rated at more than 6,000 pounds, so the dollar caps on passenger automobiles do not apply to it. The first year's rate under the half-year convention is 10%: \$48,000 × 48% × 10% = **\$2,304**.
+4. **"The old press takes a full year of depreciation. Is it still in use?"** The dealer's invoice of September 9 shows a new press for \$70,000, less \$18,000 for the old one, and \$52,000 due in cash. Bram traded the old press in. A tax-free exchange is only for real property now ([26 U.S.C. 1031](https://www.law.cornell.edu/uscode/text/26/1031)), so a trade-in of equipment is a sale and a purchase. The new press cost what Bram gave for it, cash and old press together: **\$70,000**, all of it bonus depreciation. The old one gets half a year, **\$2,498**. Its sale goes on Form 4797: \$18,000 less an adjusted basis of \$40,000 - \$22,508 - \$2,498 = \$14,994 is a gain of \$3,006, all ordinary income under §1245.
+5. **"Section 179 is elected on a 15-year asset."** Some 15-year property qualifies for Section 179, such as QIP. A fence around the tasting garden is a land improvement, and it does not. But a land improvement does get bonus depreciation, so the deduction is still **\$24,000**. It moves from line 12 of Form 4562 to line 14a.
+6. **"The tank's cost is more than its invoice."** The tank's invoice is for \$27,500. The file also has a \$1,300 freight bill and \$2,200 from the plumber who installed it. Freight and installation are part of an asset's cost, so **\$31,000** is right. Change nothing, and write a note that names the three papers.
+
+```drawing
+# A trade-in is a sale and a purchase
+text: The two halves of the trade-in on September 9, 2026. The sale: the old press goes for $18,000, less its adjusted basis of $14,994, for an ordinary gain of $3,006 on Form 4797. The purchase: the new press costs $70,000, which is $52,000 in cash and $18,000 in value, and all of it gets bonus depreciation on Form 4562.
+slide: reg/7.7/trade/3
+buckets h=190
+- ![truck-key] The sale of the old press
+  - $18,000, less a basis of $14,994
+  - __$3,006 of ordinary gain__, Form 4797
+- ![new-chest] The purchase of the new one
+  - $52,000 in cash and $18,000 in value
+  - __$70,000 of bonus__, Form 4562
+```
+
+The fifth message changes no total, but it still matters. Section 179 is limited to the income of Bram's businesses and wages, and bonus depreciation is not, so the same \$24,000 on the wrong line could have been carried forward instead of deducted.
+
+<MultipleChoice id="MCQ-REG-01463">
+
+In September 2026, Polar Co. buys a new machine priced at \$90,000. The dealer takes Polar's old machine at its fair market value, \$22,000, and Polar pays the other \$68,000 in cash. The old machine's adjusted basis, after its 2026 depreciation, is \$15,000. Polar did not elect out of bonus depreciation. What are Polar's bonus depreciation on the new machine and its gain on the old one, respectively?
+
+- \$68,000; \$0
+  > This treats the \$22,000 as a discount. It is what Polar received for the old machine, so it is the price of a sale and part of the new machine's cost.
+- \$68,000; \$7,000
+  > The gain is right, but the cost is not. Polar gave up a machine worth \$22,000 as well as the cash, and both are part of what the new one cost.
+- \$83,000; \$0
+  > This puts off the gain and adds the old machine's \$15,000 basis to the cash, as in a like-kind exchange. That treatment is now only for real property.
+- [o] \$90,000; \$7,000
+  > The new machine cost \$68,000 in cash plus \$22,000 in value, all of it eligible for bonus depreciation. The old one was sold for \$22,000 against a basis of \$15,000.
+
+A trade-in of equipment is a sale and a purchase, because a like-kind exchange is now only for real property. The sale: \$22,000 less an adjusted basis of \$15,000 is a gain of \$7,000, reported on Form 4797. The purchase: the new machine costs \$68,000 + \$22,000 = \$90,000, and since Polar acquired it after January 19, 2025, all of it is deductible as bonus depreciation. An entry for only the cash on the dealer's invoice misses both halves.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01464">
+
+In March 2026, Leo, a sole proprietor, buys a new pickup truck for \$60,000, his only addition for the year. Its gross vehicle weight rating is 7,000 pounds, so no dollar cap applies. Leo's log shows 20,000 miles: 9,000 to customers, 4,000 between his home and his shop, and 7,000 on personal trips. The first-year rates are 20% under MACRS and 10% under ADS. What is Leo's 2026 depreciation deduction for the truck?
+
+- [o] \$2,700
+  > Driving between home and the shop is commuting, which is personal. Business use is 9,000 ÷ 20,000 = 45%, not more than half, so the truck gets only ADS: \$60,000 × 45% × 10%.
+- \$5,400
+  > This has the right business use, 45%, but applies the MACRS rate (\$60,000 × 45% × 20%). Listed property used 50% or less for business must use ADS straight-line.
+- \$27,000
+  > This takes bonus depreciation on the 45% used for business. Bonus depreciation on listed property requires business use of more than 50%.
+- \$39,000
+  > This counts the 4,000 miles to and from the shop as business, which makes 65% and would allow bonus depreciation (\$60,000 × 65%). Commuting is personal.
+
+The log decides this one, not the software. The miles to customers are business, and the miles between home and a regular workplace are commuting, which is personal however necessary it is. So business use is 9,000 ÷ 20,000 = 45%. A pickup truck is listed property, and at 50% or less it gets no bonus depreciation and no Section 179, only ADS straight-line over 5 years. With a half year in the first year, the deduction is \$60,000 × 45% × 10% = \$2,700.
+
+</MultipleChoice>
+
+#### The Truck's Three Wrong Years {/* #the-trucks-three-wrong-years */}
+
+The seventh message says that a truck is in the 7-year class. Trucks are 5-year property, so Bram has deducted too little since 2023:
+
+| Year | Deducted, 7-year | Allowable, 5-year | Missed |
+|---|---:|---:|---:|
+| 2023 | \$7,145 | \$10,000 | \$2,855 |
+| 2024 | 12,245 | 16,000 | 3,755 |
+| 2025 | 8,745 | 9,600 | 855 |
+| **Total** | **\$28,135** | **\$35,600** | **\$7,465** |
+
+A wrong class is a method, and three returns in a row have used it. So Bram does not amend them. He files Form 3115 with his 2026 return and makes two corrections:
+
+- **This year's depreciation** uses the 5-year table: \$50,000 × 11.52% = \$5,760, which is \$485 less than the draft's \$6,245.
+- **The three earlier years** come in at once, as a negative §481(a) adjustment of \$7,465. It is not depreciation for 2026, so it stays off Form 4562. A sole proprietor deducts it with other expenses, in Part V of Schedule C ([Instructions for Schedule C](https://www.irs.gov/pub/irs-pdf/i1040sc.pdf)).
+
+<MultipleChoice id="MCQ-REG-01465">
+
+In May 2023, Nora, a sole proprietor, placed \$40,000 of computers in service. She elected out of bonus depreciation and depreciated them as 7-year property for 2023 through 2025. They are 5-year property.
+
+| Year | 5-year rate | 7-year rate |
+|---|---:|---:|
+| 2023 | 20.00% | 14.29% |
+| 2024 | 32.00% | 24.49% |
+| 2025 | 19.20% | 17.49% |
+| 2026 | 11.52% | 12.49% |
+
+With her 2026 return, Nora files Form 3115 to correct the class. What amounts should she deduct for 2026 as depreciation on the computers and as the adjustment for the earlier years, respectively?
+
+- \$4,608; \$1,493
+  > This spreads the adjustment over four years (\$5,972 ÷ 4). Only an adjustment that adds to income is spread. One that lowers income is deducted in full in the year of the change.
+- [o] \$4,608; \$5,972
+  > Depreciation for 2026 uses the 5-year table, \$40,000 × 11.52%. The \$5,972 that the 7-year class missed in 2023 through 2025 is deducted all at once.
+- \$4,996; \$5,972
+  > The adjustment is right, but the depreciation still uses the 7-year table (\$40,000 × 12.49%). The change to the correct class covers 2026 too.
+- \$10,580; \$0
+  > This adds the missed amounts to the year's depreciation. They are not depreciation for 2026, so they are deducted separately and stay off Form 4562.
+
+A wrong class on three returns in a row takes Form 3115 and two corrections. This year's depreciation comes from the right table: \$40,000 × 11.52% = \$4,608. The earlier years come in as a §481(a) adjustment: \$40,000 × (20.00% + 32.00% + 19.20%) = \$28,480 allowable, less \$40,000 × (14.29% + 24.49% + 17.49%) = \$22,508 deducted, or \$5,972. It lowers income, so all of it is deducted in 2026, with the other expenses on Schedule C rather than on Form 4562.
+
+</MultipleChoice>
+
+#### The Corrected Schedule {/* #the-corrected-schedule */}
+
+| Asset | Draft | Corrected | Form 4562 |
+|---|---:|---:|---|
+| Old press | \$4,996 | \$2,498 | Line 17 |
+| Refrigerated truck | 6,245 | 5,760 | Line 17 |
+| New press | 52,000 | 70,000 | Line 14a |
+| Bottling line | 160,000 | 0 | None in 2026 |
+| Extension | 117,000 | 1,878 | Line 19j |
+| Pickup truck | 38,400 | 2,304 | Lines 27 and 21 |
+| Garden fence | 24,000 | 24,000 | Line 14a, not line 12 |
+| Cider tank | 31,000 | 31,000 | Line 14a |
+| **Total, line 22** | **\$433,641** | **\$137,440** | |
+
+```drawing
+# From the draft to the corrected total
+text: The draft's depreciation of $433,641, less $160,000 for the bottling line, less $115,122 for the extension, less $36,096 for the pickup truck, plus $15,502 for the two presses together, less $485 for the refrigerated truck, is $137,440.
+slide: reg/7.7/sum
+bridge h=430 $
+- (start) Draft | 433,641
+- Bottling // line | -160,000
+- Extension | -115,122
+- Pickup | -36,096
+- Presses | +15,502
+- Truck | -485
+- (total) Correct | 137,440
+[phone]
+table Depreciation for 2026 |
+- Draft | $433,641
+- Bottling line | (160,000)
+- Extension | (115,122)
+- Pickup | (36,096)
+- Presses | 15,502
+- Truck | (485)
+- (total) Correct | $137,440
+```
+
+Schedule C now shows a profit of \$290,000 - \$137,440 - \$7,465 = **\$145,095**, where the draft showed a loss of \$143,641, and the \$3,006 gain on the old press comes in separately, through Form 4797. Not one of the errors was in the software's arithmetic. Each came from something a person had typed in, and each was settled by a paper that the software had never seen.
+
+<MultipleChoice id="MCQ-REG-01466">
+
+Grizzly Inc.'s draft 2026 Form 4562 shows total depreciation of \$260,000, including its Section 179 expense. The reviewer finds errors in three of the assets. Everything else in the draft is right, and Grizzly did not elect out of bonus depreciation.
+
+| Asset | Draft deduction | What the documents show |
+|---|---|---|
+| Machine | \$90,000, bonus | Installed and tested in January 2027 |
+| Used van | \$8,000, a full year | Sold in August 2026; half-year convention |
+| Fence | \$30,000, Section 179 | 15-year land improvement, bought new in 2026 |
+
+What total should the corrected Form 4562 show?
+
+- \$136,000
+  > This takes the fence's \$30,000 off. A land improvement does not qualify for Section 179, but it gets bonus depreciation, so the same amount moves to another line.
+- \$162,000
+  > This takes the van's whole \$8,000 off. An asset sold during the year still gets half of the year's depreciation under the half-year convention.
+- [o] \$166,000
+  > The machine's \$90,000 comes off, and so does half of the van's \$8,000. The fence's \$30,000 only moves from Section 179 to bonus depreciation.
+- \$170,000
+  > This leaves the van's full \$8,000 in. In the year of a sale, the half-year convention allows only half of the year's amount.
+
+Three findings make two changes to the total. The machine was not ready for use until January 2027, so its \$90,000 leaves the 2026 schedule and goes on the next one. The van was sold, so it keeps half of its \$8,000. The fence is on the wrong line but at the right amount: land improvements do not qualify for Section 179, and they do get 100% bonus depreciation. So the total is \$260,000 - \$90,000 - \$4,000 = \$166,000. The fence's correction still matters, because Section 179 is limited to business income and bonus depreciation is not.
 
 </MultipleChoice>
 

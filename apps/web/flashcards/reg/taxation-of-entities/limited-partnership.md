@@ -71,6 +71,83 @@ Qualified nonrecourse financing: four conditions
 
 A loan from the **seller** of the property does not qualify.
 
+## events-that-change-debt-shares
+title: Events that change debt shares
+section: when-a-partners-share-of-the-debt-changes
+
+Five events that change a partner's share of partnership debt
+
+???
+
+1. The partnership borrows.
+2. It repays a loan.
+3. A partner guarantees a loan.
+4. A partner contributes property with a loan on it.
+5. A new partner joins.
+
+After each, ask who would have to pay the loan now.
+
+## net-change-in-debt-share
+title: One transaction, up and down
+section: when-a-partners-share-of-the-debt-changes
+
+Limited partnership swaps a \$100,000 recourse loan for a \$100,000 nonrecourse one. General partner's profit share: 25%.
+
+General partner's basis?
+
+???
+
+**Falls by \$75,000.** The \$100,000 loan leaves and 25% of the new one, \$25,000, comes in. When one transaction does both, only the **net change** counts as a distribution or a contribution.
+
+## guarantee-of-a-nonrecourse-loan
+title: Guaranteeing a nonrecourse loan
+section: when-a-partner-guarantees-a-loan
+
+Limited partner with 30% of profits guarantees all of a \$90,000 nonrecourse loan.
+
+Share of the loan, before and after?
+
+???
+
+**\$27,000 before, \$90,000 after.** The guarantor now bears the risk of loss, so the loan becomes recourse to that partner. The other partners lose their \$63,000 of it, although they signed nothing.
+
+## guarantees-that-move-nothing
+title: Guarantees that move no debt
+section: when-a-partner-guarantees-a-loan
+
+Two guarantees that add nothing to a limited partner's debt share
+
+???
+
+1. **A loan the general partner already owes.** The limited partner could collect from the general partner, who still bears the loss.
+2. **Only the last part of a loan** (a "bottom dollar" guarantee). The partner pays nothing until the lender has lost the rest.
+
+## new-partner-and-old-partners-basis
+title: Basis when a new partner joins
+section: when-a-new-partner-joins
+
+New partner takes 25% of a partnership with one \$80,000 nonrecourse loan. Kim goes from 60% to 45%.
+
+Kim's basis?
+
+???
+
+**Falls by \$12,000** = 15% × \$80,000, a deemed cash distribution.
+
+Only the debt that all the partners share is divided again. A loan that one partner guaranteed stays with that partner.
+
+## reporting-a-drop-in-debt-share
+title: Reporting a drop in debt share
+section: when-a-smaller-share-of-the-debt-is-taxed
+
+Drop in a partner's debt share: who reports what?
+
+???
+
+**The partnership** shows the decrease on Schedule K-1 as a distribution of money, with the partner's share of the liabilities at the start and the end of the year.
+
+**The partner** adds the year's income to basis, then reports any excess as gain on Form 8949 and Schedule D.
+
 ## limited-partner-material-participation
 title: Material participation by limited partners
 section: passive-activity-treatment

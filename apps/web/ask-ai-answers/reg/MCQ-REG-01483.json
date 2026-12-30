@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01483",
+  "hash": "746161b32089",
+  "answers": [
+    {
+      "id": "MCQ-REG-01483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report gross receipts of $18,000 and attach a statement that explains the difference. Tess's income is what she was paid. The statement is there because the IRS holds a form that says something else.\n\n**Gross receipts of $28,000, with a $10,000 expense for the difference.** The profit comes out right, which makes this tempting. But a deduction has to be for an expense that was paid, and Tess paid nothing. She would be signing a return with two false figures on it, too much income and an expense that never happened.\n\n**Gross receipts of $28,000, with a refund claim once the corrected form comes.** This lets the payer's mistake set Tess's tax. She would pay income tax and self-employment tax on $10,000 that she never received, then wait for a refund that depends on when Polar sends the corrected form. Nothing requires that. The right amount goes on the return the first time.\n\n**Gross receipts of $18,000, with a statement that explains the difference.** This is the answer. When the Forms 1099-NEC add up to more than gross receipts, the taxpayer attaches a statement to say why. Tess's can be short: what the form shows, what Polar paid, and that she has asked for a correction.\n\n**Gross receipts of $18,000, with an explanation only if the IRS asks for one.** The amount is right, but the timing of the explanation is not. The IRS's computers compare its $28,000 with her $18,000. With no statement, the likely result is a notice that proposes tax on the gap.\n\nPolar's agreement helps as proof, so Tess should keep it in writing with her invoices and bank records. It does not change what goes on the return.",
+      "followups": [
+        "What should the statement say?",
+        "What if Polar refuses to correct the form?",
+        "What if the form showed too little?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a taxpayer does with an information return that is wrong. The return follows the facts, and it also has to account for the form.\n\n**Why the form does not decide.** A Form 1099 is the payer's report of what it paid. It is evidence, and payers make mistakes. The taxpayer signs the return as true, so the amount on it has to be the one that was earned.\n\n**Why the form cannot be ignored.** The IRS gets a copy and matches it to the return. A difference that nobody explains looks like income left off.\n\nSo there are four steps:\n\n1. Ask the payer in writing for a corrected form, and keep a copy.\n2. Report the right amount, whether or not the correction has come.\n3. Explain the difference where the return has a place for it. On Schedule C, that is an attached statement when the Forms 1099-NEC come to more than line 1.\n4. Keep the proof: invoices, bank deposits, and letters.\n\nThe steps do not wait for each other. A payer that is slow, or that refuses, does not hold up the return.\n\nTess was paid $18,000, so that is her line 1, and the statement accounts for the other $10,000. See [A Form the Taxpayer Disputes](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#a-form-the-taxpayer-disputes).",
+      "followups": [
+        "Does the same approach work for a wrong Form W-2?",
+        "What proof does the IRS accept?",
+        "What if the corrected form comes after filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01483.mcq-explain-choices": 1,
+    "MCQ-REG-01483.mcq-concept": 1
+  }
+}

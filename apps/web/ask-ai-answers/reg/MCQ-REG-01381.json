@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01381",
+  "hash": "9e1ca4e615bf",
+  "answers": [
+    {
+      "id": "MCQ-REG-01381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "No, because the later hours are under 5% of her time on the gain. Dana spent 4 of her 99 hours after the sale, about 4%, and time that small is ignored.\n\n**Yes, because the gain is a substantial portion of the return.** It is, and that matters only for work that counts. The planning does not count, because the sale had not happened yet. The follow-up does not count, because it was too short. With nothing left to count, the size of the gain never comes into it.\n\n**Yes, because all 99 hours concerned an entry on the return.** They concerned the same sale, but the rule splits them at the day it took place. Advice about a deal that is still a plan is tax planning, even though the result goes on a return later. Adding all the hours together forgets that split.\n\n**No, because a lawyer's advice on a deal is never return preparation.** The result is right, but the word \"never\" is wrong. The rules look at what a person did, not at the person's profession. A lawyer who is paid for enough advice after a deal, on a substantial portion of the return, is a nonsigning preparer.\n\n**No, because the later hours are under 5% of her time on the gain.** This is the answer. Take the time after the event, 4 hours, and divide it by all the time spent on the position, 99 hours. The result is 4.04%. One more hour would have made it 5 of 100, exactly 5%, and the limit is less than 5%.",
+      "followups": [
+        "What if Dana had advised early to avoid the rules?",
+        "What would Dana owe if she were a preparer?",
+        "Does unpaid advice count after a deal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A preparer helps report what has happened. A planner helps decide what will happen. The preparer rules reach the first and not the second, so the date of the deal divides an adviser's work in two.\n\n- **Before the event:** advice about a deal that is still a plan does not count, even if the deal later goes on a return.\n- **After the event:** advice on whether an item goes on the return, what kind of item it is, or how much it is counts as preparing that entry. If the entry is a substantial portion of the return, the adviser is a nonsigning preparer.\n\nClients often call their adviser once more with a small question. So that one phone call does not change everything, the time after the event is ignored when it is **less than 5%** of all the time that the adviser spent on the position. Dana's 4 hours of 99 are about 4%.\n\nThe rule also guards against misuse. The earlier hours do count if three things are true: the position comes mainly from that advice, the advice was given early mainly to avoid becoming a preparer, and the adviser confirmed it afterward for the return. Nothing suggests that here.\n\nBeing outside the definition means that the preparer penalties do not reach Dana for this return. Circular 230 still applies to her advice.\n\nSee [Advice Before and After the Deal](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#advice-before-and-after-the-deal).",
+      "followups": [
+        "When is a portion of a return substantial?",
+        "What duties does a nonsigning preparer have?",
+        "Who signs when several people worked on a return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01381.mcq-explain-choices": 1,
+    "MCQ-REG-01381.mcq-concept": 1
+  }
+}

@@ -13,7 +13,7 @@ The individual chapters teach you to compute gross income, adjusted gross income
 
 The blueprint repeats the pair for "the accuracy of the adjusted gross income and taxable income reported" and for "the accuracy of the losses reported" and "the loss limitations reported." A task-based simulation can hand you a stack of Forms W-2, 1099, and K-1, a draft return, and a list of software messages, and ask what is wrong.
 
-This chapter works two exercises for tax year 2026, each with source data, a draft return, the software's messages, and a worked solution: a married couple whose return tests gross income, AGI, and taxable income, and a single taxpayer whose return tests losses. A checklist and exam tips close the chapter. The exercises apply the method and the placement rules in [How to Review Form 1040](./how-to-review-form-1040.md): [how to work a diagnostic message](./how-to-review-form-1040.md#how-to-work-a-diagnostic-message), [where each common item goes on the 2026 return](./how-to-review-form-1040.md#where-items-go-on-the-2026-form-1040), and the information returns behind the most common errors, so read that chapter first. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md). This chapter's companion for entity returns is [Review Exercise: Forms 1120-S and 1065](../taxation-of-entities/reviewing-forms-1120-s-and-1065.md).
+This chapter works two exercises for tax year 2026, each with source data, a draft return, the software's messages, and a worked solution: a married couple whose return tests gross income, AGI, and taxable income, and a single taxpayer whose return tests losses. A shorter example then covers mistakes that no message points to, and a checklist and exam tips close the chapter. The exercises apply the method and the placement rules in [How to Review Form 1040](./how-to-review-form-1040.md): [how to work a diagnostic message](./how-to-review-form-1040.md#how-to-work-a-diagnostic-message), [where each common item goes on the 2026 return](./how-to-review-form-1040.md#where-items-go-on-the-2026-form-1040), and the information returns behind the most common errors, so read that chapter first. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md). This chapter's companion for entity returns is [Review Exercise: Forms 1120-S and 1065](../taxation-of-entities/reviewing-forms-1120-s-and-1065.md).
 
 ## Exercise 1: Nina and Owen (Income and Deductions) {/* #exercise-1-nina-and-owen-income-and-deductions */}
 
@@ -349,6 +349,189 @@ Mara owns 30% of Grizzly Inc., an S corporation, and works full time in its busi
   > This is the draft's figure. The loss is limited to Mara's stock and debt basis, and the excess is suspended.
 
 The first hurdle is basis: \$12,000 of stock basis plus \$8,000 of debt basis from Mara's direct loan, or \$20,000. Guaranteeing the corporation's bank loan does not create basis, because Mara has made no economic outlay unless she actually pays on the guarantee. She deducts \$20,000, which reduces her stock basis and then her debt basis to zero, and the other \$40,000 is suspended until she has basis again. She materially participates, so the loss is nonpassive, and the \$20,000 she invested and lent is at risk. The reviewer attaches Form 7203 and reports \$20,000 on Schedule E.
+
+</MultipleChoice>
+
+---
+
+## When the Software Says Nothing {/* #when-the-software-says-nothing */}
+
+Every mistake in Avery's return came with a message. In practice, some mistakes raise none, because software checks what was typed in against other things that were typed in. It cannot know what was left out.
+
+A 1993 return shows how far that can go. A man in California took \$125,000 out of his IRAs and reported \$13,400 of it. The return also left out a \$64,054 gain on the sale of a home, took some deductions twice, and deducted \$11,000 for buying a horse, for which only \$393 of depreciation was allowed. He said that the return was complicated and that he had used tax software. In 2000, the [Tax Court](https://static.case.law/tc/114/html/0259-01.html) upheld a negligence penalty on the errors that he had conceded: "Tax preparation software is only as good as the information one puts into it."
+
+The same can happen with a loss. A broker has to report a wash sale in box 1g of Form 1099-B only when the sale and the purchase are in the **same account** and are of the same security. If the client sells at one broker and buys back at another, box 1g may be blank, the software has nothing to compare, and the loss is still disallowed. So for every loss on stock, ask whether the client bought the same stock within 30 days before or after the sale, in **any** account, including an IRA or a spouse's account.
+
+<MultipleChoice id="MCQ-REG-01467">
+
+A preparer enters the documents that a client provided, and the tax software then checks the entries in the draft return against one another. Each of the following errors affects the return. Which of them is a diagnostic message most likely to point to?
+
+- [o] A loss on Form 1040 larger than the loss that Schedule D allows
+  > Both numbers are in the return, so the software can compare them and see that they do not match.
+- Cash fees that the client earned and did not tell the preparer about
+  > Nothing in the entries hints at the fees. Finding them takes questions to the client or a look at bank deposits.
+- A Form 1099-INT that the client received and forgot to send along
+  > The software cannot know that a form exists. Comparing the return with last year's list of payers would show the gap.
+- A stock loss where the client bought the shares back at another broker
+  > No entry shows the purchase, so the loss looks ordinary. The reviewer has to ask whether the client bought the stock back.
+
+Diagnostic checks compare what was typed in with other things that were typed in. A loss on Form 1040 that is larger than the one on Schedule D is a mismatch between two entries, so it raises a message. The other three errors come from something that was never entered, and no comparison of entries can show what is missing. A return with no messages may still be wrong, so a reviewer checks it against the source documents and asks the client what is not there.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01468">
+
+Rey's Form 1099-B from Kodiak Securities reports a \$5,000 loss on Polar Inc. shares that he sold on December 1, 2026. Box 1g, wash sale loss disallowed, is blank. On December 15, he bought the same number of Polar shares through a different broker, and he still holds them. How should a reviewer treat the loss on Rey's 2026 return?
+
+- Allow it, because the broker reported no wash sale
+  > A broker must report a wash sale only when the sale and the purchase are in the same account. A blank box does not settle the question.
+- Allow it, because the new shares are in another account
+  > The wash sale rule looks at what the taxpayer bought, in any account. The separate account only explains why box 1g is blank.
+- Disallow it for good, with no change to any basis
+  > A wash sale loss is generally deferred, not lost. The \$5,000 goes into the basis of the shares that Rey bought.
+- [o] Disallow it, and add it to the basis of the new shares
+  > Rey bought the same stock 14 days after the sale, so this is a wash sale, whichever broker he used.
+
+A loss on stock is disallowed when the taxpayer buys substantially identical stock within 30 days before or after the sale, in any account. Kodiak Securities could not see the purchase at the other broker, so it left box 1g blank, and the software had nothing to compare. The reviewer reports the sale on Form 8949 with code W and a \$5,000 adjustment, and adds \$5,000 to Rey's basis in the new shares.
+
+</MultipleChoice>
+
+### Losses That Depend on Each Other {/* #losses-that-depend-on-each-other */}
+
+Some limits depend on AGI, or on a loss that another limit has already cut. Then the order of the review matters:
+
+1. **Schedule D first.** It gives the capital loss that goes into AGI.
+2. **Each pass-through loss next,** through basis, at risk, and passive activity, in that order.
+3. **The rental allowance after those,** because it depends on modified AGI.
+4. **The total last,** and then the list of what goes on to next year.
+
+> **Example:** Clement, who files single, earned \$123,000 of wages in 2026. His papers show five more things:
+>
+> - **Stock.** On December 4, he sold 300 shares of Panda Industries, which he had bought in May, for \$24,000. They cost \$30,000. On December 18, he bought 100 shares of Panda through another broker for \$8,000. Neither Form 1099-B shows a wash sale. He also had a \$7,000 long-term gain on Bear Co. stock.
+> - **His old home.** He sold it for \$240,000 and received a Form 1099-S. It had cost him \$260,000, and he had always lived there himself.
+> - **A carryover.** His 2025 Capital Loss Carryover Worksheet shows \$9,000, all short-term.
+> - **An orchard.** He is a limited partner in Bruin Orchards LP and does no work there. His Schedule K-1 reports a \$14,000 ordinary loss. His basis before the loss is \$8,000, all of it cash that he put in, and he has no share of the partnership's debts.
+> - **A cottage.** He owns it, approves its tenants, and sets the rent. It lost \$18,000.
+>
+> The draft deducts \$3,000 on line 7a of Form 1040, the whole \$14,000, and the whole \$18,000, so its AGI is \$88,000.
+
+**1. Schedule D.** Three of its lines are wrong, and only two of them would raise a message:
+
+- **The wash sale.** The 100 new shares replace 100 of the 300 sold, so \$6,000 × 100 / 300 = \$2,000 of the loss is disallowed, with code W on Form 8949. The other **\$4,000** counts. The new shares' basis is \$8,000 + \$2,000 = \$10,000.
+- **The home.** A loss on a personal residence is never deductible. Because a Form 1099-S was issued, the sale still goes on Form 8949, with code L and a \$20,000 adjustment that brings the result to **\$0**.
+- **The carryover.** The draft has it on line 14, as long-term. It belongs on line 6, as short-term.
+
+| Clement's Schedule D | Draft | Corrected |
+|---|---:|---:|
+| Panda Industries, short-term | (\$6,000) | (\$4,000) |
+| Carryover, line 6, short-term | 0 | (9,000) |
+| **Line 7, net short-term** | **(\$6,000)** | **(\$13,000)** |
+| Bear Co., long-term | \$7,000 | \$7,000 |
+| Home, long-term | (20,000) | 0 |
+| Carryover, line 14, long-term | (9,000) | 0 |
+| **Line 15, net long-term** | **(\$22,000)** | **\$7,000** |
+| Line 16, net capital loss | (\$28,000) | (\$6,000) |
+| **Line 21, allowable loss** | **(\$3,000)** | **(\$3,000)** |
+| Carried to 2027 | \$3,000 short-term and \$22,000 long-term | \$3,000 short-term |
+
+The deduction is \$3,000 either way, so nobody would find these mistakes by looking at Form 1040. They would show up in later years, when \$22,000 of losses that Clement does not have offset his gains.
+
+```drawing
+# The deduction is the same, but not what goes on to 2027
+text: Two columns with the capital loss that Clement carries to 2027. The draft carries $25,000, and the corrected return carries $3,000. Line 7a is a $3,000 loss on both.
+slide: reg/10.8/carry/4
+columns h=330 $
+- (legend) gray Capital loss carried to 2027
+- The draft | 25000
+- Corrected | ((3000))
+text Line 7a is ($3,000) on both
+```
+
+**2. The orchard.** Basis comes first and stops \$14,000 - \$8,000 = **\$6,000** of the loss. The other \$8,000 is at risk, because it is his own cash, but he does not participate and has no passive income, so all **\$8,000** waits as a passive loss. He deducts **\$0**. Keep the two amounts apart. The \$6,000 is not on Form 8582 at all, because a loss that basis stops is not yet a passive activity deduction, and it needs new basis before the passive rules even look at it.
+
+```drawing
+# Two limits stop the orchard's loss, one after the other
+text: One bar for Clement's $14,000 share of the orchard's loss, in two parts. $6,000 is over his basis, and $8,000 is within it but passive. His deduction for 2026 is $0.
+slide: reg/10.8/orchard/2
+stack max=14000 His share of the loss: $14,000
+- (hatch) 6000 $6,000 ;; Over his basis
+- gray 8000 $8,000 ;; Within it, but passive
+big His deduction for 2026 is $0
+```
+
+**3. The cottage.** Clement actively participates, so he may use the \$25,000 allowance. Modified AGI leaves out passive losses, but it does include the capital loss: \$123,000 - \$3,000 = \$120,000. The allowance is \$25,000 - 50% × \$20,000 = **\$15,000**, and the other **\$3,000** waits.
+
+The draft had treated the orchard's loss as nonpassive and subtracted it first. That gave modified AGI of \$106,000 and an allowance of \$22,000, which let in the whole \$18,000. One wrong loss had let in part of another, and nobody would find that by checking the cottage's own papers. Leaving out the \$3,000 capital loss is a mistake too, in the other direction: at \$123,000, the allowance would be only \$13,500.
+
+```drawing
+# Three ways to figure Clement's allowance
+text: Three columns with the rental allowance. The draft subtracted the orchard's loss first and got $22,000. From wages alone, it would be $13,500. The right amount is $15,000, from wages less the $3,000 capital loss.
+slide: reg/10.8/cottage/4
+columns h=330 $
+- After the // orchard | 22000
+- The right // way | ((15000))
+- From wages // alone | 13500
+```
+
+**4. The total.**
+
+| Clement's Form 1040 | Draft | Change | Corrected |
+|---|---:|---:|---:|
+| Line 1a, wages | \$123,000 | \$0 | \$123,000 |
+| Line 7a, capital loss | (3,000) | 0 | (3,000) |
+| Orchard, on Schedule 1, line 5 | (14,000) | 14,000 | 0 |
+| Cottage, on Schedule 1, line 5 | (18,000) | 3,000 | (15,000) |
+| **Line 11a, adjusted gross income** | **\$88,000** | **\$17,000** | **\$105,000** |
+| Line 12e, standard deduction | (16,100) | 0 | (16,100) |
+| **Line 15, taxable income** | **\$71,900** | **\$17,000** | **\$88,900** |
+
+All of the extra \$17,000 is in the 22% bracket, so the corrections add 22% × \$17,000 = **\$3,740** of tax.
+
+As a last check, account for every loss in the papers. Together, they come to \$6,000 + \$9,000 + \$20,000 + \$14,000 + \$18,000 = \$67,000:
+
+| Clement's Losses | Amount | Where It Is Recorded |
+|---|---:|---|
+| **Used in 2026** | **\$25,000** | \$7,000 against his gain, \$3,000 on line 7a, and \$15,000 from the cottage |
+| Short-term capital loss, to 2027 | 3,000 | Capital Loss Carryover Worksheet, line 8 |
+| Passive losses, to 2027 | 11,000 | Form 8582: \$8,000 for the orchard and \$3,000 for the cottage |
+| Loss over basis, to 2027 | 6,000 | His record of his basis in the orchard |
+| Added to the basis of his new shares | 2,000 | His record of the 100 shares |
+| Never deductible | 20,000 | Form 8949, with code L |
+| **Total** | **\$67,000** | |
+
+Now change one fact. Say that Clement worked 600 hours in the orchard in 2026. More than 500 hours is material participation, for a limited partner too, so the \$8,000 that clears basis is no longer passive, and he deducts it. It also lowers his modified AGI, to \$112,000. The allowance rises to \$25,000 - 50% × \$12,000 = \$19,000, and the whole \$18,000 loss on the cottage gets through. His AGI would be \$123,000 - \$3,000 - \$8,000 - \$18,000 = **\$94,000**. The \$6,000 over his basis would still wait.
+
+<MultipleChoice id="MCQ-REG-01469">
+
+In 2026, Bess, who files single, earns \$125,000 of wages and has a \$10,000 net capital loss on stock. Her share of the loss of a limited partnership in which she does no work is \$9,000. A condominium that she owns and rents out, approving the tenants and setting the rent, has a \$20,000 loss. She has no passive income, and both losses clear the basis and at-risk limits. What amount of the condominium's loss may Bess deduct for 2026?
+
+- \$12,500
+  > This figures the allowance from wages alone. Modified AGI also includes the \$3,000 deduction for the capital loss, which lowers it to \$122,000.
+- [o] \$14,000
+  > Modified AGI is \$125,000 - \$3,000 = \$122,000, so the allowance is \$25,000 - 50% × \$22,000 = \$14,000.
+- \$17,500
+  > This subtracts the whole \$10,000 net capital loss. Only the \$3,000 that Bess may deduct for the year reaches AGI.
+- \$18,500
+  > This also subtracts the \$9,000 partnership loss. That loss is passive, so it waits, and modified AGI leaves passive losses out.
+
+Take the losses in order. The capital loss comes first, and \$3,000 of it reaches AGI. The partnership loss is passive, because Bess does no work there, and with no passive income all \$9,000 waits. The rental allowance comes last, because it depends on modified AGI: \$125,000 - \$3,000 = \$122,000, which leaves out passive losses. The \$25,000 allowance shrinks by 50% of the \$22,000 over \$100,000, to \$14,000. Bess deducts \$14,000 of the condominium's loss, and the other \$6,000 waits.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01470">
+
+A reviewer lists the 2026 losses that a client may not deduct this year, to record where each one waits. The client is a limited partner in Grizzly Partners, does no work there, and has no passive income. Which of the following is recorded on Form 8582 as a passive activity loss?
+
+- [o] The part of the Grizzly loss within basis and at risk
+  > This part clears the first two limits and is stopped by the passive activity rules, so it is a suspended passive loss.
+- The part of the Grizzly loss above the client's basis
+  > The basis limit stops this part first. It never reaches the passive rules, and it waits in the client's own record of basis.
+- The part of a net capital loss above the \$3,000 limit
+  > This carries over as a capital loss, on the Capital Loss Carryover Worksheet. The passive rules do not apply to it.
+- The loss on stock bought back 10 days after the sale
+  > This is a wash sale. The loss goes into the basis of the new shares and is not on a carryover form at all.
+
+A partner's loss meets basis first, then the at-risk limit, then the passive activity rules. Only what clears the first two can be stopped by the third, so only the part of the Grizzly loss within basis and at risk goes on Form 8582. The part above basis needs new basis before the passive rules even look at it. A net capital loss over the limit and a wash sale loss have nothing to do with Form 8582.
 
 </MultipleChoice>
 

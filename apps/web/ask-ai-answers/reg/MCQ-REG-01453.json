@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01453",
+  "hash": "6a5761173c28",
+  "answers": [
+    {
+      "id": "MCQ-REG-01453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Ned's final return can use the carryover under the usual rules, and whatever is left after that return ends with him.\n\n**$0.** This assumes that the leftover passes to the estate or to Ned's daughter, along with everything else he owned. It does not. A capital loss carryover belongs only to the person who had the loss, so their gains in 2027 cannot use it.\n\n**$11,000.** This is the answer. On the 2026 return, the $20,000 first offsets the $6,000 gain, which leaves $14,000. Of that, $3,000 comes off Ned's wages. The other $11,000 is never used.\n\n**$14,000.** This offsets the gain and then stops. The final return is still an ordinary individual return, so the yearly deduction of up to $3,000 against other income applies too. Dying in August does not shrink it.\n\n**$17,000.** This takes the $3,000 deduction and forgets the stock sale. Netting comes first: a carryover is treated as a loss of the current year, so it meets the $6,000 gain before anything is deducted from wages.\n\nThe loss is easy to waste without planning. Had Ned sold more stock at a gain before he died, the carryover would have offset those gains as well, and less of it would have been lost.",
+      "followups": [
+        "What if Ned had been married and filed jointly?",
+        "What if he had sold no stock in 2026?",
+        "What basis does the daughter take in inherited stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A capital loss carryover is personal. It moves from year to year with the taxpayer who had the loss, and it stops when there are no more years.\n\nFor an individual, carryovers never expire by time alone. A loss can wait 20 years for a gain. Death is the one event that ends it. The **final return** covers the part of the year before death, and it follows the usual rules: the carryover joins the year's gains and losses, and up to $3,000 of a net loss comes off other income. What is still left after that return is gone.\n\nNeither the estate nor the heirs can use it. They are different taxpayers, and the loss was not theirs. This surprises families, because they do take over the property itself, generally with a basis equal to its value at the date of death.\n\nA spouse can be caught by the same rule. If a couple's joint carryover came from the losses of the one who died, it ends with that person's final return. The survivor keeps only the share from the survivor's own losses.\n\nNed had $20,000 to use on one last return. His gain took $6,000 and the deduction took $3,000, so $20,000 - $9,000 = $11,000 disappears. See [Who Gets the Carryforward](/textbook/reg/property-transactions/gains-and-losses#who-gets-the-carryforward).",
+      "followups": [
+        "How is a joint carryover divided between two spouses?",
+        "Is a corporation's capital loss carryover also unlimited in time?",
+        "Why does the carryover keep its long-term character?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01453.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bring in the carryover.** On Ned's 2026 return, the $20,000 is a long-term capital loss, as if he had it that year.\n2. **Net it with the year's gains.** $6,000 long-term gain - $20,000 = a **$14,000** net capital loss.\n3. **Take the yearly deduction.** Ned was single, and his $70,000 of wages gives the deduction something to reduce, so $3,000 is used.\n4. **Find what is left.** $14,000 - $3,000 = **$11,000**.\n5. **Ask who can use it.** Nobody. This was the final return, and the estate and the daughter are other taxpayers.\n\nAs a check, the final return used $6,000 + $3,000 = $9,000, and $20,000 - $9,000 = $11,000.\n\nThe slip to avoid is answering $0 because the daughter inherits everything. She inherits his property, not his tax losses.",
+      "followups": [
+        "What if Ned had sold stock at a $25,000 gain?",
+        "What if Ned's wages had been very low that year?",
+        "What happens to gains that the estate has in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01453.mcq-explain-choices": 1,
+    "MCQ-REG-01453.mcq-concept": 1,
+    "MCQ-REG-01453.mcq-steps": 1
+  }
+}

@@ -770,6 +770,53 @@
       }
     },
     {
+      "question": "reg-loss-limitations.excess-business-loss-items",
+      "hash": "562cd3cb868e",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.excess-business-loss-items.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The excess business loss limit asks one thing: how much did this taxpayer's businesses lose, taken together? So an item belongs in the test only if it comes from a trade or business.\n\n**Why wages are out.** Working as an employee is not one of the taxpayer's businesses for this limit. If wages counted, a person with a high salary could shelter all of it with a business loss, which is what the limit is there to prevent.\n\n**Why investment interest is out.** Interest and dividends come from savings. The standard deduction stays out for a similar reason, and so do NOL and QBI deductions, which would mix in other years or other rules.\n\n**Why capital losses are out.** They have a limit of their own, $3,000 a year against other income for most filers. Even a capital loss on a business asset is not counted as a business deduction here.\n\n**Why capital gains are capped.** A gain on a business's own capital asset is business income, but a capital loss somewhere else may already have canceled it. Only a gain that survives the overall netting is income that the business loss could offset. So the smaller of the two net amounts counts.\n\nOne contrast causes most of the confusion. In computing a net operating loss, wages *do* count as business income. The two rules come one after the other for the same taxpayer, so say which one you are working on before you touch the wages.",
+          "followups": [
+            "What is the threshold for a joint return?",
+            "Do partnership and S corporation shares count?",
+            "What happens to the loss over the threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.excess-business-loss-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Omar, who files single, runs Polar Kayaks as a sole proprietor. It has a $350,000 ordinary loss and a $40,000 gain on a capital asset that it owned. Omar also has a $25,000 loss on stock and $120,000 of wages. Take a threshold of $256,000.\n\n1. **Leave out the wages and the stock loss.** Neither is a business item here.\n2. **Cap the gain.** The business's net gain is $40,000. Omar's net gain on all capital assets is $40,000 - $25,000 = $15,000. The smaller is **$15,000**.\n3. **Find the net business loss.** $350,000 - $15,000 = $335,000.\n4. **Compare.** $335,000 - $256,000 = a **$79,000** excess business loss.\n\n**Change one fact.** Omar sells no stock. His net gain on all capital assets is now $40,000, so the whole gain counts. The net business loss is $310,000 and the excess $54,000. The stock loss did not count as a deduction, but it still changed the answer, because it lowered the cap on the gain.",
+          "followups": [
+            "What if the stock loss were larger than the gain?",
+            "How much of the loss does Omar use this year?",
+            "Would dividends on the stock change anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.excess-business-loss-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This limit decides how much of a loss a taxpayer may use now and how much must wait. Put one wrong item into the test, and tax is paid too late or too early.\n\nSuppose Grace runs Grizzly Orchards, which loses $330,000, and she also earns $90,000 as an engineer. The threshold is $256,000.\n\n- **With wages left in by mistake,** the net loss looks like $240,000, which is under the threshold. The return deducts all $330,000.\n- **Done correctly,** the net business loss is $330,000, and $74,000 of it is over the threshold.\n\nIf Grace also has $600,000 of investment income, the mistake hides $74,000 of taxable income. At a 35% rate, that is $25,900 of tax. An examiner needs only the wage statement and the Schedule C to see it, and interest runs until it is paid.\n\nThe opposite mistake is quieter. A preparer who forgets a gain on one of the orchard's own capital assets reports too large an excess. Grace then pays more tax this year than she owes, and nobody writes to tell her.\n\nListing every item under \"business\" or \"not business\" before adding anything prevents both.",
+          "followups": [
+            "When could Grace use the $74,000?",
+            "Which form works out the excess business loss?",
+            "Would a spouse's business income help Grace?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.excess-business-loss-items.card-detail": 1,
+        "reg-loss-limitations.excess-business-loss-items.card-example": 1,
+        "reg-loss-limitations.excess-business-loss-items.card-matters": 1
+      }
+    },
+    {
       "question": "reg-loss-limitations.hobby-profit-presumption",
       "hash": "f39a9f4b44bf",
       "answers": [
@@ -863,6 +910,100 @@
         "reg-loss-limitations.hobby-income-computation.card-steps": 3,
         "reg-loss-limitations.hobby-income-computation.card-matters": 2,
         "reg-loss-limitations.hobby-income-computation.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.hobby-service-income",
+      "hash": "0380b63129a9",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.hobby-service-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A hobby is taxed on its income without the benefit of its deductions. That makes one number important: what counts as its *income*?\n\n**With goods.** When a hobby sells things it has made or bought, gross income is not the full price. The cost of the goods sold is subtracted first. This is not a deduction. It is part of figuring how much was earned at all, so the rule that denies a hobby's deductions does not reach it.\n\n**With services.** Lessons, tours, performances, and repairs have no goods. There is nothing to subtract, so the whole fee is income. Fuel, equipment, travel, and insurance may be essential to the service, but they are expenses, and a hobby's expenses are not deductible.\n\n**No way around it.** Before 2018, hobby expenses could be itemized above a floor of 2% of adjusted gross income. That deduction is now gone for good, so itemizing does not help.\n\n**Mixed activities.** A hobby may do both. Then split the receipts: the sales are reduced by the cost of the goods sold, and the fees are not reduced by anything.\n\nIt is easy to call every direct cost \"cost of goods sold\". Ask whether the customer took something away. If not, the cost belongs to a service.\n\nIf the activity were a business, all of these expenses would count. That is why the question of a profit motive comes first.",
+          "followups": [
+            "Where does hobby income go on the return?",
+            "What counts in the cost of goods sold?",
+            "Can hobby losses be carried forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.hobby-service-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Priya plays the harp at weddings on some weekends, for pleasure rather than for profit. She collects $6,000 in fees. She spends $2,500 on travel, $1,800 on strings and tuning, and $900 on insurance.\n\n1. **Look for goods.** Nobody buys an object from her. There is no cost of goods sold.\n2. **Find gross income.** All **$6,000** of fees.\n3. **Look at the expenses.** $2,500 + $1,800 + $900 = $5,200, and none of it is deductible.\n\nPriya kept only $800 in cash, but $6,000 is added to her taxable income.\n\n**Change one fact.** Priya also sells recordings for $1,000 that cost her $300 to press. The recordings are goods, so they add $1,000 - $300 = $700. Her income from the hobby becomes $6,700. The cost of pressing the recordings helps her, and the cost of driving to the weddings still does not.",
+          "followups": [
+            "What would Priya report if this were a business?",
+            "How could she show a profit motive?",
+            "Does it matter whether she itemizes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.hobby-service-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who earn a little from something they love tend to think about the cash left over. The tax law, once the activity is a hobby, looks at the receipts. The gap can produce tax on money that nobody kept.\n\nSuppose Dale gives sailing tours as a hobby. He takes in $10,000 and spends $11,000 on the boat. He reports nothing, because \"it lost money\".\n\n- **What he thinks:** a $1,000 loss, so there is no income to report.\n- **What the rule says:** $10,000 of income and no deductions.\n\nAt a 22% rate, Dale owes $2,200 on an activity that cost him $1,000. If payment processors report the $10,000 to the IRS, a notice arrives with interest, and perhaps a penalty for leaving the income out.\n\nA preparer can also go wrong in the other direction, by calling the fuel \"cost of goods sold\" to bring the income down. The label does not hold, since a tour is a service.\n\nKnowing the rule in advance gives Dale choices. He can set prices that cover the tax, or he can run the tours as a real business, with the records to show it, so that the costs count.",
+          "followups": [
+            "Which facts show that an activity is a business?",
+            "How many profitable years give a presumption?",
+            "What if Dale also sold souvenirs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.hobby-service-income.card-detail": 1,
+        "reg-loss-limitations.hobby-service-income.card-example": 1,
+        "reg-loss-limitations.hobby-service-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.profit-question-postponed",
+      "hash": "93de2247d4b5",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.profit-question-postponed.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most new ventures lose money at first. The presumption of a profit motive needs a profit in 3 of the last 5 tax years, so a young activity cannot meet it. Form 5213 lets the owner ask the IRS to wait until there is a real record to judge.\n\n**How long.** Until the end of the fourth tax year after the year the activity began. With the first year, that makes 5 years of results. For breeding, training, showing, or racing horses, the test covers 7 years, so the wait is until the sixth year after the first.\n\n**When to file.** Within 3 years after the due date of the return for the first year. If the IRS sends a notice first, proposing to disallow the deductions, the owner has only 60 days from the notice.\n\n**What the owner gives up.** Normally the IRS has about 3 years to assess tax on a return. With the election, every year in the period stays open for the activity's deductions until 2 years after the due date of the last year's return.\n\n**What it does not do.** It creates no presumption by itself, and it does not make the losses safe. If the profits never come, the owner must prove the motive from all the facts, with several years at stake at once.\n\nSome advisers skip it for another reason: the form tells the IRS that the owner expects losses and has a doubt.",
+          "followups": [
+            "What are the nine factors for a profit motive?",
+            "Are the losses deductible while the question waits?",
+            "Does failing the presumption make an activity a hobby?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.profit-question-postponed.card-example.v1",
+          "preset": "card-example",
+          "text": "Hana starts a goat dairy, Panda Farm, in 2026 and files Form 5213 on time.\n\n1. **Find the period.** The first year is 2026. The fourth tax year after it is **2030**, so the question generally waits until the end of 2030.\n2. **Count the profits.** The dairy loses money in 2026 and 2027 and shows a profit in 2028, 2029, and 2030. That is 3 of 5 years, so a profit motive is presumed, and the early losses are in a strong position.\n3. **Find the price.** The return for 2030 is due in April 2031. The IRS has until April 2033 to assess tax on the dairy's deductions for any year from 2026 on.\n\n**Change one fact.** The dairy shows a profit in 2030 alone. Nothing is presumed. Hana must show from the facts that she meant to make a profit, and if she cannot, the IRS may disallow the losses of 2026 through 2029 together. Without the election, 2026 would ordinarily have closed in April 2030.",
+          "followups": [
+            "What if Panda Farm raised horses instead?",
+            "Which facts could help Hana without the presumption?",
+            "What is the last date to file Form 5213?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.profit-question-postponed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The election trades one risk for another, and an owner should know both before signing.\n\nSuppose Leo opens a vineyard, Kodiak Vines, that loses $30,000 a year. In its third year, the IRS proposes to treat it as a hobby. Leo cannot point to a presumption, because he has no profitable years yet. If he files Form 5213 within 60 days of the notice, the question waits, and good harvests in the later years can still decide it in his favor.\n\nIf the vineyard never makes money, the election has a cost. Five years of losses come to $150,000. At a 24% rate, that is $36,000 of tax, all of it still open, with interest running from each year's due date. Without the election, the first years might have closed before the IRS looked.\n\nThere are two mistakes to avoid. One is treating the form as approval, and deducting the losses without building any proof of a business. The other is missing the short deadline after a notice, which ends the chance to wait.\n\nAn owner who files should therefore keep separate books, change what does not work, and save the evidence from the first day.",
+          "followups": [
+            "What counts as evidence of a profit motive?",
+            "Does the election stop an audit of other items?",
+            "How is income taxed if the vineyard is a hobby?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.profit-question-postponed.card-detail": 1,
+        "reg-loss-limitations.profit-question-postponed.card-example": 1,
+        "reg-loss-limitations.profit-question-postponed.card-matters": 1
       }
     },
     {
@@ -1058,6 +1199,335 @@
       }
     },
     {
+      "question": "reg-loss-limitations.vacation-home-personal-days",
+      "hash": "014f300a6019",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.vacation-home-personal-days.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A day is a rental day when someone pays a fair rental and the owner gets nothing else out of it. In two cases the owner does get something else, so the rent does not settle the question.\n\n**Family.** The law treats use by a close relative as the owner's own use. It covers a spouse, brothers and sisters, parents and grandparents, and children and grandchildren. Otherwise, a family could enjoy a house together and turn the visits into a tax deduction by passing money around.\n\n**The exception for a main home.** If the relative pays a fair rental and lives there as a main home, the days are rental days. The relative is then a real tenant. Both conditions are needed. A discount spoils it, and so does a stay for a vacation or a season.\n\n**Exchange.** An owner who lends a house and gets the use of another one has used his or her own house to pay for a holiday. Those days are personal even if both sides also pay rent.\n\n**Bargains.** A third group never gets as far as a fair rental. Any guest who pays less than a fair price, or nothing, makes the day a personal one.\n\nThe days add up. Personal use of more than the greater of 14 days or 10% of the rental days makes the home a residence, and then rental deductions stop at the rent. One week with a sibling can decide it.",
+          "followups": [
+            "Do cousins or in-laws count as family here?",
+            "What happens to the rent that a relative pays?",
+            "Which days are neither personal nor rental?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-personal-days.card-example.v1",
+          "preset": "card-example",
+          "text": "Marta owns a lakeside cabin. It is rented to strangers at a fair rental for 80 days, and three other people stay there.\n\n1. **Her father, 6 days on vacation, at a fair rental.** A parent is family, and it is not his main home: **6 personal days**.\n2. **A neighbor, 5 days at a fair rental, who lets Marta use a city apartment in return.** An exchange: **5 personal days**.\n3. **A coworker, 4 days at a third of the price.** Less than a fair rental: **4 personal days**.\n\nThat is 15 personal days, although Marta never slept there. The limit is 14, the greater of 14 and 10% × 80 = 8, so she used the cabin as a residence.\n\n**Change one fact.** The coworker pays the full price. Those 4 days become rental days. Marta has 11 personal days and 84 rental days, which is under the limit, so the cabin is not a residence. One discount had changed the result for the whole year.",
+          "followups": [
+            "What does being a residence do to the deductions?",
+            "What if Marta's father lived there all year?",
+            "What if Marta spent 3 days repairing the roof?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-personal-days.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rent deposits in a bank account all look alike. Nothing on the statement says that one of them came from the owner's sister. Unless someone asks who the guests were, the day count is wrong, and the rest of the return is built on it.\n\nSuppose Neil owns a beach apartment with 100 rental days on his calendar and 12 days of his own. It shows a $9,000 loss, which he deducts against his salary under the rental allowance.\n\nOf the 100 days, his brother paid full price for 7. Those days are personal.\n\n- **Personal days:** 12 + 7 = 19.\n- **Rental days:** 93, and 10% of that is 9.3, so the limit is 14.\n\nThe apartment was used as a residence, so it cannot show a loss at all. Costs above the rent can only carry forward against later rent. At a 22% rate, losing the $9,000 deduction costs Neil $1,980, with interest.\n\nHe still reports his brother's rent as income, so charging family the full price brought him no tax benefit.\n\nThe cure is a list of guests, with each person's relationship to the owner and the price paid, made as the bookings come in.",
+          "followups": [
+            "What if Neil's brother used it as his main home?",
+            "What if Neil had stayed for only 5 days?",
+            "In what order are the costs deducted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.vacation-home-personal-days.card-detail": 1,
+        "reg-loss-limitations.vacation-home-personal-days.card-example": 1,
+        "reg-loss-limitations.vacation-home-personal-days.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.vacation-home-neither-days",
+      "hash": "15486b7b4842",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.vacation-home-neither-days.card-detail.v1",
+          "preset": "card-detail",
+          "text": "It is natural to think that every day of the year is either personal or rental. For a vacation home there is a third group, and leaving days out of both counts can change the result.\n\n**Repair days.** An owner who spends the day working substantially full time on repairs and upkeep is not enjoying the home. The day is not personal, even if family members are there and do not work. The work has to be the real purpose of the day. An hour of painting between trips to the beach does not qualify.\n\n**Empty days.** A day on which nobody stays is not personal use. It is not a rental day either, even when the home was advertised and ready. Rental days are days on which it was actually rented at a fair rental.\n\nThe third group matters in two computations:\n\n1. **Is the home a residence?** Personal days are compared with the greater of 14 days or 10% of the rental days. Counting empty days as rental days would raise the limit wrongly.\n2. **How are costs shared?** Under the method in IRS publications, the share is rental days over the days the home was used. Days in the third group are left out of the denominator.\n\nThe courts' method differs for mortgage interest and property taxes alone. It divides by every day of the year, so empty days do count there.",
+          "followups": [
+            "What counts as working full time on repairs?",
+            "Which days count as personal use?",
+            "Why do the courts count the empty days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-neither-days.card-example.v1",
+          "preset": "card-example",
+          "text": "Joel owns a mountain chalet. In one year:\n\n- skiers rent it at a fair rental for 110 days\n- he skis there for 13 days\n- he spends 6 days replacing the deck, working all day\n- it is advertised but empty for the other 236 days\n\n1. **Rental days:** 110. The 236 empty days do not count, although the chalet was for rent.\n2. **Personal days:** 13. The 6 days of work on the deck are left out.\n3. **The test:** the limit is 14 days, the greater of 14 and 10% × 110 = 11. Joel has 13, so the chalet is **not a residence**.\n4. **The share of costs:** 110 / (110 + 13) = about 89% goes to the rental.\n\n**Change one fact.** Joel works on the deck for an hour each morning and skis for the rest of the day. Those 6 days are now personal, which makes 19. That is over 14, so the chalet is a residence, and its rental deductions stop at the rent.",
+          "followups": [
+            "What if Joel's family skied while he worked?",
+            "What if the chalet were rented for 200 days?",
+            "What happens to costs above the rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-neither-days.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting these days wrongly can move a home across the line in either direction, and the owner may not notice.\n\nSuppose Alma rents a coastal house for 95 days, uses it for 12, and spends 5 more days there repainting it from morning to night. The rental part shows a $7,000 loss.\n\n- **If the 5 days are counted as personal,** she has 17, over the limit of 14. The house looks like a residence, so the $7,000 is held back.\n- **Counted correctly,** she has 12. The house is not a residence, and the loss goes to the passive activity rules. If she actively participates and has a modest income, the rental allowance covers it.\n\nAt a 22% rate, the mistake costs Alma $1,540 this year.\n\nThe opposite mistake is to count empty days as rental days. An owner who does that might use a denominator of 365 for every cost, or claim that 10% of 300 \"available\" days gives a limit of 30. Both would fail on examination.\n\nRepair days are easy to claim and hard to prove. Receipts for materials, dated photographs, and a note of the hours worked are what support them.",
+          "followups": [
+            "Do repair days change the share of costs?",
+            "What if Alma hired someone to paint?",
+            "When does the rental allowance apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.vacation-home-neither-days.card-detail": 1,
+        "reg-loss-limitations.vacation-home-neither-days.card-example": 1,
+        "reg-loss-limitations.vacation-home-neither-days.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.home-rented-14-vs-15-days",
+      "hash": "5d5acf6bfd47",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.home-rented-14-vs-15-days.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A few days of rent a year is not worth the trouble of sharing out a home's costs. So the law ignores a very short rental completely. It does this with a cutoff rather than a sliding scale, and the last day before the cutoff can be worth a great deal.\n\n**Under 15 days.** When the owner uses the home as a residence, the rent is not reported. The price does not matter: two weeks at $800 or at $8,000 a day are treated alike. In exchange, no rental expenses are deducted. Mortgage interest and property taxes are itemized as if there had been no rental.\n\n**15 days or more.** The exclusion is gone for the whole year, not only for the extra day. All of the rent is income. The rental share of the costs becomes deductible, in a fixed order, and only up to the rent, because the home is still a residence.\n\n**Counting.** The days are added up over the year. Two rentals of 8 days make 16. Days when the home is only offered for rent do not count.\n\n**The condition.** The owner has to use the home as a residence, which a person's main home easily is. An investment property that the owner never uses does not get the exclusion, however short the rental.\n\nThis is a rule about the owner's income. Whether the renter can deduct the rent is a separate question, and the price must be reasonable.",
+          "followups": [
+            "What makes a home a residence?",
+            "Which costs come off the rent first?",
+            "Can a business rent its owner's home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.home-rented-14-vs-15-days.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the use of the home.** It is the owner's residence, so the rule for short rentals can apply.\n2. **Test 14 days.** Fourteen is fewer than 15, so the rent is left out of income. Rent collected: 14 × $800 = $11,200. Rent in gross income: **$0**.\n3. **Test 15 days.** Fifteen is not fewer than 15, so the rule does not apply. Rent collected: 15 × $800 = $12,000. Rent in gross income: **$12,000**.\n4. **Compare.** One more day brings in $800 of cash and $12,000 of income.\n\nAt 15 days the owner may also deduct the rental share of the costs, up to the rent. If that share were $5,000, taxable rental income would be $12,000 - $5,000 = $7,000. Gross income is still $12,000.\n\nThe easy mistake is to tax only the fifteenth day, $800. The first 14 days are not a yearly allowance. They are excluded only in a year that has no more than 14 rental days.",
+          "followups": [
+            "How much tax does the fifteenth day cost at 22%?",
+            "What if the two rentals were in different years?",
+            "Are cleaning costs deductible at 14 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.home-rented-14-vs-15-days.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A homeowner near a big event can earn a good sum in two weeks and owe no tax on it. The same homeowner can lose that result by being kind to a guest who asks for one more night.\n\nSuppose Ilse rents out her house for 14 days at $1,000 a day. She has $14,000 and nothing to report. The guests offer another $1,000 to stay one more night, and she accepts.\n\n- **Extra cash:** $1,000.\n- **Extra income:** $15,000, less the rental share of her costs, say $3,000, which leaves $12,000.\n- **Extra tax at 24%:** $2,880.\n\nShe is $1,880 worse off for saying yes.\n\nReporting errors run both ways. Some owners leave out the rent for 15 days because they remember \"about two weeks\". Others report rent that they could have excluded, or deduct cleaning and repairs for a rental that the law ignores. The booking site may send the IRS a form with the full amount, so an owner with 14 days should keep the calendar that explains why it is not on the return.\n\nOwners who rent more than once should count the whole year before accepting a booking.",
+          "followups": [
+            "Could Ilse rent for 14 days every year?",
+            "What if Ilse did not live in the house?",
+            "Does the exclusion cover a vacation home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.home-rented-14-vs-15-days.card-detail": 1,
+        "reg-loss-limitations.home-rented-14-vs-15-days.card-steps": 1,
+        "reg-loss-limitations.home-rented-14-vs-15-days.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.interest-and-taxes-two-ways",
+      "hash": "6fa0d555ddd2",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.interest-and-taxes-two-ways.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a home is used as a residence, rental deductions stop at the rent, and mortgage interest and property taxes come off first. The larger their rental share, the less room is left for everything after them. So the denominator of that share matters.\n\n**The IRS's view.** Divide by the days on which the home was used. Costs belong to the use of the home, and empty days are nobody's use. One percentage does for every cost, which is simple.\n\n**The courts' view.** Interest and property taxes are different from electricity. They are owed for every day of the year, whether the home is full or empty. So their rental share is rental days over all the days of the year. In 1981 the Tax Court agreed with taxpayers on this, and an appeals court followed.\n\n**What stays the same.** Utilities, insurance, repairs, and depreciation use the days of use in both.\n\n**Who gains.** A year has more days than a home is used, so the courts' share is smaller. More interest and taxes move to the itemized deductions, and more operating costs and depreciation fit under the rent. An owner who takes the standard deduction gets nothing from the part that moves.\n\nThe IRS has kept its own method in its publications and worksheets. Use that one unless a question says otherwise.",
+          "followups": [
+            "When do the two methods give the same answer?",
+            "What limits apply to the itemized part?",
+            "What happens if the owner takes the standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.interest-and-taxes-two-ways.card-example.v1",
+          "preset": "card-example",
+          "text": "Ruth's lake house is a residence. It is rented at a fair rental for 146 days, used by Ruth for 54 days, and empty for 165. Interest and taxes for the year are $20,000, and utilities are $4,000.\n\n1. **The IRS's way.** 146 / 200 = 73%. The rental takes $14,600 of interest and taxes, and $5,400 is left to itemize.\n2. **The courts' way.** 146 / 365 = 40%. The rental takes $8,000, and **$12,000** is left to itemize.\n3. **Utilities, either way.** 73% × $4,000 = $2,920.\n\nIf the rent is $16,000, the IRS's way leaves $16,000 - $14,600 = $1,400 of room, which is not enough for the utilities. The courts' way leaves $8,000, enough for the utilities and some depreciation.\n\n**Change one fact.** The house is never empty: 146 rental days and 219 days of Ruth's own use. Both ways divide by 365, so both give 40%. The choice matters only when there are empty days.",
+          "followups": [
+            "How much depreciation could Ruth deduct each way?",
+            "Does the unused room carry forward?",
+            "Which way does the IRS worksheet use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.interest-and-taxes-two-ways.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice of method can change a return by thousands of dollars without changing one fact about the home. A preparer who knows only one method may leave money behind.\n\nSuppose Ines has a rented residence with large mortgage interest. She itemizes, and she has these results:\n\n- **By days of use:** the interest and taxes use up almost all of the rent. $6,000 of depreciation does not fit and carries forward.\n- **By days of the year:** $5,000 of the interest and taxes moves to her itemized deductions, and $5,000 more depreciation fits under the rent.\n\nTaxable income is $5,000 lower this year. At a 24% rate, that saves $1,200, and it may happen every year.\n\nThere are traps on the other side. If Ines takes the standard deduction, or has already reached the limit on state and local taxes, the part that moves may do her no good. And using the days of the year for *every* cost would be wrong. The courts accepted it for interest and taxes only, because electricity does not build up in an empty house.\n\nA preparer who uses the courts' way should record the choice in the file, since the IRS's worksheet will not match the return.",
+          "followups": [
+            "Why are utilities shared by days of use?",
+            "What if Ines's house were never empty?",
+            "How long does the unused depreciation carry forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.interest-and-taxes-two-ways.card-detail": 1,
+        "reg-loss-limitations.interest-and-taxes-two-ways.card-example": 1,
+        "reg-loss-limitations.interest-and-taxes-two-ways.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.short-stay-rental",
+      "hash": "fe84d7b93b61",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.short-stay-rental.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The passive activity rules have a simple starting point for rentals: a rental activity is passive, however many hours the owner puts in. Landlords usually do little, because tenants stay for a long time. A house with new guests every few days is a different kind of business, closer to a small hotel.\n\nSo the rules draw a line at the length of the stay. When guests stay **7 days or less on average**, the property is not a rental activity. Two things change:\n\n**The allowance goes.** The $25,000 allowance is for rental real estate activities in which the owner actively participates. Without a rental activity, approving guests and setting prices earns nothing.\n\n**The automatic label goes too.** The loss is no longer passive simply because it comes from property. The ordinary tests decide. An owner who puts in more than 500 hours, or more than 100 hours and no less than anyone else, materially participates, and the loss is nonpassive.\n\nAn owner with a full-time manager will rarely meet a test. The loss is then passive and waits for passive income or a sale.\n\nWork in this order: first ask whether the home was used as a residence, because that limit would replace the passive rules. If it was not, find the average stay. Then apply either the allowance or the tests of material participation.",
+          "followups": [
+            "What are the seven tests of material participation?",
+            "How is the average stay computed?",
+            "Is income from short stays passive too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.short-stay-rental.card-example.v1",
+          "preset": "card-example",
+          "text": "Vera owns a house on the coast, Bear Cove, and never stays there. It has a $12,000 loss. Guests book it 60 times for a total of 240 days. Vera works 180 hours on it, and no one else works more than 100.\n\n1. **Residence?** No personal days, so the limit for a residence does not apply.\n2. **Average stay.** 240 / 60 = **4 days**. That is 7 or less, so this is not a rental activity.\n3. **Allowance?** Not available.\n4. **Material participation?** Vera works more than 100 hours, and no one works more than she does. She meets one of the tests, so the loss is **nonpassive**. She can deduct the $12,000 against her salary, whatever her income.\n\n**Change one fact.** A manager works 400 hours. Vera now has fewer hours than someone else and is under 500, so she fails both tests. The loss is passive, and with no passive income, all $12,000 is suspended.",
+          "followups": [
+            "What if the average stay were 12 days?",
+            "What if Vera had stayed there for 20 days herself?",
+            "When would the suspended loss be released?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.short-stay-rental.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many owners list a home for short stays and assume that the familiar rental allowance goes with it. The length of a booking can take the allowance away.\n\nSuppose Felix rents out a cottage, uses an agent for everything but the prices, and has an $18,000 loss. His modified adjusted gross income is $95,000. He deducts the full loss under the allowance, and saves $3,960 at a 22% rate.\n\nThe bookings average 3 nights. So the cottage is not a rental activity, there is no allowance, and Felix's 30 hours do not make him a material participant. The $18,000 is suspended. He owes the $3,960 with interest.\n\nThe rule can help other owners, who may miss it. Someone with an income of $250,000 has no rental allowance at all. But if that person runs a short-stay house alone, and works the required hours, the loss is nonpassive and fully usable, subject to the limits on business losses. A preparer who puts every house in the rental group would suspend that loss for no reason.\n\nThe two facts to collect are the number of bookings, which gives the average stay, and a log of who worked how many hours.",
+          "followups": [
+            "What records prove the hours worked?",
+            "What if Felix let guests stay for a month?",
+            "Can Felix's loss offset other passive income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.short-stay-rental.card-detail": 1,
+        "reg-loss-limitations.short-stay-rental.card-example": 1,
+        "reg-loss-limitations.short-stay-rental.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.non-residence-interest",
+      "hash": "11881e73d59b",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.non-residence-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Mortgage interest is personal interest unless some rule lets it in. For a home, the rule is that the loan must be on a **qualified residence**, which means the main home or one other home that the owner uses enough.\n\n**How much is enough.** A second home that is rented out must pass the day test: personal use of more than the greater of 14 days or 10% of the rental days. If it does not, it is not a residence for the rental rules, and it is not a qualified residence for the interest rules either.\n\n**What that does to the interest.** The interest is split by days. The rental share is a rental expense. The personal share belongs to a home that does not qualify, so it is nondeductible personal interest. It does not carry forward.\n\n**Why property taxes survive.** The itemized deduction for property taxes does not depend on how the owner uses the property. It covers taxes on real estate that the taxpayer owns, up to the yearly limit on state and local taxes. So the personal share can still be itemized.\n\nThere is a trade in this. Staying under the day limit lets the rental show a loss, which the passive rules may allow. The price is the personal share of the interest, which is small when the personal days are few. In a residence, the owner keeps that interest but cannot show a loss.",
+          "followups": [
+            "What is a qualified residence?",
+            "What is the limit on state and local taxes?",
+            "How is the rental share of interest computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.non-residence-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Gina itemizes. She owns a mountain house that is rented at a fair rental for 180 days and that she uses for 15 days. Mortgage interest for the year is $13,000, and property taxes are $5,200.\n\n1. **Residence test.** The limit is 18 days, the greater of 14 and 10% × 180. Gina's 15 days are under it, so the house is **not a residence**.\n2. **Personal share.** 15 / (180 + 15) = 1/13.\n3. **Interest.** The rental takes $12,000. The personal $1,000 is **not deductible**.\n4. **Property taxes.** The rental takes $4,800. The personal $400 can be **itemized**, if she is under the limit on state and local taxes.\n\n**Change one fact.** Gina stays for 20 days. That is over 18, so the house is a residence, and it can be her qualified second home. The personal share of the interest can now be itemized. But her rental deductions stop at the rent, so any extra costs carry forward instead of making a loss.",
+          "followups": [
+            "What if Gina takes the standard deduction?",
+            "Could the main home also have deductible interest?",
+            "What happens to a loss from the house?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.non-residence-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A form from the lender shows one figure for interest, and it is tempting to deduct all of it somewhere: part on the rental schedule and the rest with the itemized deductions. For a home that is not a residence, the second part does not belong anywhere.\n\nSuppose Hal's condominium is rented for 170 days, and he uses it for 14. It is not a residence, since 14 is not more than 17. Interest is $18,400. The rental share is 170 / 184, or $17,000, and the other $1,400 is personal.\n\n- **As filed:** Hal itemizes the $1,400.\n- **Correctly:** it is not deductible.\n\nAt a 24% rate, the mistake is worth $336. That is small for one year, but it repeats on every return until someone finds it.\n\nA larger mistake is to give up the personal share of the *property taxes* too, as if the two always went together. They do not. Hal may itemize that share, within the limit on state and local taxes.\n\nThe error usually starts with skipping the day test. Run it once, write down the answer, and use it for both the rental deductions and the interest.",
+          "followups": [
+            "How would 18 days of personal use change the result?",
+            "Do empty days affect the split of the interest?",
+            "Is the $1,400 carried forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.non-residence-interest.card-detail": 1,
+        "reg-loss-limitations.non-residence-interest.card-example": 1,
+        "reg-loss-limitations.non-residence-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.residence-vs-hobby-costs",
+      "hash": "e50a86fadc14",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.residence-vs-hobby-costs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both rules answer the same worry: an owner should not use the costs of something enjoyable to reduce tax on wages. But one rule delays the extra costs and the other removes them.\n\n**The residence.** Renting a home at a fair price is accepted as a real rental, even though the owner also vacations there. So its costs are real deductions, held to the amount of the rent. The rest waits. Each year it can be used only if that year's rent, after that year's own costs, has room for it. The wait has no time limit.\n\n**The hobby.** With no aim of making a profit, the costs are personal spending. Personal spending is not deductible in any year, so there is nothing to carry. Even costs *below* the hobby's income are lost. Only the cost of goods sold comes off, because it is part of figuring gross income.\n\n**The boundary.** The two never apply to the same home in the same year. Once the residence limit governs, nobody asks about the owner's profit motive for that year.\n\n**The other cases.** A residence rented for fewer than 15 days has no rent to report and no rental costs. A rented home that is not a residence can show a loss, which the passive activity rules test.\n\nA carryforward is worth something only if the rent will one day exceed the costs. For a home that always runs over, the wait may never end.",
+          "followups": [
+            "Why is cost of goods sold treated differently?",
+            "In what order are a residence's costs deducted?",
+            "What does a hobby that sells goods report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.residence-vs-hobby-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Tomas has a cabin and a pastime. The cabin is a residence, rented for 50 days. The rent is $7,000, and the rental share of its costs is $9,500. He also judges dog shows for fun, which pays $2,000 and costs him $3,200 in travel.\n\n1. **Cabin.** Deduct $7,000 against the $7,000 of rent. The other **$2,500** carries forward.\n2. **Dog shows.** Report **$2,000** of income. None of the $3,200 is deductible, now or later.\n\n**Next year,** the cabin's rent is $9,000 and the rental share of its costs is $8,000. There is $1,000 of room, so Tomas uses $1,000 of the carryforward and keeps $1,500.\n\n**Change one fact.** Tomas rents the cabin for only 10 days. He reports none of the rent and deducts no rental costs, so nothing carries forward from that year. If he itemizes, he deducts the mortgage interest and property taxes as if the cabin had not been rented.",
+          "followups": [
+            "What if Tomas judged dog shows as a business?",
+            "What if the cabin were not a residence?",
+            "Does the carryforward survive a year with no rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.residence-vs-hobby-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who mixes up the two rules either throws away a deduction or invents one, and the mistake is made in a year when it changes no tax. It shows up later.\n\nSuppose Wanda's beach house, a residence, has $4,000 of costs that do not fit under the rent. Her preparer treats them like a hobby's costs and records nothing. Three years later, the house has a very good summer, with $4,000 more rent than costs.\n\n- **With the carryforward on file,** the $4,000 comes off, and there is no taxable rental income.\n- **Without it,** $4,000 is taxed. At a 22% rate, that is $880.\n\nBy then the first return may be in someone else's hands, and nobody remembers the unused costs.\n\nThe reverse is worse. Suppose the preparer carries forward $4,000 of travel and storage costs from Wanda's hobby of restoring boats and deducts it when a boat sells well. That deduction does not exist. The IRS adds it back, with interest and perhaps a penalty.\n\nA one-line note each year, with the activity, the rule that governs it, and the amount carried, prevents both. The amount for a hobby is always zero.",
+          "followups": [
+            "Which worksheet tracks the unused rental costs?",
+            "What does the hobby report when a boat sells?",
+            "Can the $4,000 offset rent from another property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.residence-vs-hobby-costs.card-detail": 1,
+        "reg-loss-limitations.residence-vs-hobby-costs.card-example": 1,
+        "reg-loss-limitations.residence-vs-hobby-costs.card-matters": 1
+      }
+    },
+    {
       "question": "reg-loss-limitations.nol-80-percent-limit",
       "hash": "142dd52547ae",
       "answers": [
@@ -1151,6 +1621,288 @@
         "reg-loss-limitations.individual-nol-computation.card-steps": 3,
         "reg-loss-limitations.individual-nol-computation.card-matters": 2,
         "reg-loss-limitations.individual-nol-computation.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.nol-nonbusiness-items",
+      "hash": "c32e1acdc812",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.nol-nonbusiness-items.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A net operating loss (NOL) moves a business loss from one year to another. The nonbusiness label marks what should not travel with it: the returns on a person's savings, and the deductions that go with private life.\n\n**Nonbusiness income** comes from money already put aside. Interest, dividends, annuities, and pensions are the main kinds, with IRA distributions and Social Security.\n\n**Nonbusiness deductions** are personal. The standard deduction is the largest for most people. Contributions to an IRA or an HSA are savings, not costs of a business.\n\n**What the label does.** Nonbusiness deductions count only up to nonbusiness income, and the excess is added back. So a large standard deduction can cancel some interest but can never create or increase an NOL. When nonbusiness income is the larger side, the extra stays in and uses up part of the business loss.\n\n**The surprises.** Some items sit on the side that people do not expect:\n\n- Wages and unemployment compensation are *business* income here, and so is rent.\n- A self-employed person's contribution to his or her own retirement plan is *nonbusiness*.\n- Self-employed health insurance is *business*.\n\nDo not carry this list into the excess business loss limit. That rule has its own idea of a business item, and wages are not in it.",
+          "followups": [
+            "How is negative taxable income turned into an NOL?",
+            "Is an IRA distribution nonbusiness income?",
+            "What happens to the excess deductions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-nonbusiness-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Kofi has a $75,000 loss from Polar Print Shop, his sole proprietorship. He also has $30,000 of wages, $5,000 of net rental income, a $4,000 pension, $1,000 of dividends, a $16,000 standard deduction, and a $2,000 IRA contribution.\n\n1. **Business side.** Income: $30,000 + $5,000 = $35,000. Loss: $75,000. Net: a **$40,000** loss.\n2. **Nonbusiness side.** Income: $4,000 + $1,000 = $5,000. Deductions: $16,000 + $2,000 = $18,000, but only **$5,000** counts.\n3. **NOL.** The nonbusiness side comes to zero, so the NOL is **$40,000**. The other $13,000 of deductions is lost for this purpose.\n\n**Change one fact.** The pension is $20,000. Nonbusiness income is now $21,000, which is more than the $18,000 of deductions. All of the deductions count, and the extra $3,000 of income uses up part of the loss. The NOL falls to $37,000.",
+          "followups": [
+            "What if Kofi had a deductible capital loss?",
+            "How would self-employed health insurance fit in?",
+            "How much of the $40,000 can Kofi use next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-nonbusiness-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The sorting is done once, in the year of the loss, but the result is used for years. One item on the wrong side makes every later return wrong.\n\nSuppose Nell has a $60,000 loss from Bear Bikes, a sole proprietorship, a $22,000 pension, and a $16,000 standard deduction.\n\n- **Correctly,** the pension is nonbusiness income. The standard deduction covers $16,000 of it, and the other $6,000 uses up part of the loss. The NOL is $54,000.\n- **If the preparer puts the pension with business income,** the standard deduction has no nonbusiness income to offset. The whole $22,000 comes off the loss, and the NOL is recorded as $38,000.\n\nNell loses $16,000 of deductions in later years. At a 22% rate, that is $3,520, and nothing on the later returns would show why.\n\nSoftware makes the split from the labels that a preparer enters, so it will not catch a wrong label. A retirement contribution entered as a business expense has the opposite effect: it makes the NOL too large, and the IRS may find it when the loss is used.\n\nChecking the largest items against the list, by hand, takes a few minutes in the loss year.",
+          "followups": [
+            "Would wages of $22,000 give the same $38,000?",
+            "When must a taxpayer prove an NOL?",
+            "Does Social Security count as nonbusiness income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.nol-nonbusiness-items.card-detail": 1,
+        "reg-loss-limitations.nol-nonbusiness-items.card-example": 1,
+        "reg-loss-limitations.nol-nonbusiness-items.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.nol-extra-nonbusiness-income",
+      "hash": "b3b0772ccdfa",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.nol-extra-nonbusiness-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A net operating loss is what remains of a business loss after the year's income has used as much of it as it can. The interest on this card is income like any other, so whatever the standard deduction does not cover meets the business loss.\n\n**The two directions.** Compare nonbusiness income with nonbusiness deductions, and the larger side decides what happens.\n\n- *Deductions larger:* the excess is added back. A personal deduction may cancel personal income, but it may not become part of a loss that travels to other years.\n- *Income larger:* the excess stays in the computation. It is real income of the year, and the business loss is what kept it from being taxed.\n\n**Why it seems unequal.** The rule protects one principle, that only an unused *business* loss carries over. Unused personal deductions are not a business loss, so they go. Interest that was sheltered by the business loss means that part of the loss has been used, so the NOL must shrink.\n\n**What it does to the shortcut.** \"Business loss less wages\" is right only when the nonbusiness items cancel out. With a large pension or a lot of interest, subtract the extra as well.\n\nIn a case like this one, nothing is added back, so the NOL equals the negative taxable income on the return. That makes a good check.",
+          "followups": [
+            "What if the interest were only $5,000?",
+            "Which other income is nonbusiness?",
+            "Do wages belong with nonbusiness income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-extra-nonbusiness-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the items.** Business: the $80,000 loss and the $20,000 of wages. Nonbusiness: the $25,000 of interest and the $16,000 standard deduction.\n2. **Compare the nonbusiness items.** $25,000 of income against $16,000 of deduction. The deduction is smaller, so all of it counts, and there is nothing to add back.\n3. **Find the extra income.** $25,000 - $16,000 = **$9,000**.\n4. **Reduce the loss.** $80,000 - $20,000 - $9,000 = **$51,000**.\n5. **Check with taxable income.** $20,000 + $25,000 - $80,000 - $16,000 = -$51,000. The two match, as they should when nothing is added back.\n\nOne easy mistake is to stop at $80,000 - $20,000 = $60,000. That is the shortcut for a year in which the standard deduction covers all of the interest. Another is to subtract the whole $25,000, which gives $35,000 and wastes the standard deduction.",
+          "followups": [
+            "What would the NOL be with $16,000 of interest?",
+            "What if there were also a $3,000 capital loss deduction?",
+            "How much of the $51,000 can be used next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-extra-nonbusiness-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The shortcut \"business loss less wages\" is quick and usually right, which is why people trust it in the one case where it fails: a taxpayer with savings or a pension.\n\nSuppose Edna is retired and runs Grizzly Books, a shop that lost $50,000. She has a $40,000 pension, a $16,000 standard deduction, and no wages.\n\n- **By the shortcut,** the NOL is $50,000.\n- **Correctly,** the pension exceeds the standard deduction by $24,000, so the NOL is $26,000.\n\nIn the next year, the shop is sold, and Edna has $70,000 of taxable income before the NOL. The 80% limit is $56,000, so either amount can be deducted in full. Deducting $50,000 instead of $26,000 understates her income by $24,000. At a 22% rate, that is $5,280 of tax, plus interest.\n\nIn effect, Edna would use the same $24,000 of loss twice: once to shelter the pension in the first year, and again in the second.\n\nThe check costs nothing. Apart from an excess business loss, which joins the NOL later, an NOL should never be larger than the negative taxable income on the return.",
+          "followups": [
+            "How does the 80% limit work?",
+            "What if Edna had wages as well?",
+            "Can an NOL be smaller than negative taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.nol-extra-nonbusiness-income.card-detail": 1,
+        "reg-loss-limitations.nol-extra-nonbusiness-income.card-steps": 1,
+        "reg-loss-limitations.nol-extra-nonbusiness-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.nol-with-excess-business-loss",
+      "hash": "3929f48fc2cc",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.nol-with-excess-business-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A big business loss is cut in two by the threshold, and the pieces meet again in the carryforward.\n\n**The part over the threshold** never gets to offset this year's other income. It goes straight into the net operating loss (NOL) carryforward. Wages have no effect on its size, because pay as an employee is not business income under the excess business loss limit.\n\n**The part under the threshold** is allowed this year. It offsets wages and other income, and only what is left becomes an NOL. In the NOL computation, wages do count as business income, so here they matter.\n\n**One carryforward.** Next year there are not two amounts with two sets of rules. There is one NOL. It has no time limit, and its deduction is capped at 80% of taxable income before the deduction. The excess part is not tested against the business loss threshold a second time.\n\n**A check on the total.** The sum equals the whole business loss less the income that used it. The threshold falls out of that arithmetic, as long as the allowed part is larger than the year's income.\n\nThis card has no interest, standard deduction, or capital loss in it. Those would be handled in the second part: nonbusiness deductions count only up to nonbusiness income, and a net capital loss is added back.",
+          "followups": [
+            "What if wages were more than the threshold?",
+            "Why are wages treated differently in the two steps?",
+            "Where is the excess shown on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-with-excess-business-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the loss with the threshold.** $300,000 - $256,000 = **$44,000**. This is the excess business loss. Leave the wages out.\n2. **Take the part that counts this year.** $300,000 - $44,000 = $256,000.\n3. **Let the wages use it.** $256,000 - $100,000 = **$156,000** left over, the NOL from the allowed part.\n4. **Add the two.** $44,000 + $156,000 = **$200,000** carried forward.\n5. **Check.** The whole loss less the wages is $300,000 - $100,000 = $200,000.\n\nEach of the two parts is a wrong answer by itself. An answer of $44,000 assumes that the allowed $256,000 was all used, though the wages were only $100,000. An answer of $156,000 forgets that the excess joins the carryforward. A third mistake is to take the wages off before step 1. That gives $200,000, which is under the threshold, and hides the excess business loss that the return has to show.",
+          "followups": [
+            "How much could be deducted against $150,000 next year?",
+            "What if the wages were $280,000?",
+            "What if there were $10,000 of interest income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-with-excess-business-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The amount that carries forward is an asset, and it is recorded once. If one of the two parts is missing from the record, nobody will be reminded of it.\n\nSuppose Raj, who is single, closes a restaurant, Kodiak Grill, after a $420,000 loss. He has $90,000 of wages, and the threshold is $256,000.\n\n- **Excess business loss:** $420,000 - $256,000 = $164,000.\n- **The rest of the NOL:** $256,000 - $90,000 = $166,000.\n- **Carried forward:** $330,000.\n\nThe preparer computes an NOL from the return, which already has the excess added back as income, and writes down $166,000. The $164,000 sits on another form, and it is left behind.\n\nRaj goes back to a well-paid job. At a 24% rate, the missing $164,000 is worth $39,360 of tax over the next years. He pays it without knowing, since each return looks complete.\n\nA quick reasonableness check finds the gap. The restaurant lost $420,000, and only $90,000 of income was there to use it. A carryforward of $166,000 cannot be all that is left.",
+          "followups": [
+            "How long does Raj have to use the $330,000?",
+            "Which form works out the excess business loss?",
+            "What records should Raj keep, and for how long?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.nol-with-excess-business-loss.card-detail": 1,
+        "reg-loss-limitations.nol-with-excess-business-loss.card-steps": 1,
+        "reg-loss-limitations.nol-with-excess-business-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.capital-loss-in-nol-year",
+      "hash": "2743166ebe3b",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.capital-loss-in-nol-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A deduction is worth something only when there is income for it to reduce. In a year with a large business loss, taxable income is below zero before the capital loss is even considered. The $3,000 on the return changes a negative number into a more negative one, and the tax is zero both ways.\n\n**The carryover rule.** The law reduces the carryover only by the part of the yearly deduction that was actually of use. Here that is nothing, so the full net capital loss moves on, with its short-term or long-term character unchanged.\n\n**The NOL rule.** The $3,000 is part of the negative taxable income, so it would slip into the net operating loss if nobody removed it. An individual's NOL is computed with no deduction for a net capital loss, so it is added back.\n\nThe two rules need each other. If only the first existed, the same $3,000 would carry forward in two places. If only the second existed, it would be lost.\n\n**In between.** Taxable income may be only a little below zero. Say that it is $1,000 below zero after the $3,000 deduction. Without the deduction, it would be $2,000 above zero. So $2,000 of the deduction was of use, and the carryover falls by $2,000.\n\nThe habit to drop is subtracting $3,000 every year without looking at taxable income.",
+          "followups": [
+            "How long can a capital loss be carried forward?",
+            "What else is added back to reach an NOL?",
+            "Does a capital loss carryover have an 80% limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.capital-loss-in-nol-year.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2026, Nadia, who files single, has $40,000 of wages, a $110,000 loss from Panda Catering, which she runs, and a $5,000 net short-term capital loss. Her standard deduction is $16,100.\n\n1. **Taxable income.** $40,000 - $110,000 - $3,000 - $16,100 = -$89,100.\n2. **Was the $3,000 of use?** Without it, taxable income is -$86,100, still below zero. No.\n3. **Capital loss carryover.** All **$5,000**, still short-term.\n4. **NOL.** Add back the $3,000 and the whole standard deduction, since she has no nonbusiness income: $110,000 - $40,000 = **$70,000**.\n\n**Change one fact.** The catering loss is $20,000. Taxable income is now $40,000 - $20,000 - $3,000 - $16,100 = $900. The $3,000 did reduce income that would have been taxed, so it is used up. The carryover is $2,000, and there is no NOL.",
+          "followups": [
+            "What can Nadia do with both carryforwards in 2027?",
+            "What if the capital loss were only $2,000?",
+            "Why is the standard deduction added back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.capital-loss-in-nol-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss year is hard enough without losing a deduction to a habit. The worksheet for an ordinary year subtracts $3,000 from the capital loss, and copying that step in a loss year gives away $3,000 for nothing.\n\nSuppose Otto's shop, Polar Prints, has a large loss, and he also has a $30,000 net capital loss from selling stock. Taxable income is far below zero.\n\n- **By habit,** the carryover is $27,000.\n- **Correctly,** it is $30,000.\n\nTwo years later, Otto sells land at a $50,000 gain. The carryover shelters $27,000 or $30,000 of it, and at a 15% rate the difference is $450. If the shop has three bad years in a row, the habit costs him $9,000 of loss.\n\nThe mistake in the other direction leaves the $3,000 inside the NOL and also carries the full $30,000. The same loss would then be deducted twice, and an examiner who compares the two worksheets will see it.\n\nSo a preparer who sees negative taxable income should stop and rework two things: the capital loss carryover and the NOL. Neither can be copied from the face of the return.",
+          "followups": [
+            "What rate applies to a long-term capital gain?",
+            "Does the carryover keep its character?",
+            "Can the NOL offset the gain on the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.capital-loss-in-nol-year.card-detail": 1,
+        "reg-loss-limitations.capital-loss-in-nol-year.card-example": 1,
+        "reg-loss-limitations.capital-loss-in-nol-year.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.nol-deduction-effects",
+      "hash": "418927b183ea",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.nol-deduction-effects.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two taxes fall on a self-employed person's profit, and they have different jobs. Income tax looks at ability to pay and lets losses in bad years soften the tax in good ones. Self-employment tax pays for Social Security and Medicare, and it follows the earnings of one year at a time.\n\n**Income tax.** The NOL deduction enters as a negative amount in other income on Schedule 1. From there it lowers adjusted gross income (AGI), then taxable income, then the tax. Because AGI falls, other rules that depend on AGI may change too.\n\n**Self-employment tax.** The law figures net earnings from self-employment without any NOL from another year. So a carryforward does nothing for it, even when the NOL came from the very same business.\n\n**The ceiling.** The deduction for an NOL that arose after 2017 cannot be more than 80% of taxable income, figured before the NOL deduction and before the qualified business income deduction. Some income is left to tax.\n\n**Do not confuse** a carryforward with a loss of the *same* year. A person with two sole proprietorships nets them, so this year's loss in one does reduce self-employment tax on the other.\n\nAlso remember where the deduction goes. It is not an itemized deduction, so a taxpayer who takes the standard deduction still gets it in full.",
+          "followups": [
+            "How is the 80% limit worked out?",
+            "Which AGI limits might change?",
+            "Is half of self-employment tax a business deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-deduction-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "Sol runs Grizzly Glass as a sole proprietor. In 2027 its profit is $100,000, and Sol brings a $50,000 NOL from 2026. Leave aside the deduction for half of self-employment tax and any QBI deduction, and take a $16,000 standard deduction.\n\n1. **Taxable income before the NOL.** $100,000 - $16,000 = $84,000.\n2. **The limit.** 80% × $84,000 = $67,200. The $50,000 fits.\n3. **AGI.** $100,000 - $50,000 = **$50,000**.\n4. **Taxable income.** $50,000 - $16,000 = **$34,000**.\n5. **Self-employment tax.** Figured on the full **$100,000** profit, as if there were no NOL.\n\n**Change one fact.** The $50,000 loss comes from a second sole proprietorship of Sol's in 2027, not from 2026. Now the two businesses are netted in the same year. Net profit is $50,000, and self-employment tax falls along with income tax. The year of the loss made the difference, not its size.",
+          "followups": [
+            "What if the NOL were $90,000?",
+            "What rate is self-employment tax?",
+            "Would an S corporation loss reduce self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-deduction-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person coming out of a bad year may believe that last year's loss will cover this year's taxes. It covers one of them.\n\nSuppose Mei runs Bear Bakery alone. After a $90,000 loss last year, she earns an $80,000 profit this year. She has read that the NOL can take off up to 80% of taxable income, so she expects a very small bill and makes no estimated payments.\n\nHer income tax is indeed small. But self-employment tax runs about 15.3% of most of her profit, which comes to more than $11,000. She learns this in April, together with a penalty for not paying during the year.\n\nA return can go wrong as well. If a preparer subtracts the NOL on the bakery's own Schedule C, instead of on Schedule 1, the profit looks like zero, and self-employment tax disappears. The IRS will put it back, with interest.\n\nThere is a cost for Mei in the other direction too. Her earnings record for Social Security is built on the same net earnings, so leaving them out would lower her future benefits.",
+          "followups": [
+            "How are net earnings from self-employment computed?",
+            "When are estimated payments required?",
+            "Where does the NOL deduction go on Schedule 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.nol-deduction-effects.card-detail": 1,
+        "reg-loss-limitations.nol-deduction-effects.card-example": 1,
+        "reg-loss-limitations.nol-deduction-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.nol-proof",
+      "hash": "832ef61a0c71",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.nol-proof.card-detail.v1",
+          "preset": "card-detail",
+          "text": "With most deductions, the cost and the deduction are in the same year, and so are the receipts. A net operating loss separates them. The deduction may be taken ten years after the loss, and the taxpayer still carries the burden of proof.\n\n**That the loss happened.** The taxpayer needs the records of the loss year: the books, invoices, bank statements, and payroll of the business. It must also be a loss that counts, with personal deductions and capital losses taken out.\n\n**That it is still there.** Each year with income uses up part of an NOL, whether or not the taxpayer claimed the deduction. So the proof includes the income of every year in between and a schedule of what each one used.\n\n**What is not enough.** A return states a claim. It does not prove it, even if it was filed on time and signed. An audit of an earlier year that changed nothing does not help either, because the IRS is free to question the same loss in another year. Nor does the end of the period to assess tax for the loss year, since the deduction is in a year that is still open.\n\n**The rule for records** follows from this. The usual advice to keep papers for 3 years starts running only after the last of the NOL has been used.",
+          "followups": [
+            "How is an individual's NOL computed?",
+            "How long does an NOL carry forward?",
+            "Can the IRS assess tax for the old loss year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-proof.card-example.v1",
+          "preset": "card-example",
+          "text": "Asha's shop, Panda Ceramics, lost $80,000 in 2024. She used $30,000 of the loss in 2025 and deducts the last $50,000 on her 2026 return. Late in 2028, the IRS asks about it.\n\n1. **Prove the loss.** Asha produces the shop's 2024 books, its bank statements, and the invoices behind the largest expenses.\n2. **Prove what was left.** She shows her 2025 return and the computation of the $30,000. $80,000 - $30,000 = $50,000.\n3. **Result.** The deduction is supported.\n\nShe should keep all of it until 3 years after the 2026 return, because that return used the last of the loss.\n\n**Change one fact.** Asha threw out the 2024 records in May 2028, when the return for that year was 3 years old. She has only a copy of the return. That shows what she claimed, not what happened, so the IRS may disallow the whole $50,000, even if the shop really did lose the money.",
+          "followups": [
+            "What if Asha had not deducted anything in 2025?",
+            "Could a penalty be added?",
+            "What other proof could replace the lost records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-loss-limitations.nol-proof.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A carryforward has value only if it survives a question about it. The question comes years later, when memories have faded and boxes have been thrown away.\n\nSuppose Hugh sold a failing hotel business, Kodiak Lodge, and has carried a $400,000 loss since then. In a good year he deducts $200,000 of it, which saves $48,000 at a 24% rate. The IRS asks for support.\n\n- **With the hotel's records and a yearly schedule,** the matter closes with a letter.\n- **With only old returns,** the deduction may be denied in full. Hugh then owes $48,000, interest, and possibly a 20% penalty of $9,600. The rest of the loss is in doubt too.\n\nThe IRS does not have to show that the loss was false. It only has to point out that Hugh has not proved it.\n\nA new preparer faces the same risk. Copying a carryforward from last year's return, without asking where it came from, repeats a number that nobody can support.\n\nThe time to build the file is the loss year. Add one page to it each year, with the amount used and the amount left, and keep it until 3 years after the last dollar is used.",
+          "followups": [
+            "What should the yearly schedule show?",
+            "Does an earlier audit protect the deduction?",
+            "When does the accuracy penalty apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.nol-proof.card-detail": 1,
+        "reg-loss-limitations.nol-proof.card-example": 1,
+        "reg-loss-limitations.nol-proof.card-matters": 1
       }
     }
   ]

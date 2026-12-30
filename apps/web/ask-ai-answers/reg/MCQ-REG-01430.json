@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01430",
+  "hash": "80b6d129afb9",
+  "answers": [
+    {
+      "id": "MCQ-REG-01430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Cub has a deductible loss only when it abandons the trademark. That trademark was the only intangible in its purchase, so nothing is left from the same deal to take over its basis.\n\n**Cub abandons the trademark.** This is the answer. The trademark is a Section 197 intangible even though it was bought alone, but the rule against losses looks only at intangibles from the same purchase. The label's intangibles came from another deal with another seller. Cub deducts the basis that it has not amortized yet.\n\n**Cub drops the label's name.** The name is as useless to Cub as the trademark, so a loss seems fair. But the name came with the label's customer list and goodwill, and Cub still has the goodwill. The name's remaining basis is added to the intangibles that Cub keeps.\n\n**The covenant not to compete expires.** The promise is over, yet its cost is not. A covenant is not treated as worthless until the buyer's entire interest in the business is gone, and Cub still runs the label. Amortization goes on for the rest of the 15 years.\n\n**A third of the customers on the list leave.** Customers come and go, and a purchased list is one asset, not a separate asset for each name. Losing part of it is not a disposition. Cub keeps amortizing the whole cost.",
+      "followups": [
+        "How is the name's basis divided among the others?",
+        "What if Cub sold the whole label at a loss?",
+        "What if both deals had been with the same seller?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a Section 197 intangible can give a loss before its 15 years are up.\n\nA buyer of a business gets many intangibles for one price, and the split among them is partly a guess. If the buyer could deduct a loss each time one of them lost its value, it would have a reason to load the price onto short-lived items and drop them early. So the law treats the intangibles from one purchase as a package:\n\n- **One goes, others stay.** No loss. The basis that is left is added to the basis of the ones kept, and is amortized with them.\n- **The last one goes.** A loss is allowed, because nothing is left to carry the basis.\n- **An intangible bought on its own.** It is a package of one, so selling or giving it up as a whole can give a loss.\n\nTwo events do not count as disposing of an intangible at all. Losing some of the customers on a purchased list is one. The end of a covenant not to compete is the other: the covenant is not worthless until the buyer's entire interest in the business is gone.\n\nCub made two unrelated purchases. In the first, it still has goodwill, so nothing that happens to the name, the list, or the covenant gives a loss. The second was the trademark alone, and abandoning it does. See [When One Item Is Dropped Early](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#when-one-item-is-dropped-early).",
+      "followups": [
+        "Over how many months is the added basis amortized?",
+        "Can a gain on one intangible be taxed right away?",
+        "What happens to the covenant if Cub sells the label?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01430.mcq-explain-choices": 1,
+    "MCQ-REG-01430.mcq-concept": 1
+  }
+}

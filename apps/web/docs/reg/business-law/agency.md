@@ -113,6 +113,29 @@ Polar is bound only if Lee had actual or apparent authority. He had no express a
 
 </MultipleChoice>
 
+#### An Impostor in the Store {/* #an-impostor-in-the-store */}
+
+The rule that apparent authority must come from the principal has one hard case. Suppose that a stranger walks onto a store's sales floor, acts as a salesperson, and takes a customer's money. The store said and did nothing to make him look like its agent, so he has no apparent authority. But if the store's own **lack of care** let him pose as its salesperson, and a customer who used ordinary care was fooled, the store may not escape by pointing to his lack of authority. This is **agency by estoppel**: the store is liable for the customer's loss because of what it failed to do.
+
+In August 1956, a shopper in a New Jersey furniture store was helped by a tall man in a light gray suit. He took her order for bedroom furniture and \$168.50 in cash, and the furniture never came. The store had no record of the sale and said that he did not work there. In 1957, an [appeals court](https://static.case.law/nj-super/47/html/0224-01.html) took away the judgment she had won, because apparent authority cannot be proved "by the mere proof that a mountebank in fact exercised it" (a mountebank is a con artist). It allowed her a new trial, though, to show that the store's lack of care had made the trick possible. The court did not say that the store had been careless.
+
+<MultipleChoice id="MCQ-REG-01340">
+
+Kodiak Inc. leaves its appliance showroom unstaffed over lunch, although it knows that impostors have cheated customers of nearby stores. One day, a stranger in a suit greets Lee, a careful customer, and takes \$900 for a refrigerator that never comes. On which theory is Lee most likely to recover the \$900 from Kodiak?
+
+- [o] Agency by estoppel, because Kodiak's lack of care made it possible
+  > Kodiak knew of the danger and left the showroom to anyone who walked in, and Lee used ordinary care. In that case, a store may not escape by pointing to the impostor's lack of authority.
+- Apparent authority, because the stranger acted like a salesperson
+  > Apparent authority must come from the principal's words or conduct. Kodiak did nothing to hold the stranger out as its salesperson, and the stranger's own acting does not count.
+- Ratification, because Kodiak allowed the stranger into its showroom
+  > Ratification is a principal's approval of an act that somebody has already done in its name, with knowledge of the material facts. Kodiak approved nothing, and it kept no benefit of the sale.
+- Respondeat superior, because the loss took place in Kodiak's showroom
+  > Respondeat superior covers the torts of employees within the scope of employment. The stranger never worked for Kodiak, wherever the loss took place.
+
+The stranger had no authority of any kind: Kodiak gave none, and it did nothing that made the stranger look like its agent. But a store whose own lack of care lets an impostor pose as its salesperson is liable to a customer who used ordinary care and was fooled. This is agency by estoppel. Kodiak knew that impostors were working nearby and still left its showroom unstaffed, so Lee can argue that Kodiak must bear the \$900 loss.
+
+</MultipleChoice>
+
 ### Ratification {/* #ratification */}
 
 A principal can ratify an unauthorized act, which binds the principal as if the act had been authorized from the start. Ratification requires that:
@@ -337,6 +360,65 @@ Grizzly is a partially disclosed principal: Polar knew the agent was acting for 
 
 </MultipleChoice>
 
+#### When the Hidden Principal Enforces the Contract {/* #when-the-hidden-principal-enforces-the-contract */}
+
+A contract made for an undisclosed principal works in both directions. The third party may hold the principal to it, and the **principal may enforce it** against the third party. So may the agent, who is a party to it. It is no defense that the third party would have refused to deal with the principal, because it has a contract with the very person it meant to deal with. The answer may differ if the agent lied. A third party that asks, and is told falsely that nobody stands behind the agent, may be able to cancel the contract for fraud.
+
+A paving company once needed asphalt blocks that a competitor sold, and it suspected that the competitor would not quote it a price. So another man ordered the blocks in his own name. They turned out to be bad, and the paving company sued. The seller answered that it would never have sold to a competitor. In 1914, [New York's highest court](https://static.case.law/ny/211/html/0068-01.html) let the paving company sue all the same: the seller had never asked who the blocks were for, and nobody had said anything false. The man who ordered them was bound as well. As between him and the seller, the court said, "he is liable as principal to the same extent as if he had not been acting for another."
+
+An agent who goes past a limit that the hidden principal set generally binds only itself, because the third party has heard of no principal to rely on. The answer can differ when the principal has put the agent in charge of its business. In 1987, a [New Mexico court](https://static.case.law/nm/106/html/0237-01.html) made a hidden principal pay for about \$25,000 of fuel, which its agent had bought for the trucking business that it ran for the principal. For purchases that are usual in such a business, the court said, the principal is liable even if it had forbidden them.
+
+<MultipleChoice id="MCQ-REG-01341">
+
+With authority from Bear Co., Ivy contracts in her own name to buy 500 sacks of cocoa from Polar Co. Ivy does not mention Bear, and Polar does not ask. Polar, which never sells to Bear because they compete, learns of Bear's role and will not deliver. Who may enforce the contract against Polar?
+
+- Neither Bear nor Ivy, because Polar would not have sold to Bear
+  > Polar has a contract with Ivy, the very person it meant to deal with. That it would have refused Bear is no defense when nobody told it anything false.
+- Ivy only, because Polar knew of no other party to the contract
+  > Ivy may enforce it, but so may Bear. An undisclosed principal is bound by the contract that its agent makes with actual authority, and it may hold the third party to it as well.
+- Bear only, because Ivy was acting for Bear and not for herself
+  > Bear may enforce it, but Ivy is a party too. She contracted in her own name, which makes her liable on the contract and lets her enforce it.
+- [o] Either Bear or Ivy, because Ivy had authority and told no lie
+  > A contract made for an undisclosed principal works in both directions. Polar could hold Bear or Ivy to it, and either of them may hold Polar to it.
+
+Bear is an undisclosed principal, and Ivy had actual authority to buy the cocoa. The contract binds Bear, and Bear may enforce it against Polar. Ivy, who is a party to it, may enforce it too. Polar's wish not to deal with a competitor does not matter, because it got a contract with the person it chose. The answer could change if Polar had asked and Ivy had falsely said that she was buying for herself: Polar might then cancel the contract for fraud.
+
+</MultipleChoice>
+
+#### When Nobody Is Bound {/* #when-nobody-is-bound */}
+
+An agent who signs without authority is usually liable for breaching the implied promise that it had authority. That promise protects a third party who was misled. A third party who **knows** that the agent lacks authority was not misled, so the agent is not liable to it (a [Wisconsin court](https://static.case.law/wis/255/html/0634-01.html) quotes this rule from the Restatement of Agency). For the same reason the agent has no apparent authority. Unless the principal ratifies, neither the principal nor the agent is bound.
+
+> **Example:** Grizzly Inc. sends Ida to buy chairs for its new hotel and tells the chair shop in writing that she may spend no more than \$5,000. The shop sells her \$9,000 of chairs anyway, and she signs for Grizzly. Ida had no actual authority for this order, and the shop knew it, so neither Grizzly nor Ida owes the \$9,000. If the shop had never heard of the limit, it could have relied on the authority that Grizzly gave her the appearance of having, and Grizzly alone would have owed the price.
+
+So when the agent of a disclosed principal had no actual authority, and the principal does not ratify, two more questions settle who is bound:
+
+```drawing
+# The agent had no actual authority. Who is bound?
+text: Two questions in order. If the third party knew that there was no authority, nobody is bound. If it did not know, and the principal made it look as if the agent had authority, the principal is bound. Otherwise, only the agent is liable.
+fork
+- Did the third party know // that there was none? | Yes > Nobody
+- Did the principal make it look // as if there were authority? | Yes > The principal
+- (end) Only the agent
+```
+
+<MultipleChoice id="MCQ-REG-01342">
+
+Panda Industries writes to Grizzly Supply that Sam, its buyer, may order no more than \$10,000 of tools. Grizzly reads the letter but accepts an \$18,000 order that Sam signs in Panda's name. Panda promptly rejects the order. Who, if anyone, is liable to Grizzly?
+
+- Panda only, because Sam signed the order in its name
+  > A signature in Panda's name binds Panda only if Sam had authority. The order was over his limit, and Grizzly, which knew the limit, could not reasonably rely on any apparent authority.
+- Sam only, because he implied that he had authority to sign
+  > An agent without authority is usually liable for breaching the implied promise that he had it. That promise protects a third party who was misled, and Grizzly knew the truth.
+- Both Panda and Sam, because Sam was still Panda's buyer
+  > Sam's job gave him authority for orders up to \$10,000 and no more. Being Panda's buyer does not bind Panda, or Sam himself, on an order that Grizzly knew he could not make.
+- [o] Neither of them, because Grizzly knew of Sam's limit
+  > Grizzly was not misled. So Sam had no apparent authority to bind Panda, and he broke no promise to Grizzly that he had authority.
+
+Sam had no actual authority for an \$18,000 order. He had no apparent authority either, because Panda's own letter told Grizzly where his authority stopped, so Panda is not bound, and it did not ratify the order. An agent who lacks authority is usually liable to the third party for breaching the implied promise of authority, but not to one who knew that the authority was missing. Grizzly knew, so nobody is liable to it.
+
+</MultipleChoice>
+
 ### Torts {/* #torts */}
 
 A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a **detour**) stays within the scope of employment, but a substantial departure for purely personal reasons (a **frolic**) does not. The employer is liable even if it told the employee not to act that way. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
@@ -388,9 +470,50 @@ Under respondeat superior, an employer is liable for an employee's torts committ
 
 </MultipleChoice>
 
+#### Coming Back from a Frolic {/* #coming-back-from-a-frolic */}
+
+A frolic does not last forever. Once the employee **goes back to the employer's work**, a tort can be within the scope of employment again, even if the employee is late. Meaning to go back is not enough: the employee also has to be reasonably near the place and the hours of the job again (a [New Mexico court](https://static.case.law/nm/68/html/0104-01.html) quotes this rule from the Restatement of Agency). When reasonable people could disagree on whether the employee had left the job, or had come back to it, the question goes to the jury.
+
+> **Example:** Nora drives a flower van for Bear Co. With one delivery left, she drives 40 miles the other way to see her brother's new boat, and she backs into a fence at the lake. That is a frolic, and only Nora is liable. Two hours later, she is back in town with the flowers, and she hits a mailbox near her last customer's house. She is at work again, so Bear Co. and Nora are both liable.
+
+```drawing
+# At 5:00, the frolic is over
+text: A timeline of Nora's afternoon. At 3:00 she breaks the fence at the lake, on her own trip. At 5:00 she is back in town with the flowers, and from then on she is doing Bear Co.'s work. At 5:20 she hits a mailbox near her customer, so both are liable for it.
+slide: reg/3.3/van/3
+timeline 0..10
+- 1 3:00 ;; The fence // at the lake
+- 5 5:00 ;; Back in town, // with the flowers
+- 9 5:20 ;; She hits a mailbox // near her customer
+- span gray 0..5 Her own trip
+- span green 5..10 __Bear Co.'s work__
+```
+
+In December 1985, a chef at Snowbird, a ski resort in Utah, was asked to look in on one of its restaurants before his shift. He skied there and inspected the kitchen, then took four more runs for himself, and then headed down to start work. On the way, he hit another skier, who was badly injured. The trial judge ruled for the resort. In 1991, the [Utah Supreme Court](https://static.case.law/p2d/808/html/1037-01.html) said that a jury had to decide. It could find that he had gone back to work by then, or that four runs had never been enough to count as leaving the job.
+
+<MultipleChoice id="MCQ-REG-01343">
+
+At noon, a Bear Co. repair technician leaves the day's route to watch a ball game 30 miles away. At 3:00 p.m., starting back to work, the technician carelessly dents a car in the ballpark's lot. At 4:00 p.m., on the next customer's street, the technician carelessly hits a cyclist. For which accident, if either, is Bear liable?
+
+- The dented car only, because the technician meant to go back to work
+  > Meaning to go back is not enough. In the ballpark's lot, 30 miles from the route, the technician was not yet reasonably near the place of the job.
+- [o] The cyclist only, because the technician was back at work by then
+  > On the next customer's street, the technician was doing Bear's work again and was near the place and the hours of the job. The frolic was over, so Bear is liable.
+- Both accidents, because both of them happened during working hours
+  > Working hours are only one part of the test. An afternoon at a ball game is a substantial departure for personal reasons, and it was not over in the ballpark's lot.
+- Neither accident, because a frolic lasts until the end of the day
+  > A frolic ends once the employee has gone back to the employer's work, even if the employee is hours late.
+
+A trip of 30 miles to watch a ball game is a frolic, so it is outside the scope of employment. The employee comes back within it only by meaning to do the employer's work again and by being reasonably near the place and the hours of the job. In the ballpark's lot, the technician had only the intent, so the technician alone is liable for the dented car. On the next customer's street, both conditions were met, so Bear is liable for the cyclist's injury, and the technician is liable too.
+
+</MultipleChoice>
+
 #### Intentional Torts and Misrepresentations {/* #intentional-torts-and-misrepresentations */}
 
 Respondeat superior is not limited to careless driving and other negligence. An employer is also liable for an employee's **intentional torts**, such as assault or false imprisonment, when they fall within the scope of employment. That is most likely when using force or confronting people is part of the job, or when the employee acted at least partly to serve the employer: a nightclub bouncer who uses too much force removing a patron, or a store guard who wrongly detains a shopper suspected of theft. The employer is not liable when the employee acts for purely personal reasons that have nothing to do with the work, such as hitting someone over a private quarrel, even during working hours. This is liability for damages only; it does not make the employer guilty of any crime the employee committed.
+
+<RealExample logos="baltimore-orioles" title="A pitcher, some hecklers, and a thrown ball" />
+
+In September 1975, a Baltimore Orioles pitcher warmed up at Fenway Park in Boston while fans in the bleachers heckled him for three innings. He turned and threw the ball toward them at more than 80 miles an hour, and it went through a wire fence and hit a fan. The trial judge ended the fan's claim for battery. In 1981, an [appeals court](https://static.case.law/f2d/643/html/0020-01.html) brought it back, against the pitcher and against the team. Under Massachusetts law, a jury could find that the heckling was interfering with his work at that very moment, and that the throw was his answer to it. If so, the team could be liable for an act that nobody had hired him to do. Paying somebody back for a past annoyance would have been his own affair. The court ordered a new trial, and did not decide who should pay.
 
 A separate rule covers **misrepresentations**. A principal is liable for an agent's false statements to a third party when the agent has actual or apparent authority to make statements on that subject, such as a sales agent's statements about the goods it is authorized to sell. Because this rule rests on authority rather than on control, it applies to agents who are not employees, and the principal is liable even if it never knew of the statement. If the statement was fraudulent, the third party may rescind the contract or recover damages, and the agent who made it is liable too.
 
@@ -463,6 +586,55 @@ Bear Co. pays Cub Courier \$12 per package to deliver its products within two da
   > This treats Bear as if it employed Cub's driver. Bear set only the result it wanted (packages delivered within two days), not how Cub did the work, so Cub is an independent contractor.
 
 The central test is control over how the work is done. Bear decided what it wanted (its packages delivered within two days) and paid by the package, but Cub supplied its own vans, chose and trained its own drivers, and planned its own routes, so Cub is an independent contractor. A principal is generally not liable for an independent contractor's torts, and none of the exceptions applies: delivering packages is not inherently dangerous, Bear kept no control over how the deliveries were made, and no nondelegable duty is involved. The driver is liable for his own negligence, and Cub, his employer, is liable under respondeat superior because he was making a delivery when the accident happened.
+
+</MultipleChoice>
+
+### Six Cases, and Who Pays {/* #six-cases-and-who-pays */}
+
+In a question about who is liable, one fact usually decides, so it helps to ask how the answer would change if that fact did. The first three of these cases are about contracts, and the last three about torts.
+
+- **Chairs for a hotel.** Grizzly Inc. lets Ida spend up to \$12,000 on chairs for its new hotel. She buys 60 for \$9,000 and signs for Grizzly. The shop knew who the principal was, and Ida had authority, so **only Grizzly** is liable. If her limit had been \$5,000, and Grizzly had told the shop so in writing, **nobody** would be liable for the price.
+- **A painting for a client.** At the request of Panda Industries, Leo buys a painting for \$30,000. He signs as "agent for a client", and the gallery does not learn the name. The gallery had no way to judge whether that client pays its bills, so **both** Panda and Leo are liable. Had the contract named Panda, it alone would be.
+- **Blocks for a secret buyer.** A man orders paving blocks for a company, in his own name, and never mentions it. **Both** are liable. If he had been buying the blocks for his own driveway, he alone would be, although the order would have looked the same to the seller. A principal that nobody knows about answers only for what the agent does on its behalf.
+- **The pitcher and the fan.** An employee who hurts somebody on purpose is liable. **The employer can be liable too** when the act was his answer to something that was getting in the way of his work. If he only wanted to settle a private quarrel, he alone is liable.
+- **A flower van by a lake.** A driver who takes the employer's van 40 miles the other way for a visit of her own is on a frolic, and **only she** is liable for the fence that she breaks there. Once she is back in town on her way to the customer, **both** are liable for the mailbox that she hits.
+- **A bucket of paint.** Panda Industries hires a painting company to paint its office by Friday. The painters bring their own ladders and decide how to work, and one of their buckets falls on a parked car. They are independent contractors, so **only the painting company** is liable. If a manager from Panda had stood there all day and told them where to put the ladder, when to hurry, and where to hang the bucket, Panda would have kept control over how the work was done, and **both** could be liable.
+
+```drawing
+# One fact changes, and so does the answer
+text: A table of the six cases, who pays in each, and who pays once one fact changes. The hotel chairs: Grizzly Inc., then nobody. The painting for a client: the client and Leo, then only the client. The blocks for a secret buyer: the company and the man, then only the man. The pitcher and the fan: he could, and the team too, then only the pitcher. The flower van: only the driver, then the driver and Bear Co. The bucket of paint: only the painters, then the painters and Panda Industries.
+slide: reg/3.3/recap
+table The case | Who pays? | One fact changes
+- Chairs for a hotel | Grizzly Inc. | __Nobody__: the shop knew the limit
+- A painting for a client | The client and Leo | __Only the client__: it was named
+- Blocks for a secret buyer | The company and the man | __Only the man__: his own driveway
+- The pitcher and the fan | He could, and the team, too | __Only the pitcher__: a private quarrel
+- A flower van by a lake | Only the driver | __Both__: she was back at work
+- A bucket of paint | Only the painters | __Both__: the client ran the job
+[phone]
+table The case | Who pays? | One fact changes
+- Chairs | Grizzly Inc. | __Nobody__
+- Painting | The client // and Leo | __The client__
+- Blocks | The company // and the man | __The man__
+- Pitcher | He could, and // the team, too | __The pitcher__
+- Van | The driver | __Both__
+- Paint | The painters | __Both__
+```
+
+<MultipleChoice id="MCQ-REG-01344">
+
+Polar Co. hires Cub Roofing, an independent contractor, to replace its office roof for a flat price. A bundle of shingles that Cub's crew stacked near the edge falls on a car parked in the street. Which of the following additional facts would most likely make Polar liable to the car's owner, along with Cub?
+
+- Polar chose the color of the shingles and the date to finish by.
+  > Color and a finish date describe the result that Polar wanted. A client may choose the result without controlling how the contractor does the work.
+- Polar had the right to refuse to pay for a roof that leaked.
+  > A client may insist on a good roof before it pays. Judging the finished work is control over the result, not over how the crew works.
+- [o] Polar's manager had told the crew where to stack the shingles.
+  > This is control over how the work is done, and over the very step that caused the damage. A principal who keeps that control can be liable for the contractor's tort.
+- Polar paid Cub half of the flat price before the work began.
+  > When the price is paid says nothing about who controls the work. Payment by the job points to an independent contractor.
+
+A principal is generally not liable for the torts of an independent contractor. One exception is a principal who keeps control over how the work is done. Choosing the color and the finish date, refusing to pay for a bad roof, and paying half in advance all concern the result or the price. Telling the crew where to stack the shingles is control over the work itself, so Polar could be liable to the car's owner together with Cub.
 
 </MultipleChoice>
 

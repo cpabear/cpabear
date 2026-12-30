@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01472",
+  "hash": "1a6c51385660",
+  "answers": [
+    {
+      "id": "MCQ-REG-01472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the employee who exercised on May 1, 2028, and sold the shares on March 2, 2029. That sale came less than one year after the exercise, so it is a disqualifying disposition, and Grizzly deducts the ordinary income that the employee reports.\n\n**Exercised on June 1, 2026, and sold the shares on April 3, 2028.** This sale met both tests. The two years run from the grant, so they ended on March 1, 2028, and the employee held the shares for almost two years after the exercise. Counting the two years from the exercise instead would make this look like an early sale.\n\n**Exercised on May 1, 2027, and has not sold the shares.** An exercise gives the corporation a deduction when the option is nonqualified. With an incentive stock option, the employee reports no wages at exercise, so there is nothing for Grizzly to deduct.\n\n**Exercised on May 1, 2028, and sold the shares on March 2, 2029.** This is the answer. The two years after the grant had passed, but the shares were held for only ten months, not a year. Passing one of the two dates is not enough.\n\n**Exercised on April 1, 2029, and sold the shares on June 1, 2030.** Both dates had passed: more than four years since the grant and fourteen months since the exercise. A sale by itself does not give the corporation a deduction. Only a sale that comes too early does.",
+      "followups": [
+        "How much does Grizzly deduct after an early sale?",
+        "In which year does Grizzly take the deduction?",
+        "What if these had been nonqualified options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an incentive stock option gives the corporation a deduction, which is only when the employee sells the shares too early.\n\nThe tax law offers employees a bargain. If they hold the shares long enough, they report no wages, and their whole gain is a capital gain. The corporation's side of the bargain is that it gets no deduction. Its deduction follows the employee's ordinary income, and here there is none.\n\n\"Long enough\" means keeping the shares until **both** of these dates have passed:\n\n- **Two years after the grant** of the option\n- **One year after the exercise**, when the employee received the shares\n\nThe two periods start on different days, so work out both dates and use the later one. For an option exercised soon after the grant, the two-year date is usually the later. For one exercised years after the grant, it is the one-year date.\n\nA sale before then is a **disqualifying disposition**. The employee has ordinary income, and the corporation deducts that amount in the year of the sale. The book expense for the option is added back in either case, because the return never deducts the fair value of a grant.\n\nGrizzly's grant was on March 1, 2026, so the first date is March 1, 2028, for everyone. The employee who exercised on May 1, 2028, also had to wait until May 1, 2029, and sold on March 2, 2029. See [From Grant to Exercise](/textbook/reg/taxation-of-entities/book-tax-differences#from-grant-to-exercise).",
+      "followups": [
+        "Is the book expense for incentive options permanent?",
+        "How would an employee with a nonqualified option be taxed?",
+        "What does Schedule M-1 show in the year of an early sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01472.mcq-explain-choices": 1,
+    "MCQ-REG-01472.mcq-concept": 1
+  }
+}

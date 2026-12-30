@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01442",
+  "hash": "f2fe612b820c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Polar reports a $30,000 distribution, and Sam reports an $8,000 gain. The decrease in Sam's share of the liabilities is treated as cash, and only the part above Sam's $22,000 of basis is taxed.\n\n**Polar reports a $30,000 distribution to Sam, and Sam reports an $8,000 gain.** This is the answer. Polar knows how much Sam's share fell, so it shows the decrease on Schedule K-1 among the distributions. Sam knows the basis, so Sam compares the two: $30,000 - $22,000 = $8,000.\n\n**Polar reports a $30,000 distribution to Sam, and Sam reports a $30,000 gain.** Polar's part is right, but this taxes all of the distribution. Money from a partnership is first a return of the partner's own basis. The first $22,000 is tax free and takes basis to zero.\n\n**Polar reports a capital gain of $8,000 to Sam on Schedule K-1 as a separately stated item.** The amount is right, and a K-1 does list many items for the partner. But a gain on a distribution is not an item of the partnership. It depends on Sam's outside basis, which Polar does not have to track.\n\n**Neither Polar nor Sam reports anything, because Sam received no cash.** This is the easiest mistake to make, since nothing arrives in the mail but the K-1. A drop in a partner's share of the partnership's debt counts as money distributed, whether or not any is paid.\n\nSam's gain is capital, because Polar has no receivables or inventory that would make part of it ordinary.",
+      "followups": [
+        "Where on the return does Sam report the gain?",
+        "What if Sam's basis had been $35,000?",
+        "What would make part of the gain ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who reports what when a partner's share of the partnership's debt goes down.\n\nA partner's outside basis includes a share of the partnership's liabilities. That share helped the partner deduct losses and take cash out tax free. When it shrinks, the law takes the benefit back by treating the decrease as a distribution of money. Like real cash, it is tax free up to basis and a gain beyond it.\n\nTwo parties each have half of the information:\n\n- **The partnership** knows its debts and how they are shared. It shows the partner's share of nonrecourse, qualified nonrecourse, and recourse liabilities at the beginning and at the end of the year on Schedule K-1, and it reports the decrease as a distribution.\n- **The partner** keeps the record of outside basis. The partner first adds the year's income to basis, then subtracts the distribution, and reports any excess as gain on Form 8949 and Schedule D.\n\nThe gain is generally capital. It is ordinary to the extent of the partner's share of unrealized receivables and inventory, which Polar does not have.\n\nSo the K-1 never says \"gain\" here. A partner, or a preparer, who sees the shares of liabilities fall has to look up the basis and do the subtraction: $30,000 - $22,000 = $8,000. See [When a smaller share of the debt is taxed](/textbook/reg/taxation-of-entities/limited-partnership#when-a-smaller-share-of-the-debt-is-taxed).",
+      "followups": [
+        "How does a partner's basis get so low?",
+        "What events lower a partner's share of the debt?",
+        "Is the year's loss subtracted before or after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01442.mcq-explain-choices": 1,
+    "MCQ-REG-01442.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01344",
+  "hash": "19cef1bc5150",
+  "answers": [
+    {
+      "id": "MCQ-REG-01344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The fact that matters is that Polar's manager told the crew where to stack the shingles, because it shows control over how the work was done.\n\n**Polar chose the color of the shingles and the date to finish by.** Both describe what Polar wanted to have and when. Every client makes choices like these, and they leave it to the contractor to decide how to get there. If they were enough, hardly anybody would be an independent contractor.\n\n**Polar had the right to refuse to pay for a roof that leaked.** This is a right over the finished product. A client that inspects the roof and turns down a bad one is still judging the result, not directing the crew.\n\n**Polar's manager had told the crew where to stack the shingles.** This is the answer. A principal who keeps control over how an independent contractor does the work can be liable for the contractor's tort. The instruction concerned the very step that caused the damage: the bundle fell from where the crew had stacked it. Cub remains liable for its crew too, so the car's owner may have a claim against both.\n\n**Polar paid Cub half of the flat price before the work began.** The time of payment gives Polar no say in how the work is done. A flat price for the whole job is one of the usual signs of an independent contractor, as opposed to wages.\n\nTo sort facts like these, ask whether each one is about **what** is delivered or about **how** the work is done. Only the second kind makes the client liable.",
+      "followups": [
+        "What if Polar had also supplied the ladders and tools?",
+        "Which other exceptions make a principal liable for a contractor?",
+        "Is roofing an inherently dangerous job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **retained control**, one of the exceptions to the rule that a principal does not answer for an independent contractor's torts.\n\nThe general rule and its exception share one reason. An employer pays for its employees' torts because it directs their work and can make it safer. A client who hires an independent contractor buys a result: a new roof, by a date, for a price. The contractor decides on the crew, the tools, and the method, so the contractor is the one who can prevent an accident, and the one who pays for it.\n\nWhen the client steps in and directs the work, it takes back part of that control, and the reason for the general rule falls away. The client can then be liable together with the contractor, even though the contract still calls the contractor independent. What counts is the control in fact, not the label.\n\nTwo other exceptions do not depend on control: work that is **inherently dangerous**, and duties that the law makes **nondelegable**.\n\nIn this question, three of the facts concern the result or the price: the color and the date, the right to refuse a bad roof, and the payment in advance. Only one concerns the method, and that is the manager's instruction on where to stack the shingles. It is also what led to the damage, so it is the fact that could make Polar liable along with Cub.\n\nSee [Employees and Independent Contractors](/textbook/reg/business-law/agency#employees-and-independent-contractors).",
+      "followups": [
+        "How do courts tell an employee from a contractor?",
+        "What makes work inherently dangerous?",
+        "Does calling a worker a contractor settle the question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01344.mcq-explain-choices": 1,
+    "MCQ-REG-01344.mcq-concept": 1
+  }
+}

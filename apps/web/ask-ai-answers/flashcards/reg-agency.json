@@ -242,6 +242,53 @@
       }
     },
     {
+      "question": "reg-agency.impostor-in-a-store",
+      "hash": "de7e5998aa8f",
+      "answers": [
+        {
+          "id": "reg-agency.impostor-in-a-store.card-detail.v1",
+          "preset": "card-detail",
+          "text": "This is the one case in which a business can answer for somebody whom it never hired, never authorized, and never even noticed.\n\n**Why authority does not work.** An impostor has no actual authority. There is no apparent authority either, because that needs words or conduct of the principal that make the person look like its agent. A name tag that the impostor printed is the impostor's conduct, not the store's.\n\n**What the law asks in its place.** Whose carelessness made the trick possible? A store invites the public in and controls its own sales floor, so it is in the best position to notice a stranger at work there.\n\n- **Lack of care by the store.** For example, nobody was watching the floor, or the staff saw the stranger and did not act.\n- **Ordinary care by the customer.** The customer behaved as a reasonable person would. Somebody who hands over cash in the parking lot, without a receipt, may not meet this condition.\n\n**What the customer gets.** The store pays for the loss. The word **estoppel** means that it is stopped from using its best argument, that the impostor did not work there.\n\n**What it is confused with.** Apparent authority rests on what the principal **did** to create a belief. Estoppel, in this setting, rests on what the principal **failed to do**. If the facts show a business that sent a real signal, such as a uniform or an introduction, look at apparent authority first.",
+          "followups": [
+            "How does apparent authority arise?",
+            "What if the impostor was a former employee?",
+            "Does the customer have to prove what the store did wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.impostor-in-a-store.card-example.v1",
+          "preset": "card-example",
+          "text": "A man in a blue vest stands at the pickup desk of Grizzly Inc.'s hardware store, which has been empty all morning because two employees called in sick. He takes $600 in cash from a customer for a lawn mower, writes a receipt on the store's own pad, and leaves.\n\n1. **Authority?** None. Grizzly did not hire him, and it never told the customer that he worked there.\n2. **Lack of care by Grizzly?** Likely. It left the desk open, with its receipt pad on it, and nobody checked for hours.\n3. **Ordinary care by the customer?** Likely. The man stood at the proper desk and gave a store receipt.\n\nBoth conditions can be met, so Grizzly may have to cover the $600.\n\n**Change one fact.** The man takes the cash at a gas station down the road and says that he will bring the mower from Grizzly. Grizzly did nothing careless that made this possible, and a careful customer would not have paid. The customer has a claim only against the man.",
+          "followups": [
+            "What if an employee had seen the man and done nothing?",
+            "What if the customer had been given no receipt?",
+            "Would Grizzly also be liable under respondeat superior?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.impostor-in-a-store.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule gives a business a reason to watch its own premises. Without it, the loss would always fall on the customer, who has no way to check who is on the payroll.\n\nSuppose that Polar Inc. runs a furniture store. Its manager notices, twice in one week, that a man who does not work there has been talking to customers on the sales floor. The manager is busy and lets it go. That weekend, the man sells a $2,400 sofa for cash and disappears. When the customer complains, Polar's accountant files the letter and writes, \"Not our employee, no liability.\"\n\nThat note answers the wrong question. Nobody says that the man worked for Polar. The claim is that Polar knew of the danger and did nothing. If the claim is good, Polar owes the $2,400, and perhaps the losses of other customers whom he cheated that week. A liability that should have been considered is missing from its books.\n\nThe mistake can also run the other way. A business is not an insurer against every con artist. If Polar had trained its staff, checked the floor, and called the police at the first sign, it would probably not have been careless, and it would owe nothing.",
+          "followups": [
+            "What could Polar have done to avoid liability?",
+            "When does a business have to record a claim like this?",
+            "How does ratification differ from estoppel?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-agency.impostor-in-a-store.card-detail": 1,
+        "reg-agency.impostor-in-a-store.card-example": 1,
+        "reg-agency.impostor-in-a-store.card-matters": 1
+      }
+    },
+    {
       "question": "reg-agency.ratification-requirements",
       "hash": "3e01d0fb935a",
       "answers": [
@@ -674,6 +721,147 @@
       }
     },
     {
+      "question": "reg-agency.hidden-principal-as-plaintiff",
+      "hash": "192d0e7a4dd9",
+      "answers": [
+        {
+          "id": "reg-agency.hidden-principal-as-plaintiff.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule is the other side of a burden. An undisclosed principal is bound by a contract that its agent makes with actual authority. If it can be sued on the contract, it can sue on it too.\n\n**Why the third party's surprise does not count.** The third party made a contract with the agent, whom it chose, on terms it accepted. The agent is personally liable, so the third party has everything it thought it had, and it gains a second party that it can hold responsible.\n\n**Why the agent may sue as well.** The agent signed in its own name, so it is a party to the contract.\n\n**Where the line is.** Silence is fine as long as nobody asks. A **false statement** is not. If the third party asks, \"Are you buying for somebody else?\" and the agent says no, the third party may be able to cancel for fraud, particularly if it would have refused to deal with the real buyer. A third party that cares can protect itself by asking, or by adding a term to the contract.\n\n**A limit.** The contract has to be one that the agent was authorized to make. The third party never knew of a principal, so apparent authority cannot fill a gap.\n\n**What it is confused with.** Do not mix this up with ratification. A principal ratifies an act that was done **in its name**. When an agent acted in its own name and without authority, the traditional rule leaves the hidden principal nothing to ratify.",
+          "followups": [
+            "Why can apparent authority not bind an undisclosed principal?",
+            "Whom may the third party sue if nobody pays?",
+            "What if the agent only said \"I would rather not say\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.hidden-principal-as-plaintiff.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Security wants to rent a small office next to a rival's building. The landlord is the rival's friend. Honey asks Dana to lease the office in her own name for $2,000 a month. The landlord asks no questions and signs. Then he learns who the tenant is and changes the locks.\n\n1. **Was Dana authorized?** Yes, by Honey.\n2. **What did the landlord know?** Nothing about a principal, so Honey is undisclosed.\n3. **Did anybody lie?** No.\n4. **Who may enforce the lease?** Honey or Dana. The landlord's loyalty to his friend is no defense.\n\n**Change one fact.** Before signing, the landlord asks, \"Is this for Honey Security?\" Dana says, \"No, it is for my own business.\" Now he has been deceived on a point that mattered to him. He may be able to cancel the lease for fraud, and neither Dana nor Honey could hold him to it.",
+          "followups": [
+            "Is Dana liable for the rent if Honey does not pay?",
+            "What if Dana had said that she had a client?",
+            "Must Dana's authority for the lease be in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.hidden-principal-as-plaintiff.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers often hide for good reasons. A company that is known to want ten lots on one street will pay more for the last of them. The rule lets it send an agent and still be sure that the contracts are worth something to it.\n\nSuppose that Panda Industries plans a new warehouse and has an agent buy five lots for $100,000 each. The agent signs each contract in its own name. The seller of the fifth lot reads about the plan in the newspaper, sees that the land is worth more, and refuses to close. Panda's manager believes that \"we are not on the contract, so we cannot do anything\" and offers the seller $180,000. That mistake costs Panda $80,000. It could have enforced the contract at $100,000, or had the agent enforce it.\n\nThe exception for fraud matters just as much. If the agent told that seller that it was buying for its own family, the contract may be worth nothing to Panda. It could lose the lot, and a warehouse that needs all five lots could not be built.\n\nSo the instructions to an agent should be clear: do not volunteer the principal's name, but do not lie about it either.",
+          "followups": [
+            "May the agent refuse to answer the question?",
+            "Can the seller choose to hold the agent liable?",
+            "What duties does the agent owe Panda?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-agency.hidden-principal-as-plaintiff.card-detail": 1,
+        "reg-agency.hidden-principal-as-plaintiff.card-example": 1,
+        "reg-agency.hidden-principal-as-plaintiff.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-agency.agent-running-a-hidden-business",
+      "hash": "79a69c4e7bf3",
+      "answers": [
+        {
+          "id": "reg-agency.agent-running-a-hidden-business.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule has two layers. Start with the general one, and move to the second only if the facts call for it.\n\n**The general rule.** An undisclosed principal is bound by its agent's **actual** authority alone. The third party has never heard of a principal, so nothing that the principal showed it could create apparent authority. When the agent goes past a limit, only the agent is bound.\n\n**The exception.** Some principals do more than send an agent on an errand. They hand over a whole business, and the agent runs it as if it were the agent's own. Suppliers then deal day after day with what looks like an ordinary owner. The principal takes the profits of that business, so it also answers for the purchases that such a business **usually** makes. A secret instruction, such as \"never buy on credit,\" does not protect it.\n\n**The limits of the exception.**\n\n- It covers what is **usual** for the business. Fuel for a trucking company is usual, and a racehorse is not.\n- It needs an agent who is **in charge of** the business, not one who is told to make a single purchase.\n\n**The agent stays liable** in either case, because it contracted in its own name.\n\n**What it is confused with.** With a disclosed principal, a secret limit fails because of apparent authority. Here, it fails because the principal put the agent in charge of a business. The result is similar, but the reason is different.",
+          "followups": [
+            "Why does apparent authority not work here?",
+            "Can the principal recover from the agent?",
+            "What would count as an unusual purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.agent-running-a-hidden-business.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Inc. owns a bakery but keeps this secret. Jo runs it, hires the staff, and signs everything as the owner. Kodiak has told Jo never to order more than $1,000 of flour at a time. Jo orders $3,000 of flour on credit, and the bakery uses it.\n\n1. **Actual authority?** No. The order is over the limit.\n2. **Apparent authority?** No. The supplier has never heard of Kodiak.\n3. **Is Jo in charge of Kodiak's business?** Yes.\n4. **Is flour a usual purchase for a bakery?** Yes.\n\nKodiak is liable for the $3,000, and so is Jo.\n\n**Change one fact.** Jo does not run anything. Kodiak sends Jo to buy flour once, for at most $1,000, and Jo buys $3,000 of it without mentioning Kodiak. Jo was never in charge of a business, so the general rule applies: Jo alone owes the $3,000.",
+          "followups": [
+            "What if Jo had ordered a sports car for the bakery?",
+            "What if the supplier knew that Kodiak was the owner?",
+            "Would Kodiak have a claim against Jo?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.agent-running-a-hidden-business.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppliers who sell on credit look at the business in front of them: its trucks, its customers, its record of paying. They cannot look at an owner whom nobody mentions. The rule keeps that owner from taking the profits in good times and hiding from the bills in bad ones.\n\nSuppose that Bear Co. secretly owns a delivery company that Morgan runs under Morgan's own name. Bear has forbidden Morgan to buy fuel on credit. Morgan does so anyway, and at the end of the year the company owes a fuel dealer $25,000. Morgan has no money.\n\nBear's accountant leaves the $25,000 out of the accounts, since \"Morgan was not allowed to do that.\" But fuel is a usual purchase for a delivery business, and Morgan was in charge of it. Bear is liable. Its liabilities are understated by $25,000, and its expenses too, if the fuel was used that year.\n\nThe accountant relied on the usual rule for undisclosed principals, which is right for an agent sent to make a single purchase. The question that was missed is what kind of job Bear had given Morgan.\n\nAn owner who wants a real limit has to control the spending itself, for example by approving each purchase. An instruction that suppliers never hear about does not stop their claims.",
+          "followups": [
+            "Can Bear make Morgan repay the $25,000?",
+            "What if the dealer had known of the ban on credit?",
+            "When is an undisclosed principal not liable at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-agency.agent-running-a-hidden-business.card-detail": 1,
+        "reg-agency.agent-running-a-hidden-business.card-example": 1,
+        "reg-agency.agent-running-a-hidden-business.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-agency.third-party-who-knew",
+      "hash": "dff672bec98a",
+      "answers": [
+        {
+          "id": "reg-agency.third-party-who-knew.card-detail.v1",
+          "preset": "card-detail",
+          "text": "It may seem odd that a signed contract can bind nobody. It follows from the two rules that would usually catch somebody.\n\n**The principal.** Without actual authority, a principal is bound only through apparent authority or ratification. Apparent authority needs a third party who reasonably **believes** that the agent is authorized. Knowledge of the truth rules that out.\n\n**The agent.** An agent who signs for somebody else makes an implied promise: \"I have the authority to do this.\" If it is false, the agent usually has to pay for the third party's loss. But a third party who knew that it was false did not rely on it, so the promise did not cause the loss.\n\n**How the third party can come to know.** The principal may tell it, as with a letter that states a spending limit. The agent may say so: \"I am not sure that they will approve this.\" Or the third party may know it from earlier dealings.\n\n**Ratification still works.** The principal may look at the contract and accept it. Then it is bound, and so is the third party.\n\n**What it is confused with.** Compare the third party who does **not** know. If the principal made the agent look authorized, the principal is bound. If it did not, the agent pays. So the first question to ask, once actual authority is missing, is what the third party knew.",
+          "followups": [
+            "Who is liable if the third party did not know?",
+            "How can a principal ratify by its conduct?",
+            "Is suspicion the same as knowledge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.third-party-who-knew.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam works in the mail room of Panda Industries. He tells Kodiak Inc., \"I have no authority to buy anything, but I am sure that my boss will like this.\" He signs an order for a $7,000 printer in Panda's name. Panda sends it back the next day.\n\n1. **Actual authority?** None.\n2. **Apparent authority?** None. Kodiak heard the truth from Sam himself, and Panda had done nothing to suggest otherwise.\n3. **Implied promise of authority?** Not broken toward Kodiak, because Sam did not mislead it.\n4. **Ratification?** No. Panda returned the printer.\n\nNobody owes Kodiak the $7,000.\n\n**Change one fact.** Panda's boss sees the printer, knows the price, and has it installed. By keeping it, Panda ratifies the order and owes the $7,000. Sam is still not liable.",
+          "followups": [
+            "What if Sam had claimed to be the purchasing manager?",
+            "What if Panda had used the printer without knowing its price?",
+            "Could Kodiak withdraw before Panda decided?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.third-party-who-knew.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule tells a business what to do when it learns that the person across the table may not be allowed to sign: stop, and ask the principal.\n\nSuppose that Cub Supply receives a letter from Bear Co. saying that its buyer may order up to $10,000. The next month, the buyer orders $26,000 of parts and says, \"Do not worry about the letter.\" Cub's sales team is happy with the order, ships the parts, and records $26,000 of revenue. Bear refuses to pay and tells Cub to pick up the parts.\n\nCub has no claim for the price against Bear, which had set the limit in writing. It has none against the buyer either, because it knew that the buyer had no authority for such an order. It gets its parts back, but it pays for shipping both ways. And the $26,000 should never have been recorded, because there was no contract with anybody.\n\nOne phone call to Bear before shipping would have avoided all of this. Bear might even have approved the order, and then the contract would have been good. A company should make sure that letters like Bear's reach the people who accept orders, and not only a file.",
+          "followups": [
+            "What if Bear had kept the parts?",
+            "Would a secret limit have protected Bear?",
+            "When does an agent's position create apparent authority?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-agency.third-party-who-knew.card-detail": 1,
+        "reg-agency.third-party-who-knew.card-example": 1,
+        "reg-agency.third-party-who-knew.card-matters": 1
+      }
+    },
+    {
       "question": "reg-agency.respondeat-superior",
       "hash": "bf16814c4103",
       "answers": [
@@ -767,6 +955,53 @@
         "reg-agency.detour-vs-frolic.card-example": 2,
         "reg-agency.detour-vs-frolic.card-matters": 2,
         "reg-agency.detour-vs-frolic.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-agency.end-of-a-frolic",
+      "hash": "59fcdc3be4f0",
+      "answers": [
+        {
+          "id": "reg-agency.end-of-a-frolic.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An employer answers for an employee's torts because the employee is doing its work. A frolic breaks that link. The card's two conditions say when it is mended.\n\n**Acting for the employer again.** The employee has to have turned back to the job, not merely finished the personal errand. Driving home after a private visit is still the employee's own affair.\n\n**Near the place and hours of the job.** This keeps an employer from becoming liable in a distant town at the moment when the employee thinks, \"I should go back now.\" The employee has to be back in the area, and within or close to the hours, in which the work is done.\n\n**Who decides.** There is no fixed distance or time. When reasonable people could disagree on whether the employee had come back, or had ever left, a jury decides.\n\n**What does not matter.** The employee may be hours late, may have broken every rule, and may be in trouble with the boss. None of that keeps the employer from being liable for a tort that happens after the return.\n\n**What it is confused with.** A **detour** never leaves the scope of employment, so there is nothing to return from. Ask first whether the side trip was minor or substantial. Only if it was substantial do you need these two conditions, and you apply them to the moment of the accident.",
+          "followups": [
+            "How do courts tell a detour from a frolic?",
+            "Is the employee liable after the return too?",
+            "What factors decide the scope of employment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.end-of-a-frolic.card-example.v1",
+          "preset": "card-example",
+          "text": "A Grizzly Inc. plumber finishes a job at 10:00 a.m. and has the next one at 11:00. The plumber drives the company van 45 miles to a beach, swims, and falls asleep. At 3:00 p.m., the plumber drives back to town, parks at the 11:00 customer's house, and backs over the customer's bicycle.\n\n1. **Was the beach a frolic?** Yes. It was a long trip for a purely personal reason.\n2. **Acting for Grizzly again?** Yes. The plumber had come to do the job.\n3. **Near the place and hours of the work?** Yes. It was the customer's own driveway, on a working afternoon.\n\nGrizzly is liable for the bicycle, and so is the plumber, although the plumber was four hours late.\n\n**Change one fact.** The accident happens at 3:00 p.m. in the beach's parking lot, as the plumber sets off for the job. The plumber means to work again but is still 45 miles away. Only the plumber is liable.",
+          "followups": [
+            "What if the accident happened halfway back?",
+            "What if the plumber had only stopped for lunch nearby?",
+            "Could Grizzly recover its payment from the plumber?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-agency.end-of-a-frolic.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps an employer from using one bad hour as an excuse for the whole day, and it keeps an injured person from collecting from an employer that had nothing to do with the accident.\n\nSuppose that a Polar Inc. driver leaves the route at noon to help a cousin move, 35 miles away. At 4:00 p.m., back on the route and with a parcel for the next customer, the driver runs a red light and causes $90,000 of injuries. Polar's insurance manager sees the gap in the records, decides that \"the driver was off on a frolic that day,\" and does not report the accident to the insurer.\n\nThe label was right at 1:00 p.m. and wrong at 4:00 p.m. By then, the driver was delivering Polar's parcels again, on Polar's route. Polar is liable. If the insurer refuses to pay because it was told too late, Polar bears the $90,000 itself.\n\nThe mistake runs the other way too. Had the accident happened in the cousin's street, paying the claim would have meant paying for something that Polar did not owe.\n\nSo the useful record is not only that the driver left. It is where the driver was, and what the driver was doing, at the minute of the accident.",
+          "followups": [
+            "Who decides whether a frolic was over?",
+            "Is the driver personally liable for the $90,000?",
+            "Would the answer change for an independent contractor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-agency.end-of-a-frolic.card-detail": 1,
+        "reg-agency.end-of-a-frolic.card-example": 1,
+        "reg-agency.end-of-a-frolic.card-matters": 1
       }
     },
     {

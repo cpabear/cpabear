@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01431",
+  "hash": "a33fe5a76edc",
+  "answers": [
+    {
+      "id": "MCQ-REG-01431.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The covenant came with the purchase of a business, so its $450,000 cost is amortized over 15 years, and the end of the promise after three years does not change that.\n\n**$0.** This assumes that nothing is left to deduct, as if the cost had been spread over the covenant's three years. That matches the promise's real life. The tax law ignores the real life of a covenant like this one.\n\n**$30,000.** This is the answer: $450,000 ÷ 15. The deduction for 2029, the fourth year, is the same as for the first three.\n\n**$150,000.** This is $450,000 ÷ 3, a year's part of a three-year write-off. Apart from using the wrong period, it would not fit 2029, because three years from January 2026 end with 2028.\n\n**$360,000.** After three years, $90,000 has been deducted and $360,000 is left. Deducting it as a loss is tempting, since the promise is worth nothing any more. But a covenant is not treated as worthless until the buyer's entire interest in the business is gone, and Kodiak still owns the competitor.\n\nOne fact may look like a way out: Kodiak bought stock, not assets, and got no other intangible of its own. It does not help. Buying an interest in a business is enough to bring the covenant under the 15-year rule, and the rule on worthlessness holds even when the covenant is the only intangible.",
+      "followups": [
+        "What if Kodiak sells the competitor in 2030?",
+        "How does the seller report the covenant payment?",
+        "Can Kodiak amortize goodwill when it buys stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01431.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the cost of a covenant not to compete is recovered when it comes with a business.\n\nA covenant not to compete is a seller's promise to stay out of the buyer's market for a time. When the promise and the business are sold together, it is hard to say how much was paid for each. If a buyer could write off the covenant over its own short term, it would want to call as much of the price as possible a covenant. The law removes the reward: a covenant entered into in connection with buying an interest in a business takes **15 years**, like goodwill.\n\nThree points close the gaps:\n\n- **Stock counts.** The purchase may be of assets or of stock. Either is an interest in a business.\n- **The term does not matter.** One year or ten, the period is 15 years.\n- **No early loss.** The covenant is not worthless until the buyer's entire interest in the business is gone. Other intangibles can give a loss when the last one from a purchase goes. A covenant cannot, even when it is the only one.\n\nKodiak paid $450,000 for a three-year promise when it bought the competitor's stock. It deducts $30,000 a year for 2026 through 2040, as long as it keeps the business. When the promise ends in 2028, $360,000 is still to come, at the same pace. See [When One Item Is Dropped Early](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#when-one-item-is-dropped-early).",
+      "followups": [
+        "Would a covenant with a departing employee be treated the same?",
+        "How does financial reporting amortize a covenant?",
+        "Which other intangibles take 15 years whatever their term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01431.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask how Kodiak got the covenant.** It was made in connection with buying all of the stock of a competitor. That is an interest in a business, so the covenant is a Section 197 intangible.\n2. **Set the period.** The period is 15 years. The covenant's three-year term does not matter.\n3. **Compute a year.** $450,000 ÷ 15 = $30,000. The purchase was on January 1, so every year is a full year.\n4. **Check whether 2029 is different.** The covenant expired at the end of 2028, with $450,000 - $90,000 = $360,000 not yet deducted. Kodiak still owns the competitor, so the covenant is not treated as worthless.\n5. **Conclude.** 2029 is one more year of amortization: $30,000.\n\nThe stock's price, $2,000,000, is not used. It is the basis of the shares and is not amortized. The slip to avoid is writing off the $360,000 when the promise ends.",
+      "followups": [
+        "What if the purchase had closed on October 1?",
+        "When could Kodiak deduct the remaining cost at once?",
+        "How is the $2,000,000 for the stock recovered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01431.mcq-explain-choices": 1,
+    "MCQ-REG-01431.mcq-concept": 1,
+    "MCQ-REG-01431.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01350",
+  "hash": "5f541d1b172e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The bank cannot collect the $30,000, because Panda never delivered the machine, and Grizzly may use that defense against the bank just as it could against Panda.\n\n**No, because only Panda may enforce a promise made to Panda.** The result is the same, but the reason is wrong. Grizzly promised to pay the bank in order to settle Panda's debt, so the bank is a creditor beneficiary. Once its rights vest, it can sue in its own name.\n\n**No, because Panda broke its side of the contract.** This is the answer. Grizzly promised $30,000 in exchange for a machine. Without the machine, it would not have to pay Panda, and sending the payment to somebody else does not change what it was for. The bank's claim is only as good as Panda's.\n\n**Yes, because the bank's rights vested when it agreed.** They did vest, since the bank agreed at Panda's request. Vesting protects the bank against one thing: Panda and Grizzly can no longer cancel or change the promise without its consent. It does not promise that Panda will perform, and it leaves Grizzly's defenses in place.\n\n**Yes, because the bank had no part in Panda's breach.** Nobody blames the bank. But Grizzly is not at fault either, and it received nothing. The bank chose to rely on a contract whose value depended on Panda. It loses nothing that it had before, because Panda still owes it the debt.",
+      "followups": [
+        "What if Grizzly had received a defective machine?",
+        "Can the bank still collect from Panda?",
+        "What if Panda and Grizzly had canceled the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **defenses** that can be raised against a third-party beneficiary.\n\nA beneficiary's right does not come from a contract of its own. It comes from a contract between two other people, and it carries that contract's weaknesses with it. So the party who made the promise, here Grizzly, may raise against the beneficiary any defense that it has under that contract, such as nonperformance, fraud, or a condition that never occurred.\n\nOtherwise, a promise could become worth more because of who receives the payment. Grizzly agreed to pay $30,000 for a machine. It should not have to pay for nothing merely because the seller asked it to send the money to a bank.\n\nIt is easy to confuse this with **vesting**. The two rules answer different questions:\n\n- **Vesting** asks whether the parties may still take the promise away by agreement. After the rights vest, they may not.\n- **Defenses** ask whether the promise is due at all. A vested right can still be defeated.\n\nHere, the bank agreed to the promise at Panda's request, so its rights vested, and Panda and Grizzly could not have canceled them. But Panda never delivered the machine. That excuses Grizzly from paying anybody. The bank is left with its original claim against Panda. An assignee is in a similar position, because it also takes a right with whatever is wrong with it.\n\nSee [When a Beneficiary's Rights Vest](/textbook/reg/business-law/contracts#when-a-beneficiarys-rights-vest).",
+      "followups": [
+        "How does an assignee's position compare with a beneficiary's?",
+        "What are the three ways for rights to vest?",
+        "What makes someone a creditor beneficiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01350.mcq-explain-choices": 1,
+    "MCQ-REG-01350.mcq-concept": 1
+  }
+}

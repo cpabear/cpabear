@@ -119,6 +119,35 @@ Book-tax difference: ISO vs. nonqualified options
 
 Both are added back on Schedule M-1 while the options vest.
 
+## iso-early-sale
+title: Incentive option shares sold early
+section: from-grant-to-exercise
+
+ISO shares sold: when does the corporation deduct?
+
+???
+
+When the sale comes before **both** of these have passed:
+
+- **two years** after the grant
+- **one year** after the exercise
+
+The corporation then deducts the ordinary income that the employee reports, in the year of the sale.
+
+## option-expense-never-deducted
+title: Option expense against the spread
+section: from-grant-to-exercise
+
+Nonqualified options: \$70,000 expensed, \$45,000 spread at exercise.
+
+What never reverses?
+
+???
+
+**\$25,000** of the book expense. The \$45,000 deduction reverses that much of the earlier add-backs, and the rest is never deducted.
+
+If the spread is larger than the expense, all of the add-backs reverse, and the extra deduction is never on the books.
+
 ## deferred-tax-direction
 title: Deferred tax asset or liability
 section: temporary-differences
@@ -242,6 +271,18 @@ M-1 adjustments?
 - **Year 1:** subtract the \$15,000 unrealized gain.
 - **Year 2:** add \$15,000. The books show a \$5,000 loss, but the return reports a \$10,000 gain from cost.
 
+## available-for-sale-bonds
+title: Bonds available for sale
+section: adjustments-that-add-up-to-zero
+
+Unrealized gain on available-for-sale bonds: M-1 adjustment?
+
+???
+
+**None.** The gain goes to **other comprehensive income**, and Schedule M-1 starts with net income, which never included it.
+
+Stock held without significant influence is different: its changes in value go through net income.
+
 ## equity-method-adjustment
 title: Equity method investment
 section: equity-method-investments
@@ -257,6 +298,19 @@ M-1 adjustments?
 
 This is a temporary difference. The dividends-received deduction comes later, outside Schedule M-1.
 
+## equity-method-sale
+title: Selling an equity method investment
+section: from-the-purchase-to-the-sale
+
+Equity method stock sold: book gain vs. taxable gain
+
+???
+
+- **Books:** sale price less the investment account (cost, plus the share of earnings, less dividends)
+- **Return:** sale price less cost
+
+The M-1 adjustment in the year of sale is the gap: the share of earnings never paid out as dividends.
+
 ## goodwill-difference
 title: Purchased goodwill
 section: goodwill
@@ -271,6 +325,21 @@ M-1 adjustments?
 - **Add back \$50,000** of impairment, which the return does not deduct.
 
 Both are temporary differences.
+
+## goodwill-from-a-stock-purchase
+title: Goodwill in a stock purchase
+section: goodwill-bought-with-stock
+
+Goodwill impairment: stock purchase vs. asset purchase
+
+???
+
+Both are added back on Schedule M-1.
+
+- **Stock purchase:** permanent. The cost of shares is not amortized for tax.
+- **Asset purchase:** temporary. The return amortizes the goodwill over 15 years.
+
+An election can treat a purchase of stock as one of assets.
 
 ## m-1-directions
 title: Direction of M-1 adjustments
@@ -381,6 +450,81 @@ M-1 adjustment?
 **Add back \$12,000.** Book expense is \$12,000 (the increase) + \$9,000 (write-offs) = \$21,000, and tax allows only the \$9,000 written off.
 
 The addback equals the growth in the allowance, a temporary difference.
+
+## warranty-liability-falls
+title: Warranty liability that shrinks
+section: balances-that-moved
+
+Warranty liability falls from \$50,000 to \$38,000.
+
+M-1 adjustment?
+
+???
+
+**Subtract \$12,000.** Claims paid were more than the year's expense, so the return deducts more than the books, and earlier add-backs reverse.
+
+## inventory-allowance
+title: Allowance for slow-moving inventory
+section: balances-that-moved
+
+Allowance for slow-moving inventory grows: M-1 adjustment?
+
+???
+
+**Add back the growth,** a temporary difference.
+
+The books write the goods down while they sit on the shelf at regular prices. The return waits until they are scrapped or sold at reduced prices.
+
+## advance-payment-adjustments
+title: Adjustments for advance payments
+section: money-that-came-early
+
+Deferral method: M-1 adjustments, year by year
+
+???
+
+- **Year received:** none. The return follows the books.
+- **Next year:** **add** what the books still defer at year end, because the return counts all the rest.
+- **Later years:** **subtract** what the books count.
+
+## penalties-still-deductible
+title: What a penalties account can hold
+section: one-account-several-kinds-of-cost
+
+Penalties account: what is deductible?
+
+???
+
+- A payment to a **customer** for breaking a contract
+- **Restitution**, or the cost of coming into compliance, if the settlement or court order identifies it and the corporation can show it
+
+Other amounts paid to a government over a violation of a law are never deductible.
+
+## food-at-an-event
+title: Food at an entertainment event
+section: one-account-several-kinds-of-cost
+
+Customers' food at a ball game: how much is deductible?
+
+???
+
+**Half,** if it is bought separately or has its own price on the bill. It is then a meal.
+
+Otherwise it counts as entertainment, like the tickets, and **nothing** is deductible.
+
+## tax-expense-check
+title: Testing the tax on the books
+section: the-list-and-two-checks
+
+Pretax income \$300,000, permanent +\$20,000, temporary -\$50,000.
+
+Total tax expense at 21%?
+
+???
+
+**\$67,200** = 21% × (\$300,000 + \$20,000). Temporary differences only divide the total between current and deferred tax.
+
+This holds with a steady rate and no credits, special deductions, or valuation allowance.
 
 ## state-income-tax
 title: State vs. federal income tax expense

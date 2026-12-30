@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01469",
+  "hash": "d05a0f12f40d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. The rental allowance depends on modified AGI, which counts Bess's deductible capital loss but not her passive partnership loss.\n\n**$12,500.** This uses her wages of $125,000 as modified AGI: $25,000 - 50% × $25,000. Modified AGI starts from AGI, and AGI includes the $3,000 capital loss deduction. Leaving it out makes her income too high and the allowance too small.\n\n**$14,000.** This is the answer. Modified AGI is $125,000 - $3,000 = $122,000. The allowance falls by 50% of the $22,000 over $100,000, or $11,000, which leaves $14,000.\n\n**$17,500.** This subtracts all $10,000 of the net capital loss, for modified AGI of $115,000. Only $3,000 of a net capital loss reaches AGI in one year. The other $7,000 carries forward and changes nothing this year.\n\n**$18,500.** This subtracts the $9,000 partnership loss as well, for modified AGI of $113,000. Bess does no work in that business, so its loss is passive and waits. Even if it did not, passive losses are left out of modified AGI. This mistake lets one disallowed loss make room for another.\n\nBess manages the condominium by approving tenants and setting the rent, which is active participation, so she may use the allowance at all. The $6,000 of rental loss above it waits as a passive loss.",
+      "followups": [
+        "When can Bess use the losses that wait?",
+        "What if her wages had been $90,000?",
+        "What if she worked full time in the partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Several losses on one return are not independent. Some limits depend on AGI, and AGI depends on the other losses, so the order of the work matters.\n\n1. **Capital losses first.** Net them, and take up to $3,000 into AGI.\n2. **Pass-through losses next,** each through basis, at risk, and passive activity.\n3. **The rental allowance after those,** because it uses modified AGI.\n\nRental losses are passive, but an individual who owns at least 10% of rental real estate and **actively participates** may deduct up to $25,000 of them against other income. Approving tenants and setting rents is enough. The allowance shrinks by 50 cents for each dollar of modified AGI above $100,000, and it is gone at $150,000.\n\nModified AGI starts from AGI and leaves out passive losses. That makes sense, since the point is to measure the income that the rental loss would shelter. The capital loss deduction stays in, because it is not a passive loss.\n\nFor Bess, step 1 gives $3,000. In step 2, the partnership's $9,000 is passive, and she has no passive income, so all of it waits. In step 3, modified AGI is $122,000 and the allowance is $25,000 - $11,000 = $14,000. That is less than the $20,000 rental loss, so $14,000 is deducted and $6,000 waits. See [Losses That Depend on Each Other](/textbook/reg/taxation-of-individuals/reviewing-form-1040#losses-that-depend-on-each-other).",
+      "followups": [
+        "How is active participation different from material participation?",
+        "What happens to the allowance on a joint return?",
+        "Which form tracks the passive losses that wait?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01469.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the capital loss.** Of the $10,000 net loss, $3,000 comes off income this year.\n2. **Take the partnership loss.** Bess does no work there, so the $9,000 is passive. She has no passive income, so she deducts $0 of it.\n3. **Find modified AGI.** $125,000 - $3,000 = **$122,000**. Passive losses stay out.\n4. **Find the reduction.** 50% × ($122,000 - $100,000) = $11,000.\n5. **Find the allowance.** $25,000 - $11,000 = **$14,000**.\n6. **Compare it with the loss.** The condominium lost $20,000, so she deducts $14,000, and $20,000 - $14,000 = $6,000 waits.\n\nThe costly slip is in step 3. Subtracting the $9,000 as well gives $113,000 and an allowance of $18,500, so a loss that she cannot deduct would add $4,500 to one that she can. Settle every other loss before you compute the allowance.",
+      "followups": [
+        "What if the condominium had lost only $10,000?",
+        "What is Bess's AGI for 2026?",
+        "What if she had $9,000 of passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01469.mcq-explain-choices": 1,
+    "MCQ-REG-01469.mcq-concept": 1,
+    "MCQ-REG-01469.mcq-steps": 1
+  }
+}

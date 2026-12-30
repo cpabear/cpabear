@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01410",
+  "hash": "c49803305e4a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000. The only difference between the two returns is the bonus set in December 2026 and paid in January 2027. Grizzly deducts it for 2026 as a guaranteed payment, and Panda has to wait until 2027, when it pays its shareholder. So Grizzly's income is lower by $15,000.\n\n**$145,000.** This is the answer: $160,000 - $15,000. A partnership deducts a guaranteed payment for the year it accrues the payment, and the partner reports it for that same year, so nothing is mismatched.\n\n**$160,000.** This assumes that two businesses with the same facts have the same income. It overlooks the rule for amounts owed to a related person who uses the cash method. An S corporation deducts such an amount only when the shareholder includes it in income, which is the day it is paid.\n\n**$175,000.** This has the right amount and the wrong direction: $160,000 + $15,000. It would be right if Panda had deducted the bonus for 2026 and Grizzly had not.\n\n**$230,000.** This adds the $70,000 back: $160,000 + $70,000. It treats a partner's pay as a draw, which is never deductible. But the pay was set as an amount for managing the business, whatever the business earned. That makes it a guaranteed payment, and Grizzly deducts it just as Panda deducts wages.",
+      "followups": [
+        "When does Grizzly's partner report the bonus?",
+        "What if the bonus went to an employee who owns nothing?",
+        "What if Panda were a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the same pay to an owner can be deducted in two different years.\n\nAn accrual-method business usually deducts an expense when it owes it. Amounts owed to owners are treated with more care. If the business deducted a bonus in December, and the owner, on the cash method, reported it in January, the income would show up a year after the deduction. So the law makes the business wait until the owner reports the amount. In an S corporation or a partnership, every owner is covered, however small the interest.\n\n**Guaranteed payments are the exception.** They need no waiting rule, because the partner reports a guaranteed payment for the same year in which the partnership deducts it, even if the cash comes later. The two sides already match.\n\nSo the December bonus works like this:\n\n- **Panda:** wages owed to a shareholder. Deducted in 2027, when paid.\n- **Grizzly:** a guaranteed payment to a partner. Deducted in 2026, when accrued.\n\nThe $70,000 paid during 2026 makes no difference, because both deduct it that year. Grizzly's income is $160,000 - $15,000 = $145,000. Over the two years, both deduct the same total, so this is a matter of timing alone. See [Amounts owed to owners at year end](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end).",
+      "followups": [
+        "What makes a payment to a partner guaranteed?",
+        "Does the rule cover rent owed to a partner?",
+        "How would Schedule M-1 show Panda's bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01410.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Panda's $160,000.** It is correct, so it is after the $70,000 of wages. It is before the bonus, because a bonus owed to a cash-method shareholder waits until 2027.\n2. **Compare the $70,000.** Panda deducts it as wages and Grizzly as a guaranteed payment, both in 2026. No difference.\n3. **Compare the bonus.** Grizzly's is a guaranteed payment, accrued in December 2026, so Grizzly deducts $15,000 for 2026.\n4. **Adjust.** $160,000 - $15,000 = $145,000.\n\nAnother way to see it is to work back to income before any owner's pay: $160,000 + $70,000 = $230,000. Then Grizzly deducts $70,000 + $15,000 = $85,000, which gives $145,000 again.\n\nThe slip to watch for is the direction. The business that deducts the bonus sooner has the lower income this year, and that is the partnership.",
+      "followups": [
+        "What will the 2027 difference between the two be?",
+        "What if both bonuses were paid on December 31?",
+        "How much of Grizzly's income is self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01410.mcq-explain-choices": 1,
+    "MCQ-REG-01410.mcq-concept": 1,
+    "MCQ-REG-01410.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01439",
+  "hash": "5d1913127eb4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01439.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000: all of the $100,000 that Pat guaranteed, plus 40% of the $200,000 that is still nonrecourse.\n\n**$80,000.** This is Pat's 40% of the unguaranteed $200,000, with the guaranteed part given to someone else. It is tempting because recourse debt in a limited partnership usually goes to the general partner. What decides it is who would have to pay. Pat signed, and nobody has to repay Pat, so the $100,000 is Pat's.\n\n**$100,000.** This stops at the guarantee. Signing for one part of the loan does not take away Pat's share of the rest. The other $200,000 has no partner behind it, so all the partners still divide it by profits.\n\n**$120,000.** This is 40% × $300,000, Pat's share before the guarantee. It treats the loan as nonrecourse because the lender calls it that. For basis, a loan is recourse to a partner to the extent that the partner bears the economic risk of loss, and Pat now bears it on $100,000.\n\n**$180,000.** This is the answer. The guarantee splits the mortgage in two. Pat has the whole $100,000 that is guaranteed and 40% × $200,000 = $80,000 of the rest.\n\nPat's basis rises by $180,000 - $120,000 = $60,000, as if Pat had contributed that much cash. The other partners' shares fall by the same $60,000, which is treated as cash distributed to them, although they signed nothing. A partner with less basis than the decrease would have a gain.",
+      "followups": [
+        "What if Pat had guaranteed the whole mortgage?",
+        "What if Pat promised to pay only the last $100,000?",
+        "Does the guarantee raise Pat's amount at risk too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01439.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guarantee changes the way a partnership's debt is divided among the partners for basis.\n\nEvery partner's outside basis includes a share of the partnership's debt. Nonrecourse debt, which the lender can collect only from the property, is generally shared in proportion to profits, because no partner would have to pay it. Recourse debt goes to the partner who bears the economic risk of loss.\n\nThe lender's label does not settle which kind a loan is. The question is who would be out of pocket if the partnership could not pay. A partner who guarantees a nonrecourse loan takes on that risk, so the guaranteed part becomes recourse debt of that partner. The part that is not guaranteed stays nonrecourse, and all the partners go on sharing it.\n\nTwo conditions matter:\n\n- **The guarantor must really bear the loss.** If the partner could collect the money from another partner who is liable, the debt stays with that other partner. Here Pat has no right to be repaid.\n- **The guarantee must cover a real part of the loss.** Pat pays the lender's first $100,000 of loss. A promise to pay only the last part of a loan, a \"bottom dollar\" guarantee, is generally not counted.\n\nSo Pat has $100,000 plus 40% of the other $200,000, or $180,000. See [When a partner guarantees a loan](/textbook/reg/taxation-of-entities/limited-partnership#when-a-partner-guarantees-a-loan).",
+      "followups": [
+        "What happens to the other partners' basis?",
+        "Does an S corporation shareholder get basis from a guarantee?",
+        "Why are bottom dollar guarantees not counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01439.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the mortgage.** Pat guaranteed $100,000 of it. The part with no partner behind it is $300,000 - $100,000 = $200,000.\n2. **Give the guaranteed part to the partner who would pay it.** Pat has no right to be repaid, so Pat bears the risk of loss on all $100,000.\n3. **Share the rest by profits.** 40% × $200,000 = $80,000.\n4. **Add Pat's two parts.** $100,000 + $80,000 = **$180,000**.\n5. **Check the other partners.** They have 60% × $200,000 = $120,000. Together with Pat's $180,000, that is the whole $300,000.\n\nAn easy slip is to add the $100,000 to Pat's old share of $120,000, which gives $220,000. That counts 40% of the guaranteed part twice. Take the guaranteed part out of the loan before you apply the profit percentage.",
+      "followups": [
+        "What was Pat's share before the guarantee?",
+        "What if Pat guaranteed $150,000 instead?",
+        "What if the general partner had guaranteed the $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01439.mcq-explain-choices": 1,
+    "MCQ-REG-01439.mcq-concept": 1,
+    "MCQ-REG-01439.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01454",
+  "hash": "8c0c9bba457f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Gil should amend his 2022 return. The loss belongs to the year the stock became worthless, and the time to claim a refund for a worthless security is 7 years, not 3.\n\n**On his 2026 return, because that is when he learned of it.** The year is fixed by what happened to the company, not by when its owner heard. Arctic Freight shut down in December 2022 owing far more than it owned, so its stock was worthless then.\n\n**On his 2026 return, if he sells the shares to a stranger for $1.** A sale looks like a neat way to create a loss in a chosen year. But the law already treated these shares as sold for nothing on December 31, 2022. A token sale four years later cannot move that loss.\n\n**On an amended 2022 return, within 7 years of its due date.** This is the answer. The loss goes on the return for the year of worthlessness. That return was due in April 2023, so Gil has until April 2030 to claim the refund.\n\n**He may not claim it, because more than 3 years have passed.** Three years from filing is the usual time limit, and Gil's ended in April 2026. Worthless securities and bad debts get the longer period, because the right year can be so hard to see.",
+      "followups": [
+        "What if the year of worthlessness is not clear?",
+        "Is Gil's loss short-term or long-term?",
+        "Does the 7-year rule cover a bad loan too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A loss on a worthless security belongs to one year only: the year in which the security became **wholly worthless**. The investor cannot choose another year, even by mistake or bad luck.\n\nThe hard part is knowing which year that is. The test is a practical one that depends on the facts. What the investor believed counts for something, but events that anyone can see count too:\n\n- a receivership or a bankruptcy\n- the end of the company's operations\n- debts far larger than what the company owns\n\nA company can limp along for years, and its stock may keep some value until the last hope is gone. So people often claim the loss a year too early or a year too late.\n\nThe law makes room for that. A refund claim for a worthless security or a bad debt can be filed within **7 years** of the due date of the return for the right year. The usual limit is 3 years from filing. The extra time applies to the claim, and it does not move the loss to a new year.\n\nFor Gil, everything points to December 2022: the company shut down, its debts were far above its assets, and shareholders had no hope. The loss is on the 2022 return, treated as a sale on December 31, 2022. He learned of it in 2026, which changes nothing but the way he claims it. See [The Year a Security Became Worthless](/textbook/reg/property-transactions/gains-and-losses#the-year-a-security-became-worthless).",
+      "followups": [
+        "What if the stock had only lost most of its value?",
+        "Which date ends the holding period of worthless stock?",
+        "How can an investor abandon stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01454.mcq-explain-choices": 1,
+    "MCQ-REG-01454.mcq-concept": 1
+  }
+}

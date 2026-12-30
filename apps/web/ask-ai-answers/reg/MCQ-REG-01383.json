@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01383",
+  "hash": "3b5d2dc3f53f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Lena is a preparer of Kodiak's and Omar's returns, because the loss is a substantial portion of his. The amount goes directly from the Schedule K-1 onto Omar's Form 1040, so the work behind it is Lena's.\n\n**Kodiak's only, because she never saw Omar's return or worked on it.** This sounds fair, but the rule looks at the entry and not at who opened the file. Omar's loss is what it is because of decisions that Lena made on the partnership's return.\n\n**Kodiak's only, because Omar prepared his own return.** Omar did fill in his form, and nobody was paid for that. But copying one number from a Schedule K-1 takes no judgment. For that entry, the person who used judgment was Lena, and she was paid.\n\n**Kodiak's and Omar's, because the loss is a substantial portion of his.** This is the answer. Two things are true at once: the entry goes directly onto Omar's return, and it is a substantial portion of it. Both are needed.\n\n**Kodiak's and every partner's, because each of them received a Schedule K-1.** This goes too far. A Schedule K-1 shows only that an amount goes onto the partner's return. Whether it is a substantial portion depends on the size of the amount and on the rest of that partner's return, so the answer can differ from one partner to the next.\n\nIf the loss turns out to rest on an unreasonable position, Lena can owe a penalty for it as the preparer of Omar's return too.",
+      "followups": [
+        "How is a substantial portion measured for Omar?",
+        "Does the same rule apply to an S corporation?",
+        "Does Lena have to sign Omar's return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Most returns touch other returns in some way. Preparing one does not make a person a preparer of all the others, or nobody could tell where the responsibility ends. The rule draws the line at an entry that moves over unchanged.\n\nA person who prepares one return is also a preparer of a second one when an entry on the first:\n\n1. goes **directly onto** the second return, and\n2. is a **substantial portion** of the second return.\n\nA pass-through entity is the usual case. A partnership or an S corporation pays no income tax itself in most cases. Its income and losses go to the owners on Schedules K-1, and each owner copies the amounts. An owner cannot easily check them, because they rest on the whole of the entity's books. So the person who worked them out answers for them.\n\nLena is Kodiak's only preparer, she is paid, and Omar's loss passes both parts of the test. She is a preparer of both returns, although she never saw the second.\n\nBeing a preparer of Omar's return does not make her its signing preparer. She has no primary responsibility for the whole of it. What reaches her is the responsibility for the position: if it is unreasonable, the penalty can follow it onto Omar's return.\n\nSee [When One Return Feeds Another](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#when-one-return-feeds-another).",
+      "followups": [
+        "What if Kodiak's return had two preparers?",
+        "What makes a position on a return unreasonable?",
+        "Would a small K-1 loss change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01383.mcq-explain-choices": 1,
+    "MCQ-REG-01383.mcq-concept": 1
+  }
+}

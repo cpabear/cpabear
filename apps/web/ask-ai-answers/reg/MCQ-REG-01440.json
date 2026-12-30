@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01440",
+  "hash": "16d3508b8829",
+  "answers": [
+    {
+      "id": "MCQ-REG-01440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Only her guarantee of the nonrecourse mortgage raises Dana's share, because it is the only one that leaves her to bear a loss that no other partner would bear.\n\n**Her guarantee of a bank loan that is recourse to the general partner.** Dana would have to pay the bank if it asked, which makes this choice tempting. But she could then collect the money from the general partner, who is liable for the loan and has to reimburse her. The general partner still bears the loss in the end, so the loan stays in the general partner's share.\n\n**Her guarantee of a nonrecourse mortgage on the partnership's building.** This is the answer. Before she signs, no partner is liable, and the partners share the mortgage by profits. Once she guarantees it, she would pay if the building did not cover it, and there is nobody to pay her back. The mortgage becomes recourse to her, and all of it moves into her share.\n\n**The general partner's guarantee of a nonrecourse mortgage on the building.** This works in the other direction. The mortgage becomes recourse to the general partner, so Dana loses the share that she had through her interest in profits. Her basis falls, although she did nothing.\n\n**Her promise to pay the last 10% of a nonrecourse mortgage if the lender loses the rest.** This is a \"bottom dollar\" guarantee. Dana pays nothing until the lender has lost the other 90%, so she carries little real risk. Such a promise is generally not counted, and the mortgage stays shared by profits.",
+      "followups": [
+        "What if Dana had no right to be reimbursed?",
+        "How much would Dana's share rise after the guarantee?",
+        "Do the other partners have gain when their shares fall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a guarantee moves partnership debt into the guarantor's share. The debt goes to the partner who would bear the economic risk of loss, meaning the one who would be out of pocket in the end if the partnership could not pay.\n\nSigning a guarantee is not enough by itself. Ask two things:\n\n1. **Could the guarantor get the money back from another partner?** A general partner is personally liable for recourse debt. If a limited partner pays such a loan, the limited partner can collect from the general partner, who is still the one who loses. Nothing moves. On a nonrecourse loan, no partner stands behind the debt, so the guarantor is alone with the loss.\n2. **Would the guarantor share in a real part of the loss?** A promise to pay only the last part of a loan costs nothing until the lender has lost everything above it. Such \"bottom dollar\" guarantees are generally disregarded.\n\nWhen a guarantee does count, the guaranteed debt becomes recourse to the guarantor. The guarantor's basis goes up, as if by a contribution of cash. The other partners lose their shares of it, which is treated as a distribution of cash to them.\n\nThe lender's name for the loan does not matter. A \"nonrecourse\" loan with a partner's guarantee is recourse to that partner. See [When a partner guarantees a loan](/textbook/reg/taxation-of-entities/limited-partnership#when-a-partner-guarantees-a-loan).",
+      "followups": [
+        "Does a guarantee also change the amount at risk?",
+        "Why did the rules stop counting bottom dollar guarantees?",
+        "How does this differ for an S corporation shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01440.mcq-explain-choices": 1,
+    "MCQ-REG-01440.mcq-concept": 1
+  }
+}
