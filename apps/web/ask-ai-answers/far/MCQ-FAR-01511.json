@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01511",
+  "hash": "6d31c38d647e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000, because the bankruptcy and the refinancing both change the year-end balance sheet, and the sale of shares does not.\n\n**$240,000.** This is $840,000 - $600,000. It writes off the customer's balance but leaves the note in current liabilities. The new loan did not exist at year-end, so that seems right. But a note that long-term debt replaces before the statements are issued is noncurrent, so $200,000 comes out of current liabilities.\n\n**$440,000.** This is the answer: ($900,000 - $60,000) - ($600,000 - $200,000) = $840,000 - $400,000. The customer had been failing since August, so the receivable was already bad at December 31. The note was refinanced in time.\n\n**$500,000.** This is $900,000 - $400,000. It moves the note but keeps the $60,000 receivable, as if the February bankruptcy were a new event. The filing is only the last step. Its cause goes back to August, so the loss belongs in Year 1.\n\n**$940,000.** This is the right answer plus the $500,000 from the new shares. The cash arrived before the statements were issued, but it is new money from new owners. Panda did not have it on December 31, so the year-end balance sheet shows neither the cash nor the shares. Panda describes the sale in a note if it is material.",
+      "followups": [
+        "How do these events change Panda's current ratio?",
+        "What if the customer failed because of a February fire?",
+        "Does the bankruptcy change Year 1 net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort several events after year-end that each follow a different rule.\n\nA year-end balance sheet describes one day. An event that comes later can still change it, but only for a reason, and the reason is not the same for every event:\n\n- **It is evidence about that day.** A customer that had been failing since August was already unlikely to pay on December 31. Its bankruptcy is a recognized event, so the receivable comes down through the allowance.\n- **It shows how a debt will be paid.** The new loan is a new transaction, yet debt has a rule of its own. A short-term note that long-term debt replaces before the statements are issued is noncurrent, up to the amount refinanced. The debt is the same size and moves to another line.\n- **It is new.** Selling shares brings in cash that the company did not have. It is a nonrecognized event, disclosed if material.\n\nWorking capital, current assets minus current liabilities, is a good test of all three, because a mistake on any one of them changes the answer.\n\nFor Panda, the first event takes $60,000 from current assets, the second takes $200,000 from current liabilities, and the third takes and adds nothing: $840,000 - $400,000 = $440,000. See [Worked Example: Ten Events After Year-End](/textbook/far/special-topics-and-transactions/subsequent-events#ten-events-after-year-end).",
+      "followups": [
+        "Which other events change only the notes?",
+        "How would a stock split affect working capital?",
+        "What if the statements had been issued before February?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01511.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the bankruptcy.** The customer had been failing since August, Year 1, so the loss existed at year-end. Current assets: $900,000 - $60,000 = $840,000.\n2. **Sort the note.** A five-year loan replaced it before the statements were issued, so all $200,000 is noncurrent. Current liabilities: $600,000 - $200,000 = $400,000.\n3. **Sort the sale of shares.** Panda received the $500,000 in February, Year 2. It is new financing, so nothing changes at year-end.\n4. **Subtract.** $840,000 - $400,000 = $440,000 of working capital.\n5. **Check with the changes alone.** The draft had $900,000 - $600,000 = $300,000. Then $300,000 - $60,000 + $200,000 = $440,000.\n\nThe slip to avoid is treating all three events alike. Ignoring all of them leaves $300,000, and recording all of them gives $940,000. Decide on each event before you touch a number.",
+      "followups": [
+        "What if the new loan covered only $150,000?",
+        "What if the allowance already held $20,000 for this customer?",
+        "What does Panda disclose about the refinancing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01511.mcq-explain-choices": 1,
+    "MCQ-FAR-01511.mcq-concept": 1,
+    "MCQ-FAR-01511.mcq-steps": 1
+  }
+}

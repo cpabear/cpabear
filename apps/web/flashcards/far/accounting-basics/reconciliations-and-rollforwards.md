@@ -130,6 +130,70 @@ Proof of cash: four columns, and why use one
 
 Each column must reconcile on its own, so a difference shows up in the column, and the month, where it arose. A bank reconciliation compares only two balances on one date.
 
+## proof-of-cash-two-columns
+title: Columns that one item changes
+section: each-item-changes-two-columns
+
+Proof of cash: columns changed by last month's item vs. this month's item
+
+???
+
+- **Last month's, settled this month:** the beginning balance, and receipts or disbursements.
+- **This month's:** receipts or disbursements, and the ending balance.
+- **Last month's, still open:** the beginning and ending balances.
+
+No item changes one column alone.
+
+## proof-of-cash-outstanding-checks
+title: Outstanding checks in a proof of cash
+section: each-item-changes-two-columns
+
+Proof of cash, bank's side: this month's outstanding checks
+
+???
+
+**Add** them to disbursements, and **subtract** them from the ending balance. They are this month's payments that the bank has not made yet, and paying more leaves less.
+
+**Last month's** come off both the beginning balance and disbursements.
+
+## corrected-book-disbursements
+title: Corrected disbursements per books
+section: a-proof-of-cash-item-by-item
+
+Books' disbursements \$55,000. Unbooked: \$300 bank fee, \$900 NSF check. One \$600 check was recorded twice.
+
+Corrected disbursements?
+
+???
+
+**\$55,600.** \$55,000 + \$300 + \$900 - \$600.
+
+The same items change the books' ending balance the other way: the fee and the NSF check lower it, and the second \$600 is put back.
+
+## transfer-between-own-accounts
+title: Transfer between own accounts
+section: a-proof-of-cash-item-by-item
+
+Transfer between a company's own accounts: revenue, expense, or cash flow?
+
+???
+
+**None of them.** One account's balance falls, the other's rises, and total cash stays the same.
+
+The books still record both sides. When a proof of cash adds up several accounts, take transfers out of both receipts and disbursements.
+
+## cash-missing-from-both-records
+title: Limit of a proof of cash
+section: when-the-balance-agrees-but-the-month-does-not
+
+Proof of cash: theft it finds vs. theft it misses
+
+???
+
+**Finds:** cash taken from the account and put back within the month. The bank's receipts and disbursements are both higher than the books', though the balances agree.
+
+**Misses:** cash sales pocketed before anyone records or deposits them. They are in neither record.
+
 ## intercompany-cash-in-transit
 title: Intercompany cash in transit
 section: reconciling-intercompany-balances
@@ -258,6 +322,18 @@ Own-account transfer, receipt booked before year-end, payment after: effect on c
 **Overstated.** The same cash is counted in both accounts. Recorded the other way round, it is in neither account, and cash is understated.
 
 Either way, record the late side in the right period.
+
+## transfer-dates-books-and-banks
+title: Dates on a schedule of transfers
+section: a-schedule-of-transfers-around-year-end
+
+Transfers around year-end: books' dates vs. banks' dates
+
+???
+
+**Books' dates** decide whether total cash is right. It is when both sides are recorded on the same side of year-end.
+
+**Banks' dates** say only whether the transfer is a reconciling item: an outstanding check in one account, a deposit in transit in the other.
 
 ## book-balance-before-adjustment
 title: Book balance before adjustment

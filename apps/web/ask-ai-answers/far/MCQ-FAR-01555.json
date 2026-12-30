@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01555",
+  "hash": "6969e29e779c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01555.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The shares sold brought $35,000 more than their carrying amount, and a $5,000 loss that was waiting in accumulated OCI goes to net income with them.\n\n**$15,000.** This takes the whole $20,000 loss out of accumulated OCI: $35,000 - $20,000. Kodiak sold one-fourth of its shares and still uses the equity method for the rest. Only one-fourth of the loss, $5,000, belongs to the shares sold.\n\n**$30,000.** This is the answer: $35,000 - $5,000. One-fourth of the $960,000 investment is $240,000, so the proceeds are $275,000 - $240,000 = $35,000 above the carrying amount. The loss of $5,000 is now realized and makes the gain smaller.\n\n**$35,000.** This compares the price with the carrying amount and stops. That would be complete if Cub had never reported any OCI. Kodiak recorded its share of Cub's other comprehensive losses in its own OCI, never in net income, so that share has to reach net income when the shares are sold.\n\n**$40,000.** This adds the $5,000 to the $35,000. It would be right if Kodiak's share of Cub's OCI had been a gain. A loss that moves into net income reduces the gain.\n\nIt helps to see why the carrying amount alone is not enough. The other comprehensive losses had already reduced the investment account, by $5,000 for these shares. A lower carrying amount makes the first part of the gain larger, and the reclassified loss takes that $5,000 back.",
+      "followups": [
+        "What stays in Kodiak's accumulated OCI after the sale?",
+        "What if Kodiak had lost significant influence?",
+        "Does the sale change Kodiak's comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01555.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an investee's OCI when an equity method investor sells some of its shares.\n\nThe equity method gives the investor its share of everything that changes the investee's equity from nonowner sources. Its share of the investee's net income goes to the investor's net income. Its share of the investee's OCI goes to the investor's own OCI and waits in accumulated OCI. Both change the investment account.\n\nSelling the shares ends the wait. So the gain or loss in net income has two parts:\n\n- **The proceeds less the carrying amount of the shares sold.** Here, $275,000 - (1/4 × $960,000) = $35,000.\n- **The same fraction of the amount in accumulated OCI.** Here, 1/4 × ($20,000) = ($5,000).\n\nThe fraction is the fraction of the investor's **own shares** that it sold, one-fourth. It is not the 40% of Cub that Kodiak owned, or the 10% of Cub that it sold.\n\nThe second part is a reclassification adjustment, so OCI moves the other way by $5,000, and comprehensive income changes by the $35,000 alone.\n\nWhat happens to the rest depends on the influence that is left. Kodiak kept significant influence, so the other $15,000 stays in accumulated OCI until it sells more shares. Had it lost its influence, that part would have been offset against the carrying amount of the shares it kept, and would not have been income.\n\nSee [When the Investor Sells Its Shares](/textbook/far/financial-statement-presentation/comprehensive-income#when-the-investor-sells-its-shares).",
+      "followups": [
+        "Which kinds of OCI could Cub have reported?",
+        "What entry did Kodiak make when Cub reported the losses?",
+        "How would the answer change if Kodiak sold all its shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01555.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount of the shares sold.** Kodiak sold one-fourth of its shares: 1/4 × $960,000 = $240,000. The sale is on December 31, so assume that the account is already up to date.\n2. **Compare the proceeds with it.** $275,000 - $240,000 = $35,000.\n3. **Find the share of accumulated OCI that goes with those shares.** 1/4 × $20,000 = $5,000, a loss.\n4. **Combine the two.** A loss reduces the gain: $35,000 - $5,000 = **$30,000**.\n5. **See what is left.** The investment is $960,000 - $240,000 = $720,000, and the loss in accumulated OCI is $20,000 - $5,000 = $15,000.\n\nThe 40% in the question is not used. It says that the equity method applies, but the fractions are based on Kodiak's own shares.\n\nThe slip to avoid is leaving out step 3. When a question mentions accumulated OCI beside an equity method sale, a part of it goes to net income.",
+      "followups": [
+        "What if the amount in accumulated OCI were a gain?",
+        "What if Kodiak had sold half of its shares for $550,000?",
+        "What if the sale had been on June 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01555.mcq-explain-choices": 1,
+    "MCQ-FAR-01555.mcq-concept": 1,
+    "MCQ-FAR-01555.mcq-steps": 1
+  }
+}

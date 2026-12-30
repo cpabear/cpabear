@@ -34,7 +34,7 @@ The two end dates can be weeks apart. Say that a company's statements for the ye
 ```drawing
 # The same fire is inside one window and outside the other
 text: A timeline from December 31 to March 1. An SEC filer evaluates events until its statements are issued on March 1, so a fire on February 25 is a subsequent event. Most other entities stop on February 20, when the statements are available to be issued, so for them the fire is not one.
-slide: far/13.3/window
+slide: far/13.5/window
 timeline 0..60 pad=130
 - 0 w=300 December 31 ;; The year ends
 - 38 w=400 February 20 ;; Available to be issued
@@ -107,6 +107,8 @@ What matters is when the event behind the claim happened, not when the suit was 
 
 Announcing the year's earnings does not end the evaluation period. Morgan Stanley announced its 2014 earnings on January 20, 2015. On February 25, before it had filed its Form 10-K, it raised its legal reserves by \$2.8 billion, mostly for a settlement with the Department of Justice over old mortgage business. That business was years old at December 31, 2014, so the cost went into 2014. It took \$2.7 billion, or \$1.35 a share, off the income that the company had already announced ([Form 10-K for 2014](https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/R32.htm)).
 
+The rule is not only for lawsuits. ASC 855 also covers assets that turn out to be worth less, such as inventory, and **estimated liabilities** that are settled after year-end, when the settlement is the end of something that was already going on before it. The adjustment can go either way. Suppose that Bear Co. accrued \$50,000 at year-end for repairs done in December, and the final bill arrives in February for \$45,000. The liability at year-end, and the expense, both come down by \$5,000.
+
 <MultipleChoice id="MCQ-FAR-00676">
 
 Panda Industries' financial statements for the year ended December 31, Year 1, will be issued on March 1, Year 2. Its draft Year 1 statements include a \$50,000 accrued liability for a lawsuit over a customer's injury in October, Year 1. In January and February, Year 2, these events occurred:
@@ -142,6 +144,33 @@ Dr. Cost of goods sold[x] 18,000
 
 </MultipleChoice>
 
+<MultipleChoice id="MCQ-FAR-01506">
+
+Kodiak Corp. accrued \$60,000 at December 31, Year 1, for legal work done in November and \$85,000 for machine repairs finished in December. Before it issued its Year 1 financial statements, the final bills arrived: \$72,000 for the legal work and \$78,000 for the machines. Kodiak also paid \$15,000 to repair a truck damaged on January 9, Year 2. What amount of accrued liabilities for legal work and repairs should it report at December 31, Year 1?
+
+- \$145,000
+  > This leaves both estimates as they were at year-end. The bills are evidence of what Kodiak owed on December 31 for work already done, so the estimates change to match them.
+- [o] \$150,000
+  > Both bills are for work done in Year 1, so each accrual changes to its final amount, one up and one down: \$72,000 + \$78,000.
+- \$157,000
+  > This raises the accrual for the legal work but leaves the repairs at \$85,000. A recognized subsequent event can lower an estimated liability as well as raise it.
+- \$165,000
+  > This adds the \$15,000 for the truck. The truck was damaged in January, Year 2, so Kodiak owed nothing for it at December 31, Year 1.
+
+A liability that is estimated at year-end and settled before the statements are issued is adjusted to the settlement when it is for something that had already happened by year-end. The legal work and the machine repairs were both finished in Year 1, so the final bills are recognized subsequent events. The adjustment goes either way: the legal accrual rises by \$12,000 and the repair accrual falls by \$7,000, for a total of \$72,000 + \$78,000 = \$150,000. The truck was damaged after year-end, so its repair is an expense of Year 2.
+
+```journal
+Dr. Legal expense[x] 12,000
+    Cr. Accrued liabilities[l] 12,000
+```
+
+```journal
+Dr. Accrued liabilities[l] 7,000
+    Cr. Repairs expense[x] 7,000
+```
+
+</MultipleChoice>
+
 ---
 
 ## Type II: Nonrecognized Subsequent Events {/* #type-ii-nonrecognized-subsequent-events */}
@@ -169,6 +198,10 @@ On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of 
 
 The size of the loss does not change the answer. In January 2025, wildfires destroyed or damaged thousands of homes and cars in southern California. Allstate, which insured some of them, had ended its year on December 31, 2024, and had not yet issued its statements. It estimated its losses at \$1.07 billion, after expected reinsurance, and disclosed them in a note rather than in its 2024 results ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/899051/000089905125000015/R11.htm)).
 
+<RealExample logos="1-800-flowers" title="A fire after year-end, and a note with no amount" />
+
+A company does not wait until it knows the amount. The year of 1-800-Flowers.com ended on June 28, 2026. On July 29, a fire at its building in Hebron, Ohio, damaged property, equipment, and inventory. Its report, signed on September 11, tells readers about the fire in a note, which gives no amount for the loss. The balance sheet did not change: "Because the event occurred after the balance-sheet date, no loss related to the fire has been recognized" ([Form 10-K for the year ended June 28, 2026](https://www.sec.gov/Archives/edgar/data/1084869/000108486926000029/R26.htm)).
+
 :::tip[Exam Tip]
 
 Two customer bankruptcies after year-end can be treated differently. Ask **why** the customer failed. If the cause (a deteriorating financial condition) existed at year-end, adjust the allowance. If the cause arose afterward (a fire in January), disclose only.
@@ -180,7 +213,7 @@ Take two ski shops that each owe Kodiak Corp. \$50,000 at December 31 and go ban
 ```drawing
 # Two bankruptcies on the same day, two different answers
 text: Two customers that go bankrupt on January 20. The first had lost money since the summer, so its problem existed at year-end, and Kodiak adjusts the allowance. At the second, a pipe burst in January, so nothing was wrong at year-end, and Kodiak only discloses it.
-slide: far/13.3/test/2
+slide: far/13.5/test/2
 buckets h=260
 - ![quiet-shop] It had lost money // since the summer
   - The problem existed at year-end
@@ -189,6 +222,12 @@ buckets h=260
   - At year-end, nothing was wrong
   - Type II: __=yellow disclose only__
 ```
+
+<RealExample logos="kodak" title="A customer failed in January, and the loss is December's" />
+
+Kodak sold to Kmart on credit. Kmart [filed for bankruptcy](https://sec.gov/Archives/edgar/data/56824/000095012402001856/k69258e10-k.txt) on January 22, 2002, three weeks after Kodak's year had ended. Kodak's [report for 2001](https://www.sec.gov/Archives/edgar/data/0000031235/000003123502000002/ek10-k2001.txt) was not out yet: it is dated March 20. Kodak put a charge of \$20 million into the last quarter of 2001, "to provide for the potential uncollectible amounts due from Kmart". The case is older than today's rules for expected credit losses, but the question is the same: was the customer already in trouble at year-end?
+
+ASC 855 itself no longer lists a customer's bankruptcy among its examples of recognized events. The standard that brought in expected credit losses, [ASU 2016-13](https://storage.fasb.org/ASU%202016-13.pdf), took the example out. The answer for a customer like Kmart stays as it was: facts about that customer that were already there at year-end, such as falling sales or late payments, still go into the year-end allowance, even if the company learns of them later ([SEC staff remarks](https://www.sec.gov/news/speech/speech-vaughn-121018), December 2018). A change in expected losses that comes from something new after year-end does not.
 
 <MultipleChoice id="MCQ-FAR-00677">
 
@@ -207,6 +246,23 @@ Income taxes follow a special subsequent events rule. ASC 740 measures deferred 
 
 </MultipleChoice>
 
+<MultipleChoice id="MCQ-FAR-01507">
+
+In February, Year 2, before issuing its Year 1 financial statements, Polar Co. received news about four customers that owed it money at December 31, Year 1. All four had paid Polar on time until then. Which of the following facts should change Polar's December 31, Year 1, allowance for credit losses?
+
+- A customer's only factory was ruined by a flood on January 20, Year 2
+  > The flood is a new event. It says nothing about the customer at December 31, Year 1, so any loss belongs to Year 2, and Polar discloses it if it is material.
+- A customer lost its largest contract to a rival on February 2, Year 2
+  > The contract was still in place at year-end. Losing it is a new development of Year 2, so it does not change what Polar should have expected to collect on December 31.
+- A customer borrowed heavily on February 5, Year 2, to buy a competitor
+  > The new debt may make the customer riskier, but it did not exist at December 31, Year 1. The change in expected losses belongs to Year 2.
+- [o] A customer had been losing money and customers since July, Year 1
+  > The trouble was there at December 31, Year 1, although Polar did not know it. Facts that existed at year-end go into the year-end allowance, even when the company learns of them later.
+
+For the allowance, as for other estimates, ask when the condition arose, not when the company heard of it. A fact about a customer that already existed at the balance sheet date, such as falling sales or late payments to others, goes into the year-end allowance if the company learns of it before the statements are issued. The customer that had been losing money since July was in trouble at December 31, whether or not it was still paying Polar on time. The flood, the lost contract, and the new debt all arose in Year 2, so a change in expected losses that comes from them is recognized in Year 2 and disclosed in the Year 1 statements if material.
+
+</MultipleChoice>
+
 ### Pro Forma Financial Data {/* #pro-forma-financial-data */}
 
 A note that describes a nonrecognized event in words is usually enough. Occasionally, though, an event after year-end is so significant that readers cannot judge it without numbers: a bond issue that doubles the company's debt, say, or an acquisition of a business larger than the company itself. For such an event, ASC 855 says the disclosure may best be made with **pro forma financial data**.
@@ -218,7 +274,7 @@ On February 1, Year 2, Bear Co. issues \$5,000,000 of bonds for cash. At Decembe
 ```drawing
 # The bonds would almost double Bear's liabilities
 text: Two pairs of columns for December 31, Year 1, in millions of dollars. Cash is $1 million as reported and $6 million pro forma. Total liabilities are $6 million as reported and $11 million pro forma.
-slide: far/13.3/disclose/4
+slide: far/13.5/disclose/4
 columns h=380 $
 - (legend) gray As reported
 - (legend) green Pro forma, with the bonds
@@ -256,7 +312,7 @@ The bonds were issued after the balance sheet date, so they are a nonrecognized 
 | Cub Entertainment signs a major lease agreement in January | Type II | Disclose if material |
 | Panda Industries declares a 10% stock dividend on January 20 | Type II | Disclose; also restate earnings per share (EPS) retroactively for the new shares |
 
-The stock dividend is the one Type II event that changes a number in the statements. EPS for all periods presented is computed using the new share count, because a stock dividend or split changes the number of shares without changing the company's resources.
+The stock dividend is the one Type II event in the table that changes a number in the statements. EPS for all periods presented is computed using the new share count, because a stock dividend or split changes the number of shares without changing the company's resources.
 
 <MultipleChoice id="MCQ-FAR-00679">
 
@@ -303,7 +359,7 @@ Grizzly Inc. sued a competitor in Year 1 for infringing its patent. On February 
 ```drawing
 # A loss goes back to Year 1, and a gain waits for Year 2
 text: A timeline of two years. The parties settle for $300,000 on February 10, Year 2. If Grizzly pays, the loss is in Year 1. If Grizzly is paid, Year 1 has only a note, and the gain is in Year 2.
-slide: far/13.3/trap/2
+slide: far/13.5/trap/2
 timeline 0..2 pad=0
 - year gray 0..1 Year 1
 - year gray 1..2 Year 2
@@ -341,7 +397,7 @@ Bear Co. has 200,000 shares outstanding. On December 12, Year 1, its board decla
 ```drawing
 # At year-end, Bear owes one of the two dividends
 text: A timeline from December of Year 1 to February of Year 2. The first dividend is declared on December 12 and paid on January 10, so it is an $80,000 liability at December 31. The second is declared on January 25, after year-end, so it is a liability only from that day.
-slide: far/13.3/dividends
+slide: far/13.5/dividends
 timeline 0..70 pad=0
 - year gray 0..30 Year 1
 - year gray 30..70 Year 2
@@ -395,6 +451,226 @@ When the criteria for held-for-sale classification are first met after the balan
 
 </MultipleChoice>
 
+### Shares Issued After Year-End {/* #shares-issued-after-year-end */}
+
+New shares can appear after year-end in two ways, and only one of them reaches back into last year's statements.
+
+In a **stock split** or a **stock dividend**, nobody pays for the new shares. The same company is cut into more pieces, so EPS is restated for every period presented, as if the shares had always been there. A company that files with the SEC also gives the change retroactive effect in its balance sheet, which shows the new number of shares, and a note explains it and gives its date (SEC [Staff Accounting Bulletin Topic 4.C](https://www.sec.gov/interps/account/sabcodet4.htm)).
+
+In a **sale of shares**, the buyers bring in cash. That is new financing, a nonrecognized event. The year-end balance sheet shows neither the cash nor the shares, and the new shares are not in the year's EPS. The company discloses the sale if it matters.
+
+<RealExample logos="amc" title="More new shares in January than there were in December" />
+
+The size of a sale does not change that. AMC Entertainment closed its books for 2020 on December 31. In January 2021, it sold 187 million new Class A shares for about \$597 million before fees. It had 173 million Class A shares outstanding at year-end, so it sold more than there had been. None of it is in the balance sheet for 2020. It is in a note called Subsequent Events ([Form 10-K for 2020](https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-21-000006/0001411579-21-000006.pdf), Note 17).
+
+```drawing
+# AMC sold more shares in a month than it had
+text: Two columns of AMC's Class A shares, in millions. It had 173 million outstanding at December 31, 2020, and it sold 187 million in January 2021.
+slide: far/13.6/shares/5
+columns h=300
+- (legend) gray Class A shares, in millions
+- gray Outstanding, // December 31, 2020 | 173
+- green Sold in // January 2021 | 187
+```
+
+<MultipleChoice id="MCQ-FAR-01508">
+
+Cub Entertainment, an SEC filer, had 500,000 shares of common stock outstanding throughout Year 1. On January 22, Year 2, it split its stock three for one, and on February 12, Year 2, it sold 200,000 new shares for cash. It issued its Year 1 financial statements on March 4, Year 2. What number of common shares outstanding should Cub report in its December 31, Year 1, balance sheet?
+
+- 500,000 shares
+  > This ignores the split because it came after year-end. An SEC filer gives a split that happens before the statements are issued retroactive effect in the balance sheet, so the old count is no longer used.
+- 700,000 shares
+  > This adds the shares sold in February and ignores the split, which is backward. The sale is new financing of Year 2, while the split only cuts the same company into more pieces.
+- [o] 1,500,000 shares
+  > The split is shown as if it had already happened at year-end: 500,000 × 3. The shares sold in February are left out, because the sale is a new transaction of Year 2.
+- 1,700,000 shares
+  > This also counts the 200,000 shares sold in February. Buyers paid cash for them after year-end, so neither the cash nor the shares are in the Year 1 balance sheet.
+
+New shares reach back into the year-end statements only when nobody pays for them. In a stock split or a stock dividend, the company has the same resources in more pieces, so a company that files with the SEC shows the new count in its year-end balance sheet, explains the change in a note, and restates EPS for every period presented. A sale of shares brings in cash. It is a nonrecognized subsequent event, disclosed if material. Cub reports 500,000 × 3 = 1,500,000 shares at December 31, Year 1.
+
+</MultipleChoice>
+
+### Debt Refinanced or a Covenant Waived After Year-End {/* #debt-refinanced-or-waived-after-year-end */}
+
+Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities-and-contingencies.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
+
+- **A short-term note is refinanced.** If the company replaces the note with long-term debt before the statements are issued (or available to be issued), the amount refinanced is noncurrent at year-end, although the new loan did not exist then. Any part paid from the company's own cash stays current.
+- **A broken covenant is waived.** If the company broke a covenant by year-end, so that the lender could demand its money, the loan is current. It stays noncurrent if, before the statements are issued, the lender gives up that right for more than a year from the balance sheet date.
+
+The end of the evaluation period is the deadline for both. A note refinanced the day after the statements are issued, with no financing agreement signed before then, was a current liability in them, and it stays one.
+
+<MultipleChoice id="MCQ-FAR-01509">
+
+At December 31, Year 1, Polar Co. owed a \$300,000 note due in February, Year 2, and a \$500,000 loan due in Year 6 that a broken covenant had made callable. Before issuing its Year 1 financial statements, Polar paid the note with \$220,000 from a new four-year loan and \$80,000 of its own cash, and the bank waived its right to call the \$500,000 loan until February 28, Year 3. What amount of the two debts is noncurrent at December 31, Year 1?
+
+- \$220,000
+  > This leaves the \$500,000 loan in current liabilities, as if the waiver did not count. The bank gave up its right to call the loan before the statements were issued, and for more than a year from the balance sheet date, so the loan stays noncurrent.
+- \$500,000
+  > This leaves the whole note in current liabilities, as if a refinancing after year-end never counted. Long-term debt replaced \$220,000 of the note before the statements were issued, so that part is noncurrent.
+- [o] \$720,000
+  > The \$220,000 of the note that long-term debt replaced, plus the \$500,000 loan, whose waiver runs for more than a year from the balance sheet date.
+- \$800,000
+  > This moves the whole note to noncurrent. Polar paid \$80,000 of it with its own cash, a current asset, so that part was not refinanced and stays current.
+
+Two events after year-end can change where a debt is shown in the year-end balance sheet, though not how much is owed. A short-term note that is refinanced with long-term debt before the statements are issued is noncurrent, up to the amount refinanced: \$220,000. A loan that a broken covenant made callable stays noncurrent if, before the statements are issued, the lender waives its right to demand repayment for more than one year from the balance sheet date. The waiver runs to February 28, Year 3, about 14 months, so the \$500,000 is noncurrent. Polar reports \$720,000 as noncurrent and \$80,000 as current, and it still owes \$800,000 at year-end.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01510">
+
+Sloth Security, an SEC filer, owed a \$400,000 note due March 20, Year 2. On March 6, Year 2, the day after it issued its Year 1 financial statements, it replaced the note with a four-year loan. It had intended to do so since November but had signed no financing agreement. How should Sloth classify the note in its December 31, Year 1, balance sheet?
+
+- [o] Current, because it was replaced after the statements were issued
+  > The deadline is the day the statements are issued. By March 5, Sloth had neither replaced the note nor signed a financing agreement, so it had not shown that it could refinance the note.
+- Current, because no event after year-end can change a classification
+  > The classification is right, but the reason is not. A refinancing after year-end does make a note noncurrent when it happens before the statements are issued.
+- Noncurrent, because it was replaced before the date it was due
+  > The due date is not the deadline. What counts is whether the note was refinanced before the statements were issued, and this one was refinanced a day too late.
+- Noncurrent, because Sloth intended at year-end to replace it
+  > Intent alone is not enough. Sloth also has to show, before the statements are issued, that it is able to refinance the note, by doing it or by signing a qualifying financing agreement.
+
+A short-term note is noncurrent at year-end if the company intends to refinance it on a long-term basis and shows that it can, either by refinancing it or by signing a qualifying financing agreement, before the statements are issued (or available to be issued). Sloth had the intent, but on March 5, Year 2, when it issued its statements, it had done neither. The loan of March 6 falls outside the evaluation period, so the note was a current liability in the Year 1 statements, and it stays one.
+
+</MultipleChoice>
+
+### Worked Example: Ten Events After Year-End {/* #ten-events-after-year-end */}
+
+Panda Industries makes bicycles and files with the SEC. Its year ends on December 31, and it issues its Year 1 statements on March 12, Year 2. The draft shows net income of \$990,000, current assets of \$1,665,000, and current liabilities of \$1,425,000. Panda had 225,000 shares outstanding all year and no preferred stock. Ignore income taxes.
+
+```drawing
+# Ten events, and the day the statements are issued
+text: A timeline from December 31 to March 31. A bike shop fails on January 8, a store burns down on January 15, old bikes are sold on January 22, and a lawsuit is settled on January 30. A bill for repairs comes on February 3, the stock is split on February 10, new shares are sold on February 17, and a new loan replaces a note on February 24. The bank gives up a right on March 5, and the statements are issued on March 12. Another lawsuit is settled on March 31, after that.
+slide: far/13.6/plan/2
+timeline 0..11 pad=130
+- 0 w=230 December 31 ;; Year-end
+- 1 ^ w=250 January 8 ;; A bike shop fails
+- 2 w=230 January 15 ;; A store burns down
+- 3 ^ w=250 January 22 ;; Old bikes are sold
+- 4 w=230 January 30 ;; A lawsuit is settled
+- 5 ^ w=250 February 3 ;; A bill for repairs
+- 6 w=230 February 10 ;; A stock split
+- 7 ^ w=250 February 17 ;; New shares are sold
+- 8 w=230 February 24 ;; A new loan
+- 9 ^ w=250 March 5 ;; The bank gives up a right
+- 10 w=230 March 12 ;; __Statements issued__
+- 11 ^ w=230 March 31 ;; Another lawsuit
+```
+
+| | Event | What Panda does with Year 1 |
+|---:|---|---|
+| 1 | January 8: A bike shop that had been behind on its payments since the summer files for bankruptcy. It owes \$50,000, and Panda expects to collect none of it. The allowance has \$10,000 for it. | Adjust: \$40,000 more credit loss |
+| 2 | January 15: A fire destroys the store of another customer, which had always paid on time. It owes \$70,000 and cannot pay. | Disclose |
+| 3 | January 22: Panda sells last year's bicycles for \$65,000, net of selling costs. They cost \$90,000, and their price had been dropping since September. | Adjust: write inventory down by \$25,000 |
+| 4 | January 30: A lawsuit over a rider's injury in October is settled for \$130,000. Panda had accrued \$100,000. | Adjust: \$30,000 more loss |
+| 5 | February 3: The final bill for repairs to the roof in December is \$45,000. Panda had accrued \$50,000. | Adjust: \$5,000 less expense |
+| 6 | February 10: Panda splits its stock two for one. | Disclose, and restate EPS and the number of shares |
+| 7 | February 17: Panda sells 100,000 new shares for \$3,000,000. | Disclose |
+| 8 | February 24: Panda borrows \$250,000, all due in five years. With that and \$50,000 of its own cash, it pays a \$300,000 note that was due on March 1. | Move \$250,000 of the note to noncurrent |
+| 9 | March 5: The bank gives up, until March 31, Year 3, its right to call a \$400,000 loan due in Year 5. Panda had broken a covenant at year-end, so the draft shows the loan as current. | Move the loan back to noncurrent |
+| 10 | March 31: A second lawsuit, over a crash in November, is settled for \$35,000. Panda had accrued \$20,000, its best estimate. | Nothing: the statements are out |
+
+Four events change the income statement. Each one is evidence about something that was already there on December 31. (If the price of the bicycles had first dropped in January, that loss would belong to Year 2.)
+
+```journal
+Dec 31, Year 1
+Dr. Credit loss expense[x] 40,000
+    Cr. Allowance for credit losses[ca] 40,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Cost of goods sold[x] 25,000
+    Cr. Inventory[a] 25,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Loss from litigation[lo] 30,000
+    Cr. Estimated liability[l] 30,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Accrued liabilities[l] 5,000
+    Cr. Repairs expense[x] 5,000
+```
+
+Net income is \$990,000 - \$40,000 - \$25,000 - \$30,000 + \$5,000 = **\$900,000**.
+
+The fire, the split, and the new shares go into the notes, in words such as these:
+
+> _Subsequent events:_ On January 15, Year 2, a fire destroyed the store of a customer that owed the Company \$70,000 at December 31, Year 1. The Company does not expect to collect that amount. On February 17, Year 2, the Company sold 100,000 shares of common stock for \$3,000,000 in cash. Neither event is reflected in the accompanying financial statements.
+>
+> _Stock split:_ On February 10, Year 2, the Company split its common stock two for one. All share and per-share amounts reflect the split.
+
+The notes about debt say what happened there too: the terms of the new loan, and the amount and the length of the bank's waiver.
+
+The last lawsuit is the same kind of event as the first one. Only the date is different. It was settled after the statements were issued, so the extra \$15,000 is a change in estimate, a loss of Year 2. It is not an error, because \$20,000 was the best estimate that Panda could make with what it knew.
+
+```drawing
+# The same kind of lawsuit, on two sides of one date
+text: A timeline from Year 1 to March 31, Year 2. The first rider is hurt in October and the lawsuit is settled on January 30, before the statements are issued on March 12, so the rest of the loss goes in Year 1. The second rider is hurt in November and the lawsuit is settled on March 31, after that date, so the rest of the loss goes in Year 2.
+timeline 0..10 pad=130
+- 0 w=260 October ;; The first rider is hurt
+- 1.6 ^ w=260 November ;; The second rider is hurt
+- 3.4 w=240 December 31 ;; Year-end
+- 5.2 ^ w=300 January 30 ;; The first is settled: __Year 1__
+- 7.6 w=260 March 12 ;; Statements issued
+- 10 ^ w=300 March 31 ;; The second is settled: __=yellow Year 2__
+```
+
+Here is what the events did to the draft:
+
+| | Draft | Final |
+|---|---:|---:|
+| Net income | \$990,000 | \$900,000 |
+| Shares in basic EPS | 225,000 | 450,000 |
+| Basic EPS | \$4.40 | \$2.00 |
+| Current assets | \$1,665,000 | \$1,600,000 |
+| Current liabilities | \$1,425,000 | \$800,000 |
+| Current ratio | 1.17 | 2.00 |
+
+- **EPS:** \$900,000 ÷ 450,000 = \$2.00. The split doubles the shares, and the 100,000 shares sold in February are left out. Counting them would give \$900,000 ÷ 550,000 = \$1.64.
+- **Current assets:** \$1,665,000 - \$40,000 of receivables - \$25,000 of inventory = \$1,600,000.
+- **Current liabilities:** \$1,425,000 - \$250,000 of the note - \$400,000 of the loan + \$30,000 for the lawsuit - \$5,000 for the roof = \$800,000.
+
+```drawing
+# Most of the fall in current liabilities is the two debts
+text: A bridge of current liabilities at December 31, Year 1. The draft has $1,425,000. The part of the note that was refinanced takes off $250,000, and the bank's loan takes off $400,000. The lawsuit adds $30,000, and the repairs take off $5,000. The final amount is $800,000.
+slide: far/13.6/result/3
+bridge h=400 $
+- (start) Draft | 1425000
+- The note | -250000
+- The bank's loan | -400000
+- Lawsuit | +30000
+- Repairs | -5000
+- (total) Final | 800000
+[phone]
+stack max=1425000 In the draft: $1,425,000
+- gray 250000 $250,000 ;; The note
+- gray 400000 $400,000 ;; The loan
+- green 775000 $775,000 ;; The rest
+stack max=1425000 In the end: $800,000
+- green 800000 $800,000 ;; The rest, with the lawsuit and the repairs
+```
+
+<MultipleChoice id="MCQ-FAR-01511">
+
+Panda Industries' draft December 31, Year 1, balance sheet shows current assets of \$900,000 and current liabilities of \$600,000. In February, Year 2, before the statements were issued, a customer that had been failing since August went bankrupt, owing \$60,000 that Panda will not collect and had not allowed for. Panda also replaced a \$200,000 note due in March with a five-year loan and sold new shares for \$500,000. What amount of working capital should Panda report at year-end?
+
+- \$240,000
+  > This leaves the \$200,000 note in current liabilities. Long-term debt replaced it before the statements were issued, so it is noncurrent at year-end.
+- [o] \$440,000
+  > Current assets fall by the \$60,000 receivable to \$840,000, and current liabilities fall by the refinanced \$200,000 to \$400,000. The sale of shares changes nothing at year-end.
+- \$500,000
+  > This leaves the customer's \$60,000 in receivables. The customer was already failing at year-end, so the bankruptcy is evidence of a loss that belongs in Year 1.
+- \$940,000
+  > This adds the \$500,000 from the new shares. Panda received that cash in February, Year 2, so it was not an asset at December 31, Year 1.
+
+Each event needs its own answer. The customer's trouble began in August, so its bankruptcy is a recognized subsequent event, and Panda raises its allowance by \$60,000: \$900,000 - \$60,000 = \$840,000 of current assets. The note was refinanced with long-term debt before the statements were issued, so it moves to noncurrent liabilities: \$600,000 - \$200,000 = \$400,000 of current liabilities. The sale of shares is new financing of Year 2, which is disclosed if material. Working capital is \$840,000 - \$400,000 = \$440,000.
+
+</MultipleChoice>
+
 ---
 
 ## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}
@@ -406,7 +682,7 @@ Say that a company's statements for the year ended December 31 are issued on Mar
 ```drawing
 # Reissuing the statements does not open the window again
 text: A timeline. The year ends on December 31, the statements are issued on March 1, and they are issued again on September 1. Type I events from December 31 to March 1 are recognized. Events from March 1 to September 1 are not.
-slide: far/13.3/again
+slide: far/13.5/again
 timeline 0..8 pad=130
 - 0 w=320 December 31 ;; The year ends
 - 2 w=300 March 1 ;; Issued

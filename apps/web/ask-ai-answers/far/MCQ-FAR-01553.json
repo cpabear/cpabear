@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01553",
+  "hash": "41b0812f4353",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is increase; no effect. A higher price adds to the realized gain in net income, while in OCI it moves two amounts by $10,000 in opposite directions.\n\n**Increase; increase.** Net income is right, but this lets the extra $10,000 raise OCI too. A higher price does make the holding loss in OCI smaller. It also makes the gain that leaves OCI larger by the same amount.\n\n**Increase; no effect.** This is the answer. The realized gain is counted from the $600,000 cost, so it goes from $25,000 to $35,000. In OCI, the holding loss since year-end goes from $15,000 to $5,000, and the reclassification adjustment goes from $25,000 to $35,000. Together they are ($40,000) at either price.\n\n**Increase; decrease.** This sees the larger reclassification adjustment and stops there. The bonds would also have lost less value in Year 2 before the sale, and that change goes through OCI first.\n\n**No effect; increase.** This treats the extra $10,000 as unrealized. It would be right if Grizzly still held the bonds and only their fair value had been higher. Once they are sold, the whole gain over amortized cost belongs in net income.\n\nWhat fixes OCI is the balance at the start of the year. Accumulated OCI held a $40,000 gain on these bonds, and after the sale it holds nothing. So OCI has to be ($40,000), and only net income depends on what the buyer paid.",
+      "followups": [
+        "What if Grizzly had sold the bonds for less than cost?",
+        "How much would comprehensive income have changed?",
+        "What if Grizzly had kept half of the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which part of an available-for-sale bond's result depends on the sale price.\n\nA bond's unrealized gain waits in accumulated OCI until the bond is sold. After the sale, nothing can be left there, because there is no bond to have an unrealized gain. So in the year of the sale, OCI always takes out exactly the balance that was there at the start of the year.\n\nIt gets there in two steps:\n\n- **The holding gain or loss since the last balance sheet** brings accumulated OCI to the bond's gain at the sale price.\n- **The reclassification adjustment** then removes that whole gain, because it is now in net income.\n\nA higher price changes both steps by the same amount, in opposite directions, so total OCI does not move. Here it is ($40,000), because the bonds started the year $40,000 above their cost.\n\nNet income has no such limit. The realized gain is the price minus amortized cost, so each extra dollar of price is an extra dollar of net income, and of comprehensive income too.\n\nThe rule holds for a loss as well, and for a company that skips the first step and reclassifies only the opening balance. It does not hold if the company keeps some of the bonds, because their unrealized gain or loss stays in accumulated OCI and goes on changing.\n\nSee [A Gain That Changes Before the Sale](/textbook/far/financial-statement-presentation/comprehensive-income#a-gain-that-changes-before-the-sale).",
+      "followups": [
+        "Why do two amounts appear in OCI for one sale?",
+        "How would the bonds' result differ if they were trading?",
+        "Does income tax change this result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01553.mcq-explain-choices": 1,
+    "MCQ-FAR-01553.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01546",
+  "hash": "499a717eb6a2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no difference; lower. The category does not change how interest is earned, but it decides whether an unrealized loss reaches net income.\n\n**Lower; lower.** The second half is right. The first half assumes that a trading security earns only the cash interest that it pays. The bonds were bought at a discount, and that discount is part of what Polar earns for lending the money. It is amortized into interest income in every category.\n\n**No difference; higher.** This turns the two categories around, as if available-for-sale losses went to net income and trading losses went to OCI. Trading securities are held for quick profits, so their price changes are part of performance and go to net income.\n\n**No difference; lower.** This is the answer. Interest income is the effective rate times amortized cost under both categories. The unrealized loss, which went to OCI, would have gone to net income instead, so net income would have been lower by that amount.\n\n**No difference; no difference.** This is right about interest and wrong about the loss. It treats an unrealized loss as something that never touches net income until a sale. That is true for available-for-sale bonds with no credit loss, but not for trading bonds.\n\nThe balance sheet would look the same either way, because both categories are reported at fair value. Comprehensive income would be the same as well, since it includes both net income and OCI.",
+      "followups": [
+        "How would held-to-maturity bonds compare?",
+        "What if part of the decline had been a credit loss?",
+        "Can Polar move the bonds to trading later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a debt security's category changes and what it leaves alone.\n\n**What does not change is interest income.** The borrower pays the same cash, and the investor paid the same price, so the investor earns the same yield. Under the effective interest method, interest income is the effective rate times amortized cost, in all three categories.\n\n**What changes is the treatment of price changes:**\n\n| Category | Balance sheet | Unrealized gain or loss |\n|---|---|---|\n| Trading | Fair value | Net income |\n| Available-for-sale | Fair value | OCI, except credit losses |\n| Held-to-maturity | Amortized cost | Not recorded |\n\nThe reason is the plan for the bond. A trader means to profit from the price, so a price change is part of the trader's result as soon as it happens. An investor that may hold the bond for years might never realize the change, so it waits in OCI.\n\nIn Polar's case, the loss came only from higher market rates. As available-for-sale bonds, the whole loss is in OCI. As trading bonds, it would be in net income. The measured loss is the same in both, because each compares fair value with amortized cost and records the year's change.\n\nA credit loss would narrow the difference. For available-for-sale bonds, that part goes to net income through an allowance. Trading bonds need no allowance, because fair value already reflects it.\n\nSee [Following One Bond from Year to Year](/textbook/far/assets/investments#following-one-bond-from-year-to-year).",
+      "followups": [
+        "When is a debt security classified?",
+        "Why does comprehensive income not depend on the category?",
+        "What happens when a bond is transferred into trading?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01546.mcq-explain-choices": 1,
+    "MCQ-FAR-01546.mcq-concept": 1
+  }
+}

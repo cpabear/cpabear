@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01569",
+  "hash": "cfa213a14294",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The engineer's certificate leads to a liability. It shows that the builder has already done work that Bear has not paid for, so Bear owes that amount at year-end.\n\n**An engineer's certificate of finished work that Bear has not yet paid for.** This is the answer. Once one side of a contract performs, the other side owes for that part. Bear debits construction in progress and credits a payable. Work still to be done stays a commitment, for the notes.\n\n**Board minutes that authorize a guarantee of a supplier's loan, not yet signed.** The word \"guarantee\" is what makes this tempting, because a signed guarantee does bring a liability at its fair value. But these minutes only allow somebody to sign one. Until that happens, the bank has no promise from Bear, and Bear has no obligation.\n\n**A signed contract for machines at less than the market price, due in March.** Bear is bound, but nobody has performed: no machines have come, and none have been paid for. The only entry before delivery would be for a loss, when the market price is below the contract price. Here it is above, and a gain is never recorded.\n\n**A signed lease of a store that the landlord will make available on March 1.** The lessee records a lease at the commencement date, when the asset is available for use, and not on the day of signing. At December 31, Bear only discloses the lease, if it creates significant rights and obligations.",
+      "followups": [
+        "What if the machines' market price had dropped below the contract?",
+        "How does Bear measure a guarantee once it signs?",
+        "What does the note say about the unfinished work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A contract is not a liability just because it is signed. This question tests the two things to ask of any paper at year-end.\n\n**1. Is the company bound?** An offer that it has not accepted, a board's permission, or an order that it can cancel for free binds it to nothing. Such a paper leads to neither an entry nor a note.\n\n**2. Does it already owe something, or has it already lost something?** There are three common ways for this to be true:\n\n- The other side has performed. The builder has finished work, or the goods have come.\n- A firm order costs more than the market price, and no firm sales contract covers the loss.\n- The company has signed a guarantee, so it must stand ready to pay from that day.\n\nIf the answer is yes, there is an amount to record. If the company is bound but owes nothing yet, the paper is a **commitment**, and goes in the notes when it is significant.\n\n**The reason.** Before anyone performs, each side has a promise and owes a promise of about the same value. Recording both would swell the balance sheet without telling readers what the company owes today.\n\nOf Bear's four papers, only the certificate gets a yes to both questions. One contract can also be split: the finished part is recorded, and the rest is disclosed. See [The Words That Decide](/textbook/far/liabilities/commitments-and-warranties#the-words-that-decide).",
+      "followups": [
+        "What makes a commitment significant enough to disclose?",
+        "When is a deposit on a contract recorded?",
+        "How is a contract that can be canceled for a fee treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01569.mcq-explain-choices": 1,
+    "MCQ-FAR-01569.mcq-concept": 1
+  }
+}

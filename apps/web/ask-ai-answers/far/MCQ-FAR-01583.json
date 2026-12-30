@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01583",
+  "hash": "ec211442738b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the beginning and ending balances. The check was outstanding on both dates, so it comes off both balances, and it was neither written nor paid in December, so December's disbursements are right without it.\n\n**The ending balance alone.** The check does come off the December 31 balance, and a bank reconciliation at that date would stop there. But the bank had not paid it by November 30 either, so the beginning balance per bank is also $900 too high. An adjustment to one column alone would leave a row that does not add up.\n\n**The beginning balance and disbursements.** This would be right if the bank had paid the check in December. The payment would then be in the bank's December total although Bear made it in October, and $900 would come out. The bank has not paid it.\n\n**Disbursements and the ending balance.** This would be right for a check that Bear wrote in December and the bank had not paid by December 31. It would be missing from the bank's December payments. This check belongs to October.\n\n**The beginning and ending balances.** This is the answer. In a schedule that works from the two lists, the check appears twice. As one of November's outstanding checks, it takes $900 off the beginning balance and $900 off disbursements. As one of December's, it adds $900 to disbursements and takes $900 off the ending balance. The two effects on disbursements cancel.",
+      "followups": [
+        "What if the bank pays the check in January?",
+        "What should Bear do about a check this old?",
+        "Does an uncorrected book error behave the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "In a proof of cash, an item's age decides which columns it changes. Most items are either new this month or left over from last month and settled now. This question is about the third kind: an item that was open when the month began and is still open when it ends.\n\n**The idea.** Nothing happened to the item during the month. So it can have no effect on the month's receipts or payments. What it does is make both balances wrong by the same amount.\n\n**Why both balances.** Every row of a proof of cash has to add up: beginning balance plus receipts less disbursements equals ending balance. If neither flow changes, a change in the beginning balance must reach the ending balance in full.\n\n**How it looks on the schedule.** The lists of outstanding checks at the two dates both include the check, so it seems to go into disbursements and come out again. Only the net effect matters, and that is zero.\n\n**What else follows this pattern.** An error in an earlier month's books that nobody has corrected does the same on the books' side. So when the beginning and ending columns are off by one amount and the two flows agree, the cause lies before the month began.\n\nHere, the October check is on both lists, so $900 comes off both balances per bank. See [Each Item Changes Two Columns](/textbook/far/accounting-basics/reconciliations-and-rollforwards#each-item-changes-two-columns).",
+      "followups": [
+        "Which columns change if the bank pays the check in December?",
+        "When does a check become stale?",
+        "How does a deposit in transit at both dates behave?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01583.mcq-explain-choices": 1,
+    "MCQ-FAR-01583.mcq-concept": 1
+  }
+}

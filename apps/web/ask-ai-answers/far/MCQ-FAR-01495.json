@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01495",
+  "hash": "365201a1f355",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50 for Bear and $48 for Panda. Each company uses the price in its own principal market, the largest market that it can enter, and Panda cannot enter the exchange.\n\n**$48; $48.** This uses the one market that both companies can enter. It seems fair to give the same asset one price, but the rule does not look for a market in common. Bear is a member of the exchange, where most of the trading takes place, so the exchange is its principal market.\n\n**$49; $49.** This averages the two prices: ($50 + $48) ÷ 2 = $49. Nobody trades at $49. Fair value is the price in a single market, the principal one, so a blend of two markets' prices is never a fair value here.\n\n**$50; $48.** This is the answer. Bear can sell on the exchange, so it uses $50. Panda is not a member, so the largest market open to it is the dealer market, and it uses $48. With no transport costs, nothing comes off either price.\n\n**$50; $50.** This gives both companies the price of the largest market of all. The mistake is to leave out access. Fair value is the price that would be received to sell the asset, and Panda could not sell on an exchange that does not admit it.\n\nBoth companies are right, although their amounts differ. The commodity is the same, but the markets open to its two holders are not.",
+      "followups": [
+        "What if Panda became a member before year-end?",
+        "What if the dealer market paid more than the exchange?",
+        "Would a commission on the exchange change Bear's amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whose point of view decides the principal market: that of the entity that holds the asset.\n\n**The rule.** Fair value uses the price in the principal market, the one with the greatest volume and level of activity for the asset. But the entity has to be able to **enter** that market on the measurement date. A market may be closed to it because it is not a member, or lacks a license. Then it uses the largest market among those that it can enter.\n\n**The reason.** Fair value is an exit price, what the holder would receive in a sale. A price in a market that will not let the holder in is not a price that it would receive.\n\n**What access does not mean.** The entity need not be able to sell that very asset on that very day. It needs only to be able to take part in the market.\n\n**What follows.** Two companies can hold identical assets on the same day and report different fair values, and neither has made a mistake. That may look odd, since fair value is a market measure and not the company's own estimate. It still is one: each amount is a market's price. Only the market differs.\n\nMost trading in the commodity takes place on the exchange. Bear is a member, so its fair value is $50. Panda is not, and the largest market open to it is the dealer market, so its fair value is $48. See [Finding the Principal Market](/textbook/far/special-topics-and-transactions/fair-value-measurement#finding-the-principal-market).",
+      "followups": [
+        "Can one company have different principal markets for different assets?",
+        "What if no market is open to the entity?",
+        "How do transport costs enter the measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01495.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the market with the most trading.** The exchange has it, at $50 a unit.\n2. **Ask who can enter it.** Only members can. Bear is a member, and Panda is not.\n3. **Give Bear its price.** The exchange has the greatest volume, and Bear can sell there, so it is Bear's principal market: $50.\n4. **Find Panda's market.** Leave out the exchange, and take the largest market that is open to Panda. The stem names it, the dealer market: $48.\n5. **Take off transport costs.** Neither company has any, so the prices stand: $50 - $0 = $50 and $48 - $0 = $48.\n6. **Put them in the order asked.** The question names Bear first and Panda second: **$50; $48**.\n\nAn easy slip is to stop after step 1 and give both companies $50. Read who can enter each market before you use its price. The other slip is to look for one price that suits both, such as $48 or an average of $49.",
+      "followups": [
+        "What if each company paid $1 a unit for transport?",
+        "Does it matter how many units each company holds?",
+        "What if neither market had more volume?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01495.mcq-explain-choices": 1,
+    "MCQ-FAR-01495.mcq-concept": 1,
+    "MCQ-FAR-01495.mcq-steps": 1
+  }
+}

@@ -244,3 +244,57 @@ Gain or loss each year?
 **Year 2: \$1,000 gain** = €50,000 × (\$1.16 - \$1.14).
 
 The change is measured from the last balance sheet date, not from the purchase date.
+
+## operating-income-after-moves
+title: Moving expenses between lines
+section: which-line
+
+Draft operating income \$150,000, after \$20,000 of interest expense. Cost of goods sold includes \$8,000 of freight-out.
+
+Corrected operating income?
+
+???
+
+**\$170,000** = \$150,000 + \$20,000.
+
+Interest goes below operating income. Freight-out becomes a selling expense, still deducted above it, so moving the \$8,000 raises **gross profit** alone.
+
+## dividends-charged-to-expense
+title: Dividends in an income statement
+section: which-statement
+
+\$16,000 of dividends deducted as an expense. Tax rate 25%.
+
+Correction to net income?
+
+???
+
+**Up \$12,000.** Pretax income rises by \$16,000 and tax by \$4,000, because a company gets no tax deduction for its dividends.
+
+Dividends come out of retained earnings. They are never an expense, paid or not.
+
+## sale-recorded-too-early
+title: Sale in the wrong year
+section: which-year
+
+\$50,000 sale, \$30,000 cost, recorded in December, shipped in January, FOB shipping point.
+
+Correction to the old year's gross profit?
+
+???
+
+**Down \$20,000** = \$50,000 - \$30,000.
+
+Take out the revenue **and** the cost. The goods go back into inventory, because they were still the seller's at year-end.
+
+## moving-an-item-between-lines
+title: Effect of moving an item
+section: the-finished-statement
+
+Moving an item to another income statement line: what changes?
+
+???
+
+**The subtotals between the two lines. Net income does not.**
+
+Net income changes only when an amount is added, removed, or changed. Compute **income tax expense last**, because other corrections can change income before taxes.

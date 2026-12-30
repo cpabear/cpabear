@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01527",
+  "hash": "1b52eb813ed5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01527.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000: the settlement, the refunds, and the donation are neither investing nor financing activities, so all three are operating.\n\n**$75,000.** This leaves out the $10,000 donation: $60,000 + $15,000. Giving money away can feel like a distribution, which makes financing tempting. But financing covers a company's dealings with its own owners and creditors, such as stock, dividends, and loans. A food bank is neither, so the gift stays in operating activities.\n\n**$85,000.** This is the answer: $60,000 + $15,000 + $10,000. Settling the lawsuit buys no long-term asset and repays no debt. The refunds are the reverse of cash collected from customers, which is operating. The donation leaves Polar with nothing to collect or to use later, and it goes to no owner or lender.\n\n**$105,000.** This adds the $20,000 lent to the officer: $85,000 + $20,000. Officers work in the business, so the payment can look like part of operations. It is not pay, though. Polar gave up cash for a receivable that it will collect in Year 4, so the loan is an investment and the payment is an investing outflow.\n\n**$130,000.** This adds the $45,000 paid for the patent: $85,000 + $45,000. A patent has no physical form, but it is a long-term asset like a machine or a building. Buying one is an investing outflow.\n\nThe two investing payments, $20,000 and $45,000, explain the rest of the $150,000 in the table.",
+      "followups": [
+        "Which section shows the officer's repayment in Year 4?",
+        "What if the lawsuit settlement had been received, not paid?",
+        "Would insurance proceeds for damaged inventory be operating too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01527.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far operating activities reach. Most operating cash flows come from the main business: collecting from customers and paying suppliers, employees, interest, and income taxes. But operating is also the default category. A cash flow that is neither investing nor financing is operating, even when it has little to do with making or selling the product.\n\nSo the order in which you ask matters:\n\n1. **Is it investing?** Investing activities buy and sell long-term assets, make and collect loans to others, and buy and sell investments that are not cash equivalents or held for trading.\n2. **Is it financing?** Financing activities raise cash from the company's own owners and creditors, and pay it back to them.\n3. **If neither, it is operating.**\n\nSettling a lawsuit, giving to charity, and refunding customers all fail the first two questions. How unusual a payment is does not matter. A company may settle one lawsuit in twenty years, and the payment is still operating.\n\nIt also helps to ask what a payment is for, not only who receives it. Polar pays its officer a salary, which is operating. Lending the same officer $20,000 is different, because Polar gets a receivable in return.\n\nThree of the five payments reach the default, $85,000 in all. The loan and the patent stop at the first question. See [Operating Activities](/textbook/far/financial-statement-presentation/statement-of-cash-flows#operating-activities).",
+      "followups": [
+        "Which investments are operating because they are held for trading?",
+        "Why are dividends paid financing but interest paid operating?",
+        "Where does a penalty for prepaying a loan go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01527.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take out the investing payments.** The loan to the officer creates a receivable, and the patent is a long-term asset. That is $20,000 + $45,000 = $65,000 of investing outflows.\n2. **Take out the financing payments.** Look for dividends, treasury stock, or debt principal. None of the five payments goes to Polar's owners or lenders, so this is $0.\n3. **Everything left is operating.** The settlement, the refunds, and the donation remain: $60,000 + $15,000 + $10,000 = $85,000.\n4. **Check against the table.** The five payments add up to $150,000, and $85,000 + $65,000 = $150,000. Each payment is in one section, once.\n\nPolar reports $85,000 of operating outflows.\n\nThe slip to avoid is to ask first whether a payment looks like part of selling cabinets. The donation does not, so it gets dropped, and the total comes to $75,000. Ask about investing and financing first, and let operating take the rest.",
+      "followups": [
+        "What if Polar had paid a cash dividend too?",
+        "How would the direct method show the lawsuit settlement?",
+        "Does the indirect method list the donation separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01527.mcq-explain-choices": 1,
+    "MCQ-FAR-01527.mcq-concept": 1,
+    "MCQ-FAR-01527.mcq-steps": 1
+  }
+}

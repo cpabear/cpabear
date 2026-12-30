@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01559",
+  "hash": "3ae4b09540c5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.00: current assets of $600,000 divided by current liabilities of $300,000, once every balance is on its own side.\n\n**2.00.** This is the answer. Panda owes $50,000 to the customers who paid twice, so that amount goes back into receivables and becomes a current liability. The supplier owes Panda $30,000, so that is a receivable, and the payable goes back to its full amount. Current assets are $520,000 + $50,000 + $30,000 = $600,000, and current liabilities are $220,000 + $50,000 + $30,000 = $300,000.\n\n**2.11.** This corrects the customers' balances and stops: $570,000 ÷ $270,000. It accepts the netting with the supplier because the two companies owe each other. That alone is not enough. Offsetting takes a right of setoff, and Panda has none.\n\n**2.20.** This corrects only the supplier's balance: $550,000 ÷ $250,000. Credit balances can look like nothing more than lower receivables. But what Panda owes to some customers does not reduce what the others owe to Panda.\n\n**2.36.** This is the draft's ratio, $520,000 ÷ $220,000. It is tempting to leave it, because working capital is $300,000 before and after the corrections. The ratio still changes. Adding the same amount to both parts of a ratio above 1.0 moves it closer to 1.0.\n\nThe draft's ratio is too high because each netting hides a current liability.",
+      "followups": [
+        "What if Panda did have a right of setoff?",
+        "What if the draft's ratio had been below 1.0?",
+        "Where do the customers' credit balances appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas: when balances may be netted, and what undoing a netting does to the current ratio.\n\n**Netting is the exception.** Assets and liabilities are reported gross, so that readers can see both what a company will collect and what it has to pay. A few cases come up when a draft is checked:\n\n- **Credit balances in receivables.** A customer who overpaid is owed money. That is a current liability, whatever the other customers owe.\n- **Debit balances in payables.** A vendor that was overpaid owes the company money. That is a receivable.\n- **One party on both sides.** When a supplier is also a customer, the two amounts may be netted only with a right of setoff. The company must have the right, intend to use it, and be able to enforce it at law, and both amounts must be determinable.\n\n**The arithmetic.** Undoing a netting adds the same amount to current assets and to current liabilities. Working capital, a difference, does not change. The current ratio does. If it is above 1.0, it falls. If it is below 1.0, it rises.\n\nPanda has no right of setoff, so both nettings are undone. Current assets become $600,000 and current liabilities $300,000. Working capital stays at $300,000, and the ratio falls from about 2.36 to 2.00. See [Receivables and Payables Shown Net](/textbook/far/financial-statement-presentation/balance-sheet#receivables-and-payables-shown-net).",
+      "followups": [
+        "What are the four conditions for a right of setoff?",
+        "Why does the ratio change when working capital does not?",
+        "Does netting change net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01559.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Undo the customers' netting.** Panda owes $50,000 to customers who paid twice. Add it to receivables and to current liabilities: $520,000 + $50,000 = $570,000, and $220,000 + $50,000 = $270,000.\n2. **Test the supplier's netting.** Panda has no right of setoff, so the two amounts cannot be netted, although the same company owes and is owed.\n3. **Undo it.** Add $30,000 to both sides: current assets of $570,000 + $30,000 = $600,000, and current liabilities of $270,000 + $30,000 = $300,000.\n4. **Divide.** $600,000 ÷ $300,000 = **2.00**.\n5. **Check the direction.** The same amount was added to both sides of a ratio above 1.0, so it should fall. It does, from about 2.36.\n\nThe easy slip is to correct one side alone. Adding the $80,000 only to current liabilities gives $520,000 ÷ $300,000, or about 1.73, and leaves a balance sheet that does not balance.",
+      "followups": [
+        "What is Panda's working capital after the corrections?",
+        "What entry corrects the customers' balances?",
+        "What if the supplier's balance were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01559.mcq-explain-choices": 1,
+    "MCQ-FAR-01559.mcq-concept": 1,
+    "MCQ-FAR-01559.mcq-steps": 1
+  }
+}

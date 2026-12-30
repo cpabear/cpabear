@@ -96,6 +96,25 @@ December accident, January suit: which type of subsequent event?
 
 **Type I.** What matters is when the event behind the claim happened, not when the suit was filed. A January suit over a January accident is Type II.
 
+## repair-bill-below-accrual
+title: Repair bill after year-end
+section: type-i-recognized-subsequent-events
+
+December repairs accrued at \$30,000. The final bill, before issuance, is \$27,000.
+
+Year-end entry?
+
+???
+
+A Type I event can lower an estimate as well as raise it:
+
+```journal
+Dr. Accrued liabilities[l] 3,000
+Cr. Repairs expense[x] 3,000
+```
+
+The work was done by year-end, so the bill is evidence of what was owed then.
+
 ## type-ii-examples
 title: Common Type II events
 section: type-ii-nonrecognized-subsequent-events
@@ -250,3 +269,62 @@ Held-for-sale criteria met after year-end: balance sheet
 As **held and used**. It stays in property, plant, and equipment, is depreciated through year-end, and is not remeasured to fair value less costs to sell.
 
 The notes describe the planned sale. The asset is reclassified in the period the criteria are met.
+
+## shares-sold-after-year-end
+title: Shares sold after year-end
+section: shares-issued-after-year-end
+
+Shares sold for cash after year-end: in the old year's EPS?
+
+???
+
+**No.** The buyers bring in new money, so the sale is new financing, a nonrecognized event. The year-end balance sheet shows neither the cash nor the shares, and the sale is disclosed if material.
+
+Only shares that nobody pays for, in a split or a stock dividend, reach back.
+
+## split-in-sec-balance-sheet
+title: Split in an SEC filer's balance sheet
+section: shares-issued-after-year-end
+
+SEC filer splits its stock after year-end: which share count in the balance sheet?
+
+???
+
+**The new one.** The split is shown as if it had already happened at year-end, and a note explains the change and gives its date.
+
+## debt-events-that-reach-back
+title: Debt events that reach back
+section: debt-refinanced-or-waived-after-year-end
+
+After year-end: two debt events that change year-end classification
+
+???
+
+1. **A refinancing:** long-term debt replaces a short-term note. The amount refinanced is noncurrent.
+2. **A waiver:** the lender gives up its right to call a loan for more than a year from the balance sheet date. The loan stays noncurrent.
+
+They change where the debt is shown, not how much is owed.
+
+## refinanced-a-day-late
+title: Note refinanced after issuance
+section: debt-refinanced-or-waived-after-year-end
+
+Note refinanced the day after the statements are issued: year-end classification?
+
+???
+
+**Current**, if no qualifying financing agreement was signed before the statements were issued. The end of the evaluation period is the deadline, for a refinancing and for a covenant waiver alike.
+
+## eps-after-three-events
+title: EPS after three events
+section: ten-events-after-year-end
+
+Draft net income \$500,000; 100,000 shares. Before issuance: \$20,000 more loss on last year's suit, 2-for-1 split, 50,000 shares sold.
+
+Basic EPS?
+
+???
+
+**\$2.40** = (\$500,000 - \$20,000) ÷ 200,000 shares.
+
+The settlement and the split reach back into the old year. The sale of shares does not.

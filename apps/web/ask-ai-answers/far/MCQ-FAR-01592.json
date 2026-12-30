@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01592",
+  "hash": "9990020d2eb6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01592.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $620,000. The building takes $160,000 as its own share of the $300,000 loss, and $20,000 more that the vehicles cannot absorb.\n\nThe loss is $1,600,000 - $1,300,000 = $300,000, and the three long-lived assets share it on a base of $1,500,000.\n\n**$610,000.** This gives the building the whole $30,000 that the vehicles cannot take: $640,000 - $30,000. The building is the largest asset, but the machinery can still absorb a loss too, so the two share the $30,000.\n\n**$620,000.** This is the answer: $800,000 - $160,000 - $20,000. The building's first share is $300,000 × 800/1,500 = $160,000. Of the $30,000 left over, it takes 640/960, or two-thirds.\n\n**$640,000.** This is $800,000 - $160,000, where the first round ends. At that point the vehicles stand at $240,000, below their known fair value of $270,000. That is not allowed, so $30,000 has to move, and the building's share goes up.\n\n**$650,000.** This divides by all $1,600,000, so the inventory takes a share: $300,000 × 800/1,600 = $150,000. The inventory is measured under its own rules before the test, and it takes none of the group's loss.\n\nThe finished amounts are $620,000 for the building, $310,000 for the machinery, $270,000 for the vehicles, and $100,000 for the inventory. They add up to $1,300,000, the group's fair value.",
+      "followups": [
+        "What if the building's fair value were known to be $630,000?",
+        "What is the entry for the loss?",
+        "How is each asset depreciated from here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01592.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When assets are tested as a group, the loss is one number for the whole group. The books keep each asset separately, so the loss has to be shared. Three rules do that.\n\n**Only long-lived assets share.** Inventory and receivables have loss rules of their own, applied before the test. Giving them a share would count a loss on them twice.\n\n**They share by carrying amount.** Nobody can say which asset caused the group's loss, so each takes a part in proportion to what it is carried at.\n\n**A known fair value is a floor.** If an asset's own fair value can be found without undue cost and effort, the asset is not written down below it. It makes no sense to carry vehicles at $240,000 when they are known to be worth $270,000.\n\n**What happens to the part that does not fit.** It goes to the other long-lived assets, again in proportion to the amounts that they have now. Then the floors are checked again, since the extra could push another asset below its own fair value.\n\n**What stays fixed.** The total. Moving part of the loss changes who bears it and not how much there is, unless every asset has reached its floor.\n\nHere the vehicles stop at $270,000 after $30,000, and the other $30,000 goes to the building and the machinery, $20,000 and $10,000. See [A Plant's Loss, Shared Step by Step](/textbook/far/assets/property-plant-and-equipment#a-plants-loss-shared-step-by-step).",
+      "followups": [
+        "What if every asset had a known fair value?",
+        "Can the loss be reversed later?",
+        "What counts as undue cost and effort?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01592.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the group.** Carrying amount: $100,000 + $800,000 + $400,000 + $300,000 = $1,600,000. That is more than $1,400,000 of undiscounted cash flows, so the group is impaired.\n2. **Measure the loss.** $1,600,000 - $1,300,000 = $300,000.\n3. **Set the base.** Long-lived assets only: $1,500,000.\n4. **First round.** Building $300,000 × 800/1,500 = $160,000. Machinery $300,000 × 400/1,500 = $80,000. Vehicles $300,000 × 300/1,500 = $60,000.\n5. **Check the floor.** The vehicles can lose only $300,000 - $270,000 = $30,000, so $30,000 is left over.\n6. **Second round.** The building and the machinery stand at $640,000 and $320,000. The building takes $30,000 × 640/960 = $20,000, and the machinery $10,000.\n7. **Finish the building.** $800,000 - $160,000 - $20,000 = **$620,000**.\n\n**Check the total.** $180,000 + $90,000 + $30,000 = $300,000.\n\nIt is easy to stop at step 4, which gives $640,000 for the building. Whenever a question states one asset's fair value, compare that asset with it before you answer.",
+      "followups": [
+        "What if the vehicles' fair value were $230,000?",
+        "What if the inventory were left out of step 1?",
+        "What if the undiscounted cash flows were $1,700,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01592.mcq-explain-choices": 1,
+    "MCQ-FAR-01592.mcq-concept": 1,
+    "MCQ-FAR-01592.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01548",
+  "hash": "a92c719f34c7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The bonds are now only $12,000 below amortized cost, and the allowance cannot be larger than that, so it falls from $30,000 to $12,000.\n\n**$0.** This keeps the allowance where it is because Bear still expects the same credit loss. The estimate is only one of two limits. The other is the gap between amortized cost and fair value, and it shrank from $40,000 to $12,000.\n\n**$12,000.** This is the allowance that is left, $400,000 - $388,000. Net income gets the change in the allowance, not its new balance.\n\n**$18,000.** This is the answer: $30,000 - $12,000. The reduction goes to net income as a reversal of credit loss expense, in the same place where the loss was recorded.\n\n**$28,000.** This is the whole rise in fair value, $388,000 - $360,000. Part of it belongs in OCI. At the end of Year 1, the $40,000 gap had a $30,000 allowance and a $10,000 unrealized loss in accumulated OCI. The limit now leaves room for the $12,000 allowance and nothing else, so the $10,000 loss reverses through OCI.\n\nThe two amounts account for the rise: $18,000 in net income and $10,000 in OCI make $28,000. It may seem odd to report income when the borrower's prospects are no better. The reason for the limit explains it: Bear could sell the bonds for $388,000 today and lose no more than $12,000.",
+      "followups": [
+        "What if fair value had risen to $405,000?",
+        "What if the expected credit loss had fallen to $8,000?",
+        "Does the same limit apply to held-to-maturity bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on the allowance for an available-for-sale bond, and what happens to it when the bond's price recovers.\n\nThe allowance is the **smaller** of two amounts:\n\n- the credit loss, which is amortized cost less the present value of the cash flows expected; and\n- the amount by which fair value is below amortized cost.\n\nThe second amount is there because an investor in available-for-sale bonds can always sell them. If the market will pay $388,000 for bonds with an amortized cost of $400,000, the investor can lose no more than $12,000, whatever its own estimate says.\n\nBoth amounts are measured again at each reporting date. So the allowance can fall for either of two reasons: the borrower's prospects improve, or the price rises. Here the estimate stayed at $30,000, but market rates fell and pushed the price up. The limit became $12,000, and $18,000 is reversed through credit loss expense.\n\nThe allowance never goes below zero. If fair value passes amortized cost, the allowance is gone, and the rest of the rise is an unrealized gain in OCI.\n\nTwo other rules are easy to mix up with this one. Held-to-maturity bonds have no such limit, because the investor does not plan to sell them. And when an investor intends to sell an available-for-sale bond before it recovers, there is no allowance at all: amortized cost is written down, and later rises in price do not reverse it.\n\nSee [A Credit Loss in a Later Year](/textbook/far/assets/investments#a-credit-loss-in-a-later-year).",
+      "followups": [
+        "What does OCI report for these bonds in Year 2?",
+        "Which entry reduces the allowance?",
+        "Why do held-to-maturity bonds have no such limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01548.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the limit now.** Bear bought the bonds at par, so amortized cost is still $400,000: $400,000 - $388,000 = $12,000.\n2. **Set the allowance.** It is the smaller of the $30,000 credit loss and the $12,000 limit: $12,000.\n3. **Compare it with the balance on the books.** $30,000 - $12,000 = **$18,000**, a reversal of credit loss expense.\n4. **Account for the rest of the rise.** At December 31, Year 1, accumulated OCI had ($40,000 - $30,000) = $10,000 of loss. It needs none now, so OCI gets $10,000.\n5. **Check the total.** $18,000 + $10,000 = $28,000 = $388,000 - $360,000.\n\nThe words \"still estimated the credit loss at $30,000\" are the trap. They make $0 look right. Test the limit at every reporting date, even when the estimate has not changed.",
+      "followups": [
+        "What if fair value had been $375,000?",
+        "What entry records steps 3 and 4 together?",
+        "What would the balance sheet show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01548.mcq-explain-choices": 1,
+    "MCQ-FAR-01548.mcq-concept": 1,
+    "MCQ-FAR-01548.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01500",
+  "hash": "5dfe5e08114a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01500.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000. The press is worth the most in the line where it runs, and a buyer with the rest of the line would have to spend $180,000 + $8,000 + $22,000 = $210,000 to have a similar press in place.\n\n**$150,000.** This is what a dealer would pay for the press alone, pulled out of the line. It would be the fair value if use on its own were the highest and best use. The stem says that use in the line is, so the buyer to assume is one who would run the press there.\n\n**$172,000.** This takes the transport off: $180,000 - $8,000 = $172,000. It is tempting because transport costs are deducted for goods that still have to go to their market. The press has nowhere to go. It is already where it will be used, and that makes it worth more to a buyer, not less.\n\n**$180,000.** This is the price of a similar press at the seller's door. A buyer who paid it would still need $30,000 to bring the press in and install it. Polar's press needs neither, so it is worth $30,000 more.\n\n**$210,000.** This is the answer. A buyer can choose between Polar's press, ready to run, and a similar one bought elsewhere. It would pay for Polar's press up to what the other choice costs in all.\n\nThe similar press has to be in the same condition, as it is here. If it were newer, its price would first be adjusted for the difference.",
+      "followups": [
+        "What if the press were worth more on its own?",
+        "Are installation costs the same as transaction costs?",
+        "Which valuation approach does this use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01500.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what fair value includes when an asset is worth the most in use with other assets.\n\n**The idea.** A machine that is installed and running is worth more to a buyer who will use it there than the same machine on a truck. Fair value describes the asset as it is on the measurement date: its condition, and also its location.\n\n**The rule.** When the highest and best use of a nonfinancial asset is in combination with other assets, its fair value assumes a buyer who already has those assets, or can get them. The measurement is of this one asset, in place. If it starts from the price of a similar asset elsewhere, it adds what a buyer would have to pay to bring that one in and install it.\n\n**Two costs that are easy to confuse with these.** Goods that still have to be taken to their market are worth **less** because of transport, so transport is deducted. Here the asset has already arrived. And the costs of making a sale, such as a broker's commission, never enter fair value. Installation is different, because it is part of the asset's present state.\n\nA similar press costs $180,000, and $30,000 more to bring in and install. So a buyer with the rest of the line would pay $210,000 for Polar's. The dealer's $150,000 is for a different use, on its own. See [Assets That Are Worth More Together](/textbook/far/special-topics-and-transactions/fair-value-measurement#assets-that-are-worth-more-together).",
+      "followups": [
+        "How do I know which use is the highest and best?",
+        "What if the similar press were in better condition?",
+        "Does Polar's own plan for the press matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01500.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the use to assume.** The stem gives it: the press's highest and best use is in its production line. So the buyer is one who has, or can get, the rest of the line.\n2. **Start from a similar press.** One in the same condition costs $180,000.\n3. **Add what it takes to have it ready to run.** Bringing it in costs $8,000 and installing it $22,000: $8,000 + $22,000 = $30,000.\n4. **Add them up.** $180,000 + $30,000 = **$210,000**.\n5. **Check the other price.** The dealer's $150,000 is for the press on its own, out of the line. It is lower, which fits with use in the line being the best use.\n\nThe slip to watch for is the direction of the transport cost. Ask where the asset is. If it still has to travel to be sold, transport lowers its value. If it is already where a buyer needs it, the buyer saves that cost, and the saving raises what it would pay.",
+      "followups": [
+        "What if the installation cost were $40,000?",
+        "Would a buyer's commission to a broker be added?",
+        "How would the cost approach value the press?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01500.mcq-explain-choices": 1,
+    "MCQ-FAR-01500.mcq-concept": 1,
+    "MCQ-FAR-01500.mcq-steps": 1
+  }
+}

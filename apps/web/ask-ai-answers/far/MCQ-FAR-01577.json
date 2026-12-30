@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01577",
+  "hash": "f5a76dcde744",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000; $350,000. Year 1 bears the whole cleanup loss and the legal fees, and Year 2 gets the recovery, because that is when it becomes probable.\n\n**$170,000; $0.** This records the $350,000 in Year 1: $520,000 - $350,000 = $170,000. It puts the recovery beside its loss, which looks tidy. But in Year 1 the earlier owner denied owing anything. When a claim for a recovery is disputed, the recovery is presumed not to be probable, so there was no asset to record.\n\n**$500,000; $330,000.** This holds the $20,000 of legal fees until Year 2 and takes it off the recovery. The fees helped to win the money, so matching the two is tempting. But the cost of pursuing a recovery is expensed as incurred while the recovery is not yet probable.\n\n**$520,000; $0.** Year 1 is right, but this waits for the cash in January, Year 3. A recovery does not need cash in hand. The earlier owner agreed in writing in September, Year 2, and it is able to pay, so the recovery was probable then.\n\n**$520,000; $350,000.** This is the answer. Year 1: $500,000 + $20,000. Year 2: the $350,000 receivable, credited to the same line of the income statement as the cleanup costs. It is less than the $500,000 loss recognized, so all of it qualifies. The payment in Year 3 only turns the receivable into cash.",
+      "followups": [
+        "What if the owner had agreed before the statements were issued?",
+        "What if the owner had agreed to pay $600,000?",
+        "Where does the recovery appear in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A loss and the money that comes back for it are judged by the same word, probable, but separately, and often in different years. This question turns on that gap.\n\n**The loss.** It is accrued when it is probable and can be estimated, without regard to who else might pay. Kodiak owes the cost of the cleanup whether or not the earlier owner helps.\n\n**The recovery.** It becomes an asset when it is probable, and only up to the loss recognized. The rule is not only for insurance. It covers a supplier, an earlier owner of a site, or anyone else who caused part of the damage. Two signs help:\n\n- **The other side agrees** and can pay. The recovery is probable, even before the cash arrives.\n- **The other side disputes the claim,** or the matter is in court. The recovery is presumed not to be probable unless strong evidence shows otherwise.\n\n**The cost of getting it.** Fees to pursue a recovery are not part of the liability. They are expensed as incurred until the recovery is probable.\n\n**The result.** Kodiak's income is $520,000 lower in Year 1 and $350,000 higher in Year 2, for one event. That is not an error to be fixed by restating Year 1. The agreement was new information, and it came after the Year 1 statements were issued. See [When a Recovery Becomes Probable](/textbook/far/liabilities/contingencies-and-commitments#when-a-recovery-becomes-probable).",
+      "followups": [
+        "What counts as strong evidence of a disputed recovery?",
+        "Can the receivable be netted against the cleanup liability?",
+        "What happens if the earlier owner goes bankrupt before paying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01577.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1, the loss.** The cleanup is accrued: $500,000 of expense.\n2. **Year 1, the legal fees.** The recovery is not yet probable, so the cost of pursuing it is expensed as incurred: $20,000.\n3. **Year 1, the recovery.** The earlier owner disputes the claim, so the recovery is presumed not to be probable: $0.\n4. **Total for Year 1.** $500,000 + $20,000 - $0 = a decrease of $520,000.\n5. **Year 2, the recovery.** In September the earlier owner agrees in writing, and it can pay. The recovery is probable. Compare it with the loss recognized: $350,000 is below $500,000, so all of it is recorded.\n6. **Total for Year 2.** An increase of $350,000.\n7. **Year 3.** Cash is debited and the receivable credited. Income does not change.\n\nWatch for the date of the cash. It decides nothing here, because the recovery was recognized when it became probable, and not when it was paid.",
+      "followups": [
+        "What entry records the cash in Year 3?",
+        "What if Kodiak spent more on lawyers in Year 2?",
+        "How would only a verbal promise change Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01577.mcq-explain-choices": 1,
+    "MCQ-FAR-01577.mcq-concept": 1,
+    "MCQ-FAR-01577.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01605",
+  "hash": "a69f8361cd7b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $300,000 contract liability, the amount by which the year's bills went past all of the work waiting to be billed.\n\n**$150,000 contract liability.** This uses the $2,250,000 collected in place of the $2,400,000 billed. The bills were due at once, so the $150,000 not yet collected is a receivable. It belongs on its own line and does not make the contract liability any smaller.\n\n**$300,000 contract liability.** This is the answer. Grizzly began with $200,000 of work done but not billed, and did $1,900,000 more. It billed $2,400,000 against that $2,100,000, so $300,000 of the bills is for work still to come.\n\n**$500,000 contract liability.** This looks only at Year 2: $2,400,000 of bills less $1,900,000 of revenue. Those figures cover one year, while the balance covers the contract from its first day. The first $200,000 of the bills was for Year 1's work.\n\n**$700,000 contract liability.** This has the opening balance on the wrong side. A contract asset means that the work was ahead of the bills, so it uses up part of the excess instead of adding to it.\n\nIn total, Grizzly reports two lines for this contract at year-end: the $300,000 contract liability and a $150,000 receivable. They are not netted against each other.",
+      "followups": [
+        "When does the $300,000 become revenue?",
+        "What if Grizzly had billed only $2,000,000?",
+        "What if the bills were due 30 days after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01605.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one contract's balance moves from year to year.\n\nA long-term contract keeps a running comparison between the work done and the bills. While work is ahead, the difference is a contract asset. When the bills go ahead, it is a contract liability. A contract shows only one of the two at a time.\n\nThree kinds of events move the balances:\n\n- **Doing work** raises the contract asset, or settles part of a contract liability. Revenue is the credit.\n- **Billing an amount that is due** creates a receivable. It uses up the contract asset first, and anything beyond it is a contract liability.\n- **Collecting** turns the receivable into cash. It has no effect on the contract asset or liability.\n\nSo the closing balance is the opening balance plus revenue less bills, counting a contract asset as positive and a contract liability as negative. That gives the same answer as comparing cumulative revenue with cumulative bills, and it needs only the opening balance and one year's figures.\n\nThe third event is the one that misleads. Cash feels like the thing that settles an account, but it settles the receivable. The customer's right to future work comes from what was billed and due.\n\nFor Grizzly, $200,000 + $1,900,000 - $2,400,000 = -$300,000, a contract liability. See [A Three-Year Contract, Year by Year](/textbook/far/special-topics-and-transactions/revenue-recognition#a-three-year-contract-year-by-year).",
+      "followups": [
+        "Why are receivables kept apart from the contract balance?",
+        "How do balances on several contracts add up?",
+        "What entry records revenue when a contract liability exists?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01605.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening balance.** A $200,000 contract asset, which is work done and not billed.\n2. **Add the year's revenue.** $200,000 + $1,900,000 = $2,100,000 of work waiting to be billed.\n3. **Subtract the bills.** $2,100,000 - $2,400,000 = -$300,000. The bills are ahead, so this is a contract liability of $300,000.\n4. **Handle the cash apart.** $2,400,000 billed less $2,250,000 collected leaves a $150,000 receivable.\n\nAs a check, compare what Grizzly has earned with what it has received or is owed. By this measure it earned $2,100,000, and it has $2,250,000 of cash and $150,000 of receivables, $2,400,000 in all. It has $300,000 more than it has earned.\n\nThe slip to avoid is leaving out the opening balance, which gives $500,000. A year's revenue and bills do not say where the contract stood on January 1.",
+      "followups": [
+        "What if the opening balance were a contract liability?",
+        "What if collections had been $2,400,000?",
+        "What revenue in Year 3 would bring the balance to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01605.mcq-explain-choices": 1,
+    "MCQ-FAR-01605.mcq-concept": 1,
+    "MCQ-FAR-01605.mcq-steps": 1
+  }
+}

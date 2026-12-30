@@ -5,7 +5,7 @@ description: "The statement of cash flows: operating, investing, and financing, 
 
 # Statement of Cash Flows
 
-The **statement of cash flows** reports the cash that came into and went out of an entity during a period, sorted into **operating**, **investing**, and **financing** activities. It reconciles the beginning and ending cash balances and answers one question: where did cash come from, and where did it go? The question matters because accrual accounting and cash can tell different stories. A company can report strong net income and still run out of cash, or report a net loss while generating cash. FAR tests this statement heavily, mostly through the indirect method: preparing the operating section from net income, classifying individual transactions, and spotting errors. This chapter covers what counts as cash, the three sections, both methods for the operating section, a complete statement, and the required supplemental disclosures.
+The **statement of cash flows** reports the cash that came into and went out of an entity during a period, sorted into **operating**, **investing**, and **financing** activities. It reconciles the beginning and ending cash balances and answers one question: where did cash come from, and where did it go? The question matters because accrual accounting and cash can tell different stories. A company can report strong net income and still run out of cash, or report a net loss while generating cash. FAR tests this statement heavily, mostly through the indirect method: preparing the operating section from net income, classifying individual transactions, and spotting errors. This chapter covers what counts as cash, the three sections, both methods for the operating section, a complete statement, how to work out a cash flow that a question leaves out, and the required supplemental disclosures.
 
 ---
 
@@ -14,6 +14,8 @@ The **statement of cash flows** reports the cash that came into and went out of 
 The statement explains the change in **cash, cash equivalents, and restricted cash** together. Cash equivalents are short-term, highly liquid investments with an **original maturity of three months or less** from the date the entity buys them, such as Treasury bills, commercial paper, and money market funds (see the [cash and receivables](../assets/cash-and-receivables.md) chapter for the details of the three-month rule). Restricted cash may be reported in a separate line on the balance sheet, but it is included in the beginning and ending totals of the statement of cash flows, so moving cash into or out of a restricted account is not a cash flow. When restricted cash is shown separately on the balance sheet, the entity reconciles the balance sheet lines to the statement's totals.
 
 Because cash equivalents are already part of "cash," buying a 60-day Treasury bill with cash is not reported as an investing outflow. Buying a six-month certificate of deposit is.
+
+Restricted cash works the same way. If Kodiak Corp. has \$100,000 of cash and moves \$20,000 of it to an account that its bank restricts, the total that the statement explains is still \$100,000.
 
 <MultipleChoice id="MCQ-FAR-00108">
 
@@ -55,7 +57,7 @@ Operating is also the default category: a cash flow that is not an investing or 
 ```drawing
 # Two questions, and the rest is operating
 text: Two questions, in order. Is the cash for a long-term asset, a loan to someone else, or an investment that is not held for trading? If so, it is investing. Is it for the company's own stock, its dividends, or its own debt? If so, it is financing. If both answers are no, it is operating. Interest, paid or received, and dividends received are operating too.
-slide: far/2.6/buckets/2
+slide: far/2.9/buckets/2
 flow
 - Long-term assets, loans to others, // or investments not for trading? | Yes > Investing
 - Its own stock, its dividends, // or its own debt? | Yes > Financing
@@ -77,6 +79,33 @@ Under U.S. GAAP, which of the following cash flows should Bear Co. report as an 
   > Securities bought specifically for resale and carried in a trading account are treated much like inventory, so the cash from buying and selling them is operating.
 
 Operating activities are the entity's principal revenue-producing activities, and operating is also the default for cash flows that are not investing or financing. Trading securities are bought to be sold in the near term, so their purchases and sales are operating. The finance lease principal and the prepayment penalty relate to borrowing, so they are financing, and insurance on destroyed equipment follows the equipment into investing.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01527">
+
+Polar Co. sells kitchen cabinets. During Year 2, it made the following cash payments, among others:
+
+| Payment | Amount |
+|---|---:|
+| Settlement of a lawsuit brought by a customer | \$60,000 |
+| Refunds to customers for returned cabinets | 15,000 |
+| Donation to a local food bank | 10,000 |
+| Loan to an officer, due in Year 4 | 20,000 |
+| Purchase of a patent | 45,000 |
+
+What total amount of these payments should Polar report as operating outflows in its Year 2 statement of cash flows?
+
+- \$75,000
+  > This leaves out the \$10,000 donation, as if giving money away were a financing activity. Financing covers a company's dealings with its own owners and creditors, and a food bank is neither.
+- [o] \$85,000
+  > The settlement (\$60,000), the refunds (\$15,000), and the donation (\$10,000) are neither investing nor financing activities, so all three are operating.
+- \$105,000
+  > This adds the \$20,000 loan to the officer: \$85,000 + \$20,000. A loan that Polar makes to someone else is an investment, so it is an investing outflow.
+- \$130,000
+  > This adds the \$45,000 paid for the patent: \$85,000 + \$45,000. A patent is a long-term asset, and buying one is an investing outflow.
+
+Operating is the default category, so test each payment against the other two first. The loan to the officer and the patent are investing outflows, \$65,000 in all. The settlement, the refunds, and the donation buy no long-term asset, make no investment, and pay nothing to Polar's owners or lenders. That leaves operating activities: \$60,000 + \$15,000 + \$10,000 = \$85,000.
 
 </MultipleChoice>
 
@@ -143,10 +172,16 @@ A few classifications run against intuition, and they are tested constantly:
 | Purchases and sales of trading securities | Generally operating | Classified by nature and purpose; securities bought for trading are operating |
 | Distributions from an equity method investee | Operating (return on investment) or investing (return of investment) | Depends on whether the distribution represents earnings |
 | Debt prepayment or extinguishment costs | Financing | Part of retiring the debt |
+| Debt issue costs paid, such as the lawyers' fees for a bond issue | Financing | Part of raising the debt |
+| Paying off a zero-coupon bond at maturity | Financing for the amount borrowed, operating for the rest | The rest is the interest that built up since the bond was issued |
+| Principal paid on a note to a supplier of inventory, short-term or long-term | Operating | It pays for goods bought to sell |
 | Insurance proceeds | Based on the nature of the loss | Operating for an inventory loss; investing for destroyed PP&E |
+| Settling a lawsuit, giving to charity, or refunding customers | Operating | Neither an investing nor a financing activity |
 | Crypto assets received from customers as payment and sold nearly immediately | Operating | Under ASU 2023-08, the sale proceeds are in substance collections from customers |
 
 The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Partners debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
+
+The rule covers interest that is capitalized, too. When Kodiak pays \$3,000 of interest while a shop is being built, and the \$3,000 becomes part of the shop's cost, the entry debits Building rather than Interest Expense, and the payment is an investing outflow. The rule fails when two different things share one account. A customer's note and a loan made to a supplier are both notes receivable, so the entry for a collection looks the same for either one, and the section depends on where the note came from.
 
 Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-accounting.md) chapter covers their statement of cash flows.
 
@@ -211,17 +246,13 @@ Cash collected on a receivable is classified by where the receivable came from. 
 
 The same logic covers receivables turned into cash before they are due. When an entity sells trade receivables to a factor in a transfer accounted for as a sale, the cash it receives is treated like a collection from customers, an operating inflow. When it instead borrows from a bank and pledges its receivables as collateral, the receivables stay on its books, and the cash is a financing inflow, the proceeds of a loan.
 
+A note that the entity signs to pay for its own inventory is the mirror image of a customer's note. The principal it pays to a supplier of goods for resale, or of materials to make them, is an operating outflow, whether the note is short-term or long-term, because it is a payment for goods. If the entity borrows the money from a bank instead, the loan is an ordinary borrowing: financing when it comes in, financing when it is repaid, and operating when the cash goes to the supplier.
+
 During Year 2, Bear Co. collects \$45,000 of principal on a two-year note that a dealer signed for equipment Bear manufactures and sells: operating. It also collects \$20,000 of principal on a loan it made to a supplier: investing. And it sells \$50,000 of trade receivables to a factor without recourse for \$48,000, in a transfer accounted for as a sale: \$48,000 operating.
 
-```drawing
-# Where each receivable came from decides the section
-text: Three receivables that brought Bear Co. cash in Year 2. The $45,000 on a dealer's note for equipment that Bear sold is operating. The $20,000 on a loan to a supplier is investing. The $48,000 from a factor for trade receivables is operating.
-slide: far/2.6/loans
-cards h=220
-- ![factory-machine] A dealer's note // for equipment ;; $45,000: operating
-- ![handshake] A loan // to a supplier ;; __$20,000: investing__
-- ![invoice] Receivables sold // to a factor ;; $48,000: operating
-```
+<RealExample logos="caterpillar" title="What dealers owe moves to operating" />
+
+Caterpillar sells its machines to dealers, and its own finance company carries what the dealers owe. It used to report those receivables in investing activities. In 2004, after the SEC's staff raised concerns about how companies with finance subsidiaries reported such cash flows, Caterpillar moved them, for the earlier years too: "The reclassification properly classifies cash receipts from the sale of inventory as operating activities." The effect on 2003 was large. Net cash from operating activities went from \$2.1 billion provided to \$5.6 billion used, and investing activities went from \$2.8 billion used to \$4.9 billion provided. The change in cash, an increase of \$33 million, stayed as it was. (Operating activities ended up that low because Caterpillar sold part of its receivables to investors, and what it collected on the part that it kept still counted as investing.) ([annual report for 2004, Note 2](https://www.sec.gov/Archives/edgar/data/18230/000001823005000218/ex13.htm)).
 
 <MultipleChoice id="MCQ-FAR-00113">
 
@@ -249,6 +280,23 @@ Operating inflows are the \$60,000 collected on the note from the customer and t
 
 </MultipleChoice>
 
+<MultipleChoice id="MCQ-FAR-01528">
+
+In Year 1, Grizzly Inc. signed a two-year note to a supplier for inventory. It also borrowed cash from a bank on a two-year note and used the cash to buy other inventory. How should Grizzly classify the principal that it pays on the supplier's note and on the bank's note, respectively, in its Year 3 statement of cash flows?
+
+- [o] Operating; financing
+  > The supplier is being paid for goods bought to sell, which is operating whatever the note's term. The bank is being repaid money that Grizzly borrowed, which is financing.
+- Financing; financing
+  > This treats the supplier's note as borrowing because it has a two-year term. The term does not matter: principal paid to a supplier of goods for resale is a payment for the goods.
+- Operating; operating
+  > This looks at what the bank's money bought. The payment for that inventory was an operating outflow in Year 1. Repaying the bank is a separate cash flow, the repayment of a loan.
+- Investing; financing
+  > This treats the inventory like equipment or another long-term asset. Grizzly bought it to sell, so paying the supplier for it is operating, however long the supplier waits for the money.
+
+A note to a supplier of inventory pays for goods, so its principal is an operating outflow, whether the note is short-term or long-term. A bank loan is an ordinary borrowing, even when the cash goes to buy inventory: a financing inflow in Year 1, an operating outflow when Grizzly paid for the goods, and a financing outflow when it repaid the bank in Year 3. The interest on both notes is operating.
+
+</MultipleChoice>
+
 #### Distributions From Equity Method Investees {/* #distributions-from-equity-method-investees */}
 
 An investor that uses the equity method includes its share of the investee's earnings in net income, but no cash arrives until the investee pays a distribution. Under the indirect method, the investor therefore **subtracts** its equity in the investee's earnings and **adds** the distributions it received that are returns on its investment. If Bear Co. reports \$60,000 of equity in the earnings of Polar Co. and receives \$25,000 of dividends from Polar, the net adjustment to net income is a \$35,000 subtraction.
@@ -260,7 +308,7 @@ Suppose Bear's equity in Polar's earnings was \$40,000 in Year 1 and \$20,000 in
 ```drawing
 # The distributions go past the earnings
 text: Two bars with the same scale. Bear's share of Polar's earnings is $40,000 in Year 1 and $20,000 in Year 2, or $60,000. Its distributions are $30,000 in Year 1 and $45,000 in Year 2, or $75,000. Of the Year 2 distribution, $30,000 falls within the $60,000 and is operating, and the $15,000 past it is investing.
-slide: far/2.6/loans/4
+slide: far/2.9/loans/4
 stack max=75000 Bear's share of the earnings so far: $60,000
 - gray 40000 $40,000 ;; Year 1
 - gray 20000 $20,000 ;; Year 2
@@ -301,6 +349,100 @@ Since January 1, Year 1, Kodiak Corp. has held 40% of Cub Entertainment, an equi
   > This treats the whole distribution as a return on the investment. By the end of Year 2, Kodiak has received \$15,000 more than its cumulative share of Cub's earnings, and that excess is a return of investment.
 
 Cumulative equity in earnings is \$60,000 (\$50,000 + \$10,000), and cumulative distributions are \$75,000 (\$35,000 + \$40,000); none was classified as a return of investment before Year 2. The \$15,000 excess is a return of investment, reported in investing, and the other \$25,000 of the Year 2 distribution is operating. The whole Year 1 distribution was operating, because \$35,000 did not exceed \$50,000 of earnings.
+
+</MultipleChoice>
+
+#### One Year, Item by Item {/* #one-year-item-by-item */}
+
+Kodiak Corp. sells snowmobiles. Its cash, including restricted cash, was \$45,000 at January 1, Year 2, and \$100,000 at December 31. Its everyday business (what customers paid at the counter, less what went to suppliers, employees, and the tax authorities) brought in \$90,000. The rest of the year is a list of items that are easy to misplace, and none of them is part of the \$90,000. Two of the rules behind it come later in this chapter: an asset that is paid for after it arrives (see [Payables for Equipment](#payables-for-equipment)) and a purchase without cash (see [Supplemental Disclosures](#supplemental-disclosures)).
+
+| What happened in Year 2 | Operating | Investing | Financing |
+|---|---:|---:|---:|
+| Everyday business | \$90,000 | | |
+| Interest paid on its loans | (12,000) | | |
+| Interest received, \$2,000, and dividends received, \$5,000 | 7,000 | | |
+| Dividends paid to its own shareholders | | | (\$10,000) |
+| Principal collected on a two-year note from a ski lodge that bought snowmobiles | 20,000 | | |
+| Principal paid on a two-year note to the maker of the snowmobiles | (15,000) | | |
+| Loan made to a repair shop | | (\$30,000) | |
+| Snow groomer bought in November for \$40,000: \$25,000 paid in December, \$15,000 due in January | | (25,000) | |
+| Shop bought for \$200,000: \$40,000 in cash and a \$160,000 mortgage note to the seller | | (40,000) | |
+| Principal paid on the mortgage | | | (8,000) |
+| Warehouse worth \$90,000 acquired by issuing common stock | | | |
+| Shares bought to sell within days, held for trading | (10,000) | | |
+| Bank loan of \$60,000, less \$2,000 paid to lawyers to arrange it | | | 58,000 |
+| \$20,000 moved to a restricted account that the bank requires | | | |
+| Distribution of \$30,000 from a ski school that it owns 30% of (equity method), \$20,000 of it within cumulative earnings | 20,000 | 10,000 | |
+| **Total** | **\$100,000** | **(\$85,000)** | **\$40,000** |
+
+The three totals add up to \$55,000, the change in cash. In the statement itself, the loan and its issue costs are two lines, \$60,000 in and \$2,000 out, because cash flows are reported gross. Two items have no amount at all. The warehouse moved no cash, and the restricted account is part of the cash that the statement explains. In the supplemental disclosures, Kodiak reports \$265,000 of noncash investing and financing activities: the \$160,000 mortgage, the \$90,000 of stock, and the \$15,000 that it still owes for the groomer.
+
+What would a mistake have done? Each of these is common:
+
+| The mistake | Operating | Investing | Financing | Change in cash |
+|---|---:|---:|---:|---:|
+| None | \$100,000 | (\$85,000) | \$40,000 | \$55,000 |
+| Interest paid shown in financing | 112,000 | (85,000) | 28,000 | 55,000 |
+| The lodge's note shown in investing | 80,000 | (65,000) | 40,000 | 55,000 |
+| The supplier's note shown in financing | 115,000 | (85,000) | 25,000 | 55,000 |
+| Trading shares shown in investing | 110,000 | (95,000) | 40,000 | 55,000 |
+| The whole distribution shown in operating | 110,000 | (95,000) | 40,000 | 55,000 |
+| Debt issue costs shown in operating | 98,000 | (85,000) | 42,000 | 55,000 |
+| The mortgage shown as cash in and cash out | 100,000 | (245,000) | 200,000 | 55,000 |
+| The stock shown as cash in and cash out | 100,000 | (175,000) | 130,000 | 55,000 |
+| All eight at once | 125,000 | (335,000) | 265,000 | 55,000 |
+
+Every line has the same last column. A statement whose total agrees with the change in cash can still have every section wrong, so the total is no test of the classification. An error in the last column means something else, such as an amount that was left out or counted twice, an adjustment with the wrong sign, or a line for a transfer between two of the entity's own cash accounts. Had Kodiak shown the \$20,000 that it moved to the restricted account as an investing outflow, its statement would have explained only \$35,000.
+
+It happens to real companies too. In November 2026, CONX Corp., a small public company in Colorado, reported that its statement of cash flows for 2024 "should be restated and should no longer be relied upon." It kept its money in investments that counted as cash equivalents. It had taken the interest that it earned on them out of operating activities, and shown the same amount in investing activities as sales of marketable securities. That broke two rules at once: interest received is operating, and money that moves between cash and cash equivalents is not a cash flow. By the company's estimate, about \$5.9 million was in the wrong section. Moving it would take operating activities from about \$4.9 million used to about \$1.0 million provided. Net income, total assets, and the change in cash were the same as before ([Form 8-K, November 13, 2026](https://www.sec.gov/Archives/edgar/data/0001823000/000110465926127076/tm2629424d1_8k.htm)).
+
+<MultipleChoice id="MCQ-FAR-01529">
+
+Bear Co. had the following cash receipts and payments related to its debt during Year 2:
+
+| Item | Amount |
+|---|---:|
+| Proceeds of a five-year bank loan | \$300,000 |
+| Lawyers' fees to arrange the bank loan | 6,000 |
+| Interest paid on the bank loan | 9,000 |
+| Payment at maturity of zero-coupon bonds that Bear had issued for \$150,000 | 200,000 |
+
+What amount should Bear report as net cash provided by financing activities for Year 2?
+
+- \$94,000
+  > This puts the whole \$200,000 paid on the zero-coupon bonds in financing: \$300,000 - \$6,000 - \$200,000. Bear borrowed only \$150,000. The other \$50,000 is interest that built up over the bonds' life, an operating outflow.
+- \$135,000
+  > This also subtracts the \$9,000 of interest paid on the bank loan: \$144,000 - \$9,000. Interest paid is operating, even though the loan itself is financing.
+- [o] \$144,000
+  > The loan brought in \$300,000. The \$6,000 of fees to arrange it and the \$150,000 that Bear had borrowed on the zero-coupon bonds are financing outflows.
+- \$150,000
+  > This leaves the \$6,000 of lawyers' fees out of financing: \$300,000 - \$150,000. Debt issue costs are part of raising the debt, so paying them is a financing outflow.
+
+| Bear Co.: Financing Activities | Amount |
+|---|---:|
+| Proceeds of bank loan | \$300,000 |
+| Payment of debt issue costs | (6,000) |
+| Repayment of zero-coupon bonds, amount borrowed | (150,000) |
+| **Net cash provided by financing activities** | **\$144,000** |
+
+A zero-coupon bond pays all of its interest at maturity, so the payment is split: the \$150,000 borrowed is financing, and the \$50,000 of interest is operating. The \$9,000 of interest on the bank loan is operating too.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01530">
+
+Panda Industries checks a draft of its Year 2 statement of cash flows by comparing the net change in cash, cash equivalents, and restricted cash that the draft shows with the change in the balances themselves. Which of the following errors, by itself, would cause the two amounts to differ?
+
+- Reporting interest paid on a bank loan as a financing outflow
+  > This moves an outflow from operating to financing. Both sections are wrong, but every dollar is still in the statement once, so the total does not change.
+- Reporting the costs of issuing bonds as an operating outflow
+  > Debt issue costs are financing outflows, so two sections are wrong by the same amount in opposite directions. The total is the same.
+- Reporting a building bought with a note to the seller as cash borrowed and cash spent
+  > No cash moved, so neither line belongs in the statement. But the false inflow and the false outflow are equal, so they cancel in the total.
+- [o] Reporting a transfer of cash to a restricted account as an investing outflow
+  > Restricted cash is part of the total that the statement explains, so the transfer did not change it. A line for the transfer makes the draft show an outflow that never happened.
+
+An amount in the wrong section leaves the total alone, and so does an inflow and an equal outflow that should not be there. That is why a statement that agrees with the change in cash can still be misclassified. The total goes wrong when the statement has a single line for something that did not change cash, such as a transfer between the entity's own cash accounts, or when it leaves out an amount, counts one twice, or gives one the wrong sign.
 
 </MultipleChoice>
 
@@ -353,7 +495,7 @@ The gain surprises more people. Suppose that Bear's equipment had a carrying amo
 ```drawing
 # The $12,000 gain is already in investing
 text: A bar of the $42,000 that Bear Co. received for its equipment, all of it in investing. The first $30,000 is the equipment's carrying amount. The other $12,000 is the gain, which is also in net income and so comes out of operating.
-slide: far/2.7/gains/3
+slide: far/2.11/gains/3
 stack max=42000 $42,000 from the sale, all in investing
 - gray 30000 $30,000 ;; Carrying amount
 - green 12000 $12,000 ;; The gain, also // in net income
@@ -366,7 +508,7 @@ The adjustments can turn a profit into a cash outflow. In 2019, Netflix had net 
 ```drawing
 # Netflix paid for its shows before it expensed them
 text: Netflix's 2019 net income of $1.9 billion, plus $9.2 billion of amortization of its shows, less $14.6 billion paid for shows, plus $0.6 billion for everything else, comes to negative $2.9 billion of cash from operating activities.
-slide: far/2.7/real/2
+slide: far/2.11/real/2
 bridge h=380 max=12 min=-4 $
 - (start) Net income | 1.9
 - Shows, // amortized | +9.2
@@ -429,15 +571,6 @@ The dividends paid appear in the financing section, not here.
 The working capital adjustments cover operating assets and liabilities only. When an entity buys equipment on credit, the amount it owes the equipment vendor is not an operating liability, so the change in that payable does not belong in the operating section, even when the entity records it in accounts payable. No cash moves at the purchase, and an unpaid purchase at year-end is a noncash investing activity, disclosed if significant. When the entity pays the vendor at the purchase or soon after it, the payment is an investing outflow, the purchase of equipment. When the seller instead finances the purchase over a longer term, the later principal payments are financing outflows, repayments of debt, just as they are on a mortgage note given to the seller of a building.
 
 Panda Industries reports net income of \$300,000, depreciation of \$50,000, and a \$70,000 increase in accounts payable for the year. Of the year-end payables, \$40,000 is owed for a machine bought in December and paid for in January. Only the \$30,000 increase in amounts owed to suppliers of inventory and services is an operating adjustment, so net cash provided by operating activities is \$380,000, not \$420,000. The machine produces no investing outflow this year; the \$40,000 paid in January is an investing outflow of the next year.
-
-```drawing
-# Only the suppliers' part is operating
-text: A bar of the $70,000 increase in Panda's accounts payable. The $30,000 owed to suppliers of inventory and services is added in operating activities. The $40,000 owed for the machine is left out.
-slide: far/2.7/machine/2
-stack max=70000 Accounts payable, up $70,000
-- green 30000 $30,000 ;; Suppliers: add it
-- (hatch) 40000 $40,000 ;; The machine: leave it out
-```
 
 <RealExample logos="tesla" title="Equipment bought but not paid for yet" />
 
@@ -502,7 +635,7 @@ The supplier formula is two steps in one: cost of goods sold and inventory give 
 ```drawing
 # What Panda bought, and then what it paid
 text: Two T accounts. Inventory starts at $60,000 and ends at $90,000 after $565,000 of goods were sold, so Panda bought $595,000. Accounts payable starts at $40,000, goes up by the same $595,000, and ends at $55,000, so Panda paid $580,000.
-slide: far/2.9/supp/3
+slide: far/2.14/supp/3
 [left 50]
 tacct Inventory
 - left Start | 60,000
@@ -618,7 +751,7 @@ However many lines it has, the statement comes down to three totals, which expla
 ```drawing
 # Three totals take Polar's cash from $84,000 to $180,000
 text: Polar Co.'s cash of $84,000 at the beginning of the year, plus $301,000 from operating activities, less $155,000 used in investing and $50,000 used in financing, comes to $180,000 at the end of the year.
-slide: far/2.6/whole/2
+slide: far/2.9/whole/2
 bridge h=400 $
 - (start) Beginning // of year | 84000
 - Operating | +301000
@@ -677,6 +810,256 @@ Cash flows are generally reported gross. The exception for quick turnover, large
 
 </MultipleChoice>
 
+### Finding a Missing Cash Flow {/* #finding-a-missing-cash-flow */}
+
+Exam questions often leave out the amount that the statement needs, such as the cash paid for equipment, and give the balances around it instead. The amount can always be worked out, in the same four steps:
+
+1. **Draw the account.** Put in its balance at the start of the year and its balance at the end.
+2. **Fill in what you know.** Add everything that the facts say went into the account or came out of it.
+3. **Solve for the gap.** The balance at the start, plus what went in, less what came out, has to give the balance at the end. The one amount that is missing is whatever makes that true.
+4. **Ask what was paid.** The answer is what was bought, declared, or owed, which is not always what was paid. If part of it is unpaid, repeat the steps for the payable.
+
+Grizzly Inc. makes jam. Its balance sheets and the facts for Year 2 give everything but the cash:
+
+| Balance sheet | January 1 | December 31 |
+|---|---:|---:|
+| Equipment, net of accumulated depreciation | \$500,000 | \$620,000 |
+| Payable to the seller of the equipment | 15,000 | 45,000 |
+| Income taxes payable | 10,000 | 15,000 |
+| Deferred tax liability | 40,000 | 60,000 |
+| Dividends payable | 20,000 | 5,000 |
+| Bank loan, current portion | 50,000 | 60,000 |
+| Bank loan, long-term portion | 150,000 | 240,000 |
+| Retained earnings | 400,000 | 590,000 |
+
+Net income was \$270,000, after \$80,000 of depreciation and \$90,000 of income tax expense. Grizzly sold an old jar filler for \$36,000, at a gain of \$6,000. It borrowed \$150,000 from the bank, and it distributed a stock dividend of \$20,000.
+
+#### Cash Paid for Equipment {/* #cash-paid-for-equipment */}
+
+Start with the sale. The account loses what the books carried the jar filler at, not what the buyer paid. A gain is the cash less the carrying amount, so the carrying amount was \$36,000 - \$6,000 = \$30,000. (With a loss, add it: a machine sold for \$36,000 at a \$6,000 loss was carried at \$42,000.)
+
+- **What was bought.** Net equipment starts at \$500,000 and loses \$80,000 to depreciation and \$30,000 to the sale. That leaves \$390,000. It ends at \$620,000, so Grizzly bought \$230,000 of equipment.
+- **What was paid.** Grizzly owed the seller \$15,000 at the start and bought \$230,000 more. It still owed \$45,000 at the end, so it paid \$15,000 + \$230,000 - \$45,000 = **\$200,000**.
+
+```drawing
+# First what was bought, then what was paid
+text: Two T accounts for Grizzly Inc. Equipment, net, starts at $500,000. Depreciation takes out $80,000 and the sale $30,000. It ends at $620,000, so $230,000 was bought. The amount owed for equipment starts at $15,000, rises by the $230,000 bought, and ends at $45,000, so $200,000 was paid.
+slide: far/2.13/equip/3
+[left 50]
+tacct Equipment, net
+- left Start | 500,000
+- right Depreciation | 80,000
+- right Sold | 30,000
+- left __Bought__ | 230,000
+- left (total) End | 620,000
+[right]
+tacct Owed for equipment
+- right Start | 15,000
+- right Bought | 230,000
+- left __Paid__ | 200,000
+- right (total) End | 45,000
+```
+
+Investing activities show the \$200,000 paid and the \$36,000 received, on separate lines. The commonest mistake is to put the \$36,000 of proceeds in the T account in place of the \$30,000, which makes the purchases \$6,000 too high, by exactly the gain.
+
+When the balance sheet gives the cost and the accumulated depreciation separately, use two T accounts. The cost account loses the full cost of what was sold, and accumulated depreciation loses the depreciation on it. Depreciation expense then goes only into the second account.
+
+<MultipleChoice id="MCQ-FAR-01531">
+
+Kodiak Corp.'s equipment, net of accumulated depreciation, was \$640,000 at January 1, Year 2, and \$705,000 at December 31, Year 2. Depreciation expense for Year 2 was \$95,000. Kodiak sold a machine for \$28,000 in cash, at a loss of \$7,000. Its payable to equipment vendors decreased from \$40,000 to \$22,000 during the year. What amount should Kodiak report as cash paid for equipment in its Year 2 statement of cash flows?
+
+- \$177,000
+  > This subtracts the \$18,000 decrease in the payable: \$195,000 - \$18,000. A smaller payable means that Kodiak paid for everything it bought and for some earlier purchases too, so the decrease is added.
+- \$195,000
+  > This is what Kodiak bought in Year 2, not what it paid. It also paid \$18,000 of what it owed equipment vendors for earlier purchases.
+- \$206,000
+  > This takes the \$28,000 of proceeds out of the equipment account, so purchases come to \$188,000. The account loses the machine's carrying amount, which was \$35,000 because it sold at a \$7,000 loss.
+- [o] \$213,000
+  > Kodiak bought \$195,000 of equipment (\$705,000 - \$640,000 + \$95,000 + \$35,000) and paid down its payable to equipment vendors by \$18,000.
+
+| Kodiak Corp. | Amount |
+|---|---:|
+| Net equipment, January 1, Year 2 | \$640,000 |
+| Depreciation expense | (95,000) |
+| Carrying amount of the machine sold (\$28,000 + \$7,000) | (35,000) |
+| Balance before purchases | 510,000 |
+| Net equipment, December 31, Year 2 | 705,000 |
+| Equipment bought (\$705,000 - \$510,000) | 195,000 |
+| Decrease in payable to equipment vendors (\$40,000 - \$22,000) | 18,000 |
+| **Cash paid for equipment** | **\$213,000** |
+
+The \$28,000 received for the machine is a separate investing inflow, and the \$7,000 loss is added back to net income in operating activities.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01532">
+
+Polar Co. reported the following balances for Year 2:
+
+| Account | January 1 | December 31 |
+|---|---:|---:|
+| Equipment, at cost | \$840,000 | \$905,000 |
+| Accumulated depreciation | 310,000 | 345,000 |
+
+During Year 2, Polar bought equipment for \$155,000 in cash, recorded \$88,000 of depreciation expense, and sold equipment at a gain of \$8,000. What amount should Polar report as proceeds from the sale of equipment in investing activities for Year 2?
+
+- \$29,000
+  > This subtracts the gain from the carrying amount: \$37,000 - \$8,000. A gain means that the buyer paid more than the carrying amount, so it is added.
+- \$37,000
+  > This is the carrying amount of the equipment sold, \$90,000 - \$53,000. Polar sold it at a gain, so it received \$8,000 more than that.
+- [o] \$45,000
+  > The equipment sold had cost \$90,000 and had \$53,000 of accumulated depreciation, so its carrying amount was \$37,000. The \$8,000 gain brings the proceeds to \$45,000.
+- \$98,000
+  > This adds the gain to the original cost: \$90,000 + \$8,000. A gain is measured from the carrying amount, so the \$53,000 of accumulated depreciation comes off the cost first.
+
+Each account has one amount missing, the part that the sale took out:
+
+| Equipment Polar Co. sold | Amount |
+|---|---:|
+| Cost (\$840,000 + \$155,000 - \$905,000) | \$90,000 |
+| Accumulated depreciation (\$310,000 + \$88,000 - \$345,000) | (53,000) |
+| Carrying amount | 37,000 |
+| Gain on sale | 8,000 |
+| **Proceeds** | **\$45,000** |
+
+Investing activities show the \$155,000 paid and the \$45,000 received on separate lines, and the \$8,000 gain is subtracted from net income in operating activities.
+
+</MultipleChoice>
+
+#### Dividends and Debt {/* #dividends-and-debt */}
+
+Dividends take two accounts, because retained earnings shows what was declared and dividends payable shows what is still owed:
+
+- **What was declared.** Retained earnings starts at \$400,000 and gains \$270,000 of net income. The stock dividend takes out \$20,000, which leaves \$650,000. It ends at \$590,000, so Grizzly declared \$60,000 of cash dividends.
+- **What was paid.** Grizzly owed its shareholders \$20,000 at the start, declared \$60,000, and still owed \$5,000 at the end. It paid **\$75,000**, a financing outflow.
+
+A stock dividend belongs in the T account because it reduces retained earnings, but it never becomes a cash flow. Left out, it would have made the cash dividends \$20,000 too high.
+
+Debt often sits on two lines of the balance sheet, the current portion and the rest. Add them together before drawing the account. Grizzly's loan starts at \$200,000 (\$50,000 + \$150,000), gains the \$150,000 borrowed, and ends at \$300,000 (\$60,000 + \$240,000), so Grizzly repaid **\$50,000**. Financing shows the \$150,000 and the \$50,000 separately. The long-term line alone would have given \$150,000 + \$150,000 - \$240,000 = \$60,000. That is not a payment. It is the part of the loan that comes due next year and has moved up to the current line, and no cash moves with it.
+
+Income taxes work the same way, with taxes payable and deferred taxes in one account; see [Computing Income Taxes Paid](#computing-income-taxes-paid).
+
+<MultipleChoice id="MCQ-FAR-01533">
+
+Bear Co. reported the following balances of its bank loan for Year 2:
+
+| Bank loan | January 1 | December 31 |
+|---|---:|---:|
+| Current portion | \$40,000 | \$55,000 |
+| Long-term portion | 210,000 | 265,000 |
+
+During Year 2, Bear borrowed another \$120,000 in cash from the bank under the same loan. The loan has no discount, premium, or issue costs, and its interest is paid monthly. What amount should Bear report as principal repaid on the loan in financing activities for Year 2?
+
+- \$40,000
+  > This assumes that Bear repaid only the current portion at January 1. The balances show that it paid more: the loan would have ended at \$330,000 if only \$40,000 had been repaid, and it ended at \$320,000.
+- [o] \$50,000
+  > The whole loan was \$250,000 at January 1 and \$320,000 at December 31. After the \$120,000 borrowed, it would have been \$370,000, so Bear repaid \$50,000.
+- \$65,000
+  > This uses the long-term portion alone: \$210,000 + \$120,000 - \$265,000. That is what moved to the current portion as it came to be due within a year, and no cash moved with it.
+- \$70,000
+  > This is the net increase in the loan, \$320,000 - \$250,000. The \$120,000 borrowed and the principal repaid are reported gross, on separate lines.
+
+Add the two portions together before looking for the payment, because moving debt from long-term to current is not a cash flow. The loan went from \$40,000 + \$210,000 = \$250,000 to \$55,000 + \$265,000 = \$320,000. Principal repaid = \$250,000 + \$120,000 - \$320,000 = \$50,000. Financing activities show the \$120,000 inflow and the \$50,000 outflow separately, and the interest paid is operating.
+
+</MultipleChoice>
+
+#### When Another Amount Is Missing {/* #when-another-amount-is-missing */}
+
+The method finds any amount in the account, not only the payment. Suppose that the facts give the \$230,000 of purchases, the \$80,000 of depreciation, and the \$36,000 received for the jar filler, and ask for the gain. The account needs \$30,000 on the right to reach \$620,000, so \$30,000 was the carrying amount of the machine, and the gain is \$36,000 - \$30,000 = \$6,000.
+
+What makes these questions hard is an item that went through the account without any cash. Look for these before you solve:
+
+| Account | Other items that change it |
+|---|---|
+| Property, plant, and equipment | Assets acquired with a note to the seller, a finance lease, or stock; impairment losses; assets that come with a business the company buys |
+| Retained earnings | Stock dividends, property dividends, corrections of errors in earlier years |
+| Notes and bonds payable | Discount or premium amortization, debt converted into stock, debt owed to the seller of an asset |
+
+Suppose that \$25,000 of Grizzly's \$230,000 had been an oven acquired by signing a long-term note to its seller. Only the other \$205,000 would go on to the payable, so the cash paid would be \$15,000 + \$205,000 - \$45,000 = \$175,000, and the \$25,000 would be disclosed as a noncash activity.
+
+<MultipleChoice id="MCQ-FAR-01534">
+
+Panda Industries' retained earnings were \$520,000 at December 31, Year 1, as first reported, and \$590,000 at December 31, Year 2. During Year 2, Panda reduced opening retained earnings by \$30,000, net of tax, to correct a Year 1 error. It paid \$60,000 of cash dividends, and its dividends payable increased from \$15,000 to \$25,000. It also bought treasury stock for \$25,000, recorded at cost. What was Panda's net income for Year 2?
+
+- \$140,000
+  > This leaves out the error correction: \$590,000 + \$70,000 - \$520,000. The \$30,000 reduced retained earnings without going through Year 2 net income, so net income had to be \$30,000 higher to reach the ending balance.
+- \$160,000
+  > This takes the \$60,000 of dividends paid out of retained earnings. Retained earnings falls when dividends are declared, and Panda declared \$70,000: the \$60,000 paid plus the \$10,000 increase in dividends payable.
+- [o] \$170,000
+  > Retained earnings lost \$30,000 to the error correction and \$70,000 to dividends declared, which leaves \$420,000. It ended at \$590,000, so net income was \$170,000.
+- \$195,000
+  > This also takes out the \$25,000 paid for treasury stock: \$170,000 + \$25,000. Treasury stock recorded at cost has an account of its own in equity, so buying it does not change retained earnings.
+
+| Panda Industries: Retained Earnings | Amount |
+|---|---:|
+| Balance, December 31, Year 1, as first reported | \$520,000 |
+| Correction of Year 1 error, net of tax | (30,000) |
+| Dividends declared (\$60,000 + \$10,000) | (70,000) |
+| Balance before net income | 420,000 |
+| **Net income (\$590,000 - \$420,000)** | **170,000** |
+| Balance, December 31, Year 2 | \$590,000 |
+
+In the statement of cash flows, only the \$60,000 of dividends paid and the \$25,000 paid for treasury stock appear in financing activities. The error correction used no cash in Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01535">
+
+Grizzly Inc.'s bonds payable, net of unamortized discount, were \$470,000 at January 1, Year 2, and \$378,000 at December 31, Year 2. During Year 2, Grizzly issued no bonds, amortized \$8,000 of the discount, and converted bonds with a carrying amount of \$60,000 into common stock. It retired other bonds for cash equal to their carrying amount. What amount should Grizzly report as cash paid to retire bonds in financing activities for Year 2?
+
+- \$32,000
+  > This leaves out the discount amortization: \$470,000 - \$60,000 - \$378,000. Amortizing the discount raised the carrying amount by \$8,000 with no cash, so it took \$8,000 more in payments to reach the ending balance.
+- [o] \$40,000
+  > The account would have been \$418,000 after the \$8,000 of amortization and the \$60,000 conversion. It ended at \$378,000, so Grizzly paid \$40,000.
+- \$92,000
+  > This treats the whole decrease in bonds payable, \$470,000 - \$378,000, as a payment. The conversion and the amortization changed the account without any cash.
+- \$100,000
+  > This leaves out the conversion: \$470,000 + \$8,000 - \$378,000. Bonds converted into common stock leave the account, but Grizzly paid no cash for them.
+
+| Grizzly Inc.: Bonds Payable, Net | Amount |
+|---|---:|
+| Balance, January 1, Year 2 | \$470,000 |
+| Amortization of discount | 8,000 |
+| Bonds converted into common stock | (60,000) |
+| Balance before payments | 418,000 |
+| Balance, December 31, Year 2 | 378,000 |
+| **Cash paid to retire bonds** | **\$40,000** |
+
+The \$60,000 conversion is disclosed as a noncash financing activity. The \$8,000 of amortization is part of interest expense, and the indirect method adds it back to net income.
+
+</MultipleChoice>
+
+#### Two Real Companies {/* #two-real-companies */}
+
+The method works on real balance sheets, and there the cash flow statement tells you whether you got it right.
+
+<RealExample logos="ulta-beauty" title="What Ulta paid for its stores, to the thousand" />
+
+Ulta Beauty's property and equipment, net, went from \$1,182,335 thousand to \$1,239,295 thousand in fiscal 2024, a rise of only \$57 million. Depreciation of \$266,736 thousand came out of the account (depreciation and amortization of \$267,042 thousand, less the \$306 thousand that was for intangible assets), and so did \$11,566 thousand of losses on stores and equipment that it scrapped. (The statement shows no cash from selling equipment, so the loss stands for the whole carrying amount of what went out.) To end where it did, the account needed \$335,262 thousand of additions. What it had bought and not yet paid for fell from \$61,757 thousand to \$22,561 thousand, so it paid \$39,196 thousand more than it bought. That makes \$374,458 thousand of cash paid, and its cash flow statement reports capital expenditures of \$374,458 thousand ([balance sheets](https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R2.htm) and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R5.htm), Form 10-K for fiscal 2024).
+
+```drawing
+# What Ulta bought, and what it paid, in thousands
+text: Two T accounts, in thousands of dollars. Ulta Beauty's property and equipment, net, starts at 1,182,335. Depreciation takes out 266,736 and scrapped assets 11,566. It ends at 1,239,295, so 335,262 was bought. What was bought and not yet paid for starts at 61,757, rises by the 335,262 bought, and ends at 22,561, so 374,458 was paid.
+slide: far/2.13/ulta/2
+[left 50]
+tacct Property and equipment, net
+- left Start | 1,182,335
+- right Depreciation | 266,736
+- right Scrapped | 11,566
+- left __Bought__ | 335,262
+- left (total) End | 1,239,295
+[right]
+tacct Bought, not paid for yet
+- right Start | 61,757
+- right Bought | 335,262
+- left __Paid__ | 374,458
+- right (total) End | 22,561
+```
+
+<RealExample logos="coca-cola" title="Coca-Cola's dividends, from three numbers" />
+
+Coca-Cola's retained earnings, which it calls reinvested earnings, went from \$76,054 million to \$80,382 million in 2025. Net income attributable to its shareowners was \$13,107 million. So \$76,054 + \$13,107 - \$80,382 = \$8,779 million went out, and the cash flow statement reports dividends of \$8,779 million. The method works for 2024, too: \$73,782 + \$10,631 - \$76,054 = \$8,359 million, the dividends that the statement reports for that year. No second step is needed, because the dividends declared in the year were also paid in it. Use the net income that belongs to the company's own shareholders: the consolidated figure, \$13,137 million, includes the part that belongs to the other owners of its subsidiaries ([balance sheets](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R5.htm) and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R7.htm), Form 10-K for 2025).
+
 ---
 
 ## Supplemental Disclosures {/* #supplemental-disclosures */}
@@ -694,6 +1077,23 @@ Dr. Land[a]                 200,000
 ```
 
 No cash moved, so nothing appears in investing or financing. Instead, Grizzly discloses: "Supplemental schedule of noncash investing and financing activities: The Company acquired land valued at \$200,000 by issuing 10,000 shares of common stock."
+
+Some purchases are part cash and part noncash. Only the cash goes on the statement, and the rest is disclosed. Kodiak Corp. buys a shop for \$200,000. It pays \$40,000 in cash and signs a \$160,000 mortgage note to the seller:
+
+```journal
+Dr. Building[a]             200,000
+    Cr. Cash[a]                  40,000
+    Cr. Mortgage note payable[l] 160,000
+```
+
+The \$40,000 is an investing outflow, and the \$160,000 is disclosed. As Kodiak pays off the note, the principal is a financing outflow and the interest is operating, even in the year of the purchase. If a bank had lent Kodiak the \$160,000 in cash instead, Kodiak would own the same shop and owe the same amount, but its statement would be different:
+
+| On the day of the purchase | The seller lends | A bank lends |
+|---|---:|---:|
+| Investing: purchase of the shop | (\$40,000) | (\$200,000) |
+| Financing: proceeds of the mortgage | 0 | 160,000 |
+| **Change in cash** | **(\$40,000)** | **(\$40,000)** |
+| Disclosed as a noncash activity | \$160,000 | \$0 |
 
 :::warning[Common exam traps]
 
@@ -754,6 +1154,19 @@ $$
 $$
 
 Grizzly Inc. reports income tax expense of \$90,000, made up of \$70,000 of current expense and \$20,000 of deferred expense from a \$20,000 increase in its deferred tax liability. Its income taxes payable rose by \$5,000. Income taxes paid are \$90,000 - \$5,000 - \$20,000 = \$65,000: the \$70,000 of current expense less the \$5,000 still owed at year-end.
+
+A T account gives the same answer, with both tax liabilities in it. Say that Grizzly's income taxes payable went from \$10,000 to \$15,000 and its deferred tax liability from \$40,000 to \$60,000. Together they start at \$50,000, gain the \$90,000 of expense, and end at \$75,000, so \$65,000 was paid. A deferred tax asset or prepaid taxes would go on the left side of the same account, as a balance to subtract. The entry for the whole year shows where the expense went:
+
+```journal
+Dr. Income tax expense[x]    90,000
+    Cr. Cash[a]                  65,000
+    Cr. Income taxes payable[l]  5,000
+    Cr. Deferred tax liability[l] 20,000
+```
+
+<RealExample logos="ross-stores" title="Within $1 million of the tax that Ross paid" />
+
+Ross Stores reported \$697.1 million of income tax expense for fiscal 2025. Its deferred tax liability rose by \$74.4 million and its income taxes payable by \$18.1 million, \$92.5 million together, so the method gives \$604.6 million of taxes paid. The company reports \$605.6 million, net of refunds. On a real balance sheet, the answer often lands close rather than exactly on the reported number, because small tax balances can sit in other lines ([statements of earnings](https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R3.htm), [balance sheets](https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R5.htm), and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R9.htm), Form 10-K for fiscal 2025).
 
 <MultipleChoice id="MCQ-FAR-00124">
 

@@ -339,6 +339,293 @@ Interest income on an available-for-sale bond is measured on amortized cost, jus
 
 </MultipleChoice>
 
+#### Following One Bond from Year to Year {/* #following-one-bond-from-year-to-year */}
+
+Over several years, it helps to treat the gap between fair value and amortized cost as a **balance**. At each reporting date, work out what the gap is now, compare it with what the books already have, and record only the difference in OCI. Keeping the gap in an account of its own, a fair value adjustment, leaves the investment account at amortized cost, which is the amount that interest income needs.
+
+On January 1, Year 1, Kodiak Corp. pays \$90,000 for a power company's 7% bond with a face amount of \$100,000. The price yields 10%, the bond pays interest each December 31, and Kodiak classifies it as AFS. Its fair value is \$95,000 at the end of Year 1 and \$93,200 at the end of Year 2, with no credit losses. Ignoring income taxes:
+
+| | Year 1 | Year 2 |
+|---|---:|---:|
+| Interest income, 10% of amortized cost on January 1 | \$9,000 | \$9,200 |
+| Cash interest, 7% of the face amount | (7,000) | (7,000) |
+| Discount amortization | \$2,000 | \$2,200 |
+| Amortized cost, December 31 | \$92,000 | \$94,200 |
+| Fair value, December 31 | 95,000 | 93,200 |
+| **The gap: balance in AOCI** | **\$3,000** | **(\$1,000)** |
+| Less: balance already recorded | 0 | 3,000 |
+| **OCI for the year** | **\$3,000** | **(\$4,000)** |
+
+In Year 2, the books have a \$3,000 gain and need a \$1,000 loss, so Kodiak records a \$4,000 loss:
+
+```journal
+Dec 31, Year 2
+Dr. Unrealized loss on AFS (OCI)[oci]      4,000
+    Cr. Fair value adjustment (AFS)[a]         4,000
+```
+
+The bond's fair value fell by only \$1,800 in Year 2. The OCI loss is larger because amortized cost rose by \$2,200 in the same year, and the gap closes from both sides: \$1,800 + \$2,200 = \$4,000. The \$2,200 is not lost. It is in net income, as part of the \$9,200 of interest income.
+
+The category decides where the \$4,000 goes. As a trading security, the bond would have the same interest income and the same \$4,000 loss, but the loss would be in net income. As a held-to-maturity security, it would stay at its amortized cost of \$94,200, with no unrealized loss recorded at all.
+
+<MultipleChoice id="MCQ-FAR-01545">
+
+Grizzly Inc. classified bonds that it bought at a discount as available-for-sale. The bonds' amortized cost was \$466,000 at December 31, Year 1, and \$474,000 at December 31, Year 2. Their fair value was \$471,000 and \$468,000 at those dates, respectively. Grizzly expects no credit losses and has sold none of the bonds. Ignore income taxes. What amount should Grizzly report as an unrealized holding loss in other comprehensive income for Year 2?
+
+- \$1,000
+  > This nets the \$5,000 gain already recorded against the \$6,000 loss that the books now need. To go from a gain to a loss, OCI has to take away the gain and then record the loss.
+- \$3,000
+  > This is only the fall in fair value, \$471,000 - \$468,000. Amortized cost rose by \$8,000 in the same year, which widens the loss.
+- \$6,000
+  > This is the loss that accumulated OCI should have at year-end, \$474,000 - \$468,000. The books still have the \$5,000 gain from Year 1, so OCI for the year is larger.
+- [o] \$11,000
+  > The bonds go from \$5,000 above amortized cost to \$6,000 below it, and OCI for the year is the whole change.
+
+The unrealized gain or loss is fair value minus amortized cost, and OCI for the year is the change in that difference:
+
+| December 31 | Amortized cost | Fair value | Unrealized gain (loss) |
+|---|---:|---:|---:|
+| Year 1 | \$466,000 | \$471,000 | \$5,000 |
+| Year 2 | 474,000 | 468,000 | (6,000) |
+
+The change is (\$6,000) - \$5,000 = (\$11,000). It has two parts: fair value fell by \$3,000, and amortized cost rose by \$8,000 as the discount was amortized. The \$8,000 is also in net income, as part of interest income.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01546">
+
+Polar Co. classified bonds that it bought at a discount as available-for-sale. During Year 2, their fair value fell because market interest rates rose, and none of the decline was a credit loss. If Polar had classified the bonds as trading instead, how would its Year 2 interest income and net income, respectively, have differed?
+
+- Lower; lower
+  > This assumes that a trading security earns only its cash interest. The discount is amortized in every category, so interest income would be the same.
+- No difference; higher
+  > This switches the two categories. Unrealized losses go to OCI for available-for-sale bonds and to net income for trading bonds.
+- [o] No difference; lower
+  > Interest income is measured in the same way in both categories, but a trading security's unrealized loss goes to net income rather than OCI.
+- No difference; no difference
+  > This sends the unrealized loss to OCI in either category. Every change in the fair value of a trading security goes to net income.
+
+Interest income is the bonds' effective rate times their amortized cost, whatever their category. What the category decides is where the unrealized loss goes. For available-for-sale bonds with no credit loss, it goes to OCI. For trading bonds, it goes to net income, so Polar's net income would have been lower. Comprehensive income would have been the same, because it includes both.
+
+</MultipleChoice>
+
+#### A Credit Loss in a Later Year {/* #a-credit-loss-in-a-later-year */}
+
+In Year 3, interest income is \$94,200 × 10% = \$9,420, and amortized cost rises by \$2,420 to \$96,620. Then the power company loses its largest customer, and at December 31, the bond's fair value is \$84,620.
+
+```drawing
+# Two lines, and the gap between them
+text: Amortized cost and fair value over three years. Both start at $90,000. Amortized cost rises steadily to $92,000, $94,200, and $96,620. Fair value is $95,000, then $93,200, then $84,620, so it is $12,000 below amortized cost at the end of Year 3.
+slide: far/6.4/bad/2
+chart h=500 x=0..3.6 y=80000..100000:5000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3"
+- line gray 0,90000 1,92000 2,94200 3,96620 at=1.6,97500 ;; Amortized cost
+- line green 0,90000 1,95000 2,93200 3,84620 at=1.6,86500 ;; Fair value
+- span 3,96620 3,84620 dx=0 anchor=start ;; $12,000
+[phone]
+chart h=560 x=0..3 y=80000..100000:5000 $ xt="1 Year 1, 2 Year 2, 3 Year 3" right=180
+- line gray 0,90000 1,92000 2,94200 3,96620 at=0.75,98500 ;; Amortized cost
+- line green 0,90000 1,95000 2,93200 3,84620 at=1,86500 ;; Fair value
+- span 3,96620 3,84620 dx=0 anchor=start ;; $12,000
+```
+
+Kodiak does not intend to sell the bond and will probably not have to before its price recovers. It estimates the cash that it still expects to collect, and the present value of that cash, at the bond's original 10% effective rate, is \$88,620. The gap is now split in two:
+
+- **The whole gap:** \$96,620 - \$84,620 = \$12,000.
+- **Credit loss:** \$96,620 - \$88,620 = **\$8,000**. It is within the \$12,000 limit, so all of it goes to net income through the allowance.
+- **The rest of the gap:** \$12,000 - \$8,000 = \$4,000, the loss that AOCI needs.
+- **OCI for the year:** AOCI already has a \$1,000 loss, so OCI gets **\$3,000** more.
+
+```journal
+Dec 31, Year 3
+Dr. Credit loss expense[x]                      8,000
+Dr. Unrealized loss on AFS (OCI)[oci]           3,000
+    Cr. Allowance for credit losses (AFS)[ca]       8,000
+    Cr. Fair value adjustment (AFS)[a]              3,000
+```
+
+The balance sheet reports the bond at fair value, with its amortized cost and its allowance in parentheses:
+
+```statement
+Kodiak Corp.
+Balance Sheet (Partial)
+December 31, Year 3
+
+| Year 3
+Available-for-sale debt securities, at fair value (amortized cost $96,620, allowance for credit losses $8,000) | $84,620
+Accumulated other comprehensive loss | (4,000)
+```
+
+The allowance is estimated again at each reporting date, and the limit moves with the gap:
+
+- **If the credit loss is larger than the gap,** the allowance stops at the gap. Had the expected cash been worth only \$82,620, the credit loss would have been \$14,000, but the allowance would be \$12,000. Nothing would be left for AOCI, so OCI would take out the old \$1,000 loss.
+- **If the price recovers,** the allowance may have to shrink with it. If the gap is only \$5,000 a year later, the allowance cannot be more than \$5,000, so at least \$3,000 of it is reversed through credit loss expense.
+- **The allowance never goes below zero.** Once fair value is above amortized cost, there is no allowance left, and the rest of the rise is an unrealized gain in OCI.
+
+<MultipleChoice id="MCQ-FAR-01547">
+
+At December 31, Year 1, Panda Industries' available-for-sale bonds had an amortized cost of \$484,000 and a fair value of \$487,000. At December 31, Year 2, their amortized cost was \$488,000, their fair value was \$460,000, and the present value of the cash flows expected from them, at their effective rate, was \$470,000. Panda does not intend, and will not be required, to sell the bonds before they recover. Ignore income taxes. What amount should Panda report as other comprehensive loss for Year 2?
+
+- \$10,000
+  > This is the loss that accumulated OCI should have at year-end, \$28,000 - \$18,000. The books still have a \$3,000 gain from Year 1, so OCI for the year is larger.
+- [o] \$13,000
+  > The part of the decline that is not a credit loss is \$10,000, and OCI also has to take away the \$3,000 gain recorded in Year 1.
+- \$18,000
+  > This is the credit loss, \$488,000 - \$470,000. It goes to net income through an allowance, not to OCI.
+- \$31,000
+  > This sends the whole change to OCI, \$28,000 + \$3,000. The \$18,000 of it that is a credit loss goes to net income.
+
+At December 31, Year 2, amortized cost is \$488,000 - \$460,000 = \$28,000 above fair value. The credit loss is amortized cost less the present value of the expected cash flows, \$488,000 - \$470,000 = \$18,000. It is less than \$28,000, so all of it goes to net income through the allowance. The other \$10,000 is the loss that belongs in accumulated other comprehensive income, which had a \$3,000 gain, so OCI for Year 2 is a \$13,000 loss.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01548">
+
+Bear Co. holds available-for-sale bonds that it bought at par for \$400,000. At December 31, Year 1, their fair value was \$360,000, and Bear had a \$30,000 allowance for credit losses on them. During Year 2, market interest rates fell. At December 31, Year 2, the bonds' fair value was \$388,000, and Bear still estimated the credit loss at \$30,000. Bear does not intend, and will not be required, to sell the bonds. What amount, if any, should Bear report in its Year 2 net income as a reversal of credit loss expense?
+
+- \$0
+  > This keeps the allowance at \$30,000 because the estimate has not changed. The allowance may not be more than the amount by which fair value is below amortized cost, now \$12,000.
+- \$12,000
+  > This is the allowance that remains at December 31, Year 2, not the reduction in it.
+- [o] \$18,000
+  > Fair value is now only \$12,000 below amortized cost, so the allowance can be no more than \$12,000, and \$18,000 of it is reversed.
+- \$28,000
+  > This sends the whole rise in fair value to net income. The first \$10,000 of it reverses the part of the Year 1 decline that was in OCI.
+
+The allowance on an available-for-sale bond is the smaller of the credit loss and the amount by which fair value is below amortized cost. At December 31, Year 2, the bonds are \$400,000 - \$388,000 = \$12,000 below amortized cost, so the allowance goes from \$30,000 to \$12,000, and the \$18,000 is a reversal of credit loss expense in net income. The other \$10,000 of the rise in fair value goes to OCI and removes the unrealized loss recorded there in Year 1.
+
+</MultipleChoice>
+
+#### Selling a Bond That Has an Allowance {/* #selling-a-bond-that-has-an-allowance */}
+
+Early in January of Year 4, a buyer offers Kodiak \$84,620, the bond's fair value, and Kodiak, which had not planned to sell, accepts. The credit loss has already been in net income, so the loss on the sale is measured from amortized cost **less the allowance**: \$84,620 - (\$96,620 - \$8,000) = (\$4,000). That is the loss that was in AOCI, and a reclassification adjustment takes it out:
+
+```journal
+Jan 3, Year 4
+Dr. Cash[a]                                    84,620
+Dr. Allowance for credit losses (AFS)[ca]       8,000
+Dr. Loss on sale of investments[lo]             4,000
+    Cr. Investment in AFS securities[a]            96,620
+Dr. Fair value adjustment (AFS)[a]              4,000
+    Cr. OCI (reclassification adjustment)[oci]      4,000
+```
+
+| | Year 1 | Year 2 | Year 3 | Year 4 | Total |
+|---|---:|---:|---:|---:|---:|
+| Interest income | \$9,000 | \$9,200 | \$9,420 | \$0 | \$27,620 |
+| Credit loss expense | 0 | 0 | (8,000) | 0 | (8,000) |
+| Loss on sale | 0 | 0 | 0 | (4,000) | (4,000) |
+| **Net income** | **\$9,000** | **\$9,200** | **\$1,420** | **(\$4,000)** | **\$15,620** |
+| OCI | 3,000 | (4,000) | (3,000) | 4,000 | 0 |
+| **Comprehensive income** | **\$12,000** | **\$5,200** | **(\$1,580)** | **\$0** | **\$15,620** |
+
+The total can be checked against cash. Kodiak received \$21,000 of interest and \$84,620 from the sale, and it paid \$90,000: \$105,620 - \$90,000 = \$15,620. OCI adds up to zero over the bond's life, so it changes only when each part is reported.
+
+Timing matters here. Had Kodiak decided to sell before the end of Year 3, the whole \$12,000 gap would have been in Year 3 net income, with no allowance and nothing left in AOCI. And if Kodiak decides to sell in Year 4 but still holds the bond at its next reporting date, the allowance is written off against amortized cost, and the rest of the gap goes to net income then, as an impairment loss. The sale itself adds only the change in price since that date.
+
+<RealExample logos="berkshire-hathaway" title="Most of the loss came before the sale" />
+
+Berkshire Hathaway bought about \$2 billion of bonds of Energy Future Holdings, a Texas power company whose prospects depended on the price of natural gas. The price fell, and Berkshire wrote the bonds down through net income, by about \$1 billion in 2010 and \$390 million in 2011 ([annual report for 2011](https://www.berkshirehathaway.com/2011ar/2011ar.pdf)), and by \$337 million in 2012 and \$228 million in 2013 ([annual report for 2013](https://www.berkshirehathaway.com/2013ar/2013ar.pdf)). Then, in 2013, it sold them for \$259 million. With the \$837 million of interest that it had received, its loss before tax was \$873 million ([shareholder letter for 2013](https://www.berkshirehathaway.com/letters/2013ltr.pdf)). That was under the rule before ASU 2016-13, when a write-down lowered the bond's cost for good. Today, the credit loss goes in an allowance, which can be reversed if the outlook improves.
+
+<MultipleChoice id="MCQ-FAR-01549">
+
+At December 31, Year 2, Grizzly Inc.'s available-for-sale bonds had an amortized cost of \$250,000, an allowance for credit losses of \$14,000, and a fair value of \$221,000. Grizzly had no plans to sell them. On January 2, Year 3, it accepted an unexpected offer of \$226,000, which included no accrued interest. What amount should Grizzly report as a gain or loss on the sale in its Year 3 income statement?
+
+- \$5,000 gain
+  > This measures the sale from the bonds' \$221,000 fair value. The \$15,000 unrealized loss in accumulated OCI also becomes part of net income when the bonds are sold.
+- [o] \$10,000 loss
+  > The \$14,000 credit loss has already been in net income, so the loss is measured from amortized cost less the allowance, \$236,000.
+- \$15,000 loss
+  > This is the unrealized loss in accumulated OCI at December 31, Year 2. The buyer paid \$5,000 more than the bonds' fair value on that date, so the loss on the sale is smaller.
+- \$24,000 loss
+  > This measures the loss from amortized cost alone, \$226,000 - \$250,000. The \$14,000 allowance was charged to credit loss expense earlier, and this would count it again.
+
+Amortized cost less the allowance is \$250,000 - \$14,000 = \$236,000, so the loss is \$226,000 - \$236,000 = (\$10,000). The entry removes the bonds and their allowance:
+
+```journal
+Jan 2, Year 3
+Dr. Cash[a]                                   226,000
+Dr. Allowance for credit losses (AFS)[ca]      14,000
+Dr. Loss on sale of investments[lo]            10,000
+    Cr. Investment in AFS securities[a]           250,000
+```
+
+The \$15,000 unrealized loss also leaves accumulated other comprehensive income, so OCI for Year 3 is \$15,000. Together with the \$10,000 loss, comprehensive income is \$5,000, the rise in value since year-end.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01550">
+
+At December 31, Year 1, Polar Co. had available-for-sale bonds, bought at par for \$300,000, with an allowance for credit losses of \$10,000 and a \$15,000 unrealized loss in accumulated other comprehensive income. In November, Year 2, Polar decided to sell the bonds before they recovered. It still held them at December 31, Year 2, when their fair value was \$275,000. Ignore income taxes. What amount, if any, should Polar report as a loss on the bonds in its Year 2 net income?
+
+- \$0
+  > This waits for the sale. Once the investor intends to sell before recovery, the rest of the decline goes to net income at the next reporting date.
+- \$10,000
+  > This charges the allowance to net income again. The credit loss was an expense when the allowance was recorded, so writing it off against amortized cost has no effect on income.
+- [o] \$15,000
+  > The bonds are \$25,000 below amortized cost, and \$10,000 of that has already been in net income as a credit loss.
+- \$25,000
+  > This is the whole amount by which fair value is below amortized cost. Polar charged \$10,000 of it to credit loss expense when it recorded the allowance.
+
+When an investor decides to sell an available-for-sale bond, it writes the allowance off against amortized cost and writes the bond down to fair value through net income. Amortized cost less the allowance is \$290,000, so the loss is \$290,000 - \$275,000 = \$15,000:
+
+```journal
+Dec 31, Year 2
+Dr. Allowance for credit losses (AFS)[ca]      10,000
+Dr. Impairment loss on AFS securities[lo]      15,000
+    Cr. Investment in AFS securities[a]            25,000
+```
+
+The \$15,000 unrealized loss leaves accumulated other comprehensive income at the same time, and the bonds' new amortized cost is \$275,000.
+
+</MultipleChoice>
+
+#### A Gap That Closes by Itself {/* #a-gap-that-closes-by-itself */}
+
+If the borrower pays in full and the investor keeps the bond to the end, there is nothing to reclassify into net income. Fair value and amortized cost both reach the face amount on the last day, so every unrealized gain or loss reverses through OCI.
+
+A three-year Treasury note issued in January 2021 shows it. Its coupon was only 0.125%, and by the end of 2022, interest rates had gone up sharply. An investor with \$100,000 of the notes, bought at the auction price of \$99,674 and classified as AFS, would have had these amounts, before tax:
+
+| December 31 | Amortized cost | Fair value | The gap: balance in AOCI | OCI for the year |
+|---|---:|---:|---:|---:|
+| 2021 | \$99,778 | \$98,750 | (\$1,028) | (\$1,028) |
+| 2022 | 99,887 | 95,313 | (4,574) | (3,546) |
+| 2023 | 99,996 | 99,875 | (121) | 4,453 |
+
+```drawing
+# The gap closes by itself
+text: Amortized cost and fair value of the Treasury note. Amortized cost rises slowly from $99,674 to $99,996. Fair value falls to $95,313 at the end of 2022, $4,574 below amortized cost, and is back at $99,875 at the end of 2023.
+slide: far/6.4/real/3
+chart h=500 x=0..3.5 y=94000..102000:2000 $ xt="0 Bought, 1 End of 2021, 2 End of 2022, 3 End of 2023"
+- line gray 0,99674 1,99778 2,99887 3,99996 at=0.9,101300 ;; Amortized cost
+- line green 0,99674 1,98750 2,95313 3,99875 at=0.9,96200 ;; Fair value
+- span 2,99887 2,95313 dx=0 anchor=start ;; $4,574
+[phone]
+chart h=560 x=0..3 y=94000..102000:2000 $ xt="1 2021, 2 2022, 3 2023" right=60
+- line gray 0,99674 1,99778 2,99887 3,99996 at=0.75,101400 ;; Amortized cost
+- line green 0,99674 1,98750 2,95313 3,99875 at=0.35,96200 ;; Fair value
+- span 2,99887 2,95313 dx=0
+small At December 31 of each year. The gap is $4,574 at the end of 2022.
+```
+
+In January 2024, the Treasury paid the \$100,000, and the last \$121 reversed. The four OCI amounts add up to zero, and net income had only the interest. (Fair value is the Treasury's own [price at each year-end](https://www.treasurydirect.gov/GA-FI/FedInvest/selectSecurityPriceDate), and amortized cost is worked out from the [auction price](https://www.treasurydirect.gov/TA_WS/securities/search?type=Note&dateFieldName=issueDate&startDate=2021-01-01&endDate=2021-04-30&format=json).)
+
+<MultipleChoice id="MCQ-FAR-01551">
+
+On January 1, Year 1, Bear Co. bought three-year bonds at par for \$200,000 and classified them as available-for-sale. Because market interest rates rose, their fair value was \$191,000 at December 31, Year 1, and \$196,000 at December 31, Year 2. On December 31, Year 3, the issuer paid the bonds in full. Ignore income taxes. Apart from interest, what amounts should Bear report for the bonds in its Year 3 net income and other comprehensive income, respectively?
+
+- [o] \$0; \$4,000
+  > Bear received exactly the bonds' amortized cost, so there is no gain or loss, and the \$4,000 loss still in accumulated OCI reverses through OCI.
+- \$0; \$9,000
+  > This reverses the whole Year 1 loss in Year 3. OCI already had \$5,000 of it back in Year 2, when fair value rose from \$191,000 to \$196,000.
+- \$4,000; (\$4,000)
+  > This treats the payment as a sale at a \$4,000 gain, reclassified out of OCI. Bear paid \$200,000 and received \$200,000, so no gain was realized.
+- \$4,000; \$0
+  > This measures a gain from the \$196,000 fair value on the last balance sheet, as for a trading security. A gain on an available-for-sale bond is measured from amortized cost.
+
+At maturity, fair value and amortized cost are both the \$200,000 face amount, so the unrealized loss closes by itself. OCI is (\$9,000) in Year 1, \$5,000 in Year 2, and \$4,000 in Year 3, which adds up to zero. Nothing is reclassified, and over the three years, Bear's net income from the bonds is only the interest.
+
+</MultipleChoice>
+
 ### Transfers Between Categories {/* #transfers-between-categories */}
 
 Classification is set when a debt security is bought, but intent can change. A transfer from one category to another is recorded at the security's **fair value** on the transfer date. What matters is what happens to the unrealized holding gain or loss that exists at that moment, and ASC 320 sends it where the new category would have put it:
@@ -437,7 +724,7 @@ Over the two years, net income includes the whole \$7,000 rise from \$30,000 to 
 ```drawing
 # The gain on the sale counts from $34,000, not from cost
 text: A bar of the $7,000 by which the securities went up. The first $4,000, from $30,000 to $34,000, was in the first year's net income. The other $3,000, from $34,000 to $37,000, is the gain on the sale.
-slide: far/6.4/listed/4
+slide: far/6.5/listed/4
 stack max=7000 From $30,000 to $37,000
 - gray 4000 $4,000 ;; In net income // at year-end
 - green 3000 $3,000 ;; In net income // at the sale
@@ -492,7 +779,7 @@ Suppose Koala Co. pays \$20,000 for 1,000 shares of Burrow Labs, a private compa
 ```drawing
 # The carrying amount moves only when something happens
 text: A line chart of Koala's investment in Burrow Labs over three years. It stays at its $20,000 cost until new shares sell in Year 2, when it goes up to $32,000. It stays there until the impairment in Year 3, when it drops to $14,000.
-slide: far/6.4/impair/4
+slide: far/6.5/impair/4
 chart h=500 x=0..4 y=0..40000:10000 $ xt="0 Bought, 1 Year 1, 2 Year 2, 3 Year 3"
 - line green 0,20000 1.5,20000 1.5,32000 3,32000 3,14000 3.9,14000
 - note 0.4,24000 ;; Cost: $20,000
@@ -534,7 +821,7 @@ An investor with control, usually through more than 50% of the voting stock, goe
 ```drawing
 # The percentage is where you start
 text: A scale of the voting stock owned, from 0% to 100%. Below 20%, an investor usually uses fair value. From 20% to 50%, it is presumed to have significant influence and uses the equity method. Above 50%, it usually has control and consolidates.
-slide: far/6.5/say/2
+slide: far/6.6/say/2
 timeline 0..100 pad=60
 - span gray 0..20 Fair value
 - span green 20..50 Equity method
@@ -583,7 +870,7 @@ The ending carrying amount is \$645,000 (\$600,000 + \$60,000 - \$15,000).
 ```drawing
 # Profits go in, and dividends come out
 text: A T account of Panda's investment in Sloth Security. On the left, the cost of $600,000 and 30% of net income, $60,000. On the right, 30% of dividends, $15,000. The balance at year-end is $645,000.
-slide: far/6.5/core/5
+slide: far/6.6/core/5
 tacct Investment in Sloth Security
 - left Cost | 600,000
 - left 30% of net income | 60,000
@@ -613,6 +900,64 @@ Bear Co. owns 40% of Polar Co.'s common stock and uses the equity method. The in
   > This adds the \$20,000 of unrecognized Year 2 losses to Bear's share of income instead of subtracting it. The unrecognized losses must be absorbed before any income is recognized.
 
 Bear's share of the Year 2 loss is \$120,000 (40% × \$300,000). With no guarantee or commitment, Bear recognizes only \$100,000, which brings the investment to zero, and tracks the other \$20,000. In Year 3, Bear's \$60,000 share of income (40% × \$150,000) first covers the \$20,000, so Bear recognizes \$40,000 of equity in earnings, and the investment's carrying amount is \$40,000 at December 31, Year 3.
+
+</MultipleChoice>
+
+#### Losses Beyond the Common Stock {/* #losses-beyond-the-common-stock */}
+
+An investor that has also bought the investee's preferred stock or bonds, or lent it money, can lose that too. So when the common stock is at zero, its share of the losses goes on to its **preferred stock, debt securities, loans, and advances**, starting with the one that would be paid last if the investee closed: preferred stock before a loan, for example. From there on, the share is not simply the common stock percentage. One accepted way is to use the investor's part of each layer: an investor that made 60% of the loans takes 60% of the losses that reach the loans. The recording stops when all of them are at zero, and the investor keeps track of the rest outside its books.
+
+When profits return, the investor's share goes back the other way. It first covers the losses that were never recorded, then restores the loan, then the preferred stock, and last the common stock. Each period, the investor records these losses first. Only then does it test what is left of the loan and the other investments under their own rules, such as the one for expected credit losses.
+
+In two cases, the investor goes on past zero:
+
+- **A promise.** If the investor guaranteed the investee's debts or committed to more support, it records its share of the losses up to that amount, as a liability.
+- **One bad event.** If a quick return to profit seems assured, as after a single large loss at a company that normally makes money, the investor keeps recording its share.
+
+<RealExample logos="amazon" title="Down to almost nothing in three years" />
+
+Around 2000, Amazon owned large stakes in other young internet companies, such as Pets.com and drugstore.com, and used the equity method for them. They lost money, and Amazon's share of the losses was \$305 million in 2000 alone. New investments and mergers also moved the account, but it fell from \$227 million at the end of 1999 to \$52 million a year later, with Pets.com at zero, and to less than \$1 million [at the end of 2002](https://www.sec.gov/Archives/edgar/data/1018724/000095014903000355/v87419ore10vk.htm). Its [report for 2000](https://www.sec.gov/Archives/edgar/data/1018724/000103221001500087/d10k405.txt) gives the rule in one sentence: "Equity-method losses reduce our underlying investment balances until the recorded basis is reduced to zero."
+
+<MultipleChoice id="MCQ-FAR-01612">
+
+Bear Co. uses the equity method for its 30% interest in Polar Co. Before recording its share of Polar's Year 3 loss, Bear carries Polar common stock at \$70,000, Polar preferred stock at \$50,000, and a loan to Polar at \$90,000. For all of these together, its share of the loss is \$150,000. Bear has guaranteed none of Polar's debts. What is the loan's carrying amount after the loss, before any allowance for credit losses?
+
+- \$10,000
+  > This takes the loss to the loan right after the common stock. The preferred stock would be paid after the loan if Polar closed, so it absorbs losses before the loan does.
+- \$30,000
+  > This is the part of the loss that reaches the loan, \$150,000 - \$70,000 - \$50,000, not the amount of the loan that is left.
+- [o] \$60,000
+  > The common stock and the preferred stock absorb \$120,000 of the loss, so the last \$30,000 reduces the loan.
+- \$90,000
+  > This stops recording losses once the stock is at zero. An investor that has also lent money to the investee goes on to the loan.
+
+The loss goes first to the common stock, and then to Bear's other investments in Polar, starting with the one that would be paid last if Polar closed:
+
+| Investment | Before | Loss | After |
+|---|---:|---:|---:|
+| Common stock | \$70,000 | \$70,000 | \$0 |
+| Preferred stock | 50,000 | 50,000 | 0 |
+| Loan | 90,000 | 30,000 | **60,000** |
+| **Total** | **\$210,000** | **\$150,000** | **\$60,000** |
+
+Bear records the whole \$150,000, because its investments in Polar are larger than that. It then tests the \$60,000 loan for expected credit losses.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01613">
+
+Losses at Cub Entertainment have reduced Grizzly Inc.'s equity method investment in Cub to zero. Grizzly owns no other Cub securities, has made no loans to Cub, and has not guaranteed Cub's debts or promised it more support. In which of the following situations should Grizzly continue to record its share of Cub's losses?
+
+- [o] Cub's return to profit seems assured after one isolated loss
+  > This is the exception for an investor with no guarantee or commitment. A single unusual loss at a business that will soon be profitable again is not a reason to stop.
+- Cub's stock still has a quoted price that is well above zero
+  > The equity method does not follow the stock's market price. A price above zero does not make Grizzly responsible for losses beyond its investment.
+- Grizzly plans to keep its shares and its seat on Cub's board
+  > Keeping its influence means that Grizzly still uses the equity method, but the method stops at zero for an investor with nothing more to lose.
+- Grizzly owns more than one-third of Cub's voting common stock
+  > The size of the interest sets Grizzly's share of the losses. It does not require Grizzly to record more than it has invested.
+
+An investor normally stops at zero, because it cannot lose more than it put in, and keeps track of the unrecorded losses outside its books. It goes on in two cases: it has guaranteed the investee's debts or committed to more support, or the investee's quick return to profit seems assured. Grizzly has made no promise, so only the second case can apply.
 
 </MultipleChoice>
 
@@ -771,6 +1116,63 @@ When an investment becomes qualified for the equity method, the investor adds th
 
 </MultipleChoice>
 
+#### The Day the Equity Method Starts {/* #the-day-the-equity-method-starts */}
+
+Two things are measured on the day an investor gains significant influence:
+
+1. **The old shares, one last time.** They go to fair value first, with the change in net income. That includes old shares with no quoted price that were carried at cost under the measurement alternative, because the price of the new shares is an observable price for them too. Suppose 10% of a company was carried at its cost of \$80,000, and the investor now pays \$300,000 for another 30%, or \$10,000 for each 1%. The old shares are worth \$100,000. The investor records a \$20,000 gain, and the equity method starts at \$400,000.
+2. **The excess over book value, for the whole stake.** The investor compares the total, old shares and new, with its whole share of the investee's book value on that day. It does not go back to the day of the first purchase.
+
+The day can also come without a purchase. If the investee buys back shares from its other owners, the investor's own shares become a larger part of what is left. Or the investor may win a seat on the board. The equity method starts then, in the same way, except that old shares carried under the measurement alternative stay at that amount if no observable price for them comes with the change.
+
+<RealExample logos="berkshire-hathaway, occidental-petroleum" title="The day Berkshire's votes passed 20%" />
+
+In 2022, Berkshire Hathaway bought shares of Occidental Petroleum, an oil company, and carried them at fair value. On August 4, its voting interest passed 20%, and it [changed to the equity method as of that date](https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R12.htm). At the end of the year, it owned 21.4%, and the account stood at \$11.5 billion, although the shares were worth \$12.2 billion. By the middle of 2023, the account was about \$8.8 billion more than Berkshire's share of Occidental's equity. Berkshire [concluded that all of the excess was goodwill](https://www.sec.gov/Archives/edgar/data/1067983/000095017023058993/R16.htm), and equity method goodwill is not amortized.
+
+<MultipleChoice id="MCQ-FAR-01614">
+
+In Year 2, Panda Industries paid \$120,000 for 10% of the common stock of Sloth Bear Co., a private company, and carried it at cost under the measurement alternative. On July 1, Year 4, it paid \$360,000 for another 20% and gained significant influence. Sloth Bear's net assets then had a book value and a fair value of \$1,500,000. What amount of goodwill is included in Panda's equity method investment on that date?
+
+- \$30,000
+  > This leaves the old shares at their \$120,000 cost. The price of the new shares is an observable price for the old ones, so they go to fair value first.
+- \$60,000
+  > This is the goodwill in the new 20% alone, \$360,000 - \$300,000. The excess is measured for the whole 30% on the day that the equity method starts.
+- [o] \$90,000
+  > The whole 30% is measured at \$540,000 on that day, and 30% of the net assets' fair value is \$450,000.
+- \$240,000
+  > This compares the whole \$540,000 with only 20% of the net assets, \$300,000. Panda's share on that day is 30%.
+
+The new shares cost \$360,000 ÷ 20 = \$18,000 for each 1%, so the old 10% is worth \$180,000. Panda records a \$60,000 gain on it in net income, and the equity method starts with the whole stake:
+
+| Component | Amount |
+|---|---:|
+| Old shares, at fair value | \$180,000 |
+| New shares, at cost | 360,000 |
+| Equity method investment | \$540,000 |
+| Share of net assets (30% × \$1,500,000) | (450,000) |
+| **Goodwill** | **\$90,000** |
+
+The goodwill stays inside the investment account and is not amortized.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01615">
+
+Bear Co. bought 18% of Polar Co.'s common stock in Year 1 and carried it at fair value through net income. On May 1, Year 2, Polar bought back shares from its other stockholders, which raised Bear's interest to 24% and gave it significant influence. Bear bought no shares itself. How should Bear account for its investment in its Year 2 financial statements?
+
+- At fair value for all of Year 2, because Bear bought no new shares
+  > What matters is significant influence, not how the investor got it. An investee's purchase of its own shares can bring the investor into the equity method.
+- Under the equity method from January 1, with Year 1 unchanged
+  > This starts the method before Bear had significant influence. From January 1 to April 30, Bear's 18% was an equity security at fair value.
+- Under the equity method from January 1, with Year 1 restated
+  > This applies the method to the past. The change is prospective, so neither Year 1 nor the first four months of Year 2 is restated.
+- [o] Under the equity method from May 1, with nothing restated
+  > The equity method starts on the day that Bear gains significant influence, and the earlier periods stay as reported.
+
+An investor applies the equity method from the day it gains significant influence, whether through a purchase, a seat on the board, or a buyback by the investee. Bear measures its shares at fair value through May 1, with the change in net income. That amount becomes the opening balance of the equity method investment, and from then on, Bear records its share of Polar's income.
+
+</MultipleChoice>
+
 #### Selling an Equity Method Investment {/* #selling-an-equity-method-investment */}
 
 When an investor sells some or all of an equity method investment, it first brings the equity method up to the date of sale, recording its share of the investee's income (and any dividends) for the part of the year it held the shares. The gain or loss is then the proceeds minus the carrying amount of the shares sold, which is the same fraction of the investment account as the fraction of the shares sold.
@@ -802,6 +1204,199 @@ On January 1, Year 2, Bear Co. owned 30,000 of Polar Co.'s 100,000 common shares
   > This leaves out Bear's \$18,000 share of Polar's income from January through March. The equity method is applied up to the date of sale before the gain is measured.
 
 Bear first brings the equity method up to April 1: \$480,000 + \$18,000 (30% × \$240,000 × 3/12) - \$15,000 (30% × \$50,000) = \$483,000. The 10,000 shares sold are one-third of Bear's 30,000, so they carry \$161,000, and the gain is \$190,000 - \$161,000 = \$29,000. Bear continues the equity method on the remaining \$322,000.
+
+</MultipleChoice>
+
+#### The Day the Equity Method Stops {/* #the-day-the-equity-method-stops */}
+
+An investor that no longer has significant influence stops recording its share of the investee's results on that day. What it recorded before stays in the carrying amount of the shares it keeps, and that amount is their starting basis under ASC 321. The first measurement follows at once: shares with a quoted price go to fair value on the same day, with the difference in net income. Under the measurement alternative, shares with no quoted price move only if there is an observable price for them, such as the one in the sale itself. So one sale can bring two gains, one on the shares sold and one on the shares kept.
+
+If the investor recorded a share of the investee's other comprehensive income over the years, that total is still in its accumulated other comprehensive income, and it leaves on the same day. After a sale, the part that goes with the shares sold is included in the gain or loss on the sale. The rest, which goes with the shares kept, is not part of that gain: it is offset against the carrying amount of those shares, before they go to fair value (see [When the Investor Sells Its Shares](/textbook/far/financial-statement-presentation/comprehensive-income#when-the-investor-sells-its-shares)).
+
+An investor can lose influence without selling anything. When the investee issues new shares to others, the investor's percentage falls, and GAAP treats it as if the investor had sold that part of its stake, with a gain or loss in net income. Suppose Grizzly Inc. owns 24,000 of a company's 100,000 shares, carried at \$240,000, which is 24% of the company's net assets of \$1,000,000:
+
+- **The new shares:** the company sells 50,000 shares to other investors at \$20 each, so its net assets become \$2,000,000.
+- **Grizzly's new share:** 24,000 ÷ 150,000 = 16%, and 16% × \$2,000,000 = \$320,000.
+- **The gain:** \$320,000 - \$240,000 = **\$80,000**, although Grizzly sold nothing.
+
+If Grizzly has no significant influence with 16%, it also stops using the equity method that day.
+
+<MultipleChoice id="MCQ-FAR-01616">
+
+Kodiak Corp. carried its 25,000 shares of Panda Industries, a listed company, at \$500,000 under the equity method, with no related accumulated other comprehensive income. On December 31, Year 3, Kodiak sold 15,000 of the shares to one buyer for \$26 each and lost significant influence. Panda's quoted price was \$24 per share that day. What total gain should Kodiak report in its Year 3 net income as a result?
+
+- \$40,000
+  > This is only the gain on the 10,000 shares that Kodiak kept, \$240,000 - \$200,000. The sale of the other 15,000 brings a gain too.
+- \$90,000
+  > This is only the gain on the shares sold, \$390,000 - \$300,000. The shares kept are now equity securities and go to fair value on the same day.
+- \$100,000
+  > This measures all 25,000 shares at the \$24 quoted price. The 15,000 shares that Kodiak sold brought \$26 each.
+- [o] \$130,000
+  > The shares sold bring a gain of \$90,000, and the shares kept rise by \$40,000 when they go to fair value.
+
+Each share is carried at \$500,000 ÷ 25,000 = \$20:
+
+| Shares | Carrying amount | Measured at | Gain |
+|---|---:|---:|---:|
+| Sold: 15,000 | \$300,000 | \$390,000 | \$90,000 |
+| Kept: 10,000 | 200,000 | 240,000 | 40,000 |
+| **Total** | **\$500,000** | **\$630,000** | **\$130,000** |
+
+The shares sold are measured at the price received, and the shares kept at the quoted price. From then on, Kodiak reports the changes in the fair value of the 10,000 shares and Panda's dividends in net income, and no share of Panda's income.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01617">
+
+Grizzly Inc. owns 30,000 of Cub Entertainment's 100,000 common shares and carries them at \$600,000 under the equity method, exactly 30% of Cub's net assets of \$2,000,000. On December 31, Year 5, Cub sold 20,000 new shares to other investors for \$50 each. Grizzly bought none of them and still has significant influence. What amount, if any, should Grizzly report as a gain in net income because of Cub's sale of shares?
+
+- \$0
+  > This waits for Grizzly to sell shares. When an investee issues shares to others, the investor accounts for its smaller percentage as if it had sold part of its interest.
+- [o] \$150,000
+  > Grizzly's 25% of Cub's larger net assets is \$750,000, which is \$150,000 more than its carrying amount.
+- \$250,000
+  > This is 25% of the \$1,000,000 that Cub received. It leaves out that Grizzly's share of the original \$2,000,000 also fell from 30% to 25%.
+- \$300,000
+  > This keeps Grizzly's share at 30%. After the sale, Grizzly owns 30,000 of 120,000 shares, or 25%.
+
+Cub receives 20,000 × \$50 = \$1,000,000, and Grizzly's share falls to 30,000 ÷ 120,000 = 25%:
+
+| Grizzly's share of Cub's net assets | Amount |
+|---|---:|
+| After the sale (25% × \$3,000,000) | \$750,000 |
+| Before the sale (30% × \$2,000,000) | (600,000) |
+| **Gain** | **\$150,000** |
+
+The new investors paid \$50 a share for a company whose net assets were \$20 a share, so part of what they paid went to the shares that Grizzly already had. Grizzly still has significant influence, so it continues the equity method with \$750,000.
+
+</MultipleChoice>
+
+#### One Stake, In and Out of the Equity Method {/* #one-stake-in-and-out-of-the-equity-method */}
+
+This example follows one investment for six years. In Year 1, Grizzly Inc. buys 10% of Otter Ferries, which carries cars across a bay, for \$80,000. At year-end, the shares are worth \$100,000, so Grizzly's net income includes a \$20,000 gain. On January 1, Year 2, Grizzly pays \$300,000 for another 30% and gains significant influence:
+
+```journal
+Jan 1, Year 2
+Dr. Investment in Otter Ferries (equity method)[a]   400,000
+    Cr. Investment in equity securities[a]           100,000
+    Cr. Cash[a]                                      300,000
+```
+
+Year 1 is not restated, and the account does not start at \$380,000, the total of the two prices paid. On that day, Otter's net assets have a book value of \$750,000. Its boats are worth \$125,000 more than their book value and have five years left, and its land is worth \$50,000 more:
+
+| Component | Amount |
+|-----------|-------:|
+| The whole stake | \$400,000 |
+| Share of book value (40% × \$750,000) | (\$300,000) |
+| **Total excess** | **\$100,000** |
+| Boats (40% × \$125,000), \$10,000 a year | (\$50,000) |
+| Land (40% × \$50,000), never depreciated | (\$20,000) |
+| **Goodwill**, not amortized | **\$30,000** |
+
+In Year 2, Otter earns \$100,000 and pays \$25,000 of dividends. Then a bridge opens across the bay, and Otter loses \$500,000 in Year 3 and \$600,000 in Year 4. At the start of Year 4, Otter's owners lend it \$75,000 in proportion to their shares, so Grizzly lends \$30,000 (40%), but it promises nothing more. Otter turns to sightseeing trips and earns \$200,000 in Year 5 and \$250,000 in Year 6, when it repays the loan. Assume that no lasting drop in value has to be written down along the way.
+
+```drawing
+# The account, down to zero and back
+text: Five columns with Grizzly's investment in Otter Ferries at each year-end: $420,000 in Year 2, $210,000 in Year 3, zero in Year 4, $30,000 in Year 5, and $120,000 in Year 6, just before the sale.
+slide: far/6.7/zero/2
+columns h=360 max=440 $
+- (legend) green Investment in Otter Ferries, at year-end, in thousands
+- Year 2 | 420
+- Year 3 | 210
+- Year 4 | 0
+- Year 5 | 30
+- Year 6 | 120
+```
+
+- **Year 2:** the share of profit is \$40,000, less \$10,000 of extra depreciation, so Grizzly reports income of \$30,000. Its \$10,000 of dividends comes off the account, which ends at **\$420,000**.
+- **Year 3:** the share of the loss is \$200,000, and the extra depreciation is \$10,000. The account falls by \$210,000 to **\$210,000**.
+- **Year 4:** the share of the loss is \$240,000, and with the extra depreciation, there is \$250,000 to record. The first \$210,000 takes the account to **zero**, and the next \$30,000 takes the loan to zero. The last \$10,000 is not recorded. Grizzly only keeps track of it.
+- **Year 5:** the share of profit is \$80,000, or \$70,000 after the extra depreciation. The first \$10,000 covers the loss that was not recorded, the next \$30,000 restores the loan, and the last \$30,000 goes into the account. Grizzly reports income of **\$60,000**, not \$70,000.
+- **Year 6:** the share of profit is \$100,000, or \$90,000 after the last of the extra depreciation, and the account ends at **\$120,000**.
+
+The entries for Year 4 and Year 5 show the order, down and then up. In Year 4, the stock goes first:
+
+```drawing
+# Year 4's loss uses up the stock, and then the loan
+text: Four columns for Year 4. Of the $250,000 to take off, $210,000 takes the stock to zero and $30,000 takes the loan to zero. The last $10,000 is left over, and is not recorded.
+slide: far/6.7/loan/2
+bridge h=430 max=260000 $
+- (start) To take off // in Year 4 | 250,000
+- The stock | -210,000
+- The loan | -30,000
+- (total) Left over | ((10,000))
+```
+
+```journal
+Year 4
+Dr. Equity in losses of investee[lo]                 240,000
+    Cr. Investment in Otter Ferries (equity method)[a]   210,000
+    Cr. Loan to Otter Ferries[a]                          30,000
+```
+
+In Year 5, the stock comes last:
+
+```drawing
+# In Year 5, the profit goes back in the opposite order
+text: Four columns for Year 5. Of the $70,000 to put back, $10,000 covers the loss that was never recorded and $30,000 restores the loan. The last $30,000 goes into the stock.
+slide: far/6.7/back/2
+bridge h=430 max=73000 $
+- (start) To put back // in Year 5 | 70,000
+- The old loss | -10,000
+- The loan | -30,000
+- (total) The stock | ((30,000))
+```
+
+```journal
+Year 5
+Dr. Loan to Otter Ferries[a]                          30,000
+Dr. Investment in Otter Ferries (equity method)[a]    30,000
+    Cr. Equity in earnings of investee[r]                 60,000
+```
+
+On December 31, Year 6, Grizzly sells three-quarters of its shares, 30% of Otter, for \$150,000. The 10% it keeps gives it no significant influence. The shares sold carry \$90,000 of the \$120,000 account:
+
+```journal
+Dec 31, Year 6
+Dr. Cash[a]                                          150,000
+    Cr. Investment in Otter Ferries (equity method)[a]    90,000
+    Cr. Gain on sale of investments[g]                    60,000
+```
+
+The same price makes the 10% that Grizzly keeps worth \$50,000, so those shares go from their \$30,000 carrying amount to fair value on the same day:
+
+```journal
+Dec 31, Year 6
+Dr. Investment in equity securities[a]                50,000
+    Cr. Investment in Otter Ferries (equity method)[a]    30,000
+    Cr. Unrealized gain on equity securities[g]           20,000
+```
+
+Year 6's net income has three amounts from Otter: \$90,000 of equity in earnings, the \$60,000 gain on the sale, and the \$20,000 gain on the shares kept. From Year 7 on, Grizzly records Otter's dividends and the changes in the shares' fair value, and no share of its profits.
+
+<MultipleChoice id="MCQ-FAR-01618">
+
+Bear Co. uses the equity method for its 40% interest in Polar Co. By the end of Year 4, its share of Polar's losses had reduced both its Polar common stock and a \$30,000 loan to Polar to zero, and another \$15,000 of losses had not been recorded. In Year 5, Polar earned \$250,000, paid no dividends, and repaid none of the loan. At what amount should Bear carry the common stock at December 31, Year 5?
+
+- [o] \$55,000
+  > Of Bear's \$100,000 share of the income, \$15,000 covers the unrecorded losses and \$30,000 restores the loan. The rest goes to the stock.
+- \$70,000
+  > This restores the loan but forgets the \$15,000 of losses that Bear never recorded. They come first when profits return.
+- \$85,000
+  > This covers the unrecorded losses but adds all the rest to the stock. The loan was the last to be written down, so it is restored before the stock.
+- \$100,000
+  > This adds Bear's whole share of the income to the stock, as if no losses had gone past it.
+
+Bear's share of Polar's income is 40% × \$250,000 = \$100,000. It goes back in the opposite order from the losses:
+
+| Order | Amount |
+|---|---:|
+| Losses that were never recorded, with no entry | \$15,000 |
+| Loan, back to its full amount | 30,000 |
+| Common stock, the rest | **55,000** |
+| **Bear's share of the income** | **\$100,000** |
+
+Bear reports equity in earnings of \$85,000, the part that it records on the loan and the stock.
 
 </MultipleChoice>
 

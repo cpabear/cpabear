@@ -912,6 +912,194 @@
         "far-income-statement.payable-across-year-end.card-matters": 2,
         "far-income-statement.payable-across-year-end.card-detail": 1
       }
+    },
+    {
+      "question": "far-income-statement.operating-income-after-moves",
+      "hash": "b65dd04799e2",
+      "answers": [
+        {
+          "id": "far-income-statement.operating-income-after-moves.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both items are misplaced, but only one of them is misplaced across the operating income line. That is why the answer uses one figure and ignores the other.\n\n**Interest crosses the line.** It is the cost of borrowing. Operating income is meant to show how the business itself performs, however it is paid for, so interest comes after it. Taking the $20,000 out of the operating expenses raises the subtotal by the same amount.\n\n**Freight-out does not.** Cost of goods sold and selling expenses are both deducted before operating income. The $8,000 comes off in one place or the other, and the subtotal cannot tell the difference. Gross profit can, because it stands between the two.\n\n**A way to see it.** Imagine the statement as a ladder, with an expense on one rung. When the expense moves to another rung, only the subtotals that it passes on the way change.\n\n**What stays the same.** Income before income taxes, income tax expense, and net income. No expense was added or removed.\n\n**What it is confused with.** Freight-in, the cost of bringing goods to the company, belongs in the cost of the goods and does not move. And a gain or loss on the sale of equipment stays above the line, in operating income, although it looks like a side event.\n\nIf a draft has both errors, correct gross profit first and work down the statement.",
+          "followups": [
+            "What if the freight had been freight-in?",
+            "Where does interest revenue go?",
+            "How do the corrections change gross profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.operating-income-after-moves.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Move the interest expense.** The draft deducted $20,000 before operating income, and it belongs after. Add it back: $150,000 + $20,000 = $170,000.\n2. **Move the freight-out.** Taking $8,000 out of cost of goods sold adds $8,000 to gross profit. Adding it to selling expenses takes $8,000 off again. The effect on operating income is $8,000 - $8,000 = $0.\n3. **Write the result.** Operating income is **$170,000**.\n4. **Check with the next subtotal.** $170,000 - $20,000 of interest = $150,000 of income before other items and tax, the same as the draft's figure after interest.\n\nThe easy mistake is to add both amounts and answer $178,000. That treats the freight as if it had left the statement. Another is to subtract the $8,000, for $162,000, on the thought that selling expenses went up, and to forget that cost of goods sold went down by the same amount.",
+          "followups": [
+            "How much does gross profit change?",
+            "What if the freight-out had not been recorded at all?",
+            "What would a single-step statement show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.operating-income-after-moves.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers and lenders put a price on operating income, so an expense on the wrong side of the line has a price, too.\n\nSuppose Koala Inc. is for sale, and buyers pay about six times operating income for companies like it. Its draft shows operating income of $400,000, after $50,000 of interest on the owner's loans.\n\n- **From the draft:** 6 × $400,000 = $2,400,000.\n- **Corrected:** 6 × $450,000 = $2,700,000.\n\nA buyer will replace the owner's loans with financing of its own, so that interest says nothing about what the business is worth. The owner who does not notice loses $300,000 on the price.\n\nThe freight line matters inside the company. Suppose $60,000 of deliveries to customers sits in cost of goods sold. The gross margin looks thin, so the managers press the suppliers for lower prices and get nowhere. The real trouble is that Koala ships small orders for free. With the cost among the selling expenses, somebody would have asked about shipping.\n\nIn both cases net income was right the whole time, and so nobody was warned.",
+          "followups": [
+            "Why do buyers look at income before interest?",
+            "What is the difference between gross profit and gross margin?",
+            "Which gains belong in operating income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-income-statement.operating-income-after-moves.card-detail": 1,
+        "far-income-statement.operating-income-after-moves.card-steps": 1,
+        "far-income-statement.operating-income-after-moves.card-matters": 1
+      }
+    },
+    {
+      "question": "far-income-statement.dividends-charged-to-expense",
+      "hash": "b34d4b20dddf",
+      "answers": [
+        {
+          "id": "far-income-statement.dividends-charged-to-expense.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Taking the dividends out of the expenses is worth less than $16,000 to net income, because a tax goes with it.\n\n**Why they are not an expense.** An expense is a cost of earning income. Dividends come after the earning is done: the board decides how much of the result to hand to the owners. A company with twice the dividends has not become less profitable.\n\n**Why tax rises.** Paying dividends gives the company no deduction. The draft had treated the $16,000 as if it lowered income, and with it the tax, so its tax was too low by $16,000 × 25% = $4,000. Net income goes up by the rest.\n\n**Where they go instead.** They are subtracted from retained earnings when the board declares them, on the statement of changes in stockholders' equity. Until they are paid, cash dividends are a current liability.\n\n**What does not change.** Total equity at year-end is the same as far as the dividends go. They lower retained earnings either way: through net income in the wrong version, directly in the right one. The $4,000 of tax is the only real difference.\n\n**What they are confused with.** Interest is also paid to people who put money into the company, and it *is* an expense, usually with a tax deduction. The difference is who receives it. Lenders are outsiders with a fixed claim. Stockholders own what is left.",
+          "followups": [
+            "Are dividends on preferred stock an expense?",
+            "When does a dividend become a liability?",
+            "Do dividends change earnings per share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.dividends-charged-to-expense.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add back the dividends.** They were deducted as an expense, and they are not one. Income before taxes rises by $16,000.\n2. **Add the tax on that income.** A company gets no deduction for dividends, so the whole $16,000 is taxed: $16,000 × 25% = $4,000.\n3. **Net the two.** $16,000 - $4,000 = **$12,000** more net income. The short way is $16,000 × (100% - 25%).\n4. **Move the dividends to where they belong.** They reduce retained earnings by $16,000, on the statement of changes in stockholders' equity.\n\nThe easy mistake is to answer $16,000, by adding the dividends back to net income itself. That leaves the draft's tax line alone, although it was computed on income that was $16,000 too low.\n\nAnother is to subtract, because dividends take money out of the company. They do, but the draft has already subtracted them once, in the wrong place, and the correction has to undo that.",
+          "followups": [
+            "What if the dividends were declared but not paid?",
+            "By how much does retained earnings change in the end?",
+            "What if the tax rate were 21%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.dividends-charged-to-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If dividends counted as an expense, the companies that pay their owners the most would look the worst.\n\nSuppose Panda Industries earns $500,000 before taxes and Polar Inc. earns $400,000. The tax rate is 25%. Panda pays dividends of $200,000, and Polar pays none.\n\n- **Done right:** net income is $375,000 for Panda and $300,000 for Polar.\n- **With dividends as an expense:** Panda shows ($500,000 - $200,000) × 75% = $225,000, less than Polar.\n\nAn investor who compares the two picks the weaker company. Next year, Panda's board notices that a dividend \"costs\" profit and cuts it, for no good reason.\n\nThere is a tax problem, too. On the wrong figures, Panda expects to owe $75,000 of tax. It owes $125,000. If it plans its cash around the first number, it is $50,000 short when the return is due.\n\nKeeping the two apart answers two separate questions in two places. The income statement says how much the company earned. The statement of changes in stockholders' equity says what the board did with it.",
+          "followups": [
+            "Can a company pay dividends in a year with a loss?",
+            "Where do dividends appear in the statement of cash flows?",
+            "Is a stock dividend treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-income-statement.dividends-charged-to-expense.card-detail": 1,
+        "far-income-statement.dividends-charged-to-expense.card-steps": 1,
+        "far-income-statement.dividends-charged-to-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-income-statement.sale-recorded-too-early",
+      "hash": "42351d8f0860",
+      "answers": [
+        {
+          "id": "far-income-statement.sale-recorded-too-early.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A sale is two entries, one for the price and one for the cost, and a sale in the wrong year means that both of them are.\n\n**Why January.** FOB shipping point means that the buyer takes over the goods when they are shipped. On December 31, they were still in the seller's warehouse and still the seller's property. An order, or even a payment, does not change that.\n\n**The four lines that change in the old year:**\n\n- Sales revenue falls by $50,000.\n- Accounts receivable falls by $50,000, if the customer has not paid.\n- Cost of goods sold falls by $30,000.\n- Inventory rises by $30,000.\n\n**What happens to the new year.** It gets the same sale, with its $20,000 of gross profit. Left alone, the error would make the old year too good and the new year too bad by the same amount.\n\n**If the customer had paid in December.** There would be no receivable to reverse. The seller would owe the goods, so the $50,000 would be a contract liability until they were shipped.\n\n**A common confusion.** FOB destination waits for delivery. Goods shipped on December 30 under those terms and delivered in January are also a sale of the new year. Under FOB shipping point, the same goods are a sale of the old one. Read the terms first, then look for the one date that they make important.",
+          "followups": [
+            "How does the error affect income tax expense?",
+            "What happens if the physical count included the goods?",
+            "What is a cutoff test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.sale-recorded-too-early.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide the year.** Under FOB shipping point, the date of shipment counts. The goods were shipped in January, so the sale belongs to the new year.\n2. **Take out the revenue.** Gross profit falls by $50,000.\n3. **Take out the cost.** The goods were still in inventory at year-end, so cost of goods sold falls, and gross profit rises by $30,000.\n4. **Net the two.** $50,000 - $30,000 = **$20,000** down.\n\nThe easy mistake is to stop after step 2 and lower gross profit by $50,000. The old year would then carry $30,000 of cost for goods that it never sold, and its inventory would be missing goods that stood in the warehouse.\n\nCheck the result against the sale itself. It would have earned $20,000 of gross profit, so a year that loses the sale should lose $20,000. Any other figure means that one of the two entries was left behind.",
+          "followups": [
+            "By how much does net income change at a 25% tax rate?",
+            "What are the two correcting entries?",
+            "What if the goods had been shipped on December 31?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.sale-recorded-too-early.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording a sale a few days early is one of the simplest ways to make a poor year look like a good one, so cutoff gets close attention.\n\nSuppose Grizzly Inc.'s managers earn a bonus if gross profit reaches $1,000,000. On December 28, it stands at $985,000. A customer has ordered goods for $50,000 that cost $30,000, to be shipped on January 4. The sales manager asks for the invoice to be entered at once. Gross profit becomes $1,005,000, and the bonuses are paid.\n\nThe harm spreads from there:\n\n- The company pays bonuses for a target that it missed.\n- A lender reads a rising trend that is not there.\n- January starts $20,000 behind, so the managers have a reason to do it again with a larger order next December.\n\nReversing the revenue without the cost would do harm of another kind. Gross profit would fall to $955,000, and the managers would be blamed for a gap that is three times its real size of $15,000.\n\nThe shipping document settles the matter. It gives the date on which the goods left, which nobody in sales wrote.",
+          "followups": [
+            "Which documents does an auditor compare for cutoff?",
+            "When is an early sale an error, and when is it fraud?",
+            "What is a bill-and-hold sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-income-statement.sale-recorded-too-early.card-detail": 1,
+        "far-income-statement.sale-recorded-too-early.card-steps": 1,
+        "far-income-statement.sale-recorded-too-early.card-matters": 1
+      }
+    },
+    {
+      "question": "far-income-statement.moving-an-item-between-lines",
+      "hash": "053c59cffbc2",
+      "answers": [
+        {
+          "id": "far-income-statement.moving-an-item-between-lines.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net income is a total, and the order in which you add and subtract does not change a total. A subtotal is different. It depends on which items came before it.\n\n**What a move does.** An item passes some subtotals on its way to its new line. Each of those changes by the full amount. The ones above and below the move stay the same.\n\n**Moves you may meet:**\n\n- Freight-out, from cost of goods sold to selling expenses: gross profit rises.\n- Interest expense, from operating expenses to nonoperating: operating income rises.\n- An unusual loss, from the foot of the statement into continuing operations: income from continuing operations falls.\n\n**When net income does change.** Something enters or leaves the statement. A dividend or an unrealized gain on available-for-sale debt securities goes out. An expense that nobody recorded comes in. A sale goes to another year, with its cost. Or a discontinued operation's result is changed from before tax to after tax.\n\n**Why tax comes last.** Every item that enters or leaves continuing operations changes income before taxes. Work out the tax after each correction, and you do the same computation over and over, with a chance to go wrong each time. Finish the lines above, then compute it once.\n\n**One trap.** An item that was shown net of tax takes its tax effect along when it moves. Move only the loss, and net income changes by mistake.",
+          "followups": [
+            "Which subtotals does a multiple-step statement show?",
+            "Can two errors hide each other in net income?",
+            "Why is only one section shown net of tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.moving-an-item-between-lines.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Bear Co.'s draft shows operating income of $200,000, no other items, tax of $50,000 at 25%, and net income of $150,000. A review finds that the operating expenses include $30,000 of interest.\n\n1. **Move the interest** below operating income: operating income is $200,000 + $30,000 = **$230,000**.\n2. **Deduct it there:** income before taxes is $230,000 - $30,000 = $200,000, as before.\n3. **Compute the tax:** $200,000 × 25% = $50,000.\n4. **Result:** net income is still **$150,000**. The move changed one subtotal and nothing else.\n\n**Change one fact.** Suppose the $30,000 was not interest but dividends. Now the amount leaves the income statement and goes to retained earnings. Income before taxes is $230,000, the tax on it is $57,500, and net income is **$172,500**. Operating income is $230,000 in both versions, so a reader who looks only at that line could not tell the two corrections apart.",
+          "followups": [
+            "What if the $30,000 were freight-out?",
+            "Why does the tax change only in the second version?",
+            "What if the $30,000 were next year's rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-income-statement.moving-an-item-between-lines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who checks only the last line will miss a whole class of errors, and those are the ones that affect forecasts.\n\nSuppose Bear Co.'s draft reports income from continuing operations of $600,000 and, below it, an \"extraordinary\" fire loss of $150,000, net of tax. Net income is $450,000. An investor who wants to know what next year will bring starts from the $600,000.\n\nGAAP has no extraordinary items, so the loss belongs in continuing operations, on a line of its own, before tax. Corrected, that subtotal is $450,000. Net income is $450,000, too, just as in the draft.\n\nThe investor loses nothing by the correction. The fire still has its own line, so anyone can see that it may not happen again. But now the investor judges that, not the company. In the draft, the company had already judged it, and it had an interest in the answer. A company that may choose which losses to set aside as extraordinary will find one in every bad year.\n\nThat the two net incomes agree is exactly why nobody asks. A review has to look at each subtotal, one by one.",
+          "followups": [
+            "How are unusual or infrequent items reported today?",
+            "Which subtotal do lenders use?",
+            "What did \"extraordinary\" once mean in GAAP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-income-statement.moving-an-item-between-lines.card-detail": 1,
+        "far-income-statement.moving-an-item-between-lines.card-example": 1,
+        "far-income-statement.moving-an-item-between-lines.card-matters": 1
+      }
     }
   ]
 }

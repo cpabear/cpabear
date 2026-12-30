@@ -199,3 +199,81 @@ Cr. Fair value adjustment (AFS)[a] 8,000
 ```
 
 The \$8,000 is now a realized gain in net income, so it comes out of OCI.
+
+## oci-in-the-year-of-sale
+title: OCI in the year of sale
+section: a-gain-that-changes-before-the-sale
+
+AFS bonds bought at par for \$50,000. Fair value \$56,000 at last year-end, sold this year for \$54,000.
+
+This year's OCI, ignoring taxes?
+
+???
+
+**\$6,000 loss**, in two parts:
+
+- Holding loss up to the sale: \$54,000 - \$56,000 = (\$2,000)
+- Reclassification of the realized gain: \$50,000 - \$54,000 = (\$4,000)
+
+Together they take out the \$6,000 gain that was in AOCI.
+
+## afs-sale-two-measures
+title: One sale, two measures
+section: a-gain-that-changes-before-the-sale
+
+AFS bond sold: net income vs. comprehensive income
+
+???
+
+**Net income** counts from **amortized cost**: the whole realized gain or loss.
+
+**Comprehensive income** counts from the **fair value at the last year-end**: only this year's change in value.
+
+So one sale can add a gain to net income and a loss to comprehensive income.
+
+## reclassifying-a-loss
+title: Reclassifying a loss
+section: when-a-loss-comes-back
+
+Loss reclassified out of AOCI: effect on net income, OCI, and comprehensive income
+
+???
+
+- **Net income:** decreases.
+- **OCI:** increases by the same amount.
+- **Comprehensive income:** no change. The loss was counted there when it arose.
+
+## part-of-an-afs-holding-sold
+title: Part of a holding sold
+section: when-a-loss-comes-back
+
+Part of an AFS bond holding sold: what leaves AOCI?
+
+???
+
+Only the unrealized gain or loss on the **bonds sold**. It moves to net income, and the rest stays in AOCI with the bonds that are kept.
+
+## equity-method-sale-two-parts
+title: Sale of equity method shares
+section: when-the-investor-sells-its-shares
+
+Equity method shares sold: two parts of the gain
+
+???
+
+1. The proceeds less the **carrying amount** of the shares sold.
+2. The same fraction of the investee's OCI held in the **investor's AOCI**.
+
+An accumulated OCI gain makes the gain on the sale larger, and an accumulated loss makes it smaller.
+
+## aoci-on-shares-kept
+title: AOCI on the shares kept
+section: when-the-investor-sells-its-shares
+
+Some shares sold, significant influence lost: AOCI on the shares kept
+
+???
+
+The investee's OCI that goes with those shares is **offset against their carrying amount**. It is not income.
+
+Only the part that goes with the shares sold is in the gain or loss on the sale. If significant influence remained, the rest would stay in AOCI.

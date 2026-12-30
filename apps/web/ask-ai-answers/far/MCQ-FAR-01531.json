@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01531",
+  "hash": "2b7098ef20b6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $213,000: Kodiak bought $195,000 of equipment and also paid down $18,000 that it owed equipment vendors from before.\n\n**$177,000.** This subtracts the $18,000 change in the payable: $195,000 - $18,000. That would be right if the payable had grown. It fell, from $40,000 to $22,000, which means that Kodiak paid for more than it bought this year.\n\n**$195,000.** This stops one step early. It is the amount bought: $705,000 - $640,000 + $95,000 + $35,000. The statement reports what was paid, so the change in what Kodiak owes for equipment still has to go in.\n\n**$206,000.** This uses the $28,000 of sale proceeds in the equipment account, which gives purchases of $188,000 and then $188,000 + $18,000. The account does not record the price. It loses what the machine was carried at, and a machine sold for $28,000 at a $7,000 loss was carried at $35,000. The answer comes out $7,000 too low, which is exactly the loss.\n\n**$213,000.** This is the answer: $195,000 + $18,000. The purchases rebuild the account to $705,000 after depreciation and the sale took out $130,000, and the $18,000 pays older bills.\n\nThe $28,000 that Kodiak received is an investing inflow on a separate line, so it does not reduce the $213,000.",
+      "followups": [
+        "What if the machine had been sold at a gain?",
+        "Why is the payable to equipment vendors kept separate?",
+        "What if some equipment had been leased?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to work out a cash payment that no one gives you. A balance sheet account ties four things together: the starting balance, what went in, what came out, and the ending balance. When three are known, the fourth is whatever makes the account work.\n\nFor equipment net of accumulated depreciation, two things take the balance down. One is the year's depreciation. The other is the **carrying amount** of whatever was sold. The sale price never enters the account, because the difference between the price and the carrying amount goes to the income statement as a gain or a loss. So carrying amount = proceeds - gain, or proceeds + loss.\n\nWhat fills the gap is the equipment **bought**, and that is not always what was **paid**. Purchases on credit pass through a payable first. That second account works in the same way: the balance owed at the start, plus purchases, less payments, gives the balance owed at the end. If the payable rises, some purchases are still unpaid, and less was paid than bought. If it falls, more was paid than bought.\n\nFor Kodiak, the equipment account gives $195,000 of purchases. The payable fell by $18,000, so the payment was $213,000. See [Cash Paid for Equipment](/textbook/far/financial-statement-presentation/statement-of-cash-flows#cash-paid-for-equipment).",
+      "followups": [
+        "How does this work with cost and accumulated depreciation shown separately?",
+        "Where does the loss go under the indirect method?",
+        "Which purchases of equipment use no cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01531.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the sale took out of the account.** Kodiak sold the machine for $28,000 at a $7,000 loss, so its carrying amount was $28,000 + $7,000 = $35,000.\n2. **Take the known items out of the opening balance.** $640,000 - $95,000 of depreciation - $35,000 = $510,000.\n3. **Solve for the purchases.** The account ended at $705,000, so Kodiak bought $705,000 - $510,000 = $195,000.\n4. **Turn purchases into payments.** Kodiak owed vendors $40,000 at the start and $22,000 at the end. It paid $40,000 + $195,000 - $22,000 = $213,000.\n\nKodiak reports $213,000 of cash paid for equipment, an investing outflow.\n\nStep 4 is the easy one to skip or to reverse. Skipping it gives $195,000, and subtracting the $18,000 decrease gives $177,000. Writing out the payable's own balances, as above, gets the direction right without a rule to remember.",
+      "followups": [
+        "What if the payable had risen to $58,000?",
+        "How would I find the loss if purchases were given?",
+        "What is Kodiak's net cash used in investing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01531.mcq-explain-choices": 1,
+    "MCQ-FAR-01531.mcq-concept": 1,
+    "MCQ-FAR-01531.mcq-steps": 1
+  }
+}

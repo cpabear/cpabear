@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01510",
+  "hash": "e8ff321e5276",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The note is current, because Sloth replaced it a day after the statements were issued and had signed no financing agreement before then.\n\n**Current, because it was replaced after the statements were issued.** This is the answer. A company can show that it is able to refinance a note only up to the day it issues its statements. On March 5, all that Sloth had was an intention. What happened on March 6 is outside the evaluation period, however close it was.\n\n**Current, because no event after year-end can change a classification.** This reaches the right classification with a rule that does not exist. If the same loan had replaced the note on March 4, the note would have been noncurrent. A lender's waiver of a broken covenant can keep a loan noncurrent in the same way.\n\n**Noncurrent, because it was replaced before the date it was due.** The note was due on March 20, so Sloth did avoid paying it with current assets. That is why the choice is tempting. But readers of the March 5 statements could not have known it, and the rule asks what the company could show when it issued them.\n\n**Noncurrent, because Sloth intended at year-end to replace it.** Intent is one half of the test. The other half is the ability to refinance, shown by doing it or by signing a qualifying agreement with a lender. A plan by itself does not mean that a lender will agree.",
+      "followups": [
+        "Does Sloth correct its statements after March 6?",
+        "What must a qualifying financing agreement include?",
+        "How is the note shown in next year's comparative statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deadline for refinancing a short-term note.\n\nA note due within a year is normally a current liability, because the company will pay it with current assets. If long-term debt replaces it, no current assets are used, so calling it current would make the company look shorter of cash than it is. That is why the rule lets the note be noncurrent. To keep companies from claiming this on hope alone, it asks for two things:\n\n- **Intent** to refinance the note on a long-term basis, and\n- **Ability** to do so, shown before the statements are issued (or available to be issued). The company shows it by completing the refinancing or by signing a financing agreement that meets certain conditions.\n\nThe end of the evaluation period is a firm line. On one side of it, the company describes the debt using what it can prove. On the other side, the statements are in readers' hands, and later events belong to the next period. The statements are not wrong when a refinancing follows a day later. They said what was known.\n\nSloth had the intent from November. Its statements were issued on March 5, Year 2, with no new loan and no agreement, so the ability was missing. The note stays current. A waiver of a broken covenant has the same deadline. See [Debt Refinanced or a Covenant Waived After Year-End](/textbook/far/special-topics-and-transactions/subsequent-events#debt-refinanced-or-waived-after-year-end).",
+      "followups": [
+        "How much of a note can be noncurrent?",
+        "What if Sloth paid the note in cash, then borrowed?",
+        "Would Sloth's evaluation period differ if it were private?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01510.mcq-explain-choices": 1,
+    "MCQ-FAR-01510.mcq-concept": 1
+  }
+}

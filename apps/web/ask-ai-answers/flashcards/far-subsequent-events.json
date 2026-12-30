@@ -386,6 +386,53 @@
       }
     },
     {
+      "question": "far-subsequent-events.repair-bill-below-accrual",
+      "hash": "e02bb026a6e2",
+      "answers": [
+        {
+          "id": "far-subsequent-events.repair-bill-below-accrual.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An accrual is an estimate of a debt that already exists. The bill that comes later does not create the debt. It tells the company how large the debt was all along.\n\n**Why the old year changes.** The repairs were finished in December, so the company had the benefit and owed the money by December 31. The bill arrived before the statements were issued, so there is still time to use it. Reporting $30,000 when the company knows the figure is $27,000 would be reporting a number it knows is wrong.\n\n**Why it can go down.** Many people remember subsequent events as bad news: a lawsuit costs more, a customer fails. The rule has no such lean. A recognized event moves an estimate to the better figure, whichever way that is. Here, the liability and the expense both fall.\n\n**What it is confused with:**\n\n- **A gain contingency.** A gain from a lawsuit that the company brings waits until it is realized. A lower bill is not a gain. It is a smaller cost.\n- **An error.** The $30,000 was a fair estimate, so nothing was misstated on purpose or by mistake. No prior period is restated.\n- **A January repair.** If the work had been done after year-end, nothing would be owed at December 31, and the whole cost would belong to the new year.\n\nThe entry is dated December 31, because it corrects the year-end figures before anyone outside sees them.",
+          "followups": [
+            "What if the bill arrives after issuance?",
+            "Which other estimates change after year-end?",
+            "How does this differ from a gain contingency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.repair-bill-below-accrual.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask when the cost arose.** The repairs were done in December, so the cost and the debt belong to the old year.\n2. **Ask when the evidence came.** The bill arrived before issuance, so it changes the year-end figures.\n3. **Compare the estimate with the bill.** $30,000 - $27,000 = $3,000. The accrual is $3,000 too high.\n4. **Reduce the liability.** A liability goes down with a debit, so debit Accrued liabilities for $3,000. The balance is now $27,000, the amount on the bill.\n5. **Reduce the expense.** The accrual was charged to Repairs expense, so credit that account for $3,000. Pretax income for the old year rises by $3,000.\n\nAn easy mistake is to record the whole bill as a new entry of $27,000. The draft already has $30,000, so that would leave $57,000 of cost for one repair. Record only the difference.\n\nThe other mistake is to do nothing, because the estimate was on the safe side. An estimate that is known to be too high is as wrong as one that is too low.",
+          "followups": [
+            "What would the entry be for a $34,000 bill?",
+            "What entry records the payment in February?",
+            "Does the adjustment change income taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.repair-bill-below-accrual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Estimates that are allowed to stay too high become a place to hide profit. That is why the rule makes a company correct them in both directions.\n\nSuppose Honey Bear Co. earns about $400,000 a year. At December 31, it accrues $90,000 for repairs. In February, before it issues its statements, the bill comes in at $50,000.\n\n- **If it adjusts,** the old year's expense falls by $40,000, and each year shows what its own repairs cost.\n- **If it leaves the accrual alone,** the old year's pretax income is $40,000 too low. When the bill is paid in the new year, the extra $40,000 is reversed and lifts the new year's income by the same amount. The new year looks $80,000 better than the old one, compared with the truth.\n\nA lender that sees income jump may believe that the business has improved. A manager whose bonus depends on growth gets paid for it. Nothing improved at all. One bill was smaller than expected, and the company knew that before anyone read the statements.\n\nAn extra accrual that looks careful can mislead as much as a missing one. The final bill is hard evidence, and using it takes the choice away from the person who would like income to move.",
+          "followups": [
+            "What does an auditor look for in unpaid bills?",
+            "How is a change in estimate reported later?",
+            "Can a company accrue extra to be safe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.repair-bill-below-accrual.card-detail": 1,
+        "far-subsequent-events.repair-bill-below-accrual.card-steps": 1,
+        "far-subsequent-events.repair-bill-below-accrual.card-matters": 1
+      }
+    },
+    {
       "question": "far-subsequent-events.type-ii-examples",
       "hash": "cfca91f9df68",
       "answers": [
@@ -959,6 +1006,241 @@
         "far-subsequent-events.sale-plan-after-year-end.card-example": 3,
         "far-subsequent-events.sale-plan-after-year-end.card-matters": 3,
         "far-subsequent-events.sale-plan-after-year-end.card-detail": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.shares-sold-after-year-end",
+      "hash": "5af04311bd55",
+      "answers": [
+        {
+          "id": "far-subsequent-events.shares-sold-after-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "EPS compares a year's earnings with the shares whose money was at work during that year. Shares sold in January had no part in earning last year's income, so they stay out of last year's average.\n\n**What the sale is.** It is new financing: the company and its new owners struck a deal after the balance sheet date. That makes it a Type II event. On December 31 there was no cash from it and there were no such shares, so the balance sheet leaves out both.\n\n**What the notes say.** If the sale is important to readers, the company discloses it, with the number of shares and the amount raised. A very large sale may even call for pro forma data beside the year-end figures.\n\n**What it is confused with.** A stock split or a stock dividend also adds shares after year-end, and those do restate EPS. The difference is money:\n\n- **Nobody paid:** the same company is in more pieces, so every period shown uses the new count.\n- **Buyers paid:** the company has grown, so past periods keep their own count.\n\n**Size does not matter.** A company may sell more shares in January than it had in December. The rule holds, because the test is whether the company received resources, and not how many shares it issued.\n\n**In the next year,** the new shares count in EPS from the date of the sale. They are weighted by the part of the year that they were outstanding.",
+          "followups": [
+            "How are shares sold during the year weighted?",
+            "When does a sale of shares need pro forma data?",
+            "What happens to EPS after a stock dividend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.shares-sold-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. earned $600,000 in Year 1 and had 200,000 shares outstanding all year, with no preferred stock. On February 8, Year 2, before issuing its Year 1 statements, it sells 100,000 new shares for $1,500,000.\n\n1. **Year 1 basic EPS:** $600,000 ÷ 200,000 = $3.00. The February shares are not counted.\n2. **December 31, Year 1, balance sheet:** 200,000 shares, and none of the $1,500,000.\n3. **Notes:** Koala discloses the sale, which raised a large amount for a company of its size.\n\nCounting the new shares would give $600,000 ÷ 300,000 = $2.00. That figure would divide Year 1's earnings among owners who had put in nothing until February.\n\n**Change one fact.** Koala does not sell the 100,000 shares. It issues them to its present shareholders as a 50% stock dividend, for no payment. Now nobody has added any resources, so the new count applies to Year 1 too, and basic EPS is $2.00. The number of new shares is the same in both cases. What differs is whether the company received anything for them.",
+          "followups": [
+            "What would Koala's Year 2 weighted average be?",
+            "What would the note about the sale say?",
+            "What if the shares were sold on December 31?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.shares-sold-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer often judges the price of a share by last year's EPS. If shares sold after year-end slip into the count, that figure falls for a reason that has nothing to do with last year.\n\nSuppose Grizzly Inc. earned $800,000 on 400,000 shares, or $2.00 a share. In January it sells 100,000 more shares for $3,000,000, and its accountant includes them.\n\n- EPS becomes $800,000 ÷ 500,000 = $1.60, a fall of 20%.\n- Say that investors pay 15 times earnings. They would value a share at $24 instead of $30.\n- EPS was $1.90 the year before. Grizzly had grown, but it now reports a decline.\n\nA shareholder who sells at $24 has lost $6 a share to a counting mistake. The company suffers as well, because its next sale of shares will bring in less.\n\nLeaving out the balance sheet half causes a different problem. If the year-end balance sheet counted the 100,000 shares without the $3,000,000, it would show shares that had brought in nothing. If the cash were shown too, a lender would think that Grizzly had it in December, when it may have been close to running out.\n\nKeeping the sale in the new year ties the money, the shares, and the earnings to the same period.",
+          "followups": [
+            "How will the new shares affect next year's EPS?",
+            "Where would readers find out about the sale?",
+            "Which events after year-end do restate EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.shares-sold-after-year-end.card-detail": 1,
+        "far-subsequent-events.shares-sold-after-year-end.card-example": 1,
+        "far-subsequent-events.shares-sold-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.split-in-sec-balance-sheet",
+      "hash": "b25f3c49e8dc",
+      "answers": [
+        {
+          "id": "far-subsequent-events.split-in-sec-balance-sheet.card-detail.v1",
+          "preset": "card-detail",
+          "text": "By the time readers open the statements, the old shares no longer exist. A balance sheet that gave the old count would describe pieces that nobody owns any more, next to an EPS figure that already uses the new ones. Showing the new count keeps the two in step.\n\n**Where the rule comes from.** It is the SEC staff's view, so it is stated for companies that file with the SEC. The restating of EPS, by contrast, applies to every company that reports EPS, whether or not it files with the SEC.\n\n**Which changes it covers.** A stock split, a stock dividend, and a reverse split all qualify, as long as they come before the statements are issued. In each of them, the count changes and the company's resources do not.\n\n**What moves and what does not.** The number of shares changes, and so do per-share figures such as EPS. Total stockholders' equity stays the same, because no money came in or went out. Assets, liabilities, and net income are untouched.\n\n**What the note does.** It tells readers why the count differs from the one they saw last year. It explains that the change was applied to past periods and gives its date.\n\n**What it is confused with.** A sale of shares after year-end also raises the count, but buyers paid for those shares. That sale is new financing, so the year-end count leaves it out.",
+          "followups": [
+            "How does the split affect earnings per share?",
+            "Is the par value changed by a split?",
+            "What if the split came after the statements were issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.split-in-sec-balance-sheet.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. files with the SEC. At December 31, Year 1, it has 300,000 shares outstanding, with a par value of $2, and $4,000,000 of total stockholders' equity. On January 30, Year 2, it splits its stock four for one, and the par value goes to $0.50. It issues its Year 1 statements on February 27.\n\n- **Shares outstanding at year-end:** 300,000 × 4 = 1,200,000.\n- **Common stock:** 1,200,000 × $0.50 = $600,000, the same as 300,000 × $2.\n- **Total equity:** still $4,000,000.\n- **Comparative figures:** last year's count is multiplied by four too, so that the two columns agree.\n- **Notes:** Polar explains the split and says that it took place on January 30, Year 2.\n\n**Change one fact.** The split takes place on March 10, after the statements are issued. The Year 1 statements keep 300,000 shares, because they were right when they came out. The new count first appears in the next statements that Polar issues, and the Year 1 figures shown there for comparison are restated.",
+          "followups": [
+            "What would Year 1 EPS be on net income of $900,000?",
+            "How would a sale of shares be shown?",
+            "What if Polar had declared a stock dividend instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.split-in-sec-balance-sheet.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Share counts are used in arithmetic that readers do for themselves. If the count and the price of a share come from different sides of a split, the result can be wildly wrong.\n\nSuppose Panda Industries has 1,000,000 shares that trade at $90. In January, it splits its stock three for one, and the price settles near $30. Its year-end statements come out in March.\n\n- **With the old count,** an investor multiplies 1,000,000 shares by the $30 price in March and gets a company worth $30,000,000.\n- **With the new count,** it is 3,000,000 shares at $30, or $90,000,000, the same as before the split.\n\nThe first investor is off by $60,000,000. A company that wanted to buy Panda, or a lender that compares debt with market value, could go wrong in the same way. Someone who computes equity per share would make the opposite mistake. They would report three times the equity that a share really has.\n\nNothing in the business changed in January. Restating the count, with a note that says why, lets readers use the balance sheet with the prices they see. It also spares them from working out on their own whether a figure comes from before the split or after it.",
+          "followups": [
+            "Why does a split leave total equity unchanged?",
+            "Which other figures are restated for a split?",
+            "Must a private company restate its share count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.split-in-sec-balance-sheet.card-detail": 1,
+        "far-subsequent-events.split-in-sec-balance-sheet.card-example": 1,
+        "far-subsequent-events.split-in-sec-balance-sheet.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.debt-events-that-reach-back",
+      "hash": "77b598ecf080",
+      "answers": [
+        {
+          "id": "far-subsequent-events.debt-events-that-reach-back.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The word \"current\" is a prediction. It says that a debt will be paid with current assets within the next year. For these two events, what happens before the statements are issued shows whether the prediction is right, so the rules let it count.\n\n**The refinancing.** Once long-term debt replaces a short-term note, the company does not need its current assets to pay it. Only the part that was replaced moves. If the company pays some of the note with its own cash, that part did use current assets and stays current. A company that has not refinanced yet can also qualify by signing a financing agreement that the lender cannot easily leave.\n\n**The waiver.** A lender that can call a loan because of a broken covenant could demand its money at any time, so the loan is current. If the lender gives up that right for more than a year from the balance sheet date, the danger is gone, and the loan's own due date decides again. A waiver that ends within the year leaves the loan current.\n\n**Why these are not ordinary Type I events.** Nothing about the size of the debt at year-end was in doubt. The new loan and the waiver are new agreements. Debt simply has rules of its own for this, in ASC 470-10.\n\n**The deadline** is the same for both: before the statements are issued, or available to be issued.",
+          "followups": [
+            "What if the waiver covers only six months?",
+            "What conditions must a financing agreement meet?",
+            "What do the notes say about these events?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.debt-events-that-reach-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. issues its Year 1 statements on March 15, Year 2. At December 31, Year 1, it owes a $90,000 note due in March and a $240,000 loan due in Year 5. It had broken a covenant of the loan in the fall, so the bank could call it.\n\n1. **February 10:** Bear borrows $90,000, all due in three years, and pays the note with it. The whole $90,000 moves to noncurrent.\n2. **March 1:** The bank gives up its right to call the loan until January 31, Year 3. That is 13 months after the balance sheet date, so the $240,000 stays noncurrent.\n\nBear still owes $330,000 at year-end, but none of it is current.\n\n**Change one fact.** The bank's waiver runs only until June 30, Year 2. The bank could then demand its money six months after the balance sheet date, so the $240,000 is current. The note is not affected. Current liabilities are $240,000 higher than before, and total liabilities are the same.",
+          "followups": [
+            "What if Bear had paid $30,000 of the note in cash?",
+            "What if the bank signed the waiver on March 20?",
+            "How would a grace period change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.debt-events-that-reach-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders and suppliers read current liabilities to judge whether a company can pay its bills this year. A long-term debt in that group by mistake can cause the very trouble it seems to show.\n\nSuppose Kodiak Corp. has $500,000 of current assets and $250,000 of current liabilities, plus a $300,000 loan due in Year 6. It broke a covenant in December. In January, the bank waived its right to call the loan for 18 months.\n\n- **Shown correctly,** the loan is noncurrent, and the current ratio is $500,000 ÷ $250,000 = 2.00.\n- **Shown as current,** the ratio is $500,000 ÷ $550,000, or about 0.91. A supplier may stop selling on credit, and another lender whose own covenant requires a ratio of 1.5 may call its loan.\n\nThe opposite mistake hurts the reader. If the waiver covered only three months and Kodiak still showed the loan as noncurrent, a supplier would see a safe 2.00. The bank could in fact demand $300,000 by spring.\n\nTotal liabilities are the same in every version, so a reader who looks only at the total would miss the difference. The classification carries the warning, which is why the rules say exactly how long a waiver has to last.",
+          "followups": [
+            "What makes a covenant violation a default?",
+            "What must Kodiak disclose about the waiver?",
+            "Why must a waiver last more than a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.debt-events-that-reach-back.card-detail": 1,
+        "far-subsequent-events.debt-events-that-reach-back.card-example": 1,
+        "far-subsequent-events.debt-events-that-reach-back.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.refinanced-a-day-late",
+      "hash": "ff508f2bb6f2",
+      "answers": [
+        {
+          "id": "far-subsequent-events.refinanced-a-day-late.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A short-term note may be noncurrent at year-end only if the company can prove, by the day its statements go out, that it will not need current assets to pay it. A loan signed the next morning proves nothing about what was known the day before.\n\n**What counts as proof.** There are two kinds. The company has already replaced the note with long-term debt, or it has signed a qualifying financing agreement. An intention, a talk with a bank, or a good credit record is not enough.\n\n**Which day is the deadline.** For an SEC filer, it is the day the statements are issued. For most other companies, it is the day they are available to be issued, which may be earlier.\n\n**What happens to the statements.** They stay as they are. They were right on the day they were issued, so there is no error to correct. The new loan appears in the next period's statements, and the note is still shown as current at the old year-end.\n\n**What it is confused with.** The note's own due date is a different deadline. A company may refinance well before the note is due and still be too late for its statements.\n\n**The same line applies to a waiver.** If a lender gives up its right to call a loan the day after the statements are issued, the loan was a current liability in them, because the lender could still have asked for its money.",
+          "followups": [
+            "What are the conditions for a financing agreement?",
+            "Can the company delay issuing its statements?",
+            "Which part of a note stays current after refinancing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.refinanced-a-day-late.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment files with the SEC. It owes a $150,000 note due April 30, Year 2, and wants to replace it with a five-year loan. It issues its Year 1 statements on March 10.\n\n- **The bank signs the loan on March 11.** By March 10, Cub had only an application at the bank. The $150,000 is a current liability at December 31, Year 1.\n- **The note is still seven weeks from its due date.** That does not help, because the due date is not the test.\n- **The new loan** first shows in the statements for the quarter that ends March 31, Year 2.\n\n**Change one fact.** On March 5, Cub and the bank sign an agreement that lets Cub borrow the full $150,000, for five years, at any time before the end of Year 3. The bank is sound, the terms are written down, and it cannot cancel at will. Cub has now shown its ability to refinance before March 10, although no money has moved. The $150,000 is noncurrent at December 31, Year 1.",
+          "followups": [
+            "What if the agreement covered only $100,000?",
+            "What if the bank could cancel at any time?",
+            "What does Cub disclose about the agreement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.refinanced-a-day-late.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A firm deadline protects readers from companies that promise a refinancing they may never get.\n\nSuppose Sloth Security has $300,000 of current assets and $200,000 of other current liabilities. It also has a $250,000 note due in April. It expects to replace the note and says so, but by the day it issues its statements no bank has agreed.\n\n- **If Sloth shows the note as noncurrent,** its current ratio is $300,000 ÷ $200,000 = 1.50. A supplier sees a comfortable company and ships $80,000 of goods on credit.\n- **Shown as current,** the ratio is $300,000 ÷ $450,000, or about 0.67. The supplier sees that Sloth cannot pay April's note without help, and asks for cash.\n\nIf the bank says no in April, the supplier in the first case is standing in line with everyone else for its $80,000.\n\nWhen a refinancing comes a day late, the strict answer seems unfair to the company. But readers used the statements on the day they came out, when the money was not yet certain. The company has its own remedies. It can sign the agreement earlier, or explain its plans in the notes. It cannot report as settled something that depended on another party's decision.",
+          "followups": [
+            "Can intent alone ever change a classification?",
+            "When might this raise a going concern question?",
+            "How does the current ratio react to a refinancing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.refinanced-a-day-late.card-detail": 1,
+        "far-subsequent-events.refinanced-a-day-late.card-example": 1,
+        "far-subsequent-events.refinanced-a-day-late.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.eps-after-three-events",
+      "hash": "6f943e9c4e6a",
+      "answers": [
+        {
+          "id": "far-subsequent-events.eps-after-three-events.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the three events meets a different rule, and EPS has two parts that they can touch. The settlement changes the top of the fraction, the split changes the bottom, and the sale of shares changes neither.\n\n**The settlement changes net income.** The suit comes from last year, so the loss was there at year-end, and the settlement shows how large it was. It is a Type I event. The extra $20,000 goes into the old year, before any tax effect.\n\n**The split changes the share count.** It is a new decision, so it is not recorded as a Type I event would be. But EPS is a figure per share, and the old shares are gone. The new count is used for every period shown, as if the split had come at the start.\n\n**The sale changes neither.** Buyers paid for those shares, and their money had not earned anything last year. The company discloses the sale if it is material.\n\n**Order does not matter for the answer.** The shares sold are left out whether they were sold before the split or after it.\n\n**What it is confused with.** It is easy to think that every new share before issuance counts, or that none does. Ask whether the company received something for the shares. It is also easy to update the share count and forget that net income has changed. Correct the numerator first, then the denominator.",
+          "followups": [
+            "What if the company had preferred stock?",
+            "How would a stock dividend change the count?",
+            "What if the suit came from a January accident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.eps-after-three-events.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Correct net income.** The suit is from last year, so its extra loss belongs to that year: $500,000 - $20,000 = $480,000.\n2. **Restate the shares for the split.** Two for one doubles the count, as if it had happened at the start of the year: 100,000 × 2 = 200,000.\n3. **Leave out the shares sold.** The 50,000 shares brought in new money after year-end, so they are not in last year's count.\n4. **Divide.** $480,000 ÷ 200,000 = **$2.40**.\n\nEach mistake has its own wrong figure, which helps you find a slip in your own work:\n\n- **Draft income:** $500,000 ÷ 200,000 = $2.50.\n- **No split:** $480,000 ÷ 100,000 = $4.80.\n- **Shares sold included:** $480,000 ÷ 250,000 = $1.92.\n\nThe last one is the easiest to make, because all of the new shares exist by the time the statements are issued.",
+          "followups": [
+            "What would EPS be after a 10% stock dividend?",
+            "How would income tax change the $20,000?",
+            "What EPS is shown for the year before?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-subsequent-events.eps-after-three-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "EPS is one number, so a reader cannot see which part of it went wrong. Two mistakes can even hide each other.\n\nSuppose Grizzly Inc.'s draft shows $900,000 of net income on 300,000 shares. Before issuance, a lawsuit from last year costs $90,000 more than was accrued, and the stock is split two for one. Correct EPS is $810,000 ÷ 600,000 = $1.35.\n\n- **A clerk forgets the split.** EPS is $810,000 ÷ 300,000 = $2.70, twice what one of today's shares earned. Someone who pays 12 times earnings offers $32.40 for a share that is worth $16.20 on that basis.\n- **A clerk forgets the settlement.** EPS is $900,000 ÷ 600,000 = $1.50. Suppose that managers get a bonus if EPS reaches $1.45. They are paid for a target that the company missed.\n\nThe first mistake is large, and someone may notice it. The second is small, looks reasonable, and still moves money to the wrong people.\n\nGoing through the events one at a time, and asking of each whether it changes income, shares, both, or neither, is slower than adjusting for everything at once. It is also the only way to be sure that the figure on the page is the one that shareholders earned.",
+          "followups": [
+            "Where is EPS shown in the statements?",
+            "How do auditors look for subsequent events?",
+            "What does a company disclose about a split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.eps-after-three-events.card-detail": 1,
+        "far-subsequent-events.eps-after-three-events.card-steps": 1,
+        "far-subsequent-events.eps-after-three-events.card-matters": 1
       }
     }
   ]

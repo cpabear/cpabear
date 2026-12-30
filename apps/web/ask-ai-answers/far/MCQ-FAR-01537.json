@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01537",
+  "hash": "7677a43c0840",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $725,000. A year's cost of goods sold moves by the change in the inventory difference during that year. In Year 3 the difference shrank by $25,000, so FIFO makes the cost higher.\n\n**$635,000.** This is $700,000 - $65,000. It uses the whole difference at December 31, Year 3, but that amount built up over all the years so far. Most of it was already there when Year 3 began, and it belongs to earlier years.\n\n**$675,000.** This is $700,000 - $25,000, the right amount in the wrong direction. It is tempting because FIFO is known for lower cost and higher income when prices rise. That holds only in a year when the difference between the methods grows.\n\n**$718,750.** This is $700,000 + $25,000 × 75%. Taking the tax off is right for net income and for the adjustment to retained earnings. Cost of goods sold is a line above income taxes, so it takes the full $25,000. The $6,250 of tax appears as lower income tax expense.\n\n**$725,000.** This is the answer. On FIFO, Year 3 starts with $90,000 more inventory, which is added in cost of goods sold, and ends with $65,000 more, which is subtracted: $700,000 + $90,000 - $65,000.\n\nThe $50,000 at December 31, Year 1, plays no part here. It belongs to Year 2's computation, and Panda does not present Year 2. The effect of all the years before Year 3 is one adjustment to retained earnings at January 1, Year 3: $90,000 × 75% = $67,500, an increase.",
+      "followups": [
+        "How much does Year 3 net income change?",
+        "What makes the difference between LIFO and FIFO shrink?",
+        "What if Panda also presented Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change of inventory method is split among the years. Two ideas do the work.\n\n**A difference at a date is a total.** Beginning inventory and purchases have only two places to go: ending inventory or cost of goods sold. So if FIFO inventory is $90,000 above LIFO inventory at the end of Year 2, FIFO has sent $90,000 less to cost of goods sold over all the years up to then. That total belongs on the balance sheet at that date and, net of tax, in retained earnings.\n\n**A change in the difference is one year's part.** One year's ending inventory is the next year's beginning inventory. A year therefore meets the difference twice. The one at its start raises its cost, and the one at its end lowers it. What is left is the change during the year:\n\n- When the difference grows, cost of goods sold is lower on FIFO and income is higher. This is usual when prices rise.\n- When it shrinks, the cost is higher and income is lower. This can happen when prices fall, or when a company sells off old stock.\n\nPanda's difference went from $90,000 to $65,000 in Year 3, so Year 3's cost goes up by $25,000.\n\nAn earlier year is presented again because the new principle is applied as if it had always been used. Only the lines that the method touches move: cost of goods sold, income tax expense, and the totals below them. See [The Earlier Years as Adjusted](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-earlier-years-as-adjusted).",
+      "followups": [
+        "Why is the change applied to earlier years at all?",
+        "Does FIFO always give higher income when prices rise?",
+        "What entry does Panda make on January 1, Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01537.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the difference at each end of Year 3.** The year begins with the $90,000 of December 31, Year 2, and ends with the $65,000 of December 31, Year 3.\n2. **Start from the cost on LIFO.** Panda reported $700,000.\n3. **Add the beginning difference.** Beginning inventory is added in cost of goods sold, and FIFO's is $90,000 higher: $700,000 + $90,000 = $790,000.\n4. **Subtract the ending difference.** Ending inventory is subtracted, and FIFO's is $65,000 higher: $790,000 - $65,000 = $725,000.\n5. **Check the direction.** The difference shrank by $90,000 - $65,000 = $25,000. A shrinking difference means a higher cost on FIFO, and $725,000 is $25,000 above $700,000.\n\nLeave the $50,000 and the tax rate alone. The first belongs to Year 2, and the second matters only for lines below pretax income.\n\nThe slip to avoid is taking the $25,000 off because FIFO \"lowers cost.\" It lowers the cost only in a year when the difference grows.",
+      "followups": [
+        "How would the steps change for net income?",
+        "What if the difference had grown to $110,000?",
+        "Where does the effect on Years 1 and 2 go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01537.mcq-explain-choices": 1,
+    "MCQ-FAR-01537.mcq-concept": 1,
+    "MCQ-FAR-01537.mcq-steps": 1
+  }
+}

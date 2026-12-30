@@ -148,8 +148,12 @@ const marked = (html: string, page: Page, problems: string[]): string => {
       const plain = plainOf(words);
       const [w, h] = [Math.max(wideOf(plain), 20), 36 * 1.35];
       const paths = drawnFor(style, n, plain, { x: 0, y: 0, w, h });
-      const size = `calc(100% + ${2 * PAST}px)`;
-      return `<svg class="ink ${style}" viewBox="${-PAST} ${-PAST} ${+(w + 2 * PAST).toFixed(1)} ${+(h + 2 * PAST).toFixed(1)}" preserveAspectRatio="none" style="left:-${PAST}px;top:-${PAST}px;width:${size};height:${size}">${paths}</svg>${words}`;
+      // In parts of the words' own box, so that the mark reaches as far past
+      // them as it does on a slide, whatever size they are.
+      const share = (part: number, whole: number) => `${+((100 * part) / whole).toFixed(2)}%`;
+      const [wide, high] = [w + 2 * PAST, h + 2 * PAST];
+      const place = `left:${share(-PAST, w)};top:${share(-PAST, h)};width:${share(wide, w)};height:${share(high, h)}`;
+      return `<svg class="ink ${style}" viewBox="${-PAST} ${-PAST} ${+wide.toFixed(1)} ${+high.toFixed(1)}" preserveAspectRatio="none" style="${place}">${paths}</svg>${words}`;
     },
   );
 };

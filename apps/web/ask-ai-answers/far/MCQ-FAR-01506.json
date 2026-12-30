@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01506",
+  "hash": "353c78e54468",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01506.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000, because both bills are for work that was finished by December 31, so each accrual changes to the amount on its bill.\n\n**$145,000.** This keeps the year-end estimates, $60,000 + $85,000. It is tempting because the estimates were reasonable when Kodiak made them. But an estimate stays open to better evidence until the statements are issued, and a final bill is the best evidence there is of what Kodiak owed for work already done.\n\n**$150,000.** This is the answer: $72,000 + $78,000. The legal work and the machine repairs were both done in Year 1, so Kodiak owed for them at year-end. Only the amounts were uncertain, and the bills settle them.\n\n**$157,000.** This is $72,000 + $85,000. It takes the higher legal bill and ignores the lower repair bill, as if only bad news could change the statements. That borrows the rule for gain contingencies, which wait until they are realized. A cost that comes in under its estimate is not a gain contingency. It is a better measure of a liability, so the liability goes down.\n\n**$165,000.** This adds the $15,000 for the truck to the two bills. Kodiak did pay it before the statements were issued, which makes it look like the others. But the truck was damaged on January 9, Year 2. On December 31 nothing was wrong with it and Kodiak owed nothing, so the repair is an expense of Year 2.",
+      "followups": [
+        "What entries does Kodiak make for the two bills?",
+        "What if a bill came after the statements were issued?",
+        "Would Kodiak disclose the truck repair in a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01506.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an estimated liability when the real amount becomes known before the statements are issued.\n\nAt year-end, a company often owes for work that nobody has billed yet, so it records its best estimate. The bill arrives weeks later. The bill did not create the debt; it only measured it. That is why it counts as evidence about December 31, and why the event is a recognized (Type I) subsequent event.\n\nThree conditions decide whether the statements change:\n\n- **The cause existed at year-end.** The work was done, the injury had happened, or the goods had been received by then.\n- **The evidence came in time.** It arrived before the statements were issued, or available to be issued if the company is not an SEC filer.\n- **It changes the amount.** The liability becomes the final amount, whether that is higher or lower than the estimate.\n\nThe third point is the one that is easy to miss. Accountants are used to recording losses early and gains late, but that caution is about gain contingencies, such as a lawsuit the company brings. Correcting an estimate of a cost works in both directions.\n\nHere, the legal accrual rises by $12,000 and the repair accrual falls by $7,000. The truck fails the first condition, because it was damaged in January, so it does not touch Year 1. See [Type I: Recognized Subsequent Events](/textbook/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events).",
+      "followups": [
+        "Why must a gain contingency wait until it is realized?",
+        "Does the same rule apply to a lawsuit settlement?",
+        "When are statements \"available to be issued\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01506.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask when each cost arose.** The legal work was done in November and the machine repairs were finished in December, so both were owed at December 31, Year 1. The truck was damaged on January 9, Year 2, so it was not.\n2. **Check the timing of the bills.** Both came before the Year 1 statements were issued, so they are evidence that Kodiak must use.\n3. **Set the legal accrual to its bill.** $72,000, an increase of $72,000 - $60,000 = $12,000.\n4. **Set the repair accrual to its bill.** $78,000, a decrease of $85,000 - $78,000 = $7,000.\n5. **Leave out the truck.** Its $15,000 is a Year 2 expense.\n6. **Add.** $72,000 + $78,000 = $150,000. As a check, $145,000 + $12,000 - $7,000 = $150,000.\n\nThe slip to avoid is adjusting only the estimate that was too low. That leaves the repairs at $85,000 and gives $157,000.",
+      "followups": [
+        "How do the two bills change Year 1 pretax income?",
+        "What if the machine repairs had been finished in January?",
+        "What if only one bill had arrived before issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01506.mcq-explain-choices": 1,
+    "MCQ-FAR-01506.mcq-concept": 1,
+    "MCQ-FAR-01506.mcq-steps": 1
+  }
+}

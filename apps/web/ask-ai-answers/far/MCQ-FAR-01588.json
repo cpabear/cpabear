@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01588",
+  "hash": "d5ee1b402be2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the four cafeterias together. One contract makes Polar run all four, so none of them brings in cash that is independent of the others.\n\n**Each piece of equipment by itself.** A stove earns nothing without the counter, the refrigerators, and the staff around it. An asset is tested alone only when its own cash flows are largely independent of other assets' cash flows, which is rare for equipment.\n\n**Each cafeteria by itself.** This is the tempting one, because each has its own sales records, and for a chain of stores that is often the right level. But being able to measure a cafeteria's results does not make them independent. The one that loses money exists because the contract requires it, and the other three earn what they earn only as long as it stays open.\n\n**The four cafeterias together.** This is the answer. The four are the smallest set of assets whose cash flows stand largely on their own. If the contract as a whole brings in enough cash, the equipment in the weak cafeteria is recoverable along with the rest.\n\n**All of the cafeterias and restaurants together.** An asset group is the lowest level that works, and this goes higher than it has to. The restaurants have customers of their own and would go on without the hospital. Including them could let their profits hide a loss on the cafeterias.",
+      "followups": [
+        "What if Polar could close any cafeteria it liked?",
+        "When is an asset tested with the whole company?",
+        "When should Polar look at its grouping again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Most assets earn cash only together with others, so before a company can test for impairment it has to decide what to test. That unit is the **asset group**: the lowest level at which cash flows are largely independent of the cash flows of the company's other assets.\n\n**Why the lowest level.** A large group lets strong assets cover for weak ones, and a loss stays hidden. So the company looks for the smallest set that still stands on its own.\n\n**Why independent.** If one part cannot be dropped without losing the others, its cash flows are not really its own. A loss there is a cost of earning the rest.\n\n**What to look at.** Ask how the assets are used and what ties them together:\n\n- a contract or a regulator that requires them to be kept as a package\n- customers who buy from one because the other exists\n- the company's own freedom to close one and keep the rest\n\nSeparate records help to measure cash flows, but they do not settle the question.\n\n**It takes judgment, and it can change.** If the company starts to use its assets in another way, it has to look at the grouping again.\n\nHere the contract settles it. Polar cannot close the losing cafeteria and keep the other three, so the four are one group. The restaurants share neither the contract nor the customers, so they stay out. See [What Belongs in the Asset Group](/textbook/far/assets/property-plant-and-equipment#what-belongs-in-the-asset-group).",
+      "followups": [
+        "At what level is a headquarters building tested?",
+        "How is the group's loss shared among its assets?",
+        "What starts an impairment test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01588.mcq-explain-choices": 1,
+    "MCQ-FAR-01588.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01602",
+  "hash": "2f385bac19fa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $10,000, because only the deposit has been paid, and the bill for the rest is not due yet.\n\n**$0; $10,000.** This is the answer. The customer has gone first for $10,000, so Bear owes it that much of a machine. For the other $40,000, Bear has delivered nothing, and it cannot demand the money until January 20. Neither side has done its part, so nothing is recorded.\n\n**$0; $50,000.** This leaves out the receivable but records everything Bear has promised. A signed order feels like an obligation, and it is one. But a contract liability measures what the customer has paid or already owes in advance, not the price of all the goods still to be delivered. It also leaves $40,000 of the liability with no matching asset.\n\n**$40,000; $10,000.** This turns the bill into a receivable. Billing usually comes with a right to be paid, which makes the habit hard to break. Here the bill only announces a payment that will be due later. Without delivery, a receivable would also need a credit to something, and Bear has earned no revenue.\n\n**$40,000; $50,000.** This is what Bear would report if the $40,000 had been due by December 31. The contract cannot be canceled, so on the due date Bear gets an unconditional right to the money and, in the same moment, a larger obligation.",
+      "followups": [
+        "What does Bear record when the machine is delivered?",
+        "What if the customer could cancel the contract?",
+        "What if the $40,000 had been due on December 20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a contract starts to show on the balance sheet, and what a bill does to it.\n\nA signed contract that neither side has begun to perform is not recorded. Each side has a right and an obligation of equal size, and they cancel out. A balance appears when one side acts.\n\n- **The company delivers first.** It has earned something, so it records a contract asset or a receivable.\n- **The customer pays first.** The company owes goods or services, so it records a contract liability.\n- **The customer's payment becomes due first.** If the contract cannot be canceled, the company has an unconditional right to the money before it has done the work. It records a receivable and an equal contract liability.\n\nThe third case turns on the **due date**, not on the date of the bill. Sending a bill is something the company can do whenever it likes. If a bill were enough, a company could add receivables to its balance sheet by billing its customers early.\n\nHere, the $10,000 deposit is the second case. The $40,000 will become the third case on January 20 if the machine has not been delivered by then. At December 31, it is still a contract that neither side has performed. See [One Sale, Four Sets of Payment Terms](/textbook/far/special-topics-and-transactions/revenue-recognition#one-sale-four-sets-of-payment-terms).",
+      "followups": [
+        "Why does the right to cancel matter?",
+        "How is a contract asset different from a receivable?",
+        "Where would Bear describe the unrecorded $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01602.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask what Bear has delivered.** Nothing, so it has no revenue and no contract asset.\n2. **Ask what the customer has paid.** $10,000 on December 1. That is a contract liability.\n3. **Ask what is due but unpaid.** The $40,000 is due on January 20, Year 2, after year-end, so at December 31 nothing is.\n4. **Ignore the bill's date.** Sending it on December 15 gives Bear no right that it did not have before.\n5. **Report the balances.** Accounts receivable: $0. Contract liability: $10,000.\n\nAs a check, the only entry so far is a debit to cash and a credit to contract liability for $10,000, so the books balance.\n\nThe slip to avoid is stopping at the word \"bill\" and recording $40,000. Look for the due date, and for whether the contract can be canceled.",
+      "followups": [
+        "What entry does Bear make on January 20?",
+        "What if the deposit were refundable?",
+        "What if Bear delivered the machine on December 28?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01602.mcq-explain-choices": 1,
+    "MCQ-FAR-01602.mcq-concept": 1,
+    "MCQ-FAR-01602.mcq-steps": 1
+  }
+}

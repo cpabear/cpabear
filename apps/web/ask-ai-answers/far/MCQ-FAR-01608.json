@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01608",
+  "hash": "9f31fee0a772",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $140,000 contract asset, because the retainage still depends on more than time, and one contract has one net balance.\n\n**$60,000 contract liability.** This is $2,000,000 of bills less $1,940,000 of revenue. It would be the balance if the $200,000 held back were a receivable. But the customer owes that money only if the finished hotel passes an inspection. Being on a bill does not make an amount due.\n\n**$140,000 contract asset.** This is the answer. Kodiak has done $1,940,000 of work and has a firm right to $1,800,000 of it. The remaining $140,000 waits for the finished hotel and its inspection.\n\n**$200,000 contract asset.** This is the retainage, 10% of $2,000,000, taken alone. It treats all of the $200,000 as money for work done. Kodiak has billed $60,000 ahead of its work, so only $140,000 of the retainage is for work it has performed.\n\n**$260,000 contract asset.** This adds the $60,000 instead of subtracting it. Bills that run ahead of the work are an obligation to do more work. They pull the balance toward a contract liability.\n\nKodiak may still tell readers that $200,000 of retainage is part of the $140,000 balance, in parentheses or in a note. What it may not do is show a $200,000 asset and a $60,000 liability for the same contract.",
+      "followups": [
+        "When does the retainage become a receivable?",
+        "What if Kodiak had billed only $1,900,000?",
+        "What if the customer had not yet paid the 90%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas together: when retainage is a receivable, and how a contract's balances are combined.\n\n**Retainage** is part of a bill that the customer holds back as protection until the work is finished and accepted. There is no special revenue rule for it. The general test applies: is anything other than time still in the way of payment?\n\n- If the building must still be finished or inspected, the right is conditional. The retainage is part of the contract's balance, whatever the bill says.\n- If only a waiting period is left, the right is unconditional, and the retainage is a receivable.\n\nThen the **net** rule applies. A contract has one balance, found by comparing the work done with what the customer has paid or unconditionally owes. If the work is ahead, it is a contract asset. If the customer is ahead, it is a contract liability. Conditional retainage and bills that run ahead of the work are two parts of that one comparison, so they are not shown separately as an asset and a liability.\n\nThe netting stops at the edge of the contract. A contract asset on this hotel would not be offset against a contract liability on another project.\n\nKodiak's work of $1,940,000 is ahead of its firm right to $1,800,000, so it reports a $140,000 contract asset. See [Retainage](/textbook/far/special-topics-and-transactions/revenue-recognition#retainage).",
+      "followups": [
+        "Why do customers hold back part of each bill?",
+        "What must a contractor disclose about retainage receivables?",
+        "Is retainage tested for expected credit losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01608.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the retainage.** 10% × $2,000,000 = $200,000.\n2. **Decide what it waits for.** The finished hotel must pass an inspection. That is more than time, so the retainage is not a receivable.\n3. **Find what Kodiak has an unconditional right to.** The 90% already paid: $1,800,000. No other bill is outstanding.\n4. **Compare it with the work done.** $1,940,000 - $1,800,000 = $140,000. The work is ahead, so this is a contract asset.\n5. **Check it from the other side.** Retainage of $200,000 less $60,000 billed ahead of the work ($2,000,000 - $1,940,000) = $140,000.\n\nThe slip to avoid is comparing revenue with total bills by habit, which gives a $60,000 contract liability. That shortcut works only when everything billed is due. With conditional retainage, use the bills less the amount held back.",
+      "followups": [
+        "What if the customer held back 5%?",
+        "What if revenue to date were $1,750,000?",
+        "What is the balance once the hotel passes inspection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01608.mcq-explain-choices": 1,
+    "MCQ-FAR-01608.mcq-concept": 1,
+    "MCQ-FAR-01608.mcq-steps": 1
+  }
+}

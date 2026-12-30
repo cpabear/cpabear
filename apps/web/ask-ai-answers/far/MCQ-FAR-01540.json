@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01540",
+  "hash": "683088dcfedb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01540.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. By the end of Year 2, the inventory and commission errors have reversed, and only the equipment is still wrong.\n\n**$36,000.** This is the answer. The equipment should be on the balance sheet at $60,000 less two years of depreciation at $12,000. The books show nothing, so assets and retained earnings are both $36,000 too low.\n\n**$40,000.** This is $36,000 + $12,000 - $8,000, which carries all three errors to the end of Year 2. But the low count was also Year 2's beginning inventory, so it made Year 2 income $12,000 too high and canceled itself. The commissions were charged to Year 2 when they were paid, so they made Year 2 income $8,000 too low and canceled as well.\n\n**$48,000.** This is $60,000 - $12,000, the equipment's effect at the end of Year 1. It is tempting because the errors were made in Year 1, but the question asks about a year later. Year 2 should have had $12,000 of depreciation and had none. Its income was $12,000 too high, which closed part of the gap.\n\n**$60,000.** This takes the cost out of repairs expense and stops there. That is half of the correction. The equipment was used in both years, so each of them needs its $12,000 of depreciation.",
+      "followups": [
+        "What entry does Panda make in Year 3?",
+        "By how much was Year 1 net income misstated in total?",
+        "When would the equipment error reverse by itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01540.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long an error lasts. Every error in this group put an amount in the wrong year. What differs is when the other side of it comes back.\n\nAsk what is wrong on the balance sheet, and when that item leaves it:\n\n- **Inventory** is sold within the next year. Year 1's ending inventory is Year 2's beginning inventory, so a wrong count goes through cost of goods sold twice, in opposite directions.\n- **An accrued expense** is paid within weeks. If it was not recorded when it was earned, it is recorded when it is paid, one year late.\n- **Equipment** stays for its whole useful life. If its cost was charged to expense, each later year misses its depreciation, and the error reverses by only that much a year.\n\nThe first two are counterbalancing errors. Once the second year's books are closed, retained earnings is right, and no entry is needed. The third still needs an entry at any time before the equipment is fully depreciated or gone. Here, $36,000 of it is left at the end of Year 2.\n\nThat sorting also tells you when to add and subtract. At the end of Year 1, all three errors count. At the end of Year 2, only the equipment does.\n\nAn error that has reversed is not forgotten. If it is material, the statements of the years it touched are restated wherever they are presented. See [Four Errors Traced Through Two Years](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#four-errors-traced-through-two-years).",
+      "followups": [
+        "Which other errors counterbalance over two years?",
+        "How would income taxes change the $36,000?",
+        "What if the equipment were sold in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01540.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the inventory error.** Year 1's ending inventory is Year 2's beginning inventory. Year 1 income was $12,000 too low, and Year 2 income was $12,000 too high. Effect on retained earnings at December 31, Year 2: $0.\n2. **Test the commissions.** Year 1 income was $8,000 too high, and Year 2 income, charged when they were paid, was $8,000 too low. Effect: $0.\n3. **Find the equipment's depreciation.** $60,000 ÷ 5 = $12,000 a year.\n4. **Follow the equipment through both years.** Year 1 was charged $60,000 instead of $12,000, so its income was $48,000 too low. Year 2 was charged nothing instead of $12,000, so its income was $12,000 too high. Net: $48,000 - $12,000 = $36,000 too low.\n5. **Add the three.** $0 + $0 + $36,000 = $36,000 understated.\n\nAs a check, the equipment's carrying amount should be $60,000 - $24,000 = $36,000, and the books have none of it.\n\nThe slip to avoid is stopping at the end of Year 1, which gives $48,000 for the equipment.",
+      "followups": [
+        "What is the net effect at December 31, Year 1?",
+        "What correcting entry follows from this?",
+        "What if the inventory had been counted too high?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01540.mcq-explain-choices": 1,
+    "MCQ-FAR-01540.mcq-concept": 1,
+    "MCQ-FAR-01540.mcq-steps": 1
+  }
+}

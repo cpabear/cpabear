@@ -674,6 +674,241 @@
       }
     },
     {
+      "question": "far-investments.afs-gap-from-year-to-year",
+      "hash": "9d19443198bc",
+      "answers": [
+        {
+          "id": "far-investments.afs-gap-from-year-to-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Think of the unrealized gain or loss as a balance that the books carry from year to year. Each year-end, the balance is set to the right amount, and OCI records whatever that takes.\n\n**Set the new balance.** Fair value of $44,000 is $3,000 below amortized cost of $47,000. Accumulated OCI has to show a $3,000 loss.\n\n**See what is there.** It has a $2,000 gain, left from last year.\n\n**Record the difference.** Going from a gain to a loss passes through zero, so both amounts count: $2,000 to remove the gain and $3,000 to record the loss.\n\n**Why the whole gap is not recorded each year.** Last year's part has already been in OCI. Recording the $3,000 alone would leave the old $2,000 gain on the books, and the bond would be reported at $46,000 instead of $44,000.\n\n**Why amortized cost has to be updated first.** It moves each year as a discount or premium is amortized. If you compare fair value with last year's amortized cost, part of the interest ends up in OCI.\n\n**In the first year,** the balance starts at zero, so the gap and OCI for the year are the same number. That is why the difference is easy to miss: the shortcut works once.\n\n**With an allowance,** the balance in accumulated OCI is the gap less the allowance. The method stays the same.\n\nA quick test: amortized cost plus the balance in accumulated OCI, less any allowance, should equal fair value.",
+          "followups": [
+            "What if fair value were $49,000 instead?",
+            "Does the category change this computation?",
+            "What happens to the balance when the bond is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-gap-from-year-to-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the unrealized gain or loss now.** $44,000 - $47,000 = ($3,000). The bond is worth less than its amortized cost.\n2. **Find the one already recorded.** Accumulated OCI has a $2,000 gain from last year-end.\n3. **Take the difference.** ($3,000) - $2,000 = **($5,000)**, this year's OCI.\n4. **Record it.**\n\n```journal\nDr. Unrealized loss on AFS (OCI)[oci] 5,000\nCr. Fair value adjustment (AFS)[a] 5,000\n```\n\n5. **Check the fair value adjustment.** It had a $2,000 debit balance. After a $5,000 credit, it has a $3,000 credit balance: $47,000 - $3,000 = $44,000, which is fair value.\n\nAn easy mistake is $3,000, which is the balance and not the year's change. Another is $1,000, from subtracting the $2,000 gain from the $3,000 loss. When the sign changes from one year to the next, the two amounts add up.\n\nIf both amounts had been losses, $2,000 and then $3,000, the year's OCI would have been only a $1,000 loss.",
+          "followups": [
+            "What if last year's balance had been a $2,000 loss?",
+            "How is this year's interest income computed?",
+            "What would a trading bond report this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-gap-from-year-to-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An error in one year's OCI does not stay in that year. It stays in the balance, and every later year starts from it.\n\nSuppose Bear Co. holds a large portfolio of available-for-sale bonds. At the end of Year 1, fair value is $400,000 above amortized cost. At the end of Year 2, it is $700,000 below. OCI for Year 2 should be a loss of $1,100,000.\n\n- **If Bear records only the $700,000,** accumulated OCI ends at a $300,000 loss. The bonds are reported $400,000 above what anyone would pay for them. Equity is $400,000 too high, before tax.\n- **If Bear records $300,000,** the difference between the two amounts, the bonds are $800,000 too high.\n\nA bank or a supplier that checks Bear's equity sees a company with more to absorb a bad year than it has. If Bear then sells the bonds, a loss that no report has mentioned appears all at once.\n\nThe size of the swing is information, too. A move from a gain to a loss of $1,100,000 in one year tells readers how strongly Bear depends on interest rates. A report that shows $700,000 makes the portfolio look calmer than it is.\n\nThe cure is cheap. Compare the reported amount with fair value at each year-end. If they differ, a year's change was recorded wrong somewhere.",
+          "followups": [
+            "How do rising interest rates affect a bond portfolio?",
+            "Does deferred tax change the amount in accumulated OCI?",
+            "What do the notes show about unrealized gains and losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.afs-gap-from-year-to-year.card-detail": 1,
+        "far-investments.afs-gap-from-year-to-year.card-steps": 1,
+        "far-investments.afs-gap-from-year-to-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-investments.afs-credit-loss-measurement",
+      "hash": "e299b8fc8bf9",
+      "answers": [
+        {
+          "id": "far-investments.afs-credit-loss-measurement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A credit loss is the part of a decline that comes from the borrower, not from the market. To find it, leave the market out.\n\n**Why present value.** The investor asks which payments it still expects, and when. Money that comes late is worth less than money that comes on time, so a delay alone can be a credit loss, even if every dollar is paid in the end.\n\n**Why the bond's own effective rate.** That is the return the investor signed up for when it bought the bond. Discounting the original payments at that rate gives exactly amortized cost. So if expected cash has not changed, the loss is zero, as it should be. Using today's market rate would mix a change in rates into the credit loss.\n\n**Why there is a limit.** The investor can sell an available-for-sale bond at any time. It can lose no more than the gap between amortized cost and fair value, so the allowance stops there.\n\n**What is left over.** If the gap is larger than the credit loss, the rest goes to OCI.\n\n**What it is confused with.** Held-to-maturity bonds use expected losses over their whole life from the day they are bought, with no such limit. An available-for-sale bond gets an allowance only when its fair value is below amortized cost.\n\n**When none of this applies.** If the investor intends to sell the bond, or will probably have to before it recovers, the whole gap goes to net income without an allowance.",
+          "followups": [
+            "Can a late payment cause a credit loss by itself?",
+            "What facts suggest that a decline is a credit loss?",
+            "How is the allowance adjusted next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-credit-loss-measurement.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has an available-for-sale bond with an amortized cost of $50,000 and an effective rate of 10%. The borrower is in trouble. Panda now expects a single payment of $44,000 in one year and nothing else. The bond's fair value is $38,000, and Panda will not sell it.\n\n1. **Present value of the expected cash:** $44,000 ÷ 1.10 = $40,000.\n2. **Credit loss:** $50,000 - $40,000 = **$10,000**.\n3. **Limit:** $50,000 - $38,000 = $12,000. The credit loss is within it.\n4. **Net income:** a $10,000 credit loss expense, with a $10,000 allowance.\n5. **OCI:** the other $2,000 of the gap.\n\nThe bond is reported at $50,000 - $10,000 - $2,000 = $38,000.\n\n**Change one fact.** Buyers are more hopeful than Panda, and the bond's fair value is $43,000.\n\nThe credit loss is still $10,000, but the gap is only $7,000. The allowance stops at **$7,000**, and nothing goes to OCI. Panda could sell the bond for $43,000 today, so it cannot lose more than that by its own estimate.",
+          "followups": [
+            "What if the $44,000 were expected in two years?",
+            "What if Panda intended to sell the bond?",
+            "What entry does Panda record in the first case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-credit-loss-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The measurement decides how much of a decline readers see as a loss of cash and how much as a change in the market. If it is wrong, they prepare for the wrong problem.\n\nSuppose Grizzly Inc. holds a retailer's bonds with an amortized cost of $5,000,000 and an effective rate of 6%. Market rates have gone up to 9%. The retailer is closing stores. The bonds' fair value is $4,100,000. The cash that Grizzly still expects is worth $4,600,000 at 6%, but only $4,200,000 at 9%.\n\n- **Done correctly,** the credit loss is $400,000, and the other $500,000 of the gap goes to OCI.\n- **If Grizzly discounts at today's 9%,** the credit loss looks like $800,000. Net income is $400,000 too low, because of a change in rates that a patient investor will get back.\n- **If Grizzly blames rates for everything,** net income shows no loss at all. The $400,000 that the retailer will never pay sits in OCI, where readers expect losses that go away with time.\n\nThe last mistake is the dangerous one. It lets a company call a failing borrower a \"temporary\" problem. A lender sees normal profit, and learns of the loss only when the payments stop. By then, there may be less left to protect.",
+          "followups": [
+            "Who estimates the cash flows that are still expected?",
+            "What do auditors test in a credit loss estimate?",
+            "Why can the allowance be reversed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.afs-credit-loss-measurement.card-detail": 1,
+        "far-investments.afs-credit-loss-measurement.card-example": 1,
+        "far-investments.afs-credit-loss-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-investments.afs-allowance-after-recovery",
+      "hash": "a4545ae24e4b",
+      "answers": [
+        {
+          "id": "far-investments.afs-allowance-after-recovery.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The allowance for an available-for-sale bond has a ceiling, and the ceiling moves with the market.\n\n**The ceiling.** It is the amount by which fair value is below amortized cost. An investor that can sell at fair value cannot lose more than that. So at each reporting date, the allowance is the smaller of the credit loss and the ceiling.\n\n**When the price rises,** the ceiling comes down. If it falls below the allowance on the books, the allowance has to come down too. That happens even when the investor still expects the same payments from the borrower.\n\n**Where the reversal goes.** The allowance was recorded through credit loss expense, so it is reversed there. It adds to net income.\n\n**When the reversal ends.** The allowance can only go down to zero. If fair value passes amortized cost, the investor has no credit loss to report, and the extra rise is an ordinary unrealized gain in OCI.\n\n**What comes first.** Before the ceiling reaches the allowance, a rise in price reverses the loss in OCI. The allowance is touched only after that part is used up, unless the credit loss estimate itself has improved.\n\n**What it is confused with.** A bond that the investor meant to sell has no allowance. Its amortized cost was written down for good, and a higher price later reverses nothing.\n\nHeld-to-maturity bonds have no ceiling. Their allowance follows expected credit losses alone.",
+          "followups": [
+            "Why can a price rise create income before any sale?",
+            "What if the borrower's prospects improve but the price does not?",
+            "Is there a similar rule for loans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-allowance-after-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. has an available-for-sale bond with an amortized cost of $90,000. At last year-end, its fair value was $78,000. Polar had a $9,000 allowance and a $3,000 loss in accumulated OCI. This year the price rises to $85,000, and Polar's estimate of the credit loss is still $9,000.\n\n1. **New ceiling:** $90,000 - $85,000 = $5,000.\n2. **New allowance:** the smaller of $9,000 and $5,000, which is $5,000.\n3. **Reversal:** $9,000 - $5,000 = **$4,000**, added to net income.\n4. **OCI:** the $3,000 loss is gone, so OCI is $3,000.\n5. **Check:** $4,000 + $3,000 = $7,000, the rise from $78,000 to $85,000.\n\n**Change one fact.** The price rises to $94,000 instead.\n\n- Fair value is above amortized cost, so the allowance is zero, and all $9,000 is reversed through net income.\n- Accumulated OCI goes from a $3,000 loss to a $4,000 gain, so OCI is $7,000.\n- Together they are $16,000, the rise from $78,000 to $94,000.\n\nNet income cannot get more than the $9,000 that was once charged to it.",
+          "followups": [
+            "What if the price had risen only to $80,000?",
+            "What entry records the $4,000 reversal?",
+            "What if Polar sold the bond for $94,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-allowance-after-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the ceiling, a company could keep a cushion on its books that the market says it does not need, and use it when it likes.\n\nSuppose Kodiak Corp. has bonds with an amortized cost of $8,000,000 and an allowance of $900,000. Their price recovers, and their fair value is $7,800,000. The allowance can be no more than $200,000, so $700,000 goes back to net income.\n\n- **If Kodiak keeps the $900,000,** net income is $700,000 too low this year. To bring the bonds to fair value, accumulated OCI has to show a $700,000 gain, on bonds that are worth less than their amortized cost.\n- **In a later, weaker year,** Kodiak could \"release\" the allowance and lift its profit. Shareholders would take that profit for new business, although the recovery was old.\n\nThe opposite mistake is to reverse too much. If fair value goes to $8,300,000, net income gets back $900,000 and no more. The other $300,000 of the rise above amortized cost is an unrealized gain that belongs in OCI. In net income, it would be profit from a price that can fall again next month.\n\nSo the rule ties the allowance to something that an auditor can check. The company's own forecast of the borrower is a judgment. The price of a bond is a fact.",
+          "followups": [
+            "What evidence supports a bond's fair value?",
+            "Does a reversal affect income tax expense?",
+            "How do the notes show changes in the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.afs-allowance-after-recovery.card-detail": 1,
+        "far-investments.afs-allowance-after-recovery.card-example": 1,
+        "far-investments.afs-allowance-after-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "far-investments.afs-sale-with-allowance",
+      "hash": "5ae45b74f7eb",
+      "answers": [
+        {
+          "id": "far-investments.afs-sale-with-allowance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loss on a bond can reach net income in steps, and each dollar should get there once. The allowance marks the part that has already arrived.\n\n**First step: the credit loss.** When the investor decided that it would not collect $5,000, it recorded an expense and an allowance. Amortized cost stayed at $60,000, but the investor now expected to recover only $55,000.\n\n**Second step: the sale.** The buyer pays $52,000. The investor recovers $3,000 less than it expected, and that is the new loss.\n\n**What the entry does.** It removes the bond at its full amortized cost and removes the allowance with it. The allowance is a contra account to this bond, so it has no reason to exist once the bond is gone.\n\n**What happens in accumulated OCI.** If the bond's fair value was below $55,000 at the last balance sheet, the difference was waiting there. A reclassification adjustment takes it out.\n\n**A gain is possible.** If the buyer had paid $57,000, the sale would show a $2,000 gain, although the price is below amortized cost. The credit loss was smaller than the investor had feared.\n\n**What it is confused with.** If the investor had already intended to sell at a reporting date, there would be no allowance. Amortized cost would have been written down to fair value then, and the sale would be measured from that lower amount.\n\nThe trap is to subtract the price from $60,000.",
+          "followups": [
+            "What happens to accumulated OCI in this sale?",
+            "What if the bond had been sold for $58,000?",
+            "Why is the allowance not credited to income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-sale-with-allowance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what was still expected.** Amortized cost less the allowance: $60,000 - $5,000 = $55,000.\n2. **Compare the proceeds with it.** $52,000 - $55,000 = **($3,000)**, a loss on the sale.\n3. **Record the sale.**\n\n```journal\nDr. Cash[a] 52,000\nDr. Allowance for credit losses (AFS)[ca] 5,000\nDr. Loss on sale of investments[lo] 3,000\nCr. Investment in AFS securities[a] 60,000\n```\n\n4. **Check that it balances.** $52,000 + $5,000 + $3,000 = $60,000.\n5. **Check the total loss.** $60,000 - $52,000 = $8,000. The $5,000 of credit loss expense and the $3,000 on the sale add up to it.\n\nAn easy mistake is a loss of **$8,000**, measured from amortized cost alone. The $5,000 would then be in net income twice, once in the year of the allowance and once in the year of the sale. Any unrealized loss in accumulated OCI is cleared in a separate entry.",
+          "followups": [
+            "What if the bond had been sold for $56,000?",
+            "What if the fair value at last year-end was $51,000?",
+            "What if the allowance had been $9,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-sale-with-allowance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An allowance is easy to forget at the moment of a sale, because it sits in an account of its own. Forgetting it does two kinds of damage at once.\n\nSuppose Bear Co. sells bonds with an amortized cost of $3,000,000 and an allowance of $400,000. It receives $2,500,000. The loss is $2,500,000 - $2,600,000 = $100,000.\n\n- **If Bear measures the loss from $3,000,000,** it reports $500,000. Net income is $400,000 too low, and the same credit loss has now been counted in two years.\n- **The $400,000 allowance is still on the books.** It belongs to bonds that Bear no longer has, so it makes Bear's other bonds look $400,000 worse than they are.\n\nThe forgotten allowance is also a temptation. Next year someone notices that it covers nothing and reverses it. Net income goes up by $400,000 in a year when nothing happened. The two errors cancel over time, but each year's profit is wrong, and so is the trend between them.\n\nPeople judge a company by that trend. A manager could be blamed for a bad sale that was in fact a small one, and praised a year later for a recovery that never took place. An auditor looks for this by matching each allowance to a bond that the company still owns.",
+          "followups": [
+            "How are allowances tracked for each bond?",
+            "What if only part of the bonds is sold?",
+            "Does the sale change comprehensive income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.afs-sale-with-allowance.card-detail": 1,
+        "far-investments.afs-sale-with-allowance.card-steps": 1,
+        "far-investments.afs-sale-with-allowance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-investments.afs-bond-paid-at-maturity",
+      "hash": "ca8f20a39940",
+      "answers": [
+        {
+          "id": "far-investments.afs-bond-paid-at-maturity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A bond's price can wander for years, but it has to end in one place. On the day the borrower pays, the bond is worth its face amount and nothing else.\n\n**Why the gap closes.** Amortized cost moves toward the face amount as the discount or premium is amortized. Fair value is pulled there too, because the closer the payment is, the less today's interest rate matters to a buyer. Both arrive on the last day.\n\n**Why the loss reverses through OCI.** It went into OCI because the price fell while the investor held the bond. The price has now come back, also while the investor held it. Both are holding gains and losses, so both belong in OCI.\n\n**Why nothing is reclassified.** A reclassification adjustment follows a realized gain or loss. The investor received its amortized cost, so it realized neither.\n\n**In between,** each year's OCI is only that year's change. Most of the loss may be back before the last year starts.\n\n**What would break this.** Two things put a loss in net income after all: the investor sells before maturity, or the borrower does not pay in full. The second is a credit loss.\n\n**What it is confused with.** A held-to-maturity bond has the same net income, but its investor never records the swings. For an available-for-sale bond, the balance sheet shows them on the way.",
+          "followups": [
+            "Does the same thing happen to an unrealized gain?",
+            "Why does a bond's price react less near maturity?",
+            "What if the bond is called early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-bond-paid-at-maturity.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. buys bonds at par for $120,000 that mature in three years and classifies them as available-for-sale. Rates rise. Fair value is $112,000 at the end of Year 1 and $117,000 at the end of Year 2. At the end of Year 3, the borrower pays $120,000.\n\n- **Year 1 OCI:** $112,000 - $120,000 = ($8,000).\n- **Year 2 OCI:** the loss shrinks to $3,000, so OCI is +$5,000.\n- **Year 3 OCI:** the last **+$3,000**.\n- **Total:** ($8,000) + $5,000 + $3,000 = $0.\n\nNet income has the interest in each year and no gain or loss.\n\n**Change one fact.** On the first day of Year 3, Grizzly needs cash and sells the bonds for $117,000, a sale that it had not planned.\n\n- Net income now has a **$3,000 loss** ($117,000 - $120,000).\n- OCI still gets +$3,000, but as a reclassification adjustment.\n- Comprehensive income for the sale is zero.\n\nThe $3,000 left accumulated OCI in both cases. When Grizzly waited, it came back as value. When Grizzly sold, it became a loss.",
+          "followups": [
+            "What if the borrower paid only $115,000 at maturity?",
+            "What if the bonds had been bought for $116,000?",
+            "What entry does Grizzly make when the borrower pays?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.afs-bond-paid-at-maturity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because the gap closes by itself, it is easy to say that an unrealized loss on a safe bond does not matter. It does not matter to an investor that can wait. Whether it can is the real question.\n\nSuppose Polar Co. puts $10,000,000 of its spare cash in safe five-year bonds. Rates rise, and after two years the bonds are worth $9,100,000. Accumulated OCI has a $900,000 loss.\n\n- **If Polar keeps the bonds,** the borrower pays $10,000,000, and the loss goes away through OCI. Net income never sees it.\n- **If Polar has to pay a large bill now,** it sells for $9,100,000, and the $900,000 is gone for good. It goes to net income.\n\nA reader who takes the loss for a sign of bad management may be too harsh. A reader who ignores it may miss that Polar has $900,000 less to pay its bills with than its cost figures suggest. The loss in accumulated OCI tells that reader to look at what Polar owes soon.\n\nAn error does harm here as well. If Polar's accountant sends the last reversal to net income as a \"gain at maturity\", profit rises for a bond that paid only what was promised. The loss was never in net income, so neither is its return.",
+          "followups": [
+            "How do banks get into trouble with safe bonds?",
+            "Why might Polar classify the bonds as held-to-maturity?",
+            "Where can a reader find the bonds' maturity dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.afs-bond-paid-at-maturity.card-detail": 1,
+        "far-investments.afs-bond-paid-at-maturity.card-example": 1,
+        "far-investments.afs-bond-paid-at-maturity.card-matters": 1
+      }
+    },
+    {
       "question": "far-investments.transfer-into-trading",
       "hash": "55cc04401f47",
       "answers": [
@@ -1103,6 +1338,100 @@
         "far-investments.equity-method-suspended-losses.card-steps": 3,
         "far-investments.equity-method-suspended-losses.card-matters": 2,
         "far-investments.equity-method-suspended-losses.card-detail": 1
+      }
+    },
+    {
+      "question": "far-investments.equity-method-loss-order",
+      "hash": "843bcd038ee7",
+      "answers": [
+        {
+          "id": "far-investments.equity-method-loss-order.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An investor that lent money to an investee, or bought its preferred stock, can lose more than its common stock. The equity method follows the losses into those investments too.\n\n**Why this order.** Picture the investee closing its doors. Lenders are paid first, then preferred stockholders, and common stockholders get what is left. So the common stock loses its value first, the preferred stock second, and the loan last. The losses are recorded in the same order.\n\n**Why the order turns around later.** When profits return, the strongest claim recovers first. Before that, the profits make up for losses that went past everything and were never recorded. Then the loan is restored, then the preferred stock, and last the common stock.\n\n**How much of the loss.** Past the common stock, the investor does not simply keep using its common stock percentage. Its share depends on how much of each layer it holds.\n\n**When it stops.** With all of its investments at zero, the investor stops, unless it promised more support, guaranteed debts, or a quick return to profit seems assured.\n\n**What it is confused with.** An allowance for credit losses on the loan is a separate step. The equity method loss reduces the loan first. The credit loss test then looks at what is left.\n\nThe trap is to stop at zero common stock and leave the loan untouched.",
+          "followups": [
+            "Where do bonds of the investee fit in?",
+            "What entry reduces the loan?",
+            "Does the investor still earn interest on the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.equity-method-loss-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns 40% of a ski resort's common stock, carried at $20,000. It also has the resort's preferred stock, carried at $25,000, and a $60,000 loan to it. Bear's share of the resort's losses this year is $75,000.\n\n1. **Common stock:** the first $20,000. It is now zero.\n2. **Preferred stock:** the next $25,000. It is now zero.\n3. **Loan:** the last $30,000. The loan is now **$30,000**.\n\nNext year is better, and Bear's share of the profit is $40,000.\n\n1. **Losses never recorded:** none, since all $75,000 was recorded.\n2. **Loan:** the first $30,000 restores it to **$60,000**.\n3. **Preferred stock:** the last $10,000. It is now **$10,000**.\n4. **Common stock:** nothing is left, so it stays at zero.\n\n**Change one fact.** The loss is $120,000 instead.\n\nAll three go to zero, which takes $105,000. The other $15,000 is not recorded. Next year, the $40,000 of profit covers that $15,000 first, and only $25,000 goes to the loan. Bear reports $25,000 of income, not $40,000.",
+          "followups": [
+            "What if Bear had guaranteed the resort's bank loan?",
+            "What if the resort repaid part of the loan?",
+            "What entry records the $75,000 loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.equity-method-loss-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors often help a struggling investee with a loan instead of more stock. If the losses stopped at the stock, the form of the help would decide how much loss is reported.\n\nSuppose Polar Co. owns 45% of a young battery maker. It has $2,000,000 in common stock and has lent the company $8,000,000. The battery maker keeps losing money, and Polar's share reaches $6,000,000.\n\n- **If Polar stops when the stock is at zero,** it reports $2,000,000 of losses and still shows an $8,000,000 loan. Readers see a sound loan to a company that has burned through its money.\n- **Following the order,** the loan goes down to $4,000,000, and Polar's net income carries the full $6,000,000.\n\nThe first version is $4,000,000 better, only because Polar called its money a loan. A manager could choose that form on purpose.\n\nThe order on the way back matters as well. Suppose that profits return, and Polar adds its share to the stock first. The stock then looks healthy while the loan is still reduced. If Polar sells some of the stock, the gain or loss on the sale is wrong, because the carrying amount is too high.\n\nFor a bank that lends to Polar, the loan is part of what stands behind its own money. It needs to know that half of it is already gone.",
+          "followups": [
+            "Why do investors lend to investees instead of buying stock?",
+            "What do the notes say about loans to investees?",
+            "How does this differ from consolidating the investee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.equity-method-loss-order.card-detail": 1,
+        "far-investments.equity-method-loss-order.card-example": 1,
+        "far-investments.equity-method-loss-order.card-matters": 1
+      }
+    },
+    {
+      "question": "far-investments.equity-method-losses-past-zero",
+      "hash": "306cc522b31c",
+      "answers": [
+        {
+          "id": "far-investments.equity-method-losses-past-zero.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Zero is the normal stopping point because a stockholder's loss is limited to what it put in. Each exception is a case in which that reason fails.\n\n**A guarantee or a commitment.** The investor has promised to pay some of the investee's debts or to put in more money. Now it can lose more than its investment, so it goes on recording its share of the losses. There is no asset left to reduce, so the credit goes to a **liability**. The promise also sets the limit: a guarantee of $1,000,000 does not lead to $3,000,000 of recorded losses.\n\n**A quick return to profit.** One unusual event has caused the loss, and the business is otherwise sound. The profits will soon bring the investment back above zero. Stopping would leave out a loss now and the profits that cover it later. \"Seems assured\" is a high bar. A plan to cut costs or a hopeful forecast does not meet it.\n\n**What zero means.** The stock is not the only thing that has to be used up. Loans to the investee and its other securities absorb losses first.\n\n**What happens when neither applies.** The investor records nothing more, keeps track of the rest, and starts again only after its share of later profits has covered it.\n\n**What it is confused with.** Significant influence, a large percentage, and a high stock price are not on the list.",
+          "followups": [
+            "Does a promise have to be in writing?",
+            "What happens to the liability when profits return?",
+            "How would I spot an isolated loss in a question?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.equity-method-losses-past-zero.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owns 30% of a shipyard, and its equity method investment is $50,000. It has lent the shipyard nothing. The shipyard loses $400,000, so Grizzly's share is $120,000.\n\n- **No promise, and an uncertain future:** Grizzly records $50,000 and stops at zero. It keeps track of the other $70,000.\n- **A guarantee of $45,000 of the shipyard's debts:** Grizzly records $50,000 + $45,000 = **$95,000**, with a $45,000 liability. The other $25,000 is tracked.\n- **One isolated loss:** a storm sank an uninsured ship, and orders for the next years are signed and profitable. A quick return to profit seems assured, so Grizzly records the full **$120,000**, $70,000 of it below zero.\n\n**Change one fact.** The guarantee is for $500,000 instead of $45,000.\n\nGrizzly records the full $120,000, with a $70,000 liability. The guarantee is a limit, not an amount to record. Grizzly's share of the losses is smaller than the limit, so the share decides.",
+          "followups": [
+            "What entry records the $95,000 loss?",
+            "What if Grizzly had also lent the shipyard $30,000?",
+            "What if the shipyard earns a profit next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.equity-method-losses-past-zero.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule decides whether readers hear about a debt that is on its way. The worst mistake is to stop at zero when there is a promise.\n\nSuppose Panda Industries owns 50% of a hotel company that it does not control, and it guaranteed $20,000,000 of the hotels' bank loans. Its investment is already at zero. This year, its share of the hotels' losses is $6,000,000.\n\n- **If Panda stops at zero,** its report shows no loss and no liability. Its stockholders think that the hotels are finished as a problem.\n- **Under the rule,** Panda reports a $6,000,000 loss and a $6,000,000 liability. Readers see that the hotels can still take money from Panda.\n\nIf the hotels fail, the bank will ask Panda to pay. The first report would have said nothing about it until then.\n\nThe opposite mistake misleads as well. Suppose there were no guarantee, and Panda kept recording losses because it was \"optimistic\". It would show a liability to pay money that nobody can ask it for. Its own lenders might raise their rates over a debt that does not exist.\n\nJudging a \"quick return to profit\" is where managers and auditors disagree. The auditor will look for signed orders or a long record of profits, not for hope.",
+          "followups": [
+            "What do the notes disclose about guarantees?",
+            "Can an investor drop the investment to avoid more losses?",
+            "Is the guarantee itself recorded as a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.equity-method-losses-past-zero.card-detail": 1,
+        "far-investments.equity-method-losses-past-zero.card-example": 1,
+        "far-investments.equity-method-losses-past-zero.card-matters": 1
       }
     },
     {
@@ -1538,6 +1867,53 @@
       }
     },
     {
+      "question": "far-investments.old-shares-with-no-quoted-price",
+      "hash": "be39b78810eb",
+      "answers": [
+        {
+          "id": "far-investments.old-shares-with-no-quoted-price.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The equity method needs a starting amount, and the starting amount should fit the day it begins. The old shares were last measured in the past, so they are measured once more.\n\n**Why the new price counts for the old shares.** Shares under the measurement alternative stay at cost until there is an observable price for the same or a similar investment of the same issuer. The investor has just paid one. $120,000 for 20% is $6,000 for each 1%, so the first 10% is worth $60,000.\n\n**Why the $20,000 is income.** The old shares were still an equity security when the price changed. For those, changes go to net income.\n\n**What the opening balance is used for.** The investor compares all of it, $180,000, with its full 30% of the investee's net assets on that day. The excess is split between undervalued assets and goodwill for the whole stake at once.\n\n**What happens to earlier years.** Nothing. The change goes forward only.\n\n**What it is confused with.** Adding the two prices, $40,000 + $120,000 = $160,000, is right only if the old shares had not changed in value.\n\n**When there is no new price.** Influence can also come from a board seat or from a buyback by the investee. If no observable price comes with it, the old shares go into the equity method at the amount they are carried at.\n\nIf the new shares carry different rights from the old ones, the price has to be adjusted for that.",
+          "followups": [
+            "What makes a price \"observable\"?",
+            "How is goodwill found from the opening balance?",
+            "What if the old shares had been written down before?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.old-shares-with-no-quoted-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the new price for each 1%.** $120,000 ÷ 20 = $6,000.\n2. **Bring the old shares to that price.** 10 × $6,000 = $60,000. The rise of $60,000 - $40,000 = $20,000 is a gain in net income.\n3. **Add the cost of the new shares.** $60,000 + $120,000 = **$180,000**.\n4. **Record it.**\n\n```journal\nDr. Investment in equity securities[a] 20,000\nCr. Unrealized gain on equity securities[g] 20,000\n```\n\n```journal\nDr. Investment in investee (equity method)[a] 180,000\nCr. Investment in equity securities[a] 60,000\nCr. Cash[a] 120,000\n```\n\n5. **Check.** 30 × $6,000 = $180,000: the whole stake at one price.\n\nAn easy mistake is **$160,000**, the total of the two costs. It mixes an old price with a new one and leaves the $20,000 gain out of net income. Later, the goodwill would be $20,000 too low as well.",
+          "followups": [
+            "What if the new 20% had cost $70,000?",
+            "What would the first year's equity method entries be?",
+            "What if the old shares had a quoted price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.old-shares-with-no-quoted-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The opening balance stays inside the investment account for as long as the investor owns the shares. An error there comes back in later years, and mostly when the shares are sold.\n\nSuppose Kodiak Corp. paid $500,000 for 5% of a private drone maker years ago. Now it pays $6,000,000 for another 20% and gains significant influence. The old 5% is worth $1,500,000 at the new price.\n\n- **If Kodiak starts at $6,500,000,** it leaves out a $1,000,000 gain this year. Its account is $1,000,000 too low from the first day.\n- **Years later, it sells the whole stake.** The gain on the sale is then $1,000,000 too high. Readers see a great deal in the year of the sale, although that part of the gain had been there since the second purchase.\n\nIn between, the goodwill is wrong as well. Kodiak measures it on the first day, and with $1,000,000 missing, it finds too little.\n\nAuditors look closely at this day for the opposite reason, too. The price of the new shares creates a gain on the old ones. A company could agree on a high price with a friendly seller to raise its profit. So they ask whether the price was set between independent parties.",
+          "followups": [
+            "How does an investor find the investee's fair values?",
+            "What if the seller were a related party?",
+            "Is the gain on the old shares taxed right away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.old-shares-with-no-quoted-price.card-detail": 1,
+        "far-investments.old-shares-with-no-quoted-price.card-steps": 1,
+        "far-investments.old-shares-with-no-quoted-price.card-matters": 1
+      }
+    },
+    {
       "question": "far-investments.selling-equity-method-shares",
       "hash": "db3aaa7b77be",
       "answers": [
@@ -1592,7 +1968,7 @@
         {
           "id": "far-investments.loss-of-significant-influence.card-detail.v1",
           "preset": "card-detail",
-          "text": "The equity method rests on influence, so it ends on the day the influence ends. What the investor recorded up to then was right, and it is not changed.\n\n**On that day,** the shares that are kept carry over at their equity method balance. If only some shares were sold, that is the same fraction of the account as the shares that remain. No gain or loss is recorded on them just because the method changed.\n\n**After that day,** they are ordinary equity securities:\n\n- They are measured at fair value, with changes in net income. The first adjustment starts from the carried-over balance.\n- Dividends are income and no longer reduce the investment.\n- The investor stops recording its share of the investee's earnings, and any amortization of excess cost stops too.\n- If the shares have no readily determinable fair value, the investor may elect the measurement alternative.\n\n**How influence is lost.** Usually by selling shares, but not always. The investor may lose its board seats, or a new majority owner may shut it out.\n\n**How this matches the opposite change.** Gaining influence also takes effect from the date it happens, starts from the carrying amount, and leaves earlier years alone. Learn the two together.\n\nThe trap is an answer that restates earlier years to fair value. A second trap is to assume that influence ends at exactly 20%. The facts decide, and an investor with 18% and two board seats may still have it.",
+          "text": "The equity method rests on influence, so it ends on the day the influence ends. What the investor recorded up to then was right, and it is not changed.\n\n**On that day,** the shares that are kept carry over at their equity method balance. If only some shares were sold, that is the same fraction of the account as the shares that remain. That balance is only their starting basis, though. Shares with a quoted price then go to fair value the same day, and the difference is a gain or loss in net income.\n\n**After that day,** they are ordinary equity securities:\n\n- They stay at fair value, with changes in net income.\n- Dividends are income and no longer reduce the investment.\n- The investor stops recording its share of the investee's earnings, and any amortization of excess cost stops too.\n- If the shares have no readily determinable fair value, the investor may elect the measurement alternative.\n\n**How influence is lost.** Usually by selling shares, but not always. The investor may lose its board seats, or a new majority owner may shut it out.\n\n**How this matches the opposite change.** Gaining influence also takes effect from the date it happens, starts from the carrying amount, and leaves earlier years alone. Learn the two together.\n\nThe trap is an answer that restates earlier years to fair value. A second trap is to assume that influence ends at exactly 20%. The facts decide, and an investor with 18% and two board seats may still have it.",
           "followups": [
             "How is the gain on the shares sold computed?",
             "What does the measurement alternative require?",
@@ -1604,7 +1980,7 @@
         {
           "id": "far-investments.loss-of-significant-influence.card-example.v2",
           "preset": "card-example",
-          "text": "Sloth Bear Co. owns 24% of a bakery chain, carried at $360,000 under the equity method. It sells two-thirds of its shares for $255,000. It keeps 8% and has no influence left.\n\n1. **Shares sold:** $360,000 × 2/3 = $240,000, so the gain is $255,000 - $240,000 = **$15,000**.\n2. **Shares kept:** $360,000 - $240,000 = **$120,000**. This balance carries over, and earlier years are not changed.\n3. **At the next balance sheet date,** the 8% is worth $126,000. The $6,000 rise goes to net income.\n4. **A $2,000 dividend** received after the sale is dividend income.\n\n**Change one fact.** Sloth Bear sells only one-sixth of its shares, for $64,000, and keeps 20% and its board seat. It still has influence, so the equity method goes on.\n\n- **Shares sold:** $360,000 × 1/6 = $60,000, a gain of $4,000.\n- **Shares kept:** $300,000, which moves with the bakery chain's earnings and dividends. A rise in the share price is not recorded, and a dividend reduces the investment.",
+          "text": "Sloth Bear Co. owns 24% of a bakery chain, carried at $360,000 under the equity method. It sells two-thirds of its shares for $255,000. It keeps 8% and has no influence left.\n\n1. **Shares sold:** $360,000 × 2/3 = $240,000, so the gain is $255,000 - $240,000 = **$15,000**.\n2. **Shares kept:** $360,000 - $240,000 = **$120,000**. This balance carries over, and earlier years are not changed.\n3. **On the same day,** the 8% goes to fair value. At its quoted price, it is worth $126,000, so another $6,000 gain goes to net income.\n4. **A $2,000 dividend** received after the sale is dividend income.\n\n**Change one fact.** Sloth Bear sells only one-sixth of its shares, for $64,000, and keeps 20% and its board seat. It still has influence, so the equity method goes on.\n\n- **Shares sold:** $360,000 × 1/6 = $60,000, a gain of $4,000.\n- **Shares kept:** $300,000, which moves with the bakery chain's earnings and dividends. A rise in the share price is not recorded, and a dividend reduces the investment.",
           "followups": [
             "What if the bakery chain is a private company?",
             "What if Sloth Bear later buys back to 25%?",
@@ -1631,6 +2007,100 @@
         "far-investments.loss-of-significant-influence.card-example": 2,
         "far-investments.loss-of-significant-influence.card-matters": 2,
         "far-investments.loss-of-significant-influence.card-detail": 1
+      }
+    },
+    {
+      "question": "far-investments.shares-kept-after-the-equity-method",
+      "hash": "94c29ca29717",
+      "answers": [
+        {
+          "id": "far-investments.shares-kept-after-the-equity-method.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When significant influence ends, the shares that the investor keeps become an ordinary equity security. The first question is what amount they start from, and the second is when they move to a new one.\n\n**The starting amount.** It is their part of the equity method carrying amount. The income and losses recorded in earlier years stay in it. Nothing is taken back.\n\n**Their part of accumulated OCI.** If the investor had recorded a share of the investee's OCI, the part for these shares is offset against the starting amount. An accumulated gain lowers it, and an accumulated loss raises it.\n\n**The first measurement.** An equity security with a quoted price is carried at fair value, so it goes there on the same day, not at the next year-end. The difference is a gain or loss in net income.\n\n**No quoted price.** The investor can use the measurement alternative. The shares then stay where they are until there is an observable price for the same or similar shares. If the investor has just sold some of its shares to an independent buyer, that sale is such a price.\n\n**What it is confused with.** The gain on the shares sold is separate. It compares the proceeds with the carrying amount of those shares. One sale can bring both gains.\n\nThe trap is to read \"no retroactive adjustment\" as \"no gain\". The past is not changed, but the present is measured.",
+          "followups": [
+            "What if the shares kept have fallen in value?",
+            "How are dividends treated after the change?",
+            "What if significant influence comes back later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.shares-kept-after-the-equity-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. owns 30% of a listed airline, carried at $900,000 under the equity method. It sells two-thirds of its shares for $700,000 and loses significant influence. At the quoted price, the other third is worth $340,000 that day. Polar has no related accumulated OCI.\n\n1. **Shares sold:** $700,000 - $600,000 = a $100,000 gain.\n2. **Shares kept, starting amount:** $900,000 - $600,000 = $300,000.\n3. **Shares kept, first measurement:** $340,000 - $300,000 = a **$40,000 gain**, on the same day.\n\n```journal\nDr. Investment in equity securities[a] 340,000\nCr. Investment in investee (equity method)[a] 300,000\nCr. Unrealized gain on equity securities[g] 40,000\n```\n\n**Change one fact.** Polar has a $45,000 gain in accumulated OCI, its share of the airline's OCI.\n\n- Two-thirds of it, $30,000, joins the gain on the sale: $130,000.\n- One-third, $15,000, reduces the starting amount of the shares kept to $285,000.\n- Their first gain is then $340,000 - $285,000 = $55,000.",
+          "followups": [
+            "What if the airline were a private company?",
+            "What if Polar had kept its influence?",
+            "What if the shares kept were worth $280,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.shares-kept-after-the-equity-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The day the method stops can bring a large gain or loss with no cash behind it. Readers need it in the right period and under the right name.\n\nSuppose Bear Co. owns 20% of a game studio, carried at $3,000,000. The studio is a success, and at its quoted price, Bear's shares are worth $9,000,000. In March, Bear gives up its board seats and loses its influence. It sells nothing.\n\n- **If Bear leaves the shares at $3,000,000 until December,** its reports for March, June, and September are missing $6,000,000 of assets and a $6,000,000 gain.\n- **If the price falls to $7,000,000 by December,** Bear would then report a $4,000,000 gain for a quarter in which its shares lost $2,000,000.\n\nBear's stockholders would draw the wrong conclusion about both quarters.\n\nThe name matters, too. The $6,000,000 did not come from selling games or from a good decision in March. It built up over years, while the equity method kept the stock price out of the books. Reported apart, as a gain on equity securities, it does not look like profit that will come again next year.\n\nA lender that sees it knows two things: Bear has more valuable shares than its old balance sheet showed, and from now on, their price will move Bear's net income each quarter.",
+          "followups": [
+            "Can a company lose influence by its own choice?",
+            "Did the notes show the shares' value before?",
+            "How volatile does net income become afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.shares-kept-after-the-equity-method.card-detail": 1,
+        "far-investments.shares-kept-after-the-equity-method.card-example": 1,
+        "far-investments.shares-kept-after-the-equity-method.card-matters": 1
+      }
+    },
+    {
+      "question": "far-investments.investee-sells-shares-to-others",
+      "hash": "e392e50318b4",
+      "answers": [
+        {
+          "id": "far-investments.investee-sells-shares-to-others.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things happen to the investor at once. Its slice gets smaller, and the pie gets larger. The gain or loss is the net effect of both.\n\n**The smaller slice.** The investor goes from 24% to 18%. On the old $500,000 of net assets, that costs it 6%, or $30,000.\n\n**The larger pie.** The new investors put in $300,000, and 18% of it, $54,000, now stands behind the investor's shares.\n\n**Together,** $54,000 - $30,000 = $24,000. Comparing $144,000 with $120,000 gives the same answer in one step.\n\n**Why it is income.** GAAP treats the investor as if it had sold the 6% itself. A sale of equity method shares gives a gain or loss in net income, and so does this.\n\n**When it is a loss.** If the new shares sell for less than the net assets behind each old share, the smaller slice costs more than the larger pie brings.\n\n**What comes next.** The investor checks whether it still has significant influence. If not, the equity method stops that day, and the shares kept are measured as an equity security.\n\n**What it is confused with.** A parent that controls the company is different. When a subsidiary sells shares and the parent keeps control, the change goes to equity, with no gain in net income.\n\n**One condition.** The short comparison works when the carrying amount is exactly the investor's share of the net assets. Goodwill in the account needs its own step.",
+          "followups": [
+            "What if the investor buys its share of the new stock?",
+            "What happens when an investee buys back its shares?",
+            "How is goodwill in the account handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.investee-sells-shares-to-others.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net assets after the sale of shares.** $500,000 + $300,000 = $800,000.\n2. **Find the investor's new share.** 18% × $800,000 = $144,000.\n3. **Find its old carrying amount.** 24% × $500,000 = $120,000.\n4. **Take the difference.** $144,000 - $120,000 = **$24,000**, a gain in net income.\n5. **Record it.**\n\n```journal\nDr. Investment in investee[a] 24,000\nCr. Gain on change in ownership interest[g] 24,000\n```\n\n6. **Decide on the method.** At 18%, the investor is below the 20% guideline. If it no longer has significant influence, it stops using the equity method the same day.\n\nAn easy mistake is to use 24% of the $800,000, which gives $192,000 and a gain of $72,000. Another is to report no gain because the investor sold nothing. The accounting treats it as if it had.",
+          "followups": [
+            "What if the new shares had sold for $100,000?",
+            "What if the investor had bought some of the new shares?",
+            "Which entries follow if influence is lost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-investments.investee-sells-shares-to-others.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A young company that raises money may do it several times. Each time, its early investors' percentages fall, and each time they may have a gain that involves no sale and no cash.\n\nSuppose Panda Industries carries 30% of a robot maker at $3,000,000, its share of $10,000,000 of net assets. The robot maker sells new shares to others for $20,000,000, and Panda falls to 25%. Its share of the net assets is now 25% × $30,000,000 = $7,500,000.\n\n- **Panda has a $4,500,000 gain** in net income.\n- **If it records nothing,** its account is $4,500,000 lower than its share of the robot maker's net assets. Someone may later take the gap for a bargain purchase, or for assets that are overvalued.\n- **If it uses its old 30%,** it reports a $6,000,000 gain, and $1,500,000 of that belongs to the new investors.\n\nThe gain also has to be explained. Panda's stockholders may read it as success in Panda's own business. In fact, other people decided to pay a high price for the robot maker's shares. If the next buyers pay a low price, the same rule gives Panda a loss.\n\nA lender who looks at Panda's profit should take this gain out. It says something about the value of one investment, but it brings in nothing to repay a loan with.",
+          "followups": [
+            "How would this gain appear in the cash flow statement?",
+            "Does the robot maker have a gain on its own shares?",
+            "What if Panda controlled the robot maker?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-investments.investee-sells-shares-to-others.card-detail": 1,
+        "far-investments.investee-sells-shares-to-others.card-steps": 1,
+        "far-investments.investee-sells-shares-to-others.card-matters": 1
       }
     },
     {

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01517",
+  "hash": "1ecdae00d52c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01517.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Koala keeps the original 4% rate, because the discount rate on a pledge is set when the promise is first recorded and is not changed later.\n\n**At present value, discounted at the original 4%.** This is right. After one year, four years are left, and Koala measures the $400,000 with the same 4% that it used at the start. The receivable rises by one year of the discount, and that increase is contribution revenue.\n\n**At present value, discounted at the current 6%.** This updates the rate as a fair value measurement would. It is tempting, because a buyer of the pledge today would pay less than before. Koala has not elected to report pledges at fair value, though, so the market's new rate has no effect on its statements.\n\n**At the amount recorded in Year 1, with no accretion.** This freezes the pledge until the cash comes. The payment is a year closer, so the present value is higher even at the same rate. Freezing it would leave all of the remaining revenue for the year of collection, when no new gift is made.\n\n**At the $400,000 that Koala expects to collect.** This skips the discount. An NFP may do that for a pledge due within one year, since the effect of so short a wait is small. This payment is still four years away.\n\nWhat Koala expects to collect is a different matter from the rate. If it expected less than $400,000, the pledge would be worth less, and Koala would report a loss.",
+      "followups": [
+        "What if Koala had elected the fair value option?",
+        "How is one year of the discount computed?",
+        "Which rate should an NFP choose on the first day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01517.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a long pledge is measured after its first day, when interest rates move.\n\nA pledge due in more than one year is recorded at the present value of the cash that the NFP expects. That takes a discount rate, chosen when the promise is first recorded. From then on, the pledge is carried much like a loan at amortized cost: the starting amount grows at the starting rate until it reaches the payment.\n\n**The rate stays.** A change in market rates says nothing about whether the donor will pay, or how much. So the NFP does not touch the rate. At 4%, $400,000 due in five years is recorded at about $328,771, and a year later it is carried at about $341,922. The $13,151 increase is contribution revenue for the year.\n\n**One exception.** An NFP may elect to report the pledge at fair value. Fair value is a current price, so its rate is updated every year, and a rise from 4% to 6% would then lower the pledge. Koala made no such election.\n\n**What does change the amount.** The estimate of the cash is kept up to date. If the NFP comes to expect less than it recorded, it reports a loss, still using the original rate.\n\nSo two things look alike and are treated in opposite ways: a new market rate is ignored, and a new estimate of what will come in is not.\n\nSee [A Pledge Paid Over Five Years](/textbook/far/specialized-reporting/not-for-profit-accounting#a-pledge-paid-over-five-years).",
+      "followups": [
+        "What is the fair value option?",
+        "What would the pledge be worth at 6%?",
+        "What if Koala expects to collect only $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01517.mcq-explain-choices": 1,
+    "MCQ-FAR-01517.mcq-concept": 1
+  }
+}

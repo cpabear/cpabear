@@ -210,6 +210,70 @@ Unrealized gain in OCI?
 
 Interest income on an AFS bond is always based on amortized cost, never on fair value.
 
+## afs-gap-from-year-to-year
+title: AFS gap from year to year
+section: following-one-bond-from-year-to-year
+
+AFS bond: \$2,000 unrealized gain in AOCI at last year-end. Now amortized cost \$47,000, fair value \$44,000.
+
+This year's OCI, with no credit loss?
+
+???
+
+**\$5,000 loss.** The books need a \$3,000 loss (\$44,000 - \$47,000) and have a \$2,000 gain.
+
+The gap between fair value and amortized cost is a **balance**. OCI for the year is only the change in it.
+
+## afs-credit-loss-measurement
+title: Measuring an AFS credit loss
+section: a-credit-loss-in-a-later-year
+
+AFS bond's credit loss: how measured?
+
+???
+
+**Amortized cost** less the **present value of the cash flows expected**, discounted at the bond's effective rate.
+
+It goes to net income through an allowance, which stops at the amount by which fair value is below amortized cost.
+
+## afs-allowance-after-recovery
+title: AFS allowance and a price recovery
+section: a-credit-loss-in-a-later-year
+
+AFS bond's price recovers: what happens to the allowance?
+
+???
+
+It can be no more than the amount by which fair value is still below amortized cost, so any excess is **reversed through credit loss expense**.
+
+It never goes below zero. Once fair value passes amortized cost, the rest of the rise goes to OCI.
+
+## afs-sale-with-allowance
+title: Selling a bond with an allowance
+section: selling-a-bond-that-has-an-allowance
+
+AFS bond: amortized cost \$60,000, allowance for credit losses \$5,000, sold for \$52,000.
+
+Loss on the sale?
+
+???
+
+**\$3,000** = (\$60,000 - \$5,000) - \$52,000.
+
+The loss counts from amortized cost **less the allowance**, because the \$5,000 was in net income when the allowance was recorded.
+
+## afs-bond-paid-at-maturity
+title: AFS bond paid in full
+section: a-gap-that-closes-by-itself
+
+AFS bond kept until paid in full: unrealized loss in AOCI
+
+???
+
+It **reverses through OCI**, with nothing reclassified into net income. Fair value and amortized cost both reach the face amount on the last day.
+
+Over the bond's life, OCI adds up to zero, and net income has only the interest.
+
 ## transfer-into-trading
 title: Transfer into trading
 section: transfers-between-categories
@@ -328,6 +392,29 @@ Income recognized?
 **\$15,000.** The first \$25,000 absorbs the losses not recognized while the method was suspended.
 
 An investor generally stops recording losses at zero, unless it has guaranteed the investee's obligations or committed to provide more support.
+
+## equity-method-loss-order
+title: Order of losses past the stock
+section: losses-beyond-the-common-stock
+
+Investor holds common stock, preferred stock, and a loan: order of equity method losses?
+
+???
+
+**Common stock, then preferred stock, then the loan.** What would be paid last if the investee closed goes first.
+
+Later profits go back in the opposite order: losses never recorded, the loan, the preferred stock, and last the common stock.
+
+## equity-method-losses-past-zero
+title: When losses go on past zero
+section: losses-beyond-the-common-stock
+
+Investment and loans at zero: two cases for recording more losses
+
+???
+
+- The investor **guaranteed the investee's debts or committed to more support**: a liability, up to that amount.
+- The investee's **quick return to profit seems assured**, as after one isolated loss.
 
 ## equity-method-entries
 title: Equity method entries
@@ -460,6 +547,20 @@ Moving to the equity method, stake 15% to 25%: how applied, and opening balance?
 
 Past fair value changes are already in earnings, so nothing is reclassified.
 
+## old-shares-with-no-quoted-price
+title: Old shares with no quoted price
+section: the-day-the-equity-method-starts
+
+10% stake, no quoted price, at its \$40,000 cost. Another 20% costs \$120,000 and brings significant influence.
+
+Opening equity method balance?
+
+???
+
+**\$180,000.** The new price, \$6,000 for each 1%, is an observable price for the old shares too. They go to \$60,000 first, with a **\$20,000 gain** in net income.
+
+\$60,000 + \$120,000 = \$180,000
+
 ## selling-equity-method-shares
 title: Selling equity method shares
 section: selling-an-equity-method-investment
@@ -481,6 +582,34 @@ Significant influence lost: accounting for shares kept
 ???
 
 They **keep their carrying amount**, with no retroactive adjustment. From then on, they are accounted for as **equity securities** rather than under the equity method.
+
+## shares-kept-after-the-equity-method
+title: Shares kept when the method stops
+section: the-day-the-equity-method-stops
+
+Equity method stops: first measurement of the shares kept
+
+???
+
+**Quoted price:** to **fair value the same day**, with the difference in net income.
+
+**No quoted price** (measurement alternative): no change, unless there is an observable price, such as the sale itself.
+
+Their part of any related AOCI is offset against the carrying amount first.
+
+## investee-sells-shares-to-others
+title: Investee sells shares to others
+section: the-day-the-equity-method-stops
+
+Investor carries 24% of \$500,000 of net assets. The investee sells new shares to others for \$300,000, and the stake falls to 18%.
+
+Gain or loss?
+
+???
+
+**\$24,000 gain** in net income: 18% × \$800,000 = \$144,000, less the \$120,000 carrying amount.
+
+The investor accounts for it as if it had **sold part of its stake**.
 
 ## dividends-received-by-method
 title: Dividends received by method

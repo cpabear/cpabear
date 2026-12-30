@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01509",
+  "hash": "8931cc17cbae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $720,000: the $220,000 of the note that long-term debt replaced, plus the whole $500,000 loan.\n\n**$220,000.** This counts the refinancing but not the waiver, so it leaves the $500,000 loan in current liabilities. The broken covenant did make the loan callable at year-end, which would make it current. But the bank gave up that right before the statements were issued, and until February 28, Year 3. That is more than a year past the balance sheet date, so the loan stays noncurrent.\n\n**$500,000.** This counts the waiver but not the refinancing. It is tempting because the new loan did not exist on December 31. Debt has a special rule here: replacing a short-term note with long-term debt before the statements are issued shows that the note would not use up current assets, so the part replaced is noncurrent.\n\n**$720,000.** This is the answer: $220,000 + $500,000. Both events came before the statements were issued, and each keeps an amount out of current liabilities.\n\n**$800,000.** This moves the whole $300,000 note. Polar paid $80,000 of it with its own cash. That part did use up a current asset, which is just what a current liability does, so $80,000 stays current. The amount moved can never be more than the amount refinanced.",
+      "followups": [
+        "What if the waiver had ended in October, Year 2?",
+        "What does Polar disclose about the waiver?",
+        "What if Polar had only signed a financing agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two events after year-end that change where a debt is shown in the year-end balance sheet.\n\nMost new transactions after year-end change nothing in the old statements. Debt classification is different because of what \"current\" means. A current liability is one that will use up current assets within the next year. What happens to a debt before the statements are issued shows whether that is true.\n\n**A short-term note is refinanced.** If long-term debt replaces it before the statements are issued (or available to be issued), the amount replaced is noncurrent. Any part paid with the company's own cash stays current.\n\n**A broken covenant is waived.** A loan that the lender can call because of a violation at year-end is current. It stays noncurrent if, before the statements are issued, the lender gives up its right to demand payment for more than one year from the balance sheet date. A waiver of a few months is not enough, because the lender could still call the loan within the year.\n\nTwo limits hold for both. The deadline is the end of the evaluation period, and the total owed does not change.\n\nPolar still owes $800,000 at December 31, Year 1. Of that, $220,000 was refinanced and $500,000 can no longer be called within a year, so $720,000 is noncurrent. The $80,000 paid in cash is current. See [Debt Refinanced or a Covenant Waived After Year-End](/textbook/far/special-topics-and-transactions/subsequent-events#debt-refinanced-or-waived-after-year-end).",
+      "followups": [
+        "What makes a financing agreement qualify?",
+        "How does a grace period affect callable debt?",
+        "Would issuing stock to repay the note count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the deadline.** Both events came before Polar issued its Year 1 statements, so both can count.\n2. **Split the note by how it was paid.** Of the $300,000, long-term debt replaced $220,000, which is noncurrent. Polar's own cash paid $300,000 - $220,000 = $80,000, which is current.\n3. **Test the waiver on the loan.** It must run for more than one year from December 31, Year 1. It runs to February 28, Year 3, about 14 months, so the $500,000 stays noncurrent.\n4. **Add the noncurrent amounts.** $220,000 + $500,000 = $720,000.\n5. **Check against the total.** $720,000 + $80,000 = $800,000, which is what Polar owed at year-end.\n\nThe slip to avoid is moving the whole note because it is gone by the time the statements come out. Only the $220,000 that long-term debt replaced moves, or the answer becomes $800,000.",
+      "followups": [
+        "What if the new loan had been for $300,000?",
+        "What if the new loan came after the statements were issued?",
+        "How would this change Polar's current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01509.mcq-explain-choices": 1,
+    "MCQ-FAR-01509.mcq-concept": 1,
+    "MCQ-FAR-01509.mcq-steps": 1
+  }
+}

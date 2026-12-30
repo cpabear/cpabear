@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01566",
+  "hash": "f18169e0699e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $378,000. Only the second sale is in the wrong year, and taking out its revenue and its cost lowers gross profit by $60,000 - $38,000 = $22,000.\n\n**$340,000.** This takes out the $60,000 of revenue and leaves the $38,000 of cost behind. Year 2 would then bear the cost of goods that were still in Kodiak's inventory on December 31. A sale and its cost go to the same year, so both come out.\n\n**$363,000.** This moves both sales to Year 3: $400,000 - $15,000 - $22,000. Neither customer had its goods by December 31, which makes the choice tempting. But the terms are FOB shipping point, so the customer takes over the goods when they are shipped. The first shipment left on December 30, in Year 2.\n\n**$378,000.** This is the answer: $400,000 - $22,000.\n\n**$385,000.** This moves the first sale and keeps the second: $400,000 - $15,000. The first sale stays in Year 2, because it was shipped then. The second did not leave Kodiak until January 3, although it was recorded in December.\n\nThe date on which a sale was recorded proves nothing about its year. The terms say which event counts, and the shipping document gives the date of that event. Under FOB destination, the event would be the arrival, and both sales would have belonged to Year 3.",
+      "followups": [
+        "What entries correct the second sale?",
+        "What would the answer be under FOB destination?",
+        "How does this change Kodiak's inventory at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cutoff: putting each sale, with its cost, in the right year.\n\nA sale of goods is recorded when the customer obtains control of them, not when the order comes in or the entry is made. The shipping terms usually show when that is:\n\n- **FOB shipping point.** The customer takes over the goods when they are handed to the carrier. The date of shipment decides the year. Goods on a truck on December 31 belong to the customer.\n- **FOB destination.** The customer takes over the goods when they arrive. The date of delivery decides, and goods on the truck still belong to the seller.\n\nThe cost follows the revenue. Until the goods are the customer's, they are the seller's inventory. So a sale recorded too early makes four figures wrong: revenue and receivables are too high, cost of goods sold is too high, and inventory is too low. Gross profit is overstated by the difference between the price and the cost, and it is understated in the next year by the same amount.\n\nKodiak shipped the first order on December 30, so it is a Year 2 sale. The second left on January 3, so its $60,000 of revenue and $38,000 of cost belong to Year 3. Gross profit for Year 2 falls by $22,000, to $378,000. See [Which Year](/textbook/far/financial-statement-presentation/income-statement#which-year).",
+      "followups": [
+        "What is a bill-and-hold arrangement?",
+        "What documents show the date of shipment?",
+        "Does a cutoff error correct itself in the next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the terms.** FOB shipping point: the customer takes over the goods when they are shipped, so the date of shipment decides the year. Ignore the dates of arrival.\n2. **Test the first sale.** Shipped December 30, Year 2. It stays.\n3. **Test the second sale.** Shipped January 3, Year 3. It was recorded a year too early.\n4. **Find its gross profit.** $60,000 - $38,000 = $22,000.\n5. **Correct the draft.** $400,000 - $22,000 = **$378,000**.\n\nThe slip to avoid is taking out the revenue alone, which gives $340,000. Kodiak still had those goods on December 31, so their $38,000 goes back from cost of goods sold to inventory. A quick test helps: a correction for one sale should change gross profit by the profit on that sale, never by its whole price.",
+      "followups": [
+        "What if the customers paid in advance?",
+        "By how much was year-end inventory understated?",
+        "What does the correction do to receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01566.mcq-explain-choices": 1,
+    "MCQ-FAR-01566.mcq-concept": 1,
+    "MCQ-FAR-01566.mcq-steps": 1
+  }
+}

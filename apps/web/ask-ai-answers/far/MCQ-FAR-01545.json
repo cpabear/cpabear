@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01545",
+  "hash": "3d0937782c27",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. The bonds went from $5,000 above amortized cost to $6,000 below it, and OCI for a year is the change in that difference.\n\n**$1,000.** This nets the two amounts: $6,000 - $5,000. That would be right if the bonds had been below amortized cost at both dates, by $5,000 and then by $6,000. Here the first amount is a gain and the second is a loss, so the distance between them is their sum.\n\n**$3,000.** This is the fall in fair value alone, $471,000 - $468,000. It is tempting because the balance sheet shows fair value. But fair value is measured against amortized cost, and that moved too. It rose by $8,000 as the discount was amortized.\n\n**$6,000.** This is the gap at December 31, Year 2, $474,000 - $468,000. It is the balance that accumulated OCI should have, not the year's OCI. The two are the same only in the year that a bond is bought, when nothing has been recorded before.\n\n**$11,000.** This is the answer: ($6,000) - $5,000 = ($11,000). The books hold a $5,000 gain and need a $6,000 loss. OCI first gives back the gain, and then takes the loss.\n\nThe loss is larger than the fall in the bonds' price because the two amounts moved toward and past each other: $3,000 down and $8,000 up. The $8,000 is not lost. It is part of Year 2 interest income.",
+      "followups": [
+        "What balance does accumulated OCI have at December 31, Year 2?",
+        "What if fair value had stayed at $471,000?",
+        "How would a premium bond differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the unrealized gain or loss on an available-for-sale bond is carried from one year to the next.\n\nThe bond has two amounts. **Amortized cost** moves toward the face amount each year as the discount is amortized, and interest income is based on it. **Fair value** moves with the market. The difference between them is the unrealized gain or loss.\n\nThat difference is a balance, like cash in a bank account. It sits in accumulated OCI. So each year-end has three steps:\n\n- Update amortized cost first.\n- Compare fair value with it, to find the balance that accumulated OCI needs.\n- Record in OCI only the change from the balance that is already there.\n\nFor a bond bought at a discount, time works against the gap. Amortized cost rises each year even if the market stands still, so the bond needs a rising price just to keep the same unrealized gain. That is why Grizzly's OCI loss of $11,000 is larger than the $3,000 fall in fair value. The other $8,000 is the rise in amortized cost, which is already in net income as interest.\n\nTwo things would change the answer. A credit loss would go to net income through an allowance, and OCI would get only the rest. And a sale would move the whole gain or loss into net income.\n\nSee [Following One Bond from Year to Year](/textbook/far/assets/investments#following-one-bond-from-year-to-year).",
+      "followups": [
+        "Why is interest income not based on fair value?",
+        "What entry records the $11,000?",
+        "What happens to the gap when the bond matures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the unrealized gain or loss at the start of the year.** $471,000 - $466,000 = $5,000, a gain. This is already in accumulated OCI.\n2. **Find it at the end of the year.** $468,000 - $474,000 = ($6,000), a loss. This is what accumulated OCI needs.\n3. **Take the change.** ($6,000) - $5,000 = **($11,000)**, an unrealized holding loss in OCI.\n4. **Check it from the other side.** Fair value fell by $471,000 - $468,000 = $3,000. Amortized cost rose by $474,000 - $466,000 = $8,000. $3,000 + $8,000 = $11,000.\n\nAmortized cost is given, so no interest has to be computed. When a question gives the price, the stated rate, and the yield instead, amortize the discount first.\n\nThe slip to avoid is stopping at step 2. The $6,000 is a balance, and the question asks for one year's amount.",
+      "followups": [
+        "What if Year 2 fair value had been $476,000?",
+        "How much discount was amortized in Year 2?",
+        "What if the bonds had been bought at a premium?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01545.mcq-explain-choices": 1,
+    "MCQ-FAR-01545.mcq-concept": 1,
+    "MCQ-FAR-01545.mcq-steps": 1
+  }
+}

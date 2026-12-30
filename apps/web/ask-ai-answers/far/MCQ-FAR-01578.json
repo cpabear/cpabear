@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01578",
+  "hash": "0a939f8ddfe2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Polar includes the fees to settle how the three companies split the cost. A remediation liability holds the cost of the cleanup itself, and working out who pays for it is part of that work.\n\n**Lawyers' fees to sue an insurer for part of the cost of the cleanup.** These fees bring money back to Polar. They do not clean the dump or decide who must. Polar expenses them as incurred until the recovery is probable. They are easy to include by mistake, because they would not exist without the cleanup.\n\n**Lawyers' fees to defend a neighbor's suit over an illness.** The dump links this suit to the cleanup, but it is a separate claim, for harm to a person. Its defense follows Polar's policy for legal costs: expense them as incurred, or include an estimate of them in the loss accrued for that suit. Under either policy, they stay out of the remediation liability.\n\n**Fees for the yearly water permit that Polar's own plant needs.** This cost has nothing to do with the dump. Polar would pay it even if the dump did not exist, so it is an ordinary operating cost of the plant.\n\n**Lawyers' fees to settle how the three companies split the cost.** This is the answer. Nobody can finish the cleanup, or measure Polar's part of it, until the shares are settled. Fees to decide what cleanup is required belong in the liability for the same reason.",
+      "followups": [
+        "Do the engineers' study costs go in the liability?",
+        "When is employees' own time included?",
+        "What are the two policies for legal defense costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in an environmental remediation liability. The test is what the money is for.\n\n**In: the cost of cleaning up.** The liability holds what the cleanup itself will cost the company. That covers more than digging up soil:\n\n- the engineers who study the site\n- the contractors who remove or treat what is there\n- the government's cost of overseeing the work\n- tests after the cleanup, when the plan requires them\n- the company's own employees, when they are expected to spend a significant amount of time directly on it\n- legal work to decide what cleanup is required, or how the companies share its cost\n\n**Out: everything beside it.** Three kinds of cost are easy to confuse with it:\n\n- **Getting money back.** Suing an insurer or another company is expensed as incurred until the recovery is probable.\n- **Defending other claims,** such as a neighbor's suit over an illness. These costs follow the company's policy for legal costs.\n- **Running the business.** Permits and tests that a plant needs anyway are operating costs.\n\n**The reason.** The liability tells readers what it will take to finish the cleanup. Mixing in other costs would overstate it, and would hide how much Polar spends on lawsuits.\n\nSo the word \"lawyer\" on a bill decides nothing. Of Polar's three kinds of legal fees, only the work on the shares helps to get the dump cleaned up. See [What Goes Into the Estimate](/textbook/far/liabilities/contingencies-and-commitments#what-goes-into-the-estimate).",
+      "followups": [
+        "What if Polar is not sure of its share yet?",
+        "Does headquarters overhead go into the liability?",
+        "What happens to the fees once the recovery is probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01578.mcq-explain-choices": 1,
+    "MCQ-FAR-01578.mcq-concept": 1
+  }
+}

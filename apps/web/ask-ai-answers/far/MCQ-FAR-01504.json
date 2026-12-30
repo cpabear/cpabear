@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01504",
+  "hash": "4b80cd7069cd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000: interest of $150,000 plus issue costs of $40,000, less the $90,000 gain that comes from market interest rates.\n\n**$64,000.** This spreads the issue costs over the bonds' ten years: $150,000 + $4,000 - $90,000 = $64,000. That is close to how issue costs work for bonds at amortized cost. Bonds under the fair value option are carried at fair value, so nothing is deferred, and the whole $40,000 is an expense in Year 1.\n\n**$100,000.** This is the answer. Kodiak still pays 5% interest, which is an expense as usual. The issue costs are expensed as incurred. The $90,000 decrease in what the bonds are worth is a gain in net income.\n\n**$160,000.** This puts the wrong part of the decrease in income: $150,000 + $40,000 - $30,000 = $160,000. The two parts are the other way around. The $30,000 comes from Kodiak's own weaker credit, so it goes to other comprehensive income (OCI). The $90,000 from the market is the part in net income.\n\n**$190,000.** This stops after the expenses, $150,000 + $40,000, as if the whole change in fair value went to OCI. Only the part from the entity's own credit does.\n\nThe bonds' total fall of $120,000 lowers the liability on the balance sheet to $2,880,000. Income shows only part of that fall, which is why the stem gives the two causes separately.",
+      "followups": [
+        "What would the reduction be without the option?",
+        "What if Kodiak's credit had improved instead?",
+        "How do the bonds affect comprehensive income for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests everything that a bond brings to income when the issuer has chosen the fair value option. There are three items.\n\n**Interest.** The option changes how the bonds are measured, not what they pay. Kodiak owes 5% of $3,000,000, or $150,000, and it is an expense of Year 1.\n\n**Issue costs.** For debt at amortized cost, issue costs reduce the carrying amount and become interest expense over the life of the debt. Under the option, the carrying amount is fair value, which leaves no place to hold them. So upfront costs are **expensed as incurred**: $40,000 in Year 1.\n\n**The change in fair value.** When a liability's fair value falls, the issuer has a gain. Where it goes depends on the cause:\n\n- **Market interest rates:** net income. Kodiak has $90,000.\n- **The issuer's own credit:** other comprehensive income (OCI). Kodiak has $30,000. If this went to net income, a company in trouble would report higher earnings because lenders trusted it less.\n\nIn all, the bonds reduce income before income taxes by $150,000 + $40,000 - $90,000 = $100,000. The gain is not permanent. If Kodiak keeps the bonds until they are due, it pays the full $3,000,000, and the gains reverse along the way. See [One Bond, With and Without the Option](/textbook/far/special-topics-and-transactions/fair-value-measurement#one-bond-with-and-without-the-option).",
+      "followups": [
+        "How is the own-credit part of the change measured?",
+        "What are the bonds' balance sheet amounts with and without the option?",
+        "What happens to the OCI amount later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the interest.** 5% × $3,000,000 = $150,000, an expense for the full year.\n2. **Add the issue costs.** Under the fair value option, they are expensed as incurred, so all $40,000 is in Year 1: $150,000 + $40,000 = $190,000 of expenses.\n3. **Sort the change in fair value by cause.** The $90,000 from market interest rates goes to net income. The $30,000 from Kodiak's own credit goes to other comprehensive income, so leave it out.\n4. **Decide the direction.** The bonds are a liability, and a liability that falls is a gain. It offsets the expenses.\n5. **Net them.** $190,000 - $90,000 = **$100,000**.\n\nTwo slips are easy to make. One is to spread the $40,000 over ten years, from habit with ordinary bonds. The other is to stop after step 2, because the expenses look complete, and forget the gain.",
+      "followups": [
+        "What if the bonds had been issued on July 1?",
+        "What if fair value had risen by $90,000?",
+        "What entry records the change in fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01504.mcq-explain-choices": 1,
+    "MCQ-FAR-01504.mcq-concept": 1,
+    "MCQ-FAR-01504.mcq-steps": 1
+  }
+}

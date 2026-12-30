@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01607",
+  "hash": "9a6d43442664",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0, because Year 2 already recognized the contract's entire loss, and the final costs matched the estimate.\n\n**$0.** This is the answer. By the end of Year 2, the results to date were $200,000 of profit and then a $500,000 loss, or a $300,000 loss in all. The finished contract lost $4,300,000 - $4,000,000 = $300,000. The two are equal, so Year 3 has nothing to add.\n\n**$90,000 loss.** This is 30% × $300,000, the share of the loss that belongs to the work done in Year 3. Profits on a contract are spread that way. Losses are not. Year 2 had to include the loss on the unfinished 30% as well.\n\n**$300,000 loss.** This is the contract's loss, but in the wrong year. Polar expected it at the end of Year 2, and an expected loss is recognized when it is expected, not when the contract ends. Recording it again would bring the total to $600,000.\n\n**$500,000 loss.** This is what Year 2 reported. It is larger than the contract's loss because Year 2 also had to take back the $200,000 of profit that Year 1 recorded on a more hopeful estimate.\n\nA zero in Year 3 does not mean that nothing happened. Polar still did 30% of the work and recognized 30% of the price, $1,200,000. The loss recorded earlier covers the amount by which that year's costs were higher.",
+      "followups": [
+        "What entry records the expected loss in Year 2?",
+        "What if total costs had come in at $4,500,000?",
+        "What if the final costs were below the estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an expected loss does to the years after it is recorded.\n\nOn a construction contract, profit and loss are treated differently. Profit is recognized as the work progresses. An expected loss is recognized **in full, as soon as the estimate shows it**, including the part that belongs to work not yet done. The reason is prudence: the company is bound to finish a contract that will cost more than it brings in, so the damage is already done.\n\nIn the year the loss appears, two things are recorded:\n\n- the reversal of any gross profit recognized in earlier years\n- the whole loss now expected on the contract\n\nAfter that year, the results to date equal the final result of the contract, as far as anyone knows. So later years show a gross profit of zero while the work is finished. They change only if the estimate changes:\n\n- a larger expected loss is recognized at once\n- a smaller loss gives back the difference\n\nThis is easy to confuse with the years after a contract that is less profitable than planned. That contract still earns a profit, so its later years go on recognizing their share of it.\n\nFor Polar, the loss was $300,000 when it was first expected and $300,000 at the end, so Year 3 reports $0. See [What an Old Estimate Does](/textbook/far/special-topics-and-transactions/revenue-recognition#what-an-old-estimate-does).",
+      "followups": [
+        "Why isn't the loss spread like a profit?",
+        "How is a loss contract shown on the balance sheet?",
+        "What happens if a loss contract becomes profitable again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01607.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contract's final result.** $4,000,000 - $4,300,000 = a $300,000 loss.\n2. **Find what Year 1 recognized.** A $200,000 gross profit.\n3. **Find what Year 2 recognized.** Once a loss is expected, all of it is recorded, and past profit is reversed: $200,000 + $300,000 = a $500,000 loss.\n4. **Add the first two years.** $200,000 - $500,000 = a $300,000 loss to date.\n5. **Subtract from the final result.** A $300,000 loss less the $300,000 loss already recognized = $0 for Year 3.\n\nThe 70% is not needed for gross profit. It would matter only for splitting revenue and costs between the years.\n\nThe slip to avoid is multiplying the loss by the 30% of work left, which gives $90,000. Percentages spread a profit, but an expected loss is recognized whole.",
+      "followups": [
+        "What revenue does Polar report for Year 3?",
+        "What if Year 1 had shown no profit?",
+        "What if Year 3's costs had saved $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01607.mcq-explain-choices": 1,
+    "MCQ-FAR-01607.mcq-concept": 1,
+    "MCQ-FAR-01607.mcq-steps": 1
+  }
+}

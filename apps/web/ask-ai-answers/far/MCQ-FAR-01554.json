@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01554",
+  "hash": "25d4b7e4bd82",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000. The loss on the bonds sold leaves OCI, which adds $10,000, and the bonds that Panda kept gained $6,000.\n\n**($4,000).** This gets both amounts and turns one sign around: $6,000 - $10,000. A reclassified gain reduces OCI, but this is a reclassified **loss**. It lowered OCI in Year 1, so taking it out raises OCI in Year 2.\n\n**$6,000.** This is only the holding gain on the bonds kept, $351,000 - $345,000. The sale put a $10,000 loss in net income. If the same loss also stayed in accumulated OCI, comprehensive income would count it twice.\n\n**$16,000.** This is the answer: $10,000 + $6,000. The bonds sold carried one-fourth of the $40,000 loss, or $10,000. The bonds kept were carried at 3/4 × $460,000 = $345,000 and were worth $351,000 at year-end.\n\n**$46,000.** This moves the whole $40,000 loss into net income: $40,000 + $6,000. Panda sold one-fourth of the bonds, so it realized one-fourth of the loss. The other $30,000 belongs to bonds that it still owns and stays in accumulated OCI.\n\nThe balance at year-end confirms the answer. The bonds that are left cost $375,000 and are worth $351,000, so accumulated OCI needs a $24,000 loss. It started at a $40,000 loss, and $40,000 - $16,000 = $24,000. If the balance did not agree, either the sign of the reclassification or the fraction sold would be the place to look.",
+      "followups": [
+        "What loss does Panda report in Year 2 net income?",
+        "What is Panda's comprehensive income from the bonds in Year 2?",
+        "What happens to the $24,000 when the other bonds are sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a realized **loss** leaves OCI, and how much of it leaves when only part of a holding is sold.\n\nAn unrealized loss on an available-for-sale bond lowers OCI in the year that it arises. When the bond is sold, the loss becomes real and lowers net income. It has already been in comprehensive income once, so a reclassification adjustment adds it back to OCI. Net income goes down, OCI goes up, and comprehensive income does not change because of the sale.\n\nThe adjustment follows the bonds that were sold. An unrealized gain or loss belongs to particular bonds, and it stays unrealized for as long as the company owns them. So selling one-fourth of a holding moves one-fourth of its loss, here $10,000 of $40,000, to net income.\n\nThe bonds that are kept go on as before. Their change in fair value for the year, $6,000, is a holding gain in OCI. The two amounts add up to $16,000.\n\nTwo conditions sit behind this. The decline is not a credit loss, which would already have gone to net income through an allowance. And the company did not plan at year-end to sell the bonds. If it had, the whole gap between amortized cost and fair value on those bonds would have gone to net income then, with nothing left to reclassify.\n\nSee [When a Loss Comes Back](/textbook/far/financial-statement-presentation/comprehensive-income#when-a-loss-comes-back).",
+      "followups": [
+        "How would the entry for the sale look?",
+        "What if the bonds sold had fetched $120,000?",
+        "How does a reclassified gain differ from a reclassified loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01554.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the holding.** Panda sold 1/4: cost of $125,000, carrying amount of $115,000. It kept 3/4: cost of $375,000, carrying amount of $345,000.\n2. **Find the realized loss.** $115,000 - $125,000 = ($10,000), in net income.\n3. **Reclassify it.** The loss was in OCI in Year 1, so it comes out now: **+$10,000** in OCI. There was no holding gain or loss on these bonds in Year 2, because they sold for their carrying amount.\n4. **Remeasure the bonds kept.** $351,000 - $345,000 = **+$6,000** in OCI.\n5. **Add.** $10,000 + $6,000 = **$16,000**.\n6. **Check the balance.** ($40,000) + $16,000 = ($24,000), which is $351,000 - $375,000.\n\nThe slip to avoid is the sign in step 3. Ask what the item did to OCI when it went in. A loss lowered it, so taking the loss out raises it.",
+      "followups": [
+        "What if Panda had sold half of the bonds?",
+        "What if the bonds kept had fallen to $330,000?",
+        "How would a 25% tax rate change the $16,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01554.mcq-explain-choices": 1,
+    "MCQ-FAR-01554.mcq-concept": 1,
+    "MCQ-FAR-01554.mcq-steps": 1
+  }
+}

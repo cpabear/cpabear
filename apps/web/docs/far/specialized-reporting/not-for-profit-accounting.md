@@ -101,7 +101,7 @@ This reclassification appears in the statement of activities as **net assets rel
 ```drawing
 # The release moves $50,000 over to meet its expense
 text: Three steps. Net assets with donor restrictions go down by the $50,000 released. Net assets without donor restrictions go up by the same $50,000. The $50,000 expense is then taken from net assets without donor restrictions.
-slide: far/15.4/year/4
+slide: far/15.5/year/4
 svg w=1680 h=470
 <g><picture name="jar-tagged" x="250" y="330" width="320" height="320" /><text x="250" y="398" text-anchor="middle">With donor restrictions</text><text class="ax" x="250" y="450" text-anchor="middle">Down $50,000</text></g>
 <g><picture name="jar-plain" x="840" y="330" width="320" height="320" /><text x="840" y="398" text-anchor="middle">Without donor restrictions</text><text class="ax" x="840" y="450" text-anchor="middle">Up $50,000</text></g>
@@ -190,7 +190,7 @@ Bruin Community Foundation mails 100,000 brochures about childhood literacy (a p
 ```drawing
 # One failed criterion makes the whole cost fundraising
 text: Two bars of the $200,000 cost of the mailing. When it meets all three criteria, $120,000 is program expense and $80,000 is fundraising expense. When it fails any one of them, all $200,000 is fundraising expense.
-slide: far/15.4/wrong/2
+slide: far/15.5/wrong/2
 stack max=200000 It meets the purpose, audience, and content criteria
 - green 120000 $120,000 ;; Program
 - gray 80000 $80,000 ;; Fundraising
@@ -240,7 +240,7 @@ For any gift of cash, then, ask who restricted it, and for what:
 ```drawing
 # Two questions sort a gift of cash
 text: Two questions, in order. Did the donor restrict the gift? If not, it is an operating inflow, even if the board has plans for it. Is it for a long-term purpose, such as long-lived assets or an endowment? If not, it is an operating inflow. With two yes answers, it is a financing inflow.
-slide: far/15.6/rule
+slide: far/15.9/rule
 fork
 - Did the donor restrict it? ;; A board's plans do not count | No > Operating
 - Is it for a long-term purpose? ;; Long-lived assets, or an endowment | No > Operating
@@ -319,7 +319,7 @@ Polar University's total net assets increased by \$700,000 in Year 1. The change
 ```drawing
 # From the change in net assets to operating cash
 text: A running total. The change in total net assets is $700,000. Adding back $100,000 of depreciation, and taking out $60,000 of unrealized gains, a $20,000 gain on a sale, and $90,000 of donated equipment, leaves $630,000 of net cash provided by operating activities.
-slide: far/15.6/take/3
+slide: far/15.9/take/3
 bridge h=420 $
 - (start) Change in // net assets | 700000
 - Depreciation | +100000
@@ -539,6 +539,271 @@ An unconditional promise to give is recognized when it is made, even when the ca
 
 </MultipleChoice>
 
+#### A Pledge Paid Over Five Years {/* #a-pledge-paid-over-five-years */}
+
+On December 31, Year 1, the 100 workers at Polar Inc. sign one letter to Bear Haven, a nongovernmental, not-for-profit animal shelter. Each of them will give \$1,000 on December 31 of each of the next five years, Years 2 through 6, so the letter promises \$100,000 a year and \$500,000 in all. It has no conditions and names no purpose. From earlier pledges like this one, Bear Haven expects 10% of each payment not to come, and it discounts pledges at 5%. The present value factor at 5% for an ordinary annuity of five payments is 4.329477.
+
+The promise is unconditional, so all of it is revenue in Year 1, at what it is worth on that day:
+
+- **Expected cash:** \$100,000 × 90% = \$90,000 a year, or \$450,000 in all. The other \$50,000 is the allowance.
+- **Present value:** \$90,000 × 4.329477 = **\$389,653**. This is the revenue. Each payment is worth less than the one before it, from \$85,714 for the first (which would grow to \$90,000 in one year at 5%) down to \$70,517 for the last.
+- **Discount:** \$450,000 - \$389,653 = \$60,347.
+
+```journal
+Dec 31, Year 1
+Dr. Pledges receivable[a] 500,000
+    Cr. Allowance for uncollectible pledges[ca] 50,000
+    Cr. Discount on pledges receivable[ca] 60,347
+    Cr. Contributions with donor restrictions[r] 389,653
+```
+
+Take the 10% off the payments, not off the answer. The full \$100,000 a year is worth \$432,948 today. Subtracting \$50,000 from that leaves \$382,948, which is too low. The \$50,000 would have come over five years, so it is worth only \$43,295 today.
+
+One year later, on December 31, Year 2, three things happen:
+
+- **The discount shrinks.** One year of it is 5% of the \$389,653 carrying amount, or \$19,483. It is contribution revenue, in the pledge's own class.
+- **The cash comes in.** Ninety workers pay \$90,000, which collects part of the receivable and is not new revenue. The \$10,000 that the other ten do not pay is written off against the allowance. There is no loss, because Bear Haven expected it.
+- **The time restriction on that year's payment ends.** The \$90,000 is released, and Bear Haven can spend it.
+
+```journal
+Dec 31, Year 2
+Dr. Discount on pledges receivable[ca] 19,483
+    Cr. Contributions with donor restrictions[r] 19,483
+```
+
+```journal
+Dec 31, Year 2
+Dr. Cash[a] 90,000
+Dr. Allowance for uncollectible pledges[ca] 10,000
+    Cr. Pledges receivable[a] 100,000
+```
+
+```journal
+Dec 31, Year 2
+Dr. Net assets with donor restrictions[e] 90,000
+    Cr. Net assets without donor restrictions[e] 90,000
+```
+
+So a year that brings in \$90,000 of cash has only \$19,483 of revenue. The usual mistake is to record the \$90,000 as a contribution again when it arrives:
+
+| Statement of activities, Year 2 | Without donor restrictions | With donor restrictions | Total |
+|---|---:|---:|---:|
+| Contributions (one year of the discount) | \$0 | \$19,483 | \$19,483 |
+| Net assets released from restrictions | 90,000 | (90,000) | 0 |
+| **Change in net assets, before expenses** | **\$90,000** | **(\$70,517)** | **\$19,483** |
+
+The same three things happen every year until nothing is left. The balance of net assets with donor restrictions equals the net receivable on every December 31, and the revenue of the six years adds up to the cash:
+
+| Year | Contribution revenue | Cash collected | Pledges receivable, net, December 31 |
+|---|---:|---:|---:|
+| Year 1 | \$389,653 | \$0 | \$389,653 |
+| Year 2 | 19,483 | 90,000 | 319,136 |
+| Year 3 | 15,957 | 90,000 | 245,093 |
+| Year 4 | 12,255 | 90,000 | 167,348 |
+| Year 5 | 8,367 | 90,000 | 85,715 |
+| Year 6 | 4,285 | 90,000 | 0 |
+| **In all** | **\$450,000** | **\$450,000** | |
+
+Each year's revenue after Year 1 is 5% of the balance before it, and Year 6 takes up \$1 of rounding.
+
+```drawing
+# What is left of the pledge, year by year
+text: Five stacked columns, one for each December 31 from Year 1 to Year 5. Each column is the amount promised and not yet collected. In Year 1, $389,653 of the $500,000 is the net receivable, and the other $110,347 is the discount and the allowance together. In Year 2, $319,136 is left with $80,864 over it, in Year 3, $245,093 with $54,907, in Year 4, $167,348 with $32,652, and in Year 5, $85,715 with $14,285. The last payment, in Year 6, brings all of it to zero.
+slide: far/15.3/years/2
+columns h=440 $ stacked
+- (legend) green Pledges receivable, net
+- (legend) gray Discount and allowance
+- Year 1 | 389653 | 110347
+- Year 2 | 319136 | 80864
+- Year 3 | 245093 | 54907
+- Year 4 | 167348 | 32652
+- Year 5 | 85715 | 14285
+[phone]
+table | Net | Discount and // allowance
+- Year 1 | $389,653 | $110,347
+- Year 2 | 319,136 | 80,864
+- Year 3 | 245,093 | 54,907
+- Year 4 | 167,348 | 32,652
+- Year 5 | 85,715 | 14,285
+```
+
+The discount rate is set when the promise is first recorded, and it is not changed later, even if market rates move (ASC 958-605-30-5), unless the NFP has elected to report the pledge at fair value.
+
+<RealExample logos="american-heart-association" title="The discount comes back as contributions" />
+
+On June 30, 2026, the American Heart Association had been promised about \$517 million that it had not received yet, and it reported \$440 million of it, after a discount of about \$74 million and an allowance of about \$3 million. Its [audited statements](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en) say what happens to the discount later: "Accretion of the discounts is recognized as contribution revenue using the effective-interest method."
+
+<MultipleChoice id="MCQ-FAR-01516">
+
+On December 31, Year 1, a donor unconditionally promised Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$100,000 on each December 31 of Years 2, 3, and 4, with no stipulation about its use. Bruin expects to collect every payment and recorded the pledge at \$272,325, its present value at 5%. It received the Year 2 payment on time. What amount should Bruin report as the change in net assets with donor restrictions from the pledge for Year 2?
+
+- (\$100,000)
+  > This is the release alone. The pledge also earns one year of its discount, \$13,616, which is contribution revenue with donor restrictions.
+- [o] (\$86,384)
+  > One year of the discount adds \$13,616 (\$272,325 × 5%), and the payment that came due releases \$100,000.
+- \$13,616
+  > This is the discount alone. The time restriction on the \$100,000 payment ended when it came due, so that amount is released from this class.
+- \$113,616
+  > This counts the \$100,000 as a new contribution. It was part of the revenue recorded in Year 1, so the cash only collects a receivable.
+
+The discount is accreted at the original rate and reported as contribution revenue in the pledge's own class: \$272,325 × 5% = \$13,616. The \$100,000 payment collects a receivable, and its time restriction ends when it is due, so \$100,000 is released to net assets without donor restrictions. The class with donor restrictions changes by \$13,616 - \$100,000 = (\$86,384). It ends the year at \$185,941, the same as the net receivable.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01517">
+
+On December 31, Year 1, Koala College, a nongovernmental, not-for-profit entity, recorded an unconditional promise of \$400,000, due in five years, at its present value, using a 4% rate. It has not elected to report pledges at fair value. One year later, market rates have risen to 6%, and Koala still expects the full amount. How should Koala measure the pledge on that date?
+
+- [o] At present value, discounted at the original 4%
+  > The rate is set when the promise is first recorded, and a later change in market rates does not change it.
+- At present value, discounted at the current 6%
+  > This remeasures the pledge as if Koala reported it at fair value. Without that election, the original rate stays for the life of the pledge.
+- At the amount recorded in Year 1, with no accretion
+  > The payment is now a year closer, so the pledge is worth more. One year of the discount is added to the receivable and to contribution revenue.
+- At the \$400,000 that Koala expects to collect
+  > An NFP may skip the discount only for a pledge due within one year. This one is still due in four years.
+
+A pledge due in more than one year is recorded at the present value of the cash that the NFP expects. The discount rate is set on that day and not changed later, unless the NFP has elected to report the pledge at fair value. So Koala keeps the 4% rate: it adds one year of the discount to the receivable and reports that amount as contribution revenue. The rise in market rates has no effect.
+
+</MultipleChoice>
+
+#### When the Time Restriction on a Pledge Ends {/* #when-the-time-restriction-on-a-pledge-ends */}
+
+The implied time restriction on a pledge generally ends when a payment is **due**, not when it is collected. Suppose that the workers' Year 3 payment, due December 31, reaches Bear Haven on January 20, Year 4. The release still belongs to Year 3. Until the cash arrives, the payment is a receivable like any other, without donor restrictions.
+
+The restriction is only implied, so it gives way to what the donor says. If the letter, or the circumstances around it, make clear that the gift is meant to support the current year's activities, the pledge has no time restriction, even though the cash comes later.
+
+A pledge can also have a purpose. A donor who promises money in later years for a vaccination program has set two restrictions, a date and a purpose, and the release waits until **the last one** has ended (ASC 958-205-45-9). The date comes first, because Bear Haven cannot spend money on a purpose before the money is available. Suppose a donor promises \$60,000 on January 1, Year 1, for vaccinations, payable on December 31, Year 1, and Bear Haven spends \$80,000 of its own cash on vaccinations during Year 1. That spending releases nothing: the pledge was not yet due. If Bear Haven spends at least \$60,000 on vaccinations in Year 2, the \$60,000 is released in Year 2.
+
+A pledge to buy or build a long-lived asset is an exception. The donor's own words count for more than an implied date, so the pledge is generally released when the asset is placed in service, even if some payments are not due yet (ASC 958-205-45-10A).
+
+```drawing
+# The release waits for the last restriction
+text: A timeline of Year 1 and Year 2 for a $60,000 pledge for vaccinations. The $80,000 spent during Year 1 is too early, so it releases nothing. The pledge is due on December 31, Year 1, which meets the time restriction. The $60,000 spent during Year 2 meets the purpose, and the pledge is released.
+slide: far/15.3/change/4
+timeline 0..12 pad=0
+- year gray 0..6 Year 1
+- year gray 6..12 Year 2
+- 3 $80,000 spent ;; Too early: __=yellow no release__
+- 6 ^ The pledge is due ;; Time is met
+- 9 $60,000 spent ;; __Released__
+```
+
+<MultipleChoice id="MCQ-FAR-01518">
+
+In December, Year 1, Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, received two unconditional pledges, which it expected to collect in full:
+
+| Pledge | Due | Collected |
+|---|---|---|
+| \$40,000, with no stated purpose | December 15, Year 2 | January 12, Year 3 |
+| \$60,000 for its ranger program | December 31, Year 2 | December 31, Year 2 |
+
+From February to October, Year 2, Grizzly spent \$75,000 of its other cash on the ranger program. What amount should Grizzly report as net assets released from restrictions for Year 2?
+
+- \$0
+  > This waits for the cash from the first pledge. An implied time restriction ends when a pledge is due, so the \$40,000 is released in Year 2.
+- [o] \$40,000
+  > The first pledge came due in Year 2, which ended its only restriction. The second still has to be spent on the ranger program after its due date.
+- \$60,000
+  > This releases each pledge as its cash arrives. The first pledge is released when it is due, and the second when both its date and its purpose have been met.
+- \$100,000
+  > This lets the earlier spending release the second pledge. Money that is not yet available cannot be spent on a purpose, so spending before the due date does not count.
+
+A pledge with no stated purpose has only an implied time restriction, which generally ends when the payment is due, not when it is collected: \$40,000 is released in Year 2. The ranger pledge has two restrictions, a date and a purpose, and is released when the last one ends. The \$75,000 was spent before the pledge was due, so it does not meet the purpose. The \$60,000 is released once Grizzly spends that much on the program after December 31, Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01519">
+
+In January, Year 1, a donor unconditionally promised Bear Valley Hospital, a nongovernmental, not-for-profit entity, \$500,000 to build a clinic, payable in five equal installments on December 31 of Years 1 through 5. The donor set no period of use. The clinic was placed in service on July 1, Year 2, with a 20-year useful life. When should the hospital release the donor's restriction?
+
+- As each payment comes due, in Years 1 through 5
+  > This applies the implied time restriction of a pledge with no stated purpose. Here the donor's purpose, building the clinic, counts for more than the payment dates.
+- In Year 5, when the last payment has been collected
+  > Collection does not decide a release. The donor's purpose was met in Year 2, even though the hospital still had payments to receive.
+- Over the clinic's 20-year useful life, from Year 2
+  > The restriction would run on only if the donor had said how long the clinic must be used. The clinic is depreciated over 20 years, but the release is not spread with it.
+- [o] In Year 2, when the clinic is placed in service
+  > The donor's purpose was to build the clinic, and it is met once the clinic is ready for use, even with payments still to come.
+
+A pledge to buy or build a long-lived asset is generally released when the asset is placed in service, even if some payments are not due yet, because the donor's stated purpose counts for more than an implied time restriction. With no stipulation about how long the clinic must be used, the whole restriction ends at once, on July 1, Year 2. Depreciation is an expense of later years in the without donor restrictions column, and it releases nothing.
+
+</MultipleChoice>
+
+#### When Less of a Pledge Will Come {/* #when-less-of-a-pledge-will-come */}
+
+An allowance recorded on the day of the promise only makes the revenue smaller. A drop in what the NFP expects to collect **after** that day is different: it is a loss. Expenses are reported only in the without donor restrictions column, so a drop in a pledge that is still with donor restrictions is reported as a **loss**, not an expense, in the with donor restrictions column (ASC 958-310-45-3).
+
+Suppose that after the payment on December 31, Year 3, Polar Inc. closes, and Bear Haven now expects only half of the \$90,000 a year that it was counting on. At the same 5%, the pledge is worth half as much, \$122,547 in place of \$245,093:
+
+```journal
+Dec 31, Year 3
+Dr. Loss on uncollectible pledges (with donor restrictions)[lo] 122,546
+Dr. Discount on pledges receivable[ca] 12,454
+    Cr. Allowance for uncollectible pledges[ca] 135,000
+```
+
+The allowance rises by the \$135,000 that will not come (\$45,000 a year for three years), and the discount falls by the part that belonged to it.
+
+<MultipleChoice id="MCQ-FAR-01520">
+
+At December 31, Year 2, Koala College, a nongovernmental, not-for-profit entity, has a donor's pledge for scholarships with a net carrying amount of \$91,670: the present value, at its original 6% rate, of \$50,000 payments due on December 31 of Years 3 and 4. That day, Koala learns that the donor is insolvent, and it now expects only 40% of each payment. What amount should Koala report as a loss, and in which class of net assets, respectively?
+
+- \$36,668; with donor restrictions
+  > This is the 40% that Koala still expects. The loss is the other 60% of the carrying amount.
+- \$55,002; without donor restrictions
+  > This puts the loss where expenses go. The pledge is still with donor restrictions, so its decrease is a loss in that class.
+- [o] \$55,002; with donor restrictions
+  > The pledge is worth 60% less than its carrying amount, and the scholarship pledge is still in net assets with donor restrictions.
+- \$60,000; with donor restrictions
+  > This is 60% of the \$100,000 of future payments. The pledge is carried at present value, so the loss is measured at present value too.
+
+A drop in what an NFP expects to collect on a pledge after the day it was recorded is a loss, not less contribution revenue. At the original 6%, the payments still expected are worth \$91,670 × 40% = \$36,668, so the loss is \$91,670 - \$36,668 = \$55,002. Expenses are reported only in the without donor restrictions column, so the decrease in a pledge that is still with donor restrictions is reported as a loss in the with donor restrictions column.
+
+</MultipleChoice>
+
+#### The Note on Pledges {/* #the-note-on-pledges */}
+
+The statement of financial position shows one net amount, so the notes explain it. An NFP discloses how much of its unconditional promises is due **within one year**, in **one to five years**, and in **more than five years**, along with the allowance (ASC 958-310-50-1), and it shows the discount there or on the face of the statement (ASC 958-310-45-1). Strictly, the allowance that the standard asks for holds only what the NFP found uncollectible after it recorded the promise. This chapter puts the first day's estimate in it too, and the net amount is the same either way. So the amounts by due date below are what donors promised, before either deduction. Bear Haven's last payment is due exactly five years after the first balance sheet date, so nothing is in the third group:
+
+```statement
+Bear Haven
+Note: Pledges receivable
+December 31, Year 1
+
+| Amount
+Due within one year | $100,000
+Due in one to five years | 400,000
+---
+  Promised in all | 500,000
+Less: allowance for uncollectible pledges | (50,000)
+Less: discount to present value | (60,347)
+---
+Pledges receivable, net | $389,653
+===
+```
+
+Conditional promises are left out of these amounts and disclosed on their own, because none of them is a receivable yet.
+
+A real note has the same steps. On June 30, 2026, donors had promised the American Museum of Natural History, in New York, \$41.6 million that it had not received yet: \$11.3 million due within one year, \$18.9 million in one to five years, and \$11.4 million after that. The museum's balance sheet shows \$34.5 million, after a discount of \$6.5 million and an allowance of \$0.6 million. The note in its [audited statements](https://www.amnh.org/content/download/434105/6315256/file/consolidated-financial-statements-for-fiscal-years-ended-june-30-2026-and-2025.pdf) adds that its discount factors are set in the fiscal year in which each contribution begins and "are not subsequently adjusted".
+
+<MultipleChoice id="MCQ-FAR-01521">
+
+At December 31, Year 1, Polar University, a nongovernmental, not-for-profit entity, has an unconditional pledge of \$200,000 due on June 30 of each of Years 2 through 8. It has recorded an allowance of \$70,000 and a discount of \$203,000 on the pledge. Another donor promised \$300,000, payable in Year 4 only if Polar raises the same amount from others. What amount should Polar disclose in its notes as unconditional promises due in one to five years?
+
+- \$527,000
+  > This subtracts the allowance and the discount. The amounts by due date are what donors promised, and the note shows the two deductions apart from them.
+- [o] \$800,000
+  > The payments of Years 3, 4, 5, and 6 are due more than one year and no more than five years after the balance sheet date: 4 × \$200,000.
+- \$1,000,000
+  > This also counts the payment of June 30, Year 2. It is due within one year, which is a group of its own.
+- \$1,100,000
+  > This adds the matching promise. A conditional promise is not a receivable yet, so it is disclosed apart from the unconditional ones.
+
+The note groups unconditional promises by when they are due, counted from the balance sheet date: within one year (June 30, Year 2, \$200,000), in one to five years (June 30 of Years 3 through 6, \$800,000), and in more than five years (June 30 of Years 7 and 8, \$400,000). From the total of \$1,400,000, it subtracts the allowance and the discount to reach the net receivable of \$1,127,000. The conditional promise is disclosed on its own, with the amount and its condition.
+
+</MultipleChoice>
+
 ### Conditional Promises {/* #conditional-promises */}
 
 A conditional promise is **not** recognized as revenue or a receivable until the condition is met. Kodiak Partners pledges \$200,000 to Bear Valley Hospital on the condition that the hospital raises \$500,000 in matching funds by December 31. Until the hospital reaches the \$500,000 threshold, it records nothing. Once the condition is met:
@@ -653,6 +918,19 @@ Dr. Inventory (donated supplies)[a] 15,000
 ```
 
 Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets, and the notes disaggregate them by category.
+
+Fair value has to come from the right **market**, one where the goods can be sold, and the notes describe the valuation techniques and inputs for each category. In the example in ASU 2020-07 (ASC 958-605-55-70V), an NFP values donated food, clothing, and household goods at wholesale prices for similar products in the United States. It also receives medicines that cannot legally be sold in the United States, and it values those at wholesale prices in the countries where they can be sold, not at U.S. prices.
+
+```drawing
+# The price comes from a market where the goods can be sold
+text: Two gifts and their markets. Canned food is valued at wholesale prices in the United States. Medicine that cannot be sold in the United States is valued at wholesale prices where it can be sold.
+slide: far/15.8/food/3
+cards h=240
+- ![grocery-aisle] Canned food ;; Wholesale prices // in the United States
+- ![medicine] Medicine that cannot be sold in the U.S. ;; Wholesale prices // where it can be sold
+```
+
+The choice of market can matter more than anything else about the gift. In January 2019, California's attorney general [announced a settlement](https://oag.ca.gov/news/press-releases/attorney-general-becerra-announces-410000-settlement-giving-children-hope-after) with a charity called Giving Children Hope. Two of its affiliates had bought medicines from a wholesaler in the Netherlands for less than \$225,000 and donated them to the charity, which reported them as gifts worth more than \$34.9 million, using U.S. prices. "GCH should not have reported \$34.9 million in revenue and donations when the pharmaceuticals cost less than \$225,000," the attorney general said. The charity agreed to pay \$400,000 and to end its program of donated medicines. When you check a gift in kind, look at where the price came from, and look twice at a gift from the NFP's own affiliate.
 
 <MultipleChoice id="MCQ-FAR-00725">
 
@@ -808,7 +1086,7 @@ Dr. Costs of direct benefits to donors[x] 80
 ```drawing
 # Only what the guest pays above the dinner's value is a gift
 text: Two bars on the same scale. The $500 ticket is $120 of special event revenue, the fair value of the dinner, and $380 of contribution revenue. The $80 that the dinner costs Grizzly is an expense, costs of direct benefits to donors.
-slide: far/15.4/gala
+slide: far/15.5/gala
 [left 32]
 image charity-dinner 1:1 w=440
 [right]
@@ -878,7 +1156,7 @@ The specified beneficiary, Bear Valley Hospital, recognizes its **right to the a
 ```drawing
 # When the foundation is only an agent, the revenue is the hospital's
 text: Money on its way from Panda Industries through Bruin Community Foundation to Bear Valley Hospital. Panda gives $300,000. The foundation has the cash and an equal liability to the hospital. The hospital has a $300,000 receivable and $300,000 of contribution revenue.
-slide: far/15.3/pass
+slide: far/15.4/pass
 svg w=1680 h=500
 <g><picture name="check" x="250" y="320" width="310" height="310" /><text x="250" y="390" text-anchor="middle" font-weight="500">Panda Industries</text><text x="250" y="444" text-anchor="middle">Gives $300,000</text></g>
 <road y="180" from="450" to="650" />
@@ -1037,6 +1315,255 @@ On January 2, Year 1, a donor gave Bruin Community Foundation, a nongovernmental
   > This charges the whole decline to net assets without donor restrictions. The endowment and its return are donor-restricted, so the loss stays in that class.
 
 The \$60,000 Year 1 gain was never appropriated, so it remained in net assets with donor restrictions. The Year 2 decline of \$1,060,000 - \$950,000 = \$110,000 first eliminates that gain and then puts the fund \$50,000 underwater, and all of it is reported in net assets with donor restrictions. Bruin discloses the fund's fair value of \$950,000, the original gift of \$1,000,000, the \$50,000 deficiency, and its policy on spending from underwater endowments.
+
+</MultipleChoice>
+
+### Where an Endowment's Return Goes {/* #where-an-endowments-return-goes */}
+
+A gift to be kept forever does its work through its return. On a donor-restricted endowment, the return belongs to the fund: the gift, any later gifts to it, and all of the investment return stay in **net assets with donor restrictions** until two things have happened (ASC 958-205-45-13D and 45-13E):
+
+1. The governing board **appropriates** an amount, which means that it approves it for spending.
+2. The **purpose** that the donor gave the return, if there is one, has been met.
+
+Only then is the amount released to net assets without donor restrictions. If the donor named no purpose, the appropriation alone releases it. This holds even when the gift agreement says nothing about gains. Most U.S. endowments are subject to a state's version of the **Uniform Prudent Management of Institutional Funds Act (UPMIFA)**, which extends the donor's restriction to the return until the board appropriates it, unless the gift agreement says otherwise.
+
+```drawing
+# The return has two steps to go
+text: Two questions, in order. Has the board appropriated the return? If not, it stays with donor restrictions. Has it met the donor's purpose, if there is one? If not, it stays. With two yes answers, it is released.
+slide: far/15.7/spend
+stairs
+- Has the board // appropriated it? | No > It stays
+- Has it met // the purpose? | No > It stays
+- (end) It is released
+```
+
+An approval for a later period counts when that period begins. If the board approves \$40,000 in November, Year 1, as part of the Year 2 budget, the \$40,000 is appropriated in Year 2.
+
+A board that took out the whole return every year would leave a fund that buys less and less as prices rise. So many boards set a spending rate, below the return that they expect.
+
+<RealExample logos="american-heart-association, yale, moma" title="Three boards, and three spending rates" />
+
+In their statements for the year ended June 30, 2026, the [American Heart Association](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en) says that it appropriates at most 4% of each endowment's average fair value over the prior five years, [Yale University](https://your.yale.edu/media/4641/download?inline) aims for 5.25% over the long term, and the [Museum of Modern Art](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) limits its spending to 5.75% of market value.
+
+A few NFPs follow **trust law** instead. There, the gift and its gains are typically not available for spending, while ordinary income, such as interest and dividends, generally is. That income is without donor restrictions unless the donor limited its use.
+
+<MultipleChoice id="MCQ-FAR-01522">
+
+A donor gave Bear Valley Hospital, a nongovernmental, not-for-profit entity, a permanent endowment and named no purpose for its return. In November, Year 1, the board approved \$60,000 of the return for Year 2 operations, and in November, Year 2, it approved \$40,000 for Year 3. The endowment earned \$120,000 in Year 2, and the hospital spent \$45,000 of the \$60,000 by year-end. What amount should the hospital report as net assets released from restrictions for Year 2?
+
+- \$40,000
+  > This goes by the year of the board's vote. An approval for a later period counts as an appropriation when that period begins, so the \$40,000 is released in Year 3.
+- \$45,000
+  > This waits for the money to be spent. Spending matters only when the donor named a purpose for the return, and this donor did not.
+- [o] \$60,000
+  > The \$60,000 approved for Year 2 is appropriated when Year 2 begins, and with no donor purpose to meet, the appropriation alone releases it.
+- \$120,000
+  > This releases the return as it is earned. The return stays with donor restrictions until the board appropriates it.
+
+The return on a donor-restricted endowment stays in net assets with donor restrictions until the board appropriates it for spending and any purpose that the donor gave it has been met. This donor named none, so the appropriation is the only step. An approval for a later period counts when that period is reached: \$60,000 is released in Year 2, and the \$40,000 will be released in Year 3.
+
+</MultipleChoice>
+
+#### A Donor's Endowment Beside the Board's {/* #a-donors-endowment-beside-the-boards */}
+
+Bear Valley Library is a nongovernmental, not-for-profit library. On January 1, Year 1, a retired teacher gives it \$1,000,000 in cash, to be kept forever, with the return to be spent on free tutoring for children. On the same day, the library's board sets aside \$200,000 of the library's own money as an endowment for general use. Both funds are invested together and earn the same return:
+
+- **Year 1:** the investments return 8%, net of investment expenses. In September, the board appropriates \$40,000 from the donor's fund. The library spends it on tutoring by December 31, and takes the cash out of the investments on that day.
+- **Year 2:** the investments lose 10%. In September, with the donor's fund already worth less than the gift, the board appropriates only \$26,000 from it, and takes the other \$14,000 of that year's \$40,000 tutoring cost from its own fund. The cash again comes out on December 31.
+
+The teacher's gift is unconditional, so it is revenue on the day it arrives. On the statement of cash flows, it is a financing inflow, since it adds to an endowment:
+
+```journal
+Jan 1, Year 1
+Dr. Cash[a] 1,000,000
+    Cr. Contributions, with donor restrictions[r] 1,000,000
+```
+
+The entries for Year 1's return and release:
+
+```journal
+Dec 31, Year 1
+Dr. Investments[a] 96,000
+    Cr. Investment return, with donor restrictions[r] 80,000
+    Cr. Investment return, without donor restrictions[r] 16,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Net assets with donor restrictions[e] 40,000
+    Cr. Net assets without donor restrictions[e] 40,000
+```
+
+The two funds earn the same 8%, and the return goes to two classes. The **board-designated** fund and all of its return are without donor restrictions, so nothing in it ever needs a release. (In rare cases, a board also puts donor-restricted gifts that it cannot spend soon into such a fund, and those keep their restriction.) On the Year 1 statement of activities, the two funds add these lines:
+
+```statement
+Bear Valley Library
+Statement of Activities (endowments and tutoring only)
+Year Ended December 31, Year 1
+
+| Without donor restrictions | With donor restrictions | Total
+Contributions | - | $1,000,000 | $1,000,000
+Investment return, net | $16,000 | 80,000 | 96,000
+Net assets released from restrictions | 40,000 | (40,000) | -
+Tutoring expense | (40,000) | - | (40,000)
+---
+Change in net assets | $16,000 | $1,040,000 | $1,056,000
+===
+```
+
+On the statement of financial position at December 31, Year 1, both funds are in investments, \$1,256,000. Their net assets have three parts, which that statement or its notes describe:
+
+- **Without donor restrictions, board-designated:** \$216,000.
+- **With donor restrictions, to be kept forever:** the \$1,000,000 gift.
+- **With donor restrictions, for tutoring:** \$40,000, the return that the board has not appropriated yet.
+
+If the library had appropriated \$40,000 but spent only \$25,000 on tutoring, only \$25,000 would be released. The other \$15,000 would stay with donor restrictions until it, too, was spent on tutoring.
+
+At the end of Year 2, the donor's fund is worth less than the gift:
+
+- **Loss:** \$1,040,000 × 10% = \$104,000, which leaves \$936,000.
+- **Appropriated and spent on tutoring:** \$936,000 - \$26,000 = **\$910,000**.
+- **Underwater by:** \$1,000,000 - \$910,000 = **\$90,000**.
+
+```drawing
+# The donor's fund against the gift
+text: A line chart of the donor's fund from the start of Year 1 to the end of Year 3, with a flat line at the $1,000,000 gift. The fund rises to $1,080,000 with the Year 1 return and drops to $1,040,000 when $40,000 is spent. In Year 2, it falls to $936,000, and to $910,000 after $26,000 is spent, $90,000 under the gift. In Year 3, a 10 percent return brings it to $1,001,000, just over the gift.
+slide: far/15.7/under/5
+chart h=520 x=0..37 y=900000..1100000:50000 $ xt="6 Year 1, 18 Year 2, 30 Year 3" right=120
+- line gray 0,1000000 36,1000000 at=31,1027000 to=28.5 ;; The gift
+- line green 0,1000000 12,1080000 12,1040000 24,936000 24,910000 36,1001000 at=17,1080000 to=14 ;; The fund
+- arrow 16,925000 23.5,911000 ;; $90,000 short
+[phone]
+chart h=520 x=0..37 y=900000..1100000:50000 $ xt="6 Year 1, 18 Year 2, 30 Year 3"
+- line gray 0,1000000 36,1000000
+- line green 0,1000000 12,1080000 12,1040000 24,936000 24,910000 36,1001000
+- note 14,1070000 ;; The fund
+- note 24,1015000 ;; The gift
+```
+
+All of the loss and all of the \$90,000 are in net assets with donor restrictions. Nothing moves to the other class to cover the shortfall, as the FASB's former rule required. If the investments then return 10% in Year 3 and the board appropriates nothing, the fund ends that year at \$910,000 × 1.10 = \$1,001,000, and it is no longer underwater. That \$91,000 return is with donor restrictions too, like every other year's.
+
+The board's own fund cannot be underwater in this sense. No donor set an amount that it has to keep, so it is simply worth less.
+
+<MultipleChoice id="MCQ-FAR-01523">
+
+On January 1, Year 1, a donor gave Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, \$800,000 to hold forever, with the return for ranger training, and the board set aside \$250,000 of unrestricted cash as an endowment. Both funds returned 8% in Year 1. The board appropriated \$50,000 from the donor's fund, of which \$35,000 was spent on ranger training by year-end. What amounts should Grizzly report as investment return with donor restrictions and as net assets released from restrictions for Year 1, respectively?
+
+- [o] \$64,000; \$35,000
+  > Only the donor's fund has a restricted return (\$800,000 × 8%), and only the part spent on ranger training has met the donor's purpose.
+- \$64,000; \$50,000
+  > This releases all that the board appropriated. The donor named a purpose for the return, so the \$15,000 not yet spent on it stays with donor restrictions.
+- \$64,000; \$64,000
+  > This releases the return as it is earned. It takes the board's appropriation and spending on the donor's purpose to release it.
+- \$84,000; \$35,000
+  > This adds the return on the board's fund. The board can undo its own designation, so that fund and its \$20,000 return are without donor restrictions.
+
+The class of an endowment's return follows the fund. The donor's fund earns \$800,000 × 8% = \$64,000, which is with donor restrictions. The board-designated fund earns \$250,000 × 8% = \$20,000, which is without donor restrictions and never needs a release. The donor's return is released once it has been appropriated and has met the donor's purpose: \$35,000. The other \$15,000 that was appropriated stays with donor restrictions until it is spent on ranger training.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01524">
+
+At December 31, Year 2, a donor's permanent endowment at Polar University, a nongovernmental, not-for-profit entity, had a fair value of \$940,000, against an original gift of \$1,000,000. In Year 3, it earned a net return of \$90,000, which raised its fair value to \$1,030,000. The board appropriated nothing. How should Polar report the Year 3 return by class of net assets?
+
+- \$60,000 without and \$30,000 with donor restrictions
+  > This follows the FASB's former rule, which charged a shortfall to the unrestricted class and put the recovery back there. Now both stay with donor restrictions.
+- \$60,000 with and \$30,000 without donor restrictions
+  > This treats whatever is above the original gift as free to spend. Return above the gift stays with donor restrictions until the board appropriates it.
+- All \$90,000 without donor restrictions
+  > This treats the return as the university's own. It belongs to the donor's fund, and the board has not appropriated any of it.
+- [o] All \$90,000 with donor restrictions
+  > The return on a donor's endowment stays in that class until it is appropriated, whether the fund is below the gift or above it.
+
+The loss that put the endowment \$60,000 underwater was reported in net assets with donor restrictions, and so is the return that brings it back. Nothing moves between the classes when a fund falls below the original gift or rises above it again. The board appropriated nothing in Year 3, so all \$90,000 is with donor restrictions, and the fund is no longer underwater.
+
+</MultipleChoice>
+
+#### Spending From an Underwater Endowment {/* #spending-from-an-underwater-endowment */}
+
+Falling below the gift does not by itself stop the spending. Many boards read UPMIFA to permit spending from an underwater fund as long as it is prudent. The act lists what a board weighs: how long the fund is meant to last and its preservation, the purposes of the organization and of the fund, general economic conditions, inflation and deflation, the expected total return, the organization's other resources, and its investment policy. A donor may set a stricter rule in the gift agreement.
+
+So the policy is the NFP's own, and the notes have to state it, along with what the NFP did under it that year.
+
+<RealExample logos="yale, american-heart-association" title="May an underwater fund still be spent?" />
+
+Yale University and the American Heart Association answer that question in opposite ways. Yale's policy is to go on spending from a fund as long as it is worth more than 70% of its historical dollar value ([financial statements for the year ended June 30, 2026](https://your.yale.edu/media/4641/download?inline)). The American Heart Association's policy "does not permit spending from underwater endowment funds unless otherwise required by donor intent or relevant laws and regulations" ([financial statements for the same year](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en)). It had no underwater funds on that date.
+
+The American Museum of Natural History takes a third way. If a donor's fund fell below its required level, the museum would stop appropriating from it and appropriate from its board-designated endowment instead, as Bear Valley Library did for part of its cost. It had no such shortfall at June 30, 2026 ([audited statements](https://www.amnh.org/content/download/434105/6315256/file/consolidated-financial-statements-for-fiscal-years-ended-june-30-2026-and-2025.pdf)).
+
+<MultipleChoice id="MCQ-FAR-01525">
+
+A donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$500,000 as a permanent endowment for scholarships. Its fair value is now \$470,000, and the gift agreement says nothing about spending in that case. The state has adopted the Uniform Prudent Management of Institutional Funds Act. Which of the following statements about spending from the endowment is correct?
+
+- It must stop until the fair value is back to \$500,000.
+  > The act has no rule that a fund must be worth the original gift before it can be spent. A donor's agreement could say so, but this one does not.
+- It is limited to the interest and dividends earned.
+  > This is how trust law typically works. Under this act, the board looks at the fund as a whole, not only at its ordinary income.
+- It requires the board to replace the \$30,000 shortfall first.
+  > Neither the act nor U.S. GAAP makes the foundation fill the gap from its own resources. The shortfall stays in net assets with donor restrictions.
+- [o] It may continue in amounts that the board finds prudent.
+  > The act asks what is prudent, given the fund's purposes, how long it is meant to last, the economy, and the foundation's other resources.
+
+Falling below the original gift does not by itself stop the spending. The act tells the board to decide what is prudent after weighing the purposes of the fund and of the organization, the fund's duration and preservation, economic conditions, inflation, the expected return, other resources, and the investment policy. A donor may set a stricter rule in the gift agreement. Bruin's notes state its policy on spending from underwater endowments and what it did under that policy during the year.
+
+</MultipleChoice>
+
+#### The Note on Endowments {/* #the-note-on-endowments */}
+
+On the statement of financial position, an endowment is part of investments, and its net assets are part of one class or the other. The note brings each fund's story together (ASC 958-205-50-1B and 50-2). For the donor's funds and the board's funds, it gives:
+
+- **What the endowment is made of** at year-end: donor-restricted funds apart from board-designated funds, by class of net assets.
+- **How it changed:** the beginning balance, investment return (net), contributions, amounts appropriated for spending, other changes, and the ending balance, in total and by class.
+- **The policies:** how the board reads the law, how it decides what to spend, including from underwater funds, and how it invests.
+- **The underwater funds,** added together: their fair value, the original gifts (or the level that has to be kept), and the difference.
+
+```statement
+Bear Valley Library
+Note: Changes in endowment net assets
+
+| Without donor restrictions | With donor restrictions | Total
+January 1, Year 1 | $200,000 | - | $200,000
+  Contributions | - | $1,000,000 | 1,000,000
+  Investment return, net | 16,000 | 80,000 | 96,000
+  Appropriated for spending | - | (40,000) | (40,000)
+---
+December 31, Year 1 | 216,000 | 1,040,000 | 1,256,000
+  Investment return, net | (21,600) | (104,000) | (125,600)
+  Appropriated for spending | (14,000) | (26,000) | (40,000)
+---
+December 31, Year 2 | $180,400 | $910,000 | $1,090,400
+===
+```
+
+For Year 2, the note also says that one fund is underwater: a fair value of \$910,000, an original gift of \$1,000,000, and a deficiency of \$90,000.
+
+<RealExample logos="moma" title="One fund, $18,000 short" />
+
+The Museum of Modern Art started its year ended June 30, 2026, with \$808.9 million in donor-restricted endowment funds. Investment return added \$73.9 million and new gifts \$13.4 million, the museum appropriated \$38.4 million for spending, and the year ended at \$857.8 million. Another \$200.5 million was the board's own, without donor restrictions. One fund in the first group was underwater, by \$18,000, on gifts of \$1,389,000. Its [audited statements](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) say that such a deficit is "classified as a reduction of net assets with donor restrictions".
+
+<MultipleChoice id="MCQ-FAR-01526">
+
+At December 31, Year 2, Koala College, a nongovernmental, not-for-profit entity, has four endowment funds:
+
+| Fund | Original amount | Fair value |
+|---|---:|---:|
+| Scholarships, from a donor | \$500,000 | \$460,000 |
+| Library, from a donor | 300,000 | 345,000 |
+| Music, from a donor who requires \$210,000 to be kept | 200,000 | 185,000 |
+| General, set aside by the board | 400,000 | 370,000 |
+
+What amount should Koala disclose as the total by which its endowment funds are underwater?
+
+- \$20,000
+  > This lets the Library fund's \$45,000 excess offset the other two. Only the funds that are underwater are added together, and one donor's gain does not cover another's shortfall.
+- \$55,000
+  > This measures the Music fund against its \$200,000 gift. When the donor requires a different level to be kept, that level is the measure: \$210,000 - \$185,000.
+- [o] \$65,000
+  > The Scholarships fund is short by \$40,000 and the Music fund by \$25,000. They are the only donor funds worth less than the amount that has to be kept.
+- \$95,000
+  > This adds the General fund's \$30,000 decline. No donor set an amount that a board-designated fund has to keep, so it cannot be underwater in this sense.
+
+An endowment is underwater when its fair value is below the original gift or the level that the donor or the law requires to be kept. The note gives three totals for the underwater funds: their fair value (\$460,000 + \$185,000 = \$645,000), the amounts to be kept (\$500,000 + \$210,000 = \$710,000), and the difference, \$65,000. The Library fund is above its gift, so it is left out, and the General fund is the board's own.
 
 </MultipleChoice>
 

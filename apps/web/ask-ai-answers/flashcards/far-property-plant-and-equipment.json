@@ -1346,6 +1346,194 @@
       }
     },
     {
+      "question": "far-property-plant-and-equipment.impairment-testing-order",
+      "hash": "78fc6b18c5ca",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-testing-order.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of these tests compares a carrying amount with some measure of value, and the carrying amount in a later test contains the assets of the earlier ones. That is what fixes the order.\n\n**Inventory and receivables come first.** They have rules of their own: the lower of cost and net realizable value (or market) for inventory, and an allowance for credit losses on receivables. They are also part of a long-lived asset group's carrying amount. If they were too high, the group might fail its test because of them.\n\n**The long-lived assets come second.** Buildings, equipment, and intangible assets that are amortized are tested as an asset group. Any loss goes to them alone, and the inventory takes no share.\n\n**Goodwill comes last.** It is tested with a whole reporting unit, which contains all of the assets above. It is what remains after every identifiable asset is at its proper amount, so it can be judged only when the others are right.\n\nAn intangible asset that is not amortized, such as a trademark with no end to its life, has a test of its own too, and it comes before goodwill.\n\n**What the order is confused with.** It is not the order of importance, or the order on the balance sheet, although it looks a little like it. And it does not apply to assets held for sale in the same way, since goodwill in a disposal group is tested before the group is measured.",
+          "followups": [
+            "When does goodwill belong in an asset group?",
+            "How is goodwill tested?",
+            "What triggers a test of a long-lived asset group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-testing-order.card-example.v1",
+          "preset": "card-example",
+          "text": "A reporting unit of Bear Co. has inventory at $300,000, a factory at $900,000, and goodwill at $400,000, $1,600,000 in all. Its fair value is $1,250,000. The inventory's net realizable value is $260,000. The factory fails its recoverability test, and it is worth $750,000.\n\n1. **Inventory first.** $300,000 - $260,000 = **$40,000** loss.\n2. **The factory second.** $900,000 - $750,000 = **$150,000** loss.\n3. **Goodwill last.** The unit is now carried at $260,000 + $750,000 + $400,000 = $1,410,000. Compared with $1,250,000, goodwill loses **$160,000**.\n\nThe losses total $350,000, and the unit ends at its fair value of $1,250,000.\n\n**Change one fact.** Bear tests the goodwill first. The unit is still carried at $1,600,000, so goodwill loses $350,000. Then the inventory and the factory lose $40,000 and $150,000, as before. The losses total $540,000, and the unit is left at $1,060,000, far below what it is worth. The goodwill was charged for losses that belonged to other assets.",
+          "followups": [
+            "Can a goodwill loss be reversed?",
+            "What if the factory had passed its test?",
+            "Where are these losses reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-testing-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The order decides which asset is blamed for a loss, and readers act on the blame.\n\nSuppose Grizzly Inc. bought a chain of repair shops, and business turns bad. The shops' equipment is worn and worth far less than its carrying amount. Grizzly starts with goodwill and writes off all of it. The equipment comes later, and someone notes that \"the loss has already been taken\", so nothing more is done.\n\nThe equipment is now carried at too much, and too much is depreciated each year. For the next six years Grizzly's shops look less profitable than their rivals. Management concludes that the shops are badly run and changes the managers. In fact, part of the cost should have been charged in the year of the test.\n\nReaders are misled too. A large goodwill loss says \"we paid too much for this business\". A loss on equipment says \"these machines no longer earn what they cost\". The first is about a decision in the past, and the second is about what must be replaced soon. A lender with a claim on the equipment needs the second message and never gets it.",
+          "followups": [
+            "Can a loss recorded in the wrong asset be corrected?",
+            "How do later years look after an impairment loss?",
+            "What does a goodwill loss say about the purchase price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-testing-order.card-detail": 1,
+        "far-property-plant-and-equipment.impairment-testing-order.card-example": 1,
+        "far-property-plant-and-equipment.impairment-testing-order.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.debt-in-an-asset-group",
+      "hash": "4aabcd12b098",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.debt-in-an-asset-group.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An impairment test asks whether assets can earn back what they are carried at. A loan does not change what a machine can earn. It changes only who gets some of the cash. That is why debt stays out.\n\n**The carrying amount and the cash flows have to match.** The test compares the two, so whatever is left out of one is left out of the other. With the loan outside the group, its interest and its repayments are left out of the cash flows as well. Taking interest off while ignoring the loan would make the group look worse than it is.\n\n**Why operating liabilities are different.** Accounts payable and accrued wages come from running the group. The cash that will settle them is part of the group's own operating payments, so they usually go in, with that cash.\n\n**A lease needs care.** The right to use a rented space is an asset, and it goes into the group with the equipment in that space. The company then treats the lease liability in one consistent way, with the lease payments handled to match.\n\n**What it is confused with.** Goodwill also usually stays out, but for another reason: it belongs to a whole reporting unit, which is bigger than most asset groups.\n\nA quick check for any item is to ask whether two companies with the same assets, one rich and one in debt, would treat it alike. They should reach the same answer on impairment.",
+          "followups": [
+            "Which cash flows go into the recoverability test?",
+            "How does a right-of-use asset fit into the group?",
+            "Does debt affect the group's fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.debt-in-an-asset-group.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies own the same kind of machine line. Each line is carried at $1,000,000 and should bring in $140,000 a year for eight years, or $1,120,000, with nothing left at the end.\n\nPanda paid cash. Koala borrowed the whole price and pays $30,000 of interest a year.\n\n1. **Panda.** $1,120,000 is more than $1,000,000, so the line is recoverable.\n2. **Koala, the right way.** Interest is left out. $1,120,000 is again more than $1,000,000, so there is no loss.\n3. **Koala, the wrong way.** ($140,000 - $30,000) × 8 = $880,000. The line would fail the test, although it is the same machinery.\n\n**Change one fact.** Each line comes with $50,000 of accounts payable for its materials. Those are operating liabilities, so they usually go into the group: $1,000,000 - $50,000 = $950,000. The cash that pays them then belongs in the estimate too: $1,120,000 - $50,000 = $1,070,000. The line is still recoverable, and the two companies still get the same answer.",
+          "followups": [
+            "What if Koala's lender owns a claim on the machines?",
+            "What if the cash flows were $900,000 for both?",
+            "Is capitalized interest part of the carrying amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.debt-in-an-asset-group.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If debt counted, a company could decide whether it has an impairment by deciding how to pay for things.\n\nSuppose Polar Inc.'s factory is carried at $5 million and is expected to bring in only $4.2 million. It is not recoverable. A manager who does not want to report a loss points out that the factory has a $1.5 million loan against it. \"Net of the loan,\" the factory is carried at $3.5 million, and $4.2 million covers that easily.\n\nThe number looks fine, and it is meaningless. The loan still has to be repaid out of the same $4.2 million, and the manager has not taken that off. If the loan goes into one side of the comparison, it has to go into the other.\n\nThe people who are hurt are the ones who lent the money. They read that the factory is worth at least $5 million on the books, more than three times their loan. They may lend more, or ask for no further security. The truth is that the factory has lost value, and they hear about it only when Polar misses a payment.",
+          "followups": [
+            "How would the loss on this factory be measured?",
+            "What must be disclosed about an impairment loss?",
+            "Why do operating liabilities usually go in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.debt-in-an-asset-group.card-detail": 1,
+        "far-property-plant-and-equipment.debt-in-an-asset-group.card-example": 1,
+        "far-property-plant-and-equipment.debt-in-an-asset-group.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.primary-asset",
+      "hash": "2a82b5a4bb98",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.primary-asset.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The assets in a group wear out at different times, but the cash flow estimate needs one end date. The primary asset supplies it.\n\n**\"Does the most to bring in the cash.\"** This is a judgment about importance and not a ranking by cost or by years. Two questions help. Would the company have bought the other assets if it did not have this one? How much time and money would it take to replace this one? In a printing shop, the presses pass both tests, and the building that they stand in may not, even if it cost more.\n\n**\"Depreciated or amortized.\"** The asset may be equipment, a building, or an intangible asset such as a patent. Land is out, and so is an intangible asset that is not amortized, because neither has a remaining life that could set the period.\n\n**What happens around it.** Assets that wear out sooner are replaced during the period, and that cost comes off the cash flows. Assets that last longer are assumed to be sold with the group at the end.\n\n**A useful warning sign.** If the asset with the longest life is said to be primary, ask why. Cash flows in this step are not discounted, so a longer period always adds to the total and makes a loss less likely.\n\n**What it is confused with.** The asset group is **what** is tested. The primary asset only says **for how long** its cash flows are counted.",
+          "followups": [
+            "When could a building be the primary asset?",
+            "What if the primary asset is nearly worn out?",
+            "How is the sale at the end estimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.primary-asset.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. owns a car wash: land $300,000, a building $200,000 with 25 years left, washing equipment $400,000 with 10 years left, and a sign $10,000 with four years left. The car wash is one asset group.\n\n1. **Rule out the land.** It is not depreciated.\n2. **Ask what brings in the cash.** Customers pay for a wash, and the washing equipment does it. It is the primary asset.\n3. **Set the period.** 10 years.\n4. **Use $70,000 a year** after all costs, a new sign in Year 5 included: $700,000.\n5. **Add the sale.** After 10 years, Kodiak expects $350,000 for the land and the building.\n6. **Compare.** $700,000 + $350,000 = $1,050,000, more than the $910,000 carrying amount. The group is recoverable.\n\n**Change one fact.** The equipment has only five years left. The estimate is now $70,000 × 5 = $350,000 plus a sale at that date of, say, $420,000, or $770,000. That is less than $910,000, so Kodiak goes on to fair value. One asset's life changed the result for the whole group.",
+          "followups": [
+            "What if the equipment were replaced after five years?",
+            "How would the loss be shared among these assets?",
+            "Does the land take part of the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.primary-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Undiscounted cash flows grow with every year that is added. So choosing the primary asset can decide whether a loss is reported at all.\n\nSuppose Cub Co. owns a bowling alley that is losing customers. It is carried at $2,000,000. The lanes and machines have six years left, and the building has 30. The place earns $90,000 a year. Used for six years and then sold for an expected $700,000, it would bring in $1,240,000. That is far below the carrying amount, so a loss has to be measured.\n\nCub's manager calls the building the primary asset. Thirty years at $90,000 is $2,700,000, and the test is passed on paper. Nobody asks how people will bowl for 24 years after the lanes have worn out.\n\nNo loss is reported. The owners go on putting money into the alley because the statements say that it is worth $2,000,000. Three years later the machines begin to fail, and the whole loss arrives in one year. It is larger by then, and part of the new money is lost with it. The error was a single choice in an estimate, and it was hard to see from outside.",
+          "followups": [
+            "How can an auditor challenge the choice?",
+            "Does the note have to say which asset is primary?",
+            "Why is the first step not discounted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.primary-asset.card-detail": 1,
+        "far-property-plant-and-equipment.primary-asset.card-example": 1,
+        "far-property-plant-and-equipment.primary-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.recoverability-cash-flows",
+      "hash": "ca29aa61c7d0",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.recoverability-cash-flows.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Step 1 of the impairment test asks whether a group of assets, as it is, will bring in at least its carrying amount. Each item is in or out because of that question.\n\n**Running costs and replacements are in.** The group earns nothing without them. A delivery business that needs new vans every four years has to count the vans.\n\n**The sale at the end is in.** Companies recover assets by using them and then by selling what is left. This comes at the end of the primary asset's remaining life.\n\n**Improvements are out.** A new wing or a faster machine makes a different group. If its cost is left out, its extra earnings must be left out too. Counting only the earnings would be the worst of both.\n\n**Interest is out.** It depends on how the company paid, and two companies with the same assets should get the same answer.\n\n**Discounting is out.** This step is only a screen. Because future dollars count in full, a group can pass even if its fair value is below its carrying amount.\n\n**Whose estimates.** The company uses its own plans and expectations. In Step 2, fair value uses the assumptions of market participants, so the two steps can rest on different figures.\n\n**Which mistakes to expect.** Subtracting interest makes a loss too likely. Forgetting the sale at the end does the same. Counting an expansion makes a loss too unlikely.",
+          "followups": [
+            "How long a period does the estimate cover?",
+            "How is the loss measured if the group fails?",
+            "What if the company is weighing two plans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.recoverability-cash-flows.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Security tests a monitoring center that is carried at $900,000. Its primary asset has five years left. Each year the center takes in $400,000 and pays $240,000 to operate, including new screens. Sloth also pays $15,000 a year of interest on the center's loan, and it expects to sell the center for $150,000 at the end. It is thinking about adding a drone service.\n\n1. **Cash from use.** $400,000 - $240,000 = $160,000 a year.\n2. **Five years, not discounted.** $160,000 × 5 = $800,000.\n3. **Add the sale.** $800,000 + $150,000 = **$950,000**.\n4. **Leave out** the interest and everything about the drones.\n5. **Compare.** $950,000 is more than $900,000, so there is no loss.\n\n**Change one fact.** Operating costs rise to $255,000 a year. Cash from use is $145,000 × 5 = $725,000, and the total is $875,000. Now the center is not recoverable, and Sloth measures a loss with fair value. The amount of the shortfall, $25,000, is not the loss.",
+          "followups": [
+            "What if fair value were $700,000 in the second case?",
+            "Why is the shortfall not the loss?",
+            "What if the sale at the end were uncertain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.recoverability-cash-flows.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The estimate rests on the company's own plans, so it is a place where hope can enter the books.\n\nSuppose Panda Industries owns a cannery that is carried at $3,000,000. As it stands, it will bring in $2,600,000. Management has a plan to add organic soups, which it believes will bring in $900,000 more. It puts the $900,000 into the estimate, notes that the equipment for it will cost $700,000 \"but that is a separate project\", and reports that the cannery is recoverable at $3,500,000.\n\nTwo things went wrong. The soups are not part of the cannery as it is, and even the plan as a whole adds only $200,000.\n\nA supplier reads that the cannery is sound and gives Panda six months to pay for tin. The plan is dropped the next spring. The loss is reported then, along with news that Panda is short of cash, and the supplier waits in line with everyone else.\n\nThe rule gives readers a figure for what exists. If the plan succeeds, its profits will be reported when they are earned.",
+          "followups": [
+            "How do auditors test these estimates?",
+            "Which replacements count as keeping the group working?",
+            "What if the expansion has already started?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.recoverability-cash-flows.card-detail": 1,
+        "far-property-plant-and-equipment.recoverability-cash-flows.card-example": 1,
+        "far-property-plant-and-equipment.recoverability-cash-flows.card-matters": 1
+      }
+    },
+    {
       "question": "far-property-plant-and-equipment.asset-group-loss-allocation",
       "hash": "340ca3829d70",
       "answers": [
@@ -1391,6 +1579,53 @@
         "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps": 3,
         "far-property-plant-and-equipment.asset-group-loss-allocation.card-matters": 2,
         "far-property-plant-and-equipment.asset-group-loss-allocation.card-detail": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.impairment-second-round",
+      "hash": "484fbfb6162f",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-second-round.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A group's loss is shared among its long-lived assets by carrying amount, but an asset with a known fair value cannot be written down below it. When an asset reaches that floor early, part of its share is left over, and somebody has to take it.\n\n**Who takes it.** The other long-lived assets that can still absorb a loss. Inventory and receivables cannot, however large they are.\n\n**In what proportion.** By the amounts that the remaining assets have after the first round. In a first round everyone loses the same percentage, so the proportions are the same as before it. Here, 600 to 400 is 60% and 40%, whichever amounts you use. After a floor has stopped a second asset, though, only the assets still in the running count.\n\n**Why check again.** The extra may push another asset below its own fair value. Then that asset stops at its floor, and what is left goes to the rest. The rounds end when nothing is left over.\n\n**If nobody can take more.** When every asset has a known fair value and all have reached it, the rest of the loss is not recorded. The loss in the books is then smaller than the group's carrying amount less its fair value.\n\n**What does not count as a floor.** A fair value that would take undue cost and effort to find. An asset without a known fair value simply takes what comes to it.",
+          "followups": [
+            "How is the first round computed?",
+            "What if the building's fair value were $590,000?",
+            "Do costs to sell lower the floor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-second-round.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the amount left over.** The trucks have stopped at their fair value, and $30,000 of their share still has to go somewhere.\n2. **List who can absorb it.** The building at $600,000 and the machines at $400,000, $1,000,000 together. The trucks are out.\n3. **Find the shares.** $600,000 ÷ $1,000,000 = 60%, and $400,000 ÷ $1,000,000 = 40%.\n4. **Split it.** Building: $30,000 × 60% = **$18,000**. Machines: $30,000 × 40% = **$12,000**.\n5. **Finish.** The building is now $582,000 and the machines are $388,000.\n6. **Check.** $18,000 + $12,000 = $30,000, so none of the loss is lost.\n\nAn easy mistake is to split the $30,000 evenly, $15,000 to each. Another is to give it all to the building because it is the largest. A third is to keep the trucks in the base, which sends part of the loss back to an asset that cannot take it. The last step is to compare each new amount with any fair value that is known.",
+          "followups": [
+            "What if the machines' fair value were $395,000?",
+            "What if there were a third asset with no known fair value?",
+            "What does the journal entry look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-second-round.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skipping the second round leaves part of a loss out of the books, and nothing in the entry shows it.\n\nSuppose Bear Co. finds that a plant has lost $300,000. The trucks' share is $50,000, but they can take only $20,000 before they reach their fair value. The accountant caps the trucks, records the shares of the building and the machines as first computed, and posts an entry for $270,000. It balances, as every entry does.\n\nBear's income is $30,000 too high. So are the building and the machines, together, which means that depreciation will be too high for years. The plant is carried at $30,000 more than its fair value, right after a test that was meant to prevent that.\n\nNow suppose Bear sells the plant two months later for its fair value. A $30,000 loss appears on the day of the sale. The owners ask what went wrong with the deal, and the answer is nothing. The buyer paid what the plant was worth, and the seller's books had not caught up.\n\nAdding up the recorded shares and comparing them with the group's loss takes a few seconds and finds the gap.",
+          "followups": [
+            "What should the group's total be after the loss?",
+            "When is the full loss not recorded?",
+            "How does the loss change later depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-second-round.card-detail": 1,
+        "far-property-plant-and-equipment.impairment-second-round.card-steps": 1,
+        "far-property-plant-and-equipment.impairment-second-round.card-matters": 1
       }
     },
     {
@@ -1631,6 +1866,100 @@
         "far-property-plant-and-equipment.returned-to-held-for-use.card-example": 2,
         "far-property-plant-and-equipment.returned-to-held-for-use.card-matters": 3,
         "far-property-plant-and-equipment.returned-to-held-for-use.card-detail": 2
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.disposal-group-unit-of-measurement",
+      "hash": "7613a8792109",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.disposal-group-unit-of-measurement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The unit follows the way in which the company expects to get its money back.\n\n**Held for sale: one unit.** The assets will leave together, for one price. What counts is the total that the buyer will pay, less what it costs to sell. If a building in the group is worth more than its carrying amount and the machines are worth less, the two offset, because the buyer pays for both. The loss is one amount for the group.\n\n**Kept after all: each asset alone.** The company will now recover each asset by using it, over its own remaining life. The offset between assets loses its reason. So every long-lived asset gets its own comparison between what it would have been, with the missed depreciation taken off, and its fair value on the day of the decision.\n\n**Two other changes come with it.** Costs to sell drop out, since nothing will be sold. And depreciation starts again.\n\n**Why the result can differ from a comparison of totals.** Taking the lower amount for each asset can never give more than taking the lower of the two totals, and it often gives less.\n\n**What is not remeasured.** Inventory and receivables that were in the group. They followed their own rules the whole time.\n\n**What it is confused with.** An impairment test of assets that were never for sale works at the level of the asset **group**, and any loss is then shared among the assets. Returning from held for sale skips that step and measures each asset at once.",
+          "followups": [
+            "What makes several assets a disposal group?",
+            "Where is the adjustment reported?",
+            "What happens if only one asset is kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.disposal-group-unit-of-measurement.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has a warehouse at $400,000 and forklifts at $100,000. On January 1 it decides to sell them together. Their fair values are $420,000 and $70,000, and costs to sell are $10,000.\n\n1. **Measure one unit.** Carrying amount $500,000. Fair value less costs to sell: $490,000 - $10,000 = $480,000.\n2. **Loss.** **$20,000** for the group. The warehouse's extra $20,000 of value offsets part of the forklifts' $30,000 shortfall.\n\nOn December 31, Cub keeps them. Depreciation for the year would have been $20,000 and $15,000, and fair values have not changed.\n\n3. **Warehouse.** $400,000 - $20,000 = $380,000, below $420,000: **$380,000**.\n4. **Forklifts.** $100,000 - $15,000 = $85,000, above $70,000: **$70,000**.\n5. **Together.** $450,000, so Cub records another $30,000 of loss.\n\n**Change one fact.** The forklifts are worth $90,000 on December 31. They return at $85,000, the total is $465,000, and the loss is $15,000. The warehouse stays at $380,000 either way, since each asset is measured alone.",
+          "followups": [
+            "Could the adjustment have been a gain?",
+            "What if Cub had sold the forklifts separately?",
+            "What is depreciation next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.disposal-group-unit-of-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the wrong unit moves losses to the wrong year, in either direction.\n\nSuppose Koala Co. offers a hotel for sale: a building worth $600,000 more than its carrying amount, and furnishings worth $200,000 less. Someone measures each asset alone and records a $200,000 loss on the furnishings. But the hotel will be sold as a whole, at a price well above its total carrying amount. The loss is false, and the next quarter's sale shows a gain that is $200,000 too large. An investor who sold shares after the bad quarter sold them on a loss that never existed.\n\nThe opposite error is made on the way back. The sale falls through, and Koala keeps the hotel. This time someone compares only the totals, and the building's extra value hides the furnishings' shortfall. The furnishings stay on the books at $200,000 more than they are worth, with only three years of life left. Depreciation is too high in each of those years, and Koala's managers blame the hotel's staff for the poor results.\n\nIn both cases the arithmetic was right. The mistake was in what was compared.",
+          "followups": [
+            "How is a gain on a held-for-sale group limited?",
+            "Is a hotel a component of the company?",
+            "What are costs to sell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.disposal-group-unit-of-measurement.card-detail": 1,
+        "far-property-plant-and-equipment.disposal-group-unit-of-measurement.card-example": 1,
+        "far-property-plant-and-equipment.disposal-group-unit-of-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.group-returned-to-held-for-use",
+      "hash": "d026b91a861b",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.group-returned-to-held-for-use.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two ideas meet here: the lower of two amounts, and the unit that the rule is applied to.\n\n**The first amount** is what the asset would be today if it had never been for sale. The $300,000 and $200,000 already have the missed depreciation taken off, so they are ready to use. In a longer problem you would start from the carrying amount before the classification and work this out.\n\n**The second amount** is fair value on the day when the company decides not to sell. No costs to sell come off, because there will be no sale.\n\n**Each asset gets its own comparison.** For the building, the first amount is lower, so $20,000 of extra value is ignored. For the machines, fair value is lower, so $30,000 is cut. The $20,000 cannot be used to fill part of the $30,000.\n\n**What about the held-for-sale amount?** It does not decide where the assets go back. It matters only for the adjustment: the difference between it and $470,000 goes to income from continuing operations, as a loss or as a gain.\n\n**What follows.** The building and the machines are depreciated again from $300,000 and $170,000, each over its own remaining life. If they are not recoverable later on, the usual impairment test applies.\n\nThis differs from the time when they were for sale. Then the two were one unit, and the building's extra value did count.",
+          "followups": [
+            "When would the adjustment be a gain?",
+            "What if the group also had inventory?",
+            "How is the missed depreciation computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.group-returned-to-held-for-use.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the building.** After missed depreciation it would be $300,000. Fair value is $320,000. The lower is **$300,000**.\n2. **Take the machines.** After missed depreciation they would be $200,000. Fair value is $170,000. The lower is **$170,000**.\n3. **Add the results.** $300,000 + $170,000 = **$470,000**.\n4. **Compare with the books.** If the group had been carried at $480,000 while it was for sale, Kodiak Co. would record a $10,000 loss. If it had been carried at $455,000, it would record a $15,000 gain.\n\nThe order of the steps decides the answer. Choose first and add second. Adding first gives $500,000 and $490,000, and the lower of those is $490,000, which is $20,000 too much. The $20,000 is the building's extra value, which the totals let through.\n\nTwo more slips are to use $500,000, with no look at fair value, and to take costs to sell off the fair values.",
+          "followups": [
+            "What if both fair values were higher?",
+            "What is the entry if the group was carried at $480,000?",
+            "What would next year's depreciation be with five years left?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-property-plant-and-equipment.group-returned-to-held-for-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A plan to sell often fails because buyers looked closely and offered less than hoped. The books should take that news in, asset by asset.\n\nSuppose Panda Industries fails to sell a plant and keeps it. The buyers liked the building and did not want the machines, which are out of date. Panda compares only the totals and brings the plant back at $490,000. The machines are on the books at about $190,000, although every bidder said that they were worth $170,000 at most.\n\nThe next year Panda applies for a loan and offers the machines as security. The bank reads $190,000 and lends $180,000. Two years later Panda cannot pay, and the machines bring in much less. The bank had asked for the financial statements to avoid exactly this, and the warning was known when they were prepared.\n\nPanda's own planning suffers too. A plant that shows an ordinary value for its machines gives no hint that they must be replaced soon. A loss on the machines in the year of the decision would have started that discussion while there was still time to save for new ones.",
+          "followups": [
+            "Must the failed sale be disclosed?",
+            "How does this rule stop a company from skipping depreciation?",
+            "What if the company tries to sell again next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.group-returned-to-held-for-use.card-detail": 1,
+        "far-property-plant-and-equipment.group-returned-to-held-for-use.card-steps": 1,
+        "far-property-plant-and-equipment.group-returned-to-held-for-use.card-matters": 1
       }
     },
     {

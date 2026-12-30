@@ -687,6 +687,142 @@ The machine's carrying amount is \$500,000 (\$800,000 - \$300,000). It fails the
 
 </MultipleChoice>
 
+### What Belongs in the Asset Group {/* #what-belongs-in-the-asset-group */}
+
+Most assets do not earn anything alone, so the first question is what to test together. The group is the smallest set of assets whose cash flows are **largely independent** of those of the company's other assets. Finding it takes judgment, and it has to be looked at again whenever the company changes how it uses the assets. Three examples show where the line falls:
+
+- **Five bus routes.** A bus company has a contract with a city that requires service on each of five routes, and one route loses money. Each route has its own buses and its own fares. But the company cannot drop the bad route and keep the others, so the five routes are one group. If it ran the routes by its own choice, the bad route would be tested by itself.
+- **A chain of stores.** Each store usually is a group of its own, because its sales and costs depend little on the other stores.
+- **A headquarters.** An office building where nothing is sold has no cash flows of its own: the rest of the company pays for it. It is usually tested together with all of the company's assets and liabilities.
+
+A group can also hold assets that ASC 360 does not cover, such as inventory and accounts receivable. Those are brought to the right amount under their own rules **before** the group is tested. Goodwill goes in only when the group is, or includes, a whole reporting unit, and it is tested after the group. Operating liabilities, such as accounts payable, usually go in too. Debt normally stays out, because how a company pays for its assets should not decide whether they are impaired.
+
+<RealExample logos="gap" title="A store and the right to use its space" />
+
+Gap Inc. tests its stores one at a time. What is in a store's group is not only its fixtures: "The asset group is comprised of both property and equipment and operating lease assets." Gap rents almost all of its stores, so a store is tested together with the right to use its space. In fiscal 2020, with the pandemic, Gap wrote its stores down by about \$526 million in all: \$391 million off the rights to use the space, which went from \$1,635 million to \$1,244 million at the stores it wrote down, and \$135 million off the assets inside the stores ([Form 10-K for fiscal 2020](https://s204.q4cdn.com/320226404/files/doc_financials/2020/ar/Gap-Inc.-10-K-FY2020_FINAL_print-version.pdf), Notes 1 and 6).
+
+<MultipleChoice id="MCQ-FAR-01588">
+
+Polar Co. owns restaurants and also runs cafeterias in four buildings of a hospital. One contract covers all four cafeterias and requires Polar to keep every one of them open. Each has its own equipment and sales records, and one of them loses money. At which level should Polar test the cafeterias' equipment for impairment?
+
+- Each piece of equipment by itself
+  > An oven brings in no cash without the rest of the kitchen. Equipment is tested alone only when its own cash flows are largely independent of other assets' cash flows.
+- Each cafeteria by itself
+  > Separate sales records are not enough. Polar cannot close the one that loses money and keep the others, so no cafeteria's cash flows are independent of the rest.
+- [o] The four cafeterias together
+  > The contract ties the four together, so the lowest level at which their cash flows are largely independent of other assets' is the four as one group.
+- All of the cafeterias and restaurants together
+  > This goes past the lowest level. The cafeterias' cash flows depend on their contract and not on the restaurants, so the restaurants stay out of the group.
+
+An asset group is the lowest level at which cash flows are largely independent of those of the company's other assets. Records alone do not decide it. What matters is whether one part could be dropped without the others, and here the contract does not allow it. If Polar ran the cafeterias by its own choice, it would test each one by itself.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01589">
+
+Kodiak Corp. will test a plant, an asset group held for use, for impairment. The group includes machinery, which a bank loan helped to pay for, and FIFO inventory whose cost exceeds its net realizable value. The plant is one part of a reporting unit that has goodwill. What should Kodiak do before it tests the group?
+
+- Test the reporting unit's goodwill for impairment
+  > This is out of order. Goodwill is tested after the long-lived assets, so that any loss on them is already in the carrying amount of the reporting unit.
+- Subtract the bank loan from the group's carrying amount
+  > Debt normally stays out of the group. How Kodiak paid for the machinery should not decide whether the machinery is impaired.
+- Allocate part of the reporting unit's goodwill to the group
+  > Goodwill goes into an asset group only when the group is, or includes, a whole reporting unit. This plant is only a part of one.
+- [o] Write the inventory down to its net realizable value
+  > Inventory has its own rule for losses. It is applied first, so the group's carrying amount is right before the test, and a later loss on the group does not touch the inventory.
+
+Assets in the group that have rules of their own, such as inventory and receivables, are brought to the right amount before the group is tested. Then the group of long-lived assets is tested, and goodwill comes last. The order keeps each loss with the asset that it belongs to.
+
+</MultipleChoice>
+
+### Estimating a Group's Cash Flows {/* #estimating-a-groups-cash-flows */}
+
+The recoverability test adds up the cash that the group is expected to bring in, less what it takes to bring it in, from using the assets and, at the end, from selling them. The estimate uses the company's own plans, and five rules say what goes into it:
+
+| Question | Rule |
+|---|---|
+| Discounted? | No. Add up the cash as it comes |
+| Interest on the company's debt? | Left out |
+| Costs to keep the group working, such as new trucks for old ones? | Taken off |
+| Costs to make the group bigger or better? | Left out, along with what they would earn |
+| How many years? | The remaining life of the **primary asset** |
+
+The primary asset is the one, among those depreciated or amortized, that does the most to bring in the group's cash. It cannot be land. When another asset in the group will last longer, the estimate assumes that the group is sold at the end of the primary asset's life, and counts what that sale would bring in.
+
+Polar Co. makes ice cream in several plants. When a large customer leaves, it tests one of them at December 31, Year 1:
+
+| One plant | Carrying amount |
+|---|---:|
+| Accounts receivable | \$100,000 |
+| Inventory | 200,000 |
+| Building, 20 years left | 900,000 |
+| Machines, 10 years left | 600,000 |
+| Trucks, 4 years left | 300,000 |
+| **Total** | **\$2,100,000** |
+
+- **Primary asset.** The machines make the ice cream, so the estimate covers their 10 years.
+- **From using the plant.** \$160,000 a year, after all of its costs, new trucks included: \$160,000 × 10 = \$1,600,000.
+- **From selling it.** What is left of the plant after 10 years should sell for \$300,000.
+- **The test.** \$1,600,000 + \$300,000 = **\$1,900,000**, which is less than \$2,100,000. The plant is not recoverable, so Polar goes on to fair value.
+
+```drawing
+# The cash does not cover the $2,100,000
+text: Two bars. The cash that Polar Co.'s plant should bring in is $1,600,000 from 10 years of $160,000, and $300,000 from selling it after that, or $1,900,000. The plant is on the books at $2,100,000, which is more.
+slide: far/5.6/test/3
+stack max=2100000 Cash that the plant should bring in
+- green 1600000 $1,600,000 ;; 10 years of $160,000
+- green 300000 $300,000 ;; Sold after that
+stack max=2100000 On the books
+- gray 2100000 $2,100,000
+```
+
+If the plant were expected to sell for \$600,000 at the end, the cash flows would be \$2,200,000 and there would be no loss at all, even with a fair value far below \$2,100,000.
+
+<MultipleChoice id="MCQ-FAR-01590">
+
+Bear Co. tests a plant for recoverability at December 31, Year 2. The plant's primary asset, a set of machines, has eight years of life left, and its building has 25 years left. Bear makes the following estimates:
+
+| Item | Amount |
+|---|---:|
+| Cash receipts each year | \$500,000 |
+| Operating payments each year, including replacements that keep the plant working | 380,000 |
+| Interest payments each year on the plant's loan | 20,000 |
+| Proceeds from selling the plant after eight years | 240,000 |
+| Cost of a planned expansion | 100,000 |
+| Added net cash receipts each year from the expansion | 40,000 |
+
+What total of undiscounted cash flows should Bear compare with the plant's carrying amount?
+
+- \$960,000
+  > This counts only the use of the plant, \$120,000 × 8. The estimate also includes the \$240,000 that Bear expects from selling the plant at the end of the machines' life.
+- \$1,040,000
+  > This subtracts the interest: \$100,000 × 8 + \$240,000. Interest is left out, because how Bear pays for the plant should not decide whether it is impaired.
+- [o] \$1,200,000
+  > Eight years of \$120,000 (\$500,000 - \$380,000) from using the plant, plus \$240,000 from selling it.
+- \$1,420,000
+  > This includes the expansion: \$160,000 × 8 - \$100,000 + \$240,000. The test covers the plant as it is, so the cost of making it bigger and what that would earn are both left out.
+
+The estimate covers the remaining life of the primary asset, eight years, and not the building's 25. Each year brings in \$500,000 - \$380,000 = \$120,000, or \$960,000 in all, and the sale of the plant at the end adds \$240,000, for \$1,200,000. Nothing is discounted. The payments that keep the plant working are taken off, while the interest and the expansion are left out.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01591">
+
+Panda Industries tests a bottling plant for impairment as one asset group. The plant's assets are land, a building with 30 years of life left, bottling machines with 12 years left, and trucks with three years left. The machines do the most to bring in the plant's cash. For how long should Panda estimate the cash flows from using the plant?
+
+- The trucks' three years
+  > This stops when the first asset wears out. The cost of new trucks is one of the payments that keep the plant working, so the estimate goes on past them.
+- [o] The machines' 12 years
+  > The machines are the primary asset, the depreciable asset that does the most to bring in the group's cash, so their remaining life sets the period.
+- The building's 30 years
+  > This takes the longest life in the group. The building outlasts the machines, so what it is worth after 12 years enters the estimate through the sale of the plant.
+- An unlimited period, for the land
+  > Land is not depreciated, so it cannot be the primary asset. Its value enters the estimate through the sale of the plant at the end.
+
+The estimate runs for the remaining life of the group's primary asset, the one among the assets being depreciated or amortized that does the most to bring in its cash. Here that is the bottling machines. At the end of the 12 years, Panda assumes that it sells what is left of the plant, the land and the building included, and adds what the sale would bring in.
+
+</MultipleChoice>
+
 ### Allocating an Impairment Loss to an Asset Group {/* #allocating-an-impairment-loss-to-an-asset-group */}
 
 When the test is applied to an asset group, the loss is measured for the group as a whole: the group's carrying amount minus the group's fair value. The loss then has to be spread over the assets in the group, and ASC 360 sets three rules:
@@ -728,6 +864,80 @@ Bear Co. tests for impairment an asset group made up of a building carried at \$
   > This gives the building the whole loss, as if equipment with a known fair value took no share. The equipment's carrying amount exceeds its fair value by \$50,000, so it absorbs that much.
 
 The group fails the recoverability test (\$1,000,000 is less than \$1,200,000), and the loss is \$1,200,000 - \$900,000 = \$300,000. Allocated by carrying amounts, the building would take \$200,000 and the equipment \$100,000. But the equipment cannot go below its \$350,000 fair value, so it absorbs only \$50,000, and the other \$50,000 is reallocated to the building, for \$250,000. The building is carried at \$550,000 and the equipment at \$350,000.
+
+</MultipleChoice>
+
+#### A Plant's Loss, Shared Step by Step {/* #a-plants-loss-shared-step-by-step */}
+
+Polar Co.'s ice cream plant, from [the test above](#estimating-a-groups-cash-flows), has a carrying amount of \$2,100,000 and a fair value of \$1,560,000, so the loss is **\$540,000**. The receivables and the inventory take none of it. The trucks could be sold for \$260,000, and nobody can say without a lot of cost and effort what the building or the machines would sell for by themselves.
+
+- **Shares.** The three long-lived assets add up to \$1,800,000. The building is 9/18 of that, the machines 6/18, and the trucks 3/18.
+- **First round.** \$270,000 to the building, \$180,000 to the machines, and \$90,000 to the trucks.
+- **The floor.** The trucks can go down only from \$300,000 to their \$260,000 fair value. They take \$40,000, and \$50,000 is left over.
+- **Second round.** The \$50,000 goes to the other two, by the amounts they have now, \$630,000 and \$420,000: \$30,000 to the building and \$20,000 to the machines.
+
+```drawing
+# The trucks' $50,000 goes to the other two
+text: Two bars, split at the same place. After the first round, the building has $630,000 and the machines have $420,000, which is 60% and 40%. So of the $50,000 that the trucks could not take, $30,000 goes to the building and $20,000 to the machines.
+slide: far/5.6/floor/2
+stack max=1050000 After the first round
+- green 630000 $630,000 ;; Building
+- gray 420000 $420,000 ;; Machines
+stack max=50000 What the trucks could not take: $50,000
+- green 30000 $30,000 ;; Building, 60%
+- gray 20000 $20,000 ;; Machines, 40%
+```
+
+| Asset | Before | First round | Second round | After |
+|---|---:|---:|---:|---:|
+| Accounts receivable | \$100,000 | | | \$100,000 |
+| Inventory | 200,000 | | | 200,000 |
+| Building | 900,000 | (270,000) | (30,000) | 600,000 |
+| Machines | 600,000 | (180,000) | (20,000) | 400,000 |
+| Trucks | 300,000 | (90,000) | 50,000 | 260,000 |
+| **Total** | **\$2,100,000** | **(\$540,000)** | **\$0** | **\$1,560,000** |
+
+After each round, check the floors again. If the building were known to be worth \$610,000, it could take only \$20,000 of the \$30,000, and the last \$10,000 would go to the machines. And if every asset reached its own fair value before the loss ran out, the rest of the loss could not be recorded.
+
+The entry has one loss, and a credit for each asset that shares it:
+
+```journal
+Dec 31, Year 1
+Dr. Impairment loss[lo] 540,000
+Cr. Accumulated depreciation, building[ca] 300,000
+Cr. Accumulated depreciation, machines[ca] 200,000
+Cr. Accumulated depreciation, trucks[ca] 40,000
+```
+
+The loss is part of income from continuing operations, and of operating income when the income statement shows it. From here on, each asset is depreciated from its new amount over its own remaining life. With no salvage value, that is \$30,000 a year for the building (20 years), \$40,000 for the machines (10 years), and \$65,000 for the trucks (4 years): \$135,000 in all, where it had been \$180,000. Later years show higher income only because more of the cost was expensed in Year 1. If the large customer comes back, none of the loss is reversed.
+
+<RealExample logos="hertz" title="The assets that took none of the loss" />
+
+An asset can be in an impaired group and lose nothing. In the third quarter of 2024, Hertz tested its rental business as groups of assets: the cars, the right to use its locations, and its other property and equipment. It recorded a loss of \$1,048 million, \$923 million of it on the cars and \$125 million on the rights to use the locations. "No impairment was recognized for property and equipment assets." The filing does not say why, but an asset that is already at or below its own fair value has no room for a share ([Form 10-K for 2024](https://s204.q4cdn.com/384814028/files/doc_financials/2024/q4/Hertz-Global-2024-10-K.pdf), Note 3).
+
+<MultipleChoice id="MCQ-FAR-01592">
+
+At December 31, Year 2, Grizzly Inc. tests an asset group for impairment. The group's undiscounted future cash flows are \$1,400,000, and its fair value is \$1,300,000. Its assets have the following carrying amounts:
+
+| Asset | Carrying amount |
+|---|---:|
+| Inventory | \$100,000 |
+| Building | 800,000 |
+| Machinery | 400,000 |
+| Vehicles | 300,000 |
+
+The vehicles' fair value is \$270,000. The fair values of the building and the machinery cannot be determined without undue cost and effort. At what amount should Grizzly report the building after the impairment loss?
+
+- \$610,000
+  > This moves all of the vehicles' excess \$30,000 to the building. It is shared by the building and the machinery, in proportion to their carrying amounts.
+- [o] \$620,000
+  > The building takes \$160,000 in the first round and \$20,000 of the \$30,000 that the vehicles cannot absorb.
+- \$640,000
+  > This stops after the first round, which would leave the vehicles at \$240,000. They cannot go below their \$270,000 fair value, so \$30,000 of their share has to go to the other two assets.
+- \$650,000
+  > This spreads the loss over all \$1,600,000 of the group's assets, the inventory included: \$800,000 less 800/1,600 of \$300,000. Only the long-lived assets share the loss.
+
+The group's \$1,600,000 is not recoverable from \$1,400,000, so the loss is \$1,600,000 - \$1,300,000 = \$300,000. The long-lived assets share it by their carrying amounts, which total \$1,500,000: \$160,000 to the building, \$80,000 to the machinery, and \$60,000 to the vehicles. The vehicles can absorb only \$30,000. The other \$30,000 is shared by the amounts that the building and the machinery have now, \$640,000 and \$320,000: \$20,000 and \$10,000. The building ends at \$620,000, the machinery at \$310,000, and the vehicles at \$270,000.
 
 </MultipleChoice>
 
@@ -867,6 +1077,122 @@ On March 31, Year 2, Grizzly Inc. classified a warehouse as held for sale and wr
   > This restores the carrying amount from March 31 without the depreciation Grizzly would have recorded in the meantime. The reclassification cannot be used to skip nine months of depreciation.
 
 An asset that is no longer held for sale is measured at the lower of (1) its carrying amount before it was classified as held for sale, adjusted for the depreciation that would have been recognized, and (2) its fair value at the date of the decision not to sell. The first amount is \$600,000 - (\$48,000 × 9/12) = \$564,000, and the second is \$550,000, so the warehouse is reported at \$550,000. The \$10,000 reduction from its \$560,000 held-for-sale carrying amount is included in income from continuing operations for Year 2.
+
+</MultipleChoice>
+
+#### A Group That Goes Back to Held for Use {/* #a-group-that-goes-back-to-held-for-use */}
+
+A group of assets for sale together, called a **disposal group**, is measured as **one unit**. When the plan changes and the company keeps the assets, each long-lived asset is measured **on its own**. That difference is easy to miss, and it can change the answer.
+
+After its impairment, [Polar Co.'s ice cream plant](#a-plants-loss-shared-step-by-step) is depreciated for a year. On December 31, Year 2, Polar decides to sell the building, the machines, and the trucks together, and the plan passes all six tests. Their carrying amounts are \$570,000, \$360,000, and \$195,000, or \$1,125,000 in all.
+
+- **Fair value less costs to sell.** \$1,100,000 - \$75,000 = \$1,025,000.
+- **Loss.** \$1,125,000 - \$1,025,000 = **\$100,000**, one amount for the whole group.
+- **Balance sheet.** One line, plant held for sale, at \$1,025,000.
+- **Depreciation.** None in Year 3, although the plant is still making ice cream.
+
+```journal
+Dec 31, Year 2
+Dr. Plant held for sale[a] 1,025,000
+Dr. Loss on write-down of plant held for sale[lo] 100,000
+Cr. Building, net[a] 570,000
+Cr. Machines, net[a] 360,000
+Cr. Trucks, net[a] 195,000
+```
+
+On December 31, Year 3, the plant has not been sold, and Polar decides to keep it. For each asset, compare what its carrying amount would be with the depreciation that was skipped in Year 3 and its fair value on the day of the decision, and take the lower:
+
+| Asset | With the missed depreciation | Fair value | Lower |
+|---|---:|---:|---:|
+| Building | \$570,000 - \$30,000 = \$540,000 | \$560,000 | \$540,000 |
+| Machines | \$360,000 - \$40,000 = \$320,000 | \$290,000 | \$290,000 |
+| Trucks | \$195,000 - \$65,000 = \$130,000 | \$150,000 | \$130,000 |
+| **Total** | **\$990,000** | **\$1,000,000** | **\$960,000** |
+
+The assets go back at \$960,000, which is \$65,000 less than the \$1,025,000 on the books. Comparing only the totals would give \$990,000, and leave the machines \$30,000 above their fair value. Costs to sell do not come into it, since nothing will be sold.
+
+```journal
+Dec 31, Year 3
+Dr. Building[a] 540,000
+Dr. Machines[a] 290,000
+Dr. Trucks[a] 130,000
+Dr. Loss on write-down of plant held for sale[lo] 65,000
+Cr. Plant held for sale[a] 1,025,000
+```
+
+```drawing
+# From a plant in use, to one for sale, and back
+text: Five columns for the building, machines, and trucks together, in thousands. They are $1,800 before the impairment, $1,260 after it, $1,125 after a year of depreciation, $1,025 once they are held for sale, and $960 when Polar Co. decides to keep them.
+columns h=440 $K
+- gray Before // the loss | 1800
+- gray After // the loss | 1260
+- gray A year // later | 1125
+- gray Held // for sale | 1025
+- green Kept // after all | 960
+small In thousands of dollars
+```
+
+The \$65,000 is in income from continuing operations, on the same line that a write-down of assets held for sale uses. The change can also go the other way, as it did for Sloth's building, and be a gain. If the group had been reported as a discontinued operation, its results go back into continuing operations for every period shown. Inventory and receivables that were part of the group are not remeasured for the change, since they followed their own rules all along.
+
+<RealExample logos="embraer, boeing" title="An airliner business that was not sold after all" />
+
+Embraer, the Brazilian maker of regional jets, agreed to put its airliner business into a joint venture with Boeing. Its depreciation "ceased when the business was designated as discontinued operations on February 26, 2019". In April 2020, Boeing ended the agreement, and each company blamed the other. Embraer kept the business. In the second quarter of 2020 it recorded \$101.2 million of depreciation and amortization for the months it had stopped, and an impairment loss of \$91.1 million ([results for the second quarter of 2020](https://www.edrmagazine.eu/wp-content/uploads/2020/08/Embraer-Q2-2020.pdf)). Embraer reports under international rules, which are close to U.S. GAAP here: the assets go back at the lower of two amounts, and the first is what they would be with the missed depreciation. But the second is their recoverable amount, which is not always their fair value.
+
+<MultipleChoice id="MCQ-FAR-01593">
+
+On December 31, Year 2, Kodiak Corp. classified a store's building and equipment as held for sale. It will sell the two together, in one transaction, and expects costs to sell of \$20,000. The following amounts relate to the store at that date:
+
+| Asset | Carrying amount | Fair value |
+|---|---:|---:|
+| Building | \$600,000 | \$650,000 |
+| Equipment | 300,000 | 210,000 |
+| Total | \$900,000 | \$860,000 |
+
+What amount should Kodiak report as a loss on the store's assets for Year 2?
+
+- \$40,000
+  > This compares the group's carrying amount with its fair value alone. A group held for sale is measured at fair value less costs to sell, \$840,000.
+- [o] \$60,000
+  > The two assets are one unit, so their \$900,000 carrying amount is compared with \$840,000, the group's fair value less costs to sell.
+- \$90,000
+  > This measures each asset by itself, so the equipment's shortfall counts and the building's excess does not. Assets that will be sold together are measured as one unit, and costs to sell count too.
+- \$110,000
+  > This adds the \$20,000 of costs to sell to the equipment's \$90,000 shortfall. In a group that is sold together, the building's \$50,000 excess offsets part of that shortfall.
+
+Assets to be sold together in one transaction are a disposal group, which is measured as one unit at the lower of its carrying amount or fair value less costs to sell. The group's fair value less costs to sell is \$860,000 - \$20,000 = \$840,000, so the loss is \$900,000 - \$840,000 = \$60,000. Kodiak reports the group at \$840,000 and stops depreciating both assets.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01594">
+
+On January 1, Year 2, Polar Co. classified a plant's building and machines as held for sale, as one group, and wrote them down to \$650,000, their fair value less costs to sell. On December 31, Year 2, with the plant unsold, Polar decided to keep using it:
+
+| Item | Building | Machines |
+|---|---:|---:|
+| Carrying amount before the classification | \$500,000 | \$240,000 |
+| Depreciation each year when held for use | 25,000 | 40,000 |
+| Fair value, December 31, Year 2 | 490,000 | 170,000 |
+
+What total should Polar report for the two assets in its December 31, Year 2, balance sheet?
+
+- [o] \$645,000
+  > Each asset returns at the lower of its two amounts: \$475,000 for the building (\$500,000 - \$25,000) and \$170,000, its fair value, for the machines.
+- \$650,000
+  > This keeps the held-for-sale amount. Once Polar decides not to sell, costs to sell no longer count, and each asset is measured again as held for use.
+- \$660,000
+  > This compares only the totals, \$675,000 after the missed depreciation and \$660,000 of fair value. It lets the building's extra value cover the machines' shortfall.
+- \$675,000
+  > This takes off the missed depreciation but skips fair value. The machines would come back at \$200,000, which is \$30,000 more than they are worth.
+
+A group held for sale is measured as one unit, but when the company keeps the assets, each long-lived asset is measured by itself. It returns at the lower of its earlier carrying amount, less the depreciation it would have had, or its fair value at the date of the decision. The building returns at \$475,000 and the machines at \$170,000, \$645,000 in all. The \$5,000 difference from \$650,000 is a loss in income from continuing operations.
+
+```journal
+Dec 31, Year 2
+Dr. Building[a] 475,000
+Dr. Machines[a] 170,000
+Dr. Loss on write-down of assets held for sale[lo] 5,000
+    Cr. Assets held for sale[a] 650,000
+```
 
 </MultipleChoice>
 

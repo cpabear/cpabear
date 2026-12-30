@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01571",
+  "hash": "29aef69763a7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01571.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $182,000; $12,000. All three papers add a liability, but only the purchase order brings a loss. The other two have something on the asset side.\n\n**$32,000; $12,000.** This records the guarantee and the loss but treats the construction contract as a commitment only. That is right for the $1,300,000 of work still to be done. But the builder has finished $700,000, and Kodiak has paid $550,000, so it owes $150,000 now.\n\n**$182,000; $12,000.** This is the answer. Liabilities: $150,000 + $20,000 + $12,000. Income falls only by the loss on the 3,000 parts that no sales contract protects.\n\n**$182,000; $32,000.** The liabilities are right, but this expenses the $20,000 guarantee. A guarantee given for nothing would be an expense. Here Kodiak received a fee, so it debits cash. It earns the fee as income later, as it is released from risk.\n\n**$190,000; $20,000.** This takes the $4 drop on all 5,000 parts: 5,000 × $4 = $20,000. Firm sales contracts will recover the full cost of 2,000 of them, so the drop costs Kodiak nothing there. The loss is 3,000 × $4 = $12,000.\n\nThe $600,000 maximum under the guarantee is not in any choice, and it should not be recorded. It goes in the notes.",
+      "followups": [
+        "How much of the guarantee fee is income in Year 2?",
+        "What if the sales contracts covered all 5,000 parts?",
+        "What would Kodiak's note say about each paper?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01571.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A commitment is a promise to act in the future, and it is usually only disclosed. This question tests the parts of a promise that must be recorded, and which of those parts reduce income.\n\n**What gets recorded:**\n\n- **Performance by the other side.** Work that the builder has finished and Kodiak has not paid for is a payable.\n- **A signed guarantee.** From the day it signs, Kodiak must stand ready to pay. That obligation is a liability at fair value, here the arm's-length fee, however small the chance of default.\n- **A loss on a firm order.** When the market price falls below the price of a noncancelable order, the loss is recorded before delivery. Units covered by firm sales contracts are left out.\n\n**What reduces income.** Look at the other side of each entry. Finished work is an asset, construction in progress. The guarantee brought in cash. Only the drop in the parts' price left Kodiak with nothing in return, so only it is a loss.\n\n**Why the difference matters.** Liabilities and expenses are easy to run together. A company can take on a large liability without losing anything, because it received something of the same value.\n\n**What stays in the notes.** The work still to be done, the maximum payment under the guarantee, and the terms of the firm order. See [A File of Seven Papers](/textbook/far/liabilities/commitments-and-warranties#a-file-of-seven-papers).",
+      "followups": [
+        "What if Kodiak had guaranteed its own subsidiary's loan?",
+        "What if the parts' market price recovers before delivery?",
+        "When is a guarantee an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01571.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Construction contract.** Work completed less amounts paid: $700,000 - $550,000 = $150,000 owed. Debit construction in progress, so income does not change.\n2. **Guarantee.** Record the fee received as the liability: $20,000. Debit cash, so income does not change.\n3. **Purchase order.** Find the unprotected parts: 5,000 - 2,000 = 3,000. Loss: 3,000 × ($16 - $12) = $12,000. Debit a loss, which reduces income.\n4. **Add the liabilities.** $150,000 + $20,000 + $12,000 = $182,000.\n5. **Add the losses.** $12,000.\n\nThe entry for the purchase order:\n\n```journal\nDec 31, Year 1\nDr. Estimated loss on purchase commitment[lo] 12,000\nCr. Estimated liability on purchase commitment[l] 12,000\n```\n\nThe easy slip is to use one total for both answers. Write the debit for each liability, and the one that affects income stands out.",
+      "followups": [
+        "What are the entries for the other two papers?",
+        "What commitment remains under the construction contract?",
+        "What entry is made when the parts are delivered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01571.mcq-explain-choices": 1,
+    "MCQ-FAR-01571.mcq-concept": 1,
+    "MCQ-FAR-01571.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01591",
+  "hash": "b0f5a8f487d0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the machines' 12 years. The estimate runs for the remaining life of the primary asset, and the machines are the depreciable asset that does the most to bring in the plant's cash.\n\n**The trucks' three years.** The trucks do wear out first, but the plant does not stop when they do. Panda will buy new ones, and that cost is taken off the plant's cash flows as one of the costs of keeping it working. Stopping after three years would leave out nine years of cash that the plant is expected to earn.\n\n**The machines' 12 years.** This is the answer. Without the bottling machines there is nothing to sell. When they are worn out, the plant as Panda has it has done its work.\n\n**The building's 30 years.** A building may last the longest and may cost the most, but neither makes it the primary asset. Using 30 years would count 18 years of bottling after the machines are gone, unless Panda replaced its main asset.\n\n**An unlimited period, for the land.** Land does not wear out, and for that reason it cannot be the primary asset, which has to be one that is depreciated or amortized. An unlimited period would also make almost any group look recoverable.\n\nThe land and the building are not forgotten. Panda adds what the plant should sell for after 12 years.",
+      "followups": [
+        "What if the building brought in most of the cash?",
+        "How is the sale at the end estimated?",
+        "Can a patent be the primary asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An impairment test adds up the cash that a group of assets is expected to bring in. The assets in a group last for different lengths of time, so the rule has to say whose life counts. It names one: the **primary asset**.\n\n**What makes an asset primary.** It is the most important asset for the group's ability to bring in cash. Useful questions are: would the company have bought the other assets without this one, and how hard would it be to replace? The asset with the longest life or the largest cost is not primary for that reason alone.\n\n**What cannot be primary.** Land, and an intangible asset that is not amortized. They have no end to their lives, so they could not set a period.\n\n**What happens to the others.**\n\n- **Shorter lives:** the cost of replacing them during the period is taken off the cash flows.\n- **Longer lives:** the estimate assumes that the group is sold at the end of the period, and adds what that sale would bring in.\n\n**Why it matters.** The cash flows are not discounted, so every extra year counts in full. Picking an asset with too long a life can make an impaired group look recoverable.\n\nIn Panda's plant, the machines are primary, so 12 years is the period. New trucks are a cost along the way, and the land and the building enter through the sale. See [Estimating a Group's Cash Flows](/textbook/far/assets/property-plant-and-equipment#estimating-a-groups-cash-flows).",
+      "followups": [
+        "Is interest on debt part of the cash flows?",
+        "What if the machines will be upgraded?",
+        "What does Panda do if the plant fails the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01591.mcq-explain-choices": 1,
+    "MCQ-FAR-01591.mcq-concept": 1
+  }
+}

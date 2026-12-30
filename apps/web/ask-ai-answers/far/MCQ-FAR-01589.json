@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01589",
+  "hash": "ef95f2323a9e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01589.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to write the inventory down first. Assets that have loss rules of their own are brought to the right amount before the group is tested.\n\n**Test the reporting unit's goodwill for impairment.** Kodiak may well have to test the goodwill, but afterward. The plant is part of the reporting unit. If the plant is written down, the unit's carrying amount falls, and that is the amount the goodwill test uses. Tested first, the goodwill would be charged with a loss that belongs to the plant.\n\n**Subtract the bank loan from the group's carrying amount.** It is tempting to net a loan against the asset that it paid for. But two companies with the same machinery, one with a loan and one without, should reach the same answer about whether the machinery is impaired. So debt normally stays out of the group, and its interest stays out of the cash flows.\n\n**Allocate part of the reporting unit's goodwill to the group.** Goodwill belongs to the unit as a whole. It goes into an asset group only when the group is, or includes, a whole reporting unit. This plant is one part.\n\n**Write the inventory down to its net realizable value.** This is the answer. The write-down corrects the inventory and gives the group the right carrying amount. If the group then turns out to be impaired, the inventory takes no share, because its own loss has already been recorded.",
+      "followups": [
+        "Do accounts payable go into the asset group?",
+        "How would the group's loss be shared?",
+        "What if the plant were a whole reporting unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01589.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Several assets can be in trouble at the same time, and each has its own rule for a loss. This question is about the order in which the rules are applied.\n\n**The order.**\n\n1. **Assets under other rules,** such as inventory at the lower of cost and net realizable value, and receivables with their allowance.\n2. **The long-lived assets,** tested as an asset group.\n3. **Goodwill,** tested with its reporting unit.\n\n**Why it runs this way.** Each test compares a carrying amount with some measure of value. If an asset inside that carrying amount is overstated, the test blames the wrong thing. Going from the narrowest rule to the widest puts each loss where it belongs, and nothing is counted twice.\n\n**What goes into the group.** The long-lived assets, the inventory and receivables that work with them, and usually operating liabilities such as accounts payable. Debt normally stays out, since the way a company pays for its assets says nothing about what the assets can earn. Goodwill stays out too, unless the group is or includes a whole reporting unit.\n\n**One result to remember.** Inventory counts in the group's carrying amount, but it takes no share of the group's loss.\n\nKodiak's inventory costs more than it will bring in, so its write-down comes first. The loan and the goodwill do not belong in this plant's group. See [What Belongs in the Asset Group](/textbook/far/assets/property-plant-and-equipment#what-belongs-in-the-asset-group).",
+      "followups": [
+        "Does the order change for assets held for sale?",
+        "Why does inventory take no share of the group's loss?",
+        "How often is goodwill tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01589.mcq-explain-choices": 1,
+    "MCQ-FAR-01589.mcq-concept": 1
+  }
+}

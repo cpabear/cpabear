@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01536",
+  "hash": "0991b3622bf8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01536.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The entry debits inventory for $60,000 and credits a deferred tax liability for $15,000 and retained earnings for $45,000. The effect on earlier years goes to retained earnings net of tax, and the tax is deferred because none of the $60,000 has been taxed yet.\n\n**Debit inventory $60,000; credit retained earnings $60,000.** The tax is missing. Had Grizzly used FIFO all along, its earlier income would have been $60,000 higher before tax, and its tax expense $15,000 higher. Retained earnings holds income after tax, so it gets only $45,000.\n\n**Debit inventory $60,000; credit deferred tax liability $15,000 and cost of goods sold $45,000.** The tax is right, but the credit to cost of goods sold would raise Year 3 income. The difference built up in the years before Year 3. A change in principle is applied retrospectively, so its effect on earlier years never runs through the current year's income.\n\n**Debit inventory $60,000; credit income taxes payable $15,000 and retained earnings $45,000.** The amounts are right, but the liability is the wrong one. Income taxes payable is tax owed on income that has already been taxable. Grizzly will include the $60,000 in taxable income over the next four years, so on January 1, Year 3, none of it is owed yet.\n\n**Debit inventory $60,000; credit deferred tax liability $15,000 and retained earnings $45,000.** This is the answer. The books now carry inventory $60,000 above its tax basis. That is a taxable temporary difference, and at 25% it gives a $15,000 deferred tax liability. The other $45,000 is what the earlier years would have added to retained earnings on FIFO.",
+      "followups": [
+        "What happens to the deferred tax liability over the four years?",
+        "What if Grizzly had changed from FIFO to LIFO?",
+        "Which earlier income statements does Grizzly adjust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01536.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in accounting principle reaches the books. The new principle is applied as if the company had always used it, so that every year in a report is measured in the same way. On the date of the change, each balance has to become what it would have been under the new principle.\n\nThree parts of the entry follow from that:\n\n- **The asset.** Inventory moves to its FIFO amount. The difference on a given date is all the cost that LIFO has sent to cost of goods sold, over the years so far, and that FIFO would have kept in inventory. Here it is $60,000.\n- **The tax.** Higher income would have meant higher tax expense. When the tax return has not counted the difference yet, the asset sits in the books above its tax basis, and the tax to come is a deferred tax liability. Tax that is already due would be income taxes payable.\n- **Equity.** The rest is income of earlier years, and that income is in retained earnings. The current year did not earn it.\n\nThe pattern also runs the other way. If the new method gave a lower inventory, the entry would credit inventory and debit retained earnings for the after-tax amount.\n\nOne inventory change does not follow the rule. A change to LIFO starts from the inventory on hand, with no adjustment, because the LIFO layers of earlier years usually cannot be rebuilt. See [A Worked Change from LIFO to FIFO](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#a-worked-change-from-lifo-to-fifo).",
+      "followups": [
+        "Why must the new method be preferable?",
+        "How is the $45,000 split among earlier years?",
+        "Why does a temporary difference create a deferred tax liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01536.mcq-explain-choices": 1,
+    "MCQ-FAR-01536.mcq-concept": 1
+  }
+}

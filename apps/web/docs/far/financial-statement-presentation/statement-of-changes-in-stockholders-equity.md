@@ -43,7 +43,7 @@ Bear Co. begins the year with 50,000 shares issued and outstanding. It splits it
 ```drawing
 # Bear's shares outstanding, from January to December
 text: A running total of shares. Bear starts with 50,000. The two-for-one split in March adds 50,000, which makes 100,000. The issuance in June adds 10,000, which makes 110,000. The treasury stock bought in October takes away 4,000, so 106,000 are outstanding at December 31.
-slide: far/2.5/shares
+slide: far/2.6/shares
 bridge h=380
 - (start) January 1 | 50000
 - Split // in March | +50000
@@ -118,7 +118,7 @@ Suppose that Grizzly Inc. declares a \$60,000 cash dividend on December 10, Year
 ```drawing
 # The declaration counts, not the payment
 text: A timeline. On December 10, Year 2, Grizzly declares the dividend, and retained earnings falls. Year-end is December 31. On January 15, Year 3, it pays, and cash falls. The Year 2 statement of changes in equity shows a $60,000 decrease. The Year 2 statement of cash flows shows nothing yet.
-slide: far/2.5/dividends
+slide: far/2.6/dividends
 timeline 0..52 pad=170
 - 8 w=460 Declared, December 10 ;; Retained earnings falls
 - 29 ^ December 31 ;; Year-end
@@ -154,7 +154,7 @@ Grizzly Inc. converts bonds with a face amount of \$200,000 and an unamortized d
 ```drawing
 # Only one of these conversions adds to total equity
 text: Two pictures. When preferred stock becomes common stock, $194,000 moves within equity, and the total stays the same. When bonds become common stock, a debt of $194,000 becomes equity, and the total goes up.
-slide: far/2.5/swaps
+slide: far/2.6/swaps
 cards h=220
 - ![equal-shares] $194,000 of preferred stock // becomes common ;; Total equity stays the same
 - ![bond] $194,000 of bonds // becomes common ;; __Total equity goes up__
@@ -221,7 +221,7 @@ The Total column also tells the story of the year. Grizzly's equity rose by \$20
 ```drawing
 # What raised Grizzly's equity
 text: A running total of Grizzly's total equity. It starts at $803,000. Net income and OCI add $201,000, and new common stock adds $75,000. Dividends of $48,000 and treasury stock of $25,000 take away $73,000. It ends at $1,006,000.
-slide: far/2.5/foot
+slide: far/2.6/foot
 bridge h=400 min=700000 $
 - (start) January 1 | 803000
 - Net income // and OCI | +201000
@@ -243,7 +243,7 @@ A real company can earn a great deal and add little to its equity. In fiscal 202
 ```drawing
 # What Ralph Lauren did with its net income, fiscal 2026
 text: A bar of net income of $941 million in three parts. $627 million went to buying back shares, $221 million to dividends, and the last $93 million stayed in the company.
-slide: far/2.5/real/2
+slide: far/2.6/real/2
 stack max=941 Net income: $941 million
 - green 627 $627 million ;; Shares bought back
 - dark 221 $221 million ;; Dividends declared
@@ -334,7 +334,7 @@ When the statements are comparative, the adjustment is made to the opening balan
 ```drawing
 # When Year 2 and Year 3 are shown, only one opening balance is adjusted
 text: A timeline of three years. Year 1, with its $40,000 error, is not shown in the statements, so the January 1, Year 2, balance falls by $30,000. Year 2 is shown, so its net income falls by $15,000. The January 1, Year 3, balance needs no adjustment of its own.
-slide: far/2.5/fix/3
+slide: far/2.6/fix/3
 timeline 0..36 pad=0
 - year gray 0..12 Year 1: not shown
 - year green 12..24 Year 2

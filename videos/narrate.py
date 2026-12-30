@@ -1,6 +1,6 @@
 """Voices a video's script and times it.
 
-    python videos/narrate.py videos/far/2-7-the-indirect-method [--draft]
+    python videos/narrate.py videos/far/2-11-the-indirect-method [--draft]
 
 Reads script.md in the video's folder, voices it, writes captions.srt beside it,
 and runs build.mjs, which lays out the screens to the narration's times. The

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01539",
+  "hash": "2680b033eae4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Working capital was overstated, and Year 2 net income was understated. Bear recorded the revenue in the year it was paid instead of the year it gave the training, and it left a liability off the balance sheet in between.\n\n**No effect; understated.** The second half is right. The first half looks only at cash, which is correct. But at December 31, Year 1, Bear still owed its customers $36,000 of training. That is unearned revenue, a current liability, and it was missing, so working capital was wrong.\n\n**Overstated; understated.** This is the answer. Working capital is current assets less current liabilities. The $36,000 of cash was there and the $36,000 liability was not, so working capital was $36,000 too high. In February, Bear gave the training and should have recorded the revenue. It had already recorded it in Year 1, so Year 2 net income was $36,000 too low.\n\n**Overstated; no effect.** This treats the error as a problem of Year 1 alone. Revenue recorded in the wrong year affects two years: the one that gets it and the one that loses it. No later entry was made, so Year 2 went without the revenue it earned.\n\n**Understated; overstated.** Both directions are backward. This would describe a cost paid in advance and charged to expense at once, such as next year's rent. A current asset, the prepaid cost, is then missing at year-end, and the next year escapes an expense that belongs to it.",
+      "followups": [
+        "What entry fixes this if Bear finds it during Year 2?",
+        "What if half of the training had been given in December?",
+        "What does the error do to the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a counterbalancing error, one that puts an amount in the wrong year and then reverses in the next.\n\nRevenue is recorded when the company provides the service, not when the customer pays. Cash that arrives first is unearned revenue, a liability, because the company owes the service. Bear should have made these two entries:\n\n```journal\nDecember, Year 1\nDr. Cash[a] 36,000\nCr. Unearned revenue[l] 36,000\n```\n\n```journal\nFebruary, Year 2\nDr. Unearned revenue[l] 36,000\nCr. Training revenue[r] 36,000\n```\n\nIt credited revenue in December instead, so there was nothing left to record in February. The effects follow year by year:\n\n- **End of Year 1:** net income and retained earnings are $36,000 too high, and current liabilities are $36,000 too low.\n- **End of Year 2:** net income is $36,000 too low. In retained earnings the two years cancel, and by then no liability should remain, so the balance sheet is right again.\n\nTwo other errors push income up first and down next: an accrued expense left out, and an ending inventory that is too high. Their mirror images go down first: a prepaid cost charged to expense, an accrued revenue left out, and an ending inventory that is too low.\n\nThe error reversed fully in Year 2 only because all of the training was given then. A part given in Year 3 would reverse in Year 3. See [Four Errors Traced Through Two Years](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#four-errors-traced-through-two-years).",
+      "followups": [
+        "Are Years 1 and 2 restated even though the error reversed?",
+        "Which errors do not reverse in the next year?",
+        "When is unearned revenue a noncurrent liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01539.mcq-explain-choices": 1,
+    "MCQ-FAR-01539.mcq-concept": 1
+  }
+}

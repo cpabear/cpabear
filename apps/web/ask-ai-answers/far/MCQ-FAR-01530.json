@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01530",
+  "hash": "74661f43001a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the transfer to a restricted account, because it puts an outflow in the statement for an event that did not change its total.\n\n**Reporting interest paid on a bank loan as a financing outflow.** Interest paid is operating, so this makes operating activities too high and financing activities too low by the same amount. The payment is still in the statement once, and the net change in cash is right.\n\n**Reporting the costs of issuing bonds as an operating outflow.** This is the same kind of error in the other direction. The costs are financing. Moving them to operating leaves two sections wrong and the total unchanged.\n\n**Reporting a building bought with a note to the seller as cash borrowed and cash spent.** This one looks more serious, because no cash moved and neither line belongs in the statement. The purchase should be disclosed as a noncash activity. But the false financing inflow equals the false investing outflow, so the two cancel in the total.\n\n**Reporting a transfer of cash to a restricted account as an investing outflow.** This is the answer. The statement explains the change in cash, cash equivalents, and restricted cash together. The transfer moved cash from one part of that total to another. A one-sided outflow for it has nothing to offset it, so the draft's net change falls short of the real one by the amount transferred.",
+      "followups": [
+        "What else would make the two amounts differ?",
+        "How is restricted cash shown on the balance sheet?",
+        "How can a company catch a classification error, then?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the check on the bottom line of the statement can and cannot tell you. The net change in cash is the sum of three sections. The check compares that sum with the change in the balances, so it sees only errors that change the sum.\n\n**Errors it misses** move the sum by zero:\n\n- An amount in the wrong section, since one section gains what another loses.\n- A noncash purchase shown as an inflow and an equal outflow.\n\n**Errors it catches** change the sum:\n\n- An amount left out, or counted twice.\n- A wrong sign, which puts the total off by twice the amount.\n- A single line for something that was not a cash flow, such as a transfer between the entity's own cash accounts.\n\nThe last one depends on what counts as cash. The statement covers cash, cash equivalents, and restricted cash, so moving money into a restricted account, or buying a cash equivalent, changes nothing that the statement explains.\n\nPassing the check is therefore necessary, but it does not prove that the statement is right. Panda could pass it with interest, issue costs, and the building all reported wrongly, and a reader would be misled about how much cash the business itself produces. Classification has to be checked item by item, against what each payment was for. See [One Year, Item by Item](/textbook/far/financial-statement-presentation/statement-of-cash-flows#one-year-item-by-item).",
+      "followups": [
+        "Why does a wrong sign double the difference?",
+        "Is buying a 60-day Treasury bill a cash flow?",
+        "Which misclassifications make operating cash flow look better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01530.mcq-explain-choices": 1,
+    "MCQ-FAR-01530.mcq-concept": 1
+  }
+}

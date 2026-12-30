@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01604",
+  "hash": "19caf89895b9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01604.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000, the final profit on the contract less the profit already recognized in Years 1 and 2.\n\n**$480,000.** This is 30% × $1,600,000, the share of the work done in Year 3 times the final profit. It misses the correction to the first 70%. Total costs came in at $7,400,000 instead of $7,500,000, so the earlier work turned out to be worth 70% × $100,000 = $70,000 more profit than Polar had recorded. $480,000 + $70,000 = $550,000.\n\n**$550,000.** This is the answer. The contract earned $9,000,000 - $7,400,000 = $1,600,000. By the end of Year 2, Polar had recognized 70% of the $1,500,000 it then expected, or $1,050,000.\n\n**$700,000.** This subtracts Year 1's $900,000 from the final profit and forgets Year 2. Year 2 added only $150,000, because the expected total cost jumped from $6,000,000 to $7,500,000 that year. A small year is easy to overlook, but it still counts.\n\n**$1,600,000.** This gives the whole contract's profit to its last year. That would fit a contract whose revenue is recognized only on completion. Polar's customer received the building as it went up, so the profit was recognized along the way.\n\nThe three years add up: $900,000 + $150,000 + $550,000 = $1,600,000.",
+      "followups": [
+        "How was Year 1's $900,000 computed?",
+        "Why was Year 2's profit so small?",
+        "What if the final costs had been $7,700,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01604.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the last year of a long-term contract fits with the years before it.\n\nWith cost-to-cost, each year-end asks the same thing: given the costs to date and the latest estimate of the total, how much has been earned so far? The year's amount is that total less what was recognized before. In the final year, the estimate disappears. Progress is 100%, revenue to date is the whole price, and costs are what was really spent.\n\nSo the final year's gross profit is a remainder:\n\n- **contract profit** = price less actual total costs\n- **final year** = contract profit less gross profit of all earlier years\n\nThe remainder has two things in it. One is the profit on the work done that year. The other is a correction of everything recorded earlier on estimates that turned out to be a little wrong. Such corrections are changes in estimate, so the earlier years are not restated.\n\nIt follows that the finished contract can always be checked. The revenue of all years adds up to the price, and the gross profit adds up to the price less the actual costs. If either total is off, a year in the schedule is wrong.\n\nFor Polar, costs came in $100,000 below the last estimate, so Year 3 shows a little more than 30% of the final profit. See [A Three-Year Contract, Year by Year](/textbook/far/special-topics-and-transactions/revenue-recognition#a-three-year-contract-year-by-year).",
+      "followups": [
+        "What happens in the final year of a loss contract?",
+        "How do billings affect the final year's profit?",
+        "How is Year 3's revenue computed on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01604.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the final profit.** $9,000,000 - $7,400,000 = $1,600,000.\n2. **Find the expected total cost at the end of Year 2.** $5,250,000 + $2,250,000 = $7,500,000.\n3. **Find progress at that date.** $5,250,000 ÷ $7,500,000 = 70%.\n4. **Find the gross profit recognized by then.** 70% × ($9,000,000 - $7,500,000) = $1,050,000. This already includes Year 1.\n5. **Subtract.** $1,600,000 - $1,050,000 = $550,000.\n6. **Check with revenue and costs.** Year 3 revenue is $9,000,000 - 70% × $9,000,000 = $2,700,000. Year 3 costs are $7,400,000 - $5,250,000 = $2,150,000. The difference is $550,000.\n\nYear 1's column is not needed. Because the figures at the end of Year 2 are cumulative, they replace it.\n\nThe slip to avoid is subtracting only one earlier year. Use the cumulative profit, and nothing is left out.",
+      "followups": [
+        "What was gross profit for Year 2 alone?",
+        "What if the final costs were $7,500,000, as estimated?",
+        "What would Year 3 show if total costs were $9,200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01604.mcq-explain-choices": 1,
+    "MCQ-FAR-01604.mcq-concept": 1,
+    "MCQ-FAR-01604.mcq-steps": 1
+  }
+}

@@ -132,6 +132,39 @@ Bond retirement penalty: cash flow section?
 
 **Financing.** Debt prepayment and extinguishment costs are part of retiring the debt, unlike interest paid, which is operating.
 
+## debt-issue-costs
+title: Debt issue costs
+section: classifications-that-are-easy-to-get-wrong
+
+Lawyers' fees for a bond issue: cash flow section?
+
+???
+
+**Financing.** Debt issue costs are part of raising the debt. They have a line of their own, apart from the proceeds of the bonds.
+
+## zero-coupon-bond-at-maturity
+title: Zero-coupon bond at maturity
+section: classifications-that-are-easy-to-get-wrong
+
+Zero-coupon bond issued for \$80,000. Paid at maturity: \$100,000.
+
+Cash flow sections?
+
+???
+
+- **Financing:** \$80,000, the amount borrowed
+- **Operating:** \$100,000 - \$80,000 = \$20,000, the interest that built up since the bond was issued
+
+## lawsuits-gifts-and-refunds
+title: Lawsuits, gifts, and refunds
+section: classifications-that-are-easy-to-get-wrong
+
+Paying a lawsuit settlement, a charity, or a customer refund: cash flow section?
+
+???
+
+**Operating.** None of them is an investing or financing activity.
+
 ## customer-note-vs-loan
 title: Customer note vs. loan
 section: receivables-from-customers-versus-loans
@@ -145,6 +178,18 @@ Cash flow section: customer's note vs. loan to a supplier
 **Loan to the supplier: investing.** A loan the entity made is an investment.
 
 The interest on either one is operating.
+
+## note-to-an-inventory-supplier
+title: Note to an inventory supplier
+section: receivables-from-customers-versus-loans
+
+Principal on a two-year note to an inventory supplier: cash flow section?
+
+???
+
+**Operating**, whatever the note's term, because it pays for goods bought to sell.
+
+If a bank lends the money instead, repaying the bank is financing.
 
 ## factoring-vs-pledging
 title: Factoring vs. pledging
@@ -183,6 +228,18 @@ Cumulative earnings approach: classify the \$50,000.
 **\$30,000 operating and \$20,000 investing.**
 
 Distributions to date, \$120,000, exceed earnings to date by \$20,000. That excess is a return **of** investment. The rest is a return **on** investment.
+
+## cash-flow-in-the-wrong-section
+title: Cash flow in the wrong section
+section: one-year-item-by-item
+
+Cash flow shown in the wrong section: effect on the change in cash
+
+???
+
+**None.** So a total that agrees is no test of the classification.
+
+What makes the total wrong: an amount left out or counted twice, a wrong sign, or a line for a transfer between the entity's own cash accounts.
 
 ## clad
 title: CLAD memory aid
@@ -372,6 +429,70 @@ Ending total?
 
 Restricted cash is part of the beginning and ending totals.
 
+## equipment-bought-computation
+title: Equipment bought computation
+section: cash-paid-for-equipment
+
+Net equipment up \$60,000. Depreciation \$40,000. Machine sold for \$25,000, a \$5,000 gain.
+
+Equipment bought?
+
+???
+
+**\$120,000** = \$60,000 + \$40,000 + \$20,000.
+
+The sale takes out the machine's **carrying amount** (\$25,000 - \$5,000), not its price. If some of the equipment is unpaid, adjust for the payable to find the cash paid.
+
+## equipment-sale-in-two-accounts
+title: Equipment sale in two accounts
+section: cash-paid-for-equipment
+
+Equipment sale: what leaves the cost account vs. accumulated depreciation?
+
+???
+
+- **Cost account:** the full original cost of what was sold
+- **Accumulated depreciation:** the depreciation recorded on it so far
+
+The difference is the carrying amount. The year's depreciation expense goes into accumulated depreciation only.
+
+## dividends-from-retained-earnings
+title: Dividends from retained earnings
+section: dividends-and-debt
+
+Retained earnings up \$70,000. Net income \$150,000. Stock dividend \$30,000.
+
+Cash dividends declared?
+
+???
+
+**\$50,000** = \$150,000 - \$30,000 - \$70,000.
+
+The stock dividend reduces retained earnings without using cash. To find the dividends **paid**, adjust for the change in dividends payable.
+
+## current-portion-of-debt
+title: Current portion of debt
+section: dividends-and-debt
+
+Long-term debt reclassified as current: cash flow?
+
+???
+
+**None.** To find the principal repaid, add the current and long-term portions together first. The long-term line alone counts the reclassified amount as if it had been paid.
+
+## noncash-changes-in-ppe
+title: Noncash changes in PP&E
+section: when-another-amount-is-missing
+
+Besides depreciation: noncash items that change net PP&E
+
+???
+
+- Assets acquired with a seller's note, a finance lease, or stock
+- Impairment losses
+
+Put them in the account before you solve for the cash paid. Assets of an acquired business go in too: the cash paid for the business is a line of its own.
+
 ## supplemental-cash-paid
 title: Supplemental cash paid disclosures
 section: supplemental-disclosures
@@ -413,6 +534,24 @@ They are **excluded from the statement** and disclosed in a supplemental schedul
 - Acquiring an asset with a finance lease
 - Issuing stock for land or other assets
 - Exchanging one noncash asset for another
+
+## seller-loan-vs-bank-loan
+title: Seller's loan vs. bank loan
+section: supplemental-disclosures
+
+\$300,000 building, bought with \$60,000 of the buyer's own cash.
+
+Cash flow statement when the seller lends the rest vs. a bank?
+
+???
+
+| | Seller lends | Bank lends |
+|---|---:|---:|
+| Investing | (\$60,000) | (\$300,000) |
+| Financing | \$0 | \$240,000 |
+| Noncash disclosure | \$240,000 | \$0 |
+
+Cash falls by \$60,000 either way.
 
 ## income-taxes-paid-computation
 title: Income taxes paid computation

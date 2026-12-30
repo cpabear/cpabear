@@ -178,7 +178,25 @@ Looked at and left out: Bed Bath & Beyond moved $909 million of debt to current 
 - Careful: Use it only if 2.2 has shown lululemon's statement. Coca-Cola's income statement goes on after consolidated net income to the part of noncontrolling interests and to earnings per share, so do not say that nothing comes after it.
 - Source: https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm and https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R3.htm and R4.htm (opened, yes)
 
-## 2.5 The statement of changes in equity
+## 2.5 OCI in its second year
+
+### Truist sells its bonds, and the old loss reaches net income (logo: truist, new)
+- What happened: When interest rates rose in 2022, Truist's available-for-sale bonds lost value. The loss went to other comprehensive income, not to net income. In May 2024 the bank sold a large part of those bonds. The loss it had been holding in accumulated other comprehensive income (AOCI) moved to net income: $5.1 billion after tax, in the second quarter.
+- What it shows: The reclassification adjustment. An unrealized loss sits in AOCI until the bond is sold. Then it goes through net income, and the same amount comes out of AOCI, net of its tax, so it is not counted twice.
+- Figures: AOCI for available-for-sale securities, net of tax, in millions: (1,510) at January 1, 2022; (9,395) at December 31, 2022; (8,778) at December 31, 2023; (4,573) at December 31, 2024. In 2024: OCI before reclassifications (497); reclassified to net income 6,154 before tax, less tax of 1,452, or 4,702 net. In billions: -8.8 - 0.5 + 4.7 = -4.6 (it adds up), and 6.2 - 1.5 = 4.7 (it adds up). The sale: $27.7 billion of lower-yielding bonds sold. Whole company, in millions, 2024: net income 4,840, OCI 4,293, comprehensive income 9,133. In 2022: net income 6,267, OCI (11,997), comprehensive income (5,730).
+- For the slide's source line: Truist Financial Corporation's Form 10-K for 2024
+- Careful: Three different loss figures are in the filing. The 5.1 billion is after tax, for the sale in the second quarter. The 6,651 on the income statement is all securities losses for the year before tax. The 6,154 is what left AOCI before tax, and its income statement lines include interest on securities. Use one, and say which. Net income for 2024 was positive because Truist also sold its insurance business that year (discontinued operations); continuing operations lost $45 million. Truist also moved some bonds to held to maturity in 2022, so do not treat all of the change in 2022 as a fall in value. The losses came from interest rates, not from borrowers who could not pay. "Second year" is loose here: the loss is mostly from 2022 and the sale is in 2024.
+- Source: https://filecache.investorroom.com/mr5ir_truist/997/download/TFC%20Form%2010-K%20-%202024%20-%20Final.pdf (Note 13 for AOCI) (opened, yes); https://www.sec.gov/Archives/edgar/data/92230/000009223025000020/R5.htm and R6.htm (opened, yes, read through a fetch tool)
+
+### Altria's share of a brewer's OCI (logo: altria, new)
+- What happened: Altria, which makes Marlboro cigarettes in the United States, owns about 8 percent of the brewer Anheuser-Busch InBev and uses the equity method. When the brewer has other comprehensive income, Altria records its share in its own OCI. In March 2024 Altria sold some of the shares. The part of the old loss that went with them moved to net income.
+- What it shows: Both halves of an investee's OCI. The investor takes its share to its own OCI, not to earnings. When it sells part of the investment, a proportionate part of what it had built up in AOCI is reclassified to net income.
+- Figures: The ABI column of AOCI, net of tax, in millions: (1,512) at the end of 2021; + 143 in 2022; + 174 in 2023; (1,195) at the end of 2023; + 177 in 2024; (1,018) at the end of 2024. In 2024: (23) before reclassifications and 200 reclassified, net (251 before tax, less 51): -1,195 - 23 + 200 = -1,018 (it adds up). The sale, before tax: a gain of 408 from selling above the carrying amount, less 243 of old losses reclassified from AOCI, is a gain of 165 (it adds up). Transaction costs of 62 leave 103.
+- For the slide's source line: Altria Group's Form 10-K for 2024, Notes 8 and 15
+- Careful: The column holds Altria's share of the brewer's OCI (mostly currency translation) and also Altria's own hedges of the investment, so say "mostly its share". The 243 has both in it: 285 from the brewer, less 42 from the hedges. The 251 for the year is a little more than the 243 from the sale. Altria says that it keeps significant influence at about 8 percent because it has directors on the board; do not present 8 percent as the usual case. The company is a tobacco company: a brewer's name is on the slide too, so keep it to the accounting. The brewer's logo is not needed.
+- Source: https://s204.q4cdn.com/505541855/files/doc_downloads/2025/05/2024-FORM-10-K-Q4-2024-FINAL-120pm-2-26-25-IR-version.pdf (opened, yes)
+
+## 2.6 The statement of changes in equity
 
 ### Ralph Lauren: one year of equity in one table (logo: ralph-lauren)
 - What happened: In fiscal 2026, Ralph Lauren's equity rose from $2.6 billion to $2.8 billion. It earned $941 million. It declared $221 million of dividends and spent $627 million buying back its own shares. Each of the year's events has its own row, and each touches one column.
@@ -201,7 +219,46 @@ Looked at and left out: Bed Bath & Beyond moved $909 million of debt to current 
 - Careful: The repurchases include shares withheld for employees' taxes and the federal excise tax, so $627.2 million is more than the open-market buybacks alone. Fiscal 2026 ended in March 2026. The common stock column is Class A and Class B together. It has no noncontrolling interests: for that column, there is no simple case here (Colgate-Palmolive has one, but its table is long).
 - Source: https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/R8.htm (opened, yes)
 
-## 2.6 Cash flows 1: operating, investing, or financing?
+## 2.7 Find what is wrong with a draft balance sheet
+
+### Benihana's bank debt, on the wrong side of the line (logo: benihana, new)
+- What happened: The restaurant company Benihana filed its annual report for the year that ended March 28, 2004, with $18.5 million of bank debt in long-term liabilities. It had broken a covenant of the loan, and the bank's waiver did not run for a full year. It filed the report again with the debt in current liabilities.
+- What it shows: Current or not is decided by when the lender can ask for the money, not by the due date on the loan. The total of the debt was right and the line was wrong, so a draft can agree to the bank's letter and still be wrong.
+- Figures: Moved from long-term to current, $18.5 million. Bank debt after the change, in thousands: 21,500, all of it current (a term loan of 13,000 and a revolving loan of 8,500). So $3.0 million was current before (ours: 21.5 - 18.5 = 3.0, it adds up). Total current liabilities as restated: 42,503, so about $24.0 million before (ours: 42.5 - 18.5 = 24.0).
+- Quote, exact: "the classification of bank debt included in the consolidated balance sheet at March 28, 2004"
+- For the slide's source line: Benihana Inc.'s Form 10-K/A for the year ended March 28, 2004
+- Careful: Covenants are 8.7's topic (iRobot), so give the rule one sentence here and use this only as the line that is in the wrong place. The rule had another number in 2004 and said the same. Total liabilities, equity, and net income did not change. What became of the company later was not checked.
+- Source: https://www.sec.gov/Archives/edgar/data/0000935226/000093522604000068/form10k-a_32804.txt (opened, yes, read through a fetch tool: check the quote)
+
+### Apple shows both sides (logo: apple; other videos have other facts about Apple)
+- What happened: Apple sells parts to the manufacturers that build its products, so they owe it money. Its balance sheet shows those receivables on a line of their own among the current assets. What Apple owes its suppliers is among the current liabilities, in full.
+- What it shows: No offsetting. A receivable and a payable each go on the balance sheet at their own amount, unless all the conditions for a right of setoff are met. Receivables that do not come from customers go on a line of their own.
+- Figures: At September 27, 2025, in millions: vendor non-trade receivables 33,180; accounts receivable, net, 39,777; total current assets 147,957; accounts payable 69,860; total assets 359,241. In billions: $33.2 of receivables from vendors and $69.9 of accounts payable.
+- Quote, exact: "The Company has non-trade receivables from certain of its manufacturing vendors resulting from the sale of components to these vendors who manufacture subassemblies or assemble final products for the Company."
+- For the slide's source line: Apple Inc.'s Form 10-K for fiscal 2025
+- Careful: The filing does not say why the amounts are not offset, or how much of the 69.9 billion is owed to the same vendors. That Apple also owes these manufacturers is our inference, so say "what it owes its suppliers", not "what it owes them". Do not show a net figure as if Apple reported one. It is an example of a balance sheet done right, not of a mistake.
+- Source: https://s2.q4cdn.com/470004039/files/doc_earnings/2025/q4/filing/10K-Q4-2025-as-filed.pdf (opened, yes)
+
+## 2.8 Find what is wrong with a draft income statement
+
+### PPG puts gains from sold businesses in continuing operations (logo: ppg; 7.1 and 7.8 have other facts from the same order)
+- What happened: PPG had sold its glass and fiberglass businesses and reported them as discontinued operations. In 2017 it reversed some reserves that it had kept for those businesses. The SEC found that it recorded those gains in continuing operations. PPG restated in June 2018.
+- What it shows: An item in the wrong place. Net income is the same either way, but income from continuing operations, the figure that investors carry forward, is too high. Later gains and losses on a business that was sold stay with discontinued operations, net of tax.
+- Figures: Second quarter of 2017: $2.0 million and $400,000. Fourth quarter of 2017: $2.0 million and $2.7 million. Ours: 2.0 + 0.4 + 2.0 + 2.7 = $7.1 million.
+- Quote, exact: "should have been classified as income from discontinued operations"
+- For the slide's source line: SEC order in the matter of PPG Industries, September 26, 2019
+- Careful: PPG settled without admitting or denying the findings: "the SEC found". The order is the same one that 7.8 and 7.1 use for other entries (unrecorded and delayed expenses), so agree which video tells what. Name no person. The amounts are small beside PPG's income. The amounts in the order are as recorded; it does not give the tax on each.
+- Source: https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf (opened, yes)
+
+### Norfolk Southern's derailment, on its own line and before tax (logo: norfolk-southern; an AUD video has another fact)
+- What happened: In February 2023 a Norfolk Southern train derailed in East Palestine, Ohio. The cost for the year was $1.1 billion. The company's income statement has a line for it, among the operating expenses of the railroad.
+- What it shows: Where an unusual or infrequent item goes: in continuing operations, before tax, on its own line or in a note. It is not shown net of tax, and there are no extraordinary items. It is the model to compare a draft with.
+- Figures: 2023, in millions: railway operating revenues 12,156; compensation and benefits 2,819; purchased services and rents 2,070; fuel 1,170; depreciation 1,298; materials and other 832; Eastern Ohio incident 1,116; total operating expenses 9,305 (it adds up); income from railway operations 2,851; other income, net, 191; interest expense 722; income before income taxes 2,320; income taxes 493; net income 1,827 (it adds up). In billions: 12.2 - 9.3 = 2.9.
+- For the slide's source line: Norfolk Southern Corporation's Form 10-K for 2023
+- Careful: It was an accident that hurt a town, so keep the tone plain and show no picture of it. The 1,116 is the cost recorded in 2023 alone; later years were not looked at. Whether it is net of insurance was seen only in a press release, not in the page opened, so leave insurance out.
+- Source: https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/R3.htm (opened, yes, read through a fetch tool)
+
+## 2.9 Cash flows 1: operating, investing, or financing?
 
 ### FedEx: a line you know in each section (logo: fedex)
 - What happened: In fiscal 2026, FedEx's operations brought in $8.9 billion of cash. It spent $3.8 billion on planes, trucks, and other equipment, which is investing. It paid its shareholders $1.4 billion of dividends, which is financing. It also paid $881 million of interest, and that is in operating.
@@ -223,7 +280,27 @@ Looked at and left out: Bed Bath & Beyond moved $909 million of debt to current 
 
 A customer's note against a loan made: no simple case. General Motors moved its dealer loans from investing to operating after the SEC's staff raised it in 2004 and 2005, but its filings give the amounts in several versions, so it is left out.
 
-## 2.7 Cash flows 2: the indirect method
+## 2.10 The cash flows most people put in the wrong place
+
+### Caterpillar moves its dealers' notes to operating (logo: caterpillar; 4.2 and 4.3 have its LIFO)
+- What happened: Caterpillar sells machines to dealers, and its own finance company carries what they owe. It had reported those receivables in investing activities. In 2004 the SEC's staff questioned how companies with finance arms classified such cash flows. Caterpillar moved them to operating activities, for the earlier years too.
+- What it shows: Cash from customers is operating, also when the customer signed a note and also when a finance subsidiary holds it. Where a cash flow goes can turn operating cash flow from positive to negative while the change in cash stays the same.
+- Figures: 2003, in millions: operating 2,066 before and (5,611) after; investing (2,793) before and 4,884 after; financing 745 both times. Each moved by 7,677 (ours: 2,066 + 5,611, and 4,884 + 2,793). In billions: operating $2.1 to -$5.6, investing -$2.8 to $4.9, a move of $7.7 each way (it adds up). 2002: operating 2,366 to (3,962); investing (2,708) to 3,620. Increase in cash for 2003: 33, before and after.
+- Quote, exact: "The reclassification properly classifies cash receipts from the sale of inventory as operating activities"
+- For the slide's source line: Caterpillar Inc.'s annual report for 2004, Note 2
+- Careful: Do not say that Caterpillar lost cash, or hid anything: it was a reclassification that many companies with finance arms made at about the same time. After the change, operating cash flow is as low as it is because Caterpillar sold receivables to investors, and the collections on what it kept (7,129 in 2003) stayed in investing. Say "part of the money still came in through investing" or leave the size out and show only which way each total moved. The chapter's rule for notes from customers is the simple half of this.
+- Source: https://www.sec.gov/Archives/edgar/data/18230/000001823005000218/ex13.htm (pages A-8, A-12, and A-13) (opened, yes, read through a fetch tool: check the quote)
+
+### CONX and the interest that was shown as a sale of securities (no logo)
+- What happened: CONX, a small public company in Colorado, kept its money in investments that counted as cash equivalents. For 2024 it subtracted the interest on them from operating activities and showed the same amount in investing, as sales of marketable securities. In November 2026 it said that this was wrong, and that its 2024 cash flow statement could no longer be relied on.
+- What it shows: Two traps at once. Interest received is operating. And moving money between cash and cash equivalents is not a cash flow at all, so nothing goes in investing.
+- Figures: 2024, about, in millions: operating, from -$4.9 to $1.0; investing, from -$55.1 to -$61.0. Each moved by about $5.9 million (it adds up). Net income, total assets, and the change in cash: the same.
+- Quote, exact: "should be restated and should no longer be relied upon"
+- For the slide's source line: CONX Corp.'s Form 8-K, November 13, 2026
+- Careful: The amounts are the company's estimates in the 8-K. The corrected statement was to come in its 10-K for 2025, which was not looked for. It is an error that the company reported itself; no one is accused of anything. A second error of $25,391 is mentioned too and is too small to matter. Few viewers know the company, so use it as the short second case.
+- Source: https://www.sec.gov/Archives/edgar/data/0001823000/000110465926127076/tm2629424d1_8k.htm (opened, yes, read through a fetch tool: check the quote)
+
+## 2.11 Cash flows 2: the indirect method
 
 ### Netflix made a profit and used up cash (logo: netflix)
 - What happened: In 2019, Netflix earned net income of $1.9 billion. In the same year, its operating activities used $2.9 billion of cash. It paid $14.6 billion for streaming content that year. Only $9.2 billion of content cost went through the income statement, as amortization.
@@ -247,7 +324,7 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - Careful: Only the article's introduction is open to read. The date of the bankruptcy, October 2, 1975, came from a search result and not from a page that was opened. A viewer today does not know the name.
 - Source: https://rpc.cfainstitute.org/research/financial-analysts-journal/1980/cash-flows-ratio-analysis-and-the-wt-grant-company-bankruptcy (opened, yes, introduction only)
 
-## 2.8 Cash flows 3: a full statement from two balance sheets
+## 2.12 Cash flows 3: a full statement from two balance sheets
 
 ### FedEx's whole year in three lines (logo: fedex)
 - What happened: In fiscal 2025, which ended May 31, 2025, FedEx's operations provided $7.0 billion of cash. It used $4.1 billion in investing activities, nearly all of it for capital expenditures. It used another $4.0 billion in financing activities, mostly to buy back its own stock and to pay dividends. Its cash went from $6.5 billion to $5.5 billion.
@@ -265,7 +342,33 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - Careful: FedEx does not print this account's movements. The difference also holds currency changes and purchases not yet paid for, so say "mostly old equipment going out, and a few other things", or leave out the reason and say only that $4.1 billion went in and the balance rose by $3.2 billion. "Mainly" is our reading, not FedEx's words.
 - Source: https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/R3.htm for the balance sheet and .../R8.htm for the cash flows (opened, yes, both)
 
-## 2.9 Cash flows 4: the direct method and disclosures
+## 2.13 Find a missing cash flow
+
+### What did Ulta Beauty pay for its stores and equipment? (logo: ulta-beauty, new)
+- What happened: Ulta Beauty's balance sheets give property and equipment at the start and at the end of fiscal 2024. With the year's depreciation, what was scrapped, and what was bought but not yet paid for, a viewer can work out the cash paid. It comes out exactly, to the thousand.
+- What it shows: The T-account method. Beginning balance, plus additions, less depreciation, less what was disposed of, is the ending balance. Solve for additions. Then change purchases into payments with the change in what is owed for equipment.
+- Figures: In thousands. Property and equipment, net: 1,182,335 at February 3, 2024, and 1,239,295 at February 1, 2025. Depreciation 266,736 (ours: depreciation and amortization of 267,042 less 306 of amortization of intangibles). Loss on disposal 11,566. Additions, ours: 1,239,295 - 1,182,335 + 266,736 + 11,566 = 335,262. Bought and not yet paid for (non-cash capital expenditures): 61,757 at the start and 22,561 at the end, so 39,196 more was paid than bought. Cash paid, ours: 335,262 + 39,196 = 374,458. The cash flow statement: capital expenditures (374,458). In millions: 1,239.3 - 1,182.3 + 266.7 + 11.6 = 335.3, and 335.3 + 39.2 = 374.5 (it adds up).
+- For the slide's source line: Ulta Beauty, Inc.'s Form 10-K for fiscal 2024
+- Careful: The loss on disposal stands for the carrying amount of what was scrapped, because the statement shows no proceeds from selling equipment; say so. That the non-cash capital expenditures at each year-end are the unpaid bills at that date is our reading, and the exact match supports it. FedEx's equipment (2.12) and Tesla's unpaid equipment (2.14) are other videos', so this one should be about solving for the number. Fiscal 2025 would be harder: Ulta bought a company that year.
+- Source: https://www.ulta.com/investor/sec-filings/annual-reports/content/0001558370-25-003810/0001558370-25-003810.pdf (opened, yes); the same figures at https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R2.htm and R5.htm (opened, yes)
+
+### What did Coca-Cola pay its owners? (logo: coca-cola; 2.4, 6.6, and 6.8 have other facts)
+- What happened: Coca-Cola's balance sheet gives its retained earnings at the start and at the end of 2025, and its income statement gives net income. The difference is what it paid in dividends: $8.8 billion.
+- What it shows: Retained earnings move by net income and dividends. With three of the four numbers, the fourth follows, and the cash flow statement confirms it.
+- Figures: In millions: reinvested earnings 76,054 at December 31, 2024, and 80,382 at December 31, 2025; net income attributable to shareowners 13,107. Ours: 76,054 + 13,107 - 80,382 = 8,779. The cash flow statement: dividends (8,779). In billions: 76.1 + 13.1 - 8.8 = 80.4 (it adds up). The year before: 73,782 + 10,631 - 76,054 = 8,359, and the statement says (8,359).
+- For the slide's source line: The Coca-Cola Company's Form 10-K for 2025
+- Careful: Coca-Cola calls retained earnings "reinvested earnings". Use net income attributable to shareowners (13,107), not consolidated net income (13,137). It works because the dividends declared in the year were also paid in it, and because Coca-Cola's own shares that it buys back go to treasury stock. Dividends payable would be the extra step on the exam. In 2023 the answer is off by 1 from rounding, so do not use that year.
+- Source: https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R5.htm (balance sheet), R7.htm (cash flows), R8.htm (equity) (opened, yes)
+
+### What did Ross Stores pay in income taxes? Close, not exact (logo: ross-stores, new)
+- What happened: Ross Stores reported a tax provision of $697 million for fiscal 2025. From the changes in deferred taxes and taxes payable, the cash paid works out at $605 million. The company reports $606 million.
+- What it shows: Tax expense is not tax paid. Take the expense, subtract the rise in deferred taxes, and subtract the rise in taxes payable.
+- Figures: In thousands: provision 697,113. Deferred income taxes: 187,040 at February 1, 2025, and 261,427 at January 31, 2026, up 74,387. Income taxes payable: 43,666 and 61,779, up 18,113. Ours: 697,113 - 74,387 - 18,113 = 604,613. Income taxes paid, net, as reported: 605,565, or 952 more. In millions: 697.1 - 74.4 - 18.1 = 604.6 (it adds up), against 605.6 reported.
+- For the slide's source line: Ross Stores, Inc.'s Form 10-K for fiscal 2025
+- Careful: It misses by about $1 million, probably for a small balance that sits in another line (our guess; the filing does not say). Say "within $1 million", never "exactly". Only if the video wants a third figure.
+- Source: https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R3.htm (earnings), R5.htm (balance sheet), R9.htm (cash flows) (opened, yes, read through a fetch tool)
+
+## 2.14 Cash flows 4: the direct method and disclosures
 
 ### CVS Health, one of the few that use the direct method (logo: cvs-health)
 - What happened: CVS Health's statement of cash flows for 2025 does not start with net income. Its first line is cash receipts from customers, $389.1 billion. Then it lists what it paid: for inventory and prescriptions, for insurance benefits, to other suppliers and employees, for interest, and for income taxes. The total is $10.6 billion of cash from operations.
@@ -288,10 +391,10 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - What it shows: An investing activity that has not used cash stays out of the statement and goes in a disclosure.
 - Figures: in millions, as printed: under "Supplemental Non-Cash Investing and Financing Activities", "Acquisitions of property and equipment included in liabilities" 1,913 (2024: 1,410); "Purchases of property and equipment excluding finance leases, net of sales" (8,527).
 - For the slide's source line: Tesla's Form 10-K for 2025
-- Careful: If 2.7 uses Tesla's 2019, say the year here.
+- Careful: If 2.11 uses Tesla's 2019, say the year here.
 - Source: https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf (opened, yes)
 
-## 2.10 The notes: what must be disclosed, and checking them
+## 2.15 The notes: what must be disclosed, and checking them
 
 ### CVS Health's tax note ties to its cash flows (logo: cvs-health)
 - What happened: CVS Health's statement of cash flows for 2025 has one line for income taxes paid: $2,166 million. Its income tax note breaks that down: $1,583 million federal, $457 million state, and $126 million foreign. The three add up to the same $2,166 million.
@@ -319,7 +422,7 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - Careful: Do not name the officer, and do not say that this sentence was found to be false: say only what the note said, and that the bankruptcy came within a year. The note's words are "whose general partner's managing member is a senior officer of Enron". The SEC's complaint gives the filing date as December 3, 2001, and other accounts give December 2, so say "December 2001". BAR 10.1 (variable interest entities) and REG 1.4 also use Enron, for other points.
 - Source: https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt (opened, yes), and for the bankruptcy https://www.sec.gov/litigation/complaints/comp17692.htm (opened, yes)
 
-## 2.11 Simulation: correct a draft statement of cash flows
+## 2.16 Simulation: correct a draft statement of cash flows
 
 ### Spirit Airlines put $142 million in the wrong section (logo: spirit-airlines)
 - What happened: In March 2020, Spirit Airlines said that its 2019 statement of cash flows had an error. An amount of $142.1 million was in the wrong section. Operating activities went from $409.2 million to $551.3 million, and cash used in investing went from $314.8 million to $456.9 million. The change in cash, a decrease of $25.8 million, stayed the same.
@@ -330,7 +433,7 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - Careful: The error made operating cash flow look worse, not better, so give no hint of a motive. The filing does not say what the $142.1 million was, only that it moved from "Other liabilities" to "Purchase of property and equipment". One sentence or two is enough in a simulation.
 - Source: https://s204.q4cdn.com/112592003/files/doc_financials/2019/ar/2019-Form-10-KA.pdf (opened, yes), and the Form 8-K of March 2020, https://www.sec.gov/Archives/edgar/data/1498710/000149871020000118/a8-k03262020.htm (opened, yes)
 
-## 2.12 Simulation: find the errors in a note
+## 2.17 Simulation: find the errors in a note
 
 ### Under Armour leases a plane from its CEO's company (logo: under-armour)
 - What happened: Under Armour leases an aircraft from an entity that its own President and CEO controls. Its 10-K for fiscal 2026 says so. It gives the amount, $1.6 million, and the two years before. And it says that the company determined that the payments were at fair market lease rates.
@@ -381,7 +484,36 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 
 Parmalat was left out: AUD 8.7 tells that story, and it was not checked again here.
 
-## 3.3 The allowance for credit losses (CECL)
+## 3.3 The proof of cash
+
+### The city that did not make its transfers (no logo: the City of Fulton, New York)
+- What happened: New York State's auditors looked at the bank accounts of the City of Fulton. As of May 2026, the last bank reconciliations that the city had done were for December 2022. At the end of 2024, the books of 21 of its 22 accounts did not agree with the bank. One likely reason: one checking account took in and paid out money for the city's other accounts, and the transfers to settle up were not made.
+- What it shows: Why a proof of cash reconciles receipts and payments, not only the balance. A transfer between two accounts is a payment in one and a receipt in the other, and never revenue or expense. If it is missed, both accounts are wrong.
+- Figures: At December 31, 2024: cash in the city's records $4,037,883; adjusted bank balance $5,040,322; difference $1,002,439. In millions: 5.0 - 4.0 = 1.0 (it adds up). Transfers not made in 2024: $5.3 million. Behind it: $9,347,920 paid from the general fund's checking account for other funds, and $4,032,348 collected into it for them; the difference is 5,315,572 (ours; 9.3 - 4.0 = 5.3, it adds up).
+- Quote, exact: "Routine transfers between City bank accounts totaling $5.3 million were not completed."
+- For the slide's source line: New York State Comptroller, City of Fulton audit 2026M-87, September 2026
+- Careful: No one is accused of taking money. The audit says that the missing transfers "may explain" why single accounts are off. It says that they do not explain the $1.0 million for all accounts together, since a transfer between two accounts changes no total; for that it points to collections of $1.8 million and payments of $1.2 million that were not recorded properly. The city's officials agreed with the recommendations. Name no person. These are a government's funds, and the chapter's example is a company, so keep the word "fund" out if possible.
+- Source: https://www.osc.ny.gov/files/local-government/audits/2026/pdf/fulton-city-2026-87.pdf (opened, yes)
+
+### A deposit in transit that was only a plug (no logo: the City of Oneida, New York)
+- What happened: Oneida did have bank reconciliations every month. But for one account, deposits in transit were not a list of deposits. They were worked out as whatever made the reconciliation balance. State auditors found them $39,361 too high in June 2025, and going back, the same difference was there each month from January.
+- What it shows: A deposit in transit should reach the bank within days. One that is still there a month later is not a deposit in transit. Following receipts from one month to the next, as a proof of cash does, finds it, and a reconciliation of the ending balance alone does not.
+- Figures: $39,361, the same from January through June 2025. Two journal entries between accounts, $25,665 together, were also in the lists, as a deposit in transit in one account and an outstanding payment in the others, though no money was on its way: a good trap for transfers between accounts. The five accounts with wrong reconciliations, June 30, 2025: books $32,531,542, bank as the auditors corrected it $32,502,756, books too high by $28,786 (it adds up). The city's response says that it could not reproduce every part of the $28,786.
+- Quote, exact: "plug"
+- For the slide's source line: New York State Comptroller, City of Oneida audit 2026M-58, September 2026
+- Careful: No one is accused of taking money. The city's response disagrees with parts of the report. The "plug" is the auditors' word, in quotation marks in the report. That the difference was the same in every month is what the city's outside accountant told the auditors after going back through the records. Name no person. Use this one if the video needs the deposit in transit more than the transfer.
+- Source: https://www.osc.ny.gov/files/local-government/audits/2026/pdf/oneida-city-2026-58.pdf (opened, yes)
+
+### $4.2 million that visited for New Year (no logo: Acreage Holdings)
+- What happened: On December 26, 2019, a related business sent about $4.2 million to the cannabis company Acreage, which had promised to send it back. It went back on January 3, 2020. The SEC found that Acreage's records called it first a repayment of debt and then a short-term loan.
+- What it shows: Money moved between related accounts around the year-end can make cash look higher for a day. That is what a schedule of transfers is for: list each one with the date it left and the date it arrived, on both sides, and look at the days after the year-end too.
+- Figures: Cash went from $26.5 million to $30.7 million at December 31, 2019, with the transfer: 26.5 + 4.2 = 30.7 (it adds up). Penalty: $225,000.
+- Quote, exact: "engaged in a round-trip transfer of cash with an affiliated but unconsolidated entity"
+- For the slide's source line: SEC order in the matter of Acreage Holdings, January 10, 2025
+- Careful: Acreage settled without admitting or denying the findings: "the SEC found". It is not kiting: the money really moved, and it was not in two accounts at once. It never reached the published statements, because Acreage reversed the entry after employees raised it. The figures of 26.5 and 30.7 are from its internal records. Name no person. Kiting itself is in two AUD cases (KeyBank, E.F. Hutton).
+- Source: https://www.sec.gov/files/litigation/admin/2025/34-102141.pdf and https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-102141-s (opened, yes)
+
+## 3.4 The allowance for credit losses (CECL)
 
 ### JPMorgan Chase, the spring of 2020 (logo: jpmorgan-chase)
 - What happened: On January 1, 2020, JPMorgan Chase adopted CECL, and its allowance for credit losses went up by $4.3 billion that day. Then came the pandemic. By March 31, the bank had written off only $1.5 billion of loans, net. But its forecast now had the economy shrinking fast, so it recorded a provision of $8.3 billion. The allowance ended the quarter at $25.4 billion.
@@ -393,7 +525,7 @@ Parmalat was left out: AUD 8.7 tells that story, and it was not checked again he
 - Careful: These are loans, not accounts receivable, and the bank says "provision" where the chapter may say "credit loss expense". The income statement's provision is $8,285 million, because it also covers securities: use 8.3 for both. The $4.3 billion on January 1 was not an expense, since it was the change to a new standard. Say only that: the 10-Q says that retained earnings fell by $2.7 billion, because of taxes and of loans bought with credit problems. The forecast had U.S. GDP falling by about 25 percent in the second quarter: that is what the bank expected in early April, not what happened.
 - Source: https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/1q20-10-q.pdf (opened, yes)
 
-## 3.4 Notes receivable, and discounting one at a bank
+## 3.5 Notes receivable, and discounting one at a bank
 
 ### T-Mobile's phone payments, with no interest (logo: t-mobile)
 - What happened: T-Mobile lets customers pay for a phone in installments, generally over 24 months, with no stated interest. If the plan runs longer than 12 months, T-Mobile works out the interest itself, at a market rate, and takes it off the receivable. At the end of 2025, customers owed it $8.63 billion on these plans. It carried them at $8.06 billion, before its allowance.
@@ -401,7 +533,7 @@ Parmalat was left out: AUD 8.7 tells that story, and it was not checked again he
 - Figures: in millions, as printed: "EIP receivables, gross" 8,626; "Unamortized imputed discount" (566); "EIP receivables, net of unamortized imputed discount" 8,060. Then the allowance, (380), and net, 7,680. For a slide, in billions with two decimals: 8.63 - 0.57 = 8.06. One decimal does not add up.
 - Quote, exact: "At the time of an installment sale, we impute a discount for interest if the term exceeds 12 months as there is no stated rate of interest on the receivables."
 - For the slide's source line: T-Mobile's Form 10-K for 2025, Notes 1 and 4
-- Careful: EIP means equipment installment plan. The rate also has a part for the customer's credit risk. These are many small installment loans, not one note with one payment at the end, so use it for the idea and not for the entries. 3.5 and 3.6 use T-Mobile too, so the three videos can share it, or 3.4 can take Deere.
+- Careful: EIP means equipment installment plan. The rate also has a part for the customer's credit risk. These are many small installment loans, not one note with one payment at the end, so use it for the idea and not for the entries. 3.6 and 3.7 use T-Mobile too, so the three videos can share it, or 3.5 can take Deere.
 - Source: https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R11.htm and .../R14.htm (opened, yes, both)
 
 ### Deere: interest-free for a year or less, or for longer (logo: john-deere)
@@ -414,7 +546,7 @@ Parmalat was left out: AUD 8.7 tells that story, and it was not checked again he
 
 No well-known company turned up with a clean, current fact about discounting a single note at a bank. Keep the chapter's own example for that half.
 
-## 3.5 Factoring, assigning, and pledging receivables
+## 3.6 Factoring, assigning, and pledging receivables
 
 ### T-Mobile sells its receivables (logo: t-mobile)
 - What happened: T-Mobile sells some of its customers' monthly bills and phone installments to outside companies that it does not control. It accounts for these as sales, so the receivables come off its balance sheet. At the end of 2025, $1.65 billion of them were off. It still sends the bills and collects the payments, for a fee. In 2025, its losses on these sales were $58 million.
@@ -434,7 +566,7 @@ No well-known company turned up with a clean, current fact about discounting a s
 - Careful: Verizon keeps them because it consolidates the companies that hold them (they are variable interest entities, a BAR topic), and not because it applied the three tests for a sale. So say "it still controls those companies". Never say that Verizon calls this a secured borrowing: in that note, it uses the words only for one small part. Do not say that either company did it wrong. The two are different deals.
 - Source: https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf (opened, yes)
 
-## 3.6 Receivables rollforward: ledger against subledger
+## 3.7 Receivables rollforward: ledger against subledger
 
 ### Goodyear's ledger was $25 million too high (logo: goodyear)
 - What happened: From 1999, Goodyear moved to a new accounting system. Parts of it did not work with the old ones, so sales and accounts receivable in the general ledger came out too high. The bills it sent to customers, and the cash it collected, were right the whole time. In 2003, it set out to reconcile its accounts, found the problem, and took off $25.0 million.
@@ -730,7 +862,36 @@ Left out on purpose: Walgreens' "Maybe we cried too much last year" (January 202
 
 No case for an ordinary gain or loss on a sale. Macy's prints "Gains on sale of real estate" on its income statement (48 in 2025, 144 in 2024, 61 in 2023), if a writer wants one line to show where a gain goes: https://www.sec.gov/Archives/edgar/data/794367/000162828026021721/R3.htm (opened, yes)
 
-## 5.6 Simulation: the fixed asset register
+## 5.6 Impairing a group of assets
+
+### Gap tests its stores one at a time (logo: gap)
+- What happened: In fiscal 2020, with the pandemic, Gap Inc. tested its stores for impairment. The group of assets for a store is what is in it (fixtures and leasehold improvements) and the right to use the space. Gap wrote both down, by $526 million in all.
+- What it shows: The asset group: the lowest level with cash flows of its own, here one store. One loss is shared over the long-lived assets in the group, and no asset goes below its own fair value.
+- Figures: Fiscal 2020, in millions: operating lease assets from 1,635 to 1,244, a charge of 391; store assets from 143 to 8, a charge of 135; together 526 (ours; it adds up). Fiscal 2019: lease assets from 865 to 626 (239), store assets from 99 to 1 (98), together 337 (it adds up).
+- Quote, exact: "The asset group is comprised of both property and equipment and operating lease assets."
+- For the slide's source line: Gap Inc.'s Form 10-K for fiscal 2020, Notes 1 and 6
+- Careful: The figures are totals of many stores, each tested alone, so do not work the pro rata share out on them. By carrying amount alone, the leases would have taken about 92 percent of the loss (ours) and took 74 percent; that they stopped at their own fair value, what the space would rent for, is our inference, which the filing does not spell out. The total of the table in the filing is 557, because it has a trade name in it (31). Gap uses "store assets" for the property and equipment.
+- Source: https://s204.q4cdn.com/320226404/files/doc_financials/2020/ar/Gap-Inc.-10-K-FY2020_FINAL_print-version.pdf (opened, yes)
+
+### Embraer keeps the business it was going to sell (logo: embraer, new; boeing is there)
+- What happened: Embraer, the Brazilian maker of regional jets, agreed to put its airliner business into a joint venture with Boeing. From February 2019 it treated the business as held for sale and stopped its depreciation. In April 2020 Boeing ended the agreement. Embraer kept the business, and recorded the depreciation that it had skipped.
+- What it shows: A plan that changed back. The assets are used again, so they go back to the lower of two amounts: what the carrying amount would be with the depreciation that was missed, or the fair value on the day the plan changed.
+- Figures: Second quarter of 2020, in US dollars: $101.2 million of depreciation and amortization for the months it had stopped, and an impairment loss of $91.1 million. Together $192.3 million (ours; it adds up).
+- Quote, exact: "ceased when the business was designated as discontinued operations on February 26, 2019"
+- For the slide's source line: Embraer's results for the second quarter of 2020
+- Careful: Embraer reports under IFRS. The idea is the same, but the second amount is the recoverable amount, not fair value, so say "under international rules, which are alike here", or give only the depreciation that was caught up. Each company blames the other for the end of the agreement: Boeing says that Embraer did not meet the conditions, and Embraer that Boeing ended it wrongfully. Take no side. Newell Brands, the U.S. case of a changed plan, is already in 5.5's script.
+- Source: https://www.edrmagazine.eu/wp-content/uploads/2020/08/Embraer-Q2-2020.pdf (a trade magazine's copy of Embraer's release) and https://boeing.mediaroom.com/2020-04-25-Boeing-Terminates-Agreement-to-Establish-Joint-Ventures-with-Embraer (opened, yes)
+
+### Hertz's fleet, and the asset that took no loss (logo: hertz; 5.5 has its electric cars, 13.3 its errors)
+- What happened: In the third quarter of 2024 Hertz tested its rental business: the cars, the right to use its locations, and its other property and equipment. It wrote down the group by about $1.0 billion. Almost all of it went to the cars, and none to the property and equipment.
+- What it shows: The loss is measured for the group and then shared, and an asset in the group can take none of it.
+- Figures: In millions: 1,048 in all: 923 for vehicles and 125 for right-of-use assets (it adds up), or 865 for the Americas and 183 for the rest of the world (it adds up).
+- Quote, exact: "No impairment was recognized for property and equipment assets."
+- For the slide's source line: Hertz Global Holdings' Form 10-K for 2024, Note 3
+- Careful: The filing does not say why property and equipment took none; that its fair value was not below its carrying amount is our inference. This is another test than the write-down of the electric cars that were held for sale (5.5). Use Gap or Hertz, not both.
+- Source: https://s204.q4cdn.com/384814028/files/doc_financials/2024/q4/Hertz-Global-2024-10-K.pdf (opened, yes)
+
+## 5.7 Simulation: the fixed asset register
 
 ### The F-35 parts that no one could list (no logo: a government)
 - What happened: The U.S. Department of Defense owns about 26 million spare parts for its F-35 fighter jets, worth about $31 billion, at more than 700 places around the world. In November 2026, the Government Accountability Office reported that the records of those parts were inaccurate and incomplete. It said that this keeps the department from putting the parts on its financial statements.
@@ -748,7 +909,7 @@ No case for an ordinary gain or loss on a sale. Macy's prints "Gains on sale of 
 - Figures ($ millions, December 31, 2025, then 2024): "Short-term investments in U.S. Treasury Bills" 321,434 (286,472); "Investments in fixed maturity securities" 17,816 (15,364); "Investments in equity securities" 297,778 (271,588); "Equity method investments" 19,978 (31,134). Total assets 1,222,176. On a slide: $321.4 billion, $17.8 billion, $297.8 billion, $20.0 billion. They are not all of its assets, so show no total.
 - Quote, exact: "We carry investments in equity securities at fair value"; "The ability to exercise significant influence is presumed when the investor possesses more than 20%"
 - For the slide's source line: Berkshire Hathaway's Form 10-K for 2025
-- Careful: The filing's note does not say in the part I read how Treasury bills are measured, so do not say. The equity method line also fell in 2025 because of impairments (see 6.5). The consolidation point is the rule; the filing says "Normally a controlling financial interest reflects ownership of a majority of the voting interests." BNSF and GEICO are good names for companies that it controls. Name companies only: no living person needs to be on the slide.
+- Careful: The filing's note does not say in the part I read how Treasury bills are measured, so do not say. The equity method line also fell in 2025 because of impairments (see 6.6). The consolidation point is the rule; the filing says "Normally a controlling financial interest reflects ownership of a majority of the voting interests." BNSF and GEICO are good names for companies that it controls. Name companies only: no living person needs to be on the slide.
 - Source: https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/R2.htm (opened, yes). Notes: R12.htm (policies), R15.htm (stocks), R16.htm (equity method), same folder (opened, yes)
 
 ## 6.2 Trading and available-for-sale debt securities
@@ -795,7 +956,26 @@ No case for an ordinary gain or loss on a sale. Macy's prints "Gains on sale of 
 - Careful: Part of the drop comes from bonds that matured or were paid off, and part from interest rates. Say "it went on holding most of them". Another unit has this bank's preferred stock.
 - Source: https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/R5.htm and R82.htm; https://www.sec.gov/Archives/edgar/data/70858/000007085824000122/R80.htm and R5.htm (opened, yes)
 
-## 6.4 Equity securities
+## 6.4 An available-for-sale bond, year by year
+
+### Berkshire's Texas utility bonds (logo: berkshire-hathaway; other videos have other facts about Berkshire)
+- What happened: Berkshire Hathaway bought about $2 billion of bonds of a Texas power company, Energy Future Holdings. The company's prospects hung on the price of natural gas, which fell soon after. Year after year Berkshire took part of the fall in value to net income as a credit loss. In 2013 it sold the bonds for $259 million.
+- What it shows: The whole life of an available-for-sale bond: interest, credit losses in earnings, the bond at fair value on the balance sheet all along, and a sale at the end. The interest it collected is part of the result.
+- Figures: In millions: interest received 837; sold for 259; loss before tax 873. So the cost was 1,969 (ours: 837 + 259 + 873). In billions: 1.97 - 0.84 - 0.26 = 0.87 (it adds up). Write-downs in net income: about 1,000 in 2010, 390 in 2011, 337 in 2012, and 228 in 2013. Market value at the end of 2011: 878.
+- Quote, exact: "Most of you have never heard of Energy Future Holdings. Consider yourselves lucky"
+- For the slide's source line: Berkshire Hathaway's shareholder letter for 2013 and annual reports for 2010 to 2013
+- Careful: The rule was older. An other-than-temporary impairment then lowered the cost of the bond for good. Today a credit loss on an available-for-sale bond goes to an allowance, is never more than the gap between amortized cost and fair value, and can be reversed. The write-downs add up to more than 873 because the loss of 873 counts the interest. The notes name the issuer as Texas Competitive Electric Holdings, a part of Energy Future Holdings. The write-down for 2010 is "substantially all" of a line of 1,020. The letter expected the company to file for bankruptcy in 2014; that it did was not checked. The letter tells the story in the first person of the chairman, so keep the words to "Berkshire".
+- Source: https://www.berkshirehathaway.com/letters/2013ltr.pdf, https://www.berkshirehathaway.com/letters/2011ltr.pdf, https://www.berkshirehathaway.com/2010ar/2010ar.pdf, https://www.berkshirehathaway.com/2011ar/2011ar.pdf, https://www.berkshirehathaway.com/2012ar/2012ar.pdf, https://www.berkshirehathaway.com/2013ar/2013ar.pdf (opened, yes)
+
+### A Treasury note whose two lines meet (no logo)
+- What happened: In January 2021 the U.S. Treasury sold a three-year note that paid 0.125 percent a year, at a little under face value. Then interest rates rose. Two years later the note was worth about 95 percent of its face. A year after that it was back near 100, and in January 2024 the Treasury paid it in full.
+- What it shows: Amortized cost climbs to face value in a straight, slow line. Fair value falls away and comes back. The gap is the unrealized loss, which sits in AOCI. No credit loss: the borrower paid every dollar. A holder who sold at the end of 2022 would have made the loss real.
+- Figures: For $100,000 of face value. Bought for 99,674 (price 99.674335, yield 0.234 percent). At the end of 2021, 2022, and 2023: amortized cost 99,778, 99,887, and 99,996 (ours); fair value 98,750, 95,313, and 99,875. Unrealized loss (ours): 1,028, 4,574, and 121. OCI for each year (ours): -1,028, -3,546, +4,453, and the last +121 in January 2024; they add up to zero.
+- For the slide's source line: U.S. Treasury, auction of January 2021 and FedInvest prices (CUSIP 91282CBE0)
+- Careful: The fair values are the government's end-of-day prices for its own special securities, which it says apply to those alone. Say "the Treasury's price at year-end", not "the market's". The amortized cost, the gap, and the holder are ours: no one is said to have owned it. No tax. At the end of 2022 the price was 95.3125, so show 95,313 and a gap of 4,574 (99,887 - 95,313).
+- Source: https://www.treasurydirect.gov/TA_WS/securities/search?type=Note&dateFieldName=issueDate&startDate=2021-01-01&endDate=2021-04-30&format=json and https://www.treasurydirect.gov/GA-FI/FedInvest/selectSecurityPriceDate (December 31, 2021; December 30, 2022; December 29, 2023) (opened, yes)
+
+## 6.5 Equity securities
 ### Berkshire Hathaway, a $22.8 billion loss without selling (logo: berkshire-hathaway)
 - What happened: In 2021, Berkshire reported $78.5 billion of investment and derivative gains, and net earnings of $89.8 billion. In 2022, that line was a loss of $67.9 billion, and the year ended in a net loss of $22.8 billion.
 - What it shows: Changes in the fair value of stocks go through net income, sold or not, so earnings swing with the market.
@@ -821,7 +1001,7 @@ No case for an ordinary gain or loss on a sale. Macy's prints "Gains on sale of 
 - Careful: Amazon had about 17% and says it could exercise significant influence, so without the election this would be an equity method investment. It is at fair value by election, not because it is an ordinary small stake. If the video cannot say that in a line, use Berkshire instead.
 - Source: https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/R39.htm , R4.htm, R10.htm; https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/R10.htm (opened, yes)
 
-## 6.5 Equity method
+## 6.6 Equity method
 ### Coca-Cola and its bottlers (logo: coca-cola)
 - What happened: Coca-Cola owns part of many of the companies that bottle its drinks: 18% of Coca-Cola Europacific Partners, 28% of Coca-Cola FEMSA, and 22% of Coca-Cola HBC at the end of 2025. It uses the equity method for them. In 2025 it recorded $2,031 million as its share of its equity method companies' profits, and received $993 million of dividends from them. The balance sheet showed the investments at $20,235 million.
 - What it shows: Income is the investor's share of the investee's profit, whether or not it is paid out. Dividends are not income: they reduce the investment. And the investment is not at fair value.
@@ -839,7 +1019,29 @@ No case for an ordinary gain or loss on a sale. Macy's prints "Gains on sale of 
 - Careful: A spare, only if the video has a scene on impairment. Kraft Heinz was still carried above fair value at year-end, which is allowed when the decline is not other than temporary: leave its two figures out unless you explain that.
 - Source: https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/R16.htm (opened, yes)
 
-## 6.6 Intangible assets
+## 6.7 Into and out of the equity method
+
+### Amazon and Pets.com: from $227 million to nothing (logo: amazon)
+- What happened: Around 2000, Amazon owned big stakes in other young internet companies, such as Pets.com, drugstore.com, and HomeGrocer.com, and used the equity method for them. They lost money. Amazon took its share of the losses: $305 million in 2000. The account for all of them fell from $227 million at the end of 1999 to $52 million at the end of 2000, $10 million at the end of 2001, and less than $1 million at the end of 2002. For Pets.com, it stood at $0 at the end of 2000.
+- What it shows: The investor's share of losses comes off the investment account until the account is zero, and then the investor stops recording losses.
+- Figures ($ thousands, year-end): account 226,727 (1999), 52,073 (2000), 10,387 (2001), 436 (2002). Share of losses: 76,769 (1999), 304,596 (2000), 30,327 (2001), 4,169 (2002). In $ millions: losses of 77, 305, 30, and 4. At December 31, 2000, by company: Webvan (which had bought HomeGrocer.com) $11 million, drugstore.com $38 million, Pets.com $0.
+- Quote, exact: "Equity-method losses reduce our underlying investment balances until the recorded basis is reduced to zero." (Form 10-K405 for 2000)
+- Quote, exact: "As equity-method losses are only recorded until the underlying investments are reduced to zero," (Form 10-K for 2002)
+- For the slide's source line: Amazon's Forms 10-K for 2000 and 2002
+- Careful: Don't roll the account forward on a slide from the losses alone. In 2000 Amazon also put in $48 million of cash and $80 million of stock received for services, and had $117 million of increases from public offerings and mergers, a $14 million loss when living.com went bankrupt, and $99 million moved to other accounts. All of it does tie (226,727 + 48,091 + 80,190 - 304,596 - 41 - 2,763 + 117,058 - 14,092 - 98,501 = 52,073). The filing gives no reason for the $0 at Pets.com beyond the rule, so say "its account for Pets.com was at zero", not "losses alone took it there". Amazon still holds drugstore.com at 21% then, a good number for the presumption. Two other FAR entries use Amazon (6.5 and 13.1), with other facts. The 2000 report is a Form 10-K405, a kind of 10-K that no longer exists.
+- Source: https://www.sec.gov/Archives/edgar/data/1018724/000103221001500087/d10k405.txt ; https://www.sec.gov/Archives/edgar/data/1018724/000095014903000355/v87419ore10vk.htm (opened, yes)
+
+### Berkshire Hathaway crosses 20% of Occidental on August 4, 2022 (logo: berkshire-hathaway)
+- What happened: Berkshire began to buy shares of Occidental Petroleum, an oil company, in 2022. It carried them at fair value. On August 4, its voting interest passed 20%, and it changed to the equity method on that day. A year later, its account was $8.8 billion more than its share of Occidental's book value, and it called all of that goodwill.
+- What it shows: Both halves of the lesson. The equity method starts on the date of significant influence and goes forward from there, and what was paid above book value stays inside the one investment account.
+- Figures ($ millions): at December 31, 2022, 21.4% owned, carrying value 11,484, fair value 12,242; Berkshire's share of Occidental's earnings in 2022, 323; dividends received 24. At September 30, 2023, 25.3% owned, carrying value 13,987, fair value 14,541. Excess over its share of equity: about $8.8 billion as of June 30, 2023.
+- Quote, exact: "We adopted the equity method with respect to our investment in Occidental common stock as of that date"
+- Quote, exact: "we concluded the excess represents goodwill."
+- For the slide's source line: Berkshire Hathaway's Form 10-K for 2022 and Form 10-Q for the third quarter of 2023
+- Careful: The filing does not give the shares' fair value on August 4, or say in so many words that earlier periods were not restated: that is the rule. The $8.8 billion is at June 30, 2023, because Berkshire records Occidental a quarter late, so don't set it against the September 30 figures as if they were one date. Its preferred stock and warrants in Occidental stayed at fair value. Lesson 6.6 has the $5.7 billion write-down of this same stake in 2025: this is how the stake got into the equity method, so refer back to it in half a line, and don't tell the write-down again.
+- Source: https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R12.htm and R13.htm ; https://www.sec.gov/Archives/edgar/data/1067983/000095017023058993/R16.htm (opened, yes)
+
+## 6.8 Intangible assets
 ### Disney, some names wear out and some do not (logo: disney)
 - What happened: At October 3, 2026, Disney had $9,729 million of character and franchise intangibles, copyrights, and trademarks that it amortizes, with $4,488 million amortized so far. It also had $1,792 million of intangible assets with indefinite lives, which it does not amortize: the ESPN, Pixar, and Marvel trademarks and television FCC licenses. That second number was the same as a year before.
 - What it shows: An intangible with a finite life is amortized. One with an indefinite life is not amortized: it is tested for impairment at least once a year.
@@ -862,12 +1064,12 @@ No case for an ordinary gain or loss on a sale. Macy's prints "Gains on sale of 
 - What it shows: "Not amortized" does not mean "never expensed".
 - Quote, exact: "The remaining carrying value of the trademark is $2,440 million."
 - For the slide's source line: The Coca-Cola Company's Forms 10-K for 2021 and 2025
-- Careful: A spare: Coca-Cola is already in 6.5, and measuring the impairment is a BAR topic. In billions, 4.2 - 0.8 - 1.0 = 2.4 works.
+- Careful: A spare: Coca-Cola is already in 6.6, and measuring the impairment is a BAR topic. In billions, 4.2 - 0.8 - 1.0 = 2.4 works.
 - Source: https://www.sec.gov/Archives/edgar/data/21344/000002134422000009/R11.htm ; https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R26.htm (opened, yes)
 
 Kraft Heinz is left out on purpose: BAR 7.1 has its impairments.
 
-## 6.7 Purchased software and cloud computing costs
+## 6.9 Purchased software and cloud computing costs
 ### WD-40 Company, an asset for software it does not own (logo: wd-40)
 - What happened: WD-40 Company has a note for the setup costs of its cloud software. At August 31, 2026, it had capitalized $18.4 million of implementation costs, with $5.6 million amortized so far. They are in other assets, not in property and not in intangible assets. It amortizes them straight-line over the fixed, non-cancellable term of the hosting arrangement plus renewals that are reasonably certain.
 - What it shows: In a hosting arrangement that is a service contract, the fees are expensed as the service is used, but the costs of implementing it are capitalized and spread over the term of the arrangement.
@@ -900,7 +1102,7 @@ Kraft Heinz is left out on purpose: BAR 7.1 has its impairments.
 - What it shows: The care had happened, so the cost belonged in that quarter, whether or not the claims had come in.
 - Figures: healthcare reserve $3.5 million; vacation pay $3.5 million, due evenly over the rest of 2017, short by $0.885 million and $1.329 million in the second and third quarters.
 - For the slide's source line: SEC order against PPG Industries, September 26, 2019
-- Careful: Use PPG in 7.1 or in 7.6, not both; my pick is 7.6. The SEC's order calls the person "Officer A": give no name.
+- Careful: Use PPG in 7.1 or in 7.8, not both; my pick is 7.8. The SEC's order calls the person "Officer A": give no name.
 - Source: https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf (opened, yes; paragraphs 8 and 10)
 
 ## 7.2 Exit costs and one-time termination benefits
@@ -972,10 +1174,31 @@ Kraft Heinz is left out on purpose: BAR 7.1 has its impairments.
 - Figures: verdict $634 million; Masimo's revenue for the year $1,526.9 million and its net loss $151.5 million.
 - Quote, exact: "Gain contingencies, when applicable, are recognized upon being realized or realizable."
 - For the slide's source line: Masimo's Form 10-K for 2025
-- Careful: The filing does not say in so many words that the verdict is not recorded. It shows no such gain, and the verdict is far more than its income. Say "you won't find it in its income statement". The chapter says "realized"; Masimo adds "or realizable". Danaher bought Masimo on June 10, 2026, and its 10-Q has the later news, including about $184 million of interest. The simulation in 7.7 has a jury award in a patent suit too, so one line back to Masimo would work there.
+- Careful: The filing does not say in so many words that the verdict is not recorded. It shows no such gain, and the verdict is far more than its income. Say "you won't find it in its income statement". The chapter says "realized"; Masimo adds "or realizable". Danaher bought Masimo on June 10, 2026, and its 10-Q has the later news, including about $184 million of interest. The simulation in 7.9 has a jury award in a patent suit too, so one line back to Masimo would work there.
 - Source: https://www.sec.gov/Archives/edgar/data/937556/000093755626000017/R32.htm and R5.htm ; https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/R20.htm (opened, yes)
 
-## 7.5 Commitments, guarantees, warranties, and premiums
+## 7.5 Cleanup costs, insurance, and claims nobody has made
+
+### Norfolk Southern and East Palestine: $1,217 million of costs, and $101 million of insurance (logo: norfolk-southern)
+- What happened: In February 2023, a Norfolk Southern train derailed in East Palestine, Ohio. For that year, the railroad recorded $836 million for the environmental cleanup, $116 million for lawsuits, and $265 million of other costs. It had recognized only $101 million of insurance. Its insurers had just begun to talk, so it recorded no more. The insurance came later: $650 million in 2024 and $338 million in 2025.
+- What it shows: The liability is recorded when it is probable and can be estimated. The recovery has a test of its own, and waits until it is probable. A company does not shrink the first by the second.
+- Figures ($ millions, 2023): 836 + 116 + 265 = 1,217 (ours); less insurance 101 = 1,116, the line on the income statement. Of the 836, 517 was paid in the year. Insurance recognized: 101, 650, and 338, about $1.1 billion in all. The income statement line in 2024 was 325 of expense, and in 2025 a credit of 254. At the end of 2025, environmental liabilities for it were still 191 (244 a year before).
+- In billions for a slide: 0.84 + 0.12 + 0.27 is 1.23, which does not match 1.22, so stay in millions.
+- Quote, exact: "reflected in future periods in which recovery is considered probable."
+- For the slide's source line: Norfolk Southern's Forms 10-K for 2023 and 2025
+- Careful: The 2025 credit means that the insurance recognized that year was more than that year's costs (ours, from the two pages). It does not mean that the insurance was more than the losses in all. Give the $1.1 billion as "recognized", not "paid". Say "costs", and give no view on the cause of the derailment. The AUD series (12.2) has the settlement signed hours after the 2023 report was filed, another fact. The insurance is shown inside the incident's expense, which the rule allows. The cleanup is not a Superfund case with shares, so the made-up example has to do that part.
+- Source: https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/R26.htm ; https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/R28.htm and nsc-20251231.htm in the same folder (income statement) (opened, yes)
+
+### Target, 2013: a claim that nobody had made yet, and an insurance receivable (logo: target)
+- What happened: In the last weeks of 2013, thieves took the numbers of about 40 million payment cards from Target. When it closed its books on February 1, 2014, the card networks had not made a claim. Target thought that they probably would, so it recorded an amount for it. In all, it recorded $61 million of costs for the breach. It also recorded a $44 million receivable from its insurer, and so a net expense of $17 million. For more than 80 lawsuits, it recorded nothing, because it did not think that a loss was probable.
+- What it shows: All three parts of this lesson in one note: an unasserted claim that is probable, a recovery that is an asset of its own, and a claim that has been made and is not probable.
+- Figures ($ millions, fourth quarter of 2013): 61 - 44 = 17 before tax, 11 after tax. Insurance policy: $100 million, above a $10 million deductible.
+- Quote, exact: "we believe it is probable that the payment card networks will make claims against us."
+- For the slide's source line: Target's Form 10-K for fiscal 2013
+- Careful: The filing does not say how much of the $61 million was for the networks' claims, so give no figure for it. It also says that the networks' claims could cost more than it had recorded. The costs grew in later years: say "that year". The video ISC 8.4 tells how the breach was done, so give one line on what happened, and only the accounting. If only one case fits this lesson, this one covers the most of it; Norfolk Southern is the one about a cleanup.
+- Source: https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/R26.htm (opened, yes)
+
+## 7.6 Commitments, guarantees, warranties, and premiums
 ### Ford's warranty account (logo: ford)
 - What happened: Ford accrues the cost of its warranties and recalls when it sells the vehicle. It started 2025 with a liability of $14,032 million. It paid $5,733 million of claims, added $6,707 million for the vehicles it sold that year, and added $2,266 million because older vehicles were costing more than it had expected. It ended the year at $17,190 million.
 - What it shows: The warranty rollforward, with the change in estimate for earlier sales on its own line. That amount is an expense of 2025: earlier years are not restated.
@@ -1002,7 +1225,36 @@ Kraft Heinz is left out on purpose: BAR 7.1 has its impairments.
 - Careful: The note does not say "we have not recorded a liability"; that is the rule. $1.7 billion of the 2026 amount is for 81 airplanes that were due in 2024 and 2025 and had not arrived. After year-end it ordered four more, for 2027. This is a plain purchase commitment, not a take-or-pay contract. Southwest filed a 10-K/A a day later (February 6, 2026), and I did not find out why; the source here is the first filing.
 - Source: https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R49.htm and R14.htm (opened, yes)
 
-## 7.6 Payables reconciliation and cutoff
+## 7.7 Read the contracts for commitments
+
+### GM's promise of 1999, and the bill in 2005 (logo: general-motors)
+- What happened: In 1999, General Motors spun off its parts maker, Delphi. In contracts with three unions, GM promised to cover certain pensions and retiree health benefits of the workers who moved, if Delphi ever failed to pay. In October 2005, Delphi filed for bankruptcy. GM said then that a loss was not probable, but could reach $10 billion to $11 billion. By the time it closed its books for 2005, it recorded $5.5 billion, with a range of $5.5 billion to $12 billion.
+- What it shows: Why someone reads old contracts. A guarantee can sit in one for years. When the facts change, it moves from a note to an accrual.
+- Figures: October 2005: "potentially no material financial impact" up to about $10 to $11 billion, nothing recorded. Fourth quarter of 2005: a charge of $5.5 billion, $3.6 billion after tax; range $5.5 billion to $12 billion.
+- Quote, exact: "GM currently believes that it is not probable that it has incurred a liability due to Delphi's Chapter 11 filing." (October 2005)
+- Quote, exact: "GM believes that the range of these contingent exposures is between $5.5 billion and $12 billion," (Form 10-K for 2005)
+- For the slide's source line: General Motors's Form 8-K of October 11, 2005, and Form 10-K for 2005
+- Careful: The $5.5 billion was for its exposure to Delphi's bankruptcy, "including under the benefit guarantees", so not for the guarantees alone. It is the low end of the range, and GM said that amounts near the low end were more likely, so don't present it as a pure case of "no amount is better, so take the minimum". A guarantee issued today starts with a liability at fair value (the rule came after 1999). This is the General Motors that went bankrupt in 2009, not today's company: say "the old General Motors" once. I did not check what GM's earlier reports said about the guarantees, so don't say that it had told nobody. Lesson 12.4 has GM's 2007 valuation allowance, another fact.
+- Source: https://www.sec.gov/Archives/edgar/data/40730/000095012405005691/k98971e8vk.htm ; https://www.sec.gov/Archives/edgar/data/40730/000095012406001534/k03376e10vk.htm (opened, yes)
+
+### Chevron's take-or-pay note (logo: chevron)
+- What happened: Chevron has long contracts for pipelines, storage, and the like, where it must pay whether or not it uses them. At the end of 2025, one note adds up what it must still pay: $1.3 billion in 2026, and $19.3 billion in all.
+- What it shows: The disclosure that the chapter describes, line by line: the fixed amount for each of the next five years, the rest, and what was paid in each of the last three years.
+- Figures ($ millions): 2026: 1,330; 2027: 1,554; 2028: 1,807; 2029: 1,806; 2030: 1,700; after 2030: 11,080. Total 19,277 (ours). In billions: 1.3 + 1.6 + 1.8 + 1.8 + 1.7 + 11.1 = 19.3 (ties). Paid under the agreements: 1,104 in 2025, 1,354 in 2024, 1,420 in 2023.
+- Quote, exact: "throughput and take-or-pay agreements, some of which may relate to suppliers' financing arrangements."
+- For the slide's source line: Chevron's Form 10-K for 2025
+- Careful: The note prints no total. It gives other unconditional purchase obligations on a line of their own (204 in 2026, and so on), left out here; the amounts paid are for both kinds together, so don't set 1,104 beside 1,330 as if it were the same list. The page that I opened does not print the unit; Chevron's notes are in millions of dollars. Lesson 7.3 has Chevron's retirement obligations, another fact.
+- Source: https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R33.htm (opened, yes)
+
+### Apple's list of what it has promised to buy (logo: apple) (a second choice for Chevron, for a better known name)
+- What happened: At September 26, 2026, Apple had signed contracts to pay $24.8 billion in the years ahead, for supplies, for distribution rights, and for licensed content and other rights. None of it was on its balance sheet. The notes list it by year.
+- Figures ($ millions): 2027: 6,712; 2028: 6,418; 2029: 5,515; 2030: 5,494; 2031: 178; after: 527; total 24,844 (ties). In billions: 6.7 + 6.4 + 5.5 + 5.5 + 0.2 + 0.5 = 24.8 (ties). A year before, the total was 13,308.
+- Quote, exact: "that require the future purchase of goods or services"
+- For the slide's source line: Apple's Form 10-K for fiscal 2026
+- Careful: Only contracts with more than one year left are in the table. Apple calls them "off-balance sheet commitments" (with a longer dash). It does not say "take-or-pay". Apple is in many FAR lessons already, so use Chevron if you can.
+- Source: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R21.htm ; for the year before, https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/R20.htm (opened, yes)
+
+## 7.8 Payables reconciliation and cutoff
 ### PPG, the bills left for next quarter (logo: ppg)
 - What happened: When PPG, the paint company, was closing its books for the first quarter of 2018, a senior accounting officer told subordinates to leave out legal and property tax accruals of $311,684, and to put them in the next quarter. The officer also told them to put off a $963,021 expense that trued up the accrual for bonuses. In April, somebody reported it through PPG's internal reporting system. PPG corrected the quarter before it filed, and later restated 2016 and 2017.
 - What it shows: The third step in the video. These costs were in neither record, so matching the ledger to a list of invoices would not have found them. You have to ask what had happened by the last day of the quarter.
@@ -1012,7 +1264,7 @@ Kraft Heinz is left out on purpose: BAR 7.1 has its impairments.
 - Careful: Accrued expenses, not trade accounts payable, so say "bills" or "accruals". PPG settled without admitting or denying the findings, and the SEC imposed no monetary penalty, citing its cooperation. Name no person. If one line is enough: "It happens at real companies, too."
 - Source: https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf (opened, yes; paragraphs 3, 17, 18, 23, 24); https://www.sec.gov/enforce/33-10701-s (opened, yes)
 
-## 7.7 Simulation: review a draft contingencies note
+## 7.9 Simulation: review a draft contingencies note
 ### Mylan and the EpiPen, a note that came too late (logo: none)
 - What happened: From late 2014, the Justice Department investigated whether Mylan had overcharged Medicaid for the EpiPen. Mylan's reports said nothing about the investigation until October 2016, when it announced a $465 million settlement. The SEC said that the note should have been there from the third quarter of 2015, and an accrual from the second quarter of 2016. In 2019, Mylan agreed to pay $30 million to settle with the SEC.
 - What it shows: Why the draft note matters: disclose at reasonably possible, accrue at probable and estimable, and do not wait for the settlement.
@@ -1432,7 +1684,68 @@ A line of law that either partnership video may use, from the court's opinion in
 ### Progress that cannot be measured
 - No real case found.
 
-## 10.6 Costs to obtain and fulfill a contract
+## 10.6 When the price changes after the deal
+
+### Open Lending: a quarter with less than zero revenue (no logo)
+- What happened: Open Lending helps banks and credit unions make car loans to people with weaker credit. An insurer covers the loans, and Open Lending gets a share of the insurer's profit. It has done its work when the loan is made, so it records its share then, as an estimate. In 2024, more borrowers from 2021 to 2024 stopped paying than it had expected. It cut its estimates for loans already made by $96 million, $81 million of it in the fourth quarter. Revenue for that quarter was minus $57 million.
+- What it shows: The work was done in earlier periods, so the whole change in the price goes into the period of the change. It is less revenue now: the earlier years are not restated, and nothing is spread forward. It also shows why the constraint matters.
+- Figures ($ millions, 2024): profit share on new loans 53.0, less the change for loans already made 96.1 = minus 43.1. Total revenue for the year 24.0 (117.5 in 2023, when the change was minus 22.8). Fourth quarter: total revenue minus 56.9.
+- Quote, exact: "Total revenue was $(56.9) million during the fourth quarter of 2024."
+- Quote, exact: "we recorded a reduction in estimated profit share revenues of $96.1 million"
+- For the slide's source line: Open Lending's Form 10-K and earnings release for 2024
+- Careful: Some of the $96.1 million may be for loans made earlier in 2024 itself. The company calls this a change in an estimate of variable consideration, not an error: suggest nothing else. Its net loss for the year, $135.0 million, includes an $86.1 million tax allowance, so don't tie it to this. It has just one promise to each insurer that matters here, so there is nothing to share out between obligations: the made-up company has to show that part.
+- Source: https://www.sec.gov/Archives/edgar/data/1806201/000180620125000033/lpro-20241231.htm and R9.htm ; https://www.sec.gov/Archives/edgar/data/1806201/000180620125000032/a20241231-ex991.htm (opened, yes)
+
+### Eli Lilly: guesses about rebates, corrected every year (no logo; new)
+- What happened: When Lilly, which makes Zepbound and Mounjaro, ships a drug, it does not know yet what rebates it will owe. It estimates them, and fixes the estimate later. In 2024, fixes for drugs shipped in earlier periods came to 3% of its U.S. revenue. In 2025, they came to less than 1%.
+- What it shows: The ordinary version of the same rule, at a big company: a change for goods delivered before is revenue of the year of the change.
+- Figures: 2023: 1%; 2024: 3%; 2025: less than 1%. U.S. revenue in 2024 was $30.4 billion, so about $0.9 billion (ours).
+- Quote, exact: "our net product revenue may incorporate revisions of accruals for several periods."
+- For the slide's source line: Eli Lilly's Form 10-K for 2025
+- Careful: The note does not say whether the changes raised revenue or lowered it, so don't either. "Previous periods" can be earlier quarters. Bristol Myers Squibb's rebates are in 10.3, so keep the rebates themselves to one line.
+- Source: https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R11.htm (opened, yes)
+
+## 10.7 A long-term contract, year by year
+
+### The B-21 bomber: a loss, and then a larger one (no logo; Northrop Grumman would be new)
+- What happened: In 2015, the U.S. Air Force hired Northrop Grumman to design the B-21 stealth bomber, and to build the first 21 airplanes. The first five batches have prices that are largely fixed. At the end of 2023, Northrop expected those batches to cost more than they would bring in, and recorded a loss of $1.56 billion at once. In the first quarter of 2025, its estimate got worse, and it recorded $477 million more. At the end of 2025, it checked again and changed little.
+- What it shows: The estimate is made again and again. A loss on the whole contract is recorded in the year it is expected, all of it, even though the airplanes are to be built through about the end of the decade. A worse estimate goes into the year of the change.
+- Figures: $1.56 billion in the fourth quarter of 2023, and $477 million in the first quarter of 2025: about $2.04 billion (ours). All of Northrop's changes in estimates, good and bad ($ millions): 2025: 1,696 - 1,487 = 209; 2024: 1,461 - 1,111 = 350; 2023: 1,314 - 1,230 = 84.
+- Quote, exact: "During the fourth quarter of 2023, we recognized a projected loss of $1.56 billion across the five LRIP options."
+- For the slide's source line: Northrop Grumman's Forms 10-K for 2023 and 2025
+- Careful: LRIP is low-rate initial production, so say "the first five batches". The design work is a separate part, paid largely at cost, and is not the part that lost money. Northrop's word is "largely" fixed price. Its 2023 report puts the loss down to higher expected costs and less help expected with inflation. The $84 million net for 2023 does not seem to include the B-21 loss (ours: it is far too small), so don't put the two together. Lesson 10.12 has Air Force One, the same rule at Boeing: this one is for the year-by-year view, so say the rule there in a line. No figure here gives costs to date or a percentage of completion.
+- Source: https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm ; https://www.sec.gov/Archives/edgar/data/1133421/000113342124000006/noc-20231231.htm (opened, yes)
+
+### Fluor's $245 million plant: costs left out of the estimate, three years running (no logo; new)
+- What happened: In December 2015, Fluor took a job to finish the design of a plant for the U.S. Army and build it, for a fixed $245 million. Costs grew. The SEC found that Fluor left known costs out of its estimate and counted on extra payments that the customer had not approved. So a contract that was already losing money at the end of 2016 did not show its loss. Fluor restated 2016, 2017, 2018, and part of 2019, and paid $14.5 million.
+- What it shows: With cost-to-cost, the total expected cost decides everything: the percentage, the revenue, and whether there is a loss. Get it wrong and every year is wrong.
+- Figures: net earnings overstated by $50.9 million in 2016 (22%), $38.4 million in 2017 (25%), and $42.8 million in 2018 (25%): $132.1 million in three years (ours). At the end of 2017, Fluor counted $47 million from requests that were not approved and expected to get 100% of them; the customer had approved 4.5%.
+- Quote, exact: "A project must recognize the entire amount of an anticipated loss as soon as the loss becomes evident."
+- For the slide's source line: SEC order against Fluor Corporation, September 6, 2023
+- Careful: Settled without admitting or denying: "the SEC found". The order does not say fraud: don't. 2016 and 2017 were under the old revenue rules (ASC 605), and 2018 under today's; the loss rule is the same in both. The plant makes nitrocellulose for ammunition, at Radford. Fluor's customer was a contractor for the Army ("Customer A"). Name no person.
+- Source: https://www.sec.gov/files/litigation/admin/2023/34-98292.pdf (opened, yes)
+
+## 10.8 Contract asset, receivable, or contract liability?
+
+### T-Mobile: the free phone, the bill, and the prepaid plan (logo: t-mobile)
+- What happened: T-Mobile's report for 2025 has all three. Customers and others owe it $4,874 million on their accounts: receivables. Customers who got a phone with credits on their later bills give it a contract asset, $1,307 million: it has recorded the sale of the phone, but it only gets the rest of that money if the customer stays. And prepaid customers have paid for service that is still to come: a contract liability, $1,653 million.
+- What it shows: One question sorts them: what does the money still depend on? Only time: a receivable. Something else, here the customer keeping the plan: a contract asset. And money that came before the service is a contract liability.
+- Figures ($ millions, December 31, 2025, then 2024): "Accounts receivable, net" 4,874 (4,276); "Contract assets" 1,307 (720); "Contract liabilities" 1,653 (1,219). In billions: 4.9, 1.3, 1.7. Of the 1,219 at the start of the year, 1,173 became revenue in 2025.
+- Quote, exact: "contingent on the customer maintaining a service contract."
+- Quote, exact: "in advance of delivery of goods or services."
+- For the slide's source line: T-Mobile's Form 10-K for 2025
+- Careful: Contract assets have no line on the balance sheet: $920 million of them is inside "Other current assets", and contract liabilities are mostly inside "Deferred revenue" (1,533). Say "in its notes". The filing does not say how many months the credits run, so on the slide say "monthly credits", not "24". Phones paid for in installments are other receivables (4,997 current and 2,683 long-term), which is why "accounts receivable" is not all that customers owe. The contract asset is smaller than it looks to a viewer: the credit lowers the price of the whole deal, and part of the cut falls on the service. Lessons 3.5, 3.6, 3.7, and 8.2 use T-Mobile for other facts.
+- Source: https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R21.htm and R3.htm (opened, yes)
+
+### Lockheed Martin's three lines (logo: lockheed-martin) (takes over the spare under 10.5)
+- What happened: Lockheed Martin's balance sheet has all three on lines of their own. At the end of 2025: receivables $3.9 billion, contract assets $13.0 billion, and contract liabilities $11.4 billion.
+- What it shows: On long contracts, work done and not yet billed is an asset, and billing ahead of the work is a liability. One company has both at once, since each contract is netted on its own and the totals are not.
+- Figures ($ millions): 3,901, 13,001, and 11,440.
+- For the slide's source line: Lockheed Martin's Form 10-K for 2025
+- Careful: The figures come from the entry in cases.md, whose pages (R55 and R30) were opened on December 28, 2026; today I opened R30 only, which has the cost-to-cost policy and no balances. Lesson 10.2 uses Lockheed for contract changes.
+- Source: https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/R55.htm (opened for cases.md) and R30.htm (opened, yes)
+
+## 10.9 Costs to obtain and fulfill a contract
 ### Salesforce: a commission that lasts four years (logo: salesforce)
 - What happened: Salesforce pays its salespeople commissions when they bring in a new customer. It does not expense them then. It records an asset and spreads it over four years, since customers tend to stay and renew. For a commission on a renewal, it uses two years. In fiscal 2026, it capitalized $2.8 billion and amortized $2.2 billion.
 - What it shows: An incremental cost of obtaining a contract is an asset, amortized over the time the customer is expected to stay, renewals included, and not over the first contract alone.
@@ -1449,7 +1762,7 @@ A line of law that either partnership video may use, from the court's opinion in
 - Careful: Fiscal 2026 ended June 30, 2026. "Load the client's data" is our wording; ADP says implementation costs, such as direct labor for bringing a client on.
 - Source: https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/R12.htm (figures) and R30.htm (policy) (opened, yes)
 
-## 10.7 Principal or agent, consignment, bill-and-hold, and repurchase
+## 10.10 Principal or agent, consignment, bill-and-hold, and repurchase
 Four topics, so the best set is Groupon (agent), Bristol-Myers (consignment), and Ford (buyback). Uber can share Groupon's scene in one line.
 ### Groupon: $713 million becomes $313 million (logo: groupon)
 - What happened: In June 2011, Groupon filed to go public, and reported 2010 revenue of $713.4 million: everything that customers paid for its coupons. But it passed much of that on to the restaurants and shops. In a later version of the same filing, it restated 2010 revenue to $312.9 million, only the part it kept.
@@ -1488,7 +1801,7 @@ Four topics, so the best set is Groupon (agent), Bristol-Myers (consignment), an
 ### Bill-and-hold
 - No case that is both famous and clean. The SEC's 2010 case against Diebold (press release 2010-93) names improper "bill and hold" accounting, but it settled without admitting or denying, and the release gives no single order to show. AUD 10.4 has Sunbeam.
 
-## 10.8 Returns, warranties, gift cards, and licenses
+## 10.11 Returns, warranties, gift cards, and licenses
 Pick three. Starbucks and Nike fit best, then Disney for licenses. Planet Fitness is the one for upfront fees.
 ### Starbucks: coffee that nobody picks up (logo: starbucks)
 - What happened: Customers load money onto Starbucks cards, and Starbucks records it as deferred revenue until they spend it. In fiscal 2026, about $15.1 billion went in through cards and rewards, and $1.7 billion was still owed at year-end. Starbucks expects that some of it will never be spent. It recognized $222 million of that as revenue in fiscal 2026.
@@ -1524,7 +1837,7 @@ Pick three. Starbucks and Nike fit best, then Disney for licenses. Planet Fitnes
 ### Warranties
 - No case here: FAR 6 and 7 have Ford's warranties.
 
-## 10.9 Simulation: two long-term contracts and an expected loss
+## 10.12 Simulation: two long-term contracts and an expected loss
 ### Boeing and Air Force One (logo: boeing)
 - What happened: Boeing agreed to turn two 747s into the new Air Force One for a fixed price, about $4 billion. The work has cost more than planned. Boeing added $379 million to its loss on the contract in 2024, and $60 million more in 2025.
 - What it shows: When a contract is expected to lose money, the whole loss is recognized at once, and not a share of it as the work goes on. When the estimate gets worse, the rest is recognized in the year it gets worse.
@@ -1665,7 +1978,7 @@ For the temporary side, point ahead to General Motors' warranties or Union Pacif
 - What it shows: The two classic deferred tax assets, in the same words as the video: warranties and unearned revenue.
 - Figures: Income tax note, $ millions, December 31, 2025 (2024): "Warranties, dealer and customer allowances, claims, and discounts" 4,803 (4,215); "Deferred revenue" 2,162 (1,565); total deferred tax assets before valuation allowances 34,936 (32,894); less valuation allowances (6,842) ((6,529)); total deferred tax assets 28,094; total deferred tax liabilities 5,718; net deferred tax assets 22,376 (20,619). 34,936 - 6,842 = 28,094, and 28,094 - 5,718 = 22,376.
 - For the slide's source line: General Motors' Form 10-K for 2025
-- Careful: The first line holds more than warranties, so call it "warranties and customer allowances". The two rows are not the largest: capitalized research spending is 9,704. Say "two of the lines". The slide can put General Motors (net asset) beside Union Pacific (net liability). 7.5 has Ford's warranty account, which is the liability itself.
+- Careful: The first line holds more than warranties, so call it "warranties and customer allowances". The two rows are not the largest: capitalized research spending is 9,704. Say "two of the lines". The slide can put General Motors (net asset) beside Union Pacific (net liability). 7.6 has Ford's warranty account, which is the liability itself.
 - Source: https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/R103.htm (opened, yes)
 
 ## 12.3 The full tax provision, start to finish
@@ -1780,10 +2093,35 @@ A spare, if a recent one is wanted (logo: meta): Meta recorded a $15.93 billion 
 - What it shows: The exception in this video: retrospective, unless it is impracticable.
 - Quote, exact: "Reported results for periods prior to fiscal 2024 have not been restated due to impracticability"
 - For the slide's source line: Macy's Form 10-Q for the third quarter of 2024
-- Careful: Both methods were kinds of LIFO: it left the LIFO retail inventory method for the LIFO cost method. Macy's says that the effect was immaterial, so give no amount. If 13.2 uses Macy's too, say that this is a different matter.
+- Careful: Both methods were kinds of LIFO: it left the LIFO retail inventory method for the LIFO cost method. Macy's says that the effect was immaterial, so give no amount. If 13.3 uses Macy's too, say that this is a different matter.
 - Source: https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R10.htm (opened, yes)
 
-## 13.2 Correcting errors
+## 13.2 From LIFO to FIFO
+
+### Herman Miller's chairs: every year moved to FIFO (no logo; MillerKnoll would be new)
+- What happened: Herman Miller makes the Aeron chair. In 2021 it bought Knoll and became MillerKnoll. In the last quarter of its fiscal 2022, it moved the U.S. inventory that it still had on LIFO to FIFO. It went back and adjusted the two earlier years in its report, and put the effect of all the years before them into opening retained earnings.
+- What it shows: The whole change on one page: a reason why FIFO is preferable, the earlier years restated, the cumulative effect in opening equity, and the tax. The figures tie from line to line, which makes this the best real table for this lesson.
+- Figures ($ millions):
+  - Fiscal 2021, as reported, change, as adjusted: cost of sales 1,515.9, (1.9), 1,514.0; pretax earnings 226.4, 1.9, 228.3; tax 47.9, 0.4, 48.3; net earnings 178.8, 1.5, 180.3; for its own shareholders 173.1, 1.5, 174.6; diluted earnings per share $2.92, $0.02, $2.94.
+  - Fiscal 2020: net loss for its own shareholders (9.1), 0.4, (8.7).
+  - Balance sheet, May 29, 2021: inventories 213.6, 15.0, 228.6; other liabilities (the tax) 128.2, 4.1, 132.3; retained earnings 808.4, 10.9, 819.3. So 15.0 - 4.1 = 10.9.
+  - Fiscal 2022, on LIFO, change, on FIFO: cost of sales 2,603.9, (10.6), 2,593.3; net loss for its own shareholders (35.5), 8.4, (27.1).
+  - The effect on equity, year by year: 9.0 at June 1, 2019, + 0.4 + 1.5 = 10.9 at May 29, 2021, + 8.4 = 19.3 at May 28, 2022 (the sums are ours, and tie to the filing's lines).
+- Quote, exact: "FIFO more closely resembles the physical flow of inventory being used in production"
+- For the slide's source line: MillerKnoll's Form 10-K for fiscal 2022
+- Careful: Only about 9% of its inventory was on LIFO, so call it "part of its inventory". Fiscal years end around the end of May. The first column of fiscal 2022 is what LIFO would have given, a required disclosure, not a number that it had reported. The $9.0 million is given as an increase in total stockholders' equity. Prices jumped in fiscal 2022, so the change was much larger that year: that reason is ours. Whirlpool is in 13.1, and Trex is in the AUD series (14.1), so this adds a new company.
+- Source: https://www.sec.gov/Archives/edgar/data/66382/000006638222000046/R9.htm (opened, yes)
+
+### Wolverine World Wide: the same change, the other way (no logo; new) (a spare)
+- What happened: The company behind Merrell and Saucony shoes moved part of its inventory from LIFO to FIFO in the third quarter of 2025, and adjusted 2024. There the change took income down: net earnings for the first nine months of 2024 went from $26.2 million to $25.0 million.
+- What it shows: FIFO does not always mean more income. Retained earnings still went up, for the years before.
+- Figures ($ millions): retained earnings up 8.3 at December 30, 2023, 5.6 at December 28, 2024, and 8.4 at September 27, 2025. At the end of 2024: inventory up 7.2, deferred tax asset down 1.6, retained earnings up 5.6 (ties). First nine months of 2024: cost of goods sold 696.5, up 1.5, to 698.0; net earnings 26.2, down 1.2, to 25.0.
+- Quote, exact: "This change in accounting principle is preferable because it improves comparability with the Company's peers,"
+- For the slide's source line: Wolverine World Wide's Form 10-Q for the third quarter of 2025
+- Careful: LIFO was about 23% of its inventory. One line at most, beside the case above.
+- Source: https://www.sec.gov/Archives/edgar/data/110471/000162828025049956/www-20250927.htm (opened, yes)
+
+## 13.3 Correcting errors
 ### Hertz goes back (logo: hertz): the old hook holds up
 - What happened: On July 16, 2015, Hertz restated 2012, 2013, and earlier periods. With revisions that it had made in early 2014, it took $235M off the pretax income it had reported. It found 17 areas with material errors. In 2018, it settled with the SEC and paid a $16M penalty, without admitting or denying the SEC's findings.
 - What it shows: An error goes back to the years where it happened, even when they were reported long ago.
@@ -1802,7 +2140,32 @@ A spare, if a recent one is wanted (logo: meta): Meta recorded a $15.93 billion 
 - Careful: Macy's judged the errors immaterial to each period, so it called this a revision and corrected the old years in new filings, rather than reissue the old reports. Do not call it a "restatement" on the slide. Fiscal 2023 ended on February 3, 2024. It says that there was no effect on cash or on payments to vendors, so do not say that $151 million was stolen. Do not name the employee.
 - Source: https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/m-20241211xexx991.htm and revisedconsolidatedfinanci.htm in the same folder; https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R39.htm (opened, yes)
 
-## 13.3 Subsequent events
+## 13.4 One error, two years
+
+### Stein Mart: too much, too little, too much, too little (no logo)
+- What happened: Stein Mart sold clothes at a discount. For some markdowns that were permanent, it lowered the inventory only when the item sold, not when it cut the price. So its inventory was too high at the end of a period, and its income too. The next period, the goods sold, and the income came out too low. The SEC's table shows the error flip from one quarter to the next through fiscal 2011: over, under, over, under. Fiscal 2010 was too high by $766 thousand, and fiscal 2011 too low by $696 thousand. In May 2013, it restated.
+- What it shows: A counterbalancing error. Ending inventory that is too high makes this period's income too high, and is next period's beginning inventory, which makes that income too low.
+- Figures ($ thousands, pretax income over or (under) stated by this error, from the SEC's order): fiscal 2010: 766. Fiscal 2011 by quarter: 3,051; (1,904); 975; (2,817). Fiscal 2011: (696). First quarter of 2012: 4,687, or 29.9%. Reported and corrected: fiscal 2010, 53,192 and 52,426; fiscal 2011, 31,971 and 32,667.
+- Don't round the quarters to tenths of a million: 3.1 - 1.9 + 1.0 - 2.8 is -0.6, not -0.7. In thousands they add to (695), one off from (696).
+- Two more errors in the same note, if the video wants a contrast: it had never recorded a liability for paid vacation (opening retained earnings down 6,737), and it had taken landlords' payments off its leasehold improvements instead of keeping them apart (opening retained earnings down 8,982, and pretax income up about 2,000 in each of the two years). Those did not flip.
+- Quote, exact: "writing down the inventory values at the time the product was sold as opposed to immediately when the markdown was taken."
+- For the slide's source line: SEC order against Stein Mart, Inc., September 22, 2015
+- Careful: Settled without admitting or denying: "the SEC found". It paid $800,000. The company's own report gives slightly different amounts for the two years, 707 too high and 655 too low, before tax: use the order's, and don't mix them. The order says that these markdowns "did not significantly impact" full years, so the two years are small and the quarters are the story. The filing's opening balance was off as well (retained earnings at January 30, 2010, too high by 1,891), so each period's error turned around while a new one came in: don't say that the inventory was right by the end of 2011. It used the retail method: leave that out. The "why it flips" sentences are ours. Fiscal 2010 ended on January 29, 2011. Name no person.
+- Source: https://www.sec.gov/litigation/admin/2015/34-75958.pdf ; https://www.sec.gov/Archives/edgar/data/884940/000119312513199332/d442808d10k.htm (Note 2) (opened, yes)
+
+### Tandy Leather: one year loses 44%, the next gains 124% (no logo)
+- What happened: Tandy Leather sells leather and tools for leathercraft. Its inventory system kept one cost for each item. A new price wiped out the old one, so it could not do the FIFO that its notes described. In 2021, it restated 2017 and 2018. Net income for 2017 went from $4.45 million to $2.48 million, and for 2018 from $1.96 million to $4.40 million.
+- What it shows: Correcting errors moves two years in opposite directions. The two years together hardly change: $6.4 million reported, $6.9 million restated (ours).
+- Figures ($): inventory at year-end: 2017: 37,311,197 to 34,546,084 (down 7.4%); 2018: 33,867,276 to 33,302,549 (down 1.7%). Net income: 2017: 4,451,751 to 2,478,444 (down 44.3%); 2018: 1,963,828 to 4,398,365 (up 124.0%).
+- Quote, exact: "every new price input of a purchased inventory item changed the historical cost for all earlier purchases."
+- For the slide's source line: SEC order against Tandy Leather Factory, Inc., July 21, 2021
+- Careful: Several errors were fixed at once, not only this one: freight and handling costs, inventory reserves, accruals, and $1.1 million of tax in 2017. So say "after it corrected its inventory and other errors", and don't say that the inventory error alone did this. For one clean error, use Stein Mart. Settled without admitting or denying; the company paid $200,000. Name no person. This is not Tandy the electronics company.
+- Source: https://www.sec.gov/litigation/admin/2021/34-92455.pdf ; https://www.sec.gov/Archives/edgar/data/909724/000114036121021895/brhc10025894_10k.htm (Note 2) (opened, yes)
+
+### An asset charged to expense
+- No real case. I found only small companies whose notes mix it with other errors, so the made-up machine will show it better.
+
+## 13.5 Subsequent events
 ### Allstate and the fires of January 2025: disclose (logo: allstate)
 - What happened: In January 2025, wildfires destroyed or damaged thousands of homes and cars in southern California. Allstate's year had ended on December 31, 2024, and its statements were not out yet. It put the loss, an estimated $1.07 billion, in a note, and not in its 2024 results.
 - What it shows: A nonrecognized (Type II) event. The cause did not exist at year-end, so nothing is recorded in the old year, however large the loss is. The note says what happened and how much.
@@ -1823,14 +2186,47 @@ A spare, if a recent one is wanted (logo: meta): Meta recorded a $15.93 billion 
 
 A spare for Type I (logo: citigroup): in February 2014, Citigroup found a fraud against its Mexican bank, Banamex, after it had announced its 2013 results, and lowered those results by an estimated $235 million after tax ($360 million before tax). Citigroup's Form 10-K for 2013, https://www.sec.gov/Archives/edgar/data/831001/000110465914015152/R38.htm (opened, yes)
 
-## 13.4 Fair value: markets, approaches, and the three levels
+## 13.6 Ten events after year-end
+
+### Kodak and Kmart: the customer failed in January, the loss went in December (logo: kodak)
+- What happened: Kodak sold to Kmart on credit. On January 22, 2002, Kmart filed for bankruptcy. Kodak's 2001 report was not out yet: it is dated March 20, 2002. Kodak put a charge of $20 million for what Kmart might not pay into the fourth quarter of 2001.
+- What it shows: A recognized (Type I) event. The bankruptcy came after year-end, but the receivable was already on the books and already in trouble at year-end, so the year-end allowance changes.
+- Figures: charge $20 million before tax, $14 million after tax, in selling, general and administrative expenses; it is part of the total allowance of $109 million at December 31, 2001 ($89 million a year earlier). Net earnings for 2001: $76 million, so $90 million without the charge (ours: 76 + 14).
+- Quote, exact: "to provide for the potential uncollectible amounts due from Kmart"
+- For the slide's source line: Eastman Kodak, Form 10-K for 2001, Note 2
+- Careful: "Type I" and "recognized" are our words: the note does not call it a subsequent event, and it says "potential" losses. The total allowance also rose by 20 (from 89 to 109), but the note doesn't say that Kmart explains the whole change, so don't say it. The case is older than the current text of the rule (ASC 855) and of expected credit losses. The AUD going concern chapter uses Kodak for its 2025 cash: another fact.
+- Source: https://www.sec.gov/Archives/edgar/data/0000031235/000003123502000002/ek10-k2001.txt (opened, yes: the summary, Note 2, and the signature date); Kmart's date from its own 10-K, https://sec.gov/Archives/edgar/data/56824/000095012402001856/k69258e10-k.txt (opened, yes)
+
+### 1-800-Flowers: a warehouse fire a month after year-end (logo: 1-800-Flowers, new)
+- What happened: The company's year ended on June 28, 2026. On July 29, a fire at its building in Hebron, Ohio, damaged property, equipment, and inventory. The report was signed on September 11, 2026. It tells readers about the fire, but the June 28 balance sheet does not change.
+- What it shows: A nonrecognized (Type II) event: the condition arose after the balance sheet date, so it is disclosed, with an estimate of the effect or a statement that none can be made.
+- Figures: dates only. Fire 31 days after year-end (ours). No loss recorded as of June 28, 2026. An insurance claim was made and some money had come in.
+- Quote, exact: "Because the event occurred after the balance-sheet date, no loss related to the fire has been recognized" (the sentence goes on: "in the accompanying financial statements as of June 28, 2026.") Also: "could not yet be reasonably estimated"
+- For the slide's source line: 1-800-Flowers.com, Form 10-K for the year ended June 28, 2026, subsequent events note
+- Careful: The filing gives no loss amount, so give none. Say nothing about the cause or about injuries. 13.5 has Allstate's fires: this is a plain, one-building version, so don't show both as the same point.
+- Source: https://www.sec.gov/Archives/edgar/data/1084869/000108486926000029/R26.htm (opened, yes); signature date in https://www.sec.gov/Archives/edgar/data/0001084869/000108486926000029/flws-20260628.htm (opened, yes)
+
+### AMC sells 187 million shares in January (logo: amc)
+- What happened: AMC closed its 2020 books on December 31. In January 2021 it sold 187 million new Class A shares and raised about $597 million before fees. That is more Class A shares than it had outstanding at year-end. None of it is in the 2020 balance sheet. It is in Note 17, Subsequent Events.
+- What it shows: Selling shares after year-end is a nonrecognized event: disclose it, but don't put the cash in the December balance sheet or the shares in 2020 EPS. (A stock split or stock dividend would change EPS.)
+- Figures: 187,066,293 shares; gross proceeds about $596.9 million; fees about $14.9 million; Class A shares outstanding at December 31, 2020: 172,563,249. Also in January 2021, holders converted all $600.0 million of its convertible notes due 2026 into 44,422,860 shares.
+- Quote, exact: "approximately $596.9 million in January 2021 through its at-the-market offering"
+- For the slide's source line: AMC Entertainment, Form 10-K for 2020, Note 17
+- Careful: 8.6 uses AMC for its 2020 debt exchange: another fact. AMC also had 51,769,784 Class B shares, so say "Class A". Don't explain the share price of that month, and name no investor. The point about EPS is the rule, not the note's words.
+- Source: https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-21-000006/0001411579-21-000006.pdf (opened, yes)
+
+Spare, for a merger in one line: Capital One agreed on February 19, 2024 to buy Discover, and reported it as a subsequent event in its 2023 statements ("On February 19, 2024, the Company entered into an agreement and plan of merger"; each Discover share becomes 1.0192 Capital One shares). No logo. Source: https://www.sec.gov/Archives/edgar/data/927628/000092762824000094/R30.htm (opened, yes)
+
+Not used: McKesson and Rite Aid. The 210 million booked in the quarter ended September 30, 2023 is a perfect Type I event, but AUD 11.5 and the AUD receivables chapter already tell that case.
+
+## 13.7 Fair value: markets, approaches, and the three levels
 ### Google's shares of SpaceX move to Level 1 (logos: google, spacex)
 - What happened: Alphabet, Google's parent, owned part of SpaceX while it was a private company. With no market price, it changed the carrying amount only when it saw a transaction in the shares, or an impairment. Then SpaceX went public. At June 30, 2026, Alphabet reported $94.1 billion of SpaceX shares, all at Level 1, the quoted price.
 - What it shows: The inputs decide the level, not the company. The same shares went to Level 1 once an active market quoted them. The shares could not be sold for a while, and they are still at Level 1, an unadjusted quoted price: the chapter's rule that fair value ignores the holder's own sale restrictions.
 - Figures: Alphabet's marketable equity securities at Level 1: $4,402M at December 31, 2025, and $86,049M at June 30, 2026, which includes $80.0 billion of SpaceX. Another $14.1 billion of SpaceX is in other non-current assets, also Level 1. 80.0 + 14.1 = 94.1 (ours).
 - Quote, exact: "Includes $80.0 billion of Space Exploration Technologies Corp. (SpaceX) shares subject to short-term restrictions on the ability to sell."
 - For the slide's source line: Alphabet's Form 10-Q for the second quarter of 2026
-- Careful: Alphabet's note says that private shares, once remeasured, are in "Level 2 or Level 3", and I found no level for SpaceX itself before the offering. So say "Level 2 or Level 3 before", not "Level 3". The note says "restrictions on the ability to sell" and does not say who set them, so do not say that Alphabet agreed to them. Do not give a gain for SpaceX alone: the quarter's $99.0 billion of gains on equity securities includes another private company. The value moves: at September 30, 2026, Alphabet listed $75.2 billion of SpaceX and reported unrealized losses, so date the number. Keep to the shares, and leave out the people behind the company. The filings mention the public offering without its date. June 12, 2026, comes from search results for news stories, which I could not open, so leave the day out. 6.4 has a like case, Amazon and Rivian, for a different point.
+- Careful: Alphabet's note says that private shares, once remeasured, are in "Level 2 or Level 3", and I found no level for SpaceX itself before the offering. So say "Level 2 or Level 3 before", not "Level 3". The note says "restrictions on the ability to sell" and does not say who set them, so do not say that Alphabet agreed to them. Do not give a gain for SpaceX alone: the quarter's $99.0 billion of gains on equity securities includes another private company. The value moves: at September 30, 2026, Alphabet listed $75.2 billion of SpaceX and reported unrealized losses, so date the number. Keep to the shares, and leave out the people behind the company. The filings mention the public offering without its date. June 12, 2026, comes from search results for news stories, which I could not open, so leave the day out. 6.5 has a like case, Amazon and Rivian, for a different point.
 - Source: https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/GOOG-10-Q-Q2-2026.pdf (page 16); https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/GOOG-10-Q-Q3-2026.pdf ; https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/R42.htm (opened, yes)
 
 ### Travelers' bonds, sorted into three levels (logo: travelers)
@@ -1840,6 +2236,46 @@ A spare for Type I (logo: citigroup): in February 2014, Citigroup found a fraud 
 - For the slide's source line: Travelers' Form 10-K for 2025
 - Careful: Level 3 does not mean risky or bad, only that the inputs cannot be observed. The reason about trading is general knowledge, not the note's words. If a slide drops rows, do not show the total.
 - Source: https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/R73.htm (opened, yes)
+
+## 13.8 Which market, and which use?
+
+### One bitcoin, two prices, the same minute (logos: iShares and VanEck, new, or no logo)
+- What happened: Two funds each held bitcoin at the end of 2025. Each valued it at 11:59 p.m. Eastern time on December 31, at the price in its own principal market. One got $87,463.03. The other got $87,432.
+- What it shows: Fair value is the price in the principal market, the one with the greatest volume and activity for the asset. It isn't the highest price around or an average. The same asset can have a slightly different fair value in two companies' statements.
+- Figures: iShares Bitcoin Trust $87,463.03; VanEck Bitcoin ETF $87,432; gap about $31 (ours). iShares held 770,792 bitcoin at $67,415,764,355 ($67.4 billion), so $31 a coin is about $24 million (ours). VanEck held 15,809.70 at $1,382,273,990 ($1.4 billion).
+- Another fund that names its market: Grayscale Bitcoin Trust used Crypto.com's price at the end of 2025 ($87,549.41) and Coinbase's at the end of 2024 ($93,390.22). It chooses once a year, ranks markets by twelve months of volume, and turns to the most advantageous market only "in the absence of a principal market".
+- Quote, exact: "a principal market is the market with the greatest volume and activity level for" (VanEck; the sentence ends "the asset or liability.")
+- For the slide's source line: iShares Bitcoin Trust and VanEck Bitcoin ETF, Forms 10-K for 2025
+- Careful: iShares and VanEck do not name their markets, and neither filing explains the gap, so don't say that it comes from two different exchanges: "each used its own principal market" is as far as it goes. Grayscale's price is from 4:00 p.m., so don't set it beside the other two. The daily price of the funds' shares uses an index, not this price. No example here has transaction or transport costs: keep those for the made-up company. 6.8 uses Strategy's bitcoin for the change of rule: another company, another fact.
+- Source: https://www.ishares.com/us/literature/annual-filings/ibit-1231.pdf and https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/hodl-10k-2025-december-31.pdf (opened, yes); Grayscale, https://www.sec.gov/Archives/edgar/data/1588489/000119312526071956/R15.htm and R14.htm in the same folder (opened, yes)
+
+### A racetrack sold to a football team (no logo)
+- What happened: Churchill Downs owned Arlington, a racetrack on 326 acres in Arlington Heights, Illinois. On February 15, 2023, it sold the land to the Chicago Bears for $197.2 million. The assets were on its books at $82.0 million just before.
+- What it shows: Land is worth what buyers would pay for its best use, which need not be today's use. Here the buyer was a football team, not a racing company.
+- Figures: price $197.2 million; net proceeds $195.7 million; gain $114.0 million; assets held for sale at December 31, 2022, $82.0 million.
+- For the slide's source line: Churchill Downs, Form 10-K for 2023
+- Careful: The link to "highest and best use" is ours: the filing doesn't use the phrase and gives no value for the land as a racetrack. A sale price is not a fair value measurement, and book value is not value in racing use. 195.7 - 82.0 = 113.7, not 114.0, so don't show it as a sum. Whether a stadium will be built there was still open in December 2026 news headlines (not opened), so say only who bought it. Don't use the team's logo.
+- Source: https://www.sec.gov/Archives/edgar/data/20212/000002021224000055/R12.htm and chdn-20231231.htm in the same folder (opened, yes)
+
+## 13.9 The fair value option, and net asset value
+
+### Morgan Stanley: investors trusted its debt less, and revenue went up by $3.4 billion (logo: morgan-stanley)
+- What happened: In the third quarter of 2011, investors trusted Morgan Stanley's debt less, so the debt's fair value fell. The bank carried some of that debt at fair value, so the fall counted as revenue: $3.4 billion of the quarter's $9.9 billion. In the first quarter of 2020 the same thing happened, but by then it went to other comprehensive income: $3.8 billion, outside net income.
+- What it shows: With the fair value option on a liability, the part of the change that comes from the company's own credit goes to OCI, and the rest to net income. The 2011 quarter shows why the rule was wanted.
+- Figures: 2011, third quarter: net revenues $9.9 billion; own credit $3.4 billion, or $1.12 of the $1.14 a diluted share from continuing operations. 2020, first quarter: change in net debt valuation adjustment $3,803 million in OCI; net income $1,780 million; total OCI $5,021 million; comprehensive income $6,801 million (1,780 + 5,021 = 6,801; in billions, 1.8 + 5.0 = 6.8).
+- Quote, exact: "positive revenue of $3.4 billion, or $1.12 per diluted share"
+- For the slide's source line: Morgan Stanley, earnings release of October 19, 2011, and Form 10-Q for the first quarter of 2020
+- Careful: The release's words are "debt-related credit spreads and other credit factors"; "investors trusted its debt less" is our plain version. The 2011 number is before tax and the 2020 one is after tax: don't compare their sizes. 2011 followed the older rule; that the rule changed is from the chapter, not from these two pages. The pages opened don't use the words "fair value option". 13.5 uses Morgan Stanley for a settlement: another fact.
+- Source: https://www.sec.gov/Archives/edgar/data/0000895421/000115752311005775/a50030597_ex991.htm and https://www.sec.gov/Archives/edgar/data/895421/000089542120000323/R3.htm (opened, yes)
+
+### Yale: $50 billion outside the three levels (no logo)
+- What happened: On June 30, 2026, Yale had $59.3 billion of investments. Only $9.0 billion of it is in Levels 1, 2, and 3. The other $50.3 billion is in funds, such as venture capital and buyout funds, that report a net asset value. Yale shows it on a line of its own, outside the levels.
+- What it shows: The NAV practical expedient: a fund with no quoted price can be carried at the net asset value it reports, and then it isn't put in the hierarchy. A line for it ties the table to the balance sheet.
+- Figures, in thousands: Level 1 4,290,710; Level 2 1,148,732; Level 3 3,515,673; leveled total 8,955,115; at NAV 50,302,735; total 59,257,850. In billions, 9.0 + 50.3 = 59.3. About 85% at NAV (ours). At NAV: venture capital 15.3 billion, leveraged buyouts 11.5 billion, developed equities 9.4 billion, marketable alternatives 8.3 billion, real assets 5.2 billion, emerging equities 0.7 billion (these tenths add to 50.4, not 50.3, so show two or three of them, not the sum).
+- Quote, exact: "While not part of a leveling category" (it opens the note's paragraph on net asset value)
+- For the slide's source line: Yale University, audited financial statements, year ended June 30, 2026
+- Careful: The three levels don't add in tenths (4.3 + 1.1 + 3.5 = 8.9), so show only the leveled total. $59.3 billion is before liabilities tied to investments; net investments are $55.7 billion, and 15.6 gives the endowment as $53.3 billion: don't mix them. 15.6 uses Yale's endowment: another fact, same document.
+- Source: https://your.yale.edu/media/4641/download?inline (opened, yes)
 
 ## 14.1 Consolidation 1: when, and the worksheet
 ### PepsiCo owned all of it and still stopped consolidating (logo: pepsi)
@@ -1866,7 +2302,7 @@ A spare for Type I (logo: citigroup): in February 2014, Citigroup found a fraud 
 - Figures: Fiscal 2026, $ millions, unaudited: equipment operations, financial services, eliminations, consolidated. Net sales 41,292, 0, 0, 41,292. Finance and interest income 537, 5,491, (650), 5,378. Other income 767, 537, (270), 1,034. Total 42,596, 6,028, (920), 47,704. Total costs and expenses 37,306, 4,921, (920), 41,307. Income before income taxes 5,290, 1,107, 0, 6,397. Net income 3,968, 885, 0, 4,853. All rows and columns add up.
 - Quote, exact: "Elimination of intercompany interest income and expense."
 - For the slide's source line: Deere & Company's earnings release for fiscal 2026
-- Careful: The statement prints a dash where this shows 0. The columns are two parts of the group, not a parent and one subsidiary, and they come after each part's own consolidation. Fiscal 2026 ended on November 1, 2026. 3.4 has a different Deere fact.
+- Careful: The statement prints a dash where this shows 0. The columns are two parts of the group, not a parent and one subsidiary, and they come after each part's own consolidation. Fiscal 2026 ended on November 1, 2026. 3.5 has a different Deere fact.
 - Source: https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm (opened, yes)
 
 ## 14.2 Consolidation 2: intercompany inventory
@@ -1955,7 +2391,7 @@ No real case for land. Use the chapter's own example.
 - What it shows: The split between the two classes can go the other way.
 - Figures: in thousands: without donor restrictions 690,814; with donor restrictions 898,002; total 1,588,816. In millions: 691 + 898 = 1,589. Share with restrictions: 57% (ours).
 - For the slide's source line: American Heart Association, audited financial statements, year ended June 30, 2026
-- Careful: 15.4 uses the same statements. The American Red Cross's site refused our requests, so it isn't used.
+- Careful: 15.5 uses the same statements. The American Red Cross's site refused our requests, so it isn't used.
 - Source: https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en (opened, yes)
 
 ## 15.2 Contributions: conditional, unconditional, and restricted
@@ -1979,7 +2415,27 @@ No real case for land. Use the chapter's own example.
 - Careful: Use this one only through 2025. The news reported in 2026 that his giving had changed. Don't say why, and don't say that the gifts go on. REG 14.1 already has the Gates Foundation, for another fact. Knight's challenge is the simpler case.
 - Source: https://docs.gatesfoundation.org/documents/2025_gatesfoundationtrust_fs.pdf (opened, yes); https://www.berkshirehathaway.com/donate/bmgfltr.pdf (opened, yes)
 
-## 15.3 Contributed services, gifts in kind, and passing gifts through
+## 15.3 A pledge paid over five years
+
+### The museum with the dinosaurs: $41.6 million promised, $34.5 million on the books (logo: American Museum of Natural History, new, or no logo)
+- What happened: On June 30, 2026, donors had promised the American Museum of Natural History $41.6 million that it had not received yet. Some is due within a year, more in one to five years, and some after that. The museum shows it at $34.5 million: less a discount for the wait, and less an allowance for donors who may not pay.
+- What it shows: The whole note in the lesson's order: pledges by due date, minus the discount to present value, minus the allowance. Each pledge keeps the discount rate of the year in which it was made.
+- Figures, 2026: within one year $11,286,196; 1 to 5 years $18,905,573; over 5 years $11,414,117; gross $41,605,886; discount (6,464,505); allowance (625,000); net $34,516,381. In millions: 11.3 + 18.9 + 11.4 = 41.6, and 41.6 - 6.5 - 0.6 = 34.5 (both add up). Rates from 0.99% to 5.37%. The discount is about 16% of the gross (ours). A year earlier: gross 24,215,796, net 17,813,556.
+- Quote, exact: "Discount factors are established in the fiscal year in which the respective contribution originates and are not subsequently adjusted."
+- For the slide's source line: American Museum of Natural History, audited financial statements, June 30, 2026, Note 3
+- Careful: The note doesn't say what kind of revenue the discount becomes later: the American Heart Association's does (next entry). Gifts promised with conditions are left out of these amounts, and the museum says so. "With the dinosaurs" is ours.
+- Source: https://www.amnh.org/content/download/434105/6315256/file/consolidated-financial-statements-for-fiscal-years-ended-june-30-2026-and-2025.pdf (opened, yes)
+
+### American Heart Association: the discount comes back as contributions (logo: american-heart-association)
+- What happened: On June 30, 2026, the Association had been promised $517 million and showed $440 million. As the due dates come closer, the discount shrinks, and it books that as contributions, not interest.
+- What it shows: Accretion of the discount is contribution revenue.
+- Figures, in thousands: less than one year 223,675; one to five years 159,728; more than five 133,115; subtotal 516,518; allowance (3,171); discount (73,660); total 439,687. In millions: 224 + 160 + 133 = 517, and 517 - 3 - 74 = 440 (both add up; tenths don't). Rates from 3.98% to 4.44%.
+- Quote, exact: "discounts is recognized as contribution revenue using the effective-interest method" (the sentence starts "Accretion of the")
+- For the slide's source line: American Heart Association, audited financial statements, June 30, 2026, Notes 1 and 6
+- Careful: The amounts include split-interest agreements and bequests, so say "promises", not "pledges". 15.1 and 15.5 use the Association for other facts. Best as one line after the museum. The table is in Note 6 and the quote in Note 1.
+- Source: https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en (opened, yes)
+
+## 15.4 Contributed services, gifts in kind, and passing gifts through
 
 ### Wikipedia's volunteers (logo: wikipedia)
 - What happened: Volunteers all over the world do most of the work on Wikipedia's projects. The Wikimedia Foundation's statements for the year ended June 30, 2026, put no value on that time, because it doesn't meet the criteria. The same statements do record $461,481 of donated legal services.
@@ -2008,7 +2464,7 @@ No real case for land. Use the chapter's own example.
 - Careful: This is a choice, not a rule: a museum may capitalize. The $2.8 billion of assets is mostly investments and buildings, none of it art. Don't put a price on the painting.
 - Source: https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf (opened, yes); that MoMA holds The Starry Night: https://artsandculture.google.com/asset/the-starry-night/bgEuwDxel93-Pg?hl=en (opened, yes)
 
-## 15.4 The statement of activities and functional expenses
+## 15.5 The statement of activities and functional expenses
 
 ### American Heart Association (logo: american-heart-association)
 - What happened: In the year ended June 30, 2026, the American Heart Association spent about $1.36 billion. Its statements sort that money twice. By function: $1.11 billion for programs, $121 million for management and general, and $124 million for fundraising. By nature: salaries, grants, printing, and so on, in a table that crosses one with the other. So 82 cents of each dollar went to programs.
@@ -2021,7 +2477,7 @@ No real case for land. Use the chapter's own example.
 - Careful: Joint costs may be split this way only when the activity meets the purpose, audience, and content criteria. If it fails any one, all of it is fundraising, apart from direct donor benefits. The notes give the split, not the criteria's application to each mailing. Don't rate the charity: 82% is a fact, not a grade.
 - Source: https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en (opened, yes)
 
-## 15.5 A not-for-profit statement of financial position, worked
+## 15.6 A not-for-profit statement of financial position, worked
 
 ### Yale's endowment (no logo needed)
 - What happened: On June 30, 2026, Yale had $69.5 billion of assets, and an endowment of $53.3 billion in about 9,100 funds. Donors restricted $43.2 billion of it. The other $10.1 billion is money that Yale's own board chose to treat as endowment, and nearly all of that is reported without donor restrictions. In the liquidity note, Yale says how much it could use for general expenses within a year: $4.7 billion.
@@ -2031,17 +2487,62 @@ No real case for land. Use the chapter's own example.
 - Careful: This is a simulation-style video, so one line at the opening is enough. 390,656 of the board-designated funds are with donor restrictions (restricted gifts that Yale put in its endowment itself), so say "nearly all". Harvard's site refused our requests, so there is no Harvard case.
 - Source: https://your.yale.edu/media/4641/download?inline, linked from https://your.yale.edu/financial-resources/accounting/external-reporting/yale-audited-financial-reports (opened, yes)
 
-## 15.6 Not-for-profit cash flows
+## 15.7 Endowments and their returns
+
+### MoMA's endowment in one year, and its one fund under water (logo: moma)
+- What happened: MoMA's donor-restricted endowment started the year at $808.9 million. Investments earned $73.9 million, donors gave $13.4 million, and the museum took out $38.4 million to spend. It ended at $857.8 million. One small fund, out of about 166, was worth less than its donors gave.
+- What it shows: Returns stay with donor restrictions until the board appropriates them. A fund under water stays there too: its shortfall reduces net assets with donor restrictions, and the note gives the original gift and the shortfall.
+- Figures, year ended June 30, 2026, donor-restricted, in thousands: 808,866 + 73,888 + 13,444 - 38,448 = 857,750. In millions: 808.9 + 73.9 + 13.4 - 38.4 = 857.8 (adds up). Board-designated, without donor restrictions: 200,458; total 1,058,208. The fund under water: gifts of $1,389,000, short by $18,000 ($79,000 a year earlier), so worth about $1,371,000 (ours).
+- Spending rule: 25% of the draw is based on 5% of market value and 75% on last year's draw adjusted for inflation, with a maximum of 5.75% of market value.
+- Quote, exact: "classified as a reduction of net assets with donor restrictions"
+- For the slide's source line: The Museum of Modern Art, audited financial statements, year ended June 30, 2026
+- Careful: The shortfall is tiny: that is the charm of it, and no sign of trouble. The $18,000 and $1,389,000 are printed in thousands. 15.4 and 15.9 use MoMA for its collection and restricted cash gifts: other facts.
+- Source: https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf (opened, yes)
+
+### May you spend from a fund that is under water? Three answers (no logo, or american-heart-association)
+- What happened: Yale goes on spending from such a fund as long as it is worth more than 70% of the original gifts. The American Heart Association doesn't spend from one, unless the donor or the law requires it. The American Museum of Natural History stops too, and uses money that its own board set aside.
+- What it shows: The law (UPMIFA) allows prudent spending from an underwater fund, so each organization has a policy, and the notes must give it.
+- Figures: Yale's 70%; Yale's target spending rate 5.25%. At June 30, 2026, the Association and the museum each had no underwater funds.
+- Quote, exact: "does not permit spending from underwater endowment funds unless otherwise required by donor intent" (American Heart Association)
+- For the slide's source line: Yale University, American Heart Association, and American Museum of Natural History, audited financial statements, June 30, 2026
+- Careful: These are policies, not events: say what each "would" do. "The law allows it" is from the chapter. 13.9, 15.3, and 15.6 use the same three documents for other facts, so if that is too much of the same names, keep MoMA alone.
+- Source: https://your.yale.edu/media/4641/download?inline ; the Association's and the museum's PDFs under 15.3 (all opened, yes)
+
+## 15.8 Find what is wrong with a not-for-profit's draft
+
+### Giving Children Hope: drugs bought for under $225,000, booked at $34.9 million (no logo)
+- What happened: A California charity set up two affiliates. They bought medicines from a wholesaler in the Netherlands for less than $225,000 and donated them to the charity. The charity reported them as gifts worth more than $34.9 million, at U.S. prices. In January 2019, California's attorney general announced a settlement: the charity would pay $400,000 and end its program of donated drugs.
+- What it shows: Gifts in kind go in at fair value, and the market matters: a price from a market where the goods can't be sold is not their fair value. A gift from your own affiliate deserves a second look.
+- Figures: less than $225,000; over $34.9 million, about 155 times as much (ours); $400,000 from the charity and $10,000 from others, $410,000 in all. Reports covered July 1, 2012 to June 30, 2016.
+- Quote, exact: "GCH should not have reported $34.9 million in revenue and donations when the pharmaceuticals cost less than $225,000."
+- For the slide's source line: California Attorney General, press release, January 29, 2019
+- Careful: A settlement, known here only from the attorney general's release, so say "the attorney general said". The release doesn't say whether the charity admitted anything. It names people: name none. "The market matters" is the chapter's reason; the release compares U.S. prices with the price paid. Don't use the 2019 orders against three larger charities (Catholic Medical Mission Board, Food for the Poor, MAP International): a court later set them aside, at least in part, and the ruling could not be opened.
+- Source: https://oag.ca.gov/news/press-releases/attorney-general-becerra-announces-410000-settlement-giving-children-hope-after (opened, yes)
+
+### The Art Institute of Chicago: a $75 million pledge that is not on the books (no logo)
+- What happened: In its 2025 fiscal year, the Art Institute was promised $75.0 million for future campus construction, if it meets certain targets. It has recorded none of it as revenue. The note tells readers about it instead.
+- What it shows: The right way, to set beside the draft's mistake: a conditional pledge is not revenue until the conditions are met, however large it is. It is disclosed.
+- Figures: the pledge $75.0 million; all conditional promises not recorded, $116.9 million at June 30, 2026 ($123.1 million a year earlier). For scale, the pledges it does record are $62.5 million net.
+- Quote, exact: "have not yet been recorded as revenue, since the donor-imposed conditions have not yet been met"
+- For the slide's source line: The Art Institute of Chicago, audited financial statements, June 30, 2026
+- Careful: This is a correct treatment, not an error: say so. The note doesn't say what the targets are or name the donor, or how much of the 75.0 is still in the 116.9. In the same note, money received early under government grants is a "refundable advance", which fits the draft's other fix.
+- Source: https://www.artic.edu/files/08b5946c-3681-4e37-bb18-c39f30c16606/2026TheArtInstituteofChicago1FS.pdf (opened, yes)
+
+No real case of a conditional grant booked too early, or of a wrong release from restrictions: searches found only small charities' audit findings, one of them booked too late rather than too early. The made-up charity should carry those.
+
+Not used: World Help, which cut its 2011 revenue from $239 million to about $17 million. Only a news report was opened (the Chronicle of Philanthropy), not its statements, and Giving Children Hope makes the same point from an official source.
+
+## 15.9 Not-for-profit cash flows
 
 ### The Museum of Modern Art's gifts for buildings and endowment (logo: moma)
 - What happened: In the year ended June 30, 2026, MoMA received $11.4 million of cash gifts that donors restricted to buildings and permanent endowment. Its cash flow statement subtracts them from operating activities and reports the same $11.4 million in financing. It also sold $3.5 million of donated securities restricted for the same purposes, and that's in financing too.
 - What it shows: Cash that a donor restricts for long-term purposes is a financing inflow, though the gift is revenue in the statement of activities. So the reconciliation takes it out of operating. The proceeds of donated securities sold at once follow the gift's restriction.
 - Figures: in thousands: change in net assets 94,803; "Contributions restricted for capital acquisition and permanent endowment" (11,433) in operating and 11,433 in financing; "Proceeds from sales of contributed securities restricted for capital and permanent endowment" 3,489 in financing. Totals: operating (46,455); investing 2,834; financing 14,922; net decrease (28,699). In millions: -46.5 + 2.8 + 14.9 = -28.8 against a printed 28.7, so show the totals in thousands or leave out the sum.
 - For the slide's source line: The Museum of Modern Art, consolidated statement of cash flows, year ended June 30, 2026
-- Careful: MoMA puts purchases of art, 19,878, in investing. In the same statement it sold other donated securities for 2,913, in operating, because they weren't restricted for the long term. If 15.3 uses MoMA too, call back to it.
+- Careful: MoMA puts purchases of art, 19,878, in investing. In the same statement it sold other donated securities for 2,913, in operating, because they weren't restricted for the long term. If 15.4 uses MoMA too, call back to it.
 - Source: https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf (opened, yes)
 
-## 15.7 Measurement focus and basis of accounting
+## 15.10 Measurement focus and basis of accounting
 
 ### San Francisco, one city in two statements (no logo)
 - What happened: On June 30, 2026, San Francisco's General Fund had $1.1 billion that wasn't set aside for anything. On the same day, the government-wide statement showed a deficit of $2.3 billion in the governmental activities' unrestricted net position. Both are right. The funds look at money that the city can spend soon. The government-wide statement also counts what the city owes later, above all pensions and retirees' health care.
@@ -2054,7 +2555,7 @@ No real case for land. Use the chapter's own example.
 - Careful: Total net position of governmental activities is positive, $6.4 billion. Only the unrestricted part is a deficit, so say "unrestricted". Don't say that the city is broke. BAR 13.7 tells the same story with New York City. Detroit's and Chicago's sites refused our requests, so they aren't used.
 - Source: https://api.sf.gov/documents/71081/CCSF_ACFR_FY2026.pdf (opened, yes; pages 30 to 33 of the report for the statements and reconciliations, 12 and 44 for the words)
 
-## 15.8 Choosing the right fund
+## 15.11 Choosing the right fund
 
 ### San Francisco's map of funds (no logo)
 - What happened: San Francisco's report for the year ended June 30, 2026, has nearly every kind of fund, and each goes with something you can point to in the city.
@@ -2186,7 +2687,7 @@ No real case for land. Use the chapter's own example.
 - What it shows: Debt to equity and return on equity mean nothing when equity is below zero. Use the debt ratio, liabilities over assets, instead: 1.27.
 - Figures: in millions: total assets 28,389.9; total liabilities 36,051.7; total deficit (7,661.8), of which Starbucks' shareholders (7,669.1). It adds up: 28.4 - 36.1 = -7.7. Net earnings attributable to Starbucks 2,526.7; cash dividends paid 2,824.7; retained deficit (8,583.7). Liabilities to assets 1.27 (ours).
 - For the slide's source line: Starbucks, Form 10-K for the fiscal year ended September 27, 2026
-- Careful: The liabilities include $7.8 billion of long-term operating lease liabilities and $5.6 billion of deferred revenue from Nestle, so "owes" isn't all bank debt. The deficit comes from buying back stock and paying dividends beyond earnings over the years; the statements for fiscal 2024 to 2026 show dividends and, in fiscal 2024, buybacks, and the start of it is earlier. The $2.5 billion includes a gain of $536.3 million, before tax, from a "divestiture of certain operations". Boeing isn't used: we didn't open a recent year-end balance sheet of its own that shows a deficit. FAR 10.8 uses Starbucks' gift cards.
+- Careful: The liabilities include $7.8 billion of long-term operating lease liabilities and $5.6 billion of deferred revenue from Nestle, so "owes" isn't all bank debt. The deficit comes from buying back stock and paying dividends beyond earnings over the years; the statements for fiscal 2024 to 2026 show dividends and, in fiscal 2024, buybacks, and the start of it is earlier. The $2.5 billion includes a gain of $536.3 million, before tax, from a "divestiture of certain operations". Boeing isn't used: we didn't open a recent year-end balance sheet of its own that shows a deficit. FAR 10.11 uses Starbucks' gift cards.
 - Source: https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/R3.htm, R5.htm, R6.htm, and R7.htm (opened, yes)
 
 ## 16.8 Budget variances and a full ratio analysis

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01586",
+  "hash": "b6abd7d29d0a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cash taken from the account and put back, with neither movement recorded. The ending balance is the same as if nothing had happened, and only a comparison of the month's receipts and payments shows it.\n\n**Cash sales that a clerk kept and never recorded or deposited.** This is a theft, and a proof of cash does look for theft, which makes the choice tempting. But the schedule compares the bank with the books, and these sales are in neither. All four columns agree.\n\n**A sale on account in December that was recorded in January.** This is a cutoff error in sales and receivables. No cash moved in December, so nothing in the cash records is wrong. Comparing shipping records with invoices around year-end would find it.\n\n**A check that the books recorded at less than the bank paid on it.** A proof of cash would show this in the disbursements and ending balance columns. But the reconciliation at December 31 would show it too, because the balance per books would be too high. The question says that the reconciliation had no unexplained difference.\n\n**Cash taken from the account and put back, with neither recorded.** This is the answer. The bank's disbursements include the withdrawal, and its receipts include the return. The books have neither, so both columns are off by the same amount, while the beginning and ending balances agree.",
+      "followups": [
+        "Can an honest mistake leave the same pattern?",
+        "What evidence would reveal the unrecorded cash sales?",
+        "When is a proof of cash worth the extra work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two records can agree at the end of a month and disagree about everything that happened during it. This question is about which tool sees that.\n\n**A bank reconciliation** compares two balances on one date. It finds anything that leaves the balances apart: a missing charge, a check at the wrong amount, a deposit in transit. It cannot find two errors or two movements that cancel before that date.\n\n**A proof of cash** compares four things: the beginning balance, the month's receipts, its disbursements, and the ending balance. Money that left and came back adds the same amount to the bank's receipts and to its disbursements. If the books have neither, the two middle columns are off by that amount, and the two balances agree.\n\n**What the pattern does not prove.** It says where to look and not what happened. Someone may have borrowed the company's cash, or the bank may have made an error and put it right within the month.\n\n**What neither tool can find** is something missing from both records. Cash that is pocketed before anyone records or deposits it leaves no difference to see. That takes evidence from outside, such as sales records, prenumbered receipts, or an inventory count.\n\nSo of Panda's four events, only the withdrawal and its return leave the reconciliation clean and still show up in the proof of cash. See [When the Balance Agrees but the Month Does Not](/textbook/far/accounting-basics/reconciliations-and-rollforwards#when-the-balance-agrees-but-the-month-does-not).",
+      "followups": [
+        "Which columns show a check recorded at the wrong amount?",
+        "What should the controller do after finding this pattern?",
+        "Why must each deposit in transit be identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01586.mcq-explain-choices": 1,
+    "MCQ-FAR-01586.mcq-concept": 1
+  }
+}

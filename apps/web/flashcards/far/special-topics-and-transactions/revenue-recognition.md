@@ -276,6 +276,19 @@ Allocation to each?
 
 The \$8,000 discount is spread over both, unless observable evidence ties it to only one of them.
 
+## one-month-of-a-series
+title: Credit for one month of service
+section: allocating-variable-consideration
+
+Price credit charged entirely to one month of a service contract: two conditions
+
+???
+
+1. It relates **specifically** to that month's service.
+2. The price left for each month **fits what the customer gets** for it.
+
+Then only that month's revenue falls. The same two conditions let a single performance obligation take a whole variable amount.
+
 ## transaction-price-change
 title: Bonus earned after delivery
 section: changes-in-the-transaction-price
@@ -287,6 +300,58 @@ Recognized when?
 ???
 
 **\$6,000 now and \$2,000 as the training is delivered.** A change in the transaction price is allocated on the same basis as at inception, even if standalone selling prices have moved. The part for an obligation already satisfied is revenue in the period of the change.
+
+## bonus-on-a-job-under-way
+title: Bonus on a job under way
+section: obligations-that-are-partly-done
+
+Construction job 35% complete when a \$20,000 bonus becomes likely.
+
+Revenue from the bonus now?
+
+???
+
+**\$7,000** (\$20,000 × 35%). The other \$13,000 is recognized as the work is finished.
+
+All \$7,000 is revenue of the current period, even if most of the work was done in earlier years, which are not restated.
+
+## estimate-cut-after-the-work
+title: Estimate cut after the work is done
+section: obligations-that-are-partly-done
+
+Estimated price of last year's finished work is cut: where does the cut go?
+
+???
+
+All of it **reduces this year's revenue**, even if that makes revenue negative. With the work done, there is nothing to spread it over.
+
+New information makes it a change in estimate, not an error, so last year is not restated.
+
+## discount-reached-late
+title: Discount reached late
+section: when-the-price-goes-down
+
+400 units sold at \$30, with no discount expected. The next 200 bring the price down to \$27 for **all** units.
+
+Revenue on that sale?
+
+???
+
+**\$4,200**: 200 × \$27 = \$5,400, less 400 × \$3 = \$1,200 for the units already sold.
+
+The correction belongs to the period in which the estimate changes. If all 600 units were billed at \$30, the \$1,800 to give back is a **refund liability**.
+
+## price-cut-after-signing
+title: Price cut after signing
+section: a-changed-price-or-a-new-deal
+
+Price cut after signing: change in the original price vs. contract modification
+
+???
+
+**Original price:** the contract allowed for it, the seller often gives cuts, or its own work was poor. The share for work already done comes off revenue **at once**.
+
+**Modification:** neither side foresaw it, as when the market changes. If what remains is distinct, **only what remains** brings in less.
 
 ## over-time-criteria
 title: Over-time criteria
@@ -425,6 +490,18 @@ Cr. Sales revenue[r] 30,000
 
 It is not a receivable yet, because the right to payment depends on delivering B. On B's delivery, the contract asset is reclassified to accounts receivable.
 
+## due-before-delivery
+title: Payment due before delivery
+section: one-sale-four-sets-of-payment-terms
+
+Nothing delivered or paid yet, but the payment is due: what is recorded?
+
+???
+
+If the customer **cannot cancel**, a receivable and an equal contract liability, with no revenue.
+
+If it can cancel, or the payment is **not due yet**, nothing is recorded, even if a bill was sent.
+
 ## long-term-contract-balances
 title: Long-term contract balances
 section: contract-balances-on-long-term-contracts
@@ -439,6 +516,70 @@ Two balances reported?
 - **Receivable: \$70,000**, the billings not yet collected (\$550,000 - \$480,000).
 
 If billings had exceeded revenue, the difference would be a contract liability. One contract's asset is never offset against another contract's liability.
+
+## contract-balance-carried-forward
+title: Contract balance carried forward
+section: a-three-year-contract-year-by-year
+
+Opening contract asset \$60,000. This year: revenue \$400,000, billings \$500,000, collections \$450,000.
+
+Closing contract balance?
+
+???
+
+**A contract liability of \$40,000**: \$60,000 + \$400,000 - \$500,000.
+
+Revenue adds to a contract asset, and bills use it up. What is billed beyond the work done is a contract liability. Collections change the receivable, not this balance.
+
+## cost-increase-left-out
+title: Cost increase left out
+section: what-an-old-estimate-does
+
+Known cost increase left out of cost-to-cost: effect on gross profit by year
+
+???
+
+**Too high now, too low later.** An estimate that is too low makes the work look further along and more profitable. The contract's total profit does not change.
+
+It is an **error**, not a change in estimate, so a material one in issued statements is restated.
+
+## years-after-a-contract-loss
+title: Years after a contract loss
+section: what-an-old-estimate-does
+
+Construction loss recorded, then costs come in as estimated: later gross profit?
+
+???
+
+**Zero.** The entire loss was recognized when it was first expected, so nothing is left for the years that finish the work.
+
+If the estimate gets worse, the added loss is recognized in the period in which it changes.
+
+## retainage-classification
+title: Retainage on the balance sheet
+section: retainage
+
+Retainage: receivable vs. part of the contract balance
+
+???
+
+**Receivable:** only **time** must pass, such as 60 days after the customer accepted the finished building.
+
+**Part of the contract asset or contract liability:** something else must happen first, such as finishing the work or passing an inspection. Billing it does not change that.
+
+## retainage-net-balance
+title: Retainage and bills ahead of the work
+section: retainage
+
+Revenue to date \$480,000; billed \$500,000, with 10% held back until a final inspection.
+
+Contract balance?
+
+???
+
+**A contract asset of \$30,000**: \$50,000 of retainage less \$20,000 billed ahead of the work.
+
+One contract has **one net balance**. It also equals the \$480,000 earned less the \$450,000 that the contractor has an unconditional right to.
 
 ## costs-to-obtain
 title: Costs to obtain a contract
@@ -668,3 +809,15 @@ Setup fee, one-year service, new fee at renewal: when recognized?
 **Over the one-year contract**, as the service is provided. The setup work transfers nothing to the customer, so the fee is an advance payment for the service.
 
 If the customer could renew without paying again, and that option were a material right, the period would extend over the expected renewals.
+
+## credit-losses-on-contract-balances
+title: Credit losses on contract balances
+section: contract-balances-on-the-balance-sheet-and-in-the-notes
+
+Contract balances tested for expected credit losses
+
+???
+
+**Receivables and contract assets.** In both, the company has performed and the customer may not pay.
+
+A contract liability is not tested, because the company is the one that owes.

@@ -1,6 +1,6 @@
 /* Builds a video's HyperFrames composition from its script.
 
-       node videos/build.mjs videos/far/2-7-the-indirect-method [--sheet]
+       node videos/build.mjs videos/far/2-11-the-indirect-method [--sheet]
 
    narrate.py runs this after it has voiced the script. It reads script.md and
    the cue times, lays each board out, sizes it to fill its room, and checks it,

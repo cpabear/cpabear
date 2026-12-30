@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01615",
+  "hash": "1db07b1727fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is under the equity method from May 1, with nothing restated. The method starts on the day that Bear gains significant influence, and it looks only forward from there.\n\n**At fair value for all of Year 2, because Bear bought no new shares.** It is easy to connect the equity method with a purchase, since that is how most investors get there. But the test is influence. Polar's buyback left fewer shares outstanding, so Bear's shares became 24% of the company, and Bear now has significant influence.\n\n**Under the equity method from January 1, with Year 1 unchanged.** This rounds the change to the start of the year. Bear had no significant influence from January to April, so it has no share of Polar's income to record for those months. Its income from them is the change in the shares' fair value and any dividends.\n\n**Under the equity method from January 1, with Year 1 restated.** This treats the change as if Bear had always had influence. GAAP once required that kind of restatement. It no longer does.\n\n**Under the equity method from May 1, with nothing restated.** This is the answer. Bear measures its shares at fair value one last time on May 1, with the change in net income. That amount is the opening balance of the equity method investment.\n\nYear 2 net income therefore has both: a change in fair value for four months, and a share of Polar's income for eight.",
+      "followups": [
+        "How does Bear measure goodwill on May 1?",
+        "What if 24% had not given Bear significant influence?",
+        "What happens if Bear later falls back to 18%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the equity method starts, and what happens to the periods before it.\n\nAn investor uses the equity method while it has **significant influence** over the investee: enough to affect its decisions, but not to control them. An interest of 20% or more is presumed to give it, unless the facts show otherwise. How the investor got there does not matter. It may buy more shares, win a seat on the board, or, as here, own a larger part of the company because the investee bought back shares from others.\n\nThe change is **prospective**. Each period keeps the method that fitted the facts at the time:\n\n- **Before the date,** the shares were an equity security at fair value, and the changes went to net income.\n- **On the date,** they are measured at fair value once more. That amount becomes the opening balance.\n- **After the date,** the investor records its share of the investee's income and takes dividends off the investment.\n\nOn the date, the investor also compares its opening balance with its share of the investee's net assets. An excess can belong to certain assets or be goodwill.\n\nSo a year with a change in the middle has two kinds of income from the same shares. That is not an inconsistency. The relationship changed on a certain day, and the accounting changed with it.\n\nSee [The Day the Equity Method Starts](/textbook/far/assets/investments#the-day-the-equity-method-starts).",
+      "followups": [
+        "What shows that an investor has significant influence?",
+        "Does a buyback always change an investor's method?",
+        "What if Bear's shares had no quoted price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01615.mcq-explain-choices": 1,
+    "MCQ-FAR-01615.mcq-concept": 1
+  }
+}

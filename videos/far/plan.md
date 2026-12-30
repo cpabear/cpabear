@@ -1,10 +1,10 @@
 # The FAR series
 
-A series of 106 videos for the FAR section, about 16.7 hours in total. The average is 9.5 minutes, and the longest is 14. The order follows the book, with the two accounting basics chapters first.
+A series of 134 videos for the FAR section, about 21.5 hours in total. The average is 9.6 minutes, and the longest is 14. The order follows the book, with the two accounting basics chapters first.
 
 - **Lesson** (38 videos): one idea, a diagram that builds as you talk, and one question at the end.
-- **Worked problem** (63): a short rule, then one problem solved line by line, and one question at the end.
-- **Simulation** (5): one of the site's own simulations worked in the exam view. Any other lesson with a simulation listed can link to it as the next step.
+- **Worked problem** (89): a short rule, then one problem solved line by line, and one question at the end.
+- **Simulation** (7): one of the site's own simulations worked in the exam view. Any other lesson with a simulation listed can link to it as the next step.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
@@ -14,24 +14,24 @@ Every length is a target, not a measurement. `list.json` is the list the build u
 |---|---:|---:|
 | 0. Start here | 1 | 6 |
 | 1. Foundations | 5 | 45 |
-| 2. The financial statements | 12 | 119 |
-| 3. Cash and receivables | 6 | 55 |
+| 2. The financial statements | 17 | 169 |
+| 3. Cash and receivables | 7 | 65 |
 | 4. Inventory | 6 | 53 |
-| 5. Property, plant, and equipment | 6 | 60 |
-| 6. Investments and intangibles | 7 | 67 |
-| 7. Payables, contingencies, and commitments | 7 | 68 |
+| 5. Property, plant, and equipment | 7 | 70 |
+| 6. Investments and intangibles | 9 | 87 |
+| 7. Payables, contingencies, and commitments | 9 | 88 |
 | 8. Debt | 7 | 65 |
 | 9. Equity | 6 | 54 |
-| 10. Revenue from contracts | 9 | 88 |
-| 11. Leases | 4 | 37 |
-| 12. Income taxes | 5 | 49 |
-| 13. Changes, errors, later events, and fair value | 4 | 39 |
+| 10. Revenue from contracts | 12 | 118 |
+| 11. Leases | 7 | 72 |
+| 12. Income taxes | 8 | 81 |
+| 13. Changes, errors, later events, and fair value | 9 | 89 |
 | 14. Consolidations and foreign currency | 5 | 48 |
-| 15. Not-for-profits and governments | 8 | 76 |
+| 15. Not-for-profits and governments | 11 | 106 |
 | 16. Public companies, other frameworks, and ratios | 8 | 73 |
-| **Total** | **106** | **1,002** |
+| **Total** | **134** | **1,289** |
 
-The minutes split 34% to Area I (Financial Reporting), 40% to Area II (Select Balance Sheet Accounts), and 26% to Area III (Select Transactions). The AICPA's ranges are 30-40%, 30-40%, and 25-35%. The foundations videos are left out of that split. Every content group and topic in the FAR blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's FAR introduction says the only 2027 change is an added reference.
+The minutes split 32% to Area I (Financial Reporting), 36% to Area II (Select Balance Sheet Accounts), and 32% to Area III (Select Transactions). The AICPA's ranges are 30-40%, 30-40%, and 25-35%. The foundations videos are left out of that split. Every content group and topic in the FAR blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's FAR introduction says the only 2027 change is an added reference.
 
 ## Make these five first
 
@@ -40,10 +40,10 @@ They cover all three formats and three kinds of visual, so they will show what w
 | Video | Why |
 |---|---|
 | 10.1 The five steps, with one contract | A concept that suits one running example |
-| 2.7 Cash flows 2: the indirect method | A core FAR skill that suits a building diagram |
-| 2.11 Simulation: correct a draft statement of cash flows | Follows 2.7 and tests the simulation format |
+| 2.11 Cash flows 2: the indirect method | A core FAR skill that suits a building diagram |
+| 2.16 Simulation: correct a draft statement of cash flows | Follows 2.11 and tests the simulation format |
 | 8.4 Bonds 2: the effective interest method | A table filled in line by line |
-| 15.7 Governments 1: measurement focus and basis of accounting | Farhat's testimonials often name governmental accounting as a place where free videos helped |
+| 15.10 Governments 1: measurement focus and basis of accounting | Farhat's testimonials often name governmental accounting as a place where free videos helped |
 
 ## A pattern for each lesson
 
@@ -77,7 +77,7 @@ Real case to open 1.5: Apple and Costco: their latest statements are already in 
 
 ### 2. The financial statements
 
-Real case to open 2.7: W. T. Grant, the retailer that collapsed in 1975: net income held fairly steady into 1973 while operations used cash in all but two years ([Largay and Stickney, 1980](https://rpc.cfainstitute.org/research/financial-analysts-journal/1980/cash-flows-ratio-analysis-and-the-wt-grant-company-bankruptcy)).
+Real case to open 2.11: W. T. Grant, the retailer that collapsed in 1975: net income held fairly steady into 1973 while operations used cash in all but two years ([Largay and Stickney, 1980](https://rpc.cfainstitute.org/research/financial-analysts-journal/1980/cash-flows-ratio-analysis-and-the-wt-grant-company-bankruptcy)).
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
@@ -85,14 +85,19 @@ Real case to open 2.7: W. T. Grant, the retailer that collapsed in 1975: net inc
 | 2.2 | The income statement: single-step and multiple-step | Lesson | 8 | One trial balance rebuilt in both formats | [FAR-00047](https://cpabear.com/ref/MCQ-FAR-00047) |  | [Income Statement](https://cpabear.com/textbook/far/financial-statement-presentation/income-statement#elements-of-the-income-statement) |
 | 2.3 | Discontinued operations | Worked problem | 8 | Statement splits in two as a component is sold; net of tax worked | [FAR-00053](https://cpabear.com/ref/MCQ-FAR-00053) | TBS-FAR-00003 | [Income Statement](https://cpabear.com/textbook/far/financial-statement-presentation/income-statement#discontinued-operations) |
 | 2.4 | Other comprehensive income and AOCI | Lesson | 9 | Two paths from a gain: net income or OCI, then recycling | [FAR-00077](https://cpabear.com/ref/MCQ-FAR-00077) | TBS-FAR-00004 | [Statement of Comprehensive Income](https://cpabear.com/textbook/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci) |
-| 2.5 | The statement of changes in equity | Worked problem | 9 | Grid that fills one transaction at a time | [FAR-00136](https://cpabear.com/ref/MCQ-FAR-00136) | TBS-FAR-00009 | [Statement of Changes in Stockholders' Equity](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-the-statement-must-show) |
-| 2.6 | Cash flows 1: operating, investing, or financing? | Lesson | 9 | Three buckets with the tricky items dropped in last | [FAR-00111](https://cpabear.com/ref/MCQ-FAR-00111) |  | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains) |
-| 2.7 | Cash flows 2: the indirect method | Lesson | 11 | Net income bridge to operating cash, bar by bar | [FAR-00116](https://cpabear.com/ref/MCQ-FAR-00116) | TBS-FAR-00001 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method) |
-| 2.8 | Cash flows 3: a full statement from two balance sheets | Worked problem | 14 | Spreadsheet with T-accounts for equipment, debt, and retained earnings | [FAR-00120](https://cpabear.com/ref/MCQ-FAR-00120) | TBS-FAR-00002 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement) |
-| 2.9 | Cash flows 4: the direct method and disclosures | Worked problem | 8 | Accrual figure to cash figure, one line at a time | [FAR-00118](https://cpabear.com/ref/MCQ-FAR-00118) | TBS-FAR-00071 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method) |
-| 2.10 | The notes: what must be disclosed, and checking them | Lesson | 9 | Statement line beside its note, mismatches circled | [FAR-00166](https://cpabear.com/ref/MCQ-FAR-00166) |  | [Notes to Financial Statements](https://cpabear.com/textbook/far/financial-statement-presentation/notes-to-financial-statements#how-the-notes-are-organized) |
-| 2.11 | Simulation: correct a draft statement of cash flows | Simulation | 14 | The exam view, exhibits first |  | TBS-FAR-00061 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method) |
-| 2.12 | Simulation: find the errors in a note | Simulation | 11 | The exam view, exhibits first |  | TBS-FAR-00008 | [Notes to Financial Statements](https://cpabear.com/textbook/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements) |
+| 2.5 | OCI in its second year | Worked problem | 10 | Two years of one bond, in net income, OCI, and AOCI side by side | [FAR-01552](https://cpabear.com/ref/MCQ-FAR-01552) |  | [Statement of Comprehensive Income](https://cpabear.com/textbook/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments), [Statement of Comprehensive Income](https://cpabear.com/textbook/far/financial-statement-presentation/comprehensive-income#an-equity-method-investees-oci) |
+| 2.6 | The statement of changes in equity | Worked problem | 9 | Grid that fills one transaction at a time | [FAR-00136](https://cpabear.com/ref/MCQ-FAR-00136) | TBS-FAR-00009 | [Statement of Changes in Stockholders' Equity](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-the-statement-must-show) |
+| 2.7 | Find what is wrong with a draft balance sheet | Worked problem | 10 | A draft balance sheet beside its support, corrected line by line | [FAR-01562](https://cpabear.com/ref/MCQ-FAR-01562) |  | [Balance Sheet / Statement of Financial Position](https://cpabear.com/textbook/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities), [Balance Sheet / Statement of Financial Position](https://cpabear.com/textbook/far/financial-statement-presentation/balance-sheet#noncurrent-assets) |
+| 2.8 | Find what is wrong with a draft income statement | Worked problem | 10 | A draft income statement whose items move to their right lines | [FAR-01568](https://cpabear.com/ref/MCQ-FAR-01568) |  | [Income Statement](https://cpabear.com/textbook/far/financial-statement-presentation/income-statement#income-from-continuing-operations), [Income Statement](https://cpabear.com/textbook/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results) |
+| 2.9 | Cash flows 1: operating, investing, or financing? | Lesson | 9 | Three buckets with the tricky items dropped in last | [FAR-00111](https://cpabear.com/ref/MCQ-FAR-00111) |  | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains) |
+| 2.10 | The cash flows most people put in the wrong place | Worked problem | 10 | Three sections, and a stack of tricky items that go one by one | [FAR-01529](https://cpabear.com/ref/MCQ-FAR-01529) |  | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong), [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#payables-for-equipment) |
+| 2.11 | Cash flows 2: the indirect method | Lesson | 11 | Net income bridge to operating cash, bar by bar | [FAR-00116](https://cpabear.com/ref/MCQ-FAR-00116) | TBS-FAR-00001 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method) |
+| 2.12 | Cash flows 3: a full statement from two balance sheets | Worked problem | 14 | Spreadsheet with T-accounts for equipment, debt, and retained earnings | [FAR-00120](https://cpabear.com/ref/MCQ-FAR-00120) | TBS-FAR-00002 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement) |
+| 2.13 | Find a missing cash flow | Worked problem | 10 | T accounts with one number missing in each | [FAR-01531](https://cpabear.com/ref/MCQ-FAR-01531) |  | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method), [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid) |
+| 2.14 | Cash flows 4: the direct method and disclosures | Worked problem | 8 | Accrual figure to cash figure, one line at a time | [FAR-00118](https://cpabear.com/ref/MCQ-FAR-00118) | TBS-FAR-00071 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method) |
+| 2.15 | The notes: what must be disclosed, and checking them | Lesson | 9 | Statement line beside its note, mismatches circled | [FAR-00166](https://cpabear.com/ref/MCQ-FAR-00166) |  | [Notes to Financial Statements](https://cpabear.com/textbook/far/financial-statement-presentation/notes-to-financial-statements#how-the-notes-are-organized) |
+| 2.16 | Simulation: correct a draft statement of cash flows | Simulation | 14 | The exam view, exhibits first |  | TBS-FAR-00061 | [Statement of Cash Flows](https://cpabear.com/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method) |
+| 2.17 | Simulation: find the errors in a note | Simulation | 11 | The exam view, exhibits first |  | TBS-FAR-00008 | [Notes to Financial Statements](https://cpabear.com/textbook/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements) |
 
 ### 3. Cash and receivables
 
@@ -102,10 +107,11 @@ Real case to open 3.2: Wirecard, 2020: its auditor could not confirm 1.9 billion
 |---|---|---|---:|---|---|---|---|
 | 3.1 | What counts as cash | Lesson | 7 | Items kept in or pushed out of one cash total | [FAR-00175](https://cpabear.com/ref/MCQ-FAR-00175) | TBS-FAR-00074 | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#cash-and-cash-equivalents) |
 | 3.2 | Bank reconciliations | Worked problem | 10 | Bank side and book side meet in the middle | [FAR-00179](https://cpabear.com/ref/MCQ-FAR-00179) | TBS-FAR-00021 | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#bank-reconciliations), [Reconciliations and Rollforwards](https://cpabear.com/textbook/far/accounting-basics/reconciliations-and-rollforwards#exercise-1-bear-co-bank-reconciliation) |
-| 3.3 | The allowance for credit losses (CECL) | Worked problem | 11 | Aging schedule feeding an allowance T-account | [FAR-00187](https://cpabear.com/ref/MCQ-FAR-00187) | TBS-FAR-00022 | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#trade-receivables) |
-| 3.4 | Notes receivable, and discounting one at a bank | Worked problem | 8 | Timeline: issue, discount date, maturity | [FAR-00193](https://cpabear.com/ref/MCQ-FAR-00193) |  | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#notes-receivable) |
-| 3.5 | Factoring, assigning, and pledging receivables | Lesson | 9 | Sale or loan? Flowchart, then both entries side by side | [FAR-00196](https://cpabear.com/ref/MCQ-FAR-00196) | TBS-FAR-00023 | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#transfers-of-receivables) |
-| 3.6 | Receivables rollforward: ledger against subledger | Worked problem | 10 | Rollforward bridge from opening to closing balance | [FAR-00904](https://cpabear.com/ref/MCQ-FAR-00904) |  | [Reconciliations and Rollforwards](https://cpabear.com/textbook/far/accounting-basics/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work) |
+| 3.3 | The proof of cash | Worked problem | 10 | Four columns, for the bank and for the books, that have to meet | [FAR-01584](https://cpabear.com/ref/MCQ-FAR-01584) |  | [Reconciliations and Rollforwards](https://cpabear.com/textbook/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash), [Reconciliations and Rollforwards](https://cpabear.com/textbook/far/accounting-basics/reconciliations-and-rollforwards#transfers-between-bank-accounts) |
+| 3.4 | The allowance for credit losses (CECL) | Worked problem | 11 | Aging schedule feeding an allowance T-account | [FAR-00187](https://cpabear.com/ref/MCQ-FAR-00187) | TBS-FAR-00022 | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#trade-receivables) |
+| 3.5 | Notes receivable, and discounting one at a bank | Worked problem | 8 | Timeline: issue, discount date, maturity | [FAR-00193](https://cpabear.com/ref/MCQ-FAR-00193) |  | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#notes-receivable) |
+| 3.6 | Factoring, assigning, and pledging receivables | Lesson | 9 | Sale or loan? Flowchart, then both entries side by side | [FAR-00196](https://cpabear.com/ref/MCQ-FAR-00196) | TBS-FAR-00023 | [Cash and Receivables](https://cpabear.com/textbook/far/assets/cash-and-receivables#transfers-of-receivables) |
+| 3.7 | Receivables rollforward: ledger against subledger | Worked problem | 10 | Rollforward bridge from opening to closing balance | [FAR-00904](https://cpabear.com/ref/MCQ-FAR-00904) |  | [Reconciliations and Rollforwards](https://cpabear.com/textbook/far/accounting-basics/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work) |
 
 ### 4. Inventory
 
@@ -131,7 +137,8 @@ Real case to open 5.1: WorldCom, 2002: about \$3.8 billion of line costs were ca
 | 5.3 | Depreciation methods compared | Worked problem | 11 | Book value curves for each method on one chart | [FAR-00243](https://cpabear.com/ref/MCQ-FAR-00243) | TBS-FAR-00028 | [Property, Plant, and Equipment](https://cpabear.com/textbook/far/assets/property-plant-and-equipment#depreciation) |
 | 5.4 | Impairment of assets you keep | Worked problem | 8 | Two-step test: can it be recovered, then how much is lost | [FAR-00246](https://cpabear.com/ref/MCQ-FAR-00246) |  | [Property, Plant, and Equipment](https://cpabear.com/textbook/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use) |
 | 5.5 | Held for sale, and disposals | Worked problem | 9 | Six-criteria checklist, then the disposal entry built up | [FAR-00249](https://cpabear.com/ref/MCQ-FAR-00249) | TBS-FAR-00029 | [Property, Plant, and Equipment](https://cpabear.com/textbook/far/assets/property-plant-and-equipment#assets-held-for-sale) |
-| 5.6 | Simulation: reconcile the fixed asset register | Simulation | 14 | The exam view, exhibits first |  | TBS-FAR-00075 | [Reconciling Inventory, PP&E, and Payables](https://cpabear.com/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment) |
+| 5.6 | Impairing a group of assets | Worked problem | 10 | One loss shared over the assets of a plant, then a plan to sell that changes | [FAR-01592](https://cpabear.com/ref/MCQ-FAR-01592) |  | [Property, Plant, and Equipment (PP&E)](https://cpabear.com/textbook/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group), [Property, Plant, and Equipment (PP&E)](https://cpabear.com/textbook/far/assets/property-plant-and-equipment#changes-to-a-plan-of-sale) |
+| 5.7 | Simulation: reconcile the fixed asset register | Simulation | 14 | The exam view, exhibits first |  | TBS-FAR-00075 | [Reconciling Inventory, PP&E, and Payables](https://cpabear.com/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment) |
 
 ### 6. Investments and intangibles
 
@@ -142,10 +149,12 @@ Real case to open 6.3: Silicon Valley Bank, year-end 2022: held-to-maturity secu
 | 6.1 | Which method? A map of investments | Lesson | 7 | Flowchart the next videos return to | [FAR-00262](https://cpabear.com/ref/MCQ-FAR-00262) |  | [Investments](https://cpabear.com/textbook/far/assets/investments#financial-instruments) |
 | 6.2 | Trading and available-for-sale debt securities | Worked problem | 11 | Fair value line; gains routed to income or OCI; credit loss split out | [FAR-00264](https://cpabear.com/ref/MCQ-FAR-00264) | TBS-FAR-00055 | [Investments](https://cpabear.com/textbook/far/assets/investments#trading-securities) |
 | 6.3 | Held-to-maturity bonds and amortized cost | Worked problem | 10 | Amortization table filled a row at a time | [FAR-00266](https://cpabear.com/ref/MCQ-FAR-00266) | TBS-FAR-00033 | [Investments](https://cpabear.com/textbook/far/assets/investments#held-to-maturity-securities) |
-| 6.4 | Equity securities and the measurement alternative | Lesson | 8 | Decision tree with a price history for each branch | [FAR-00272](https://cpabear.com/ref/MCQ-FAR-00272) | TBS-FAR-00031 | [Investments](https://cpabear.com/textbook/far/assets/investments#equity-securities) |
-| 6.5 | The equity method | Worked problem | 12 | Investment T-account, one event at a time | [FAR-00275](https://cpabear.com/ref/MCQ-FAR-00275) | TBS-FAR-00032 | [Investments](https://cpabear.com/textbook/far/assets/investments#equity-method-investments) |
-| 6.6 | Intangible assets: recognize, amortize, impair | Lesson | 10 | Two columns, finite and indefinite, with the test for each | [FAR-00288](https://cpabear.com/ref/MCQ-FAR-00288) |  | [Intangible Assets](https://cpabear.com/textbook/far/assets/intangible-assets#recognizing-intangible-assets) |
-| 6.7 | Purchased software and cloud computing costs | Worked problem | 9 | Project timeline: expense, capitalize, expense | [FAR-00299](https://cpabear.com/ref/MCQ-FAR-00299) | TBS-FAR-00034 | [Intangible Assets](https://cpabear.com/textbook/far/assets/intangible-assets#purchased-software) |
+| 6.4 | An available-for-sale bond, year by year | Worked problem | 10 | One bond on two lines, amortized cost and fair value, over three years | [FAR-01547](https://cpabear.com/ref/MCQ-FAR-01547) |  | [Investments](https://cpabear.com/textbook/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium), [Investments](https://cpabear.com/textbook/far/assets/investments#available-for-sale-securities) |
+| 6.5 | Equity securities and the measurement alternative | Lesson | 8 | Decision tree with a price history for each branch | [FAR-00272](https://cpabear.com/ref/MCQ-FAR-00272) | TBS-FAR-00031 | [Investments](https://cpabear.com/textbook/far/assets/investments#equity-securities) |
+| 6.6 | The equity method | Worked problem | 12 | Investment T-account, one event at a time | [FAR-00275](https://cpabear.com/ref/MCQ-FAR-00275) | TBS-FAR-00032 | [Investments](https://cpabear.com/textbook/far/assets/investments#equity-method-investments) |
+| 6.7 | Into and out of the equity method | Worked problem | 10 | One stake that grows, then an investment account that runs down to zero | [FAR-01618](https://cpabear.com/ref/MCQ-FAR-01618) |  | [Investments](https://cpabear.com/textbook/far/assets/investments#moving-to-the-equity-method), [Investments](https://cpabear.com/textbook/far/assets/investments#excess-of-cost-over-book-value) |
+| 6.8 | Intangible assets: recognize, amortize, impair | Lesson | 10 | Two columns, finite and indefinite, with the test for each | [FAR-00288](https://cpabear.com/ref/MCQ-FAR-00288) |  | [Intangible Assets](https://cpabear.com/textbook/far/assets/intangible-assets#recognizing-intangible-assets) |
+| 6.9 | Purchased software and cloud computing costs | Worked problem | 9 | Project timeline: expense, capitalize, expense | [FAR-00299](https://cpabear.com/ref/MCQ-FAR-00299) | TBS-FAR-00034 | [Intangible Assets](https://cpabear.com/textbook/far/assets/intangible-assets#purchased-software) |
 
 ### 7. Payables, contingencies, and commitments
 
@@ -155,9 +164,11 @@ Real case to open 6.3: Silicon Valley Bank, year-end 2022: held-to-maturity secu
 | 7.2 | Exit costs and one-time termination benefits | Worked problem | 8 | Timeline: communicated, minimum retention period, last day | [FAR-00337](https://cpabear.com/ref/MCQ-FAR-00337) | TBS-FAR-00065 | [Current Liabilities](https://cpabear.com/textbook/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420) |
 | 7.3 | Asset retirement obligations | Worked problem | 9 | Liability climbing by accretion as the asset steps down | [FAR-00340](https://cpabear.com/ref/MCQ-FAR-00340) | TBS-FAR-00035 | [Current Liabilities](https://cpabear.com/textbook/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20) |
 | 7.4 | Loss and gain contingencies | Lesson | 9 | Two-by-two: likelihood against whether it can be estimated | [FAR-00360](https://cpabear.com/ref/MCQ-FAR-00360) |  | [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#three-likelihood-categories) |
-| 7.5 | Commitments, guarantees, warranties, and premiums | Worked problem | 10 | Warranty liability T-account over two years | [FAR-00398](https://cpabear.com/ref/MCQ-FAR-00398) | TBS-FAR-00048 | [Commitments and Warranties](https://cpabear.com/textbook/far/liabilities/commitments-and-warranties#commitments), [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#guarantees) |
-| 7.6 | Payables reconciliation and cutoff | Worked problem | 9 | Vendor statement matched to the ledger | [FAR-00955](https://cpabear.com/ref/MCQ-FAR-00955) |  | [Reconciling Inventory, PP&E, and Payables](https://cpabear.com/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities) |
-| 7.7 | Simulation: review a draft contingencies note | Simulation | 12 | The exam view, exhibits first |  | TBS-FAR-00067 | [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies) |
+| 7.5 | Cleanup costs, insurance, and claims nobody has made | Worked problem | 10 | A loss and its recovery, each on its own line with its own test | [FAR-01580](https://cpabear.com/ref/MCQ-FAR-01580) |  | [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities), [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries) |
+| 7.6 | Commitments, guarantees, warranties, and premiums | Worked problem | 10 | Warranty liability T-account over two years | [FAR-00398](https://cpabear.com/ref/MCQ-FAR-00398) | TBS-FAR-00048 | [Commitments and Warranties](https://cpabear.com/textbook/far/liabilities/commitments-and-warranties#commitments), [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#guarantees) |
+| 7.7 | Read the contracts for commitments | Worked problem | 10 | A stack of contracts, minutes, and letters, sorted into an accrual, a note, or nothing | [FAR-01571](https://cpabear.com/ref/MCQ-FAR-01571) |  | [Commitments and Warranties](https://cpabear.com/textbook/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation), [Commitments and Warranties](https://cpabear.com/textbook/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations) |
+| 7.8 | Payables reconciliation and cutoff | Worked problem | 9 | Vendor statement matched to the ledger | [FAR-00955](https://cpabear.com/ref/MCQ-FAR-00955) |  | [Reconciling Inventory, PP&E, and Payables](https://cpabear.com/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities) |
+| 7.9 | Simulation: review a draft contingencies note | Simulation | 12 | The exam view, exhibits first |  | TBS-FAR-00067 | [Contingencies](https://cpabear.com/textbook/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies) |
 
 ### 8. Debt
 
@@ -186,7 +197,7 @@ Real case to open 9.4: Nvidia, 2024: a ten-for-one stock split ([Form 8-K](https
 
 ### 10. Revenue from contracts
 
-Real case to open 10.8: Starbucks cards: money loaded on a card is a liability until it is spent, and some never is. The figures still need to be taken from the [fiscal 2025 Form 10-K](https://s203.q4cdn.com/326826266/files/doc_financials/2025/q4/SBUX-9-28-2025-10-K-FINAL.pdf).
+Real case to open 10.11: Starbucks cards: money loaded on a card is a liability until it is spent, and some never is. The figures still need to be taken from the [fiscal 2025 Form 10-K](https://s203.q4cdn.com/326826266/files/doc_financials/2025/q4/SBUX-9-28-2025-10-K-FINAL.pdf).
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
@@ -195,10 +206,13 @@ Real case to open 10.8: Starbucks cards: money loaded on a card is a liability u
 | 10.3 | Step 3: the transaction price | Worked problem | 10 | Price tag adjusted one feature at a time | [FAR-00510](https://cpabear.com/ref/MCQ-FAR-00510) | TBS-FAR-00058 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-3-determine-the-transaction-price) |
 | 10.4 | Step 4: allocating the price | Worked problem | 8 | One bar split by standalone selling prices | [FAR-00517](https://cpabear.com/ref/MCQ-FAR-00517) | TBS-FAR-00044 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price) |
 | 10.5 | Step 5: over time or at a point in time | Worked problem | 11 | Construction progress with revenue and contract balance | [FAR-00519](https://cpabear.com/ref/MCQ-FAR-00519) |  | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue) |
-| 10.6 | Costs to obtain and fulfill a contract | Worked problem | 7 | Cost sorter: asset or expense, then amortization | [FAR-00526](https://cpabear.com/ref/MCQ-FAR-00526) | TBS-FAR-00026 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract) |
-| 10.7 | Principal or agent, consignment, bill-and-hold, and repurchase | Lesson | 9 | Who controls the goods? The same picture for each | [FAR-00527](https://cpabear.com/ref/MCQ-FAR-00527) | TBS-FAR-00049 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent) |
-| 10.8 | Returns, warranties, gift cards, and licenses | Worked problem | 10 | 100 units sold, with the expected returns grayed out | [FAR-00532](https://cpabear.com/ref/MCQ-FAR-00532) |  | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#warranties) |
-| 10.9 | Simulation: two long-term contracts and an expected loss | Simulation | 14 | The exam view, exhibits first |  | TBS-FAR-00078 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue) |
+| 10.6 | When the price changes after the deal | Worked problem | 10 | A price change shared over what is done and what is not yet | [FAR-01596](https://cpabear.com/ref/MCQ-FAR-01596) |  | [Revenue Recognition (ASC 606)](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price), [Revenue Recognition (ASC 606)](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#allocating-variable-consideration) |
+| 10.7 | A long-term contract, year by year | Worked problem | 10 | Three years of costs, billings, and collections in one schedule | [FAR-01604](https://cpabear.com/ref/MCQ-FAR-01604) |  | [Revenue Recognition (ASC 606)](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time), [Revenue Recognition (ASC 606)](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts) |
+| 10.8 | Contract asset, receivable, or contract liability? | Worked problem | 10 | Who has done what, on two sides of one contract | [FAR-01602](https://cpabear.com/ref/MCQ-FAR-01602) |  | [Revenue Recognition (ASC 606)](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities), [Revenue Recognition (ASC 606)](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#presentation-and-disclosure) |
+| 10.9 | Costs to obtain and fulfill a contract | Worked problem | 7 | Cost sorter: asset or expense, then amortization | [FAR-00526](https://cpabear.com/ref/MCQ-FAR-00526) | TBS-FAR-00026 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract) |
+| 10.10 | Principal or agent, consignment, bill-and-hold, and repurchase | Lesson | 9 | Who controls the goods? The same picture for each | [FAR-00527](https://cpabear.com/ref/MCQ-FAR-00527) | TBS-FAR-00049 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent) |
+| 10.11 | Returns, warranties, gift cards, and licenses | Worked problem | 10 | 100 units sold, with the expected returns grayed out | [FAR-00532](https://cpabear.com/ref/MCQ-FAR-00532) |  | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#warranties) |
+| 10.12 | Simulation: two long-term contracts and an expected loss | Simulation | 14 | The exam view, exhibits first |  | TBS-FAR-00078 | [Revenue Recognition](https://cpabear.com/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue) |
 
 ### 11. Leases
 
@@ -208,6 +222,9 @@ Real case to open 10.8: Starbucks cards: money loaded on a card is a liability u
 | 11.2 | Measuring the lease liability and the right-of-use asset | Worked problem | 9 | Payments sorted in or out, then discounted | [FAR-00551](https://cpabear.com/ref/MCQ-FAR-00551) | TBS-FAR-00080 | [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#measuring-the-lease-liability-and-rou-asset) |
 | 11.3 | The operating lease, year by year | Worked problem | 9 | Flat cost line with interest and the plug beneath it | [FAR-00554](https://cpabear.com/ref/MCQ-FAR-00554) |  | [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#lessee-operating-lease-accounting) |
 | 11.4 | The finance lease, and the two compared | Worked problem | 10 | Same lease in both methods on one chart | [FAR-00559](https://cpabear.com/ref/MCQ-FAR-00559) | TBS-FAR-00045 | [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#lessee-finance-lease-accounting) |
+| 11.5 | Four lease liabilities, worked | Worked problem | 12 | Four short problems, each with one catch | [FAR-00560](https://cpabear.com/ref/MCQ-FAR-00560) |  | [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#initial-measurement), [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception) |
+| 11.6 | Four lease questions after day one | Worked problem | 11 | The same leases a year later, one short problem for each | [FAR-01287](https://cpabear.com/ref/MCQ-FAR-01287) |  | [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions), [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset), [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases) |
+| 11.7 | Simulation: index-based rent and a renewal | Simulation | 12 | The exam view, exhibits first |  | TBS-FAR-00060 | [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#lease-payments), [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#lease-term), [Lease Accounting](https://cpabear.com/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception) |
 
 ### 12. Income taxes
 
@@ -220,17 +237,25 @@ Real case to open 12.4: Citigroup, fourth quarter of 2017: a \$22.6 billion char
 | 12.3 | The full tax provision, start to finish | Worked problem | 12 | One worksheet leading to one entry | [FAR-00578](https://cpabear.com/ref/MCQ-FAR-00578) | TBS-FAR-00079 | [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense) |
 | 12.4 | Valuation allowance, rate changes, and loss carryforwards | Worked problem | 10 | Deferred tax asset shrinking for each reason | [FAR-00580](https://cpabear.com/ref/MCQ-FAR-00580) | TBS-FAR-00046 | [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance) |
 | 12.5 | Uncertain tax positions | Worked problem | 7 | More likely than not, then the cumulative probability table | [FAR-00584](https://cpabear.com/ref/MCQ-FAR-00584) | TBS-FAR-00059 | [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#uncertain-tax-positions) |
+| 12.6 | Four tax questions about one year | Worked problem | 10 | One company's year, and four different tax numbers | [FAR-00590](https://cpabear.com/ref/MCQ-FAR-00590) |  | [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-asset), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings) |
+| 12.7 | Four tax questions when plans change | Worked problem | 10 | Four events, and what each does to the year's tax expense | [FAR-00596](https://cpabear.com/ref/MCQ-FAR-00596) |  | [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#net-operating-losses), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#later-changes-in-uncertain-tax-positions), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation) |
+| 12.8 | Simulation: a tax provision with a new rate | Simulation | 12 | The exam view, exhibits first |  | TBS-FAR-00046 | [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense), [Accounting for Income Taxes](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes) |
 
 ### 13. Changes, errors, later events, and fair value
 
-Real case to open 13.2: Hertz, 2015: a restatement that, with earlier revisions, cut reported pretax income by \$235 million ([SEC](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf)).
+Real case to open 13.3: Hertz, 2015: a restatement that, with earlier revisions, cut reported pretax income by \$235 million ([SEC](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf)).
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
 | 13.1 | Accounting changes: prospective or retrospective? | Lesson | 9 | Timeline: which years change | [FAR-00598](https://cpabear.com/ref/MCQ-FAR-00598) | TBS-FAR-00041 | [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance) |
-| 13.2 | Correcting errors | Worked problem | 12 | Two-year grid with the error traced through income and equity | [FAR-00606](https://cpabear.com/ref/MCQ-FAR-00606) | TBS-FAR-00042 | [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections), [Adjusting Journal Entries](https://cpabear.com/textbook/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different) |
-| 13.3 | Subsequent events | Lesson | 8 | Timeline: did the condition exist at year-end? | [FAR-00679](https://cpabear.com/ref/MCQ-FAR-00679) | TBS-FAR-00050 | [Subsequent Events](https://cpabear.com/textbook/far/special-topics-and-transactions/subsequent-events#the-evaluation-period) |
-| 13.4 | Fair value: markets, approaches, and the three levels | Lesson | 10 | Two markets compared, then the hierarchy pyramid | [FAR-00693](https://cpabear.com/ref/MCQ-FAR-00693) | TBS-FAR-00047 | [Fair Value Measurement](https://cpabear.com/textbook/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means) |
+| 13.2 | From LIFO to FIFO | Worked problem | 10 | Two years of statements, before and after the change | [FAR-01536](https://cpabear.com/ref/MCQ-FAR-01536) |  | [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle), [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures) |
+| 13.3 | Correcting errors | Worked problem | 12 | Two-year grid with the error traced through income and equity | [FAR-00606](https://cpabear.com/ref/MCQ-FAR-00606) | TBS-FAR-00042 | [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections), [Adjusting Journal Entries](https://cpabear.com/textbook/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different) |
+| 13.4 | One error, two years | Worked problem | 10 | Four errors traced through two years, some of which fix themselves | [FAR-01539](https://cpabear.com/ref/MCQ-FAR-01539) |  | [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors), [Accounting Changes and Error Corrections](https://cpabear.com/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-an-asset-charged-to-expense) |
+| 13.5 | Subsequent events | Lesson | 8 | Timeline: did the condition exist at year-end? | [FAR-00679](https://cpabear.com/ref/MCQ-FAR-00679) | TBS-FAR-00050 | [Subsequent Events](https://cpabear.com/textbook/far/special-topics-and-transactions/subsequent-events#the-evaluation-period) |
+| 13.6 | Ten events after year-end | Worked problem | 10 | A timeline from year-end to the day the statements are out, with ten events on it | [FAR-01511](https://cpabear.com/ref/MCQ-FAR-01511) |  | [Subsequent Events](https://cpabear.com/textbook/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice), [Subsequent Events](https://cpabear.com/textbook/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements) |
+| 13.7 | Fair value: markets, approaches, and the three levels | Lesson | 10 | Two markets compared, then the hierarchy pyramid | [FAR-00693](https://cpabear.com/ref/MCQ-FAR-00693) | TBS-FAR-00047 | [Fair Value Measurement](https://cpabear.com/textbook/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means) |
+| 13.8 | Which market, and which use? | Worked problem | 10 | One asset priced in two markets, and one piece of land with two uses | [FAR-01496](https://cpabear.com/ref/MCQ-FAR-01496) |  | [Fair Value Measurement](https://cpabear.com/textbook/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market), [Fair Value Measurement](https://cpabear.com/textbook/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use) |
+| 13.9 | The fair value option, and net asset value | Worked problem | 10 | One loan with and without the option, and a fund that has no level | [FAR-01504](https://cpabear.com/ref/MCQ-FAR-01504) |  | [Fair Value Measurement](https://cpabear.com/textbook/far/special-topics-and-transactions/fair-value-measurement#fair-value-option), [Fair Value Measurement](https://cpabear.com/textbook/far/special-topics-and-transactions/fair-value-measurement#scope-exceptions-and-the-nav-practical-expedient) |
 
 ### 14. Consolidations and foreign currency
 
@@ -250,12 +275,15 @@ Real case to open 15.2: The ALS Ice Bucket Challenge, 2014: \$115 million raised
 |---|---|---|---:|---|---|---|---|
 | 15.1 | How not-for-profit statements differ | Lesson | 9 | Business and not-for-profit statements side by side | [FAR-00712](https://cpabear.com/ref/MCQ-FAR-00712) | TBS-FAR-00053 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#financial-statements-overview) |
 | 15.2 | Contributions: conditional, unconditional, and restricted | Worked problem | 11 | Pledge flowchart, then the release between columns | [FAR-00721](https://cpabear.com/ref/MCQ-FAR-00721) | TBS-FAR-00012 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#contributions-general-rules) |
-| 15.3 | Contributed services, gifts in kind, and passing gifts through | Lesson | 9 | Donor, agent, and beneficiary as three figures | [FAR-00731](https://cpabear.com/ref/MCQ-FAR-00731) | TBS-FAR-00068 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#contributed-services) |
-| 15.4 | The statement of activities and functional expenses | Worked problem | 9 | Matrix of expenses by nature and by function | [FAR-00715](https://cpabear.com/ref/MCQ-FAR-00715) | TBS-FAR-00013 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#statement-of-activities) |
-| 15.5 | A not-for-profit statement of financial position, worked | Worked problem | 13 | Trial balance, eight adjustments, finished statement | [FAR-00750](https://cpabear.com/ref/MCQ-FAR-00750) | TBS-FAR-00017 | [Worked Example: NFP Statement of Financial Position](https://cpabear.com/textbook/far/specialized-reporting/nfp-statement-of-financial-position#the-facts) |
-| 15.6 | Not-for-profit cash flows | Worked problem | 7 | Restricted gifts routed to operating or financing | [FAR-00717](https://cpabear.com/ref/MCQ-FAR-00717) | TBS-FAR-00014 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows) |
-| 15.7 | Governments 1: measurement focus and basis of accounting | Lesson | 9 | One truck purchase shown in both sets of statements | [FAR-00778](https://cpabear.com/ref/MCQ-FAR-00778) | TBS-FAR-00015 | [Governmental Accounting](https://cpabear.com/textbook/far/specialized-reporting/governmental-accounting#fund-accounting) |
-| 15.8 | Governments 2: choosing the right fund | Lesson | 9 | A city map with each activity's fund | [FAR-00789](https://cpabear.com/ref/MCQ-FAR-00789) | TBS-FAR-00062 | [Governmental Accounting](https://cpabear.com/textbook/far/specialized-reporting/governmental-accounting#the-three-fund-categories) |
+| 15.3 | A pledge paid over five years | Worked problem | 10 | A pledge, its discount, and its allowance, drawn down year by year | [FAR-01516](https://cpabear.com/ref/MCQ-FAR-01516) |  | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#unconditional-promises-to-give-pledges), [Worked Example: NFP Statement of Financial Position](https://cpabear.com/textbook/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge) |
+| 15.4 | Contributed services, gifts in kind, and passing gifts through | Lesson | 9 | Donor, agent, and beneficiary as three figures | [FAR-00731](https://cpabear.com/ref/MCQ-FAR-00731) | TBS-FAR-00068 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#contributed-services) |
+| 15.5 | The statement of activities and functional expenses | Worked problem | 9 | Matrix of expenses by nature and by function | [FAR-00715](https://cpabear.com/ref/MCQ-FAR-00715) | TBS-FAR-00013 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#statement-of-activities) |
+| 15.6 | A not-for-profit statement of financial position, worked | Worked problem | 13 | Trial balance, eight adjustments, finished statement | [FAR-00750](https://cpabear.com/ref/MCQ-FAR-00750) | TBS-FAR-00017 | [Worked Example: NFP Statement of Financial Position](https://cpabear.com/textbook/far/specialized-reporting/nfp-statement-of-financial-position#the-facts) |
+| 15.7 | Endowments and their returns | Worked problem | 10 | One fund with its gift, its returns, and its spending in layers | [FAR-01523](https://cpabear.com/ref/MCQ-FAR-01523) |  | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#investments), [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#underwater-endowments) |
+| 15.8 | Find what is wrong with a not-for-profit's draft | Worked problem | 10 | A food bank's draft beside its papers, corrected line by line | [FAR-01514](https://cpabear.com/ref/MCQ-FAR-01514) |  | [Worked Example: NFP Statement of Financial Position](https://cpabear.com/textbook/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps), [Worked Example: NFP Statement of Financial Position](https://cpabear.com/textbook/far/specialized-reporting/nfp-statement-of-financial-position#adjusting-entries) |
+| 15.9 | Not-for-profit cash flows | Worked problem | 7 | Restricted gifts routed to operating or financing | [FAR-00717](https://cpabear.com/ref/MCQ-FAR-00717) | TBS-FAR-00014 | [Not-for-Profit Accounting](https://cpabear.com/textbook/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows) |
+| 15.10 | Governments 1: measurement focus and basis of accounting | Lesson | 9 | One truck purchase shown in both sets of statements | [FAR-00778](https://cpabear.com/ref/MCQ-FAR-00778) | TBS-FAR-00015 | [Governmental Accounting](https://cpabear.com/textbook/far/specialized-reporting/governmental-accounting#fund-accounting) |
+| 15.11 | Governments 2: choosing the right fund | Lesson | 9 | A city map with each activity's fund | [FAR-00789](https://cpabear.com/ref/MCQ-FAR-00789) | TBS-FAR-00062 | [Governmental Accounting](https://cpabear.com/textbook/far/specialized-reporting/governmental-accounting#the-three-fund-categories) |
 
 ### 16. Public companies, other frameworks, and ratios
 
@@ -284,17 +312,17 @@ In December 2026 the owner chose the pilot's format for this section too, after 
 | 2.1 | Demand notes, acceleration clauses, refinancing, a sinking fund, and offsetting |
 | 2.2 | Net sales, and the new note that breaks expenses down (ASU 2024-03) |
 | 2.4 | Pension amounts, and an investee's OCI |
-| 2.5 | Reconciling the shares, and the noncontrolling interest column |
-| 2.6 | A customer's note against a loan, and distributions from an equity method investee |
-| 2.7 | Payables for equipment |
-| 2.8 | Cash flows that may be reported net |
-| 2.9 | Working out income taxes paid |
-| 2.10 | Segments, related parties, concentrations, and the income tax note (ASU 2023-09) |
+| 2.6 | Reconciling the shares, and the noncontrolling interest column |
+| 2.9 | A customer's note against a loan, and distributions from an equity method investee |
+| 2.11 | Payables for equipment |
+| 2.12 | Cash flows that may be reported net |
+| 2.14 | Working out income taxes paid |
+| 2.15 | Segments, related parties, concentrations, and the income tax note (ASU 2023-09) |
 | 3.1 | Petty cash and overdrafts |
 | 3.2 | Certified and stale checks, transfers between accounts, and the proof of cash |
-| 3.3 | Credit balances, and receivables that do not come from customers |
-| 3.4 | Using the cash price to value a note |
-| 3.6 | Reductions that are not collections |
+| 3.4 | Credit balances, and receivables that do not come from customers |
+| 3.5 | Using the cash price to value a note |
+| 3.7 | Reductions that are not collections |
 | 4.1 | Purchase discounts, gross and net |
 | 4.4 | Firm purchase commitments |
 | 4.5 | Returns, discounts, and shrinkage |
@@ -304,17 +332,17 @@ In December 2026 the owner chose the pilot's format for this section too, after 
 | 5.3 | Component and composite depreciation, and depletion |
 | 5.4 | Sharing a loss over a group of assets |
 | 5.5 | A plan of sale that changes, and an asset to be abandoned |
-| 5.6 | Testing additions, and construction in progress |
+| 5.7 | Testing additions, and construction in progress |
 | 6.2 | An available-for-sale bond bought at a discount, and moving between categories |
-| 6.5 | Intra-entity profits, an investee's OCI, and moving to the equity method |
-| 6.6 | Crypto assets, franchises, and costs that are always expensed |
-| 6.7 | Maintenance and training, and the cash flows of a hosting arrangement |
+| 6.6 | Intra-entity profits, an investee's OCI, and moving to the equity method |
+| 6.8 | Crypto assets, franchises, and costs that are always expensed |
+| 6.9 | Maintenance and training, and the cash flows of a hosting arrangement |
 | 7.1 | Payroll, sales, and property taxes, and sabbatical leave |
 | 7.2 | Changes in the liability |
 | 7.3 | Conditional obligations |
 | 7.4 | Unasserted claims, insurance recoveries, and environmental cleanup |
-| 7.5 | Unconditional purchase obligations, rebates, and changes in a warranty estimate |
-| 7.6 | Payroll liabilities, and truing up an accrual |
+| 7.6 | Unconditional purchase obligations, rebates, and changes in a warranty estimate |
+| 7.8 | Payroll liabilities, and truing up an accrual |
 | 8.2 | Installment notes |
 | 8.5 | Induced conversions |
 | 8.6 | Retiring part of an issue, and in-substance defeasance |
@@ -328,7 +356,7 @@ In December 2026 the owner chose the pilot's format for this section too, after 
 | 10.3 | A financing component, noncash consideration, payments to a customer, and implicit price concessions |
 | 10.4 | Allocating variable consideration, and a price that changes later |
 | 10.5 | Progress that cannot be measured, acceptance clauses, and contract assets and liabilities |
-| 10.8 | Nonrefundable upfront fees |
+| 10.11 | Nonrefundable upfront fees |
 | 11.1 | Lease and nonlease components |
 | 11.2 | Initial direct costs |
 | 11.3 | Impairment of the right-of-use asset |
@@ -339,19 +367,19 @@ In December 2026 the owner chose the pilot's format for this section too, after 
 | 12.4 | Tax credit carryforwards |
 | 12.7 | Reversals at different enacted rates |
 | 13.1 | When applying a change to past years is impracticable |
-| 13.2 | An asset charged to expense |
-| 13.3 | Pro forma data, and statements issued again |
-| 13.4 | The fair value option, the fair value of a liability, and the net asset value expedient |
+| 13.3 | An asset charged to expense |
+| 13.5 | Pro forma data, and statements issued again |
+| 13.7 | The fair value option, the fair value of a liability, and the net asset value expedient |
 | 14.1 | Acquisition costs, and pushdown accounting |
 | 14.2 | When the parent keeps its books on the equity method |
 | 14.4 | Earnings per share and cash flows with a noncontrolling interest |
 | 14.5 | A loan in a foreign currency |
 | 15.2 | Intentions, bequests, and conditional gifts received in advance |
-| 15.3 | Free use of a building, and collection items |
-| 15.4 | Joint costs, and fundraising events |
-| 15.5 | Term and underwater endowments |
-| 15.7 | Property taxes collected in advance |
-| 15.8 | Special assessments, and a fund for bond money |
+| 15.4 | Free use of a building, and collection items |
+| 15.5 | Joint costs, and fundraising events |
+| 15.6 | Term and underwater endowments |
+| 15.10 | Property taxes collected in advance |
+| 15.11 | Special assessments, and a fund for bond money |
 | 16.1 | Filer categories, and inventory in a 10-Q |
 | 16.2 | A net loss, and earnings per share for discontinued operations |
 | 16.3 | A bond issued at a discount, and securities converted during the year |

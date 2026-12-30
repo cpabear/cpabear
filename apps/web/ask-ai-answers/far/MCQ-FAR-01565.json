@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01565",
+  "hash": "ba902d59777e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000. Neither the dividends nor the unrealized gain belongs on the income statement, so income before income taxes is $300,000 + $20,000 - $40,000 = $280,000, and 75% of that is $210,000.\n\n**$195,000.** This removes the gain and leaves the dividends as an expense: ($300,000 - $40,000) × 75%. Dividends are paid in cash, which makes them feel like a cost. But they are the owners' share of what Panda has already earned. They come out of retained earnings.\n\n**$210,000.** This is the answer. Tax on $280,000 is $70,000, which leaves $210,000.\n\n**$225,000.** This accepts the draft and only takes off the tax: $300,000 × 75%. The two errors work in opposite directions, so part of each is hidden by the other. They are not the same size, and what remains is an overstatement of $20,000 before tax.\n\n**$240,000.** This adds back the dividends and keeps the gain: ($300,000 + $20,000) × 75%. For available-for-sale debt securities, a rise in fair value goes to other comprehensive income while the securities are held. It reaches net income only when they are sold.\n\nThe tax follows the corrected income. Panda gets no deduction for the dividends that it pays, so adding them back raises its tax as well. The gain's own tax effect goes with the gain to other comprehensive income, where it is reported at $30,000.",
+      "followups": [
+        "What is Panda's comprehensive income for Year 2?",
+        "What if the securities were trading securities?",
+        "Where do the dividends appear in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which items reach net income at all. Two kinds of change in equity do not.\n\n**Distributions to owners.** Net income measures what the company earned for its owners. A dividend hands some of those earnings over. It is not a cost of earning them, so it is never an expense, whether or not it has been paid. It reduces retained earnings and appears on the statement of changes in stockholders' equity. A company also gets no tax deduction for it.\n\n**Other comprehensive income.** GAAP keeps a short list of gains and losses out of net income until something more happens. An unrealized gain or loss on an available-for-sale debt security is on the list. While the security is held, the gain goes to other comprehensive income, net of tax. When the security is sold, it is reclassified to net income. A trading security is different: its unrealized gains go to net income right away.\n\nWhen a draft has either item on the income statement, take it out before you compute tax. The order matters, because tax depends on the corrected income.\n\nFor Panda, $300,000 + $20,000 - $40,000 = $280,000 before tax. Less tax of $70,000, net income is $210,000. The gain is reported in other comprehensive income at $40,000 × 75% = $30,000. See [Which Statement](/textbook/far/financial-statement-presentation/income-statement#which-statement).",
+      "followups": [
+        "What else is reported in other comprehensive income?",
+        "What happens in the year when the securities are sold?",
+        "How do dividends differ from interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01565.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add back the dividends.** They are a distribution to owners, not an expense: $300,000 + $20,000 = $320,000.\n2. **Remove the unrealized gain.** Panda still holds the available-for-sale debt securities, so the gain belongs in other comprehensive income: $320,000 - $40,000 = $280,000.\n3. **Compute the tax on the corrected income.** $280,000 × 25% = $70,000.\n4. **Subtract it.** $280,000 - $70,000 = **$210,000**.\n\nWatch the direction in steps 1 and 2. The draft had *deducted* the dividends, so the correction adds. It had *added* the gain, so the correction subtracts. Reversing both signs gives $320,000 before the tax and $240,000 after it, which happens to match the choice that corrects the dividends alone.\n\nA second slip is to add the $20,000 back after tax. Dividends are not deductible, so they are part of the income that is taxed.",
+      "followups": [
+        "How much was the draft's net income overstated?",
+        "What if Panda had sold the securities at year-end?",
+        "What is the ending effect on retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01565.mcq-explain-choices": 1,
+    "MCQ-FAR-01565.mcq-concept": 1,
+    "MCQ-FAR-01565.mcq-steps": 1
+  }
+}

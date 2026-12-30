@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01515",
+  "hash": "f5260078248a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The donor's letter is the best support, because the class of net assets depends on whether a donor set a limit, and the letter is where the donor set it.\n\n**The donor's letter that limits the gift to building a clinic.** This is the answer. It names who gave the money and what it may be used for. It comes from outside Bruin, from the only party in this list that can create a donor restriction.\n\n**The bank's letter that shows $240,000 in a Clinic Fund account.** This is strong evidence for a different question: does the cash exist? The account's name is tempting, but the bank only repeats the name that Bruin gave it. Bruin could open an account with that name and fill it with general money.\n\n**The board's minutes that set aside $240,000 for a new clinic.** Minutes prove what the board decided. A board can reverse its decision at its next meeting, so the money would be board-designated, a part of net assets without donor restrictions. If this were the only paper, the amount would be in the wrong class.\n\n**The builder's contract that sets a $240,000 price for a clinic.** The matching amount makes this look relevant. A contract shows what Bruin has agreed to pay for a building, and Bruin could pay for it from any source, even a loan. It says nothing about a donor.",
+      "followups": [
+        "What would a complete file for this gift hold?",
+        "How is a board designation shown on the statement?",
+        "Where on the statement does the $240,000 of cash go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a classification rests on, and which paper can prove it.\n\nEvery amount in a statement makes several claims at once. For this one, the claims are that the $240,000 exists, that it belongs to Bruin, and that a donor has limited its use. Different papers prove different claims. A document can be perfectly reliable and still answer the wrong question.\n\nThe claim here is about the class. A not-for-profit entity reports net assets as with donor restrictions only when a donor, or a law, has limited their use. That limit comes from outside the organization, and the organization cannot remove it alone. So the proof has to show the donor's words: a gift letter, a signed pledge card, a grant agreement, or a will.\n\nThree kinds of paper are often mistaken for it:\n\n- **Bank records** prove that money is there and how much. The name of an account is the customer's own label.\n- **Board minutes** prove a designation. The board can undo it, so the amount stays without donor restrictions.\n- **Contracts and budgets** prove plans for spending.\n\nThe same test works for a whole balance. List each amount in the restricted class, and put a donor's paper beside it. Any amount without one may belong in the other class, and any limit that has been met should have been released. See [Worked Example: A Food Bank's Draft and Six Papers](/textbook/far/specialized-reporting/nfp-statement-of-financial-position#a-food-banks-draft-and-six-papers).",
+      "followups": [
+        "When is a restriction on a building gift released?",
+        "Can a law restrict net assets without a donor?",
+        "What supports a pledge receivable at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01515.mcq-explain-choices": 1,
+    "MCQ-FAR-01515.mcq-concept": 1
+  }
+}

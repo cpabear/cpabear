@@ -238,6 +238,10 @@ ASC 360 requires gains and losses on the sale of property, plant, and equipment,
 
 Items that are **unusual in nature or infrequent in occurrence**, such as a large loss from an earthquake, stay inside income from continuing operations. They may be shown as a separate line item or disclosed in the notes, but they are reported **before tax**, not net of tax. GAAP no longer has a separate "extraordinary items" category, so discontinued operations are the only income statement section reported net of tax.
 
+<RealExample logos="norfolk-southern" title="A derailment among the operating expenses" />
+
+In February 2023, a Norfolk Southern train derailed in East Palestine, Ohio. The railroad's income statement for 2023 has a line called "Eastern Ohio incident," \$1,116 million, among its railway operating expenses ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/R3.htm)). The amount is before tax. It is part of the \$9,305 million of operating expenses that leave \$2,851 million of income from railway operations, and the year's tax is on one line further down. Nothing at the foot of the statement is called extraordinary or shown net of tax.
+
 <MultipleChoice id="MCQ-FAR-00048">
 
 During Year 2, a tornado destroyed one of Grizzly Inc.'s warehouses, causing an uninsured loss of \$300,000. Tornadoes are rare where the warehouse stood, so the loss is both unusual in nature and infrequent in occurrence. Grizzly has no discontinued operations. How should Grizzly report the loss in its Year 2 income statement?
@@ -526,6 +530,12 @@ chart h=560 x=0..13 y=500..900:100 $ right=20 xt="2 Before, 8.5 Held for sale"
 - span 4.4,795 4.4,655 anchor=start ;; $150 loss
 - span 9.4,705 9.4,655 anchor=start ;; $60 gain
 ```
+
+Amounts sometimes change after the sale is over. When a company adjusts, in a later year, something that it had reported in discontinued operations, such as a reserve for environmental or warranty claims from a business that it sold, the adjustment is shown separately in discontinued operations too, in the year when it is made.
+
+<RealExample logos="ppg" title="Gains from sold businesses, on the wrong line" />
+
+PPG, the paint company, had sold its glass and fiberglass businesses and reported them as discontinued operations. The SEC found that in 2017 it released about \$7.1 million of reserves that it had kept for those businesses and recorded the gains in continuing operations, when they "should have been classified as income from discontinued operations" ([SEC order, September 26, 2019](https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf)). Net income was the same either way, but income from continuing operations, the figure that investors carry into the next year, was too high. PPG restated its results in June 2018, and it settled with the SEC without admitting or denying the findings.
 
 <MultipleChoice id="MCQ-FAR-00053">
 
@@ -861,6 +871,339 @@ What net foreign currency transaction gain should Bear report in its Year 2 inco
 | **Net transaction gain** | | **\$3,000** |
 
 Only the receivable and payable denominated in euros are remeasured. Where the counterparty is located does not matter.
+
+</MultipleChoice>
+
+---
+
+## Correcting a Draft Income Statement {/* #correcting-a-draft-income-statement */}
+
+A draft income statement goes wrong in three ways. An item sits on the wrong line, it belongs on another statement, or it belongs to another year. So ask three questions about each item: **which line, which statement, and which year?**
+
+Black Bear Inc. makes tents. In October, Year 2, it sold its ski shops, one of its two lines of business, and the sale was a strategic shift with a major effect on its results. Its tax rate is 25%, and its accountant's first draft for Year 2 looks like this:
+
+```statement
+Black Bear Inc.
+Income Statement (Draft)
+Year Ended December 31, Year 2
+
+| Draft
+Net sales | $900,000
+Cost of goods sold | 500,000
+---
+Gross profit | 400,000
+
+Operating expenses:
+  Selling expenses | 100,000
+  Administrative expenses | 105,000
+  Interest expense | 15,000
+  Dividends paid | 24,000
+---
+    Total operating expenses | 244,000
+---
+Operating income | 156,000
+Gain on available-for-sale bonds | 12,000
+---
+Income before income taxes | 168,000
+Income tax expense (25%) | 42,000
+---
+Income from continuing operations | 126,000
+Extraordinary loss from a storm, net of tax of $10,000 | (30,000)
+Discontinued operations: loss from the ski shops | (28,000)
+---
+Net income | $68,000
+===
+```
+
+These are the facts behind it:
+
+- Cost of goods sold includes \$20,000 of freight on tents shipped to customers.
+- The storm hit Black Bear's own warehouse. The loss was \$40,000 before tax, and no storm like it had ever reached the town.
+- The bonds are still on hand. Their fair value rose by \$12,000 during the year.
+- The ski shops lost \$28,000 before tax, including the loss on their sale.
+- Net sales include \$30,000 for tents that cost \$18,000. The customer ordered them in December, FOB shipping point, and they left the warehouse on January 3, Year 3.
+- Salespeople earned \$12,000 of commissions on December's sales. Nothing was recorded, because the commissions were paid in January.
+
+### Which Line {/* #which-line */}
+
+Four items belong on this statement and in this year, but not where the draft has them.
+
+**Freight-out** is a selling expense. Moving the \$20,000 raises gross profit and leaves operating income alone.
+
+```journal
+Dr. Selling expenses[x] 20,000
+Cr. Cost of goods sold[x] 20,000
+```
+
+**Interest expense** is the cost of borrowing, not of selling tents, so it goes below operating income. Operating income rises by \$15,000, and income before taxes does not change.
+
+**The storm loss** is unusual, but it is still part of continuing operations, and it is shown before tax. The \$40,000 gets a line of its own (describing it in the notes would do, too). GAAP does not say where in continuing operations a storm loss goes, but an impairment loss on an asset that a company keeps using belongs in operating income. This loss is damage to a warehouse that Black Bear works from, so its line goes with the operating expenses. The \$10,000 of tax that the loss saves becomes part of the one line for income tax expense. Operating income falls by \$40,000 and income from continuing operations by \$30,000, while net income, which already had the \$30,000 in it, stays the same.
+
+```drawing
+# One amount becomes two lines
+text: The storm loss, twice. In the corrected statement, the whole $40,000 is among the operating expenses, before tax. In the draft, $30,000 was an extraordinary loss, net of the $10,000 of tax that it saves. That $10,000 is now part of income tax expense.
+slide: far/2.8/storm/3
+stack max=40000 Corrected: before tax
+- green 40000 $40,000 ;; Among the operating expenses
+stack max=40000 In the draft: net of tax
+- gray 30000 $30,000 ;; Extraordinary loss
+- (hatch) 10000 $10,000 ;; Tax saved
+```
+
+**The ski shops** are in the right place, as a discontinued operation, but at the wrong amount. Discontinued operations are the one part of the statement that is shown net of tax. The \$28,000 loss saves \$7,000 of tax, so the line is a loss of \$21,000, and net income rises by \$7,000.
+
+<MultipleChoice id="MCQ-FAR-01564">
+
+Grizzly Inc.'s draft multiple-step income statement for Year 2 shows the following:
+
+| Line | Draft |
+|---|---:|
+| Net sales | \$800,000 |
+| Cost of goods sold | 480,000 |
+| **Gross profit** | **320,000** |
+| Selling expenses | 90,000 |
+| Administrative expenses | 70,000 |
+| Interest expense | 18,000 |
+| **Operating income** | **\$142,000** |
+
+Cost of goods sold includes \$24,000 of freight on goods shipped to customers. What amounts should Grizzly report as gross profit and operating income for Year 2, respectively?
+
+- \$320,000; \$160,000
+  > This moves the interest expense but leaves the freight in cost of goods sold. Shipping goods to customers is a selling expense, so gross profit rises by \$24,000.
+- \$344,000; \$142,000
+  > This moves the freight but leaves the interest expense above operating income. Interest is a cost of borrowing, reported below that subtotal.
+- [o] \$344,000; \$160,000
+  > Gross profit rises by the \$24,000 of freight, and operating income rises only by the \$18,000 of interest, because the freight is still deducted, now as a selling expense.
+- \$344,000; \$184,000
+  > This takes the freight out of cost of goods sold without adding it to selling expenses: \$160,000 + \$24,000. Freight moves to another line above operating income; it does not disappear.
+
+| Grizzly Inc. | Year 2 |
+|---|---:|
+| Net sales | \$800,000 |
+| Cost of goods sold (\$480,000 - \$24,000) | (456,000) |
+| **Gross profit** | **344,000** |
+| Selling expenses (\$90,000 + \$24,000) | (114,000) |
+| Administrative expenses | (70,000) |
+| **Operating income** | **160,000** |
+| Interest expense | (18,000) |
+| **Income before income taxes** | **\$142,000** |
+
+Moving an expense changes only the subtotals between its old line and its new one. Income before income taxes is \$142,000 either way.
+
+</MultipleChoice>
+
+### Which Statement {/* #which-statement */}
+
+Two items do not belong on the income statement at all.
+
+**The gain on the bonds** is unrealized. On available-for-sale debt securities, it goes to other comprehensive income, net of tax, at \$9,000 (\$12,000 less 25%). It reaches the income statement only when the bonds are sold (see [What Goes in OCI](./comprehensive-income.md#what-goes-in-oci)).
+
+```journal
+Dr. Gain on available-for-sale bonds[g] 12,000
+Cr. Unrealized gain on available-for-sale bonds, OCI[oci] 12,000
+```
+
+**A dividend** is the owners' share of what the company earned, not a cost of earning it. It comes out of retained earnings and appears on the statement of changes in stockholders' equity, whether or not it has been paid.
+
+```journal
+Dr. Dividends[ce] 24,000
+Cr. Dividends paid (expense)[x] 24,000
+```
+
+A company gets no tax deduction for the dividends it pays, so income before taxes rises by the whole \$24,000, tax expense by \$6,000, and net income by \$18,000.
+
+<MultipleChoice id="MCQ-FAR-01565">
+
+Panda Industries' draft income statement for Year 2 shows income before income taxes of \$300,000. That amount is after deducting \$20,000 of cash dividends paid to stockholders and after adding a \$40,000 unrealized gain on available-for-sale debt securities, which Panda still holds. Panda's income tax rate is 25%. What amount should Panda report as net income for Year 2?
+
+- \$195,000
+  > This removes the unrealized gain but leaves the dividends as an expense: (\$300,000 - \$40,000) × 75%. Dividends are a distribution of earnings to the owners, not a cost of earning them.
+- [o] \$210,000
+  > Income before income taxes is \$280,000 (\$300,000 + \$20,000 - \$40,000), and 75% of it remains after tax.
+- \$225,000
+  > This corrects neither item: \$300,000 × 75%. The dividends reduce retained earnings, and the unrealized gain belongs in other comprehensive income.
+- \$240,000
+  > This adds back the dividends but leaves the unrealized gain in income: (\$300,000 + \$20,000) × 75%. Unrealized gains on available-for-sale debt securities bypass net income until the securities are sold.
+
+Neither item belongs on the income statement. Adding back the dividends and removing the unrealized gain gives income before income taxes of \$280,000. Tax on it is \$70,000, so net income is \$210,000. The dividends appear in the statement of changes in stockholders' equity, and the gain goes to other comprehensive income, net of tax, at \$30,000.
+
+</MultipleChoice>
+
+### Which Year {/* #which-year */}
+
+Two items are in the wrong year.
+
+**The tents that left in January** were Black Bear's own at December 31, because FOB shipping point means that the customer takes them over when they are shipped. The sale belongs to Year 3, and so does its cost.
+
+```drawing
+# The tents were still in the warehouse at year-end
+text: A timeline. In December, Year 2, the customer orders the tents. On December 31, they are still in the warehouse. On January 3, Year 3, they are shipped, FOB shipping point, so the sale is Year 3's.
+slide: far/2.8/year
+timeline 0..12
+- year gray 0..6 Year 2
+- year green 6..12 Year 3
+- 2.2 w=380 A $30,000 order
+- 6 ^ w=380 December 31 ;; Still in the warehouse
+- 8.4 w=420 January 3 ;; Shipped, FOB shipping point: // __Year 3's sale__
+[phone]
+timeline upright 0..12
+- 1 December, Year 2 ;; A $30,000 order
+- 5.5 December 31, Year 2 ;; Still in the warehouse
+- 10 January 3, Year 3 ;; Shipped, so it is __Year 3's sale__
+```
+
+Take both out of Year 2:
+
+```journal
+Dr. Sales revenue[r] 30,000
+Cr. Accounts receivable[a] 30,000
+```
+
+```journal
+Dr. Inventory[a] 18,000
+Cr. Cost of goods sold[x] 18,000
+```
+
+Gross profit falls by \$12,000. Reversing the sale without its cost is a common mistake, and it would take \$30,000 off gross profit.
+
+**December's commissions** are an expense of Year 2, when the salespeople earned them, no matter when they were paid. Nothing on the draft points to them. A missing expense shows up only when you look at what was paid after year-end and ask which year it was for.
+
+```journal
+Dr. Selling expenses[x] 12,000
+Cr. Commissions payable[l] 12,000
+```
+
+<MultipleChoice id="MCQ-FAR-01566">
+
+Kodiak Corp.'s draft income statement for Year 2 shows gross profit of \$400,000. In December, Year 2, Kodiak recorded the revenue and the cost of the following two sales, both with terms of FOB shipping point:
+
+| Sale | Price | Cost | Shipped | Received by the customer |
+|---|---:|---:|---|---|
+| First | \$40,000 | \$25,000 | December 30, Year 2 | January 4, Year 3 |
+| Second | 60,000 | 38,000 | January 3, Year 3 | January 6, Year 3 |
+
+What amount should Kodiak report as gross profit for Year 2?
+
+- \$340,000
+  > This reverses the second sale without its cost: \$400,000 - \$60,000. The goods were still in Kodiak's inventory at year-end, so their \$38,000 cost comes out of cost of goods sold too.
+- \$363,000
+  > This reverses both sales: \$400,000 - \$15,000 - \$22,000. The first sale was shipped in Year 2, and under FOB shipping point the customer takes over the goods at shipment.
+- [o] \$378,000
+  > Only the second sale belongs to Year 3, and it adds \$22,000 of gross profit (\$60,000 - \$38,000).
+- \$385,000
+  > This reverses the first sale instead of the second: \$400,000 - \$15,000. Under FOB shipping point, the date of shipment decides the year, not the date of arrival.
+
+Under FOB shipping point, the customer takes over the goods when they are shipped. The first shipment left on December 30, so it is a Year 2 sale, although it arrived in January. The second left on January 3, so its revenue and its cost both belong to Year 3. Taking out \$60,000 of revenue and \$38,000 of cost lowers gross profit by \$22,000, to \$378,000, and the \$38,000 goes back to inventory.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01567">
+
+Polar Co.'s accountant reviews the payments made in January, Year 3, to find expenses that are missing from the draft income statement for Year 2. None of the following was recorded, or accrued as a liability, at December 31, Year 2. Which payment was for an expense of Year 2?
+
+- [o] Commissions to salespeople on sales made in December, Year 2
+  > The salespeople earned the commissions in Year 2, on sales that are in Year 2's revenue, so they are an expense of Year 2, whenever they are paid.
+- A cash dividend that the board declared on December 20, Year 2
+  > The dividend was a liability at year-end, but it is a distribution to owners that reduces retained earnings, not an expense.
+- The premium on an insurance policy that starts on January 1, Year 3
+  > The policy covers none of Year 2. The premium becomes an expense of Year 3 as the coverage is used up.
+- The invoice for office supplies delivered and used in January, Year 3
+  > The supplies were received and used in Year 3, so their cost is an expense of Year 3.
+
+An expense belongs to the year in which it was incurred, whatever the date of the payment. Nothing in a draft points to an expense that was left out, so an accountant looks at what was paid after year-end and asks which year each payment was for. Here only the commissions were for Year 2. The entry debits selling expenses and credits commissions payable at December 31, Year 2. The dividend needs an entry too, but it debits retained earnings.
+
+</MultipleChoice>
+
+### The Finished Statement {/* #the-finished-statement */}
+
+Work out income tax expense last, because five of the eight corrections change income before taxes. Black Bear's is \$116,000, so the tax on it is \$29,000:
+
+```statement
+Black Bear Inc.
+Income Statement
+Year Ended December 31, Year 2
+
+| Year 2
+Net sales | $870,000
+Cost of goods sold | 462,000
+---
+Gross profit | 408,000
+
+Operating expenses:
+  Selling expenses | 132,000
+  Administrative expenses | 105,000
+  Loss from storm damage | 40,000
+---
+    Total operating expenses | 277,000
+---
+Operating income | 131,000
+Interest expense | 15,000
+---
+Income before income taxes | 116,000
+Income tax expense | 29,000
+---
+Income from continuing operations | 87,000
+Discontinued operations: loss from the ski shops, net of tax of $7,000 | (21,000)
+---
+Net income | $66,000
+===
+```
+
+Net income was off by only \$2,000, because the errors nearly cancel out:
+
+```drawing
+# How the mistakes hid each other
+text: A running total of net income. The draft's $68,000 goes up by $7,000 for the tax on the ski shops' loss, down by $9,000 for the bonds, up by $18,000 for the dividends, and down by $18,000 for January's sale and December's commissions, which were in the wrong year, to $66,000. Freight-out, interest, and the storm loss do not change it.
+slide: far/2.8/finish/3
+cap Net income, in thousands
+bridge h=420 $
+- (start) Draft | 68
+- Tax on // ski shops | +7
+- Bonds | -9
+- Dividends | +18
+- Items in the // wrong year | -18
+- (total) Finished | 66
+[phone]
+table Net income | In thousands
+- The draft | $68
+- Tax on the ski shops' loss | +7
+- Bonds | -9
+- Dividends | +18
+- Items in the wrong year | -18
+- (total) Finished | $66
+```
+
+The lines above it were off by much more:
+
+| Correction | Operating income | Continuing operations | Net income |
+|---|---:|---:|---:|
+| The draft | \$156,000 | \$126,000 | \$68,000 |
+| Freight-out | 0 | 0 | 0 |
+| Interest | 15,000 | 0 | 0 |
+| Storm loss | (40,000) | (30,000) | 0 |
+| Tax on the ski shops' loss | 0 | 0 | 7,000 |
+| Gain on the bonds | 0 | (9,000) | (9,000) |
+| Dividends | 24,000 | 18,000 | 18,000 |
+| January's sale | (12,000) | (9,000) | (9,000) |
+| December's commissions | (12,000) | (9,000) | (9,000) |
+| **The finished statement** | **\$131,000** | **\$87,000** | **\$66,000** |
+
+An item that only moves from one line to another cannot change net income, but it can change every subtotal between the two lines. Income from continuing operations is \$39,000 lower than in the draft, and that is where a reader starts to guess what next year will bring, since the ski shops are gone. The storm's own line helps with that guess, too: it shows that \$40,000 of the year's expenses may not come back.
+
+<MultipleChoice id="MCQ-FAR-01568">
+
+Bear Co.'s draft multiple-step income statement for Year 2 has four errors, none of them in revenue. Considered by itself, which of the following corrections would change Bear's net income for Year 2?
+
+- Moving freight-out from cost of goods sold to selling expenses
+  > This raises gross profit. Selling expenses rise by the same amount, so operating income and everything below it stay the same.
+- Moving interest expense from operating expenses to nonoperating expenses
+  > This raises operating income. The interest is still deducted before income taxes, so net income stays the same.
+- Moving an extraordinary loss and its tax effect into continuing operations
+  > This lowers income from continuing operations. The loss and its tax effect were already in net income, further down the statement, so net income stays the same.
+- [o] Adding the tax benefit left out of a discontinued operation's loss
+  > The draft shows the loss before tax. Reporting it net of tax makes the loss smaller, so net income rises by the tax that the loss saves.
+
+An item that moves from one line of the statement to another changes the subtotals between the two lines and leaves net income alone. Net income changes only when an amount is added, removed, or changed. The first three corrections move amounts that the draft already had. The fourth adds a tax benefit that the draft had left out, because discontinued operations are reported net of tax.
 
 </MultipleChoice>
 

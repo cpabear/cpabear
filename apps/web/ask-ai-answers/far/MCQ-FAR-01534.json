@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01534",
+  "hash": "4e2b774f28eb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000: after the $30,000 error correction and $70,000 of declared dividends, retained earnings stood at $420,000, and it took $170,000 of net income to reach $590,000.\n\n**$140,000.** This leaves out the error correction: $590,000 + $70,000 - $520,000. A Year 1 error is corrected through opening retained earnings, not through Year 2 net income. It still lowers the balance, so Year 2 net income had to be $30,000 higher to end at $590,000.\n\n**$160,000.** This uses the $60,000 of dividends paid: $590,000 - $520,000 + $30,000 + $60,000. Retained earnings falls when the board declares a dividend. Dividends payable rose by $10,000, so Panda declared $10,000 more than it paid.\n\n**$170,000.** This is the answer: $590,000 - ($520,000 - $30,000 - $70,000).\n\n**$195,000.** This also takes the $25,000 of treasury stock out of retained earnings: $170,000 + $25,000. Buying treasury stock reduces total equity, which makes this tempting. When it is recorded at cost, though, the reduction sits in its own contra-equity account, and retained earnings does not change.\n\nThe cash payments in the facts, $60,000 and $25,000, are both financing outflows. Neither goes into the retained earnings account as it stands: one has to be turned into dividends declared, and the other is left out.",
+      "followups": [
+        "What if Panda had also distributed a stock dividend?",
+        "When can treasury stock transactions reduce retained earnings?",
+        "How is the error correction shown in the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests retained earnings as an account in which any one amount can be the missing one. In most years, only two things move it: net income adds to it, and dividends declared take from it. A few other items change it too, and they are what make the question hard:\n\n- **Corrections of errors in earlier years** adjust the opening balance, net of tax. They never pass through the current year's net income.\n- **Stock dividends** move an amount from retained earnings to stock and additional paid-in capital, with no cash.\n- **Property dividends** hand out an asset other than cash.\n\nDividends need care because of timing. Retained earnings records them when they are **declared**, and the statement of cash flows records them when they are **paid**. Dividends payable links the two: declared = paid + the increase in the payable.\n\nThen look for facts that do not belong. Treasury stock bought at cost is held in its own contra-equity account, so it changes total equity and not retained earnings.\n\nFor Panda, the opening $520,000 loses $30,000 and $70,000 to reach $420,000. Net income has to supply the rest of the $590,000, which is $170,000. The same account would give the dividends if net income were known. See [When Another Amount Is Missing](/textbook/far/financial-statement-presentation/statement-of-cash-flows#when-another-amount-is-missing).",
+      "followups": [
+        "How would I find dividends paid if net income were given?",
+        "Why isn't an error correction part of net income?",
+        "How does a property dividend affect the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01534.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correct the opening balance.** The Year 1 error takes $30,000 off: $520,000 - $30,000 = $490,000.\n2. **Turn dividends paid into dividends declared.** Dividends payable rose from $15,000 to $25,000, so $10,000 was declared and not yet paid. $60,000 + $10,000 = $70,000.\n3. **Take out the dividends declared.** $490,000 - $70,000 = $420,000.\n4. **Leave out the treasury stock.** Recorded at cost, it has its own account in equity.\n5. **Solve for net income.** $590,000 - $420,000 = $170,000.\n\nPanda's net income for Year 2 was $170,000.\n\nCheck it by running the account forward: $490,000 + $170,000 - $70,000 = $590,000.\n\nAn easy slip is to put the $60,000 of dividends paid straight into the account, which gives $160,000. When a question gives both a dividend payment and two balances of dividends payable, expect dividends declared and dividends paid to differ.",
+      "followups": [
+        "What if dividends payable had decreased instead?",
+        "What if the error had understated Year 1 income?",
+        "Where do these amounts appear in financing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01534.mcq-explain-choices": 1,
+    "MCQ-FAR-01534.mcq-concept": 1,
+    "MCQ-FAR-01534.mcq-steps": 1
+  }
+}

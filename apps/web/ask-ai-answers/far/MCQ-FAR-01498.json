@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01498",
+  "hash": "cb295d15a063",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $850,000. That is what market participants would pay for the land today, with the expected change in zoning already in their price, and it is more than the land would bring as a farm.\n\n**$600,000.** This leaves stores out because zoning does not allow them yet. The mistake is to read \"legally permissible\" as \"allowed today\". The test looks at the legal limits as market participants see them. They expect the change and would pay for it, so the use can count.\n\n**$850,000.** This is the answer. Buyers start from what the land could be worth with stores and take something off for the cost of getting the change and the chance that it is refused. What they would pay after that is the price in an orderly sale now.\n\n**$900,000.** This is the land's worth to Grizzly's own operations. It is tempting because Grizzly will keep farming. But fair value is based on what market participants would pay, and an owner's own plans and estimates play no part. Nobody has offered $900,000.\n\n**$1,000,000.** This is the price of land that already has the zoning. Grizzly's land does not have it. A buyer would still have to pay for the change and might not get it, so it would not pay the full price.\n\nIf market participants did not expect any change, stores would not count at all, and fair value would be $600,000.",
+      "followups": [
+        "What are the other two tests for a use?",
+        "What if the city approved the change before year-end?",
+        "Why does the owner's own plan not count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the highest and best use of a nonfinancial asset when the better use is not legal yet.\n\n**The idea.** Buyers pay for what they could do with land, not for what its owner does with it. So fair value assumes the use that would be worth the most to market participants, whatever the owner plans.\n\n**The three tests.** A use can set the price only if it is:\n\n- **Physically possible,** given the asset's size, shape, and location\n- **Legally permissible,** under zoning and other legal limits\n- **Financially feasible,** so that it would earn a buyer enough, after the cost of converting the asset\n\n**How the legal test works.** It takes in the limits that market participants would consider in pricing the asset. If they expect a change in the zoning, a use that needs the change can count. If they expect none, it does not count, however valuable it would be.\n\n**What it is worth.** The amount is what buyers would pay **now**. That is less than the price of land that already has the zoning, because the change costs money and may be refused.\n\nBuyers would pay $600,000 to farm Grizzly's land and $850,000 with the change in view, so fair value is $850,000. The $1,000,000 is for land that has already been through the process, and the $900,000 is Grizzly's own estimate. See [Comparing Two Uses of Land](/textbook/far/special-topics-and-transactions/fair-value-measurement#comparing-two-uses-of-land).",
+      "followups": [
+        "Does highest and best use apply to investments in stock?",
+        "What makes a use financially feasible?",
+        "When is an asset's current use presumed to be best?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the uses.** Farming, which is the present use, and stores.\n2. **Test the other use.** Zoning does not allow stores now, but market participants expect that to change. So the use can count, at what they would pay for it today.\n3. **Find the price of each use now.** Farming: $600,000. Stores, after the cost and risk of getting the change: $850,000.\n4. **Take the higher one.** $850,000 is $250,000 more than $600,000, so fair value is **$850,000**.\n5. **Set the other two amounts aside.** The $1,000,000 is for land that already has the zoning. The $900,000 is the land's worth to Grizzly, not to the market.\n\nWatch step 2. If the stem said that no change was expected, stores would drop out, and the answer would be $600,000.\n\nAn easy slip is to take $1,000,000 because it is the highest amount for the best use. The highest amount has to be one that buyers would pay for **this** land, as it is on the measurement date.",
+      "followups": [
+        "How would demolition costs enter the comparison?",
+        "What if buyers would pay only $580,000 with the change?",
+        "Does the land's carrying amount matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01498.mcq-explain-choices": 1,
+    "MCQ-FAR-01498.mcq-concept": 1,
+    "MCQ-FAR-01498.mcq-steps": 1
+  }
+}

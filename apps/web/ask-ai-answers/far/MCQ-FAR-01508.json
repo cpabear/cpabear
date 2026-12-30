@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01508",
+  "hash": "02b522a9f716",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01508.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1,500,000 shares, because the split is shown as if it had already happened at year-end, and the sale of new shares is not.\n\n**500,000 shares.** This is how many shares existed on December 31, so it looks right for a December 31 balance sheet. But by March 4, when readers get the statements, each of those shares has become three. Cub files with the SEC, so it gives a split that comes before the statements are issued retroactive effect in the balance sheet.\n\n**700,000 shares.** This is 500,000 + 200,000, which treats the two events the wrong way round. It also mixes two kinds of shares. The 200,000 were sold after the split, so each of them is worth a third of one of the old 500,000.\n\n**1,500,000 shares.** This is the answer: 500,000 × 3. The split brought in no money. The owners hold the same company in three times as many pieces, so the new count describes year-end as well as the old one did.\n\n**1,700,000 shares.** This is 1,500,000 + 200,000, the number outstanding once the sale is done. Buyers paid cash for the last 200,000 in February, Year 2. A year-end balance sheet that counted those shares would have to show the cash too, and Cub did not have it on December 31. The sale is new financing, disclosed if it is material.",
+      "followups": [
+        "How does the split change Cub's Year 1 EPS?",
+        "What does Cub's note about the split say?",
+        "Would a stock dividend be treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01508.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which new shares reach back into the year-end statements.\n\nNew shares can appear after year-end in two ways. In a stock split or a stock dividend, nobody pays for them. The company has the same assets and the same owners, cut into more pieces. In a sale of shares, buyers bring in cash, so the company itself has changed.\n\n| | Split or stock dividend | Sale of shares |\n|---|---|---|\n| New resources? | No | Yes |\n| EPS | Restated for every period shown | Not changed |\n| Share count in an SEC filer's year-end balance sheet | The new count | Not changed |\n| Notes | Explain the change and give its date | Disclose if material |\n\nThe reason for restating is comparison. A reader who holds the new, smaller shares needs figures per new share. If the old count stayed, earnings per share would seem to drop in the next period, although nothing about the business had changed. A sale needs no such repair. Restating for one would spread last year's earnings over shares whose money had not yet gone to work.\n\nThe size of the sale does not matter. A company that sells more shares in January than it had in December still leaves them out of the December balance sheet.\n\nSo Cub multiplies its 500,000 shares by three and ignores the 200,000 it sold. See [Shares Issued After Year-End](/textbook/far/special-topics-and-transactions/subsequent-events#shares-issued-after-year-end).",
+      "followups": [
+        "What if the split came after the statements were issued?",
+        "Does a split change total stockholders' equity?",
+        "When would a share sale need pro forma data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01508.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the year-end count.** Cub had 500,000 shares outstanding at December 31, Year 1.\n2. **Test the split.** It came on January 22, before the statements were issued on March 4, and it brought in no resources. Cub is an SEC filer, so it applies the split to its year-end balance sheet: 500,000 × 3 = 1,500,000 shares.\n3. **Test the sale.** The 200,000 shares sold on February 12 brought in cash. That is new financing of Year 2, so neither the shares nor the cash go into the Year 1 balance sheet.\n4. **Report the result.** 1,500,000 shares.\n\nFor each batch of new shares, ask one question: did anyone pay for them? If not, restate. If so, leave them out.\n\nThe slip to avoid is adding everything that happened before March 4, which gives 1,500,000 + 200,000 = 1,700,000 shares.",
+      "followups": [
+        "What share count goes into Year 1 basic EPS?",
+        "What if the stock had been split two for one?",
+        "How would shares sold in December be counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01508.mcq-explain-choices": 1,
+    "MCQ-FAR-01508.mcq-concept": 1,
+    "MCQ-FAR-01508.mcq-steps": 1
+  }
+}

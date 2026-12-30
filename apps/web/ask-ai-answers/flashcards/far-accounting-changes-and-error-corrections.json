@@ -722,6 +722,194 @@
       }
     },
     {
+      "question": "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry",
+      "hash": "d9d6de0394b1",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The entry turns the balances that LIFO left into the ones FIFO would have left. Each line does one part of that.\n\n- **Inventory.** The $40,000 is the gap between the methods on the day of the change. It is cost that LIFO sent to cost of goods sold over the years and that FIFO would have kept in inventory.\n- **Retained earnings.** With that cost still in inventory, past income would have been higher. Retained earnings holds income after tax, so it gets 75% of the $40,000.\n- **Deferred tax liability.** The company used LIFO on its tax returns, so it has already deducted the $40,000. The inventory's tax basis is that much lower than its new book amount, and the tax on the gap is still to come.\n\nWhy is it not income taxes payable? That account is for tax on income that has already been taxable. A company that gives up LIFO in its financial statements generally has to give it up for tax as well, and the tax law then spreads the difference over four years of taxable income. The liability becomes due a part at a time.\n\nThe date of the entry is not the whole story. If earlier years are presented, each one is adjusted for its own part of the $40,000, and only what built up before the first of them appears as an adjustment to opening retained earnings.\n\nDo not confuse this with the opposite change. A move **to** LIFO has no such entry, because old LIFO layers usually cannot be rebuilt.",
+          "followups": [
+            "How do I find each earlier year's part?",
+            "Does the change move any cash?",
+            "What makes FIFO preferable to LIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Move inventory to its FIFO amount.** It is $40,000 higher under FIFO, so debit inventory for $40,000.\n2. **Find the tax on the difference.** $40,000 × 25% = $10,000. On FIFO, earlier years would have had this much more tax expense.\n3. **Choose the tax account.** The tax returns were on LIFO, so none of the $40,000 has been taxed yet. The tax comes later, and the credit goes to a deferred tax liability.\n4. **Find the after-tax effect on earlier years.** $40,000 - $10,000 = $30,000, or $40,000 × 75%. Those years are closed, so it goes to retained earnings. It is a credit, because their cost of goods sold would have been lower.\n5. **Check that the entry balances.** $10,000 + $30,000 = $40,000.\n\nThe mistake to watch for is a credit of the whole $40,000 to retained earnings, which forgets the tax. A second one is a credit to cost of goods sold, which would put the income of earlier years into Year 3.",
+          "followups": [
+            "What if FIFO inventory had been lower than LIFO?",
+            "What is the entry if only pretax amounts are given?",
+            "When does the deferred tax liability go away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A change of method can create a year's worth of profit out of nothing, if the difference is booked in the wrong place.\n\nSuppose Panda Industries earns $120,000 before tax in Year 3, about what it always earns. It moves from LIFO to FIFO and credits the $40,000 difference to Year 3 cost of goods sold.\n\n- **Pretax income** becomes $160,000, a third more than the business made.\n- **Managers** are paid a bonus on growth that never happened.\n- **A buyer** who values Panda at ten times pretax income offers $400,000 too much.\n- **Year 4** falls back to $120,000, and it looks as if the business had turned bad.\n\nLeaving out the tax does a quieter kind of harm. If Panda credits all $40,000 to retained earnings, its equity is $10,000 too high and a liability is missing. The tax bills arrive over the next years all the same, and a lender who read the balance sheet had no warning of them.\n\nThe entry avoids both. The effect of the past stays in the past, in retained earnings, and the tax that the change brings forward stands on the balance sheet as an obligation. Readers can then judge Year 3 on what happened in Year 3.",
+          "followups": [
+            "What do the notes say about this change?",
+            "Would a bonus based on income be recalculated?",
+            "Why does a chosen new method have to be preferable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.lifo-to-fifo-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.one-year-share-of-difference",
+      "hash": "9a050d765a85",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.one-year-share-of-difference.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A difference in inventory at a date is a running total. A year's own effect is how much that total moved while the year went by.\n\nThe reason lies in how inventory passes from year to year. Year 2's beginning inventory is Year 1's ending inventory. Under FIFO, it is $30,000 higher, and beginning inventory is added in cost of goods sold, so Year 2 starts with $30,000 of extra cost. Its ending inventory is $50,000 higher, and ending inventory is subtracted, so $50,000 of cost comes off. The net is $20,000 less cost, and after tax, $15,000 more income.\n\nThe two parts of the total go to different places:\n\n- **What was there at the start of the year** came from earlier years. If Year 2 is the first year presented, it is the adjustment to retained earnings at January 1, Year 2: $30,000 × 75% = $22,500.\n- **What was added during the year** is in Year 2's adjusted income statement.\n\nTogether they make $37,500, which is the whole $50,000 net of tax, the effect on retained earnings at the end of Year 2.\n\nThe direction depends on the movement, not on the size. If the difference had fallen from $50,000 to $30,000, FIFO would have lowered Year 2 income, even though FIFO inventory was still the higher one.\n\nThe usual confusion is between a date and a period. A balance sheet question wants the total. An income question wants the movement.",
+          "followups": [
+            "Which lines of the Year 2 income statement change?",
+            "What if Year 1 were presented too?",
+            "Does this work for a change from FIFO to weighted-average?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.one-year-share-of-difference.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Mark the two ends of the year.** The difference is $30,000 at the start of Year 2 and $50,000 at its end.\n2. **Find the change.** $50,000 - $30,000 = $20,000. It grew, so FIFO kept $20,000 more cost in inventory during Year 2.\n3. **Turn it into cost of goods sold.** The cost is $20,000 lower on FIFO, so pretax income is $20,000 higher.\n4. **Take off the tax.** $20,000 × 25% = $5,000, which leaves $15,000 of net income.\n5. **Place the rest.** The $30,000 that was there at the start gives $30,000 × 75% = $22,500, an increase in retained earnings at January 1, Year 2.\n\nTo check, add the two parts: $15,000 + $22,500 = $37,500, which equals $50,000 × 75%.\n\nThe mistake to watch for is using the ending difference alone. $50,000 × 75% = $37,500 looks like an answer, but it charges Year 2 with the effect of every year before it.",
+          "followups": [
+            "What if the difference had shrunk to $20,000?",
+            "What is the entry for a change in Year 3?",
+            "What is the effect on Year 2's income tax expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.one-year-share-of-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers use earlier years to see where a business is going. Put the wrong amount in one of them, and the line on the chart bends the wrong way.\n\nSuppose Kodiak Corp. has the card's differences. It earned $100,000 in Year 2 on LIFO and $118,000 in Year 3 on FIFO. It adjusts Year 2 for the change, but by $50,000 × 75% = $37,500, the whole difference at the end of the year, instead of Year 2's own $15,000.\n\n- **Year 2 as shown:** $137,500. Income seems to have fallen by $19,500 in Year 3.\n- **Year 2 as it should be:** $115,000. Income rose by $3,000.\n\nA lender who sees a drop of 14% may raise the interest rate or refuse to renew a loan. An owner may cut costs to solve a problem that is not there. Both are acting on an adjustment put in the wrong place.\n\nThe balance sheet gives no warning. Retained earnings at the end of Year 2 comes out the same whether the first $22,500 is shown before Year 2 or inside it, so everything ties. Only someone who asks which year each dollar belongs to will find the slip, and that is the question the change in the difference answers.",
+          "followups": [
+            "Why are earlier years adjusted at all?",
+            "Where does the note show each year's effect?",
+            "What if Year 2's difference cannot be determined?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.one-year-share-of-difference.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.one-year-share-of-difference.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.one-year-share-of-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.when-fifo-lowers-income",
+      "hash": "3b98c6e5f68f",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.when-fifo-lowers-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "FIFO is known for giving the higher income, but it does so only while the gap between the methods is getting wider.\n\nEach year meets the gap twice. At the start, it is in beginning inventory, which is added in cost of goods sold. At the end, it is in ending inventory, which is subtracted. If the gap is $80,000 at the start and $65,000 at the end, FIFO adds $80,000 to the year's cost and takes $65,000 away. The cost is $15,000 higher, and pretax income is $15,000 lower.\n\nTwo things make the gap shrink:\n\n- **Prices fall.** FIFO's ending inventory is priced at the newest costs, so it drops quickly, while LIFO's old layers stay where they are.\n- **Inventory is run down.** When a company sells more than it buys, old LIFO layers go into cost of goods sold. On LIFO, those low costs lift income. FIFO has no such old costs, so its income is lower.\n\nThis does not mean that FIFO inventory is the lower one. In the example, it is still $65,000 above LIFO at the end of the year. The balance sheet effect depends on the size of the gap, and the income effect on its movement.\n\nSo a change from LIFO to FIFO can raise retained earnings and still lower the income of a year presented. The two do not contradict each other, because retained earnings adds up all the years so far.",
+          "followups": [
+            "What is a LIFO liquidation?",
+            "How is income tax expense affected in such a year?",
+            "Can a company pick FIFO just to raise income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.when-fifo-lowers-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells copper pipe. It changes from LIFO to FIFO on January 1, Year 4, and presents Year 3 as well. Copper got cheaper in Year 3. FIFO inventory was $60,000 above LIFO at the start of Year 3 and $48,000 above it at the end. Grizzly reported cost of goods sold of $500,000 on LIFO, and its tax rate is 25%.\n\n1. **Beginning inventory** is $60,000 higher on FIFO, which adds $60,000 to the cost.\n2. **Ending inventory** is $48,000 higher, which takes $48,000 away.\n3. **Cost of goods sold** becomes $500,000 + $60,000 - $48,000 = $512,000.\n4. **Net income** falls by $12,000 × 75% = $9,000.\n\n**Change one fact.** Copper gets more expensive instead, and the gap ends the year at $75,000. Now FIFO adds $60,000 and takes away $75,000, so the cost is $485,000 and net income is $15,000 × 75% = $11,250 higher.\n\nIn both cases, retained earnings at January 1, Year 3, goes up by the same $60,000 × 75% = $45,000, since that part was settled before the year began.",
+          "followups": [
+            "What does Grizzly's January 1, Year 4, entry look like?",
+            "What if the gap had not changed in Year 3?",
+            "Does operating cash flow change in either case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.when-fifo-lowers-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who believes that FIFO always raises income will trust a wrong number and doubt a right one.\n\nSuppose an accountant at Polar Co. prepares the change from LIFO to FIFO. Prices fell in Year 3, and the correct adjustment lowers that year's net income by $15,000, from $90,000 to $75,000. The accountant expects FIFO to be higher, takes the minus sign for a slip, and shows $105,000.\n\n- **The trend turns around.** If Year 4 earned $95,000 on FIFO, the report should show a rise from $75,000. It shows a fall from $105,000.\n- **The books stop agreeing.** Year 3's ending retained earnings is $30,000 too high against the entry of January 1, Year 4, and someone will be tempted to plug the gap.\n- **Investors misjudge the business.** They see profits slipping just as they were recovering.\n\nThe lesson also protects readers of other companies' reports. When a company adopts FIFO and an earlier year's income goes down, that is not a sign of a hidden error. It says that prices fell or stock was run down in that year, and that LIFO had been covering it. The adjusted figure is the more useful one, since every year in the report is now measured in the same way.",
+          "followups": [
+            "How can I check the adjustment against retained earnings?",
+            "What does the note show for each year?",
+            "Is income under LIFO wrong in such a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.when-fifo-lowers-income.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.when-fifo-lowers-income.card-example": 1,
+        "far-accounting-changes-and-error-corrections.when-fifo-lowers-income.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.method-change-cash-flow",
+      "hash": "b0f12483f53d",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.method-change-cash-flow.card-detail.v1",
+          "preset": "card-detail",
+          "text": "LIFO and FIFO are two ways of answering one question: which of the costs already paid are still in inventory? Neither answer sends or receives any money, so the total of operating cash flow for a past year stays as it was.\n\nUnder the indirect method, though, three lines move, and it helps to see why they cancel. Say that FIFO keeps $20,000 more cost in inventory during a year, and the tax rate is 25%:\n\n- **Net income** is $15,000 higher. The extra $20,000 of pretax income brings $5,000 of tax expense.\n- **Deferred taxes** add back $5,000, since that tax was an expense but was not paid.\n- **The increase in inventory**, which is subtracted, is $20,000 larger.\n\n$15,000 + $5,000 - $20,000 = $0. Under the direct method, no line in the operating section moves, because payments to suppliers and for taxes are what they were.\n\nThere is one limit. The rule covers years that are already over. The change itself may alter the tax a company pays from then on. When it gives up LIFO, the difference is taxed over the following years, and those payments are real cash outflows of those years.\n\nDo not mix this up with a change that corrects the cash flow statement itself, such as moving a payment from operating to investing activities. That does change the subtotal, though not the total change in cash.",
+          "followups": [
+            "Why are deferred taxes added back?",
+            "Would a new depreciation method affect cash flow?",
+            "Is the earlier cash flow statement still presented again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.method-change-cash-flow.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp. changes from weighted-average to FIFO on January 1, Year 3, and presents Year 2 again. Its tax rate is 20%, and its Year 2 tax return used weighted-average. On that method, Year 2 looked like this: net income $80,000, increase in inventory $10,000, no deferred tax, and net cash from operating activities of $70,000.\n\nFIFO raises Year 2's ending inventory by $25,000 more than its beginning inventory.\n\n1. **Net income:** $80,000 + $25,000 × 80% = $100,000.\n2. **Deferred tax added back:** $25,000 × 20% = $5,000.\n3. **Increase in inventory subtracted:** $10,000 + $25,000 = $35,000.\n4. **Total:** $100,000 + $5,000 - $35,000 = $70,000, the same as before.\n\n**Change one fact.** FIFO's difference shrinks by $25,000 in Year 2 instead. Every sign turns around. Net income is $60,000, the deferred tax adjustment is a $5,000 subtraction, and inventory falls by $15,000, which is added: $60,000 - $5,000 + $15,000 = $70,000. The total holds again, because the cash paid and received in Year 2 is what it was.",
+          "followups": [
+            "What does the direct method show for Year 2?",
+            "What happens to Year 3's cash flow statement?",
+            "How does the change affect Year 2's current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.method-change-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cash flow is where many readers go when they do not trust the profit figure. An accounting change must not be able to move it.\n\nSuppose Bear Co. adopts FIFO, and Year 2 net income goes from $50,000 to $62,000. Whoever prepares the adjusted cash flow statement changes the net income line and forgets the adjustments under it. Operating cash flow goes from $55,000 to $67,000.\n\n- **The statement no longer ties out.** The change in cash is $12,000 more than the bank balances show, and the missing amount has to be hidden in some other line.\n- **A lender is misled.** Its loan agreement asks for $60,000 of operating cash a year. Bear seems to pass, and it did not.\n- **A real problem is covered up.** The business still brings in $55,000. Nothing about a new inventory method will help it pay its bills.\n\nThe rule is useful in the other direction, too. If a past year's operating cash flow changes when a company adopts a new inventory method, something else was changed at the same time, or something is wrong. It is one of the quickest checks on the whole adjustment, because the right answer is known before any computing is done.",
+          "followups": [
+            "Which lines have to change along with net income?",
+            "Can a change in principle ever affect cash flow classification?",
+            "Why do readers compare net income with operating cash flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.method-change-cash-flow.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.method-change-cash-flow.card-example": 1,
+        "far-accounting-changes-and-error-corrections.method-change-cash-flow.card-matters": 1
+      }
+    },
+    {
       "question": "far-accounting-changes-and-error-corrections.reporting-entity-change",
       "hash": "492a5026251d",
       "answers": [
@@ -1394,6 +1582,194 @@
       }
     },
     {
+      "question": "far-accounting-changes-and-error-corrections.customer-advance-as-revenue",
+      "hash": "487fe39d72ac",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.customer-advance-as-revenue.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Money received before the work is done is a debt of a kind: the company owes the customer the goods or the service. Recording it as revenue skips that debt and counts the sale too early.\n\nAt the end of Year 1, two things are wrong together. Revenue includes an amount that has not been earned, so net income and retained earnings are too high. And no liability shows what is owed, so liabilities are too low. Cash is right, which is why the error does not show up when the bank account is reconciled.\n\nIn Year 2, the company does the work. It should move the amount from unearned revenue to revenue, but the liability was never recorded, and the revenue has been used up. So Year 2 earns the money and shows nothing for it.\n\nOnce Year 2 is closed, one year that was too high and one that was too low have met in retained earnings, and the balance is right. That makes it a counterbalancing error.\n\nTwo conditions sit behind that result:\n\n- **All of the work is done in Year 2.** A part still owed at the end of Year 2 would still be missing from liabilities.\n- **It happened once.** A company that treats every advance this way makes a new error each December.\n\nIt is easily confused with a missed accrual of revenue, where the work comes first and the cash later. There, Year 1 is too low and Year 2 too high.",
+          "followups": [
+            "What is the correcting entry during Year 2?",
+            "How does this error affect the current ratio?",
+            "When does revenue recognition begin for a deposit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.customer-advance-as-revenue.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells gift cards for its shop. In December of Year 1, it sells cards for $9,000 and records revenue. Customers spend all of them in March of Year 2. Panda's reported net income is $70,000 in each year. Ignore taxes and the cost of the goods.\n\n1. **Year 1 net income** should be $70,000 - $9,000 = $61,000, since no goods had been handed over.\n2. **Liabilities at the end of Year 1** should be $9,000 higher.\n3. **Year 2 net income** should be $70,000 + $9,000 = $79,000.\n4. **Retained earnings at the end of Year 2** is right. The two years add up to $140,000 either way.\n\nPanda looked like a business that stood still. It had in fact grown.\n\n**Change one fact.** By the end of Year 2, customers have used only $6,000 of the cards. Year 2 net income should then be $76,000. The other $3,000 is still owed, so at the end of Year 2, liabilities are $3,000 too low and retained earnings is $3,000 too high. The error has reversed only as far as the goods were delivered.",
+          "followups": [
+            "What if some gift cards are never used?",
+            "What entry would fix this in January, Year 2?",
+            "How would the cost of the goods change the example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.customer-advance-as-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting an advance as revenue lets a company look best just when it owes the most.\n\nSuppose Grizzly Inc. runs a camp and collects $200,000 in December for the next summer. Recorded as revenue, it turns a Year 1 loss of $50,000 into a profit of $150,000.\n\n- **A bank** lends on the strength of that profit. It does not see that Grizzly owes families a summer of camp, because no liability says so.\n- **The owners** take a dividend out of the cash.\n- **In summer**, the staff, the food, and the buses have to be paid for. The cash is gone, and there is no revenue left to record. Year 2 shows the costs alone.\n\nIf Grizzly fails before the summer, the families lose their money, and the bank finds that the profit it relied on belonged to a year that never came.\n\nA liability called unearned revenue would have warned everyone. It tells a reader that part of the cash comes with a promise attached, and it holds the revenue back until the promise is kept.\n\nThat the error cancels in retained earnings a year later is little comfort. The loan, the dividend, and the deposits all depended on the balance sheet at the end of Year 1, which was the wrong one.",
+          "followups": [
+            "Would the auditor's cutoff tests catch this?",
+            "How should the restated Year 1 statements look?",
+            "Is a refundable deposit treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.customer-advance-as-revenue.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.customer-advance-as-revenue.card-example": 1,
+        "far-accounting-changes-and-error-corrections.customer-advance-as-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.directions-of-counterbalancing",
+      "hash": "f4c32f32c348",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.directions-of-counterbalancing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "You can work the direction out each time by asking what the first year is missing.\n\n**Errors that make Year 1 income too high:**\n\n- **Ending inventory too high.** Ending inventory is subtracted in cost of goods sold. Too much of it leaves too little cost.\n- **Accrued expense left out.** The year had the benefit of the work, the power, or the loan and shows no expense for it.\n- **Customer's advance recorded as revenue.** The year shows a sale that it had not made yet.\n\n**Errors that make it too low** are each the opposite of one of these. An ending inventory that is too low leaves too much cost. A missed accrued revenue leaves out a sale that was made. A prepaid cost charged to expense puts next year's cost in this year.\n\nIn every pair, the next year moves the other way by the same amount. The total for the two years was never wrong. Only the line between them was drawn in the wrong place.\n\nOne shortcut covers all six. At the end of Year 1, an asset or a liability is wrong, and income follows it. If assets are too high or liabilities too low, income is too high. If assets are too low or liabilities too high, income is too low.\n\nDepreciation that was never recorded does not belong on either list. It also makes Year 1 income too high, but it does not come back in Year 2.",
+          "followups": [
+            "What happens to ending retained earnings in each case?",
+            "What about beginning inventory that is too high?",
+            "How do two of these errors combine in one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.directions-of-counterbalancing.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. finds two errors in its Year 1 books. It did not accrue $5,000 of December interest on a loan, and it charged $12,000 of insurance for Year 2 to Year 1 expense. The interest went to expense when it was paid in Year 2. Reported net income is $80,000 in both years. Ignore taxes.\n\n1. **The interest** is an accrued expense left out. Year 1 is $5,000 too high, and Year 2 is $5,000 too low.\n2. **The insurance** is a prepaid cost charged to expense. Year 1 is $12,000 too low, and Year 2 is $12,000 too high.\n3. **Year 1 net income:** $80,000 - $5,000 + $12,000 = $87,000.\n4. **Year 2 net income:** $80,000 + $5,000 - $12,000 = $73,000.\n\nThe errors have opposite directions, so they partly hide each other. Together, the years still make $160,000.\n\n**Change one fact.** Instead of the insurance, Bear counted its ending inventory $12,000 too high. That error runs the same way as the interest. Year 1 is $17,000 too high, so its correct net income is $63,000, and Year 2's is $97,000.",
+          "followups": [
+            "What is wrong on Bear's Year 1 balance sheet?",
+            "What entries correct these errors during Year 2?",
+            "What if both errors had been the same amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.directions-of-counterbalancing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A correction in the wrong direction does not leave the error as it was. It doubles it.\n\nSuppose Polar Co. reports Year 1 net income of $60,000 and then finds that it charged $10,000 of next year's rent to expense. Someone remembers only that \"a mistake in expenses\" was made and takes $10,000 off income.\n\n- **Correct:** $60,000 + $10,000 = $70,000.\n- **As \"corrected\":** $50,000, which is $20,000 away from the truth.\n\nPolar now restates its statements to a figure worse than the first one. A lender whose agreement requires $55,000 of income calls the loan, on a year that really passed by $15,000. When the slip comes out, Polar has to restate a second time, and few readers will trust the third version.\n\nDirection also tells an outsider what to look for. Managers who want this year to look good are drawn to the errors that make income too high first: an inflated count, a bill left in a drawer, a deposit booked as a sale. Managers with a good year who want to save some of it for later lean toward the mirror images. Knowing which way each one runs lets a reader match the error to the pressure behind it.",
+          "followups": [
+            "How can I check a correction's direction quickly?",
+            "Which errors are hardest to notice at year-end?",
+            "What must a second restatement disclose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.directions-of-counterbalancing.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.directions-of-counterbalancing.card-example": 1,
+        "far-accounting-changes-and-error-corrections.directions-of-counterbalancing.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year",
+      "hash": "e9a904ed5b22",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two years are wrong at this moment, and one entry sets both right.\n\n**Year 1 is closed.** Its wages expense was $7,000 too low, so its income was $7,000 too high, and that income has moved into retained earnings. There is no Year 1 expense account left to debit. The debit goes to retained earnings, as a prior period adjustment.\n\n**Year 2 is open.** When the wages were paid in January, there was no liability to settle, so the payment was charged to Year 2 wages expense. Those employees worked in Year 1. The credit takes the amount out of Year 2, whose expense then holds only its own wages.\n\nCash and liabilities need nothing. The wages have been paid, so a credit to wages payable would set up a debt that no longer exists. That is the easiest wrong entry to pick, since it is the one that was right at the end of Year 1.\n\nThe other dates give other entries:\n\n- **Before Year 1 is closed:** debit wages expense, credit wages payable.\n- **After Year 2 is closed:** no entry. Year 2's income, too low by $7,000, has joined Year 1's in retained earnings.\n\nWith income taxes, only the retained earnings side is reduced by the tax. The credit to Year 2 wages expense stays at the full amount, and the difference is a tax account.",
+          "followups": [
+            "What is the entry at a 25% tax rate?",
+            "What if the wages were still unpaid when found?",
+            "Which errors need an entry even after Year 2 closes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp. rents a warehouse. It forgets to accrue the December, Year 1, rent of $4,000 and charges it to rent expense when it pays in January, Year 2. It finds this in August. Rent expense in its Year 2 books stands at $32,000, eight payments, for December to July. Ignore taxes.\n\n1. **Year 1** showed 11 months of rent. Its income, now in retained earnings, is $4,000 too high.\n2. **Year 2** shows 8 payments for 7 months. Its rent expense should be $28,000.\n3. **The entry** moves the amount back to the year it belongs to:\n\n```journal\nDr. Retained earnings[e] 4,000\nCr. Rent expense[x] 4,000\n```\n\n**Change one fact.** The landlord never sent the bill, and Kodiak has not paid it by August. Year 2 expense is then right as it stands, at seven payments for seven months. The rent is still owed, so the credit goes to the liability:\n\n```journal\nDr. Retained earnings[e] 4,000\nCr. Rent payable[l] 4,000\n```\n\nRetained earnings is debited both times. What the credit fixes depends on where the missing amount is now.",
+          "followups": [
+            "What if Kodiak finds this in Year 3?",
+            "How would the entry look for missed rent revenue?",
+            "What does Kodiak show on its statement of retained earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that finds an old mistake is under pressure to fix it quietly, and the quiet way leaves a second year wrong.\n\nSuppose Grizzly Inc. finds in June that $30,000 of last year's commissions were charged to this year. The controller decides to leave them, since \"it all washes out by December.\"\n\n- **Year 2 income** ends $30,000 too low.\n- **Last year's bonus**, paid on income that was $30,000 too high, is never questioned.\n- **This year's sales team** misses its target because it is carrying somebody else's cost.\n- **A buyer** who looks at Year 2 alone offers less than the business is worth.\n\nThe opposite shortcut is as bad. Crediting commissions payable in June puts a debt on the balance sheet that was settled in January. Someone may pay it again, or a later clerk will clear it into income and make a third year wrong.\n\nOne entry to retained earnings and expense puts each cost in the year that had the work. It also makes the mistake visible. The adjustment appears at the top of the statement of retained earnings, where owners and lenders can ask how it happened and whether it can happen again.",
+          "followups": [
+            "When is an error too small to correct this way?",
+            "Does Year 1 have to be restated as well?",
+            "What controls stop accruals from being missed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year.card-example": 1,
+        "far-accounting-changes-and-error-corrections.accrued-expense-found-next-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.same-error-every-year",
+      "hash": "d99efff942a6",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.same-error-every-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A missed accrual lasts two years. When a company misses one every year, the two-year lives overlap, and each year has the end of one and the beginning of the next.\n\nTake unpaid wages. The amount missed last December is paid in January and lands in this year's expense, which makes income too low. The amount missed this December is not in expense at all, which makes income too high. The year is off by the second less the first:\n\n- **The missed amount grows:** income is too high.\n- **It shrinks:** income is too low.\n- **It stays the same:** income is right, by coincidence.\n\nThe balance sheet is another matter. It holds no trace of the error that has reversed and all of the one that has just been made. So wages payable is too low, and retained earnings too high, by the full amount missed this December.\n\nThat split explains why such a practice can go on for years without being noticed. Income looks right or nearly so, and the missing liability is noticed only by someone who asks what was owed at year-end.\n\nA first year is different. It has no old error to reverse, so its income is off by the whole amount.\n\nThe same holds for inventory counted wrong year after year, for customers' advances, and for prepaid costs. The size works the same way, and only the direction differs.",
+          "followups": [
+            "What entry stops this in the year it is found?",
+            "Which years have to be restated?",
+            "How would this look for an ending inventory error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.same-error-every-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. never counts the goods in its outlet store, so its ending inventory is too low every year: by $8,000 at the end of Year 1, $20,000 at the end of Year 2, and $20,000 at the end of Year 3. Ignore taxes.\n\n1. **Year 1.** There is no earlier error. Ending inventory is $8,000 too low, so cost of goods sold is too high, and income is $8,000 too low.\n2. **Year 2.** The $8,000 comes back through beginning inventory and lifts income, while the new $20,000 lowers it. Income is $12,000 too low.\n3. **Year 3.** The two errors are equal, so income is right.\n4. **Retained earnings** is $20,000 too low at the end of Year 3: $8,000 + $12,000 + $0.\n\n**Change one fact.** Polar closes the outlet in Year 3 and has no goods there at the end of the year. Nothing is missed, and the old $20,000 still comes back. Year 3 income is $20,000 too high, and retained earnings is right. Ending a bad practice releases the last error into income unless it is corrected first.",
+          "followups": [
+            "What entry should Polar make at the start of Year 3?",
+            "What if the errors changed direction from year to year?",
+            "How would a tax rate change these amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.same-error-every-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An error that hardly moves income is easy to wave through, and it can still leave a large hole in the balance sheet.\n\nSuppose Panda Industries never records the bills that arrive in January for December. They come to $400,000 one year and $410,000 the next. Its income is about $1,000,000.\n\n- **Income test:** the year is off by $10,000, or 1%. The accountant calls it immaterial and moves on.\n- **Balance sheet test:** Panda owes $410,000 that its accounts do not show.\n\nNow follow the second figure. With $900,000 of current assets and $600,000 of recorded current liabilities, Panda seems to have 1.5 of assets for each dollar owed. With the missing bills, it has $900,000 ÷ $1,010,000, or about 0.9. A supplier who saw 1.5 ships goods on credit to a company that cannot cover its bills.\n\nThere is a trap at the end as well. When someone finally sets the cutoff right and does nothing about the past, that year is charged with last year's $410,000 and its own bills together. A normal year shows a collapse.\n\nSo look at such an error from both sides, the income of the year and the balance at its end. A practice that looks harmless by one test may fail the other.",
+          "followups": [
+            "How is materiality judged for errors like this?",
+            "How do I correct the year in which it is found?",
+            "Which audit test finds unrecorded bills?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.same-error-every-year.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.same-error-every-year.card-example": 1,
+        "far-accounting-changes-and-error-corrections.same-error-every-year.card-matters": 1
+      }
+    },
+    {
       "question": "far-accounting-changes-and-error-corrections.principle-change-disclosures",
       "hash": "4aff66dfd61e",
       "answers": [
@@ -1439,6 +1815,100 @@
         "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example": 3,
         "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-matters": 2,
         "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-detail": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.note-effect-on-current-year",
+      "hash": "260e106748fe",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.note-effect-on-current-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The statements after a change in principle hide the change on purpose. Every year in them is on the new method, so that the years can be compared. The note is where a reader learns how much of the income comes from the method itself.\n\nFor the earlier years, both sets of figures are at hand: the ones first reported and the adjusted ones. The current year has only one set, because it was kept on the new principle from its first day. So the company has to compute the other, once, for the note.\n\nThe note gives the effect for each period presented on:\n\n- income from continuing operations and net income\n- any other line that the change affected, such as cost of goods sold\n- per-share amounts\n\nIt also gives the cumulative effect on retained earnings at the beginning of the earliest period presented, and it says what changed and why the new principle is preferable.\n\nFor an inventory method, the current year's effect is the change during the year in the difference between the two methods, net of tax for net income. The whole difference at year-end is the effect on retained earnings, a different figure.\n\nThis is done in the year of the change only. Later statements need not repeat it, so nobody has to keep two sets of records for good.\n\nAn error correction works differently. Its note covers the earlier periods that were wrong, and the current year has no old, wrong version to compare with.",
+          "followups": [
+            "What if the effect on this year is not material?",
+            "Does a change in estimate need a figure for this year?",
+            "Are interim reports in the year of the change covered too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.note-effect-on-current-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. moves from FIFO to weighted-average on January 1, Year 6, and has 50,000 shares. Its Year 6 net income on weighted-average is $260,000. The tax rate is 25%. Weighted-average inventory is $24,000 below FIFO at the start of Year 6 and $44,000 below it at the end.\n\n1. **Change in the difference:** $44,000 - $24,000 = $20,000. Weighted-average sent $20,000 more to cost of goods sold in Year 6.\n2. **Effect on net income:** $20,000 × 75% = $15,000 lower.\n3. **Per share:** $15,000 ÷ 50,000 = $0.30 lower.\n4. **What Year 6 would have been on FIFO:** $260,000 + $15,000 = $275,000.\n\nThe note for Year 6 shows cost of goods sold $20,000 higher, net income $15,000 lower, and earnings per share $0.30 lower.\n\n**Change one fact.** The difference stays at $24,000 all year. The effect on Year 6 is then zero, and the note says so. The effect on the balance sheet is still there: retained earnings at the end of Year 6 is $24,000 × 75% = $18,000 lower than on FIFO.",
+          "followups": [
+            "What would the note show for Year 5?",
+            "Where does the note mention the reason for the change?",
+            "Does Bear keep computing FIFO in Year 7?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.note-effect-on-current-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the current year's figure, a reader can take the effect of a new method for the work of the business.\n\nSuppose Kodiak Corp. reports net income of $500,000 in Year 3, on FIFO, against $430,000 in Year 2, also adjusted to FIFO. Prices rose fast in Year 3, and on LIFO the year would have shown $420,000. The note leaves out that figure.\n\n- **An investor** sees growth of 16% on a steady method and pays for more of the same.\n- **The missing fact** is that $80,000 of Year 3 income is there because FIFO matched old, low costs with new prices. On LIFO, those costs would have been the recent, higher ones.\n- **In Year 4**, prices settle. The $80,000 does not come again, and income falls with nothing gone wrong.\n\nWith the figure in the note, the investor could have asked the right question in Year 3: how much of this will last?\n\nIt also keeps management honest about timing. A new principle has to be preferable, but it may be adopted in the very year in which it helps the most. A line that says \"net income is $80,000 higher because of the change\" puts that fact in front of the reader, and in front of anyone who sets a bonus on that income.",
+          "followups": [
+            "Why does the difference grow when prices rise fast?",
+            "What does the note say about earlier years?",
+            "Who decides whether the new principle is preferable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.note-effect-on-current-year.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.note-effect-on-current-year.card-example": 1,
+        "far-accounting-changes-and-error-corrections.note-effect-on-current-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.auditor-preferability-letter",
+      "hash": "a07fc00db282",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.auditor-preferability-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company may change an accounting principle by choice only if the new one is preferable. Management makes that claim in the notes. The letter adds a second opinion, from the auditor, for companies whose securities are in public hands.\n\nThree conditions bring it about:\n\n- **The company files with the SEC.** The requirement comes from the SEC and not from the accounting standards, so a private company has no such letter to file. It still has to justify the change in its notes.\n- **It is a change in principle.** A revised estimate, such as a new useful life, comes from new information. No method was chosen over another, so there is nothing to call preferable.\n- **The company chose it.** When a new FASB standard requires the change, the FASB has already made the judgment.\n\nThe company files the letter with its report to the SEC, as an exhibit, so any investor can read it.\n\nThe auditor says whether, in its judgment, the new principle is preferable **in this company's circumstances**. That matters because two methods can both be acceptable, and which one fits better may depend on the business. A company whose oldest goods leave first has a better case for FIFO than one that sells from the top of the pile.\n\nThe letter is not an audit opinion on the financial statements, and it does not replace the note. The company still explains the reason for the change itself.",
+          "followups": [
+            "What reasons make a principle preferable?",
+            "Does the auditor's report mention the change too?",
+            "What if the auditor does not agree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.auditor-preferability-letter.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is listed on a stock exchange. In Year 3, it makes three changes. Which of them calls for a letter?\n\n1. **It moves its inventory from LIFO to FIFO,** because most companies in its industry use FIFO. This is a change in principle, by choice. Grizzly files a letter from its auditor that says whether FIFO is preferable for Grizzly.\n2. **It cuts the useful life of its trucks from eight years to six,** after a study of repair costs. This is a change in estimate. No letter is needed.\n3. **It adopts a new FASB standard** in the year the standard takes effect. The change is required, so no letter is needed.\n\nIn its notes, Grizzly gives its own reason for the first change. For the third, it follows the transition method in the standard.\n\n**Change one fact.** Grizzly is owned by one family and files nothing with the SEC. The inventory change still has to be preferable, and the notes still have to say why. But no letter is filed. Its auditor looks at the reason as part of the audit.",
+          "followups": [
+            "Would a move from LIFO to FIFO be applied retrospectively?",
+            "How would the truck change affect Year 3?",
+            "Where do investors find the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.auditor-preferability-letter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A free choice between two accepted methods is also a chance to choose the more flattering one. The letter puts another name behind the choice.\n\nSuppose Polar Inc., a listed company, will miss its earnings forecast by $2 million. Moving its inventory from LIFO to FIFO would add about $3 million to this year's income. Management writes in a draft note that FIFO is preferable because it \"better reflects the business.\"\n\n- **With no outside check,** the change goes through. Polar meets the forecast, its share price holds, and managers sell some of their shares.\n- **With the letter,** the auditor has to say in writing, under its own name, whether FIFO suits this business better. It will ask how the goods move, what other companies in the industry do, and why the change comes this year. If Polar's goods and markets are what they were last year, \"it helps our earnings\" is not an answer.\n\nInvestors who bought at the higher price are the ones protected. When the reason for the change comes to light later, the loss falls on them and not on the managers who sold.\n\nThe letter does not prevent every change made for the wrong reason. It makes the reason public and leaves someone other than management to answer for it.",
+          "followups": [
+            "What does the note have to say about the reason?",
+            "Can a company change back to its old method later?",
+            "Does a private company's auditor check preferability too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.auditor-preferability-letter.card-detail": 1,
+        "far-accounting-changes-and-error-corrections.auditor-preferability-letter.card-example": 1,
+        "far-accounting-changes-and-error-corrections.auditor-preferability-letter.card-matters": 1
       }
     }
   ]

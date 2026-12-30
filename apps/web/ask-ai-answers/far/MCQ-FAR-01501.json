@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01501",
+  "hash": "abce52d877ff",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01501.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the private equity fund. It is the only one of the four whose units have no published price and whose net asset value rests on fair values.\n\n**Units of a private equity fund that carries its investments at fair value.** This is the answer. The units are not listed, and no price is published at which investors buy and sell them, so they have no readily determinable fair value. The fund carries what it owns at fair value, so its net asset value is a fair basis for Bear's measurement.\n\n**Shares of a mutual fund that sells and redeems them at a price it publishes daily.** The published price is itself based on net asset value, which makes this one tempting. But a price at which anyone can deal is a readily determinable fair value. Bear measures the shares at that price and puts them in the fair value hierarchy.\n\n**Listed shares of a closed-end fund that trade below their net asset value.** The shares have a quoted price, so Bear uses it. The gap between the price and net asset value does not matter. A sale would bring the quoted price, not the higher amount.\n\n**An interest in a private partnership that carries its land at historical cost.** There is no published price here, so the first condition is met. The second is not. Net assets that hold land at what it once cost say little about what the interest is worth today.\n\nThe expedient is a choice. Bear may still estimate the units' fair value in another way.",
+      "followups": [
+        "Where do the fund's units go in the hierarchy?",
+        "What if the fund's last net asset value were three months old?",
+        "Why does significant influence matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01501.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an investor may use a fund's own figure in place of a fair value estimate.\n\n**The idea.** A private fund may hold dozens of investments that an outside investor knows little about. To estimate the price of one unit, the investor would have to value everything in the fund. The fund has already done that. So the rules let the investor use **net asset value (NAV) per share**: what the fund owns, less what it owes, divided by its shares or units.\n\n**The conditions.**\n\n- **The investment has no readily determinable fair value.** A quoted price on an exchange rules out the expedient. So does a published price at which investors buy and sell, as with a mutual fund.\n- **The fund carries its own investments at fair value,** as investment companies do. Otherwise, NAV does not stand for fair value at all.\n- **The NAV is from the investor's own measurement date.** If it is older, the investor considers whether it needs an adjustment.\n\n**How it is used.** The expedient is optional. The investor chooses it one investment at a time and applies it to its whole position, except for units that it will probably sell for some other amount.\n\nThe mutual fund and the closed-end fund fail the first condition, and the partnership fails the second. Only the private equity fund's units qualify. See [Reporting a Fund at Net Asset Value](/textbook/far/special-topics-and-transactions/fair-value-measurement#reporting-a-fund-at-net-asset-value).",
+      "followups": [
+        "How is an investment at NAV shown in the notes?",
+        "What if Bear plans to sell some units at a discount?",
+        "What if Bear does not choose the expedient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01501.mcq-explain-choices": 1,
+    "MCQ-FAR-01501.mcq-concept": 1
+  }
+}

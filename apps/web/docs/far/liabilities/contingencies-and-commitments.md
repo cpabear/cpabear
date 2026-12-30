@@ -367,6 +367,64 @@ Dr. Loss from product defects[lo] 75,000
 
 </MultipleChoice>
 
+#### One Event, Different Answers {/* #one-event-different-answers */}
+
+One event can lead to several claims, and each is judged on its own. In November, Year 1, Black Bear Inc., which makes paper, learns that solvent from its old storage yard may have reached the wells of three farms. No farmer has complained. What it reports depends on what counsel thinks of the two questions:
+
+| What counsel thinks | In the Year 1 statements |
+|---|---|
+| The farms use town water, and a claim is unlikely | Nothing, not even a note |
+| The farms will claim, and a loss of \$50,000 to \$250,000 is reasonably possible | A note with the range |
+| The farms will claim, and a loss is probable, most likely \$120,000 | A \$120,000 liability |
+
+A claim by the government over a polluted site is different in one way. When the claim has been made, or is probable, and the company is linked to the site, the loss itself is presumed to be probable (see [Environmental Remediation Liabilities](#environmental-remediation-liabilities)). So a company that finds its own old drums, and knows that the state will act once it hears of them, cannot wait for the state's letter.
+
+<RealExample logos="target" title="A claim that nobody had made yet" />
+
+In the last weeks of 2013, thieves took the numbers of about 40 million payment cards from Target. When its fiscal year ended on February 1, 2014, the card networks had not made a claim, but Target's notes said, "we believe it is probable that the payment card networks will make claims against us," and it recorded an amount for them. For more than 80 lawsuits that had already been filed, it recorded nothing, because it did not think that a loss was probable. Its costs for the breach that year were \$61 million, its insurance receivable was \$44 million, and its net expense was \$17 million ([Form 10-K for fiscal 2013](https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/R26.htm)). So a claim that nobody had made was on the books, and claims in court were not: what counts is how likely the claim and the loss are, not whether the papers have arrived.
+
+<MultipleChoice id="MCQ-FAR-01575">
+
+In December, Year 1, a water tank at a Grizzly Inc. plant burst and flooded three neighbors. A farm has sued, and counsel considers a \$70,000 loss reasonably possible but not probable. A school has made no claim, but counsel considers both a claim and a \$90,000 loss probable. A store has made no claim, and counsel considers one unlikely, although it would probably succeed and cost \$60,000. What total amount should Grizzly accrue at December 31, Year 1?
+
+- \$70,000
+  > This accrues the one claim that has been filed. A lawsuit alone does not make a loss probable, and a loss that is only reasonably possible is disclosed, not accrued.
+- [o] \$90,000
+  > The school has not made its claim, but the claim and the loss are both probable, and the loss can be estimated. Neither of the other two meets the test.
+- \$150,000
+  > This adds the store because its claim would probably succeed. The first question is whether a claim is probable. For the store it is not, so nothing is accrued.
+- \$160,000
+  > This adds the farm's suit to the school's claim. The farm's loss is only reasonably possible, so Grizzly describes the suit in the notes and accrues nothing for it.
+
+One event can lead to several claims, and each is judged on its own likelihood, not on whether papers have been filed:
+
+| Property | Claim | Loss | Year 1 statements |
+|---|---|---|---|
+| Farm | Filed | Reasonably possible | Disclose \$70,000 |
+| School | Probable | Probable | Accrue \$90,000 |
+| Store | Unlikely | Probable if claimed | Nothing |
+
+So Grizzly accrues \$90,000, for a claim that nobody has made, and nothing for the one that is in court.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01576">
+
+In December, Year 1, Panda Industries found that drums it had buried at its plant were leaking solvent. It must tell the state in January, and counsel considers it probable that the state will demand a cleanup. Engineers estimate the cost at \$400,000 to \$700,000, with no best estimate. How should Panda report the leak at December 31, Year 1?
+
+- [o] Accrue \$400,000, and disclose the possible additional loss
+  > A claim is probable, and the site is Panda's own, so the loss is presumed to be probable. With no best estimate, Panda accrues the minimum of the range.
+- Accrue \$550,000, the middle of the engineers' range
+  > The middle of a range is not accrued just because it is in the middle. When no amount is a better estimate than any other, the minimum is accrued.
+- Disclose the \$400,000 to \$700,000 range, with no accrual
+  > This is the treatment of a loss that is only reasonably possible. When the government's claim is probable and the company is linked to the site, the loss is presumed to be probable.
+- Neither accrue nor disclose it until the state makes a claim
+  > A claim need not have been made. It is enough that one is probable, and the drums were already leaking at year-end.
+
+For a polluted site, the loss is presumed to be probable when two things are true: a claim has been made or is probable, and the company is linked to the site. Panda buried the drums at its own plant, and the state will probably act once it is told. Panda therefore accrues the \$400,000 minimum in Year 1 and discloses a reasonably possible additional loss of up to \$300,000. It cannot wait for the state's letter.
+
+</MultipleChoice>
+
 ### Insurance and Other Recoveries {/* #insurance-and-other-recoveries */}
 
 An insurance policy, an indemnity from a supplier, or another party's share of a cleanup can make a loss less painful, but it does not make the liability smaller. The liability is measured on its own. The recovery is a separate **asset**, recognized only when it is **probable**, and only up to the amount of the loss recognized; any recovery expected above that amount is a gain contingency. On the balance sheet the two are reported **gross**. The company owes the plaintiff and the insurer owes the company, so the conditions for offsetting, which require amounts owed between the same two parties, are almost never met. In the income statement, the recovery may reduce the related loss.
@@ -435,6 +493,45 @@ At December 31, Year 1, counsel considers a loss on a product liability suit aga
   > This is what the insurer would pay if the loss reached the top of the range. A recovery expected above the \$400,000 loss recognized is a gain contingency, not an asset.
 
 With no best estimate, Grizzly accrues the \$400,000 minimum and discloses a reasonably possible additional loss of up to \$600,000. A probable recovery is recognized as a separate asset, but only up to the loss recognized, so the receivable is \$400,000; any larger recovery if the loss grows is a gain contingency. The liability and the receivable are reported gross, and the net loss in the income statement is \$0.
+
+</MultipleChoice>
+
+#### When a Recovery Becomes Probable {/* #when-a-recovery-becomes-probable */}
+
+The loss and the recovery are judged by the same word, but apart, and often in different years. A company may have to record the whole loss in Year 1 and wait until Year 2 for the asset. These points decide when it goes on the books, and for how much:
+
+- **The other side agrees.** An insurer that has accepted the claim in writing, and can pay, makes a recovery probable. The cash does not have to have arrived.
+- **The other side says no.** When the claim for the recovery is disputed or in court, the recovery is presumed not to be probable. Unless strong evidence shows otherwise, there is no asset, and the company reports the whole loss.
+- **It is not only insurance.** The same test applies to a claim against a supplier, an earlier owner of a site, or another company that caused part of the damage.
+- **The cost of getting it.** Legal fees to pursue a recovery are not part of the liability for the loss. They are expensed as incurred until the recovery is probable and on the books, and any that are still to come then count in measuring it.
+- **Where it shows.** The receivable is an asset of its own. In the income statement, a recovery of cleanup costs goes on the same line as the costs.
+
+<RealExample logos="norfolk-southern" title="The costs came first, the insurance later" />
+
+In February 2023, a Norfolk Southern train derailed in East Palestine, Ohio. For that year, the railroad recorded \$1,217 million of costs, \$836 million of them for the environmental cleanup, and it recognized \$101 million of insurance. The difference is the \$1,116 million line on [its income statement](../financial-statement-presentation/income-statement.md#income-from-continuing-operations). Its notes said that more would be "reflected in future periods in which recovery is considered probable." It recognized another \$650 million in 2024 and \$338 million in 2025 ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/R26.htm); [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/R28.htm)). So most of the insurance went on the books in later years, as it became probable.
+
+<MultipleChoice id="MCQ-FAR-01577">
+
+In Year 1, Kodiak Corp. accrued \$500,000 to clean up a site and spent \$20,000 on legal fees to sue the site's earlier owner, which denied owing a share. In September, Year 2, after Kodiak issued its Year 1 statements, the earlier owner, which is financially sound, agreed in writing to pay \$350,000. It paid in January, Year 3. By what amounts do these matters decrease Year 1 and increase Year 2 pretax income, respectively?
+
+- \$170,000; \$0
+  > This records the recovery in Year 1, with the loss. The earlier owner disputed the claim then, so a recovery was presumed not to be probable.
+- \$500,000; \$330,000
+  > This holds back the \$20,000 of legal fees and sets it against the recovery. The cost of pursuing a recovery is expensed as incurred until the recovery is probable.
+- \$520,000; \$0
+  > This waits for the cash in Year 3. The written agreement of a party that can pay makes the recovery probable, so it belongs to Year 2.
+- [o] \$520,000; \$350,000
+  > Year 1 bears the whole loss and the legal fees. The recovery becomes probable when the earlier owner agrees to pay, so Kodiak recognizes it in Year 2.
+
+The loss and the recovery are judged apart, and here they fall in different years. In Year 1 the loss is probable, but the claim against the earlier owner is disputed, so there is no asset, and the fees to pursue it are an expense: \$500,000 + \$20,000 = \$520,000. The agreement in September, Year 2, makes the recovery probable. It came after the Year 1 statements were issued, so it is news of Year 2:
+
+```journal
+Sep, Year 2
+Dr. Receivable from earlier owner[a] 350,000
+    Cr. Environmental remediation expense[x] 350,000
+```
+
+The cash in Year 3 only settles the receivable.
 
 </MultipleChoice>
 
@@ -613,6 +710,210 @@ Which of the following obligations should Panda Industries account for as an env
   > A contract can create the legal duty too. Removal at the end of the platform's normal use is an asset retirement obligation.
 
 Both kinds of obligation are legal duties to spend money on a long-lived asset, but they come from different events. An asset retirement obligation arises from acquiring, building, or normally operating an asset, so its fair value is capitalized as part of the asset's cost and expensed through depreciation and accretion. An environmental remediation liability arises from improper operation, such as a leak or spill, and is accrued and expensed under the loss contingency rules. Only the solvent leak is improper operation.
+
+</MultipleChoice>
+
+#### What Goes Into the Estimate {/* #what-goes-into-the-estimate */}
+
+The liability holds what the cleanup itself will cost the company, including the work of deciding what has to be done and who pays for it. The costs of running a business, and of getting money back, stay out:
+
+| Cost | In the liability? |
+|---|---|
+| Outside engineers who study the site | Yes |
+| Contractors who remove and treat the soil | Yes |
+| The government's costs of overseeing the work | Yes |
+| Water tests after the cleanup, when the plan requires them | Yes |
+| Lawyers who help decide what cleanup is required, or how the companies split it | Yes |
+| The company's own employees, for the time they are expected to spend directly on it, when that time is significant | Yes: pay and benefits |
+| Lawyers who sue an insurer or another company to get money back | No: expense as incurred, until the recovery is probable |
+| Lawyers who defend the company against other claims, such as a neighbor's suit over an illness | No: they follow the company's policy for legal costs |
+| Permits and tests that a running factory needs anyway | No: an ordinary operating cost |
+
+For the cost of defending a lawsuit, U.S. GAAP leaves a company a choice. It expenses the fees as they are incurred, or it includes its estimate of them in the loss that it accrues. It keeps to that policy from year to year, and discloses it when the amounts are material.
+
+Three more points decide the amount:
+
+- **Part of it may come first.** At the start, often the only cost that anybody can estimate is the study of the site. The company records its share of that, as the minimum, and says in the notes that more will follow. It cannot wait forever: once the study that compares the ways to clean up is substantially complete, it should record at least a minimum for the whole cleanup, even if the shares and the recoveries are still being argued about.
+- **Today's laws, and the prices of the day the work is done.** The estimate rests on laws and rules already in force. It is what the work is expected to cost when it is done, so it allows for rising prices.
+- **Discounting is a choice, with a condition.** When the amount and the timing of the payments are fixed or reliably determinable, the company may report the present value. The SEC staff adds that the rate should be no higher than the rate on risk-free investments of about the same length. Suppose a company has signed to pay \$500,000 at the end of each of the next three years. At 4%, it could report \$500,000 × 2.775091 = \$1,387,546 in place of \$1,500,000. An estimate that is still a range fails the condition, and is not discounted.
+
+```drawing
+# What can be recorded grows as the work goes on
+text: A timeline of a cleanup in four steps. When the study begins, the company records its part of the cost of the study. When the study is almost done, it records at least a minimum for the whole cleanup. The work and the water tests come after that.
+slide: far/7.5/amount/3
+timeline 0..10
+- 0.8 w=300 The study // begins ;; Record its part of the study
+- 4.2 w=330 The study // is almost done ;; Record a minimum // for the __whole cleanup__
+- 7 w=260 The work
+- 9.3 w=260 The tests
+```
+
+<MultipleChoice id="MCQ-FAR-01578">
+
+The state has named Polar Co. and two other companies responsible for cleaning up a former dump. Polar can reasonably estimate its share of each of the following costs. Which of the following should Polar include in its environmental remediation liability at December 31, Year 1?
+
+- Lawyers' fees to sue an insurer for part of the cost of the cleanup
+  > The cost of getting money back is not a cost of the cleanup. Polar expenses these fees as incurred until the recovery is probable.
+- Lawyers' fees to defend a neighbor's suit over an illness
+  > This suit is a separate matter, and defending it cleans up nothing. The fees follow Polar's policy for legal costs, outside the remediation liability.
+- Fees for the yearly water permit that Polar's own plant needs
+  > A running plant needs the permit with or without the cleanup, so the fees are an ordinary operating cost.
+- [o] Lawyers' fees to settle how the three companies split the cost
+  > Deciding who pays for the cleanup is part of the work of cleaning up, so these fees belong in the liability, as do fees to decide what cleanup is required.
+
+The liability holds what the cleanup itself will cost, including the work of deciding what has to be done and who pays for it. That takes in the study of the site, the contractors, the government's oversight, required tests afterward, and legal work on the scope of the cleanup or on the companies' shares. The costs of recovering money, defending other claims, and running a business stay out. So the same law firm may send Polar one bill that is in the liability and another that is not.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01579">
+
+In Year 1, the state named Grizzly Inc. and two other companies, all able to pay, responsible for a polluted site. Grizzly's share is 30%. Engineers have begun a study that will cost \$400,000, and the companies have paid \$100,000 of it, each according to its share. The cost of the cleanup itself cannot be estimated yet. What amount should Grizzly report as a remediation liability at December 31, Year 1?
+
+- \$0
+  > This waits until the whole cost can be estimated. The study is part of the cleanup's cost, and its amount is known, so Grizzly accrues its share as the minimum.
+- [o] \$90,000
+  > This is 30% of the \$300,000 of the study's cost that is still to be paid. The notes say that more will follow and that it cannot be estimated yet.
+- \$120,000
+  > This is 30% of the whole \$400,000. Grizzly has already paid its \$30,000 of the first \$100,000, so that part is no longer owed.
+- \$300,000
+  > This accrues everything still to be paid for the study. All three companies can pay, so Grizzly accrues only its own 30%.
+
+A company does not wait for a full estimate when part of the cost can be estimated. At the start, that part is often only the study of the site. Grizzly's share of the study is 30% × \$400,000 = \$120,000, and it has paid 30% × \$100,000 = \$30,000, so it still owes \$90,000. Once the study is substantially complete, Grizzly should accrue at least a minimum for the whole cleanup.
+
+</MultipleChoice>
+
+#### A Shared Cleanup From Start to Finish {/* #a-shared-cleanup-from-start-to-finish */}
+
+Years ago, Black Bear Inc. and three other companies sent drums of old solvent to the same dump beside a river. In Year 1, the state names all four as responsible for the cleanup. By December 31, Year 1, these facts are known:
+
+- The engineers' study of the site will cost \$300,000, the state's oversight \$150,000, and the water tests that the plan requires after the cleanup \$450,000.
+- The contractors will cost \$2,100,000 to \$2,900,000, and no amount in between is a better estimate.
+- Black Bear's share is 40%. Two other companies have 30% and 10%. The fourth, with 20%, is bankrupt and will pay nothing.
+- One of Black Bear's own engineers will spend half of next year on the cleanup. Her pay and benefits are \$200,000 a year.
+- An insurer whose old policy covers the site has agreed in writing to pay Black Bear \$900,000.
+- Neither the amounts nor the dates of the payments are fixed.
+
+The state has made its claim, and Black Bear is linked to the site, so a loss is presumed to be probable. The amount, a step at a time:
+
+| Step | Amount |
+|---|---:|
+| The cleanup, with the contractors at the low end: \$300,000 + \$2,100,000 + \$150,000 + \$450,000 | \$3,000,000 |
+| Black Bear's own share: 40% × \$3,000,000 | \$1,200,000 |
+| Its part of the bankrupt company's \$600,000: 40/80 | 300,000 |
+| Its own engineer's time: \$200,000 × 1/2 | 100,000 |
+| **Liability** | **\$1,600,000** |
+
+The common mistake is in the third row. If each of the three paying companies took its old percentage of the \$600,000 (40%, 30%, and 10%), a fifth of it, \$120,000, would have nobody to pay it, so each one's share is measured against the 80% that is left. Whether the others can pay is a judgment about their finances, and Black Bear looks at it again as the cleanup goes on.
+
+The cleanup could cost \$800,000 more than the low end, and Black Bear would pay 40% of that plus half of the bankrupt company's 20%. So the notes disclose a reasonably possible loss of up to \$400,000 above the amount recorded. Nothing is discounted, because the amounts and dates are not fixed. The insurer has agreed to pay, so that recovery is probable, and it becomes an asset of its own:
+
+```journal
+Dec 31, Year 1
+Dr. Environmental remediation expense[x] 1,600,000
+    Cr. Environmental remediation liability[l] 1,600,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Insurance receivable[a] 900,000
+    Cr. Environmental remediation expense[x] 900,000
+```
+
+Black Bear expects to pay \$700,000 of the liability next year, and to collect from the insurer then. The balance sheet shows both amounts in full, and only the income statement puts them together:
+
+```statement
+Black Bear Inc.
+Where the Cleanup Shows
+December 31, Year 1
+
+| Year 1
+Balance sheet, assets:
+  Insurance receivable | $900,000
+Balance sheet, liabilities:
+  Environmental remediation, current part | $700,000
+  Environmental remediation, noncurrent part | 900,000
+Income statement, operating expenses:
+  Environmental remediation, net of insurance of $900,000 | $700,000
+```
+
+Change one fact, and only one part of the answer moves:
+
+| What if | Liability | Insurance receivable | Expense in Year 1 |
+|---|---:|---:|---:|
+| As above | \$1,600,000 | \$900,000 | \$700,000 |
+| The government pays the bankrupt company's share | 1,300,000 | 900,000 | 400,000 |
+| Only the \$300,000 study can be estimated so far, and the insurer has not answered | 150,000 | 0 | 150,000 |
+| The insurer says that the policy does not cover the dump, and the two are in court | 1,600,000 | 0 | 1,600,000 |
+| The insurer agrees to pay \$2,000,000 | 1,600,000 | 1,600,000 | 0 |
+
+In the third row, Black Bear's part of the study is 40% plus half of 20%, or 50%. In the last row, the asset stops at the loss. The other \$400,000 is a gain contingency, which waits until it is realized.
+
+**One year later.** During Year 2, Black Bear pays \$700,000 for the cleanup and collects the \$900,000 from its insurer. At December 31, Year 2, better information about the site raises its estimate of what is left to \$1,100,000. Without the new estimate, \$900,000 would be left, so the liability goes up by \$200,000. That is a change in estimate, an expense of Year 2, and Year 1 stays as it was. Collecting the insurance brings no income, because the receivable was already on the books:
+
+```journal
+Year 2
+Dr. Environmental remediation liability[l] 700,000
+    Cr. Cash[a] 700,000
+```
+
+```journal
+Year 2
+Dr. Cash[a] 900,000
+    Cr. Insurance receivable[a] 900,000
+```
+
+```journal
+Dec 31, Year 2
+Dr. Environmental remediation expense[x] 200,000
+    Cr. Environmental remediation liability[l] 200,000
+```
+
+<MultipleChoice id="MCQ-FAR-01580">
+
+The state has named four companies responsible for cleaning up a site. Bear Co.'s share is 30%. Another company, with a 25% share, is insolvent, and the paying companies will absorb its share in proportion to their own. The total cost is estimated at \$1,600,000 to \$2,200,000, with no best estimate. What amounts should Bear accrue and disclose as a reasonably possible additional loss, respectively, at December 31, Year 1?
+
+- \$480,000; \$180,000
+  > This uses Bear's 30% alone. The accrual and the possible additional loss both include Bear's part of what the insolvent company will not pay.
+- \$640,000; \$180,000
+  > The accrual is right, but the additional loss is taken at 30%. If the cleanup costs more, the insolvent company will not pay its share of the increase either.
+- [o] \$640,000; \$240,000
+  > Bear will bear 30/75, or 40%, of every dollar of the cleanup: 40% of the \$1,600,000 minimum, and 40% of the \$600,000 above it.
+- \$760,000; \$120,000
+  > This accrues 40% of the middle of the range. With no best estimate, Bear accrues its part of the minimum.
+
+The three paying companies hold 100% - 25% = 75% of the shares, so Bear's part of the whole cost is 30/75 = 40%. In two steps, that is its own 30% and 30/75 of the insolvent company's 25%, another 10%.
+
+| | Total | Bear's 40% |
+|---|---:|---:|
+| Minimum: accrue | \$1,600,000 | \$640,000 |
+| Rest of the range: disclose | 600,000 | 240,000 |
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01581">
+
+At December 31, Year 1, Panda Industries reported an \$800,000 remediation liability and a \$150,000 insurance receivable for a cleanup. In Year 2, it paid \$200,000 of cleanup costs and collected the \$150,000. At December 31, Year 2, new tests of the soil lead its engineers to estimate the remaining cost at \$840,000. Panda expects no more insurance. What amount should Panda report as environmental remediation expense for Year 2?
+
+- \$40,000
+  > This compares the new estimate with the liability at the start of the year. The \$200,000 paid in Year 2 had already brought the liability down to \$600,000.
+- \$90,000
+  > This takes the \$150,000 collected off the expense. The insurance was recognized in Year 1, so collecting it only turns a receivable into cash.
+- [o] \$240,000
+  > After the payments, the liability is \$600,000. Raising it to the new estimate of \$840,000 is an expense of Year 2.
+- \$440,000
+  > This adds the \$200,000 paid to the increase in the estimate. The payments were for costs already expensed in Year 1, so they reduce the liability.
+
+Work out what the liability would be without the new estimate, then compare:
+
+| Remediation liability | Amount |
+|---|---:|
+| December 31, Year 1 | \$800,000 |
+| Paid in Year 2 | (200,000) |
+| Before the new estimate | 600,000 |
+| Expense for the higher estimate | 240,000 |
+| **December 31, Year 2** | **\$840,000** |
+
+The new tests are new information, so the increase is a change in accounting estimate. It is an expense of Year 2, and Year 1 is not restated.
 
 </MultipleChoice>
 

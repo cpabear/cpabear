@@ -107,7 +107,7 @@ The entries follow the statement's own order: assets first, then liabilities, th
 ```drawing
 # Eight documents, and three questions
 text: The eight documents, sorted by the question that each one raises. Is it the right amount? The pledge agreement, the broker statement, and the deed and appraisal. Is it revenue yet? The grant letter and the membership records. Is it in the right class? The gift agreement, the equipment invoice, and the board minutes.
-slide: far/15.5/trial/4
+slide: far/15.6/trial/4
 buckets h=190
 - ![calculator-tape] Right amount?
   - 1. Pledge agreement
@@ -129,7 +129,7 @@ An unconditional promise to give is recognized when it is made. One that will be
 ```drawing
 # The later the installment, the less it is worth today
 text: Three stacked columns, one for each $100,000 installment. The first is worth $90,478 today, after $4,522 of discount and $5,000 that Grizzly does not expect to collect. The second is worth $86,165, after $8,835 and $5,000. The third is worth $82,061, after $12,939 and $5,000. Together they are worth $258,704.
-slide: far/15.5/pledge/2
+slide: far/15.6/pledge/2
 columns h=460 $ stacked
 - (legend) green Present value: $258,704
 - (legend) gray Discount: $26,296
@@ -192,7 +192,7 @@ Dr. Pledges receivable[a] 20,000
     Cr. Contributions with donor restrictions[r] 19,000
 ```
 
-The revenue is with donor restrictions even though the donor named no purpose: the cash arrives in a later period, so the pledge carries an implied time restriction until Bruin collects it. Panda's pledge to Grizzly is collected over three years, so it is measured at present value, as entry 1 shows.
+The revenue is with donor restrictions even though the donor named no purpose: the cash arrives in a later period, so the pledge carries an implied time restriction until the payment is due. Panda's pledge to Grizzly is collected over three years, so it is measured at present value, as entry 1 shows.
 
 <MultipleChoice id="MCQ-FAR-00751">
 
@@ -291,6 +291,8 @@ Dr. Contributions without donor restrictions[r] 60,000
     Cr. Refundable advance[l] 60,000
 ```
 
+A conditional promise can be large and still not be on the books. In its 2025 fiscal year, the Art Institute of Chicago was promised \$75.0 million for the future construction of its campus, if it meets certain targets. Until it does, none of that is revenue. The note in its [June 30, 2026, financial statements](https://www.artic.edu/files/08b5946c-3681-4e37-bb18-c39f30c16606/2026TheArtInstituteofChicago1FS.pdf) tells readers about promises like this one, which "have not yet been recorded as revenue, since the donor-imposed conditions have not yet been met." That is the same treatment as Kodiak's unpaid \$60,000: nothing in the statements, and a description in the notes.
+
 <MultipleChoice id="MCQ-FAR-00754">
 
 Bruin Community Foundation, a nongovernmental, not-for-profit entity, received two promises in Year 1. Kodiak Corp. unconditionally promised \$50,000 for Bruin's literacy program, payable in March, Year 2, which Bruin expects to collect in full. Panda Industries promised \$90,000, payable only if Bruin opens a second reading center by June 30, Year 2, and advanced \$30,000 of it, to be returned if Bruin does not. The center had not opened by year-end. What amount should Bruin report as contribution revenue from the promises in Year 1?
@@ -341,7 +343,7 @@ timeline 0.3..9 pad=0
 - span gray 1.5..7.3 Refundable advance, a liability
 ```
 
-Meeting the condition settles the timing of the revenue, not its class. Once a promise is unconditional, its class follows the same rules as any other gift. Kodiak's grant is for general operations, so it is without donor restrictions. Had Kodiak limited the grant to a new rehabilitation clinic, the \$120,000 would be contributions with donor restrictions in 2027, released as Grizzly spent it on the clinic. And an unpaid balance that the donor will pay in a later year carries an implied time restriction until it is collected, like any other pledge.
+Meeting the condition settles the timing of the revenue, not its class. Once a promise is unconditional, its class follows the same rules as any other gift. Kodiak's grant is for general operations, so it is without donor restrictions. Had Kodiak limited the grant to a new rehabilitation clinic, the \$120,000 would be contributions with donor restrictions in 2027, released as Grizzly spent it on the clinic. And an unpaid balance that the donor will pay in a later year carries an implied time restriction until the payment is due, like any other pledge.
 
 <MultipleChoice id="MCQ-FAR-00755">
 
@@ -356,7 +358,7 @@ In Year 1, Polar Co. promised Bruin Community Foundation, a nongovernmental, not
 - [o] \$150,000
   > When Bruin overcame the barrier on April 20, Year 2, the \$50,000 refundable advance became revenue, and the \$100,000 still to be paid became a receivable and revenue.
 
-A conditional promise is recognized in full when its barrier is overcome. Until April 20, Year 2, the \$50,000 advance was a refundable advance, and the rest of the promise was only disclosed. On that date the whole \$150,000 became contribution revenue. The \$50,000 is without donor restrictions, because the gift is for general operations, and the \$100,000 receivable is with donor restrictions until it is collected, because its cash arrives in Year 3.
+A conditional promise is recognized in full when its barrier is overcome. Until April 20, Year 2, the \$50,000 advance was a refundable advance, and the rest of the promise was only disclosed. On that date the whole \$150,000 became contribution revenue. The \$50,000 is without donor restrictions, because the gift is for general operations, and the \$100,000 receivable is with donor restrictions until it is due, because its payment comes in Year 3.
 
 </MultipleChoice>
 
@@ -577,6 +579,64 @@ A gift of a long-lived asset that the donor requires to be used for a stated per
 
 </MultipleChoice>
 
+#### When Other Money Paid the Bill {/* #when-other-money-paid-the-bill */}
+
+The invoice in entry 7 was easy to match with its gift. Often there is no such match, because the NFP paid the bill from its general account while the gift sat in an account of its own. The restriction can still be met. When an NFP incurs an expense for a purpose, and net assets with and without donor restrictions are both available for that purpose, the expense meets the donor's restriction, up to the amount of the expense (ASC 958-205-45-11). Which bank account paid does not matter. There are two limits:
+
+- **Another outside source paid for it.** An expense that is directly attributable to another specific source of outside revenue, such as a state grant that covers those same costs, does not release the gift.
+- **The gift is for a later time.** Money with a time restriction is not available until that time comes. An expense in Year 1 does not release a gift that the donor gave for Year 2.
+
+```drawing
+# The bill is paid. Is the gift released?
+text: Three questions in order. Was the expense for the purpose that the donor named? Has the time that the donor named come? Did the NFP itself bear the cost, rather than another outside source, such as a state grant? If the answer to any of them is no, the gift is still restricted. If all are yes, the gift is released, up to the amount of the expense.
+stairs
+- For the purpose // the donor named? | No > Still restricted
+- Has the donor's // time come? | No > Still restricted
+- Did the NFP itself // bear the cost? | No > Still restricted
+- (end) Released
+```
+
+Suppose a donor gives Bruin Community Foundation \$20,000 for library books in Year 1. Bruin buys \$12,000 of books that year and pays for them from its general account. It releases \$12,000, and \$8,000 stays in net assets with donor restrictions, although the donor's \$20,000 has not left the bank.
+
+<MultipleChoice id="MCQ-FAR-01512">
+
+In Year 1, a donor gave Bruin Community Foundation, a nongovernmental, not-for-profit entity, \$50,000 for its tutoring program. Bruin put the cash in a separate account, where it still was at year-end. The program's Year 1 expenses were \$70,000: a state grant reimbursed \$45,000 of them, and Bruin paid the other \$25,000 from its general account. What amount should Bruin report as released from the donor's restriction in Year 1?
+
+- \$0
+  > This looks at which bank account paid. An expense for the donor's purpose meets the restriction even when the NFP pays it from general cash and has not touched the gift.
+- [o] \$25,000
+  > Bruin bore \$25,000 of tutoring expenses itself, so that much of the restriction is met. The \$45,000 that the state grant reimbursed does not count.
+- \$45,000
+  > This releases the gift for the costs that the state paid. Expenses covered by another specific outside source are the ones that do not release it.
+- \$50,000
+  > This releases the whole gift because the \$70,000 of expenses is larger. The \$45,000 that the state grant reimbursed cannot also be used to meet the donor's restriction.
+
+When an NFP incurs an expense for a purpose, and it has net assets with and without donor restrictions available for that purpose, the expense meets the donor's restriction, up to the amount of the expense. Which bank account paid does not matter. The exception is an expense that is directly attributable to another specific source of outside revenue, such as a grant that covers those same costs. Of the \$70,000, the state covered \$45,000, so \$70,000 - \$45,000 = \$25,000 meets the restriction. The other \$25,000 of the gift stays in net assets with donor restrictions.
+
+```journal
+Dr. Net assets with donor restrictions[e] 25,000
+    Cr. Net assets without donor restrictions[e] 25,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01513">
+
+In Year 1, Bruin Community Foundation, a nongovernmental, not-for-profit entity, paid the following bills from its general account. No grant or other outside source covered any of them, and Bruin kept each donor's gift in a separate account. Which bill allows Bruin to release a donor's restriction in Year 1?
+
+- Roof repairs, for which its board had set aside general money
+  > Only a donor can impose a restriction, so there is none to release. Money that the board sets aside is already in net assets without donor restrictions.
+- Year 1 camp costs, for which it held a gift for the Year 2 camp
+  > The gift has a time restriction as well as a purpose. It is not available until Year 2, so costs of Year 1 do not release it.
+- Office rent, paid while it held an unspent gift for library books
+  > Rent is not the purpose that the donor named. The gift stays restricted until Bruin has an expense for library books.
+- [o] Tutors' pay, for which it held an unspent gift for tutoring
+  > The expense is for the donor's purpose, the gift was available in Year 1, and no other outside source paid, so the restriction is met up to the amount of the bill.
+
+An expense releases a donor's gift when it is for the purpose the donor named, the time the donor named (if any) has come, and no other specific outside source paid for it. The account that paid the bill does not matter. Only the tutors' pay passes: the camp gift is for a later year, the rent is for a different purpose, and the roof reserve is the board's own limit, not a donor's. Bruin releases the tutoring gift up to the amount of the tutors' pay, although the donor's cash is still in its own account.
+
+</MultipleChoice>
+
 ### 8. Board Designation {/* #8-board-designation */}
 
 Only a donor, or a law, can impose a restriction. The land reserve stays in net assets without donor restrictions, shown on the face of Grizzly's statement as board-designated (ASC 958-210-45). The entry reverses the bookkeeper's.
@@ -766,7 +826,7 @@ Set against the \$3,227,704 of total assets on the statement, that is a little m
 ```drawing
 # A little more than a third of the assets is available
 text: A bar of Grizzly's $3,227,704 of total assets, in three parts. $1,194,000 is available for general expenditures within one year. $668,704 is limited by donors or by the board. $1,365,000 is not financial assets: property and prepaid expenses.
-slide: far/15.5/finished/4
+slide: far/15.6/finished/4
 stack max=3227704 Total assets: $3,227,704
 - green 1194000 $1,194,000 ;; Available within one year
 - gray 668704 $668,704 ;; Limited by donors // or by the board
@@ -882,6 +942,207 @@ Dec 31, Year 2
 Dr. Discount on pledges receivable[ca] 16,038
     Cr. Contributions with donor restrictions[r] 16,038
 ```
+
+</MultipleChoice>
+
+### Worked Example: A Food Bank's Draft and Six Papers {/* #a-food-banks-draft-and-six-papers */}
+
+A draft can add up and still be wrong, so the way to check one is to go from the papers to the draft: read each paper, find its line, and compare the amount, the line, and the class. The bookkeeper of Honey Valley Food Bank, a nongovernmental, not-for-profit entity, prepared this draft:
+
+```statement
+Honey Valley Food Bank
+Draft Statement of Financial Position
+December 31, Year 1
+
+| Year 1
+# Assets
+Cash | $500,000
+Pledge receivable | 30,000
+Food inventory | 130,000
+Building and trucks, net | 540,000
+---
+  Total assets | $1,200,000
+===
+# Liabilities and Net Assets
+Accounts payable | $80,000
+Net assets without donor restrictions | 700,000
+Net assets with donor restrictions | 420,000
+---
+  Total liabilities and net assets | $1,200,000
+===
+```
+
+Six papers in the folder do not agree with it:
+
+| Paper | What it says | What the draft did |
+|---|---|---|
+| 1. Grant letter | In December, the county paid \$90,000 for 6,000 boxes of food that Honey Valley is to give out in Year 2. It must return the money for boxes it does not give out. None went out in Year 1. | A contribution with donor restrictions |
+| 2. Pledge card | A donor will give \$30,000 on June 30, Year 2, with no conditions. It may be used for anything. | A contribution without donor restrictions |
+| 3. Board minutes | The board set aside \$100,000 of general money for emergencies. | Net assets with donor restrictions |
+| 4. Receiving report | On December 30, a grocer gave canned food with a fair value of \$60,000 and no limits on its use. None was given out by year-end. | Nothing |
+| 5. Receipts | A donor gave \$50,000 in Year 1 for school lunches. The food bank paid \$40,000 for them, from its general account. | All \$50,000 still in net assets with donor restrictions |
+| 6. Bank letter | The \$500,000 is in two accounts: \$320,000 in the general account, and \$180,000 in one named Freezer Warehouse Gift. A donor gave that \$180,000, and it can be used only to build a freezer warehouse. | One line for cash (the gift is in net assets with donor restrictions, as it should be) |
+
+**1. The grant is conditional.** The 6,000 boxes are a barrier, and the county has a right of return. How likely Honey Valley is to give them out does not matter. Until it does, the cash is a refundable advance:
+
+```journal
+Dr. Contributions with donor restrictions[r] 90,000
+    Cr. Refundable advance[l] 90,000
+```
+
+**2. The pledge has a time restriction.** It is unconditional, so it is revenue in Year 1. Because it will be paid in a later year, and the donor did not say that it was for Year 1, it stays in net assets with donor restrictions until the time comes:
+
+```journal
+Dr. Contributions without donor restrictions[r] 30,000
+    Cr. Contributions with donor restrictions[r] 30,000
+```
+
+**3. The board's reserve is not donor-restricted.** The board set the limit, and the board can undo it:
+
+```journal
+Dr. Net assets with donor restrictions[e] 100,000
+    Cr. Net assets without donor restrictions[e] 100,000
+```
+
+**4. The food was never recorded.** No line of the draft looks wrong, which is why you cannot find this mistake by reading the draft alone:
+
+```journal
+Dr. Food inventory[a] 60,000
+    Cr. Contributions of nonfinancial assets, without donor restrictions[r] 60,000
+```
+
+**5. Part of the lunch gift has been used.** The lunches met the restriction, whichever account paid for them, so \$40,000 is released and \$10,000 stays:
+
+```journal
+Dr. Net assets with donor restrictions[e] 40,000
+    Cr. Net assets without donor restrictions[e] 40,000
+```
+
+**6. The warehouse cash needs its own line.** Cash that a donor limits to a long-term purpose is not reported with cash that is available for current use. Net assets do not change:
+
+```journal
+Dr. Cash restricted to a freezer warehouse[a] 180,000
+    Cr. Cash[a] 180,000
+```
+
+The corrections change the two classes like this:
+
+| | Without donor restrictions | With donor restrictions | Total |
+|---|---:|---:|---:|
+| Draft | \$700,000 | \$420,000 | \$1,120,000 |
+| 1. Grant | - | (90,000) | (90,000) |
+| 2. Pledge | (30,000) | 30,000 | - |
+| 3. Board's reserve | 100,000 | (100,000) | - |
+| 4. Food | 60,000 | - | 60,000 |
+| 5. School lunches | 40,000 | (40,000) | - |
+| 6. Warehouse cash | - | - | - |
+| **Corrected** | **\$870,000** | **\$220,000** | **\$1,090,000** |
+
+```drawing
+# Six corrections, and what each one changes
+text: The six corrections in three groups. Two change total net assets: the grant takes off $90,000, and the food adds $60,000. Three change only the class: the pledge, the board's reserve, and the school lunches. One changes only the line: the warehouse cash.
+buckets h=200
+- ![donated-food] Total net assets
+  - Grant: $90,000 lower
+  - Food: $60,000 higher
+- ![three-folders] Only the class
+  - Pledge
+  - Board's reserve
+  - School lunches
+- ![bank] Only the line
+  - Warehouse cash
+```
+
+Only the grant and the food change total net assets, because only they change total assets or total liabilities. The other four move an amount to another class or another line.
+
+Then prove the restricted class from the papers, as you would support any balance. Every dollar in it should belong to a donor's limit that is still in force:
+
+```drawing
+# Every restricted dollar has a paper
+text: The $220,000 of net assets with donor restrictions, in three parts. $180,000 is for the warehouse, supported by the bank letter. $30,000 is due in June, supported by the pledge card. $10,000 is left for school lunches, supported by the receipts.
+slide: far/15.8/proof/3
+cards h=240
+- ![bank] $180,000 ;; The warehouse: // a bank letter
+- ![envelope] $30,000 ;; Due in June: // a pledge card
+- ![receipts] $10,000 ;; School lunches: // receipts
+big With donor restrictions: __$220,000__
+```
+
+The bank letter proves that the warehouse cash is there. What proves the limit on it is the donor's own letter, so a complete file has that one too.
+
+The corrected statement balances too, at a total that is \$60,000 higher:
+
+```statement
+Honey Valley Food Bank
+Statement of Financial Position
+December 31, Year 1
+
+| Corrected | Draft
+# Assets
+Cash | $320,000 | $500,000
+Pledge receivable | 30,000 | 30,000
+Food inventory | 190,000 | 130,000
+Cash restricted to a freezer warehouse | 180,000 | -
+Building and trucks, net | 540,000 | 540,000
+---
+  Total assets | $1,260,000 | $1,200,000
+===
+# Liabilities and Net Assets
+Accounts payable | $80,000 | $80,000
+Refundable advance | 90,000 | -
+---
+  Total liabilities | 170,000 | 80,000
+Net assets:
+  Without donor restrictions:
+    Undesignated | 770,000 | 700,000
+    Designated by the board for emergencies | 100,000 | -
+  With donor restrictions | 220,000 | 420,000
+---
+    Total net assets | 1,090,000 | 1,120,000
+---
+  Total liabilities and net assets | $1,260,000 | $1,200,000
+===
+```
+
+<MultipleChoice id="MCQ-FAR-01514">
+
+The draft December 31, Year 1, statement of financial position of Bruin Community Foundation, a nongovernmental, not-for-profit entity, shows total assets of \$2,000,000. Three papers do not agree with it:
+
+| Paper | In the draft |
+|---|---|
+| On December 29, a grocer gave food with a fair value of \$40,000 and no limits on its use. It is still on hand. | Not recorded |
+| A donor will give \$25,000 only if Bruin opens a clinic in Year 2. Nothing has been received. | A pledge receivable |
+| A county advanced \$70,000 for meals in Year 2. Bruin must return the money for any meals it does not serve. | Cash and contribution revenue |
+
+What amount should Bruin report as total assets?
+
+- \$1,945,000
+  > This also takes off the \$70,000 advance. Bruin holds the cash, so it is an asset; what is wrong is the revenue, which should be a refundable advance, a liability.
+- \$1,975,000
+  > This removes the clinic promise but leaves out the donated food. A gift of food is recognized at its fair value when it is received, whether or not it has been given out.
+- [o] \$2,015,000
+  > The food adds \$40,000, and the clinic promise, which is conditional, comes off for \$25,000. The county's advance changes a liability, not an asset.
+- \$2,040,000
+  > This adds the food but keeps the clinic promise. The donor owes nothing unless Bruin opens a clinic, so the promise is conditional and is not yet a receivable.
+
+Take each paper to its line. The food is a contribution of nonfinancial assets, recorded at fair value on December 29: \$40,000 more inventory. The clinic promise has a barrier and releases the donor if it is not met, so it is conditional. It is only disclosed, and the \$25,000 receivable comes off. The county's advance is conditional too, but the cash is in the bank, so the correction moves \$70,000 from revenue to a refundable advance and leaves assets alone. Total assets are \$2,000,000 + \$40,000 - \$25,000 = \$2,015,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01515">
+
+Bruin Community Foundation, a nongovernmental, not-for-profit entity, reports \$240,000 of cash for a new clinic in net assets with donor restrictions. Which of the following documents best supports reporting the amount in that class?
+
+- [o] The donor's letter that limits the gift to building a clinic
+  > Only a donor, or a law, can impose a restriction, so the donor's own words are what prove it.
+- The bank's letter that shows \$240,000 in a Clinic Fund account
+  > This proves that the cash exists. Bruin chose the account's name, and a name does not show that a donor limited the money.
+- The board's minutes that set aside \$240,000 for a new clinic
+  > A board can reverse its own decision, so the minutes would support a board designation, which is in net assets without donor restrictions.
+- The builder's contract that sets a \$240,000 price for a clinic
+  > The contract shows what Bruin plans to spend. It says nothing about where the money came from or whether a donor limited its use.
+
+Every dollar in net assets with donor restrictions should trace to a limit that a donor set and that is still in force. The donor's letter shows who set the limit and what it is. The bank's letter supports a different claim, that the cash is there, and a complete file has both. Board minutes and a builder's contract show Bruin's own plans, and plans never create a donor restriction.
 
 </MultipleChoice>
 

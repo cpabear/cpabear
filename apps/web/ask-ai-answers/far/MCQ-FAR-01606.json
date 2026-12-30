@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01606",
+  "hash": "e2e6749655c8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is overstated; understated; no effect, because a total cost that is too low pulls profit into Year 2 that Year 3 then has to give back.\n\n**Overstated; no effect; overstated.** The first part is right: Year 2 shows too much. But the extra cannot stay in the total. When the work is finished, gross profit to date is the price less the actual costs, so Year 3 is reduced by whatever Year 2 took too early.\n\n**No effect; understated; understated.** This would describe cost news that arrived in Year 3. Grizzly learned of the higher cost in Year 2, so Year 2's percentage should have used it. And even bad news in Year 3 would not understate the contract's profit. It would only report what the contract really earned.\n\n**Overstated; understated; no effect.** This is the answer. Suppose a $1,000,000 contract has $400,000 of costs to date. At an expected total of $800,000, it looks 50% complete, with $100,000 of profit. At $900,000, the total Grizzly knew about, it is about 44% complete, with about $44,000.\n\n**Understated; overstated; no effect.** This reverses the direction. It may come from thinking that lower costs mean less progress. But the estimate is the bottom of the fraction. A smaller bottom makes the percentage larger, and it makes the profit expected on the contract larger too.",
+      "followups": [
+        "How would Grizzly correct Year 2 after issuing its statements?",
+        "What if the new estimate had shown a loss?",
+        "Is Year 2's revenue overstated by the same amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the estimate of total costs drives a contract's profit from year to year.\n\nWith cost-to-cost, the estimate does two jobs. It is the bottom of the percentage complete, and it sets the profit expected on the whole contract. When it is too low, both come out too high, so the current year gets a double push: too large a share of too large a profit.\n\nThe contract corrects itself in the end. Once the work is finished, there is no estimate left, and total profit is the price less the actual costs. What was recognized too early must come off the later years. The mistake moves profit between years and creates none.\n\nThat does not make it harmless. Readers of the Year 2 statements see a better contract than the one Grizzly has.\n\nIt matters **when the company knew**:\n\n- New information that arrives in a later year is a **change in estimate**. Its effect goes in that year, and earlier years stand.\n- Facts that the company knew, or should have known, and left out are an **error**. If the error is material and the statements were issued, they are restated.\n\nGrizzly knew about the higher cost late in Year 2 and used the old total anyway, so Year 2's profit is an error and not an estimate that turned out badly. See [What an Old Estimate Does](/textbook/far/special-topics-and-transactions/revenue-recognition#what-an-old-estimate-does).",
+      "followups": [
+        "How do I tell an error from a change in estimate?",
+        "What if the estimate was too high instead?",
+        "Does an old estimate affect the contract balances too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01606.mcq-explain-choices": 1,
+    "MCQ-FAR-01606.mcq-concept": 1
+  }
+}

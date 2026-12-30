@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01595",
+  "hash": "efdc14828022",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01595.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $174,000, because the $6,000 credit belongs to November's service alone and comes off that month's revenue in full.\n\n**$174,000.** This is the answer. Polar provides nine months of service in Year 1, April through December. Eight of them bring in $20,000 each, and November brings in $14,000: $160,000 + $14,000 = $174,000.\n\n**$175,500.** This treats the credit as a cut in the price of the whole contract: $6,000 ÷ 12 = $500 a month, or $4,500 for Year 1's nine months. Sharing a variable amount is the usual rule, which makes the choice tempting. But the contract ties each credit to one month's response times, so the later months still earn their full price.\n\n**$177,600.** This starts the credit in November and carries it forward over the five months left, $1,200 a month, so only $2,400 falls in Year 1. Spreading forward would suit a change in the price of future service. This credit is about service the hospital has already received.\n\n**$180,000.** This is 9 × $20,000, with no credit at all. Polar may think of the $6,000 as a cost of a bad month, but it is not an expense. The hospital simply owes less for November, so Polar's revenue is less.\n\nNotice that the timing matters only because the contract runs into Year 2. Over all 12 months, each of the first three methods gives the same $234,000.",
+      "followups": [
+        "What if the credit depended on the whole year's results?",
+        "What entry records November's revenue and credit?",
+        "Why are the 12 months a series and not one service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01595.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a variable amount can go entirely to one part of a contract instead of being shared across all of it.\n\nThe usual rule shares the transaction price, bonuses and penalties included, over everything the customer is buying. That can give an odd result. If a price changes because of what happened in one month, spreading the change would make good months look worse than they were and the bad month look better.\n\nSo there is an exception, with two conditions:\n\n- **The amount relates specifically to one part.** That part can be one performance obligation, or one distinct service in a series, such as a month of monitoring.\n- **The result fits the allocation objective.** After the change, the price of each part should still reflect what the seller expects to be entitled to for it.\n\nA **series** is a run of distinct services that are substantially the same and pass to the customer in the same way. It is accounted for as one performance obligation, but its months can still be looked at one by one for this purpose.\n\nBoth conditions hold here. The credit is measured on November's response times, and $14,000 is a fair price for a month of weaker service. If the credit had depended on the average for the whole year, the first condition would fail, and Polar would estimate it and share it over all 12 months. See [Allocating Variable Consideration](/textbook/far/special-topics-and-transactions/revenue-recognition#allocating-variable-consideration).",
+      "followups": [
+        "What is the allocation objective in plain words?",
+        "How would a yearly performance bonus be recognized?",
+        "Can a bonus go entirely to one product in a bundle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01595.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months in Year 1.** April 1 through December 31 is nine months.\n2. **Find revenue at the full price.** 9 × $20,000 = $180,000.\n3. **Decide what the credit relates to.** It depends on November's response times only, and the lower price fits the weaker service that month. So the whole credit goes to November.\n4. **Check that November is in Year 1.** It is, so Year 1 takes all $6,000.\n5. **Subtract.** $180,000 - $6,000 = $174,000.\n\nPolar expected to meet the other targets and did, so there is no other credit to estimate.\n\nThe slip to avoid is spreading the $6,000 out of habit. Over 12 months it gives $175,500, and over the five months from November it gives $177,600. Before you spread any price change, ask what it was for.",
+      "followups": [
+        "What if Polar also missed February's target in Year 2?",
+        "What revenue does Polar recognize in Year 2?",
+        "What if Polar expected to miss some targets from the start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01595.mcq-explain-choices": 1,
+    "MCQ-FAR-01595.mcq-concept": 1,
+    "MCQ-FAR-01595.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01567",
+  "hash": "5787eb7baddf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Commissions to salespeople on sales made in December, Year 2.\" The salespeople did the work in Year 2, so the cost is Year 2's, even though the cash went out in January.\n\n**Commissions to salespeople on sales made in December, Year 2.** This is the answer. The revenue from those sales is in Year 2, and the commissions helped to earn it. At December 31, Polar already owed the money, so the draft lacks both an expense and a liability.\n\n**A cash dividend that the board declared on December 20, Year 2.** This one is half right, which makes it tempting. The declaration created a liability in Year 2, and the draft balance sheet should show it. But a dividend is a distribution to the owners. It reduces retained earnings and never appears as an expense.\n\n**The premium on an insurance policy that starts on January 1, Year 3.** Nothing about this payment touches Year 2. The policy covers Year 3, so the premium is a prepaid asset when it is paid and becomes an expense month by month.\n\n**The invoice for office supplies delivered and used in January, Year 3.** Polar neither owned nor used the supplies in Year 2. Both the cost and the payment belong to Year 3.\n\nFor each payment, ask when the company received the service or used the goods. The date on the check does not matter, and neither does the date on the invoice.",
+      "followups": [
+        "What entry records the commissions at year-end?",
+        "What entry should Polar make for the dividend?",
+        "What if the policy had started on December 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to find an expense that nobody recorded.\n\nUnder accrual accounting, an expense belongs to the period in which it is incurred: when the employee does the work, the service is received, or the goods are used up. The date of payment decides nothing. When the work falls in one year and the payment in the next, the first year needs an expense and a liability at year-end.\n\nThe difficulty is that a missing entry leaves no trace. Every line of the draft can agree with the ledger, and the ledger itself can be incomplete. So the search starts outside of it, with the cash that went out after year-end. Early in the new year, a company pays many bills for the old one. Each payment gets the same question: which year was this for?\n\nFour kinds of answers are possible:\n\n- **An expense of the old year.** Accrue it.\n- **An expense of the new year.** Leave it there.\n- **A payment for the future,** such as insurance. It is a prepaid asset first.\n- **A liability of the old year that is not an expense,** such as a declared dividend. Record the liability against retained earnings.\n\nOnly the commissions are of the first kind. The salespeople earned them on December's sales, so Polar debits selling expenses and credits commissions payable at December 31, Year 2. See [Which Year](/textbook/far/financial-statement-presentation/income-statement#which-year).",
+      "followups": [
+        "Besides payments, what else should the accountant look at?",
+        "What happens to Year 3 if the accrual is missed?",
+        "Can commissions ever be recorded as an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01567.mcq-explain-choices": 1,
+    "MCQ-FAR-01567.mcq-concept": 1
+  }
+}

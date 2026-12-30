@@ -570,7 +570,7 @@ The AFS securities sold had a carrying amount of \$110,000, their fair value at 
 ```drawing
 # The account shows what Bear collected
 text: A T account of Bear Co.'s accounts receivable before the allowance. It starts at $600,000, goes up by sales of $6,000,000, and goes down by $30,000 written off and $5,890,000 collected, to end at $680,000.
-slide: far/2.7/accounts/2
+slide: far/2.11/accounts/2
 tacct Accounts receivable, before the allowance
 - left Start | 600,000
 - left Sales | 6,000,000

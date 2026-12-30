@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01580",
+  "hash": "070c8a3ea147",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $640,000; $240,000. With one company insolvent, Bear bears 30/75, or 40%, of the whole cleanup, so both amounts are taken at 40%.\n\n**$480,000; $180,000.** This uses Bear's own 30% for both: 30% × $1,600,000, and 30% × $600,000. It leaves out the insolvent company's 25%. Somebody has to pay that part, and the three companies that can pay absorb it.\n\n**$640,000; $180,000.** The accrual is right, but the second amount goes back to 30% of the $600,000. It is easy to spread the insolvent share once and then forget it. If the cleanup costs more, the insolvent company will not pay its part of the increase either, so Bear's 40% applies to every dollar.\n\n**$640,000; $240,000.** This is the answer. The minimum of the range is accrued, because no amount is a better estimate: 40% × $1,600,000 = $640,000. The rest of the range is disclosed as a reasonably possible additional loss: 40% × ($2,200,000 - $1,600,000) = $240,000.\n\n**$760,000; $120,000.** This finds Bear's 40% correctly but applies it to the middle of the range: 40% × $1,900,000 = $760,000, with 40% × $300,000 left over. The middle feels like the most likely amount. With no best estimate, though, nobody has said that it is, and Bear accrues the minimum.",
+      "followups": [
+        "What if the state paid the insolvent company's share?",
+        "What if engineers named $1,800,000 as most likely?",
+        "Does Bear need to check whether the others can pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two rules meet in this question: one says how much of a range to accrue, and the other says how much of a shared cost is yours.\n\n**The range.** If one amount in a range is a better estimate than the others, accrue it. If none is, accrue the minimum. Either way, disclose how much more it is reasonably possible to lose.\n\n**The share.** Companies responsible for the same site can usually each be held for the whole cost. But each one records only what it expects to pay: its own share, plus its part of what the others will not pay. An insolvent company's share is spread over those who can pay, in proportion to their own shares.\n\n**Why the divisor is 75.** The paying companies hold 100% - 25% = 75% of the shares. If each took only its old percentage of the insolvent share, part of that share would have nobody to pay it. Dividing by 75% covers all of it. So Bear's 30% becomes 30/75 = 40%.\n\n**Putting them together.** The 40% is Bear's part of the whole cleanup, whatever it costs in the end. It applies to the $1,600,000 minimum, which gives the accrual, and to the $600,000 above it, which gives the disclosure.\n\nWhether the others can pay is a judgment, and Bear makes it again at each reporting date. See [A Shared Cleanup From Start to Finish](/textbook/far/liabilities/contingencies-and-commitments#a-shared-cleanup-from-start-to-finish).",
+      "followups": [
+        "What happens if the insolvent company later pays something?",
+        "How would insurance for Bear's part be reported?",
+        "Would Bear's own engineers' time be added?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01580.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find who will pay.** The insolvent company holds 25%, so the paying companies hold 100% - 25% = 75%.\n2. **Find Bear's part of the whole cost.** 30/75 = 40%.\n3. **Choose the amount in the range.** No amount is a better estimate, so use the minimum, $1,600,000.\n4. **Compute the accrual.** 40% × $1,600,000 = $640,000.\n5. **Find the rest of the range.** $2,200,000 - $1,600,000 = $600,000.\n6. **Compute the disclosure.** 40% × $600,000 = $240,000.\n\nAs a check, build the accrual in two parts. Bear's own share is 30% × $1,600,000 = $480,000. The insolvent share is 25% × $1,600,000 = $400,000, and Bear takes 30/75 of it, or $160,000. $480,000 + $160,000 = $640,000.\n\nThe slip to watch for is using 40% for the accrual and 30% for the disclosure. The insolvent company cannot pay its part of either.",
+      "followups": [
+        "What entry records Bear's accrual?",
+        "What if two of the four companies were insolvent?",
+        "How does the accrual change if the range narrows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01580.mcq-explain-choices": 1,
+    "MCQ-FAR-01580.mcq-concept": 1,
+    "MCQ-FAR-01580.mcq-steps": 1
+  }
+}

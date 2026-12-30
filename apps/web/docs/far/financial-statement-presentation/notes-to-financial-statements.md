@@ -49,7 +49,7 @@ The amounts behind these policies go in later notes, such as the inventory and p
 ```drawing
 # Note 1 says how, and a later note says how much
 text: Two groups. Note 1 gives the methods: inventory by FIFO, at the lower of cost and net realizable value, and property by the straight-line method over 5 to 30 years. Notes 3 and 4 give the amounts: finished goods of $195,000 and depreciation expense of $155,000.
-slide: far/2.12/inventory/3
+slide: far/2.17/inventory/3
 buckets h=190
 - ![signpost] Note 1: the methods
   - Inventory: FIFO, at the lower of cost // and net realizable value
@@ -182,7 +182,7 @@ Suppose that Polar's truck lease calls for \$100,000 of payments over the next f
 ```drawing
 # The lease payments add up to more than the liability
 text: A bar of Polar Inc.'s $100,000 of undiscounted lease payments. The lease liability on the balance sheet is $87,000 of it, and the other $13,000 is interest still to be recognized.
-slide: far/2.10/accts/4
+slide: far/2.15/accts/4
 stack max=100000 Undiscounted payments: $100,000
 - green 87000 $87,000 ;; Lease liability, on the balance sheet
 - (hatch) 13000 $13,000 ;; Interest
@@ -362,7 +362,7 @@ CVS Health adopted these rules for 2025. Its [Form 10-K](https://s206.q4cdn.com/
 ```drawing
 # Where CVS Health's income taxes went in 2025
 text: A bar of the $2,166 million of income taxes that CVS Health paid in 2025, net of refunds: $1,583 million federal, $457 million state, and $126 million foreign.
-slide: far/2.10/tax/2
+slide: far/2.15/tax/2
 stack max=2166 Income taxes paid: $2,166 million
 - green 1583 $1,583 million ;; Federal
 - dark 457 $457 million ;; State
@@ -582,7 +582,7 @@ Panda Industries has 2,000 employees. Union contracts cover 1,200 of them, and t
 ```drawing
 # The 25% is part of the 60%
 text: A bar of Panda Industries' 2,000 employees. For 500 of them, or 25%, a union contract ends within a year. For 700, or 35%, a union contract runs longer. The two together are the 60% covered by union contracts. The other 800, or 40%, have no union contract.
-slide: far/2.10/risk/4
+slide: far/2.15/risk/4
 stack max=2000 Panda's 2,000 employees
 - green 500 500, or 25% ;; Union contract ends // within a year
 - dark 700 700, or 35% ;; Union contract // runs longer
@@ -725,7 +725,7 @@ A gap between a note and a statement usually has a reason, and the reason says w
 ```drawing
 # The note has a write-down that the balance sheet missed
 text: Two documents side by side. The balance sheet shows inventories of $400,000. The note lists raw materials of $90,000, work in process of $110,000, and finished goods at cost of $200,000, less a write-down of $20,000, for a total of $380,000.
-slide: far/2.10/check/3
+slide: far/2.15/check/3
 [left 44]
 doc Balance sheet ;; Bruin Co.
 - Inventories | $400,000

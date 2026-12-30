@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01520",
+  "hash": "9ec3673efb08",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The loss is $55,002, with donor restrictions: the pledge has lost 60% of its carrying amount, and it is still restricted to scholarships.\n\n**$36,668; with donor restrictions.** This is $91,670 × 40%, what the pledge is still worth. It is the new carrying amount, not the loss. Read the 40% closely: it is the part that Koala expects to come in.\n\n**$55,002; without donor restrictions.** The amount is right and the class is wrong. It is tempting, because a business charges uncollectible receivables to expense, and an NFP's expenses are all in the without donor restrictions column. But this receivable is part of net assets with donor restrictions. A decrease there is reported as a **loss** in that class, so that the other class does not pay for it.\n\n**$55,002; with donor restrictions.** This is right. The payments still expected are worth $36,668 at the original 6%, so the loss is $91,670 - $36,668 = $55,002.\n\n**$60,000; with donor restrictions.** This takes 60% of the $100,000 to be paid in Years 3 and 4. Koala never carried the pledge at $100,000. The difference, $4,998, is discount that has not been recognized as revenue yet, so it cannot be lost.\n\nThe change is not a correction of the revenue recorded when the promise was made. That estimate was reasonable on the facts known then, and the donor's insolvency is news of Year 2.",
+      "followups": [
+        "What journal entry records this loss?",
+        "How much revenue does the pledge bring in Year 3?",
+        "What if the donor recovers and pays in full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an NFP does when a pledge that it has already recorded turns out to be worth less.\n\n**On the first day,** an estimate of what will not be collected only makes the contribution revenue smaller. The NFP never expected that money, so there is no loss.\n\n**After the first day,** a drop in the amount expected is a loss. Something of value that was on the books is gone. It is not negative contribution revenue, and last year's revenue is not restated.\n\n**How much.** The pledge is carried at present value, so the loss is a present value too. The NFP keeps the original discount rate, measures the payments it still expects, and compares the result with the carrying amount. Koala still expects 40%, worth $36,668, against $91,670, so the loss is $55,002.\n\n**Which class.** The decrease goes where the pledge is. Expenses are reported only in the without donor restrictions column, so for a pledge still with donor restrictions, the decrease is called a **loss** and sits in the with donor restrictions column. If the restriction on a payment had already ended, its decrease would be in the class without donor restrictions.\n\nA pledge is outside the expected credit loss model that applies to receivables from customers and students. It has rules of its own.\n\nSee [When Less of a Pledge Will Come](/textbook/far/specialized-reporting/not-for-profit-accounting#when-less-of-a-pledge-will-come).",
+      "followups": [
+        "How are receivables from exchange transactions measured?",
+        "What if Koala had expected some nonpayment from the start?",
+        "Does a rise in the amount expected work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01520.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the carrying amount.** It is $91,670, the present value of two $50,000 payments at 6%.\n2. **Find what is still expected.** 40% of each payment is $20,000 a year. Every payment falls by the same share, so the present value does too: $91,670 × 40% = $36,668.\n3. **Compute the loss.** $91,670 - $36,668 = **$55,002**, which is 60% of the carrying amount.\n4. **Pick the class.** The pledge is for scholarships, not yet due and not yet spent, so it is with donor restrictions. The decrease is a loss in that column.\n\nThe slip to avoid is multiplying the 60% by the $100,000 of face amount. The pledge was never carried at $100,000, so $60,000 overstates the loss by $4,998, the discount on the money that will not come.",
+      "followups": [
+        "What if only the Year 4 payment were in doubt?",
+        "What does the allowance look like after the entry?",
+        "What if the donor paid half of what was expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01520.mcq-explain-choices": 1,
+    "MCQ-FAR-01520.mcq-concept": 1,
+    "MCQ-FAR-01520.mcq-steps": 1
+  }
+}

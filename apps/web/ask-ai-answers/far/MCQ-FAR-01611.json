@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01611",
+  "hash": "dd1c66820d20",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the line is allowed if readers can tell the amount from the receivables, because the rules protect the information and not the exact words.\n\n**It is not allowed, because the line must be titled \"contract assets\".** The two standard terms are useful, and using them settles any doubt. But a company may choose others. Many call a contract liability deferred revenue, for example.\n\n**It is allowed only if the amount is combined with accounts receivable.** This would do the most harm. Receivables wait only for time. Polar's unbilled revenue also waits for a milestone, a bill it is not yet entitled to send, or more work. Mixed together, the two would look equally certain.\n\n**It is allowed only if the amount is net of all contract liabilities.** This stretches a rule too far. Within one contract, the balance is net. Across contracts, it is not: money that one customer paid in advance does not make another customer's unbilled work any smaller. Polar reports both totals.\n\n**It is allowed if readers can tell the amount from the receivables.** This is the answer. \"Revenue in excess of billings\" describes work done and not yet billed, and it sits on a line apart from receivables. If the name left doubt, a note could explain what the amount is and why it is not yet due.",
+      "followups": [
+        "What would the matching name for a contract liability be?",
+        "What must the notes say about contract balances?",
+        "Why does a contract asset carry more risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how contract balances are presented on the balance sheet.\n\nEach contract with a customer leaves one net position, a contract asset or a contract liability, and receivables are shown separately. A company with many contracts adds up its contract assets, adds up its contract liabilities, and reports both totals.\n\nThe rules are strict about the **separation** and relaxed about the **names**. A company may use other descriptions. The condition attaches to contract assets: if it uses another name for them, it must give readers enough information to tell them from receivables.\n\nThe reason is the extra risk. Both assets depend on the customer's ability to pay. A contract asset also depends on something that has not happened, such as finishing the next stage or passing an inspection. A reader who took it for a receivable would think that the money was already owed.\n\n\"Revenue in excess of billings\" and \"billings in excess of revenue\" are common in construction because they say how the balances arise. Neither name changes the measurement.\n\nA separate line on the balance sheet is one way to keep the assets apart. Another is a note, when a small contract asset sits inside a line such as other current assets.\n\nSo Polar's title is fine, as long as the amount can be told from its receivables. See [Contract Balances on the Balance Sheet and in the Notes](/textbook/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-the-balance-sheet-and-in-the-notes).",
+      "followups": [
+        "Are contract assets current or noncurrent?",
+        "How are balances on one contract netted?",
+        "Which changes in the balances must be explained?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01611.mcq-explain-choices": 1,
+    "MCQ-FAR-01611.mcq-concept": 1
+  }
+}

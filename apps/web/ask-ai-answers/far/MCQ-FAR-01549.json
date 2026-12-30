@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01549",
+  "hash": "3c35fc1844fc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $10,000 loss. The $14,000 credit loss has already been in net income, so the sale is measured from amortized cost less the allowance, $236,000.\n\n**$5,000 gain.** This compares the price with the $221,000 fair value on the last balance sheet, as for a trading security. That would leave the $15,000 unrealized loss in accumulated OCI for bonds that Grizzly no longer owns. The sale brings that loss into net income.\n\n**$10,000 loss.** This is the answer: $226,000 - ($250,000 - $14,000).\n\n**$15,000 loss.** This is the unrealized loss that was in accumulated OCI: $236,000 - $221,000. It would be the loss on the sale if the buyer had paid $221,000. The buyer paid $5,000 more.\n\n**$24,000 loss.** This measures from amortized cost alone: $250,000 - $226,000. It is what Grizzly lost on the bonds in all, interest aside. But $14,000 of it was charged to credit loss expense in an earlier year, when the allowance was recorded. Only the other $10,000 is new to net income.\n\nThe two years fit together: $14,000 of credit loss and $10,000 on the sale make $24,000. The words \"had no plans to sell them\" matter too. If Grizzly had intended to sell at December 31, Year 2, the whole $29,000 gap would have been in net income by then, and the sale would have shown a $5,000 gain.",
+      "followups": [
+        "What does Year 3 OCI report for these bonds?",
+        "What if the buyer had paid $240,000?",
+        "Why does accrued interest matter in the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a sale is measured when an available-for-sale bond has an allowance for credit losses.\n\nWhen a bond has fallen in value and the investor means to keep it, the decline is split. The credit loss goes to net income at once, and an allowance holds it. The rest goes to OCI and waits. The bond's amortized cost does not change.\n\nA sale ends the wait for whatever has **not** been in net income yet. So the gain or loss on the sale is\n\n- the proceeds,\n- less amortized cost **net of the allowance**.\n\nNet of the allowance is the right starting point because the allowance has done its work. Grizzly expected to lose $14,000 of its $250,000, and it reported that expense then. What is left to recover is $236,000. It recovered $226,000.\n\nThe entry takes the allowance off the books together with the bond, and a reclassification adjustment clears accumulated OCI. Here the $15,000 loss there becomes a $10,000 loss on the sale, because the price rose by $5,000 first.\n\nAn allowance does not always lead to a loss on the sale. If the price is above $236,000, the sale shows a gain, even though it is below the $250,000 amortized cost. The gain means that the credit loss turned out smaller than expected, or that the market improved.\n\nSee [Selling a Bond That Has an Allowance](/textbook/far/assets/investments#selling-a-bond-that-has-an-allowance).",
+      "followups": [
+        "How does this differ from selling a held-to-maturity bond?",
+        "What if Grizzly had planned the sale in Year 2?",
+        "What happens to the allowance if the bond is kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01549.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the bonds are still carried at in net income terms.** Amortized cost less the allowance: $250,000 - $14,000 = $236,000.\n2. **Compare the proceeds with it.** $226,000 - $236,000 = **($10,000)**, a loss on the sale.\n3. **Record the sale.**\n\n```journal\nJan 2, Year 3\nDr. Cash[a] 226,000\nDr. Allowance for credit losses (AFS)[ca] 14,000\nDr. Loss on sale of investments[lo] 10,000\nCr. Investment in AFS securities[a] 250,000\n```\n\n4. **Clear accumulated OCI.** It had $221,000 - $236,000 = ($15,000), so OCI for Year 3 is $15,000.\n5. **Check.** Net income and OCI together are ($10,000) + $15,000 = $5,000, which is the rise in price since year-end, $226,000 - $221,000.\n\nThe slip to avoid is leaving the allowance out of step 1. That gives a $24,000 loss and counts the credit loss twice.",
+      "followups": [
+        "What if the bonds had no allowance?",
+        "What if the price had included $3,000 of accrued interest?",
+        "What entry clears accumulated OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01549.mcq-explain-choices": 1,
+    "MCQ-FAR-01549.mcq-concept": 1,
+    "MCQ-FAR-01549.mcq-steps": 1
+  }
+}

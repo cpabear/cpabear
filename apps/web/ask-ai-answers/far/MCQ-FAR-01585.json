@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01585",
+  "hash": "dec480d79553",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01585.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an increase in the operating account's disbursements and no effect on total cash. The operating account paid out $20,000, and the payroll account received it.\n\n**No effect; no effect.** This sees that the cash never left Grizzly and concludes that nothing needs to be recorded. But each account has its own bank statement and its own ledger account. The bank shows a $20,000 payment from the operating account. Until the books show it too, that account's disbursements and ending balance will not agree with the bank's.\n\n**No effect; decrease.** This has both parts wrong. The $20,000 is a payment by the operating account, so its disbursements go up. And because the payroll account's books take in the same $20,000, there is nothing to lower the total.\n\n**Increase; decrease.** This records one half of the transfer and stops. After the operating account's side alone, cash would be $20,000 too low, since the payroll account's books would still lack money that its bank already has. The second half brings the total back.\n\n**Increase; no effect.** This is the answer. Two of the operating account's columns change: disbursements go up, and the ending balance goes down. Two of the payroll account's change as well: receipts and the ending balance both go up. The two changes in the ending balances cancel in the total.",
+      "followups": [
+        "What if the banks had processed it in January?",
+        "Does a transfer appear in the statement of cash flows?",
+        "What if only the payroll side had been recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01585.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A transfer between a company's own accounts changes where its cash is and not how much it has. The books have to show both facts, and they do it in two places.\n\n**In each account.** Every bank account has a ledger account of its own, which is reconciled with its own statement. So the paying account records a payment, and the receiving account records a receipt. If neither side is recorded, both accounts disagree with their banks, one in disbursements and the other in receipts.\n\n**In the total.** The two entries cancel. The balance sheet reports all of the company's cash together, so it is right even while the two accounts are wrong. That is why an unrecorded transfer can go unnoticed until somebody reconciles the accounts one by one.\n\n**What a transfer is not.** It is not revenue or an expense, because nobody outside the company paid or was paid. It is not a cash flow either, because the statement of cash flows explains the change in the company's cash as a whole. When a proof of cash adds up several accounts, transfers are taken out of both receipts and disbursements, or both would look larger than they were.\n\n**What does distort the total** is recording only one side, or the two sides in different periods.\n\nGrizzly records both sides of the $20,000 in December, so only the split between its accounts changes. See [A Proof of Cash, Item by Item](/textbook/far/accounting-basics/reconciliations-and-rollforwards#a-proof-of-cash-item-by-item).",
+      "followups": [
+        "Which columns change in the payroll account's proof of cash?",
+        "What if one side is recorded in January?",
+        "How does a loan from an owner differ from a transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01585.mcq-explain-choices": 1,
+    "MCQ-FAR-01585.mcq-concept": 1
+  }
+}

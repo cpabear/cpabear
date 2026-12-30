@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01594",
+  "hash": "96545ce8d358",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $645,000: $475,000 for the building and $170,000 for the machines. When a group is kept after all, each long-lived asset is measured by itself.\n\n**$645,000.** This is the answer. The building would have been $500,000 - $25,000 = $475,000, which is below its $490,000 fair value. The machines would have been $240,000 - $40,000 = $200,000, which is above their $170,000 fair value. The lower of each pair is $475,000 and $170,000.\n\n**$650,000.** This leaves the group where the classification put it. That amount was fair value less costs to sell, and it fit a plan to sell. Nothing will be sold now, so the assets are measured again.\n\n**$660,000.** This applies the right rule to the wrong unit. It compares two totals: $475,000 + $200,000 = $675,000, and $490,000 + $170,000 = $660,000. The building is worth $15,000 more than its first amount, and the totals let that excess cover part of the machines' $30,000 shortfall.\n\n**$675,000.** This restores what the assets would have been and stops. The missed depreciation is right, but the second half of the test is missing. An asset does not come back at more than its fair value on the day of the decision.\n\nThe group was on the books at $650,000, so Polar records a $5,000 loss in income from continuing operations.",
+      "followups": [
+        "What if the machines' fair value were $210,000?",
+        "How is depreciation computed for Year 3?",
+        "Why do the costs to sell no longer matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A company may put assets up for sale and then change its mind. The question is what they should be carried at when they go back into use.\n\n**The rule for each asset.** It returns at the lower of two amounts:\n\n- **Its carrying amount before it was held for sale, less the depreciation that it would have had since.** This undoes the detour. Without it, a company could skip depreciation by listing its assets for a while.\n- **Its fair value on the day of the decision.** This keeps the asset from coming back at more than it is worth. Costs to sell do not come off, since nothing will be sold.\n\n**The unit changes.** While a group is held for sale, it is measured as one unit, because one buyer will pay one price for it. Once the company keeps the assets, that reason is gone. Each long-lived asset will now be recovered through use, over its own life. So each is measured alone, and extra value in one does not cover a shortfall in another.\n\n**The adjustment.** The difference from the held-for-sale amount goes to income from continuing operations in the period of the decision. It can be a loss or a gain. Depreciation starts again from the new amounts.\n\nFor Polar's plant, the first amount is lower for the building, and the second is lower for the machines, so the total is $475,000 + $170,000 = $645,000. See [A Group That Goes Back to Held for Use](/textbook/far/assets/property-plant-and-equipment#a-group-that-goes-back-to-held-for-use).",
+      "followups": [
+        "When would the adjustment be a gain?",
+        "What if a held-for-sale criterion is no longer met?",
+        "How does this work if it was a discontinued operation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01594.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Restore the building.** One year of depreciation was skipped: $500,000 - $25,000 = $475,000.\n2. **Compare it with fair value.** $490,000 is higher, so the building returns at **$475,000**.\n3. **Restore the machines.** $240,000 - $40,000 = $200,000.\n4. **Compare them with fair value.** $170,000 is lower, so the machines return at **$170,000**.\n5. **Add the two.** $475,000 + $170,000 = **$645,000**.\n6. **Find the adjustment.** $650,000 - $645,000 = $5,000, a loss in income from continuing operations.\n\nThe slip to avoid is adding first and comparing afterward. The totals are $675,000 and $660,000, and the lower one is among the choices. Take the lower amount for each asset, then add.",
+      "followups": [
+        "What if Polar had decided on June 30?",
+        "What entry records the return?",
+        "What would the answer be if both fair values were higher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01594.mcq-explain-choices": 1,
+    "MCQ-FAR-01594.mcq-concept": 1,
+    "MCQ-FAR-01594.mcq-steps": 1
+  }
+}

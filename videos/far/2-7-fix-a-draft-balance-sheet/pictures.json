@@ -1,0 +1,5 @@
+{
+  "paint-machine": {"shape": "square", "shows": "A large light gray machine that paints lamps, as big as a small car, with rounded edges, a green control panel with three round blank buttons, and an open front. Inside it, one desk lamp hangs from a hook, half of it bare silver metal and the other half freshly painted green. On a tile. No words."},
+  "paid-twice": {"shape": "square", "shows": "A brown bear in a gray jacket stands at a green postbox and holds up two identical white envelopes, one in each paw, and looks from one to the other with a puzzled face. No words and no numbers.", "heads": [[0.31, 0.05]]},
+  "lamp-workshop": {"shape": "square", "shows": "A small workshop building, open at the front like a stage set, white with a green roof edge. Inside, on a long wooden workbench, stand three green desk lamps, one of them still without its shade, with a few simple tools hanging on the wall behind. On a tile of grass. No bears and no sign."}
+}

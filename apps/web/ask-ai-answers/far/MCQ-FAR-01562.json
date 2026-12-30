@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01562",
+  "hash": "4ca72589d2aa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01562.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000: $250,000 of other current liabilities plus the whole $200,000 loan. Once the next installment is counted, Polar has broken the covenant, so the bank may call everything.\n\n**$250,000.** This leaves the entire loan in noncurrent liabilities. Part of it is current in any case. The $40,000 due on September 30, Year 3, falls within a year of the balance sheet date, whatever happens with the covenant.\n\n**$290,000.** This moves the installment, $250,000 + $40,000, and stops. It is tempting because the ratio looks safe at first: $420,000 ÷ $250,000 = 1.68. But the installment is a current liability too. With it, the ratio is $420,000 ÷ $290,000, or about 1.45, below the 1.5 that the bank requires.\n\n**$410,000.** This moves the $160,000 that becomes callable but forgets the installment: $250,000 + $160,000. The two parts are current for different reasons, and both count.\n\n**$450,000.** This is the answer. The bank may call the loan at year-end, there is no grace period, and the bank has waived nothing, so all $200,000 is current.\n\nWhat the bank is likely to do makes no difference. Debt that the lender can call because of a violation at the balance sheet date is current, even if the bank has never called a loan. A waiver that ran for more than a year from the balance sheet date would have kept the $160,000 noncurrent.",
+      "followups": [
+        "What if the bank waived the violation for six months?",
+        "What is Polar's current ratio after all of this?",
+        "What if the covenant had required a ratio of 1.4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01562.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a chain of two rules, and the order in which to apply them.\n\n**The next installment.** The part of long-term debt that is due within a year of the balance sheet date is a current liability.\n\n**A covenant violation.** When a borrower has broken a covenant at the balance sheet date and the lender may therefore call the debt, the whole debt is current, because the lender could ask for its money now. There are two ways out. The lender may waive its right for more than one year from the balance sheet date. Or the agreement may give a grace period, and it is probable that the borrower will cure the violation within it.\n\n**The order.** When the covenant is a current ratio, the first rule feeds the second. The installment raises current liabilities and lowers the ratio, and the lower ratio may break the covenant. So the ratio is tested last, after every other current item is in its place, the installment included.\n\nFor Polar, the ratio seems to be 1.68 before the loan is classified. With the $40,000 installment, it is about 1.45, below the required 1.5. There is no grace period and no waiver, so the other $160,000 becomes current too, and current liabilities are $250,000 + $200,000 = $450,000. A test made too early would have hidden the violation. See [The Loan, Last](/textbook/far/financial-statement-presentation/balance-sheet#the-loan-last).",
+      "followups": [
+        "Can a waiver after year-end keep the loan noncurrent?",
+        "Does the reclassification change total liabilities?",
+        "How is a subjective acceleration clause different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01562.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Move the next installment.** The $40,000 due on September 30, Year 3, is within a year: $250,000 + $40,000 = $290,000.\n2. **Test the covenant.** $420,000 ÷ $290,000 is about 1.45. The bank requires at least 1.5, so Polar has broken it.\n3. **Check for a way out.** The agreement gives no grace period, and the bank has waived nothing, so the bank may call the loan at year-end.\n4. **Move the rest of the loan.** $200,000 - $40,000 = $160,000, and $290,000 + $160,000 = **$450,000**.\n\nThe slip to avoid is testing the covenant first. $420,000 ÷ $250,000 is 1.68, which seems to pass, and leads to $290,000 once the installment is moved. Note that the ratio is not tested again after step 4. It falls to about 0.93, but the violation has already made the whole loan current.",
+      "followups": [
+        "How high would current assets have to be to pass?",
+        "What if the installments were $20,000 a year?",
+        "What must Polar disclose about the violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01562.mcq-explain-choices": 1,
+    "MCQ-FAR-01562.mcq-concept": 1,
+    "MCQ-FAR-01562.mcq-steps": 1
+  }
+}

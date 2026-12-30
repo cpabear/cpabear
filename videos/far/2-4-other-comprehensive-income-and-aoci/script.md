@@ -313,4 +313,4 @@ Here's all of it on one screen. [r1] What goes in OCI [r1b] spells [z1] {PUFI|pu
 
 ## Where to go next (outro)
 
-That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll fill in the statement of changes in equity, where AOCI gets a column of its own. [date] See you there.
+That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, the bond gets sold, and a gain that has been in AOCI all year finally reaches net income. [date] See you there.

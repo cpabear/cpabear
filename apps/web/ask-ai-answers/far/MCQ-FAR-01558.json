@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01558",
+  "hash": "ea44baacc35a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a restricted noncurrent asset, because it will pay for a building.\" What the cash can be used for decides its group, and this cash can only become a warehouse addition.\n\n**As cash and cash equivalents, because it is on deposit at a bank.** The bank account makes it cash, but Grizzly is not free to use it. Readers take cash and cash equivalents to be money that is available for suppliers, wages, and debts coming due. None of the $200,000 can go to those, so it is shown apart from unrestricted cash.\n\n**As a restricted current asset, because it will be spent within a year.** This gets the restriction right, and the date makes it tempting, since May is only five months away. But a current asset is one that will be turned into cash, sold, or used up in operations within the year. This money will turn into a building that Grizzly will use for many years.\n\n**As property, plant, and equipment, because it will pay for a building.** A plan to build is not a building. At year-end, Grizzly has money on deposit. Property, plant, and equipment rises as the costs of the addition are incurred.\n\n**As a restricted noncurrent asset, because it will pay for a building.** This is the answer. The $200,000 goes on its own line for restricted cash, among the noncurrent assets.\n\nThe purpose could also lead the other way. If the cash were held to pay interest due in March, it would be used on a current liability, and it would be a current asset.",
+      "followups": [
+        "Where does restricted cash go in the statement of cash flows?",
+        "How does this change Grizzly's current ratio?",
+        "What if the lender dropped the restriction before year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to classify cash that a company is not free to spend.\n\nCurrent assets answer a practical question: what does the company have to pay the debts that fall due in the coming year? Ordinary cash answers it best. Cash that is locked away for something else does not help with those debts, even though it sits in a bank account like any other cash.\n\nRestricted cash therefore follows its purpose:\n\n- **Separate line.** When the restriction is material, the cash is reported apart from cash and cash equivalents.\n- **Noncurrent** when it can only buy or build a noncurrent asset, or retire debt that is due years from now. The date of the spending does not change this. Cash for a plant is noncurrent even if the plant will be paid for next month.\n- **Current** when it is held for current operations or to pay a current liability.\n\nThe statement of cash flows treats it differently. There, restricted cash is added to cash and cash equivalents in the beginning and ending balances, because that statement explains the change in all of the company's cash.\n\nIn this question, the bank will release the $200,000 only for a warehouse addition, a noncurrent asset. So it is a restricted noncurrent asset at December 31, Year 2, although it will be gone by May. Reporting it as current would raise working capital by $200,000 that Grizzly cannot use. See [Cash That Is Set Aside](/textbook/far/financial-statement-presentation/balance-sheet#cash-that-is-set-aside).",
+      "followups": [
+        "Is a bond sinking fund treated the same way?",
+        "What if only part of the money were restricted?",
+        "Does a restriction have to come from a contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01558.mcq-explain-choices": 1,
+    "MCQ-FAR-01558.mcq-concept": 1
+  }
+}

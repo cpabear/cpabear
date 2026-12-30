@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01519",
+  "hash": "95e5a15c8fdf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The restriction ends in Year 2, when the clinic is placed in service, because the donor's stated purpose was to build it and that purpose is then met.\n\n**As each payment comes due, in Years 1 through 5.** This is the rule for a pledge whose only restriction is an implied one, its dates. This donor said what the money is for. What the donor says counts for more than what the payment dates imply.\n\n**In Year 5, when the last payment has been collected.** This ties the release to cash. A restriction limits how or when resources are used, and collecting them is not one of the tests. The hospital built the clinic in Year 2 with other money, and the later payments make up for it.\n\n**Over the clinic's 20-year useful life, from Year 2.** This spreads the release like depreciation. It would be right only if the donor had required the clinic to be used for a stated period. An NFP may not invent such a period from the asset's useful life.\n\n**In Year 2, when the clinic is placed in service.** This is right. From July 1, Year 2, the clinic exists and is ready for use, which is all that the donor asked for. The whole restriction ends at once, for the payments already received and for those still to come.\n\nThe hospital still shows a receivable for the unpaid installments after July 1, Year 2. They are now in net assets without donor restrictions.",
+      "followups": [
+        "What if the donor required ten years of clinic use?",
+        "What if the clinic opened in Year 6 instead?",
+        "Is the pledge still discounted after the release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which restriction decides when a pledge has more than one.\n\nA pledge that pays out over several years carries an implied time restriction on each payment. The donor did not write it down; it follows from the payment dates. A pledge to build something also has a purpose, which the donor did write down. The two point to different years here: the payments run through Year 5, and the clinic opened in Year 2.\n\n**The rule.** For a gift to buy or build a long-lived asset, the restriction ends when the asset is **placed in service**, unless the donor said how long it must be used. That holds for a pledge too, even if some payments are not due yet. The donor's own words show what the money was meant to do, so they count for more than an implied date.\n\n**The usual rule is different.** When a pledge is for a program, such as scholarships, the later of the date and the purpose decides, because spending cannot use money that is not available yet. The long-lived asset is the exception.\n\n**What the asset's life has to do with it.** Nothing, unless the donor makes it matter. The clinic is depreciated over 20 years, and that expense is in the without donor restrictions column. If the donor had required ten years of use as a clinic, the restriction would be released over those ten years.\n\nSee [When the Time Restriction on a Pledge Ends](/textbook/far/specialized-reporting/not-for-profit-accounting#when-the-time-restriction-on-a-pledge-ends).",
+      "followups": [
+        "How does this work for a gift of cash?",
+        "What if construction cost less than the pledge?",
+        "How is a donated building treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01519.mcq-explain-choices": 1,
+    "MCQ-FAR-01519.mcq-concept": 1
+  }
+}

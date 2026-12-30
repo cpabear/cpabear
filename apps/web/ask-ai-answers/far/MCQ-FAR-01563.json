@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01563",
+  "hash": "ce961a43c863",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01563.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Moving cash that can only buy equipment from current to noncurrent assets.\" It is the one correction that changes current assets and leaves current liabilities alone. Bear starts with current assets of $600,000 and current liabilities of $300,000, which give working capital of $300,000 and a ratio of 2.0.\n\n**Moving Bear's own shares from noncurrent investments to a deduction from equity.** Total assets and total equity fall by $40,000. That matters to a reader who looks at debt and equity, but nothing current is involved, so neither measure moves.\n\n**Moving customers' credit balances from receivables to current liabilities.** This is the tempting one, because it does lower the ratio, to $640,000 ÷ $340,000, or about 1.88. Working capital stays the same: $640,000 - $340,000 is still $300,000. The question asks for a correction that lowers both.\n\n**Moving cash that can only buy equipment from current to noncurrent assets.** This is the answer. Working capital falls to $560,000 - $300,000 = $260,000, and the ratio to $560,000 ÷ $300,000, or about 1.87.\n\n**Moving an appropriation of retained earnings from noncurrent liabilities to equity.** Total liabilities fall and equity rises. The appropriation was wrongly placed, but among noncurrent items, so both measures stay as they were.\n\nTwo questions settle each choice. Does it touch a current item? If so, does it change current assets and current liabilities by the same amount?",
+      "followups": [
+        "What if the four errors were found together?",
+        "Which corrections change total assets?",
+        "Would moving a loan's next installment lower both too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01563.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how corrections to a balance sheet reach the two measures of liquidity that lenders read first.\n\n- **Working capital** is current assets minus current liabilities.\n- **The current ratio** is current assets divided by current liabilities.\n\nA correction can do one of three things to them:\n\n1. **Touch no current item.** Moving own shares out of investments, or a board's reserve out of noncurrent liabilities, corrects total assets, liabilities, or equity. Both measures stay the same.\n2. **Change both current totals by the same amount.** Undoing a netting, such as a customer's credit balance hidden in receivables, adds the amount to each. The difference does not change, but the ratio moves toward 1.0. It falls if it was above 1.0 and rises if it was below.\n3. **Change one current total alone.** Taking restricted cash out of current assets, or moving a loan's next installment into current liabilities, changes both measures, in the same direction.\n\nNone of these corrections changes net income, so the income statement gives no hint that anything was wrong.\n\nBear has current assets of $600,000 and current liabilities of $300,000. Only the restricted cash is of the third kind: working capital falls from $300,000 to $260,000, and the ratio from 2.0 to about 1.87. See [The Corrected Balance Sheet](/textbook/far/financial-statement-presentation/balance-sheet#the-corrected-balance-sheet).",
+      "followups": [
+        "How do I get current assets from the ratio and working capital?",
+        "Which correction could break a current ratio covenant?",
+        "Why does the same amount added to both change the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01563.mcq-explain-choices": 1,
+    "MCQ-FAR-01563.mcq-concept": 1
+  }
+}

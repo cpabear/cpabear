@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01613",
+  "hash": "7d765863f9d6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Cub's return to profit seems assured after one isolated loss. An investor with nothing more to lose stops at zero, and this is the only exception among the choices.\n\n**Cub's return to profit seems assured after one isolated loss.** This is the answer. The pause at zero is meant for a business that may never recover. If a normally profitable company has one bad event, such as a large lawsuit, its profits will soon take the investment back above zero. Stopping would only hide part of a loss that is about to be reversed.\n\n**Cub's stock still has a quoted price that is well above zero.** Investors in the market may expect better years. But the equity method follows Cub's results, not its stock price, and the price does not make Grizzly liable for anything.\n\n**Grizzly plans to keep its shares and its seat on Cub's board.** This shows that Grizzly still has significant influence, so it stays with the equity method. Staying with the method includes stopping at zero. A plan to hold shares is not a promise to pay for losses.\n\n**Grizzly owns more than one-third of Cub's voting common stock.** A larger interest means a larger share of each loss, so the investment reaches zero sooner. It does not move the stopping point.\n\nThe question rules out the other exception with care: no guarantee, and no promise of more support. Grizzly also has no loans or other securities, so there is nothing else for the losses to reduce.",
+      "followups": [
+        "What if Grizzly had guaranteed one of Cub's loans?",
+        "Where do losses below zero appear on the balance sheet?",
+        "What does Grizzly do with the losses it does not record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an equity method investor records losses past zero.\n\nEach year, the investor records its share of the investee's loss and reduces its investment. A stockholder has limited liability, so the most it can lose is what it put in. That is why the recording normally stops when the investment is at zero, along with any loans to the investee and other securities of it. The investor then keeps track of the unrecorded losses outside its books. When profits return, it records nothing until its share of them has covered those losses.\n\nThere are two cases in which zero is not the right place to stop:\n\n- **The investor can lose more.** It guaranteed the investee's debts, or it committed to more support. Its loss is then no longer limited to its investment, so it goes on, and the amount below zero is a liability.\n- **The loss will soon be reversed.** The investee's quick return to profitable operations seems assured. The usual picture is a single, isolated loss at a business that normally makes money.\n\nBoth are narrow. A hope of better years is not enough for the second. A stock price above zero, a long-term plan, or a large percentage says nothing about either.\n\nA useful question to ask is this: can the investor lose more money than it has in the investee, or is the investment about to come back? If neither is true, it stops.\n\nSee [Losses Beyond the Common Stock](/textbook/far/assets/investments#losses-beyond-the-common-stock).",
+      "followups": [
+        "How much loss is recorded under a guarantee?",
+        "What evidence shows that a return to profit is assured?",
+        "Does the investor disclose the unrecorded losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01613.mcq-explain-choices": 1,
+    "MCQ-FAR-01613.mcq-concept": 1
+  }
+}

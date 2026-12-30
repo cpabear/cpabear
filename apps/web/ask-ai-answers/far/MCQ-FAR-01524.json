@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01524",
+  "hash": "f8bdf94178b0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "All $90,000 is with donor restrictions. The return belongs to the donor's fund, and it stays in that class until the board appropriates it, whether the fund is below its original gift or above it.\n\n**$60,000 without and $30,000 with donor restrictions.** This is how the rules once worked. A shortfall used to be charged to the unrestricted class, so the first $60,000 of a recovery went back there. The FASB changed that: the shortfall now stays in the class with donor restrictions, so there is nothing in the other class to pay back.\n\n**$60,000 with and $30,000 without donor restrictions.** This treats the original gift as the only restricted part and lets go of anything above it. The gift is the part to be kept forever. The return above it is still restricted, for a shorter time: until the board appropriates it and any purpose of the donor's is met.\n\n**All $90,000 without donor restrictions.** This would fit a board-designated endowment, where the money is the university's own. A donor gave this one.\n\n**All $90,000 with donor restrictions.** This is right. The board appropriated nothing in Year 3, so none of the return has been released.\n\nAfter the year, the fund holds $1,030,000: the $1,000,000 gift and $30,000 of return that the board may appropriate later. Because the fund is no longer below the gift, it also drops out of the disclosure of underwater endowments.",
+      "followups": [
+        "What if the board had appropriated $20,000 in Year 3?",
+        "How was the earlier loss reported?",
+        "What is a quasi-endowment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether an endowment's class depends on how its value compares with the original gift. It does not.\n\nA donor's permanent endowment is **underwater** when its fair value is less than the original gift, or less than the level that the donor or the law requires to be kept. The word describes the fund. It does not change who the money belongs to.\n\n**On the way down,** the loss reduces net assets with donor restrictions. The NFP's own resources do not make up the gap, so nothing moves over from the other class.\n\n**On the way up,** the return increases the same class. It does not matter which part of it refills the fund and which part goes above the gift. Both came from the donor's money.\n\n**What does move it.** Return leaves the class only when the board appropriates it for spending, and when any purpose that the donor set has been met. In Year 3, Polar's board appropriated nothing.\n\nSo the class with donor restrictions follows the fund itself: $940,000 at the start of Year 3 and $1,030,000 at the end, a change of $90,000. An older rule charged shortfalls to the unrestricted class and credited recoveries there first. It made that class rise and fall with money the NFP could not spend, and it no longer applies.\n\nSee [A Donor's Endowment Beside the Board's](/textbook/far/specialized-reporting/not-for-profit-accounting#a-donors-endowment-beside-the-boards).",
+      "followups": [
+        "Can a board-designated endowment be underwater?",
+        "What must the notes say about underwater funds?",
+        "May Polar spend from the fund while it is underwater?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01524.mcq-explain-choices": 1,
+    "MCQ-FAR-01524.mcq-concept": 1
+  }
+}

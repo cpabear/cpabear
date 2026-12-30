@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01497",
+  "hash": "68fbfa58a8b7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01497.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The units were recorded at fair value of $66 each, and their net realizable value is $60, so Panda writes them down by $6 a unit: $6 × 2,000 = $12,000.\n\n**$0.** This assumes that inventory is safe as long as the market price has not fallen. But the two measures are not the same. Fair value leaves the $6 commission in, and net realizable value takes it off. So the units were above their net realizable value from the day they were recorded.\n\n**$8,000.** This is the transport cost, $4 × 2,000 = $8,000. Transport comes off in both measures: $70 - $4 = $66 for fair value, and $70 - $4 - $6 = $60 for net realizable value. A cost that is in both cannot be the difference between them.\n\n**$12,000.** This is the answer. Under FIFO, inventory is reported at the lower of cost and net realizable value. For acquired inventory, cost is the fair value on the acquisition date. The commission is the whole difference between the two.\n\n**$20,000.** This starts from the $70 market price: ($70 - $60) × 2,000 = $20,000. Panda never recorded the units at $70. Fair value had already taken off the $4 of transport, so this counts it a second time.\n\nThe write-down is a real cost of selling, shown early. When Panda later sells at $70 and pays $10 a unit in costs, it has no further loss.",
+      "followups": [
+        "What if the price had risen to $78 by year-end?",
+        "Can Panda reverse the write-down in Year 2?",
+        "What would change under LIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01497.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two measures that start from the same price and stop at different places.\n\n**Fair value** is the price in the principal market, less transport costs. It leaves commissions in, because they belong to the sale and not to the asset. Inventory acquired in a business combination is recorded at this amount, which then serves as its cost.\n\n**Net realizable value** is the estimated selling price less the costs of completing, selling, and transporting the goods. It asks what the company itself would keep, so every cost of selling comes off, commissions included.\n\n**Where they meet.** Under FIFO or average cost, inventory is reported at the lower of cost and net realizable value. For newly acquired inventory, cost is a fair value, which is higher than net realizable value by the selling costs that fair value leaves in. So a write-down can be needed even though the market price has not moved. It goes away only if the price rises by enough to cover the selling costs, or the goods are sold before the period ends.\n\nFor each of Panda's units:\n\n- Fair value on October 1: $70 - $4 = $66\n- Net realizable value on December 31: $70 - $4 - $6 = $60\n\nThe $6 commission is the difference, and the write-down is $6 × 2,000 = $12,000. See [Coffee Beans in Three Markets](/textbook/far/special-topics-and-transactions/fair-value-measurement#coffee-beans-in-three-markets).",
+      "followups": [
+        "Why is net realizable value not a fair value?",
+        "Where is the write-down reported?",
+        "Does inventory bought from a supplier have this problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01497.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the recorded amount.** Acquired inventory is recorded at fair value, the principal market's price less transport: $70 - $4 = $66 a unit. Leave the commission out of it.\n2. **Name the year-end test.** Panda uses FIFO, so inventory is reported at the lower of cost and net realizable value. The cost is the $66.\n3. **Find net realizable value.** Take off every cost of selling: $70 - $4 - $6 = $60 a unit.\n4. **Compare.** $60 is below $66, so a write-down is needed: $66 - $60 = $6 a unit.\n5. **Multiply.** $6 × 2,000 = **$12,000**.\n\nYou can check the answer: the only cost that the two measures treat differently is the $6 commission, so the write-down has to be the commission on all of the units.\n\nThe easiest slip is to see the same $70 on both dates and answer $0. The price did not change, but the measure did. Another is to start from $70 instead of $66, which gives $20,000.",
+      "followups": [
+        "What entry records the write-down?",
+        "What if Panda had sold 500 units before year-end?",
+        "What if the units had no commission?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01497.mcq-explain-choices": 1,
+    "MCQ-FAR-01497.mcq-concept": 1,
+    "MCQ-FAR-01497.mcq-steps": 1
+  }
+}

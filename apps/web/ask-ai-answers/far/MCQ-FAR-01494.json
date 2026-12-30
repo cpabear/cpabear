@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01494",
+  "hash": "955b0a08909d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the national market. The principal market is the one with the greatest volume and level of activity for the asset, and Polar can enter it.\n\n**The national market, because it has the greatest volume of trading in lumber.** This is the answer. The volume that counts is everyone's: all the lumber that all buyers and sellers trade there. Ten times the regional market's volume settles it. That Polar can enter the national market matters too, because a market closed to Polar could not be its principal market.\n\n**The regional market, because Polar sells most of its own lumber there.** This counts Polar's sales instead of the market's. It is tempting because the market where an entity normally sells is presumed to be its principal market. But a presumption gives way to evidence, and the trade data are evidence. Being the largest seller in a small market does not make the market large.\n\n**Whichever market would leave Polar more after transport and transaction costs.** This is the test for the most advantageous market, which is used only when an asset has no principal market. Here there is one, so Polar does not compare what it would keep in each.\n\n**The regional market, until Polar has searched every market where lumber is sold.** Nobody has to search every possible market, so an unfinished search is no reason to stay with the regional one. What an entity may not do is ignore information that it could reasonably get. The trade data are published, so Polar has to use them now.",
+      "followups": [
+        "What if Polar could not enter the national market?",
+        "What if no market had clearly more volume?",
+        "Does the principal market have to offer the best price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Fair value uses the price in one market, and this question tests how that market is found.\n\n**The idea.** The price from the market where most of the trading takes place is the best evidence of what buyers at large would pay. So the **principal market** is the one with the greatest volume and level of activity for the asset. The count takes in everyone who trades there, not only the entity that holds the asset.\n\n**Where the entity starts.** It would be costly to study every market, so the rule gives a shortcut. The market where the entity normally sells is presumed to be the principal market. The presumption holds only while there is no evidence to the contrary. The entity need not search every possible market, but it has to take into account information that it could reasonably get.\n\n**One condition.** The entity must be able to enter the market on the measurement date. If the largest market is closed to it, it uses the largest one that is open to it.\n\n**What does not decide it.** A better price does not. The market that would leave the entity the most after costs is used only when there is no principal market.\n\nHere, Polar's habit of selling in the regional market supports the presumption, and published data showing ten times the volume elsewhere overcome it. Polar can enter the national market, so that is its principal market. See [Finding the Principal Market](/textbook/far/special-topics-and-transactions/fair-value-measurement#finding-the-principal-market).",
+      "followups": [
+        "What counts as evidence against the presumption?",
+        "When is the most advantageous market used instead?",
+        "Which costs come off the principal market's price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01494.mcq-explain-choices": 1,
+    "MCQ-FAR-01494.mcq-concept": 1
+  }
+}

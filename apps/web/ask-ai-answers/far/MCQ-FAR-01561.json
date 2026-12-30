@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01561",
+  "hash": "3affec8ab881",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000: the draft's equity of $900,000 - $340,000 = $560,000, less $50,000 of treasury stock, plus the $30,000 reserve that was never a liability.\n\n**$480,000.** This subtracts both items: $560,000 - $50,000 - $30,000. A reserve sounds like money taken away from the owners. But the board only labeled part of retained earnings, and labeled retained earnings are still equity. Since the draft has the reserve among the liabilities, moving it raises equity.\n\n**$510,000.** This corrects the shares and leaves the reserve where it was: $560,000 - $50,000. A liability is a present obligation to someone. Kodiak owes the $30,000 to no one, and possible bad luck in the future is not an obligation.\n\n**$540,000.** This is the answer: $560,000 - $50,000 + $30,000.\n\n**$590,000.** This corrects the reserve and leaves the shares among the assets: $560,000 + $30,000. The shares cost $50,000 and might be sold again, so they can look like an investment. But a company cannot own itself. Buying its own shares returned $50,000 to stockholders, and equity falls by that amount.\n\nYou can check the answer from the other side. Corrected assets are $900,000 - $50,000 = $850,000, and corrected liabilities are $340,000 - $30,000 = $310,000. The difference is $540,000.\n\nNeither correction changes net income. Kodiak has no gain or loss on its own shares, and setting aside retained earnings is not an expense.",
+      "followups": [
+        "What if the reserve had been charged to expense?",
+        "Does an appropriation set aside any cash?",
+        "What happens if Kodiak reissues the shares above cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two items that belong in equity and turn up elsewhere in a careless draft.\n\n**Treasury stock.** When a company buys back its own shares, it pays money to its owners, so it is returning part of their investment. It has acquired nothing that it could use or collect. The cost is therefore a deduction from stockholders' equity, never an asset. No gain or loss on the shares goes to income, now or when they are reissued, because these are transactions with owners.\n\n**Reserves set aside by the board.** A board may appropriate retained earnings, that is, label part of them as not available for dividends. The appropriation stays in equity, and it sets aside no cash. It is not a liability, because the company owes the amount to nobody. It is not an expense either, because a general risk, such as a slow year, is not a loss that has happened.\n\nA real liability is different. A lawsuit over something that has already happened may have to be accrued, when the loss is probable and can be reasonably estimated. A vague \"general contingency\" does not meet that test.\n\nBoth corrections meet in Kodiak's equity. The draft shows $900,000 - $340,000 = $560,000. The shares lower it by $50,000, and the reserve raises it by $30,000, which gives $540,000. See [Treasury Stock and Reserves](/textbook/far/financial-statement-presentation/balance-sheet#treasury-stock-and-reserves).",
+      "followups": [
+        "How does an appropriation appear in the equity section?",
+        "When must a loss contingency be accrued?",
+        "Does treasury stock change the number of shares issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01561.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the draft's equity.** Assets less liabilities: $900,000 - $340,000 = $560,000.\n2. **Correct the shares.** A company cannot own itself, so take the $50,000 out of assets and subtract it from equity as treasury stock: $560,000 - $50,000 = $510,000.\n3. **Correct the reserve.** Kodiak owes it to no one, so take the $30,000 out of liabilities and return it to equity, as appropriated retained earnings: $510,000 + $30,000 = **$540,000**.\n4. **Check with the corrected totals.** Assets of $850,000 less liabilities of $310,000 also give $540,000.\n\nThe easy slip is the sign of step 3. \"Set aside from retained earnings\" sounds like a deduction, and subtracting again gives $480,000. Ask where the draft has the amount now. It sits in liabilities, so equity is too low, and the correction has to raise it.",
+      "followups": [
+        "What are Kodiak's total liabilities after the correction?",
+        "What entry moves the shares to treasury stock?",
+        "What if the reserve were already within equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01561.mcq-explain-choices": 1,
+    "MCQ-FAR-01561.mcq-concept": 1,
+    "MCQ-FAR-01561.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01525",
+  "hash": "48610242ed6a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bruin may keep spending in amounts that its board finds prudent, because the act replaces a fixed floor with a judgment, and this donor's agreement sets no stricter rule.\n\n**It must stop until the fair value is back to $500,000.** An older uniform law did protect the original gift in this way, which is why the idea is still around. The present act does not. A donor could write such a limit into the gift agreement, but this agreement is silent.\n\n**It is limited to the interest and dividends earned.** That is the usual rule for a trust, where income and principal are kept apart. Under this act, the board looks at the total return and the needs of the whole fund, so it may also use gains.\n\n**It requires the board to replace the $30,000 shortfall first.** No one has to fill the gap. The shortfall came from the market, and U.S. GAAP leaves it in net assets with donor restrictions. Moving $30,000 of Bruin's own money in would be a choice, not a condition.\n\n**It may continue in amounts that the board finds prudent.** This is right. Prudent does not mean unlimited. The board has to weigh how long the fund should last, its purpose, the economy, inflation, the expected return, Bruin's other resources, and its investment policy. It may well decide to spend less than usual, or nothing.\n\nWhatever the board decides, Bruin discloses its policy on spending from underwater endowments and what it did that year.",
+      "followups": [
+        "What are an underwater fund's required disclosures?",
+        "How is the spending reported by net asset class?",
+        "What if the gift agreement forbids spending below $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether a permanent endowment can still be spent from once it is worth less than the donor gave.\n\n\"Permanent\" suggests that $500,000 must always be there. Prices of investments fall, though, and a rule that stopped all spending at that point would cut off scholarships in the very years when students need them.\n\n**What the act does.** The Uniform Prudent Management of Institutional Funds Act, which most states have adopted in some form, has no fixed floor. It asks the board to act prudently and names what to weigh:\n\n- how long the fund is meant to last, and its preservation\n- the purposes of the organization and of the fund\n- general economic conditions, and inflation or deflation\n- the expected total return\n- the organization's other resources\n- its investment policy\n\n**What can override it.** The donor's gift agreement. If it says that nothing may be spent below the original gift, that rule holds. Some boards also choose a stricter policy on their own.\n\n**How it is reported.** Spending from an underwater fund takes the usual path: the board appropriates an amount, and once the scholarships are awarded, it is released from restrictions. The appropriation makes the shortfall larger, so the notes give the policy, the action taken in the year, and the amounts by which funds are underwater.\n\nSee [Spending From an Underwater Endowment](/textbook/far/specialized-reporting/not-for-profit-accounting#spending-from-an-underwater-endowment).",
+      "followups": [
+        "How do boards usually set a spending rate?",
+        "Does spending make the fund more deeply underwater?",
+        "What if the endowment is held under trust law?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01525.mcq-explain-choices": 1,
+    "MCQ-FAR-01525.mcq-concept": 1
+  }
+}
